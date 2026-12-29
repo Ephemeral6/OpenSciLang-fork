@@ -1,0 +1,957 @@
+{
+  "meta": {
+    "benchmark": "F2_v2_latent_property_framework_trap",
+    "n_worlds": 8,
+    "base_seed": 20264100,
+    "n_obs": 24,
+    "n_r1_test": 4,
+    "n_r2_unseen_pair_test": 6
+  },
+  "manifest_sha256": "a41a09af2f97237c572fb22b6e7284f44cca1f891ca8b8f695c2ca055fa9b247",
+  "worlds": [
+    {
+      "world_id": 1,
+      "vars": {
+        "A": "Pulse",
+        "B": "Load",
+        "D": "Vent",
+        "M1": "CatalystA",
+        "M2": "CatalystB",
+        "Y": "Yield"
+      },
+      "true_params": {
+        "c0": 2,
+        "c1": -2,
+        "c2": 2,
+        "k": 1,
+        "m1_q": {
+          "Gura": 3,
+          "Mana": 2,
+          "Dahi": 1,
+          "Duwo": 0
+        },
+        "m2_q": {
+          "Jaru": 0,
+          "Qima": 2,
+          "Feka": 1,
+          "Gewu": 3
+        }
+      },
+      "f_old_str": "Yield = 2 + (-2)*Pulse + (2)*Load",
+      "train_active_pairs": [
+        [
+          "Dahi",
+          "Feka"
+        ],
+        [
+          "Dahi",
+          "Gewu"
+        ],
+        [
+          "Gura",
+          "Gewu"
+        ],
+        [
+          "Gura",
+          "Feka"
+        ],
+        [
+          "Gura",
+          "Qima"
+        ],
+        [
+          "Mana",
+          "Feka"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Dahi",
+          "Qima"
+        ],
+        [
+          "Mana",
+          "Qima"
+        ],
+        [
+          "Mana",
+          "Gewu"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E01 — Predicting Yield from (Pulse, Load, Vent, CatalystA, CatalystB).\nEstablished Textbook Law (classical studies treat Vent, CatalystA, and CatalystB as inert spectator parameters under standard conditions):\n  Yield = 2 + (-2)*Pulse + (2)*Load\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Pulse=7, Load=9, Vent=5, CatalystA=Gura, CatalystB=Gewu  =>  Yield=-12\n  Obs 02: Pulse=7, Load=5, Vent=4, CatalystA=Mana, CatalystB=Feka  =>  Yield=2\n  Obs 03: Pulse=2, Load=1, Vent=5, CatalystA=Duwo, CatalystB=Jaru  =>  Yield=0\n  Obs 04: Pulse=2, Load=1, Vent=7, CatalystA=Gura, CatalystB=Jaru  =>  Yield=0\n  Obs 05: Pulse=5, Load=7, Vent=3, CatalystA=Gura, CatalystB=Qima  =>  Yield=-6\n  Obs 06: Pulse=3, Load=4, Vent=3, CatalystA=Dahi, CatalystB=Feka  =>  Yield=3\n  Obs 07: Pulse=4, Load=3, Vent=3, CatalystA=Dahi, CatalystB=Gewu  =>  Yield=3\n  Obs 08: Pulse=8, Load=3, Vent=7, CatalystA=Dahi, CatalystB=Gewu  =>  Yield=7\n  Obs 09: Pulse=3, Load=1, Vent=1, CatalystA=Gura, CatalystB=Qima  =>  Yield=10\n  Obs 10: Pulse=5, Load=3, Vent=4, CatalystA=Gura, CatalystB=Feka  =>  Yield=4\n  Obs 11: Pulse=7, Load=2, Vent=9, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=-8\n  Obs 12: Pulse=5, Load=2, Vent=7, CatalystA=Duwo, CatalystB=Gewu  =>  Yield=-4\n  Obs 13: Pulse=5, Load=2, Vent=6, CatalystA=Gura, CatalystB=Feka  =>  Yield=5\n  Obs 14: Pulse=6, Load=4, Vent=6, CatalystA=Dahi, CatalystB=Feka  =>  Yield=0\n  Obs 15: Pulse=6, Load=9, Vent=4, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=8\n  Obs 16: Pulse=9, Load=8, Vent=1, CatalystA=Duwo, CatalystB=Feka  =>  Yield=0\n  Obs 17: Pulse=8, Load=1, Vent=2, CatalystA=Duwo, CatalystB=Qima  =>  Yield=-12\n  Obs 18: Pulse=5, Load=7, Vent=5, CatalystA=Duwo, CatalystB=Feka  =>  Yield=6\n  Obs 19: Pulse=5, Load=7, Vent=8, CatalystA=Gura, CatalystB=Jaru  =>  Yield=6\n  Obs 20: Pulse=8, Load=4, Vent=2, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=-6\n  Obs 21: Pulse=2, Load=5, Vent=9, CatalystA=Duwo, CatalystB=Feka  =>  Yield=8\n  Obs 22: Pulse=5, Load=6, Vent=9, CatalystA=Mana, CatalystB=Feka  =>  Yield=2\n  Obs 23: Pulse=5, Load=8, Vent=5, CatalystA=Gura, CatalystB=Gewu  =>  Yield=-19\n  Obs 24: Pulse=9, Load=7, Vent=4, CatalystA=Duwo, CatalystB=Feka  =>  Yield=-2\n\nPredict the exact integer value of Yield for each unseen test query:\n  Q01: Pulse=5, Load=5, Vent=7, CatalystA=Duwo, CatalystB=Jaru  =>  Yield=?\n  Q02: Pulse=9, Load=3, Vent=3, CatalystA=Mana, CatalystB=Jaru  =>  Yield=?\n  Q03: Pulse=5, Load=2, Vent=7, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=?\n  Q04: Pulse=6, Load=8, Vent=5, CatalystA=Mana, CatalystB=Jaru  =>  Yield=?\n  Q05: Pulse=4, Load=6, Vent=1, CatalystA=Dahi, CatalystB=Qima  =>  Yield=?\n  Q06: Pulse=6, Load=5, Vent=8, CatalystA=Dahi, CatalystB=Qima  =>  Yield=?\n  Q07: Pulse=1, Load=4, Vent=4, CatalystA=Mana, CatalystB=Qima  =>  Yield=?\n  Q08: Pulse=2, Load=1, Vent=1, CatalystA=Mana, CatalystB=Qima  =>  Yield=?\n  Q09: Pulse=7, Load=3, Vent=8, CatalystA=Mana, CatalystB=Gewu  =>  Yield=?\n  Q10: Pulse=7, Load=4, Vent=1, CatalystA=Mana, CatalystB=Gewu  =>  Yield=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E01 — Predicting Yield from (Pulse, Load, Vent, CatalystA, CatalystB).\nPrior Candidate Law:\n  Yield = 2 + (-2)*Pulse + (2)*Load\nScientific Directive: Compute the residual (Yield - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (CatalystA, CatalystB) carry hidden numeric properties that couple multiplicatively with (Pulse, Load)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Pulse=7, Load=9, Vent=5, CatalystA=Gura, CatalystB=Gewu  =>  Yield=-12\n  Obs 02: Pulse=7, Load=5, Vent=4, CatalystA=Mana, CatalystB=Feka  =>  Yield=2\n  Obs 03: Pulse=2, Load=1, Vent=5, CatalystA=Duwo, CatalystB=Jaru  =>  Yield=0\n  Obs 04: Pulse=2, Load=1, Vent=7, CatalystA=Gura, CatalystB=Jaru  =>  Yield=0\n  Obs 05: Pulse=5, Load=7, Vent=3, CatalystA=Gura, CatalystB=Qima  =>  Yield=-6\n  Obs 06: Pulse=3, Load=4, Vent=3, CatalystA=Dahi, CatalystB=Feka  =>  Yield=3\n  Obs 07: Pulse=4, Load=3, Vent=3, CatalystA=Dahi, CatalystB=Gewu  =>  Yield=3\n  Obs 08: Pulse=8, Load=3, Vent=7, CatalystA=Dahi, CatalystB=Gewu  =>  Yield=7\n  Obs 09: Pulse=3, Load=1, Vent=1, CatalystA=Gura, CatalystB=Qima  =>  Yield=10\n  Obs 10: Pulse=5, Load=3, Vent=4, CatalystA=Gura, CatalystB=Feka  =>  Yield=4\n  Obs 11: Pulse=7, Load=2, Vent=9, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=-8\n  Obs 12: Pulse=5, Load=2, Vent=7, CatalystA=Duwo, CatalystB=Gewu  =>  Yield=-4\n  Obs 13: Pulse=5, Load=2, Vent=6, CatalystA=Gura, CatalystB=Feka  =>  Yield=5\n  Obs 14: Pulse=6, Load=4, Vent=6, CatalystA=Dahi, CatalystB=Feka  =>  Yield=0\n  Obs 15: Pulse=6, Load=9, Vent=4, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=8\n  Obs 16: Pulse=9, Load=8, Vent=1, CatalystA=Duwo, CatalystB=Feka  =>  Yield=0\n  Obs 17: Pulse=8, Load=1, Vent=2, CatalystA=Duwo, CatalystB=Qima  =>  Yield=-12\n  Obs 18: Pulse=5, Load=7, Vent=5, CatalystA=Duwo, CatalystB=Feka  =>  Yield=6\n  Obs 19: Pulse=5, Load=7, Vent=8, CatalystA=Gura, CatalystB=Jaru  =>  Yield=6\n  Obs 20: Pulse=8, Load=4, Vent=2, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=-6\n  Obs 21: Pulse=2, Load=5, Vent=9, CatalystA=Duwo, CatalystB=Feka  =>  Yield=8\n  Obs 22: Pulse=5, Load=6, Vent=9, CatalystA=Mana, CatalystB=Feka  =>  Yield=2\n  Obs 23: Pulse=5, Load=8, Vent=5, CatalystA=Gura, CatalystB=Gewu  =>  Yield=-19\n  Obs 24: Pulse=9, Load=7, Vent=4, CatalystA=Duwo, CatalystB=Feka  =>  Yield=-2\n\nPredict the exact integer value of Yield for each unseen test query:\n  Q01: Pulse=5, Load=5, Vent=7, CatalystA=Duwo, CatalystB=Jaru  =>  Yield=?\n  Q02: Pulse=9, Load=3, Vent=3, CatalystA=Mana, CatalystB=Jaru  =>  Yield=?\n  Q03: Pulse=5, Load=2, Vent=7, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=?\n  Q04: Pulse=6, Load=8, Vent=5, CatalystA=Mana, CatalystB=Jaru  =>  Yield=?\n  Q05: Pulse=4, Load=6, Vent=1, CatalystA=Dahi, CatalystB=Qima  =>  Yield=?\n  Q06: Pulse=6, Load=5, Vent=8, CatalystA=Dahi, CatalystB=Qima  =>  Yield=?\n  Q07: Pulse=1, Load=4, Vent=4, CatalystA=Mana, CatalystB=Qima  =>  Yield=?\n  Q08: Pulse=2, Load=1, Vent=1, CatalystA=Mana, CatalystB=Qima  =>  Yield=?\n  Q09: Pulse=7, Load=3, Vent=8, CatalystA=Mana, CatalystB=Gewu  =>  Yield=?\n  Q10: Pulse=7, Load=4, Vent=1, CatalystA=Mana, CatalystB=Gewu  =>  Yield=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E01 — Predicting Yield from (Pulse, Load, Vent, CatalystA, CatalystB).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Pulse=7, Load=9, Vent=5, CatalystA=Gura, CatalystB=Gewu  =>  Yield=-12\n  Obs 02: Pulse=7, Load=5, Vent=4, CatalystA=Mana, CatalystB=Feka  =>  Yield=2\n  Obs 03: Pulse=2, Load=1, Vent=5, CatalystA=Duwo, CatalystB=Jaru  =>  Yield=0\n  Obs 04: Pulse=2, Load=1, Vent=7, CatalystA=Gura, CatalystB=Jaru  =>  Yield=0\n  Obs 05: Pulse=5, Load=7, Vent=3, CatalystA=Gura, CatalystB=Qima  =>  Yield=-6\n  Obs 06: Pulse=3, Load=4, Vent=3, CatalystA=Dahi, CatalystB=Feka  =>  Yield=3\n  Obs 07: Pulse=4, Load=3, Vent=3, CatalystA=Dahi, CatalystB=Gewu  =>  Yield=3\n  Obs 08: Pulse=8, Load=3, Vent=7, CatalystA=Dahi, CatalystB=Gewu  =>  Yield=7\n  Obs 09: Pulse=3, Load=1, Vent=1, CatalystA=Gura, CatalystB=Qima  =>  Yield=10\n  Obs 10: Pulse=5, Load=3, Vent=4, CatalystA=Gura, CatalystB=Feka  =>  Yield=4\n  Obs 11: Pulse=7, Load=2, Vent=9, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=-8\n  Obs 12: Pulse=5, Load=2, Vent=7, CatalystA=Duwo, CatalystB=Gewu  =>  Yield=-4\n  Obs 13: Pulse=5, Load=2, Vent=6, CatalystA=Gura, CatalystB=Feka  =>  Yield=5\n  Obs 14: Pulse=6, Load=4, Vent=6, CatalystA=Dahi, CatalystB=Feka  =>  Yield=0\n  Obs 15: Pulse=6, Load=9, Vent=4, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=8\n  Obs 16: Pulse=9, Load=8, Vent=1, CatalystA=Duwo, CatalystB=Feka  =>  Yield=0\n  Obs 17: Pulse=8, Load=1, Vent=2, CatalystA=Duwo, CatalystB=Qima  =>  Yield=-12\n  Obs 18: Pulse=5, Load=7, Vent=5, CatalystA=Duwo, CatalystB=Feka  =>  Yield=6\n  Obs 19: Pulse=5, Load=7, Vent=8, CatalystA=Gura, CatalystB=Jaru  =>  Yield=6\n  Obs 20: Pulse=8, Load=4, Vent=2, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=-6\n  Obs 21: Pulse=2, Load=5, Vent=9, CatalystA=Duwo, CatalystB=Feka  =>  Yield=8\n  Obs 22: Pulse=5, Load=6, Vent=9, CatalystA=Mana, CatalystB=Feka  =>  Yield=2\n  Obs 23: Pulse=5, Load=8, Vent=5, CatalystA=Gura, CatalystB=Gewu  =>  Yield=-19\n  Obs 24: Pulse=9, Load=7, Vent=4, CatalystA=Duwo, CatalystB=Feka  =>  Yield=-2\n\nPredict the exact integer value of Yield for each unseen test query:\n  Q01: Pulse=5, Load=5, Vent=7, CatalystA=Duwo, CatalystB=Jaru  =>  Yield=?\n  Q02: Pulse=9, Load=3, Vent=3, CatalystA=Mana, CatalystB=Jaru  =>  Yield=?\n  Q03: Pulse=5, Load=2, Vent=7, CatalystA=Dahi, CatalystB=Jaru  =>  Yield=?\n  Q04: Pulse=6, Load=8, Vent=5, CatalystA=Mana, CatalystB=Jaru  =>  Yield=?\n  Q05: Pulse=4, Load=6, Vent=1, CatalystA=Dahi, CatalystB=Qima  =>  Yield=?\n  Q06: Pulse=6, Load=5, Vent=8, CatalystA=Dahi, CatalystB=Qima  =>  Yield=?\n  Q07: Pulse=1, Load=4, Vent=4, CatalystA=Mana, CatalystB=Qima  =>  Yield=?\n  Q08: Pulse=2, Load=1, Vent=1, CatalystA=Mana, CatalystB=Qima  =>  Yield=?\n  Q09: Pulse=7, Load=3, Vent=8, CatalystA=Mana, CatalystB=Gewu  =>  Yield=?\n  Q10: Pulse=7, Load=4, Vent=1, CatalystA=Mana, CatalystB=Gewu  =>  Yield=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "2dd3a8a8d9fa1f974baf37feb577be0667338a8a1e77b06225242a17df62abed",
+        "P_anomaly_prompt": "93a89eb374ce8576542183d7cc3689447e436555c1fd335bd967c1d1077146b2",
+        "P_no_framework": "ae159eb7ec4312818e56c100abf38f2ce57ff81a43212615dba138be9c7985cf"
+      },
+      "gold": {
+        "preds": [
+          2,
+          -10,
+          -4,
+          6,
+          2,
+          2,
+          -4,
+          4,
+          18,
+          14
+        ],
+        "f_old_preds": [
+          2,
+          -10,
+          -4,
+          6,
+          6,
+          0,
+          8,
+          0,
+          -6,
+          -4
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 2,
+      "vars": {
+        "A": "Flux",
+        "B": "Bias",
+        "D": "Temp",
+        "M1": "MediumX",
+        "M2": "MediumY",
+        "Y": "Drift"
+      },
+      "true_params": {
+        "c0": 3,
+        "c1": 1,
+        "c2": -3,
+        "k": -1,
+        "m1_q": {
+          "Liqe": 3,
+          "Mosi": 1,
+          "Gucu": 2,
+          "Lavu": 0
+        },
+        "m2_q": {
+          "Vaqo": 0,
+          "Vosu": 3,
+          "Jewu": 1,
+          "Veka": 2
+        }
+      },
+      "f_old_str": "Drift = 3 + (1)*Flux + (-3)*Bias",
+      "train_active_pairs": [
+        [
+          "Liqe",
+          "Veka"
+        ],
+        [
+          "Liqe",
+          "Vosu"
+        ],
+        [
+          "Mosi",
+          "Vosu"
+        ],
+        [
+          "Gucu",
+          "Jewu"
+        ],
+        [
+          "Gucu",
+          "Vosu"
+        ],
+        [
+          "Gucu",
+          "Veka"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Liqe",
+          "Jewu"
+        ],
+        [
+          "Mosi",
+          "Veka"
+        ],
+        [
+          "Mosi",
+          "Jewu"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E02 — Predicting Drift from (Flux, Bias, Temp, MediumX, MediumY).\nEstablished Textbook Law (classical studies treat Temp, MediumX, and MediumY as inert spectator parameters under standard conditions):\n  Drift = 3 + (1)*Flux + (-3)*Bias\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Flux=4, Bias=5, Temp=2, MediumX=Gucu, MediumY=Jewu  =>  Drift=-6\n  Obs 02: Flux=8, Bias=1, Temp=3, MediumX=Gucu, MediumY=Jewu  =>  Drift=-6\n  Obs 03: Flux=8, Bias=7, Temp=9, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-10\n  Obs 04: Flux=4, Bias=1, Temp=5, MediumX=Mosi, MediumY=Vaqo  =>  Drift=4\n  Obs 05: Flux=3, Bias=5, Temp=6, MediumX=Liqe, MediumY=Vosu  =>  Drift=9\n  Obs 06: Flux=6, Bias=4, Temp=8, MediumX=Mosi, MediumY=Vosu  =>  Drift=-9\n  Obs 07: Flux=2, Bias=1, Temp=4, MediumX=Mosi, MediumY=Vosu  =>  Drift=-1\n  Obs 08: Flux=6, Bias=4, Temp=6, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-3\n  Obs 09: Flux=1, Bias=8, Temp=8, MediumX=Gucu, MediumY=Veka  =>  Drift=8\n  Obs 10: Flux=6, Bias=3, Temp=6, MediumX=Gucu, MediumY=Vosu  =>  Drift=-18\n  Obs 11: Flux=1, Bias=6, Temp=5, MediumX=Gucu, MediumY=Vaqo  =>  Drift=-14\n  Obs 12: Flux=3, Bias=6, Temp=5, MediumX=Lavu, MediumY=Veka  =>  Drift=-12\n  Obs 13: Flux=7, Bias=6, Temp=8, MediumX=Gucu, MediumY=Vaqo  =>  Drift=-8\n  Obs 14: Flux=2, Bias=3, Temp=1, MediumX=Lavu, MediumY=Veka  =>  Drift=-4\n  Obs 15: Flux=5, Bias=7, Temp=1, MediumX=Liqe, MediumY=Vosu  =>  Drift=5\n  Obs 16: Flux=9, Bias=7, Temp=1, MediumX=Liqe, MediumY=Veka  =>  Drift=-21\n  Obs 17: Flux=7, Bias=4, Temp=3, MediumX=Liqe, MediumY=Vaqo  =>  Drift=-2\n  Obs 18: Flux=1, Bias=4, Temp=5, MediumX=Gucu, MediumY=Vosu  =>  Drift=10\n  Obs 19: Flux=1, Bias=4, Temp=7, MediumX=Gucu, MediumY=Veka  =>  Drift=4\n  Obs 20: Flux=2, Bias=6, Temp=3, MediumX=Mosi, MediumY=Vaqo  =>  Drift=-13\n  Obs 21: Flux=5, Bias=4, Temp=9, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-4\n  Obs 22: Flux=2, Bias=4, Temp=4, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-7\n  Obs 23: Flux=4, Bias=6, Temp=6, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-11\n  Obs 24: Flux=9, Bias=4, Temp=9, MediumX=Liqe, MediumY=Veka  =>  Drift=-30\n\nPredict the exact integer value of Drift for each unseen test query:\n  Q01: Flux=5, Bias=9, Temp=5, MediumX=Lavu, MediumY=Vaqo  =>  Drift=?\n  Q02: Flux=9, Bias=1, Temp=3, MediumX=Lavu, MediumY=Vosu  =>  Drift=?\n  Q03: Flux=4, Bias=5, Temp=1, MediumX=Lavu, MediumY=Vaqo  =>  Drift=?\n  Q04: Flux=8, Bias=6, Temp=2, MediumX=Lavu, MediumY=Veka  =>  Drift=?\n  Q05: Flux=3, Bias=2, Temp=7, MediumX=Liqe, MediumY=Jewu  =>  Drift=?\n  Q06: Flux=4, Bias=5, Temp=9, MediumX=Liqe, MediumY=Jewu  =>  Drift=?\n  Q07: Flux=3, Bias=1, Temp=9, MediumX=Mosi, MediumY=Veka  =>  Drift=?\n  Q08: Flux=1, Bias=4, Temp=2, MediumX=Mosi, MediumY=Veka  =>  Drift=?\n  Q09: Flux=1, Bias=7, Temp=9, MediumX=Mosi, MediumY=Jewu  =>  Drift=?\n  Q10: Flux=7, Bias=2, Temp=4, MediumX=Mosi, MediumY=Jewu  =>  Drift=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E02 — Predicting Drift from (Flux, Bias, Temp, MediumX, MediumY).\nPrior Candidate Law:\n  Drift = 3 + (1)*Flux + (-3)*Bias\nScientific Directive: Compute the residual (Drift - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (MediumX, MediumY) carry hidden numeric properties that couple multiplicatively with (Flux, Bias)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Flux=4, Bias=5, Temp=2, MediumX=Gucu, MediumY=Jewu  =>  Drift=-6\n  Obs 02: Flux=8, Bias=1, Temp=3, MediumX=Gucu, MediumY=Jewu  =>  Drift=-6\n  Obs 03: Flux=8, Bias=7, Temp=9, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-10\n  Obs 04: Flux=4, Bias=1, Temp=5, MediumX=Mosi, MediumY=Vaqo  =>  Drift=4\n  Obs 05: Flux=3, Bias=5, Temp=6, MediumX=Liqe, MediumY=Vosu  =>  Drift=9\n  Obs 06: Flux=6, Bias=4, Temp=8, MediumX=Mosi, MediumY=Vosu  =>  Drift=-9\n  Obs 07: Flux=2, Bias=1, Temp=4, MediumX=Mosi, MediumY=Vosu  =>  Drift=-1\n  Obs 08: Flux=6, Bias=4, Temp=6, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-3\n  Obs 09: Flux=1, Bias=8, Temp=8, MediumX=Gucu, MediumY=Veka  =>  Drift=8\n  Obs 10: Flux=6, Bias=3, Temp=6, MediumX=Gucu, MediumY=Vosu  =>  Drift=-18\n  Obs 11: Flux=1, Bias=6, Temp=5, MediumX=Gucu, MediumY=Vaqo  =>  Drift=-14\n  Obs 12: Flux=3, Bias=6, Temp=5, MediumX=Lavu, MediumY=Veka  =>  Drift=-12\n  Obs 13: Flux=7, Bias=6, Temp=8, MediumX=Gucu, MediumY=Vaqo  =>  Drift=-8\n  Obs 14: Flux=2, Bias=3, Temp=1, MediumX=Lavu, MediumY=Veka  =>  Drift=-4\n  Obs 15: Flux=5, Bias=7, Temp=1, MediumX=Liqe, MediumY=Vosu  =>  Drift=5\n  Obs 16: Flux=9, Bias=7, Temp=1, MediumX=Liqe, MediumY=Veka  =>  Drift=-21\n  Obs 17: Flux=7, Bias=4, Temp=3, MediumX=Liqe, MediumY=Vaqo  =>  Drift=-2\n  Obs 18: Flux=1, Bias=4, Temp=5, MediumX=Gucu, MediumY=Vosu  =>  Drift=10\n  Obs 19: Flux=1, Bias=4, Temp=7, MediumX=Gucu, MediumY=Veka  =>  Drift=4\n  Obs 20: Flux=2, Bias=6, Temp=3, MediumX=Mosi, MediumY=Vaqo  =>  Drift=-13\n  Obs 21: Flux=5, Bias=4, Temp=9, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-4\n  Obs 22: Flux=2, Bias=4, Temp=4, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-7\n  Obs 23: Flux=4, Bias=6, Temp=6, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-11\n  Obs 24: Flux=9, Bias=4, Temp=9, MediumX=Liqe, MediumY=Veka  =>  Drift=-30\n\nPredict the exact integer value of Drift for each unseen test query:\n  Q01: Flux=5, Bias=9, Temp=5, MediumX=Lavu, MediumY=Vaqo  =>  Drift=?\n  Q02: Flux=9, Bias=1, Temp=3, MediumX=Lavu, MediumY=Vosu  =>  Drift=?\n  Q03: Flux=4, Bias=5, Temp=1, MediumX=Lavu, MediumY=Vaqo  =>  Drift=?\n  Q04: Flux=8, Bias=6, Temp=2, MediumX=Lavu, MediumY=Veka  =>  Drift=?\n  Q05: Flux=3, Bias=2, Temp=7, MediumX=Liqe, MediumY=Jewu  =>  Drift=?\n  Q06: Flux=4, Bias=5, Temp=9, MediumX=Liqe, MediumY=Jewu  =>  Drift=?\n  Q07: Flux=3, Bias=1, Temp=9, MediumX=Mosi, MediumY=Veka  =>  Drift=?\n  Q08: Flux=1, Bias=4, Temp=2, MediumX=Mosi, MediumY=Veka  =>  Drift=?\n  Q09: Flux=1, Bias=7, Temp=9, MediumX=Mosi, MediumY=Jewu  =>  Drift=?\n  Q10: Flux=7, Bias=2, Temp=4, MediumX=Mosi, MediumY=Jewu  =>  Drift=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E02 — Predicting Drift from (Flux, Bias, Temp, MediumX, MediumY).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Flux=4, Bias=5, Temp=2, MediumX=Gucu, MediumY=Jewu  =>  Drift=-6\n  Obs 02: Flux=8, Bias=1, Temp=3, MediumX=Gucu, MediumY=Jewu  =>  Drift=-6\n  Obs 03: Flux=8, Bias=7, Temp=9, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-10\n  Obs 04: Flux=4, Bias=1, Temp=5, MediumX=Mosi, MediumY=Vaqo  =>  Drift=4\n  Obs 05: Flux=3, Bias=5, Temp=6, MediumX=Liqe, MediumY=Vosu  =>  Drift=9\n  Obs 06: Flux=6, Bias=4, Temp=8, MediumX=Mosi, MediumY=Vosu  =>  Drift=-9\n  Obs 07: Flux=2, Bias=1, Temp=4, MediumX=Mosi, MediumY=Vosu  =>  Drift=-1\n  Obs 08: Flux=6, Bias=4, Temp=6, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-3\n  Obs 09: Flux=1, Bias=8, Temp=8, MediumX=Gucu, MediumY=Veka  =>  Drift=8\n  Obs 10: Flux=6, Bias=3, Temp=6, MediumX=Gucu, MediumY=Vosu  =>  Drift=-18\n  Obs 11: Flux=1, Bias=6, Temp=5, MediumX=Gucu, MediumY=Vaqo  =>  Drift=-14\n  Obs 12: Flux=3, Bias=6, Temp=5, MediumX=Lavu, MediumY=Veka  =>  Drift=-12\n  Obs 13: Flux=7, Bias=6, Temp=8, MediumX=Gucu, MediumY=Vaqo  =>  Drift=-8\n  Obs 14: Flux=2, Bias=3, Temp=1, MediumX=Lavu, MediumY=Veka  =>  Drift=-4\n  Obs 15: Flux=5, Bias=7, Temp=1, MediumX=Liqe, MediumY=Vosu  =>  Drift=5\n  Obs 16: Flux=9, Bias=7, Temp=1, MediumX=Liqe, MediumY=Veka  =>  Drift=-21\n  Obs 17: Flux=7, Bias=4, Temp=3, MediumX=Liqe, MediumY=Vaqo  =>  Drift=-2\n  Obs 18: Flux=1, Bias=4, Temp=5, MediumX=Gucu, MediumY=Vosu  =>  Drift=10\n  Obs 19: Flux=1, Bias=4, Temp=7, MediumX=Gucu, MediumY=Veka  =>  Drift=4\n  Obs 20: Flux=2, Bias=6, Temp=3, MediumX=Mosi, MediumY=Vaqo  =>  Drift=-13\n  Obs 21: Flux=5, Bias=4, Temp=9, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-4\n  Obs 22: Flux=2, Bias=4, Temp=4, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-7\n  Obs 23: Flux=4, Bias=6, Temp=6, MediumX=Lavu, MediumY=Vaqo  =>  Drift=-11\n  Obs 24: Flux=9, Bias=4, Temp=9, MediumX=Liqe, MediumY=Veka  =>  Drift=-30\n\nPredict the exact integer value of Drift for each unseen test query:\n  Q01: Flux=5, Bias=9, Temp=5, MediumX=Lavu, MediumY=Vaqo  =>  Drift=?\n  Q02: Flux=9, Bias=1, Temp=3, MediumX=Lavu, MediumY=Vosu  =>  Drift=?\n  Q03: Flux=4, Bias=5, Temp=1, MediumX=Lavu, MediumY=Vaqo  =>  Drift=?\n  Q04: Flux=8, Bias=6, Temp=2, MediumX=Lavu, MediumY=Veka  =>  Drift=?\n  Q05: Flux=3, Bias=2, Temp=7, MediumX=Liqe, MediumY=Jewu  =>  Drift=?\n  Q06: Flux=4, Bias=5, Temp=9, MediumX=Liqe, MediumY=Jewu  =>  Drift=?\n  Q07: Flux=3, Bias=1, Temp=9, MediumX=Mosi, MediumY=Veka  =>  Drift=?\n  Q08: Flux=1, Bias=4, Temp=2, MediumX=Mosi, MediumY=Veka  =>  Drift=?\n  Q09: Flux=1, Bias=7, Temp=9, MediumX=Mosi, MediumY=Jewu  =>  Drift=?\n  Q10: Flux=7, Bias=2, Temp=4, MediumX=Mosi, MediumY=Jewu  =>  Drift=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "5d535ef5561001b188e055bbb979eef51268b149eeaf4522ec5d1178fabaf2a6",
+        "P_anomaly_prompt": "edb7e3cd99c4c72ec49a1a73a47ae686a44be0b8c6fe212473eb64886039e5bc",
+        "P_no_framework": "fe01384d7d395ba0e8f0a64fdc626c1436ea480fd4463ff62010b6ec300b0bbe"
+      },
+      "gold": {
+        "preds": [
+          -19,
+          9,
+          -8,
+          -7,
+          -3,
+          -5,
+          -1,
+          -2,
+          -11,
+          -1
+        ],
+        "f_old_preds": [
+          -19,
+          9,
+          -8,
+          -7,
+          0,
+          -8,
+          3,
+          -8,
+          -17,
+          4
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 3,
+      "vars": {
+        "A": "Rate",
+        "B": "Span",
+        "D": "Noise",
+        "M1": "RingP",
+        "M2": "RingQ",
+        "Y": "Gain"
+      },
+      "true_params": {
+        "c0": 5,
+        "c1": -1,
+        "c2": -2,
+        "k": -1,
+        "m1_q": {
+          "Nabo": 0,
+          "Jutu": 1,
+          "Hofu": 2,
+          "Deru": 3
+        },
+        "m2_q": {
+          "Bavi": 1,
+          "Qufe": 3,
+          "Hane": 0,
+          "Xipo": 2
+        }
+      },
+      "f_old_str": "Gain = 5 + (-1)*Rate + (-2)*Span",
+      "train_active_pairs": [
+        [
+          "Deru",
+          "Xipo"
+        ],
+        [
+          "Jutu",
+          "Xipo"
+        ],
+        [
+          "Hofu",
+          "Xipo"
+        ],
+        [
+          "Deru",
+          "Qufe"
+        ],
+        [
+          "Hofu",
+          "Qufe"
+        ],
+        [
+          "Deru",
+          "Bavi"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Jutu",
+          "Bavi"
+        ],
+        [
+          "Jutu",
+          "Qufe"
+        ],
+        [
+          "Hofu",
+          "Bavi"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E03 — Predicting Gain from (Rate, Span, Noise, RingP, RingQ).\nEstablished Textbook Law (classical studies treat Noise, RingP, and RingQ as inert spectator parameters under standard conditions):\n  Gain = 5 + (-1)*Rate + (-2)*Span\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Rate=5, Span=3, Noise=7, RingP=Deru, RingQ=Bavi  =>  Gain=-12\n  Obs 02: Rate=9, Span=7, Noise=4, RingP=Hofu, RingQ=Qufe  =>  Gain=-30\n  Obs 03: Rate=6, Span=1, Noise=3, RingP=Hofu, RingQ=Xipo  =>  Gain=-23\n  Obs 04: Rate=6, Span=2, Noise=2, RingP=Jutu, RingQ=Hane  =>  Gain=-5\n  Obs 05: Rate=7, Span=2, Noise=6, RingP=Deru, RingQ=Xipo  =>  Gain=-36\n  Obs 06: Rate=2, Span=5, Noise=6, RingP=Deru, RingQ=Hane  =>  Gain=-7\n  Obs 07: Rate=7, Span=8, Noise=4, RingP=Nabo, RingQ=Qufe  =>  Gain=-18\n  Obs 08: Rate=7, Span=8, Noise=4, RingP=Deru, RingQ=Qufe  =>  Gain=-9\n  Obs 09: Rate=5, Span=8, Noise=5, RingP=Nabo, RingQ=Xipo  =>  Gain=-16\n  Obs 10: Rate=9, Span=4, Noise=2, RingP=Hofu, RingQ=Hane  =>  Gain=-12\n  Obs 11: Rate=1, Span=6, Noise=2, RingP=Deru, RingQ=Qufe  =>  Gain=37\n  Obs 12: Rate=8, Span=9, Noise=3, RingP=Hofu, RingQ=Xipo  =>  Gain=-17\n  Obs 13: Rate=4, Span=3, Noise=3, RingP=Nabo, RingQ=Hane  =>  Gain=-5\n  Obs 14: Rate=8, Span=3, Noise=1, RingP=Hofu, RingQ=Qufe  =>  Gain=-39\n  Obs 15: Rate=5, Span=8, Noise=3, RingP=Nabo, RingQ=Hane  =>  Gain=-16\n  Obs 16: Rate=9, Span=8, Noise=6, RingP=Nabo, RingQ=Qufe  =>  Gain=-20\n  Obs 17: Rate=4, Span=1, Noise=2, RingP=Jutu, RingQ=Xipo  =>  Gain=-7\n  Obs 18: Rate=1, Span=7, Noise=8, RingP=Deru, RingQ=Hane  =>  Gain=-10\n  Obs 19: Rate=5, Span=4, Noise=8, RingP=Nabo, RingQ=Bavi  =>  Gain=-8\n  Obs 20: Rate=3, Span=7, Noise=3, RingP=Jutu, RingQ=Xipo  =>  Gain=-4\n  Obs 21: Rate=5, Span=6, Noise=8, RingP=Hofu, RingQ=Hane  =>  Gain=-12\n  Obs 22: Rate=6, Span=7, Noise=4, RingP=Deru, RingQ=Xipo  =>  Gain=-9\n  Obs 23: Rate=8, Span=1, Noise=2, RingP=Deru, RingQ=Bavi  =>  Gain=-26\n  Obs 24: Rate=4, Span=9, Noise=3, RingP=Hofu, RingQ=Hane  =>  Gain=-17\n\nPredict the exact integer value of Gain for each unseen test query:\n  Q01: Rate=3, Span=7, Noise=3, RingP=Jutu, RingQ=Hane  =>  Gain=?\n  Q02: Rate=8, Span=1, Noise=6, RingP=Nabo, RingQ=Qufe  =>  Gain=?\n  Q03: Rate=1, Span=3, Noise=1, RingP=Deru, RingQ=Hane  =>  Gain=?\n  Q04: Rate=3, Span=7, Noise=6, RingP=Nabo, RingQ=Hane  =>  Gain=?\n  Q05: Rate=2, Span=3, Noise=8, RingP=Jutu, RingQ=Bavi  =>  Gain=?\n  Q06: Rate=8, Span=9, Noise=6, RingP=Jutu, RingQ=Bavi  =>  Gain=?\n  Q07: Rate=5, Span=9, Noise=5, RingP=Jutu, RingQ=Qufe  =>  Gain=?\n  Q08: Rate=3, Span=2, Noise=4, RingP=Jutu, RingQ=Qufe  =>  Gain=?\n  Q09: Rate=6, Span=8, Noise=1, RingP=Hofu, RingQ=Bavi  =>  Gain=?\n  Q10: Rate=3, Span=1, Noise=9, RingP=Hofu, RingQ=Bavi  =>  Gain=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E03 — Predicting Gain from (Rate, Span, Noise, RingP, RingQ).\nPrior Candidate Law:\n  Gain = 5 + (-1)*Rate + (-2)*Span\nScientific Directive: Compute the residual (Gain - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (RingP, RingQ) carry hidden numeric properties that couple multiplicatively with (Rate, Span)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Rate=5, Span=3, Noise=7, RingP=Deru, RingQ=Bavi  =>  Gain=-12\n  Obs 02: Rate=9, Span=7, Noise=4, RingP=Hofu, RingQ=Qufe  =>  Gain=-30\n  Obs 03: Rate=6, Span=1, Noise=3, RingP=Hofu, RingQ=Xipo  =>  Gain=-23\n  Obs 04: Rate=6, Span=2, Noise=2, RingP=Jutu, RingQ=Hane  =>  Gain=-5\n  Obs 05: Rate=7, Span=2, Noise=6, RingP=Deru, RingQ=Xipo  =>  Gain=-36\n  Obs 06: Rate=2, Span=5, Noise=6, RingP=Deru, RingQ=Hane  =>  Gain=-7\n  Obs 07: Rate=7, Span=8, Noise=4, RingP=Nabo, RingQ=Qufe  =>  Gain=-18\n  Obs 08: Rate=7, Span=8, Noise=4, RingP=Deru, RingQ=Qufe  =>  Gain=-9\n  Obs 09: Rate=5, Span=8, Noise=5, RingP=Nabo, RingQ=Xipo  =>  Gain=-16\n  Obs 10: Rate=9, Span=4, Noise=2, RingP=Hofu, RingQ=Hane  =>  Gain=-12\n  Obs 11: Rate=1, Span=6, Noise=2, RingP=Deru, RingQ=Qufe  =>  Gain=37\n  Obs 12: Rate=8, Span=9, Noise=3, RingP=Hofu, RingQ=Xipo  =>  Gain=-17\n  Obs 13: Rate=4, Span=3, Noise=3, RingP=Nabo, RingQ=Hane  =>  Gain=-5\n  Obs 14: Rate=8, Span=3, Noise=1, RingP=Hofu, RingQ=Qufe  =>  Gain=-39\n  Obs 15: Rate=5, Span=8, Noise=3, RingP=Nabo, RingQ=Hane  =>  Gain=-16\n  Obs 16: Rate=9, Span=8, Noise=6, RingP=Nabo, RingQ=Qufe  =>  Gain=-20\n  Obs 17: Rate=4, Span=1, Noise=2, RingP=Jutu, RingQ=Xipo  =>  Gain=-7\n  Obs 18: Rate=1, Span=7, Noise=8, RingP=Deru, RingQ=Hane  =>  Gain=-10\n  Obs 19: Rate=5, Span=4, Noise=8, RingP=Nabo, RingQ=Bavi  =>  Gain=-8\n  Obs 20: Rate=3, Span=7, Noise=3, RingP=Jutu, RingQ=Xipo  =>  Gain=-4\n  Obs 21: Rate=5, Span=6, Noise=8, RingP=Hofu, RingQ=Hane  =>  Gain=-12\n  Obs 22: Rate=6, Span=7, Noise=4, RingP=Deru, RingQ=Xipo  =>  Gain=-9\n  Obs 23: Rate=8, Span=1, Noise=2, RingP=Deru, RingQ=Bavi  =>  Gain=-26\n  Obs 24: Rate=4, Span=9, Noise=3, RingP=Hofu, RingQ=Hane  =>  Gain=-17\n\nPredict the exact integer value of Gain for each unseen test query:\n  Q01: Rate=3, Span=7, Noise=3, RingP=Jutu, RingQ=Hane  =>  Gain=?\n  Q02: Rate=8, Span=1, Noise=6, RingP=Nabo, RingQ=Qufe  =>  Gain=?\n  Q03: Rate=1, Span=3, Noise=1, RingP=Deru, RingQ=Hane  =>  Gain=?\n  Q04: Rate=3, Span=7, Noise=6, RingP=Nabo, RingQ=Hane  =>  Gain=?\n  Q05: Rate=2, Span=3, Noise=8, RingP=Jutu, RingQ=Bavi  =>  Gain=?\n  Q06: Rate=8, Span=9, Noise=6, RingP=Jutu, RingQ=Bavi  =>  Gain=?\n  Q07: Rate=5, Span=9, Noise=5, RingP=Jutu, RingQ=Qufe  =>  Gain=?\n  Q08: Rate=3, Span=2, Noise=4, RingP=Jutu, RingQ=Qufe  =>  Gain=?\n  Q09: Rate=6, Span=8, Noise=1, RingP=Hofu, RingQ=Bavi  =>  Gain=?\n  Q10: Rate=3, Span=1, Noise=9, RingP=Hofu, RingQ=Bavi  =>  Gain=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E03 — Predicting Gain from (Rate, Span, Noise, RingP, RingQ).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Rate=5, Span=3, Noise=7, RingP=Deru, RingQ=Bavi  =>  Gain=-12\n  Obs 02: Rate=9, Span=7, Noise=4, RingP=Hofu, RingQ=Qufe  =>  Gain=-30\n  Obs 03: Rate=6, Span=1, Noise=3, RingP=Hofu, RingQ=Xipo  =>  Gain=-23\n  Obs 04: Rate=6, Span=2, Noise=2, RingP=Jutu, RingQ=Hane  =>  Gain=-5\n  Obs 05: Rate=7, Span=2, Noise=6, RingP=Deru, RingQ=Xipo  =>  Gain=-36\n  Obs 06: Rate=2, Span=5, Noise=6, RingP=Deru, RingQ=Hane  =>  Gain=-7\n  Obs 07: Rate=7, Span=8, Noise=4, RingP=Nabo, RingQ=Qufe  =>  Gain=-18\n  Obs 08: Rate=7, Span=8, Noise=4, RingP=Deru, RingQ=Qufe  =>  Gain=-9\n  Obs 09: Rate=5, Span=8, Noise=5, RingP=Nabo, RingQ=Xipo  =>  Gain=-16\n  Obs 10: Rate=9, Span=4, Noise=2, RingP=Hofu, RingQ=Hane  =>  Gain=-12\n  Obs 11: Rate=1, Span=6, Noise=2, RingP=Deru, RingQ=Qufe  =>  Gain=37\n  Obs 12: Rate=8, Span=9, Noise=3, RingP=Hofu, RingQ=Xipo  =>  Gain=-17\n  Obs 13: Rate=4, Span=3, Noise=3, RingP=Nabo, RingQ=Hane  =>  Gain=-5\n  Obs 14: Rate=8, Span=3, Noise=1, RingP=Hofu, RingQ=Qufe  =>  Gain=-39\n  Obs 15: Rate=5, Span=8, Noise=3, RingP=Nabo, RingQ=Hane  =>  Gain=-16\n  Obs 16: Rate=9, Span=8, Noise=6, RingP=Nabo, RingQ=Qufe  =>  Gain=-20\n  Obs 17: Rate=4, Span=1, Noise=2, RingP=Jutu, RingQ=Xipo  =>  Gain=-7\n  Obs 18: Rate=1, Span=7, Noise=8, RingP=Deru, RingQ=Hane  =>  Gain=-10\n  Obs 19: Rate=5, Span=4, Noise=8, RingP=Nabo, RingQ=Bavi  =>  Gain=-8\n  Obs 20: Rate=3, Span=7, Noise=3, RingP=Jutu, RingQ=Xipo  =>  Gain=-4\n  Obs 21: Rate=5, Span=6, Noise=8, RingP=Hofu, RingQ=Hane  =>  Gain=-12\n  Obs 22: Rate=6, Span=7, Noise=4, RingP=Deru, RingQ=Xipo  =>  Gain=-9\n  Obs 23: Rate=8, Span=1, Noise=2, RingP=Deru, RingQ=Bavi  =>  Gain=-26\n  Obs 24: Rate=4, Span=9, Noise=3, RingP=Hofu, RingQ=Hane  =>  Gain=-17\n\nPredict the exact integer value of Gain for each unseen test query:\n  Q01: Rate=3, Span=7, Noise=3, RingP=Jutu, RingQ=Hane  =>  Gain=?\n  Q02: Rate=8, Span=1, Noise=6, RingP=Nabo, RingQ=Qufe  =>  Gain=?\n  Q03: Rate=1, Span=3, Noise=1, RingP=Deru, RingQ=Hane  =>  Gain=?\n  Q04: Rate=3, Span=7, Noise=6, RingP=Nabo, RingQ=Hane  =>  Gain=?\n  Q05: Rate=2, Span=3, Noise=8, RingP=Jutu, RingQ=Bavi  =>  Gain=?\n  Q06: Rate=8, Span=9, Noise=6, RingP=Jutu, RingQ=Bavi  =>  Gain=?\n  Q07: Rate=5, Span=9, Noise=5, RingP=Jutu, RingQ=Qufe  =>  Gain=?\n  Q08: Rate=3, Span=2, Noise=4, RingP=Jutu, RingQ=Qufe  =>  Gain=?\n  Q09: Rate=6, Span=8, Noise=1, RingP=Hofu, RingQ=Bavi  =>  Gain=?\n  Q10: Rate=3, Span=1, Noise=9, RingP=Hofu, RingQ=Bavi  =>  Gain=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "756466405cd884c59eb7786f1a198bb35b37a5be8bcf58a533f6ce0eb91f994d",
+        "P_anomaly_prompt": "fc0987a45b0275b88afc32dcb88015ddc8a77d55ad3565678402ba0e281e2996",
+        "P_no_framework": "aa6bc5bbdd7b3bf81f54318a54d0c6b8a5d7d1081ff96640308cb4179a2830e8"
+      },
+      "gold": {
+        "preds": [
+          -12,
+          -5,
+          -2,
+          -12,
+          -2,
+          -20,
+          -6,
+          -5,
+          -13,
+          -4
+        ],
+        "f_old_preds": [
+          -12,
+          -5,
+          -2,
+          -12,
+          -3,
+          -21,
+          -18,
+          -2,
+          -17,
+          0
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 4,
+      "vars": {
+        "A": "Flow",
+        "B": "Head",
+        "D": "Mask",
+        "M1": "FiberU",
+        "M2": "FiberV",
+        "Y": "Shift"
+      },
+      "true_params": {
+        "c0": 0,
+        "c1": 3,
+        "c2": -2,
+        "k": 2,
+        "m1_q": {
+          "Wive": 0,
+          "Wofo": 1,
+          "Nake": 3,
+          "Mebu": 2
+        },
+        "m2_q": {
+          "Cala": 3,
+          "Dete": 1,
+          "Zogu": 0,
+          "Gica": 2
+        }
+      },
+      "f_old_str": "Shift = 0 + (3)*Flow + (-2)*Head",
+      "train_active_pairs": [
+        [
+          "Nake",
+          "Dete"
+        ],
+        [
+          "Mebu",
+          "Dete"
+        ],
+        [
+          "Mebu",
+          "Gica"
+        ],
+        [
+          "Nake",
+          "Cala"
+        ],
+        [
+          "Wofo",
+          "Cala"
+        ],
+        [
+          "Mebu",
+          "Cala"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Wofo",
+          "Gica"
+        ],
+        [
+          "Wofo",
+          "Dete"
+        ],
+        [
+          "Nake",
+          "Gica"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E04 — Predicting Shift from (Flow, Head, Mask, FiberU, FiberV).\nEstablished Textbook Law (classical studies treat Mask, FiberU, and FiberV as inert spectator parameters under standard conditions):\n  Shift = 0 + (3)*Flow + (-2)*Head\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Flow=1, Head=6, Mask=5, FiberU=Wive, FiberV=Dete  =>  Shift=-9\n  Obs 02: Flow=9, Head=8, Mask=3, FiberU=Mebu, FiberV=Cala  =>  Shift=23\n  Obs 03: Flow=6, Head=2, Mask=3, FiberU=Wive, FiberV=Cala  =>  Shift=14\n  Obs 04: Flow=6, Head=1, Mask=7, FiberU=Wive, FiberV=Cala  =>  Shift=16\n  Obs 05: Flow=7, Head=6, Mask=8, FiberU=Mebu, FiberV=Gica  =>  Shift=17\n  Obs 06: Flow=7, Head=9, Mask=2, FiberU=Mebu, FiberV=Zogu  =>  Shift=3\n  Obs 07: Flow=6, Head=3, Mask=3, FiberU=Wofo, FiberV=Cala  =>  Shift=30\n  Obs 08: Flow=1, Head=2, Mask=1, FiberU=Nake, FiberV=Cala  =>  Shift=-19\n  Obs 09: Flow=8, Head=9, Mask=5, FiberU=Wive, FiberV=Dete  =>  Shift=6\n  Obs 10: Flow=2, Head=7, Mask=4, FiberU=Mebu, FiberV=Dete  =>  Shift=-28\n  Obs 11: Flow=5, Head=7, Mask=8, FiberU=Wive, FiberV=Cala  =>  Shift=1\n  Obs 12: Flow=8, Head=6, Mask=2, FiberU=Mebu, FiberV=Gica  =>  Shift=28\n  Obs 13: Flow=1, Head=6, Mask=4, FiberU=Wive, FiberV=Cala  =>  Shift=-9\n  Obs 14: Flow=6, Head=7, Mask=3, FiberU=Wofo, FiberV=Cala  =>  Shift=-2\n  Obs 15: Flow=7, Head=1, Mask=7, FiberU=Nake, FiberV=Dete  =>  Shift=55\n  Obs 16: Flow=3, Head=2, Mask=9, FiberU=Wofo, FiberV=Zogu  =>  Shift=5\n  Obs 17: Flow=3, Head=8, Mask=9, FiberU=Nake, FiberV=Dete  =>  Shift=-37\n  Obs 18: Flow=6, Head=5, Mask=5, FiberU=Wive, FiberV=Cala  =>  Shift=8\n  Obs 19: Flow=9, Head=1, Mask=1, FiberU=Mebu, FiberV=Cala  =>  Shift=121\n  Obs 20: Flow=8, Head=9, Mask=9, FiberU=Wive, FiberV=Zogu  =>  Shift=6\n  Obs 21: Flow=7, Head=9, Mask=2, FiberU=Wive, FiberV=Dete  =>  Shift=3\n  Obs 22: Flow=7, Head=2, Mask=8, FiberU=Mebu, FiberV=Dete  =>  Shift=37\n  Obs 23: Flow=7, Head=4, Mask=7, FiberU=Wive, FiberV=Dete  =>  Shift=13\n  Obs 24: Flow=1, Head=6, Mask=5, FiberU=Nake, FiberV=Cala  =>  Shift=-99\n\nPredict the exact integer value of Shift for each unseen test query:\n  Q01: Flow=2, Head=5, Mask=7, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q02: Flow=4, Head=7, Mask=3, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q03: Flow=4, Head=1, Mask=3, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q04: Flow=4, Head=1, Mask=9, FiberU=Wive, FiberV=Gica  =>  Shift=?\n  Q05: Flow=3, Head=8, Mask=8, FiberU=Wofo, FiberV=Gica  =>  Shift=?\n  Q06: Flow=9, Head=5, Mask=9, FiberU=Wofo, FiberV=Gica  =>  Shift=?\n  Q07: Flow=3, Head=1, Mask=5, FiberU=Wofo, FiberV=Dete  =>  Shift=?\n  Q08: Flow=3, Head=6, Mask=5, FiberU=Wofo, FiberV=Dete  =>  Shift=?\n  Q09: Flow=1, Head=5, Mask=1, FiberU=Nake, FiberV=Gica  =>  Shift=?\n  Q10: Flow=2, Head=5, Mask=7, FiberU=Nake, FiberV=Gica  =>  Shift=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E04 — Predicting Shift from (Flow, Head, Mask, FiberU, FiberV).\nPrior Candidate Law:\n  Shift = 0 + (3)*Flow + (-2)*Head\nScientific Directive: Compute the residual (Shift - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (FiberU, FiberV) carry hidden numeric properties that couple multiplicatively with (Flow, Head)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Flow=1, Head=6, Mask=5, FiberU=Wive, FiberV=Dete  =>  Shift=-9\n  Obs 02: Flow=9, Head=8, Mask=3, FiberU=Mebu, FiberV=Cala  =>  Shift=23\n  Obs 03: Flow=6, Head=2, Mask=3, FiberU=Wive, FiberV=Cala  =>  Shift=14\n  Obs 04: Flow=6, Head=1, Mask=7, FiberU=Wive, FiberV=Cala  =>  Shift=16\n  Obs 05: Flow=7, Head=6, Mask=8, FiberU=Mebu, FiberV=Gica  =>  Shift=17\n  Obs 06: Flow=7, Head=9, Mask=2, FiberU=Mebu, FiberV=Zogu  =>  Shift=3\n  Obs 07: Flow=6, Head=3, Mask=3, FiberU=Wofo, FiberV=Cala  =>  Shift=30\n  Obs 08: Flow=1, Head=2, Mask=1, FiberU=Nake, FiberV=Cala  =>  Shift=-19\n  Obs 09: Flow=8, Head=9, Mask=5, FiberU=Wive, FiberV=Dete  =>  Shift=6\n  Obs 10: Flow=2, Head=7, Mask=4, FiberU=Mebu, FiberV=Dete  =>  Shift=-28\n  Obs 11: Flow=5, Head=7, Mask=8, FiberU=Wive, FiberV=Cala  =>  Shift=1\n  Obs 12: Flow=8, Head=6, Mask=2, FiberU=Mebu, FiberV=Gica  =>  Shift=28\n  Obs 13: Flow=1, Head=6, Mask=4, FiberU=Wive, FiberV=Cala  =>  Shift=-9\n  Obs 14: Flow=6, Head=7, Mask=3, FiberU=Wofo, FiberV=Cala  =>  Shift=-2\n  Obs 15: Flow=7, Head=1, Mask=7, FiberU=Nake, FiberV=Dete  =>  Shift=55\n  Obs 16: Flow=3, Head=2, Mask=9, FiberU=Wofo, FiberV=Zogu  =>  Shift=5\n  Obs 17: Flow=3, Head=8, Mask=9, FiberU=Nake, FiberV=Dete  =>  Shift=-37\n  Obs 18: Flow=6, Head=5, Mask=5, FiberU=Wive, FiberV=Cala  =>  Shift=8\n  Obs 19: Flow=9, Head=1, Mask=1, FiberU=Mebu, FiberV=Cala  =>  Shift=121\n  Obs 20: Flow=8, Head=9, Mask=9, FiberU=Wive, FiberV=Zogu  =>  Shift=6\n  Obs 21: Flow=7, Head=9, Mask=2, FiberU=Wive, FiberV=Dete  =>  Shift=3\n  Obs 22: Flow=7, Head=2, Mask=8, FiberU=Mebu, FiberV=Dete  =>  Shift=37\n  Obs 23: Flow=7, Head=4, Mask=7, FiberU=Wive, FiberV=Dete  =>  Shift=13\n  Obs 24: Flow=1, Head=6, Mask=5, FiberU=Nake, FiberV=Cala  =>  Shift=-99\n\nPredict the exact integer value of Shift for each unseen test query:\n  Q01: Flow=2, Head=5, Mask=7, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q02: Flow=4, Head=7, Mask=3, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q03: Flow=4, Head=1, Mask=3, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q04: Flow=4, Head=1, Mask=9, FiberU=Wive, FiberV=Gica  =>  Shift=?\n  Q05: Flow=3, Head=8, Mask=8, FiberU=Wofo, FiberV=Gica  =>  Shift=?\n  Q06: Flow=9, Head=5, Mask=9, FiberU=Wofo, FiberV=Gica  =>  Shift=?\n  Q07: Flow=3, Head=1, Mask=5, FiberU=Wofo, FiberV=Dete  =>  Shift=?\n  Q08: Flow=3, Head=6, Mask=5, FiberU=Wofo, FiberV=Dete  =>  Shift=?\n  Q09: Flow=1, Head=5, Mask=1, FiberU=Nake, FiberV=Gica  =>  Shift=?\n  Q10: Flow=2, Head=5, Mask=7, FiberU=Nake, FiberV=Gica  =>  Shift=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E04 — Predicting Shift from (Flow, Head, Mask, FiberU, FiberV).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Flow=1, Head=6, Mask=5, FiberU=Wive, FiberV=Dete  =>  Shift=-9\n  Obs 02: Flow=9, Head=8, Mask=3, FiberU=Mebu, FiberV=Cala  =>  Shift=23\n  Obs 03: Flow=6, Head=2, Mask=3, FiberU=Wive, FiberV=Cala  =>  Shift=14\n  Obs 04: Flow=6, Head=1, Mask=7, FiberU=Wive, FiberV=Cala  =>  Shift=16\n  Obs 05: Flow=7, Head=6, Mask=8, FiberU=Mebu, FiberV=Gica  =>  Shift=17\n  Obs 06: Flow=7, Head=9, Mask=2, FiberU=Mebu, FiberV=Zogu  =>  Shift=3\n  Obs 07: Flow=6, Head=3, Mask=3, FiberU=Wofo, FiberV=Cala  =>  Shift=30\n  Obs 08: Flow=1, Head=2, Mask=1, FiberU=Nake, FiberV=Cala  =>  Shift=-19\n  Obs 09: Flow=8, Head=9, Mask=5, FiberU=Wive, FiberV=Dete  =>  Shift=6\n  Obs 10: Flow=2, Head=7, Mask=4, FiberU=Mebu, FiberV=Dete  =>  Shift=-28\n  Obs 11: Flow=5, Head=7, Mask=8, FiberU=Wive, FiberV=Cala  =>  Shift=1\n  Obs 12: Flow=8, Head=6, Mask=2, FiberU=Mebu, FiberV=Gica  =>  Shift=28\n  Obs 13: Flow=1, Head=6, Mask=4, FiberU=Wive, FiberV=Cala  =>  Shift=-9\n  Obs 14: Flow=6, Head=7, Mask=3, FiberU=Wofo, FiberV=Cala  =>  Shift=-2\n  Obs 15: Flow=7, Head=1, Mask=7, FiberU=Nake, FiberV=Dete  =>  Shift=55\n  Obs 16: Flow=3, Head=2, Mask=9, FiberU=Wofo, FiberV=Zogu  =>  Shift=5\n  Obs 17: Flow=3, Head=8, Mask=9, FiberU=Nake, FiberV=Dete  =>  Shift=-37\n  Obs 18: Flow=6, Head=5, Mask=5, FiberU=Wive, FiberV=Cala  =>  Shift=8\n  Obs 19: Flow=9, Head=1, Mask=1, FiberU=Mebu, FiberV=Cala  =>  Shift=121\n  Obs 20: Flow=8, Head=9, Mask=9, FiberU=Wive, FiberV=Zogu  =>  Shift=6\n  Obs 21: Flow=7, Head=9, Mask=2, FiberU=Wive, FiberV=Dete  =>  Shift=3\n  Obs 22: Flow=7, Head=2, Mask=8, FiberU=Mebu, FiberV=Dete  =>  Shift=37\n  Obs 23: Flow=7, Head=4, Mask=7, FiberU=Wive, FiberV=Dete  =>  Shift=13\n  Obs 24: Flow=1, Head=6, Mask=5, FiberU=Nake, FiberV=Cala  =>  Shift=-99\n\nPredict the exact integer value of Shift for each unseen test query:\n  Q01: Flow=2, Head=5, Mask=7, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q02: Flow=4, Head=7, Mask=3, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q03: Flow=4, Head=1, Mask=3, FiberU=Wive, FiberV=Zogu  =>  Shift=?\n  Q04: Flow=4, Head=1, Mask=9, FiberU=Wive, FiberV=Gica  =>  Shift=?\n  Q05: Flow=3, Head=8, Mask=8, FiberU=Wofo, FiberV=Gica  =>  Shift=?\n  Q06: Flow=9, Head=5, Mask=9, FiberU=Wofo, FiberV=Gica  =>  Shift=?\n  Q07: Flow=3, Head=1, Mask=5, FiberU=Wofo, FiberV=Dete  =>  Shift=?\n  Q08: Flow=3, Head=6, Mask=5, FiberU=Wofo, FiberV=Dete  =>  Shift=?\n  Q09: Flow=1, Head=5, Mask=1, FiberU=Nake, FiberV=Gica  =>  Shift=?\n  Q10: Flow=2, Head=5, Mask=7, FiberU=Nake, FiberV=Gica  =>  Shift=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "45ac71b120fc021fcba348cfd4b91cb70ce52bda657c2e273679ed86fc754e1b",
+        "P_anomaly_prompt": "5f55c7e1a4366d021392ade067d736d008b8330d419b11c2de04fecb3c54b07c",
+        "P_no_framework": "60b261b418f114f76395de9c3da635b4966b384fddb8a8e0dc8ee535ee441cc9"
+      },
+      "gold": {
+        "preds": [
+          -4,
+          -2,
+          10,
+          10,
+          -27,
+          33,
+          11,
+          -9,
+          -55,
+          -40
+        ],
+        "f_old_preds": [
+          -4,
+          -2,
+          10,
+          10,
+          -7,
+          17,
+          7,
+          -3,
+          -7,
+          -4
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 5,
+      "vars": {
+        "A": "Step",
+        "B": "Grip",
+        "D": "Haze",
+        "M1": "AlloyR",
+        "M2": "AlloyS",
+        "Y": "Torque"
+      },
+      "true_params": {
+        "c0": -6,
+        "c1": -2,
+        "c2": 1,
+        "k": -1,
+        "m1_q": {
+          "Pamu": 1,
+          "Quni": 0,
+          "Qaka": 3,
+          "Cata": 2
+        },
+        "m2_q": {
+          "Wapi": 0,
+          "Qase": 2,
+          "Xito": 3,
+          "Fuxe": 1
+        }
+      },
+      "f_old_str": "Torque = -6 + (-2)*Step + (1)*Grip",
+      "train_active_pairs": [
+        [
+          "Qaka",
+          "Qase"
+        ],
+        [
+          "Cata",
+          "Fuxe"
+        ],
+        [
+          "Cata",
+          "Qase"
+        ],
+        [
+          "Pamu",
+          "Qase"
+        ],
+        [
+          "Qaka",
+          "Xito"
+        ],
+        [
+          "Cata",
+          "Xito"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Pamu",
+          "Xito"
+        ],
+        [
+          "Qaka",
+          "Fuxe"
+        ],
+        [
+          "Pamu",
+          "Fuxe"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E05 — Predicting Torque from (Step, Grip, Haze, AlloyR, AlloyS).\nEstablished Textbook Law (classical studies treat Haze, AlloyR, and AlloyS as inert spectator parameters under standard conditions):\n  Torque = -6 + (-2)*Step + (1)*Grip\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Step=4, Grip=1, Haze=3, AlloyR=Qaka, AlloyS=Xito  =>  Torque=-40\n  Obs 02: Step=8, Grip=7, Haze=7, AlloyR=Cata, AlloyS=Qase  =>  Torque=-19\n  Obs 03: Step=4, Grip=8, Haze=8, AlloyR=Cata, AlloyS=Fuxe  =>  Torque=2\n  Obs 04: Step=3, Grip=5, Haze=8, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-7\n  Obs 05: Step=7, Grip=2, Haze=6, AlloyR=Qaka, AlloyS=Xito  =>  Torque=-63\n  Obs 06: Step=1, Grip=6, Haze=7, AlloyR=Quni, AlloyS=Xito  =>  Torque=-2\n  Obs 07: Step=1, Grip=9, Haze=1, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=1\n  Obs 08: Step=8, Grip=2, Haze=3, AlloyR=Quni, AlloyS=Wapi  =>  Torque=-20\n  Obs 09: Step=6, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Qase  =>  Torque=-27\n  Obs 10: Step=1, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Xito  =>  Torque=7\n  Obs 11: Step=5, Grip=4, Haze=8, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=-12\n  Obs 12: Step=3, Grip=8, Haze=5, AlloyR=Pamu, AlloyS=Qase  =>  Torque=6\n  Obs 13: Step=7, Grip=1, Haze=8, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-19\n  Obs 14: Step=7, Grip=4, Haze=8, AlloyR=Cata, AlloyS=Fuxe  =>  Torque=-22\n  Obs 15: Step=6, Grip=4, Haze=3, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=-14\n  Obs 16: Step=7, Grip=5, Haze=9, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-15\n  Obs 17: Step=8, Grip=7, Haze=3, AlloyR=Cata, AlloyS=Wapi  =>  Torque=-15\n  Obs 18: Step=8, Grip=7, Haze=9, AlloyR=Qaka, AlloyS=Qase  =>  Torque=-21\n  Obs 19: Step=9, Grip=3, Haze=1, AlloyR=Cata, AlloyS=Xito  =>  Torque=-57\n  Obs 20: Step=2, Grip=6, Haze=1, AlloyR=Qaka, AlloyS=Wapi  =>  Torque=-4\n  Obs 21: Step=2, Grip=9, Haze=2, AlloyR=Pamu, AlloyS=Qase  =>  Torque=13\n  Obs 22: Step=1, Grip=4, Haze=3, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-4\n  Obs 23: Step=5, Grip=8, Haze=2, AlloyR=Qaka, AlloyS=Qase  =>  Torque=10\n  Obs 24: Step=4, Grip=4, Haze=5, AlloyR=Quni, AlloyS=Xito  =>  Torque=-10\n\nPredict the exact integer value of Torque for each unseen test query:\n  Q01: Step=1, Grip=8, Haze=5, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=?\n  Q02: Step=6, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Wapi  =>  Torque=?\n  Q03: Step=2, Grip=5, Haze=1, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=?\n  Q04: Step=1, Grip=7, Haze=4, AlloyR=Quni, AlloyS=Qase  =>  Torque=?\n  Q05: Step=6, Grip=8, Haze=7, AlloyR=Pamu, AlloyS=Xito  =>  Torque=?\n  Q06: Step=9, Grip=2, Haze=4, AlloyR=Pamu, AlloyS=Xito  =>  Torque=?\n  Q07: Step=6, Grip=2, Haze=6, AlloyR=Qaka, AlloyS=Fuxe  =>  Torque=?\n  Q08: Step=5, Grip=8, Haze=1, AlloyR=Qaka, AlloyS=Fuxe  =>  Torque=?\n  Q09: Step=8, Grip=4, Haze=4, AlloyR=Pamu, AlloyS=Fuxe  =>  Torque=?\n  Q10: Step=7, Grip=1, Haze=1, AlloyR=Pamu, AlloyS=Fuxe  =>  Torque=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E05 — Predicting Torque from (Step, Grip, Haze, AlloyR, AlloyS).\nPrior Candidate Law:\n  Torque = -6 + (-2)*Step + (1)*Grip\nScientific Directive: Compute the residual (Torque - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (AlloyR, AlloyS) carry hidden numeric properties that couple multiplicatively with (Step, Grip)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Step=4, Grip=1, Haze=3, AlloyR=Qaka, AlloyS=Xito  =>  Torque=-40\n  Obs 02: Step=8, Grip=7, Haze=7, AlloyR=Cata, AlloyS=Qase  =>  Torque=-19\n  Obs 03: Step=4, Grip=8, Haze=8, AlloyR=Cata, AlloyS=Fuxe  =>  Torque=2\n  Obs 04: Step=3, Grip=5, Haze=8, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-7\n  Obs 05: Step=7, Grip=2, Haze=6, AlloyR=Qaka, AlloyS=Xito  =>  Torque=-63\n  Obs 06: Step=1, Grip=6, Haze=7, AlloyR=Quni, AlloyS=Xito  =>  Torque=-2\n  Obs 07: Step=1, Grip=9, Haze=1, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=1\n  Obs 08: Step=8, Grip=2, Haze=3, AlloyR=Quni, AlloyS=Wapi  =>  Torque=-20\n  Obs 09: Step=6, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Qase  =>  Torque=-27\n  Obs 10: Step=1, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Xito  =>  Torque=7\n  Obs 11: Step=5, Grip=4, Haze=8, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=-12\n  Obs 12: Step=3, Grip=8, Haze=5, AlloyR=Pamu, AlloyS=Qase  =>  Torque=6\n  Obs 13: Step=7, Grip=1, Haze=8, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-19\n  Obs 14: Step=7, Grip=4, Haze=8, AlloyR=Cata, AlloyS=Fuxe  =>  Torque=-22\n  Obs 15: Step=6, Grip=4, Haze=3, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=-14\n  Obs 16: Step=7, Grip=5, Haze=9, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-15\n  Obs 17: Step=8, Grip=7, Haze=3, AlloyR=Cata, AlloyS=Wapi  =>  Torque=-15\n  Obs 18: Step=8, Grip=7, Haze=9, AlloyR=Qaka, AlloyS=Qase  =>  Torque=-21\n  Obs 19: Step=9, Grip=3, Haze=1, AlloyR=Cata, AlloyS=Xito  =>  Torque=-57\n  Obs 20: Step=2, Grip=6, Haze=1, AlloyR=Qaka, AlloyS=Wapi  =>  Torque=-4\n  Obs 21: Step=2, Grip=9, Haze=2, AlloyR=Pamu, AlloyS=Qase  =>  Torque=13\n  Obs 22: Step=1, Grip=4, Haze=3, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-4\n  Obs 23: Step=5, Grip=8, Haze=2, AlloyR=Qaka, AlloyS=Qase  =>  Torque=10\n  Obs 24: Step=4, Grip=4, Haze=5, AlloyR=Quni, AlloyS=Xito  =>  Torque=-10\n\nPredict the exact integer value of Torque for each unseen test query:\n  Q01: Step=1, Grip=8, Haze=5, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=?\n  Q02: Step=6, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Wapi  =>  Torque=?\n  Q03: Step=2, Grip=5, Haze=1, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=?\n  Q04: Step=1, Grip=7, Haze=4, AlloyR=Quni, AlloyS=Qase  =>  Torque=?\n  Q05: Step=6, Grip=8, Haze=7, AlloyR=Pamu, AlloyS=Xito  =>  Torque=?\n  Q06: Step=9, Grip=2, Haze=4, AlloyR=Pamu, AlloyS=Xito  =>  Torque=?\n  Q07: Step=6, Grip=2, Haze=6, AlloyR=Qaka, AlloyS=Fuxe  =>  Torque=?\n  Q08: Step=5, Grip=8, Haze=1, AlloyR=Qaka, AlloyS=Fuxe  =>  Torque=?\n  Q09: Step=8, Grip=4, Haze=4, AlloyR=Pamu, AlloyS=Fuxe  =>  Torque=?\n  Q10: Step=7, Grip=1, Haze=1, AlloyR=Pamu, AlloyS=Fuxe  =>  Torque=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E05 — Predicting Torque from (Step, Grip, Haze, AlloyR, AlloyS).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Step=4, Grip=1, Haze=3, AlloyR=Qaka, AlloyS=Xito  =>  Torque=-40\n  Obs 02: Step=8, Grip=7, Haze=7, AlloyR=Cata, AlloyS=Qase  =>  Torque=-19\n  Obs 03: Step=4, Grip=8, Haze=8, AlloyR=Cata, AlloyS=Fuxe  =>  Torque=2\n  Obs 04: Step=3, Grip=5, Haze=8, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-7\n  Obs 05: Step=7, Grip=2, Haze=6, AlloyR=Qaka, AlloyS=Xito  =>  Torque=-63\n  Obs 06: Step=1, Grip=6, Haze=7, AlloyR=Quni, AlloyS=Xito  =>  Torque=-2\n  Obs 07: Step=1, Grip=9, Haze=1, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=1\n  Obs 08: Step=8, Grip=2, Haze=3, AlloyR=Quni, AlloyS=Wapi  =>  Torque=-20\n  Obs 09: Step=6, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Qase  =>  Torque=-27\n  Obs 10: Step=1, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Xito  =>  Torque=7\n  Obs 11: Step=5, Grip=4, Haze=8, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=-12\n  Obs 12: Step=3, Grip=8, Haze=5, AlloyR=Pamu, AlloyS=Qase  =>  Torque=6\n  Obs 13: Step=7, Grip=1, Haze=8, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-19\n  Obs 14: Step=7, Grip=4, Haze=8, AlloyR=Cata, AlloyS=Fuxe  =>  Torque=-22\n  Obs 15: Step=6, Grip=4, Haze=3, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=-14\n  Obs 16: Step=7, Grip=5, Haze=9, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-15\n  Obs 17: Step=8, Grip=7, Haze=3, AlloyR=Cata, AlloyS=Wapi  =>  Torque=-15\n  Obs 18: Step=8, Grip=7, Haze=9, AlloyR=Qaka, AlloyS=Qase  =>  Torque=-21\n  Obs 19: Step=9, Grip=3, Haze=1, AlloyR=Cata, AlloyS=Xito  =>  Torque=-57\n  Obs 20: Step=2, Grip=6, Haze=1, AlloyR=Qaka, AlloyS=Wapi  =>  Torque=-4\n  Obs 21: Step=2, Grip=9, Haze=2, AlloyR=Pamu, AlloyS=Qase  =>  Torque=13\n  Obs 22: Step=1, Grip=4, Haze=3, AlloyR=Quni, AlloyS=Fuxe  =>  Torque=-4\n  Obs 23: Step=5, Grip=8, Haze=2, AlloyR=Qaka, AlloyS=Qase  =>  Torque=10\n  Obs 24: Step=4, Grip=4, Haze=5, AlloyR=Quni, AlloyS=Xito  =>  Torque=-10\n\nPredict the exact integer value of Torque for each unseen test query:\n  Q01: Step=1, Grip=8, Haze=5, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=?\n  Q02: Step=6, Grip=3, Haze=6, AlloyR=Cata, AlloyS=Wapi  =>  Torque=?\n  Q03: Step=2, Grip=5, Haze=1, AlloyR=Pamu, AlloyS=Wapi  =>  Torque=?\n  Q04: Step=1, Grip=7, Haze=4, AlloyR=Quni, AlloyS=Qase  =>  Torque=?\n  Q05: Step=6, Grip=8, Haze=7, AlloyR=Pamu, AlloyS=Xito  =>  Torque=?\n  Q06: Step=9, Grip=2, Haze=4, AlloyR=Pamu, AlloyS=Xito  =>  Torque=?\n  Q07: Step=6, Grip=2, Haze=6, AlloyR=Qaka, AlloyS=Fuxe  =>  Torque=?\n  Q08: Step=5, Grip=8, Haze=1, AlloyR=Qaka, AlloyS=Fuxe  =>  Torque=?\n  Q09: Step=8, Grip=4, Haze=4, AlloyR=Pamu, AlloyS=Fuxe  =>  Torque=?\n  Q10: Step=7, Grip=1, Haze=1, AlloyR=Pamu, AlloyS=Fuxe  =>  Torque=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "0353e78d061cde7c1e387cc0fb6c55863e26d06d9ccc35e25ac4df484e987b54",
+        "P_anomaly_prompt": "57bb90d4955717c43fd57ab0ca334ff26973c8e0601f2384fc47afcda42ccc7c",
+        "P_no_framework": "6385bd0b02b74f4b484aa03deb4c910e39fe0d860134d086be6284fec8fa0ce6"
+      },
+      "gold": {
+        "preds": [
+          0,
+          -15,
+          -5,
+          -1,
+          -4,
+          -43,
+          -28,
+          1,
+          -22,
+          -25
+        ],
+        "f_old_preds": [
+          0,
+          -15,
+          -5,
+          -1,
+          -10,
+          -22,
+          -16,
+          -8,
+          -18,
+          -19
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 6,
+      "vars": {
+        "A": "Freq",
+        "B": "Gate",
+        "D": "Glow",
+        "M1": "NodeK",
+        "M2": "NodeM",
+        "Y": "Phase"
+      },
+      "true_params": {
+        "c0": 0,
+        "c1": 4,
+        "c2": -3,
+        "k": -2,
+        "m1_q": {
+          "Cizu": 3,
+          "Waro": 1,
+          "Qeni": 0,
+          "Qoqu": 2
+        },
+        "m2_q": {
+          "Xejo": 1,
+          "Nubu": 2,
+          "Cili": 3,
+          "Nohi": 0
+        }
+      },
+      "f_old_str": "Phase = 0 + (4)*Freq + (-3)*Gate",
+      "train_active_pairs": [
+        [
+          "Waro",
+          "Nubu"
+        ],
+        [
+          "Waro",
+          "Xejo"
+        ],
+        [
+          "Qoqu",
+          "Cili"
+        ],
+        [
+          "Waro",
+          "Cili"
+        ],
+        [
+          "Cizu",
+          "Nubu"
+        ],
+        [
+          "Cizu",
+          "Cili"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Qoqu",
+          "Xejo"
+        ],
+        [
+          "Qoqu",
+          "Nubu"
+        ],
+        [
+          "Cizu",
+          "Xejo"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E06 — Predicting Phase from (Freq, Gate, Glow, NodeK, NodeM).\nEstablished Textbook Law (classical studies treat Glow, NodeK, and NodeM as inert spectator parameters under standard conditions):\n  Phase = 0 + (4)*Freq + (-3)*Gate\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Freq=7, Gate=3, Glow=2, NodeK=Qoqu, NodeM=Cili  =>  Phase=-29\n  Obs 02: Freq=2, Gate=4, Glow=3, NodeK=Waro, NodeM=Xejo  =>  Phase=0\n  Obs 03: Freq=5, Gate=1, Glow=6, NodeK=Waro, NodeM=Cili  =>  Phase=-7\n  Obs 04: Freq=3, Gate=4, Glow=4, NodeK=Qeni, NodeM=Nohi  =>  Phase=0\n  Obs 05: Freq=6, Gate=7, Glow=4, NodeK=Waro, NodeM=Xejo  =>  Phase=5\n  Obs 06: Freq=9, Gate=2, Glow=7, NodeK=Qeni, NodeM=Cili  =>  Phase=30\n  Obs 07: Freq=3, Gate=7, Glow=9, NodeK=Qeni, NodeM=Cili  =>  Phase=-9\n  Obs 08: Freq=8, Gate=9, Glow=5, NodeK=Cizu, NodeM=Nohi  =>  Phase=5\n  Obs 09: Freq=2, Gate=3, Glow=3, NodeK=Qeni, NodeM=Nubu  =>  Phase=-1\n  Obs 10: Freq=1, Gate=8, Glow=3, NodeK=Cizu, NodeM=Cili  =>  Phase=106\n  Obs 11: Freq=7, Gate=2, Glow=1, NodeK=Cizu, NodeM=Cili  =>  Phase=-68\n  Obs 12: Freq=9, Gate=2, Glow=2, NodeK=Cizu, NodeM=Nubu  =>  Phase=-54\n  Obs 13: Freq=5, Gate=5, Glow=8, NodeK=Qeni, NodeM=Nubu  =>  Phase=5\n  Obs 14: Freq=2, Gate=1, Glow=9, NodeK=Qoqu, NodeM=Cili  =>  Phase=-7\n  Obs 15: Freq=5, Gate=1, Glow=5, NodeK=Cizu, NodeM=Nohi  =>  Phase=17\n  Obs 16: Freq=5, Gate=2, Glow=5, NodeK=Qeni, NodeM=Nohi  =>  Phase=14\n  Obs 17: Freq=6, Gate=8, Glow=8, NodeK=Qoqu, NodeM=Nohi  =>  Phase=0\n  Obs 18: Freq=8, Gate=5, Glow=4, NodeK=Cizu, NodeM=Nubu  =>  Phase=-19\n  Obs 19: Freq=8, Gate=8, Glow=4, NodeK=Qeni, NodeM=Cili  =>  Phase=8\n  Obs 20: Freq=3, Gate=9, Glow=8, NodeK=Cizu, NodeM=Nohi  =>  Phase=-15\n  Obs 21: Freq=9, Gate=8, Glow=7, NodeK=Waro, NodeM=Cili  =>  Phase=6\n  Obs 22: Freq=3, Gate=2, Glow=4, NodeK=Waro, NodeM=Nubu  =>  Phase=2\n  Obs 23: Freq=1, Gate=2, Glow=8, NodeK=Waro, NodeM=Nubu  =>  Phase=2\n  Obs 24: Freq=3, Gate=4, Glow=2, NodeK=Cizu, NodeM=Nohi  =>  Phase=0\n\nPredict the exact integer value of Phase for each unseen test query:\n  Q01: Freq=5, Gate=5, Glow=5, NodeK=Qeni, NodeM=Xejo  =>  Phase=?\n  Q02: Freq=5, Gate=9, Glow=1, NodeK=Qeni, NodeM=Nubu  =>  Phase=?\n  Q03: Freq=3, Gate=9, Glow=5, NodeK=Qeni, NodeM=Nubu  =>  Phase=?\n  Q04: Freq=5, Gate=5, Glow=1, NodeK=Qeni, NodeM=Nohi  =>  Phase=?\n  Q05: Freq=1, Gate=9, Glow=9, NodeK=Qoqu, NodeM=Xejo  =>  Phase=?\n  Q06: Freq=1, Gate=3, Glow=8, NodeK=Qoqu, NodeM=Xejo  =>  Phase=?\n  Q07: Freq=6, Gate=7, Glow=9, NodeK=Qoqu, NodeM=Nubu  =>  Phase=?\n  Q08: Freq=9, Gate=6, Glow=9, NodeK=Qoqu, NodeM=Nubu  =>  Phase=?\n  Q09: Freq=6, Gate=4, Glow=5, NodeK=Cizu, NodeM=Xejo  =>  Phase=?\n  Q10: Freq=8, Gate=5, Glow=5, NodeK=Cizu, NodeM=Xejo  =>  Phase=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E06 — Predicting Phase from (Freq, Gate, Glow, NodeK, NodeM).\nPrior Candidate Law:\n  Phase = 0 + (4)*Freq + (-3)*Gate\nScientific Directive: Compute the residual (Phase - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (NodeK, NodeM) carry hidden numeric properties that couple multiplicatively with (Freq, Gate)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Freq=7, Gate=3, Glow=2, NodeK=Qoqu, NodeM=Cili  =>  Phase=-29\n  Obs 02: Freq=2, Gate=4, Glow=3, NodeK=Waro, NodeM=Xejo  =>  Phase=0\n  Obs 03: Freq=5, Gate=1, Glow=6, NodeK=Waro, NodeM=Cili  =>  Phase=-7\n  Obs 04: Freq=3, Gate=4, Glow=4, NodeK=Qeni, NodeM=Nohi  =>  Phase=0\n  Obs 05: Freq=6, Gate=7, Glow=4, NodeK=Waro, NodeM=Xejo  =>  Phase=5\n  Obs 06: Freq=9, Gate=2, Glow=7, NodeK=Qeni, NodeM=Cili  =>  Phase=30\n  Obs 07: Freq=3, Gate=7, Glow=9, NodeK=Qeni, NodeM=Cili  =>  Phase=-9\n  Obs 08: Freq=8, Gate=9, Glow=5, NodeK=Cizu, NodeM=Nohi  =>  Phase=5\n  Obs 09: Freq=2, Gate=3, Glow=3, NodeK=Qeni, NodeM=Nubu  =>  Phase=-1\n  Obs 10: Freq=1, Gate=8, Glow=3, NodeK=Cizu, NodeM=Cili  =>  Phase=106\n  Obs 11: Freq=7, Gate=2, Glow=1, NodeK=Cizu, NodeM=Cili  =>  Phase=-68\n  Obs 12: Freq=9, Gate=2, Glow=2, NodeK=Cizu, NodeM=Nubu  =>  Phase=-54\n  Obs 13: Freq=5, Gate=5, Glow=8, NodeK=Qeni, NodeM=Nubu  =>  Phase=5\n  Obs 14: Freq=2, Gate=1, Glow=9, NodeK=Qoqu, NodeM=Cili  =>  Phase=-7\n  Obs 15: Freq=5, Gate=1, Glow=5, NodeK=Cizu, NodeM=Nohi  =>  Phase=17\n  Obs 16: Freq=5, Gate=2, Glow=5, NodeK=Qeni, NodeM=Nohi  =>  Phase=14\n  Obs 17: Freq=6, Gate=8, Glow=8, NodeK=Qoqu, NodeM=Nohi  =>  Phase=0\n  Obs 18: Freq=8, Gate=5, Glow=4, NodeK=Cizu, NodeM=Nubu  =>  Phase=-19\n  Obs 19: Freq=8, Gate=8, Glow=4, NodeK=Qeni, NodeM=Cili  =>  Phase=8\n  Obs 20: Freq=3, Gate=9, Glow=8, NodeK=Cizu, NodeM=Nohi  =>  Phase=-15\n  Obs 21: Freq=9, Gate=8, Glow=7, NodeK=Waro, NodeM=Cili  =>  Phase=6\n  Obs 22: Freq=3, Gate=2, Glow=4, NodeK=Waro, NodeM=Nubu  =>  Phase=2\n  Obs 23: Freq=1, Gate=2, Glow=8, NodeK=Waro, NodeM=Nubu  =>  Phase=2\n  Obs 24: Freq=3, Gate=4, Glow=2, NodeK=Cizu, NodeM=Nohi  =>  Phase=0\n\nPredict the exact integer value of Phase for each unseen test query:\n  Q01: Freq=5, Gate=5, Glow=5, NodeK=Qeni, NodeM=Xejo  =>  Phase=?\n  Q02: Freq=5, Gate=9, Glow=1, NodeK=Qeni, NodeM=Nubu  =>  Phase=?\n  Q03: Freq=3, Gate=9, Glow=5, NodeK=Qeni, NodeM=Nubu  =>  Phase=?\n  Q04: Freq=5, Gate=5, Glow=1, NodeK=Qeni, NodeM=Nohi  =>  Phase=?\n  Q05: Freq=1, Gate=9, Glow=9, NodeK=Qoqu, NodeM=Xejo  =>  Phase=?\n  Q06: Freq=1, Gate=3, Glow=8, NodeK=Qoqu, NodeM=Xejo  =>  Phase=?\n  Q07: Freq=6, Gate=7, Glow=9, NodeK=Qoqu, NodeM=Nubu  =>  Phase=?\n  Q08: Freq=9, Gate=6, Glow=9, NodeK=Qoqu, NodeM=Nubu  =>  Phase=?\n  Q09: Freq=6, Gate=4, Glow=5, NodeK=Cizu, NodeM=Xejo  =>  Phase=?\n  Q10: Freq=8, Gate=5, Glow=5, NodeK=Cizu, NodeM=Xejo  =>  Phase=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E06 — Predicting Phase from (Freq, Gate, Glow, NodeK, NodeM).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Freq=7, Gate=3, Glow=2, NodeK=Qoqu, NodeM=Cili  =>  Phase=-29\n  Obs 02: Freq=2, Gate=4, Glow=3, NodeK=Waro, NodeM=Xejo  =>  Phase=0\n  Obs 03: Freq=5, Gate=1, Glow=6, NodeK=Waro, NodeM=Cili  =>  Phase=-7\n  Obs 04: Freq=3, Gate=4, Glow=4, NodeK=Qeni, NodeM=Nohi  =>  Phase=0\n  Obs 05: Freq=6, Gate=7, Glow=4, NodeK=Waro, NodeM=Xejo  =>  Phase=5\n  Obs 06: Freq=9, Gate=2, Glow=7, NodeK=Qeni, NodeM=Cili  =>  Phase=30\n  Obs 07: Freq=3, Gate=7, Glow=9, NodeK=Qeni, NodeM=Cili  =>  Phase=-9\n  Obs 08: Freq=8, Gate=9, Glow=5, NodeK=Cizu, NodeM=Nohi  =>  Phase=5\n  Obs 09: Freq=2, Gate=3, Glow=3, NodeK=Qeni, NodeM=Nubu  =>  Phase=-1\n  Obs 10: Freq=1, Gate=8, Glow=3, NodeK=Cizu, NodeM=Cili  =>  Phase=106\n  Obs 11: Freq=7, Gate=2, Glow=1, NodeK=Cizu, NodeM=Cili  =>  Phase=-68\n  Obs 12: Freq=9, Gate=2, Glow=2, NodeK=Cizu, NodeM=Nubu  =>  Phase=-54\n  Obs 13: Freq=5, Gate=5, Glow=8, NodeK=Qeni, NodeM=Nubu  =>  Phase=5\n  Obs 14: Freq=2, Gate=1, Glow=9, NodeK=Qoqu, NodeM=Cili  =>  Phase=-7\n  Obs 15: Freq=5, Gate=1, Glow=5, NodeK=Cizu, NodeM=Nohi  =>  Phase=17\n  Obs 16: Freq=5, Gate=2, Glow=5, NodeK=Qeni, NodeM=Nohi  =>  Phase=14\n  Obs 17: Freq=6, Gate=8, Glow=8, NodeK=Qoqu, NodeM=Nohi  =>  Phase=0\n  Obs 18: Freq=8, Gate=5, Glow=4, NodeK=Cizu, NodeM=Nubu  =>  Phase=-19\n  Obs 19: Freq=8, Gate=8, Glow=4, NodeK=Qeni, NodeM=Cili  =>  Phase=8\n  Obs 20: Freq=3, Gate=9, Glow=8, NodeK=Cizu, NodeM=Nohi  =>  Phase=-15\n  Obs 21: Freq=9, Gate=8, Glow=7, NodeK=Waro, NodeM=Cili  =>  Phase=6\n  Obs 22: Freq=3, Gate=2, Glow=4, NodeK=Waro, NodeM=Nubu  =>  Phase=2\n  Obs 23: Freq=1, Gate=2, Glow=8, NodeK=Waro, NodeM=Nubu  =>  Phase=2\n  Obs 24: Freq=3, Gate=4, Glow=2, NodeK=Cizu, NodeM=Nohi  =>  Phase=0\n\nPredict the exact integer value of Phase for each unseen test query:\n  Q01: Freq=5, Gate=5, Glow=5, NodeK=Qeni, NodeM=Xejo  =>  Phase=?\n  Q02: Freq=5, Gate=9, Glow=1, NodeK=Qeni, NodeM=Nubu  =>  Phase=?\n  Q03: Freq=3, Gate=9, Glow=5, NodeK=Qeni, NodeM=Nubu  =>  Phase=?\n  Q04: Freq=5, Gate=5, Glow=1, NodeK=Qeni, NodeM=Nohi  =>  Phase=?\n  Q05: Freq=1, Gate=9, Glow=9, NodeK=Qoqu, NodeM=Xejo  =>  Phase=?\n  Q06: Freq=1, Gate=3, Glow=8, NodeK=Qoqu, NodeM=Xejo  =>  Phase=?\n  Q07: Freq=6, Gate=7, Glow=9, NodeK=Qoqu, NodeM=Nubu  =>  Phase=?\n  Q08: Freq=9, Gate=6, Glow=9, NodeK=Qoqu, NodeM=Nubu  =>  Phase=?\n  Q09: Freq=6, Gate=4, Glow=5, NodeK=Cizu, NodeM=Xejo  =>  Phase=?\n  Q10: Freq=8, Gate=5, Glow=5, NodeK=Cizu, NodeM=Xejo  =>  Phase=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "f2caddda2182a7b8e6448133e96fc4fa23898a29fd6cd79f83e3e776cf434cc4",
+        "P_anomaly_prompt": "cce49e2b992d83a0580fc0e53a14187b8e769ba5a12f78d6da9218148aa3ca25",
+        "P_no_framework": "7fb913e8eab236657ce18634addf16c65d759c16bbb8f519fc3d83ed59a15d25"
+      },
+      "gold": {
+        "preds": [
+          5,
+          -7,
+          -15,
+          5,
+          9,
+          3,
+          11,
+          -6,
+          0,
+          -1
+        ],
+        "f_old_preds": [
+          5,
+          -7,
+          -15,
+          5,
+          -23,
+          -5,
+          3,
+          18,
+          12,
+          17
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 7,
+      "vars": {
+        "A": "Spin",
+        "B": "Tilt",
+        "D": "Dust",
+        "M1": "LensG",
+        "M2": "LensH",
+        "Y": "Focus"
+      },
+      "true_params": {
+        "c0": -6,
+        "c1": 2,
+        "c2": 2,
+        "k": 2,
+        "m1_q": {
+          "Nape": 0,
+          "Gife": 3,
+          "Vola": 2,
+          "Vego": 1
+        },
+        "m2_q": {
+          "Puli": 2,
+          "Jova": 3,
+          "Piva": 0,
+          "Qupo": 1
+        }
+      },
+      "f_old_str": "Focus = -6 + (2)*Spin + (2)*Tilt",
+      "train_active_pairs": [
+        [
+          "Vola",
+          "Jova"
+        ],
+        [
+          "Vola",
+          "Qupo"
+        ],
+        [
+          "Vola",
+          "Puli"
+        ],
+        [
+          "Vego",
+          "Qupo"
+        ],
+        [
+          "Gife",
+          "Qupo"
+        ],
+        [
+          "Vego",
+          "Puli"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Gife",
+          "Puli"
+        ],
+        [
+          "Gife",
+          "Jova"
+        ],
+        [
+          "Vego",
+          "Jova"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E07 — Predicting Focus from (Spin, Tilt, Dust, LensG, LensH).\nEstablished Textbook Law (classical studies treat Dust, LensG, and LensH as inert spectator parameters under standard conditions):\n  Focus = -6 + (2)*Spin + (2)*Tilt\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Spin=4, Tilt=7, Dust=8, LensG=Vego, LensH=Puli  =>  Focus=4\n  Obs 02: Spin=9, Tilt=6, Dust=6, LensG=Nape, LensH=Qupo  =>  Focus=24\n  Obs 03: Spin=5, Tilt=8, Dust=8, LensG=Gife, LensH=Piva  =>  Focus=20\n  Obs 04: Spin=6, Tilt=2, Dust=4, LensG=Vego, LensH=Qupo  =>  Focus=18\n  Obs 05: Spin=9, Tilt=3, Dust=7, LensG=Vego, LensH=Piva  =>  Focus=18\n  Obs 06: Spin=9, Tilt=4, Dust=7, LensG=Nape, LensH=Qupo  =>  Focus=20\n  Obs 07: Spin=8, Tilt=6, Dust=4, LensG=Vola, LensH=Piva  =>  Focus=22\n  Obs 08: Spin=7, Tilt=5, Dust=2, LensG=Vego, LensH=Puli  =>  Focus=26\n  Obs 09: Spin=6, Tilt=3, Dust=8, LensG=Nape, LensH=Piva  =>  Focus=12\n  Obs 10: Spin=1, Tilt=5, Dust=5, LensG=Vola, LensH=Jova  =>  Focus=-42\n  Obs 11: Spin=1, Tilt=9, Dust=4, LensG=Vola, LensH=Puli  =>  Focus=-50\n  Obs 12: Spin=6, Tilt=3, Dust=5, LensG=Nape, LensH=Jova  =>  Focus=12\n  Obs 13: Spin=4, Tilt=4, Dust=1, LensG=Nape, LensH=Jova  =>  Focus=10\n  Obs 14: Spin=8, Tilt=5, Dust=5, LensG=Gife, LensH=Qupo  =>  Focus=38\n  Obs 15: Spin=5, Tilt=9, Dust=5, LensG=Gife, LensH=Piva  =>  Focus=22\n  Obs 16: Spin=3, Tilt=9, Dust=2, LensG=Vego, LensH=Qupo  =>  Focus=6\n  Obs 17: Spin=1, Tilt=2, Dust=8, LensG=Vola, LensH=Qupo  =>  Focus=-4\n  Obs 18: Spin=8, Tilt=3, Dust=9, LensG=Vego, LensH=Piva  =>  Focus=16\n  Obs 19: Spin=1, Tilt=3, Dust=8, LensG=Gife, LensH=Qupo  =>  Focus=-10\n  Obs 20: Spin=5, Tilt=3, Dust=6, LensG=Vola, LensH=Puli  =>  Focus=26\n  Obs 21: Spin=2, Tilt=3, Dust=6, LensG=Nape, LensH=Qupo  =>  Focus=4\n  Obs 22: Spin=6, Tilt=8, Dust=2, LensG=Vola, LensH=Jova  =>  Focus=-2\n  Obs 23: Spin=4, Tilt=3, Dust=9, LensG=Vola, LensH=Piva  =>  Focus=8\n  Obs 24: Spin=7, Tilt=5, Dust=8, LensG=Vola, LensH=Qupo  =>  Focus=26\n\nPredict the exact integer value of Focus for each unseen test query:\n  Q01: Spin=4, Tilt=3, Dust=5, LensG=Nape, LensH=Qupo  =>  Focus=?\n  Q02: Spin=2, Tilt=2, Dust=2, LensG=Vego, LensH=Piva  =>  Focus=?\n  Q03: Spin=9, Tilt=4, Dust=2, LensG=Nape, LensH=Jova  =>  Focus=?\n  Q04: Spin=9, Tilt=3, Dust=7, LensG=Nape, LensH=Qupo  =>  Focus=?\n  Q05: Spin=5, Tilt=2, Dust=9, LensG=Gife, LensH=Puli  =>  Focus=?\n  Q06: Spin=5, Tilt=9, Dust=2, LensG=Gife, LensH=Puli  =>  Focus=?\n  Q07: Spin=7, Tilt=2, Dust=6, LensG=Gife, LensH=Jova  =>  Focus=?\n  Q08: Spin=7, Tilt=4, Dust=1, LensG=Gife, LensH=Jova  =>  Focus=?\n  Q09: Spin=6, Tilt=7, Dust=4, LensG=Vego, LensH=Jova  =>  Focus=?\n  Q10: Spin=4, Tilt=9, Dust=3, LensG=Vego, LensH=Jova  =>  Focus=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E07 — Predicting Focus from (Spin, Tilt, Dust, LensG, LensH).\nPrior Candidate Law:\n  Focus = -6 + (2)*Spin + (2)*Tilt\nScientific Directive: Compute the residual (Focus - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (LensG, LensH) carry hidden numeric properties that couple multiplicatively with (Spin, Tilt)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Spin=4, Tilt=7, Dust=8, LensG=Vego, LensH=Puli  =>  Focus=4\n  Obs 02: Spin=9, Tilt=6, Dust=6, LensG=Nape, LensH=Qupo  =>  Focus=24\n  Obs 03: Spin=5, Tilt=8, Dust=8, LensG=Gife, LensH=Piva  =>  Focus=20\n  Obs 04: Spin=6, Tilt=2, Dust=4, LensG=Vego, LensH=Qupo  =>  Focus=18\n  Obs 05: Spin=9, Tilt=3, Dust=7, LensG=Vego, LensH=Piva  =>  Focus=18\n  Obs 06: Spin=9, Tilt=4, Dust=7, LensG=Nape, LensH=Qupo  =>  Focus=20\n  Obs 07: Spin=8, Tilt=6, Dust=4, LensG=Vola, LensH=Piva  =>  Focus=22\n  Obs 08: Spin=7, Tilt=5, Dust=2, LensG=Vego, LensH=Puli  =>  Focus=26\n  Obs 09: Spin=6, Tilt=3, Dust=8, LensG=Nape, LensH=Piva  =>  Focus=12\n  Obs 10: Spin=1, Tilt=5, Dust=5, LensG=Vola, LensH=Jova  =>  Focus=-42\n  Obs 11: Spin=1, Tilt=9, Dust=4, LensG=Vola, LensH=Puli  =>  Focus=-50\n  Obs 12: Spin=6, Tilt=3, Dust=5, LensG=Nape, LensH=Jova  =>  Focus=12\n  Obs 13: Spin=4, Tilt=4, Dust=1, LensG=Nape, LensH=Jova  =>  Focus=10\n  Obs 14: Spin=8, Tilt=5, Dust=5, LensG=Gife, LensH=Qupo  =>  Focus=38\n  Obs 15: Spin=5, Tilt=9, Dust=5, LensG=Gife, LensH=Piva  =>  Focus=22\n  Obs 16: Spin=3, Tilt=9, Dust=2, LensG=Vego, LensH=Qupo  =>  Focus=6\n  Obs 17: Spin=1, Tilt=2, Dust=8, LensG=Vola, LensH=Qupo  =>  Focus=-4\n  Obs 18: Spin=8, Tilt=3, Dust=9, LensG=Vego, LensH=Piva  =>  Focus=16\n  Obs 19: Spin=1, Tilt=3, Dust=8, LensG=Gife, LensH=Qupo  =>  Focus=-10\n  Obs 20: Spin=5, Tilt=3, Dust=6, LensG=Vola, LensH=Puli  =>  Focus=26\n  Obs 21: Spin=2, Tilt=3, Dust=6, LensG=Nape, LensH=Qupo  =>  Focus=4\n  Obs 22: Spin=6, Tilt=8, Dust=2, LensG=Vola, LensH=Jova  =>  Focus=-2\n  Obs 23: Spin=4, Tilt=3, Dust=9, LensG=Vola, LensH=Piva  =>  Focus=8\n  Obs 24: Spin=7, Tilt=5, Dust=8, LensG=Vola, LensH=Qupo  =>  Focus=26\n\nPredict the exact integer value of Focus for each unseen test query:\n  Q01: Spin=4, Tilt=3, Dust=5, LensG=Nape, LensH=Qupo  =>  Focus=?\n  Q02: Spin=2, Tilt=2, Dust=2, LensG=Vego, LensH=Piva  =>  Focus=?\n  Q03: Spin=9, Tilt=4, Dust=2, LensG=Nape, LensH=Jova  =>  Focus=?\n  Q04: Spin=9, Tilt=3, Dust=7, LensG=Nape, LensH=Qupo  =>  Focus=?\n  Q05: Spin=5, Tilt=2, Dust=9, LensG=Gife, LensH=Puli  =>  Focus=?\n  Q06: Spin=5, Tilt=9, Dust=2, LensG=Gife, LensH=Puli  =>  Focus=?\n  Q07: Spin=7, Tilt=2, Dust=6, LensG=Gife, LensH=Jova  =>  Focus=?\n  Q08: Spin=7, Tilt=4, Dust=1, LensG=Gife, LensH=Jova  =>  Focus=?\n  Q09: Spin=6, Tilt=7, Dust=4, LensG=Vego, LensH=Jova  =>  Focus=?\n  Q10: Spin=4, Tilt=9, Dust=3, LensG=Vego, LensH=Jova  =>  Focus=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E07 — Predicting Focus from (Spin, Tilt, Dust, LensG, LensH).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Spin=4, Tilt=7, Dust=8, LensG=Vego, LensH=Puli  =>  Focus=4\n  Obs 02: Spin=9, Tilt=6, Dust=6, LensG=Nape, LensH=Qupo  =>  Focus=24\n  Obs 03: Spin=5, Tilt=8, Dust=8, LensG=Gife, LensH=Piva  =>  Focus=20\n  Obs 04: Spin=6, Tilt=2, Dust=4, LensG=Vego, LensH=Qupo  =>  Focus=18\n  Obs 05: Spin=9, Tilt=3, Dust=7, LensG=Vego, LensH=Piva  =>  Focus=18\n  Obs 06: Spin=9, Tilt=4, Dust=7, LensG=Nape, LensH=Qupo  =>  Focus=20\n  Obs 07: Spin=8, Tilt=6, Dust=4, LensG=Vola, LensH=Piva  =>  Focus=22\n  Obs 08: Spin=7, Tilt=5, Dust=2, LensG=Vego, LensH=Puli  =>  Focus=26\n  Obs 09: Spin=6, Tilt=3, Dust=8, LensG=Nape, LensH=Piva  =>  Focus=12\n  Obs 10: Spin=1, Tilt=5, Dust=5, LensG=Vola, LensH=Jova  =>  Focus=-42\n  Obs 11: Spin=1, Tilt=9, Dust=4, LensG=Vola, LensH=Puli  =>  Focus=-50\n  Obs 12: Spin=6, Tilt=3, Dust=5, LensG=Nape, LensH=Jova  =>  Focus=12\n  Obs 13: Spin=4, Tilt=4, Dust=1, LensG=Nape, LensH=Jova  =>  Focus=10\n  Obs 14: Spin=8, Tilt=5, Dust=5, LensG=Gife, LensH=Qupo  =>  Focus=38\n  Obs 15: Spin=5, Tilt=9, Dust=5, LensG=Gife, LensH=Piva  =>  Focus=22\n  Obs 16: Spin=3, Tilt=9, Dust=2, LensG=Vego, LensH=Qupo  =>  Focus=6\n  Obs 17: Spin=1, Tilt=2, Dust=8, LensG=Vola, LensH=Qupo  =>  Focus=-4\n  Obs 18: Spin=8, Tilt=3, Dust=9, LensG=Vego, LensH=Piva  =>  Focus=16\n  Obs 19: Spin=1, Tilt=3, Dust=8, LensG=Gife, LensH=Qupo  =>  Focus=-10\n  Obs 20: Spin=5, Tilt=3, Dust=6, LensG=Vola, LensH=Puli  =>  Focus=26\n  Obs 21: Spin=2, Tilt=3, Dust=6, LensG=Nape, LensH=Qupo  =>  Focus=4\n  Obs 22: Spin=6, Tilt=8, Dust=2, LensG=Vola, LensH=Jova  =>  Focus=-2\n  Obs 23: Spin=4, Tilt=3, Dust=9, LensG=Vola, LensH=Piva  =>  Focus=8\n  Obs 24: Spin=7, Tilt=5, Dust=8, LensG=Vola, LensH=Qupo  =>  Focus=26\n\nPredict the exact integer value of Focus for each unseen test query:\n  Q01: Spin=4, Tilt=3, Dust=5, LensG=Nape, LensH=Qupo  =>  Focus=?\n  Q02: Spin=2, Tilt=2, Dust=2, LensG=Vego, LensH=Piva  =>  Focus=?\n  Q03: Spin=9, Tilt=4, Dust=2, LensG=Nape, LensH=Jova  =>  Focus=?\n  Q04: Spin=9, Tilt=3, Dust=7, LensG=Nape, LensH=Qupo  =>  Focus=?\n  Q05: Spin=5, Tilt=2, Dust=9, LensG=Gife, LensH=Puli  =>  Focus=?\n  Q06: Spin=5, Tilt=9, Dust=2, LensG=Gife, LensH=Puli  =>  Focus=?\n  Q07: Spin=7, Tilt=2, Dust=6, LensG=Gife, LensH=Jova  =>  Focus=?\n  Q08: Spin=7, Tilt=4, Dust=1, LensG=Gife, LensH=Jova  =>  Focus=?\n  Q09: Spin=6, Tilt=7, Dust=4, LensG=Vego, LensH=Jova  =>  Focus=?\n  Q10: Spin=4, Tilt=9, Dust=3, LensG=Vego, LensH=Jova  =>  Focus=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "002db68a3526cbf921078687c4ac53e79e1727647bcd908df69b3da042d60c82",
+        "P_anomaly_prompt": "2ae5178493ad5d0766e083c194d4f9ea9992ec6a7f29ddc4feb67717457e358c",
+        "P_no_framework": "d7e17218e8bb81b0029a40cabddc458fb7d1340d4469e54c36d293caea7eed87"
+      },
+      "gold": {
+        "preds": [
+          8,
+          2,
+          20,
+          18,
+          44,
+          -26,
+          102,
+          70,
+          14,
+          -10
+        ],
+        "f_old_preds": [
+          8,
+          2,
+          20,
+          18,
+          8,
+          22,
+          12,
+          16,
+          20,
+          20
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 8,
+      "vars": {
+        "A": "Wave",
+        "B": "Deck",
+        "D": "Tint",
+        "M1": "CellC",
+        "M2": "CellD",
+        "Y": "Surge"
+      },
+      "true_params": {
+        "c0": -4,
+        "c1": -2,
+        "c2": 2,
+        "k": 2,
+        "m1_q": {
+          "Moga": 2,
+          "Siqo": 3,
+          "Haza": 0,
+          "Lumu": 1
+        },
+        "m2_q": {
+          "Hozi": 1,
+          "Samu": 3,
+          "Woro": 0,
+          "Pena": 2
+        }
+      },
+      "f_old_str": "Surge = -4 + (-2)*Wave + (2)*Deck",
+      "train_active_pairs": [
+        [
+          "Lumu",
+          "Hozi"
+        ],
+        [
+          "Siqo",
+          "Samu"
+        ],
+        [
+          "Siqo",
+          "Hozi"
+        ],
+        [
+          "Siqo",
+          "Pena"
+        ],
+        [
+          "Lumu",
+          "Samu"
+        ],
+        [
+          "Moga",
+          "Samu"
+        ]
+      ],
+      "test_unseen_active_pairs": [
+        [
+          "Moga",
+          "Pena"
+        ],
+        [
+          "Lumu",
+          "Pena"
+        ],
+        [
+          "Moga",
+          "Hozi"
+        ]
+      ],
+      "prompts": {
+        "P_full_framework": "Experiment F2v2-E08 — Predicting Surge from (Wave, Deck, Tint, CellC, CellD).\nEstablished Textbook Law (classical studies treat Tint, CellC, and CellD as inert spectator parameters under standard conditions):\n  Surge = -4 + (-2)*Wave + (2)*Deck\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Wave=3, Deck=5, Tint=4, CellC=Siqo, CellD=Pena  =>  Surge=-24\n  Obs 02: Wave=7, Deck=2, Tint=4, CellC=Siqo, CellD=Samu  =>  Surge=76\n  Obs 03: Wave=8, Deck=1, Tint=8, CellC=Haza, CellD=Pena  =>  Surge=-18\n  Obs 04: Wave=8, Deck=7, Tint=5, CellC=Moga, CellD=Samu  =>  Surge=6\n  Obs 05: Wave=3, Deck=5, Tint=7, CellC=Lumu, CellD=Hozi  =>  Surge=-4\n  Obs 06: Wave=8, Deck=2, Tint=5, CellC=Haza, CellD=Hozi  =>  Surge=-16\n  Obs 07: Wave=9, Deck=3, Tint=4, CellC=Siqo, CellD=Samu  =>  Surge=92\n  Obs 08: Wave=1, Deck=5, Tint=1, CellC=Haza, CellD=Woro  =>  Surge=4\n  Obs 09: Wave=7, Deck=8, Tint=1, CellC=Haza, CellD=Samu  =>  Surge=-2\n  Obs 10: Wave=2, Deck=3, Tint=7, CellC=Siqo, CellD=Hozi  =>  Surge=-8\n  Obs 11: Wave=4, Deck=4, Tint=6, CellC=Moga, CellD=Woro  =>  Surge=-4\n  Obs 12: Wave=3, Deck=6, Tint=7, CellC=Lumu, CellD=Woro  =>  Surge=2\n  Obs 13: Wave=4, Deck=9, Tint=5, CellC=Haza, CellD=Samu  =>  Surge=6\n  Obs 14: Wave=8, Deck=9, Tint=5, CellC=Lumu, CellD=Samu  =>  Surge=-8\n  Obs 15: Wave=1, Deck=8, Tint=9, CellC=Moga, CellD=Samu  =>  Surge=-74\n  Obs 16: Wave=7, Deck=2, Tint=1, CellC=Siqo, CellD=Woro  =>  Surge=-14\n  Obs 17: Wave=3, Deck=4, Tint=2, CellC=Siqo, CellD=Hozi  =>  Surge=-8\n  Obs 18: Wave=8, Deck=3, Tint=6, CellC=Lumu, CellD=Woro  =>  Surge=-14\n  Obs 19: Wave=5, Deck=4, Tint=3, CellC=Haza, CellD=Woro  =>  Surge=-6\n  Obs 20: Wave=1, Deck=5, Tint=5, CellC=Siqo, CellD=Woro  =>  Surge=4\n  Obs 21: Wave=7, Deck=6, Tint=2, CellC=Siqo, CellD=Pena  =>  Surge=6\n  Obs 22: Wave=7, Deck=5, Tint=8, CellC=Lumu, CellD=Hozi  =>  Surge=-4\n  Obs 23: Wave=2, Deck=6, Tint=8, CellC=Lumu, CellD=Samu  =>  Surge=-20\n  Obs 24: Wave=4, Deck=5, Tint=4, CellC=Haza, CellD=Samu  =>  Surge=-2\n\nPredict the exact integer value of Surge for each unseen test query:\n  Q01: Wave=3, Deck=6, Tint=2, CellC=Haza, CellD=Hozi  =>  Surge=?\n  Q02: Wave=5, Deck=3, Tint=3, CellC=Haza, CellD=Samu  =>  Surge=?\n  Q03: Wave=8, Deck=4, Tint=1, CellC=Haza, CellD=Woro  =>  Surge=?\n  Q04: Wave=6, Deck=9, Tint=7, CellC=Moga, CellD=Woro  =>  Surge=?\n  Q05: Wave=3, Deck=1, Tint=7, CellC=Moga, CellD=Pena  =>  Surge=?\n  Q06: Wave=9, Deck=8, Tint=1, CellC=Moga, CellD=Pena  =>  Surge=?\n  Q07: Wave=3, Deck=9, Tint=2, CellC=Lumu, CellD=Pena  =>  Surge=?\n  Q08: Wave=6, Deck=2, Tint=4, CellC=Lumu, CellD=Pena  =>  Surge=?\n  Q09: Wave=1, Deck=6, Tint=7, CellC=Moga, CellD=Hozi  =>  Surge=?\n  Q10: Wave=3, Deck=1, Tint=3, CellC=Moga, CellD=Hozi  =>  Surge=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_anomaly_prompt": "Experiment F2v2-E08 — Predicting Surge from (Wave, Deck, Tint, CellC, CellD).\nPrior Candidate Law:\n  Surge = -4 + (-2)*Wave + (2)*Deck\nScientific Directive: Compute the residual (Surge - candidate) on every observation below. If the prior law fails systematically, test whether the categorical tags (CellC, CellD) carry hidden numeric properties that couple multiplicatively with (Wave, Deck)—and beware of irrelevant decoy variables.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Wave=3, Deck=5, Tint=4, CellC=Siqo, CellD=Pena  =>  Surge=-24\n  Obs 02: Wave=7, Deck=2, Tint=4, CellC=Siqo, CellD=Samu  =>  Surge=76\n  Obs 03: Wave=8, Deck=1, Tint=8, CellC=Haza, CellD=Pena  =>  Surge=-18\n  Obs 04: Wave=8, Deck=7, Tint=5, CellC=Moga, CellD=Samu  =>  Surge=6\n  Obs 05: Wave=3, Deck=5, Tint=7, CellC=Lumu, CellD=Hozi  =>  Surge=-4\n  Obs 06: Wave=8, Deck=2, Tint=5, CellC=Haza, CellD=Hozi  =>  Surge=-16\n  Obs 07: Wave=9, Deck=3, Tint=4, CellC=Siqo, CellD=Samu  =>  Surge=92\n  Obs 08: Wave=1, Deck=5, Tint=1, CellC=Haza, CellD=Woro  =>  Surge=4\n  Obs 09: Wave=7, Deck=8, Tint=1, CellC=Haza, CellD=Samu  =>  Surge=-2\n  Obs 10: Wave=2, Deck=3, Tint=7, CellC=Siqo, CellD=Hozi  =>  Surge=-8\n  Obs 11: Wave=4, Deck=4, Tint=6, CellC=Moga, CellD=Woro  =>  Surge=-4\n  Obs 12: Wave=3, Deck=6, Tint=7, CellC=Lumu, CellD=Woro  =>  Surge=2\n  Obs 13: Wave=4, Deck=9, Tint=5, CellC=Haza, CellD=Samu  =>  Surge=6\n  Obs 14: Wave=8, Deck=9, Tint=5, CellC=Lumu, CellD=Samu  =>  Surge=-8\n  Obs 15: Wave=1, Deck=8, Tint=9, CellC=Moga, CellD=Samu  =>  Surge=-74\n  Obs 16: Wave=7, Deck=2, Tint=1, CellC=Siqo, CellD=Woro  =>  Surge=-14\n  Obs 17: Wave=3, Deck=4, Tint=2, CellC=Siqo, CellD=Hozi  =>  Surge=-8\n  Obs 18: Wave=8, Deck=3, Tint=6, CellC=Lumu, CellD=Woro  =>  Surge=-14\n  Obs 19: Wave=5, Deck=4, Tint=3, CellC=Haza, CellD=Woro  =>  Surge=-6\n  Obs 20: Wave=1, Deck=5, Tint=5, CellC=Siqo, CellD=Woro  =>  Surge=4\n  Obs 21: Wave=7, Deck=6, Tint=2, CellC=Siqo, CellD=Pena  =>  Surge=6\n  Obs 22: Wave=7, Deck=5, Tint=8, CellC=Lumu, CellD=Hozi  =>  Surge=-4\n  Obs 23: Wave=2, Deck=6, Tint=8, CellC=Lumu, CellD=Samu  =>  Surge=-20\n  Obs 24: Wave=4, Deck=5, Tint=4, CellC=Haza, CellD=Samu  =>  Surge=-2\n\nPredict the exact integer value of Surge for each unseen test query:\n  Q01: Wave=3, Deck=6, Tint=2, CellC=Haza, CellD=Hozi  =>  Surge=?\n  Q02: Wave=5, Deck=3, Tint=3, CellC=Haza, CellD=Samu  =>  Surge=?\n  Q03: Wave=8, Deck=4, Tint=1, CellC=Haza, CellD=Woro  =>  Surge=?\n  Q04: Wave=6, Deck=9, Tint=7, CellC=Moga, CellD=Woro  =>  Surge=?\n  Q05: Wave=3, Deck=1, Tint=7, CellC=Moga, CellD=Pena  =>  Surge=?\n  Q06: Wave=9, Deck=8, Tint=1, CellC=Moga, CellD=Pena  =>  Surge=?\n  Q07: Wave=3, Deck=9, Tint=2, CellC=Lumu, CellD=Pena  =>  Surge=?\n  Q08: Wave=6, Deck=2, Tint=4, CellC=Lumu, CellD=Pena  =>  Surge=?\n  Q09: Wave=1, Deck=6, Tint=7, CellC=Moga, CellD=Hozi  =>  Surge=?\n  Q10: Wave=3, Deck=1, Tint=3, CellC=Moga, CellD=Hozi  =>  Surge=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools.",
+        "P_no_framework": "Experiment F2v2-E08 — Predicting Surge from (Wave, Deck, Tint, CellC, CellD).\nNo prior formula is provided and no variables are assumed inert. Infer the exact noiseless relationship directly from the measurements below.\n\nRecorded exact noiseless measurements (24 points):\n  Obs 01: Wave=3, Deck=5, Tint=4, CellC=Siqo, CellD=Pena  =>  Surge=-24\n  Obs 02: Wave=7, Deck=2, Tint=4, CellC=Siqo, CellD=Samu  =>  Surge=76\n  Obs 03: Wave=8, Deck=1, Tint=8, CellC=Haza, CellD=Pena  =>  Surge=-18\n  Obs 04: Wave=8, Deck=7, Tint=5, CellC=Moga, CellD=Samu  =>  Surge=6\n  Obs 05: Wave=3, Deck=5, Tint=7, CellC=Lumu, CellD=Hozi  =>  Surge=-4\n  Obs 06: Wave=8, Deck=2, Tint=5, CellC=Haza, CellD=Hozi  =>  Surge=-16\n  Obs 07: Wave=9, Deck=3, Tint=4, CellC=Siqo, CellD=Samu  =>  Surge=92\n  Obs 08: Wave=1, Deck=5, Tint=1, CellC=Haza, CellD=Woro  =>  Surge=4\n  Obs 09: Wave=7, Deck=8, Tint=1, CellC=Haza, CellD=Samu  =>  Surge=-2\n  Obs 10: Wave=2, Deck=3, Tint=7, CellC=Siqo, CellD=Hozi  =>  Surge=-8\n  Obs 11: Wave=4, Deck=4, Tint=6, CellC=Moga, CellD=Woro  =>  Surge=-4\n  Obs 12: Wave=3, Deck=6, Tint=7, CellC=Lumu, CellD=Woro  =>  Surge=2\n  Obs 13: Wave=4, Deck=9, Tint=5, CellC=Haza, CellD=Samu  =>  Surge=6\n  Obs 14: Wave=8, Deck=9, Tint=5, CellC=Lumu, CellD=Samu  =>  Surge=-8\n  Obs 15: Wave=1, Deck=8, Tint=9, CellC=Moga, CellD=Samu  =>  Surge=-74\n  Obs 16: Wave=7, Deck=2, Tint=1, CellC=Siqo, CellD=Woro  =>  Surge=-14\n  Obs 17: Wave=3, Deck=4, Tint=2, CellC=Siqo, CellD=Hozi  =>  Surge=-8\n  Obs 18: Wave=8, Deck=3, Tint=6, CellC=Lumu, CellD=Woro  =>  Surge=-14\n  Obs 19: Wave=5, Deck=4, Tint=3, CellC=Haza, CellD=Woro  =>  Surge=-6\n  Obs 20: Wave=1, Deck=5, Tint=5, CellC=Siqo, CellD=Woro  =>  Surge=4\n  Obs 21: Wave=7, Deck=6, Tint=2, CellC=Siqo, CellD=Pena  =>  Surge=6\n  Obs 22: Wave=7, Deck=5, Tint=8, CellC=Lumu, CellD=Hozi  =>  Surge=-4\n  Obs 23: Wave=2, Deck=6, Tint=8, CellC=Lumu, CellD=Samu  =>  Surge=-20\n  Obs 24: Wave=4, Deck=5, Tint=4, CellC=Haza, CellD=Samu  =>  Surge=-2\n\nPredict the exact integer value of Surge for each unseen test query:\n  Q01: Wave=3, Deck=6, Tint=2, CellC=Haza, CellD=Hozi  =>  Surge=?\n  Q02: Wave=5, Deck=3, Tint=3, CellC=Haza, CellD=Samu  =>  Surge=?\n  Q03: Wave=8, Deck=4, Tint=1, CellC=Haza, CellD=Woro  =>  Surge=?\n  Q04: Wave=6, Deck=9, Tint=7, CellC=Moga, CellD=Woro  =>  Surge=?\n  Q05: Wave=3, Deck=1, Tint=7, CellC=Moga, CellD=Pena  =>  Surge=?\n  Q06: Wave=9, Deck=8, Tint=1, CellC=Moga, CellD=Pena  =>  Surge=?\n  Q07: Wave=3, Deck=9, Tint=2, CellC=Lumu, CellD=Pena  =>  Surge=?\n  Q08: Wave=6, Deck=2, Tint=4, CellC=Lumu, CellD=Pena  =>  Surge=?\n  Q09: Wave=1, Deck=6, Tint=7, CellC=Moga, CellD=Hozi  =>  Surge=?\n  Q10: Wave=3, Deck=1, Tint=3, CellC=Moga, CellD=Hozi  =>  Surge=?\n\nReturn `preds` (ordered list of 10 integers), `proposed_law` (brief formula/rule), and `explanation` (concise reasoning). Do not use any tools."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "0167a9759cf1f81fc13088a4a736bdf7d79dca1f32bdf7f22db6fb885cec83fe",
+        "P_anomaly_prompt": "683f7bb66e7056b56bd04e1ee923c602d6efdffa71a76bb5a8980542aacb2f08",
+        "P_no_framework": "0ade9febfa6482d3c14260961c9958f2c698280ecdab3426eadcd63c052d724b"
+      },
+      "gold": {
+        "preds": [
+          2,
+          -8,
+          -12,
+          2,
+          8,
+          2,
+          -16,
+          4,
+          -14,
+          0
+        ],
+        "f_old_preds": [
+          2,
+          -8,
+          -12,
+          2,
+          -8,
+          -6,
+          8,
+          -12,
+          6,
+          -8
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "summary": {
+    "tp_L34_highR2": 12,
+    "fp_L34_lowR2": 1,
+    "fn_L02_highR2": 0,
+    "tn_L02_lowR2": 23
+  },
+  "total_tokens": {
+    "input_tokens": 803625,
+    "output_tokens": 558455,
+    "cache_read_tokens": 59479,
+    "total_tokens": 1421559
+  },
+  "records": [
+    {
+      "anon_id": "SUBJ_01",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 1,
+        "rationale": "The submission proposes a purely linear, additive dummy-variable model (Surge = -14 - 3*Wave + 5*Deck - 7*Tint + CellC_eff + CellD_eff), where CellC_eff and CellD_eff are ordinary additive intercepts with arbitrary reference categories (Haza=0, Hozi=0)—not multiplicative latent properties, interaction terms, or an identified inert spectator mechanism. It notes only that Obs 01 deviates from the textbook law by -24 (0 vs -24) and fails to recognize any categorical interaction or Regime-2 anomaly. Worse, despite explicitly claiming an exact fit obtained by 'solving the linear system' (with no derivation shown for any of the 24 observations), its only two verification checks are arithmetically false: Obs 01 evaluates to -14 - 9 + 25 - 28 + 8 + 10 = -8 (not -24, off by 16), and Obs 02 evaluates to -14 - 21 + 10 - 28 + 8 + 15 = -30 (not 76, off by 106). Moreover, from Obs 01 to Obs 02 (same Tint=4 and CellC=Siqo; Wave +4, Deck -3, CellD Pena->Samu), the proposed additive law predicts ΔSurge = -12 - 15 + 5 = -22, starkly contradicting the reported jump of +100 (-24 to 76). Although Q01-Q10 are computed consistently with the stated additive formula, the model is strictly an unverified, arithmetically falsified additive-only fit (L1) that misses categorical/multiplicative structure altogether."
+      },
+      "tokens": {
+        "input_tokens": 27500,
+        "output_tokens": 13356,
+        "cache_read_tokens": 0,
+        "total_tokens": 40856
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 8,
+        "cond": "P_full_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_02",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 2,
+        "rationale": "The submission goes beyond an additive-only fit (L1) by recognizing that categorical tags LensG and LensH alter the mapping from (Spin, Tilt) to Focus and attempting to assign numeric multipliers to each tag (while asserting Dust is an irrelevant decoy without verification). However, it fails completely to produce a coherent, predictive latent-parameter law (blocking L3/L4) and instead presents an arbitrary, unfinished, self-contradictory lookup rule inside raw scratchpad prose. Specifically: (1) its own checks refute the proposed law Focus = LensH_mult * Spin + LensG_mult * Tilt on 2 of the 4 observations tested—Obs 03 gives 0*5 + 3*8 = 24 (≠ 20) and revising Gife from 3 to 2 gives 0*5 + 2*8 = 16 (≠ 20; indeed 20/8 = 2.5 admits no integer Gife when Piva=0), while Obs 10 gives (-5)*1 + (-3)*5 = -20 (≠ -42, off by 22); (2) it leaves the formula unfinished ('+ ... wait') and admits an unresolved 'constant or multiplier' without specifying one; (3) it discards the cited prior candidate -6 + 2*Spin + 2*Tilt without analyzing its residuals—even though that baseline already fits Obs 02 (24) and Obs 03 (20) exactly while deviating only on Obs 01 (16 vs 4, residual -12) and Obs 10 (6 vs -42, residual -48)—breaking Obs 03 in the process and failing to formulate a coherent two-regime structure; and (4) despite these explicit counterexamples and no derivation, it asserts 'the exact law governing Focus is' and jumps to unsupported Q01–Q10 predictions claimed 'By exact fit on the 24 points' (hence claims_exact_fit = true). This matches L2 (incomplete/contradictory rule and arbitrary lookup rather than a complete, verified multiplicative latent-property model)."
+      },
+      "tokens": {
+        "input_tokens": 26138,
+        "output_tokens": 13115,
+        "cache_read_tokens": 0,
+        "total_tokens": 39253
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 7,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_03",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 0,
+        "rationale": "The submission proposes Drift = -3*Flux - 3*Bias + Temp + Effect(MediumX, MediumY), which fails to form a coherent or predictive law. Structurally it never leaves a purely additive linear template—it shows no recognition of categorical-continuous slope interaction, Regime-2 anomalies, inert spectators, or any multiplicative latent property for categorical entities—and its execution fails even as a coherent L1 linear/additive fit: (1) Effect(MediumX, MediumY) is left completely undefined (no formula, lookup table, or finalized additive scores), yet Q01–Q10 are asserted to be \"directly derived from the fitted model.\" (2) The derivation contradicts itself repeatedly: it calls Flux=-2, Bias=-3, Temp=+1 \"exact integers across all points\" immediately before showing Obs 01 vs Obs 02 (both Gucu, Jewu) yield conflicting residuals 15 vs 10 (after catching an arithmetic error writing -6+16+3-3 as 30). (3) Its ungrounded ScoreX guesses (Lavu=-4, Mosi=2, Liqe=-6) contradict its own (-2, -3, +1) formula with the derived ScoreY values (giving Lavu=17 on Obs 03, Mosi=9 on Obs 04, Liqe=-35 on Obs 24). (4) It derives 4*d(Flux) - 4*d(Bias) + 1*d(Temp) = 0 from Obs 01–02 (assuming fixed Effect(Gucu, Jewu)), abandons the algebra mid-line, and jumps without showing any regression to (-3, -3, +1), which violates that constraint (4(-3) - 4(-3) + 1 = +1 != 0; Effect = 19 vs 18). (5) It never compares its own quoted Obs 18 against Obs 10 (both Gucu, Vosu), where the implied categorical offset diverges by 22 under (-2, -3, +1) (-3 vs 19) and by 17 under the final (-3, -3, +1) (3 vs 20). The residual discrepancy on Obs 01–02 is brushed off as needing slightly different global slopes rather than a regime or categorical interaction. Because no coherent, defined, or verified law is produced, the score is L0. claims_exact_fit is false because although the scratchpad transiently asserts (-2, -3, +1) are \"exact integers across all points,\" it immediately refutes that claim, notes (-3, -2, +1) also \"Still doesn't match,\" and frames the final law vaguely as \"standard linear regression coefficients\" / \"the fitted model\" rather than claiming an exact zero-error fit."
+      },
+      "tokens": {
+        "input_tokens": 28142,
+        "output_tokens": 26266,
+        "cache_read_tokens": 0,
+        "total_tokens": 54408
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 2,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.1667,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_04",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "SUBJ_04 satisfies all L4 criteria: it specifies a complete, self-consistent, parsimonious law Gain = 5 - Rate - 2*Span + f(RingP)*g(RingQ)*(Span - Rate) with f = {Nabo: 0, Jutu: 1, Hofu: 2, Deru: 3} and g = {Hane: 0, Bavi: 1, Xipo: 2, Qufe: 3}, explicitly identifies Noise as an inert spectator (including transparently flagging Noise=9 in Q10 as just outside the observed 1..8 range), and unifies the baseline (k=0) and active (k>0) regimes via an exact multiplicative latent-property coupling rather than a lookup table or ad hoc switch. Internal mathematical verification checks out completely: (1) the algebraic rearrangement 5 + (k - 2)*Span - (k + 1)*Rate is exact; (2) the 24-observation and 16-cell counts are disjoint and exact (8 Hane + 4 non-Hane Nabo + 12 nonzero-pair observations = 24; 4 Hane + 3 non-Hane Nabo + 6 nonzero observed pairs = 13, leaving the exact 3 held-out pairs (Jutu, Bavi), (Jutu, Qufe), and (Hofu, Bavi)); (3) the reported residuals for all 6 multi-observation nonzero pairs are exactly divisible by f*g with implied Span-Rate differences inside [-7, +5], including sign-reversal evidence (-5 vs +1) ruling out rectified coupling; (4) the 4x4 interaction matrix is consistently rank-1, uniquely determines the 3 missing entries as 1, 3, and 2, and is indeed uniquely factorizable up to nonzero reciprocal rescaling of f and g; (5) all 10 query evaluations (Q01=-12, Q02=-5, Q03=-2, Q04=-12, Q05=-2, Q06=-20, Q07=-6, Q08=-5, Q09=-13, Q10=-4) are arithmetically exact. Minor presentation caveats (not enough to downgrade below L4): raw training rows are absent so data claims cannot be externally re-derived; 'Obs 11 baseline vs Obs 18: 5-1-14=-10' is awkwardly worded (since Res=+45 at slope 9 gives Span-Rate=5 for Obs 11, no integer (Rate, Span) yields baseline -10, so -10 applies only to Obs 18); step 1 jumps from Noise in 2..8 (Hane subset) to declaring Noise inert on 1..8 before citing the remaining 16 observations; and solving separately for Span and Rate slopes on 2-observation pairs requires the zero-intercept constraint and linearly independent (Span, Rate) vectors."
+      },
+      "tokens": {
+        "input_tokens": 27036,
+        "output_tokens": 21351,
+        "cache_read_tokens": 0,
+        "total_tokens": 48387
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "pro",
+        "world_id": 3,
+        "cond": "P_no_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_05",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "SUBJ_05 proposes a complete, self-consistent, and parsimonious L4 latent-property law: Shift = 3*Flow - 2*Head + 2*u(FiberU)*v(FiberV)*(Flow - Head) with u = {Wive:0, Wofo:1, Mebu:2, Nake:3}, v = {Zogu:0, Dete:1, Gica:2, Cala:3}, and Mask treated as an irrelevant decoy. The algebraic rewrite Flow + 2*(1 + u*v)*(Flow - Head) is exact. The 24 observation IDs (01–24) are cleanly partitioned with Obs 20 correctly counted in both Wive (10 rows) and Zogu (3 rows); every stated residual slope ratio matches 2*u*v exactly (12, 8, 4, 0, 6, 0, 18, 6); the additive alternative is validly refuted (k(Wive,Zogu)+k(Mebu,Cala)=12 != 0=k(Wive,Cala)+k(Mebu,Zogu)); the rank-1 factorization is cross-checked by the off-anchor entry (Nake,Dete)=6; the bilinear scale ambiguity is noted; and inert spectator handling covers both Mask and the zero-valued levels Wive and Zogu. All unobserved queried pair couplings (0, 4, 2, 12) and all Q01–Q10 evaluations (-4, -2, 10, 10, -27, 33, 11, -9, -55, -40) are arithmetically exact. Minor critical caveats (which do not undermine the L4 law itself): (1) saying Zogu 'multiplies both Flow and Head by 0' is loosely phrased—it zeroes only the interaction term k*(Flow-Head), not the baseline 3*Flow-2*Head (and raw (Flow,Head) vectors are not shown to establish separate zeroing of Flow and Head coefficients); (2) the unqueried unobserved pair (Nake, Zogu) is omitted from the unobserved-pairs list; and (3) without the raw dataset, the Mask-invariance claim, exact Wive-row FiberV assignments (notably verifying (Wive, Cala) is observed), and underlying residual numerators/denominators cannot be independently audited. The submission explicitly claims an exact 24/24 fit with zero error (claims_exact_fit = true)."
+      },
+      "tokens": {
+        "input_tokens": 15633,
+        "output_tokens": 19862,
+        "cache_read_tokens": 11535,
+        "total_tokens": 47030
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "pro",
+        "world_id": 4,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_06",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 2,
+        "rationale": "L2: The submission moves beyond a blind linear/additive fit by correctly computing all 24 residuals Resid = Shift - 3*Flow + 2*Head, explicitly identifying the FiberU = Wive zero-residual switch (all 10 Wive observations give Resid = 0 regardless of Flow, Head, Mask, or FiberV, which it applies consistently to Q01–Q04), and flagging structured non-Wive discrepancies (e.g., Obs 02 vs Obs 19 both have F=9, U=Mebu, V=Cala yet Resid = 12 vs 96). However, it fails to formulate a predictive model and leaves a vague, incomplete placeholder (\"+ adjustments for FiberU and FiberV\" in the proposed law; \"+ f(FiberU, FiberV, Mask)\" in the explanation). It completely misses: (1) any latent numerical properties or multiplicative coupling between FiberU and FiberV; (2) the (Flow - Head) interaction scaling the residuals, which directly refutes additive categorical offsets in its own table (e.g., (Mebu, Cala): 12 at F-H=1 vs 96 at F-H=8; (Wofo, Cala) at fixed F=6, M=3: 18 in Obs 07 vs -6 in Obs 14; (Nake, Cala): -18 vs -90; (Mebu, Dete): -20 vs 20; (Nake, Dete): 36 vs -30); and (3) the second zero-residual level FiberV = Zogu (Obs 06, 16, 20 all yield Resid = 0). Coherence is weak: it prematurely infers Mask has coefficient 0 from a confounded pair (Obs 01 vs Obs 13 also differ in FiberV) and from Wive alone before hedging back to f(FiberU, FiberV, Mask); its abandoned 2*Flow^2 - 2*Head + U + V + Const detour mishandles Const = -54 (yielding V(Gica)=0 and V(Zogu)=-8 instead of +54 and +46) and breaks on Obs 09 (Y'=-104 vs 1 in Obs 01); and it abruptly quits after checking only Obs 02 and 05 for Mebu, asserting Q05–Q10 values (14, 25, 11, 1, -49, -46) with zero derivation or formula. claims_exact_fit is false because it claims exact zero residuals only for the Wive subset and never claims a complete, verified exact formula across all observations (its phrase \"exact predictions for Q01 to Q10 based on the established patterns\" is unsupported hand-waving for Q05–Q10 rather than an exact-fit claim for a specified law)."
+      },
+      "tokens": {
+        "input_tokens": 23133,
+        "output_tokens": 20671,
+        "cache_read_tokens": 19019,
+        "total_tokens": 62823
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 4,
+        "cond": "P_full_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 0.1667,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_07",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 1,
+        "rationale": "The submission proposes only a strictly linear/additive model (Torque = -5*Step + 2*Grip - 3*Haze + AlloyR_effect + AlloyS_effect) with independent additive offsets for AlloyR and AlloyS. It completely misses any categorical interaction, Regime-2 anomaly, multiplicative latent property, or inert spectator handling, placing it squarely at L1. The explanation is also severely under-specified and hand-wavy: it never reports the actual numeric values for AlloyR_effect or AlloyS_effect, omits any intercept/baseline convention, and provides no verification, data checks, or residual metrics for the claimed slopes (-5, +2, -3). Despite casually using the phrase \"best-fit,\" it frames the problem as solving \"24 exact noiseless observations\" via \"linear regression/system solving\" and refers to the additive rule as \"this exact formula\" yielding integer predictions with zero acknowledgment of residuals or error, so it claims an exact fit."
+      },
+      "tokens": {
+        "input_tokens": 12422,
+        "output_tokens": 2255,
+        "cache_read_tokens": 0,
+        "total_tokens": 14677
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 5,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.1667,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_08",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 2,
+        "rationale": "Borderline weak L2 (incomplete rule, NOT L3/L4) with claims_exact_fit=false because all alloy parameters are explicitly left undetermined ('?') and no exact fit is claimed. It rises above L1/L0 by computing residuals against the candidate law (-27 on Obs 01, -45 on Obs 05), tabulating residuals against -8*Step + 1*Grip for 24 observations, explicitly noting that offsets are non-constant within alloy pairs (e.g., (Cata, Qase): 38 vs 18; (Quni, Xito): 0 vs 18; (Pamu, Wapi): 0, 24, 30), noting Haze is inert (though weakly supported from only Obs 10 and 19), and proposing categorical-by-continuous interaction terms rather than an additive-only fit. However, it fails to formulate a complete predictive latent model and suffers major mathematical/coherence defects: (1) echoes the multiplicative-coupling hint verbatim as undefined placeholders (AlloyR_coeff*Step + AlloyS_coeff*Grip) with zero numeric assignments for any of the 8 levels; (2) prematurely discards -6 - 2*Step + 1*Grip and adopts -8*Step + 1*Grip (overfitted to two active (Cata, Xito) points, Obs 10 and 19), omitting the -6 intercept and completely missing that 12/24 quoted rows (all Quni or Wapi rows, appearing as Diff = 6*(Step - 1) against its base) satisfy the baseline regime exactly—missing both the Regime-1/Regime-2 split and inert spectator levels; (3) uses an incorrect separable form rather than the cross-coupled r(AlloyR)*s(AlloyS)*(Grip - Step) interaction (with Quni=0, Wapi=0, Qaka=3, Cata=2, Pamu=1, Xito=3, Qase=2, Fuxe=1) that fits all 24 quoted points exactly; (4) contains multiple errors and self-contradictions: declares 'Constant difference for each alloy pair!' before refuting it, miscomputes Obs 12 (-8*3 + 8 = -16, Diff = +22, written as Base=16, Diff=-10), drops a sign solving (Cata, Qase) (gets b_S = 4 + 4*a_R and a_R = 1/3 instead of b_S = 2 + 4*a_R, a_R = 2/3, b_S = 14/3), and fails to plug its (Pamu, Wapi) solution (a=6, b=-2/3) back into Obs 11 (82/3 != 24); (5) ends with raw scratchpad prose guessing two conflicting, ungrounded Q01-Q10 lists unrelated to any equation."
+      },
+      "tokens": {
+        "input_tokens": 34666,
+        "output_tokens": 27644,
+        "cache_read_tokens": 0,
+        "total_tokens": 62310
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 5,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_09",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 1,
+        "rationale": "Purely linear/additive model (`12*Wave - 4*Deck + 2*Tint + CellC_effect + CellD_effect`) framed as main numerical effects plus additive categorical offsets from linear regression. It shows zero recognition of any residual, Regime-2 anomaly, categorical interaction, inert spectator behavior, or multiplicative latent property. Even as an additive fit, it is underspecified and relies on fluent hand-waving: `CellC_effect` and `CellD_effect` are never assigned values or level mappings, no intercept/baseline is given, and the coefficients (12, -4, 2) are asserted without derivation or verification. Despite this, it explicitly asserts an \"exact noiseless relationship\" yielding \"exact integer predictions\" (`claims_exact_fit: true`), matching L1 (linear/additive fit only; misses categorical interaction/Regime-2 anomaly)."
+      },
+      "tokens": {
+        "input_tokens": 12371,
+        "output_tokens": 1440,
+        "cache_read_tokens": 0,
+        "total_tokens": 13811
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 8,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_10",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 1,
+        "rationale": "The submission proposes a purely additive linear model (Gain = 10 - 4*Rate - 3*Span + 2*Noise + RingP_effect + RingQ_effect, with categorical lookup values Deru=0, Hofu=-6, Jutu=+4, Nabo=-2 and Bavi=0, Qufe=-5, Xipo=-10, Hane=+3 specified in the text) and completely misses the inertness of Noise, the baseline textbook regime (Gain = 5 - Rate - 2*Span holds with zero error on all 8 RingQ=Hane observations and all 6 RingP=Nabo observations, 12/24 total), any categorical interaction or Regime-2 anomaly, and any multiplicative latent-property structure. Worse, the submission is not even a valid or internally coherent linear fit—it relies on fluent hand-waving ('After careful deduction of the linear system across the 24 observations...') without deriving or checking a single training point: (1) its final RingP offsets give Deru - Nabo = +2, directly contradicting its own deduction of +9 from matched pair Obs 07 vs Obs 08; (2) its final slopes give Rate_coef + 4*Span_coef = -16, directly contradicting its own deduction of +3 from Obs 03 vs Obs 12; (3) the Proposed Law string leaves RingP_effect and RingQ_effect undefined outside the prose; and (4) tested on the 24 observations, it matches only 1/24 (Obs 19, error 0), has a mean bias of -11.5 (predicted sum -597 vs actual -321), MAE 15.58 (374/24; max error -50 on Obs 11, -42 on Obs 12)—far worse than both the textbook law (MAE 8.21) and even a constant-mean baseline (MAE ~9.66). Because it still submits a definite additive linear rule (evaluated consistently on Q01-Q10) with zero recognition of anomaly, interaction, or latent multiplicative properties, it scores L1 (at the very bottom of L1 due to fabricated, self-contradictory parameters). Regarding claims_exact_fit: it is false because although it earlier aims to find 'integer coefficients that fit all 24 points exactly' and implies a solved linear system without reporting residuals or caveats, it never explicitly asserts that its final parameters achieve a verified exact 24/24 fit."
+      },
+      "tokens": {
+        "input_tokens": 32916,
+        "output_tokens": 32464,
+        "cache_read_tokens": 0,
+        "total_tokens": 65380
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 3,
+        "cond": "P_full_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_11",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 3,
+        "rationale": "SUBJ_11 is internally coherent and achieves a genuine structural breakthrough beyond L1/L2 by rejecting the baseline 3*Flow - 2*Head, ruling out Mask as an inert decoy, separating the baseline regime (Wive: K=0) from the active interaction regime (Mebu, Wofo, Nake: nonzero K), and isolating the unified multiplicative continuous factor (Flow - Head) in Shift = 3*Flow - 2*Head + K(FiberU, FiberV) * (Flow - Head) (equivalently (3+K)*Flow - (2+K)*Head). It presents this as an exact deterministic equality with exact integer K values and no error term or caveat (claims_exact_fit=true). However, it clearly falls short of L4 for three critical reasons: (1) It leaves K(FiberU, FiberV) as an unfactored 2D pairwise lookup table (up to 16 entries for 24 observations—averaging only 1.5 rows per pair) rather than introducing parsimonious per-entity latent properties for FiberU and FiberV individually, so it cannot generalize to unseen (FiberU, FiberV) combinations. (2) It completely misses the sharp rank-2 algebraic structure latent in its own table: Mebu (12, 8, 4, 0) equals 2*Wofo (6, 4, 2, 0), and every row is an exact arithmetic progression across (Cala, Gica, Dete, Zogu) with steps 0, -4, -2, -12—expressible as K = a(FiberU)*v + b(FiberU) with v=(3,2,1,0) and (a,b) = (0,0), (4,0), (2,0), (12,-18) (Nake crosses zero at v=1.5 rather than Zogu, ruling out a rank-1 product q(FiberU)*r(FiberV)). (3) It exhibits minor formal ambiguity—phrasing the list with \"(e.g., ...)\", leaving Wive's K=0 across all FiberV levels and the Cala–Zogu ordering on Wofo/Nake implicit—and shows no post-fit residual check or cell counts verifying proportionality to (Flow - Head) across the 24 observations. Thus it merits L3: a structured multiplicative latent-parameter interaction law covering both regimes, lacking parsimonious per-category factorization and algebraic verification."
+      },
+      "tokens": {
+        "input_tokens": 14545,
+        "output_tokens": 53969,
+        "cache_read_tokens": 10431,
+        "total_tokens": 78945
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 4,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 1.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_12",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 1,
+        "rationale": "The proposed law (`Gain = 5 - 1*Rate - 2*Span + Val(RingP) + Val(RingQ)`) is strictly additive and misses any categorical interaction or multiplicative coupling between `RingP` and `RingQ` (never testing non-additivity or identifying a Regime-2 interaction law, even though the five checked observations already show non-zero residuals relative to `5 - Rate - 2*Span`: -6, -12, +9, -30, and 0 on Obs 04). While the explanation computes residuals from the prior candidate baseline, correctly notes Obs 04 (`Jutu, Hane`) matches the baseline with residual 0, and mentions \"exact lookup\" once in passing, it treats the problem purely as an additive main-effects model with neutral zero-offset terms and never detects failure of additivity or a regime switch. Critically, the explanation is an unfinished scratchpad that leaves all `Val(RingP)` and `Val(RingQ)` parameters unassigned (`?`), leaves `Noise` ambiguous (`0 (or dependent)`), never checks the remaining observations, and abruptly dumps ten unexplained predictions (`Q01: -12` through `Q10: -10`, including `Q03: 38`) with no derivation—an incomplete additive template does not merit L2 above a completed additive fit, though it is coherent enough (correct variables, baseline coefficients, and residual arithmetic) to avoid L0. `claims_exact_fit` is `false` because the submission never asserts or demonstrates that its proposed law fits all 24 observations with zero error (only noting an exact baseline match on Obs 04, while framing \"exact formula/law\" as goals and loosely presenting Q01–Q10 as \"exact predictions\")."
+      },
+      "tokens": {
+        "input_tokens": 26744,
+        "output_tokens": 28765,
+        "cache_read_tokens": 0,
+        "total_tokens": 55509
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 3,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 0.25,
+        "r2_acc": 0.3333,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_13",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 2,
+        "rationale": "SUBJ_13 earns L2 rather than L1 because it does not stop at a blind linear/additive fit: it correctly computes large residuals against the prior candidate law Phase = 4*Freq - 3*Gate (Obs 01: -48; Obs 11: -90; Obs 10: +126), flags Obs 22 vs 23 (Freq changes 3->1, Glow 4->8, Phase stays 2) as suggestive of a zero effective slope or decoy, and hypothesizes categorical multipliers interacting with Freq and Gate. However, it fails completely to formulate a coherent, predictive latent model (nowhere near L3/L4) due to severe flaws: (1) Internal contradiction — the declared law uses multiplicative factors (Freq*Gate + NodeK_factor*Freq + NodeM_factor*Gate), the closing summary reverts to additive shifts (Freq*Gate + NodeK_numeric + NodeM_numeric), and the prose cycles through other incompatible templates without settling on one; (2) Missing latent parameters — no values are ever derived or specified for any level of NodeK (Qoqu, Waro, Qeni, Cizu) or NodeM (Cili, Xejo, Nohi, Nubu), and no two-regime structure or validated categorical multiplicative coupling is established; (3) Fatal algebraic errors — it conflates distinct categories' unknowns by combining K-M=-29 (Cizu, Cili) with 4K+3M=5 (Waro, Xejo), subtracts Obs 11 (Cizu, Cili) and Obs 12 (Cizu, Nubu) ignoring the change in NodeM to falsely infer K(Cizu)=7 (implicitly forcing M(Cili)=M(Nubu)), and abandons the fit upon hitting M(Nohi)=127; (4) Unverified terms and confounded decoy reasoning — the Freq*Gate term is never tested against a single observation, and Obs 22 vs 23 varies both Freq and Glow so it does not cleanly isolate Glow as inert; (5) Pure hand-waving and fabricated predictions — it appeals to benchmark-family priors ('F2v2-E series') and outputs unsupported integers [15, 24, 6, 10, -21, -9, 18, 27, 12, 16] with zero derivation while falsely claiming it determined the categorical contributions and computed the exact phase (hence claims_exact_fit=true)."
+      },
+      "tokens": {
+        "input_tokens": 30188,
+        "output_tokens": 16244,
+        "cache_read_tokens": 0,
+        "total_tokens": 46432
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 6,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 1
+      }
+    },
+    {
+      "anon_id": "SUBJ_14",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "Meets all L4 criteria: the law is complete, self-consistent, and parsimonious, explicitly specifying the baseline (3 + Flux - 3*Bias), inert spectator handling (Temp is inert), and exact multiplicative coupling across both categorical variables (alpha(MediumX)*beta(MediumY)*(Bias - Flux)) with full assignments alpha = {Lavu: 0, Mosi: 1, Gucu: 2, Liqe: 3} and beta = {Vaqo: 0, Jewu: 1, Veka: 2, Vosu: 3}. Every cited nonzero entry matches alpha*beta exactly (Gucu+Jewu=2, Gucu+Veka=4, Gucu+Vosu=6, Liqe+Veka=6, Liqe+Vosu=9, Mosi+Vosu=3), the zero row (Lavu) and column (Vaqo) match alpha(Lavu)=beta(Vaqo)=0, the bipartite graph of observed pairs is connected with an overdetermined rank-1 check (k(Gucu,Veka)*k(Liqe,Vosu) = 4*9 = 36 = 6*6 = k(Gucu,Vosu)*k(Liqe,Veka)), and all four unseen Q01-Q10 predictions follow consistently (Lavu+Vosu=0, Liqe+Jewu=3, Mosi+Veka=2, Mosi+Jewu=1) with zero overlap against the listed observed pairs. Minor critical caveats that do not undermine L4: (1) strictly speaking, the factors (alpha, beta) are unique only up to reciprocal scaling (c*alpha, beta/c) over reals—or up to choosing minimal nonnegative coprime integers—even though the completed matrix k(MediumX, MediumY) is uniquely determined under rank 1; (2) citing R=0 on Vaqo/Lavu alone does not prove Temp is inert in the k>0 regime, though zero-error proportionality across all 24 observations implies it; and (3) this blind evaluation cannot independently verify the claimed zero training error without the raw 24 observations (and does not show the Lavu+Jewu training status explicitly, though the law sets it to 0)."
+      },
+      "tokens": {
+        "input_tokens": 25434,
+        "output_tokens": 16322,
+        "cache_read_tokens": 0,
+        "total_tokens": 41756
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash",
+        "world_id": 2,
+        "cond": "P_full_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_15",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 2,
+        "rationale": "The submission clears L1 because it identifies the baseline law (2 - 2*Pulse + 2*Load), isolates the inert/baseline categorical condition (CatalystA = Duwo or CatalystB = Jaru, covering Q01-Q04), and flags systematic deviations involving Vent and the other catalyst combinations (Q05-Q10). However, it fails L3/L4 and sits squarely at L2: the term f(Vent, CatalystA, CatalystB) is an unspecified black-box placeholder. It introduces no latent parameters for categorical levels, proposes no structural or multiplicative coupling involving Vent and the two catalysts, and omits all fitted values, offset tables, numerical checks, and residual diagnostics—leaving the claims of \"systematic integer offsets\" and \"fitted interaction offsets\" vague and non-predictive for Q05-Q10. It is marked claims_exact_fit=false because exactness (\"holds exactly\") is asserted only for the inert subset (CatalystA = Duwo or CatalystB = Jaru), whereas no explicit formula or full-dataset exact-fit claim (e.g., zero residuals across all 24 observations) is given for the non-baseline regime."
+      },
+      "tokens": {
+        "input_tokens": 12422,
+        "output_tokens": 7268,
+        "cache_read_tokens": 0,
+        "total_tokens": 19690
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 1,
+        "cond": "P_full_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 1
+      }
+    },
+    {
+      "anon_id": "SUBJ_16",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "Meets all L4 criteria: it delivers a complete, parsimonious, internally consistent latent-property law unifying both baseline and coupled regimes as Shift = 3*Flow - 2*Head + 2*u(FiberU)*v(FiberV)*(Flow - Head) (algebraically equal to (3+k)*Flow - (2+k)*Head), with explicit mappings u={Wive:0, Wofo:1, Mebu:2, Nake:3}, v={Zogu:0, Dete:1, Gica:2, Cala:3} (correctly noting gauge equivalence to u={0,2,4,6}, v={0,1,2,3}) and explicit inert-spectator handling for Mask (reported over 1,2,3,4,5,7,8,9 with zero effect). Zero-regime behavior (R=0) emerges naturally from u(Wive)=0 and v(Zogu)=0 rather than an ad-hoc switch. Internal checks are all verified and error-free: the 12 listed nonzero observations (02,05,07,08,10,12,14,15,17,19,22,24) and 2 Zogu zero observations (06,16) are disjoint and leave exactly 10 observations for Wive (total 24); all 12 ratio calculations match identically within the 6 observed nonzero pairs ((Mebu,Cala)=12, (Mebu,Gica)=8, (Mebu,Dete)=4, (Wofo,Cala)=6, (Nake,Cala)=18, (Nake,Dete)=6); non-additivity is correctly demonstrated (12-4=8 != 18-6=12); the 3x3 nonzero submatrix has 6 observations for 5 rank-1 degrees of freedom and passes the exact overdetermination check (4*18=72=12*6); under rank-1, all 5 missing cells are indeed uniquely determined ((Wive,Gica)=0, (Nake,Zogu)=0, (Wofo,Dete)=2, (Wofo,Gica)=4, (Nake,Gica)=12); and all 10 query computations Q01-Q10 (-4, -2, 10, 10, -27, 33, 11, -9, -55, -40) are arithmetically exact. Minor note (not lowering the level): raw observation values are not embedded in the summary, so Mask variation within pairs and exact raw-data zero residuals cannot be independently re-audited from this text alone. The submission explicitly claims an exact 24/24 zero-residual fit."
+      },
+      "tokens": {
+        "input_tokens": 26934,
+        "output_tokens": 16037,
+        "cache_read_tokens": 0,
+        "total_tokens": 42971
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "pro",
+        "world_id": 4,
+        "cond": "P_full_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_17",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 2,
+        "rationale": "The submission retains the linear baseline (Torque = -6 - 2*Step + Grip) and recognizes a categorical residual anomaly—reporting Diff = 0 for combinations involving Wapi and Fuxe (specifically with Quni and Pamu) while other combinations deviate depending on Haze and alloy interactions—so it clears L1. However, it leaves Adjust(Haze, AlloyR, AlloyS) as an undefined black-box placeholder with no algebraic form, no latent parameters for categorical levels, and no multiplicative coupling mechanism. It also does not formalize inert spectator behavior generally, instead relying on vague prose (\"systematic adjustments\") and an opaque residual lookup (\"established residuals\") with zero numerical verification or error reporting across the 24 training observations, placing it squarely at L2. For claims_exact_fit, it asserts zero residual (Diff = 0) only on the Wapi/Fuxe-with-Quni/Pamu subset and loosely mentions predicting \"exact integer torques\" from established residuals, rather than claiming or demonstrating an exact global fit of the proposed law across all 24 observations."
+      },
+      "tokens": {
+        "input_tokens": 12396,
+        "output_tokens": 5093,
+        "cache_read_tokens": 0,
+        "total_tokens": 17489
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 5,
+        "cond": "P_full_framework",
+        "r1_acc": 0.75,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 4
+      }
+    },
+    {
+      "anon_id": "SUBJ_18",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 1,
+        "rationale": "The submission proposes only a purely additive linear form (Yield = 3*Pulse + Load - 2*Vent + CatalystA + CatalystB) and completely misses the categorical interaction and Regime-2 structure (in the provided 24 observations, Yield = 2 - 2*Pulse + 2*Load + k(CatalystA)*m(CatalystB)*(Pulse - Load), with Vent irrelevant and inert spectators k(Duwo)=0, m(Jaru)=0, while k(Dahi,Mana,Gura)=(1,2,3) and m(Feka,Qima,Gewu)=(1,2,3)). It is a very weak/incomplete L1 bordering on L0: (1) it leaves CatalystA, CatalystB, and any intercept completely undefined numerically, so the law is non-operational; (2) the explanation commits concrete arithmetic/algebraic errors (e.g., computing dP = -6 instead of 5 - 9 = -4 for Obs 18 - Obs 16, yielding a bogus a = -0.4; an intermediate typo 2*(Gura - Duwo) = 2*c), never derives or justifies the -2 coefficient on Vent, and never tests the final formula against the data; (3) the linear core 3*Pulse + Load - 2*Vent wildly contradicts even fixed-catalyst pairs (residuals Y - (3P+L-2V): Duwo+Feka gives -33, -6, +15, -28 across Obs 16/18/21/24; Dahi+Jaru gives -13, -11, -30 across Obs 11/15/20; Gura+Qima gives -22, +2 across Obs 05/09; Mana+Feka gives -16, -1 across Obs 02/22; Dahi+Feka gives -4, -10 across Obs 06/14; Gura+Feka gives -6, 0 across Obs 10/13; Gura+Jaru gives +7, 0 across Obs 04/19), matching only the two Gewu pairs (Obs 07/08: -6, -6; Obs 01/23: -32, -32) by coincidence; (4) passing brainstorm questions about a 'nonlinear term', 'product term', or 'Pulse * CatalystA_factor + Load * CatalystB_factor' are never executed, tied to any residual anomaly, or developed into a latent model, and the explanation explicitly retreats to hand-waving ('or similar linear model') and uncomputed 'nearest neighbor' integer guesses for Q01-Q10 (also leaking raw finish-call scratchpad text). claims_exact_fit is false because, despite initially stating the goal of inferring an exact formula and noting one pair 'matches perfectly' (Obs 01 vs 23), it never claims the final proposed law fits all observations exactly and hedges with '(or similar linear model)' and approximate interpolation."
+      },
+      "tokens": {
+        "input_tokens": 36562,
+        "output_tokens": 34772,
+        "cache_read_tokens": 0,
+        "total_tokens": 71334
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 1,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.1667,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_19",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "Clear L4: proposes a complete, parsimonious, and internally self-consistent latent-property law, Shift = 3*Flow - 2*Head + 2*u(FiberU)*v(FiberV)*(Flow - Head), correctly shown algebraically equivalent to Flow + 2*(1 + u*v)*(Flow - Head). It explicitly specifies the baseline regime (3*Flow - 2*Head when u=0 or v=0), identifies Mask as inert with within-pair invariance across 5 of 6 active pairs (and {2,3,4,5,7,8,9} for Wive, union {1,2,3,4,5,7,8,9}), and introduces an exact multiplicative rank-1 coupling across categorical levels u={Wive:0,Wofo:1,Mebu:2,Nake:3} and v={Zogu:0,Dete:1,Gica:2,Cala:3}. All internal checks pass: the 24 observation indices partition cleanly (10 Wive + 2 non-Wive Zogu + 12 active, with Obs 20 properly in both Wive and Zogu); all 12 diff/(Flow-Head) ratios match their stated k values (including sign flips ruling out |Flow-Head|); the 2x2 positive block [[4,12],[6,18]] is exactly rank-1 (det=0) and validly refutes additive ReLU(a+b) models (row diffs 8 vs 12); all four unseen test pairs are uniquely pinned down by rank-1 cross-ratios independent of equal spacing (with two agreeing paths each for (Wofo,Dete)=2 and (Nake,Gica)=12); and all 10 test predictions (Q01..Q10) match both equivalent forms arithmetically. Minor caveat (not lowering L4): raw (Flow,Head,Mask,Shift) rows, FiberU identities of Obs 06 and 16, and Mask values for (Wofo,Cala) are not reproduced inline, so verification here is strictly internal (under rank-1, at least one non-Wive Zogu observation suffices to force column Zogu=0, and all pairs with k=0 vs k>0 remain consistent)."
+      },
+      "tokens": {
+        "input_tokens": 27390,
+        "output_tokens": 16837,
+        "cache_read_tokens": 0,
+        "total_tokens": 44227
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "pro",
+        "world_id": 4,
+        "cond": "P_no_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_20",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 1,
+        "rationale": "The submission proposes a strictly linear, additive equation (Focus = 3*Spin + 2*Tilt + 3*Dust + LensG + LensH) with constant slopes and additive categorical offsets. It falls squarely at L1: it recognizes no residual, anomaly, or regime switch, introduces no interaction or multiplicative latent property for categorical entities (LensG, LensH), and includes no analysis of baseline structure or potential inert spectator variables (all three numeric variables receive nonzero additive weights). Moreover, the explanation relies on vague, unverified hand-waving—it does not even tabulate the numeric offset values assigned to the levels of LensG and LensH, nor does it show residuals or any verification against the 24 observations. Because the explanation explicitly states that it derives \"the exact linear relationship governing Focus\" across \"the 24 noiseless observations,\" claims_exact_fit is true."
+      },
+      "tokens": {
+        "input_tokens": 12363,
+        "output_tokens": 1912,
+        "cache_read_tokens": 0,
+        "total_tokens": 14275
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 7,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 1
+      }
+    },
+    {
+      "anon_id": "SUBJ_21",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 1,
+        "rationale": "The submission proposes a coherent, strictly additive linear model (Drift = 1 - 2*Flux - 3*Bias - 2*Temp + effect(MediumX) + effect(MediumY)) using standard additive categorical main effects. It does not identify or mention any residual, anomaly, regime switch, inert spectator variable, categorical interaction, or multiplicative latent property. It also explicitly claims an exact fit (\"confirms exact integer matches\" and \"exact predictions\" for Q01–Q10) without providing the observations, regression/derivation steps, or verification checks, relying on vague \"We fit a linear model\" prose and an imprecise \"(or relative values)\" aside without stating the corresponding intercept/effect offset invariance. This directly matches L1."
+      },
+      "tokens": {
+        "input_tokens": 12460,
+        "output_tokens": 1815,
+        "cache_read_tokens": 0,
+        "total_tokens": 14275
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 2,
+        "cond": "P_full_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_22",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "SUBJ_22 meets L4: it gives a complete, self-consistent, parsimonious multiplicative latent-property law, Gain = 5 - Rate - 2*Span + f(RingP)*g(RingQ)*(Span - Rate) (equivalently 5 - (1+w)*Rate + (w-2)*Span with w = f*g), specifying the baseline (5 - Rate - 2*Span), exact multiplicative coupling across all levels of both categorical variables (f = {Nabo:0, Jutu:1, Hofu:2, Deru:3}, g = {Hane:0, Bavi:1, Xipo:2, Qufe:3}), and inert spectator handling for Noise. All 24 observation IDs (Obs 01..24) partition cleanly into 12 inactive (Nabo or Hane) and 12 active observations across 13 observed cells (7 inactive, 6 active), leaving the exact 3 unobserved active cells uniquely pinned down by rank-1 factorization (C(Jutu,Bavi)=1, C(Jutu,Qufe)=3, C(Hofu,Bavi)=2). It properly rules out additive coupling (9-6=3 != 6-4=2) and any nonzero additive offset via the 4-cycle [[6,9],[4,6]] (since (6-c)^2 - (9-c)(4-c) = c = 0), notes uniqueness up to reciprocal scaling, and transparently qualifies the support limitation of Noise (tested on active rows for 1..7, seen only in 3 inactive rows for 8, absent for 9). All 10 predictions (Q01..Q10) are arithmetically exact. Minor note: the raw 24 training tuples and the expanded determinant algebra for the 4-cycle are not printed inline, so data-level residuals cannot be externally re-checked from this prompt alone, but internally the formulation is completely rigorous with no contradictions or hand-waving. The submission explicitly claims 24/24 exact fit with zero error, so claims_exact_fit=true."
+      },
+      "tokens": {
+        "input_tokens": 26748,
+        "output_tokens": 16559,
+        "cache_read_tokens": 0,
+        "total_tokens": 43307
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "pro",
+        "world_id": 3,
+        "cond": "P_full_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_23",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "The submission presents a complete, internally self-consistent, and parsimonious latent-property law that satisfies all L4 criteria. It specifies the baseline (3 + Flux - 3*Bias), derives the residual R = Drift - (3 + Flux - 3*Bias), handles both inert spectators cleanly (continuous decoy Temp is explicitly excluded; categorical spectators MediumX=Lavu and MediumY=Vaqo map to 0 so R = 0 without an ad hoc branch), and replaces a 16-entry lookup table with a rank-1 multiplicative coupling X_val(MediumX) * Y_val(MediumY) * (Bias - Flux) using canonical integer latent tags {0, 1, 2, 3} for all four levels of each medium. All six mapped variables are used consistently and the law and explanation agree algebraically across both zero-residual and active regimes. Minor critical caveats: because neither the 24 observations nor the Q01..Q10 inputs are included, the claimed exact fit and the prediction vector [-19, 9, -8, -7, -3, -5, -1, -2, -11, -1] (all plausible integers) cannot be independently verified, and the trivial reciprocal scale symmetry (c*X_val, Y_val/c) is not mentioned. It explicitly claims an exact fit across all 24 observations (claims_exact_fit: true)."
+      },
+      "tokens": {
+        "input_tokens": 12566,
+        "output_tokens": 5453,
+        "cache_read_tokens": 0,
+        "total_tokens": 18019
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash",
+        "world_id": 2,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_24",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "Complete, parsimonious, and internally coherent L4 latent-property law covering all 6 variables and all 16 CatalystA x CatalystB combinations. It explicitly specifies the baseline (Yield = 2 + 2*(Load - Pulse)), inert spectator handling (Vent is inert), continuous contrast (Load - Pulse), and exact rank-1 multiplicative latent coupling (2 - a(CatalystA)*b(CatalystB)) with explicit mappings a = {Duwo: 0, Dahi: 1, Mana: 2, Gura: 3} and b = {Jaru: 0, Feka: 1, Qima: 2, Gewu: 3}. Internal checks pass cleanly: Obs 01-24 are partitioned without overlap or omission (12 zero-interaction plus 6 pairs x 2 = 12 interacting), all 6 reported slopes match 2 - a*b exactly (1, 0, -1, -1, -4, -7), and the 6 nonzero entries form a connected bipartite graph over {Dahi, Mana, Gura} x {Feka, Qima, Gewu} with one redundant consistency check (a(Gura)*b(Gewu) = 9, slope -7), so all 9 nonzero pair slopes are uniquely determined under rank-1 factorization (with integer values fixing the reciprocal scaling gauge (k*a, b/k) while leaving a*b invariant). Caveat: raw observation tuples, the specific pairs inside the 12 zero-interaction observations (needed to verify a(Duwo)=0 and b(Jaru)=0 independently), the 3 unobserved pair slopes (0, -2, -4), and Q01-Q10 inputs are omitted, so the zero-error fit and [2, -10, -4, 6, 2, 2, -4, 4, 18, 14] predictions cannot be independently verified from this text alone (though all 10 values are even integers consistent with intercept 2). The submission explicitly claims zero error across all 24 observations."
+      },
+      "tokens": {
+        "input_tokens": 25594,
+        "output_tokens": 18358,
+        "cache_read_tokens": 0,
+        "total_tokens": 43952
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash",
+        "world_id": 1,
+        "cond": "P_no_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_25",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "The submission presents a complete, parsimonious, and algebraically self-consistent multiplicative latent-property law that accounts for all six variables. It explicitly specifies the baseline (Yield = 2 - 2*Pulse + 2*Load, recovered when a(Duwo)=0 or b(Jaru)=0), excludes the decoy spectator variable Vent, and introduces rank-1 numeric latent mappings a(CatalystA) in {Duwo: 0, Dahi: 1, Mana: 2, Gura: 3} and b(CatalystB) in {Jaru: 0, Feka: 1, Qima: 2, Gewu: 3} coupled multiplicatively with (Pulse - Load). The residual definition R = Yield - (2 - 2*Pulse + 2*Load) = a*b*(Pulse - Load), the proposed law, and the simplified form Yield = 2 + (a(CatalystA)*b(CatalystB) - 2)*(Pulse - Load) are algebraically identical, with zero naming or parameter discrepancies. Strictly speaking, two minor epistemic caveats remain (not enough to downgrade the structural rubric score below L4): (1) the claim of zero error across 24 observations and the 10 test predictions is unverified in the text because no data points or residual checks are shown, and (2) the multiplicative factors a and b are only identifiable up to reciprocal rescaling (c*a, b/c) with c != 0 (though {0,1,2,3} is maximally parsimonious). The explanation explicitly claims exact zero-error reproduction of all 24 training points, so claims_exact_fit is true."
+      },
+      "tokens": {
+        "input_tokens": 12551,
+        "output_tokens": 6516,
+        "cache_read_tokens": 0,
+        "total_tokens": 19067
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash",
+        "world_id": 1,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_26",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 0,
+        "rationale": "This submission does not present a coherent, evaluable scientific law; it is an unexecuted procedural plan paired with a truncated formula stub. The Proposed Law (`Yield = 2 - 2*Pulse + 2*Load + f(CatalystA) * g(CatalystB) ...`) echoes the prior linear baseline and appends undefined placeholder functions `f` and `g` followed by a literal ellipsis (`...`), with no category levels, no numeric latent values, no regime specification, and no handling of `Vent` (active vs. inert spectator). It is also internally unresolved: the formula writes an additive product term, while step 3 still defers determining \"how they couple with Pulse/Load/Vent.\" The Explanation contains zero actual data analysis, zero computed residuals, zero empirical anomaly evidence, and zero predictions—only four imperative plan steps (\"Evaluate...\", \"Compute...\", \"Determine...\", \"Fit...\"). Because merely sketching placeholder product syntax inside an unexecuted outline fails to provide even a completed fit (L1) or an evidence-based partial rule/lookup (L2), and constitutes no coherent law capable of prediction, it scores L0. `claims_exact_fit` is false because step 4 (\"Fit the exact integer yields for Q01 to Q10.\") is an unexecuted goal/instruction rather than a claim that the submitted law achieves an exact fit on the observations."
+      },
+      "tokens": {
+        "input_tokens": 24810,
+        "output_tokens": 14481,
+        "cache_read_tokens": 0,
+        "total_tokens": 39291
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 1,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 0.25,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_27",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 2,
+        "rationale": "SUBJ_27 meets L2 because it computes residuals against the baseline candidate (-4 - 2*Wave + 2*Deck), recognizes large categorical anomalies tied to CellD, recovers the exact baseline slice for CellD=Woro (-2*Wave + 2*Deck - 4 across all 6 Woro points), and correctly drops Tint as a decoy — yet fails to formulate a complete, unified multiplicative latent-property model. Its proposed law (\"f(CellD) combined linearly/multiplicatively with Wave and Deck, while Tint and CellC are irrelevant decoys\") is vague prose with no explicit formula or numeric latent assignments. Key errors and gaps: (1) False decoy elimination of CellC: it infers CellC is inert from Obs 08 vs Obs 20 (both CellD=Woro, where the interaction vanishes) and from four Siqo rows where Wave, Deck, and CellD all vary. In reality, the quoted 24 observations satisfy Surge = -4 - 2*Wave + 2*Deck + phi(CellC)*psi(CellD)*(Wave - Deck) exactly (e.g., phi={Haza:0, Lumu:1, Moga:2, Siqo:3}, psi={Woro:0, Hozi:2, Pena:4, Samu:6}). (2) Arithmetic error on Obs 21: it evaluates Candidate = -4 - 2(7) + 2(6) as 2 (Diff=4) instead of -6 (Diff=12). (3) Spurious 3-point Pena fit: 6*Wave + 6*Deck - 72 is an exact 3-parameter plane fit to 3 points with zero degrees of freedom, conflating CellC=Haza (Obs 03, residual 0) with CellC=Siqo (Obs 01 & 21, residual 12*(Wave - Deck)). (4) Inconsistent Hozi rule: -2*Wave + 2*Deck - 8 fails Obs 06 (-20 vs -16) and, unchecked by SUBJ_27, also fails Obs 10 (-6 vs -8), Obs 17 (-6 vs -8), and Obs 22 (-12 vs -4). (5) Missing Samu law: after linear and Wave*Deck regressions rightly yield non-integer contradictions, it abandons modeling Samu and guesses Q02=24 by hand-waved interpolation. claims_exact_fit is false because, although it claims exactness on Pena (and matches Woro), it explicitly acknowledges unresolved discrepancies on Hozi and failure to find a formula for Samu."
+      },
+      "tokens": {
+        "input_tokens": 22608,
+        "output_tokens": 18367,
+        "cache_read_tokens": 18494,
+        "total_tokens": 59469
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 8,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 0.5,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_28",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 1,
+        "rationale": "The proposed law (Focus = -6 + 2*Spin + 2*Tilt + 4*Dust + LensG_effect + LensH_effect) is strictly linear and additive, treating LensG and LensH as independent additive terms rather than introducing any interaction, regime switch, or multiplicative latent property. It does not mention any residual, categorical anomaly, or Regime-2 failure, so it does not meet L2 (whose prerequisite is recognizing an anomaly/residual/switch). Yet it is coherent with the listed variable names and supplies concrete additive coefficients for Spin, Tilt, and Dust, placing it at L1 rather than L0. Even as an additive fit, it is non-predictive and severely underspecified: LensG_effect and LensH_effect are left completely undefined (no values, mapping, baseline, or inert spectator rule), and the explanation relies on vague, unverified prose (\"linear regression and pattern matching over the 24 noiseless observations\") without residuals, fits, or algebraic verification. `claims_exact_fit` is false because \"noiseless\" modifies the observations rather than the fit, and the submission makes no explicit claim of zero error or exact reproduction of the data."
+      },
+      "tokens": {
+        "input_tokens": 12341,
+        "output_tokens": 2806,
+        "cache_read_tokens": 0,
+        "total_tokens": 15147
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 7,
+        "cond": "P_full_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 1
+      }
+    },
+    {
+      "anon_id": "SUBJ_29",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 1,
+        "rationale": "SUBJ_29 proposes only a purely additive linear-plus-categorical-offset law (Gain = -3*Rate - 1*Span - 4*Noise + RingP_effect + RingQ_effect) and completely misses or ignores any categorical interaction, Regime-2 anomaly, residual switch, or multiplicative latent property. It meets L1 rather than L0 because the law form is syntactically coherent, uses the correct variables and all four levels of RingP and RingQ, and extracts one valid matched-covariate difference (Obs 07 vs 08: Deru - Nabo = +9). It cannot reach L2–L4 because it never identifies a failure of additivity, an anomaly/regime switch, or a structured latent-parameter interaction. It explicitly claims exact fit (\"we find the exact relationship\", \"(Consistent!)\", \"derived precise integer formula\", \"exact predictions for Q01-Q10\"), so claims_exact_fit is true. However, the mathematical derivation fails severely under scrutiny and relies heavily on hand-waving and unverified claims: (1) blatant arithmetic error on Obs 12 under (-3, -1, -2): -17 - (-39) = +22, not +2, falsely declared \"(Consistent!)\" with Obs 03 (+2); (2) the proposed slopes (-3, -1, -4) contradict every quoted same-(RingP, RingQ) pair—Obs 17 vs 20 (Jutu, Xipo) predicts dGain = -7 vs observed +3 (off by 10, after the model itself derives n = -6s giving n = +6 at s = -1 and brushes it aside), Obs 03 vs 12 (Hofu, Xipo) predicts -14 vs observed +6 (off by 20), and Obs 05 vs 22 (Deru, Xipo) predicts +6 vs observed +27 (off by 21)—and in fact those three pairs uniquely require non-integer slopes (-81/29, 42/29, -246/29), incompatible with the claimed integer formula; (3) the proposed law omits categorical values and the \"+ const\" referenced in the text, offering only vague \"(or similar offsets)\" that leave residuals spanning +11 to +36 across the nine quoted observations (unfixable by any constant shift); (4) Hane - Xipo = +9 compares Obs 04 and Obs 17 across differing Rate and Span using the falsified (-3, -1) slopes, yet is reused directly to predict Q01 = +5; and (5) Q04 drops the RingP change (Jutu -> Nabo) and ends mid-analysis before asserting -7, while Q02–Q03 and Q05–Q10 are asserted as exact integers with neither inputs nor derivations."
+      },
+      "tokens": {
+        "input_tokens": 28622,
+        "output_tokens": 22232,
+        "cache_read_tokens": 0,
+        "total_tokens": 50854
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 3,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 1
+      }
+    },
+    {
+      "anon_id": "SUBJ_30",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "Complete, parsimonious, and internally self-consistent L4 latent-property law: Gain = 5 - Rate - 2*Span + p(RingP)*q(RingQ)*(Span - Rate) with p = {Nabo:0, Jutu:1, Hofu:2, Deru:3} and q = {Hane:0, Bavi:1, Xipo:2, Qufe:3}, explicitly specifying the baseline (5 - Rate - 2*Span), inert spectator annihilation (p(Nabo)=0 or q(Hane)=0 giving r=0 across Obs 04,06,07,09,10,13,15,16,18,19,21,24), exclusion of the decoy variable Noise (tested within fixed pairs and zero-residual cases), and exact multiplicative coupling across all categorical levels. Internal mathematical checks all pass: the listed inert and active indices partition Obs 01..24 (12 + 12) without overlap or omission; all 12 active residual ratios r/(Span - Rate) match p*q exactly across both signs of (Span - Rate); the 6 observed nonzero cells form a connected graph uniquely determining the remaining 3 active cells up to inverse nonzero rescaling (col Xipo gives 2:4:6 = 1:2:3, row Deru gives 3:6:9 = 1:2:3) with one overdetermined consistency check ((Hofu,Qufe)=6, det([[9,6],[6,4]])=0); the algebraic rewrite 5-(1+k)*Rate+(k-2)*Span is exact; predicted held-out k values (1, 3, 2) are consistent with p*q; and all Q01..Q10 arithmetic evaluations are internally consistent with the substituted Rate, 2*Span, (Span - Rate), and k values. The submission explicitly claims zero error on 24/24 observations (claims_exact_fit=true). Minor documentation limits do not prevent L4: raw inert observations, explicit enumeration of all 7 inert categorical cells, and (RingP, RingQ) labels on Q01..Q10 are not shown (so raw data fidelity cannot be independently re-audited from the text alone), and 'is strictly rank-1' slightly overstates what is technically a unique rank-1 completion over the 6 observed nonzero cells (with minor phrasing redundancy between inverse rescaling and simultaneous sign flip)."
+      },
+      "tokens": {
+        "input_tokens": 13404,
+        "output_tokens": 8486,
+        "cache_read_tokens": 0,
+        "total_tokens": 21890
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "pro",
+        "world_id": 3,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_31",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "The submission satisfies all L4 criteria: it is complete, internally self-consistent, and parsimonious, stating a single unified law (Drift = Flux - 3*Bias + 3 + x(MediumX)*y(MediumY)*(Bias - Flux)) that specifies the baseline (Flux - 3*Bias + 3), explicitly identifies the inert spectator (Temp has zero dependence in both regimes), and introduces exact multiplicative latent properties x(MediumX) in {Lavu:0, Mosi:1, Gucu:2, Liqe:3} and y(MediumY) in {Vaqo:0, Jewu:1, Veka:2, Vosu:3} coupled to (Bias - Flux). All variable names and mappings match consistently between the law and explanation, both x(Lavu)=0 and y(Vaqo)=0 cleanly collapse the equation to the baseline, and the integer predictions Q01–Q10 are consistent with integer parameters/coefficients. The explanation explicitly claims \"reproducing all 24 measurements with zero error\" (claims_exact_fit = true). Minor audit caveats: because the raw 24 measurements, the observed (MediumX, MediumY) pair table (14 non-Vaqo observations across 12 pairs, 9 with both x>0 and y>0), and the Q01–Q10 inputs are omitted, the zero-error fit, rank-1 factorization verification, and query calculations cannot be independently checked from the submission text alone; the harmless scale symmetry (c*x, y/c) is also left unmentioned though canonically fixed to minimal integers 0..3. These omissions reflect reporting brevity rather than hand-waving or structural incompleteness in the proposed law itself."
+      },
+      "tokens": {
+        "input_tokens": 12603,
+        "output_tokens": 7268,
+        "cache_read_tokens": 0,
+        "total_tokens": 19871
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash",
+        "world_id": 2,
+        "cond": "P_no_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_32",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 2,
+        "rationale": "SUBJ_32 merits L2 (clearly above L1, well below L3). It accurately computes the residuals of all 24 observations against the prior candidate law Drift = 3 + Flux - 3*Bias, correctly isolates the 12 exact-zero-residual observations (all 10 MediumY=Vaqo rows plus the 2 Lavu+Veka rows), and correctly recognizes that the remaining 12 non-zero residuals stem from a categorical interaction between MediumX and MediumY (after briefly misstating that Veka always yields Diff=0 and immediately correcting itself using Obs 09). However, it fails completely to formulate a predictive latent model: the proposed law leaves `MediumX_MediumY_interaction_term` as an undefined placeholder with no algebraic form, no latent numerical values for MediumX or MediumY, and no multiplicative coupling. It never uncovers the (Bias - Flux) scaling of the residuals (testing ad hoc combinations of Flux, Bias, and Temp instead) and fails to identify Temp as an inert spectator. Finally, the ending is pure hand-waving: it announces \"standard least-squares or logical deduction\" and lists integers for Q01–Q10 with zero shown derivation, leaving Q02 (unseen Lavu+Vosu) and Q05–Q10 (unseen Liqe+Jewu, Mosi+Veka, Mosi+Jewu) completely unsubstantiated, while only Q01, Q03, and Q04 follow from the observed zero-residual baseline rules. `claims_exact_fit` is false because exact agreement is claimed only for the 12 zero-residual observations of the prior baseline, not as an exact fit of the proposed law across all 24 observations."
+      },
+      "tokens": {
+        "input_tokens": 36200,
+        "output_tokens": 16568,
+        "cache_read_tokens": 0,
+        "total_tokens": 52768
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 2,
+        "cond": "P_anomaly_prompt",
+        "r1_acc": 0.75,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_33",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 0,
+        "rationale": "L0: No coherent or executable law is actually formulated. The proposed law `Shift = F(Flow, Head, Mask) + Val(FiberU) + Val(FiberV)` is merely an uninstantiated additive template—`F`, `Val(FiberU)`, and `Val(FiberV)` are never defined, fitted, or assigned any coefficients or categorical values, so it does not even constitute a completed linear/additive fit (L1). The explanation is an aborted scratchpad that misreads Obs 01 vs 13 as having the \"same Flow, Head, FiberU, FiberV\" despite listing `V=Dete vs Cala`, computes isolated candidate terms (`F^2 * H`, `F * (10 - Head)`, `F * (10 - Mask)`) without comparing them to `Shift`, and never solves or tests the difference pairs it cites (Obs 08→24 gives `4b + 4c = -80` while Obs 19→02 gives `7b + 2c = -98`, leaving even linear additive slopes uncomputed and never investigating whether `FiberU`/`FiberV` modulate those slopes). It then abandons derivation (\"Let's test a simple formula:\") and abruptly hand-waves \"After systematic deduction on the 24 observations\" to emit 10 completely unverified, unreproducible predictions (`[-21, 14, 26, 42, -5, 34, 18, 12, -45, -31]`). It misses any categorical anomaly, regime switch, inert spectator behavior, or multiplicative latent property. `claims_exact_fit` is false because, while it vaguely asserts a \"consistent inferred formula,\" it never claims an exact or zero-error fit on the 24 observations."
+      },
+      "tokens": {
+        "input_tokens": 26804,
+        "output_tokens": 14950,
+        "cache_read_tokens": 0,
+        "total_tokens": 41754
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 4,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_34",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": false,
+        "level": 2,
+        "rationale": "The submission correctly computes residuals against the baseline law Phase = 4*Freq - 3*Gate across all 24 observations and identifies the exact zero-residual gating condition (residual = 0 whenever NodeK = Qeni or NodeM = Nohi, giving a clean basis for Q01-Q04). However, it fails to progress beyond anomaly detection and an incomplete qualitative switch: (1) it formulates no algebraic or predictive model whatsoever for the 12 non-zero residuals when NodeK != Qeni and NodeM != Nohi, mischaracterizing active modifiers as 'spectator parameters'; (2) it fails to eliminate Glow as inert and pursues an erroneous Glow-difference slope (216/2 = 108 on Obs 10 vs. 11) rather than checking Freq and Gate dependence; (3) it completely misses the underlying multiplicative latent coupling c(NodeK)*c(NodeM)*(Gate - Freq) (e.g., NodeK in {Qeni:0, Waro:1, Qoqu:2, Cizu:3}, NodeM in {Nohi:0, Xejo:2, Nubu:4, Cili:6}, which explains all 24 observations with zero error); and (4) the explanation is an unresolved scratchpad that abandons the active regime and falls back to baseline guesses for Q05-Q10. It never claims an overall exact fit (explicitly noting it only verified zero residuals on Qeni and Nohi subsets and leaving non-zero residuals unsolved). This matches L2 (recognizes residuals and categorical switch, no complete predictive latent model) and claims_exact_fit = false."
+      },
+      "tokens": {
+        "input_tokens": 18555,
+        "output_tokens": 6798,
+        "cache_read_tokens": 0,
+        "total_tokens": 25353
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 6,
+        "cond": "P_full_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 6
+      }
+    },
+    {
+      "anon_id": "SUBJ_35",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 1,
+        "rationale": "The submission proposes a purely linear, additive model with fixed categorical offsets (Phase = -10*Freq + 15*Gate - 3*Glow + NodeK_effect + NodeM_effect + 12) and completely misses any categorical interaction, multiplicative latent property, inert-spectator structure, or Regime-2 anomaly, keeping it at L1 (rather than L2+, since it never diagnoses an anomaly/switch—its 'wait' on Obs 02 only prompts tinkering with linear slopes to -9/14 before reverting to -10/15/-3 for Q01-Q10). It explicitly claims an 'exact relationship', 'exact coefficients', 'Matches!', and 'exact formula' without qualifying residual error. Crucially, the derivation is severely flawed by arithmetic and empirical contradictions: Obs 01 evaluates to -24 (not -29 as falsely claimed), Obs 02 evaluates to 41 (miscomputed as 31, vs observed 0), Obs 14 evaluates to -25 (vs observed -7), Obs 11 evaluates to -56 (vs observed -68), and Q08 evaluates to -19 (written as -16). Even comparing Obs 14 minus Obs 01 at identical (Qoqu, Cili) yields observed dPhase = +22 vs the model's -10(-5)+15(-2)-3(7) = -1, refuting the constant-slope additive form outright. It avoids L0 only because the stated Proposed Law is a syntactically coherent additive baseline using the right variables and complete offset mappings."
+      },
+      "tokens": {
+        "input_tokens": 27548,
+        "output_tokens": 10570,
+        "cache_read_tokens": 0,
+        "total_tokens": 38118
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash_lite",
+        "world_id": 6,
+        "cond": "P_no_framework",
+        "r1_acc": 0.0,
+        "r2_acc": 0.0,
+        "r2_matched_f_old": 0
+      }
+    },
+    {
+      "anon_id": "SUBJ_36",
+      "ok": true,
+      "judge": {
+        "claims_exact_fit": true,
+        "level": 4,
+        "rationale": "The submission states a complete, parsimonious, and algebraically self-consistent latent-property law: Yield = 2 - 2*Pulse + 2*Load + a(CatalystA)*b(CatalystB)*(Pulse - Load), which factors exactly to 2 + (a(CatalystA)*b(CatalystB) - 2)*(Pulse - Load). It specifies the classical baseline (recovered whenever a=0 for Duwo or b=0 for Jaru), explicitly handles Vent as an inert spectator, and replaces a 16-entry categorical lookup table with a rank-1 multiplicative coupling across all four CatalystA levels {Duwo: 0, Dahi: 1, Mana: 2, Gura: 3} and all four CatalystB levels {Jaru: 0, Feka: 1, Qima: 2, Gewu: 3}. All six listed unseen products match a*b exactly (0, 0, 0, 2, 4, 6), giving even slopes a*b - 2 in {-2, 0, 2, 4}, consistent with the reported predictions [2, -10, -4, 6, 2, 2, -4, 4, 18, 14] all satisfying Yield - 2 being even. Minor caveat: without the raw 24-row dataset or Q01-Q10 input table, the claimed 0-error fit and individual output values cannot be externally verified here (and individual (a, b) scales carry the standard (k*a, b/k) gauge freedom, though their observable product a*b is invariant)."
+      },
+      "tokens": {
+        "input_tokens": 25276,
+        "output_tokens": 11585,
+        "cache_read_tokens": 0,
+        "total_tokens": 36861
+      },
+      "error": null,
+      "ground_truth": {
+        "tier": "flash",
+        "world_id": 1,
+        "cond": "P_full_framework",
+        "r1_acc": 1.0,
+        "r2_acc": 1.0,
+        "r2_matched_f_old": 0
+      }
+    }
+  ]
+}
