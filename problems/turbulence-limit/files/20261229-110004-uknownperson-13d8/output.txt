@@ -1,0 +1,137 @@
+﻿=== FILE SHA-256 CHECK ===
+README.txt: 8d7be19c7e44df57af81f4c64f7a5a09f1ababc85aa697efd1977a0b0ee3b0fa
+flowprop_2025.dat: 3eea3590d441cbdd8802f6c91a41f2703824dc2c6e45a15acb0b3c71f9562447
+Pipe_profiles_Retau500.dat: 96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e
+Pipe_profiles_Retau1140.dat: 20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c
+Pipe_profiles_Retau2000.dat: c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1
+Pipe_profiles_Retau3000.dat: 25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320
+Pipe_profiles_Retau6000.dat: 4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2
+Pipe_profiles_Retau12000.dat: 959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef
+Pipe_profile_Retau1140_FY.dat: e90fe0c0f8d5686335307dbe5beabf97e846b599ceabbb2d24be99d3fbec01cc
+Pipe_profile_Retau1140_L.dat: 20654e7e917876fefbc54048c97e1b4f5e1bccb0827059986b4d749f7aab1be7
+Pipe_profile_Retau1140_LL.dat: 80cd60e4ad8abc7a50c7c2be7754cca954b7ce2372140dc28196ce884706508c
+
+=== README CASES LINES (EXCERPT) ===
+L45: point statistics for turbulent pipe flow up to Re_τ ≈ 6000. J. Fluid Mech.
+L63:   D                         2024–2025 (JFM 989 A5, JFM 1010 A10)  82500           1972.0         0.01828           3072×243×3072     15R  45.1                  
+L64:   E                         2024–2025 (JFM 989 A5, JFM 1010 A10)  133000          3026.8         0.01657           4608×327×4608     15R  26.9                  
+L65:   F                         2024–2025 (JFM 989 A5, JFM 1010 A10)  285000          6006.4         0.01421           9216×546×9216     15R  18.2                  
+L66:   G                         2024–2025 (JFM 989 A5, JFM 1010 A10)  612000          12054.5        0.01242           18432×1024×18432  15R  6.99                  
+L70:   D (2021)                  2021 (JFM 926 A28)                    82500           1976.0         0.01836           3072×399×3072     15R  22.4                  
+L71:   E (2021)                  2021 (JFM 926 A28)                    133000          3028.1         0.01659           4608×540×4608     15R  16.6                  
+L72:   F (2021)                  2021 (JFM 926 A28)                    285000          6019.4         0.01428           9216×910×9216     15R  8.32                  
+L80: * Mean velocity, pressure and Reynolds-stress profiles (current release 2024, Re_τ ≈ 500–12000)
+L85:     stat_new/Pipe_profiles_Retau500.dat              Retau500                 16.1 kB
+
+=== FLOWPROP_2025.DAT ===
+L1: # Dataset: DNS of turbulent pipe flow, Sapienza University of Rome (S. Pirozzoli et al.), http://newton.dma.uniroma1.it/pipe/
+L2: # Reference: S. Pirozzoli (2024), On the streamwise velocity variance in the near-wall region of turbulent flows, J. Fluid Mech. 989, A5, doi:10.1017/jfm.2024.467
+L3: # Content: global flow properties of the 2023-2025 pipe DNS (cases of the paper table), one row per case, written by statistics.f (flowprop.dat).
+L4: # Row order: 1=B (Retau500), 2=C (Retau1140), 3=C-FY (Retau1140_FY), 4=C-L (Retau1140_L), 5=C-LL (Retau1140_LL), 6=D (Retau2000), 7=E (Retau3000), 8=F (Retau6000), 9=G (Retau12000)
+L5: # Units: wall units unless stated; code units: pipe radius R = 1, bulk velocity u_b = 1/2 (so Re_b = 2 u_b R/nu = Re).
+L6: # '-': not defined (temperature-related columns 15-21, 28-29, 34-36 of the runs without passive scalar: B, C, C-FY, C-L, C-LL, G)
+L7: #      or not given (columns 10-11, dissipation peak, of D, E, F). Cases D, E, F carry a passive scalar with Pr = 1.
+L8: # Columns: 1 Re_b | 2 Re_tau | 3 f (friction factor 8 tau_w/(rho u_b^2)) | 4 u_tau in code units (R = 1, u_b = 1/2), i.e. u_tau/(2 u_b) | 5 U_cl+ (centreline velocity) | 6 peak <u_z'^2>+ | 7 y+ of peak <u_z'^2> | 8 peak TKE production+ | 9 y+ of peak production | 10 peak dissipation+ (|eps|) | 11 y+ of peak dissipation | 12 d2<u_z'^2>+/dy+^2 at wall | 13 d2(2k)+/dy+^2 at wall (wall dissipation) | 14 Kolmogorov length eta+ at wall | 15 T_m (mean temperature) | 16 T_b (bulk temperature) | 17 T_tau (friction temperature) | 18 Nu | 19 T_cl+ | 20 peak <T'^2>+ | 21 y+ of peak <T'^2> | 22 peak <u_r'^2>+ | 23 y+ of peak <u_r'^2> | 24 peak <u_t'^2>+ | 25 y+ of peak <u_t'^2> | 26 peak <u_z'u_r'>+ | 27 y+ of peak <u_z'u_r'> | 28 peak <u_r'T'>+ | 29 y+ of peak <u_r'T'> | 30 <p'^2>+ at wall | 31 peak <p'^2>+ | 32 y+ of peak <p'^2> | 33 mean wall pressure (code units) | 34 Pr (Prandtl number of passive scalar) | 35 peak scalar production | 36 y+ of peak scalar production
+L9: 17001.584808399388        495.59806486620147        2.7191324945024874E-002   2.9152827345070673E-002   21.745842903571241        7.4234271881286960        14.482024890892465       0.23865505809286541        10.708823121709644       0.20506680940405239        7.7282767171305018       0.14951840927971549       0.20586851340987355        1.4845762820697781        -        -       -                            -                       -                       -                       -   1.0496838311779446        77.115798878815184        1.7979893355207897        38.636614338274164       0.85281200291258297        42.233890148503740                            -                       -   5.2491633224001140        6.9471256571359916        27.896983086080283        1.6039285259837990E-003   -                            -                       -
+ROW L9: col1=17001.584808399388 Re_tau=495.59806486620147 col6_peak=7.4234271881286960
+L10: 44000.820403362988        1132.2218287119492        2.1188073824080521E-002   2.5732314288907935E-002   24.247700381862231        7.9777270380123397        14.648056279729770       0.24495610779833171        10.478050550327286       0.21909413264406344        7.4121377215678219       0.17000283912362046       0.23930102792908944        1.4297623578320526        -        -       -                            -                       -                       -                       -   1.1894545727549060        103.13527235828911        2.1688088225267035        41.708952029767438       0.90701217950072455        55.485364900659626                            -                       -   6.8305980431757165        8.8948588255730208        28.251764050967882        7.1507178971101106E-004   -                            -                       -
+ROW L10: col1=44000.820403362988 Re_tau=1132.2218287119492 col6_peak=7.9777270380123397
+L11: 43999.738003248291        1133.0092215897419        2.1218598082186024E-002   2.5750209581585044E-002   24.272084006737458        7.8960809644006655        14.430937093117199       0.24510321092338797        10.548934586462920       0.22359149157994687        7.3883150633832324       0.17270155720917094       0.24366767238393131        1.4233133449591506        -        -       -                            -                       -                       -                       -   1.1884283302873131        102.93582533573367        2.1515105225265931        42.867039357472301       0.90645805096832510        55.443204997127708                            -                       -   6.8522932210832650        8.9195847804914958        27.893202562099631        1.0425798268374786E-003   -                            -                       -
+ROW L11: col1=43999.738003248291 Re_tau=1133.0092215897419 col6_peak=7.8960809644006655
+L12: 44000.320271691860        1132.2579829613110        2.1189908710081532E-002   2.5733135976393429E-002   24.204101676093071        7.9842291374650234        14.634093824155471       0.24496926618915157        10.464471734787880       0.21982772123791858        7.4010118261179541       0.17089642436061059       0.24053730184597352        1.4279216922561799        -        -       -                            -                       -                       -                       -   1.1912445655027215        102.35782827338898        2.1741725605854909        41.833098968629166       0.90689472859363673        55.412964017965301                            -                       -   6.8591466613922769        8.9202227278237771        28.203615008565201        7.0333055407939299E-004   -                            -                       -
+ROW L12: col1=44000.320271691860 Re_tau=1132.2579829613110 col6_peak=7.9842291374650234
+ROW L13: col1=44000.617261234045 Re_tau=1131.0066687326487 col6_peak=7.9725184567111151
+ROW L14: col1=82500.030401898970 Re_tau=1971.9788856291873 col6_peak=8.3867207991941655
+ROW L15: col1=132999.83382593052 Re_tau=3027.2969478778264 col6_peak=8.6996816745836902
+ROW L16: col1=284998.09646060027 Re_tau=6007.8584698879677 col6_peak=9.0852312626863796
+ROW L17: col1=611994.34585856576 Re_tau=12054.572727107703 col6_peak=9.4040059985709377
+
+=== MAIN PROFILES (B-G) ===
+B (Pipe_profiles_Retau500.dat): x_tab=495.6 x_hdr=495.6 line=43 grid=(14.10708, 7.419569) quad=(14.48202, 7.42342719) slope=1.94807 outer_max=4.32567 max_win_diff=0.00e+00
+C (Pipe_profiles_Retau1140.dat): x_tab=1132.2 x_hdr=1132.2 line=43 grid=(14.25209, 7.968773) quad=(14.64373, 7.97277558) slope=1.97301 outer_max=5.36206 max_win_diff=0.00e+00
+D (Pipe_profiles_Retau2000.dat): x_tab=1972.0 x_hdr=1972.0 line=43 grid=(14.25785, 8.379402) quad=(14.78409, 8.38672080) slope=1.98300 outer_max=5.92171 max_win_diff=0.00e+00
+E (Pipe_profiles_Retau3000.dat): x_tab=3026.8 x_hdr=3027.3 line=43 grid=(14.55991, 8.696569) quad=(14.91551, 8.69968167) slope=1.98822 outer_max=6.28362 max_win_diff=0.00e+00
+F (Pipe_profiles_Retau6000.dat): x_tab=6006.4 x_hdr=6007.9 line=43 grid=(14.46031, 9.082636) quad=(15.06256, 9.09202584) slope=1.99253 outer_max=6.79871 max_win_diff=0.00e+00
+G (Pipe_profiles_Retau12000.dat): x_tab=12054.5 x_hdr=12054.6 line=44 grid=(14.37175, 9.388695) quad=(15.12616, 9.40400600) slope=1.99464 outer_max=7.13375 max_win_diff=0.00e+00
+
+=== C VARIANTS ===
+C-FY (Pipe_profile_Retau1140_FY.dat): x_tab=1132.2 x_hdr=None line=35 grid=(13.89962, 7.888242) quad=(14.43094, 7.89608096) diff_C=-0.07669461
+C-L (Pipe_profile_Retau1140_L.dat): x_tab=1132.3 x_hdr=None line=27 grid=(14.26136, 7.980610) quad=(14.63409, 7.98422914) diff_C=+0.01145356
+C-LL (Pipe_profile_Retau1140_LL.dat): x_tab=1131.0 x_hdr=None line=27 grid=(14.24560, 7.968935) quad=(14.61647, 7.97251846) diff_C=-0.00025712
+
+=== C-FY DECIMATION ===
+C-FY phase=0: quad=(14.65481, 7.883972)
+C-FY phase=1: quad=(14.66077, 7.904404)
+
+=== MAIN EXTRAPOLATION (QUAD PEAKS, B-E -> F,G) ===
+L = 3.028003687 + 0.706337232 * ln(x)   train_RMSE=0.01359549
+Q = 10.863882286 - 16.396643123 * x^(-1/4) train_RMSE=0.04411598
+L pred F/G = 9.17354788 / 9.66559120  e(F)/e(G) = -0.08152204 / -0.26158520  MAE=0.171554
+Q pred F/G = 9.00136041 / 9.29905056  e(F)/e(G) = +0.09066542 / +0.10495544  MAE=0.097810
+S = MAE(Q) - MAE(L) = -0.07374319
+|eQ|-|eL|: F=+0.009143  G=-0.156630
+F tie point = 9.08745415 (shift = -0.00457169)
+G tie point = 9.48232088 (shift = +0.07831488)
+
+=== SENSITIVITY ===
+Grid train+test: F=+0.000617 G=-0.176555 S=-0.087969
+Main model, grid test: F=-0.009635 G=-0.187253 S=-0.098444
+Header x (F,G only) max pred shift = 0.00017637
+Header x (E,F,G)    max pred shift = 0.00013356
+
+=== SUMMARY TABLE REPLACEMENT (flowprop_2025.dat) ===
+B    -> Re_b=17001.6 sum_Re_tau=495.6 sum_pk=7.42342719 (sum-prof=-0.00000000)
+C    -> Re_b=44000.8 sum_Re_tau=1132.2 sum_pk=7.97772704 (sum-prof=+0.00495146)
+D    -> Re_b=82500.0 sum_Re_tau=1972.0 sum_pk=8.38672080 (sum-prof=+0.00000000)
+E    -> Re_b=132999.8 sum_Re_tau=3027.3 sum_pk=8.69968167 (sum-prof=+0.00000000)
+F    -> Re_b=284998.1 sum_Re_tau=6007.9 sum_pk=9.08523126 (sum-prof=-0.00679457)
+G    -> Re_b=611994.3 sum_Re_tau=12054.6 sum_pk=9.40400600 (sum-prof=-0.00000000)
+C-FY -> Re_b=43999.7 sum_Re_tau=1133.0 sum_pk=7.89608096 (sum-prof=-0.00000000)
+C-L  -> Re_b=44000.3 sum_Re_tau=1132.3 sum_pk=7.98422914 (sum-prof=-0.00000000)
+C-LL -> Re_b=44000.6 sum_Re_tau=1131.0 sum_pk=7.97251846 (sum-prof=+0.00000000)
+  F only summary: F=-0.004446 G=-0.156630 S=-0.080538
+  C,F summary: F=-0.005802 G=-0.157515 S=-0.081659
+  All 6 summary pk + Re_tau: F=-0.005917 G=-0.157303 S=-0.081610
+
+=== C VARIANT REPLACEMENTS ===
+C-FY: max_pred_shift=0.0129553 S=-0.056380
+  C-FY with summary Re_tau=1133.0: S=-0.056139
+C-L: max_pred_shift=0.0019208 S=-0.076317
+C-LL: max_pred_shift=0.0001321 S=-0.073932
+
+=== POSITIVE CONTROLS (NOISELESS) ===
+gen=L fit=L: train_RMSE=0.000000 holdout_max_err=1.776e-15
+gen=L fit=Q: train_RMSE=0.031152 holdout_max_err=3.645e-01
+gen=Q fit=L: train_RMSE=0.031031 holdout_max_err=3.573e-01
+gen=Q fit=Q: train_RMSE=0.000000 holdout_max_err=0.000e+00
+
+=== SYNTHETIC CURVE ON 9 GRIDS ===
+Analytic peak: y*=16.9016809 P*=8.0719317 (z*=0.119362876)
+Max quad height err: +0.00365818 (B)
+Max quad pos err:    +0.15185231 (E)
+Max grid height err: -0.00821008 (B)
+Max grid pos err:    -0.66676230 (B)
+
+=== NEGATIVE CONTROLS (INVALID PEAKS REJECTED) ===
+  PASS: boundary max rejected (Grid max lies on window boundary)
+  PASS: tied max rejected (Non-unique grid max in window: 2 ties)
+  PASS: non-finite rejected (Non-finite values in profile)
+  PASS: upward triple has a=+0.160000 > 0 (correctly flagged as non-concave)
+
+=== PERTURBATION THRESHOLDS (16-BRANCH LP, QUAD PEAKS) ===
+  All 6 (B-G)       : r=0.01103871346 branch=(--++) dir=(+,-,-,-,+,+) feas=16/16
+  Train only (B-E)  : r=0.01575569378 branch=(--++) dir=(+,-,-,-,0,0) feas=14/16
+  Test only (F,G)   : r=0.03687159527 branch=(--++) dir=(0,0,0,0,+,+) feas=6/16
+  F only            : r=0.07374319054 branch=(--++) dir=(0,0,0,0,+,0) feas=2/16
+  G only            : r=0.07374319054 branch=(--++) dir=(0,0,0,0,0,+) feas=2/16
+
+=== PERTURBATION THRESHOLDS (16-BRANCH LP, GRID PEAKS) ===
+  All 6 (B-G): r=0.01316824 feas=16/16
+  F only:      r=inf feas=0/16
+  Grid F-only scan delta_F in [-1,1]: max S = -0.00218346
+
+=== 6-POINT REFIT & HIGH-RE EXTRAPOLATION ===
+6-pt refit RMSE: L=0.058733 Q=0.046139
+  Re_tau=24000: L=9.928630 Q=9.641604 L-Q=+0.287027
+  Re_tau=50000: L=10.393162 Q=9.875189 L-Q=+0.517973
+  Re_tau=100000: L=10.831858 Q=10.059714 L-Q=+0.772144
