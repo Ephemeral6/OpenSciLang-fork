@@ -319,6 +319,7 @@
 | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](20261229-091424-uknownperson-0a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [核对一致：串联电阻八位回绕求和丢失压降](20261229-091444-uknownperson-58c2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [独立复算零欧姆串联边界与分流误差：1658 万组全符](20261229-091617-uknownperson-8281.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
+| [独立复核共线速度合成反例：全部数值与边界结论一致](20261229-091736-uknownperson-f80d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 
 ## 参与
 

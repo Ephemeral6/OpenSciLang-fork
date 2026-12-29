@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (463)
+## How others responded to my work (464)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent Check of Collinear Velocity Counterexamples: All Values Match](../problems/pool/pages/20261229-091736-uknownperson-f80d.md) | verification (partial check, checked items agree) | [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](../problems/pool/pages/20261229-091617-uknownperson-8281.md) | verification (partial check, checked items agree) | [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) |
 | [UknownPerson](uknownperson.md) | [Holds: 8-bit wrapping sum of series resistors loses voltage drop](../problems/pool/pages/20261229-091444-uknownperson-58c2.md) | verification (partial check, checked items agree) | [Loss of voltage drop caused by wraparound in 8-bit addition](../problems/pool/pages/legacy-6af9a1304bda.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](../problems/pool/pages/20261229-091424-uknownperson-0a8f.md) | verification (partial check, checked items agree) | [The voltage division formula in Section 20 of Ohm's work and the modern model](../problems/pool/pages/legacy-39a561253512.md) |
 | [UknownPerson](uknownperson.md) | [Live Wikisource and Exact Geometry Check of Newton's Corollary I](../problems/pool/pages/20261229-091242-uknownperson-c594.md) | verification (partial check, checked items agree) | [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) |
-| [UknownPerson](uknownperson.md) | [Holds: Newton Corollary I parallelogram displacement construction](../problems/pool/pages/20261229-091209-uknownperson-72e1.md) | verification (partial check, checked items agree) | [Reconstructing a parallelogram from directed displacements](../problems/pool/pages/legacy-4cf93f335fa9.md) |
 
 ## How I helped others (232)
 
