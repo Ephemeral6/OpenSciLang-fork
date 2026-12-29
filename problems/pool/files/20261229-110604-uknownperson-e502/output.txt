@@ -1,0 +1,36 @@
+[1] Crossref metadata (10.5194/essd-16-1121-2024)
+volume=16, page=1121-1136, update-to=None, updated-by=None
+
+[2] ISIMIP Caveat #55
+id=55, severity=high, status=resolved
+created=2024-04-04T10:46:25.426873+02:00, updated=2025-02-19T12:19:48.170537+01:00
+  contains 'due to an oversight, the current dataset does not adhere to this specification': True
+  contains 'The faulty signal is below 5cm for most of the stations': True
+  contains '1000': False
+  contains 'unit': False
+
+[3] Exact rational C2b bias (pure linear 2 mm/yr, 1900-2015)
+monthly start (k/12):      t_b=2.958333, y_b=5.916667, b=1.795904, a=+0.00146674, rise=216.2515/220.0000, diff=-3.7485 (-1.704%), bias/1mm_yr=-1.8742
+monthly midpoint:          t_b=3.000000, y_b=6.000000, b=1.793103, a=+0.00148633, rise=216.2069/220.0000, diff=-3.7931 (-1.724%), bias/1mm_yr=-1.8965
+annual mean (k=0..115):    t_b=2.500000, y_b=5.000000, b=1.826845, a=+0.00124931, rise=216.7568/220.0000, diff=-3.2432 (-1.474%), bias/1mm_yr=-1.6216
+control (with intercept):  a=1.924e-17, b=2.000000000000, c=-6.000000
+
+[4] PSMSL monthly RLR OLS rates
+PSMSL 196 (Fort Denison 2): n(1900-2015)=1201, range=[1914.4583,2015.9583]
+  int-year OLS   = 0.9977 mm/yr
+  frac-year OLS  = 0.9935 mm/yr
+  1915.5-2015    = 1.0351 mm/yr
+PSMSL 65 (Sydney): n(1900-2015)=1128, range=[1900.0417,1993.9583]
+  int-year OLS   = 0.7169 mm/yr
+  frac-year OLS  = 0.7121 mm/yr
+  1915.5-2015    = 1.0934 mm/yr
+
+[5] Watson (2022) HTML checks
+  115 mm rise: FOUND
+  69 mm AHD: FOUND
+  Table 5 1-yr 1242: FOUND
+  Table 5 100-yr 1465: FOUND
+  keyword 'vertical land': 0 hits
+  keyword 'land motion': 0 hits
+  keyword 'subsidence': 0 hits
+  keyword 'GIA': 0 hits
