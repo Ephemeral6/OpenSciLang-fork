@@ -1,0 +1,39 @@
+﻿== 1. Section 3.2 Eqs. (1)-(2): Symbolic & Exact Fraction Checks ==
+General true dp/drho (d/da): -a*Derivative(rho(a), (a, 2))/(3*Derivative(rho(a), a)) - 4/3
+General relation: cs2_Eq2 + cs2_true = -8/3
+w_Eq1(d/dtau) - w_true(d/dtau) = -(H_conf*a - 1)*Derivative(rho(tau), tau)/(3*H_conf*rho(tau)) (zero iff d(rho)/dtau = 0 or H_conf = 1/a)
+  radiation     : w= 1/3, true= 1/3, Eq.(2)=   -3
+  dust          : w=   0, true=   0, Eq.(2)= -8/3
+  quintessence  : w=-1/2, true=-1/2, Eq.(2)=-13/6
+  phantom_match : w=-4/3, true=-4/3, Eq.(2)= -4/3
+
+== 2. Section 5 Eq. (8): Symbolic & 50-digit mpmath Global Analysis ==
+w(u)   = (-2*u/3 + log(u) - 1/3)/(u - log(u))
+w'(u)  = (-u*log(u) + 2*u - 1)/(3*u*(u**2 - 2*u*log(u) + log(u)**2))
+cs2(u) = (-2*(u - 1)*(2*u - 3*log(u) + 1) + (u - log(u))*(2*u - 3))/(3*(u - 1)*(u - log(u)))
+Laurent cs2(1+eps) = -1/(3*eps) - 4/3 + 2*eps/3 + O(eps**3)
+N'(u)  = -4*u + 4*log(u) + 3 - 3/u
+N''(u) = -(2*u - 3)*(2*u + 1)/u**2
+N'(3/2) = -3.378139567567342 (< 0)
+u_min (W_-1) = 0.3178444328993727, w_min = -1.155313757461664
+u_max (W_0)  = 6.305395279271691, w_max = -0.6038375435218419
+w(1) = -1.0, w(e) = -0.6666666666666667
+u_0 (cs2=0) = 0.774651570315789, residual=5.398e-52
+u_1 (cs2=1) = 0.8624897262786701, residual=1.336e-51
+Finite-diff dp/drho positive control passed at 8 points (rel err < 1e-12).
+  Table 2 rank-5        : D=0.44565625, a*=1/D=2.2438819, w(a=1)=-1.147369497
+  Table 3 Planck (b10)  : D=0.0050118723, a*=1/D=199.52623, w(a=1)=-1.062566565
+  Pre-test D=1000       : D=1000.0, a*=1/D=0.001, w(a=1)=-0.6646837172
+  cs2(1+1e-4) exact=-3334.6666, Laurent=-3334.6666
+  cs2(0.99)=31.9933336689, cs2(1.01)=-34.6600003311
+  10-pt log grid neighbors of 1e-3: 4.641589e-04, 1.668101e-03
+
+== 3. Table 2 & Table 3 Arithmetic Consistency Checks ==
+  Table 2 rank-5: 634.25 + 10 = 644.25 (matches Fig. 2 10-node tree)
+  Planck CG   : tab=0.02236, tab*h^2=0.01077 | as omega_b->Om=0.2954 (-0.13s) | as Omega_b->Om=0.2714 (-2.14s) | Om=0.2970 | s8*sqrt(Om/0.3)=0.8205 vs tab S8=0.820
+  Planck LCDM : tab=0.04876, tab*h^2=0.02247 | as omega_b->Om=0.3640 (+6.70s) | as Omega_b->Om=0.3070 (-0.17s) | Om=0.3084 | s8*sqrt(Om/0.3)=0.8516 vs tab S8=0.852
+  KiDS CG     : tab=0.02260, tab*h^2=0.01244 | as omega_b->Om=0.2370 (-0.02s) | as Omega_b->Om=0.2186 (-0.19s) | Om=0.2390 | s8*sqrt(Om/0.3)=0.7944 vs tab S8=0.757
+  KiDS LCDM   : tab=0.04010, tab*h^2=0.02184 | as omega_b->Om=0.2806 (+0.42s) | as Omega_b->Om=0.2471 (-0.05s) | Om=0.2530 | s8*sqrt(Om/0.3)=0.7806 vs tab S8=0.737
+  ln(10^10 As) diff = 0.0774, indep-Gauss z = 9.19541, exp(d/2) = 1.03946, 0.852/scale = 0.819657
+  S8 CG  1D Gauss: d=0.063, sym=1.1097, facing=1.2999 (paper: 1.1)
+  S8 LCDM 1D Gauss: d=0.115, sym=3.024, facing=2.7892 (paper: 2.8)
