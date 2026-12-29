@@ -1,0 +1,38 @@
+﻿=== 1. Frozen x=0 (y,z,w) linear block & Hurwitz test ===
+  char poly: l^3 + 1.5*l^2 + 66.3*l + 120.042
+  Hurwitz: c2*c1 = 99.45 vs c0 = 120.042 (fails: False)
+  roots: ['+0.1481+8.1737j', '+0.1481-8.1737j', '-1.7962+0.0000j']
+  OK frozen_block_stable controls: Eq3=False, a7=-2.7=False, a10=+5.7=False, a7=1.0=True
+
+=== 2. Equilibria E1, E2, E3 and Jacobian J1 eigenvalues ===
+  w* roots: ['-2.9898+6.0678j', '-2.9898-6.0678j', '+5.9797+0.0000j']
+  E1 = (1.6998, 0, 3.4593, 5.9797)
+  J1 eigvals: ['+0.1408+8.1250j', '+0.1408-8.1250j', '-2.9499+3.2379j', '-2.9499-3.2379j']
+  Eq. (4) D_KY check: 3.1842 (printed 3.184)
+
+=== 3. Fixed-step RK4 growth rates & blow-up times ===
+  h=0.01   rate[8,20]=0.1765  first |w|>1e6 at t=24.07
+  h=0.005  rate[8,20]=0.1761  first |w|>1e6 at t=26.30
+  h=0.001  rate[8,20]=0.1760  first |w|>1e6 at t=30.91
+  h=0.0005 rate[8,20]=0.1760  first |w|>1e6 at t=33.20
+  dx=1e-06 (h=0.001) rate[8,20]=0.1760
+  dx=0.001 (h=0.001) rate[8,20]=0.1766
+  h=0.00025 rate[20,32]=0.1619, rate[26,32]=0.1525, tb=None
+
+=== 4. SciPy LSODA cross-check (rtol=1e-10, atol=1e-12) ===
+  t in [30,40): max|x|=1.275, max|y|=1043.9, max|w|=693.9
+  t in [40,50): max|x|=1.255, max|y|=4587.0, max|w|=3049.5
+  t in [50,60): max|x|=1.782, max|y|=20147.7, max|w|=13394.5
+  t in [60,70): max|x|=2.808, max|y|=88495.4, max|w|=58833.0
+  t in [70,80): max|x|=4.532, max|y|=388703.3, max|w|=258415.4
+  LSODA log(max|y|) slope over [30,80]: 0.1480 (frozen-block Re(l) = 0.1481)
+
+=== 5. Other a2 examples (h=0.001, T=25) ===
+  a2=1.419 max|w| by t=25: 102.2 (blow=None)
+  a2=2.993 max|w| by t=25: 190.9 (blow=17.490000000000002)
+  a2=3.71  max|w| by t=25: 189.7 (blow=15.176)
+  a2=4.18  max|w| by t=25: 191.2 (blow=13.897)
+
+=== 6. Stiffness doubling estimate ===
+  ln(sqrt(2)) / 0.1481 = 2.340 (RK4 step-halving delay)
+ALL CHECKS PASSED
