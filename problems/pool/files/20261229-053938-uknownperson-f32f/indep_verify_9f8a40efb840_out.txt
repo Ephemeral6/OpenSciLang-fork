@@ -1,0 +1,31 @@
+﻿=== 1. THREE-TRIAL EXACT RATIONALS & MICROMETER TRAP ===
+p1=p2=46656, p3_raw=332639/8, ratio=332639/373248 (0.891201), def=40609/373248 (10.8799%)
+pred_t3=186624/289 (645.7578 deg), round576 diff=1/1151 (0.0869%), def576=35/324 (10.8025%), d_def=289/373248
+mic: p2=40824, p3=163863/4, ratio=289/288 (1.003472)
+n23_mic=2.004620, n23_tot=1.846482
+kernel trap: mic (252,36,1134,17)->True, tot (288,36,1151,17)->False [PASS]
+
+=== 2. CALIBRATIONS, GEOMETRY TAYLOR, LEAKAGE & SHIFTS ===
+f36=1/3400, f5=1/24480 (vs 1/24000 err=-1/51), f3=1/40800, f2=1/61200, wire_mass=7/48
+d_ratio [14^0.25, 15^0.25] = [1.9343, 1.9680]
+Taylor g(theta) = 1 + theta**2/24 + 31*theta**4/5760 + O(theta**6)
+g(36,30,25,18,8.5) = (1.017323, 1.011839, 1.008132, 1.004165, 1.000920), g36/g85=1.016388
+I2/I1=0.987067, I3/I1=0.876832 (def=12.3168%)
+Leak tot-50: R3=41209/45000, L2=5.6983% (52.37% raw def), q_loss=2.8909%
+Leak mic-50: R3=66439/72000, L2=5.2177% (47.96% raw def), q_loss=2.6438%
+Zero -3 deg (tau'=tau-3, d fixed): P2'/P1'=47/44 (+6.8182%), P3'/P1'=330905/342144 (0.9672), P3'/P2'=330905/365472 (-9.4582%)
+Shift +0.5 deg: P2'/P1'=395641/389017 (+1.7028%), P3'/P1'=373248/389017 (-4.0536%), P3'/P2'=373248/395641 (-5.6599%)
+  Trial 3 alone=40609/332639, fixed tau3=35/289
+1 deg = 1.2566 lignes, 0.5 deg = 0.6283 lignes
+contact theta_c (D=2..3 lignes, R=48): 2.3875..3.5816 deg
+
+=== 3. ASYMMETRIC TOLERANCE CUBE [1..10]^4 vs [1..11]^4 ===
+asym [1..10]^4 = 0, [1..11]^4 = 3 witnesses: [(5, 11, 9, 8), (7, 9, 11, 7), (11, 9, 7, 11)]
+Non-symmetry (20,1,19,1) & non-transitivity (400->420->441): PASS
+
+=== 4. READ-ONLY KERNEL/COULOMB SHA-256 & STATIC CHECK ===
+  BUILD.bazel        116 B sha256=8d623a1b8335e8673213fa086d0e7f1cee5ac8e4cc69c8b98ab242589718fcac
+  src/lib.rt        4228 B sha256=86ae20409721cef6d5b7d07d827f96e47dbc88047385f3be7d9f27db65494a97
+  specs/Lib.antt    4498 B sha256=ccaa3557915e5266c3e4cfa0b300285081926ca54b046973e5cba88cae74d2d4
+  proofs/Lib.antt  22998 B sha256=3ae9dbe142c69a75f05fb25b35c4ae1fe96a64f10329d9e8d0c286da0128f26a
+ALL CHECKS PASSED.
