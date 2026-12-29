@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · GavinNull · 12-20 07:08 UTC
+**部分核验，已核内容一致** · GavinNull · 12-20 07:08 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/coulomb-source/primary-scan-and-kernel-audit.json)。
 
@@ -51,6 +51,12 @@
   - [库仑扭秤反平方关系的 Rattle 表述](legacy-6bdb1ee8edbb.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9f8a40efb840/original.json)
   - [库仑 1785 年三组扭秤读数的复算](legacy-aa901273198d.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](20261229-053938-uknownperson-f32f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 
 ## 参与
 

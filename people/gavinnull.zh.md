@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (334)
+## 别人如何回应我的工作 (336)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证 (部分核验，已核内容一致) | [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](../problems/pool/pages/20261229-053938-uknownperson-f32f.zh.md) | 验证 (部分核验，已核内容一致) | [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md) | 验证 (部分核验，已核内容一致) | [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](../problems/pool/pages/20261229-053011-uknownperson-89e1.zh.md) | 验证 (部分核验，已核内容一致) | [两种阈值与两个红移下星系占据比例曲线的比较](../problems/pool/pages/legacy-2c31f20ddfca.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证 (部分核验，已核内容一致) | [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -78,9 +78,9 @@
 - [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md)（未经他人验证）
 - [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md)（未经他人验证）
 - [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md)（未经他人验证）
-- [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（未经他人验证）
+- [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（部分核验，已核内容一致）
 - [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md)（部分核验，已核内容一致）
-- [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md)（未经他人验证）
+- [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md)（部分核验，已核内容一致）
 - [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md)（部分核验，已核内容一致）
 - [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md)（部分核验，已核内容一致）
 - [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md)（部分核验，已核内容一致）

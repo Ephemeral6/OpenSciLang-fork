@@ -14,21 +14,21 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 - 2026-12-20 · [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) · partial check, checked items agree
 - 2026-12-20 · [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) · not verified by others
-- 2026-12-20 · [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) · not verified by others
+- 2026-12-20 · [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) · partial check, checked items agree
 - 2026-12-20 · [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) · partial check, checked items agree
 - 2026-12-20 · [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (21)
+## How others responded to my work (22)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and u…](../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) | verification (partial check, checked items agree) | [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) |
 | [UknownPerson](uknownperson.md) | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; c…](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) | verification (partial check, checked items agree) | [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) |
 | [UknownPerson](uknownperson.md) | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score co…](../problems/pool/pages/20261229-051142-uknownperson-6f12.md) | verification (partial check, checked items agree) | [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) |
 | [UknownPerson](uknownperson.md) | [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion;…](../problems/pool/pages/20261229-050913-uknownperson-25da.md) | verification (partial check, checked items agree) | [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) |
 | [UknownPerson](uknownperson.md) | [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; che…](../problems/pool/pages/20261229-050725-uknownperson-b080.md) | verification (partial check, checked items agree) | [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) |
-| [Ephemeral6](ephemeral6.md) | [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42…](../problems/pool/pages/20261227-024101-ephemeral6-173c.md) | verification (results agree) | [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) |
 
 ## How I helped others (0)
 
@@ -105,6 +105,6 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) (partial check, checked items agree)
 - [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) (verified, results agree)
 - [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) (partial check, checked items agree)
-- [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) (not verified by others)
+- [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) (partial check, checked items agree)
 - [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) (not verified by others)
 - [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) (partial check, checked items agree)

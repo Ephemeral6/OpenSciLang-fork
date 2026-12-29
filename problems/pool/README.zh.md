@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
+| [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](pages/20261229-053938-uknownperson-f32f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
+| [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](pages/20261229-053845-uknownperson-d0ce.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](pages/20261229-053806-uknownperson-c06d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](pages/20261229-053332-uknownperson-4681.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](pages/20261229-053127-uknownperson-0989.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
@@ -83,9 +86,6 @@
 | [四维混沌系统失稳增长率、Hurwitz 破缺与原文矛盾部分核验相符](pages/20261229-051150-uknownperson-3f86.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](pages/20261229-051142-uknownperson-6f12.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [复核 Milne 类模型的开放参数、年龄、冗余度与单位曲率反转，已核项全部一致](pages/20261229-050913-uknownperson-25da.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
-| [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](pages/20261229-050756-uknownperson-2eb6.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
-| [复核指数膨胀模型的运动学、视界坍缩、DEC 与 MDL 算术，已核项全部一致](pages/20261229-050725-uknownperson-b080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
-| [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
 
 ## 参与
 

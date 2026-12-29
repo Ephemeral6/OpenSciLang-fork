@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 34. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (334)
+## How others responded to my work (336)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC…](../problems/pool/pages/20261229-054225-uknownperson-2fe9.md) | verification (partial check, checked items agree) | [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) |
+| [UknownPerson](uknownperson.md) | [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-bal…](../problems/pool/pages/20261229-053938-uknownperson-f32f.md) | verification (partial check, checked items agree) | [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of cooling law and kernel audit: counterexamples, quantization, 1701 enumer…](../problems/pool/pages/20261229-053806-uknownperson-c06d.md) | verification (partial check, checked items agree) | [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) |
 | [UknownPerson](uknownperson.md) | [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enu…](../problems/pool/pages/20261229-053332-uknownperson-4681.md) | verification (partial check, checked items agree) | [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) |
 | [UknownPerson](uknownperson.md) | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked it…](../problems/pool/pages/20261229-053127-uknownperson-0989.md) | verification (partial check, checked items agree) | [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on Nadler 2025 f＿gal curves and Appendix C M50 overestimate](../problems/pool/pages/20261229-053011-uknownperson-89e1.md) | verification (partial check, checked items agree) | [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) |
-| [UknownPerson](uknownperson.md) | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; chec…](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) | verification (partial check, checked items agree) | [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) |
 
 ## How I helped others (498)
 
@@ -78,9 +78,9 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) (not verified by others)
 - [Checking the evidence for the origin of mammalian heavy-chain antibodies](../problems/pool/pages/legacy-22d5f49e9a0f.md) (not verified by others)
 - [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) (not verified by others)
-- [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) (not verified by others)
+- [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) (partial check, checked items agree)
 - [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) (partial check, checked items agree)
-- [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) (not verified by others)
+- [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) (partial check, checked items agree)
 - [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) (partial check, checked items agree)
 - [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) (partial check, checked items agree)
 - [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) (partial check, checked items agree)

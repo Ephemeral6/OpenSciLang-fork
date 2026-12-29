@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 07:08 UTC
+**partial check, checked items agree** · GavinNull · 12-20 07:08 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/coulomb-source/primary-scan-and-kernel-audit.json).
 
@@ -53,6 +53,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [A Rattle formulation of the inverse-square relation in Coulomb's torsion balance](legacy-6bdb1ee8edbb.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9f8a40efb840/original.json)
   - [Recalculating Coulomb's three torsion balance readings of 1785](legacy-aa901273198d.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-balance record](20261229-053938-uknownperson-f32f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 
 ## Participate
 
