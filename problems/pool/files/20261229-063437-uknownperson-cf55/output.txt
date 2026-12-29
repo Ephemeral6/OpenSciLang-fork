@@ -1,0 +1,27 @@
+== 1. T1: Flat lake at rest ==
+  a=2, lam*a=1/2, unchanged=True
+
+== 2. T2: Wet-dry interface h=[1,1,0,0,0], q=0 ==
+  dt=1/4, a=2, lam*a=1/2: h=['1', '3/4', '1/4', '0', '0'], q=['0', '1/4', '1/4', '0', '0'], dry_with_nz_q=[]
+  dt=1/2, a=2, lam*a=1: h=['1', '1/2', '1/2', '0', '0'], q=['0', '1/2', '1/2', '0', '0'], dry_with_nz_q=[]
+  dt=1, a=2, lam*a=2: h=['1', '0', '1', '0', '0'], q=['0', '1', '1', '0', '0'], dry_with_nz_q=[1]
+
+== 3. T3: Bump lake at rest, naive centered source ==
+  a=2, lam*a=1/4
+  h=['121/128', '37/64', '21/64', '37/64', '121/128']
+  q=['-49/2048', '3/256', '0', '-3/256', '49/2048']
+  eta=['121/128', '65/64', '69/64', '65/64', '121/128'], still_at_rest=False
+
+== 4. T4: Isolated wet cell h=[0,0,1,0,0], q=0 ==
+  dt=1/4, a=2, lam*a=1/2: h=['0', '1/4', '1/2', '1/4', '0'], q=['0', '-1/4', '0', '1/4', '0'], min_h=0
+  dt=1, a=2, lam*a=2: h=['0', '1', '-1', '1', '0'], q=['0', '-1', '0', '1', '0'], min_h=-1
+
+== 5. Naive-source dry-cell closure counterexample at lam*a = 1 ==
+  h0=[0,1,0], q0=[0,0,0], z=[0,0,1], g=4, dx=1, dt=1/2 -> a=2, lam*a=1
+  h1=['1/2', '0', '1/2'], q1=['-1/2', '-1', '1/2']
+
+== 6. Missing dry-cell precondition counterexample & random checks ==
+  h=(0,0,0), q_im1=-1, q_ip1=0, lam=1, a=1 -> result=-1/2 (< 0)
+  Rational wave-speed check (a*h - |q|)^2 >= g*h^3 passed positive & negative controls
+  Random rational cases (seed=20261229): n=20000, neg_violations=0, id_mismatches=0, sum_mismatches=0
+  ALL INDEPENDENT CHECKS PASSED
