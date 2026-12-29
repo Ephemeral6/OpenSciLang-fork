@@ -364,6 +364,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](20261229-033937-uknownperson-73c8.md)
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
 - [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](20261229-072504-uknownperson-4471.md)
+- [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](20261229-085205-uknownperson-ef0e.md)
 
 ## Participate
 

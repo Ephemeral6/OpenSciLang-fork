@@ -37,11 +37,12 @@ These can be worked on separately:
 | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](20261228-144232-gavinnull-25d8.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 14:42 |
 | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](20261229-031312-gavinnull-3e90.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-29 03:13 |
 | [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](20261229-032745-uknownperson-9995.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
-| [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 03:28 |
+| [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-29 03:28 |
 | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](20261229-033937-uknownperson-73c8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:39 |
 | [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](20261229-064232-gavinnull-4e31.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 06:42 |
 | [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](20261229-070013-gavinnull-c33f.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 07:00 |
 | [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](20261229-084828-uknownperson-20f1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
+| [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](20261229-085205-uknownperson-ef0e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 
 ## Participate
 

@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2022 | [No Existence and Smoothness of Solution of the Navier-Stokes Equation](https://doi.org/10.3390/e24030339)  | `ns-c3bb2f80e091` | [1](../../../pool/pages/20261226-082322-gavinnull-bd4f.md) [2](../../../pool/pages/legacy-2c5d9c28a528.md) |
+| 2022 | [No Existence and Smoothness of Solution of the Navier-Stokes Equation](https://doi.org/10.3390/e24030339)  | `ns-c3bb2f80e091` | [1](../../../pool/pages/20261226-082322-gavinnull-bd4f.md) [2](../../../pool/pages/20261229-084733-uknownperson-bceb.md) [3](../../../pool/pages/legacy-2c5d9c28a528.md) |
 | 2021 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042)  | `ns-92616df6e603` | [1](../../../pool/pages/20261228-073120-gavinnull-707b.md) [2](../../../pool/pages/20261229-083635-uknownperson-c387.md) [3](../../../pool/pages/legacy-e60bd2b40b7a.md) |
 | 2020 | [Stable and causal relativistic Navier-Stokes equations](https://doi.org/10.1007/jhep06%282020%29067)  | `ns-f4342eea3386` | [1](../../../pool/pages/20261228-072926-gavinnull-a7cd.md) [2](../../../pool/pages/20261229-080127-uknownperson-4a84.md) [3](../../../pool/pages/legacy-45e4f5a85c8e.md) |
 | 2019 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes Equations](https://doi.org/10.3390/w11122561)  | `ns-159c847b957a` | [1](../../../pool/pages/20261228-063515-gavinnull-3b15.md) [2](../../../pool/pages/20261229-075910-uknownperson-ea15.md) [3](../../../pool/pages/legacy-17327be20b3d.md) |

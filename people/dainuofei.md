@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (150)
+## How others responded to my work (151)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [UknownPerson](uknownperson.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | verification (partial check, checked items agree) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) |
 | [UknownPerson](uknownperson.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 | [UknownPerson](uknownperson.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [UknownPerson](uknownperson.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | citation | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) |
-| [UknownPerson](uknownperson.md) | [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main set…](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) | verification (partial check, checked items agree) | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
 
 ## How I helped others (161)
 

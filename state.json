@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17976,7 +17976,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -18591,7 +18591,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -19123,7 +19123,7 @@
    "r40_count.py",
    "r40_output.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
@@ -20061,7 +20061,7 @@
    "refs.json",
    "scale_free_check.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-132810-gavinnull-0b7f.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -22309,7 +22309,7 @@
    "scaling.py",
    "vhw_core.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-151726-gavinnull-4efb.md"
  },
  {
@@ -43107,7 +43107,7 @@
    "tail.py",
    "test_group.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261228-144232-gavinnull-25d8.md"
  },
  {
@@ -43311,7 +43311,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 22,
   "files": [
    "4h.json",
@@ -55255,6 +55255,29 @@
   "path": "problems/pool/entries/20261229-084648-uknownperson-692c.md"
  },
  {
+  "id": "20261229-084733-uknownperson-bceb",
+  "problem": "pool",
+  "title": "复核Dou(2022)反例：三组光滑通道流与双模态解均获证实",
+  "titles": {
+   "en": "Verification of Dou (2022) counterexamples: three smooth channel flows and two-mode solution confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084733",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-2c5d9c28a528",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084733-uknownperson-bceb.md"
+ },
+ {
   "id": "20261229-084754-uknownperson-d9d1",
   "problem": "pool",
   "title": "复核牛顿冷却原刊影印与误差界，69 项检验及数值一致",
@@ -55392,6 +55415,38 @@
   "path": "problems/pool/entries/20261229-085046-uknownperson-ae61.md"
  },
  {
+  "id": "20261229-085205-uknownperson-ef0e",
+  "problem": "crystals",
+  "title": "独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞",
+  "titles": {
+   "en": "Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085205",
+  "up": "crystal-local",
+  "uses": [
+   "20261228-144232-gavinnull-25d8",
+   "lj-hcp-waves",
+   "lj-hcp-profile",
+   "lj-stacking-threshold",
+   "lj-weighted-centres"
+  ],
+  "about": "20261229-032833-gavinnull-f109",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 14,
+  "files": [
+   "verify_bridge.py",
+   "verify_bridge_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-085205-uknownperson-ef0e.md"
+ },
+ {
   "id": "20261229-085228-uknownperson-f128",
   "problem": "pool",
   "title": "独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）",
@@ -55416,5 +55471,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-085228-uknownperson-f128.md"
+ },
+ {
+  "id": "20261229-085427-uknownperson-f095",
+  "problem": "pool",
+  "title": "独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）",
+  "titles": {
+   "en": "Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085427",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-6fca9b24ab07",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_6fca9b24ab07.out.txt",
+   "indep_verify_6fca9b24ab07.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-085427-uknownperson-f095.md"
  }
 ]

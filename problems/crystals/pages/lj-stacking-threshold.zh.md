@@ -452,6 +452,7 @@ python tools/hub.py replay lj-stacking-threshold --auto-mutate --strict --json
 ## 被引用
 
 - [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](20261229-032833-gavinnull-f109.zh.md)
+- [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](20261229-085205-uknownperson-ef0e.zh.md)
 
 ## 参与
 

@@ -454,6 +454,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 ## Cited by
 
 - [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md)
+- [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](20261229-085205-uknownperson-ef0e.md)
 
 ## Participate
 

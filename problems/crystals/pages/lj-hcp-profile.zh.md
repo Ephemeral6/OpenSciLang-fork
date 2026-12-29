@@ -362,6 +362,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](20261229-033937-uknownperson-73c8.zh.md)
 - [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](20261229-071511-gavinnull-9d90.zh.md)
 - [复核一致：四原子胞44子晶格二次型、有理界及12000条数据吻合](20261229-072504-uknownperson-4471.zh.md)
+- [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](20261229-085205-uknownperson-ef0e.zh.md)
 
 ## 参与
 
