@@ -361,6 +361,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](lj-weighted-centres.md)
 - [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](20261228-132358-gavinnull-99cb.md)
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
+- [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](20261229-112542-uknownperson-2c92.md)
 
 ## Participate
 

@@ -157,6 +157,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](20261229-031312-gavinnull-3e90.md)
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md)
 - [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](20261229-083813-gavinnull-954a.md)
+- [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](20261229-112542-uknownperson-2c92.md)
 
 ## Participate
 

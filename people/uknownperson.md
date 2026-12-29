@@ -7,12 +7,12 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 61 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 100 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 25 records
 - [Paper checks](../problems/paper-check/README.md) · 538 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 28 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 40 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 60 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 16 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 32 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](../problems/crystals/pages/20261229-112542-uknownperson-2c92.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size](../problems/color-categories/pages/color-training-sizes.md) · not verified by others
 - 2026-12-29 · [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../problems/pool/pages/20261229-110730-uknownperson-097d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check holds: HCC text, C2b bias, and PSMSL rates agree](../problems/pool/pages/20261229-110604-uknownperson-e502.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1091,3 +1091,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) (Verification: results agree; not verified by others)
 - [Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size](../problems/color-categories/pages/color-training-sizes.md) (not verified by others)
 - [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](../problems/crystals/pages/20261229-112542-uknownperson-2c92.md) (Excluded from status: partial check, checked items agree; not verified by others)

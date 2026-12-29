@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 29,
+  "leaning": 30,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -60384,5 +60384,37 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-111512-uknownperson-876f.md"
+ },
+ {
+  "id": "20261229-112542-uknownperson-2c92",
+  "problem": "crystals",
+  "title": "部分复核一致：−9.128074639674下界经精确验算成立（已证明）",
+  "titles": {
+   "en": "Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-112542",
+  "up": "crystal-three-point",
+  "uses": [
+   "lj-three-harmonic",
+   "lj-fixed-80"
+  ],
+  "about": "20261226-121853-gavinnull-395a",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "verify_lj_mobius.py",
+   "verify_mobius_output.txt",
+   "verify_sec3_dual.py",
+   "verify_sec3_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-112542-uknownperson-2c92.md"
  }
 ]
