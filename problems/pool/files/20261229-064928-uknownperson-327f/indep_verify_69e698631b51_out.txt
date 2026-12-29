@@ -1,0 +1,43 @@
+=== 1. CROSSREF METADATA ===
+  title=Temporal Entanglement from Holographic Entanglement Entropy, container=Physical Review X, vol=15, page=None, published={'date-parts': [[2025, 11, 6]]}, update-to=None
+
+=== 2. SYMBOLIC TRIG IDENTITY: Eq.(19)|_{mu=-1} vs Eq.(17) ===
+  arg19 + arg17 = 0
+  dphi=1.5708, dt=0.0000: arg19/arg17=-1.000000000000, Im(A19)/pi=-0.000000
+  dphi=3.1416, dt=0.3000: arg19/arg17=-1.000000000000, Im(A19)/pi=-0.000000
+  dphi=1.0000, dt=0.5000: arg19/arg17=-1.000000000000, Im(A19)/pi=-0.000000
+  dphi=1.0000, dt=1.5000: arg19/arg17=-1.000000000000, Im(A19)/pi=1.000000
+
+=== 3. IMAGINARY OFFSET & VACUUM HALF-CIRCLE ===
+  G=1/7: 1/(4G)=7/4, c/6=7/4, equal=True
+  N=1000: exact=4N^2=4000000, Eq19=4000000.000000, S/c=2.533634153181
+  N=2000: exact=4N^2=16000000, Eq19=16000000.000000, S/c=2.764683213367
+  arg ratio=4, dS/c=0.231049060186648, ln(2)/3=0.231049060186648
+  Rattle bound 4*65535^2=17179344900 < 2^64: PASS
+
+=== 4. BTZ mu=1 CROSSOVER dphi* (EXACT CLOSED FORM & BISECTION) ===
+  delta=1e-02: bisect=5.591903827848, closed=5.591903827848, /(2pi)=0.889979135496
+  delta=1e-03: bisect=5.591903827848, closed=5.591903827848, /(2pi)=0.889979135496
+  delta=1e-04: bisect=5.591903827848, closed=5.591903827848, /(2pi)=0.889979135496
+  dphi=1.9*pi, mu=1 -> dominant n=1 [PASS]
+
+=== 5. FIXED T*a=1e-3, TWO SYSTEM SIZES ===
+  x=0.25, R/a=2000, mu=157.913670, S/c=4.979827537, dom_n=0
+  x=0.25, R/a=4000, mu=631.654682, S/c=8.269695672, dom_n=0
+    dS/c=3.289868135
+  x=0.50, R/a=2000, mu=157.913670, S/c=8.269695672, dom_n=0
+  x=0.50, R/a=4000, mu=631.654682, S/c=14.849431939, dom_n=0
+    dS/c=6.579736267
+  x=0.90, R/a=2000, mu=157.913670, S/c=13.533484685, dom_n=0
+  x=0.90, R/a=4000, mu=631.654682, S/c=25.377009967, dom_n=0
+    dS/c=11.843525281
+
+=== 6. ADMISSIBILITY CHECKS ===
+  (3.141592653589793, 0.0, 1.0, 0.001) -> accept
+  (1.0, 1.0, 1.0, 0.001) -> reject: Eq.(20)
+  (1.0, 0.2, -1.5, 0.001) -> reject: mu
+  (1.0, 0.2, 0.0, 0.001) -> reject: mu
+  (7.0, 0.0, 1.0, 0.001) -> reject: dphi
+  (1.0, 0.0, 1.0, 0.0) -> reject: delta
+  (5.5, 0.9, 1.0, 0.001) -> reject: Eq.(20)
+ALL CHECKS COMPLETED.
