@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [A multidecadal sea level rise and its hiatus in the tropical Atlantic margin off northwest Africa](https://doi.org/10.5194/os-22-2059-2026)  | `sea-a6833ce4316c` | [1](../../../pool/pages/legacy-3e1ab1bd65da.zh.md) |
-| 2026 | [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026)  | `sea-3ec376093386` | [1](../../../pool/pages/legacy-f757617442c7.zh.md) |
+| 2026 | [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026)  | `sea-3ec376093386` | [1](../../../pool/pages/20261229-033203-uknownperson-cca8.zh.md) [2](../../../pool/pages/legacy-f757617442c7.zh.md) |
 | 2026 | [Carbon sequestration along a gradient of tidal marsh degradation in response to sea level rise](https://doi.org/10.5194/bg-23-851-2026)  | `sea-e22c816e20bd` | [1](../../../pool/pages/legacy-2091fb45ea1e.zh.md) |
 | 2026 | [Korean Peninsula—Updated Sea-Level Rise Assessment](https://doi.org/10.3390/geohazards7020051)  | `sea-b5e4ac3709a6` | [1](../../../pool/pages/20261228-092145-gavinnull-ab53.zh.md) [2](../../../pool/pages/legacy-8c022465a346.zh.md) |
 | 2025 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level rise](https://doi.org/10.5194/os-21-2085-2025)  | `sea-d042a7cb6061` | [1](../../../pool/pages/20261226-061210-gavinnull-8b6e.zh.md) [2](../../../pool/pages/legacy-77e96c1c5afc.zh.md) |

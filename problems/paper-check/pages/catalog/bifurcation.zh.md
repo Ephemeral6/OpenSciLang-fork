@@ -22,7 +22,7 @@
 | 2023 | [On the Double-Zero Bifurcation of Jerk Systems](https://doi.org/10.3390/math11214468)  | `bifurcation-742db5775575` | [1](../../../pool/pages/20261227-022321-ephemeral6-3308.zh.md) [2](../../../pool/pages/legacy-984b3196d945.zh.md) |
 | 2023 | [Spatial Effects of Phase Dynamics on Oscillators Close to Bifurcation](https://doi.org/10.3390/math11112573)  | `bifurcation-d338bd9fc0a0` | [1](../../../pool/pages/legacy-2c4eb5dd58f5.zh.md) [2](../../../pool/pages/legacy-a7e934c2609f.zh.md) |
 | 2023 | [Stability and Neimark–Sacker Bifurcation of a Delay Difference Equation](https://doi.org/10.3390/math11081942)  | `bifurcation-df4fee123171` | [1](../../../pool/pages/20261227-021448-ephemeral6-5044.zh.md) [2](../../../pool/pages/legacy-725a2eb20753.zh.md) |
-| 2023 | [Tracing the Snowball bifurcation of aquaplanets through time reveals a fundamental shift in critical-state dynamics](https://doi.org/10.5194/esd-14-533-2023)  | `bifurcation-8545843a6f09` | [1](../../../pool/pages/legacy-44942919bf15.zh.md) |
+| 2023 | [Tracing the Snowball bifurcation of aquaplanets through time reveals a fundamental shift in critical-state dynamics](https://doi.org/10.5194/esd-14-533-2023)  | `bifurcation-8545843a6f09` | [1](../../../pool/pages/20261229-033434-uknownperson-26e0.zh.md) [2](../../../pool/pages/legacy-44942919bf15.zh.md) |
 | 2022 | [Hopf Bifurcation Analysis of the Combustion Instability in a Liquid Rocket Engine](https://doi.org/10.3390/aerospace9100593)  | `bifurcation-c51389c4c977` | [1](../../../paper-check/pages/20261227-020255-ephemeral6-f095.zh.md) [2](../../../paper-check/pages/20261227-140733-gavinnull-5c36.zh.md) |
 
 ## 其他候选论文

@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 203 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 37 records
-- [Paper checks](../problems/paper-check/README.md) · 199 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 20 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 17 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradictions](../problems/pool/pages/20261229-033438-uknownperson-e8cd.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of Feulner (2023): verified fit stall and bifurcation findings hold](../problems/pool/pages/20261229-033434-uknownperson-26e0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](../problems/pool/pages/20261229-033259-uknownperson-8a2c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sample, and lightweight MC match; FITS unchecked](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial Verification Holds: Double Error in Eq. (3), R² vs r in Fig. S1, and 5.8× Slope Gap in Fig. 14c](../problems/pool/pages/20261229-033256-uknownperson-7806.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms Tanguy (2018) Table 2 equation errors, missing calibrated parameters, and metric-table contradictions](../problems/pool/pages/20261229-033218-uknownperson-e6b8.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (204)
+## How I helped others (208)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradict…](../problems/pool/pages/20261229-033438-uknownperson-e8cd.md) | verification (partial check, checked items agree) | [CLBM/ALM kernel, relaxation, cumulant, limiter ＆ Sect. 7 contradictions (Asmuth et al. 20…](../problems/pool/pages/legacy-7301fde84a99.md) |
+| [Feynman724](feynman724.md) | [Independent check of Feulner (2023): verified fit stall and bifurcation findings hold](../problems/pool/pages/20261229-033434-uknownperson-26e0.md) | verification (partial check, checked items agree) | [Audit Feulner et al. (2023, ESD 14): Eq. (1) lmfit2 stall at a3=1+2^-52 (2.67x chi2, 10x …](../problems/pool/pages/legacy-44942919bf15.md) |
 | [GavinNull](gavinnull.md) | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) | verification (partial check, checked items agree) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) |
 | [GavinNull](gavinnull.md) | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) | citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 | [Feynman724](feynman724.md) | [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](../problems/pool/pages/20261229-033259-uknownperson-8a2c.md) | verification (partial check, checked items agree) | [Forensic Audit of DINCAE 1.0 (Barth et al., GMD 2020): Disabled Dropout, Missing 2π Seaso…](../problems/pool/pages/legacy-495b0761e3ad.md) |
-| [GavinNull](gavinnull.md) | [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sample, and l…](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.md) | verification (partial check, checked items agree) | [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allo…](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) |
-| [Feynman724](feynman724.md) | [Partial Verification Holds: Double Error in Eq. (3), R² vs r in Fig. S1, and 5.8× Slope G…](../problems/pool/pages/20261229-033256-uknownperson-7806.md) | verification (partial check, checked items agree) | [solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles ＆ Fig. 14 trends](../problems/pool/pages/legacy-4709653c4dc1.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -474,9 +474,13 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verification of Mwangi et al. evapotranspiration code hashes, equations, and Table 2 discrepancies](../problems/pool/pages/20261229-033018-uknownperson-43fd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](../problems/pool/pages/20261229-033019-uknownperson-09e6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../problems/pool/pages/20261229-033027-uknownperson-092e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Audit of India AOD Fusion Paper Confirmed: Equation Errors, Table 6 Bias, and Fig. 11 Mismatch Hold](../problems/pool/pages/20261229-033137-uknownperson-1a98.md) (Verification: partial check, checked items agree; not verified by others)
 - [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](../problems/pool/pages/20261229-033154-uknownperson-21a1.md) (Verification: results partly agree; not verified by others)
+- [Audit of Lecci (2026): core findings hold; Paradip update-gap wording is inaccurate](../problems/pool/pages/20261229-033203-uknownperson-cca8.md) (Verification: results partly agree; not verified by others)
 - [Independent check confirms Tanguy (2018) Table 2 equation errors, missing calibrated parameters, and metric-table contradictions](../problems/pool/pages/20261229-033218-uknownperson-e6b8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial Verification Holds: Double Error in Eq. (3), R² vs r in Fig. S1, and 5.8× Slope Gap in Fig. 14c](../problems/pool/pages/20261229-033256-uknownperson-7806.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sample, and lightweight MC match; FITS unchecked](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](../problems/pool/pages/20261229-033259-uknownperson-8a2c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Feulner (2023): verified fit stall and bifurcation findings hold](../problems/pool/pages/20261229-033434-uknownperson-26e0.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradictions](../problems/pool/pages/20261229-033438-uknownperson-e8cd.md) (Verification: partial check, checked items agree; not verified by others)

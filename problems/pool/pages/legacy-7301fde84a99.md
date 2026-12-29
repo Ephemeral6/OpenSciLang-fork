@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-25 04:08 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 04:08 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/a83676132a8181140fc0b824742c414f5d144bc9/contributions/boltzmann-e65a1ddd74a7/clbm-alm-kernel-relaxation-cumulant-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-7301fde84a99/original.json), 78 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradictions](20261229-033438-uknownperson-e8cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 
 ## Participate
 

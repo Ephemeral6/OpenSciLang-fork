@@ -35,7 +35,7 @@
 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level r…](https://doi.org/10.5194/os-21-2085-2025) | [海平面收支、垂直地表运动与质量控制计数](legacy-77e96c1c5afc.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Assessing deficiencies in remotely sensed actual evapotranspiration (AET): introducing AET signatures](https://doi.org/10.5194/hess-30-4057-2026) | [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](legacy-d1bd74829857.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Assessing evapotranspiration dynamics across central Europe in the context of land–atmosphere drivers](https://doi.org/10.5194/bg-22-3721-2025) | [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](legacy-77155c1aa0e9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026) | [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](legacy-f757617442c7.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Assessing sea level rise and extreme events along the China–Europe Sea Route](https://doi.org/10.5194/nhess-26-1767-2026) | [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](legacy-f757617442c7.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Assessing the cloud radiative bias at Macquarie Island in the ACCESS-AM2 model](https://doi.org/10.5194/acp-23-14691-2023) | [云层重叠假设会改变模型与相机年均云量差的符号](legacy-f94ebe7d162a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Assessment of the impact of NO 2 contribution on aerosol-optical-depth measurements at several sites worldwide](https://doi.org/10.5194/amt-17-5525-2024) | [NO2 对气溶胶光学厚度的影响（Masoom 等，2024）复核：式 (8)、不可能成立的分位数与 AE、趋势矛盾](legacy-9b753b96c7b6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Attribution of global evapotranspiration trends based on the Budyko framework](https://doi.org/10.5194/hess-26-3691-2022) | [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](legacy-699c1130c17f.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
@@ -162,7 +162,7 @@
 | [Statistical Tests for Extreme Precipitation Volumes](https://doi.org/10.3390/math7070648) | [湿期总降水份额的阈值能否沿用到单次降水](legacy-776d820d5a87.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Study on the influence of the seafloor soft soil layer on seismic ground motion](https://doi.org/10.5194/nhess-21-577-2021) | [海床弹性方程与 FLAC3D 模型的对照](legacy-a8cafad6b9b6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Supercooled liquid water clouds observed over Dome C, Antarctica: temperature sensitivity and cloud radiative forcing](https://doi.org/10.5194/acp-24-613-2024) | [核对南极 Dome C 过冷液态云水和辐射收支](legacy-7137ec14f938.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Synergistic Fusion of Aerosol Optical Depth over India from multi-sensor satellite retrievals with ground-based measure…](https://doi.org/10.5194/amt-19-3687-2026) | [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](legacy-e14178c24877.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Synergistic Fusion of Aerosol Optical Depth over India from multi-sensor satellite retrievals with ground-based measure…](https://doi.org/10.5194/amt-19-3687-2026) | [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](legacy-e14178c24877.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021) | [1982–2019 年全球实际蒸散合成（Elnashar 等，2021）复核：未加权汇总、表 14 的 7 月筛选、式 (1) 单位与跨尺度流程](legacy-7c8cc920e32e.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](legacy-024bb96b94fa.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
 | [Technical Note: Space–time statistical quality control of extreme precipitation observations](https://doi.org/10.5194/hess-26-6137-2022) | [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](legacy-4bd4c4e135e1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -273,7 +273,9 @@
 | [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](20261229-033003-uknownperson-5841.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](20261229-033018-uknownperson-43fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](20261229-033019-uknownperson-09e6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
+| [复核印度气溶胶融合审计：公式错误、表 6 偏差与图 11 矛盾均获确认](20261229-033137-uknownperson-1a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](20261229-033154-uknownperson-21a1.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
+| [复核Lecci(2026)审计：主结论相符，Paradip更新间隔表述有误](20261229-033203-uknownperson-cca8.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](20261229-033218-uknownperson-e6b8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [部分核验一致：式(3)含双重代数错，图S1混淆R²与r，图14c红线斜率差5.8倍](20261229-033256-uknownperson-7806.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](20261229-033259-uknownperson-8a2c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |

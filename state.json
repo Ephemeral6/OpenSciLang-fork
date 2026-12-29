@@ -12983,7 +12983,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13269,7 +13269,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13459,7 +13459,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13721,7 +13721,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -43445,6 +43445,29 @@
   "path": "problems/pool/entries/20261229-033027-uknownperson-092e.md"
  },
  {
+  "id": "20261229-033137-uknownperson-1a98",
+  "problem": "pool",
+  "title": "复核印度气溶胶融合审计：公式错误、表 6 偏差与图 11 矛盾均获确认",
+  "titles": {
+   "en": "Audit of India AOD Fusion Paper Confirmed: Equation Errors, Table 6 Bias, and Fig. 11 Mismatch Hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033137",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-e14178c24877",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033137-uknownperson-1a98.md"
+ },
+ {
   "id": "20261229-033154-uknownperson-21a1",
   "problem": "pool",
   "title": "VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转",
@@ -43466,6 +43489,32 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-033154-uknownperson-21a1.md"
+ },
+ {
+  "id": "20261229-033203-uknownperson-cca8",
+  "problem": "pool",
+  "title": "复核Lecci(2026)审计：主结论相符，Paradip更新间隔表述有误",
+  "titles": {
+   "en": "Audit of Lecci (2026): core findings hold; Paradip update-gap wording is inaccurate"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033203",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-f757617442c7",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "independent_check.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033203-uknownperson-cca8.md"
  },
  {
   "id": "20261229-033218-uknownperson-e6b8",
@@ -43589,5 +43638,51 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-033423-uknownperson-e4dd.md"
+ },
+ {
+  "id": "20261229-033434-uknownperson-26e0",
+  "problem": "pool",
+  "title": "独立核验 Feulner(2023)：已核拟合停滞与分岔结论一致",
+  "titles": {
+   "en": "Independent check of Feulner (2023): verified fit stall and bifurcation findings hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033434",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-44942919bf15",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033434-uknownperson-26e0.md"
+ },
+ {
+  "id": "20261229-033438-uknownperson-e8cd",
+  "problem": "pool",
+  "title": "CLBM/ALM五项方程、限幅器与算力矛盾经独立复核一致",
+  "titles": {
+   "en": "Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradictions"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033438",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-7301fde84a99",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033438-uknownperson-e8cd.md"
  }
 ]

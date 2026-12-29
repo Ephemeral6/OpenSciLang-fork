@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 04:08 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 04:08 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/a83676132a8181140fc0b824742c414f5d144bc9/contributions/boltzmann-e65a1ddd74a7/clbm-alm-kernel-relaxation-cumulant-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-7301fde84a99/original.json)，78 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [CLBM/ALM五项方程、限幅器与算力矛盾经独立复核一致](20261229-033438-uknownperson-e8cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 
 ## 参与
 
