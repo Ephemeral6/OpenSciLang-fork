@@ -1,0 +1,34 @@
+﻿=== [1] Row-by-row Eq. (5) & quadrature error checks ===
+BXCS: U+R= +2.02 (exact), hypot(dU,dR)=2.1584 vs printed 2.16 (diff=-0.0016)
+BLHT: U+R= +3.86 (exact), hypot(dU,dR)=1.6919 vs printed 1.69 (diff=+0.0019)
+BBYQ: U+R= -1.78 (exact), hypot(dU,dR)=2.9310 vs printed 2.93 (diff=+0.0010)
+BHLD: U+R= +3.75 (exact), hypot(dU,dR)=2.3895 vs printed 2.39 (diff=-0.0005)
+BQHD: U+R= +3.31 (exact), hypot(dU,dR)=2.3041 vs printed 2.30 (diff=+0.0041)
+BTGU: U+R= -6.17 (exact), hypot(dU,dR)=2.7439 vs printed 2.73 (diff=+0.0139) <-- diff > 0.01
+BLKO: U+R= +5.00 (exact), hypot(dU,dR)=2.4009 vs printed 2.40 (diff=+0.0009)
+BZFD: U+R= +3.58 (exact), hypot(dU,dR)=1.8840 vs printed 1.88 (diff=+0.0040)
+BCST: U+R= +3.78 (exact), hypot(dU,dR)=1.9704 vs printed 1.97 (diff=+0.0004)
+
+=== [2] 7-station mean (excl BTGU, BBYQ) & regional means ===
+7-station mean U = -1/5 = -0.2000 mm/yr
+7-station mean R = 267/70 = 3.8143 mm/yr
+7-station mean A = 253/70 = 3.6143 mm/yr
+7-station mean S = 2519/700 = 3.5986 mm/yr
+U (GNSS): NW=+0.5800, EDGE=-0.5120, EDGE-NW=-273/250 (-1.0920)
+R (TG)  : NW=+2.9500, EDGE=+4.1600, EDGE-NW=121/100 (+1.2100)
+A (U+R) : NW=+3.5300, EDGE=+3.6480, EDGE-NW=59/500 (+0.1180)
+S (Alt) : NW=+3.1700, EDGE=+3.7700, EDGE-NW=3/5 (+0.6000)
+S-R     : NW=+0.2200, EDGE=-0.3900, EDGE-NW=-61/100 (-0.6100)
+
+=== [3] Independent-error SE of regional gaps ===
+R: SE_NW=1.2619, SE_EDGE=0.6991, SE_gap=1.4427 mm/yr
+A: SE_NW=1.6585, SE_EDGE=0.9099, SE_gap=1.8917 mm/yr
+S: SE_NW=1.5781, SE_EDGE=0.8850, SE_gap=1.8094 mm/yr
+
+=== [4] Fig. 5: |U| vs |A-S| correlations & OLS slope ===
+9-station Pearson r = 0.919155, OLS slope = 0.786308
+9-station Spearman rho = 0.766667
+8-station (excl BTGU) Pearson r = 0.797345, OLS slope = 2.150170
+
+=== [5] Epoch-matching contract controls ===
+Matched epoch (BQHD S-R + R = 318): PASS; mismatched epoch (2013-2017 vs 1993-2012): REJECTED (PASS)
