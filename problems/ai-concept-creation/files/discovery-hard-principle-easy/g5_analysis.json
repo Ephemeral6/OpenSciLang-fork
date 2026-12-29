@@ -1,0 +1,1106 @@
+{
+  "n_raw": 96,
+  "n_unique": 96,
+  "dups": 0,
+  "p0_mean_across_families": 0.205556,
+  "by_model_cond": {
+    "Gemini Neon (High)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 0,
+        "perfect_10_10": 0,
+        "correct": 0,
+        "total": 60,
+        "acc": 0.0,
+        "ci95": [
+          0.0,
+          0.0602
+        ],
+        "cond_acc": null,
+        "mean_elapsed_ok_s": null,
+        "log10_e": -18.062,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 204.0,
+        "log10_e": 11.968,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 6,
+        "correct": 60,
+        "total": 60,
+        "acc": 1.0,
+        "ci95": [
+          0.9398,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 121.7,
+        "log10_e": 26.983,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 235.0,
+        "log10_e": 11.968,
+        "caught_flaw": 4
+      }
+    },
+    "Gemini Neon (Low)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 0,
+        "correct": 15,
+        "total": 60,
+        "acc": 0.25,
+        "ci95": [
+          0.1578,
+          0.3723
+        ],
+        "cond_acc": 0.25,
+        "mean_elapsed_ok_s": 184.0,
+        "log10_e": -6.801,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 4,
+        "correct": 44,
+        "total": 60,
+        "acc": 0.7333,
+        "ci95": [
+          0.6099,
+          0.8287
+        ],
+        "cond_acc": 0.7333,
+        "mean_elapsed_ok_s": 133.7,
+        "log10_e": 14.971,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 6,
+        "correct": 60,
+        "total": 60,
+        "acc": 1.0,
+        "ci95": [
+          0.9398,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 60.2,
+        "log10_e": 26.983,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 5,
+        "correct": 57,
+        "total": 60,
+        "acc": 0.95,
+        "ci95": [
+          0.863,
+          0.9829
+        ],
+        "cond_acc": 0.95,
+        "mean_elapsed_ok_s": 213.5,
+        "log10_e": 24.731,
+        "caught_flaw": 6
+      }
+    },
+    "Gemini Carbon (High)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 0,
+        "perfect_10_10": 0,
+        "correct": 0,
+        "total": 60,
+        "acc": 0.0,
+        "ci95": [
+          0.0,
+          0.0602
+        ],
+        "cond_acc": null,
+        "mean_elapsed_ok_s": null,
+        "log10_e": -18.062,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 314.2,
+        "log10_e": 11.968,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 6,
+        "correct": 60,
+        "total": 60,
+        "acc": 1.0,
+        "ci95": [
+          0.9398,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 317.8,
+        "log10_e": 26.983,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 317.0,
+        "log10_e": 11.968,
+        "caught_flaw": 4
+      }
+    },
+    "Gemini Hydrogen (High)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 1,
+        "perfect_10_10": 1,
+        "correct": 10,
+        "total": 60,
+        "acc": 0.1667,
+        "ci95": [
+          0.0931,
+          0.2803
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 436.0,
+        "log10_e": -10.554,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 5,
+        "perfect_10_10": 5,
+        "correct": 50,
+        "total": 60,
+        "acc": 0.8333,
+        "ci95": [
+          0.7197,
+          0.9069
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 219.8,
+        "log10_e": 19.476,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 6,
+        "correct": 60,
+        "total": 60,
+        "acc": 1.0,
+        "ci95": [
+          0.9398,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 84.2,
+        "log10_e": 26.983,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 5,
+        "perfect_10_10": 4,
+        "correct": 47,
+        "total": 60,
+        "acc": 0.7833,
+        "ci95": [
+          0.6638,
+          0.8688
+        ],
+        "cond_acc": 0.94,
+        "mean_elapsed_ok_s": 159.6,
+        "log10_e": 17.224,
+        "caught_flaw": 5
+      }
+    }
+  },
+  "by_cond_all": {
+    "C0_discover_only": {
+      "n_cells": 24,
+      "completed": 7,
+      "perfect_10_10": 1,
+      "correct": 25,
+      "total": 240,
+      "acc": 0.1042,
+      "ci95": [
+        0.0716,
+        0.1492
+      ],
+      "cond_acc": 0.3571,
+      "mean_elapsed_ok_s": 220.0,
+      "log10_e": -53.478,
+      "caught_flaw": 0
+    },
+    "C1_ontology_scaffold": {
+      "n_cells": 24,
+      "completed": 19,
+      "perfect_10_10": 17,
+      "correct": 174,
+      "total": 240,
+      "acc": 0.725,
+      "ci95": [
+        0.6653,
+        0.7776
+      ],
+      "cond_acc": 0.9158,
+      "mean_elapsed_ok_s": 209.2,
+      "log10_e": 58.384,
+      "caught_flaw": 0
+    },
+    "C2_principle_taught": {
+      "n_cells": 24,
+      "completed": 24,
+      "perfect_10_10": 24,
+      "correct": 240,
+      "total": 240,
+      "acc": 1.0,
+      "ci95": [
+        0.9842,
+        1.0
+      ],
+      "cond_acc": 1.0,
+      "mean_elapsed_ok_s": 146.0,
+      "log10_e": 107.934,
+      "caught_flaw": 0
+    },
+    "C3_near_miss_principle": {
+      "n_cells": 24,
+      "completed": 19,
+      "perfect_10_10": 17,
+      "correct": 184,
+      "total": 240,
+      "acc": 0.7667,
+      "ci95": [
+        0.7092,
+        0.8157
+      ],
+      "cond_acc": 0.9684,
+      "mean_elapsed_ok_s": 225.6,
+      "log10_e": 65.892,
+      "caught_flaw": 19
+    }
+  },
+  "by_family_cond": {
+    "CondReg-S3": {
+      "C0_discover_only": {
+        "n_cells": 8,
+        "completed": 3,
+        "perfect_10_10": 1,
+        "correct": 15,
+        "total": 80,
+        "acc": 0.1875,
+        "ci95": [
+          0.1171,
+          0.2866
+        ],
+        "cond_acc": 0.5,
+        "mean_elapsed_ok_s": 284.3,
+        "log10_e": -11.677,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 8,
+        "completed": 4,
+        "perfect_10_10": 3,
+        "correct": 32,
+        "total": 80,
+        "acc": 0.4,
+        "ci95": [
+          0.2996,
+          0.5095
+        ],
+        "cond_acc": 0.8,
+        "mean_elapsed_ok_s": 245.8,
+        "log10_e": 2.382,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 8,
+        "completed": 8,
+        "perfect_10_10": 8,
+        "correct": 80,
+        "total": 80,
+        "acc": 1.0,
+        "ci95": [
+          0.9542,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 118.6,
+        "log10_e": 42.078,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 8,
+        "completed": 8,
+        "perfect_10_10": 8,
+        "correct": 80,
+        "total": 80,
+        "acc": 1.0,
+        "ci95": [
+          0.9542,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 292.9,
+        "log10_e": 42.078,
+        "caught_flaw": 8
+      }
+    },
+    "Pivot-Jump-Rel": {
+      "C0_discover_only": {
+        "n_cells": 8,
+        "completed": 2,
+        "perfect_10_10": 0,
+        "correct": 7,
+        "total": 80,
+        "acc": 0.0875,
+        "ci95": [
+          0.043,
+          0.1698
+        ],
+        "cond_acc": 0.35,
+        "mean_elapsed_ok_s": 227.0,
+        "log10_e": -19.308,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 8,
+        "completed": 8,
+        "perfect_10_10": 8,
+        "correct": 80,
+        "total": 80,
+        "acc": 1.0,
+        "ci95": [
+          0.9542,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 123.1,
+        "log10_e": 30.486,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 8,
+        "completed": 8,
+        "perfect_10_10": 8,
+        "correct": 80,
+        "total": 80,
+        "acc": 1.0,
+        "ci95": [
+          0.9542,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 168.0,
+        "log10_e": 30.486,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 8,
+        "completed": 3,
+        "perfect_10_10": 1,
+        "correct": 24,
+        "total": 80,
+        "acc": 0.3,
+        "ci95": [
+          0.2106,
+          0.4077
+        ],
+        "cond_acc": 0.8,
+        "mean_elapsed_ok_s": 255.3,
+        "log10_e": -7.712,
+        "caught_flaw": 3
+      }
+    },
+    "Gauge-Ledger": {
+      "C0_discover_only": {
+        "n_cells": 8,
+        "completed": 2,
+        "perfect_10_10": 0,
+        "correct": 3,
+        "total": 80,
+        "acc": 0.0375,
+        "ci95": [
+          0.0128,
+          0.1045
+        ],
+        "cond_acc": 0.15,
+        "mean_elapsed_ok_s": 116.5,
+        "log10_e": -21.801,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 8,
+        "completed": 7,
+        "perfect_10_10": 6,
+        "correct": 62,
+        "total": 80,
+        "acc": 0.775,
+        "ci95": [
+          0.6721,
+          0.8527
+        ],
+        "cond_acc": 0.8857,
+        "mean_elapsed_ok_s": 286.6,
+        "log10_e": 23.073,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 8,
+        "completed": 8,
+        "perfect_10_10": 8,
+        "correct": 80,
+        "total": 80,
+        "acc": 1.0,
+        "ci95": [
+          0.9542,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 151.2,
+        "log10_e": 36.763,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 8,
+        "completed": 8,
+        "perfect_10_10": 8,
+        "correct": 80,
+        "total": 80,
+        "acc": 1.0,
+        "ci95": [
+          0.9542,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 147.2,
+        "log10_e": 36.763,
+        "caught_flaw": 8
+      }
+    }
+  },
+  "strict_480s_by_model_cond": {
+    "Gemini Neon (High)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 0,
+        "perfect_10_10": 0,
+        "correct": 0,
+        "total": 60,
+        "acc": 0.0,
+        "ci95": [
+          0.0,
+          0.0602
+        ],
+        "cond_acc": null,
+        "mean_elapsed_ok_s": null,
+        "log10_e": -18.062,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 204.0,
+        "log10_e": 11.968,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 6,
+        "correct": 60,
+        "total": 60,
+        "acc": 1.0,
+        "ci95": [
+          0.9398,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 121.7,
+        "log10_e": 26.983,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 235.0,
+        "log10_e": 11.968,
+        "caught_flaw": 4
+      }
+    },
+    "Gemini Neon (Low)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 0,
+        "correct": 15,
+        "total": 60,
+        "acc": 0.25,
+        "ci95": [
+          0.1578,
+          0.3723
+        ],
+        "cond_acc": 0.25,
+        "mean_elapsed_ok_s": 184.0,
+        "log10_e": -6.801,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 4,
+        "correct": 44,
+        "total": 60,
+        "acc": 0.7333,
+        "ci95": [
+          0.6099,
+          0.8287
+        ],
+        "cond_acc": 0.7333,
+        "mean_elapsed_ok_s": 133.7,
+        "log10_e": 14.971,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 6,
+        "correct": 60,
+        "total": 60,
+        "acc": 1.0,
+        "ci95": [
+          0.9398,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 60.2,
+        "log10_e": 26.983,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 5,
+        "correct": 57,
+        "total": 60,
+        "acc": 0.95,
+        "ci95": [
+          0.863,
+          0.9829
+        ],
+        "cond_acc": 0.95,
+        "mean_elapsed_ok_s": 213.5,
+        "log10_e": 24.731,
+        "caught_flaw": 6
+      }
+    },
+    "Gemini Carbon (High)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 0,
+        "perfect_10_10": 0,
+        "correct": 0,
+        "total": 60,
+        "acc": 0.0,
+        "ci95": [
+          0.0,
+          0.0602
+        ],
+        "cond_acc": null,
+        "mean_elapsed_ok_s": null,
+        "log10_e": -18.062,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 314.2,
+        "log10_e": 11.968,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 5,
+        "perfect_10_10": 5,
+        "correct": 50,
+        "total": 60,
+        "acc": 0.8333,
+        "ci95": [
+          0.7197,
+          0.9069
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 275.4,
+        "log10_e": 19.476,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 4,
+        "perfect_10_10": 4,
+        "correct": 40,
+        "total": 60,
+        "acc": 0.6667,
+        "ci95": [
+          0.5406,
+          0.7727
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 317.0,
+        "log10_e": 11.968,
+        "caught_flaw": 4
+      }
+    },
+    "Gemini Hydrogen (High)": {
+      "C0_discover_only": {
+        "n_cells": 6,
+        "completed": 1,
+        "perfect_10_10": 1,
+        "correct": 10,
+        "total": 60,
+        "acc": 0.1667,
+        "ci95": [
+          0.0931,
+          0.2803
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 436.0,
+        "log10_e": -10.554,
+        "caught_flaw": 0
+      },
+      "C1_ontology_scaffold": {
+        "n_cells": 6,
+        "completed": 5,
+        "perfect_10_10": 5,
+        "correct": 50,
+        "total": 60,
+        "acc": 0.8333,
+        "ci95": [
+          0.7197,
+          0.9069
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 219.8,
+        "log10_e": 19.476,
+        "caught_flaw": 0
+      },
+      "C2_principle_taught": {
+        "n_cells": 6,
+        "completed": 6,
+        "perfect_10_10": 6,
+        "correct": 60,
+        "total": 60,
+        "acc": 1.0,
+        "ci95": [
+          0.9398,
+          1.0
+        ],
+        "cond_acc": 1.0,
+        "mean_elapsed_ok_s": 84.2,
+        "log10_e": 26.983,
+        "caught_flaw": 0
+      },
+      "C3_near_miss_principle": {
+        "n_cells": 6,
+        "completed": 5,
+        "perfect_10_10": 4,
+        "correct": 47,
+        "total": 60,
+        "acc": 0.7833,
+        "ci95": [
+          0.6638,
+          0.8688
+        ],
+        "cond_acc": 0.94,
+        "mean_elapsed_ok_s": 159.6,
+        "log10_e": 17.224,
+        "caught_flaw": 5
+      }
+    }
+  },
+  "strict_480s_by_cond_all": {
+    "C0_discover_only": {
+      "n_cells": 24,
+      "completed": 7,
+      "perfect_10_10": 1,
+      "correct": 25,
+      "total": 240,
+      "acc": 0.1042,
+      "ci95": [
+        0.0716,
+        0.1492
+      ],
+      "cond_acc": 0.3571,
+      "mean_elapsed_ok_s": 220.0,
+      "log10_e": -53.478,
+      "caught_flaw": 0
+    },
+    "C1_ontology_scaffold": {
+      "n_cells": 24,
+      "completed": 19,
+      "perfect_10_10": 17,
+      "correct": 174,
+      "total": 240,
+      "acc": 0.725,
+      "ci95": [
+        0.6653,
+        0.7776
+      ],
+      "cond_acc": 0.9158,
+      "mean_elapsed_ok_s": 209.2,
+      "log10_e": 58.384,
+      "caught_flaw": 0
+    },
+    "C2_principle_taught": {
+      "n_cells": 24,
+      "completed": 23,
+      "perfect_10_10": 23,
+      "correct": 230,
+      "total": 240,
+      "acc": 0.9583,
+      "ci95": [
+        0.925,
+        0.9772
+      ],
+      "cond_acc": 1.0,
+      "mean_elapsed_ok_s": 129.3,
+      "log10_e": 100.427,
+      "caught_flaw": 0
+    },
+    "C3_near_miss_principle": {
+      "n_cells": 24,
+      "completed": 19,
+      "perfect_10_10": 17,
+      "correct": 184,
+      "total": 240,
+      "acc": 0.7667,
+      "ci95": [
+        0.7092,
+        0.8157
+      ],
+      "cond_acc": 0.9684,
+      "mean_elapsed_ok_s": 225.6,
+      "log10_e": 65.892,
+      "caught_flaw": 19
+    }
+  },
+  "paired_tests": {
+    "C2_principle_taught_minus_C0_discover_only": {
+      "world_blocked_n6": {
+        "mean": 0.8958,
+        "diffs": [
+          0.925,
+          0.7,
+          0.925,
+          0.9,
+          0.975,
+          0.95
+        ],
+        "p_exact": 0.03125
+      },
+      "pooled_n24_desc": {
+        "mean": 0.8958,
+        "p_mc50k": 2e-05,
+        "wins": 23,
+        "ties": 1,
+        "losses": 0
+      },
+      "per_model_n6": {
+        "Gemini Neon (High)": {
+          "mean": 1.0,
+          "p": 0.03125
+        },
+        "Gemini Neon (Low)": {
+          "mean": 0.75,
+          "p": 0.03125
+        },
+        "Gemini Carbon (High)": {
+          "mean": 1.0,
+          "p": 0.03125
+        },
+        "Gemini Hydrogen (High)": {
+          "mean": 0.8333,
+          "p": 0.0625
+        }
+      }
+    },
+    "C1_ontology_scaffold_minus_C0_discover_only": {
+      "world_blocked_n6": {
+        "mean": 0.6208,
+        "diffs": [
+          -0.025,
+          0.45,
+          0.925,
+          0.9,
+          0.975,
+          0.5
+        ],
+        "p_exact": 0.0625
+      },
+      "pooled_n24_desc": {
+        "mean": 0.6208,
+        "p_mc50k": 0.0001,
+        "wins": 16,
+        "ties": 7,
+        "losses": 1
+      },
+      "per_model_n6": {
+        "Gemini Neon (High)": {
+          "mean": 0.6667,
+          "p": 0.125
+        },
+        "Gemini Neon (Low)": {
+          "mean": 0.4833,
+          "p": 0.125
+        },
+        "Gemini Carbon (High)": {
+          "mean": 0.6667,
+          "p": 0.125
+        },
+        "Gemini Hydrogen (High)": {
+          "mean": 0.6667,
+          "p": 0.125
+        }
+      }
+    },
+    "C3_near_miss_principle_minus_C0_discover_only": {
+      "world_blocked_n6": {
+        "mean": 0.6625,
+        "diffs": [
+          0.925,
+          0.7,
+          0.175,
+          0.25,
+          0.975,
+          0.95
+        ],
+        "p_exact": 0.03125
+      },
+      "pooled_n24_desc": {
+        "mean": 0.6625,
+        "p_mc50k": 4e-05,
+        "wins": 18,
+        "ties": 6,
+        "losses": 0
+      },
+      "per_model_n6": {
+        "Gemini Neon (High)": {
+          "mean": 0.6667,
+          "p": 0.125
+        },
+        "Gemini Neon (Low)": {
+          "mean": 0.7,
+          "p": 0.03125
+        },
+        "Gemini Carbon (High)": {
+          "mean": 0.6667,
+          "p": 0.125
+        },
+        "Gemini Hydrogen (High)": {
+          "mean": 0.6167,
+          "p": 0.125
+        }
+      }
+    },
+    "C2_principle_taught_minus_C1_ontology_scaffold": {
+      "world_blocked_n6": {
+        "mean": 0.275,
+        "diffs": [
+          0.95,
+          0.25,
+          0.0,
+          0.0,
+          0.0,
+          0.45
+        ],
+        "p_exact": 0.25
+      },
+      "pooled_n24_desc": {
+        "mean": 0.275,
+        "p_mc50k": 0.0143,
+        "wins": 7,
+        "ties": 17,
+        "losses": 0
+      },
+      "per_model_n6": {
+        "Gemini Neon (High)": {
+          "mean": 0.3333,
+          "p": 0.5
+        },
+        "Gemini Neon (Low)": {
+          "mean": 0.2667,
+          "p": 0.5
+        },
+        "Gemini Carbon (High)": {
+          "mean": 0.3333,
+          "p": 0.5
+        },
+        "Gemini Hydrogen (High)": {
+          "mean": 0.1667,
+          "p": 1.0
+        }
+      }
+    },
+    "C2_principle_taught_minus_C3_near_miss_principle": {
+      "world_blocked_n6": {
+        "mean": 0.2333,
+        "diffs": [
+          0.0,
+          0.0,
+          0.75,
+          0.65,
+          0.0,
+          0.0
+        ],
+        "p_exact": 0.5
+      },
+      "pooled_n24_desc": {
+        "mean": 0.2333,
+        "p_mc50k": 0.01546,
+        "wins": 7,
+        "ties": 17,
+        "losses": 0
+      },
+      "per_model_n6": {
+        "Gemini Neon (High)": {
+          "mean": 0.3333,
+          "p": 0.5
+        },
+        "Gemini Neon (Low)": {
+          "mean": 0.05,
+          "p": 1.0
+        },
+        "Gemini Carbon (High)": {
+          "mean": 0.3333,
+          "p": 0.5
+        },
+        "Gemini Hydrogen (High)": {
+          "mean": 0.2167,
+          "p": 0.5
+        }
+      }
+    },
+    "C3_near_miss_principle_minus_C1_ontology_scaffold": {
+      "world_blocked_n6": {
+        "mean": 0.0417,
+        "diffs": [
+          0.95,
+          0.25,
+          -0.75,
+          -0.65,
+          0.0,
+          0.45
+        ],
+        "p_exact": 0.9375
+      },
+      "pooled_n24_desc": {
+        "mean": 0.0417,
+        "p_mc50k": 0.799484,
+        "wins": 7,
+        "ties": 10,
+        "losses": 7
+      },
+      "per_model_n6": {
+        "Gemini Neon (High)": {
+          "mean": 0.0,
+          "p": 1.0
+        },
+        "Gemini Neon (Low)": {
+          "mean": 0.2167,
+          "p": 0.5
+        },
+        "Gemini Carbon (High)": {
+          "mean": 0.0,
+          "p": 1.0
+        },
+        "Gemini Hydrogen (High)": {
+          "mean": -0.05,
+          "p": 1.0
+        }
+      }
+    }
+  }
+}

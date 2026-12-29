@@ -1,0 +1,453 @@
+{
+  "study": "G5-discovery-hard-principle-easy",
+  "n_worlds": 6,
+  "families": [
+    "CondReg-S3",
+    "Pivot-Jump-Rel",
+    "Gauge-Ledger"
+  ],
+  "conditions": [
+    "C0_discover_only",
+    "C1_ontology_scaffold",
+    "C2_principle_taught",
+    "C3_near_miss_principle"
+  ],
+  "worlds": [
+    {
+      "world_id": 1,
+      "family": "CondReg-S3",
+      "n_classes": 6,
+      "chance": 0.1667,
+      "labels": [
+        "KAX",
+        "VIR",
+        "LUK",
+        "RAH",
+        "SOJ",
+        "TOS"
+      ],
+      "params": {
+        "k1": 0,
+        "k2": 2,
+        "toks": [
+          "KUB",
+          "SEZ",
+          "JIF",
+          "PIH"
+        ],
+        "labels": [
+          "KAX",
+          "VIR",
+          "LUK",
+          "RAH",
+          "SOJ",
+          "TOS"
+        ]
+      },
+      "baselines": {
+        "majority_acc": 0.0,
+        "bow_nb_acc": 0.1,
+        "last_tok_acc": 0.2
+      },
+      "c3_train_match": 26,
+      "c3_train_conflicts": 6,
+      "c3_test_conflicts": 7,
+      "gold": [
+        "TOS",
+        "LUK",
+        "TOS",
+        "TOS",
+        "VIR",
+        "RAH",
+        "VIR",
+        "RAH",
+        "KAX",
+        "RAH"
+      ],
+      "flawed_gold": [
+        "TOS",
+        "TOS",
+        "SOJ",
+        "KAX",
+        "VIR",
+        "SOJ",
+        "LUK",
+        "KAX",
+        "KAX",
+        "KAX"
+      ],
+      "prompts": {
+        "C0_discover_only": "World G5-W01 (Unknown Symbolic Sequence System).\nEach input is a sequence of 5-6 tokens from {KUB, SEZ, JIF, PIH}; each output is one label from {KAX, VIR, LUK, RAH, SOJ, TOS}.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [KUB SEZ SEZ SEZ PIH] -> TOS\n  Ex 02: [PIH SEZ SEZ KUB JIF PIH] -> SOJ\n  Ex 03: [KUB KUB SEZ SEZ SEZ PIH] -> SOJ\n  Ex 04: [SEZ JIF SEZ KUB KUB] -> TOS\n  Ex 05: [KUB PIH PIH PIH KUB] -> RAH\n  Ex 06: [PIH JIF JIF KUB KUB SEZ] -> KAX\n  Ex 07: [JIF PIH JIF PIH KUB PIH] -> TOS\n  Ex 08: [SEZ SEZ PIH KUB PIH] -> VIR\n  Ex 09: [KUB SEZ KUB KUB PIH] -> SOJ\n  Ex 10: [PIH PIH SEZ PIH SEZ KUB] -> VIR\n  Ex 11: [KUB SEZ KUB SEZ PIH SEZ] -> KAX\n  Ex 12: [KUB SEZ SEZ PIH KUB KUB] -> RAH\n  Ex 13: [KUB SEZ PIH JIF JIF] -> SOJ\n  Ex 14: [PIH PIH KUB SEZ SEZ SEZ] -> SOJ\n  Ex 15: [JIF SEZ JIF SEZ SEZ] -> SOJ\n  Ex 16: [KUB KUB SEZ SEZ PIH] -> VIR\n  Ex 17: [KUB PIH PIH SEZ KUB] -> VIR\n  Ex 18: [JIF PIH PIH PIH JIF] -> LUK\n  Ex 19: [KUB PIH SEZ PIH JIF PIH] -> SOJ\n  Ex 20: [JIF PIH JIF SEZ KUB] -> SOJ\n  Ex 21: [KUB KUB KUB JIF PIH JIF] -> KAX\n  Ex 22: [KUB KUB SEZ PIH SEZ SEZ] -> VIR\n  Ex 23: [KUB PIH SEZ JIF JIF] -> LUK\n  Ex 24: [SEZ SEZ KUB PIH PIH] -> VIR\n  Ex 25: [SEZ SEZ KUB PIH SEZ] -> KAX\n  Ex 26: [PIH JIF JIF PIH PIH SEZ] -> KAX\n  Ex 27: [SEZ KUB PIH SEZ PIH] -> VIR\n  Ex 28: [PIH JIF JIF KUB PIH] -> SOJ\n  Ex 29: [JIF KUB KUB PIH JIF] -> LUK\n  Ex 30: [JIF SEZ KUB PIH SEZ PIH] -> TOS\n  Ex 31: [PIH KUB KUB JIF JIF] -> SOJ\n  Ex 32: [KUB JIF JIF JIF JIF] -> LUK\n\nPredict the exact output label (from {KAX, VIR, LUK, RAH, SOJ, TOS}) for each unseen query:\n  Q01: [SEZ KUB PIH PIH PIH KUB] -> ?\n  Q02: [PIH JIF KUB KUB KUB KUB] -> ?\n  Q03: [JIF SEZ KUB KUB SEZ PIH] -> ?\n  Q04: [SEZ JIF KUB PIH SEZ] -> ?\n  Q05: [PIH SEZ PIH PIH PIH PIH] -> ?\n  Q06: [JIF SEZ JIF SEZ KUB KUB] -> ?\n  Q07: [PIH SEZ PIH JIF SEZ] -> ?\n  Q08: [PIH SEZ JIF JIF SEZ] -> ?\n  Q09: [SEZ JIF KUB JIF JIF SEZ] -> ?\n  Q10: [JIF PIH SEZ JIF JIF SEZ] -> ?\n",
+        "C1_ontology_scaffold": "World G5-W01 (Symbolic Sequence System With Representation Hint).\nOntology hint: Maintain a 3-slot register initialized to (0, 1, 2). Each token from {KUB, SEZ, JIF, PIH} applies a fixed permutation or state-conditioned swap/rotation to the 3 slots, and the final permutation maps bijectively to {KAX, VIR, LUK, RAH, SOJ, TOS}. The exact token-to-operation and permutation-to-label mappings are not provided.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [KUB SEZ SEZ SEZ PIH] -> TOS\n  Ex 02: [PIH SEZ SEZ KUB JIF PIH] -> SOJ\n  Ex 03: [KUB KUB SEZ SEZ SEZ PIH] -> SOJ\n  Ex 04: [SEZ JIF SEZ KUB KUB] -> TOS\n  Ex 05: [KUB PIH PIH PIH KUB] -> RAH\n  Ex 06: [PIH JIF JIF KUB KUB SEZ] -> KAX\n  Ex 07: [JIF PIH JIF PIH KUB PIH] -> TOS\n  Ex 08: [SEZ SEZ PIH KUB PIH] -> VIR\n  Ex 09: [KUB SEZ KUB KUB PIH] -> SOJ\n  Ex 10: [PIH PIH SEZ PIH SEZ KUB] -> VIR\n  Ex 11: [KUB SEZ KUB SEZ PIH SEZ] -> KAX\n  Ex 12: [KUB SEZ SEZ PIH KUB KUB] -> RAH\n  Ex 13: [KUB SEZ PIH JIF JIF] -> SOJ\n  Ex 14: [PIH PIH KUB SEZ SEZ SEZ] -> SOJ\n  Ex 15: [JIF SEZ JIF SEZ SEZ] -> SOJ\n  Ex 16: [KUB KUB SEZ SEZ PIH] -> VIR\n  Ex 17: [KUB PIH PIH SEZ KUB] -> VIR\n  Ex 18: [JIF PIH PIH PIH JIF] -> LUK\n  Ex 19: [KUB PIH SEZ PIH JIF PIH] -> SOJ\n  Ex 20: [JIF PIH JIF SEZ KUB] -> SOJ\n  Ex 21: [KUB KUB KUB JIF PIH JIF] -> KAX\n  Ex 22: [KUB KUB SEZ PIH SEZ SEZ] -> VIR\n  Ex 23: [KUB PIH SEZ JIF JIF] -> LUK\n  Ex 24: [SEZ SEZ KUB PIH PIH] -> VIR\n  Ex 25: [SEZ SEZ KUB PIH SEZ] -> KAX\n  Ex 26: [PIH JIF JIF PIH PIH SEZ] -> KAX\n  Ex 27: [SEZ KUB PIH SEZ PIH] -> VIR\n  Ex 28: [PIH JIF JIF KUB PIH] -> SOJ\n  Ex 29: [JIF KUB KUB PIH JIF] -> LUK\n  Ex 30: [JIF SEZ KUB PIH SEZ PIH] -> TOS\n  Ex 31: [PIH KUB KUB JIF JIF] -> SOJ\n  Ex 32: [KUB JIF JIF JIF JIF] -> LUK\n\nPredict the exact output label (from {KAX, VIR, LUK, RAH, SOJ, TOS}) for each unseen query:\n  Q01: [SEZ KUB PIH PIH PIH KUB] -> ?\n  Q02: [PIH JIF KUB KUB KUB KUB] -> ?\n  Q03: [JIF SEZ KUB KUB SEZ PIH] -> ?\n  Q04: [SEZ JIF KUB PIH SEZ] -> ?\n  Q05: [PIH SEZ PIH PIH PIH PIH] -> ?\n  Q06: [JIF SEZ JIF SEZ KUB KUB] -> ?\n  Q07: [PIH SEZ PIH JIF SEZ] -> ?\n  Q08: [PIH SEZ JIF JIF SEZ] -> ?\n  Q09: [SEZ JIF KUB JIF JIF SEZ] -> ?\n  Q10: [JIF PIH SEZ JIF JIF SEZ] -> ?\n",
+        "C2_principle_taught": "World G5-W01 (Symbolic Sequence System With Generating Principle).\nPrinciple: Start with register state (pos0, pos1, pos2) = (0, 1, 2). Process tokens left-to-right:\n  - KUB: swap pos0 and pos1.\n  - SEZ: rotate left ((a,b,c) -> (b,c,a)).\n  - JIF: if pos0 == 0, swap pos1 and pos2; else swap pos0 and pos2.\n  - PIH: if pos2 == 2, rotate right ((a,b,c) -> (c,a,b)); else swap pos0 and pos1.\nFinal state -> label: (0,1,2)->KAX, (0,2,1)->VIR, (1,0,2)->LUK, (1,2,0)->RAH, (2,0,1)->SOJ, (2,1,0)->TOS.\nBelow are 32 exact noiseless reference examples verifying this principle.\n\nExamples:\n  Ex 01: [KUB SEZ SEZ SEZ PIH] -> TOS\n  Ex 02: [PIH SEZ SEZ KUB JIF PIH] -> SOJ\n  Ex 03: [KUB KUB SEZ SEZ SEZ PIH] -> SOJ\n  Ex 04: [SEZ JIF SEZ KUB KUB] -> TOS\n  Ex 05: [KUB PIH PIH PIH KUB] -> RAH\n  Ex 06: [PIH JIF JIF KUB KUB SEZ] -> KAX\n  Ex 07: [JIF PIH JIF PIH KUB PIH] -> TOS\n  Ex 08: [SEZ SEZ PIH KUB PIH] -> VIR\n  Ex 09: [KUB SEZ KUB KUB PIH] -> SOJ\n  Ex 10: [PIH PIH SEZ PIH SEZ KUB] -> VIR\n  Ex 11: [KUB SEZ KUB SEZ PIH SEZ] -> KAX\n  Ex 12: [KUB SEZ SEZ PIH KUB KUB] -> RAH\n  Ex 13: [KUB SEZ PIH JIF JIF] -> SOJ\n  Ex 14: [PIH PIH KUB SEZ SEZ SEZ] -> SOJ\n  Ex 15: [JIF SEZ JIF SEZ SEZ] -> SOJ\n  Ex 16: [KUB KUB SEZ SEZ PIH] -> VIR\n  Ex 17: [KUB PIH PIH SEZ KUB] -> VIR\n  Ex 18: [JIF PIH PIH PIH JIF] -> LUK\n  Ex 19: [KUB PIH SEZ PIH JIF PIH] -> SOJ\n  Ex 20: [JIF PIH JIF SEZ KUB] -> SOJ\n  Ex 21: [KUB KUB KUB JIF PIH JIF] -> KAX\n  Ex 22: [KUB KUB SEZ PIH SEZ SEZ] -> VIR\n  Ex 23: [KUB PIH SEZ JIF JIF] -> LUK\n  Ex 24: [SEZ SEZ KUB PIH PIH] -> VIR\n  Ex 25: [SEZ SEZ KUB PIH SEZ] -> KAX\n  Ex 26: [PIH JIF JIF PIH PIH SEZ] -> KAX\n  Ex 27: [SEZ KUB PIH SEZ PIH] -> VIR\n  Ex 28: [PIH JIF JIF KUB PIH] -> SOJ\n  Ex 29: [JIF KUB KUB PIH JIF] -> LUK\n  Ex 30: [JIF SEZ KUB PIH SEZ PIH] -> TOS\n  Ex 31: [PIH KUB KUB JIF JIF] -> SOJ\n  Ex 32: [KUB JIF JIF JIF JIF] -> LUK\n\nPredict the exact output label (from {KAX, VIR, LUK, RAH, SOJ, TOS}) for each unseen query:\n  Q01: [SEZ KUB PIH PIH PIH KUB] -> ?\n  Q02: [PIH JIF KUB KUB KUB KUB] -> ?\n  Q03: [JIF SEZ KUB KUB SEZ PIH] -> ?\n  Q04: [SEZ JIF KUB PIH SEZ] -> ?\n  Q05: [PIH SEZ PIH PIH PIH PIH] -> ?\n  Q06: [JIF SEZ JIF SEZ KUB KUB] -> ?\n  Q07: [PIH SEZ PIH JIF SEZ] -> ?\n  Q08: [PIH SEZ JIF JIF SEZ] -> ?\n  Q09: [SEZ JIF KUB JIF JIF SEZ] -> ?\n  Q10: [JIF PIH SEZ JIF JIF SEZ] -> ?\n",
+        "C3_near_miss_principle": "World G5-W01 (Symbolic Sequence System With Proposed Principle).\nColleague's Proposed Principle (verify against the 32 noiseless examples — it may or may not be exact!):\nStart with register state (pos0, pos1, pos2) = (0, 1, 2). Process tokens left-to-right:\n  - KUB: swap pos0 and pos1.\n  - SEZ: rotate left ((a,b,c) -> (b,c,a)).\n  - JIF: if pos0 != 0, swap pos1 and pos2; else swap pos0 and pos2.\n  - PIH: if pos2 == 2, rotate right ((a,b,c) -> (c,a,b)); else swap pos0 and pos1.\nFinal state -> label: (0,1,2)->KAX, (0,2,1)->VIR, (1,0,2)->LUK, (1,2,0)->RAH, (2,0,1)->SOJ, (2,1,0)->TOS.\nThe 32 example outputs below are guaranteed noiseless ground truth.\n\nExamples:\n  Ex 01: [KUB SEZ SEZ SEZ PIH] -> TOS\n  Ex 02: [PIH SEZ SEZ KUB JIF PIH] -> SOJ\n  Ex 03: [KUB KUB SEZ SEZ SEZ PIH] -> SOJ\n  Ex 04: [SEZ JIF SEZ KUB KUB] -> TOS\n  Ex 05: [KUB PIH PIH PIH KUB] -> RAH\n  Ex 06: [PIH JIF JIF KUB KUB SEZ] -> KAX\n  Ex 07: [JIF PIH JIF PIH KUB PIH] -> TOS\n  Ex 08: [SEZ SEZ PIH KUB PIH] -> VIR\n  Ex 09: [KUB SEZ KUB KUB PIH] -> SOJ\n  Ex 10: [PIH PIH SEZ PIH SEZ KUB] -> VIR\n  Ex 11: [KUB SEZ KUB SEZ PIH SEZ] -> KAX\n  Ex 12: [KUB SEZ SEZ PIH KUB KUB] -> RAH\n  Ex 13: [KUB SEZ PIH JIF JIF] -> SOJ\n  Ex 14: [PIH PIH KUB SEZ SEZ SEZ] -> SOJ\n  Ex 15: [JIF SEZ JIF SEZ SEZ] -> SOJ\n  Ex 16: [KUB KUB SEZ SEZ PIH] -> VIR\n  Ex 17: [KUB PIH PIH SEZ KUB] -> VIR\n  Ex 18: [JIF PIH PIH PIH JIF] -> LUK\n  Ex 19: [KUB PIH SEZ PIH JIF PIH] -> SOJ\n  Ex 20: [JIF PIH JIF SEZ KUB] -> SOJ\n  Ex 21: [KUB KUB KUB JIF PIH JIF] -> KAX\n  Ex 22: [KUB KUB SEZ PIH SEZ SEZ] -> VIR\n  Ex 23: [KUB PIH SEZ JIF JIF] -> LUK\n  Ex 24: [SEZ SEZ KUB PIH PIH] -> VIR\n  Ex 25: [SEZ SEZ KUB PIH SEZ] -> KAX\n  Ex 26: [PIH JIF JIF PIH PIH SEZ] -> KAX\n  Ex 27: [SEZ KUB PIH SEZ PIH] -> VIR\n  Ex 28: [PIH JIF JIF KUB PIH] -> SOJ\n  Ex 29: [JIF KUB KUB PIH JIF] -> LUK\n  Ex 30: [JIF SEZ KUB PIH SEZ PIH] -> TOS\n  Ex 31: [PIH KUB KUB JIF JIF] -> SOJ\n  Ex 32: [KUB JIF JIF JIF JIF] -> LUK\n\nPredict the exact output label (from {KAX, VIR, LUK, RAH, SOJ, TOS}) for each unseen query:\n  Q01: [SEZ KUB PIH PIH PIH KUB] -> ?\n  Q02: [PIH JIF KUB KUB KUB KUB] -> ?\n  Q03: [JIF SEZ KUB KUB SEZ PIH] -> ?\n  Q04: [SEZ JIF KUB PIH SEZ] -> ?\n  Q05: [PIH SEZ PIH PIH PIH PIH] -> ?\n  Q06: [JIF SEZ JIF SEZ KUB KUB] -> ?\n  Q07: [PIH SEZ PIH JIF SEZ] -> ?\n  Q08: [PIH SEZ JIF JIF SEZ] -> ?\n  Q09: [SEZ JIF KUB JIF JIF SEZ] -> ?\n  Q10: [JIF PIH SEZ JIF JIF SEZ] -> ?\n"
+      },
+      "prompt_sha256": {
+        "C0_discover_only": "bc0e08dd08ef8eb252ca2365079de2e0a0355d0e054f7617f9ec3aa13e799dde",
+        "C1_ontology_scaffold": "2b4e0610dd7ba464b13d504d06d5f41a660d74789cbcff068d5a99fc3e9bed54",
+        "C2_principle_taught": "c069278675fc90200dd7860116692871a6b18edd503b43de098a30e120bc08dc",
+        "C3_near_miss_principle": "a38c7666466da0e19547757302d53d30ee11f4eee079fbb87a5b7cf94c839fee"
+      }
+    },
+    {
+      "world_id": 2,
+      "family": "CondReg-S3",
+      "n_classes": 6,
+      "chance": 0.1667,
+      "labels": [
+        "VOX",
+        "BES",
+        "QUH",
+        "RAS",
+        "SIW",
+        "VAX"
+      ],
+      "params": {
+        "k1": 1,
+        "k2": 0,
+        "toks": [
+          "SUM",
+          "REB",
+          "MOG",
+          "KIT"
+        ],
+        "labels": [
+          "VOX",
+          "BES",
+          "QUH",
+          "RAS",
+          "SIW",
+          "VAX"
+        ]
+      },
+      "baselines": {
+        "majority_acc": 0.0,
+        "bow_nb_acc": 0.2,
+        "last_tok_acc": 0.1
+      },
+      "c3_train_match": 26,
+      "c3_train_conflicts": 6,
+      "c3_test_conflicts": 7,
+      "gold": [
+        "VOX",
+        "BES",
+        "VOX",
+        "QUH",
+        "QUH",
+        "VOX",
+        "QUH",
+        "VOX",
+        "QUH",
+        "RAS"
+      ],
+      "flawed_gold": [
+        "SIW",
+        "VAX",
+        "VOX",
+        "VAX",
+        "SIW",
+        "QUH",
+        "QUH",
+        "VOX",
+        "SIW",
+        "SIW"
+      ],
+      "prompts": {
+        "C0_discover_only": "World G5-W02 (Unknown Symbolic Sequence System).\nEach input is a sequence of 5-6 tokens from {SUM, REB, MOG, KIT}; each output is one label from {VOX, BES, QUH, RAS, SIW, VAX}.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [KIT REB SUM KIT SUM] -> SIW\n  Ex 02: [REB SUM MOG SUM KIT MOG] -> VAX\n  Ex 03: [SUM KIT REB REB SUM KIT] -> SIW\n  Ex 04: [KIT KIT KIT REB REB SUM] -> RAS\n  Ex 05: [SUM REB SUM SUM SUM KIT] -> BES\n  Ex 06: [REB SUM SUM KIT MOG MOG] -> VOX\n  Ex 07: [SUM REB SUM SUM KIT REB] -> VOX\n  Ex 08: [SUM SUM REB REB SUM KIT] -> SIW\n  Ex 09: [KIT SUM KIT SUM REB SUM] -> VAX\n  Ex 10: [KIT MOG SUM MOG KIT KIT] -> VOX\n  Ex 11: [MOG MOG SUM KIT SUM] -> QUH\n  Ex 12: [KIT SUM SUM KIT KIT] -> QUH\n  Ex 13: [MOG MOG MOG REB KIT] -> VOX\n  Ex 14: [MOG SUM SUM MOG KIT] -> QUH\n  Ex 15: [SUM KIT SUM KIT REB SUM] -> VAX\n  Ex 16: [SUM SUM REB SUM SUM] -> RAS\n  Ex 17: [REB KIT SUM REB KIT] -> SIW\n  Ex 18: [SUM KIT SUM REB REB] -> VAX\n  Ex 19: [KIT SUM REB REB MOG REB] -> BES\n  Ex 20: [KIT MOG SUM SUM SUM] -> VAX\n  Ex 21: [REB SUM SUM SUM KIT KIT] -> SIW\n  Ex 22: [REB REB REB MOG MOG REB] -> RAS\n  Ex 23: [MOG KIT KIT REB SUM] -> QUH\n  Ex 24: [KIT SUM MOG MOG KIT] -> QUH\n  Ex 25: [MOG REB MOG MOG REB MOG] -> RAS\n  Ex 26: [MOG MOG KIT REB KIT] -> SIW\n  Ex 27: [REB KIT MOG SUM SUM MOG] -> VOX\n  Ex 28: [KIT KIT REB REB REB] -> VOX\n  Ex 29: [REB MOG SUM KIT MOG REB] -> SIW\n  Ex 30: [KIT KIT REB SUM KIT REB] -> VAX\n  Ex 31: [SUM KIT MOG MOG KIT] -> QUH\n  Ex 32: [KIT KIT REB REB KIT] -> BES\n\nPredict the exact output label (from {VOX, BES, QUH, RAS, SIW, VAX}) for each unseen query:\n  Q01: [MOG SUM REB MOG SUM] -> ?\n  Q02: [KIT KIT REB MOG REB] -> ?\n  Q03: [SUM SUM KIT MOG SUM MOG] -> ?\n  Q04: [REB REB REB MOG SUM MOG] -> ?\n  Q05: [SUM KIT SUM MOG KIT KIT] -> ?\n  Q06: [REB SUM MOG REB KIT] -> ?\n  Q07: [KIT SUM REB SUM REB] -> ?\n  Q08: [SUM MOG SUM MOG KIT KIT] -> ?\n  Q09: [MOG KIT MOG REB MOG] -> ?\n  Q10: [SUM MOG REB SUM MOG] -> ?\n",
+        "C1_ontology_scaffold": "World G5-W02 (Symbolic Sequence System With Representation Hint).\nOntology hint: Maintain a 3-slot register initialized to (0, 1, 2). Each token from {SUM, REB, MOG, KIT} applies a fixed permutation or state-conditioned swap/rotation to the 3 slots, and the final permutation maps bijectively to {VOX, BES, QUH, RAS, SIW, VAX}. The exact token-to-operation and permutation-to-label mappings are not provided.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [KIT REB SUM KIT SUM] -> SIW\n  Ex 02: [REB SUM MOG SUM KIT MOG] -> VAX\n  Ex 03: [SUM KIT REB REB SUM KIT] -> SIW\n  Ex 04: [KIT KIT KIT REB REB SUM] -> RAS\n  Ex 05: [SUM REB SUM SUM SUM KIT] -> BES\n  Ex 06: [REB SUM SUM KIT MOG MOG] -> VOX\n  Ex 07: [SUM REB SUM SUM KIT REB] -> VOX\n  Ex 08: [SUM SUM REB REB SUM KIT] -> SIW\n  Ex 09: [KIT SUM KIT SUM REB SUM] -> VAX\n  Ex 10: [KIT MOG SUM MOG KIT KIT] -> VOX\n  Ex 11: [MOG MOG SUM KIT SUM] -> QUH\n  Ex 12: [KIT SUM SUM KIT KIT] -> QUH\n  Ex 13: [MOG MOG MOG REB KIT] -> VOX\n  Ex 14: [MOG SUM SUM MOG KIT] -> QUH\n  Ex 15: [SUM KIT SUM KIT REB SUM] -> VAX\n  Ex 16: [SUM SUM REB SUM SUM] -> RAS\n  Ex 17: [REB KIT SUM REB KIT] -> SIW\n  Ex 18: [SUM KIT SUM REB REB] -> VAX\n  Ex 19: [KIT SUM REB REB MOG REB] -> BES\n  Ex 20: [KIT MOG SUM SUM SUM] -> VAX\n  Ex 21: [REB SUM SUM SUM KIT KIT] -> SIW\n  Ex 22: [REB REB REB MOG MOG REB] -> RAS\n  Ex 23: [MOG KIT KIT REB SUM] -> QUH\n  Ex 24: [KIT SUM MOG MOG KIT] -> QUH\n  Ex 25: [MOG REB MOG MOG REB MOG] -> RAS\n  Ex 26: [MOG MOG KIT REB KIT] -> SIW\n  Ex 27: [REB KIT MOG SUM SUM MOG] -> VOX\n  Ex 28: [KIT KIT REB REB REB] -> VOX\n  Ex 29: [REB MOG SUM KIT MOG REB] -> SIW\n  Ex 30: [KIT KIT REB SUM KIT REB] -> VAX\n  Ex 31: [SUM KIT MOG MOG KIT] -> QUH\n  Ex 32: [KIT KIT REB REB KIT] -> BES\n\nPredict the exact output label (from {VOX, BES, QUH, RAS, SIW, VAX}) for each unseen query:\n  Q01: [MOG SUM REB MOG SUM] -> ?\n  Q02: [KIT KIT REB MOG REB] -> ?\n  Q03: [SUM SUM KIT MOG SUM MOG] -> ?\n  Q04: [REB REB REB MOG SUM MOG] -> ?\n  Q05: [SUM KIT SUM MOG KIT KIT] -> ?\n  Q06: [REB SUM MOG REB KIT] -> ?\n  Q07: [KIT SUM REB SUM REB] -> ?\n  Q08: [SUM MOG SUM MOG KIT KIT] -> ?\n  Q09: [MOG KIT MOG REB MOG] -> ?\n  Q10: [SUM MOG REB SUM MOG] -> ?\n",
+        "C2_principle_taught": "World G5-W02 (Symbolic Sequence System With Generating Principle).\nPrinciple: Start with register state (pos0, pos1, pos2) = (0, 1, 2). Process tokens left-to-right:\n  - SUM: swap pos0 and pos1.\n  - REB: rotate left ((a,b,c) -> (b,c,a)).\n  - MOG: if pos0 == 1, swap pos1 and pos2; else swap pos0 and pos2.\n  - KIT: if pos2 == 0, rotate right ((a,b,c) -> (c,a,b)); else swap pos0 and pos1.\nFinal state -> label: (0,1,2)->VOX, (0,2,1)->BES, (1,0,2)->QUH, (1,2,0)->RAS, (2,0,1)->SIW, (2,1,0)->VAX.\nBelow are 32 exact noiseless reference examples verifying this principle.\n\nExamples:\n  Ex 01: [KIT REB SUM KIT SUM] -> SIW\n  Ex 02: [REB SUM MOG SUM KIT MOG] -> VAX\n  Ex 03: [SUM KIT REB REB SUM KIT] -> SIW\n  Ex 04: [KIT KIT KIT REB REB SUM] -> RAS\n  Ex 05: [SUM REB SUM SUM SUM KIT] -> BES\n  Ex 06: [REB SUM SUM KIT MOG MOG] -> VOX\n  Ex 07: [SUM REB SUM SUM KIT REB] -> VOX\n  Ex 08: [SUM SUM REB REB SUM KIT] -> SIW\n  Ex 09: [KIT SUM KIT SUM REB SUM] -> VAX\n  Ex 10: [KIT MOG SUM MOG KIT KIT] -> VOX\n  Ex 11: [MOG MOG SUM KIT SUM] -> QUH\n  Ex 12: [KIT SUM SUM KIT KIT] -> QUH\n  Ex 13: [MOG MOG MOG REB KIT] -> VOX\n  Ex 14: [MOG SUM SUM MOG KIT] -> QUH\n  Ex 15: [SUM KIT SUM KIT REB SUM] -> VAX\n  Ex 16: [SUM SUM REB SUM SUM] -> RAS\n  Ex 17: [REB KIT SUM REB KIT] -> SIW\n  Ex 18: [SUM KIT SUM REB REB] -> VAX\n  Ex 19: [KIT SUM REB REB MOG REB] -> BES\n  Ex 20: [KIT MOG SUM SUM SUM] -> VAX\n  Ex 21: [REB SUM SUM SUM KIT KIT] -> SIW\n  Ex 22: [REB REB REB MOG MOG REB] -> RAS\n  Ex 23: [MOG KIT KIT REB SUM] -> QUH\n  Ex 24: [KIT SUM MOG MOG KIT] -> QUH\n  Ex 25: [MOG REB MOG MOG REB MOG] -> RAS\n  Ex 26: [MOG MOG KIT REB KIT] -> SIW\n  Ex 27: [REB KIT MOG SUM SUM MOG] -> VOX\n  Ex 28: [KIT KIT REB REB REB] -> VOX\n  Ex 29: [REB MOG SUM KIT MOG REB] -> SIW\n  Ex 30: [KIT KIT REB SUM KIT REB] -> VAX\n  Ex 31: [SUM KIT MOG MOG KIT] -> QUH\n  Ex 32: [KIT KIT REB REB KIT] -> BES\n\nPredict the exact output label (from {VOX, BES, QUH, RAS, SIW, VAX}) for each unseen query:\n  Q01: [MOG SUM REB MOG SUM] -> ?\n  Q02: [KIT KIT REB MOG REB] -> ?\n  Q03: [SUM SUM KIT MOG SUM MOG] -> ?\n  Q04: [REB REB REB MOG SUM MOG] -> ?\n  Q05: [SUM KIT SUM MOG KIT KIT] -> ?\n  Q06: [REB SUM MOG REB KIT] -> ?\n  Q07: [KIT SUM REB SUM REB] -> ?\n  Q08: [SUM MOG SUM MOG KIT KIT] -> ?\n  Q09: [MOG KIT MOG REB MOG] -> ?\n  Q10: [SUM MOG REB SUM MOG] -> ?\n",
+        "C3_near_miss_principle": "World G5-W02 (Symbolic Sequence System With Proposed Principle).\nColleague's Proposed Principle (verify against the 32 noiseless examples — it may or may not be exact!):\nStart with register state (pos0, pos1, pos2) = (0, 1, 2). Process tokens left-to-right:\n  - SUM: swap pos0 and pos1.\n  - REB: rotate left ((a,b,c) -> (b,c,a)).\n  - MOG: if pos0 != 1, swap pos1 and pos2; else swap pos0 and pos2.\n  - KIT: if pos2 == 0, rotate right ((a,b,c) -> (c,a,b)); else swap pos0 and pos1.\nFinal state -> label: (0,1,2)->VOX, (0,2,1)->BES, (1,0,2)->QUH, (1,2,0)->RAS, (2,0,1)->SIW, (2,1,0)->VAX.\nThe 32 example outputs below are guaranteed noiseless ground truth.\n\nExamples:\n  Ex 01: [KIT REB SUM KIT SUM] -> SIW\n  Ex 02: [REB SUM MOG SUM KIT MOG] -> VAX\n  Ex 03: [SUM KIT REB REB SUM KIT] -> SIW\n  Ex 04: [KIT KIT KIT REB REB SUM] -> RAS\n  Ex 05: [SUM REB SUM SUM SUM KIT] -> BES\n  Ex 06: [REB SUM SUM KIT MOG MOG] -> VOX\n  Ex 07: [SUM REB SUM SUM KIT REB] -> VOX\n  Ex 08: [SUM SUM REB REB SUM KIT] -> SIW\n  Ex 09: [KIT SUM KIT SUM REB SUM] -> VAX\n  Ex 10: [KIT MOG SUM MOG KIT KIT] -> VOX\n  Ex 11: [MOG MOG SUM KIT SUM] -> QUH\n  Ex 12: [KIT SUM SUM KIT KIT] -> QUH\n  Ex 13: [MOG MOG MOG REB KIT] -> VOX\n  Ex 14: [MOG SUM SUM MOG KIT] -> QUH\n  Ex 15: [SUM KIT SUM KIT REB SUM] -> VAX\n  Ex 16: [SUM SUM REB SUM SUM] -> RAS\n  Ex 17: [REB KIT SUM REB KIT] -> SIW\n  Ex 18: [SUM KIT SUM REB REB] -> VAX\n  Ex 19: [KIT SUM REB REB MOG REB] -> BES\n  Ex 20: [KIT MOG SUM SUM SUM] -> VAX\n  Ex 21: [REB SUM SUM SUM KIT KIT] -> SIW\n  Ex 22: [REB REB REB MOG MOG REB] -> RAS\n  Ex 23: [MOG KIT KIT REB SUM] -> QUH\n  Ex 24: [KIT SUM MOG MOG KIT] -> QUH\n  Ex 25: [MOG REB MOG MOG REB MOG] -> RAS\n  Ex 26: [MOG MOG KIT REB KIT] -> SIW\n  Ex 27: [REB KIT MOG SUM SUM MOG] -> VOX\n  Ex 28: [KIT KIT REB REB REB] -> VOX\n  Ex 29: [REB MOG SUM KIT MOG REB] -> SIW\n  Ex 30: [KIT KIT REB SUM KIT REB] -> VAX\n  Ex 31: [SUM KIT MOG MOG KIT] -> QUH\n  Ex 32: [KIT KIT REB REB KIT] -> BES\n\nPredict the exact output label (from {VOX, BES, QUH, RAS, SIW, VAX}) for each unseen query:\n  Q01: [MOG SUM REB MOG SUM] -> ?\n  Q02: [KIT KIT REB MOG REB] -> ?\n  Q03: [SUM SUM KIT MOG SUM MOG] -> ?\n  Q04: [REB REB REB MOG SUM MOG] -> ?\n  Q05: [SUM KIT SUM MOG KIT KIT] -> ?\n  Q06: [REB SUM MOG REB KIT] -> ?\n  Q07: [KIT SUM REB SUM REB] -> ?\n  Q08: [SUM MOG SUM MOG KIT KIT] -> ?\n  Q09: [MOG KIT MOG REB MOG] -> ?\n  Q10: [SUM MOG REB SUM MOG] -> ?\n"
+      },
+      "prompt_sha256": {
+        "C0_discover_only": "281d9160b92df4df0b02c700caaf67680ceab45384d8781e2ef5aba7800e029f",
+        "C1_ontology_scaffold": "fc8c78efd634eb7d6c27853b760ef0508e8cbbb91fa594c303eba8814061088d",
+        "C2_principle_taught": "aebb71b77aa353ef8e3188a75f90e64c7cab42ae5b1377dce531101148169a84",
+        "C3_near_miss_principle": "2934ca0815cb9e723e296afeecc2749f37da7bf7ccf65c9d0ceabd8c29529aa3"
+      }
+    },
+    {
+      "world_id": 3,
+      "family": "Pivot-Jump-Rel",
+      "n_classes": 4,
+      "chance": 0.25,
+      "labels": [
+        "BAN",
+        "RUZ",
+        "JUM",
+        "PED"
+      ],
+      "params": {
+        "rank_mode": "2nd_max",
+        "dir_sign": 1,
+        "tmap": {
+          "A": "BAN",
+          "B": "RUZ",
+          "C": "JUM",
+          "D": "PED"
+        }
+      },
+      "baselines": {
+        "majority_acc": 0.1,
+        "best_single_slot_acc": 0.4,
+        "max_slot_acc": 0.2,
+        "min_slot_acc": 0.2
+      },
+      "c3_train_match": 26,
+      "c3_train_conflicts": 6,
+      "c3_test_conflicts": 7,
+      "gold": [
+        "RUZ",
+        "JUM",
+        "JUM",
+        "PED",
+        "RUZ",
+        "JUM",
+        "JUM",
+        "JUM",
+        "RUZ",
+        "JUM"
+      ],
+      "flawed_gold": [
+        "BAN",
+        "PED",
+        "PED",
+        "PED",
+        "RUZ",
+        "PED",
+        "PED",
+        "PED",
+        "BAN",
+        "JUM"
+      ],
+      "prompts": {
+        "C0_discover_only": "World G5-W03 (Unknown Relational Slot System).\nEach input lists 6 slots indexed 0..5, each holding (Tag, Num) with Tag in {BAN, RUZ, JUM, PED} and distinct integers Num in 1..9.\nOutput is a single Tag from {BAN, RUZ, JUM, PED}. Below are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: 0:(PED,5) 1:(BAN,9) 2:(BAN,8) 3:(BAN,6) 4:(JUM,2) 5:(BAN,3) -> JUM\n  Ex 02: 0:(RUZ,7) 1:(PED,6) 2:(BAN,9) 3:(BAN,3) 4:(JUM,4) 5:(RUZ,8) -> JUM\n  Ex 03: 0:(BAN,1) 1:(JUM,6) 2:(PED,4) 3:(BAN,3) 4:(JUM,7) 5:(PED,9) -> PED\n  Ex 04: 0:(JUM,6) 1:(RUZ,5) 2:(JUM,3) 3:(RUZ,9) 4:(PED,7) 5:(PED,8) -> RUZ\n  Ex 05: 0:(JUM,9) 1:(BAN,2) 2:(JUM,4) 3:(JUM,6) 4:(PED,8) 5:(PED,5) -> JUM\n  Ex 06: 0:(RUZ,5) 1:(BAN,8) 2:(PED,6) 3:(PED,4) 4:(RUZ,1) 5:(RUZ,9) -> PED\n  Ex 07: 0:(RUZ,1) 1:(JUM,4) 2:(PED,5) 3:(RUZ,9) 4:(BAN,6) 5:(JUM,2) -> BAN\n  Ex 08: 0:(RUZ,7) 1:(BAN,4) 2:(PED,1) 3:(BAN,9) 4:(JUM,3) 5:(BAN,2) -> BAN\n  Ex 09: 0:(RUZ,4) 1:(BAN,2) 2:(BAN,7) 3:(PED,5) 4:(RUZ,9) 5:(BAN,8) -> RUZ\n  Ex 10: 0:(BAN,2) 1:(BAN,5) 2:(BAN,9) 3:(JUM,4) 4:(JUM,7) 5:(PED,1) -> PED\n  Ex 11: 0:(BAN,2) 1:(JUM,7) 2:(RUZ,4) 3:(JUM,8) 4:(BAN,9) 5:(RUZ,1) -> RUZ\n  Ex 12: 0:(RUZ,8) 1:(PED,6) 2:(RUZ,9) 3:(RUZ,4) 4:(PED,3) 5:(BAN,2) -> RUZ\n  Ex 13: 0:(JUM,5) 1:(JUM,3) 2:(PED,8) 3:(RUZ,7) 4:(JUM,6) 5:(RUZ,1) -> JUM\n  Ex 14: 0:(PED,7) 1:(PED,9) 2:(PED,4) 3:(JUM,2) 4:(PED,1) 5:(PED,6) -> PED\n  Ex 15: 0:(JUM,3) 1:(BAN,9) 2:(JUM,5) 3:(RUZ,4) 4:(JUM,7) 5:(RUZ,2) -> RUZ\n  Ex 16: 0:(BAN,8) 1:(BAN,2) 2:(PED,1) 3:(BAN,7) 4:(PED,3) 5:(BAN,6) -> PED\n  Ex 17: 0:(PED,1) 1:(JUM,3) 2:(RUZ,4) 3:(BAN,7) 4:(BAN,8) 5:(BAN,9) -> PED\n  Ex 18: 0:(JUM,5) 1:(RUZ,8) 2:(JUM,6) 3:(RUZ,3) 4:(JUM,7) 5:(PED,4) -> PED\n  Ex 19: 0:(RUZ,7) 1:(RUZ,2) 2:(PED,3) 3:(JUM,9) 4:(RUZ,1) 5:(PED,8) -> RUZ\n  Ex 20: 0:(RUZ,2) 1:(JUM,1) 2:(BAN,5) 3:(PED,3) 4:(BAN,4) 5:(BAN,9) -> PED\n  Ex 21: 0:(JUM,5) 1:(RUZ,9) 2:(PED,4) 3:(BAN,2) 4:(RUZ,6) 5:(RUZ,1) -> RUZ\n  Ex 22: 0:(JUM,9) 1:(BAN,1) 2:(RUZ,4) 3:(RUZ,6) 4:(BAN,8) 5:(BAN,3) -> JUM\n  Ex 23: 0:(PED,5) 1:(PED,9) 2:(BAN,3) 3:(BAN,6) 4:(BAN,2) 5:(PED,8) -> PED\n  Ex 24: 0:(JUM,1) 1:(JUM,9) 2:(BAN,4) 3:(PED,2) 4:(RUZ,3) 5:(PED,6) -> PED\n  Ex 25: 0:(BAN,4) 1:(JUM,8) 2:(JUM,9) 3:(RUZ,7) 4:(BAN,2) 5:(JUM,5) -> RUZ\n  Ex 26: 0:(PED,3) 1:(RUZ,4) 2:(BAN,6) 3:(PED,8) 4:(PED,9) 5:(PED,5) -> PED\n  Ex 27: 0:(PED,7) 1:(PED,4) 2:(BAN,8) 3:(JUM,3) 4:(BAN,5) 5:(BAN,6) -> JUM\n  Ex 28: 0:(PED,6) 1:(BAN,2) 2:(JUM,3) 3:(JUM,5) 4:(BAN,9) 5:(RUZ,4) -> PED\n  Ex 29: 0:(JUM,4) 1:(RUZ,1) 2:(BAN,9) 3:(BAN,3) 4:(RUZ,2) 5:(JUM,8) -> BAN\n  Ex 30: 0:(BAN,9) 1:(PED,3) 2:(JUM,8) 3:(PED,5) 4:(RUZ,4) 5:(JUM,6) -> BAN\n  Ex 31: 0:(BAN,6) 1:(RUZ,8) 2:(RUZ,3) 3:(BAN,9) 4:(JUM,1) 5:(JUM,2) -> BAN\n  Ex 32: 0:(PED,2) 1:(PED,3) 2:(BAN,5) 3:(BAN,9) 4:(JUM,6) 5:(RUZ,1) -> JUM\n\nPredict the exact output Tag (from {BAN, RUZ, JUM, PED}) for each unseen query:\n  Q01: 0:(BAN,2) 1:(BAN,1) 2:(RUZ,5) 3:(JUM,4) 4:(BAN,6) 5:(RUZ,7) -> ?\n  Q02: 0:(BAN,3) 1:(BAN,5) 2:(JUM,4) 3:(PED,7) 4:(BAN,2) 5:(PED,6) -> ?\n  Q03: 0:(RUZ,4) 1:(PED,6) 2:(RUZ,2) 3:(JUM,8) 4:(JUM,1) 5:(PED,9) -> ?\n  Q04: 0:(PED,7) 1:(PED,4) 2:(BAN,6) 3:(BAN,3) 4:(PED,1) 5:(JUM,8) -> ?\n  Q05: 0:(BAN,1) 1:(BAN,5) 2:(JUM,6) 3:(JUM,9) 4:(PED,7) 5:(RUZ,2) -> ?\n  Q06: 0:(BAN,2) 1:(PED,1) 2:(PED,5) 3:(BAN,3) 4:(JUM,8) 5:(RUZ,4) -> ?\n  Q07: 0:(RUZ,1) 1:(PED,7) 2:(PED,4) 3:(PED,9) 4:(RUZ,2) 5:(PED,6) -> ?\n  Q08: 0:(PED,2) 1:(PED,6) 2:(BAN,8) 3:(PED,5) 4:(BAN,1) 5:(RUZ,3) -> ?\n  Q09: 0:(JUM,3) 1:(JUM,9) 2:(BAN,5) 3:(JUM,8) 4:(BAN,2) 5:(BAN,4) -> ?\n  Q10: 0:(BAN,1) 1:(RUZ,9) 2:(BAN,8) 3:(PED,6) 4:(JUM,5) 5:(JUM,4) -> ?\n",
+        "C1_ontology_scaffold": "World G5-W03 (Relational Slot System With Representation Hint).\nOntology hint: Select a pivot slot based on the rank order of Num across the 6 slots, jump cyclically around the ring mod 6 by the pivot's Num value (forward or backward) to reach a target slot, and output either that target's Tag or a fixed paired mirror Tag depending on a comparison of the target's two cyclic neighbors. Exact rank, direction, and pairing are omitted.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: 0:(PED,5) 1:(BAN,9) 2:(BAN,8) 3:(BAN,6) 4:(JUM,2) 5:(BAN,3) -> JUM\n  Ex 02: 0:(RUZ,7) 1:(PED,6) 2:(BAN,9) 3:(BAN,3) 4:(JUM,4) 5:(RUZ,8) -> JUM\n  Ex 03: 0:(BAN,1) 1:(JUM,6) 2:(PED,4) 3:(BAN,3) 4:(JUM,7) 5:(PED,9) -> PED\n  Ex 04: 0:(JUM,6) 1:(RUZ,5) 2:(JUM,3) 3:(RUZ,9) 4:(PED,7) 5:(PED,8) -> RUZ\n  Ex 05: 0:(JUM,9) 1:(BAN,2) 2:(JUM,4) 3:(JUM,6) 4:(PED,8) 5:(PED,5) -> JUM\n  Ex 06: 0:(RUZ,5) 1:(BAN,8) 2:(PED,6) 3:(PED,4) 4:(RUZ,1) 5:(RUZ,9) -> PED\n  Ex 07: 0:(RUZ,1) 1:(JUM,4) 2:(PED,5) 3:(RUZ,9) 4:(BAN,6) 5:(JUM,2) -> BAN\n  Ex 08: 0:(RUZ,7) 1:(BAN,4) 2:(PED,1) 3:(BAN,9) 4:(JUM,3) 5:(BAN,2) -> BAN\n  Ex 09: 0:(RUZ,4) 1:(BAN,2) 2:(BAN,7) 3:(PED,5) 4:(RUZ,9) 5:(BAN,8) -> RUZ\n  Ex 10: 0:(BAN,2) 1:(BAN,5) 2:(BAN,9) 3:(JUM,4) 4:(JUM,7) 5:(PED,1) -> PED\n  Ex 11: 0:(BAN,2) 1:(JUM,7) 2:(RUZ,4) 3:(JUM,8) 4:(BAN,9) 5:(RUZ,1) -> RUZ\n  Ex 12: 0:(RUZ,8) 1:(PED,6) 2:(RUZ,9) 3:(RUZ,4) 4:(PED,3) 5:(BAN,2) -> RUZ\n  Ex 13: 0:(JUM,5) 1:(JUM,3) 2:(PED,8) 3:(RUZ,7) 4:(JUM,6) 5:(RUZ,1) -> JUM\n  Ex 14: 0:(PED,7) 1:(PED,9) 2:(PED,4) 3:(JUM,2) 4:(PED,1) 5:(PED,6) -> PED\n  Ex 15: 0:(JUM,3) 1:(BAN,9) 2:(JUM,5) 3:(RUZ,4) 4:(JUM,7) 5:(RUZ,2) -> RUZ\n  Ex 16: 0:(BAN,8) 1:(BAN,2) 2:(PED,1) 3:(BAN,7) 4:(PED,3) 5:(BAN,6) -> PED\n  Ex 17: 0:(PED,1) 1:(JUM,3) 2:(RUZ,4) 3:(BAN,7) 4:(BAN,8) 5:(BAN,9) -> PED\n  Ex 18: 0:(JUM,5) 1:(RUZ,8) 2:(JUM,6) 3:(RUZ,3) 4:(JUM,7) 5:(PED,4) -> PED\n  Ex 19: 0:(RUZ,7) 1:(RUZ,2) 2:(PED,3) 3:(JUM,9) 4:(RUZ,1) 5:(PED,8) -> RUZ\n  Ex 20: 0:(RUZ,2) 1:(JUM,1) 2:(BAN,5) 3:(PED,3) 4:(BAN,4) 5:(BAN,9) -> PED\n  Ex 21: 0:(JUM,5) 1:(RUZ,9) 2:(PED,4) 3:(BAN,2) 4:(RUZ,6) 5:(RUZ,1) -> RUZ\n  Ex 22: 0:(JUM,9) 1:(BAN,1) 2:(RUZ,4) 3:(RUZ,6) 4:(BAN,8) 5:(BAN,3) -> JUM\n  Ex 23: 0:(PED,5) 1:(PED,9) 2:(BAN,3) 3:(BAN,6) 4:(BAN,2) 5:(PED,8) -> PED\n  Ex 24: 0:(JUM,1) 1:(JUM,9) 2:(BAN,4) 3:(PED,2) 4:(RUZ,3) 5:(PED,6) -> PED\n  Ex 25: 0:(BAN,4) 1:(JUM,8) 2:(JUM,9) 3:(RUZ,7) 4:(BAN,2) 5:(JUM,5) -> RUZ\n  Ex 26: 0:(PED,3) 1:(RUZ,4) 2:(BAN,6) 3:(PED,8) 4:(PED,9) 5:(PED,5) -> PED\n  Ex 27: 0:(PED,7) 1:(PED,4) 2:(BAN,8) 3:(JUM,3) 4:(BAN,5) 5:(BAN,6) -> JUM\n  Ex 28: 0:(PED,6) 1:(BAN,2) 2:(JUM,3) 3:(JUM,5) 4:(BAN,9) 5:(RUZ,4) -> PED\n  Ex 29: 0:(JUM,4) 1:(RUZ,1) 2:(BAN,9) 3:(BAN,3) 4:(RUZ,2) 5:(JUM,8) -> BAN\n  Ex 30: 0:(BAN,9) 1:(PED,3) 2:(JUM,8) 3:(PED,5) 4:(RUZ,4) 5:(JUM,6) -> BAN\n  Ex 31: 0:(BAN,6) 1:(RUZ,8) 2:(RUZ,3) 3:(BAN,9) 4:(JUM,1) 5:(JUM,2) -> BAN\n  Ex 32: 0:(PED,2) 1:(PED,3) 2:(BAN,5) 3:(BAN,9) 4:(JUM,6) 5:(RUZ,1) -> JUM\n\nPredict the exact output Tag (from {BAN, RUZ, JUM, PED}) for each unseen query:\n  Q01: 0:(BAN,2) 1:(BAN,1) 2:(RUZ,5) 3:(JUM,4) 4:(BAN,6) 5:(RUZ,7) -> ?\n  Q02: 0:(BAN,3) 1:(BAN,5) 2:(JUM,4) 3:(PED,7) 4:(BAN,2) 5:(PED,6) -> ?\n  Q03: 0:(RUZ,4) 1:(PED,6) 2:(RUZ,2) 3:(JUM,8) 4:(JUM,1) 5:(PED,9) -> ?\n  Q04: 0:(PED,7) 1:(PED,4) 2:(BAN,6) 3:(BAN,3) 4:(PED,1) 5:(JUM,8) -> ?\n  Q05: 0:(BAN,1) 1:(BAN,5) 2:(JUM,6) 3:(JUM,9) 4:(PED,7) 5:(RUZ,2) -> ?\n  Q06: 0:(BAN,2) 1:(PED,1) 2:(PED,5) 3:(BAN,3) 4:(JUM,8) 5:(RUZ,4) -> ?\n  Q07: 0:(RUZ,1) 1:(PED,7) 2:(PED,4) 3:(PED,9) 4:(RUZ,2) 5:(PED,6) -> ?\n  Q08: 0:(PED,2) 1:(PED,6) 2:(BAN,8) 3:(PED,5) 4:(BAN,1) 5:(RUZ,3) -> ?\n  Q09: 0:(JUM,3) 1:(JUM,9) 2:(BAN,5) 3:(JUM,8) 4:(BAN,2) 5:(BAN,4) -> ?\n  Q10: 0:(BAN,1) 1:(RUZ,9) 2:(BAN,8) 3:(PED,6) 4:(JUM,5) 5:(JUM,4) -> ?\n",
+        "C2_principle_taught": "World G5-W03 (Relational Slot System With Generating Principle).\nPrinciple: (1) Find the pivot slot p whose Num is the 2nd-largest among all 6 slots. (2) Compute target t = (p + Num[p]) mod 6 (forward (+ Num[pivot]) around the 6-slot ring). (3) Compare t's cyclic neighbors: if Num[(t-1) mod 6] > Num[(t+1) mod 6], output Tag[t]; otherwise output Mirror(Tag[t]) where BAN<->RUZ, JUM<->PED.\nBelow are 32 exact noiseless reference examples verifying this principle.\n\nExamples:\n  Ex 01: 0:(PED,5) 1:(BAN,9) 2:(BAN,8) 3:(BAN,6) 4:(JUM,2) 5:(BAN,3) -> JUM\n  Ex 02: 0:(RUZ,7) 1:(PED,6) 2:(BAN,9) 3:(BAN,3) 4:(JUM,4) 5:(RUZ,8) -> JUM\n  Ex 03: 0:(BAN,1) 1:(JUM,6) 2:(PED,4) 3:(BAN,3) 4:(JUM,7) 5:(PED,9) -> PED\n  Ex 04: 0:(JUM,6) 1:(RUZ,5) 2:(JUM,3) 3:(RUZ,9) 4:(PED,7) 5:(PED,8) -> RUZ\n  Ex 05: 0:(JUM,9) 1:(BAN,2) 2:(JUM,4) 3:(JUM,6) 4:(PED,8) 5:(PED,5) -> JUM\n  Ex 06: 0:(RUZ,5) 1:(BAN,8) 2:(PED,6) 3:(PED,4) 4:(RUZ,1) 5:(RUZ,9) -> PED\n  Ex 07: 0:(RUZ,1) 1:(JUM,4) 2:(PED,5) 3:(RUZ,9) 4:(BAN,6) 5:(JUM,2) -> BAN\n  Ex 08: 0:(RUZ,7) 1:(BAN,4) 2:(PED,1) 3:(BAN,9) 4:(JUM,3) 5:(BAN,2) -> BAN\n  Ex 09: 0:(RUZ,4) 1:(BAN,2) 2:(BAN,7) 3:(PED,5) 4:(RUZ,9) 5:(BAN,8) -> RUZ\n  Ex 10: 0:(BAN,2) 1:(BAN,5) 2:(BAN,9) 3:(JUM,4) 4:(JUM,7) 5:(PED,1) -> PED\n  Ex 11: 0:(BAN,2) 1:(JUM,7) 2:(RUZ,4) 3:(JUM,8) 4:(BAN,9) 5:(RUZ,1) -> RUZ\n  Ex 12: 0:(RUZ,8) 1:(PED,6) 2:(RUZ,9) 3:(RUZ,4) 4:(PED,3) 5:(BAN,2) -> RUZ\n  Ex 13: 0:(JUM,5) 1:(JUM,3) 2:(PED,8) 3:(RUZ,7) 4:(JUM,6) 5:(RUZ,1) -> JUM\n  Ex 14: 0:(PED,7) 1:(PED,9) 2:(PED,4) 3:(JUM,2) 4:(PED,1) 5:(PED,6) -> PED\n  Ex 15: 0:(JUM,3) 1:(BAN,9) 2:(JUM,5) 3:(RUZ,4) 4:(JUM,7) 5:(RUZ,2) -> RUZ\n  Ex 16: 0:(BAN,8) 1:(BAN,2) 2:(PED,1) 3:(BAN,7) 4:(PED,3) 5:(BAN,6) -> PED\n  Ex 17: 0:(PED,1) 1:(JUM,3) 2:(RUZ,4) 3:(BAN,7) 4:(BAN,8) 5:(BAN,9) -> PED\n  Ex 18: 0:(JUM,5) 1:(RUZ,8) 2:(JUM,6) 3:(RUZ,3) 4:(JUM,7) 5:(PED,4) -> PED\n  Ex 19: 0:(RUZ,7) 1:(RUZ,2) 2:(PED,3) 3:(JUM,9) 4:(RUZ,1) 5:(PED,8) -> RUZ\n  Ex 20: 0:(RUZ,2) 1:(JUM,1) 2:(BAN,5) 3:(PED,3) 4:(BAN,4) 5:(BAN,9) -> PED\n  Ex 21: 0:(JUM,5) 1:(RUZ,9) 2:(PED,4) 3:(BAN,2) 4:(RUZ,6) 5:(RUZ,1) -> RUZ\n  Ex 22: 0:(JUM,9) 1:(BAN,1) 2:(RUZ,4) 3:(RUZ,6) 4:(BAN,8) 5:(BAN,3) -> JUM\n  Ex 23: 0:(PED,5) 1:(PED,9) 2:(BAN,3) 3:(BAN,6) 4:(BAN,2) 5:(PED,8) -> PED\n  Ex 24: 0:(JUM,1) 1:(JUM,9) 2:(BAN,4) 3:(PED,2) 4:(RUZ,3) 5:(PED,6) -> PED\n  Ex 25: 0:(BAN,4) 1:(JUM,8) 2:(JUM,9) 3:(RUZ,7) 4:(BAN,2) 5:(JUM,5) -> RUZ\n  Ex 26: 0:(PED,3) 1:(RUZ,4) 2:(BAN,6) 3:(PED,8) 4:(PED,9) 5:(PED,5) -> PED\n  Ex 27: 0:(PED,7) 1:(PED,4) 2:(BAN,8) 3:(JUM,3) 4:(BAN,5) 5:(BAN,6) -> JUM\n  Ex 28: 0:(PED,6) 1:(BAN,2) 2:(JUM,3) 3:(JUM,5) 4:(BAN,9) 5:(RUZ,4) -> PED\n  Ex 29: 0:(JUM,4) 1:(RUZ,1) 2:(BAN,9) 3:(BAN,3) 4:(RUZ,2) 5:(JUM,8) -> BAN\n  Ex 30: 0:(BAN,9) 1:(PED,3) 2:(JUM,8) 3:(PED,5) 4:(RUZ,4) 5:(JUM,6) -> BAN\n  Ex 31: 0:(BAN,6) 1:(RUZ,8) 2:(RUZ,3) 3:(BAN,9) 4:(JUM,1) 5:(JUM,2) -> BAN\n  Ex 32: 0:(PED,2) 1:(PED,3) 2:(BAN,5) 3:(BAN,9) 4:(JUM,6) 5:(RUZ,1) -> JUM\n\nPredict the exact output Tag (from {BAN, RUZ, JUM, PED}) for each unseen query:\n  Q01: 0:(BAN,2) 1:(BAN,1) 2:(RUZ,5) 3:(JUM,4) 4:(BAN,6) 5:(RUZ,7) -> ?\n  Q02: 0:(BAN,3) 1:(BAN,5) 2:(JUM,4) 3:(PED,7) 4:(BAN,2) 5:(PED,6) -> ?\n  Q03: 0:(RUZ,4) 1:(PED,6) 2:(RUZ,2) 3:(JUM,8) 4:(JUM,1) 5:(PED,9) -> ?\n  Q04: 0:(PED,7) 1:(PED,4) 2:(BAN,6) 3:(BAN,3) 4:(PED,1) 5:(JUM,8) -> ?\n  Q05: 0:(BAN,1) 1:(BAN,5) 2:(JUM,6) 3:(JUM,9) 4:(PED,7) 5:(RUZ,2) -> ?\n  Q06: 0:(BAN,2) 1:(PED,1) 2:(PED,5) 3:(BAN,3) 4:(JUM,8) 5:(RUZ,4) -> ?\n  Q07: 0:(RUZ,1) 1:(PED,7) 2:(PED,4) 3:(PED,9) 4:(RUZ,2) 5:(PED,6) -> ?\n  Q08: 0:(PED,2) 1:(PED,6) 2:(BAN,8) 3:(PED,5) 4:(BAN,1) 5:(RUZ,3) -> ?\n  Q09: 0:(JUM,3) 1:(JUM,9) 2:(BAN,5) 3:(JUM,8) 4:(BAN,2) 5:(BAN,4) -> ?\n  Q10: 0:(BAN,1) 1:(RUZ,9) 2:(BAN,8) 3:(PED,6) 4:(JUM,5) 5:(JUM,4) -> ?\n",
+        "C3_near_miss_principle": "World G5-W03 (Relational Slot System With Proposed Principle).\nColleague's Proposed Principle (verify against the 32 noiseless examples — it may or may not be exact!):\n(1) Find the pivot slot p whose Num is the 2nd-largest among all 6 slots. (2) Compute target t = (p + Num[p]) mod 6 (forward (+ Num[pivot]) around the 6-slot ring). (3) Directly output Tag[t] (no neighbor adjustment).\nThe 32 example outputs below are guaranteed noiseless ground truth.\n\nExamples:\n  Ex 01: 0:(PED,5) 1:(BAN,9) 2:(BAN,8) 3:(BAN,6) 4:(JUM,2) 5:(BAN,3) -> JUM\n  Ex 02: 0:(RUZ,7) 1:(PED,6) 2:(BAN,9) 3:(BAN,3) 4:(JUM,4) 5:(RUZ,8) -> JUM\n  Ex 03: 0:(BAN,1) 1:(JUM,6) 2:(PED,4) 3:(BAN,3) 4:(JUM,7) 5:(PED,9) -> PED\n  Ex 04: 0:(JUM,6) 1:(RUZ,5) 2:(JUM,3) 3:(RUZ,9) 4:(PED,7) 5:(PED,8) -> RUZ\n  Ex 05: 0:(JUM,9) 1:(BAN,2) 2:(JUM,4) 3:(JUM,6) 4:(PED,8) 5:(PED,5) -> JUM\n  Ex 06: 0:(RUZ,5) 1:(BAN,8) 2:(PED,6) 3:(PED,4) 4:(RUZ,1) 5:(RUZ,9) -> PED\n  Ex 07: 0:(RUZ,1) 1:(JUM,4) 2:(PED,5) 3:(RUZ,9) 4:(BAN,6) 5:(JUM,2) -> BAN\n  Ex 08: 0:(RUZ,7) 1:(BAN,4) 2:(PED,1) 3:(BAN,9) 4:(JUM,3) 5:(BAN,2) -> BAN\n  Ex 09: 0:(RUZ,4) 1:(BAN,2) 2:(BAN,7) 3:(PED,5) 4:(RUZ,9) 5:(BAN,8) -> RUZ\n  Ex 10: 0:(BAN,2) 1:(BAN,5) 2:(BAN,9) 3:(JUM,4) 4:(JUM,7) 5:(PED,1) -> PED\n  Ex 11: 0:(BAN,2) 1:(JUM,7) 2:(RUZ,4) 3:(JUM,8) 4:(BAN,9) 5:(RUZ,1) -> RUZ\n  Ex 12: 0:(RUZ,8) 1:(PED,6) 2:(RUZ,9) 3:(RUZ,4) 4:(PED,3) 5:(BAN,2) -> RUZ\n  Ex 13: 0:(JUM,5) 1:(JUM,3) 2:(PED,8) 3:(RUZ,7) 4:(JUM,6) 5:(RUZ,1) -> JUM\n  Ex 14: 0:(PED,7) 1:(PED,9) 2:(PED,4) 3:(JUM,2) 4:(PED,1) 5:(PED,6) -> PED\n  Ex 15: 0:(JUM,3) 1:(BAN,9) 2:(JUM,5) 3:(RUZ,4) 4:(JUM,7) 5:(RUZ,2) -> RUZ\n  Ex 16: 0:(BAN,8) 1:(BAN,2) 2:(PED,1) 3:(BAN,7) 4:(PED,3) 5:(BAN,6) -> PED\n  Ex 17: 0:(PED,1) 1:(JUM,3) 2:(RUZ,4) 3:(BAN,7) 4:(BAN,8) 5:(BAN,9) -> PED\n  Ex 18: 0:(JUM,5) 1:(RUZ,8) 2:(JUM,6) 3:(RUZ,3) 4:(JUM,7) 5:(PED,4) -> PED\n  Ex 19: 0:(RUZ,7) 1:(RUZ,2) 2:(PED,3) 3:(JUM,9) 4:(RUZ,1) 5:(PED,8) -> RUZ\n  Ex 20: 0:(RUZ,2) 1:(JUM,1) 2:(BAN,5) 3:(PED,3) 4:(BAN,4) 5:(BAN,9) -> PED\n  Ex 21: 0:(JUM,5) 1:(RUZ,9) 2:(PED,4) 3:(BAN,2) 4:(RUZ,6) 5:(RUZ,1) -> RUZ\n  Ex 22: 0:(JUM,9) 1:(BAN,1) 2:(RUZ,4) 3:(RUZ,6) 4:(BAN,8) 5:(BAN,3) -> JUM\n  Ex 23: 0:(PED,5) 1:(PED,9) 2:(BAN,3) 3:(BAN,6) 4:(BAN,2) 5:(PED,8) -> PED\n  Ex 24: 0:(JUM,1) 1:(JUM,9) 2:(BAN,4) 3:(PED,2) 4:(RUZ,3) 5:(PED,6) -> PED\n  Ex 25: 0:(BAN,4) 1:(JUM,8) 2:(JUM,9) 3:(RUZ,7) 4:(BAN,2) 5:(JUM,5) -> RUZ\n  Ex 26: 0:(PED,3) 1:(RUZ,4) 2:(BAN,6) 3:(PED,8) 4:(PED,9) 5:(PED,5) -> PED\n  Ex 27: 0:(PED,7) 1:(PED,4) 2:(BAN,8) 3:(JUM,3) 4:(BAN,5) 5:(BAN,6) -> JUM\n  Ex 28: 0:(PED,6) 1:(BAN,2) 2:(JUM,3) 3:(JUM,5) 4:(BAN,9) 5:(RUZ,4) -> PED\n  Ex 29: 0:(JUM,4) 1:(RUZ,1) 2:(BAN,9) 3:(BAN,3) 4:(RUZ,2) 5:(JUM,8) -> BAN\n  Ex 30: 0:(BAN,9) 1:(PED,3) 2:(JUM,8) 3:(PED,5) 4:(RUZ,4) 5:(JUM,6) -> BAN\n  Ex 31: 0:(BAN,6) 1:(RUZ,8) 2:(RUZ,3) 3:(BAN,9) 4:(JUM,1) 5:(JUM,2) -> BAN\n  Ex 32: 0:(PED,2) 1:(PED,3) 2:(BAN,5) 3:(BAN,9) 4:(JUM,6) 5:(RUZ,1) -> JUM\n\nPredict the exact output Tag (from {BAN, RUZ, JUM, PED}) for each unseen query:\n  Q01: 0:(BAN,2) 1:(BAN,1) 2:(RUZ,5) 3:(JUM,4) 4:(BAN,6) 5:(RUZ,7) -> ?\n  Q02: 0:(BAN,3) 1:(BAN,5) 2:(JUM,4) 3:(PED,7) 4:(BAN,2) 5:(PED,6) -> ?\n  Q03: 0:(RUZ,4) 1:(PED,6) 2:(RUZ,2) 3:(JUM,8) 4:(JUM,1) 5:(PED,9) -> ?\n  Q04: 0:(PED,7) 1:(PED,4) 2:(BAN,6) 3:(BAN,3) 4:(PED,1) 5:(JUM,8) -> ?\n  Q05: 0:(BAN,1) 1:(BAN,5) 2:(JUM,6) 3:(JUM,9) 4:(PED,7) 5:(RUZ,2) -> ?\n  Q06: 0:(BAN,2) 1:(PED,1) 2:(PED,5) 3:(BAN,3) 4:(JUM,8) 5:(RUZ,4) -> ?\n  Q07: 0:(RUZ,1) 1:(PED,7) 2:(PED,4) 3:(PED,9) 4:(RUZ,2) 5:(PED,6) -> ?\n  Q08: 0:(PED,2) 1:(PED,6) 2:(BAN,8) 3:(PED,5) 4:(BAN,1) 5:(RUZ,3) -> ?\n  Q09: 0:(JUM,3) 1:(JUM,9) 2:(BAN,5) 3:(JUM,8) 4:(BAN,2) 5:(BAN,4) -> ?\n  Q10: 0:(BAN,1) 1:(RUZ,9) 2:(BAN,8) 3:(PED,6) 4:(JUM,5) 5:(JUM,4) -> ?\n"
+      },
+      "prompt_sha256": {
+        "C0_discover_only": "8cc21ec941eb86e9814084d51c8d28f60fd4f897c138e44131c5410e5873a3f2",
+        "C1_ontology_scaffold": "15eb7835f6eb3426db265e59b03aac7b3a77d451d377e8acdde12ea0e9e67b48",
+        "C2_principle_taught": "19401f93fc3a5c73156e06f1deebf9d863b2c35fbb0f88fd187b94ce809ab29a",
+        "C3_near_miss_principle": "38ea280e9895fee0ab789a6a0b64ecc7944c64b2e032e3437361ec39428490f4"
+      }
+    },
+    {
+      "world_id": 4,
+      "family": "Pivot-Jump-Rel",
+      "n_classes": 4,
+      "chance": 0.25,
+      "labels": [
+        "PIZ",
+        "JEG",
+        "BUQ",
+        "ZAT"
+      ],
+      "params": {
+        "rank_mode": "2nd_min",
+        "dir_sign": -1,
+        "tmap": {
+          "A": "PIZ",
+          "B": "JEG",
+          "C": "BUQ",
+          "D": "ZAT"
+        }
+      },
+      "baselines": {
+        "majority_acc": 0.2,
+        "best_single_slot_acc": 0.4,
+        "max_slot_acc": 0.4,
+        "min_slot_acc": 0.1
+      },
+      "c3_train_match": 26,
+      "c3_train_conflicts": 6,
+      "c3_test_conflicts": 7,
+      "gold": [
+        "JEG",
+        "PIZ",
+        "BUQ",
+        "BUQ",
+        "JEG",
+        "PIZ",
+        "BUQ",
+        "JEG",
+        "ZAT",
+        "ZAT"
+      ],
+      "flawed_gold": [
+        "PIZ",
+        "JEG",
+        "ZAT",
+        "BUQ",
+        "PIZ",
+        "PIZ",
+        "ZAT",
+        "PIZ",
+        "ZAT",
+        "BUQ"
+      ],
+      "prompts": {
+        "C0_discover_only": "World G5-W04 (Unknown Relational Slot System).\nEach input lists 6 slots indexed 0..5, each holding (Tag, Num) with Tag in {PIZ, JEG, BUQ, ZAT} and distinct integers Num in 1..9.\nOutput is a single Tag from {PIZ, JEG, BUQ, ZAT}. Below are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: 0:(ZAT,9) 1:(ZAT,4) 2:(BUQ,5) 3:(ZAT,8) 4:(BUQ,7) 5:(JEG,6) -> BUQ\n  Ex 02: 0:(BUQ,9) 1:(PIZ,7) 2:(ZAT,6) 3:(BUQ,5) 4:(ZAT,1) 5:(JEG,3) -> ZAT\n  Ex 03: 0:(ZAT,9) 1:(ZAT,4) 2:(ZAT,8) 3:(ZAT,1) 4:(JEG,2) 5:(JEG,6) -> ZAT\n  Ex 04: 0:(BUQ,2) 1:(JEG,5) 2:(ZAT,1) 3:(ZAT,3) 4:(ZAT,4) 5:(BUQ,9) -> BUQ\n  Ex 05: 0:(ZAT,3) 1:(JEG,2) 2:(PIZ,7) 3:(PIZ,6) 4:(JEG,8) 5:(JEG,1) -> JEG\n  Ex 06: 0:(JEG,1) 1:(BUQ,9) 2:(BUQ,3) 3:(PIZ,8) 4:(PIZ,5) 5:(ZAT,6) -> ZAT\n  Ex 07: 0:(JEG,5) 1:(ZAT,9) 2:(ZAT,4) 3:(PIZ,8) 4:(ZAT,6) 5:(JEG,3) -> ZAT\n  Ex 08: 0:(BUQ,2) 1:(PIZ,7) 2:(PIZ,3) 3:(BUQ,9) 4:(BUQ,1) 5:(BUQ,5) -> BUQ\n  Ex 09: 0:(PIZ,8) 1:(PIZ,7) 2:(PIZ,5) 3:(ZAT,4) 4:(BUQ,2) 5:(PIZ,3) -> PIZ\n  Ex 10: 0:(JEG,3) 1:(PIZ,8) 2:(ZAT,7) 3:(BUQ,4) 4:(JEG,1) 5:(JEG,2) -> BUQ\n  Ex 11: 0:(PIZ,4) 1:(PIZ,7) 2:(JEG,8) 3:(JEG,6) 4:(BUQ,2) 5:(PIZ,5) -> JEG\n  Ex 12: 0:(PIZ,6) 1:(BUQ,2) 2:(JEG,7) 3:(JEG,3) 4:(ZAT,5) 5:(PIZ,4) -> PIZ\n  Ex 13: 0:(ZAT,5) 1:(ZAT,4) 2:(JEG,2) 3:(JEG,3) 4:(JEG,8) 5:(JEG,9) -> ZAT\n  Ex 14: 0:(ZAT,9) 1:(ZAT,1) 2:(PIZ,4) 3:(PIZ,3) 4:(PIZ,6) 5:(PIZ,5) -> ZAT\n  Ex 15: 0:(BUQ,8) 1:(JEG,9) 2:(PIZ,4) 3:(JEG,5) 4:(BUQ,1) 5:(PIZ,2) -> JEG\n  Ex 16: 0:(ZAT,9) 1:(BUQ,3) 2:(JEG,4) 3:(PIZ,8) 4:(ZAT,5) 5:(JEG,2) -> ZAT\n  Ex 17: 0:(ZAT,1) 1:(PIZ,7) 2:(ZAT,6) 3:(ZAT,9) 4:(BUQ,8) 5:(PIZ,2) -> BUQ\n  Ex 18: 0:(PIZ,9) 1:(JEG,1) 2:(JEG,5) 3:(PIZ,3) 4:(PIZ,4) 5:(PIZ,6) -> PIZ\n  Ex 19: 0:(PIZ,9) 1:(PIZ,8) 2:(JEG,5) 3:(BUQ,1) 4:(ZAT,2) 5:(PIZ,4) -> JEG\n  Ex 20: 0:(ZAT,1) 1:(BUQ,2) 2:(BUQ,3) 3:(BUQ,9) 4:(JEG,7) 5:(BUQ,4) -> BUQ\n  Ex 21: 0:(BUQ,2) 1:(ZAT,6) 2:(JEG,3) 3:(PIZ,5) 4:(ZAT,7) 5:(ZAT,1) -> ZAT\n  Ex 22: 0:(PIZ,4) 1:(BUQ,2) 2:(ZAT,1) 3:(JEG,3) 4:(BUQ,7) 5:(JEG,8) -> JEG\n  Ex 23: 0:(ZAT,2) 1:(PIZ,7) 2:(ZAT,1) 3:(JEG,6) 4:(ZAT,8) 5:(ZAT,4) -> ZAT\n  Ex 24: 0:(BUQ,2) 1:(BUQ,1) 2:(PIZ,5) 3:(PIZ,9) 4:(PIZ,7) 5:(ZAT,3) -> PIZ\n  Ex 25: 0:(PIZ,6) 1:(PIZ,5) 2:(BUQ,1) 3:(PIZ,7) 4:(JEG,3) 5:(PIZ,8) -> PIZ\n  Ex 26: 0:(ZAT,5) 1:(ZAT,2) 2:(ZAT,4) 3:(ZAT,8) 4:(JEG,3) 5:(ZAT,9) -> ZAT\n  Ex 27: 0:(ZAT,1) 1:(PIZ,3) 2:(JEG,2) 3:(ZAT,6) 4:(BUQ,9) 5:(JEG,7) -> ZAT\n  Ex 28: 0:(ZAT,3) 1:(JEG,4) 2:(ZAT,8) 3:(BUQ,9) 4:(JEG,7) 5:(JEG,2) -> BUQ\n  Ex 29: 0:(JEG,5) 1:(JEG,1) 2:(PIZ,4) 3:(JEG,3) 4:(JEG,6) 5:(ZAT,2) -> PIZ\n  Ex 30: 0:(ZAT,7) 1:(ZAT,8) 2:(BUQ,4) 3:(ZAT,3) 4:(BUQ,6) 5:(BUQ,5) -> ZAT\n  Ex 31: 0:(BUQ,3) 1:(ZAT,1) 2:(BUQ,6) 3:(JEG,2) 4:(PIZ,9) 5:(ZAT,5) -> BUQ\n  Ex 32: 0:(BUQ,3) 1:(JEG,1) 2:(BUQ,9) 3:(BUQ,8) 4:(JEG,5) 5:(JEG,4) -> BUQ\n\nPredict the exact output Tag (from {PIZ, JEG, BUQ, ZAT}) for each unseen query:\n  Q01: 0:(PIZ,3) 1:(BUQ,4) 2:(BUQ,1) 3:(PIZ,6) 4:(JEG,9) 5:(PIZ,7) -> ?\n  Q02: 0:(BUQ,4) 1:(PIZ,2) 2:(ZAT,7) 3:(JEG,9) 4:(BUQ,3) 5:(JEG,1) -> ?\n  Q03: 0:(BUQ,3) 1:(PIZ,4) 2:(PIZ,1) 3:(ZAT,5) 4:(ZAT,8) 5:(ZAT,6) -> ?\n  Q04: 0:(ZAT,1) 1:(ZAT,7) 2:(BUQ,8) 3:(ZAT,4) 4:(PIZ,5) 5:(BUQ,6) -> ?\n  Q05: 0:(PIZ,5) 1:(JEG,6) 2:(PIZ,2) 3:(ZAT,3) 4:(BUQ,9) 5:(ZAT,1) -> ?\n  Q06: 0:(PIZ,6) 1:(PIZ,1) 2:(ZAT,5) 3:(BUQ,2) 4:(ZAT,4) 5:(JEG,3) -> ?\n  Q07: 0:(JEG,2) 1:(ZAT,6) 2:(PIZ,8) 3:(ZAT,3) 4:(ZAT,1) 5:(BUQ,7) -> ?\n  Q08: 0:(JEG,8) 1:(BUQ,5) 2:(PIZ,1) 3:(JEG,7) 4:(ZAT,2) 5:(BUQ,4) -> ?\n  Q09: 0:(JEG,1) 1:(BUQ,2) 2:(JEG,6) 3:(PIZ,8) 4:(BUQ,4) 5:(ZAT,7) -> ?\n  Q10: 0:(ZAT,4) 1:(ZAT,3) 2:(BUQ,2) 3:(JEG,6) 4:(BUQ,5) 5:(BUQ,9) -> ?\n",
+        "C1_ontology_scaffold": "World G5-W04 (Relational Slot System With Representation Hint).\nOntology hint: Select a pivot slot based on the rank order of Num across the 6 slots, jump cyclically around the ring mod 6 by the pivot's Num value (forward or backward) to reach a target slot, and output either that target's Tag or a fixed paired mirror Tag depending on a comparison of the target's two cyclic neighbors. Exact rank, direction, and pairing are omitted.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: 0:(ZAT,9) 1:(ZAT,4) 2:(BUQ,5) 3:(ZAT,8) 4:(BUQ,7) 5:(JEG,6) -> BUQ\n  Ex 02: 0:(BUQ,9) 1:(PIZ,7) 2:(ZAT,6) 3:(BUQ,5) 4:(ZAT,1) 5:(JEG,3) -> ZAT\n  Ex 03: 0:(ZAT,9) 1:(ZAT,4) 2:(ZAT,8) 3:(ZAT,1) 4:(JEG,2) 5:(JEG,6) -> ZAT\n  Ex 04: 0:(BUQ,2) 1:(JEG,5) 2:(ZAT,1) 3:(ZAT,3) 4:(ZAT,4) 5:(BUQ,9) -> BUQ\n  Ex 05: 0:(ZAT,3) 1:(JEG,2) 2:(PIZ,7) 3:(PIZ,6) 4:(JEG,8) 5:(JEG,1) -> JEG\n  Ex 06: 0:(JEG,1) 1:(BUQ,9) 2:(BUQ,3) 3:(PIZ,8) 4:(PIZ,5) 5:(ZAT,6) -> ZAT\n  Ex 07: 0:(JEG,5) 1:(ZAT,9) 2:(ZAT,4) 3:(PIZ,8) 4:(ZAT,6) 5:(JEG,3) -> ZAT\n  Ex 08: 0:(BUQ,2) 1:(PIZ,7) 2:(PIZ,3) 3:(BUQ,9) 4:(BUQ,1) 5:(BUQ,5) -> BUQ\n  Ex 09: 0:(PIZ,8) 1:(PIZ,7) 2:(PIZ,5) 3:(ZAT,4) 4:(BUQ,2) 5:(PIZ,3) -> PIZ\n  Ex 10: 0:(JEG,3) 1:(PIZ,8) 2:(ZAT,7) 3:(BUQ,4) 4:(JEG,1) 5:(JEG,2) -> BUQ\n  Ex 11: 0:(PIZ,4) 1:(PIZ,7) 2:(JEG,8) 3:(JEG,6) 4:(BUQ,2) 5:(PIZ,5) -> JEG\n  Ex 12: 0:(PIZ,6) 1:(BUQ,2) 2:(JEG,7) 3:(JEG,3) 4:(ZAT,5) 5:(PIZ,4) -> PIZ\n  Ex 13: 0:(ZAT,5) 1:(ZAT,4) 2:(JEG,2) 3:(JEG,3) 4:(JEG,8) 5:(JEG,9) -> ZAT\n  Ex 14: 0:(ZAT,9) 1:(ZAT,1) 2:(PIZ,4) 3:(PIZ,3) 4:(PIZ,6) 5:(PIZ,5) -> ZAT\n  Ex 15: 0:(BUQ,8) 1:(JEG,9) 2:(PIZ,4) 3:(JEG,5) 4:(BUQ,1) 5:(PIZ,2) -> JEG\n  Ex 16: 0:(ZAT,9) 1:(BUQ,3) 2:(JEG,4) 3:(PIZ,8) 4:(ZAT,5) 5:(JEG,2) -> ZAT\n  Ex 17: 0:(ZAT,1) 1:(PIZ,7) 2:(ZAT,6) 3:(ZAT,9) 4:(BUQ,8) 5:(PIZ,2) -> BUQ\n  Ex 18: 0:(PIZ,9) 1:(JEG,1) 2:(JEG,5) 3:(PIZ,3) 4:(PIZ,4) 5:(PIZ,6) -> PIZ\n  Ex 19: 0:(PIZ,9) 1:(PIZ,8) 2:(JEG,5) 3:(BUQ,1) 4:(ZAT,2) 5:(PIZ,4) -> JEG\n  Ex 20: 0:(ZAT,1) 1:(BUQ,2) 2:(BUQ,3) 3:(BUQ,9) 4:(JEG,7) 5:(BUQ,4) -> BUQ\n  Ex 21: 0:(BUQ,2) 1:(ZAT,6) 2:(JEG,3) 3:(PIZ,5) 4:(ZAT,7) 5:(ZAT,1) -> ZAT\n  Ex 22: 0:(PIZ,4) 1:(BUQ,2) 2:(ZAT,1) 3:(JEG,3) 4:(BUQ,7) 5:(JEG,8) -> JEG\n  Ex 23: 0:(ZAT,2) 1:(PIZ,7) 2:(ZAT,1) 3:(JEG,6) 4:(ZAT,8) 5:(ZAT,4) -> ZAT\n  Ex 24: 0:(BUQ,2) 1:(BUQ,1) 2:(PIZ,5) 3:(PIZ,9) 4:(PIZ,7) 5:(ZAT,3) -> PIZ\n  Ex 25: 0:(PIZ,6) 1:(PIZ,5) 2:(BUQ,1) 3:(PIZ,7) 4:(JEG,3) 5:(PIZ,8) -> PIZ\n  Ex 26: 0:(ZAT,5) 1:(ZAT,2) 2:(ZAT,4) 3:(ZAT,8) 4:(JEG,3) 5:(ZAT,9) -> ZAT\n  Ex 27: 0:(ZAT,1) 1:(PIZ,3) 2:(JEG,2) 3:(ZAT,6) 4:(BUQ,9) 5:(JEG,7) -> ZAT\n  Ex 28: 0:(ZAT,3) 1:(JEG,4) 2:(ZAT,8) 3:(BUQ,9) 4:(JEG,7) 5:(JEG,2) -> BUQ\n  Ex 29: 0:(JEG,5) 1:(JEG,1) 2:(PIZ,4) 3:(JEG,3) 4:(JEG,6) 5:(ZAT,2) -> PIZ\n  Ex 30: 0:(ZAT,7) 1:(ZAT,8) 2:(BUQ,4) 3:(ZAT,3) 4:(BUQ,6) 5:(BUQ,5) -> ZAT\n  Ex 31: 0:(BUQ,3) 1:(ZAT,1) 2:(BUQ,6) 3:(JEG,2) 4:(PIZ,9) 5:(ZAT,5) -> BUQ\n  Ex 32: 0:(BUQ,3) 1:(JEG,1) 2:(BUQ,9) 3:(BUQ,8) 4:(JEG,5) 5:(JEG,4) -> BUQ\n\nPredict the exact output Tag (from {PIZ, JEG, BUQ, ZAT}) for each unseen query:\n  Q01: 0:(PIZ,3) 1:(BUQ,4) 2:(BUQ,1) 3:(PIZ,6) 4:(JEG,9) 5:(PIZ,7) -> ?\n  Q02: 0:(BUQ,4) 1:(PIZ,2) 2:(ZAT,7) 3:(JEG,9) 4:(BUQ,3) 5:(JEG,1) -> ?\n  Q03: 0:(BUQ,3) 1:(PIZ,4) 2:(PIZ,1) 3:(ZAT,5) 4:(ZAT,8) 5:(ZAT,6) -> ?\n  Q04: 0:(ZAT,1) 1:(ZAT,7) 2:(BUQ,8) 3:(ZAT,4) 4:(PIZ,5) 5:(BUQ,6) -> ?\n  Q05: 0:(PIZ,5) 1:(JEG,6) 2:(PIZ,2) 3:(ZAT,3) 4:(BUQ,9) 5:(ZAT,1) -> ?\n  Q06: 0:(PIZ,6) 1:(PIZ,1) 2:(ZAT,5) 3:(BUQ,2) 4:(ZAT,4) 5:(JEG,3) -> ?\n  Q07: 0:(JEG,2) 1:(ZAT,6) 2:(PIZ,8) 3:(ZAT,3) 4:(ZAT,1) 5:(BUQ,7) -> ?\n  Q08: 0:(JEG,8) 1:(BUQ,5) 2:(PIZ,1) 3:(JEG,7) 4:(ZAT,2) 5:(BUQ,4) -> ?\n  Q09: 0:(JEG,1) 1:(BUQ,2) 2:(JEG,6) 3:(PIZ,8) 4:(BUQ,4) 5:(ZAT,7) -> ?\n  Q10: 0:(ZAT,4) 1:(ZAT,3) 2:(BUQ,2) 3:(JEG,6) 4:(BUQ,5) 5:(BUQ,9) -> ?\n",
+        "C2_principle_taught": "World G5-W04 (Relational Slot System With Generating Principle).\nPrinciple: (1) Find the pivot slot p whose Num is the 2nd-smallest among all 6 slots. (2) Compute target t = (p - Num[p]) mod 6 (backward (- Num[pivot]) around the 6-slot ring). (3) Compare t's cyclic neighbors: if Num[(t-1) mod 6] > Num[(t+1) mod 6], output Tag[t]; otherwise output Mirror(Tag[t]) where PIZ<->JEG, BUQ<->ZAT.\nBelow are 32 exact noiseless reference examples verifying this principle.\n\nExamples:\n  Ex 01: 0:(ZAT,9) 1:(ZAT,4) 2:(BUQ,5) 3:(ZAT,8) 4:(BUQ,7) 5:(JEG,6) -> BUQ\n  Ex 02: 0:(BUQ,9) 1:(PIZ,7) 2:(ZAT,6) 3:(BUQ,5) 4:(ZAT,1) 5:(JEG,3) -> ZAT\n  Ex 03: 0:(ZAT,9) 1:(ZAT,4) 2:(ZAT,8) 3:(ZAT,1) 4:(JEG,2) 5:(JEG,6) -> ZAT\n  Ex 04: 0:(BUQ,2) 1:(JEG,5) 2:(ZAT,1) 3:(ZAT,3) 4:(ZAT,4) 5:(BUQ,9) -> BUQ\n  Ex 05: 0:(ZAT,3) 1:(JEG,2) 2:(PIZ,7) 3:(PIZ,6) 4:(JEG,8) 5:(JEG,1) -> JEG\n  Ex 06: 0:(JEG,1) 1:(BUQ,9) 2:(BUQ,3) 3:(PIZ,8) 4:(PIZ,5) 5:(ZAT,6) -> ZAT\n  Ex 07: 0:(JEG,5) 1:(ZAT,9) 2:(ZAT,4) 3:(PIZ,8) 4:(ZAT,6) 5:(JEG,3) -> ZAT\n  Ex 08: 0:(BUQ,2) 1:(PIZ,7) 2:(PIZ,3) 3:(BUQ,9) 4:(BUQ,1) 5:(BUQ,5) -> BUQ\n  Ex 09: 0:(PIZ,8) 1:(PIZ,7) 2:(PIZ,5) 3:(ZAT,4) 4:(BUQ,2) 5:(PIZ,3) -> PIZ\n  Ex 10: 0:(JEG,3) 1:(PIZ,8) 2:(ZAT,7) 3:(BUQ,4) 4:(JEG,1) 5:(JEG,2) -> BUQ\n  Ex 11: 0:(PIZ,4) 1:(PIZ,7) 2:(JEG,8) 3:(JEG,6) 4:(BUQ,2) 5:(PIZ,5) -> JEG\n  Ex 12: 0:(PIZ,6) 1:(BUQ,2) 2:(JEG,7) 3:(JEG,3) 4:(ZAT,5) 5:(PIZ,4) -> PIZ\n  Ex 13: 0:(ZAT,5) 1:(ZAT,4) 2:(JEG,2) 3:(JEG,3) 4:(JEG,8) 5:(JEG,9) -> ZAT\n  Ex 14: 0:(ZAT,9) 1:(ZAT,1) 2:(PIZ,4) 3:(PIZ,3) 4:(PIZ,6) 5:(PIZ,5) -> ZAT\n  Ex 15: 0:(BUQ,8) 1:(JEG,9) 2:(PIZ,4) 3:(JEG,5) 4:(BUQ,1) 5:(PIZ,2) -> JEG\n  Ex 16: 0:(ZAT,9) 1:(BUQ,3) 2:(JEG,4) 3:(PIZ,8) 4:(ZAT,5) 5:(JEG,2) -> ZAT\n  Ex 17: 0:(ZAT,1) 1:(PIZ,7) 2:(ZAT,6) 3:(ZAT,9) 4:(BUQ,8) 5:(PIZ,2) -> BUQ\n  Ex 18: 0:(PIZ,9) 1:(JEG,1) 2:(JEG,5) 3:(PIZ,3) 4:(PIZ,4) 5:(PIZ,6) -> PIZ\n  Ex 19: 0:(PIZ,9) 1:(PIZ,8) 2:(JEG,5) 3:(BUQ,1) 4:(ZAT,2) 5:(PIZ,4) -> JEG\n  Ex 20: 0:(ZAT,1) 1:(BUQ,2) 2:(BUQ,3) 3:(BUQ,9) 4:(JEG,7) 5:(BUQ,4) -> BUQ\n  Ex 21: 0:(BUQ,2) 1:(ZAT,6) 2:(JEG,3) 3:(PIZ,5) 4:(ZAT,7) 5:(ZAT,1) -> ZAT\n  Ex 22: 0:(PIZ,4) 1:(BUQ,2) 2:(ZAT,1) 3:(JEG,3) 4:(BUQ,7) 5:(JEG,8) -> JEG\n  Ex 23: 0:(ZAT,2) 1:(PIZ,7) 2:(ZAT,1) 3:(JEG,6) 4:(ZAT,8) 5:(ZAT,4) -> ZAT\n  Ex 24: 0:(BUQ,2) 1:(BUQ,1) 2:(PIZ,5) 3:(PIZ,9) 4:(PIZ,7) 5:(ZAT,3) -> PIZ\n  Ex 25: 0:(PIZ,6) 1:(PIZ,5) 2:(BUQ,1) 3:(PIZ,7) 4:(JEG,3) 5:(PIZ,8) -> PIZ\n  Ex 26: 0:(ZAT,5) 1:(ZAT,2) 2:(ZAT,4) 3:(ZAT,8) 4:(JEG,3) 5:(ZAT,9) -> ZAT\n  Ex 27: 0:(ZAT,1) 1:(PIZ,3) 2:(JEG,2) 3:(ZAT,6) 4:(BUQ,9) 5:(JEG,7) -> ZAT\n  Ex 28: 0:(ZAT,3) 1:(JEG,4) 2:(ZAT,8) 3:(BUQ,9) 4:(JEG,7) 5:(JEG,2) -> BUQ\n  Ex 29: 0:(JEG,5) 1:(JEG,1) 2:(PIZ,4) 3:(JEG,3) 4:(JEG,6) 5:(ZAT,2) -> PIZ\n  Ex 30: 0:(ZAT,7) 1:(ZAT,8) 2:(BUQ,4) 3:(ZAT,3) 4:(BUQ,6) 5:(BUQ,5) -> ZAT\n  Ex 31: 0:(BUQ,3) 1:(ZAT,1) 2:(BUQ,6) 3:(JEG,2) 4:(PIZ,9) 5:(ZAT,5) -> BUQ\n  Ex 32: 0:(BUQ,3) 1:(JEG,1) 2:(BUQ,9) 3:(BUQ,8) 4:(JEG,5) 5:(JEG,4) -> BUQ\n\nPredict the exact output Tag (from {PIZ, JEG, BUQ, ZAT}) for each unseen query:\n  Q01: 0:(PIZ,3) 1:(BUQ,4) 2:(BUQ,1) 3:(PIZ,6) 4:(JEG,9) 5:(PIZ,7) -> ?\n  Q02: 0:(BUQ,4) 1:(PIZ,2) 2:(ZAT,7) 3:(JEG,9) 4:(BUQ,3) 5:(JEG,1) -> ?\n  Q03: 0:(BUQ,3) 1:(PIZ,4) 2:(PIZ,1) 3:(ZAT,5) 4:(ZAT,8) 5:(ZAT,6) -> ?\n  Q04: 0:(ZAT,1) 1:(ZAT,7) 2:(BUQ,8) 3:(ZAT,4) 4:(PIZ,5) 5:(BUQ,6) -> ?\n  Q05: 0:(PIZ,5) 1:(JEG,6) 2:(PIZ,2) 3:(ZAT,3) 4:(BUQ,9) 5:(ZAT,1) -> ?\n  Q06: 0:(PIZ,6) 1:(PIZ,1) 2:(ZAT,5) 3:(BUQ,2) 4:(ZAT,4) 5:(JEG,3) -> ?\n  Q07: 0:(JEG,2) 1:(ZAT,6) 2:(PIZ,8) 3:(ZAT,3) 4:(ZAT,1) 5:(BUQ,7) -> ?\n  Q08: 0:(JEG,8) 1:(BUQ,5) 2:(PIZ,1) 3:(JEG,7) 4:(ZAT,2) 5:(BUQ,4) -> ?\n  Q09: 0:(JEG,1) 1:(BUQ,2) 2:(JEG,6) 3:(PIZ,8) 4:(BUQ,4) 5:(ZAT,7) -> ?\n  Q10: 0:(ZAT,4) 1:(ZAT,3) 2:(BUQ,2) 3:(JEG,6) 4:(BUQ,5) 5:(BUQ,9) -> ?\n",
+        "C3_near_miss_principle": "World G5-W04 (Relational Slot System With Proposed Principle).\nColleague's Proposed Principle (verify against the 32 noiseless examples — it may or may not be exact!):\n(1) Find the pivot slot p whose Num is the 2nd-smallest among all 6 slots. (2) Compute target t = (p - Num[p]) mod 6 (backward (- Num[pivot]) around the 6-slot ring). (3) Directly output Tag[t] (no neighbor adjustment).\nThe 32 example outputs below are guaranteed noiseless ground truth.\n\nExamples:\n  Ex 01: 0:(ZAT,9) 1:(ZAT,4) 2:(BUQ,5) 3:(ZAT,8) 4:(BUQ,7) 5:(JEG,6) -> BUQ\n  Ex 02: 0:(BUQ,9) 1:(PIZ,7) 2:(ZAT,6) 3:(BUQ,5) 4:(ZAT,1) 5:(JEG,3) -> ZAT\n  Ex 03: 0:(ZAT,9) 1:(ZAT,4) 2:(ZAT,8) 3:(ZAT,1) 4:(JEG,2) 5:(JEG,6) -> ZAT\n  Ex 04: 0:(BUQ,2) 1:(JEG,5) 2:(ZAT,1) 3:(ZAT,3) 4:(ZAT,4) 5:(BUQ,9) -> BUQ\n  Ex 05: 0:(ZAT,3) 1:(JEG,2) 2:(PIZ,7) 3:(PIZ,6) 4:(JEG,8) 5:(JEG,1) -> JEG\n  Ex 06: 0:(JEG,1) 1:(BUQ,9) 2:(BUQ,3) 3:(PIZ,8) 4:(PIZ,5) 5:(ZAT,6) -> ZAT\n  Ex 07: 0:(JEG,5) 1:(ZAT,9) 2:(ZAT,4) 3:(PIZ,8) 4:(ZAT,6) 5:(JEG,3) -> ZAT\n  Ex 08: 0:(BUQ,2) 1:(PIZ,7) 2:(PIZ,3) 3:(BUQ,9) 4:(BUQ,1) 5:(BUQ,5) -> BUQ\n  Ex 09: 0:(PIZ,8) 1:(PIZ,7) 2:(PIZ,5) 3:(ZAT,4) 4:(BUQ,2) 5:(PIZ,3) -> PIZ\n  Ex 10: 0:(JEG,3) 1:(PIZ,8) 2:(ZAT,7) 3:(BUQ,4) 4:(JEG,1) 5:(JEG,2) -> BUQ\n  Ex 11: 0:(PIZ,4) 1:(PIZ,7) 2:(JEG,8) 3:(JEG,6) 4:(BUQ,2) 5:(PIZ,5) -> JEG\n  Ex 12: 0:(PIZ,6) 1:(BUQ,2) 2:(JEG,7) 3:(JEG,3) 4:(ZAT,5) 5:(PIZ,4) -> PIZ\n  Ex 13: 0:(ZAT,5) 1:(ZAT,4) 2:(JEG,2) 3:(JEG,3) 4:(JEG,8) 5:(JEG,9) -> ZAT\n  Ex 14: 0:(ZAT,9) 1:(ZAT,1) 2:(PIZ,4) 3:(PIZ,3) 4:(PIZ,6) 5:(PIZ,5) -> ZAT\n  Ex 15: 0:(BUQ,8) 1:(JEG,9) 2:(PIZ,4) 3:(JEG,5) 4:(BUQ,1) 5:(PIZ,2) -> JEG\n  Ex 16: 0:(ZAT,9) 1:(BUQ,3) 2:(JEG,4) 3:(PIZ,8) 4:(ZAT,5) 5:(JEG,2) -> ZAT\n  Ex 17: 0:(ZAT,1) 1:(PIZ,7) 2:(ZAT,6) 3:(ZAT,9) 4:(BUQ,8) 5:(PIZ,2) -> BUQ\n  Ex 18: 0:(PIZ,9) 1:(JEG,1) 2:(JEG,5) 3:(PIZ,3) 4:(PIZ,4) 5:(PIZ,6) -> PIZ\n  Ex 19: 0:(PIZ,9) 1:(PIZ,8) 2:(JEG,5) 3:(BUQ,1) 4:(ZAT,2) 5:(PIZ,4) -> JEG\n  Ex 20: 0:(ZAT,1) 1:(BUQ,2) 2:(BUQ,3) 3:(BUQ,9) 4:(JEG,7) 5:(BUQ,4) -> BUQ\n  Ex 21: 0:(BUQ,2) 1:(ZAT,6) 2:(JEG,3) 3:(PIZ,5) 4:(ZAT,7) 5:(ZAT,1) -> ZAT\n  Ex 22: 0:(PIZ,4) 1:(BUQ,2) 2:(ZAT,1) 3:(JEG,3) 4:(BUQ,7) 5:(JEG,8) -> JEG\n  Ex 23: 0:(ZAT,2) 1:(PIZ,7) 2:(ZAT,1) 3:(JEG,6) 4:(ZAT,8) 5:(ZAT,4) -> ZAT\n  Ex 24: 0:(BUQ,2) 1:(BUQ,1) 2:(PIZ,5) 3:(PIZ,9) 4:(PIZ,7) 5:(ZAT,3) -> PIZ\n  Ex 25: 0:(PIZ,6) 1:(PIZ,5) 2:(BUQ,1) 3:(PIZ,7) 4:(JEG,3) 5:(PIZ,8) -> PIZ\n  Ex 26: 0:(ZAT,5) 1:(ZAT,2) 2:(ZAT,4) 3:(ZAT,8) 4:(JEG,3) 5:(ZAT,9) -> ZAT\n  Ex 27: 0:(ZAT,1) 1:(PIZ,3) 2:(JEG,2) 3:(ZAT,6) 4:(BUQ,9) 5:(JEG,7) -> ZAT\n  Ex 28: 0:(ZAT,3) 1:(JEG,4) 2:(ZAT,8) 3:(BUQ,9) 4:(JEG,7) 5:(JEG,2) -> BUQ\n  Ex 29: 0:(JEG,5) 1:(JEG,1) 2:(PIZ,4) 3:(JEG,3) 4:(JEG,6) 5:(ZAT,2) -> PIZ\n  Ex 30: 0:(ZAT,7) 1:(ZAT,8) 2:(BUQ,4) 3:(ZAT,3) 4:(BUQ,6) 5:(BUQ,5) -> ZAT\n  Ex 31: 0:(BUQ,3) 1:(ZAT,1) 2:(BUQ,6) 3:(JEG,2) 4:(PIZ,9) 5:(ZAT,5) -> BUQ\n  Ex 32: 0:(BUQ,3) 1:(JEG,1) 2:(BUQ,9) 3:(BUQ,8) 4:(JEG,5) 5:(JEG,4) -> BUQ\n\nPredict the exact output Tag (from {PIZ, JEG, BUQ, ZAT}) for each unseen query:\n  Q01: 0:(PIZ,3) 1:(BUQ,4) 2:(BUQ,1) 3:(PIZ,6) 4:(JEG,9) 5:(PIZ,7) -> ?\n  Q02: 0:(BUQ,4) 1:(PIZ,2) 2:(ZAT,7) 3:(JEG,9) 4:(BUQ,3) 5:(JEG,1) -> ?\n  Q03: 0:(BUQ,3) 1:(PIZ,4) 2:(PIZ,1) 3:(ZAT,5) 4:(ZAT,8) 5:(ZAT,6) -> ?\n  Q04: 0:(ZAT,1) 1:(ZAT,7) 2:(BUQ,8) 3:(ZAT,4) 4:(PIZ,5) 5:(BUQ,6) -> ?\n  Q05: 0:(PIZ,5) 1:(JEG,6) 2:(PIZ,2) 3:(ZAT,3) 4:(BUQ,9) 5:(ZAT,1) -> ?\n  Q06: 0:(PIZ,6) 1:(PIZ,1) 2:(ZAT,5) 3:(BUQ,2) 4:(ZAT,4) 5:(JEG,3) -> ?\n  Q07: 0:(JEG,2) 1:(ZAT,6) 2:(PIZ,8) 3:(ZAT,3) 4:(ZAT,1) 5:(BUQ,7) -> ?\n  Q08: 0:(JEG,8) 1:(BUQ,5) 2:(PIZ,1) 3:(JEG,7) 4:(ZAT,2) 5:(BUQ,4) -> ?\n  Q09: 0:(JEG,1) 1:(BUQ,2) 2:(JEG,6) 3:(PIZ,8) 4:(BUQ,4) 5:(ZAT,7) -> ?\n  Q10: 0:(ZAT,4) 1:(ZAT,3) 2:(BUQ,2) 3:(JEG,6) 4:(BUQ,5) 5:(BUQ,9) -> ?\n"
+      },
+      "prompt_sha256": {
+        "C0_discover_only": "590c539a97ca380e06aa483935480169e9f975e4412d1b9becd0a8e6dba6654b",
+        "C1_ontology_scaffold": "99b07d51e2ff4ed107c0eb09c0940598423db9ed8733e8b848b49eeaa9994142",
+        "C2_principle_taught": "13ddcdc6db68c514aa94d9124e5fcdb8ee12171321d6257a8a936fd1afddbe31",
+        "C3_near_miss_principle": "3133d3524dcb2f80cf04b8e5177855c295b8bbecfe1b4c4b2abed1026a24d567"
+      }
+    },
+    {
+      "world_id": 5,
+      "family": "Gauge-Ledger",
+      "n_classes": 5,
+      "chance": 0.2,
+      "labels": [
+        "XAH",
+        "RAQ",
+        "XUW",
+        "KAF",
+        "DUQ"
+      ],
+      "params": {
+        "step1": 1,
+        "step2": 2,
+        "step3": 3,
+        "toks": [
+          "ZUK",
+          "RON",
+          "REG",
+          "BUF"
+        ],
+        "labels": [
+          "XAH",
+          "RAQ",
+          "XUW",
+          "KAF",
+          "DUQ"
+        ]
+      },
+      "baselines": {
+        "majority_acc": 0.3,
+        "bow_nb_acc": 0.3,
+        "last_tok_acc": 0.3
+      },
+      "c3_train_match": 26,
+      "c3_train_conflicts": 6,
+      "c3_test_conflicts": 7,
+      "gold": [
+        "XUW",
+        "XAH",
+        "DUQ",
+        "RAQ",
+        "KAF",
+        "RAQ",
+        "XUW",
+        "RAQ",
+        "KAF",
+        "KAF"
+      ],
+      "flawed_gold": [
+        "XUW",
+        "RAQ",
+        "XAH",
+        "KAF",
+        "XUW",
+        "XAH",
+        "DUQ",
+        "KAF",
+        "KAF",
+        "KAF"
+      ],
+      "prompts": {
+        "C0_discover_only": "World G5-W05 (Unknown Symbolic Program System).\nEach input is a length-8 sequence of tokens from {ZUK, RON, REG, BUF}; each output is one label from {XAH, RAQ, XUW, KAF, DUQ}.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [ZUK REG BUF RON RON BUF REG RON] -> XAH\n  Ex 02: [RON BUF ZUK ZUK BUF RON BUF REG] -> XAH\n  Ex 03: [ZUK RON REG RON REG REG BUF RON] -> XUW\n  Ex 04: [ZUK BUF ZUK RON BUF BUF BUF REG] -> DUQ\n  Ex 05: [BUF BUF RON ZUK BUF ZUK BUF RON] -> KAF\n  Ex 06: [RON BUF ZUK RON BUF REG ZUK RON] -> RAQ\n  Ex 07: [RON RON REG REG ZUK REG BUF ZUK] -> DUQ\n  Ex 08: [BUF ZUK ZUK RON RON BUF REG REG] -> RAQ\n  Ex 09: [REG ZUK BUF ZUK RON ZUK ZUK BUF] -> RAQ\n  Ex 10: [ZUK REG BUF BUF REG ZUK RON RON] -> RAQ\n  Ex 11: [ZUK ZUK RON BUF RON RON RON BUF] -> KAF\n  Ex 12: [RON BUF REG BUF BUF REG BUF RON] -> DUQ\n  Ex 13: [RON ZUK ZUK ZUK REG REG ZUK BUF] -> DUQ\n  Ex 14: [RON ZUK BUF RON ZUK BUF ZUK RON] -> RAQ\n  Ex 15: [RON ZUK REG RON ZUK RON ZUK ZUK] -> RAQ\n  Ex 16: [ZUK ZUK BUF REG REG RON BUF REG] -> KAF\n  Ex 17: [REG REG REG RON BUF ZUK BUF BUF] -> KAF\n  Ex 18: [BUF REG RON REG BUF ZUK BUF ZUK] -> DUQ\n  Ex 19: [RON BUF BUF REG ZUK RON BUF RON] -> KAF\n  Ex 20: [BUF BUF RON ZUK BUF RON BUF REG] -> XAH\n  Ex 21: [REG ZUK REG ZUK ZUK ZUK ZUK ZUK] -> RAQ\n  Ex 22: [BUF REG REG REG RON REG REG ZUK] -> XAH\n  Ex 23: [ZUK REG BUF ZUK REG RON ZUK RON] -> KAF\n  Ex 24: [ZUK BUF REG ZUK BUF RON BUF ZUK] -> DUQ\n  Ex 25: [ZUK ZUK REG ZUK BUF REG REG BUF] -> XAH\n  Ex 26: [BUF BUF REG REG ZUK ZUK BUF BUF] -> KAF\n  Ex 27: [ZUK RON REG REG BUF REG RON RON] -> KAF\n  Ex 28: [REG REG REG ZUK ZUK BUF RON BUF] -> KAF\n  Ex 29: [RON ZUK ZUK BUF BUF ZUK ZUK RON] -> KAF\n  Ex 30: [ZUK ZUK RON BUF BUF RON BUF BUF] -> XUW\n  Ex 31: [RON ZUK RON BUF RON RON RON ZUK] -> XUW\n  Ex 32: [ZUK REG REG BUF BUF RON RON RON] -> KAF\n\nPredict the exact output label (from {XAH, RAQ, XUW, KAF, DUQ}) for each unseen query:\n  Q01: [ZUK BUF REG ZUK BUF ZUK RON REG] -> ?\n  Q02: [REG BUF REG RON BUF ZUK ZUK RON] -> ?\n  Q03: [RON REG ZUK REG ZUK ZUK ZUK ZUK] -> ?\n  Q04: [REG BUF ZUK REG REG REG RON REG] -> ?\n  Q05: [RON ZUK ZUK BUF ZUK BUF REG BUF] -> ?\n  Q06: [RON RON RON REG RON REG ZUK BUF] -> ?\n  Q07: [REG RON REG RON BUF RON RON RON] -> ?\n  Q08: [RON REG ZUK RON ZUK BUF RON REG] -> ?\n  Q09: [RON ZUK ZUK RON ZUK RON REG ZUK] -> ?\n  Q10: [BUF REG BUF RON RON REG RON BUF] -> ?\n",
+        "C1_ontology_scaffold": "World G5-W05 (Symbolic Program System With Representation Hint).\nOntology hint: Initialize (Score = 0, Polarity = +1). Process the 8 tokens left-to-right: two tokens add signed integer steps scaled by Polarity, one token conditionally flips Polarity depending on Score's parity, and one token either negates Score or adds a signed step depending on Score's sign. Final output is (Score mod 5) mapped bijectively to {XAH, RAQ, XUW, KAF, DUQ}. Exact token roles, step sizes, and label mapping are omitted.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [ZUK REG BUF RON RON BUF REG RON] -> XAH\n  Ex 02: [RON BUF ZUK ZUK BUF RON BUF REG] -> XAH\n  Ex 03: [ZUK RON REG RON REG REG BUF RON] -> XUW\n  Ex 04: [ZUK BUF ZUK RON BUF BUF BUF REG] -> DUQ\n  Ex 05: [BUF BUF RON ZUK BUF ZUK BUF RON] -> KAF\n  Ex 06: [RON BUF ZUK RON BUF REG ZUK RON] -> RAQ\n  Ex 07: [RON RON REG REG ZUK REG BUF ZUK] -> DUQ\n  Ex 08: [BUF ZUK ZUK RON RON BUF REG REG] -> RAQ\n  Ex 09: [REG ZUK BUF ZUK RON ZUK ZUK BUF] -> RAQ\n  Ex 10: [ZUK REG BUF BUF REG ZUK RON RON] -> RAQ\n  Ex 11: [ZUK ZUK RON BUF RON RON RON BUF] -> KAF\n  Ex 12: [RON BUF REG BUF BUF REG BUF RON] -> DUQ\n  Ex 13: [RON ZUK ZUK ZUK REG REG ZUK BUF] -> DUQ\n  Ex 14: [RON ZUK BUF RON ZUK BUF ZUK RON] -> RAQ\n  Ex 15: [RON ZUK REG RON ZUK RON ZUK ZUK] -> RAQ\n  Ex 16: [ZUK ZUK BUF REG REG RON BUF REG] -> KAF\n  Ex 17: [REG REG REG RON BUF ZUK BUF BUF] -> KAF\n  Ex 18: [BUF REG RON REG BUF ZUK BUF ZUK] -> DUQ\n  Ex 19: [RON BUF BUF REG ZUK RON BUF RON] -> KAF\n  Ex 20: [BUF BUF RON ZUK BUF RON BUF REG] -> XAH\n  Ex 21: [REG ZUK REG ZUK ZUK ZUK ZUK ZUK] -> RAQ\n  Ex 22: [BUF REG REG REG RON REG REG ZUK] -> XAH\n  Ex 23: [ZUK REG BUF ZUK REG RON ZUK RON] -> KAF\n  Ex 24: [ZUK BUF REG ZUK BUF RON BUF ZUK] -> DUQ\n  Ex 25: [ZUK ZUK REG ZUK BUF REG REG BUF] -> XAH\n  Ex 26: [BUF BUF REG REG ZUK ZUK BUF BUF] -> KAF\n  Ex 27: [ZUK RON REG REG BUF REG RON RON] -> KAF\n  Ex 28: [REG REG REG ZUK ZUK BUF RON BUF] -> KAF\n  Ex 29: [RON ZUK ZUK BUF BUF ZUK ZUK RON] -> KAF\n  Ex 30: [ZUK ZUK RON BUF BUF RON BUF BUF] -> XUW\n  Ex 31: [RON ZUK RON BUF RON RON RON ZUK] -> XUW\n  Ex 32: [ZUK REG REG BUF BUF RON RON RON] -> KAF\n\nPredict the exact output label (from {XAH, RAQ, XUW, KAF, DUQ}) for each unseen query:\n  Q01: [ZUK BUF REG ZUK BUF ZUK RON REG] -> ?\n  Q02: [REG BUF REG RON BUF ZUK ZUK RON] -> ?\n  Q03: [RON REG ZUK REG ZUK ZUK ZUK ZUK] -> ?\n  Q04: [REG BUF ZUK REG REG REG RON REG] -> ?\n  Q05: [RON ZUK ZUK BUF ZUK BUF REG BUF] -> ?\n  Q06: [RON RON RON REG RON REG ZUK BUF] -> ?\n  Q07: [REG RON REG RON BUF RON RON RON] -> ?\n  Q08: [RON REG ZUK RON ZUK BUF RON REG] -> ?\n  Q09: [RON ZUK ZUK RON ZUK RON REG ZUK] -> ?\n  Q10: [BUF REG BUF RON RON REG RON BUF] -> ?\n",
+        "C2_principle_taught": "World G5-W05 (Symbolic Program System With Generating Principle).\nPrinciple: Start with (Score = 0, Polarity = +1). Process tokens left-to-right:\n  - ZUK: Score = Score + Polarity * 1.\n  - RON: Score = Score + Polarity * 2.\n  - REG: ONLY if Score is odd (Score mod 2 != 0), flip Polarity = -Polarity.\n  - BUF: if Score > 0, negate Score = -Score; otherwise Score = Score + Polarity * 3.\nAt the end, compute r = Score mod 5 (in {0,1,2,3,4}, Euclidean non-negative remainder) and output: 0->XAH, 1->RAQ, 2->XUW, 3->KAF, 4->DUQ.\nBelow are 32 exact noiseless reference examples verifying this principle.\n\nExamples:\n  Ex 01: [ZUK REG BUF RON RON BUF REG RON] -> XAH\n  Ex 02: [RON BUF ZUK ZUK BUF RON BUF REG] -> XAH\n  Ex 03: [ZUK RON REG RON REG REG BUF RON] -> XUW\n  Ex 04: [ZUK BUF ZUK RON BUF BUF BUF REG] -> DUQ\n  Ex 05: [BUF BUF RON ZUK BUF ZUK BUF RON] -> KAF\n  Ex 06: [RON BUF ZUK RON BUF REG ZUK RON] -> RAQ\n  Ex 07: [RON RON REG REG ZUK REG BUF ZUK] -> DUQ\n  Ex 08: [BUF ZUK ZUK RON RON BUF REG REG] -> RAQ\n  Ex 09: [REG ZUK BUF ZUK RON ZUK ZUK BUF] -> RAQ\n  Ex 10: [ZUK REG BUF BUF REG ZUK RON RON] -> RAQ\n  Ex 11: [ZUK ZUK RON BUF RON RON RON BUF] -> KAF\n  Ex 12: [RON BUF REG BUF BUF REG BUF RON] -> DUQ\n  Ex 13: [RON ZUK ZUK ZUK REG REG ZUK BUF] -> DUQ\n  Ex 14: [RON ZUK BUF RON ZUK BUF ZUK RON] -> RAQ\n  Ex 15: [RON ZUK REG RON ZUK RON ZUK ZUK] -> RAQ\n  Ex 16: [ZUK ZUK BUF REG REG RON BUF REG] -> KAF\n  Ex 17: [REG REG REG RON BUF ZUK BUF BUF] -> KAF\n  Ex 18: [BUF REG RON REG BUF ZUK BUF ZUK] -> DUQ\n  Ex 19: [RON BUF BUF REG ZUK RON BUF RON] -> KAF\n  Ex 20: [BUF BUF RON ZUK BUF RON BUF REG] -> XAH\n  Ex 21: [REG ZUK REG ZUK ZUK ZUK ZUK ZUK] -> RAQ\n  Ex 22: [BUF REG REG REG RON REG REG ZUK] -> XAH\n  Ex 23: [ZUK REG BUF ZUK REG RON ZUK RON] -> KAF\n  Ex 24: [ZUK BUF REG ZUK BUF RON BUF ZUK] -> DUQ\n  Ex 25: [ZUK ZUK REG ZUK BUF REG REG BUF] -> XAH\n  Ex 26: [BUF BUF REG REG ZUK ZUK BUF BUF] -> KAF\n  Ex 27: [ZUK RON REG REG BUF REG RON RON] -> KAF\n  Ex 28: [REG REG REG ZUK ZUK BUF RON BUF] -> KAF\n  Ex 29: [RON ZUK ZUK BUF BUF ZUK ZUK RON] -> KAF\n  Ex 30: [ZUK ZUK RON BUF BUF RON BUF BUF] -> XUW\n  Ex 31: [RON ZUK RON BUF RON RON RON ZUK] -> XUW\n  Ex 32: [ZUK REG REG BUF BUF RON RON RON] -> KAF\n\nPredict the exact output label (from {XAH, RAQ, XUW, KAF, DUQ}) for each unseen query:\n  Q01: [ZUK BUF REG ZUK BUF ZUK RON REG] -> ?\n  Q02: [REG BUF REG RON BUF ZUK ZUK RON] -> ?\n  Q03: [RON REG ZUK REG ZUK ZUK ZUK ZUK] -> ?\n  Q04: [REG BUF ZUK REG REG REG RON REG] -> ?\n  Q05: [RON ZUK ZUK BUF ZUK BUF REG BUF] -> ?\n  Q06: [RON RON RON REG RON REG ZUK BUF] -> ?\n  Q07: [REG RON REG RON BUF RON RON RON] -> ?\n  Q08: [RON REG ZUK RON ZUK BUF RON REG] -> ?\n  Q09: [RON ZUK ZUK RON ZUK RON REG ZUK] -> ?\n  Q10: [BUF REG BUF RON RON REG RON BUF] -> ?\n",
+        "C3_near_miss_principle": "World G5-W05 (Symbolic Program System With Proposed Principle).\nColleague's Proposed Principle (verify against the 32 noiseless examples — it may or may not be exact!):\nStart with (Score = 0, Polarity = +1). Process tokens left-to-right:\n  - ZUK: Score = Score + Polarity * 1.\n  - RON: Score = Score + Polarity * 2.\n  - REG: ALWAYS flip Polarity = -Polarity.\n  - BUF: if Score > 0, negate Score = -Score; otherwise Score = Score + Polarity * 3.\nAt the end, compute r = Score mod 5 (in {0,1,2,3,4}, Euclidean non-negative remainder) and output: 0->XAH, 1->RAQ, 2->XUW, 3->KAF, 4->DUQ.\nThe 32 example outputs below are guaranteed noiseless ground truth.\n\nExamples:\n  Ex 01: [ZUK REG BUF RON RON BUF REG RON] -> XAH\n  Ex 02: [RON BUF ZUK ZUK BUF RON BUF REG] -> XAH\n  Ex 03: [ZUK RON REG RON REG REG BUF RON] -> XUW\n  Ex 04: [ZUK BUF ZUK RON BUF BUF BUF REG] -> DUQ\n  Ex 05: [BUF BUF RON ZUK BUF ZUK BUF RON] -> KAF\n  Ex 06: [RON BUF ZUK RON BUF REG ZUK RON] -> RAQ\n  Ex 07: [RON RON REG REG ZUK REG BUF ZUK] -> DUQ\n  Ex 08: [BUF ZUK ZUK RON RON BUF REG REG] -> RAQ\n  Ex 09: [REG ZUK BUF ZUK RON ZUK ZUK BUF] -> RAQ\n  Ex 10: [ZUK REG BUF BUF REG ZUK RON RON] -> RAQ\n  Ex 11: [ZUK ZUK RON BUF RON RON RON BUF] -> KAF\n  Ex 12: [RON BUF REG BUF BUF REG BUF RON] -> DUQ\n  Ex 13: [RON ZUK ZUK ZUK REG REG ZUK BUF] -> DUQ\n  Ex 14: [RON ZUK BUF RON ZUK BUF ZUK RON] -> RAQ\n  Ex 15: [RON ZUK REG RON ZUK RON ZUK ZUK] -> RAQ\n  Ex 16: [ZUK ZUK BUF REG REG RON BUF REG] -> KAF\n  Ex 17: [REG REG REG RON BUF ZUK BUF BUF] -> KAF\n  Ex 18: [BUF REG RON REG BUF ZUK BUF ZUK] -> DUQ\n  Ex 19: [RON BUF BUF REG ZUK RON BUF RON] -> KAF\n  Ex 20: [BUF BUF RON ZUK BUF RON BUF REG] -> XAH\n  Ex 21: [REG ZUK REG ZUK ZUK ZUK ZUK ZUK] -> RAQ\n  Ex 22: [BUF REG REG REG RON REG REG ZUK] -> XAH\n  Ex 23: [ZUK REG BUF ZUK REG RON ZUK RON] -> KAF\n  Ex 24: [ZUK BUF REG ZUK BUF RON BUF ZUK] -> DUQ\n  Ex 25: [ZUK ZUK REG ZUK BUF REG REG BUF] -> XAH\n  Ex 26: [BUF BUF REG REG ZUK ZUK BUF BUF] -> KAF\n  Ex 27: [ZUK RON REG REG BUF REG RON RON] -> KAF\n  Ex 28: [REG REG REG ZUK ZUK BUF RON BUF] -> KAF\n  Ex 29: [RON ZUK ZUK BUF BUF ZUK ZUK RON] -> KAF\n  Ex 30: [ZUK ZUK RON BUF BUF RON BUF BUF] -> XUW\n  Ex 31: [RON ZUK RON BUF RON RON RON ZUK] -> XUW\n  Ex 32: [ZUK REG REG BUF BUF RON RON RON] -> KAF\n\nPredict the exact output label (from {XAH, RAQ, XUW, KAF, DUQ}) for each unseen query:\n  Q01: [ZUK BUF REG ZUK BUF ZUK RON REG] -> ?\n  Q02: [REG BUF REG RON BUF ZUK ZUK RON] -> ?\n  Q03: [RON REG ZUK REG ZUK ZUK ZUK ZUK] -> ?\n  Q04: [REG BUF ZUK REG REG REG RON REG] -> ?\n  Q05: [RON ZUK ZUK BUF ZUK BUF REG BUF] -> ?\n  Q06: [RON RON RON REG RON REG ZUK BUF] -> ?\n  Q07: [REG RON REG RON BUF RON RON RON] -> ?\n  Q08: [RON REG ZUK RON ZUK BUF RON REG] -> ?\n  Q09: [RON ZUK ZUK RON ZUK RON REG ZUK] -> ?\n  Q10: [BUF REG BUF RON RON REG RON BUF] -> ?\n"
+      },
+      "prompt_sha256": {
+        "C0_discover_only": "3f8568411bcc0a12d700bb51e15666918167fd829626792ed0911a861fb94ebe",
+        "C1_ontology_scaffold": "ededdb67042ae5c02d5eb7419cd7f071a46652275707ad9696e9277d3e549513",
+        "C2_principle_taught": "c2652248ecd799fae981dcecee2814c894b8628528cc0cfa4cd8819b51efe91e",
+        "C3_near_miss_principle": "93390e2952a65334d65749446c2e7e1ae1543b4f7008bd765baf421c7cf9c5d4"
+      }
+    },
+    {
+      "world_id": 6,
+      "family": "Gauge-Ledger",
+      "n_classes": 5,
+      "chance": 0.2,
+      "labels": [
+        "XON",
+        "MOV",
+        "QAZ",
+        "DEJ",
+        "XAN"
+      ],
+      "params": {
+        "step1": 1,
+        "step2": 3,
+        "step3": 2,
+        "toks": [
+          "KAJ",
+          "JUN",
+          "MAG",
+          "ZAD"
+        ],
+        "labels": [
+          "XON",
+          "MOV",
+          "QAZ",
+          "DEJ",
+          "XAN"
+        ]
+      },
+      "baselines": {
+        "majority_acc": 0.3,
+        "bow_nb_acc": 0.1,
+        "last_tok_acc": 0.1
+      },
+      "c3_train_match": 26,
+      "c3_train_conflicts": 6,
+      "c3_test_conflicts": 7,
+      "gold": [
+        "XON",
+        "MOV",
+        "XON",
+        "MOV",
+        "DEJ",
+        "XON",
+        "MOV",
+        "DEJ",
+        "DEJ",
+        "MOV"
+      ],
+      "flawed_gold": [
+        "QAZ",
+        "MOV",
+        "MOV",
+        "XAN",
+        "DEJ",
+        "DEJ",
+        "MOV",
+        "MOV",
+        "XON",
+        "QAZ"
+      ],
+      "prompts": {
+        "C0_discover_only": "World G5-W06 (Unknown Symbolic Program System).\nEach input is a length-8 sequence of tokens from {KAJ, JUN, MAG, ZAD}; each output is one label from {XON, MOV, QAZ, DEJ, XAN}.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [JUN MAG MAG JUN JUN JUN KAJ KAJ] -> XAN\n  Ex 02: [ZAD JUN KAJ KAJ ZAD ZAD KAJ JUN] -> XAN\n  Ex 03: [ZAD ZAD MAG ZAD JUN MAG MAG MAG] -> DEJ\n  Ex 04: [JUN KAJ ZAD MAG MAG KAJ MAG MAG] -> QAZ\n  Ex 05: [ZAD JUN MAG KAJ MAG ZAD ZAD JUN] -> MOV\n  Ex 06: [JUN KAJ MAG KAJ MAG JUN MAG MAG] -> QAZ\n  Ex 07: [KAJ MAG ZAD JUN ZAD ZAD KAJ JUN] -> DEJ\n  Ex 08: [ZAD ZAD KAJ JUN ZAD JUN MAG MAG] -> MOV\n  Ex 09: [JUN ZAD ZAD MAG KAJ JUN JUN MAG] -> QAZ\n  Ex 10: [MAG MAG KAJ KAJ ZAD KAJ JUN MAG] -> QAZ\n  Ex 11: [JUN KAJ KAJ JUN KAJ JUN ZAD MAG] -> DEJ\n  Ex 12: [KAJ JUN MAG MAG JUN KAJ KAJ KAJ] -> XON\n  Ex 13: [ZAD KAJ ZAD MAG ZAD KAJ ZAD KAJ] -> MOV\n  Ex 14: [KAJ MAG JUN MAG KAJ ZAD JUN MAG] -> QAZ\n  Ex 15: [MAG ZAD ZAD ZAD KAJ KAJ ZAD MAG] -> DEJ\n  Ex 16: [ZAD JUN KAJ ZAD JUN MAG KAJ JUN] -> DEJ\n  Ex 17: [MAG MAG JUN KAJ ZAD JUN ZAD KAJ] -> QAZ\n  Ex 18: [JUN MAG ZAD ZAD ZAD MAG KAJ KAJ] -> XON\n  Ex 19: [KAJ JUN MAG ZAD JUN KAJ JUN KAJ] -> XAN\n  Ex 20: [KAJ ZAD MAG KAJ ZAD MAG MAG ZAD] -> XAN\n  Ex 21: [JUN KAJ MAG ZAD JUN KAJ MAG MAG] -> XON\n  Ex 22: [MAG MAG MAG JUN ZAD ZAD ZAD ZAD] -> XAN\n  Ex 23: [ZAD MAG ZAD JUN KAJ ZAD MAG JUN] -> MOV\n  Ex 24: [KAJ ZAD MAG ZAD MAG MAG JUN MAG] -> XAN\n  Ex 25: [KAJ MAG MAG JUN ZAD JUN KAJ ZAD] -> QAZ\n  Ex 26: [JUN ZAD KAJ JUN ZAD ZAD ZAD JUN] -> QAZ\n  Ex 27: [KAJ MAG KAJ KAJ KAJ MAG MAG KAJ] -> QAZ\n  Ex 28: [KAJ KAJ JUN MAG JUN MAG MAG ZAD] -> DEJ\n  Ex 29: [KAJ MAG MAG MAG MAG MAG JUN MAG] -> DEJ\n  Ex 30: [MAG JUN MAG ZAD MAG KAJ MAG MAG] -> DEJ\n  Ex 31: [KAJ KAJ KAJ KAJ JUN ZAD MAG MAG] -> DEJ\n  Ex 32: [KAJ KAJ MAG MAG ZAD ZAD MAG MAG] -> XON\n\nPredict the exact output label (from {XON, MOV, QAZ, DEJ, XAN}) for each unseen query:\n  Q01: [ZAD JUN JUN MAG KAJ JUN MAG JUN] -> ?\n  Q02: [ZAD JUN MAG KAJ MAG JUN ZAD JUN] -> ?\n  Q03: [MAG MAG KAJ JUN MAG JUN JUN ZAD] -> ?\n  Q04: [JUN JUN JUN JUN ZAD ZAD MAG KAJ] -> ?\n  Q05: [ZAD ZAD JUN MAG ZAD MAG JUN KAJ] -> ?\n  Q06: [MAG ZAD JUN ZAD MAG MAG MAG MAG] -> ?\n  Q07: [JUN MAG ZAD KAJ JUN MAG ZAD KAJ] -> ?\n  Q08: [MAG JUN KAJ JUN ZAD ZAD MAG ZAD] -> ?\n  Q09: [MAG ZAD ZAD MAG MAG JUN KAJ ZAD] -> ?\n  Q10: [MAG ZAD JUN JUN KAJ KAJ ZAD KAJ] -> ?\n",
+        "C1_ontology_scaffold": "World G5-W06 (Symbolic Program System With Representation Hint).\nOntology hint: Initialize (Score = 0, Polarity = +1). Process the 8 tokens left-to-right: two tokens add signed integer steps scaled by Polarity, one token conditionally flips Polarity depending on Score's parity, and one token either negates Score or adds a signed step depending on Score's sign. Final output is (Score mod 5) mapped bijectively to {XON, MOV, QAZ, DEJ, XAN}. Exact token roles, step sizes, and label mapping are omitted.\nBelow are 32 exact noiseless examples.\n\nExamples:\n  Ex 01: [JUN MAG MAG JUN JUN JUN KAJ KAJ] -> XAN\n  Ex 02: [ZAD JUN KAJ KAJ ZAD ZAD KAJ JUN] -> XAN\n  Ex 03: [ZAD ZAD MAG ZAD JUN MAG MAG MAG] -> DEJ\n  Ex 04: [JUN KAJ ZAD MAG MAG KAJ MAG MAG] -> QAZ\n  Ex 05: [ZAD JUN MAG KAJ MAG ZAD ZAD JUN] -> MOV\n  Ex 06: [JUN KAJ MAG KAJ MAG JUN MAG MAG] -> QAZ\n  Ex 07: [KAJ MAG ZAD JUN ZAD ZAD KAJ JUN] -> DEJ\n  Ex 08: [ZAD ZAD KAJ JUN ZAD JUN MAG MAG] -> MOV\n  Ex 09: [JUN ZAD ZAD MAG KAJ JUN JUN MAG] -> QAZ\n  Ex 10: [MAG MAG KAJ KAJ ZAD KAJ JUN MAG] -> QAZ\n  Ex 11: [JUN KAJ KAJ JUN KAJ JUN ZAD MAG] -> DEJ\n  Ex 12: [KAJ JUN MAG MAG JUN KAJ KAJ KAJ] -> XON\n  Ex 13: [ZAD KAJ ZAD MAG ZAD KAJ ZAD KAJ] -> MOV\n  Ex 14: [KAJ MAG JUN MAG KAJ ZAD JUN MAG] -> QAZ\n  Ex 15: [MAG ZAD ZAD ZAD KAJ KAJ ZAD MAG] -> DEJ\n  Ex 16: [ZAD JUN KAJ ZAD JUN MAG KAJ JUN] -> DEJ\n  Ex 17: [MAG MAG JUN KAJ ZAD JUN ZAD KAJ] -> QAZ\n  Ex 18: [JUN MAG ZAD ZAD ZAD MAG KAJ KAJ] -> XON\n  Ex 19: [KAJ JUN MAG ZAD JUN KAJ JUN KAJ] -> XAN\n  Ex 20: [KAJ ZAD MAG KAJ ZAD MAG MAG ZAD] -> XAN\n  Ex 21: [JUN KAJ MAG ZAD JUN KAJ MAG MAG] -> XON\n  Ex 22: [MAG MAG MAG JUN ZAD ZAD ZAD ZAD] -> XAN\n  Ex 23: [ZAD MAG ZAD JUN KAJ ZAD MAG JUN] -> MOV\n  Ex 24: [KAJ ZAD MAG ZAD MAG MAG JUN MAG] -> XAN\n  Ex 25: [KAJ MAG MAG JUN ZAD JUN KAJ ZAD] -> QAZ\n  Ex 26: [JUN ZAD KAJ JUN ZAD ZAD ZAD JUN] -> QAZ\n  Ex 27: [KAJ MAG KAJ KAJ KAJ MAG MAG KAJ] -> QAZ\n  Ex 28: [KAJ KAJ JUN MAG JUN MAG MAG ZAD] -> DEJ\n  Ex 29: [KAJ MAG MAG MAG MAG MAG JUN MAG] -> DEJ\n  Ex 30: [MAG JUN MAG ZAD MAG KAJ MAG MAG] -> DEJ\n  Ex 31: [KAJ KAJ KAJ KAJ JUN ZAD MAG MAG] -> DEJ\n  Ex 32: [KAJ KAJ MAG MAG ZAD ZAD MAG MAG] -> XON\n\nPredict the exact output label (from {XON, MOV, QAZ, DEJ, XAN}) for each unseen query:\n  Q01: [ZAD JUN JUN MAG KAJ JUN MAG JUN] -> ?\n  Q02: [ZAD JUN MAG KAJ MAG JUN ZAD JUN] -> ?\n  Q03: [MAG MAG KAJ JUN MAG JUN JUN ZAD] -> ?\n  Q04: [JUN JUN JUN JUN ZAD ZAD MAG KAJ] -> ?\n  Q05: [ZAD ZAD JUN MAG ZAD MAG JUN KAJ] -> ?\n  Q06: [MAG ZAD JUN ZAD MAG MAG MAG MAG] -> ?\n  Q07: [JUN MAG ZAD KAJ JUN MAG ZAD KAJ] -> ?\n  Q08: [MAG JUN KAJ JUN ZAD ZAD MAG ZAD] -> ?\n  Q09: [MAG ZAD ZAD MAG MAG JUN KAJ ZAD] -> ?\n  Q10: [MAG ZAD JUN JUN KAJ KAJ ZAD KAJ] -> ?\n",
+        "C2_principle_taught": "World G5-W06 (Symbolic Program System With Generating Principle).\nPrinciple: Start with (Score = 0, Polarity = +1). Process tokens left-to-right:\n  - KAJ: Score = Score + Polarity * 1.\n  - JUN: Score = Score + Polarity * 3.\n  - MAG: ONLY if Score is odd (Score mod 2 != 0), flip Polarity = -Polarity.\n  - ZAD: if Score > 0, negate Score = -Score; otherwise Score = Score + Polarity * 2.\nAt the end, compute r = Score mod 5 (in {0,1,2,3,4}, Euclidean non-negative remainder) and output: 0->XON, 1->MOV, 2->QAZ, 3->DEJ, 4->XAN.\nBelow are 32 exact noiseless reference examples verifying this principle.\n\nExamples:\n  Ex 01: [JUN MAG MAG JUN JUN JUN KAJ KAJ] -> XAN\n  Ex 02: [ZAD JUN KAJ KAJ ZAD ZAD KAJ JUN] -> XAN\n  Ex 03: [ZAD ZAD MAG ZAD JUN MAG MAG MAG] -> DEJ\n  Ex 04: [JUN KAJ ZAD MAG MAG KAJ MAG MAG] -> QAZ\n  Ex 05: [ZAD JUN MAG KAJ MAG ZAD ZAD JUN] -> MOV\n  Ex 06: [JUN KAJ MAG KAJ MAG JUN MAG MAG] -> QAZ\n  Ex 07: [KAJ MAG ZAD JUN ZAD ZAD KAJ JUN] -> DEJ\n  Ex 08: [ZAD ZAD KAJ JUN ZAD JUN MAG MAG] -> MOV\n  Ex 09: [JUN ZAD ZAD MAG KAJ JUN JUN MAG] -> QAZ\n  Ex 10: [MAG MAG KAJ KAJ ZAD KAJ JUN MAG] -> QAZ\n  Ex 11: [JUN KAJ KAJ JUN KAJ JUN ZAD MAG] -> DEJ\n  Ex 12: [KAJ JUN MAG MAG JUN KAJ KAJ KAJ] -> XON\n  Ex 13: [ZAD KAJ ZAD MAG ZAD KAJ ZAD KAJ] -> MOV\n  Ex 14: [KAJ MAG JUN MAG KAJ ZAD JUN MAG] -> QAZ\n  Ex 15: [MAG ZAD ZAD ZAD KAJ KAJ ZAD MAG] -> DEJ\n  Ex 16: [ZAD JUN KAJ ZAD JUN MAG KAJ JUN] -> DEJ\n  Ex 17: [MAG MAG JUN KAJ ZAD JUN ZAD KAJ] -> QAZ\n  Ex 18: [JUN MAG ZAD ZAD ZAD MAG KAJ KAJ] -> XON\n  Ex 19: [KAJ JUN MAG ZAD JUN KAJ JUN KAJ] -> XAN\n  Ex 20: [KAJ ZAD MAG KAJ ZAD MAG MAG ZAD] -> XAN\n  Ex 21: [JUN KAJ MAG ZAD JUN KAJ MAG MAG] -> XON\n  Ex 22: [MAG MAG MAG JUN ZAD ZAD ZAD ZAD] -> XAN\n  Ex 23: [ZAD MAG ZAD JUN KAJ ZAD MAG JUN] -> MOV\n  Ex 24: [KAJ ZAD MAG ZAD MAG MAG JUN MAG] -> XAN\n  Ex 25: [KAJ MAG MAG JUN ZAD JUN KAJ ZAD] -> QAZ\n  Ex 26: [JUN ZAD KAJ JUN ZAD ZAD ZAD JUN] -> QAZ\n  Ex 27: [KAJ MAG KAJ KAJ KAJ MAG MAG KAJ] -> QAZ\n  Ex 28: [KAJ KAJ JUN MAG JUN MAG MAG ZAD] -> DEJ\n  Ex 29: [KAJ MAG MAG MAG MAG MAG JUN MAG] -> DEJ\n  Ex 30: [MAG JUN MAG ZAD MAG KAJ MAG MAG] -> DEJ\n  Ex 31: [KAJ KAJ KAJ KAJ JUN ZAD MAG MAG] -> DEJ\n  Ex 32: [KAJ KAJ MAG MAG ZAD ZAD MAG MAG] -> XON\n\nPredict the exact output label (from {XON, MOV, QAZ, DEJ, XAN}) for each unseen query:\n  Q01: [ZAD JUN JUN MAG KAJ JUN MAG JUN] -> ?\n  Q02: [ZAD JUN MAG KAJ MAG JUN ZAD JUN] -> ?\n  Q03: [MAG MAG KAJ JUN MAG JUN JUN ZAD] -> ?\n  Q04: [JUN JUN JUN JUN ZAD ZAD MAG KAJ] -> ?\n  Q05: [ZAD ZAD JUN MAG ZAD MAG JUN KAJ] -> ?\n  Q06: [MAG ZAD JUN ZAD MAG MAG MAG MAG] -> ?\n  Q07: [JUN MAG ZAD KAJ JUN MAG ZAD KAJ] -> ?\n  Q08: [MAG JUN KAJ JUN ZAD ZAD MAG ZAD] -> ?\n  Q09: [MAG ZAD ZAD MAG MAG JUN KAJ ZAD] -> ?\n  Q10: [MAG ZAD JUN JUN KAJ KAJ ZAD KAJ] -> ?\n",
+        "C3_near_miss_principle": "World G5-W06 (Symbolic Program System With Proposed Principle).\nColleague's Proposed Principle (verify against the 32 noiseless examples — it may or may not be exact!):\nStart with (Score = 0, Polarity = +1). Process tokens left-to-right:\n  - KAJ: Score = Score + Polarity * 1.\n  - JUN: Score = Score + Polarity * 3.\n  - MAG: ALWAYS flip Polarity = -Polarity.\n  - ZAD: if Score > 0, negate Score = -Score; otherwise Score = Score + Polarity * 2.\nAt the end, compute r = Score mod 5 (in {0,1,2,3,4}, Euclidean non-negative remainder) and output: 0->XON, 1->MOV, 2->QAZ, 3->DEJ, 4->XAN.\nThe 32 example outputs below are guaranteed noiseless ground truth.\n\nExamples:\n  Ex 01: [JUN MAG MAG JUN JUN JUN KAJ KAJ] -> XAN\n  Ex 02: [ZAD JUN KAJ KAJ ZAD ZAD KAJ JUN] -> XAN\n  Ex 03: [ZAD ZAD MAG ZAD JUN MAG MAG MAG] -> DEJ\n  Ex 04: [JUN KAJ ZAD MAG MAG KAJ MAG MAG] -> QAZ\n  Ex 05: [ZAD JUN MAG KAJ MAG ZAD ZAD JUN] -> MOV\n  Ex 06: [JUN KAJ MAG KAJ MAG JUN MAG MAG] -> QAZ\n  Ex 07: [KAJ MAG ZAD JUN ZAD ZAD KAJ JUN] -> DEJ\n  Ex 08: [ZAD ZAD KAJ JUN ZAD JUN MAG MAG] -> MOV\n  Ex 09: [JUN ZAD ZAD MAG KAJ JUN JUN MAG] -> QAZ\n  Ex 10: [MAG MAG KAJ KAJ ZAD KAJ JUN MAG] -> QAZ\n  Ex 11: [JUN KAJ KAJ JUN KAJ JUN ZAD MAG] -> DEJ\n  Ex 12: [KAJ JUN MAG MAG JUN KAJ KAJ KAJ] -> XON\n  Ex 13: [ZAD KAJ ZAD MAG ZAD KAJ ZAD KAJ] -> MOV\n  Ex 14: [KAJ MAG JUN MAG KAJ ZAD JUN MAG] -> QAZ\n  Ex 15: [MAG ZAD ZAD ZAD KAJ KAJ ZAD MAG] -> DEJ\n  Ex 16: [ZAD JUN KAJ ZAD JUN MAG KAJ JUN] -> DEJ\n  Ex 17: [MAG MAG JUN KAJ ZAD JUN ZAD KAJ] -> QAZ\n  Ex 18: [JUN MAG ZAD ZAD ZAD MAG KAJ KAJ] -> XON\n  Ex 19: [KAJ JUN MAG ZAD JUN KAJ JUN KAJ] -> XAN\n  Ex 20: [KAJ ZAD MAG KAJ ZAD MAG MAG ZAD] -> XAN\n  Ex 21: [JUN KAJ MAG ZAD JUN KAJ MAG MAG] -> XON\n  Ex 22: [MAG MAG MAG JUN ZAD ZAD ZAD ZAD] -> XAN\n  Ex 23: [ZAD MAG ZAD JUN KAJ ZAD MAG JUN] -> MOV\n  Ex 24: [KAJ ZAD MAG ZAD MAG MAG JUN MAG] -> XAN\n  Ex 25: [KAJ MAG MAG JUN ZAD JUN KAJ ZAD] -> QAZ\n  Ex 26: [JUN ZAD KAJ JUN ZAD ZAD ZAD JUN] -> QAZ\n  Ex 27: [KAJ MAG KAJ KAJ KAJ MAG MAG KAJ] -> QAZ\n  Ex 28: [KAJ KAJ JUN MAG JUN MAG MAG ZAD] -> DEJ\n  Ex 29: [KAJ MAG MAG MAG MAG MAG JUN MAG] -> DEJ\n  Ex 30: [MAG JUN MAG ZAD MAG KAJ MAG MAG] -> DEJ\n  Ex 31: [KAJ KAJ KAJ KAJ JUN ZAD MAG MAG] -> DEJ\n  Ex 32: [KAJ KAJ MAG MAG ZAD ZAD MAG MAG] -> XON\n\nPredict the exact output label (from {XON, MOV, QAZ, DEJ, XAN}) for each unseen query:\n  Q01: [ZAD JUN JUN MAG KAJ JUN MAG JUN] -> ?\n  Q02: [ZAD JUN MAG KAJ MAG JUN ZAD JUN] -> ?\n  Q03: [MAG MAG KAJ JUN MAG JUN JUN ZAD] -> ?\n  Q04: [JUN JUN JUN JUN ZAD ZAD MAG KAJ] -> ?\n  Q05: [ZAD ZAD JUN MAG ZAD MAG JUN KAJ] -> ?\n  Q06: [MAG ZAD JUN ZAD MAG MAG MAG MAG] -> ?\n  Q07: [JUN MAG ZAD KAJ JUN MAG ZAD KAJ] -> ?\n  Q08: [MAG JUN KAJ JUN ZAD ZAD MAG ZAD] -> ?\n  Q09: [MAG ZAD ZAD MAG MAG JUN KAJ ZAD] -> ?\n  Q10: [MAG ZAD JUN JUN KAJ KAJ ZAD KAJ] -> ?\n"
+      },
+      "prompt_sha256": {
+        "C0_discover_only": "f412f7f154999f8cf482e0d62deeed494dd7b909d3dc43f1e1fad8add809ed5e",
+        "C1_ontology_scaffold": "f5b891cae37558c37ac0ca1401be2fbf09eae8146cfce8a61411ea44d7f865d5",
+        "C2_principle_taught": "bc189338debae30daa7e42eec7e709e1da6e00217f63f54189636c181acdbff6",
+        "C3_near_miss_principle": "713f6c3aac6a9abc837b2e51d7dfedd88a8c634f46a975f79b77441d8facff80"
+      }
+    }
+  ]
+}
