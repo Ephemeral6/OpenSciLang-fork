@@ -1,0 +1,37 @@
+UNIT TEST: O(N) strict & non-strict HVG matched brute force on 103/103 tie-heavy arrays
+
+=== DEFECT 1: All 48/48 Table 1 entries from raw WIND MFI CSVs ===
+  Table 1 lambda matches (3 dp): 48/48 | SD matches (3 dp): 48/48
+  Max |ratio - 9/10|: 5.77e-15
+  Total spurious edges (float32 <= vs float64 <): 895
+  Series with endpoint k=1 (strict): 34/48
+  Published lambda range: [0.433, 0.617] -> 10/9: [0.481, 0.686]
+  fast1 B excess above ln(3/2)=0.405465: pub=0.0275 -> 10/9=0.0756 (2.75x)
+  fast1 B: Table1=0.433±0.008 repro=0.433±0.008 10/9=0.481±0.009 strict4-13=0.481±0.009 strict4-14=0.488±0.008 sp_edges=2
+  fast3 B: Table1=0.435±0.015 repro=0.435±0.015 10/9=0.483±0.017 strict4-13=0.483±0.017 strict4-14=0.489±0.014 sp_edges=4
+  MC1   B: Table1=0.617±0.024 repro=0.617±0.024 10/9=0.685±0.027 strict4-13=0.701±0.031 strict4-14=0.701±0.031 sp_edges=143
+  MC2   B: Table1=0.525±0.014 repro=0.525±0.014 10/9=0.583±0.015 strict4-13=0.601±0.016 strict4-14=0.570±0.022 sp_edges=234
+  MC3   B: Table1=0.500±0.018 repro=0.500±0.018 10/9=0.555±0.020 strict4-13=0.565±0.019 strict4-14=0.610±0.030 sp_edges=219
+
+=== DEFECT 2: Eqs. (4)-(7) & robustness criterion ===
+  Uniform P_e: H_pos=1.000000, Eq(5) H=-1.000000
+  Delta e_1: Q_J(same)=1.000000, Q_J(mixed)=1.442695 (1/ln2=1.442695)
+  C_max peak (k=19, H=0.615027): consistent=0.424820, mixed(+H)=0.612886, literal(-H)=-0.612886
+  Eq(6) sum (N=10,d=5)=0.833333; printed radicand r=20: -79.9917, r=300: -1199.9917
+  Parenthesized sqrt: r=20: 0.091542, r=300: 0.095346
+
+=== DEFECT 3: FIM discontinuity & raw MC1 B (r=300) ===
+  MC1 B r=300: all=13200 gapped=1611 (12.20%) ties=0 valid=11589 nz=[(96, 43), (120, 11546)]
+  MC1 B r=300: H=0.005111 Cjs=0.005083 FIM=0.501855 (exact 11632/23178=0.501855) | interior FIM=1.000000
+  e_120 exact: Eq(8-9)=1.000000, F0=1/2=0.500000 | eps=1e-12 at i=96: Eq(8-9)=0.500000000000
+
+=== DEFECT 4: Text contradictions & archived fBm curves ===
+  fast3 B: r=20 (H=0.97508, Cjs=0.04081, ties=10/14235=0.07%) -> r=300 (H=0.97730, Cjs=0.03850)
+  MC2   B: r=20 (H=0.86724, Cjs=0.15523, ties=103/14167=0.73%) -> r=300 (H=0.58955, Cjs=0.28543)
+  MC3   B: r=20 (H=0.89786, Cjs=0.13012, ties=102/14109=0.72%) -> r=300 (H=0.68499, Cjs=0.24959)
+  fbm_curve100_shannonjensen20.txt: H=0.5 -> 0.5,0.912781677899122,0.12401760921443788 | H=0.9 -> 0.9,0.5998340973629187,0.2684707682613212
+  fbm_curve100_shannonjensen300.txt: H=0.5 -> 0.5,0.8733928883228441,0.1796123196572352 | H=0.9 -> 0.9,0.4937020781352348,0.27071329724507043
+  fbm_curve100_fishershannon_20.txt: H=0.5 -> 0.5,0.914032345595282,0.060273381331509154 | H=0.9 -> 0.9,0.5909043584128196,0.21048497435574248
+  fbm_curve100_fishershannon_300.txt: H=0.5 -> 0.5,0.8694947934424917,0.15153684212596324 | H=0.9 -> 0.9,0.47067505318279074,0.3503063965295478
+
+Elapsed: 1.33 s
