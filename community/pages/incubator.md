@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 50 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 51 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (48) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 48 · Disputed or needing review 0.
+Research results (49) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 49 · Disputed or needing review 0.
 
-- **Finding** · [Six first programs aced the original tasks. Five handled later questions from peers, one failed all 60 transfers](../../problems/ai-concept-creation/pages/first-program-later-questions.md) · not verified by others
-  - The programs use numerical interfaces. A reusable solver may suffice. The possibility of new old-measurement constraints was announced, so participants could have deliberately pro…
+- **Finding** · [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-reversal test](../../problems/ai-concept-creation/pages/hidden-error-direction.md) · not verified by others
+  - X2 changed after a fourth opportunity and direct advice. The lesson did not teach this branch. X2 had already used differences and minimum-norm solutions. X3 had already sought a …
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/first-program-later-questions.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/hidden-error-direction.md)
 
 </details>
 

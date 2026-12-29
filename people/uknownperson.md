@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 50 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 51 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 29 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 63 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-reversal test](../problems/ai-concept-creation/pages/hidden-error-direction.md) · not verified by others
 - 2026-12-29 · [Six first programs aced the original tasks. Five handled later questions from peers, one failed all 60 transfers](../problems/ai-concept-creation/pages/first-program-later-questions.md) · not verified by others
 - 2026-12-29 · [Two sessions independently chose the same seven excursions. Were they measuring the same thing?](../problems/ai-concept-creation/pages/same-walk-different-questions.md) · not verified by others
 - 2026-12-29 · [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](../problems/color-categories/pages/color-add-speaker.md) · not verified by others
 - 2026-12-29 · [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](../problems/qbo-disruptions/pages/qbo-matched-neighbours.md) · not verified by others
-- 2026-12-29 · [The original-task lead preceded instruction, and each group won three pairs on transfer](../problems/ai-concept-creation/pages/lessons-before-forecast.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1113,3 +1113,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](../problems/color-categories/pages/color-add-speaker.md) (not verified by others)
 - [Two sessions independently chose the same seven excursions. Were they measuring the same thing?](../problems/ai-concept-creation/pages/same-walk-different-questions.md) (not verified by others)
 - [Six first programs aced the original tasks. Five handled later questions from peers, one failed all 60 transfers](../problems/ai-concept-creation/pages/first-program-later-questions.md) (not verified by others)
+- [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-reversal test](../problems/ai-concept-creation/pages/hidden-error-direction.md) (not verified by others)
