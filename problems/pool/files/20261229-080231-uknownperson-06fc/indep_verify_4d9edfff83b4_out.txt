@@ -1,0 +1,38 @@
+=== PART A: Exact q=2 rational moments (independent SymPy + Fraction) ===
+  Symbolic ET2 - ET^2 - VT = 0
+  q=2 m=1 n=1: E[T]=   0 (0.000000)  V[T]=     0 (0.00000000)
+  q=2 m=2 n=2: E[T]= 1/5 (0.200000)  V[T]= 3/175 (0.01714286)
+  q=2 m=2 n=3: E[T]= 2/7 (0.285714)  V[T]= 2/147 (0.01360544)
+  q=2 m=2 n=4: E[T]= 1/3 (0.333333)  V[T]=  1/99 (0.01010101)
+  q=2 m=3 n=3: E[T]= 2/5 (0.400000)  V[T]= 8/825 (0.00969697)
+  q=2 m=3 n=4: E[T]=6/13 (0.461538)  V[T]=8/1183 (0.00676247)
+  u32 bound: m=n=15 den=2643489456 < 2^32 < 4413526278 (m=n=16)
+
+=== PART B: Domain counterexample & Laguerre direct quadrature (mpmath 50 dps) ===
+  m=2 n=2 q=-0.75: conv=False margin=-0.5 | Eq54 Eg[L^2]=-3.175972577  paper_ET2=-14.45490237  paper_VT=-82.79268014
+  m=2 n=2 q=-0.5: conv=False margin=0.0 -> Gamma(0) pole, true V[T]=+inf
+  m=2 n=2 q=-0.25: conv=True  margin=0.5 | Eq54 Eg[L^2]=5.354263381  paper_ET2=2.97001522  paper_VT=0.3766605226 | Laguerre_diff=2.86e-27
+  m=2 n=3 q=-0.75: conv=True  margin=0.5 | Eq54 Eg[L^2]=5.236534709  paper_ET2=14.12130992  paper_VT=6.318430279 | Laguerre_diff=4.29e-27
+  m=3 n=3 q=-0.75: conv=False margin=-0.5 | Eq54 Eg[L^2]=-0.007156346649  paper_ET2=-28.67275933  paper_VT=-641.6755677
+  m=3 n=4 q=-0.75: conv=True  margin=0.5 | Eq54 Eg[L^2]=10.05620078  paper_ET2=106.0572973  paper_VT=40.20087807 | Laguerre_diff=8.57e-27
+  Closed form (1/2)Gamma(1/4)^2 - (11/2)sqrt(pi) = -3.1759725766819 (diff=7.48e-50)
+  Direct Beta quad m=2 n=2 q=-0.25: V[T]=0.376660522613
+  Direct Beta quad m=2 n=3 q=-0.75: V[T]=6.31843027877
+  Cutoff divergence check (m=n=2, q=-3/4, lower cutoff eps -> 0+):
+    eps=0.01  : truncated E[T^2] = 26.283587
+    eps=0.0001: truncated E[T^2] = 377.53854
+    eps=1e-06 : truncated E[T^2] = 3903.9281
+    eps=1e-08 : truncated E[T^2] = 39169.22
+
+=== PART C: Secondary defects, monotonicity, Appendix A & AHK25 ===
+  Eq(48)/(50) A_00=2.0 vs literal Eq(51)-(53) A_00=0.5 (ratio=4.0)
+  m=n=4, q=2 direct Laguerre E_g[L^2] = 21024.0 (expected exact 21024)
+  m=2, q=-1/2: T_min(max-ent)=1.2189514
+    lam2=1e-4 : T=66.6667
+    lam2=1e-8 : T=6666.666667
+    lam2=1e-12: T=666666.6667
+  Appendix A m=2, n=2: E[S]=0.333333333333 (diff=6.68e-52), V[S]=0.0321242977415 (diff=5.01e-52)
+  Appendix A m=2, n=3: E[S]=0.45 (diff=6.68e-52), V[S]=0.0214077269323 (diff=0.0)
+  AHK25 lam=3: Tr(rho^2)=0.3333333333, S=1.38629436112 (=2 ln 2)
+
+Elapsed: 24.74 s
