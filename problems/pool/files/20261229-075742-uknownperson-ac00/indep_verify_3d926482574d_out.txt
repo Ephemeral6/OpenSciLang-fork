@@ -1,0 +1,42 @@
+=== PART A: Square wave (w1=1, w2=2) ===
+<w>=1.500000  sqrt<w^2>=1.581139  |ln sqrt(k)|=0.346574  atan((k-1)/(2 sqrt k))=0.339837
+  tau=100.3    |mu|=0.7439 stable=True ncyc=2000 rate=1.499805 r-<w>=-0.000195 r-rms=-0.081333 maxjump=0.339837 jdrift=-0.000195
+  tau=10.3     |mu|=1.0587 stable=False ncyc=2000 rate=1.525033 r-<w>=+0.025033 r-rms=-0.056106 maxjump=0.336782 jdrift=+0.025033
+  tau=1.03     |mu|=1.1879 stable=False ncyc=19417 rate=1.525041 r-<w>=+0.025041 r-rms=-0.056098 maxjump=0.190135 jdrift=+0.025041
+  tau=0.103    |mu|=0.9474 stable=True ncyc=194174 rate=1.581783 r-<w>=+0.081783 r-rms=+0.000644 maxjump=0.339837 jdrift=+0.081783  floquet_rate=1.581774
+  tau=0.0103   |mu|=0.9995 stable=True ncyc=400000 rate=1.581137 r-<w>=+0.081137 r-rms=-0.000002 maxjump=0.339837 jdrift=+0.081137  floquet_rate=1.581145
+  tau=0.00103  |mu|=0.999995 stable=True det=1.000000000000 floquet_rate=1.5811389
+    O(1) Floquet lift: ncyc=2000000 t=4120.0 psi0=0.3 rate=1.5812316
+    O(1) Floquet lift: ncyc=2000000 t=4120.0 psi0=1.0 rate=1.5812001
+    O(1) Floquet lift: ncyc=4000000 t=8240.0 psi0=0.3 rate=1.5811303
+    O(1) Floquet lift: ncyc=4000000 t=8240.0 psi0=1.0 rate=1.5811624
+  tau=0.0103 exact floquet_rate=1.58114512
+
+=== PART B: Smooth Mathieu w(t)=sqrt(1+eta sin(alpha t)) ===
+  eta=0.0  <w>=1.00000000  sqrt<w^2>=1  slow_shift=0.000e+00
+    alpha=0.02 t=6283.19  rate_psi=1.0000000000  rate_phi=1.00000000  psi-phi=+0.00000  r-<w>=+2.220e-16
+    alpha=20 t=2000 psi0=0.3  rate_psi=1.0000000000  rate_phi=1.00000000  psi-phi=-0.0000000  r-<w>=-4.752e-14  floquet=1.00000000000  mu=0.95105651630  wr=1.000000000000
+  eta=0.1  <w>=0.99937353  sqrt<w^2>=1  slow_shift=-6.265e-04
+    alpha=0.02 t=6283.19  rate_psi=0.9993734772  rate_phi=0.99937353  psi-phi=-0.00032  r-<w>=-5.149e-08
+    alpha=20 t=2000 psi0=0.3  rate_psi=0.9999948853  rate_phi=0.99937438  psi-phi=+1.2410090  r-<w>=+6.214e-04  floquet=1.00000631311  mu=0.95105590341  wr=1.000000000000
+  eta=0.5  <w>=0.98334265  sqrt<w^2>=1  slow_shift=-1.666e-02
+    alpha=0.02 t=6283.19  rate_psi=0.9833406463  rate_phi=0.98334265  psi-phi=-0.01259  r-<w>=-2.004e-06
+    alpha=20 t=2000 psi0=0.3  rate_psi=1.0001112580  rate_phi=0.98334709  psi-phi=+33.5283324  r-<w>=+1.677e-02  floquet=1.00015781622  mu=0.95104119424  wr=1.000000000000
+    alpha=20 t=2000 psi0=1.0  rate_psi=1.0001815634  rate_phi=0.98334709  psi-phi=+33.6689430  r-<w>=+1.684e-02  floquet=1.00015781622  mu=0.95104119424  wr=1.000000000000
+    alpha=20 t=20000 psi0=0.3  rate_psi=1.0001562199  rate_phi=0.98334265  psi-phi=+336.2713726  r-<w>=+1.681e-02  floquet=1.00015781622  mu=0.95104119424  wr=1.000000000000
+    alpha=20 t=20000 psi0=1.0  rate_psi=1.0001575923  rate_phi=0.98334265  psi-phi=+336.2988211  r-<w>=+1.681e-02  floquet=1.00015781622  mu=0.95104119424  wr=1.000000000000
+    cross-check direct psi-ODE vs M-lift at t=200: ode=1.0007206617 mlift=1.0007206553 diff=6.444e-09
+    alpha=40 floquet=1.0000391596  mu=0.98768737832  wr=1.000000000000  kapitza=1.00003906
+    alpha=20 kapitza=1.00015625
+  NEGATIVE CONTROL resonance (eta=0.5, alpha=2.0): |mu|=1.076968 stable=False
+
+=== PART C: Forced damped oscillator (gamma=0.5, w0=1, Om=1.3) ===
+  gamma=0.500 w_focal=0.866025 wA=0.707107 wV=1.000000
+  free half-period=3.627599  drive half-period=2.416610
+  F0=0  zeros=[2.418399, 6.045998, 9.673597, 13.301195, 16.928794, 20.556393, 24.183992, 27.81159, 31.439189, 35.066788, 38.694386]
+         spacings=[3.627599, 3.627599, 3.627599, 3.627599, 3.627599, 3.627599, 3.627599, 3.627599, 3.627599, 3.627599]
+  F0=0.001  zeros=[2.418681, 6.033034, 9.630055, 14.020828, 17.230221, 19.751366, 22.144767, 24.543329, 26.956826, 29.374136, 31.79123, 34.207922, 36.624513, 39.04111]
+         spacings=[3.614353, 3.597021, 4.390774, 3.209393, 2.521144, 2.393402, 2.398561, 2.413497, 2.41731, 2.417095, 2.416692, 2.416591, 2.416597]
+  steady A(1.3)=6.794551e-04  free env=1.154701  crossover t*=14.8761
+
+Elapsed: 9.25 s
