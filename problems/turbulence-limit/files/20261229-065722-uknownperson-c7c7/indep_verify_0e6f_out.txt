@@ -1,0 +1,37 @@
+=== 1. FETCH & ANALYZE LM CHANNELS (UT Austin) ===
+  LM550 : sha=5f5aa9f476525388/dad0652278191b13, Re=  543.5, P=7.6485, y_p=14.62, D05=0.16369(n=7), D_ref=0.16371(visc=0.16371), alpha=46.72, P-CS=+0.150
+  LM1000: sha=49af700da7b044dd/6293156a4384bfbf, Re= 1000.5, P=8.1028, y_p=14.94, D05=0.17530(n=7), D_ref=0.17533(visc=0.17533), alpha=46.22, P-CS=+0.038
+  LM2000: sha=47fff705bd69c733/af1b8c3ca8f568d2, Re= 1994.8, P=8.5775, y_p=15.23, D05=0.18698(n=8), D_ref=0.18701(visc=0.18701), alpha=45.87, P-CS=-0.032
+  LM5200: sha=bafc4ee4ec4c37e2/24187f54c0637165, Re= 5185.9, P=9.1435, y_p=15.57, D05=0.19922(n=3), D_ref=0.19955(visc=0.19955), alpha=45.82, P-CS=-0.080
+
+=== 2. FETCH & ANALYZE BPO CHANNELS (Rome) ===
+  BPO550 : sha=4f6220094222b042, Re=  549.9, P=7.6012, y_p=14.69, D05=0.17152(n=3), D_omz=0.17239, alpha=44.09, P-CS=+0.091
+  BPO1000: sha=a15ab576d77462cb, Re=  998.7, P=7.9700, y_p=15.10, D05=0.18008(n=4), D_omz=0.18072, alpha=44.10, P-CS=-0.093
+  BPO2000: sha=3db98f9ab9b075c1, Re= 2021.6, P=8.3957, y_p=15.37, D05=0.19636(n=5), D_omz=0.19698, alpha=42.62, P-CS=-0.223
+  BPO4000: sha=ddb457a2b622bdac, Re= 4107.4, P=8.7504, y_p=15.60, D05=0.21007(n=4), D_omz=0.21062, alpha=41.54, P-CS=-0.336
+
+=== 3. FETCH & ANALYZE ROME 2024 PIPES (B..G) ===
+  Pipe B: sha=96381405b310161e, Re=  495.6, P=7.4234, y_p=14.48, D05=0.15934(n=5), alpha=46.59, P-CS=+0.018
+  Pipe C: sha=20025e3b78119a1d, Re= 1132.2, P=7.9728, y_p=14.64, D05=0.17601(n=5), alpha=45.30, P-CS=-0.197
+  Pipe D: sha=c001aacb9b92e0b7, Re= 1972.0, P=8.3867, y_p=14.78, D05=0.18621(n=5), alpha=45.04, P-CS=-0.214
+  Pipe E: sha=25c9971cdf7bdb00, Re= 3026.8, P=8.6997, y_p=14.92, D05=0.19398(n=5), alpha=44.85, P-CS=-0.196
+  Pipe F: sha=4c5839cb5d8628be, Re= 6006.4, P=9.0920, y_p=15.06, D05=0.20281(n=5), alpha=44.83, P-CS=-0.213
+  Pipe G: sha=959fc0658232b929, Re=12054.5, P=9.4040, y_p=15.13, D05=0.21076(n=6), alpha=44.62, P-CS=-0.252
+
+=== 4. CHANNEL MINUS PIPE (lin ln Re_tau), y_p DIFF, BPO4000 u_tau & GROWTH FITS ===
+  LM550   - pipe: dP=+0.1637, dy_p=+0.123
+  LM1000  - pipe: dP=+0.2123, dy_p=+0.318
+  LM2000  - pipe: dP=+0.1824, dy_p=+0.440
+  LM5200  - pipe: dP=+0.1355, dy_p=+0.534
+  BPO550  - pipe: dP=+0.1086, dy_p=+0.185
+  BPO1000 - pipe: dP=+0.0806, dy_p=+0.479
+  BPO2000 - pipe: dP=-0.0091, dy_p=+0.579
+  BPO4000 - pipe: dP=-0.1241, dy_p=+0.616
+  BPO4000 earlier u_tau (Re_tau=4078.9): P=8.8732, P-CS=-0.2092, minus pipe=+0.0028
+  Fit LM1000-5200 : d=17.363, c=11.1851 | b=0.6299, a=3.7657
+  Fit BPO1000-4000: d=14.735, c=10.5917 | b=0.5518, a=4.1710
+  Fit Pipe C-G    : d=18.731, c=11.2071 | b=0.6050, a=3.7824
+
+=== 5. LM550-2000 HOLDOUT PREDICTION FOR LM5200 ===
+  LM5200 obs=9.1435 | log pred=9.2654 (obs-pred=-0.1219) | -1/4 pred=9.0847 (obs-pred=+0.0588)
+ALL CHECKS COMPLETED.
