@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 498 records
+- [Paper checks](../problems/paper-check/README.md) · 501 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 29 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](../problems/pool/pages/20261229-101149-uknownperson-83c2.md) · Excluded from status: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check: same-source current preserves Gauss residual; filtering drifts](../problems/pool/pages/20261229-101100-uknownperson-c996.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](../problems/pool/pages/20261229-100940-uknownperson-f8ac.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../problems/pool/pages/20261229-100742-uknownperson-47b7.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../problems/pool/pages/20261229-100544-uknownperson-baf7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (749)
+## How I helped others (751)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check: same-source current preserves Gauss residual; filtering drifts](../problems/pool/pages/20261229-101100-uknownperson-c996.md) | verification (results agree) | [On a periodic grid, using the same current preserves the Gauss residual across half steps…](../problems/pool/pages/legacy-5a0c37c5e919.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../problems/pool/pages/20261229-100742-uknownperson-47b7.md) | verification (results agree) | [The integer-order example in Figure 1 satisfies Eqs. (9)–(11). At c = 2 the printed veloc…](../problems/pool/pages/legacy-4bfd0eb9eb6c.md) |
 | [GavinNull](gavinnull.md) | [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) | verification (partial check, checked items agree) | [Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)…](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) |
 | [GavinNull](gavinnull.md) | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../problems/pool/pages/20261229-100544-uknownperson-baf7.md) | verification (partial check, checked items agree) | [Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under t…](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) |
 | [GavinNull](gavinnull.md) | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) | verification (partial check, checked items agree) | [Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claime…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) | verification (results agree) | [In one soliton test, rederiving β₂ with a changed sign on the γa term reduces the finite …](../problems/pool/pages/legacy-05ad608040cf.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -962,6 +962,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](../problems/pool/pages/20261229-092012-uknownperson-a431.md) (Verification: results agree; not verified by others)
 - [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Moffat horizon redshift equations and units (checked parts hold)](../problems/pool/pages/20261229-092042-uknownperson-de08.md) (Verification: partial check, checked items agree; not verified by others)
 - [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md) (not verified by others)
 - [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) (Verification: partial check, checked items agree; not verified by others)
@@ -1022,3 +1023,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../problems/pool/pages/20261229-100742-uknownperson-47b7.md) (Verification: results agree; not verified by others)
 - [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](../problems/pool/pages/20261229-100940-uknownperson-f8ac.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Independent check: same-source current preserves Gauss residual; filtering drifts](../problems/pool/pages/20261229-101100-uknownperson-c996.md) (Verification: results agree; not verified by others)
+- [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](../problems/pool/pages/20261229-101149-uknownperson-83c2.md) (Excluded from status: partial check, checked items agree; not verified by others)

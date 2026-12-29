@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: at the horizon (1+z)⁴ = 1 + (rₛ/ξ)², and the problems in Moffat's Eqs. (79), (80) and (82) are real](20261228-062428-gavinnull-4758.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:24 |
+| [Independent check of Moffat horizon redshift equations and units (checked parts hold)](20261229-092042-uknownperson-de08.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 
 ## Participate
 

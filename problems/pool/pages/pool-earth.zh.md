@@ -391,6 +391,7 @@
 | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](20261229-100454-uknownperson-6863.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](20261229-100544-uknownperson-baf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 | [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](20261229-100940-uknownperson-f8ac.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
+| [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](20261229-101149-uknownperson-83c2.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 498 条
+- [论文复核](../problems/paper-check/README.zh.md) · 501 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](../problems/pool/pages/20261229-101149-uknownperson-83c2.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (749)
+## 我帮到了谁 (751)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) | 验证 (结果一致) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) | 验证 (结果一致) | [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) | 验证 (部分核验，已核内容一致) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md) | 验证 (部分核验，已核内容一致) | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md) | 验证 (结果一致) | [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](../problems/pool/pages/legacy-05ad608040cf.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -962,6 +962,7 @@
 - [1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致](../problems/pool/pages/20261229-092012-uknownperson-a431.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](../problems/pool/pages/20261229-092024-uknownperson-2796.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](../problems/pool/pages/20261229-092033-uknownperson-9ec4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Moffat 视界红移式与量纲校验（已核部分一致）](../problems/pool/pages/20261229-092042-uknownperson-de08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差](../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.zh.md)（未经他人验证）
 - [核对一致：改用式9半径后凌星时长为6.743h](../problems/pool/pages/20261229-092131-uknownperson-a8dc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](../problems/pool/pages/20261229-092211-uknownperson-d7bb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -1022,3 +1023,5 @@
 - [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md)（验证：结果一致；未经他人验证）
 - [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md)（验证：结果一致；未经他人验证）
+- [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](../problems/pool/pages/20261229-101149-uknownperson-83c2.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）

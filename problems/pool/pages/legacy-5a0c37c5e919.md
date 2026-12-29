@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recomputation agrees: with co-sourced current the cross-half-step Gauss residual is preserved in exact arithmetic, one-sided filtering drifts, and every reported number reproduces](20261228-073831-gavinnull-2bbc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:38 |
+| [Independent check: same-source current preserves Gauss residual; filtering drifts](20261229-101100-uknownperson-c996.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 
 ## Participate
 

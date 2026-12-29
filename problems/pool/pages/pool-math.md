@@ -123,6 +123,7 @@ This record is written in Chinese. Original title: 数学物理
 | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](20261229-095648-uknownperson-4c6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](20261229-100426-uknownperson-2aa3.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](20261229-100742-uknownperson-47b7.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
+| [Independent check: same-source current preserves Gauss residual; filtering drifts](20261229-101100-uknownperson-c996.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 
 ## Participate
 

@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](pages/20261229-101149-uknownperson-83c2.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
+| [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](pages/20261229-101100-uknownperson-c996.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](pages/20261229-100940-uknownperson-f8ac.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
 | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](pages/20261229-100742-uknownperson-47b7.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [独立复核：Makar 2021 指数减半与平方根回归均成立](pages/20261229-100659-uknownperson-b072.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
@@ -84,8 +86,6 @@
 | [复核一致：表 1 实度推得 R1=0.42 m、R2≈0.3857 m](pages/20261229-094316-uknownperson-faed.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
 | [独立复核：按文中区间GAIA湿度Sobol指数约0.52](pages/20261229-094256-uknownperson-2c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
 | [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](pages/20261229-094136-uknownperson-25a0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
-| [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](pages/20261229-094046-uknownperson-3e76.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
-| [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](pages/20261229-094041-uknownperson-e203.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 
 ## 参与
 

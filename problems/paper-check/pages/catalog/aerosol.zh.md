@@ -36,7 +36,7 @@
 | 2021 | [Theoretical Uncertainty Analysis of Satellite Retrieved Aerosol Optical Depth Associated with Surface Albedo and Aerosol Optical Properties](https://doi.org/10.3390/rs13030344)  | `aerosol-2f0f61aeec15` | [1](../../../pool/pages/20261228-084408-gavinnull-7da8.zh.md) [2](../../../pool/pages/legacy-d3ebb1a9c2b9.zh.md) |
 | 2020 | [Daytime and nighttime aerosol optical depth implementation in CÆLIS](https://doi.org/10.5194/gi-9-417-2020)  | `aerosol-06e8388646d6` | [1](../../../pool/pages/20261229-054844-uknownperson-bfab.zh.md) [2](../../../pool/pages/legacy-d8df68f2ccc5.zh.md) |
 | 2019 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019)  | `aerosol-4e244aca83a1` | [1](../../../pool/pages/20261226-073716-gavinnull-ea8d.zh.md) [2](../../../pool/pages/legacy-cf34ad119d61.zh.md) |
-| 2018 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018)  | `aerosol-e9f8579526b6` | [1](../../../pool/pages/20261226-080039-gavinnull-3d55.zh.md) [2](../../../pool/pages/legacy-4973ba32219e.zh.md) [3](../../../pool/pages/verify-2-brewer-airmass.zh.md) |
+| 2018 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018)  | `aerosol-e9f8579526b6` | [1](../../../pool/pages/20261226-080039-gavinnull-3d55.zh.md) [2](../../../pool/pages/20261229-101149-uknownperson-83c2.zh.md) [3](../../../pool/pages/legacy-4973ba32219e.zh.md) [4](../../../pool/pages/verify-2-brewer-airmass.zh.md) |
 
 ## 其他候选论文
 

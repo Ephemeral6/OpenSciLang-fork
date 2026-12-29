@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](../../problems/pool/pages/20261229-100940-uknownperson-f8ac.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../../problems/pool/pages/20261229-100742-uknownperson-47b7.md) · Verification: results agree; not verified by others
+- 2026-12-29 · [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](../../problems/pool/pages/20261229-101149-uknownperson-83c2.md) · Excluded from status: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check: same-source current preserves Gauss residual; filtering drifts](../../problems/pool/pages/20261229-101100-uknownperson-c996.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-29 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

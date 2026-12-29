@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (504)
+## 别人如何回应我的工作 (506)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) | 验证 (结果一致) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) | 验证 (结果一致) | [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md) | 验证 (结果一致) | [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](../problems/pool/pages/legacy-05ad608040cf.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](../problems/crystals/pages/20261229-100218-uknownperson-1998.zh.md) | 验证 (部分核验，已核内容一致) | [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [九方向锐界部分复核验证：例子与引理一致，十点排除未证](../problems/crystals/pages/20261229-100106-uknownperson-d012.zh.md) | 验证 (部分核验，已核内容一致) | [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md) | 验证 (结果一致) | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
 
 ## 我帮到了谁 (232)
 
