@@ -1,0 +1,38 @@
+﻿=== [1] Exact parameters & closed-form anchors ===
+u = 13/2, v = 1/5, u/v = 65/2 = 32.500000, Ht/Hs = 28/5 = 5.600000
+x (60-digit Decimal) = 2.020726483726991040
+H_tilde (60-digit Decimal) [m] = 1108.843761657784700
+exact N_E/p_i at Ht = (1-rl)/(1+u) = 1/25 == 1-gamma (1/25)
+exact N_E/p_i at Hs = (1-rl)/(1+v) = 1/4 == 1-rl-eps (1/4)
+p_i(2800 m) = 24995880 Pa = 24995880.0 Pa; N_E(2800 m) = 4999176/5 Pa = 999835.2 Pa
+naive float64: R(Ht)=0.04000000000000003, R(Hs)=0.25
+Eq.9 residual: Htilde^x/(a*Ht^x)=0.9999999999999999, (Htilde/Hs)^x/s=0.9999999999999991
+
+=== [2] Thickness profile & dN_E/dH sign change ===
+H=    1e-06 m: R=0.300000000000, pw/pi=0.700000000000, (dNE/dH)/(rho_i*g)=+0.300000, in (0,1-rl)=False
+H=        1 m: R=0.299999789006, pw/pi=0.700000210994, (dNE/dH)/(rho_i*g)=+0.299999, in (0,1-rl)=True
+H=      100 m: R=0.297696561534, pw/pi=0.702303438466, (dNE/dH)/(rho_i*g)=+0.293078, in (0,1-rl)=True
+H=      500 m: R=0.250000000000, pw/pi=0.750000000000, (dNE/dH)/(rho_i*g)=+0.165803, in (0,1-rl)=True
+H=     1000 m: R=0.165601649489, pw/pi=0.834398350511, (dNE/dH)/(rho_i*g)=+0.015687, in (0,1-rl)=True
+H=     2800 m: R=0.040000000000, pw/pi=0.960000000000, (dNE/dH)/(rho_i*g)=-0.030052, in (0,1-rl)=True
+H=     4000 m: R=0.020885932771, pw/pi=0.979114067229, (dNE/dH)/(rho_i*g)=-0.018381, in (0,1-rl)=True
+H=   100000 m: R=0.000033596216, pw/pi=0.999966403784, (dNE/dH)/(rho_i*g)=-0.000034, in (0,1-rl)=True
+Peak of N_E (where dNE/dH=0): y=0.9796943803, H_peak=1097.64362 m
+
+=== [3] Domain boundaries & binary64 underflow/overflow counterexamples ===
+eps=0.2599: u=13/2, v=2599/401, u/v=5213/5198
+eps=0.2599 naive:  x=0.00167264072246, H_tilde=0.0, R(2800)=0.0 (UNDERFLOW!)
+eps=0.2599 stable: x=0.00167264072246, R(2800)=0.040000000000000 (exact 1/25=0.04), R(500)=0.040100000000000 (exact 401/10000=0.0401)
+eps=0.25 naive: x=0.15229240270359523, R(100,500,2800,1e4)=[0.061061, 0.05, 0.04, 0.033744]
+eps=0.26 naive: x=-2.5777677047625235e-16 -> OverflowError: (34, 'Result too large')
+eps=0.27 naive: x=-0.18889523448000642, R(100,500,2800,1e4)=[0.022731, 0.03, 0.04, 0.049094]
+Domain rejection controls (5/5 invalid inputs): PASS
+
+=== [4] N_O, capping, and 101% flotation inverse bounds ===
+N_O(1028, -910) = 0 Pa; N_O(1000, +500) = 13969440 Pa (implied p_w = -5042340 Pa)
+c=1/250 (0.4%): cap(N_O(1028,-910))=22942647/625 (36708.24 Pa), cap(-0.4MPa,4000m)=714168/5 (142833.6 Pa)
+c=1/100 (1.0%): cap(N_O(1028,-910))=22942647/250 (91770.59 Pa), cap(-0.4MPa,4000m)=357084 (357084.0 Pa)
+N=-0.4 MPa, pw/pi=1.005 -> pi=80.00 MPa, H=8961.5 m
+N=-0.4 MPa, pw/pi=1.015 -> pi=26.67 MPa, H=2987.2 m
+N=-0.25 MPa, pw/pi=1.005 -> pi=50.00 MPa, H=5600.9 m
+N=-0.25 MPa, pw/pi=1.015 -> pi=16.67 MPa, H=1867.0 m
