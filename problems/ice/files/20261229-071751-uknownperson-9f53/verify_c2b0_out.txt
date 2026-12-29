@@ -1,0 +1,81 @@
+﻿=== 1. Positive Control & Prior Reference Structures ===
+n20.xyz (tip4p): E=-872.98872 kJ/mol  max_grad=7.88e-06  max_shift=8.07e-09
+Prior tip4p      n=150 noice: E=-7408.2222 (LJ=1939.01, Coul=-9347.23) core4= 1 strict= 0 grad=8.0e-04
+Prior tip4p      n=150 ice  : E=-7391.5200 (LJ=1975.81, Coul=-9367.33) core4=12 strict= 8 grad=9.0e-04
+Prior tip4p      n=175 noice: E=-8671.6084 (LJ=2231.33, Coul=-10902.93) core4= 0 strict= 0 grad=1.0e-03
+Prior tip4p      n=175 ice  : E=-8714.1086 (LJ=2298.82, Coul=-11012.92) core4=23 strict=21 grad=1.0e-03
+Prior tip4p-2005 n=150 noice: E=-8183.6412 (LJ=2059.66, Coul=-10243.30) core4= 0 strict= 0 grad=1.0e-03
+Prior tip4p-2005 n=150 ice  : E=-8160.4288 (LJ=2102.92, Coul=-10263.35) core4=12 strict= 9 grad=7.6e-04
+Prior tip4p-2005 n=175 noice: E=-9580.6330 (LJ=2367.88, Coul=-11948.52) core4= 0 strict= 0 grad=1.0e-03
+Prior tip4p-2005 n=175 ice  : E=-9621.1705 (LJ=2444.72, Coul=-12065.89) core4=22 strict=21 grad=7.3e-04
+Prior tip4p-ice  n=150 noice: E=-8949.6664 (LJ=2204.14, Coul=-11153.80) core4= 0 strict= 0 grad=8.9e-06
+Prior tip4p-ice  n=150 ice  : E=-8921.5778 (LJ=2253.06, Coul=-11174.64) core4=12 strict=10 grad=7.9e-06
+Prior tip4p-ice  n=175 noice: E=-10478.2642 (LJ=2532.61, Coul=-13010.87) core4= 0 strict= 0 grad=7.3e-06
+Prior tip4p-ice  n=175 ice  : E=-10518.8904 (LJ=2618.03, Coul=-13136.92) core4=22 strict=21 grad=8.5e-06
+
+=== 2. Independent Verification of ALL 21 Attached Structures ===
+Found 21 XYZ files
+tip4p-2005-n150-ice.xyz              tip4p-2005 n=150 E= -8161.8181 hb=280 Ih=12 Ic= 0 c4=11 st= 8 grad=9.7e-06
+tip4p-2005-n150.xyz                  tip4p-2005 n=150 E= -8193.5039 hb=283 Ih= 1 Ic= 0 c4= 1 st= 0 grad=9.6e-06
+tip4p-2005-n175-ice.xyz              tip4p-2005 n=175 E= -9625.6842 hb=329 Ih=27 Ic= 1 c4=26 st=23 grad=6.1e-06
+tip4p-2005-n175.xyz                  tip4p-2005 n=175 E= -9602.7044 hb=330 Ih= 0 Ic= 0 c4= 0 st= 0 grad=9.9e-06
+tip4p-ice-n150-ice.xyz               tip4p-ice  n=150 E= -8923.2398 hb=280 Ih=12 Ic= 0 c4=11 st= 8 grad=9.6e-06
+tip4p-ice-n150.xyz                   tip4p-ice  n=150 E= -8960.1280 hb=283 Ih= 1 Ic= 0 c4= 1 st= 0 grad=7.7e-06
+tip4p-ice-n175-ice.xyz               tip4p-ice  n=175 E=-10523.7427 hb=329 Ih=27 Ic= 1 c4=26 st=26 grad=8.0e-06
+tip4p-ice-n175.xyz                   tip4p-ice  n=175 E=-10502.5371 hb=330 Ih= 0 Ic= 0 c4= 0 st= 0 grad=9.0e-06
+tip4p-n150-from-n175.xyz             tip4p      n=150 E= -7355.0679 hb=281 Ih= 0 Ic= 0 c4= 0 st= 0 grad=7.2e-06
+tip4p-n150-from-si-hydrate.xyz       tip4p      n=150 E= -7312.0046 hb=282 Ih= 0 Ic= 0 c4= 0 st= 0 grad=6.4e-06
+tip4p-n150-from-sii-hydrate.xyz      tip4p      n=150 E= -7307.3517 hb=279 Ih= 0 Ic= 0 c4= 0 st= 0 grad=8.9e-06
+tip4p-n150-ice.xyz                   tip4p      n=150 E= -7392.5433 hb=280 Ih=12 Ic= 0 c4=11 st= 8 grad=9.0e-06
+tip4p-n150.xyz                       tip4p      n=150 E= -7417.6652 hb=283 Ih= 1 Ic= 0 c4= 1 st= 0 grad=6.7e-06
+tip4p-n175-from-n150.xyz             tip4p      n=175 E= -8622.5083 hb=328 Ih= 0 Ic= 0 c4= 0 st= 1 grad=8.7e-06
+tip4p-n175-from-si-hydrate.xyz       tip4p      n=175 E= -8609.1909 hb=327 Ih= 0 Ic= 0 c4= 0 st= 0 grad=9.1e-06
+tip4p-n175-from-sii-hydrate.xyz      tip4p      n=175 E= -8568.1960 hb=325 Ih= 0 Ic= 0 c4= 0 st= 0 grad=9.6e-06
+tip4p-n175-ice-from-n200-seed75.xyz  tip4p      n=175 E= -8686.1395 hb=320 Ih=28 Ic= 1 c4=29 st=27 grad=8.6e-06
+tip4p-n175-ice-from-n200-seed76.xyz  tip4p      n=175 E= -8701.0858 hb=323 Ih=33 Ic= 0 c4=33 st=32 grad=8.9e-06
+tip4p-n175-ice.xyz                   tip4p      n=175 E= -8718.2839 hb=329 Ih=27 Ic= 1 c4=26 st=24 grad=5.7e-06
+tip4p-n175-second.xyz                tip4p      n=175 E= -8689.1944 hb=331 Ih= 0 Ic= 0 c4= 0 st= 0 grad=7.3e-06
+tip4p-n175.xyz                       tip4p      n=175 E= -8691.4661 hb=330 Ih= 0 Ic= 0 c4= 0 st= 0 grad=8.2e-06
+Max |E - check.txt|: 4.949e-05 kJ/mol | max_grad=9.89e-06 | max_shift=1.41e-10 A | min_OO=2.6395 A | mismatches=0
+
+=== 3. Reconstructed Table 1 (TIP4P) + LJ/Coulomb Breakdown ===
+n=150 noice: -7408.2222 -> -7417.6652 (dE=-9.4431: dLJ=+1.8153, dCoul=-11.2584, c4=1/st=0)
+n=150 ice  : -7391.5200 (c4=12/st=8) -> -7392.5433 (dE=-1.0233: dLJ=+3.1803, dCoul=-4.2036, c4=11/st=8)
+n=150 gap  : old=+16.7022 (+16.70) -> new=+25.1219 (+25.12)  change=+8.4197
+n=175 noice: -8671.6084 -> -8691.4661 (dE=-19.8576: dLJ=+9.9958, dCoul=-29.8534, c4=0/st=0)
+n=175 ice  : -8714.1086 (c4=23/st=21) -> -8718.2839 (dE=-4.1752: dLJ=+12.7644, dCoul=-16.9396, c4=26/st=24)
+n=175 gap  : old=-42.5002 (-42.50) -> new=-26.8178 (-26.82)  change=+15.6824
+tip4p-n175-second.xyz vs best: +2.2716 kJ/mol
+
+=== 4. Reconstructed Table 2 (TIP4P/2005 & TIP4P/Ice) ===
+tip4p-2005 n=150: noice -8183.6412->-8193.5039 | ice -8160.4288->-8161.8181 (c4=11/st=8) | old=+23.2124 new=+31.6858
+tip4p-2005 n=175: noice -9580.6330->-9602.7044 | ice -9621.1705->-9625.6842 (c4=26/st=23) | old=-40.5374 new=-22.9798
+tip4p-ice  n=150: noice -8949.6664->-8960.1280 | ice -8921.5778->-8923.2398 (c4=11/st=8) | old=+28.0885 new=+36.8882
+tip4p-ice  n=175: noice -10478.2642->-10502.5371 | ice -10518.8904->-10523.7427 (c4=26/st=26) | old=-40.6262 new=-21.2055
+
+=== 5. Kabsch O-Atom Least-Squares Displacements (Indexed) ===
+175 noice : n>1A=5  median=0.257A  max=16.033A  top5=[#173:16.03A, #167:7.64A, #117:2.34A, #98:1.15A, #97:1.03A]
+150 noice : n>1A=0  median=0.069A  max=0.970A  top5=[#75:0.97A, #146:0.39A, #134:0.38A, #72:0.36A, #18:0.30A]
+175 ice   : n>1A=0  median=0.093A  max=0.486A  top5=[#65:0.49A, #43:0.45A, #16:0.42A, #24:0.39A, #12:0.38A]
+150 ice   : n>1A=0  median=0.030A  max=0.738A  top5=[#127:0.74A, #128:0.35A, #136:0.32A, #138:0.32A, #70:0.31A]
+
+=== 6. Reconstructed Table 3 (Structural Descriptors vs rings.txt) ===
+tip4p-n150.xyz                     hb=283 2D2A=114 inner=34 rings=0/33/88/63/31/18   Rg=7.63
+tip4p-n150-ice.xyz                 hb=280 2D2A=101 inner=34 rings=0/29/72/100/22/0   Rg=7.72
+tip4p-n175.xyz                     hb=330 2D2A=130 inner=43 rings=0/37/102/67/36/20  Rg=8.03
+tip4p-n175-second.xyz              hb=331 2D2A=130 inner=47 rings=0/34/111/58/35/20  Rg=8.02
+tip4p-n175-ice.xyz                 hb=329 2D2A=128 inner=44 rings=0/33/74/137/9/13   Rg=8.05
+tip4p-n175-from-si-hydrate.xyz     hb=327 2D2A=128 inner=51 rings=0/32/99/85/39/18   Rg=8.01
+tip4p-n150-from-tip4p-ice.xyz      hb=284 2D2A=114 inner=35 rings=0/35/87/67/30/19   Rg=7.61
+tip4p-n175-from-tip4p-ice.xyz      hb=329 2D2A=127 inner=45 rings=0/32/106/66/27/20  Rg=8.04
+tip4p-n175-ice-from-tip4p-ice.xyz  hb=328 2D2A=127 inner=44 rings=0/33/73/136/9/13   Rg=8.04
+
+=== 7. Reconstructed Table 4 (Uncompetitive Starts, delta vs best of class) ===
+tip4p-n150-from-n175.xyz               E=-7355.0679  c4= 0  st= 0  above_best=+62.5973 (62.60)
+tip4p-n150-from-sii-hydrate.xyz        E=-7307.3517  c4= 0  st= 0  above_best=+110.3135 (110.31)
+tip4p-n150-from-si-hydrate.xyz         E=-7312.0046  c4= 0  st= 0  above_best=+105.6606 (105.66)
+tip4p-n175-from-n150.xyz               E=-8622.5083  c4= 0  st= 1  above_best=+68.9578 (68.96)
+tip4p-n175-from-sii-hydrate.xyz        E=-8568.1960  c4= 0  st= 0  above_best=+123.2701 (123.27)
+tip4p-n175-from-si-hydrate.xyz         E=-8609.1909  c4= 0  st= 0  above_best=+82.2751 (82.28)
+tip4p-n175-ice-from-n200-seed75.xyz    E=-8686.1395  c4=29  st=27  above_best=+32.1443 (32.14)
+tip4p-n175-ice-from-n200-seed76.xyz    E=-8701.0858  c4=33  st=32  above_best=+17.1980 (17.20)
