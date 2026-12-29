@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "statement": "三个有效日各有两次观测，允许任意日内权重和至多删一天，最大日等权均值等于两个最大日内峰值的平均。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/qbo-disruptions/entries/qbo-bufr-thinning.md",
+    "version": "qbo-bufr-thinning",
+    "locator": "依据的选日对比。本篇推广到改变日内权重和删除不超过给定天数。"
+  },
+  "assumptions": [
+    "a,b 为第一天的风分量，c,d 和 e,f 分属后两天。",
+    "日内权重非负、和为一，保留日等权，允许任意删去至多一个有效日。"
+  ],
+  "falsifier": "若穷举所有保留两天或三天的时次选择可达到比表达式更高的值，或表达式值不可达到，该结论即失败。",
+  "limitations": [
+    "只验证三天的排序公式。未读取原始资料或检验气候解释。"
+  ],
+  "method": {
+    "name": "三天取两天的最大均值",
+    "description": "先取各日两次风分量的较大值，三项之和扣去最小项后除以二。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第1日00时风分量"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第1日12时风分量"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第2日00时风分量"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第2日12时风分量"
+      },
+      "e": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第3日00时风分量"
+      },
+      "f": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第3日12时风分量"
+      }
+    },
+    "domain": "True",
+    "expression": "(max(a,b)+max(c,d)+max(e,f)-min(min(max(a,b),max(c,d)),max(e,f)))/2",
+    "output": {
+      "type": "rational",
+      "unit": "m/s"
+    }
+  },
+  "cases": [
+    {
+      "name": "discard first",
+      "kind": "positive",
+      "inputs": {
+        "a": -4,
+        "b": -3,
+        "c": 5,
+        "d": 1,
+        "e": -2,
+        "f": 2
+      },
+      "expected": "7/2"
+    },
+    {
+      "name": "discard second",
+      "kind": "negative",
+      "inputs": {
+        "a": -3,
+        "b": -5,
+        "c": -8,
+        "d": -7,
+        "e": -1,
+        "f": -2
+      },
+      "expected": -2
+    },
+    {
+      "name": "discard third",
+      "kind": "example",
+      "inputs": {
+        "a": 1,
+        "b": 3,
+        "c": -4,
+        "d": 1,
+        "e": -3,
+        "f": -5
+      },
+      "expected": 2
+    },
+    {
+      "name": "ties",
+      "kind": "example",
+      "inputs": {
+        "a": -1,
+        "b": 1,
+        "c": 0,
+        "d": 1,
+        "e": 1,
+        "f": -3
+      },
+      "expected": 1
+    },
+    {
+      "name": "zero bound",
+      "kind": "example",
+      "inputs": {
+        "a": "1/4",
+        "b": "-3/4",
+        "c": "-1/4",
+        "d": "-1/2",
+        "e": -1,
+        "f": -2
+      },
+      "expected": 0
+    }
+  ],
+  "mutations": [
+    {
+      "name": "选较小的两天",
+      "expression": "(max(a,b)+max(c,d)+max(e,f)-max(max(max(a,b),max(c,d)),max(e,f)))/2"
+    },
+    {
+      "name": "只选一个固定时次",
+      "expression": "(a+c+e-min(min(a,c),e))/2"
+    },
+    {
+      "name": "固定保留全部天",
+      "expression": "(max(a,b)+max(c,d)+max(e,f))/3"
+    }
+  ]
+}
