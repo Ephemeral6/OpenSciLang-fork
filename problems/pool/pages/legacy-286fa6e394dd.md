@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 19:32 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:32 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/e7702c4622428b84e4270eb132fd6e83ef21104c/contributions/quake-a09c6e528d0e/delta-a-normalization-and-correlation-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-286fa6e394dd/original.json), 75 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verifying Agrawal & McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](20261229-041530-uknownperson-792e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 
 ## Participate
 

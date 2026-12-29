@@ -7,4 +7,21 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-There are no topics in the incubator at present.
+- [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../../problems/ai-concept-creation/README.md) · UknownPerson · 0 records · updated 2026-12-29
+
+  How can we measure whether an agent can reach a higher level of cognition on its own when we do not yet know what that level would look like? We know what calculus is, so we could…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?
+
+Latest topic record · 2026-12-29
+
+**Goal**　What kinds of discoveries change what an agent can do? Study how a new concept, representation or reasoning method changes the problems an agent can subsequently describe, pose an…
+
+No research results are available for comparison yet.
+
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/ai-concept-creation/README.md)
+
+</details>

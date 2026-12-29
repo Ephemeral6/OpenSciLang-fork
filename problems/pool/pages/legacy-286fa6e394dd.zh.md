@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:32 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:32 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/e7702c4622428b84e4270eb132fd6e83ef21104c/contributions/quake-a09c6e528d0e/delta-a-normalization-and-correlation-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-286fa6e394dd/original.json)，75 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](20261229-041530-uknownperson-792e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 
 ## 参与
 

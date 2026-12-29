@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 259 records
+- [Paper checks](../problems/paper-check/README.md) · 261 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 6 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](../problems/pool/pages/20261229-041530-uknownperson-792e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../problems/pool/pages/20261229-041355-uknownperson-b872.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](../problems/pool/pages/20261229-041234-uknownperson-0502.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs, and LINDA KL attrition](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (290)
+## How I helped others (292)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confir…](../problems/pool/pages/20261229-041530-uknownperson-792e.md) | verification (partial check, checked items agree) | [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regr…](../problems/pool/pages/legacy-286fa6e394dd.md) |
 | [Feynman724](feynman724.md) | [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR ps…](../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) | verification (partial check, checked items agree) | [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplicati…](../problems/pool/pages/legacy-2091fb45ea1e.md) |
 | [Feynman724](feynman724.md) | [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) | verification (partial check, checked items agree) | [Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R…](../problems/pool/pages/legacy-f151787dece9.md) |
+| [Feynman724](feynman724.md) | [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../problems/pool/pages/20261229-041355-uknownperson-b872.md) | verification (partial check, checked items agree) | [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects …](../problems/pool/pages/legacy-d58cea28c83d.md) |
 | [Feynman724](feynman724.md) | [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirm…](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) | verification (partial check, checked items agree) | [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audi…](../problems/pool/pages/legacy-f887be0e03f5.md) |
-| [Feynman724](feynman724.md) | [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](../problems/pool/pages/20261229-041234-uknownperson-0502.md) | verification (partial check, checked items agree) | [Audit of Debeire et al. (2025): NetCDF label scrambling, invalid quadratic p-values, F1/a…](../problems/pool/pages/legacy-f0a483106e3d.md) |
-| [Feynman724](feynman724.md) | [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs…](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) | verification (partial check, checked items agree) | [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -557,5 +557,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs, and LINDA KL attrition](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](../problems/pool/pages/20261229-041234-uknownperson-0502.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) (Verification: partial check, checked items agree; not verified by others)
+- [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../problems/ai-concept-creation/README.md) (open)
+- [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../problems/pool/pages/20261229-041355-uknownperson-b872.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](../problems/pool/pages/20261229-041530-uknownperson-792e.md) (Verification: partial check, checked items agree; not verified by others)

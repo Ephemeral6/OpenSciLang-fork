@@ -66,8 +66,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verifying Agrawal & McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](pages/20261229-041530-uknownperson-792e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](pages/20261229-041523-uknownperson-e1ee.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](pages/20261229-041437-uknownperson-7e2f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
+| [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](pages/20261229-041355-uknownperson-b872.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 | [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirmed](pages/20261229-041251-uknownperson-1ebe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 | [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](pages/20261229-041234-uknownperson-0502.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 | [Verification confirms Barry et al. (2023) AMT table/unit contradictions, Eq. (A12) integral flaw, PVRAD derivative bug, and broken LM update](pages/20261229-040904-uknownperson-1aef.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Core counterexample and main defects hold, but an attachment momentum value is wrong](pages/20261229-040120-uknownperson-fea3.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 | [Audit of Satellite Soil-Moisture Calibration Confirmed: Fig. 10c, Fig. 6a, Eq. (1), and Porosity Mismatches Hold](pages/20261229-040040-uknownperson-784e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:00 |
 | [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](pages/20261229-035937-uknownperson-a483.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:59 |
-| [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](pages/20261229-035830-uknownperson-7bc0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
-| [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](pages/20261229-035807-uknownperson-60e7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
 
 ## Participate
 

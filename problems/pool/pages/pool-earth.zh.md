@@ -63,7 +63,7 @@
 | [Effect of Biomimetic Surface Geometry, Soil Texture, and Soil Moisture Content on the Drag Force of Soil-Touching Parts](https://doi.org/10.3390/app11198927) | [圆盘名义覆盖率由 45% 增至 60% 时，低穹顶高径比组的平均阻力增加 2/5 牛顿](legacy-145fd3efeb5e.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964) | [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](legacy-0234fa1bd666.zh.md) | 反例 | 部分核验，已核内容一致 | UknownPerson |
 | [Effects of Strong Ground Motion with Identical Response Spectra and Different Duration on Pile Support Mechanism and Se…](https://doi.org/10.3390/app112311152) | [时间窗和指标定义固定时，整条加速度记录等比例缩放无法解释两种地震时长的变化](legacy-1678f8c240b7.zh.md) | 反例 | 未经他人验证 | UknownPerson |
-| [Estimating ground motion intensities using simulation-based estimates of local crustal seismic response](https://doi.org/10.5194/nhess-24-3519-2024) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](legacy-286fa6e394dd.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Estimating ground motion intensities using simulation-based estimates of local crustal seismic response](https://doi.org/10.5194/nhess-24-3519-2024) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](legacy-286fa6e394dd.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Estimation of aerosol and cloud radiative heating rate in the tropical stratosphere using a radiative kernel method](https://doi.org/10.5194/gmd-18-2569-2025) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](legacy-d439d36c7cf4.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Estimation of long-term gridded cloud radiative kernel and radiative effects based on cloud fraction](https://doi.org/10.5194/essd-17-2405-2025) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](legacy-85f36498ad14.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Estimation of subsurface soil moisture from surface soil moisture in cold mountainous areas](https://doi.org/10.5194/hess-24-4659-2020) | [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](legacy-1fc986f87dd5.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
@@ -314,6 +314,7 @@
 | [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](20261229-041234-uknownperson-0502.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 | [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](20261229-041437-uknownperson-7e2f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](20261229-041523-uknownperson-e1ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
+| [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](20261229-041530-uknownperson-792e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 
 ## 参与
 

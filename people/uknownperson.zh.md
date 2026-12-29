@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 259 条
+- [论文复核](../problems/paper-check/README.zh.md) · 261 条
 - [待验证题库](../problems/pool/README.zh.md) · 6 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](../problems/pool/pages/20261229-041523-uknownperson-e1ee.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](../problems/pool/pages/20261229-041437-uknownperson-7e2f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](../problems/pool/pages/20261229-041355-uknownperson-b872.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核电路组合反例与内核审计：五类边界与可达域指标均证实](../problems/pool/pages/20261229-041251-uknownperson-1ebe.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](../problems/pool/pages/20261229-041234-uknownperson-0502.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (290)
+## 我帮到了谁 (292)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md) | 验证 (部分核验，已核内容一致) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](../problems/pool/pages/legacy-286fa6e394dd.zh.md) |
 | [Feynman724](feynman724.zh.md) | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](../problems/pool/pages/20261229-041523-uknownperson-e1ee.zh.md) | 验证 (部分核验，已核内容一致) | [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](../problems/pool/pages/legacy-2091fb45ea1e.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](../problems/pool/pages/20261229-041437-uknownperson-7e2f.zh.md) | 验证 (部分核验，已核内容一致) | [分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾](../problems/pool/pages/legacy-f151787dece9.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](../problems/pool/pages/20261229-041355-uknownperson-b872.zh.md) | 验证 (部分核验，已核内容一致) | [浮力驱动岩脉的连续塑性与断裂模型（Li 等，2025）复核：孔隙线弹性断裂标度、尖端应力式 (F1) 与代码缺陷](../problems/pool/pages/legacy-d58cea28c83d.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核电路组合反例与内核审计：五类边界与可达域指标均证实](../problems/pool/pages/20261229-041251-uknownperson-1ebe.zh.md) | 验证 (部分核验，已核内容一致) | [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](../problems/pool/pages/legacy-f887be0e03f5.zh.md) |
-| [Feynman724](feynman724.zh.md) | [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](../problems/pool/pages/20261229-041234-uknownperson-0502.zh.md) | 验证 (部分核验，已核内容一致) | [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](../problems/pool/pages/legacy-f0a483106e3d.zh.md) |
-| [Feynman724](feynman724.zh.md) | [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) | 验证 (部分核验，已核内容一致) | [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](../problems/pool/pages/legacy-5c21eb17cee7.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -557,5 +557,8 @@
 - [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](../problems/pool/pages/20261229-041234-uknownperson-0502.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核电路组合反例与内核审计：五类边界与可达域指标均证实](../problems/pool/pages/20261229-041251-uknownperson-1ebe.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [如何测量 AI 的自主认知创造能力？](../problems/ai-concept-creation/README.zh.md)（待研究）
+- [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](../problems/pool/pages/20261229-041355-uknownperson-b872.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](../problems/pool/pages/20261229-041437-uknownperson-7e2f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](../problems/pool/pages/20261229-041523-uknownperson-e1ee.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

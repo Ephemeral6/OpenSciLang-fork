@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [材料科学](pool-materials.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:02 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:02 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/d54ca4d228a8f86270b5a5573e97d94dcbee0ff5/contributions/fracture-f7f9d8885454/poro-lefm-scaling-stress-and-vevp-code-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-d58cea28c83d/original.json)，73 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](20261229-041355-uknownperson-b872.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 
 ## 参与
 

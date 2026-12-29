@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · Feynman724 · 12-24 19:02 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:02 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/d54ca4d228a8f86270b5a5573e97d94dcbee0ff5/contributions/fracture-f7f9d8885454/poro-lefm-scaling-stress-and-vevp-code-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d58cea28c83d/original.json), 73 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](20261229-041355-uknownperson-b872.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 
 ## Participate
 

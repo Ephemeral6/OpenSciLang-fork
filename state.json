@@ -11290,7 +11290,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11410,7 +11410,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45484,6 +45484,54 @@
   "path": "problems/pool/entries/20261229-041251-uknownperson-1ebe.md"
  },
  {
+  "id": "ai-concept-creation",
+  "problem": "ai-concept-creation",
+  "title": "如何测量 AI 的自主认知创造能力？",
+  "titles": {
+   "en": "How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-041345",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/ai-concept-creation.md"
+ },
+ {
+  "id": "20261229-041355-uknownperson-b872",
+  "problem": "pool",
+  "title": "复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致",
+  "titles": {
+   "en": "Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041355",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-d58cea28c83d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_gmd2025_li.out.txt",
+   "verify_gmd2025_li.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041355-uknownperson-b872.md"
+ },
+ {
   "id": "20261229-041437-uknownperson-7e2f",
   "problem": "pool",
   "title": "部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立",
@@ -45531,5 +45579,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-041523-uknownperson-e1ee.md"
+ },
+ {
+  "id": "20261229-041530-uknownperson-792e",
+  "problem": "pool",
+  "title": "复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实",
+  "titles": {
+   "en": "Verifying Agrawal & McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041530",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-286fa6e394dd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit_w4_t2.py",
+   "audit_w4_t2_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041530-uknownperson-792e.md"
  }
 ]

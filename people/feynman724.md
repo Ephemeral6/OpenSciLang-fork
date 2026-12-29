@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (123)
+## How others responded to my work (125)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confir…](../problems/pool/pages/20261229-041530-uknownperson-792e.md) | verification (partial check, checked items agree) | [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regr…](../problems/pool/pages/legacy-286fa6e394dd.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR ps…](../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) | verification (partial check, checked items agree) | [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplicati…](../problems/pool/pages/legacy-2091fb45ea1e.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) | verification (partial check, checked items agree) | [Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R…](../problems/pool/pages/legacy-f151787dece9.md) |
+| [UknownPerson](uknownperson.md) | [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../problems/pool/pages/20261229-041355-uknownperson-b872.md) | verification (partial check, checked items agree) | [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects …](../problems/pool/pages/legacy-d58cea28c83d.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Circuit Composition Counterexamples: All Five Regimes and Kernel Bounds Confirm…](../problems/pool/pages/20261229-041251-uknownperson-1ebe.md) | verification (partial check, checked items agree) | [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audi…](../problems/pool/pages/legacy-f887be0e03f5.md) |
-| [UknownPerson](uknownperson.md) | [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](../problems/pool/pages/20261229-041234-uknownperson-0502.md) | verification (partial check, checked items agree) | [Audit of Debeire et al. (2025): NetCDF label scrambling, invalid quadratic p-values, F1/a…](../problems/pool/pages/legacy-f0a483106e3d.md) |
-| [UknownPerson](uknownperson.md) | [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs…](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) | verification (partial check, checked items agree) | [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) |
 
 ## How I helped others (0)
 
@@ -119,12 +119,12 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../problems/pool/pages/legacy-2091fb45ea1e.md) (partial check, checked items agree)
 - [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) (not verified by others)
 - [Contrail radiative forcing, cloud height and what CERES shortwave summaries reveal about paired zeros](../problems/pool/pages/legacy-08fb11ace353.md) (not verified by others)
-- [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects in Li et al. (2025)](../problems/pool/pages/legacy-d58cea28c83d.md) (not verified by others)
+- [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects in Li et al. (2025)](../problems/pool/pages/legacy-d58cea28c83d.md) (partial check, checked items agree)
 - [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](../problems/pool/pages/legacy-cdf4ad9020a1.md) (not verified by others)
 - [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 arithmetic, and Zenodo L3S leakage in Zhao et al. (2026)](../problems/pool/pages/legacy-47b4a255eb46.md) (not verified by others)
 - [Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R²-vs-r, and Fig. 3 vs Fig. 11 partition impossibility](../problems/pool/pages/legacy-f151787dece9.md) (partial check, checked items agree)
 - [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversals](../problems/pool/pages/legacy-92c38a492736.md) (not verified by others)
-- [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects](../problems/pool/pages/legacy-286fa6e394dd.md) (not verified by others)
+- [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects](../problems/pool/pages/legacy-286fa6e394dd.md) (partial check, checked items agree)
 - [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.md) (partial check, checked items agree)
 - [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (partial check, checked items agree)
 - [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (not verified by others)
