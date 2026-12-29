@@ -1,0 +1,144 @@
+# Search logs (floating point, not part of any proof). Candidates for the certificates:
+# cert_D30 <- lpX.py 30 2 X30_2.json 4 1000 1e-5 ; cert2d.py make X30_2.json
+# cert_D40 <- lpX.py 40 2 X40_2.json 25 1000 1e-5 ; cert2d.py make
+# cert_D50 <- lpX.py 50 1.75 X50_1.75.json 25 1000 1e-5 ; cert2d.py make2
+# cert_D60_m1e-5 <- lpX.py 60 1.5 Y60_1.5.json 4 1000 1e-5 ; cert2d.py make2
+# cert_D60 <- lpX.py 60 1.5 Z60_1.5_2e-6.json 2 1000 2e-6 ; cert2d.py make2
+
+== tX.txt
+setup 63s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [1.03028697e-13 3.25678071e-10 3.10823566e-08]
+round 0: -H(0)/2 = -3.3867744519  max scaled(H-V) = -8.94e-06 at s*r=1.7460  min q e^-k/2 = -1.25e-03  rows 4300+10000  (70s)
+round 1: -H(0)/2 = -3.3867778541  max scaled(H-V) = -8.94e-06 at s*r=1.7460  min q e^-k/2 = -2.08e-04  rows 4300+10005  (77s)
+round 2: -H(0)/2 = -3.3867810841  max scaled(H-V) = -8.94e-06 at s*r=1.7460  min q e^-k/2 = -1.01e-04  rows 4300+10009  (83s)
+round 3: -H(0)/2 = -3.3867812196  max scaled(H-V) = -8.94e-06 at s*r=1.7460  min q e^-k/2 = 6.26e-100  rows 4300+10013  (92s)
+saved
+
+== logX40_2.txt
+setup 139s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [9.14823772e-13 2.24206088e-07 1.22044460e-05]
+round 0: -H(0)/2 = -3.3834474707  max scaled(H-V) = -8.77e-06 at s*r=1.7261  min q e^-k/2 = -3.88e-03  rows 4300+10000  (153s)
+round 1: -H(0)/2 = -3.3834486690  max scaled(H-V) = -8.78e-06 at s*r=1.7261  min q e^-k/2 = -4.23e-03  rows 4300+10007  (170s)
+round 2: -H(0)/2 = -3.3834520096  max scaled(H-V) = -8.77e-06 at s*r=1.7261  min q e^-k/2 = -6.33e-03  rows 4300+10014  (183s)
+LP failed 4 (HiGHS Status 4: Solve error)
+saved
+
+== logX50_1.75.txt
+setup 146s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [5.41700018e-12 1.48674043e-05 2.22291170e-03]
+round 0: -H(0)/2 = -3.3823795776  max scaled(H-V) = -5.05e-06 at s*r=0.9901  min q e^-k/2 = -6.18e-03  rows 4300+10000  (226s)
+round 1: -H(0)/2 = -3.3823748605  max scaled(H-V) = -6.74e-06 at s*r=0.9901  min q e^-k/2 = -1.11e-02  rows 4300+10013  (294s)
+LP failed 4 The HiGHS status code was not recognized. (HiGHS Status 15: model_status is Unknown; primal_status is Feasible)
+saved
+
+== logY60_1.5.txt
+setup 140s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [1.21027632e-11 4.26065681e-04 2.95320827e-01]
+round 0: -H(0)/2 = -3.3822179465  max scaled(H-V) = -5.74e-06 at s*r=0.9901  min q e^-k/2 = -3.11e-01  rows 4300+10401  (235s)
+round 1: -H(0)/2 = -3.3822240581  max scaled(H-V) = -7.84e-06 at s*r=1.7141  min q e^-k/2 = -1.47e-01  rows 4300+10419  (286s)
+round 2: -H(0)/2 = -3.3822336099  max scaled(H-V) = -7.83e-06 at s*r=1.7141  min q e^-k/2 = -8.83e-02  rows 4300+10438  (339s)
+round 3: -H(0)/2 = -3.3822291022  max scaled(H-V) = -7.84e-06 at s*r=1.7141  min q e^-k/2 = -1.17e-01  rows 4300+10455  (388s)
+saved
+
+== logZ60_1.5_2e-6.txt
+setup 75s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [1.21027632e-11 4.26065681e-04 2.95320827e-01]
+round 0: -H(0)/2 = -3.3821529445  max scaled(H-V) = 1.45e-06 at s*r=0.9901  min q e^-k/2 = -7.44e-02  rows 4300+10401  (158s)
+round 1: -H(0)/2 = -3.3821689726  max scaled(H-V) = -1.26e-06 at s*r=0.9901  min q e^-k/2 = -4.72e-02  rows 4302+10421  (233s)
+saved
+
+== logW60_1.5_1e-6.txt
+setup 73s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [1.21027632e-11 4.26065681e-04 2.95320827e-01]
+round 0: -H(0)/2 = -3.3821419712  max scaled(H-V) = 2.95e-06 at s*r=0.9901  min q e^-k/2 = -2.01e-01  rows 4300+10401  (114s)
+round 1: -H(0)/2 = -3.3821551855  max scaled(H-V) = -4.90e-07 at s*r=1.7151  min q e^-k/2 = -3.35e-01  rows 4303+10420  (160s)
+saved
+
+== logW60_1.6_1e-6.txt
+setup 75s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [2.60949040e-11 3.23517342e-04 8.67160835e-01]
+round 0: -H(0)/2 = -3.3821273244  max scaled(H-V) = 1.59e-06 at s*r=0.9901  min q e^-k/2 = -1.91e-01  rows 4300+10401  (140s)
+round 1: -H(0)/2 = -3.3821411809  max scaled(H-V) = -5.31e-07 at s*r=1.7151  min q e^-k/2 = -1.93e-01  rows 4303+10418  (194s)
+saved
+
+== logW60_1.5_5e-7.txt
+setup 73s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [1.21027632e-11 4.26065681e-04 2.95320827e-01]
+LP failed 4 (HiGHS Status 4: Solve error)
+no round met max scaled(H-V) < 0 on the check grid
+
+== logY60_1.75.txt
+setup 109s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [4.24842383e-11 1.98338449e-03 1.32879195e+00]
+round 0: -H(0)/2 = -3.3822480844  max scaled(H-V) = -6.10e-06 at s*r=0.9901  min q e^-k/2 = -1.10e-01  rows 4300+10401  (173s)
+LP failed 4 (HiGHS Status 4: Solve error)
+saved
+
+== logZ60_1.25_1e-5.txt
+setup 79s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [1.91135996e-12 1.01628561e-05 4.57501797e-02]
+round 0: -H(0)/2 = -3.3822373661  max scaled(H-V) = -6.97e-06 at s*r=0.9901  min q e^-k/2 = -5.98e-02  rows 4300+10401  (100s)
+round 1: -H(0)/2 = -3.3822606089  max scaled(H-V) = -7.19e-06 at s*r=1.7180  min q e^-k/2 = -1.32e-01  rows 4300+10421  (125s)
+saved
+
+== logX60_1.75.txt
+setup 155s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [4.24842383e-11 1.98338449e-03 1.32879195e+00]
+round 0: -H(0)/2 = -3.3822591564  max scaled(H-V) = -5.72e-06 at s*r=0.9901  min q e^-k/2 = -5.88e-02  rows 4300+10000  (200s)
+round 1: -H(0)/2 = -3.3822425813  max scaled(H-V) = -7.38e-06 at s*r=0.9901  min q e^-k/2 = -1.19e-01  rows 4300+10015  (243s)
+LP failed 4 (HiGHS Status 4: Solve error)
+saved
+
+== logY70_1.5.txt
+setup 123s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [5.45146150e-11 1.96573103e-02 8.26417755e+02]
+LP failed 4 (HiGHS Status 4: Solve error)
+no round met max scaled(H-V) < 0 on the check grid
+
+== logZ65_1.5_1e-5.txt
+setup 78s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [1.92579286e-11 1.91062794e-03 8.76653747e+00]
+LP failed 4 (HiGHS Status 4: Solve error)
+no round met max scaled(H-V) < 0 on the check grid
+
+== logZ70_1.5_1e-5.txt
+setup 82s; quadrature vs closed form at s*r = 8, 2, 1: max column difference [5.45146150e-11 1.96573103e-02 8.26417755e+02]
+LP failed 4 (HiGHS Status 4: Solve error)
+no round met max scaled(H-V) < 0 on the check grid
+
+# Earlier search (far field only to r = 200/s, absolute or r^-6 margin): value above E_tri shows contamination
+== logE30_2.txt
+round 13: -H(0)/2 = -3.3892410960  max(H-V) = 5.64e-10  min q e^-k/2 = -1.20e-03 at k=32.522  rows 3437+10043  (204s)
+round 14: -H(0)/2 = -3.3892631122  max(H-V) = -3.56e-09  min q e^-k/2 = -2.66e-04 at k=32.642  rows 3443+10046  (212s)
+round 15: -H(0)/2 = -3.3878788493  max(H-V) = -1.71e-09  min q e^-k/2 = -9.40e-04 at k=32.562  rows 3446+10049  (215s)
+  contact distances s*r: [0.9903 1.7438 2.1037 2.7303 3.5883 4.7205]
+== logG60_1.75_3e-5.txt
+round 0: -H(0)/2 = -3.3819843780  max(H-V) = 6.65e-08 at s*r=3.5107  min q e^-k/2 = -4.80e-03 at k=201.498  rows 3400+10000  (155s)
+round 1: -H(0)/2 = -3.3819752267  max(H-V) = 6.80e-08 at s*r=18.2424  min q e^-k/2 = -7.74e-02 at k=163.108  rows 3415+10012  (185s)
+LP failed 4 (HiGHS Status 0: Not Set)
+  contact distances s*r: [1.7146 1.9778 2.6047 2.9425 3.4467 4.013 ]
+== logG50_1.75_3e-5.txt
+round 1: -H(0)/2 = -3.3821900159  max(H-V) = 5.84e-08 at s*r=16.1761  min q e^-k/2 = -4.35e-02 at k=166.956  rows 3414+10014  (139s)
+round 2: -H(0)/2 = -3.3822208408  max(H-V) = 8.53e-08 at s*r=3.5949  min q e^-k/2 = -1.70e-02 at k=167.955  rows 3427+10027  (173s)
+LP failed 4 (HiGHS Status 4: Solve error)
+  contact distances s*r: [1.9796 2.6108 3.0107 3.4825 4.2706 4.9668]
+
+# Dual LP attempts dual2d.py R h out rounds (min F < 0: not feasible, not bounds)
+== dual2d.py 10 0.05 (last rounds)
+round 7: status 0  E = -3.350858332  min F (fine grid) = -7.675e-04 at k = 50.5704  rows 18543  (829s)
+round 8: status 0  E = -3.350858355  min F (fine grid) = -2.111e-04 at k = 53.0714  rows 18620  (921s)
+== dual2d.py 16 0.05 (last rounds)
+round 2: status 0  E = -3.368412748  min F (fine grid) = -3.831e-03 at k = 58.2140  rows 18284  (922s)
+round 3: status 0  E = -3.368412744  min F (fine grid) = -4.126e-03 at k = 57.3235  rows 18428  (1396s)
+== dual2d.py 24 0.05 (last rounds)
+round 0: status 0  E = -3.375483191  min F (fine grid) = -1.457e-02 at k = 44.5774  rows 18000  (1905s)
+round 1: status 0  E = -3.375482820  min F (fine grid) = -1.296e-02 at k = 44.2874  rows 18216  (4766s)
+
+# make2 + check of margin-1e-6 candidates (rejected)
+== W60_1.5_1e-6
+H(0) = 6.764321085629000
+NOT VALID: E/N >= -3.382160542815 (exact -72633573543718314790525479378333353274392254991938019/21475495507754797604493060776041810401096086790864896 rounded down to 12 digits)
+== W60_1.6_1e-6
+H(0) = 6.764294400281089
+NOT VALID: E/N >= -3.382147200141 (exact -5319387477345786453764477714244289953637022692217483/1572784140537922294514102368561790586722701369409536 rounded down to 12 digits)
+
+# Failed D = 60 candidate repaired only with eps*e_D (attached as fail_D60_eps.json, md5 f3421a4f47790650f15954b7d056ee0d):
+# cert2d.py make X60_1.75.json fail_D60_eps.json 40 (X60_1.75.json = lpX.py 60 1.75 ..., margin 1e-5, not attached)
+min q/e_D on grid = -9.090e-02  -> eps = 2.727e-01; H(0) increases by eps*(D+1)(D+2)/2 = 5.157e+02
+== cert2d.py check fail_D60_eps.json
+degree of q: 60, scale s = 7/4, degree of Q: 135
+(A) q(0) = 2.726884e-01 > 0 and q has no root in (0, inf): False   [98 cells, depth 60]
+(B) Q = x^3 Qs, Qs(0) = 1.000105e-05 > 0, Qs(1) = 1.212114e-03 > 0, no root in (0,1): True   [27 cells, depth 6]
+H(0) = 522.418284435168516
+NOT VALID: E/N >= -261.209142217585 (exact -157891238173113642308919727/604462909807314587353088 rounded down to 12 digits)
+== indep2d.py fail_D60_eps.json
+(A) deg 60: q(0) > 0: True; balls possibly real in [0, inf): 1 ['[1865.30842503240 +/- 2.30e-12]']
+(B) deg 132: Qs(0) > 0: True; balls possibly real in [0, 1]: 0 []
+INDEPENDENT CHECK FAILED -H(0)/2 = -261.209142217584

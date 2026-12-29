@@ -1,0 +1,128 @@
+$ python3 lat2d.py
+triangular E = [-3.38212347861107 +/- 3.70e-15]  a_opt = [0.990193636287 +/- 3.56e-13]  Z6 = [6.37588155283 +/- 1.54e-13]  Z12 = [6.00981392797 +/- 3.90e-12]
+square     E = [-2.67044278595085 +/- 4.16e-15]  a_opt = [0.977489041853 +/- 2.32e-13]  Z6 = [4.65891361560 +/- 3.85e-12]  Z12 = [4.06402192772 +/- 1.31e-12]
+honeycomb  E = [-1.81615397755553 +/- 1.50e-15]  a_opt = [0.984434839211 +/- 7.40e-14]  Z6 = [3.30601265702 +/- 2.89e-12]  Z12 = [3.00902892141 +/- 3.58e-13]
+DLF terms per atom (triangular, a_opt): -#E/N = -3, E_el/N = 3(V(a)+1) = [0.0111306838094 +/- 2.03e-14],  E_nbond/N = E - 3 V(a) = [-0.393254162420 +/- 4.87e-13],  V(a) = [-0.996289772064 +/- 4.74e-13]
+BDP (B) at r = sqrt(2): V = -15/64 = -0.234375, so eps' >= 1 + V(sqrt 2) = 49/64 = 0.765625
+control direct sum |p|<=400 (no tail): Z6 = 6.375881552736103  Z12 = 6.009813927966057  E = -3.3821234785116405
+
+$ python3 cert2d.py check cert_D30.json
+degree of q: 30, scale s = 2, degree of Q: 75
+(A) q(0) = 3.370596e-07 > 0 and q has no root in (0, inf): True   [45 cells, depth 11]
+(B) Q = x^3 Qs, Qs(0) = 6.916188e-05 > 0, Qs(1) = 2.441406e-04 > 0, no root in (0,1): True   [41 cells, depth 10]
+H(0) = 6.773717292948832
+VALID: E/N >= -3.386858646475 (exact -161862838642331343224423649874475610441751/47791436117602386853473408903097383649280 rounded down to 12 digits)
+
+$ python3 cert2d.py check cert_D40.json
+degree of q: 40, scale s = 2, degree of Q: 95
+(A) q(0) = 3.412936e-07 > 0 and q has no root in (0, inf): True   [39 cells, depth 11]
+(B) Q = x^3 Qs, Qs(0) = 1.000699e-05 > 0, Qs(1) = 2.441406e-04 > 0, no root in (0,1): True   [39 cells, depth 9]
+H(0) = 6.767185390770205
+VALID: E/N >= -3.383592695386 (exact -9912401700761217543130275411915586812527/2929549326158785921512029491933724278784 rounded down to 12 digits)
+
+$ python3 cert2d.py check cert_D50.json
+degree of q: 50, scale s = 7/4, degree of Q: 115
+(A) q(0) = 1.181955e-09 > 0 and q has no root in (0, inf): True   [121 cells, depth 16]
+(B) Q = x^3 Qs, Qs(0) = 1.000019e-05 > 0, Qs(1) = 1.212114e-03 > 0, no root in (0,1): True   [37 cells, depth 10]
+H(0) = 6.764761067180814
+VALID: E/N >= -3.382380533591 (exact -2093592145315506928164418337/618970019642690137449562112 rounded down to 12 digits)
+
+$ python3 cert2d.py check cert_D60_m1e-5.json
+degree of q: 60, scale s = 3/2, degree of Q: 135
+(A) q(0) = 9.670372e-09 > 0 and q has no root in (0, inf): True   [137 cells, depth 16]
+(B) Q = x^3 Qs, Qs(0) = 9.973183e-06 > 0, Qs(1) = 7.707347e-03 > 0, no root in (0,1): True   [35 cells, depth 10]
+H(0) = 6.764489875286169
+VALID: E/N >= -3.382244937644 (exact -31168832898459745655613588609965402706128632442806367/9215427466994667123588782037795140785509077654437888 rounded down to 12 digits)
+
+$ python3 cert2d.py check cert_D60.json
+degree of q: 60, scale s = 3/2, degree of Q: 135
+(A) q(0) = 3.236573e-10 > 0 and q has no root in (0, inf): True   [141 cells, depth 15]
+(B) Q = x^3 Qs, Qs(0) = 1.999172e-06 > 0, Qs(1) = 7.707347e-03 > 0, no root in (0,1): True   [47 cells, depth 11]
+H(0) = 6.764348654953154
+VALID: E/N >= -3.382174327477 (exact -22129285285828221347192738528212490524713035610071233/6542916817164409082446231261018100962203305611624448 rounded down to 12 digits)
+
+$ python3 indep2d.py cert_D30.json
+(A) deg 30: q(0) > 0: True; balls possibly real in [0, inf): 0 []
+(B) deg 72: Qs(0) > 0: True; balls possibly real in [0, 1]: 0 []
+INDEPENDENT CHECK PASSED -H(0)/2 = -3.386858646474
+
+$ python3 indep2d.py cert_D50.json
+(A) deg 50: q(0) > 0: True; balls possibly real in [0, inf): 0 []
+(B) deg 112: Qs(0) > 0: True; balls possibly real in [0, 1]: 0 []
+INDEPENDENT CHECK PASSED -H(0)/2 = -3.382380533590
+
+$ python3 indep2d.py cert_D60_m1e-5.json
+(A) deg 60: q(0) > 0: True; balls possibly real in [0, inf): 0 []
+(B) deg 132: Qs(0) > 0: True; balls possibly real in [0, 1]: 0 []
+INDEPENDENT CHECK PASSED -H(0)/2 = -3.382244937643
+
+$ python3 indep2d.py cert_D60.json
+(A) deg 60: q(0) > 0: True; balls possibly real in [0, inf): 0 []
+(B) deg 132: Qs(0) > 0: True; balls possibly real in [0, 1]: 0 []
+INDEPENDENT CHECK PASSED -H(0)/2 = -3.382174327477
+
+$ python3 control2d.py cert_D30.json
+r =  0.0: closed form H = 6.7737172929   quadrature = 6.7737172929
+r =  0.1: closed form H = 4.7081316023   quadrature = 4.7081316023
+r =  0.3: closed form H = 1.2602273383   quadrature = 1.2602273383
+r =  0.5: closed form H = -0.9740463602   quadrature = -0.9740463602
+r =  0.7: closed form H = -0.2017343197   quadrature = -0.2017343197
+r =  1.3: closed form H = -0.0055790592   quadrature = -0.0055790592
+r =  2.3: closed form H = -0.0002216159   quadrature = -0.0002216159
+negative control a_0 += 1e-4:
+degree of q: 30, scale s = 2, degree of Q: 75
+(A) q(0) = 1.003371e-04 > 0 and q has no root in (0, inf): True   [45 cells, depth 11]
+(B) Q = x^3 Qs, Qs(0) = -3.083812e-05 > 0, Qs(1) = 2.441406e-04 > 0, no root in (0,1): False   [0 cells, depth 0]
+H(0) = 6.773817292948833
+NOT VALID: E/N >= -3.386908646475 (exact -20233153526767152917970790443115095663866683/5973929514700298356684176112887172956160000 rounded down to 12 digits)
+negative control: repair terms removed (eps = 0, rho = []):
+degree of q: 30, scale s = 2, degree of Q: 75
+(A) q(0) = -9.841101e-06 > 0 and q has no root in (0, inf): False   [0 cells, depth 0]
+(B) Q = x^3 Qs, Qs(0) = 6.916188e-05 > 0, Qs(1) = 2.441406e-04 > 0, no root in (0,1): True   [39 cells, depth 9]
+H(0) = 6.768668925304155
+NOT VALID: E/N >= -3.384334462653 (exact -3721115093969/1099511627776 rounded down to 12 digits)
+controls rejected as expected: True
+
+$ python3 control2d.py cert_D60.json
+r =  0.0: closed form H = 6.7643486550   quadrature = 6.7643486550
+r =  0.1: closed form H = 5.5117766786   quadrature = 5.5117766786
+r =  0.3: closed form H = 2.8447728381   quadrature = 2.8447728381
+r =  0.5: closed form H = 0.0498966486   quadrature = 0.0498966486
+r =  0.7: closed form H = -0.9220937615   quadrature = -0.9220937615
+r =  1.3: closed form H = -0.0310173332   quadrature = -0.0310173332
+r =  2.3: closed form H = -0.0012141509   quadrature = -0.0012141509
+negative control a_0 += 1e-4:
+degree of q: 60, scale s = 3/2, degree of Q: 135
+(A) q(0) = 1.000003e-04 > 0 and q has no root in (0, inf): True   [141 cells, depth 15]
+(B) Q = x^3 Qs, Qs(0) = -9.800083e-05 > 0, Qs(1) = 7.707347e-03 > 0, no root in (0,1): False   [0 cells, depth 0]
+H(0) = 6.764448654953154
+NOT VALID: E/N >= -3.382224327477 (exact -13831007769793174729779288024859713393600716109594883889/4089323010727755676528894538136313101377066007265280000 rounded down to 12 digits)
+negative control: repair terms removed (eps = 0, rho = []):
+degree of q: 60, scale s = 3/2, degree of Q: 135
+(A) q(0) = -6.284608e-10 > 0 and q has no root in (0, inf): False   [0 cells, depth 0]
+(B) Q = x^3 Qs, Qs(0) = 2.000124e-06 > 0, Qs(1) = 7.707347e-03 > 0, no root in (0,1): True   [47 cells, depth 11]
+H(0) = 6.764337945213811
+NOT VALID: E/N >= -3.382168972607 (exact -7437468224969/2199023255552 rounded down to 12 digits)
+controls rejected as expected: True
+
+$ python3 contacts2d.py cert_D30.json
+lattice distances a|p| (y <= 6.2): [0.9902, 1.7151, 1.9804, 2.6198, 2.9706, 3.4301, 3.5702, 3.9608, 4.3162, 4.5376, 4.951, 5.1452, 5.2396, 5.5132, 5.9412, 6.0231, 6.1838]
+local minima of V(y) - H(y/s) with value < 1e-3:
+  y = 0.9900   V - H = 8.118e-06   nearest a|p| = 0.9902
+  y = 1.7460   V - H = 3.820e-06   nearest a|p| = 1.7151
+  y = 2.1105   V - H = 3.192e-06   nearest a|p| = 1.9804
+  y = 2.7470   V - H = 2.027e-06   nearest a|p| = 2.6198
+  y = 3.6565   V - H = 1.104e-06   nearest a|p| = 3.5702
+  y = 4.9285   V - H = 5.290e-07   nearest a|p| = 4.9510
+
+$ python3 contacts2d.py cert_D60.json
+lattice distances a|p| (y <= 6.2): [0.9902, 1.7151, 1.9804, 2.6198, 2.9706, 3.4301, 3.5702, 3.9608, 4.3162, 4.5376, 4.951, 5.1452, 5.2396, 5.5132, 5.9412, 6.0231, 6.1838]
+local minima of V(y) - H(y/s) with value < 1e-3:
+  y = 0.9900   V - H = 1.358e-06   nearest a|p| = 0.9902
+  y = 1.7150   V - H = 4.363e-07   nearest a|p| = 1.7151
+  y = 1.9820   V - H = 2.988e-07   nearest a|p| = 1.9804
+  y = 2.6265   V - H = 2.372e-07   nearest a|p| = 2.6198
+  y = 3.0515   V - H = 1.663e-07   nearest a|p| = 2.9706
+  y = 3.6225   V - H = 1.103e-07   nearest a|p| = 3.5702
+  y = 4.4905   V - H = 6.266e-08   nearest a|p| = 4.5376
+  y = 5.7555   V - H = 3.194e-08   nearest a|p| = 5.9412
