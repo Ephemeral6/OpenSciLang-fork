@@ -146,6 +146,12 @@ python -B plot.py out comparison.png
 
 直接和间接引用的结果中，有 3 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](pipe-stress-signs.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 10:49 |
+
 ## 被引用
 
 - [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](pipe-joint-spectra.zh.md)

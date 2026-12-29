@@ -146,6 +146,12 @@ If the target second moment along a fixed projection is a, the smallest such mom
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Momentum and production select pipe column 8 with three sign changes, but even two constant scales cannot reproduce Figure 1](pipe-stress-signs.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 10:49 |
+
 ## Cited by
 
 - [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](pipe-joint-spectra.md)

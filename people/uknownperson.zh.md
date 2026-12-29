@@ -13,9 +13,9 @@
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 59 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 39 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 27 条
 - [论文复核](../problems/paper-check/README.zh.md) · 534 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 26 条
 - [待验证题库](../problems/pool/README.zh.md) · 99 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
@@ -1073,6 +1073,7 @@
 - [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](../problems/turbulence-limit/pages/pipe-stress-signs.zh.md)（未经他人验证，依据待复查）
 - [部分复核：九方向锐界复核结论成立（已核项全一致，未重跑全部366图）](../problems/crystals/pages/20261229-104951-uknownperson-6137.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](../problems/ai-concept-creation/pages/named-models-noisy-paradigm.zh.md)（未经他人验证）
 - [独立复核成立：lj-four 四类界与能量一致（精确/区间与数值）](../problems/crystals/pages/20261229-105144-uknownperson-780b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

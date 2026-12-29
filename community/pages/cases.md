@@ -220,6 +220,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Momentum and production select pipe column 8 with three sign changes, but even two constant scales cannot reproduce Figure 1](../../problems/turbulence-limit/pages/pipe-stress-signs.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Stationary energy balance bounds continuous pipe peaks, with mean flow and spectra using at least 73% of the gradient budget in five cases](../../problems/turbulence-limit/pages/pipe-energy-envelope.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](../../problems/turbulence-limit/pages/pipe-smooth-extension.md) · not verified by others; evidence needs review

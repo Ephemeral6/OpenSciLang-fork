@@ -220,6 +220,8 @@
 
 ### 公开征集与分歧
 
+- [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](../../problems/turbulence-limit/pages/pipe-stress-signs.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](../../problems/turbulence-limit/pages/pipe-energy-envelope.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](../../problems/turbulence-limit/pages/pipe-smooth-extension.zh.md) · 未经他人验证，依据待复查

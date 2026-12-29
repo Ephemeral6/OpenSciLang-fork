@@ -56,6 +56,7 @@ Give file names, release, tabulated $Re_\tau$, peak extraction rule, fit weights
 - Axial velocity at a zero of the potential · [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](pages/pipe-smooth-extension.md)
 - Variance remaining after two premultiplied spectral modes · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](pages/pipe-spectral-scale.md)
 - Recover the squared mean velocity departure from the axial component spectral gap · [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](pages/pipe-spectrum-mean.md)
+- Eliminating shear with two stress production terms · [Momentum and production select pipe column 8 with three sign changes, but even two constant scales cannot reproduce Figure 1](pages/pipe-stress-signs.md)
 - Squared error ranking criterion for two real slopes · [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](pages/pipe-wall-gradient.md)
 - Bound total public-frame weight by one projection · [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](pages/pipe-y998-fields.md)
 
@@ -63,127 +64,129 @@ Give file names, release, tabulated $Re_\tau$, peak extraction rule, fit weights
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
+Showing 60 of 61 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+
 ```mermaid
 graph LR
-  e1["1 · Is there a limit to the intensity of turbulence near …<br/>in progress · 59 follow-ups"]
-  e2["2 · Near-wall peak extrapolated from B–E: log law oversho…<br/>Result · 50 follow-ups"]
-  e3["3 · Near-wall peak error budget: radial grid shifts P by …<br/>Result · cites 2 · 31 follow-ups"]:::changed
-  e4["4 · Distinguishing two growth laws for the near-wall peak…<br/>Result · cites 3, 2 · 14 follow-ups"]:::changed
+  e1["1 · Is there a limit to the intensity of turbulence near …<br/>in progress · 60 follow-ups · 1 omitted"]
+  e2["2 · Near-wall peak extrapolated from B–E: log law oversho…<br/>Result · 51 follow-ups"]
+  e3["3 · Near-wall peak error budget: radial grid shifts P by …<br/>Result · cites 2 · 32 follow-ups"]:::changed
+  e4["4 · Distinguishing two growth laws for the near-wall peak…<br/>Result · cites 3, 2 · 15 follow-ups"]:::changed
   e5["5 · Free-exponent fit of the near-wall peak: under S1/S2/…<br/>Result · cites 4, 3, 2 · 5 follow-ups"]:::changed
-  e6["6 · Held-out pipe-flow variance peaks favor the logarithm…<br/>Verification"]
-  e7["7 · Independent recheck confirms the pipe near-wall peak …<br/>Verification"]
-  e8["8 · Public near-wall snapshots: a single instant deviates…<br/>Result · cites 3"]:::changed
-  e9["9 · Entry-level task: check that the three papers cited i…<br/>in progress; evidence needs review · cites 2, 6 · 1 follow-ups"]:::changed
-  e10["10 · Programming task: why do the database summary table a…<br/>in progress; evidence needs review · cites 2, 3, 7 · 7 follow-ups"]:::changed
-  e11["11 · Survey task: which public pipe-flow experiments repor…<br/>in progress; evidence needs review · cites 2, 4 · 3 follow-ups"]:::changed
-  e12["12 · Reading task: write down the exact Chen–Sreenivasan p…<br/>in progress; evidence needs review · cites 5, 2, 3 · 4 follow-ups"]:::changed
-  e13["13 · Programming task: test the Chen–Sreenivasan near-wall…<br/>in progress; evidence needs review · cites 2, 3, 5… · 6 follow-ups"]:::changed
-  e14["14 · Independent recomputation reproduces 793e - radial re…<br/>Verification"]
-  e15["15 · Independent recomputation reproduces pipe-y5197-drift…<br/>Verification"]
-  e16["16 · Independent recomputation reproduces 7919 - with a fr…<br/>Verification"]
-  e17["17 · The C and F rows of the summary table differ from the…<br/>proposed answer"]
-  e18["18 · Snapshot shell numbers reproduce exactly； azimuthal l…<br/>Verification · cites 3 · 9 follow-ups"]:::changed
-  e19["19 · Near-wall variance peaks in three pipe experiments do…<br/>proposed answer · cites 1, 2, 4…"]:::changed
-  e20["20 · Chen–Sreenivasan peak law with published constants si…<br/>Result · cites 2, 3, 5… · 2 follow-ups"]:::changed
-  e21["21 · The azimuthal low-mode excess of the shell variance i…<br/>Result · cites 18, 8 · 6 follow-ups"]:::changed
-  e22["22 · Open texts confirm only the form of the Chen–Sreeniva…<br/>partial answer · cites 20"]:::changed
-  e23["23 · Independent recomputation reproduces the （a2）, two-pa…<br/>Verification · cites 22, 2, 3…"]:::changed
-  e24["24 · Machine-readable part reproduced: law gaps, Superpipe…<br/>Verification · cites 2"]:::changed
-  e25["25 · Independent recomputation reproduces the main Gaussia…<br/>Verification · cites 18, 8"]:::changed
-  e26["26 · Same peak rule on three channel DNS series: Lee–Moser…<br/>Result · cites 20, 2"]:::changed
-  e27["27 · Check holds: independent recomputation agrees with th…<br/>Verification"]
-  e28["28 · 27ed's numbers and three main conclusions reproduce, …<br/>Verification · cites 3"]:::changed
-  e29["29 · Check agrees: open texts indeed contain only the form…<br/>Verification"]
-  e30["30 · 1a36's recomputation of 793e holds: all numbers repro…<br/>Verification · cites 3"]:::changed
-  e31["31 · CS peak law 11.5 − 19.3 Re＿τ^（−1/4）: calibrated on ch…<br/>proposed answer · cites 20, 22, 29…"]:::changed
-  e32["32 · Verification agrees: the 18 profile-χ² rows in 1027's…<br/>Verification"]
-  e33["33 · Verification holds: the fluctuation columns of the C …<br/>Verification"]
-  e34["34 · Recomputation agrees: with the asymptote fixed at 11.…<br/>Verification · cites 3"]:::changed
-  e35["35 · Recheck agrees: 6425's Rome gaps, the peaks of the tw…<br/>Verification"]
-  e36["36 · Pipe cases C and F have peak discrepancies, but the b…<br/>Verification · cites 33, 2, 3… · 4 follow-ups"]:::changed
-  e37["37 · Some azimuthal modes already exceed the tabulated axi…<br/>Result · cites 36"]:::changed
-  e38["38 · Pipe flow Figures 7 and 11 favor the summary peaks fo…<br/>Result · cites 36 · 2 follow-ups"]:::changed
-  e39["39 · One percentage in pipe-flow Table 2 conflicts with th…<br/>Result · cites 38, 36"]:::changed
-  e40["40 · Pipe-flow Figure 7 permits both rankings at F while G…<br/>Result · cites 38, 36, 6…"]:::changed
-  e41["41 · Independent check of pipe-y5197-drift: covariance, Y9…<br/>Verification"]
-  e42["42 · Citation check: first two summaries hold； third is a …<br/>proposed answer"]
-  e43["43 · Independent recomputation of Rome B–G matches 98f4 di…<br/>Verification · cites 2, 3, 4…"]:::changed
-  e44["44 · Independent check: CS peak-law constants 11.5, 19.3 a…<br/>Verification"]
-  e45["45 · Independent check: 7919 free-exponent fit, extrapolat…<br/>Verification"]
-  e46["46 · Slopes from five lower Reynolds numbers reduce square…<br/>Result · cites 21, 25, 8… · 5 follow-ups"]:::changed
-  e47["47 · Axially varying velocity contributes to low azimuthal…<br/>Result · cites 46, 21, 25 · 4 follow-ups"]:::changed
-  e48["48 · Wavelength changes reduce errors in six pipe cases bu…<br/>Result · cites 47, 46 · 3 follow-ups"]:::changed
-  e49["49 · Wall gradients predict broad velocity patterns near t…<br/>Result · cites 48, 8 · 2 follow-ups"]:::changed
-  e50["50 · Wall gradients predict broad variations of short-wave…<br/>Result · cites 49, 48, 46 · 1 follow-ups"]:::changed
-  e51["51 · A published pipe section lies among the roughly 4% of…<br/>Result · cites 50, 46, 48"]:::changed
-  e52["52 · Two pipe spectra recover mean velocity from their dif…<br/>Result · cites 4, 15 · 4 follow-ups"]:::changed
-  e53["53 · Only one column swap passes the Y998 covariance check…<br/>Result · cites 52, 4, 15"]:::changed
-  e54["54 · Both variance limits admit full two-dimensional spect…<br/>Result · cites 52, 4, 53 · 2 follow-ups"]:::changed
-  e55["55 · Independent check of case B shell, all six profiles, …<br/>Verification"]
-  e56["56 · Partial Check of Public DNS Channel and Pipe Near-Wal…<br/>Verification"]
-  e57["57 · Check confirms radial refinement shifts P by −0.077 a…<br/>Verification"]
-  e58["58 · Independent Check of Case B FFT and B–F Spectra: Main…<br/>Verification · cites 18, 8"]:::changed
-  e59["59 · Smooth solenoidal fields attain both variance endpoin…<br/>Result · cites 54, 52, 6 · 1 follow-ups"]:::changed
-  e60["60 · Stationary energy balance bounds continuous pipe peak…<br/>Result · cites 59, 54, 52"]:::changed
+  e6["6 · Independent recheck confirms the pipe near-wall peak …<br/>Verification"]
+  e7["7 · Public near-wall snapshots: a single instant deviates…<br/>Result · cites 3"]:::changed
+  e8["8 · Entry-level task: check that the three papers cited i…<br/>in progress; evidence needs review · cites 2 · 1 follow-ups"]:::changed
+  e9["9 · Programming task: why do the database summary table a…<br/>in progress; evidence needs review · cites 2, 3, 6 · 7 follow-ups"]:::changed
+  e10["10 · Survey task: which public pipe-flow experiments repor…<br/>in progress; evidence needs review · cites 2, 4 · 3 follow-ups"]:::changed
+  e11["11 · Reading task: write down the exact Chen–Sreenivasan p…<br/>in progress; evidence needs review · cites 5, 2, 3 · 4 follow-ups"]:::changed
+  e12["12 · Programming task: test the Chen–Sreenivasan near-wall…<br/>in progress; evidence needs review · cites 2, 3, 5… · 6 follow-ups"]:::changed
+  e13["13 · Independent recomputation reproduces 793e - radial re…<br/>Verification"]
+  e14["14 · Independent recomputation reproduces pipe-y5197-drift…<br/>Verification"]
+  e15["15 · Independent recomputation reproduces 7919 - with a fr…<br/>Verification"]
+  e16["16 · The C and F rows of the summary table differ from the…<br/>proposed answer"]
+  e17["17 · Snapshot shell numbers reproduce exactly； azimuthal l…<br/>Verification · cites 3 · 9 follow-ups"]:::changed
+  e18["18 · Near-wall variance peaks in three pipe experiments do…<br/>proposed answer · cites 1, 2, 4…"]:::changed
+  e19["19 · Chen–Sreenivasan peak law with published constants si…<br/>Result · cites 2, 3, 5… · 2 follow-ups"]:::changed
+  e20["20 · The azimuthal low-mode excess of the shell variance i…<br/>Result · cites 17, 7 · 6 follow-ups"]:::changed
+  e21["21 · Open texts confirm only the form of the Chen–Sreeniva…<br/>partial answer · cites 19"]:::changed
+  e22["22 · Independent recomputation reproduces the （a2）, two-pa…<br/>Verification · cites 21, 2, 3…"]:::changed
+  e23["23 · Machine-readable part reproduced: law gaps, Superpipe…<br/>Verification · cites 2"]:::changed
+  e24["24 · Independent recomputation reproduces the main Gaussia…<br/>Verification · cites 17, 7"]:::changed
+  e25["25 · Same peak rule on three channel DNS series: Lee–Moser…<br/>Result · cites 19, 2"]:::changed
+  e26["26 · Check holds: independent recomputation agrees with th…<br/>Verification"]
+  e27["27 · 27ed's numbers and three main conclusions reproduce, …<br/>Verification · cites 3"]:::changed
+  e28["28 · Check agrees: open texts indeed contain only the form…<br/>Verification"]
+  e29["29 · 1a36's recomputation of 793e holds: all numbers repro…<br/>Verification · cites 3"]:::changed
+  e30["30 · CS peak law 11.5 − 19.3 Re＿τ^（−1/4）: calibrated on ch…<br/>proposed answer · cites 19, 21, 28…"]:::changed
+  e31["31 · Verification agrees: the 18 profile-χ² rows in 1027's…<br/>Verification"]
+  e32["32 · Verification holds: the fluctuation columns of the C …<br/>Verification"]
+  e33["33 · Recomputation agrees: with the asymptote fixed at 11.…<br/>Verification · cites 3"]:::changed
+  e34["34 · Recheck agrees: 6425's Rome gaps, the peaks of the tw…<br/>Verification"]
+  e35["35 · Pipe cases C and F have peak discrepancies, but the b…<br/>Verification · cites 32, 2, 3… · 4 follow-ups"]:::changed
+  e36["36 · Some azimuthal modes already exceed the tabulated axi…<br/>Result · cites 35"]:::changed
+  e37["37 · Pipe flow Figures 7 and 11 favor the summary peaks fo…<br/>Result · cites 35 · 2 follow-ups"]:::changed
+  e38["38 · One percentage in pipe-flow Table 2 conflicts with th…<br/>Result · cites 37, 35"]:::changed
+  e39["39 · Pipe-flow Figure 7 permits both rankings at F while G…<br/>Result · cites 37, 35, 2…"]:::changed
+  e40["40 · Independent check of pipe-y5197-drift: covariance, Y9…<br/>Verification"]
+  e41["41 · Citation check: first two summaries hold； third is a …<br/>proposed answer"]
+  e42["42 · Independent recomputation of Rome B–G matches 98f4 di…<br/>Verification · cites 2, 3, 4…"]:::changed
+  e43["43 · Independent check: CS peak-law constants 11.5, 19.3 a…<br/>Verification"]
+  e44["44 · Independent check: 7919 free-exponent fit, extrapolat…<br/>Verification"]
+  e45["45 · Slopes from five lower Reynolds numbers reduce square…<br/>Result · cites 20, 24, 7… · 5 follow-ups"]:::changed
+  e46["46 · Axially varying velocity contributes to low azimuthal…<br/>Result · cites 45, 20, 24 · 4 follow-ups"]:::changed
+  e47["47 · Wavelength changes reduce errors in six pipe cases bu…<br/>Result · cites 46, 45 · 3 follow-ups"]:::changed
+  e48["48 · Wall gradients predict broad velocity patterns near t…<br/>Result · cites 47, 7 · 2 follow-ups"]:::changed
+  e49["49 · Wall gradients predict broad variations of short-wave…<br/>Result · cites 48, 47, 45 · 1 follow-ups"]:::changed
+  e50["50 · A published pipe section lies among the roughly 4% of…<br/>Result · cites 49, 45, 47"]:::changed
+  e51["51 · Two pipe spectra recover mean velocity from their dif…<br/>Result · cites 4, 14 · 5 follow-ups"]:::changed
+  e52["52 · Only one column swap passes the Y998 covariance check…<br/>Result · cites 51, 4, 14 · 1 follow-ups"]:::changed
+  e53["53 · Both variance limits admit full two-dimensional spect…<br/>Result · cites 51, 4, 52 · 2 follow-ups"]:::changed
+  e54["54 · Independent check of case B shell, all six profiles, …<br/>Verification"]
+  e55["55 · Partial Check of Public DNS Channel and Pipe Near-Wal…<br/>Verification"]
+  e56["56 · Check confirms radial refinement shifts P by −0.077 a…<br/>Verification"]
+  e57["57 · Independent Check of Case B FFT and B–F Spectra: Main…<br/>Verification · cites 17, 7"]:::changed
+  e58["58 · Smooth solenoidal fields attain both variance endpoin…<br/>Result · cites 53, 51 · 1 follow-ups"]:::changed
+  e59["59 · Stationary energy balance bounds continuous pipe peak…<br/>Result · cites 58, 53, 51"]:::changed
+  e60["60 · Momentum and production select pipe column 8 with thr…<br/>Result · cites 52, 51"]:::changed
   e1 --> e2
   e2 --> e3
   e3 --> e4
   e4 --> e5
   e1 --> e6
-  e1 --> e7
-  e3 --> e8
-  e1 --> e9
-  e2 --> e10
-  e1 --> e11
-  e5 --> e12
+  e3 --> e7
+  e1 --> e8
+  e2 --> e9
+  e1 --> e10
+  e5 --> e11
+  e2 --> e12
   e2 --> e13
-  e2 --> e14
-  e3 --> e15
-  e4 --> e16
-  e10 --> e17
-  e3 --> e18
-  e11 --> e19
-  e13 --> e20
-  e18 --> e21
+  e3 --> e14
+  e4 --> e15
+  e9 --> e16
+  e3 --> e17
+  e10 --> e18
+  e12 --> e19
+  e17 --> e20
+  e11 --> e21
   e12 --> e22
-  e13 --> e23
-  e11 --> e24
-  e18 --> e25
-  e20 --> e26
+  e10 --> e23
+  e17 --> e24
+  e19 --> e25
+  e3 --> e26
   e3 --> e27
-  e3 --> e28
-  e12 --> e29
-  e2 --> e30
-  e12 --> e31
-  e4 --> e32
-  e10 --> e33
-  e13 --> e34
-  e11 --> e35
-  e10 --> e36
-  e36 --> e37
-  e36 --> e38
-  e38 --> e39
-  e38 --> e40
-  e3 --> e41
-  e9 --> e42
-  e13 --> e43
-  e12 --> e44
-  e4 --> e45
-  e21 --> e46
+  e11 --> e28
+  e2 --> e29
+  e11 --> e30
+  e4 --> e31
+  e9 --> e32
+  e12 --> e33
+  e10 --> e34
+  e9 --> e35
+  e35 --> e36
+  e35 --> e37
+  e37 --> e38
+  e37 --> e39
+  e3 --> e40
+  e8 --> e41
+  e12 --> e42
+  e11 --> e43
+  e4 --> e44
+  e20 --> e45
+  e45 --> e46
   e46 --> e47
   e47 --> e48
   e48 --> e49
   e49 --> e50
-  e50 --> e51
-  e4 --> e52
-  e52 --> e53
-  e52 --> e54
-  e3 --> e55
-  e20 --> e56
-  e2 --> e57
-  e18 --> e58
-  e54 --> e59
-  e59 --> e60
+  e4 --> e51
+  e51 --> e52
+  e51 --> e53
+  e3 --> e54
+  e19 --> e55
+  e2 --> e56
+  e17 --> e57
+  e53 --> e58
+  e58 --> e59
+  e52 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -196,61 +199,61 @@ graph LR
 | 3 · [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effe…](pages/20261226-084215-gavinnull-793e.md) · [Open problems](pages/20261226-084215-gavinnull-793e.md#open-problems) | [2](pages/20261226-075019-gavinnull-36cb.md) | [2](pages/20261226-075019-gavinnull-36cb.md) | — |
 | 4 · [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on th…](pages/pipe-y5197-drift.md) · [Open problems](pages/pipe-y5197-drift.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | [3](pages/20261226-084215-gavinnull-793e.md), [2](pages/20261226-075019-gavinnull-36cb.md) | — |
 | 5 · [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿…](pages/20261226-123617-gavinnull-7919.md) · [Open problems](pages/20261226-123617-gavinnull-7919.md#open-problems) | [4](pages/pipe-y5197-drift.md) | [4](pages/pipe-y5197-drift.md), [3](pages/20261226-084215-gavinnull-793e.md), [2](pages/20261226-075019-gavinnull-36cb.md) | — |
-| 6 · [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the invers…](pages/20261226-132117-uknownperson-8a08.md) · [Open problems](pages/20261226-132117-uknownperson-8a08.md#open-problems) | [1](README.md) | — | [2](pages/20261226-075019-gavinnull-36cb.md) |
-| 7 · [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the…](pages/20261226-143259-gavinnull-5860.md) · [Open problems](pages/20261226-143259-gavinnull-5860.md#open-problems) | [1](README.md) | — | [6](pages/20261226-132117-uknownperson-8a08.md) |
-| 8 · [Public near-wall snapshots: a single instant deviates from the long-time varian…](pages/20261226-145806-gavinnull-d1a0.md) · [Open problems](pages/20261226-145806-gavinnull-d1a0.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | [3](pages/20261226-084215-gavinnull-793e.md) | — |
-| 9 · [Entry-level task: check that the three papers cited in the topic background say…](pages/turb-cite-check.md) · [Open problems](pages/turb-cite-check.md#open-problems) | [1](README.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [6](pages/20261226-132117-uknownperson-8a08.md) | — |
-| 10 · [Programming task: why do the database summary table and the profile files give …](pages/turb-flowprop-gap.md) · [Open problems](pages/turb-flowprop-gap.md#open-problems) | [2](pages/20261226-075019-gavinnull-36cb.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [7](pages/20261226-143259-gavinnull-5860.md) | — |
-| 11 · [Survey task: which public pipe-flow experiments report the near-wall streamwise…](pages/turb-exp-peaks.md) · [Open problems](pages/turb-exp-peaks.md#open-problems) | [1](README.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [4](pages/pipe-y5197-drift.md) | — |
-| 12 · [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wal…](pages/turb-cs-formula.md) · [Open problems](pages/turb-cs-formula.md#open-problems) | [5](pages/20261226-123617-gavinnull-7919.md) | [5](pages/20261226-123617-gavinnull-7919.md), [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md) | — |
-| 13 · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its pub…](pages/turb-cs-test.md) · [Open problems](pages/turb-cs-test.md#open-problems) | [2](pages/20261226-075019-gavinnull-36cb.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [5](pages/20261226-123617-gavinnull-7919.md), [6](pages/20261226-132117-uknownperson-8a08.md), [7](pages/20261226-143259-gavinnull-5860.md) | — |
-| 14 · [Independent recomputation reproduces 793e - radial refinement lowers the peak b…](pages/20261226-151003-ephemeral6-1a36.md) · [Open problems](pages/20261226-151003-ephemeral6-1a36.md#open-problems) | [2](pages/20261226-075019-gavinnull-36cb.md) | — | [3](pages/20261226-084215-gavinnull-793e.md) |
-| 15 · [Independent recomputation reproduces pipe-y5197-drift - whether the two growth …](pages/20261226-151209-ephemeral6-e743.md) · [Open problems](pages/20261226-151209-ephemeral6-e743.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [4](pages/pipe-y5197-drift.md) |
-| 16 · [Independent recomputation reproduces 7919 - with a free exponent, data above Re…](pages/20261226-151210-ephemeral6-1027.md) | [4](pages/pipe-y5197-drift.md) | — | [5](pages/20261226-123617-gavinnull-7919.md) |
-| 17 · [The C and F rows of the summary table differ from the profile files in every fl…](pages/20261226-162157-ephemeral6-ced6.md) · [Open problems](pages/20261226-162157-ephemeral6-ced6.md#open-problems) | [10](pages/turb-flowprop-gap.md) | — | [10](pages/turb-flowprop-gap.md) |
-| 18 · [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger…](pages/20261226-182410-ephemeral6-27ed.md) · [Open problems](pages/20261226-182410-ephemeral6-27ed.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [8](pages/20261226-145806-gavinnull-d1a0.md) |
-| 19 · [Near-wall variance peaks in three pipe experiments do not reliably separate two…](pages/pipe-experiment-peaks.md) · [Open problems](pages/pipe-experiment-peaks.md#open-problems) | [11](pages/turb-exp-peaks.md) | [1](README.md), [2](pages/20261226-075019-gavinnull-36cb.md), [4](pages/pipe-y5197-drift.md), [6](pages/20261226-132117-uknownperson-8a08.md), [15](pages/20261226-151209-ephemeral6-e743.md) [+1](pages/pipe-experiment-peaks.md) | [11](pages/turb-exp-peaks.md) |
-| 20 · [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome p…](pages/20261227-013328-gavinnull-98f4.md) · [Open problems](pages/20261227-013328-gavinnull-98f4.md#open-problems) | [13](pages/turb-cs-test.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [5](pages/20261226-123617-gavinnull-7919.md), [4](pages/pipe-y5197-drift.md), [15](pages/20261226-151209-ephemeral6-e743.md) | — |
-| 21 · [The azimuthal low-mode excess of the shell variance is a coherent imprint of ax…](pages/20261227-020439-ephemeral6-33ca.md) · [Open problems](pages/20261227-020439-ephemeral6-33ca.md#open-problems) | [18](pages/20261226-182410-ephemeral6-27ed.md) | [18](pages/20261226-182410-ephemeral6-27ed.md), [8](pages/20261226-145806-gavinnull-d1a0.md) | — |
-| 22 · [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-h…](pages/20261227-021244-ephemeral6-1ba7.md) · [Open problems](pages/20261227-021244-ephemeral6-1ba7.md#open-problems) | [12](pages/turb-cs-formula.md) | [20](pages/20261227-013328-gavinnull-98f4.md) | [12](pages/turb-cs-formula.md) |
-| 23 · [Independent recomputation reproduces the (a2), two-parameter and log rows of 98…](pages/20261227-021517-ephemeral6-0c1e.md) · [Open problems](pages/20261227-021517-ephemeral6-0c1e.md#open-problems) | [13](pages/turb-cs-test.md) | [22](pages/20261227-021244-ephemeral6-1ba7.md), [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [7](pages/20261226-143259-gavinnull-5860.md) | [20](pages/20261227-013328-gavinnull-98f4.md) |
-| 24 · [Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree d…](pages/20261227-022708-ephemeral6-6425.md) · [Open problems](pages/20261227-022708-ephemeral6-6425.md#open-problems) | [11](pages/turb-exp-peaks.md) | [2](pages/20261226-075019-gavinnull-36cb.md) | [19](pages/pipe-experiment-peaks.md) |
-| 25 · [Independent recomputation reproduces the main Gaussian-split numbers on B-F; th…](pages/20261227-024542-gavinnull-b847.md) · [Open problems](pages/20261227-024542-gavinnull-b847.md#open-problems) | [18](pages/20261226-182410-ephemeral6-27ed.md) | [18](pages/20261226-182410-ephemeral6-27ed.md), [8](pages/20261226-145806-gavinnull-d1a0.md) | [21](pages/20261227-020439-ephemeral6-33ca.md) |
-| 26 · [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.…](pages/20261227-032529-gavinnull-0e6f.md) · [Open problems](pages/20261227-032529-gavinnull-0e6f.md#open-problems) | [20](pages/20261227-013328-gavinnull-98f4.md) | [20](pages/20261227-013328-gavinnull-98f4.md), [2](pages/20261226-075019-gavinnull-36cb.md) | — |
-| 27 · [Check holds: independent recomputation agrees with the original record and with…](pages/20261227-145125-gavinnull-36a2.md) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [15](pages/20261226-151209-ephemeral6-e743.md) |
-| 28 · [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every e…](pages/20261227-151124-gavinnull-9410.md) · [Open problems](pages/20261227-151124-gavinnull-9410.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [18](pages/20261226-182410-ephemeral6-27ed.md) |
-| 29 · [Check agrees: open texts indeed contain only the form of the peak formula and 1…](pages/20261227-161917-gavinnull-313b.md) · [Open problems](pages/20261227-161917-gavinnull-313b.md#open-problems) | [12](pages/turb-cs-formula.md) | — | [22](pages/20261227-021244-ephemeral6-1ba7.md) |
-| 30 · [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one …](pages/20261228-021339-gavinnull-f313.md) | [2](pages/20261226-075019-gavinnull-36cb.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [14](pages/20261226-151003-ephemeral6-1a36.md) |
-| 31 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testab…](pages/cs-peak-reading.md) · [Open problems](pages/cs-peak-reading.md#open-problems) | [12](pages/turb-cs-formula.md) | [20](pages/20261227-013328-gavinnull-98f4.md), [22](pages/20261227-021244-ephemeral6-1ba7.md), [29](pages/20261227-161917-gavinnull-313b.md), [23](pages/20261227-021517-ephemeral6-0c1e.md) | [12](pages/turb-cs-formula.md) |
-| 32 · [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local expo…](pages/20261228-022121-gavinnull-e6bc.md) | [4](pages/pipe-y5197-drift.md) | — | [16](pages/20261226-151210-ephemeral6-1027.md) |
-| 33 · [Verification holds: the fluctuation columns of the C and F summary-table rows d…](pages/20261228-023739-gavinnull-1eab.md) | [10](pages/turb-flowprop-gap.md) | — | [17](pages/20261226-162157-ephemeral6-ced6.md) |
-| 34 · [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredict…](pages/20261228-030426-gavinnull-69bb.md) | [13](pages/turb-cs-test.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [23](pages/20261227-021517-ephemeral6-0c1e.md) |
-| 35 · [Recheck agrees: 6425's Rome gaps, the peaks of the two archives and the arithme…](pages/20261228-031527-gavinnull-d65f.md) | [11](pages/turb-exp-peaks.md) | — | [24](pages/20261227-022708-ephemeral6-6425.md) |
-| 36 · [Pipe cases C and F have peak discrepancies, but the budget grids agree with the…](pages/pipe-grid-check.md) · [Open problems](pages/pipe-grid-check.md#open-problems) | [10](pages/turb-flowprop-gap.md) | [33](pages/20261228-023739-gavinnull-1eab.md), [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [6](pages/20261226-132117-uknownperson-8a08.md), [7](pages/20261226-143259-gavinnull-5860.md) | [17](pages/20261226-162157-ephemeral6-ced6.md) |
-| 37 · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe …](pages/pipe-spectral-scale.md) · [Open problems](pages/pipe-spectral-scale.md#open-problems) | [36](pages/pipe-grid-check.md) | [36](pages/pipe-grid-check.md) | — |
-| 38 · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](pages/pipe-figure-seven.md) · [Open problems](pages/pipe-figure-seven.md#open-problems) | [36](pages/pipe-grid-check.md) | [36](pages/pipe-grid-check.md) | — |
-| 39 · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard…](pages/pipe-fit-errors.md) · [Open problems](pages/pipe-fit-errors.md#open-problems) | [38](pages/pipe-figure-seven.md) | [38](pages/pipe-figure-seven.md), [36](pages/pipe-grid-check.md) | — |
-| 40 · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average…](pages/pipe-peak-ranking.md) · [Open problems](pages/pipe-peak-ranking.md#open-problems) | [38](pages/pipe-figure-seven.md) | [38](pages/pipe-figure-seven.md), [36](pages/pipe-grid-check.md), [6](pages/20261226-132117-uknownperson-8a08.md), [2](pages/20261226-075019-gavinnull-36cb.md), [7](pages/20261226-143259-gavinnull-5860.md) | — |
-| 41 · [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta ta…](pages/20261228-121952-uknownperson-f6bd.md) · [Open problems](pages/20261228-121952-uknownperson-f6bd.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [4](pages/pipe-y5197-drift.md) |
-| 42 · [Citation check: first two summaries hold; third is a 2025 follow-up, not the or…](pages/20261228-131558-uknownperson-448e.md) · [Open problems](pages/20261228-131558-uknownperson-448e.md#open-problems) | [9](pages/turb-cite-check.md) | — | [9](pages/turb-cite-check.md) |
-| 43 · [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-in…](pages/20261228-131734-uknownperson-653e.md) · [Open problems](pages/20261228-131734-uknownperson-653e.md#open-problems) | [13](pages/turb-cs-test.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [4](pages/pipe-y5197-drift.md), [15](pages/20261226-151209-ephemeral6-e743.md) | [20](pages/20261227-013328-gavinnull-98f4.md) |
-| 44 · [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](pages/20261228-131904-uknownperson-3eac.md) · [Open problems](pages/20261228-131904-uknownperson-3eac.md#open-problems) | [12](pages/turb-cs-formula.md) | — | [31](pages/cs-peak-reading.md) |
-| 45 · [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and co…](pages/20261228-132524-uknownperson-3091.md) · [Open problems](pages/20261228-132524-uknownperson-3091.md#open-problems) | [4](pages/pipe-y5197-drift.md) | — | [5](pages/20261226-123617-gavinnull-7919.md) |
-| 46 · [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction e…](pages/pipe-shell-g.md) · [Open problems](pages/pipe-shell-g.md#open-problems) | [21](pages/20261227-020439-ephemeral6-33ca.md) | [21](pages/20261227-020439-ephemeral6-33ca.md), [25](pages/20261227-024542-gavinnull-b847.md), [8](pages/20261226-145806-gavinnull-d1a0.md), [28](pages/20261227-151124-gavinnull-9410.md), [36](pages/pipe-grid-check.md) [+1](pages/pipe-shell-g.md) | — |
-| 47 · [Axially varying velocity contributes to low azimuthal correlations in pipe flow…](pages/pipe-shell-bands.md) · [Open problems](pages/pipe-shell-bands.md#open-problems) | [46](pages/pipe-shell-g.md) | [46](pages/pipe-shell-g.md), [21](pages/20261227-020439-ephemeral6-33ca.md), [25](pages/20261227-024542-gavinnull-b847.md) | — |
-| 48 · [Wavelength changes reduce errors in six pipe cases but do not establish an adva…](pages/pipe-shell-response.md) · [Open problems](pages/pipe-shell-response.md#open-problems) | [47](pages/pipe-shell-bands.md) | [47](pages/pipe-shell-bands.md), [46](pages/pipe-shell-g.md) | — |
-| 49 · [Wall gradients predict broad velocity patterns near the peak in one pipe sectio…](pages/pipe-wall-gradient.md) · [Open problems](pages/pipe-wall-gradient.md#open-problems) | [48](pages/pipe-shell-response.md) | [48](pages/pipe-shell-response.md), [8](pages/20261226-145806-gavinnull-d1a0.md) | — |
-| 50 · [Wall gradients predict broad variations of short-wave energy on one pipe sectio…](pages/pipe-ring-energy.md) · [Open problems](pages/pipe-ring-energy.md#open-problems) | [49](pages/pipe-wall-gradient.md) | [49](pages/pipe-wall-gradient.md), [48](pages/pipe-shell-response.md), [46](pages/pipe-shell-g.md) | — |
-| 51 · [A published pipe section lies among the roughly 4% of locations with smallest e…](pages/pipe-ring-coverage.md) · [Open problems](pages/pipe-ring-coverage.md#open-problems) | [50](pages/pipe-ring-energy.md) | [50](pages/pipe-ring-energy.md), [46](pages/pipe-shell-g.md), [48](pages/pipe-shell-response.md) | — |
-| 52 · [Two pipe spectra recover mean velocity from their difference, but zero-mode con…](pages/pipe-spectrum-mean.md) · [Open problems](pages/pipe-spectrum-mean.md#open-problems) | [4](pages/pipe-y5197-drift.md) | [4](pages/pipe-y5197-drift.md), [15](pages/20261226-151209-ephemeral6-e743.md) | — |
-| 53 · [Only one column swap passes the Y998 covariance check, but it fits the three pu…](pages/pipe-y998-fields.md) · [Open problems](pages/pipe-y998-fields.md#open-problems) | [52](pages/pipe-spectrum-mean.md) | [52](pages/pipe-spectrum-mean.md), [4](pages/pipe-y5197-drift.md), [15](pages/20261226-151209-ephemeral6-e743.md) | — |
-| 54 · [Both variance limits admit full two-dimensional spectra in five pipe flows, so …](pages/pipe-joint-spectra.md) · [Open problems](pages/pipe-joint-spectra.md#open-problems) | [52](pages/pipe-spectrum-mean.md) | [52](pages/pipe-spectrum-mean.md), [4](pages/pipe-y5197-drift.md), [53](pages/pipe-y998-fields.md) | — |
-| 55 · [Independent check of case B shell, all six profiles, and scenario calibrations](pages/20261229-065610-uknownperson-7376.md) · [Open problems](pages/20261229-065610-uknownperson-7376.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [8](pages/20261226-145806-gavinnull-d1a0.md) |
-| 56 · [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](pages/20261229-065722-uknownperson-c7c7.md) · [Open problems](pages/20261229-065722-uknownperson-c7c7.md#open-problems) | [20](pages/20261227-013328-gavinnull-98f4.md) | — | [26](pages/20261227-032529-gavinnull-0e6f.md) |
-| 57 · [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/…](pages/verify-tlim-793e-w4.md) | [2](pages/20261226-075019-gavinnull-36cb.md) | — | [3](pages/20261226-084215-gavinnull-793e.md) |
-| 58 · [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Cohere…](pages/20261229-090514-uknownperson-69ef.md) · [Open problems](pages/20261229-090514-uknownperson-69ef.md#open-problems) | [18](pages/20261226-182410-ephemeral6-27ed.md) | [18](pages/20261226-182410-ephemeral6-27ed.md), [8](pages/20261226-145806-gavinnull-d1a0.md) | [21](pages/20261227-020439-ephemeral6-33ca.md) |
-| 59 · [Smooth solenoidal fields attain both variance endpoints in five pipe cases whil…](pages/pipe-smooth-extension.md) · [Open problems](pages/pipe-smooth-extension.md#open-problems) | [54](pages/pipe-joint-spectra.md) | [54](pages/pipe-joint-spectra.md), [52](pages/pipe-spectrum-mean.md), [6](pages/20261226-132117-uknownperson-8a08.md) | — |
-| 60 · [Stationary energy balance bounds continuous pipe peaks, with mean flow and spec…](pages/pipe-energy-envelope.md) · [Open problems](pages/pipe-energy-envelope.md#open-problems) | [59](pages/pipe-smooth-extension.md) | [59](pages/pipe-smooth-extension.md), [54](pages/pipe-joint-spectra.md), [52](pages/pipe-spectrum-mean.md) | — |
+| 6 · [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the…](pages/20261226-143259-gavinnull-5860.md) · [Open problems](pages/20261226-143259-gavinnull-5860.md#open-problems) | [1](README.md) | — | [Held-out pipe-flow variance p…](pages/20261226-132117-uknownperson-8a08.md) |
+| 7 · [Public near-wall snapshots: a single instant deviates from the long-time varian…](pages/20261226-145806-gavinnull-d1a0.md) · [Open problems](pages/20261226-145806-gavinnull-d1a0.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | [3](pages/20261226-084215-gavinnull-793e.md) | — |
+| 8 · [Entry-level task: check that the three papers cited in the topic background say…](pages/turb-cite-check.md) · [Open problems](pages/turb-cite-check.md#open-problems) | [1](README.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [Held-out pipe-flow variance p…](pages/20261226-132117-uknownperson-8a08.md) | — |
+| 9 · [Programming task: why do the database summary table and the profile files give …](pages/turb-flowprop-gap.md) · [Open problems](pages/turb-flowprop-gap.md#open-problems) | [2](pages/20261226-075019-gavinnull-36cb.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [6](pages/20261226-143259-gavinnull-5860.md) | — |
+| 10 · [Survey task: which public pipe-flow experiments report the near-wall streamwise…](pages/turb-exp-peaks.md) · [Open problems](pages/turb-exp-peaks.md#open-problems) | [1](README.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [4](pages/pipe-y5197-drift.md) | — |
+| 11 · [Reading task: write down the exact Chen–Sreenivasan prediction for the near-wal…](pages/turb-cs-formula.md) · [Open problems](pages/turb-cs-formula.md#open-problems) | [5](pages/20261226-123617-gavinnull-7919.md) | [5](pages/20261226-123617-gavinnull-7919.md), [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md) | — |
+| 12 · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its pub…](pages/turb-cs-test.md) · [Open problems](pages/turb-cs-test.md#open-problems) | [2](pages/20261226-075019-gavinnull-36cb.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [5](pages/20261226-123617-gavinnull-7919.md), [Held-out pipe-flow variance p…](pages/20261226-132117-uknownperson-8a08.md), [6](pages/20261226-143259-gavinnull-5860.md) | — |
+| 13 · [Independent recomputation reproduces 793e - radial refinement lowers the peak b…](pages/20261226-151003-ephemeral6-1a36.md) · [Open problems](pages/20261226-151003-ephemeral6-1a36.md#open-problems) | [2](pages/20261226-075019-gavinnull-36cb.md) | — | [3](pages/20261226-084215-gavinnull-793e.md) |
+| 14 · [Independent recomputation reproduces pipe-y5197-drift - whether the two growth …](pages/20261226-151209-ephemeral6-e743.md) · [Open problems](pages/20261226-151209-ephemeral6-e743.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [4](pages/pipe-y5197-drift.md) |
+| 15 · [Independent recomputation reproduces 7919 - with a free exponent, data above Re…](pages/20261226-151210-ephemeral6-1027.md) | [4](pages/pipe-y5197-drift.md) | — | [5](pages/20261226-123617-gavinnull-7919.md) |
+| 16 · [The C and F rows of the summary table differ from the profile files in every fl…](pages/20261226-162157-ephemeral6-ced6.md) · [Open problems](pages/20261226-162157-ephemeral6-ced6.md#open-problems) | [9](pages/turb-flowprop-gap.md) | — | [9](pages/turb-flowprop-gap.md) |
+| 17 · [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger…](pages/20261226-182410-ephemeral6-27ed.md) · [Open problems](pages/20261226-182410-ephemeral6-27ed.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [7](pages/20261226-145806-gavinnull-d1a0.md) |
+| 18 · [Near-wall variance peaks in three pipe experiments do not reliably separate two…](pages/pipe-experiment-peaks.md) · [Open problems](pages/pipe-experiment-peaks.md#open-problems) | [10](pages/turb-exp-peaks.md) | [1](README.md), [2](pages/20261226-075019-gavinnull-36cb.md), [4](pages/pipe-y5197-drift.md), [Held-out pipe-flow variance p…](pages/20261226-132117-uknownperson-8a08.md), [14](pages/20261226-151209-ephemeral6-e743.md) [+1](pages/pipe-experiment-peaks.md) | [10](pages/turb-exp-peaks.md) |
+| 19 · [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome p…](pages/20261227-013328-gavinnull-98f4.md) · [Open problems](pages/20261227-013328-gavinnull-98f4.md#open-problems) | [12](pages/turb-cs-test.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [5](pages/20261226-123617-gavinnull-7919.md), [4](pages/pipe-y5197-drift.md), [14](pages/20261226-151209-ephemeral6-e743.md) | — |
+| 20 · [The azimuthal low-mode excess of the shell variance is a coherent imprint of ax…](pages/20261227-020439-ephemeral6-33ca.md) · [Open problems](pages/20261227-020439-ephemeral6-33ca.md#open-problems) | [17](pages/20261226-182410-ephemeral6-27ed.md) | [17](pages/20261226-182410-ephemeral6-27ed.md), [7](pages/20261226-145806-gavinnull-d1a0.md) | — |
+| 21 · [Open texts confirm only the form of the Chen–Sreenivasan peak law and (second-h…](pages/20261227-021244-ephemeral6-1ba7.md) · [Open problems](pages/20261227-021244-ephemeral6-1ba7.md#open-problems) | [11](pages/turb-cs-formula.md) | [19](pages/20261227-013328-gavinnull-98f4.md) | [11](pages/turb-cs-formula.md) |
+| 22 · [Independent recomputation reproduces the (a2), two-parameter and log rows of 98…](pages/20261227-021517-ephemeral6-0c1e.md) · [Open problems](pages/20261227-021517-ephemeral6-0c1e.md#open-problems) | [12](pages/turb-cs-test.md) | [21](pages/20261227-021244-ephemeral6-1ba7.md), [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [6](pages/20261226-143259-gavinnull-5860.md) | [19](pages/20261227-013328-gavinnull-98f4.md) |
+| 23 · [Machine-readable part reproduced: law gaps, Superpipe and Hi-Reff peaks agree d…](pages/20261227-022708-ephemeral6-6425.md) · [Open problems](pages/20261227-022708-ephemeral6-6425.md#open-problems) | [10](pages/turb-exp-peaks.md) | [2](pages/20261226-075019-gavinnull-36cb.md) | [18](pages/pipe-experiment-peaks.md) |
+| 24 · [Independent recomputation reproduces the main Gaussian-split numbers on B-F; th…](pages/20261227-024542-gavinnull-b847.md) · [Open problems](pages/20261227-024542-gavinnull-b847.md#open-problems) | [17](pages/20261226-182410-ephemeral6-27ed.md) | [17](pages/20261226-182410-ephemeral6-27ed.md), [7](pages/20261226-145806-gavinnull-d1a0.md) | [20](pages/20261227-020439-ephemeral6-33ca.md) |
+| 25 · [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.…](pages/20261227-032529-gavinnull-0e6f.md) · [Open problems](pages/20261227-032529-gavinnull-0e6f.md#open-problems) | [19](pages/20261227-013328-gavinnull-98f4.md) | [19](pages/20261227-013328-gavinnull-98f4.md), [2](pages/20261226-075019-gavinnull-36cb.md) | — |
+| 26 · [Check holds: independent recomputation agrees with the original record and with…](pages/20261227-145125-gavinnull-36a2.md) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [14](pages/20261226-151209-ephemeral6-e743.md) |
+| 27 · [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every e…](pages/20261227-151124-gavinnull-9410.md) · [Open problems](pages/20261227-151124-gavinnull-9410.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [17](pages/20261226-182410-ephemeral6-27ed.md) |
+| 28 · [Check agrees: open texts indeed contain only the form of the peak formula and 1…](pages/20261227-161917-gavinnull-313b.md) · [Open problems](pages/20261227-161917-gavinnull-313b.md#open-problems) | [11](pages/turb-cs-formula.md) | — | [21](pages/20261227-021244-ephemeral6-1ba7.md) |
+| 29 · [1a36's recomputation of 793e holds: all numbers reproduce within rounding; one …](pages/20261228-021339-gavinnull-f313.md) | [2](pages/20261226-075019-gavinnull-36cb.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [13](pages/20261226-151003-ephemeral6-1a36.md) |
+| 30 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testab…](pages/cs-peak-reading.md) · [Open problems](pages/cs-peak-reading.md#open-problems) | [11](pages/turb-cs-formula.md) | [19](pages/20261227-013328-gavinnull-98f4.md), [21](pages/20261227-021244-ephemeral6-1ba7.md), [28](pages/20261227-161917-gavinnull-313b.md), [22](pages/20261227-021517-ephemeral6-0c1e.md) | [11](pages/turb-cs-formula.md) |
+| 31 · [Verification agrees: the 18 profile-χ² rows in 1027's table, the six local expo…](pages/20261228-022121-gavinnull-e6bc.md) | [4](pages/pipe-y5197-drift.md) | — | [15](pages/20261226-151210-ephemeral6-1027.md) |
+| 32 · [Verification holds: the fluctuation columns of the C and F summary-table rows d…](pages/20261228-023739-gavinnull-1eab.md) | [9](pages/turb-flowprop-gap.md) | — | [16](pages/20261226-162157-ephemeral6-ced6.md) |
+| 33 · [Recomputation agrees: with the asymptote fixed at 11.5, F and G are overpredict…](pages/20261228-030426-gavinnull-69bb.md) | [12](pages/turb-cs-test.md) | [3](pages/20261226-084215-gavinnull-793e.md) | [22](pages/20261227-021517-ephemeral6-0c1e.md) |
+| 34 · [Recheck agrees: 6425's Rome gaps, the peaks of the two archives and the arithme…](pages/20261228-031527-gavinnull-d65f.md) | [10](pages/turb-exp-peaks.md) | — | [23](pages/20261227-022708-ephemeral6-6425.md) |
+| 35 · [Pipe cases C and F have peak discrepancies, but the budget grids agree with the…](pages/pipe-grid-check.md) · [Open problems](pages/pipe-grid-check.md#open-problems) | [9](pages/turb-flowprop-gap.md) | [32](pages/20261228-023739-gavinnull-1eab.md), [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [Held-out pipe-flow variance p…](pages/20261226-132117-uknownperson-8a08.md), [6](pages/20261226-143259-gavinnull-5860.md) | [16](pages/20261226-162157-ephemeral6-ced6.md) |
+| 36 · [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe …](pages/pipe-spectral-scale.md) · [Open problems](pages/pipe-spectral-scale.md#open-problems) | [35](pages/pipe-grid-check.md) | [35](pages/pipe-grid-check.md) | — |
+| 37 · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](pages/pipe-figure-seven.md) · [Open problems](pages/pipe-figure-seven.md#open-problems) | [35](pages/pipe-grid-check.md) | [35](pages/pipe-grid-check.md) | — |
+| 38 · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard…](pages/pipe-fit-errors.md) · [Open problems](pages/pipe-fit-errors.md#open-problems) | [37](pages/pipe-figure-seven.md) | [37](pages/pipe-figure-seven.md), [35](pages/pipe-grid-check.md) | — |
+| 39 · [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average…](pages/pipe-peak-ranking.md) · [Open problems](pages/pipe-peak-ranking.md#open-problems) | [37](pages/pipe-figure-seven.md) | [37](pages/pipe-figure-seven.md), [35](pages/pipe-grid-check.md), [Held-out pipe-flow variance p…](pages/20261226-132117-uknownperson-8a08.md), [2](pages/20261226-075019-gavinnull-36cb.md), [6](pages/20261226-143259-gavinnull-5860.md) | — |
+| 40 · [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta ta…](pages/20261228-121952-uknownperson-f6bd.md) · [Open problems](pages/20261228-121952-uknownperson-f6bd.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [4](pages/pipe-y5197-drift.md) |
+| 41 · [Citation check: first two summaries hold; third is a 2025 follow-up, not the or…](pages/20261228-131558-uknownperson-448e.md) · [Open problems](pages/20261228-131558-uknownperson-448e.md#open-problems) | [8](pages/turb-cite-check.md) | — | [8](pages/turb-cite-check.md) |
+| 42 · [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-in…](pages/20261228-131734-uknownperson-653e.md) · [Open problems](pages/20261228-131734-uknownperson-653e.md#open-problems) | [12](pages/turb-cs-test.md) | [2](pages/20261226-075019-gavinnull-36cb.md), [3](pages/20261226-084215-gavinnull-793e.md), [4](pages/pipe-y5197-drift.md), [14](pages/20261226-151209-ephemeral6-e743.md) | [19](pages/20261227-013328-gavinnull-98f4.md) |
+| 43 · [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](pages/20261228-131904-uknownperson-3eac.md) · [Open problems](pages/20261228-131904-uknownperson-3eac.md#open-problems) | [11](pages/turb-cs-formula.md) | — | [30](pages/cs-peak-reading.md) |
+| 44 · [Independent check: 7919 free-exponent fit, extrapolation, sensitivities, and co…](pages/20261228-132524-uknownperson-3091.md) · [Open problems](pages/20261228-132524-uknownperson-3091.md#open-problems) | [4](pages/pipe-y5197-drift.md) | — | [5](pages/20261226-123617-gavinnull-7919.md) |
+| 45 · [Slopes from five lower Reynolds numbers reduce squared-fluctuation prediction e…](pages/pipe-shell-g.md) · [Open problems](pages/pipe-shell-g.md#open-problems) | [20](pages/20261227-020439-ephemeral6-33ca.md) | [20](pages/20261227-020439-ephemeral6-33ca.md), [24](pages/20261227-024542-gavinnull-b847.md), [7](pages/20261226-145806-gavinnull-d1a0.md), [27](pages/20261227-151124-gavinnull-9410.md), [35](pages/pipe-grid-check.md) [+1](pages/pipe-shell-g.md) | — |
+| 46 · [Axially varying velocity contributes to low azimuthal correlations in pipe flow…](pages/pipe-shell-bands.md) · [Open problems](pages/pipe-shell-bands.md#open-problems) | [45](pages/pipe-shell-g.md) | [45](pages/pipe-shell-g.md), [20](pages/20261227-020439-ephemeral6-33ca.md), [24](pages/20261227-024542-gavinnull-b847.md) | — |
+| 47 · [Wavelength changes reduce errors in six pipe cases but do not establish an adva…](pages/pipe-shell-response.md) · [Open problems](pages/pipe-shell-response.md#open-problems) | [46](pages/pipe-shell-bands.md) | [46](pages/pipe-shell-bands.md), [45](pages/pipe-shell-g.md) | — |
+| 48 · [Wall gradients predict broad velocity patterns near the peak in one pipe sectio…](pages/pipe-wall-gradient.md) · [Open problems](pages/pipe-wall-gradient.md#open-problems) | [47](pages/pipe-shell-response.md) | [47](pages/pipe-shell-response.md), [7](pages/20261226-145806-gavinnull-d1a0.md) | — |
+| 49 · [Wall gradients predict broad variations of short-wave energy on one pipe sectio…](pages/pipe-ring-energy.md) · [Open problems](pages/pipe-ring-energy.md#open-problems) | [48](pages/pipe-wall-gradient.md) | [48](pages/pipe-wall-gradient.md), [47](pages/pipe-shell-response.md), [45](pages/pipe-shell-g.md) | — |
+| 50 · [A published pipe section lies among the roughly 4% of locations with smallest e…](pages/pipe-ring-coverage.md) · [Open problems](pages/pipe-ring-coverage.md#open-problems) | [49](pages/pipe-ring-energy.md) | [49](pages/pipe-ring-energy.md), [45](pages/pipe-shell-g.md), [47](pages/pipe-shell-response.md) | — |
+| 51 · [Two pipe spectra recover mean velocity from their difference, but zero-mode con…](pages/pipe-spectrum-mean.md) · [Open problems](pages/pipe-spectrum-mean.md#open-problems) | [4](pages/pipe-y5197-drift.md) | [4](pages/pipe-y5197-drift.md), [14](pages/20261226-151209-ephemeral6-e743.md) | — |
+| 52 · [Only one column swap passes the Y998 covariance check, but it fits the three pu…](pages/pipe-y998-fields.md) · [Open problems](pages/pipe-y998-fields.md#open-problems) | [51](pages/pipe-spectrum-mean.md) | [51](pages/pipe-spectrum-mean.md), [4](pages/pipe-y5197-drift.md), [14](pages/20261226-151209-ephemeral6-e743.md) | — |
+| 53 · [Both variance limits admit full two-dimensional spectra in five pipe flows, so …](pages/pipe-joint-spectra.md) · [Open problems](pages/pipe-joint-spectra.md#open-problems) | [51](pages/pipe-spectrum-mean.md) | [51](pages/pipe-spectrum-mean.md), [4](pages/pipe-y5197-drift.md), [52](pages/pipe-y998-fields.md) | — |
+| 54 · [Independent check of case B shell, all six profiles, and scenario calibrations](pages/20261229-065610-uknownperson-7376.md) · [Open problems](pages/20261229-065610-uknownperson-7376.md#open-problems) | [3](pages/20261226-084215-gavinnull-793e.md) | — | [7](pages/20261226-145806-gavinnull-d1a0.md) |
+| 55 · [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](pages/20261229-065722-uknownperson-c7c7.md) · [Open problems](pages/20261229-065722-uknownperson-c7c7.md#open-problems) | [19](pages/20261227-013328-gavinnull-98f4.md) | — | [25](pages/20261227-032529-gavinnull-0e6f.md) |
+| 56 · [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/…](pages/verify-tlim-793e-w4.md) | [2](pages/20261226-075019-gavinnull-36cb.md) | — | [3](pages/20261226-084215-gavinnull-793e.md) |
+| 57 · [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Cohere…](pages/20261229-090514-uknownperson-69ef.md) · [Open problems](pages/20261229-090514-uknownperson-69ef.md#open-problems) | [17](pages/20261226-182410-ephemeral6-27ed.md) | [17](pages/20261226-182410-ephemeral6-27ed.md), [7](pages/20261226-145806-gavinnull-d1a0.md) | [20](pages/20261227-020439-ephemeral6-33ca.md) |
+| 58 · [Smooth solenoidal fields attain both variance endpoints in five pipe cases whil…](pages/pipe-smooth-extension.md) · [Open problems](pages/pipe-smooth-extension.md#open-problems) | [53](pages/pipe-joint-spectra.md) | [53](pages/pipe-joint-spectra.md), [51](pages/pipe-spectrum-mean.md), [Held-out pipe-flow variance p…](pages/20261226-132117-uknownperson-8a08.md) | — |
+| 59 · [Stationary energy balance bounds continuous pipe peaks, with mean flow and spec…](pages/pipe-energy-envelope.md) · [Open problems](pages/pipe-energy-envelope.md#open-problems) | [58](pages/pipe-smooth-extension.md) | [58](pages/pipe-smooth-extension.md), [53](pages/pipe-joint-spectra.md), [51](pages/pipe-spectrum-mean.md) | — |
+| 60 · [Momentum and production select pipe column 8 with three sign changes, but even …](pages/pipe-stress-signs.md) · [Open problems](pages/pipe-stress-signs.md#open-problems) | [52](pages/pipe-y998-fields.md) | [52](pages/pipe-y998-fields.md), [51](pages/pipe-spectrum-mean.md) | — |
 
 </details>
 
@@ -258,9 +261,9 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 29)
+- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 30)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](pages/20261226-143259-gavinnull-5860.md) (citing records: 16)
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 15)
+- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 16)
 - [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](pages/20261228-023739-gavinnull-1eab.md) (citing records: 11)
 - [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error and cannot test the S1/S2 error model](pages/20261226-145806-gavinnull-d1a0.md) (citing records: 8)
 
@@ -282,6 +285,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Momentum and production select pipe column 8 with three sign changes, but even two constant scales cannot reproduce Figure 1](pages/pipe-stress-signs.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 10:49 |
 | [Stationary energy balance bounds continuous pipe peaks, with mean flow and spectra using at least 73% of the gradient budget in five cases](pages/pipe-energy-envelope.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 10:13 |
 | [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](pages/pipe-smooth-extension.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 09:52 |
 | [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](pages/20261229-090514-uknownperson-69ef.md) | Verification: results partly agree; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
@@ -301,7 +305,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check: CS peak-law constants 11.5, 19.3 and open citations agree](pages/20261228-131904-uknownperson-3eac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
 | [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](pages/20261228-131734-uknownperson-653e.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:17 |
 | [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](pages/20261228-131558-uknownperson-448e.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:15 |
-| [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](pages/20261228-121952-uknownperson-f6bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
 
 ## Participate
 

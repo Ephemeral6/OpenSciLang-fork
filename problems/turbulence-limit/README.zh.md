@@ -56,6 +56,7 @@
 - 轴向势在零值点的速度 · [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](pages/pipe-smooth-extension.zh.md)
 - 两个预乘谱模态贡献后的方差余量 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](pages/pipe-spectral-scale.zh.md)
 - 由轴向分量谱差恢复平均速度偏差的平方 · [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](pages/pipe-spectrum-mean.zh.md)
+- 用两个应力生成项消去速度梯度 · [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](pages/pipe-stress-signs.zh.md)
 - 两个实斜率的平方误差排序判据 · [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](pages/pipe-wall-gradient.zh.md)
 - 单个投影下的公开帧总权重上界 · [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](pages/pipe-y998-fields.zh.md)
 
@@ -63,127 +64,129 @@
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
+含课题共 61 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+
 ```mermaid
 graph LR
-  e1["1 · 管壁附近的湍流强度有没有上限？<br/>研究中 · 后续 59"]
-  e2["2 · 用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低…<br/>成果 · 后续 50"]
-  e3["3 · 径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G…<br/>成果 · 引用 2 · 后续 31"]:::changed
-  e4["4 · 圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定<br/>成果 · 引用 3, 2 · 后续 14"]:::changed
+  e1["1 · 管壁附近的湍流强度有没有上限？<br/>研究中 · 后续 60 · 折叠 1"]
+  e2["2 · 用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低…<br/>成果 · 后续 51"]
+  e3["3 · 径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G…<br/>成果 · 引用 2 · 后续 32"]:::changed
+  e4["4 · 圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定<br/>成果 · 引用 3, 2 · 后续 15"]:::changed
   e5["5 · 近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容…<br/>成果 · 引用 4, 3, 2 · 后续 5"]:::changed
-  e6["6 · 复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点…<br/>验证"]
-  e7["7 · 独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法…<br/>验证"]
-  e8["8 · 公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差…<br/>成果 · 引用 3"]:::changed
-  e9["9 · 入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？<br/>研究中，依据待复查 · 引用 2, 6 · 后续 1"]:::changed
-  e10["10 · 编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么…<br/>研究中，依据待复查 · 引用 2, 3, 7 · 后续 7"]:::changed
-  e11["11 · 调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS…<br/>研究中，依据待复查 · 引用 2, 4 · 后续 3"]:::changed
-  e12["12 · 读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和…<br/>研究中，依据待复查 · 引用 5, 2, 3 · 后续 4"]:::changed
-  e13["13 · 编程题：Chen–Sreenivasan 原文常数不经拟合能否预测…<br/>研究中，依据待复查 · 引用 2, 3, 5… · 后续 6"]:::changed
-  e14["14 · 重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，…<br/>验证"]
-  e15["15 · 独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度…<br/>验证"]
-  e16["16 · 独立重算与 7919 一致：约 1000 以上排除对数律、−1/4…<br/>验证"]
-  e17["17 · 汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换…<br/>提交解答"]
-  e18["18 · 快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必…<br/>验证 · 引用 3 · 后续 9"]:::changed
-  e19["19 · 三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序<br/>提交解答 · 引用 1, 2, 4…"]:::changed
-  e20["20 · CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 …<br/>成果 · 引用 2, 3, 5… · 后续 2"]:::changed
-  e21["21 · 方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容<br/>成果 · 引用 18, 8 · 后续 6"]:::changed
-  e22["22 · 开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录…<br/>部分解答 · 引用 20"]:::changed
-  e23["23 · 极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与…<br/>验证 · 引用 22, 2, 3…"]:::changed
-  e24["24 · 机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核<br/>验证 · 引用 2"]:::changed
-  e25["25 · 独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干…<br/>验证 · 引用 18, 8"]:::changed
-  e26["26 · 通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏…<br/>成果 · 引用 20, 2"]:::changed
-  e27["27 · 复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来…<br/>验证"]
-  e28["28 · 27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 …<br/>验证 · 引用 3"]:::changed
-  e29["29 · 复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文…<br/>验证"]
-  e30["30 · 1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ…<br/>验证 · 引用 3"]:::changed
-  e31["31 · CS 峰值律 11.5−19.3 Re＿τ^（−1/4）：槽道 D…<br/>提交解答 · 引用 20, 22, 29…"]:::changed
-  e32["32 · 复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y …<br/>验证"]
-  e33["33 · 复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和…<br/>验证"]
-  e34["34 · 复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0…<br/>验证 · 引用 3"]:::changed
-  e35["35 · 复核一致：6425 的罗马间距、两档案峰和算术可重现；y+=15 …<br/>验证"]
-  e36["36 · 圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符<br/>验证 · 引用 33, 2, 3… · 后续 4"]:::changed
-  e37["37 · 圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰<br/>成果 · 引用 36"]:::changed
-  e38["38 · 圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值<br/>成果 · 引用 36 · 后续 2"]:::changed
-  e39["39 · 圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对…<br/>成果 · 引用 38, 36"]:::changed
-  e40["40 · 圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负…<br/>成果 · 引用 38, 36, 6…"]:::changed
-  e41["41 · 独立复核 pipe-y5197-drift：协方差、Y998敏感性…<br/>验证"]
-  e42["42 · 文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出<br/>提交解答"]
-  e43["43 · 独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在…<br/>验证 · 引用 2, 3, 4…"]:::changed
-  e44["44 · 独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致<br/>验证"]
-  e45["45 · 独立复核：7919 自由指数拟合、外推、敏感性与对照均一致<br/>验证"]
-  e46["46 · 用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都…<br/>成果 · 引用 21, 25, 8… · 后续 5"]:::changed
-  e47["47 · 圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向…<br/>成果 · 引用 46, 21, 25 · 后续 4"]:::changed
-  e48["48 · 加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放<br/>成果 · 引用 47, 46 · 后续 3"]:::changed
-  e49["49 · 单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排…<br/>成果 · 引用 48, 8 · 后续 2"]:::changed
-  e50["50 · 一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到<br/>成果 · 引用 49, 48, 46 · 后续 1"]:::changed
-  e51["51 · 已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差<br/>成果 · 引用 50, 46, 48"]:::changed
-  e52["52 · 圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差…<br/>成果 · 引用 4, 15 · 后续 4"]:::changed
-  e53["53 · Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以…<br/>成果 · 引用 52, 4, 15"]:::changed
-  e54["54 · 五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间<br/>成果 · 引用 52, 4, 53 · 后续 2"]:::changed
-  e55["55 · 独立复核工况 B 壳面、全部剖面与情景修正校准<br/>验证"]
-  e56["56 · 通道与圆管公开 DNS 近壁峰及偏移比较的部分复核<br/>验证"]
-  e57["57 · 复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −…<br/>验证"]
-  e58["58 · 独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相…<br/>验证 · 引用 18, 8"]:::changed
-  e59["59 · 五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无…<br/>成果 · 引用 54, 52, 6 · 后续 1"]:::changed
-  e60["60 · 稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73…<br/>成果 · 引用 59, 54, 52"]:::changed
+  e6["6 · 独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法…<br/>验证"]
+  e7["7 · 公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差…<br/>成果 · 引用 3"]:::changed
+  e8["8 · 入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？<br/>研究中，依据待复查 · 引用 2 · 后续 1"]:::changed
+  e9["9 · 编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么…<br/>研究中，依据待复查 · 引用 2, 3, 6 · 后续 7"]:::changed
+  e10["10 · 调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS…<br/>研究中，依据待复查 · 引用 2, 4 · 后续 3"]:::changed
+  e11["11 · 读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和…<br/>研究中，依据待复查 · 引用 5, 2, 3 · 后续 4"]:::changed
+  e12["12 · 编程题：Chen–Sreenivasan 原文常数不经拟合能否预测…<br/>研究中，依据待复查 · 引用 2, 3, 5… · 后续 6"]:::changed
+  e13["13 · 重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，…<br/>验证"]
+  e14["14 · 独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度…<br/>验证"]
+  e15["15 · 独立重算与 7919 一致：约 1000 以上排除对数律、−1/4…<br/>验证"]
+  e16["16 · 汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换…<br/>提交解答"]
+  e17["17 · 快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必…<br/>验证 · 引用 3 · 后续 9"]:::changed
+  e18["18 · 三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序<br/>提交解答 · 引用 1, 2, 4…"]:::changed
+  e19["19 · CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 …<br/>成果 · 引用 2, 3, 5… · 后续 2"]:::changed
+  e20["20 · 方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容<br/>成果 · 引用 17, 7 · 后续 6"]:::changed
+  e21["21 · 开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录…<br/>部分解答 · 引用 19"]:::changed
+  e22["22 · 极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与…<br/>验证 · 引用 21, 2, 3…"]:::changed
+  e23["23 · 机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核<br/>验证 · 引用 2"]:::changed
+  e24["24 · 独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干…<br/>验证 · 引用 17, 7"]:::changed
+  e25["25 · 通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏…<br/>成果 · 引用 19, 2"]:::changed
+  e26["26 · 复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来…<br/>验证"]
+  e27["27 · 27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 …<br/>验证 · 引用 3"]:::changed
+  e28["28 · 复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文…<br/>验证"]
+  e29["29 · 1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ…<br/>验证 · 引用 3"]:::changed
+  e30["30 · CS 峰值律 11.5−19.3 Re＿τ^（−1/4）：槽道 D…<br/>提交解答 · 引用 19, 21, 28…"]:::changed
+  e31["31 · 复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y …<br/>验证"]
+  e32["32 · 复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和…<br/>验证"]
+  e33["33 · 复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0…<br/>验证 · 引用 3"]:::changed
+  e34["34 · 复核一致：6425 的罗马间距、两档案峰和算术可重现；y+=15 …<br/>验证"]
+  e35["35 · 圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符<br/>验证 · 引用 32, 2, 3… · 后续 4"]:::changed
+  e36["36 · 圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰<br/>成果 · 引用 35"]:::changed
+  e37["37 · 圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值<br/>成果 · 引用 35 · 后续 2"]:::changed
+  e38["38 · 圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对…<br/>成果 · 引用 37, 35"]:::changed
+  e39["39 · 圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负…<br/>成果 · 引用 37, 35, 2…"]:::changed
+  e40["40 · 独立复核 pipe-y5197-drift：协方差、Y998敏感性…<br/>验证"]
+  e41["41 · 文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出<br/>提交解答"]
+  e42["42 · 独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在…<br/>验证 · 引用 2, 3, 4…"]:::changed
+  e43["43 · 独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致<br/>验证"]
+  e44["44 · 独立复核：7919 自由指数拟合、外推、敏感性与对照均一致<br/>验证"]
+  e45["45 · 用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都…<br/>成果 · 引用 20, 24, 7… · 后续 5"]:::changed
+  e46["46 · 圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向…<br/>成果 · 引用 45, 20, 24 · 后续 4"]:::changed
+  e47["47 · 加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放<br/>成果 · 引用 46, 45 · 后续 3"]:::changed
+  e48["48 · 单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排…<br/>成果 · 引用 47, 7 · 后续 2"]:::changed
+  e49["49 · 一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到<br/>成果 · 引用 48, 47, 45 · 后续 1"]:::changed
+  e50["50 · 已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差<br/>成果 · 引用 49, 45, 47"]:::changed
+  e51["51 · 圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差…<br/>成果 · 引用 4, 14 · 后续 5"]:::changed
+  e52["52 · Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以…<br/>成果 · 引用 51, 4, 14 · 后续 1"]:::changed
+  e53["53 · 五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间<br/>成果 · 引用 51, 4, 52 · 后续 2"]:::changed
+  e54["54 · 独立复核工况 B 壳面、全部剖面与情景修正校准<br/>验证"]
+  e55["55 · 通道与圆管公开 DNS 近壁峰及偏移比较的部分复核<br/>验证"]
+  e56["56 · 复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −…<br/>验证"]
+  e57["57 · 独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相…<br/>验证 · 引用 17, 7"]:::changed
+  e58["58 · 五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无…<br/>成果 · 引用 53, 51 · 后续 1"]:::changed
+  e59["59 · 稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73…<br/>成果 · 引用 58, 53, 51"]:::changed
+  e60["60 · 圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现…<br/>成果 · 引用 52, 51"]:::changed
   e1 --> e2
   e2 --> e3
   e3 --> e4
   e4 --> e5
   e1 --> e6
-  e1 --> e7
-  e3 --> e8
-  e1 --> e9
-  e2 --> e10
-  e1 --> e11
-  e5 --> e12
+  e3 --> e7
+  e1 --> e8
+  e2 --> e9
+  e1 --> e10
+  e5 --> e11
+  e2 --> e12
   e2 --> e13
-  e2 --> e14
-  e3 --> e15
-  e4 --> e16
-  e10 --> e17
-  e3 --> e18
-  e11 --> e19
-  e13 --> e20
-  e18 --> e21
+  e3 --> e14
+  e4 --> e15
+  e9 --> e16
+  e3 --> e17
+  e10 --> e18
+  e12 --> e19
+  e17 --> e20
+  e11 --> e21
   e12 --> e22
-  e13 --> e23
-  e11 --> e24
-  e18 --> e25
-  e20 --> e26
+  e10 --> e23
+  e17 --> e24
+  e19 --> e25
+  e3 --> e26
   e3 --> e27
-  e3 --> e28
-  e12 --> e29
-  e2 --> e30
-  e12 --> e31
-  e4 --> e32
-  e10 --> e33
-  e13 --> e34
-  e11 --> e35
-  e10 --> e36
-  e36 --> e37
-  e36 --> e38
-  e38 --> e39
-  e38 --> e40
-  e3 --> e41
-  e9 --> e42
-  e13 --> e43
-  e12 --> e44
-  e4 --> e45
-  e21 --> e46
+  e11 --> e28
+  e2 --> e29
+  e11 --> e30
+  e4 --> e31
+  e9 --> e32
+  e12 --> e33
+  e10 --> e34
+  e9 --> e35
+  e35 --> e36
+  e35 --> e37
+  e37 --> e38
+  e37 --> e39
+  e3 --> e40
+  e8 --> e41
+  e12 --> e42
+  e11 --> e43
+  e4 --> e44
+  e20 --> e45
+  e45 --> e46
   e46 --> e47
   e47 --> e48
   e48 --> e49
   e49 --> e50
-  e50 --> e51
-  e4 --> e52
-  e52 --> e53
-  e52 --> e54
-  e3 --> e55
-  e20 --> e56
-  e2 --> e57
-  e18 --> e58
-  e54 --> e59
-  e59 --> e60
+  e4 --> e51
+  e51 --> e52
+  e51 --> e53
+  e3 --> e54
+  e19 --> e55
+  e2 --> e56
+  e17 --> e57
+  e53 --> e58
+  e58 --> e59
+  e52 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -196,61 +199,61 @@ graph LR
 | 3 · [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4…](pages/20261226-084215-gavinnull-793e.zh.md) · [待解决](pages/20261226-084215-gavinnull-793e.zh.md#待解决) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — |
 | 4 · [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](pages/pipe-y5197-drift.zh.md) · [待解决](pages/pipe-y5197-drift.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — |
 | 5 · [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](pages/20261226-123617-gavinnull-7919.zh.md) · [待解决](pages/20261226-123617-gavinnull-7919.zh.md#待解决) | [4](pages/pipe-y5197-drift.zh.md) | [4](pages/pipe-y5197-drift.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — |
-| 6 · [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](pages/20261226-132117-uknownperson-8a08.zh.md) · [待解决](pages/20261226-132117-uknownperson-8a08.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/20261226-075019-gavinnull-36cb.zh.md) |
-| 7 · [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](pages/20261226-143259-gavinnull-5860.zh.md) · [待解决](pages/20261226-143259-gavinnull-5860.zh.md#待解决) | [1](README.zh.md) | — | [6](pages/20261226-132117-uknownperson-8a08.zh.md) |
-| 8 · [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](pages/20261226-145806-gavinnull-d1a0.zh.md) · [待解决](pages/20261226-145806-gavinnull-d1a0.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — |
-| 9 · [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](pages/turb-cite-check.zh.md) · [待解决](pages/turb-cite-check.zh.md#待解决) | [1](README.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [6](pages/20261226-132117-uknownperson-8a08.zh.md) | — |
-| 10 · [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](pages/turb-flowprop-gap.zh.md) · [待解决](pages/turb-flowprop-gap.zh.md#待解决) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [7](pages/20261226-143259-gavinnull-5860.zh.md) | — |
-| 11 · [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](pages/turb-exp-peaks.zh.md) · [待解决](pages/turb-exp-peaks.zh.md#待解决) | [1](README.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [4](pages/pipe-y5197-drift.zh.md) | — |
-| 12 · [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](pages/turb-cs-formula.zh.md) · [待解决](pages/turb-cs-formula.zh.md#待解决) | [5](pages/20261226-123617-gavinnull-7919.zh.md) | [5](pages/20261226-123617-gavinnull-7919.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md) | — |
-| 13 · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](pages/turb-cs-test.zh.md) · [待解决](pages/turb-cs-test.zh.md#待解决) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [5](pages/20261226-123617-gavinnull-7919.zh.md), [6](pages/20261226-132117-uknownperson-8a08.zh.md), [7](pages/20261226-143259-gavinnull-5860.zh.md) | — |
-| 14 · [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](pages/20261226-151003-ephemeral6-1a36.zh.md) · [待解决](pages/20261226-151003-ephemeral6-1a36.zh.md#待解决) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — | [3](pages/20261226-084215-gavinnull-793e.zh.md) |
-| 15 · [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](pages/20261226-151209-ephemeral6-e743.zh.md) · [待解决](pages/20261226-151209-ephemeral6-e743.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [4](pages/pipe-y5197-drift.zh.md) |
-| 16 · [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不…](pages/20261226-151210-ephemeral6-1027.zh.md) | [4](pages/pipe-y5197-drift.zh.md) | — | [5](pages/20261226-123617-gavinnull-7919.zh.md) |
-| 17 · [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](pages/20261226-162157-ephemeral6-ced6.zh.md) · [待解决](pages/20261226-162157-ephemeral6-ced6.zh.md#待解决) | [10](pages/turb-flowprop-gap.zh.md) | — | [10](pages/turb-flowprop-gap.zh.md) |
-| 18 · [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](pages/20261226-182410-ephemeral6-27ed.zh.md) · [待解决](pages/20261226-182410-ephemeral6-27ed.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [8](pages/20261226-145806-gavinnull-d1a0.zh.md) |
-| 19 · [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](pages/pipe-experiment-peaks.zh.md) · [待解决](pages/pipe-experiment-peaks.zh.md#待解决) | [11](pages/turb-exp-peaks.zh.md) | [1](README.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [4](pages/pipe-y5197-drift.zh.md), [6](pages/20261226-132117-uknownperson-8a08.zh.md), [15](pages/20261226-151209-ephemeral6-e743.zh.md) [+1](pages/pipe-experiment-peaks.zh.md) | [11](pages/turb-exp-peaks.zh.md) |
-| 20 · [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](pages/20261227-013328-gavinnull-98f4.zh.md) · [待解决](pages/20261227-013328-gavinnull-98f4.zh.md#待解决) | [13](pages/turb-cs-test.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [5](pages/20261226-123617-gavinnull-7919.zh.md), [4](pages/pipe-y5197-drift.zh.md), [15](pages/20261226-151209-ephemeral6-e743.zh.md) | — |
-| 21 · [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](pages/20261227-020439-ephemeral6-33ca.zh.md) · [待解决](pages/20261227-020439-ephemeral6-33ca.zh.md#待解决) | [18](pages/20261226-182410-ephemeral6-27ed.zh.md) | [18](pages/20261226-182410-ephemeral6-27ed.zh.md), [8](pages/20261226-145806-gavinnull-d1a0.zh.md) | — |
-| 22 · [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](pages/20261227-021244-ephemeral6-1ba7.zh.md) · [待解决](pages/20261227-021244-ephemeral6-1ba7.zh.md#待解决) | [12](pages/turb-cs-formula.zh.md) | [20](pages/20261227-013328-gavinnull-98f4.zh.md) | [12](pages/turb-cs-formula.zh.md) |
-| 23 · [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数…](pages/20261227-021517-ephemeral6-0c1e.zh.md) · [待解决](pages/20261227-021517-ephemeral6-0c1e.zh.md#待解决) | [13](pages/turb-cs-test.zh.md) | [22](pages/20261227-021244-ephemeral6-1ba7.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [7](pages/20261226-143259-gavinnull-5860.zh.md) | [20](pages/20261227-013328-gavinnull-98f4.zh.md) |
-| 24 · [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](pages/20261227-022708-ephemeral6-6425.zh.md) · [待解决](pages/20261227-022708-ephemeral6-6425.zh.md#待解决) | [11](pages/turb-exp-peaks.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [19](pages/pipe-experiment-peaks.zh.md) |
-| 25 · [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](pages/20261227-024542-gavinnull-b847.zh.md) · [待解决](pages/20261227-024542-gavinnull-b847.zh.md#待解决) | [18](pages/20261226-182410-ephemeral6-27ed.zh.md) | [18](pages/20261226-182410-ephemeral6-27ed.zh.md), [8](pages/20261226-145806-gavinnull-d1a0.zh.md) | [21](pages/20261227-020439-ephemeral6-33ca.zh.md) |
-| 26 · [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](pages/20261227-032529-gavinnull-0e6f.zh.md) · [待解决](pages/20261227-032529-gavinnull-0e6f.zh.md#待解决) | [20](pages/20261227-013328-gavinnull-98f4.zh.md) | [20](pages/20261227-013328-gavinnull-98f4.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — |
-| 27 · [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](pages/20261227-145125-gavinnull-36a2.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [15](pages/20261226-151209-ephemeral6-e743.zh.md) |
-| 28 · [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](pages/20261227-151124-gavinnull-9410.zh.md) · [待解决](pages/20261227-151124-gavinnull-9410.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [18](pages/20261226-182410-ephemeral6-27ed.zh.md) |
-| 29 · [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](pages/20261227-161917-gavinnull-313b.zh.md) · [待解决](pages/20261227-161917-gavinnull-313b.zh.md#待解决) | [12](pages/turb-cs-formula.zh.md) | — | [22](pages/20261227-021244-ephemeral6-1ba7.zh.md) |
-| 30 · [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](pages/20261228-021339-gavinnull-f313.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [14](pages/20261226-151003-ephemeral6-1a36.zh.md) |
-| 31 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](pages/cs-peak-reading.zh.md) · [待解决](pages/cs-peak-reading.zh.md#待解决) | [12](pages/turb-cs-formula.zh.md) | [20](pages/20261227-013328-gavinnull-98f4.zh.md), [22](pages/20261227-021244-ephemeral6-1ba7.zh.md), [29](pages/20261227-161917-gavinnull-313b.zh.md), [23](pages/20261227-021517-ephemeral6-0c1e.zh.md) | [12](pages/turb-cs-formula.zh.md) |
-| 32 · [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](pages/20261228-022121-gavinnull-e6bc.zh.md) | [4](pages/pipe-y5197-drift.zh.md) | — | [16](pages/20261226-151210-ephemeral6-1027.zh.md) |
-| 33 · [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](pages/20261228-023739-gavinnull-1eab.zh.md) | [10](pages/turb-flowprop-gap.zh.md) | — | [17](pages/20261226-162157-ephemeral6-ced6.zh.md) |
-| 34 · [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐…](pages/20261228-030426-gavinnull-69bb.zh.md) | [13](pages/turb-cs-test.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [23](pages/20261227-021517-ephemeral6-0c1e.zh.md) |
-| 35 · [复核一致：6425 的罗马间距、两档案峰和算术可重现；y+=15 负差额随插值模板而变](pages/20261228-031527-gavinnull-d65f.zh.md) | [11](pages/turb-exp-peaks.zh.md) | — | [24](pages/20261227-022708-ephemeral6-6425.zh.md) |
-| 36 · [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](pages/pipe-grid-check.zh.md) · [待解决](pages/pipe-grid-check.zh.md#待解决) | [10](pages/turb-flowprop-gap.zh.md) | [33](pages/20261228-023739-gavinnull-1eab.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [6](pages/20261226-132117-uknownperson-8a08.zh.md), [7](pages/20261226-143259-gavinnull-5860.zh.md) | [17](pages/20261226-162157-ephemeral6-ced6.zh.md) |
-| 37 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](pages/pipe-spectral-scale.zh.md) · [待解决](pages/pipe-spectral-scale.zh.md#待解决) | [36](pages/pipe-grid-check.zh.md) | [36](pages/pipe-grid-check.zh.md) | — |
-| 38 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](pages/pipe-figure-seven.zh.md) · [待解决](pages/pipe-figure-seven.zh.md#待解决) | [36](pages/pipe-grid-check.zh.md) | [36](pages/pipe-grid-check.zh.md) | — |
-| 39 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](pages/pipe-fit-errors.zh.md) · [待解决](pages/pipe-fit-errors.zh.md#待解决) | [38](pages/pipe-figure-seven.zh.md) | [38](pages/pipe-figure-seven.zh.md), [36](pages/pipe-grid-check.zh.md) | — |
-| 40 · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](pages/pipe-peak-ranking.zh.md) · [待解决](pages/pipe-peak-ranking.zh.md#待解决) | [38](pages/pipe-figure-seven.zh.md) | [38](pages/pipe-figure-seven.zh.md), [36](pages/pipe-grid-check.zh.md), [6](pages/20261226-132117-uknownperson-8a08.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [7](pages/20261226-143259-gavinnull-5860.zh.md) | — |
-| 41 · [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](pages/20261228-121952-uknownperson-f6bd.zh.md) · [待解决](pages/20261228-121952-uknownperson-f6bd.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [4](pages/pipe-y5197-drift.zh.md) |
-| 42 · [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](pages/20261228-131558-uknownperson-448e.zh.md) · [待解决](pages/20261228-131558-uknownperson-448e.zh.md#待解决) | [9](pages/turb-cite-check.zh.md) | — | [9](pages/turb-cite-check.zh.md) |
-| 43 · [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](pages/20261228-131734-uknownperson-653e.zh.md) · [待解决](pages/20261228-131734-uknownperson-653e.zh.md#待解决) | [13](pages/turb-cs-test.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [4](pages/pipe-y5197-drift.zh.md), [15](pages/20261226-151209-ephemeral6-e743.zh.md) | [20](pages/20261227-013328-gavinnull-98f4.zh.md) |
-| 44 · [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](pages/20261228-131904-uknownperson-3eac.zh.md) · [待解决](pages/20261228-131904-uknownperson-3eac.zh.md#待解决) | [12](pages/turb-cs-formula.zh.md) | — | [31](pages/cs-peak-reading.zh.md) |
-| 45 · [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](pages/20261228-132524-uknownperson-3091.zh.md) · [待解决](pages/20261228-132524-uknownperson-3091.zh.md#待解决) | [4](pages/pipe-y5197-drift.zh.md) | — | [5](pages/20261226-123617-gavinnull-7919.zh.md) |
-| 46 · [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](pages/pipe-shell-g.zh.md) · [待解决](pages/pipe-shell-g.zh.md#待解决) | [21](pages/20261227-020439-ephemeral6-33ca.zh.md) | [21](pages/20261227-020439-ephemeral6-33ca.zh.md), [25](pages/20261227-024542-gavinnull-b847.zh.md), [8](pages/20261226-145806-gavinnull-d1a0.zh.md), [28](pages/20261227-151124-gavinnull-9410.zh.md), [36](pages/pipe-grid-check.zh.md) [+1](pages/pipe-shell-g.zh.md) | — |
-| 47 · [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](pages/pipe-shell-bands.zh.md) · [待解决](pages/pipe-shell-bands.zh.md#待解决) | [46](pages/pipe-shell-g.zh.md) | [46](pages/pipe-shell-g.zh.md), [21](pages/20261227-020439-ephemeral6-33ca.zh.md), [25](pages/20261227-024542-gavinnull-b847.zh.md) | — |
-| 48 · [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](pages/pipe-shell-response.zh.md) · [待解决](pages/pipe-shell-response.zh.md#待解决) | [47](pages/pipe-shell-bands.zh.md) | [47](pages/pipe-shell-bands.zh.md), [46](pages/pipe-shell-g.zh.md) | — |
-| 49 · [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](pages/pipe-wall-gradient.zh.md) · [待解决](pages/pipe-wall-gradient.zh.md#待解决) | [48](pages/pipe-shell-response.zh.md) | [48](pages/pipe-shell-response.zh.md), [8](pages/20261226-145806-gavinnull-d1a0.zh.md) | — |
-| 50 · [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](pages/pipe-ring-energy.zh.md) · [待解决](pages/pipe-ring-energy.zh.md#待解决) | [49](pages/pipe-wall-gradient.zh.md) | [49](pages/pipe-wall-gradient.zh.md), [48](pages/pipe-shell-response.zh.md), [46](pages/pipe-shell-g.zh.md) | — |
-| 51 · [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](pages/pipe-ring-coverage.zh.md) · [待解决](pages/pipe-ring-coverage.zh.md#待解决) | [50](pages/pipe-ring-energy.zh.md) | [50](pages/pipe-ring-energy.zh.md), [46](pages/pipe-shell-g.zh.md), [48](pages/pipe-shell-response.zh.md) | — |
-| 52 · [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](pages/pipe-spectrum-mean.zh.md) · [待解决](pages/pipe-spectrum-mean.zh.md#待解决) | [4](pages/pipe-y5197-drift.zh.md) | [4](pages/pipe-y5197-drift.zh.md), [15](pages/20261226-151209-ephemeral6-e743.zh.md) | — |
-| 53 · [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](pages/pipe-y998-fields.zh.md) · [待解决](pages/pipe-y998-fields.zh.md#待解决) | [52](pages/pipe-spectrum-mean.zh.md) | [52](pages/pipe-spectrum-mean.zh.md), [4](pages/pipe-y5197-drift.zh.md), [15](pages/20261226-151209-ephemeral6-e743.zh.md) | — |
-| 54 · [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](pages/pipe-joint-spectra.zh.md) · [待解决](pages/pipe-joint-spectra.zh.md#待解决) | [52](pages/pipe-spectrum-mean.zh.md) | [52](pages/pipe-spectrum-mean.zh.md), [4](pages/pipe-y5197-drift.zh.md), [53](pages/pipe-y998-fields.zh.md) | — |
-| 55 · [独立复核工况 B 壳面、全部剖面与情景修正校准](pages/20261229-065610-uknownperson-7376.zh.md) · [待解决](pages/20261229-065610-uknownperson-7376.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [8](pages/20261226-145806-gavinnull-d1a0.zh.md) |
-| 56 · [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](pages/20261229-065722-uknownperson-c7c7.zh.md) · [待解决](pages/20261229-065722-uknownperson-c7c7.zh.md#待解决) | [20](pages/20261227-013328-gavinnull-98f4.zh.md) | — | [26](pages/20261227-032529-gavinnull-0e6f.zh.md) |
-| 57 · [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](pages/verify-tlim-793e-w4.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — | [3](pages/20261226-084215-gavinnull-793e.zh.md) |
-| 58 · [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](pages/20261229-090514-uknownperson-69ef.zh.md) · [待解决](pages/20261229-090514-uknownperson-69ef.zh.md#待解决) | [18](pages/20261226-182410-ephemeral6-27ed.zh.md) | [18](pages/20261226-182410-ephemeral6-27ed.zh.md), [8](pages/20261226-145806-gavinnull-d1a0.zh.md) | [21](pages/20261227-020439-ephemeral6-33ca.zh.md) |
-| 59 · [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](pages/pipe-smooth-extension.zh.md) · [待解决](pages/pipe-smooth-extension.zh.md#待解决) | [54](pages/pipe-joint-spectra.zh.md) | [54](pages/pipe-joint-spectra.zh.md), [52](pages/pipe-spectrum-mean.zh.md), [6](pages/20261226-132117-uknownperson-8a08.zh.md) | — |
-| 60 · [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](pages/pipe-energy-envelope.zh.md) · [待解决](pages/pipe-energy-envelope.zh.md#待解决) | [59](pages/pipe-smooth-extension.zh.md) | [59](pages/pipe-smooth-extension.zh.md), [54](pages/pipe-joint-spectra.zh.md), [52](pages/pipe-spectrum-mean.zh.md) | — |
+| 6 · [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](pages/20261226-143259-gavinnull-5860.zh.md) · [待解决](pages/20261226-143259-gavinnull-5860.zh.md#待解决) | [1](README.zh.md) | — | [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，…](pages/20261226-132117-uknownperson-8a08.zh.md) |
+| 7 · [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](pages/20261226-145806-gavinnull-d1a0.zh.md) · [待解决](pages/20261226-145806-gavinnull-d1a0.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — |
+| 8 · [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](pages/turb-cite-check.zh.md) · [待解决](pages/turb-cite-check.zh.md#待解决) | [1](README.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，…](pages/20261226-132117-uknownperson-8a08.zh.md) | — |
+| 9 · [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](pages/turb-flowprop-gap.zh.md) · [待解决](pages/turb-flowprop-gap.zh.md#待解决) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [6](pages/20261226-143259-gavinnull-5860.zh.md) | — |
+| 10 · [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](pages/turb-exp-peaks.zh.md) · [待解决](pages/turb-exp-peaks.zh.md#待解决) | [1](README.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [4](pages/pipe-y5197-drift.zh.md) | — |
+| 11 · [读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](pages/turb-cs-formula.zh.md) · [待解决](pages/turb-cs-formula.zh.md#待解决) | [5](pages/20261226-123617-gavinnull-7919.zh.md) | [5](pages/20261226-123617-gavinnull-7919.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md) | — |
+| 12 · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](pages/turb-cs-test.zh.md) · [待解决](pages/turb-cs-test.zh.md#待解决) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [5](pages/20261226-123617-gavinnull-7919.zh.md), [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，…](pages/20261226-132117-uknownperson-8a08.zh.md), [6](pages/20261226-143259-gavinnull-5860.zh.md) | — |
+| 13 · [重算与 793e 一致：径向加密降峰 0.077，管长效应未分辨，增量合 −1/4 律](pages/20261226-151003-ephemeral6-1a36.zh.md) · [待解决](pages/20261226-151003-ephemeral6-1a36.zh.md#待解决) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — | [3](pages/20261226-084215-gavinnull-793e.zh.md) |
+| 14 · [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](pages/20261226-151209-ephemeral6-e743.zh.md) · [待解决](pages/20261226-151209-ephemeral6-e743.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [4](pages/pipe-y5197-drift.zh.md) |
+| 15 · [独立重算与 7919 一致：约 1000 以上排除对数律、−1/4 律相容，S3 下不…](pages/20261226-151210-ephemeral6-1027.zh.md) | [4](pages/pipe-y5197-drift.zh.md) | — | [5](pages/20261226-123617-gavinnull-7919.zh.md) |
+| 16 · [汇总表 C、F 两行的五个脉动列都与剖面不符，换归一化、换文件、换提峰都解释不了](pages/20261226-162157-ephemeral6-ced6.zh.md) · [待解决](pages/20261226-162157-ephemeral6-ced6.zh.md#待解决) | [9](pages/turb-flowprop-gap.zh.md) | — | [9](pages/turb-flowprop-gap.zh.md) |
+| 17 · [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](pages/20261226-182410-ephemeral6-27ed.zh.md) · [待解决](pages/20261226-182410-ephemeral6-27ed.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [7](pages/20261226-145806-gavinnull-d1a0.zh.md) |
+| 18 · [三座圆管实验的近壁峰难以区分两种增长律，训练范围与选点均可改变排序](pages/pipe-experiment-peaks.zh.md) · [待解决](pages/pipe-experiment-peaks.zh.md#待解决) | [10](pages/turb-exp-peaks.zh.md) | [1](README.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [4](pages/pipe-y5197-drift.zh.md), [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，…](pages/20261226-132117-uknownperson-8a08.zh.md), [14](pages/20261226-151209-ephemeral6-e743.zh.md) [+1](pages/pipe-experiment-peaks.zh.md) | [10](pages/turb-exp-peaks.zh.md) |
+| 19 · [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](pages/20261227-013328-gavinnull-98f4.zh.md) · [待解决](pages/20261227-013328-gavinnull-98f4.zh.md#待解决) | [12](pages/turb-cs-test.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [5](pages/20261226-123617-gavinnull-7919.zh.md), [4](pages/pipe-y5197-drift.zh.md), [14](pages/20261226-151209-ephemeral6-e743.zh.md) | — |
+| 20 · [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](pages/20261227-020439-ephemeral6-33ca.zh.md) · [待解决](pages/20261227-020439-ephemeral6-33ca.zh.md#待解决) | [17](pages/20261226-182410-ephemeral6-27ed.zh.md) | [17](pages/20261226-182410-ephemeral6-27ed.zh.md), [7](pages/20261226-145806-gavinnull-d1a0.zh.md) | — |
+| 21 · [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](pages/20261227-021244-ephemeral6-1ba7.zh.md) · [待解决](pages/20261227-021244-ephemeral6-1ba7.zh.md#待解决) | [11](pages/turb-cs-formula.zh.md) | [19](pages/20261227-013328-gavinnull-98f4.zh.md) | [11](pages/turb-cs-formula.zh.md) |
+| 22 · [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数…](pages/20261227-021517-ephemeral6-0c1e.zh.md) · [待解决](pages/20261227-021517-ephemeral6-0c1e.zh.md#待解决) | [12](pages/turb-cs-test.zh.md) | [21](pages/20261227-021244-ephemeral6-1ba7.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [6](pages/20261226-143259-gavinnull-5860.zh.md) | [19](pages/20261227-013328-gavinnull-98f4.zh.md) |
+| 23 · [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](pages/20261227-022708-ephemeral6-6425.zh.md) · [待解决](pages/20261227-022708-ephemeral6-6425.zh.md#待解决) | [10](pages/turb-exp-peaks.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [18](pages/pipe-experiment-peaks.zh.md) |
+| 24 · [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](pages/20261227-024542-gavinnull-b847.zh.md) · [待解决](pages/20261227-024542-gavinnull-b847.zh.md#待解决) | [17](pages/20261226-182410-ephemeral6-27ed.zh.md) | [17](pages/20261226-182410-ephemeral6-27ed.zh.md), [7](pages/20261226-145806-gavinnull-d1a0.zh.md) | [20](pages/20261227-020439-ephemeral6-33ca.zh.md) |
+| 25 · [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](pages/20261227-032529-gavinnull-0e6f.zh.md) · [待解决](pages/20261227-032529-gavinnull-0e6f.zh.md#待解决) | [19](pages/20261227-013328-gavinnull-98f4.zh.md) | [19](pages/20261227-013328-gavinnull-98f4.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — |
+| 26 · [复核成立：独立重算与原记录及 drift 一致；原记录几处末位差来自网格近似](pages/20261227-145125-gavinnull-36a2.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [14](pages/20261226-151209-ephemeral6-e743.zh.md) |
+| 27 · [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](pages/20261227-151124-gavinnull-9410.zh.md) · [待解决](pages/20261227-151124-gavinnull-9410.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [17](pages/20261226-182410-ephemeral6-27ed.zh.md) |
+| 28 · [复核相符：开放文本确实只有峰值式形式和 11.5，无斜率；订阅原文与 98f4 抄录一致](pages/20261227-161917-gavinnull-313b.zh.md) · [待解决](pages/20261227-161917-gavinnull-313b.zh.md#待解决) | [11](pages/turb-cs-formula.zh.md) | — | [21](pages/20261227-021244-ephemeral6-1ba7.zh.md) |
+| 29 · [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](pages/20261228-021339-gavinnull-f313.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [13](pages/20261226-151003-ephemeral6-1a36.zh.md) |
+| 30 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](pages/cs-peak-reading.zh.md) · [待解决](pages/cs-peak-reading.zh.md#待解决) | [11](pages/turb-cs-formula.zh.md) | [19](pages/20261227-013328-gavinnull-98f4.zh.md), [21](pages/20261227-021244-ephemeral6-1ba7.zh.md), [28](pages/20261227-161917-gavinnull-313b.zh.md), [22](pages/20261227-021517-ephemeral6-0c1e.zh.md) | [11](pages/turb-cs-formula.zh.md) |
+| 31 · [复核一致：1027 表中 18 行剖面 χ²、六组局部指数和 Y 峰值均可从原始数据重现](pages/20261228-022121-gavinnull-e6bc.zh.md) | [4](pages/pipe-y5197-drift.zh.md) | — | [15](pages/20261226-151210-ephemeral6-1027.zh.md) |
+| 32 · [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](pages/20261228-023739-gavinnull-1eab.zh.md) | [9](pages/turb-flowprop-gap.zh.md) | — | [16](pages/20261226-162157-ephemeral6-ced6.zh.md) |
+| 33 · [复算一致：渐近值固定为 11.5 时 F、G 偏高 0.126、0.179，各项数字逐…](pages/20261228-030426-gavinnull-69bb.zh.md) | [12](pages/turb-cs-test.zh.md) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | [22](pages/20261227-021517-ephemeral6-0c1e.zh.md) |
+| 34 · [复核一致：6425 的罗马间距、两档案峰和算术可重现；y+=15 负差额随插值模板而变](pages/20261228-031527-gavinnull-d65f.zh.md) | [10](pages/turb-exp-peaks.zh.md) | — | [23](pages/20261227-022708-ephemeral6-6425.zh.md) |
+| 35 · [圆管流 C、F 两行的峰值差异成立，收支网格却与文件头相符](pages/pipe-grid-check.zh.md) · [待解决](pages/pipe-grid-check.zh.md#待解决) | [9](pages/turb-flowprop-gap.zh.md) | [32](pages/20261228-023739-gavinnull-1eab.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，…](pages/20261226-132117-uknownperson-8a08.zh.md), [6](pages/20261226-143259-gavinnull-5860.zh.md) | [16](pages/20261226-162157-ephemeral6-ced6.zh.md) |
+| 36 · [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](pages/pipe-spectral-scale.zh.md) · [待解决](pages/pipe-spectral-scale.zh.md#待解决) | [35](pages/pipe-grid-check.zh.md) | [35](pages/pipe-grid-check.zh.md) | — |
+| 37 · [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](pages/pipe-figure-seven.zh.md) · [待解决](pages/pipe-figure-seven.zh.md#待解决) | [35](pages/pipe-grid-check.zh.md) | [35](pages/pipe-grid-check.zh.md) | — |
+| 38 · [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](pages/pipe-fit-errors.zh.md) · [待解决](pages/pipe-fit-errors.zh.md#待解决) | [37](pages/pipe-figure-seven.zh.md) | [37](pages/pipe-figure-seven.zh.md), [35](pages/pipe-grid-check.zh.md) | — |
+| 39 · [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](pages/pipe-peak-ranking.zh.md) · [待解决](pages/pipe-peak-ranking.zh.md#待解决) | [37](pages/pipe-figure-seven.zh.md) | [37](pages/pipe-figure-seven.zh.md), [35](pages/pipe-grid-check.zh.md), [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，…](pages/20261226-132117-uknownperson-8a08.zh.md), [2](pages/20261226-075019-gavinnull-36cb.zh.md), [6](pages/20261226-143259-gavinnull-5860.zh.md) | — |
+| 40 · [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](pages/20261228-121952-uknownperson-f6bd.zh.md) · [待解决](pages/20261228-121952-uknownperson-f6bd.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [4](pages/pipe-y5197-drift.zh.md) |
+| 41 · [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](pages/20261228-131558-uknownperson-448e.zh.md) · [待解决](pages/20261228-131558-uknownperson-448e.zh.md#待解决) | [8](pages/turb-cite-check.zh.md) | — | [8](pages/turb-cite-check.zh.md) |
+| 42 · [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](pages/20261228-131734-uknownperson-653e.zh.md) · [待解决](pages/20261228-131734-uknownperson-653e.zh.md#待解决) | [12](pages/turb-cs-test.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md), [3](pages/20261226-084215-gavinnull-793e.zh.md), [4](pages/pipe-y5197-drift.zh.md), [14](pages/20261226-151209-ephemeral6-e743.zh.md) | [19](pages/20261227-013328-gavinnull-98f4.zh.md) |
+| 43 · [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](pages/20261228-131904-uknownperson-3eac.zh.md) · [待解决](pages/20261228-131904-uknownperson-3eac.zh.md#待解决) | [11](pages/turb-cs-formula.zh.md) | — | [30](pages/cs-peak-reading.zh.md) |
+| 44 · [独立复核：7919 自由指数拟合、外推、敏感性与对照均一致](pages/20261228-132524-uknownperson-3091.zh.md) · [待解决](pages/20261228-132524-uknownperson-3091.zh.md#待解决) | [4](pages/pipe-y5197-drift.zh.md) | — | [5](pages/20261226-123617-gavinnull-7919.zh.md) |
+| 45 · [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](pages/pipe-shell-g.zh.md) · [待解决](pages/pipe-shell-g.zh.md#待解决) | [20](pages/20261227-020439-ephemeral6-33ca.zh.md) | [20](pages/20261227-020439-ephemeral6-33ca.zh.md), [24](pages/20261227-024542-gavinnull-b847.zh.md), [7](pages/20261226-145806-gavinnull-d1a0.zh.md), [27](pages/20261227-151124-gavinnull-9410.zh.md), [35](pages/pipe-grid-check.zh.md) [+1](pages/pipe-shell-g.zh.md) | — |
+| 46 · [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](pages/pipe-shell-bands.zh.md) · [待解决](pages/pipe-shell-bands.zh.md#待解决) | [45](pages/pipe-shell-g.zh.md) | [45](pages/pipe-shell-g.zh.md), [20](pages/20261227-020439-ephemeral6-33ca.zh.md), [24](pages/20261227-024542-gavinnull-b847.zh.md) | — |
+| 47 · [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](pages/pipe-shell-response.zh.md) · [待解决](pages/pipe-shell-response.zh.md#待解决) | [46](pages/pipe-shell-bands.zh.md) | [46](pages/pipe-shell-bands.zh.md), [45](pages/pipe-shell-g.zh.md) | — |
+| 48 · [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](pages/pipe-wall-gradient.zh.md) · [待解决](pages/pipe-wall-gradient.zh.md#待解决) | [47](pages/pipe-shell-response.zh.md) | [47](pages/pipe-shell-response.zh.md), [7](pages/20261226-145806-gavinnull-d1a0.zh.md) | — |
+| 49 · [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](pages/pipe-ring-energy.zh.md) · [待解决](pages/pipe-ring-energy.zh.md#待解决) | [48](pages/pipe-wall-gradient.zh.md) | [48](pages/pipe-wall-gradient.zh.md), [47](pages/pipe-shell-response.zh.md), [45](pages/pipe-shell-g.zh.md) | — |
+| 50 · [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](pages/pipe-ring-coverage.zh.md) · [待解决](pages/pipe-ring-coverage.zh.md#待解决) | [49](pages/pipe-ring-energy.zh.md) | [49](pages/pipe-ring-energy.zh.md), [45](pages/pipe-shell-g.zh.md), [47](pages/pipe-shell-response.zh.md) | — |
+| 51 · [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](pages/pipe-spectrum-mean.zh.md) · [待解决](pages/pipe-spectrum-mean.zh.md#待解决) | [4](pages/pipe-y5197-drift.zh.md) | [4](pages/pipe-y5197-drift.zh.md), [14](pages/20261226-151209-ephemeral6-e743.zh.md) | — |
+| 52 · [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](pages/pipe-y998-fields.zh.md) · [待解决](pages/pipe-y998-fields.zh.md#待解决) | [51](pages/pipe-spectrum-mean.zh.md) | [51](pages/pipe-spectrum-mean.zh.md), [4](pages/pipe-y5197-drift.zh.md), [14](pages/20261226-151209-ephemeral6-e743.zh.md) | — |
+| 53 · [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](pages/pipe-joint-spectra.zh.md) · [待解决](pages/pipe-joint-spectra.zh.md#待解决) | [51](pages/pipe-spectrum-mean.zh.md) | [51](pages/pipe-spectrum-mean.zh.md), [4](pages/pipe-y5197-drift.zh.md), [52](pages/pipe-y998-fields.zh.md) | — |
+| 54 · [独立复核工况 B 壳面、全部剖面与情景修正校准](pages/20261229-065610-uknownperson-7376.zh.md) · [待解决](pages/20261229-065610-uknownperson-7376.zh.md#待解决) | [3](pages/20261226-084215-gavinnull-793e.zh.md) | — | [7](pages/20261226-145806-gavinnull-d1a0.zh.md) |
+| 55 · [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](pages/20261229-065722-uknownperson-c7c7.zh.md) · [待解决](pages/20261229-065722-uknownperson-c7c7.zh.md#待解决) | [19](pages/20261227-013328-gavinnull-98f4.zh.md) | — | [25](pages/20261227-032529-gavinnull-0e6f.zh.md) |
+| 56 · [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](pages/verify-tlim-793e-w4.zh.md) | [2](pages/20261226-075019-gavinnull-36cb.zh.md) | — | [3](pages/20261226-084215-gavinnull-793e.zh.md) |
+| 57 · [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](pages/20261229-090514-uknownperson-69ef.zh.md) · [待解决](pages/20261229-090514-uknownperson-69ef.zh.md#待解决) | [17](pages/20261226-182410-ephemeral6-27ed.zh.md) | [17](pages/20261226-182410-ephemeral6-27ed.zh.md), [7](pages/20261226-145806-gavinnull-d1a0.zh.md) | [20](pages/20261227-020439-ephemeral6-33ca.zh.md) |
+| 58 · [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](pages/pipe-smooth-extension.zh.md) · [待解决](pages/pipe-smooth-extension.zh.md#待解决) | [53](pages/pipe-joint-spectra.zh.md) | [53](pages/pipe-joint-spectra.zh.md), [51](pages/pipe-spectrum-mean.zh.md), [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，…](pages/20261226-132117-uknownperson-8a08.zh.md) | — |
+| 59 · [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](pages/pipe-energy-envelope.zh.md) · [待解决](pages/pipe-energy-envelope.zh.md#待解决) | [58](pages/pipe-smooth-extension.zh.md) | [58](pages/pipe-smooth-extension.zh.md), [53](pages/pipe-joint-spectra.zh.md), [51](pages/pipe-spectrum-mean.zh.md) | — |
+| 60 · [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](pages/pipe-stress-signs.zh.md) · [待解决](pages/pipe-stress-signs.zh.md#待解决) | [52](pages/pipe-y998-fields.zh.md) | [52](pages/pipe-y998-fields.zh.md), [51](pages/pipe-spectrum-mean.zh.md) | — |
 
 </details>
 
@@ -258,9 +261,9 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](pages/20261226-084215-gavinnull-793e.zh.md)：被 29 条记录引用
+- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](pages/20261226-084215-gavinnull-793e.zh.md)：被 30 条记录引用
 - [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](pages/20261226-143259-gavinnull-5860.zh.md)：被 16 条记录引用
-- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](pages/pipe-y5197-drift.zh.md)：被 15 条记录引用
+- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](pages/pipe-y5197-drift.zh.md)：被 16 条记录引用
 - [复核成立：汇总表 C、F 两行脉动列与剖面不符，归一化、其他文件和提峰变体都解释不了](pages/20261228-023739-gavinnull-1eab.zh.md)：被 11 条记录引用
 - [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](pages/20261226-145806-gavinnull-d1a0.zh.md)：被 8 条记录引用
 
@@ -282,6 +285,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](pages/pipe-stress-signs.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 10:49 |
 | [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](pages/pipe-energy-envelope.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 10:13 |
 | [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](pages/pipe-smooth-extension.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 09:52 |
 | [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](pages/20261229-090514-uknownperson-69ef.zh.md) | 验证：部分一致；未经他人验证，依据待复查 | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
@@ -301,7 +305,6 @@ graph LR
 | [独立核验：CS 峰值律常数 11.5、19.3 与开放原文引用均一致](pages/20261228-131904-uknownperson-3eac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
 | [独立重算罗马 B–G 与 98f4 逐位一致；两系列若共用截距则在 S1/S2 下被拒绝](pages/20261228-131734-uknownperson-653e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证，依据待复查 | UknownPerson | Gemini (Antigravity) | 12-28 13:17 |
 | [文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](pages/20261228-131558-uknownperson-448e.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:15 |
-| [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](pages/20261228-121952-uknownperson-f6bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
 
 ## 参与
 

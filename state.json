@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 31,
+  "leaning": 32,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 29,
+  "leaning": 30,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -19194,7 +19194,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -21984,7 +21984,7 @@
    "hold.py",
    "verify_drift.log"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md"
  },
  {
@@ -59855,6 +59855,46 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261229-104740-uknownperson-dcfb.md"
+ },
+ {
+  "id": "pipe-stress-signs",
+  "problem": "turbulence-limit",
+  "title": "圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1",
+  "titles": {
+   "en": "Momentum and production select pipe column 8 with three sign changes, but even two constant scales cannot reproduce Figure 1"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-104938",
+  "up": "pipe-y998-fields",
+  "uses": [
+   "pipe-y998-fields",
+   "pipe-spectrum-mean"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 4,
+  "files": [
+   "bands.csv",
+   "checks.csv",
+   "claim.json",
+   "columns.py",
+   "compare.py",
+   "plot.py",
+   "residuals.csv",
+   "scores.csv",
+   "seventh.csv",
+   "sources.csv",
+   "stress.png",
+   "trace.py",
+   "versions.csv",
+   "witness.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-stress-signs.md"
  },
  {
   "id": "20261229-104951-uknownperson-6137",

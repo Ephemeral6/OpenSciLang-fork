@@ -131,6 +131,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 - [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](pipe-smooth-extension.md)
 - [Stationary energy balance bounds continuous pipe peaks, with mean flow and spectra using at least 73% of the gradient budget in five cases](pipe-energy-envelope.md)
+- [Momentum and production select pipe column 8 with three sign changes, but even two constant scales cannot reproduce Figure 1](pipe-stress-signs.md)
 
 ## Participate
 
