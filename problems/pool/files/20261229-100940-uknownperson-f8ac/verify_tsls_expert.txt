@@ -1,0 +1,20 @@
+Bamber 2019 Table 2 diffs H-L (m/century): {'p17': 0.3, 'p50': 0.42, 'p83': 0.76}
+Table 1 dT intervals: {'p50': '0.8842-0.9032', 'p17': '0.8955-0.9231', 'p83': '0.8889-0.8994'} | common: 0.8955-0.8994
+Sect. 5 dT intervals: {'p50': '0.9882-1.0120', 'p17': '0.8955-0.9231', 'p83': '1.0340-1.0483'} | common: NONE
+Sect. 5 centre/dev dT intervals: {'centre': '0.9882-1.0120', 'minus': '1.2632-1.4118', 'plus': '1.0794-1.1148'} | common: NONE
+At dT=1 K: {'p17': 0.3, 'p50': 0.42, 'p83': 0.76}
+Table 1 - Sect. 5: {'p50': 0.05, 'p17': 0.0, 'p83': 0.12}
+Joint slope+balance dT range (step 0.0001): 0.8956-0.8994 (n=39)
+  T_L range at first dT: 1.100-1.106
+  T_L range at last  dT: 1.105-1.113
+Sample dT=0.897, T_L=1.104:
+  p17: slope=0.3344, balance=-0.3611
+  p50: slope=0.4682, balance=-0.3696
+  p83: slope=0.8473, balance=-0.0527
+Sample dT=0.897, T_L=1.110:
+  p17: slope=0.3344, balance=-0.3551
+  p50: slope=0.4682, balance=-0.3636
+  p83: slope=0.8473, balance=-0.0467
+AR5: 0.27 +0.03/-0.01 -> [0.26, 0.30]
+SROCC: 0.39 +0.04/-0.03 -> [0.36, 0.43]
+Observations: 0.40 +- 0.05 -> [0.35, 0.45]
