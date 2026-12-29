@@ -1,0 +1,16 @@
+﻿=== 1. Exact rational anchor evaluation ===
+  coulomb       : kernel=True   inverse cube    =False
+  boyle         : kernel=True   P ~ 1/V^2       =False
+  snell         : kernel=True   swapped indices =False
+  velocity      : kernel=True   Galilean sum    =False
+  newton        : kernel=True   drop cross term =False
+  galileo odd   : kernel=True   s = a t^2       =True 
+  galileo step0 : kernel=True   s = a t^2       =False
+  galileo piece : kernel=True   s = a t^2       =False
+  galileo gap   : kernel=True   s = a t^2       =False
+
+=== 2. Caller-side velocity grid rounding (p/256) ===
+  a=0.032 -> p=q=8, p*q=64 <= 65 (accept), true ab=0.001024 > 0.001
+  false-accept band (ties-to-even): 0.031623 < a <= 0.033203 (17/512)
+  control a=0.03161 -> p=8, true ab=0.000999 <= 0.001
+ALL CHECKS PASSED
