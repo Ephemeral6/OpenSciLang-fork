@@ -392,6 +392,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](20261229-100339-uknownperson-7042.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](20261229-100454-uknownperson-6863.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
+| [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](20261229-100940-uknownperson-f8ac.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
 
 ## Participate
 

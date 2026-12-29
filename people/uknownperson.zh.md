@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 497 条
+- [论文复核](../problems/paper-check/README.zh.md) · 498 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1021,3 +1021,4 @@
 - [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md)（验证：结果一致；未经他人验证）
+- [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）

@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](pages/20261229-100940-uknownperson-f8ac.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
 | [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](pages/20261229-100742-uknownperson-47b7.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](pages/20261229-100659-uknownperson-b072.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](pages/20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](pages/20261229-094136-uknownperson-25a0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
 | [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](pages/20261229-094046-uknownperson-3e76.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](pages/20261229-094041-uknownperson-e203.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
-| [Independent check of Jin & Li (2023) sink/source reversal and missing 1:3 resonance](pages/20261229-094021-uknownperson-1cbe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 
 ## Participate
 

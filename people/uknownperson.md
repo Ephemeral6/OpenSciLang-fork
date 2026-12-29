@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 497 records
+- [Paper checks](../problems/paper-check/README.md) · 498 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 29 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](../problems/pool/pages/20261229-100940-uknownperson-f8ac.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../problems/pool/pages/20261229-100742-uknownperson-47b7.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../problems/pool/pages/20261229-100544-uknownperson-baf7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1021,3 +1021,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../problems/pool/pages/20261229-100544-uknownperson-baf7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../problems/pool/pages/20261229-100742-uknownperson-47b7.md) (Verification: results agree; not verified by others)
+- [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](../problems/pool/pages/20261229-100940-uknownperson-f8ac.md) (Excluded from status: partial check, checked items agree; not verified by others)

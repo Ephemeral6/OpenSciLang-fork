@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](../../../problems/pool/pages/20261229-100940-uknownperson-f8ac.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../../../problems/pool/pages/20261229-100742-uknownperson-47b7.md) · Verification: results agree; not verified by others
 - [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../../../problems/pool/pages/20261229-100659-uknownperson-b072.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../../../problems/pool/pages/20261229-100544-uknownperson-baf7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../../../problems/pool/pages/20261229-100454-uknownperson-6863.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../../../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) · Verification: results agree; not verified by others
