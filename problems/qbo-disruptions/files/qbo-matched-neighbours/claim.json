@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "statement": "在一个无转折点的对数气压段上，两条线性风廓线分别由非负变负和由负变非负，共同负值区间的相对长度等于两零点位置之差的正部。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/qbo-disruptions/entries/qbo-sampling-envelope.md",
+    "version": "qbo-sampling-envelope",
+    "locator": "依据中的共同负值区间。本篇对照站的段内交集也可使用同一判据。"
+  },
+  "assumptions": [
+    "段内按对数气压作线性插值。",
+    "a、b 是第一条曲线的低高压端值，c、d 对应第二条。"
+  ],
+  "falsifier": "若两条曲线在互相交叠的负值区间非空时算得零长度，或根据各自零点得到的长度与公式不符，即推翻。",
+  "limitations": [
+    "只检查两条曲线的单段情形。不检查原始资料、压力网格或站点筛选。"
+  ],
+  "method": {
+    "name": "反向过零的共同负值长度",
+    "description": "计算两个零点在对数气压段上的归一化坐标之差，负值截为零。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第一条低压端"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第一条高压端"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第二条低压端"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第二条高压端"
+      }
+    },
+    "domain": "a >= 0 and b < 0 and c < 0 and d >= 0",
+    "expression": "max(0,(b*c-a*d)/((a-b)*(d-c)))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "interior despite positive endpoints",
+      "kind": "positive",
+      "inputs": {
+        "a": 1,
+        "b": -3,
+        "c": -3,
+        "d": 1
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "disjoint",
+      "kind": "negative",
+      "inputs": {
+        "a": 3,
+        "b": -1,
+        "c": -1,
+        "d": 4
+      },
+      "expected": 0
+    },
+    {
+      "name": "point contact",
+      "kind": "example",
+      "inputs": {
+        "a": 2,
+        "b": -1,
+        "c": -4,
+        "d": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "different slopes",
+      "kind": "positive",
+      "inputs": {
+        "a": 2,
+        "b": -3,
+        "c": -3,
+        "d": 2
+      },
+      "expected": "1/5"
+    },
+    {
+      "name": "wrong signs",
+      "kind": "invalid",
+      "inputs": {
+        "a": 1,
+        "b": 2,
+        "c": -3,
+        "d": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忘记截零",
+      "expression": "(b*c-a*d)/((a-b)*(d-c))"
+    },
+    {
+      "name": "乘积对调",
+      "expression": "max(0,(a*d-b*c)/((a-b)*(d-c)))"
+    },
+    {
+      "name": "忽略第二条",
+      "expression": "(-b)/(a-b)"
+    }
+  ]
+}
