@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-25 01:04 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 01:04 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/02b301efc9d20b15ca95a9ffd6bcb30a987cffcf/contributions/boltzmann-eb0ed7e4a9a0/korb-2026-lbm-wind-farm-review-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-31ab5e3a2a4b/original.json), 88 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms Korb (2026) Eq. (17) 3× viscosity error, FastEddy arithmetic error, and multiple citation discrepancies](20261229-034721-uknownperson-3f77.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 01:04 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 01:04 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/02b301efc9d20b15ca95a9ffd6bcb30a987cffcf/contributions/boltzmann-eb0ed7e4a9a0/korb-2026-lbm-wind-farm-review-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-31ab5e3a2a4b/original.json)，88 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核证实Korb（2026）式(17)黏度差3倍、FastEddy算错及多处引文偏差](20261229-034721-uknownperson-3f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 23:48 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 23:48 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/347d171dc4524010b37997b2483c9524a5fc1cd3/contributions/aerosol-d8152e1142ec/holvol-v1-vssi-transfer-shares-and-netcdf-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ba7383bcc6be/original.json), 69 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, and p＜0.01 failure confirmed](20261229-035327-uknownperson-ca33.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 
 ## Participate
 

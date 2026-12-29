@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 23:22 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 23:22 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/5df7c9f98216b336a7f7f779c063da06a2e7fb92/contributions/shallow-0a774e016cc3/yoshimura-2022-dfs-swe-equations-tables-wetdry-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-b1e3a8366e91/original.json)，82 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](20261229-035112-uknownperson-cc81.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 
 ## 参与
 

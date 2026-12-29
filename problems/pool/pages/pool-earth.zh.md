@@ -188,7 +188,7 @@
 | [Validation of SWAT+ Hydrological Model Using Remote Sensing-Based Evapotranspiration Data](https://doi.org/10.5194/agile-giss-7-37-2026) | [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](legacy-60d90f19e830.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Vertical structure of cloud radiative heating in the tropics: confronting the EC-Earth v3.3.1/3P model with satellite o…](https://doi.org/10.5194/gmd-14-4087-2021) | [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](legacy-9823885ca8f3.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Visibility-derived aerosol optical depth over global land from 1959 to 2021](https://doi.org/10.5194/essd-16-3233-2024) | [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](legacy-95bb45e73b0b.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Volcanic stratospheric sulfur injections and aerosol optical depth during the Holocene (past 11 500 years) from a bipol…](https://doi.org/10.5194/essd-14-3167-2022) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](legacy-ba7383bcc6be.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Volcanic stratospheric sulfur injections and aerosol optical depth during the Holocene (past 11 500 years) from a bipol…](https://doi.org/10.5194/essd-14-3167-2022) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](legacy-ba7383bcc6be.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Wind-Induced Seismic Noise and Stable Resonances Reveal Ice Shelf Thickness at Pine Island Glacier](https://doi.org/10.3390/jmse14010036) | [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](legacy-7df4941b1718.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021) | [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](legacy-8b318ec4a01a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 
@@ -294,6 +294,7 @@
 | [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](20261229-034836-uknownperson-6123.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
 | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](20261229-034930-uknownperson-a1b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
+| [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](20261229-035327-uknownperson-ca33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 
 ## 参与
 

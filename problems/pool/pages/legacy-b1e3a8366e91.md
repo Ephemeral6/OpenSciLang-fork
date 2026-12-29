@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 23:22 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 23:22 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/5df7c9f98216b336a7f7f779c063da06a2e7fb92/contributions/shallow-0a774e016cc3/yoshimura-2022-dfs-swe-equations-tables-wetdry-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b1e3a8366e91/original.json), 82 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of Yoshimura (2022): core equations, Tables S2/S3a/S4b, and wet-dry issues confirmed](20261229-035112-uknownperson-cc81.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 
 ## Participate
 

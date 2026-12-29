@@ -66,11 +66,14 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](pages/20261229-035327-uknownperson-ca33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
+| [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](pages/20261229-035112-uknownperson-cc81.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](pages/20261229-035042-uknownperson-eca3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
 | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](pages/20261229-034930-uknownperson-a1b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 | [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](pages/20261229-034836-uknownperson-6123.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
 | [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](pages/20261229-034748-uknownperson-024e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
+| [独立复核证实Korb（2026）式(17)黏度差3倍、FastEddy算错及多处引文偏差](pages/20261229-034721-uknownperson-3f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 | [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](pages/20261229-034700-uknownperson-e3f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 | [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](pages/20261229-034700-uknownperson-5839.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 | [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](pages/20261229-034638-uknownperson-db00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:46 |
@@ -83,9 +86,6 @@
 | [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](pages/20261229-033809-uknownperson-67fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](pages/20261229-033748-uknownperson-f622.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](pages/20261229-033631-uknownperson-14d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
-| [独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立](pages/20261229-033613-uknownperson-3db1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
-| [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](pages/20261229-033607-uknownperson-71b7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
-| [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](pages/20261229-033553-uknownperson-5368.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
 
 ## 参与
 

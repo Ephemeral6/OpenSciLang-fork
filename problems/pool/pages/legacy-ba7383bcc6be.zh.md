@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 23:48 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 23:48 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/347d171dc4524010b37997b2483c9524a5fc1cd3/contributions/aerosol-d8152e1142ec/holvol-v1-vssi-transfer-shares-and-netcdf-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-ba7383bcc6be/original.json)，69 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](20261229-035327-uknownperson-ca33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 
 ## 参与
 
