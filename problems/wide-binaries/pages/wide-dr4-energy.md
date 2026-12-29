@@ -164,6 +164,7 @@ Results cited directly or indirectly still awaiting complete verification: 15.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recomputation: with Gaia DR4 base astrometry the 3D negative-energy test excludes 50 instead of 35 pairs; per-pair lists agree exactly](20261227-034718-gavinnull-f1b3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:47 |
+| [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and 30 critical scales](20261229-075145-uknownperson-934a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:51 |
 
 ## Follow-up research
 

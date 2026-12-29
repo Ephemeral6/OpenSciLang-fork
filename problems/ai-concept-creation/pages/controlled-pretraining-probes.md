@@ -121,6 +121,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](framework-next-discovery.md)
 - [Hard-label conflict filtering fails to recover wide-net provenance; one-sided filtering spikes false positives](hard-label-conflict-provenance.md)
 - [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](grokking-zero-gain-phase.md)
+- [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain](track-e-medium-invariant.md)
 
 ## Participate
 

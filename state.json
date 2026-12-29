@@ -52720,6 +52720,36 @@
   "path": "problems/wide-binaries/entries/20261229-074820-uknownperson-ca70.md"
  },
  {
+  "id": "track-e-medium-invariant",
+  "problem": "ai-concept-creation",
+  "title": "扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1.5pp",
+  "titles": {
+   "en": "Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074847",
+  "up": "framework-next-discovery",
+  "uses": [
+   "framework-next-discovery",
+   "controlled-pretraining-probes",
+   "grokking-zero-gain-phase"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "run_stdout.log",
+   "track_e_med_5seed.json",
+   "track_e_medium_invariant_gpu.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/track-e-medium-invariant.md"
+ },
+ {
   "id": "20261229-074928-uknownperson-2296",
   "problem": "pool",
   "title": "两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符",
@@ -52789,6 +52819,32 @@
   "path": "problems/pool/entries/20261229-074932-uknownperson-6817.md"
  },
  {
+  "id": "20261229-075001-uknownperson-49c0",
+  "problem": "pool",
+  "title": "复核：式 (24) 积分为 2 且非负，式 (29) 两行有误",
+  "titles": {
+   "en": "Verification: Eq. (24) integrates to 2 and is nonnegative; Eq. (29) has errors"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-075001",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-1d46be014109",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_green.out",
+   "verify_green.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-075001-uknownperson-49c0.md"
+ },
+ {
   "id": "20261229-075055-uknownperson-0c33",
   "problem": "pool",
   "title": "部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合",
@@ -52833,5 +52889,31 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-075056-uknownperson-1f69.md"
+ },
+ {
+  "id": "20261229-075145-uknownperson-934a",
+  "problem": "wide-binaries",
+  "title": "独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表",
+  "titles": {
+   "en": "Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and 30 critical scales"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-075145",
+  "up": "wide-dr4-paired",
+  "uses": [],
+  "about": "wide-dr4-energy",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_wide_dr4_energy.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-075145-uknownperson-934a.md"
  }
 ]

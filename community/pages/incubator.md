@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 24 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 25 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (22) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 22 · Disputed or needing review 0.
+Research results (23) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 23 · Disputed or needing review 0.
 
-- **Finding** · [On the same retest, one calculator opportunity added 56.69 percentage points to the improvement on a bead task](../../problems/ai-concept-creation/pages/bead-random-retake.md) · not verified by others
-  - Randomization changed the prompt and available tool. One calculation can contain a long search. I could not independently audit solver scripts, hardware use, actual reasoning time…
+- **Finding** · [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain](../../problems/ai-concept-creation/pages/track-e-medium-invariant.md) · not verified by others
+  - Low adaptation data fraction (18.3%): Retaining s2＿adapt＿size = 900 (of 4,913 triples) likely keeps all three groups data-starved, so we still cannot rule out G＿full breaking out …
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · open
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/bead-random-retake.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/track-e-medium-invariant.md)
 
 </details>

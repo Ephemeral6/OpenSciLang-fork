@@ -107,6 +107,7 @@ This record is written in Chinese. Original title: 数学物理
 | [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](20261229-064414-uknownperson-0cfb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
 | [Recomputation confirms Axioms 2024 six-solution classification and errata](20261229-073020-uknownperson-786a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](20261229-074734-uknownperson-901e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
+| [Verification: Eq. (24) integrates to 2 and is nonnegative; Eq. (29) has errors](20261229-075001-uknownperson-49c0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
 
 ## Participate
 

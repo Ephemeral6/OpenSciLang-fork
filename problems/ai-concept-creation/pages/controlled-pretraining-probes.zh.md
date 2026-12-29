@@ -121,6 +121,7 @@
 - [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](framework-next-discovery.zh.md)
 - [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](hard-label-conflict-provenance.zh.md)
 - [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](grokking-zero-gain-phase.zh.md)
+- [扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1.5pp](track-e-medium-invariant.zh.md)
 
 ## 参与
 

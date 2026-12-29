@@ -18,8 +18,8 @@
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 未下载或渲染四篇论文的 PDF 排版页，因此未核对原记录所注的 PDF 页码（如第 2、3、7、10、20 页等），也未目视复核 Yoon 等图 6 的 7 个数据点位置（目测 −11.2、−10.4）或 Chae（2023a）等二级引文原篇。
 - **新报告的结果** · [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · 未经他人验证
   - 本次核对基于三篇论文当前 arXiv HTML 版本（2402.05720v4、2311.03436v4、2504.07569v2），未对照期刊排版 PDF 或其页码。
-- **最近一次计入的核验** · [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../../../problems/wide-binaries/pages/wide-cutoff.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.zh.md) · 未对 proof.md 第 3–4 节与第 7 节中的全部解析证明步骤做形式化证明校验（仅对 f＿d 严格对数凹性与指数渐稀算例做数值核验）；未独立重跑三维位置–速度蒙特卡罗模拟；第 2 节两个无区间认证的固定间距直接方位角浮点对照因未在 R=0.001 切点拆分 phi＿s 积分，存在约 0.0024% 与 0.00019% 的数值差异，未做更高阶区间求…
+- **最近一次计入的核验** · [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../../../problems/wide-binaries/pages/wide-dr4-energy.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) · 未重新向 Gaia ESA Archive 发起 TAP 在线查询或从源级天体测量重算 9524 颗星的匹配、协方差正定差与星等标定域；未用 Arb 对 results.csv 的 6388 项全域排除、witnesses.csv 的 2202 条构造坐标、depth.csv 深度下界（行 911596 的 k=812 与行 1765948 的 k=14）…
 - **开放问题** · [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
   - 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿align 的门槛、速度统计量（中位数和 ＄…
 
@@ -34,8 +34,8 @@
 
 ## 最近更新
 
+- [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../../../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核宽双星截断定理全表、96 行界表与阶跃反例](../../../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../../../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../../../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../../../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果](../../../problems/wide-binaries/pages/20261229-074201-uknownperson-5eb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

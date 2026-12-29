@@ -105,6 +105,7 @@
 | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](20261229-064414-uknownperson-0cfb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
 | [复算证实：Axioms 2024 六组解分类与全部勘误均成立](20261229-073020-uknownperson-786a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](20261229-074734-uknownperson-901e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
+| [复核：式 (24) 积分为 2 且非负，式 (29) 两行有误](20261229-075001-uknownperson-49c0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
 
 ## 参与
 

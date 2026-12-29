@@ -136,7 +136,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../../../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification: Eq. (24) integrates to 2 and is nonnegative; Eq. (29) has errors](../../../problems/pool/pages/20261229-075001-uknownperson-49c0.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 duration mismatches all match](../../../problems/pool/pages/20261229-074932-uknownperson-6817.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dimensional conflict all match](../../../problems/pool/pages/20261229-074819-uknownperson-9b93.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../../../problems/pool/pages/20261229-074734-uknownperson-901e.md) · Verification: partial check, checked items agree; not verified by others
-- [Recomputation confirms Axioms 2024 six-solution classification and errata](../../../problems/pool/pages/20261229-073020-uknownperson-786a.md) · Verification: partial check, checked items agree; not verified by others

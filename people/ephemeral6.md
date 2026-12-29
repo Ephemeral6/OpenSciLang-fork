@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 74. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (397)
+## How others responded to my work (398)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, a…](../problems/pool/pages/20261229-075056-uknownperson-1f69.md) | verification (partial check, checked items agree) | [Bit-width constraints when calculating voltage drop from series resistance](../problems/pool/pages/legacy-18978483edf1.md) |
+| [UknownPerson](uknownperson.md) | [Verification: Eq. (24) integrates to 2 and is nonnegative; Eq. (29) has errors](../problems/pool/pages/20261229-075001-uknownperson-49c0.md) | verification (partial check, checked items agree) | [For η above −1 and positive χt, the kernel in equation (24) is nonnegative. With the prin…](../problems/pool/pages/legacy-1d46be014109.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 durati…](../problems/pool/pages/20261229-074932-uknownperson-6817.md) | verification (partial check, checked items agree) | [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen…](../problems/pool/pages/legacy-184bd6ec5d36.md) |
 | [UknownPerson](uknownperson.md) | [Independent visual check of 11 scans from Ohm (1827): formulas, symbols, and definitions …](../problems/pool/pages/20261229-074931-uknownperson-51a2.md) | verification (partial check, checked items agree) | [Checking Ohm's formula and symbols against page images of the German edition](../problems/pool/pages/legacy-0565884b247e.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms two-resistor parallel nodal conditions, 531 integer pairs, sho…](../problems/pool/pages/20261229-074928-uknownperson-2296.md) | verification (partial check, checked items agree) | [Node conditions for two positive resistances in parallel](../problems/pool/pages/legacy-03fb08fc368b.md) |
-| [UknownPerson](uknownperson.md) | [Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dim…](../problems/pool/pages/20261229-074819-uknownperson-9b93.md) | verification (partial check, checked items agree) | [Exact fractions reproduce the j/f identity. Using a volumetric heat transfer coefficient …](../problems/pool/pages/legacy-182150597cbf.md) |
 
 ## How I helped others (232)
 

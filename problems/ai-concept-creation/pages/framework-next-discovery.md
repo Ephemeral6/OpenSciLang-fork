@@ -88,6 +88,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 4.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain](track-e-medium-invariant.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
+
 ## Cited by
 
 - [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](frontier-llm-blind-replication.md)
