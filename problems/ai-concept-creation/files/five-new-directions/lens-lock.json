@@ -1,0 +1,11 @@
+{
+ "utc": "2026-12-29T21:56:00.121052+00:00",
+ "note": "After reading both L21 programs and pilot ranks, before computing finite changes on their singular vectors or removing the projected data. No third or fourth wave invited.",
+ "sha256": {
+  "plan.zh.md": "a5d441467820877d813c2f0386aa07184247b5a6302f004987a843e6c4583d4b",
+  "directions.py": "22cb81778dc43daf03054be4825deb6c4fd9f38b14227b21d98536731e383afa",
+  "probe.py": "62407a276b46f9f093602030058e4f90dbbe4376c5e40d62f5eee3b651f53b3b",
+  "inputs.json": "a295882cd43b6bc954a8be786263310181270117ea96d02c131186f9757c84a6",
+  "reviewed.json": "e5faf09750009c355de58803cb5107f6a855131d897579b536da31fa2fa34f5c"
+ }
+}
