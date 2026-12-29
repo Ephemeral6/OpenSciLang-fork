@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](pages/20261229-103622-uknownperson-a14c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
 | [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](pages/20261229-103340-uknownperson-5290.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](pages/20261229-103000-uknownperson-0a38.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:30 |
@@ -85,7 +86,6 @@
 | [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](pages/20261229-100940-uknownperson-f8ac.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
 | [部分复核一致：四条引理与9变体契约核验通过，未构建](pages/20261229-100821-uknownperson-3d71.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
 | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](pages/20261229-100742-uknownperson-47b7.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
-| [独立复核：Makar 2021 指数减半与平方根回归均成立](pages/20261229-100659-uknownperson-b072.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 
 ## 参与
 

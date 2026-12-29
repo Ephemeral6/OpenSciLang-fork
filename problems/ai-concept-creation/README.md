@@ -111,7 +111,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 36"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 37"]
   e1["Showing how many pairs each candidate table separates raised subagent…<br/>Follow-up records: 1"]
   e2["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 3"]
   e3["On the same retest, one calculator opportunity added 56.69 percentage…<br/>Follow-up records: 2"]
@@ -119,9 +119,9 @@ graph LR
   e5["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
   e6["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
   e7["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
-  e8["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 8"]
+  e8["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 9"]
   e9["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 2"]
-  e10["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 6"]
+  e10["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 7"]
   e11["Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap…<br/>Follow-up records: 1"]
   e12["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
   e13["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
@@ -129,9 +129,10 @@ graph LR
   e15["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
   e16["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 5"]
   e17["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 3"]
-  e18["Extending to 2,048 steps on a simpler novel rule still boosts fluency…<br/>Follow-up records: 1"]
-  e19["Do 6 examples identify the order of two lookups? 48 of 16,384 random …<br/>Follow-up records: 2"]
-  e20["A single session accounted for 12 of the 13 extra correct predictions…<br/>Follow-up records: 1"]
+  e18["With 720 possible wirings, unaided sessions still identified all 10 p…<br/>Follow-up records: 1"]
+  e19["Extending to 2,048 steps on a simpler novel rule still boosts fluency…<br/>Follow-up records: 1"]
+  e20["Do 6 examples identify the order of two lookups? 48 of 16,384 random …<br/>Follow-up records: 3"]
+  e21["A single session accounted for 12 of the 13 extra correct predictions…<br/>Follow-up records: 2"]
   e3 --> e1
   e0 --> e2
   e2 --> e3
@@ -149,9 +150,10 @@ graph LR
   e0 --> e15
   e14 --> e16
   e12 --> e17
-  e9 --> e18
-  e10 --> e19
-  e19 --> e20
+  e21 --> e18
+  e9 --> e19
+  e10 --> e20
+  e20 --> e21
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -176,6 +178,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [A low-setting teaching gap of at least 22.5 points in the sample, but no completion of 3 missing replies can meet the planned test](pages/effort-missing-bounds.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:32 |
 | [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](pages/named-models-teaching-gap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:29 |
 | [Subagents chose correctly on 78/80 items before examples, and a rule-blind short-word method got 124/127 on held-out items](pages/bead-tied-witness.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:01 |
 | [With 720 possible wirings, unaided sessions still identified all 10 programs and missed 2 of 120 outputs](pages/three-call-randomized.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 09:47 |
@@ -195,7 +198,6 @@ graph LR
 | [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](pages/multiclass-evalue-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real](pages/conflict-matched-slice-size.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](pages/conflict-roc-recalibration.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
-| [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](pages/grokking-zero-gain-phase.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
 
 ## Participate
 

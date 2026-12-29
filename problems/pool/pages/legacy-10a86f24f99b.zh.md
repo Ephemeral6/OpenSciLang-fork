@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](20261226-090619-gavinnull-fc7e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
+| [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](20261226-090619-gavinnull-fc7e.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](20261229-075607-uknownperson-ae00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 
 ## 参与

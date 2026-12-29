@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../../../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../../../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../../../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](../../../problems/pool/pages/20261229-103000-uknownperson-0a38.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](../../../problems/pool/pages/20261229-102836-uknownperson-03b3.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../../../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](pages/20261229-103622-uknownperson-a14c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
 | [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](pages/20261229-103340-uknownperson-5290.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](pages/20261229-103311-uknownperson-1a1a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [Independent check of GLAMOS r2021 error quadrature and Unteraar inflation distribution](pages/20261229-103000-uknownperson-0a38.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:30 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](pages/20261229-100940-uknownperson-f8ac.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
 | [Partial verification agrees: four lemmas and 9-variant contract checks match, unbuilt](pages/20261229-100821-uknownperson-3d71.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
 | [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](pages/20261229-100742-uknownperson-47b7.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
-| [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](pages/20261229-100659-uknownperson-b072.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 
 ## Participate
 

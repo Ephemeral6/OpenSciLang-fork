@@ -17678,7 +17678,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "verify_bldfm.py",
@@ -58925,6 +58925,38 @@
   "path": "problems/pool/entries/20261229-103000-uknownperson-0a38.md"
  },
  {
+  "id": "effort-missing-bounds",
+  "problem": "ai-concept-creation",
+  "title": "3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点",
+  "titles": {
+   "en": "A low-setting teaching gap of at least 22.5 points in the sample, but no completion of 3 missing replies can meet the planned test"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-103255",
+  "up": "three-call-randomized",
+  "uses": [
+   "three-call-randomized",
+   "two-call-field-test"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "effort.json",
+   "effort_scores.py",
+   "guide.md",
+   "ratings.json",
+   "sessions.json",
+   "verify_effort.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/effort-missing-bounds.md"
+ },
+ {
   "id": "20261229-103311-uknownperson-1a1a",
   "problem": "pool",
   "title": "复核一致：20格库朗数0.5→0.25相位滞后增24.93%",
@@ -58976,5 +59008,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-103340-uknownperson-5290.md"
+ },
+ {
+  "id": "20261229-103622-uknownperson-a14c",
+  "problem": "pool",
+  "title": "复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上",
+  "titles": {
+   "en": "Verified: BLDFM's TSEI3 cubic term has opposite sign and causes >99% of Fig. 3 error"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-103622",
+  "up": "pool-math",
+  "uses": [],
+  "about": "20261226-090619-gavinnull-fc7e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_fc7e.py",
+   "verify_fc7e_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-103622-uknownperson-a14c.md"
  }
 ]
