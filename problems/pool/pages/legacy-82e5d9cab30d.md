@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 08:41 UTC
+**partial check, checked items agree** · GavinNull · 12-20 08:41 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pysr-power/pysr-four-model-benchmark.json).
 
@@ -50,6 +50,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Subvirial states and truncation of polytropic models](legacy-aee8a4d00d5d.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-82e5d9cab30d/original.json)
   - [Boundary curves, logarithm base and one-to-one correspondence in halo models](legacy-8c9f9decab29.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](20261229-051907-uknownperson-2c74.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 
 ## Participate
 

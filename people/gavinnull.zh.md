@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (321)
+## 别人如何回应我的工作 (322)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) | 验证 (部分核验，已核内容一致) | [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](../problems/pool/pages/20261229-050004-uknownperson-aec9.zh.md) | 验证 (部分核验，已核内容一致) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](../problems/pool/pages/20261229-045829-uknownperson-07d0.zh.md) | 验证 (部分核验，已核内容一致) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](../problems/pool/pages/20261229-045220-uknownperson-c5de.zh.md) | 验证 (部分核验，已核内容一致) | [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](../problems/pool/pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证 (部分核验，已核内容一致) | [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) | 验证 (部分核验，已核内容一致) | [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -89,7 +89,7 @@
 - [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md)（未经他人验证）
 - [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md)（未经他人验证）
 - [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md)（未经他人验证）
-- [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md)（未经他人验证）
+- [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md)（部分核验，已核内容一致）
 - [舍入何时改变开普勒定律的检验结论](../problems/pool/pages/legacy-c4c0f9ed1532.zh.md)（未经他人验证）
 - [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md)（部分核验，已核内容一致）
 - [六个计算模型中形式化约束与原始定义的对应](../problems/pool/pages/legacy-67967fb4e32c.zh.md)（未经他人验证）

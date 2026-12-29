@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 33. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (321)
+## How others responded to my work (322)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked…](../problems/pool/pages/20261229-051907-uknownperson-2c74.md) | verification (partial check, checked items agree) | [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. ［33…](../problems/pool/pages/20261229-050004-uknownperson-aec9.md) | verification (partial check, checked items agree) | [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismat…](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) | verification (partial check, checked items agree) | [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 G…](../problems/pool/pages/legacy-bb1da2abc10f.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) | verification (partial check, checked items agree) | [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal th…](../problems/pool/pages/legacy-61737a0ab294.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) | verification (partial check, checked items agree) | [Are displacement differences between two site classes always 15% to 30% for magnitudes up…](../problems/pool/pages/legacy-b9d569020b69.md) |
-| [UknownPerson](uknownperson.md) | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) | verification (partial check, checked items agree) | [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) |
 
 ## How I helped others (498)
 
@@ -89,7 +89,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) (not verified by others)
 - [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) (not verified by others)
 - [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) (not verified by others)
-- [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) (not verified by others)
+- [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) (partial check, checked items agree)
 - [When does rounding change the outcome of a test of Kepler's law?](../problems/pool/pages/legacy-c4c0f9ed1532.md) (not verified by others)
 - [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) (partial check, checked items agree)
 - [How formal constraints correspond to the original definitions in six computational models](../problems/pool/pages/legacy-67967fb4e32c.md) (not verified by others)

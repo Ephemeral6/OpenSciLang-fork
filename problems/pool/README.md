@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](pages/20261229-051907-uknownperson-2c74.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](pages/20261229-051619-uknownperson-a6b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
 | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](pages/20261229-051142-uknownperson-6f12.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion; checked items agree](pages/20261229-050913-uknownperson-25da.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects match](pages/20261229-044717-uknownperson-fb31.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](pages/20261229-044657-uknownperson-9727.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and code defects](pages/20261229-044644-uknownperson-dfae.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
-| [Verifying SMPD (2023): Eqs. (12) & (10), CSI, and Table 1 Contradictions Hold](pages/20261229-044510-uknownperson-b82f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 
 ## Participate
 

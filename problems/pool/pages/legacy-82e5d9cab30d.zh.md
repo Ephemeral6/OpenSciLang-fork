@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · GavinNull · 12-20 08:41 UTC
+**部分核验，已核内容一致** · GavinNull · 12-20 08:41 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pysr-power/pysr-four-model-benchmark.json)。
 
@@ -48,6 +48,12 @@
   - [多方模型的次维里状态与截断](legacy-aee8a4d00d5d.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-82e5d9cab30d/original.json)
   - [晕模型中的分界曲线、对数底与一一对应](legacy-8c9f9decab29.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](20261229-051907-uknownperson-2c74.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 
 ## 参与
 
