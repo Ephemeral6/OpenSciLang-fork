@@ -61132,5 +61132,55 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/collective-answer-timing.md"
+ },
+ {
+  "id": "qbo-sampling-envelope",
+  "problem": "qbo-disruptions",
+  "title": "新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负",
+  "titles": {
+   "en": "Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-180748",
+  "up": "qbo-bufr-thinning",
+  "uses": [
+   "qbo-bufr-thinning",
+   "qbo-igra-paired-days",
+   "qbo-singapore-layer-lead",
+   "qbo-disruptions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "adversarial.csv",
+   "audit.csv",
+   "audit.py",
+   "bands.csv",
+   "bands.py",
+   "claim.json",
+   "envelopes.csv",
+   "extreme.py",
+   "flights.csv",
+   "inputs.csv",
+   "limits.png",
+   "pilots.csv",
+   "plot.py",
+   "point.csv",
+   "rules.csv",
+   "sampling.py",
+   "selectors.csv",
+   "series.py",
+   "summary.csv",
+   "trim.csv",
+   "worst45.csv",
+   "worst_knots.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-sampling-envelope.md"
  }
 ]

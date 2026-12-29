@@ -135,6 +135,7 @@ python figure.py out/months.csv new-winds.png
 - [只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘](../../ai-concept-creation/pages/blind-consequence-cost.zh.md)
 - [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](../../ai-concept-creation/pages/blind-measure-transfer.zh.md)
 - [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](qbo-bufr-thinning.zh.md)
+- [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](qbo-sampling-envelope.zh.md)
 
 ## 参与
 

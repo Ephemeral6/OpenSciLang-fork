@@ -11,15 +11,16 @@ Latest topic record · 2026-12-29
 
 **Goal**　Find reproducible differences between disruptions and ordinary descent. Compare disturbance strength, duration and the preceding wind profile to identify signals that distinguish …
 
-Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
+Research results (4) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 0.
 
-- **Finding** · [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](../../../problems/qbo-disruptions/pages/qbo-bufr-thinning.md) · not verified by others
-  - Native resolution refers only to levels preserved in the messages. BUFR pressure is quantized to 0.1 hPa and winds and pressure may undergo instrumental and message processing. Th…
+- **Finding** · [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](../../../problems/qbo-disruptions/pages/qbo-sampling-envelope.md) · not verified by others
+  - Sign stability concerns only these observed days and hours under the specified interpolation rules. Missing launches were not imputed. Instrument error, pressure quantization and …
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/qbo-disruptions/pages/qbo-bufr-thinning.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/qbo-disruptions/pages/qbo-sampling-envelope.md)
 
 ## Recent records
 
+- [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](../../../problems/qbo-disruptions/pages/qbo-sampling-envelope.md) · not verified by others
 - [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](../../../problems/qbo-disruptions/pages/qbo-bufr-thinning.md) · not verified by others
 - [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../../../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others
 - [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](../../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.md) · not verified by others

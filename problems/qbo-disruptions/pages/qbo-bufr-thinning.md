@@ -134,6 +134,12 @@ For a monthly wind estimate weighting valid days equally, the change from removi
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](qbo-sampling-envelope.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 18:07 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

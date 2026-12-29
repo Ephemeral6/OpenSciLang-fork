@@ -134,6 +134,12 @@ python -B plot.py out sampling.png
 
 直接和间接引用的结果中，有 2 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](qbo-sampling-envelope.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 18:07 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
