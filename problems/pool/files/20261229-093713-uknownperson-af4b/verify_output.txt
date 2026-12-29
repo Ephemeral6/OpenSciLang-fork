@@ -1,0 +1,49 @@
+﻿MRT size=1289007 bytes, sha256=998525b4f4ecf7379e47b2221218401a723becc58cffe3da867ca29e16c1b64f
+total_data_rows=19510, tracks=['1.0', '1.5', '2.0', '2.5', '3.0', '5.0', '7.0', '10.0', '15.0', '20.0']
+c_mesa=-10.608628, c_iau=-10.607239, diff=+0.001390 dex
+
+== Per-track summary ==
+track= 1.0 rows=  547 age_back=0 age_dup=0 mass_up=0 beta>1=   0 max_beta=0.416266
+track= 1.5 rows=  797 age_back=1 age_dup=1 mass_up=1 beta>1=   0 max_beta=0.399107
+track= 2.0 rows= 1508 age_back=0 age_dup=0 mass_up=0 beta>1=   0 max_beta=0.960035
+track= 2.5 rows= 1554 age_back=0 age_dup=0 mass_up=0 beta>1=   0 max_beta=0.999991
+track= 3.0 rows= 1909 age_back=0 age_dup=0 mass_up=0 beta>1= 310 max_beta=1.005820
+track= 5.0 rows= 2481 age_back=0 age_dup=0 mass_up=0 beta>1= 509 max_beta=1.005424
+track= 7.0 rows= 2575 age_back=0 age_dup=0 mass_up=0 beta>1= 866 max_beta=1.003518
+track=10.0 rows= 2702 age_back=0 age_dup=0 mass_up=0 beta>1= 646 max_beta=1.005787
+track=15.0 rows= 2426 age_back=0 age_dup=5 mass_up=0 beta>1=1565 max_beta=1.007770
+track=20.0 rows= 3011 age_back=0 age_dup=0 mass_up=0 beta>1=2426 max_beta=1.013809
+
+TOTALS: age_back=1, age_dup=6, mass_up=1, beta>1=6322, max_beta=1.013809 (track 20.0)
+worst_residual_vs_c_mesa=2.970e-06 dex at track=1.0 line=391
+
+== 1.5 Msun track lines 624-631 ==
+line 624: age=2.054287e+09 logL=0.711337 logg=4.008161 logT=3.790906 M=1.460508 beta=0.312020
+line 625: age=2.328205e+09 logL=0.728320 logg=3.965139 logT=3.784892 M=1.453853 beta=0.319193
+line 626: age=2.109071e+09 logL=0.710599 logg=4.000059 logT=3.788795 M=1.459177 beta=0.314268
+line 627: age=2.163854e+09 logL=0.710418 logg=3.991707 logT=3.786761 M=1.457835 beta=0.319589
+line 628: age=2.218638e+09 logL=0.711529 logg=3.983459 logT=3.785078 M=1.456480 beta=0.322182
+line 629: age=2.273421e+09 logL=0.716440 logg=3.974899 logT=3.784268 M=1.455109 beta=0.319819
+line 630: age=2.328205e+09 logL=0.736399 logg=3.964205 logT=3.786689 M=1.453707 beta=0.316329
+line 631: age=2.350407e+09 logL=0.768802 logg=3.956664 logT=3.792949 M=1.453104 beta=0.305667
+diff (625 - 630): dlogL=-0.008079, dlogg=+0.000934, dlogT=-0.001797 (-25.27 K), dM=+0.000146, dbeta=+0.002864
+age steps (624,626..630): [54784000, 54783000, 54784000, 54783000, 54784000] yr, sum=273918000 yr
+between 629 & 630: M check=True, logg check=True
+interpolated age: from M=2.322500e+09 yr, from logg=2.323420e+09 yr
+
+== 15.0 Msun duplicate-age adjacent pairs ==
+lines 16100-16101: age=1.095344e+07, dlogL=+0.003932, dM=-0.000015, dbeta=-0.000230
+lines 16108-16109: age=1.095351e+07, dlogL=+0.003847, dM=-0.000015, dbeta=-0.000684
+lines 16113-16114: age=1.095355e+07, dlogL=+0.004042, dM=-0.000017, dbeta=+0.000328
+lines 16118-16119: age=1.095359e+07, dlogL=+0.003798, dM=-0.000018, dbeta=+0.000476
+lines 16124-16125: age=1.095364e+07, dlogL=+0.003614, dM=-0.000019, dbeta=+0.000994
+
+== Printed Table 1 (1.0 Msun, first 5 rows) truncation check ==
+row 1: trunc_ok=True, round_ok=False, raw=['-0.164506', '4.534932', '3.744764', '1.000000', '0.405170']
+row 2: trunc_ok=True, round_ok=False, raw=['-0.171106', '4.538003', '3.743881', '1.000000', '0.407268']
+row 3: trunc_ok=True, round_ok=False, raw=['-0.178146', '4.540760', '3.742810', '0.999999', '0.408530']
+row 4: trunc_ok=True, round_ok=False, raw=['-0.183353', '4.543365', '3.742160', '0.999999', '0.409117']
+row 5: trunc_ok=True, round_ok=False, raw=['-0.188294', '4.545794', '3.741532', '0.999998', '0.409845']
+
+negative control: SB residual=-10.608629 is invariant to age & beta edits: True
+ALL INDEPENDENT CHECKS PASSED
