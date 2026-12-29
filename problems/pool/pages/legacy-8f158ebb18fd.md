@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-20 09:33 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-20 09:33 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/esr-expansion-i-3/exponential-horizon-collapse-dec-and-mdl-audit.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Units and curvature inversion in the Milne model](legacy-139c6beb950f.md)
   - [Kinematic formulas and units of the stretched-exponential model](legacy-371691a0ded6.md)
   - [Comparison of five models of cosmic expansion history](legacy-fd79671a10be.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; checked items agree](20261229-050725-uknownperson-b080.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 
 ## Participate
 
