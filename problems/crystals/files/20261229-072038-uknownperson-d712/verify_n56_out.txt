@@ -1,0 +1,61 @@
+﻿=== 1. Reference Crystals & Ewald Splitting-Parameter Invariance ===
+HCP(opt c/a): E=-8.611070459371, scale=0.971273859, eta_inv_diff=3.36e-13
+HCP(ideal):   E=-8.611069732136, scale=0.971228276
+FCC:          E=-8.610200156704, scale=1.373531858
+BCC:          E=-8.237291910063, scale=1.099118819
+HCP 6-atom:   E=-8.611070459371, diff_vs_2atom=9.41e-14
+
+=== 2. Negative Controls (cutoff reversals) ===
+hard r=6 (no tail): HCP=-8.58102804, FCC=-8.58106991, FCC<HCP=True
+r=4.0 (+tail at full opt scale): HCP=-8.60781191, FCC=-8.60209028, FCC<HCP=False
+r=6.0 (+tail at full opt scale): HCP=-8.61096339, FCC=-8.61100476, FCC<HCP=True
+
+=== 3. All 6 Saved best*.json Structures (own Ewald vs crystal.py) ===
+best6_00.json: own=-8.611070459349 (dHCP=+2.270e-11, lam=1.000000) | energy per atom = -8.611070459 at scale 1.000000000 (floating point, not a proof)
+best6_01.json: own=-8.610780086625 (dHCP=+2.904e-04, lam=1.000000) | energy per atom = -8.610780087 at scale 1.000000000 (floating point, not a proof)
+best6_06.json: own=-8.610489985805 (dHCP=+5.805e-04, lam=1.000000) | energy per atom = -8.610489986 at scale 1.000000000 (floating point, not a proof)
+best6_07.json: own=-8.610200156704 (dHCP=+8.703e-04, lam=1.000000) | energy per atom = -8.610200157 at scale 1.000000000 (floating point, not a proof)
+best5_00.json: own=-8.610896103678 (dHCP=+1.744e-04, lam=1.000000) | energy per atom = -8.610896104 at scale 1.000000000 (floating point, not a proof)
+best2_00.json: own=-8.611070459371 (dHCP=+8.775e-13, lam=1.000000) | energy per atom = -8.611070459 at scale 1.000000000 (floating point, not a proof)
+crystal.py upper best2_00 (r=15): energy per atom <= -8.609146120 (rigorous)
+
+=== 4. Full Audit of Saved Raw Runs & Polished CSVs ===
+runs_n2.csv: rows=300 (exp 300), unique_seeds=300, range=[200000,200299] (exp [200000,200299]), fams={0: 100, 1: 100, 2: 100}, all_cn12=300, min_rc8=-8.611217019 (seed 200003)
+  rep seed 200197: own_Ewald=-8.611070459085 (dHCP=+2.862e-10), cn=12/12, anti=3/3
+  rep seed 200133: own_Ewald=-8.610200156704 (dHCP=+8.703e-04), cn=12/12, anti=6/6
+  spot-check (12 lowest rc8 + 15 random cn12): min own_Ewald=-8.611070459085 (seed 200012, dHCP=+2.864e-10), below_HCP-1e-9=False
+runs_n5.csv.gz: rows=6000 (exp 6000), unique_seeds=6000, range=[100000,105999] (exp [100000,105999]), fams={0: 2000, 1: 2000, 2: 2000}, all_cn12=5600, min_rc8=-8.610950888 (seed 100012)
+  rep seed 101419: own_Ewald=-8.610896103285 (dHCP=+1.744e-04), cn=12/12/12/12/12, anti=6/3/3/3/3
+  rep seed 102397: own_Ewald=-8.610547958997 (dHCP=+5.225e-04), cn=12/12/12/12/12, anti=3/3/6/6/6
+  rep seed 102310: own_Ewald=-8.610439916298 (dHCP=+6.305e-04), cn=12/12/12/12/12, anti=3/6/3/3/3
+  rep seed 100009: own_Ewald=-8.610200156704 (dHCP=+8.703e-04), cn=12/12/12/12/12, anti=6/6/6/6/6
+  spot-check (12 lowest rc8 + 15 random cn12): min own_Ewald=-8.610896103282 (seed 100474, dHCP=+1.744e-04), below_HCP-1e-9=False
+runs_n6.csv.gz: rows=12000 (exp 12000), unique_seeds=12000, range=[0,11999] (exp [0,11999]), fams={0: 4000, 1: 4000, 2: 4000}, all_cn12=11581, min_rc8=-8.611217019 (seed 2)
+  rep seed 10846: own_Ewald=-8.611070459087 (dHCP=+2.847e-10), cn=12/12/12/12/12/12, anti=3/3/3/3/3/3
+  rep seed 11878: own_Ewald=-8.610780086389 (dHCP=+2.904e-04), cn=12/12/12/12/12/12, anti=3/3/6/6/3/3
+  rep seed 9667: own_Ewald=-8.610489985788 (dHCP=+5.805e-04), cn=12/12/12/12/12/12, anti=6/6/3/6/3/6
+  rep seed 10434: own_Ewald=-8.610200156704 (dHCP=+8.703e-04), cn=12/12/12/12/12/12, anti=6/6/6/6/6/6
+  rep seed 2058: own_Ewald=-8.610713558108 (dHCP=+3.569e-04), cn=12/12/12/12/12/12, anti=3/3/3/3/3/3
+  rep seed 5906: own_Ewald=-8.296218971233 (dHCP=+3.149e-01), cn=11/11/11/12/12/11, anti=1/1/1/3/3/1
+  rep seed 1537: own_Ewald=-2.046751058900 (dHCP=+6.564e+00), cn=2/5/1/1/3/2, anti=0/1/0/0/1/0
+  spot-check (12 lowest rc8 + 15 random cn12): min own_Ewald=-8.611070459085 (seed 18, dHCP=+2.863e-10), below_HCP-1e-9=False
+polished5.csv: rows=142 (exp 142), min_E=-8.610896103698 (dHCP=+1.744e-04), below_HCP-1e-9=0
+polished6.csv: rows=155 (exp 155), min_E=-8.611070459369 (dHCP=+2.386e-12), below_HCP-1e-9=0
+
+=== 5. Independent Enumeration & Ideal Ewald of All 13 Stacking Classes (m=1..6) ===
+Total equivalence classes (m=1..6): 13
+m=1 signs=-      h=0.000 ideal_E=-8.6102001567 (dHCP_id=+8.696e-04)
+m=2 signs=-+     h=1.000 ideal_E=-8.6110697321 (dHCP_id=+0.000e+00)
+m=3 signs=--+    h=0.667 ideal_E=-8.6107795330 (dHCP_id=+2.902e-04)
+m=4 signs=---+   h=0.500 ideal_E=-8.6106346878 (dHCP_id=+4.350e-04)
+m=4 signs=--++   h=0.500 ideal_E=-8.6106344355 (dHCP_id=+4.353e-04)
+m=5 signs=----+  h=0.400 ideal_E=-8.6105477812 (dHCP_id=+5.220e-04)
+m=5 signs=---++  h=0.400 ideal_E=-8.6105475791 (dHCP_id=+5.222e-04)
+m=5 signs=--+-+  h=0.800 ideal_E=-8.6108956124 (dHCP_id=+1.741e-04)
+m=6 signs=-----+ h=0.333 ideal_E=-8.6104898435 (dHCP_id=+5.799e-04)
+m=6 signs=----++ h=0.333 ideal_E=-8.6104896751 (dHCP_id=+5.801e-04)
+m=6 signs=---+-+ h=0.667 ideal_E=-8.6107797020 (dHCP_id=+2.900e-04)
+m=6 signs=---+++ h=0.333 ideal_E=-8.6104896749 (dHCP_id=+5.801e-04)
+m=6 signs=--+-++ h=0.667 ideal_E=-8.6107795334 (dHCP_id=+2.902e-04)
+
+Completed in 6.51s (single-threaded).
