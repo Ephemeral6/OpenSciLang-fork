@@ -1,0 +1,63 @@
+﻿=== 1. ROOT PRIMARY FILES & SHA-256 ===
+  data.csv                    3217 B sha256=b1713f5a53c0f37cb8425a9d28ebaf836ca36272fce5cd4df77e8a5966965cbd [MATCH]
+  mean_shap_values.csv        5772 B sha256=5585254a202ee439201e2327f38b51cf090c6ac2427e065f78d1ef3c1abac752 [MATCH]
+  top_20_shap_features.txt     281 B sha256=982417aa3f4c8ba283432f46388974cf81fbbbe4cf9d0936cdead5c4b65be982 [MATCH]
+  median_y=0.4262771415 (High=18/Low=18), r(Fe,y)=0.519519
+
+=== 2. FETCH 14 FOLDS & RECONSTRUCT 22 RULE VECTORS ===
+Loaded 14 folds cleanly.
+
+=== 3. ALL 22 RULES: EXACT FISHER, EXACT MWU, WELCH, HOLM/BH ===
+  rlmrf-1-15  n= 1  1/1  mA/B=0.066/0.392 Fe=+0.407 F=1        M=1/3      W=N/A      hM=1.0000 bM=0.3860
+  rlmrf-3-1   n= 2  2/2  mA/B=0.663/0.367 Fe=+0.070 F=17/35    M=7/45     W=1.98e-06 hM=1.0000 bM=0.2794
+  rlmrf-3-2   n= 4  4/4  mA/B=0.147/0.413 Fe=-0.002 F=8/77     M=0.0732   W=4.80e-03 hM=1.0000 bM=0.2794
+  rlmrf-7-2   n= 2  2/2  mA/B=0.663/0.367 Fe=+0.070 F=17/35    M=7/45     W=1.98e-06 hM=1.0000 bM=0.2794
+  rlmrf-8-5   n= 2  2/2  mA/B=0.102/0.400 Fe=-0.063 F=17/35    M=2/15     W=1.64e-01 hM=1.0000 bM=0.2794
+  rlmrf-10-2  n= 1  1/1  mA/B=0.681/0.375 Fe=-0.261 F=1        M=5/18     W=N/A      hM=1.0000 bM=0.3595
+  rlmrf-10-8  n= 2  2/2  mA/B=0.102/0.400 Fe=-0.063 F=17/35    M=2/15     W=1.64e-01 hM=1.0000 bM=0.2794
+  rlmrf-11-3  n= 2  2/2  mA/B=0.102/0.400 Fe=-0.063 F=17/35    M=2/15     W=1.64e-01 hM=1.0000 bM=0.2794
+  rlmrf-12-4  n= 2  2/2  mA/B=0.102/0.400 Fe=-0.063 F=17/35    M=2/15     W=1.64e-01 hM=1.0000 bM=0.2794
+  rlmrf-12-6  n= 3  3/3  mA/B=0.182/0.401 Fe=-0.245 F=8/35     M=173/714  W=6.30e-02 hM=1.0000 bM=0.3332
+  rlmrf-14-5  n= 4  4/4  mA/B=0.201/0.406 Fe=-0.266 F=8/77     M=0.1568   W=7.84e-02 hM=1.0000 bM=0.2794
+  rlmrf-14-9  n= 2  2/2  mA/B=0.102/0.400 Fe=-0.063 F=17/35    M=2/15     W=1.64e-01 hM=1.0000 bM=0.2794
+  rlmrf-19-5  n= 3  2/3  mA/B=0.384/0.383 Fe=+0.195 F=1        M=32/35    W=9.98e-01 hM=1.0000 bM=0.9143
+  rlmrf-23-6  n= 1  1/1  mA/B=0.066/0.392 Fe=+0.407 F=1        M=1/3      W=N/A      hM=1.0000 bM=0.3860
+  rlmrf-24-2  n= 3  3/3  mA/B=0.674/0.357 Fe=-0.015 F=8/35     M=83/3570  W=1.11e-07 hM=0.5115 bM=0.2794
+  rlmrf-29-9  n=12  5/12 mA/B=0.434/0.358 Fe=+0.181 F=16287/22475 M=0.4969   W=4.30e-01 hM=1.0000 bM=0.5206
+  rlmrf-30-2  n= 8  6/8  mA/B=0.689/0.290 Fe=-0.347 F=3/7      M=1/14     W=1.84e-02 hM=1.0000 bM=0.2794
+  rlmrf-32-14 n=15  8/15 mA/B=0.345/0.410 Fe=-0.053 F=1        M=0.4273   W=4.70e-01 hM=1.0000 bM=0.4700
+  rlmrf-8-7   n= 2  2/2  mA/B=0.095/0.400 Fe=-0.211 F=17/35    M=64/315   W=1.19e-07 hM=1.0000 bM=0.2980
+  rlmrf-10-7  n= 2  2/2  mA/B=0.119/0.399 Fe=-0.174 F=17/35    M=8/45     W=1.39e-01 hM=1.0000 bM=0.2794
+  rlmrf-12-1  n= 2  2/2  mA/B=0.686/0.365 Fe=+0.154 F=17/35    M=4/105    W=3.05e-05 hM=0.8000 bM=0.2794
+  rlmrf-19-4  n= 6  5/6  mA/B=0.550/0.350 Fe=+0.227 F=11/62    M=0.1721   W=7.31e-02 hM=1.0000 bM=0.2794
+
+Summary counts:
+  Fisher <0.05 raw/Holm/BH = 0/0/0 (min raw=0.1039, min BH=0.6679)
+  MWU    <0.05 raw/Holm/BH = 2/0/0 (min Holm=0.5115, min BH=0.2794)
+  Welch  <0.05 raw/Holm/BH = 7/5/6
+  sparse(n<=3)=16/22, distinct_vectors=16, heldout_enc_0=20/22
+  absent from best_selected_train_mtx (8): ['1-15', '7-2', '10-2', '19-5', '23-6', '29-9', '10-7', '12-1']
+  1-15 == 23-6: True, 3-1 == 7-2: True
+  opposite-sign modifiers (8/36): [2, 5, 9, 13, 16, 17, 22, 23]
+
+=== 4. rlmrf-12-6 SENSITIVITY EXPANSIONS ===
+  5-mol (+#10,#35): grp=[10, 31, 33, 35, 36] acc=4/5 mean=0.295393 Fisher=26/77 (0.3377) MWU=100525/188496 (0.5333)
+  6-mol (+#10,#29,#35): grp=[10, 29, 31, 33, 35, 36] acc=5/6 mean=0.253706 Fisher=11/62 (0.1774) MWU=26366/121737 (0.2166)
+
+=== 5. DIRECT SMARTS / RULE TEXT SPOT CHECKS ===
+  fold  1 best_rule_code.txt contains '[SX2H]-c1ccccc1': True
+  fold 23 best_rule_code.txt contains '[SX2H][C;!R][C;!R]?[C;!R]?': True
+  fold 29 best_rule_code.txt contains '[OX2H]': True
+  fold 32 best_rule_code.txt contains '[OX2H]': True
+  fold  7 best_rule_code.txt contains 'c1ccc(N)cc1': True
+  fold  3 best_rule_code.txt contains '[c][CH2Br]': True
+  fold  3 best_rule_code.txt contains '[c][C](=O)[O,H]': True
+  fold 30 best_rule_code.txt contains '[NX3](=O)=O': True
+  fold 24 best_rule_code.txt contains '[c][NX3H2]': True
+  fold 10 best_rule_code.txt contains '[c][CX3H](=O)': True
+  fold 12 best_rule_code.txt contains '[CH2][CH2][CH2][CH2][CH2][CH2]': True
+  fold  8 best_rule_code.txt contains '[CX4]([F])([F])[F]': True
+  fold 19 best_rule_code.txt contains '[n]': True
+  fold 10 best_rules.txt     contains '4-hydroxybenzoic acid': True
+  fold 29 best_rules.txt     contains 'Rule 15': True
+ALL CHECKS PASSED.
