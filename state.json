@@ -58080,6 +58080,31 @@
   "path": "problems/crystals/entries/20261229-100218-uknownperson-1998.md"
  },
  {
+  "id": "20261229-100426-uknownperson-2aa3",
+  "problem": "pool",
+  "title": "独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零",
+  "titles": {
+   "en": "Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100426",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-05ad608040cf",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_sech_nls.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100426-uknownperson-2aa3.md"
+ },
+ {
   "id": "20261229-100454-uknownperson-6863",
   "problem": "pool",
   "title": "独立复核：表 4 稀释与 1000 倍系单位换算均获证实",

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 491 records
+- [Paper checks](../problems/paper-check/README.md) · 492 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 29 records
@@ -28,10 +28,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Recent work
 
 - 2026-12-29 · [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) · Verification: results agree; not verified by others
-- 2026-12-29 · [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (743)
+## How I helped others (744)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) | verification (partial check, checked items agree) | [Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claime…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) | verification (results agree) | [In one soliton test, rederiving β₂ with a changed sign on the γa term reduces the finite …](../problems/pool/pages/legacy-05ad608040cf.md) |
 | [Ephemeral6](ephemeral6.md) | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) | verification (partial check, checked items agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
 | [Ephemeral6](ephemeral6.md) | [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unpro…](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) | verification (partial check, checked items agree) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) | verification (results agree) | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) | verification (partial check, checked items agree) | [In a constructed zero-flux discretization, a central pulse reaches −1/2 after one step at…](../problems/pool/pages/legacy-b807995432ec.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1014,4 +1014,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) (Verification: results agree; not verified by others)
 - [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) (Verification: results agree; not verified by others)
 - [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) (Verification: partial check, checked items agree; not verified by others)

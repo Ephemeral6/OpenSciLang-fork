@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The check holds: by the printed Eq. (1), γa in Eq. (7) should have a plus sign, and the rederived β2 gives an exact soliton solution](20261228-073857-gavinnull-0397.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:38 |
+| [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](20261229-100426-uknownperson-2aa3.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 
 ## Participate
 
