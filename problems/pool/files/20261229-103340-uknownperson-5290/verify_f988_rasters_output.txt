@@ -1,0 +1,42 @@
+Opening SMC_V3.0.zip via HTTP Range...
+V3 entries=214, unique monthly tifs=198, range=200207..201812
+Opening SMC_V2.0.zip via HTTP Range...
+V2 entries=396, unique monthly rasters=198, range=200207..201812
+
+V3 2012-06 sha256=1d776c9a0c5e33d9... meta=('float64', (709, 1234), '32773', True, False, (0.0, 0.0, 0.0, 73.45, 53.55, 0.0), (0.05, 0.05, 0.0))
+V3 2012-07 sha256=2d5fa7e89d585ba3... meta=('float64', (709, 1234), '32773', True, False, (0.0, 0.0, 0.0, 73.45, 53.55, 0.0), (0.05, 0.05, 0.0))
+V3 2012-06: finite=384760, mean=0.128843, max=0.638649, >0.60=1181, >0.70=0
+V3 2012-07: finite=374226, mean=0.164324, max=0.699965, >0.60=2665, >0.70=0
+V3 2015-07: finite=374362, mean=0.113034, max=0.699914, >0.60=1245, >0.70=0
+2012 6->7: lost=10535, gained=1, lost_with_4nb_in_june=8993
+Common mask (n=374225): jun=0.124377, jul=0.164324, change=+32.12%
+Separate mask change: +27.54%
+Col diff ratio 2012-06 (0,5 vs rest): 2.707
+Col diff ratio 2012-07 (even vs odd): 1.585
+
+V2 2015-07: hdr_len=599, shape=(709, 1234), zero=491600, pos=383306, pos_mean=0.129888, max=0.600000, >0.60=0, eq_f32_06=0
+V2 2015-07 even/odd ratio (zero=nodata): 3.829
+V2 2015-07 even/odd ratio (keep zeros):  3.188
+V2 pos without V3 2015-07: 8944, max abs diff on common: 0.532907
+
+Seasonal V3 Jun->Jul (common mask):
+  2003: jun_n=384774, jul_n=384787, common_chg=-1.80%
+  2010: jun_n=384821, jul_n=384798, common_chg=+9.98%
+  2013: jun_n=374246, jul_n=374432, common_chg=+20.27%
+  2015: jun_n=374215, jul_n=374362, common_chg=-13.98%
+  2017: jun_n=374365, jul_n=374309, common_chg=-0.34%
+
+Persistence tracking of 2012-07 lost pixels:
+  201006: still_missing=0 (0.0%), recovered=10535, outside_new=60
+  201106: still_missing=0 (0.0%), recovered=10535, outside_new=84
+  201109: still_missing=24 (0.2%), recovered=10511, outside_new=69
+  201110: still_missing=189 (1.8%), recovered=10346, outside_new=28
+  201201: still_missing=52 (0.5%), recovered=10483, outside_new=51
+  201208: still_missing=9866 (93.6%), recovered=669, outside_new=0
+  201212: still_missing=9919 (94.2%), recovered=616, outside_new=2
+  201306: still_missing=9911 (94.1%), recovered=624, outside_new=0
+  201401: still_missing=9894 (93.9%), recovered=641, outside_new=0
+  201507: still_missing=9834 (93.3%), recovered=701, outside_new=2
+  201606: still_missing=9908 (94.0%), recovered=627, outside_new=0
+  201707: still_missing=9885 (93.8%), recovered=650, outside_new=0
+  201812: still_missing=9840 (93.4%), recovered=695, outside_new=0
