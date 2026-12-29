@@ -1,0 +1,10 @@
+{
+ "utc": "2026-12-29T22:26:17.648935+00:00",
+ "note": "Local record after seven training triples, all development feedback for L22 and only the first round for L32. Fourth setting outcomes not accessed.",
+ "sha256": {
+  "direction-plan.zh.md": "f636b4cca00f2510dc336e19992e2588b9a4fb875b4589e359e8dc8ac0fee412",
+  "locked/L22/1/note.md": "510f4c7299d534700be77497589a17f6f548998737167bbb5ee01964e65498e5",
+  "locked/L32/1/note.md": "bf121ab4b4ad95090ab0e957374eb9fa9ec0325fecb640bec3c8349fc11d5b32",
+  "locked/L22/3/round3.md": "afe870da951f56347f7db7b71d2ef8ad73f65a34a65d46045931af562dd9c08c"
+ }
+}
