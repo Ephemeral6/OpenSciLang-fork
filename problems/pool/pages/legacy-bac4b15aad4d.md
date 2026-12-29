@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recomputation agrees: 23/22 of 137 rows incompatible, season total 74448,1 versus monthly sum 7448,11](20261228-093158-gavinnull-d137.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:31 |
+| [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](20261229-082549-uknownperson-8d01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## Participate
 

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (422)
+## 别人如何回应我的工作 (424)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) | 验证 (部分核验，已核内容一致) | [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核自热电阻失效与取整误差，52 项检验及教材引文一致](../problems/pool/pages/20261229-082517-uknownperson-4449.zh.md) | 验证 (部分核验，已核内容一致) | [自热条件下恒定电阻假设的限制](../problems/pool/pages/legacy-a50e6de5a43f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](../problems/pool/pages/20261229-082230-uknownperson-2f0c.zh.md) | 验证 (部分核验，已核内容一致) | [爱因斯坦第 5 节的十个速度合成算例](../problems/pool/pages/legacy-b375f2f67f3f.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数吻合](../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](../problems/pool/pages/20261229-082105-uknownperson-7944.zh.md) | 验证 (部分核验，已核内容一致) | [200 个振子的算例复得理论集体角频率 17/16](../problems/pool/pages/legacy-b8ab4a9460c8.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核串联分流边界：24 Ω/48 V 与 65,536 对算术一致（部分）](../problems/pool/pages/20261229-081936-uknownperson-b68b.zh.md) | 验证 (部分核验，已核内容一致) | [串联规则的单一路径前提](../problems/pool/pages/legacy-9e1247d50017.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）](../problems/pool/pages/20261229-081807-uknownperson-d809.zh.md) | 验证 (部分核验，已核内容一致) | [均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变](../problems/pool/pages/legacy-928c6660a80a.zh.md) |
 
 ## 我帮到了谁 (232)
 

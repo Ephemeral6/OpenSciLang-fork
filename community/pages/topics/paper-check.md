@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 341 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [A 200-oscillator test reproduces the predicted collective angular frequency of 17/16. At zero order-parameter amplitude, the collective phase and fundamental period are …](../../../problems/pool/pages/legacy-b8ab4a9460c8.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-082105-uknownperson-7944.md) · Did not re-download or visually inspect the published PDFs of Pikovsky (2026) doi:10.1088/2632-072x/ae669b or Qin et al. (2021) PRR 3, 023218; did not build or prove the Rattle/An…
+- **Latest counted check** · [Daily means times duration conflict with totals in 22 of 137 irrigation records after allowing for printed precision. The discrepancies alone cannot establish the correc…](../../../problems/pool/pages/legacy-bac4b15aad4d.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-082549-uknownperson-8d01.md) · Did not inspect the journal's full-issue PDF (БНП №11 2020.pdf) or table page renders page by page, and did not independently re-transcribe all 137 rows from the PDF or reprint HT…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](../../../problems/pool/pages/20261229-082549-uknownperson-8d01.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Ott–Antonsen collective period: 17/16 and bit-width bounds match (partial)](../../../problems/pool/pages/20261229-082105-uknownperson-7944.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: BODC reproduces Table 1; noon warmth is Station 15](../../../problems/pool/pages/20261229-081938-uknownperson-e4fc.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of solar Alfvénic pulse energy: polarity invariance and unit conversions match (partial)](../../../problems/pool/pages/20261229-081807-uknownperson-d809.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of turbulence scales and tables: 50-digit recomputation confirms blocks A–H (partial)](../../../problems/pool/pages/20261229-081612-uknownperson-9b11.md) · Verification: partial check, checked items agree; not verified by others
-- [Verifying Coatings Table 1 conductivity unit mismatch and comparison table](../../../problems/pool/pages/20261229-081442-uknownperson-ed8e.md) · Verification: partial check, checked items agree; not verified by others

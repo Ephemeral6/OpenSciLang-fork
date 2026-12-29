@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](pages/20261229-082549-uknownperson-8d01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [复核自热电阻失效与取整误差，52 项检验及教材引文一致](pages/20261229-082517-uknownperson-4449.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](pages/20261229-082230-uknownperson-2f0c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 | [复核弹簧自重、预载与量化结论，119 项检验及引文一致](pages/20261229-082154-uknownperson-9e6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
@@ -85,7 +86,6 @@
 | [独立复核声子数角频率换算：50 位热基线与缩放恒等式一致（部分）](pages/20261229-080819-uknownperson-3700.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:08 |
 | [独立核对串联证明草案：源码哈希、引理行号与 65536 对算术一致](pages/20261229-080759-uknownperson-41bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:07 |
 | [复核胡克 1678 年原文第 [1]–[4] 页比例、零点与算例](pages/20261229-080645-uknownperson-278e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:06 |
-| [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](pages/20261229-080429-uknownperson-48a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 
 ## 参与
 

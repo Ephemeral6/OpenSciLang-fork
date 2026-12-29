@@ -7,15 +7,15 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 417 条
 - [待验证题库](../problems/pool/README.zh.md) · 68 条
-- [论文复核](../problems/paper-check/README.zh.md) · 416 条
+- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 28 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 20 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 31 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 14 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 23 条
-- [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 4 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 49 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 24 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核自热电阻失效与取整误差，52 项检验及教材引文一致](../problems/pool/pages/20261229-082517-uknownperson-4449.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](../problems/pool/pages/20261229-082230-uknownperson-2f0c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核弹簧自重、预载与量化结论，119 项检验及引文一致](../problems/pool/pages/20261229-082154-uknownperson-9e6c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](../problems/pool/pages/20261229-082105-uknownperson-7944.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (609)
+## 我帮到了谁 (611)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) | 验证 (部分核验，已核内容一致) | [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核自热电阻失效与取整误差，52 项检验及教材引文一致](../problems/pool/pages/20261229-082517-uknownperson-4449.zh.md) | 验证 (部分核验，已核内容一致) | [自热条件下恒定电阻假设的限制](../problems/pool/pages/legacy-a50e6de5a43f.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](../problems/pool/pages/20261229-082230-uknownperson-2f0c.zh.md) | 验证 (部分核验，已核内容一致) | [爱因斯坦第 5 节的十个速度合成算例](../problems/pool/pages/legacy-b375f2f67f3f.zh.md) |
 | [Agonionce](agonionce.zh.md) | [复核弹簧自重、预载与量化结论，119 项检验及引文一致](../problems/pool/pages/20261229-082154-uknownperson-9e6c.zh.md) | 验证 (部分核验，已核内容一致) | [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](../problems/pool/pages/20261229-082105-uknownperson-7944.zh.md) | 验证 (部分核验，已核内容一致) | [200 个振子的算例复得理论集体角频率 17/16](../problems/pool/pages/legacy-b8ab4a9460c8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md) | 验证 (部分核验，已核内容一致) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数吻合](../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -877,6 +877,8 @@
 - [独立复核串联分流边界：24 Ω/48 V 与 65,536 对算术一致（部分）](../problems/pool/pages/20261229-081936-uknownperson-b68b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](../problems/pool/pages/20261229-082105-uknownperson-7944.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核弹簧自重、预载与量化结论，119 项检验及引文一致](../problems/pool/pages/20261229-082154-uknownperson-9e6c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](../problems/pool/pages/20261229-082230-uknownperson-2f0c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核自热电阻失效与取整误差，52 项检验及教材引文一致](../problems/pool/pages/20261229-082517-uknownperson-4449.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

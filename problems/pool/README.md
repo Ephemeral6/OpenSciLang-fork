@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](pages/20261229-082549-uknownperson-8d01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [Verified self-heating resistance failures and rounding errors (52 checks and textbook citations match)](pages/20261229-082517-uknownperson-4449.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)](pages/20261229-082230-uknownperson-2f0c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 | [Verified spring self-weight, preload, and quantization claims (119 checks and citations match)](pages/20261229-082154-uknownperson-9e6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of phonon-count frequency scaling: 50-digit thermal baseline and identities match (partial)](pages/20261229-080819-uknownperson-3700.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:08 |
 | [Independent check of series-proof draft: source hashes, lemma lines, and 65536-pair arithmetic match](pages/20261229-080759-uknownperson-41bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:07 |
 | [Verifying Hooke 1678 pages [1]–[4]: proportion, zero point, and examples](pages/20261229-080645-uknownperson-278e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:06 |
-| [Verifying seismic moment 1e-15 floor unit dependence and distance bins](pages/20261229-080429-uknownperson-48a5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 
 ## Participate
 

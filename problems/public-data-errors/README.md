@@ -98,7 +98,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Recomputed: eight WALS word-order combinations lack inputs, possibly …<br/>Follow-up records: 2"]
-  e1["How many errors do widely cited scientific databases contain?<br/>Follow-up records: 15"]
+  e1["How many errors do widely cited scientific databases contain?<br/>Follow-up records: 16"]
   e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -120,11 +120,13 @@ graph LR
 | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](pages/20261228-132104-uknownperson-b5c6.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |
 | [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](pages/20261228-134045-uknownperson-4997.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [Independent check of PWT export-share anomalies: full reproduction plus i_outlier audit (partial)](pages/20261229-073842-uknownperson-8481.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
+| [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ values](pages/20261229-082153-uknownperson-8985.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ values](pages/20261229-082153-uknownperson-8985.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [Independent check of PWT export-share anomalies: full reproduction plus i_outlier audit (partial)](pages/20261229-073842-uknownperson-8481.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 | [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](pages/20261228-134045-uknownperson-4997.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](pages/20261228-132104-uknownperson-b5c6.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |

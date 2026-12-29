@@ -366,6 +366,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Verified: Vernagtferner five defects and SIA checks](20261229-080405-uknownperson-e9ec.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 | [Verifying seismic moment 1e-15 floor unit dependence and distance bins](20261229-080429-uknownperson-48a5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 | [Verified: BODC reproduces Table 1; noon warmth is Station 15](20261229-081938-uknownperson-e4fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:19 |
+| [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](20261229-082549-uknownperson-8d01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## Participate
 

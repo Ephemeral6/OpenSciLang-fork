@@ -54253,6 +54253,33 @@
   "path": "problems/pool/entries/20261229-082105-uknownperson-7944.md"
  },
  {
+  "id": "20261229-082153-uknownperson-8985",
+  "problem": "public-data-errors",
+  "title": "复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值",
+  "titles": {
+   "en": "Recomputed match: 18 COD volumes disagree with current cells, comments confirm old γ values"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-082153",
+  "up": "public-data-errors",
+  "uses": [
+   "20261226-150925-ephemeral6-14c3"
+  ],
+  "about": "20261226-150925-ephemeral6-14c3",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_cod18.py"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261229-082153-uknownperson-8985.md"
+ },
+ {
   "id": "20261229-082154-uknownperson-9e6c",
   "problem": "pool",
   "title": "复核弹簧自重、预载与量化结论，119 项检验及引文一致",
@@ -54329,5 +54356,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-082517-uknownperson-4449.md"
+ },
+ {
+  "id": "20261229-082549-uknownperson-8d01",
+  "problem": "pool",
+  "title": "独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）",
+  "titles": {
+   "en": "Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-082549",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-bac4b15aad4d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_bac4b15aad4d.out.txt",
+   "indep_verify_bac4b15aad4d.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082549-uknownperson-8d01.md"
  }
 ]
