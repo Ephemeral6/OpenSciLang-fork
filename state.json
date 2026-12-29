@@ -16330,7 +16330,7 @@
   "uses": [],
   "about": "legacy-bd2ed6ba47e8",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "output.txt",
@@ -58078,5 +58078,30 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-100218-uknownperson-1998.md"
+ },
+ {
+  "id": "20261229-100454-uknownperson-6863",
+  "problem": "pool",
+  "title": "独立复核：表 4 稀释与 1000 倍系单位换算均获证实",
+  "titles": {
+   "en": "Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100454",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "20261226-060834-gavinnull-0d06",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_0d06.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100454-uknownperson-6863.md"
  }
 ]

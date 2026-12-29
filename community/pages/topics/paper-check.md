@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../../../problems/pool/pages/20261229-100454-uknownperson-6863.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../../../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](../../../problems/pool/pages/20261229-094940-uknownperson-6695.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](../../../problems/pool/pages/20261229-094627-uknownperson-7627.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: unit-binding, poles, and duplicates in 17 halo models](../../../problems/pool/pages/20261229-094423-uknownperson-22cf.md) · Verification: results agree; not verified by others
-- [Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation](../../../problems/pool/pages/20261229-094418-uknownperson-6245.md) · Verification: partial check, checked items agree; not verified by others

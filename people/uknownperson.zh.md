@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 491 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
-- [论文复核](../problems/paper-check/README.zh.md) · 490 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 25 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](../problems/crystals/pages/20261229-100218-uknownperson-1998.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [九方向锐界部分复核验证：例子与引理一致，十点排除未证](../problems/crystals/pages/20261229-100106-uknownperson-d012.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](../problems/pool/pages/20261229-095648-uknownperson-4c6c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (742)
+## 我帮到了谁 (743)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](../problems/crystals/pages/20261229-100218-uknownperson-1998.zh.md) | 验证 (部分核验，已核内容一致) | [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](../problems/crystals/pages/20261226-162313-ephemeral6-696b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [九方向锐界部分复核验证：例子与引理一致，十点排除未证](../problems/crystals/pages/20261229-100106-uknownperson-d012.zh.md) | 验证 (部分核验，已核内容一致) | [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md) | 验证 (结果一致) | [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](../problems/pool/pages/20261229-095648-uknownperson-4c6c.zh.md) | 验证 (部分核验，已核内容一致) | [在另设的零通量离散模型中，取 DΔt/Δv² = 3/4，中心单位脉冲一步后的最小值为 −1/2，质量和能量恒等式仍精确成立](../problems/pool/pages/legacy-b807995432ec.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) | 验证 (部分核验，已核内容一致) | [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1014,3 +1014,4 @@
 - [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.zh.md)（验证：结果一致；未经他人验证）
 - [九方向锐界部分复核验证：例子与引理一致，十点排除未证](../problems/crystals/pages/20261229-100106-uknownperson-d012.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](../problems/crystals/pages/20261229-100218-uknownperson-1998.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

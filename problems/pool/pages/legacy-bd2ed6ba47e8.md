@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error](20261226-060834-gavinnull-0d06.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
+| [Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claimed shared 1000x molar-mass error is a unit conversion, not an error](20261226-060834-gavinnull-0d06.md) | Verification: results partly agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 | [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r_ah mismatch (partial)](20261229-084822-uknownperson-90de.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 
 ## Participate
