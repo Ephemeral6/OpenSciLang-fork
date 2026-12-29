@@ -1,0 +1,1142 @@
+{
+ "A": {
+  "0.5": {
+   "H1/H2": {
+    "lower": -8437856,
+    "witness": -3907794,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": 749257,
+    "witness": 3349939,
+    "status": "certified"
+   },
+   "H1/H4": {
+    "lower": 15904455,
+    "witness": 17903411,
+    "status": "certified"
+   },
+   "H1/P1": {
+    "lower": 27975929,
+    "witness": 30769329,
+    "status": "certified"
+   },
+   "H1/P3": {
+    "lower": -2670464,
+    "witness": 414758,
+    "status": "unresolved"
+   },
+   "H1/RIDGE": {
+    "lower": 103775537,
+    "witness": 109290763,
+    "status": "certified"
+   },
+   "H1/ROW": {
+    "lower": 17170019,
+    "witness": 17972655,
+    "status": "certified"
+   },
+   "H2/H3": {
+    "lower": 6931939,
+    "witness": 8452329,
+    "status": "certified"
+   },
+   "H2/H4": {
+    "lower": 21432589,
+    "witness": 21948333,
+    "status": "certified"
+   },
+   "H2/P1": {
+    "lower": 22279747,
+    "witness": 25689377,
+    "status": "certified"
+   },
+   "H2/P3": {
+    "lower": -4905218,
+    "witness": -2781322,
+    "status": "reversed"
+   },
+   "H2/RIDGE": {
+    "lower": 104236811,
+    "witness": 107405545,
+    "status": "certified"
+   },
+   "H2/ROW": {
+    "lower": 15267537,
+    "witness": 16922651,
+    "status": "certified"
+   },
+   "H3/H4": {
+    "lower": 1387490,
+    "witness": 2455088,
+    "status": "certified"
+   },
+   "H3/P1": {
+    "lower": 33637660,
+    "witness": 37060070,
+    "status": "certified"
+   },
+   "H3/P3": {
+    "lower": 7110663,
+    "witness": 9533689,
+    "status": "certified"
+   },
+   "H3/RIDGE": {
+    "lower": 111564420,
+    "witness": 118361378,
+    "status": "certified"
+   },
+   "H3/ROW": {
+    "lower": 2020274,
+    "witness": 2805998,
+    "status": "certified"
+   },
+   "H4/P1": {
+    "lower": 49688958,
+    "witness": 53045344,
+    "status": "certified"
+   },
+   "H4/P3": {
+    "lower": 22550539,
+    "witness": 24925303,
+    "status": "certified"
+   },
+   "H4/RIDGE": {
+    "lower": 130090804,
+    "witness": 134209250,
+    "status": "certified"
+   },
+   "H4/ROW": {
+    "lower": -7101016,
+    "witness": -5759794,
+    "status": "reversed"
+   },
+   "P1/P3": {
+    "lower": 19029543,
+    "witness": 21634773,
+    "status": "certified"
+   },
+   "P1/RIDGE": {
+    "lower": 56712500,
+    "witness": 64196690,
+    "status": "certified"
+   },
+   "P1/ROW": {
+    "lower": 47109062,
+    "witness": 49851314,
+    "status": "certified"
+   },
+   "P3/RIDGE": {
+    "lower": 91804229,
+    "witness": 96258713,
+    "status": "certified"
+   },
+   "P3/ROW": {
+    "lower": 20345181,
+    "witness": 21675951,
+    "status": "certified"
+   },
+   "RIDGE/ROW": {
+    "lower": 124350914,
+    "witness": 127755498,
+    "status": "certified"
+   }
+  },
+  "1": {
+   "H1/H2": {
+    "lower": -23522800,
+    "witness": -12321554,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": -13206497,
+    "witness": -7922647,
+    "status": "reversed"
+   },
+   "H1/H4": {
+    "lower": 4054393,
+    "witness": 8048621,
+    "status": "certified"
+   },
+   "H1/P1": {
+    "lower": 11028751,
+    "witness": 18625377,
+    "status": "certified"
+   },
+   "H1/P3": {
+    "lower": -21388932,
+    "witness": -15200820,
+    "status": "reversed"
+   },
+   "H1/RIDGE": {
+    "lower": 78567633,
+    "witness": 92585903,
+    "status": "certified"
+   },
+   "H1/ROW": {
+    "lower": 11433105,
+    "witness": 12840273,
+    "status": "certified"
+   },
+   "H2/H3": {
+    "lower": -4803161,
+    "witness": -1208219,
+    "status": "reversed"
+   },
+   "H2/H4": {
+    "lower": 11235965,
+    "witness": 14982179,
+    "status": "certified"
+   },
+   "H2/P1": {
+    "lower": 7733483,
+    "witness": 14825897,
+    "status": "certified"
+   },
+   "H2/P3": {
+    "lower": -18499814,
+    "witness": -15084864,
+    "status": "reversed"
+   },
+   "H2/RIDGE": {
+    "lower": 88448353,
+    "witness": 96824227,
+    "status": "certified"
+   },
+   "H2/ROW": {
+    "lower": 2710159,
+    "witness": 8656823,
+    "status": "certified"
+   },
+   "H3/H4": {
+    "lower": -8179590,
+    "witness": -5556612,
+    "status": "reversed"
+   },
+   "H3/P1": {
+    "lower": 10918114,
+    "witness": 21186962,
+    "status": "certified"
+   },
+   "H3/P3": {
+    "lower": -14618847,
+    "witness": -9559183,
+    "status": "reversed"
+   },
+   "H3/RIDGE": {
+    "lower": 83768154,
+    "witness": 101364820,
+    "status": "certified"
+   },
+   "H3/ROW": {
+    "lower": -5300016,
+    "witness": -3261192,
+    "status": "reversed"
+   },
+   "H4/P1": {
+    "lower": 28977146,
+    "witness": 36995002,
+    "status": "certified"
+   },
+   "H4/P3": {
+    "lower": 1882059,
+    "witness": 6106281,
+    "status": "certified"
+   },
+   "H4/RIDGE": {
+    "lower": 109784514,
+    "witness": 120963794,
+    "status": "certified"
+   },
+   "H4/ROW": {
+    "lower": -20765150,
+    "witness": -16753304,
+    "status": "reversed"
+   },
+   "P1/P3": {
+    "lower": 10942013,
+    "witness": 16855691,
+    "status": "certified"
+   },
+   "P1/RIDGE": {
+    "lower": 28624016,
+    "witness": 45618882,
+    "status": "certified"
+   },
+   "P1/ROW": {
+    "lower": 31608272,
+    "witness": 39301786,
+    "status": "certified"
+   },
+   "P3/RIDGE": {
+    "lower": 71663533,
+    "witness": 82607499,
+    "status": "certified"
+   },
+   "P3/ROW": {
+    "lower": 3663379,
+    "witness": 7026335,
+    "status": "certified"
+   },
+   "RIDGE/ROW": {
+    "lower": 99451974,
+    "witness": 111321660,
+    "status": "certified"
+   }
+  },
+  "2": {
+   "H1/H2": {
+    "lower": -48210470,
+    "witness": -35130556,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": -29005843,
+    "witness": -23727017,
+    "status": "reversed"
+   },
+   "H1/H4": {
+    "lower": -8957189,
+    "witness": -3904893,
+    "status": "reversed"
+   },
+   "H1/P1": {
+    "lower": -8480753,
+    "witness": -1647359,
+    "status": "reversed"
+   },
+   "H1/P3": {
+    "lower": -41905884,
+    "witness": -35033060,
+    "status": "reversed"
+   },
+   "H1/RIDGE": {
+    "lower": 18851517,
+    "witness": 56562779,
+    "status": "certified"
+   },
+   "H1/ROW": {
+    "lower": 6040523,
+    "witness": 7438263,
+    "status": "certified"
+   },
+   "H2/H3": {
+    "lower": -19882463,
+    "witness": -14885573,
+    "status": "reversed"
+   },
+   "H2/H4": {
+    "lower": -4104725,
+    "witness": 1947841,
+    "status": "unresolved"
+   },
+   "H2/P1": {
+    "lower": -10793203,
+    "witness": -1604901,
+    "status": "reversed"
+   },
+   "H2/P3": {
+    "lower": -32811946,
+    "witness": -27815238,
+    "status": "reversed"
+   },
+   "H2/RIDGE": {
+    "lower": 47108439,
+    "witness": 69120247,
+    "status": "certified"
+   },
+   "H2/ROW": {
+    "lower": -26746943,
+    "witness": -14887557,
+    "status": "reversed"
+   },
+   "H3/H4": {
+    "lower": -23434826,
+    "witness": -17109418,
+    "status": "reversed"
+   },
+   "H3/P1": {
+    "lower": -15255912,
+    "witness": -3315434,
+    "status": "reversed"
+   },
+   "H3/P3": {
+    "lower": -30246293,
+    "witness": -26729033,
+    "status": "reversed"
+   },
+   "H3/RIDGE": {
+    "lower": 23489428,
+    "witness": 60005994,
+    "status": "certified"
+   },
+   "H3/ROW": {
+    "lower": -18939564,
+    "witness": -14931398,
+    "status": "reversed"
+   },
+   "H4/P1": {
+    "lower": 2982400,
+    "witness": 13913280,
+    "status": "certified"
+   },
+   "H4/P3": {
+    "lower": -18662803,
+    "witness": -15407327,
+    "status": "reversed"
+   },
+   "H4/RIDGE": {
+    "lower": 64957940,
+    "witness": 89973672,
+    "status": "certified"
+   },
+   "H4/ROW": {
+    "lower": -40127502,
+    "witness": -31364670,
+    "status": "reversed"
+   },
+   "P1/P3": {
+    "lower": -5197497,
+    "witness": 4429121,
+    "status": "unresolved"
+   },
+   "P1/RIDGE": {
+    "lower": -37203804,
+    "witness": 2966642,
+    "status": "unresolved"
+   },
+   "P1/ROW": {
+    "lower": 9840384,
+    "witness": 20303910,
+    "status": "certified"
+   },
+   "P3/RIDGE": {
+    "lower": 12309193,
+    "witness": 49922387,
+    "status": "certified"
+   },
+   "P3/ROW": {
+    "lower": -19378771,
+    "witness": -13350325,
+    "status": "reversed"
+   },
+   "RIDGE/ROW": {
+    "lower": 39856452,
+    "witness": 73334054,
+    "status": "certified"
+   }
+  },
+  "4": {
+   "H1/H2": {
+    "lower": -68316950,
+    "witness": -57108226,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": -41846045,
+    "witness": -32535141,
+    "status": "reversed"
+   },
+   "H1/H4": {
+    "lower": -21827601,
+    "witness": -9879833,
+    "status": "reversed"
+   },
+   "H1/P1": {
+    "lower": -22890549,
+    "witness": -14201437,
+    "status": "reversed"
+   },
+   "H1/P3": {
+    "lower": -56848384,
+    "witness": -50293384,
+    "status": "reversed"
+   },
+   "H1/RIDGE": {
+    "lower": -58961533,
+    "witness": -12677135,
+    "status": "reversed"
+   },
+   "H1/ROW": {
+    "lower": -4453037,
+    "witness": 2652863,
+    "status": "unresolved"
+   },
+   "H2/H3": {
+    "lower": -33072063,
+    "witness": -27612059,
+    "status": "reversed"
+   },
+   "H2/H4": {
+    "lower": -17769745,
+    "witness": -13517417,
+    "status": "reversed"
+   },
+   "H2/P1": {
+    "lower": -27002441,
+    "witness": -12877457,
+    "status": "reversed"
+   },
+   "H2/P3": {
+    "lower": -42613428,
+    "witness": -40638330,
+    "status": "reversed"
+   },
+   "H2/RIDGE": {
+    "lower": -29221385,
+    "witness": 14956865,
+    "status": "unresolved"
+   },
+   "H2/ROW": {
+    "lower": -43378837,
+    "witness": -37637345,
+    "status": "reversed"
+   },
+   "H3/H4": {
+    "lower": -31733472,
+    "witness": -27671754,
+    "status": "reversed"
+   },
+   "H3/P1": {
+    "lower": -33059952,
+    "witness": -22882902,
+    "status": "reversed"
+   },
+   "H3/P3": {
+    "lower": -45588311,
+    "witness": -40925241,
+    "status": "reversed"
+   },
+   "H3/RIDGE": {
+    "lower": -50182130,
+    "witness": -6425392,
+    "status": "reversed"
+   },
+   "H3/ROW": {
+    "lower": -23594752,
+    "witness": -22256152,
+    "status": "reversed"
+   },
+   "H4/P1": {
+    "lower": -15077706,
+    "witness": -4096362,
+    "status": "reversed"
+   },
+   "H4/P3": {
+    "lower": -33823659,
+    "witness": -29926977,
+    "status": "reversed"
+   },
+   "H4/RIDGE": {
+    "lower": -10521230,
+    "witness": 26443980,
+    "status": "unresolved"
+   },
+   "H4/ROW": {
+    "lower": -60052122,
+    "witness": -52815364,
+    "status": "reversed"
+   },
+   "P1/P3": {
+    "lower": -19307885,
+    "witness": -6202531,
+    "status": "reversed"
+   },
+   "P1/RIDGE": {
+    "lower": -121016206,
+    "witness": -74143560,
+    "status": "reversed"
+   },
+   "P1/ROW": {
+    "lower": -6112336,
+    "witness": 6911950,
+    "status": "unresolved"
+   },
+   "P3/RIDGE": {
+    "lower": -71854425,
+    "witness": -18063267,
+    "status": "reversed"
+   },
+   "P3/ROW": {
+    "lower": -33733617,
+    "witness": -28139125,
+    "status": "reversed"
+   },
+   "RIDGE/ROW": {
+    "lower": -42352786,
+    "witness": 3068788,
+    "status": "unresolved"
+   }
+  }
+ },
+ "B": {
+  "0.5": {
+   "H1/H2": {
+    "lower": -4006306,
+    "witness": -1742638,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": 1603035,
+    "witness": 1708831,
+    "status": "certified"
+   },
+   "H1/H4": {
+    "lower": 9979133,
+    "witness": 10571809,
+    "status": "certified"
+   },
+   "H1/P1": {
+    "lower": 12607694,
+    "witness": 14120034,
+    "status": "certified"
+   },
+   "H1/P3": {
+    "lower": 2688194,
+    "witness": 3960194,
+    "status": "certified"
+   },
+   "H1/RIDGE": {
+    "lower": 65011546,
+    "witness": 67665856,
+    "status": "certified"
+   },
+   "H1/ROW": {
+    "lower": -3769560,
+    "witness": -2859642,
+    "status": "reversed"
+   },
+   "H2/H3": {
+    "lower": -5167939,
+    "witness": -4177033,
+    "status": "reversed"
+   },
+   "H2/H4": {
+    "lower": 13520579,
+    "witness": 13790747,
+    "status": "certified"
+   },
+   "H2/P1": {
+    "lower": 8585186,
+    "witness": 9770978,
+    "status": "certified"
+   },
+   "H2/P3": {
+    "lower": -129606,
+    "witness": 1218582,
+    "status": "unresolved"
+   },
+   "H2/RIDGE": {
+    "lower": 66592898,
+    "witness": 67409204,
+    "status": "certified"
+   },
+   "H2/ROW": {
+    "lower": -1858784,
+    "witness": -1393042,
+    "status": "reversed"
+   },
+   "H3/H4": {
+    "lower": 14007450,
+    "witness": 14488962,
+    "status": "certified"
+   },
+   "H3/P1": {
+    "lower": 5079531,
+    "witness": 6383037,
+    "status": "certified"
+   },
+   "H3/P3": {
+    "lower": -1898463,
+    "witness": -993659,
+    "status": "reversed"
+   },
+   "H3/RIDGE": {
+    "lower": 56407219,
+    "witness": 60243681,
+    "status": "certified"
+   },
+   "H3/ROW": {
+    "lower": 4709219,
+    "witness": 4790137,
+    "status": "certified"
+   },
+   "H4/P1": {
+    "lower": 26978707,
+    "witness": 27516295,
+    "status": "certified"
+   },
+   "H4/P3": {
+    "lower": 17573249,
+    "witness": 18138849,
+    "status": "certified"
+   },
+   "H4/RIDGE": {
+    "lower": 80165851,
+    "witness": 82173877,
+    "status": "certified"
+   },
+   "H4/ROW": {
+    "lower": 8696685,
+    "witness": 9220185,
+    "status": "certified"
+   },
+   "P1/P3": {
+    "lower": 5494568,
+    "witness": 5655036,
+    "status": "certified"
+   },
+   "P1/RIDGE": {
+    "lower": 46491614,
+    "witness": 49425374,
+    "status": "certified"
+   },
+   "P1/ROW": {
+    "lower": 13720620,
+    "witness": 14935888,
+    "status": "certified"
+   },
+   "P3/RIDGE": {
+    "lower": 55362784,
+    "witness": 57461040,
+    "status": "certified"
+   },
+   "P3/ROW": {
+    "lower": 5294460,
+    "witness": 6251234,
+    "status": "certified"
+   },
+   "RIDGE/ROW": {
+    "lower": 66224456,
+    "witness": 67797564,
+    "status": "certified"
+   }
+  },
+  "1": {
+   "H1/H2": {
+    "lower": -13428146,
+    "witness": -8230316,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": -2860749,
+    "witness": -1536729,
+    "status": "reversed"
+   },
+   "H1/H4": {
+    "lower": 6735381,
+    "witness": 7585027,
+    "status": "certified"
+   },
+   "H1/P1": {
+    "lower": 5975596,
+    "witness": 8346856,
+    "status": "certified"
+   },
+   "H1/P3": {
+    "lower": -7142514,
+    "witness": -4884690,
+    "status": "reversed"
+   },
+   "H1/RIDGE": {
+    "lower": 53562566,
+    "witness": 59267074,
+    "status": "certified"
+   },
+   "H1/ROW": {
+    "lower": -5845030,
+    "witness": -4433668,
+    "status": "reversed"
+   },
+   "H2/H3": {
+    "lower": -9692323,
+    "witness": -9076217,
+    "status": "reversed"
+   },
+   "H2/H4": {
+    "lower": 10113227,
+    "witness": 10610971,
+    "status": "certified"
+   },
+   "H2/P1": {
+    "lower": -423002,
+    "witness": 2209560,
+    "status": "unresolved"
+   },
+   "H2/P3": {
+    "lower": -8957262,
+    "witness": -7002534,
+    "status": "reversed"
+   },
+   "H2/RIDGE": {
+    "lower": 59894402,
+    "witness": 63310442,
+    "status": "certified"
+   },
+   "H2/ROW": {
+    "lower": -9650084,
+    "witness": -6126766,
+    "status": "reversed"
+   },
+   "H3/H4": {
+    "lower": 7790976,
+    "witness": 9314402,
+    "status": "certified"
+   },
+   "H3/P1": {
+    "lower": -6453739,
+    "witness": -3994097,
+    "status": "reversed"
+   },
+   "H3/P3": {
+    "lower": -14047853,
+    "witness": -12492881,
+    "status": "reversed"
+   },
+   "H3/RIDGE": {
+    "lower": 40539689,
+    "witness": 50158219,
+    "status": "certified"
+   },
+   "H3/ROW": {
+    "lower": 1967863,
+    "witness": 2745227,
+    "status": "certified"
+   },
+   "H4/P1": {
+    "lower": 19944371,
+    "witness": 22919827,
+    "status": "certified"
+   },
+   "H4/P3": {
+    "lower": 9912461,
+    "witness": 11829745,
+    "status": "certified"
+   },
+   "H4/RIDGE": {
+    "lower": 70528567,
+    "witness": 76719983,
+    "status": "certified"
+   },
+   "H4/ROW": {
+    "lower": 2585735,
+    "witness": 4989455,
+    "status": "certified"
+   },
+   "P1/P3": {
+    "lower": 2972300,
+    "witness": 3141042,
+    "status": "certified"
+   },
+   "P1/RIDGE": {
+    "lower": 33649698,
+    "witness": 41403174,
+    "status": "certified"
+   },
+   "P1/ROW": {
+    "lower": 6899180,
+    "witness": 9140704,
+    "status": "certified"
+   },
+   "P3/RIDGE": {
+    "lower": 43085456,
+    "witness": 49746336,
+    "status": "certified"
+   },
+   "P3/ROW": {
+    "lower": -2400108,
+    "witness": -1080914,
+    "status": "reversed"
+   },
+   "RIDGE/ROW": {
+    "lower": 53592646,
+    "witness": 60137286,
+    "status": "certified"
+   }
+  },
+  "2": {
+   "H1/H2": {
+    "lower": -22214664,
+    "witness": -16111074,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": -9824515,
+    "witness": -7878851,
+    "status": "reversed"
+   },
+   "H1/H4": {
+    "lower": 775093,
+    "witness": 2591017,
+    "status": "certified"
+   },
+   "H1/P1": {
+    "lower": 336232,
+    "witness": 2393740,
+    "status": "certified"
+   },
+   "H1/P3": {
+    "lower": -14852380,
+    "witness": -12150444,
+    "status": "reversed"
+   },
+   "H1/RIDGE": {
+    "lower": 38577510,
+    "witness": 46348928,
+    "status": "certified"
+   },
+   "H1/ROW": {
+    "lower": -8249090,
+    "witness": -6375942,
+    "status": "reversed"
+   },
+   "H2/H3": {
+    "lower": -13690521,
+    "witness": -12682833,
+    "status": "reversed"
+   },
+   "H2/H4": {
+    "lower": 5214767,
+    "witness": 5443633,
+    "status": "certified"
+   },
+   "H2/P1": {
+    "lower": -9285830,
+    "witness": -4257814,
+    "status": "reversed"
+   },
+   "H2/P3": {
+    "lower": -15052784,
+    "witness": -12926682,
+    "status": "reversed"
+   },
+   "H2/RIDGE": {
+    "lower": 37452970,
+    "witness": 52417122,
+    "status": "certified"
+   },
+   "H2/ROW": {
+    "lower": -17505904,
+    "witness": -11879802,
+    "status": "reversed"
+   },
+   "H3/H4": {
+    "lower": -2458838,
+    "witness": 1196632,
+    "status": "unresolved"
+   },
+   "H3/P1": {
+    "lower": -19963031,
+    "witness": -15126737,
+    "status": "reversed"
+   },
+   "H3/P3": {
+    "lower": -23828555,
+    "witness": -21191055,
+    "status": "reversed"
+   },
+   "H3/RIDGE": {
+    "lower": 13665291,
+    "witness": 29790209,
+    "status": "certified"
+   },
+   "H3/ROW": {
+    "lower": -4015255,
+    "witness": -2841099,
+    "status": "reversed"
+   },
+   "H4/P1": {
+    "lower": 8487179,
+    "witness": 13012679,
+    "status": "certified"
+   },
+   "H4/P3": {
+    "lower": 1384331,
+    "witness": 3286329,
+    "status": "certified"
+   },
+   "H4/RIDGE": {
+    "lower": 55317801,
+    "witness": 66853351,
+    "status": "certified"
+   },
+   "H4/ROW": {
+    "lower": -3225999,
+    "witness": -903337,
+    "status": "reversed"
+   },
+   "P1/P3": {
+    "lower": -1308232,
+    "witness": 475812,
+    "status": "unresolved"
+   },
+   "P1/RIDGE": {
+    "lower": 11043544,
+    "witness": 25731326,
+    "status": "certified"
+   },
+   "P1/ROW": {
+    "lower": -2773626,
+    "witness": 243656,
+    "status": "unresolved"
+   },
+   "P3/RIDGE": {
+    "lower": 16954612,
+    "witness": 36477530,
+    "status": "certified"
+   },
+   "P3/ROW": {
+    "lower": -6256534,
+    "witness": -5250158,
+    "status": "reversed"
+   },
+   "RIDGE/ROW": {
+    "lower": 32175500,
+    "witness": 44729586,
+    "status": "certified"
+   }
+  },
+  "4": {
+   "H1/H2": {
+    "lower": -35722934,
+    "witness": -30574444,
+    "status": "reversed"
+   },
+   "H1/H3": {
+    "lower": -22998733,
+    "witness": -19362507,
+    "status": "reversed"
+   },
+   "H1/H4": {
+    "lower": -3307799,
+    "witness": -241205,
+    "status": "reversed"
+   },
+   "H1/P1": {
+    "lower": -8901458,
+    "witness": -3400148,
+    "status": "reversed"
+   },
+   "H1/P3": {
+    "lower": -24265506,
+    "witness": -20007402,
+    "status": "reversed"
+   },
+   "H1/RIDGE": {
+    "lower": 6909492,
+    "witness": 24212458,
+    "status": "certified"
+   },
+   "H1/ROW": {
+    "lower": -10268200,
+    "witness": -7489584,
+    "status": "reversed"
+   },
+   "H2/H3": {
+    "lower": -21136463,
+    "witness": -18145749,
+    "status": "reversed"
+   },
+   "H2/H4": {
+    "lower": 276931,
+    "witness": 849027,
+    "status": "certified"
+   },
+   "H2/P1": {
+    "lower": -20278622,
+    "witness": -12279288,
+    "status": "reversed"
+   },
+   "H2/P3": {
+    "lower": -19463658,
+    "witness": -18186102,
+    "status": "reversed"
+   },
+   "H2/RIDGE": {
+    "lower": 7010970,
+    "witness": 27209076,
+    "status": "certified"
+   },
+   "H2/ROW": {
+    "lower": -21442380,
+    "witness": -20288932,
+    "status": "reversed"
+   },
+   "H3/H4": {
+    "lower": -12870424,
+    "witness": -8514776,
+    "status": "reversed"
+   },
+   "H3/P1": {
+    "lower": -32235339,
+    "witness": -23244093,
+    "status": "reversed"
+   },
+   "H3/P3": {
+    "lower": -32278691,
+    "witness": -29333257,
+    "status": "reversed"
+   },
+   "H3/RIDGE": {
+    "lower": -14362119,
+    "witness": 4922485,
+    "status": "unresolved"
+   },
+   "H3/ROW": {
+    "lower": -6100129,
+    "witness": -5522447,
+    "status": "reversed"
+   },
+   "H4/P1": {
+    "lower": 947167,
+    "witness": 4365585,
+    "status": "certified"
+   },
+   "H4/P3": {
+    "lower": -6902467,
+    "witness": -5157091,
+    "status": "reversed"
+   },
+   "H4/RIDGE": {
+    "lower": 29560675,
+    "witness": 52313287,
+    "status": "certified"
+   },
+   "H4/ROW": {
+    "lower": -8326997,
+    "witness": -5882515,
+    "status": "reversed"
+   },
+   "P1/P3": {
+    "lower": -9700670,
+    "witness": -5114854,
+    "status": "reversed"
+   },
+   "P1/RIDGE": {
+    "lower": -8574362,
+    "witness": 2519490,
+    "status": "unresolved"
+   },
+   "P1/ROW": {
+    "lower": -11453730,
+    "witness": -6027502,
+    "status": "reversed"
+   },
+   "P3/RIDGE": {
+    "lower": -19875922,
+    "witness": 5080468,
+    "status": "unresolved"
+   },
+   "P3/ROW": {
+    "lower": -13935752,
+    "witness": -9575880,
+    "status": "reversed"
+   },
+   "RIDGE/ROW": {
+    "lower": 3219444,
+    "witness": 19904648,
+    "status": "certified"
+   }
+  }
+ }
+}
