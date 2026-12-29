@@ -1,0 +1,26 @@
+[A] u8 x u8 widened addition bounds
+  pairs=65536, max_sum=510, over_u8=32640 (closed=32640), over_u16=0
+
+[B] F1 shunt example & 3840-triple scan
+  F1 (i=2, r1=12, r2=18, r3=18): true=21 ohm / 42 V vs series=30 ohm / 60 V
+  scan [0..15]^2 x [1..15]: total=3840, mismatch=3600, match=240, match_with_r2==0=240
+
+[C] Rounding modes (exact Decimal)
+  0.5+0.5: HALF_EVEN=0, HALF_UP=2, sum_first=1
+  2.5+2.5 HALF_EVEN=4 (err=-1), 0.4+0.4 HALF_UP=0, 0.9+0.9 FLOOR=0 (err=-1.8)
+
+[D] Zero-resistance inverse & circuit upper bound
+  R=0, V=0: both I=0 and I=1 satisfy V=I*R; circuit max=255*510=130050 <= u32_max
+
+[E] External primary citations check
+  GUIDE.md:91: | `requires { P }` | Each verified caller must prove `P`. Nothing checks it at run time. |
+  REFERENCE.md:98: The syntax in this section is still changing.
+  REFERENCE.md:188: | `ensures sum { result.0 + result.1 ≡ n }` | A clause with a name, which a `requires` may have too. Its goal is `returns-clause-sum`, and a caller has it among the call's facts, as `.ensures.sum`. One with no name is `.ensures.value`. |
+  Nat.antt:668: pub add-le-add : {a b c d : ℕ} → a ≤ b → c ≤ d → a + c ≤ b + d
+  OpenStax §10.2 has 'Resistors are said to be in series whenever t': True
+  OpenStax §10.2 has 'only one path for the charges to flow through': True
+  OpenStax §10.2 has 'less than the smallest of the individual resi': True
+  OpenStax §10.2 has 'negligible resistance': True
+  OpenStax §10.2 word 'ideal' count: 0
+
+ALL ASSERTIONS PASSED.
