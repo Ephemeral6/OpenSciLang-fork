@@ -1,0 +1,31 @@
+n_s + n_l = 1894, n_m = 1889, n_R = 5
+
+=== 1. Center moments (RMSE denominator = N) ===
+S_R = 1.65830000, Q_R = 0.57216071, SS_R = Q_R - S_R^2/5 = 0.02216893 (>=0: True)
+
+=== 2. Rounding bounds (RMSE denominator = N) ===
+Q_min = 216042613/400000000 = 0.5401065325
+Q_max = 48337193/80000000 = 0.6042149125
+inf max|e| = sqrt(Q_min/5) = 0.3286659497
+S_R in [1.469150, 1.847450], mean in [0.2938, 0.3695]
+
+=== 3. Tightness / infimum check ===
+5*e* = 1.643330 in [1.46915, 1.84745]: True
+implied merged Bias (at Sun/Moon center Bias) = 0.043708 (rounds to 0.0437)
+Sun remaining SS margin (if all 5 from Sun) = 6.2954
+Moon remaining SS margin (if all 5 from Moon) = 2.9988
+interior feasible max|e| = 0.3286679003 (< 0.32867)
+
+=== 4. Alternative: RMSE denominator = N - 1 ===
+center SS_R = 0.014686
+Q_min(N-1) = 0.5326491700, inf max|e| = 0.3263891
+
+=== 5. Alternative: 'RMSE' is SD around Bias ===
+center sqrt(Q_R/5) = 0.377823
+unconstrained Q_min = 0.665020, lower bound max|e| >= 0.3647
+
+=== 6. Negative control: simple union (N=1894) ===
+union Bias = 0.04446 (table: 0.0437), union RMSE = 0.08557 (table: 0.0839)
+
+=== 7. Infeasible merged Bias check (b_m = 0.04368) ===
+S_R = 1.69608000, S_R^2/5 = 0.57533747, margin Q_R - S_R^2/5 = -0.00317676328 (<0 infeasible)
