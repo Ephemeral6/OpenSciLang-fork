@@ -1,0 +1,34 @@
+== 1. Parameter rectangle & exact rational constants ==
+  Yprim=[61/250, 249/1000] = [0.244, 0.249]
+  dY/dZ=[7/4, 5/2] = [1.75, 2.5]
+== 2. Weights, integral & Table 2 DSED count ==
+  mass_weights_sum=1, feh_weights_sum=1, integral=1, DSED combos=67, x57=3819
+  bin densities (Msun^-1): 16/29 (0.551724), 29/67 (0.432836), 12/55 (0.218182), 8/55 (0.145455), 11/100 (0.110000)
+== 3. Hand case & mass-independence probe ==
+  hand Z=0.01 -> Y=533/2000 (0.2665), X=1447/2000 (0.7235)
+  probe Z=0.001 -> Y(1.0)=Y(2.0)=497/2000 (0.2485), identical=True
+  p(1.0)=29/67 (0.432836), p(2.0)=8/55 (0.145455), p(1)/p(2)=1595/536 (2.975746)
+== 4. X > 0 feasibility transitions ==
+  Z1 (H=1-Z) = 751/3500 (0.214571); Z2 (L=1-Z) = 378/1375 (0.274909)
+  Z=1/4 band=[0.6815, 0.874]: Y=0.70 ok=True, Y=0.75 ok=False
+== 5. DSED Y=0.245+1.6Z crossing & fixed-Y feasible Z intervals ==
+  crossing Z*=1/150 (0.0066666667), Y*=767/3000 (0.2556666667)
+    Z=0.0001    Y_DSED=0.24516000 band=[0.244175, 0.249250] inside=True gap_below=0
+    Z=0.001     Y_DSED=0.24660000 band=[0.245750, 0.251500] inside=True gap_below=0
+    Z=0.006     Y_DSED=0.25460000 band=[0.254500, 0.264000] inside=True gap_below=0
+    Z=0.0066666 Y_DSED=0.25566656 band=[0.255667, 0.265667] inside=True gap_below=0
+    Z=0.007     Y_DSED=0.25620000 band=[0.256250, 0.266500] inside=False gap_below=5e-05
+    Z=0.01      Y_DSED=0.26100000 band=[0.261500, 0.274000] inside=False gap_below=0.0005
+    Z=0.0189    Y_DSED=0.27524000 band=[0.277075, 0.296250] inside=False gap_below=0.001835
+    Z=0.04      Y_DSED=0.30900000 band=[0.314000, 0.349000] inside=False gap_below=0.005
+  Y=33/100: Z in [81/2500, 43/875] ([0.032400, 0.049143]), min_X=2173/3500 (0.620857)
+  Y=2/5: Z in [151/2500, 78/875] ([0.060400, 0.089143]), min_X=447/875 (0.510857)
+== 6. Negative controls & boundary rejections ==
+  [reject] Yprim=0.2439: Yprim out of range
+  [reject] dYdZ=1.6: dY/dZ out of range
+  [reject] Z=-0.001: Z < 0
+  [reject] X<=0 (Z=0.3): X <= 0
+  [reject] X<=0 (Z=751/3500): X <= 0
+  [reject] helium_band(Z=-0.001): Z < 0
+  [reject] mass=0.09: M out of range
+  [reject] mass=4.01: M out of range
