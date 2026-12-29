@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "statement": "对分解后的剩余边际，若归一权重为 p 和 q，沿固定向量投影的行和、列和、总量分别为 m、n、t，则文中构造在该格的投影为 qm+pn−pqt。",
+  "source": {
+    "url": "https://arxiv.org/abs/1609.08416",
+    "version": "arXiv:1609.08416",
+    "locator": "第 6 页推论 1 给出兼容性判据。单格计算是本记录对两方向剩余矩阵的构造。"
+  },
+  "assumptions": [
+    "行和、列和、总量经过同一个二次型投影。剩余边际满足文中构造条件。",
+    "本工序输入的标量满足非负性及单格投影非负约束，未在单格内检验所有投影。"
+  ],
+  "falsifier": "若按三项正半定分解计算的单格贡献与公式不同，或相同权重的完整行和改变，则构造失效。",
+  "limitations": [
+    "标量用例只测试单格恒等式，不测试数据、所有方向的正半定性或矩阵的联合可行性。"
+  ],
+  "method": {
+    "name": "剩余联合谱的单格二次型",
+    "description": "将行投影乘 q，列投影乘 p，合并后扣除 pq 倍的总投影。",
+    "variables": {
+      "m": {
+        "type": "rational",
+        "unit": "1",
+        "description": "残余行矩阵投影"
+      },
+      "n": {
+        "type": "rational",
+        "unit": "1",
+        "description": "残余列矩阵投影"
+      },
+      "t": {
+        "type": "rational",
+        "unit": "1",
+        "description": "总投影"
+      },
+      "p": {
+        "type": "rational",
+        "unit": "1",
+        "description": "归一行权重"
+      },
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "归一列权重"
+      }
+    },
+    "domain": "p >= 0 and p <= 1 and q >= 0 and q <= 1 and t > 0 and m >= 0 and m <= t and n >= 0 and n <= t and q*m+p*n >= p*q*t",
+    "expression": "q*m+p*n-p*q*t",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "positive overlap",
+      "kind": "positive",
+      "inputs": {
+        "m": 3,
+        "n": 4,
+        "t": 10,
+        "p": "1/5",
+        "q": "1/2"
+      },
+      "expected": "13/10"
+    },
+    {
+      "name": "saturated lower bounds",
+      "kind": "negative",
+      "inputs": {
+        "m": "1/8",
+        "n": "1/8",
+        "t": 1,
+        "p": "1/4",
+        "q": "1/4"
+      },
+      "expected": 0
+    },
+    {
+      "name": "zero row weight",
+      "kind": "example",
+      "inputs": {
+        "m": "1/2",
+        "n": 1,
+        "t": 1,
+        "p": 0,
+        "q": 1
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "uniform marginals",
+      "kind": "example",
+      "inputs": {
+        "m": 2,
+        "n": 3,
+        "t": 12,
+        "p": "1/6",
+        "q": "1/4"
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "impossible negative",
+      "kind": "invalid",
+      "inputs": {
+        "m": 0,
+        "n": 0,
+        "t": 1,
+        "p": 1,
+        "q": 1
+      }
+    },
+    {
+      "name": "negative weight",
+      "kind": "invalid",
+      "inputs": {
+        "m": 1,
+        "n": 1,
+        "t": 1,
+        "p": -1,
+        "q": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏扣重叠",
+      "expression": "q*m+p*n"
+    },
+    {
+      "name": "交换权重",
+      "expression": "p*m+q*n-p*q*t"
+    },
+    {
+      "name": "错扣两次",
+      "expression": "q*m+p*n-2*p*q*t"
+    }
+  ]
+}
