@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · GavinNull · 12-24 01:27 UTC
+**verified, results agree** · GavinNull · 12-24 01:27 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/shallow-e1ef7ac199be/tld-table1-units.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 刚度、阻尼和质量能否�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-472b0f77a43a/original.json), 5 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory frequencies differ by 8.1% at H/L = 0.23](verify-tld-table1-units-w17182703.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:58 |
 
 ## Participate
 

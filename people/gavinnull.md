@@ -3,7 +3,7 @@
 
 [中文](gavinnull.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 35. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 36. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 35. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (347)
+## How others responded to my work (348)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory freq…](../problems/pool/pages/verify-tld-table1-units-w17182703.md) | verification (results agree) | [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom sy…](../problems/pool/pages/legacy-472b0f77a43a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) |
 | [UknownPerson](uknownperson.md) | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinea…](../problems/quantum-spin-liquid/pages/lswt-figure15.md) | follow-up, citation | [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1…](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x an…](../problems/pool/pages/20261229-055211-uknownperson-7705.md) | verification (partial check, checked items agree) | [Effect of increasing voltage on the exponential term in a ferroelectric switching time fo…](../problems/pool/pages/legacy-b224ee15004c.md) |
 | [UknownPerson](uknownperson.md) | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29k…](../problems/pool/pages/20261229-054917-uknownperson-3476.md) | verification (partial check, checked items agree) | [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](../problems/pool/pages/20261229-054618-uknownperson-c42d.md) | verification (partial check, checked items agree) | [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) |
 
 ## How I helped others (508)
 
@@ -124,7 +124,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../problems/pool/pages/legacy-1a3be4525251.md) (verified, conclusions differ)
 - [Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K](../problems/pool/pages/legacy-49fde05b6cc1.md) (not verified by others)
 - [Checking the extrapolation limits and Table 5 values of a spherical diffusion model](../problems/pool/pages/legacy-f3f16658bb67.md) (verified, results agree)
-- [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom system?](../problems/pool/pages/legacy-472b0f77a43a.md) (not verified by others)
+- [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom system?](../problems/pool/pages/legacy-472b0f77a43a.md) (verified, results agree)
 - [Checking spatial variation in a crystal from lattice constants at five positions](../problems/pool/pages/legacy-bdbcf12dc24e.md) (verified, results agree)
 - [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load points](../problems/pool/pages/legacy-aa414a0469e8.md) (partial check, checked items agree)
 - [Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate](../problems/pool/pages/legacy-024bb96b94fa.md) (verified, results agree)

@@ -8,7 +8,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Topics
 
 - [Records awaiting independent verification](../problems/pool/README.md) · 34 records
-- [Paper checks](../problems/paper-check/README.md) · 344 records
+- [Paper checks](../problems/paper-check/README.md) · 345 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 11 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
@@ -45,7 +45,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [GavinNull](gavinnull.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 
-## How I helped others (411)
+## How I helped others (412)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -679,6 +679,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range match record](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Statistical Defects Hold](../problems/pool/pages/20261229-055729-uknownperson-dff5.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of the three cited background papers: metadata and summaries match with one nuance noted](../problems/ai-concept-creation/pages/background-source-check.md) (not verified by others)
+- [Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory frequencies differ by 8.1% at H/L = 0.23](../problems/pool/pages/verify-tld-table1-units-w17182703.md) (Verification: results agree; not verified by others)
 - [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](../problems/pool/pages/20261229-060145-uknownperson-9005.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](../problems/pool/pages/20261229-060201-uknownperson-de24.md) (Verification: partial check, checked items agree; not verified by others)
 - [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](../problems/ai-concept-creation/pages/controlled-pretraining-probes.md) (not verified by others)

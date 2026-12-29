@@ -9345,7 +9345,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48752,6 +48752,29 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/background-source-check.md"
+ },
+ {
+  "id": "verify-tld-table1-units-w17182703",
+  "problem": "pool",
+  "title": "复核确认水箱表 1 单位标为 kN 应为 N，浅水与势流频率公式在界限处差 8.1%",
+  "titles": {
+   "en": "Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory frequencies differ by 8.1% at H/L = 0.23"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055815",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-472b0f77a43a",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/verify-tld-table1-units-w17182703.md"
  },
  {
   "id": "20261229-060145-uknownperson-9005",

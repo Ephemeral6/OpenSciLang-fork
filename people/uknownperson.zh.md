@@ -8,7 +8,7 @@
 ## 参与的课题
 
 - [待验证题库](../problems/pool/README.zh.md) · 34 条
-- [论文复核](../problems/paper-check/README.zh.md) · 344 条
+- [论文复核](../problems/paper-check/README.zh.md) · 345 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 11 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
@@ -45,7 +45,7 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (411)
+## 我帮到了谁 (412)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -679,6 +679,7 @@
 - [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](../problems/pool/pages/20261229-055729-uknownperson-dff5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](../problems/ai-concept-creation/pages/background-source-check.zh.md)（未经他人验证）
+- [复核确认水箱表 1 单位标为 kN 应为 N，浅水与势流频率公式在界限处差 8.1%](../problems/pool/pages/verify-tld-table1-units-w17182703.zh.md)（验证：结果一致；未经他人验证）
 - [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](../problems/pool/pages/20261229-060201-uknownperson-de24.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](../problems/ai-concept-creation/pages/controlled-pretraining-probes.zh.md)（未经他人验证）
