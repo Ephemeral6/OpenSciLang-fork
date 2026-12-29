@@ -1,0 +1,23 @@
+﻿=== 1. PRIMARY SOURCE (arXiv:2301.04368v2 main.tex) ===
+main.tex: 120440 B, sha256=1556b53a62a411f2866da9940c39454d8cd82360ba9008b5dad98a033bfe1387
+All 19 Table 1 parameter tokens & data range verified in main.tex.
+
+=== 2. RANK 2 DETAILS & TABLE B1-2 EXCEPTIONS ===
+R2: y-x-> 0.9964 (x->inf), y(0)-> 0.1905, cusp x=0.022520
+    slope below cusp (x=0.02251): -280.612 | above (x=0.02253): 277.263
+R9 pole: 0.22^-4 = 426.88
+Exc (a) theta=(-1, 0.5, 0.5) s(1e-10) = 0.500006 (limit 0.5)
+Exc (b) theta=(0, 0.5, -1)   s(50)    = 34.6574 (exact 34.6574)
+
+=== 3. ALL 10 RANKS: SLOPES, ROUNDING CORNERS & y<x ON [0.05, 65.4] ===
+R 1: s(0.00832)=-0.216 [-0.399,-0.143] s(65.4)=+0.957 [+0.956,+0.957] crossings=[14.494] corners_y<x=8/8
+R 2: s(0.00832)=-0.152 [-0.933,-0.070] s(65.4)=+0.985 [+0.985,+0.985] crossings=[] corners_y<x=0/8
+R 3: s(0.00832)=-0.264 [-0.435,-0.190] s(65.4)=+1.242 [+1.165,+1.323] crossings=[] corners_y<x=2/16
+R 4: s(0.00832)=-0.179 [-0.340,-0.115] s(65.4)=+0.972 [+0.972,+0.972] crossings=[] corners_y<x=0/8
+R 5: s(0.00832)=-0.217 [-0.330,-0.165] s(65.4)=+0.855 [+0.841,+0.869] crossings=[9.819] corners_y<x=16/16
+R 6: s(0.00832)=+0.474 [+0.463,+0.480] s(65.4)=+1.311 [+1.283,+1.340] crossings=[9.302, 29.971] corners_y<x=4/4
+R 7: s(0.00832)=+0.561 [+0.556,+0.567] s(65.4)=+1.000 [+1.000,+1.000] crossings=[] corners_y<x=0/4
+R 8: s(0.00832)=+0.663 [+0.658,+0.668] s(65.4)=+0.927 [+0.926,+0.927] crossings=[12.753] corners_y<x=4/4
+R 9: s(0.00832)=+0.573 [+0.571,+0.575] s(65.4)=+1.429 [+1.374,+1.489] crossings=[9.339, 38.12] corners_y<x=4/4
+R10: s(0.00832)=+0.574 [+0.569,+0.580] s(65.4)=+0.994 [+0.994,+0.994] crossings=[] corners_y<x=0/2
+ALL CHECKS PASSED.
