@@ -1,0 +1,11 @@
+T2 hist_3b: y=81.76875, paper=81.92, diff=-0.15125, no_Lv=-974.50
+T2 ssp245_3d: y=92.84900, paper=92.74, diff=0.10900, no_Lv=-1051.68
+T2 ssp585_3f: y=101.51000, paper=101.36, diff=0.15000, no_Lv=-1044.95
+T4 A: q95=30, lin=3/40, sat=3/80, sat->avg=3/80, avg->sat=3/40
+T4 B: q95=10, lin=3/40, sat=3/40, sat->avg=3/40, avg->sat=3/40
+sweep cap= 5 mm/d: gamma_A=1/80 (0.012500), gamma_B=3/80 (0.037500)
+sweep cap=10 mm/d: gamma_A=1/40 (0.025000), gamma_B=3/40 (0.075000)
+sweep cap=15 mm/d: gamma_A=3/80 (0.037500), gamma_B=3/40 (0.075000)
+sweep cap=20 mm/d: gamma_A=1/20 (0.050000), gamma_B=3/40 (0.075000)
+sweep cap=30 mm/d: gamma_A=3/40 (0.075000), gamma_B=3/40 (0.075000)
+PASS: 48 independent checks passed.
