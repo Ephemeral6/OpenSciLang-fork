@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](../../../problems/pool/pages/legacy-b85e435c9f43.zh.md) · 已验证，结果一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-102457-uknownperson-3287.zh.md) · 未下载或核对对读论文 Yasmin (Symmetry 2023, 15, 453) 原文及测试 F（AB 支路式 (29)）；未构建或编译原记录中的 Rattle/AnTT 草案；未阅读 Sene ＆ Fall (2019) 第 6–8 页（图 1–3）及第 14–15 页参考文献；未运行原记录附件中的 check.py；α＜1 级数发散仅作有限 k 的…
+- **最近一次计入的核验** · [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](../../../problems/pool/pages/legacy-6bd8b8ec7dec.zh.md) · 已验证，结果一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.zh.md) · MDPI 全文 HTML（https：//www．mdpi.com/2504-3110/9/4/231/htm）返回 HTTP 403（未绕过），未能直接核对论文原文公式编号错位、Table 1/2 印刷值、Figure 1 与引用文献 ［26］、［29］；未独立核验对读论文 Khaliq 等（2023，10.3390/fractalfract702011…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [部分核验分数阶倍周期方程：1/3 与 2/3 及迭代差异均相符](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：Tam等2026五项核查与图A1c读数均一致](../../../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../../../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../../../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../../../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核：图8西北地中海通量距平约96而非125，多数表文矛盾成立](../../../problems/pool/pages/20261229-103113-uknownperson-7044.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

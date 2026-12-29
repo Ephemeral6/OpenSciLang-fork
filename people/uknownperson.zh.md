@@ -14,7 +14,7 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 59 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
-- [论文复核](../problems/paper-check/README.zh.md) · 534 条
+- [论文复核](../problems/paper-check/README.zh.md) · 535 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
 - [待验证题库](../problems/pool/README.zh.md) · 99 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
@@ -45,7 +45,7 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (792)
+## 我帮到了谁 (793)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -1075,6 +1075,7 @@
 - [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](../problems/turbulence-limit/pages/pipe-stress-signs.zh.md)（未经他人验证，依据待复查）
 - [部分复核：九方向锐界复核结论成立（已核项全一致，未重跑全部366图）](../problems/crystals/pages/20261229-104951-uknownperson-6137.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [部分核验分数阶倍周期方程：1/3 与 2/3 及迭代差异均相符](../problems/pool/pages/20261229-105050-uknownperson-fd38.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](../problems/ai-concept-creation/pages/named-models-noisy-paradigm.zh.md)（未经他人验证）
 - [独立复核成立：lj-four 四类界与能量一致（精确/区间与数值）](../problems/crystals/pages/20261229-105144-uknownperson-780b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](../problems/ice/pages/20261229-105217-uknownperson-8fac.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

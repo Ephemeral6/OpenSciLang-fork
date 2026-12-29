@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check holds: at h = 2 and K = 9/4 the period-2 solution is 1/3 and 2/3, independent of α](20261228-064947-gavinnull-b996.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:49 |
+| [Partial verification of fractional period-doubling equations: 1/3, 2/3, and iteration gap hold](20261229-105050-uknownperson-fd38.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:50 |
 
 ## Participate
 

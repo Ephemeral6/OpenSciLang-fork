@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial verification of fractional period-doubling equations: 1/3, 2/3, and iteration gap hold](pages/20261229-105050-uknownperson-fd38.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:50 |
 | [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](pages/20261229-104207-uknownperson-8e0b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:42 |
 | [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](pages/20261229-103622-uknownperson-a14c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
 | [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](pages/20261229-103340-uknownperson-5290.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent Check: Schiaparelli Glacier GPR & Figs. 3–4 Hold](pages/20261229-101406-uknownperson-a3b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:14 |
 | [Independent recomputation: corrected standard and alternative schemes are first order in time, CN second order](pages/20261229-101345-uknownperson-1739.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
 | [Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)](pages/20261229-101223-uknownperson-28b4.md) | Excluded from status: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
-| [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](pages/20261229-101149-uknownperson-83c2.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 
 ## Participate
 

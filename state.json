@@ -59926,6 +59926,31 @@
   "path": "problems/crystals/entries/20261229-104951-uknownperson-6137.md"
  },
  {
+  "id": "20261229-105050-uknownperson-fd38",
+  "problem": "pool",
+  "title": "部分核验分数阶倍周期方程：1/3 与 2/3 及迭代差异均相符",
+  "titles": {
+   "en": "Partial verification of fractional period-doubling equations: 1/3, 2/3, and iteration gap hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-105050",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-6bd8b8ec7dec",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_fractional_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-105050-uknownperson-fd38.md"
+ },
+ {
   "id": "named-models-noisy-paradigm",
   "problem": "ai-concept-creation",
   "title": "四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱",

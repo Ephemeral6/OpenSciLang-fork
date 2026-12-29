@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (517)
+## How others responded to my work (518)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) | verification (partial check, checked items agree) | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/…](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md) |
 | [UknownPerson](uknownperson.md) | [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) | verification (partial check, checked items agree) | [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-s…](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification of fractional period-doubling equations: 1/3, 2/3, and iteration gap…](../problems/pool/pages/20261229-105050-uknownperson-fd38.md) | verification (partial check, checked items agree) | [At h = 2 and K = 9/4, the fractional logistic map’s period-doubling equations yield 1/3 a…](../problems/pool/pages/legacy-6bd8b8ec7dec.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: Gaussian one-step HPM turns negative iff kappa＞1/2 (-A/2 at 3/4)](../problems/pool/pages/20261229-102457-uknownperson-3287.md) | verification (partial check, checked items agree) | [For a positive Gaussian pulse on the full line, the first perturbation step produces nega…](../problems/pool/pages/legacy-b85e435c9f43.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check: Schiaparelli Glacier GPR ＆ Figs. 3–4 Hold](../problems/pool/pages/20261229-101406-uknownperson-a3b9.md) | citation | [Agrees: PANGAEA dates step one day per row; 76% of bed below sea level, not 51%](../problems/pool/pages/20261227-021406-ephemeral6-4d96.md) |
-| [UknownPerson](uknownperson.md) | [Independent check: same-source current preserves Gauss residual; filtering drifts](../problems/pool/pages/20261229-101100-uknownperson-c996.md) | verification (results agree) | [On a periodic grid, using the same current preserves the Gauss residual across half steps…](../problems/pool/pages/legacy-5a0c37c5e919.md) |
 
 ## How I helped others (232)
 
