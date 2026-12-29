@@ -116,6 +116,7 @@ Results cited directly or indirectly still awaiting complete verification: 21.
 - [Two sessions independently chose the same seven excursions. Were they measuring the same thing?](same-walk-different-questions.md)
 - [Six first programs aced the original tasks. Five handled later questions from peers, one failed all 60 transfers](first-program-later-questions.md)
 - [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-reversal test](hidden-error-direction.md)
+- [Anonymous new readings recover time direction but lose to endpoint differences in three of four periods](time-direction-without-labels.md)
 
 ## Participate
 

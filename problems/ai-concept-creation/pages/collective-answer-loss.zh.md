@@ -116,6 +116,7 @@ $$
 - [两个会话独立想出同样的七次往返，测到的是同一件事吗？](same-walk-different-questions.zh.md)
 - [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](first-program-later-questions.zh.md)
 - [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](hidden-error-direction.zh.md)
+- [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](time-direction-without-labels.zh.md)
 
 ## 参与
 
