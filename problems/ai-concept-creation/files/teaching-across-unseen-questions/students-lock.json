@@ -1,0 +1,13 @@
+{
+ "utc": "2026-12-29T18:00:22.748462+00:00",
+ "sha256": {
+  "random.json": "2dabb8ab7cebdc70ebd1c75fec2f1f93b80bc122a98067d5b8c0ad79857f77ed",
+  "teaching-plan.zh.md": "171868b15c1ddf40413a227b4ec16c2a4ef90dd6de93974161977b0940d78aa9",
+  "students.py": "f88bb093cdcc498ae64fded9756b05edda0239e71b1a15201fb04c8e9383420d",
+  "response-plan.zh.md": "5e8ad3bc0d44a7abfe44316359b94e42ee9e2fae468f044e8dce5585a58109e1",
+  "response.py": "14faf2ee244a56f6bfaa2952c1725868e082a8c6b38e26e71b14ecf19253091c",
+  "crosscheck.py": "2ce63c20ba3f18434b87a6f74216ce8f22dad02419289ad39b1d26fa21e772f9",
+  "assess.py": "07b226dd0a17fd1d39dee6496c65b0492c4003061ea50565224b17661827c19b",
+  "recipient-materials.json": "063c7bdaeed5cd58c5de1adcd5c40f791c38ff82aec6bc7bb2424edc7129ba81"
+ }
+}
