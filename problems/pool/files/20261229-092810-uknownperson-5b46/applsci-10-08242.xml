@@ -1,0 +1,1258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.1 20151215//EN" "JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.1" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">applsci</journal-id>
+      <journal-title-group>
+        <journal-title>Applied Sciences</journal-title>
+        <abbrev-journal-title abbrev-type="publisher">Appl. Sci.</abbrev-journal-title>
+        <abbrev-journal-title abbrev-type="pubmed">Applied Sciences</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2076-3417</issn>
+      <publisher>
+        <publisher-name>MDPI</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3390/app10228242</article-id>
+      <article-id pub-id-type="publisher-id">applsci-10-08242</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Wind Reversal in Bubbly Natural Convection</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-1383-8449</contrib-id>
+          <name>
+            <surname>Oresta</surname>
+            <given-names>Paolo</given-names>
+          </name>
+          <xref rid="c1-applsci-10-08242" ref-type="corresp">*</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-4898-8364</contrib-id>
+          <name>
+            <surname>Fabbiano</surname>
+            <given-names>Laura</given-names>
+          </name>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-9125-9936</contrib-id>
+          <name>
+            <surname>Vacca</surname>
+            <given-names>Gaetano</given-names>
+          </name>
+        </contrib>
+      </contrib-group>
+      <aff id="af1-applsci-10-08242">Department of Mechanics, Mathematics and Management, Polytechnic University of Bari, 70125 Bari, Italy; <email>laura.fabbiano@poliba.it</email> (L.F.); <email>gaetano.vacca@poliba.it</email> (G.V.)</aff>
+      <author-notes>
+        <corresp id="c1-applsci-10-08242"><label>*</label>Correspondence: <email>paolo.oresta@poliba.it</email>; Tel.: +39-080-596-3479</corresp>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>20</day>
+        <month>11</month>
+        <year>2020</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>11</month>
+        <year>2020</year>
+      </pub-date>
+      <volume>10</volume>
+      <issue>22</issue>
+      <elocation-id>8242</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>15</day>
+          <month>10</month>
+          <year>2020</year>
+        </date>
+        <date date-type="accepted">
+          <day>18</day>
+          <month>11</month>
+          <year>2020</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>&#xA9; 2020 by the authors.</copyright-statement>
+        <copyright-year>2020</copyright-year>
+        <license license-type="open-access">
+          <license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p>
+        </license>
+      </permissions>
+      <abstract>
+        <p>The multi-phase Rayleigh&#x2013;B&#xE8;nard convection has been weakly investigated, even though it plays a leading role in the theoretical and applied physics of the heat transfer enhancement. For the case of moderate turbulent convection, a rather unexpected result is an unusual kind of wind reversal, in the sense that the fluid is found to be strongly influenced by the bubbles, whereas the bubbles themselves appear to be little affected by the fluid, despite the relative smallness of the Stokes numbers. The wind reversal induced by the bubbles dispersed in the fluid is a new and remarkable phenomenon in multi-phase flows that provides further perspectives in understanding the complex physics leading the enhancement of thermal convection. For this reason, the fundamental research proposed in this paper aimed to identify a space of control parameters and the physical mechanisms responsible for the wind reversal induced by dispersed bubbles in a confined convective flow. The strength of the following description lies in an innovative numerical approach, based on the multi-scale physics induced by the coupling of the local thermal and mechanical mechanisms arising between each bubble and the surrounding fluid. The continuous phase has been solved numerically using the direct numerical simulation (DNS) technique and each bubble has been tracked by means of a particle Lagrangian model.</p>
+      </abstract>
+      <kwd-group>
+        <kwd>multi-phase flow</kwd>
+        <kwd>Rayleigh-B&#xE9;nard convection</kwd>
+        <kwd>Lagrangian particle tracking</kwd>
+        <kwd>direct numerical simulation</kwd>
+      </kwd-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec sec-type="intro" id="sec1-applsci-10-08242">
+      <title>1. Introduction</title>
+      <p>The standard Rayleigh&#x2013;B&#xE9;nard convection occurs in a Newtonian single-phase fluid, bounded by lower (hot) and upper (cold) horizontal plates both at constant temperature, and an adiabatic side-wall. The thermal-induced buoyancy force pushes the stream toward the hotter region where the fluid is lighter. In the colder region, it happens in exactly the opposite way. The thermal convection undergoes significant changes with phase transitions [<xref ref-type="bibr" rid="B1-applsci-10-08242">1</xref>,<xref ref-type="bibr" rid="B2-applsci-10-08242">2</xref>] and when polymers [<xref ref-type="bibr" rid="B3-applsci-10-08242">3</xref>], bubbles [<xref ref-type="bibr" rid="B4-applsci-10-08242">4</xref>,<xref ref-type="bibr" rid="B5-applsci-10-08242">5</xref>], and particles [<xref ref-type="bibr" rid="B6-applsci-10-08242">6</xref>] disperse in the continuous phase. The most relevant effect is the heat transfer enhancement of the multi-phase convection respect to the case of single phase convection.</p>
+      <p>The multi-phase Rayleigh&#x2013;B&#xE9;nard convection plays a leading role in a wide range of physical phenomena such as the formation of atmospheric precipitation [<xref ref-type="bibr" rid="B7-applsci-10-08242">7</xref>], magma chambers [<xref ref-type="bibr" rid="B8-applsci-10-08242">8</xref>,<xref ref-type="bibr" rid="B9-applsci-10-08242">9</xref>] boiling of liquid [<xref ref-type="bibr" rid="B10-applsci-10-08242">10</xref>], and counterflow cooling towers [<xref ref-type="bibr" rid="B11-applsci-10-08242">11</xref>].</p>
+      <p>It is well known that suspended particles or bubbles have a very strong effect on turbulent flows. A considerable amount of experimental evidence has been accumulating for more than 40 years, showing that small particles or bubbles dampen the turbulence, while larger ones increase it, due to vortex shedding behind them [<xref ref-type="bibr" rid="B12-applsci-10-08242">12</xref>]. The particles selectively interact with the coherent structures and, in turbulent flows, they preferentially distribute avoiding strong vortical regions whereas they clustering tight regions [<xref ref-type="bibr" rid="B13-applsci-10-08242">13</xref>,<xref ref-type="bibr" rid="B14-applsci-10-08242">14</xref>]. The near-wall turbulent vortical structures control the transport of the particles and the mechanisms that finally segregated them within the viscous boundary layer [<xref ref-type="bibr" rid="B15-applsci-10-08242">15</xref>].</p>
+      <p>All these insights can be used only to roughly depict the physics leading the bubbles turbulence interaction in convective flows. Indeed, the multi-phase convection shows a wide richness of multi-scale physics due to the interplay of the isotropic turbulence in the bulk [<xref ref-type="bibr" rid="B16-applsci-10-08242">16</xref>] with the viscous and thermal boundary layers [<xref ref-type="bibr" rid="B17-applsci-10-08242">17</xref>] and with the local intermittent events such as the thermal plumes [<xref ref-type="bibr" rid="B18-applsci-10-08242">18</xref>]. In such a system, the dispersed phase interacts with the various temporal and spatial scales of the flow topologies according to the coupling of local thermal and mechanical interact between each particle and the surrounding fluid. The physics of particles and bubbles dispersion in convective flows is a key feature in understanding the turbulence dampening and the enhancement of the thermal convection [<xref ref-type="bibr" rid="B4-applsci-10-08242">4</xref>,<xref ref-type="bibr" rid="B5-applsci-10-08242">5</xref>,<xref ref-type="bibr" rid="B6-applsci-10-08242">6</xref>].</p>
+      <p>The control parameters governing the Rayleigh&#x2013;B&#xE9;nard convection under the Boussinesq approximation are the Rayleigh number Ra (ratio between buoyancy and viscous forces), the Prandtl number Pr (ratio between the thicknesses of the thermal and viscous boundary layers), and the aspect ratio of the geometrical domain; the response parameter is, instead, the Nusselt number (heat transfer rate). In the turbulent regime, the flow is characterized by a large-scale circulation (LSC).</p>
+      <p>The LSC, often called mean wind, whose scale is of the same order of magnitude of the container, overlaps with the background turbulence [<xref ref-type="bibr" rid="B19-applsci-10-08242">19</xref>]. The mean wind seems to persist at least for several dozens of the Rayleigh number and for a variety of Prandtl numbers. This wind is fed and driven by the thermal plumes detaching from the boundary layers but also acts back onto the plume formation process [<xref ref-type="bibr" rid="B20-applsci-10-08242">20</xref>,<xref ref-type="bibr" rid="B21-applsci-10-08242">21</xref>]. The temperature fluctuations in the thermal layer is responsible for the generation of the thermal plumes [<xref ref-type="bibr" rid="B22-applsci-10-08242">22</xref>]. In the literature, there is not a precise definition for the thermal plume, but we can follow what we find in Ching et al. [<xref ref-type="bibr" rid="B23-applsci-10-08242">23</xref>], that defined the plume like a coherent structures arising from the thermal boundary layers by buoyancy. The plume makes the strain high because of the sweeping connected to the rising of hot fluid. The operative methodologies, able to identify the thermal plume, are mainly based on: (i) the characterization of the coherent structures in the boundary layers and (ii) the analysis of the thermal fluctuations of the local measurements. In the 1990s, the fly-wheel picture was developed for the large-scale wind.</p>
+      <p>In recent years, however, it has become clear that at least in cylindrical Rayleigh&#x2013;B&#xE9;nard cells (aspect ratio of order one) the internal dynamics of the wind is more complicated: the horizontal direction of the wind near the thermal plate oscillates in time [<xref ref-type="bibr" rid="B24-applsci-10-08242">24</xref>]. This is remarkable as the driving buoyancy has a vertical component only. The temporal correlation of the wind direction oscillations is found to be very long, namely, hundreds of large eddy turnover time. Beyond the horizontal oscillation, the large-scale wind selects a vertical plane at a new azimuthal position after that the cessation occurs. In comparison with the dynamics of the large-scale wind, this cessation scenario is rare.</p>
+      <p>For very large Rayleigh numbers, the large scale wind may even break down, as the driving plumes may have cooled down before they reach the other side of the cell. The change in the features of the mean flow has also influence on the boundary layers dynamics [<xref ref-type="bibr" rid="B25-applsci-10-08242">25</xref>]. The thermal boundary layer thickness decreases steadily with Ra, the viscous boundary layer also decreases but not linearly, showing a clear thickening produced by the different mean flow.</p>
+      <p>An important feature is the different of values, in the bulk and in the boundary layers, of the kinetic energy dissipation rate <inline-formula><mml:math id="mm1" display="block"><mml:semantics><mml:msub><mml:mi>&#x3F5;</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> and the temperature dissipation rate <inline-formula><mml:math id="mm2" display="block"><mml:semantics><mml:msub><mml:mi>&#x3F5;</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>. Although it attains the largest values in the boundary layer, the dissipation in the bulk is not negligible too; thus, due to the small volume of fluid in the boundary layers the bulk dissipation dominates. By contrast, the temperature in the bulk, <inline-formula><mml:math id="mm3" display="block"><mml:semantics><mml:msub><mml:mi>&#x3F5;</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, is a negligible fraction of that at wall and essentially all the <inline-formula><mml:math id="mm4" display="block"><mml:semantics><mml:msub><mml:mi>&#x3F5;</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> are produced within the thermal boundary layers.</p>
+      <p>The strength of the numerical approach is the multi-scale physics induced by the coupling of local thermal and mechanical interactions between each particle and the surrounding fluid. For this purpose, the standard point-particle model has been extended in order to interact with the thermal effects associated with the thermal balance at the particle surface. A significant difference respect to the single-phase numerical method lies in the new source terms introduced in the momentum and in the thermal energy equations. The time integration of the Navier&#x2013;Stokes equations with the Boussinesq approximation and the Lagrangian particle equations takes into account the Kolmogorov time scales, the particle relaxation time for the momentum and the thermal balance. A new feature is a further constraint on the time step since the particle moves through the viscous and the thermal boundary layers with a sequence of thermal and mechanical equilibrium states with the surrounding fluid. The numerical results are in good agreement with experiments in the case of bubbly convection reported in [<xref ref-type="bibr" rid="B26-applsci-10-08242">26</xref>]. The solver handles the multi-dispersed particle distribution and it is parallelized by OpenMp for both the Eulerian continuum phase and the Lagrangian particle tracking.</p>
+    </sec>
+    <sec sec-type="methods" id="sec2-applsci-10-08242">
+      <title>2. Methods</title>
+      <p>In a cylindrical domain, <inline-formula><mml:math id="mm5" display="block"><mml:semantics><mml:mrow><mml:mn>7.5</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mn>3</mml:mn></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> bubbles were inserted so that each of them gets a random value for its initial position. The cylindrical domain is <inline-formula><mml:math id="mm6" display="block"><mml:semantics><mml:mrow><mml:mn>17.9</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> mm height (H) with diameter of <inline-formula><mml:math id="mm7" display="block"><mml:semantics><mml:mrow><mml:mi>D</mml:mi><mml:mo>=</mml:mo><mml:mn>8.95</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> mm and aspect ratio <inline-formula><mml:math id="mm8" display="block"><mml:semantics><mml:mrow><mml:mo>&#x393;</mml:mo><mml:mo>=</mml:mo><mml:mi>D</mml:mi><mml:mo>/</mml:mo><mml:mi>H</mml:mi><mml:mo>=</mml:mo><mml:mn>0.5</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>. The cold temperature at the lower plate is <inline-formula><mml:math id="mm9" display="block"><mml:semantics><mml:msub><mml:mi>T</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> and the hot temperature at the upper plate is <inline-formula><mml:math id="mm10" display="block"><mml:semantics><mml:msub><mml:mi>T</mml:mi><mml:mi>h</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, which is <inline-formula><mml:math id="mm11" display="block"><mml:semantics><mml:mrow><mml:mo>&#x394;</mml:mo><mml:mi>T</mml:mi><mml:mo>=</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>h</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>0.25</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> K, whereas the dimensionless temperature is <inline-formula><mml:math id="mm12" display="block"><mml:semantics><mml:mrow><mml:mi>&#x3C8;</mml:mi><mml:mo>=</mml:mo><mml:mrow><mml:mo>(</mml:mo><mml:mi>T</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mo>/</mml:mo><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>h</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>. The characteristic free fall velocity is <inline-formula><mml:math id="mm13" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>U</mml:mi><mml:mi>f</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:msqrt><mml:mrow><mml:mi>g</mml:mi><mml:mi>&#x3B2;</mml:mi><mml:mo>(</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>h</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>)</mml:mo><mml:mi>H</mml:mi></mml:mrow></mml:msqrt></mml:mrow></mml:semantics></mml:math></inline-formula> and it is used to adimensionalize the velocities. The length scale is the height of the domain <italic>H</italic> and the time scale is <inline-formula><mml:math id="mm14" display="block"><mml:semantics><mml:mrow><mml:mo>&#x3C4;</mml:mo><mml:mo>=</mml:mo><mml:mi>H</mml:mi><mml:mo>/</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mi>f</mml:mi></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula>. The number of bubbles is constant and it is equal to <inline-formula><mml:math id="mm15" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>N</mml:mi><mml:mi>b</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mn>5</mml:mn></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>. The bubbles change their volume because of the hot temperature and the maximum void fraction is equal to <inline-formula><mml:math id="mm16" display="block"><mml:semantics><mml:mrow><mml:mn>5</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mn>3</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>.</p>
+      <p>The main control parameters for the bubbles size, whose initial diameter is equal to 25 <inline-formula><mml:math id="mm17" display="block"><mml:semantics><mml:mi mathvariant="sans-serif">&#x3BC;</mml:mi></mml:semantics></mml:math></inline-formula>m, are the Stokes number <inline-formula><mml:math id="mm18" display="block"><mml:semantics><mml:mrow><mml:mi>S</mml:mi><mml:msub><mml:mi>t</mml:mi><mml:mi>f</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>2.94</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mn>5</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, the Froud number <inline-formula><mml:math id="mm19" display="block"><mml:semantics><mml:mrow><mml:mi>F</mml:mi><mml:mi>r</mml:mi><mml:mo>=</mml:mo><mml:msqrt><mml:mrow><mml:mn>1.88</mml:mn></mml:mrow></mml:msqrt><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, and the Jakob number <inline-formula><mml:math id="mm20" display="block"><mml:semantics><mml:mrow><mml:mi>J</mml:mi><mml:mi>a</mml:mi><mml:mo>=</mml:mo><mml:mn>1.2</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>. They disperse in a stationary convective flow with Rayleigh number <inline-formula><mml:math id="mm21" display="block"><mml:semantics><mml:mrow><mml:mi>R</mml:mi><mml:mi>a</mml:mi><mml:mo>=</mml:mo><mml:mn>2</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mn>5</mml:mn></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> and Prandtl number <inline-formula><mml:math id="mm22" display="block"><mml:semantics><mml:mrow><mml:mi>P</mml:mi><mml:mi>r</mml:mi><mml:mo>=</mml:mo><mml:mn>1.65</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> (water at a temperature of 373 K and atmospheric pressure) in order to investigate the change of the flow without background turbulence but subjected to a thermal gradient.</p>
+      <sec id="sec2dot1-applsci-10-08242">
+        <title>2.1. Continuum Phase</title>
+        <p>We solve the continuity, momentum, and energy equations in a cylindrical domain with a No-slip condition applied to the all solid surfaces. The temperatures of the top and bottom surfaces are kept constant at <inline-formula><mml:math id="mm23" display="block"><mml:semantics><mml:msub><mml:mi>T</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm24" display="block"><mml:semantics><mml:msub><mml:mi>T</mml:mi><mml:mi>h</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, respectively, while the lateral boundary is assumed to be adiabatic.</p>
+        <p>The Navier&#x2013;Stokes equations are solved in a cylindrical coordinate system using a second-order, finite difference, fractional-step method on a staggered grid.
+        <disp-formula id="FD1-applsci-10-08242"><label>(1)</label><mml:math id="mm25" display="block"><mml:semantics><mml:mrow><mml:mo>&#x2207;</mml:mo><mml:mo>&#xB7;</mml:mo><mml:mi mathvariant="bold">u</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mn>0</mml:mn></mml:mrow></mml:semantics></mml:math></disp-formula>
+        in which <bold>u</bold> is the liquid velocity field. The momentum equations is
+        <disp-formula id="FD2-applsci-10-08242"><label>(2)</label><mml:math id="mm26" display="block"><mml:semantics><mml:mrow><mml:mi>&#x3C1;</mml:mi><mml:mfrac><mml:mrow><mml:mi>D</mml:mi><mml:mi mathvariant="bold">u</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mo>&#x2212;</mml:mo><mml:mo>&#x2207;</mml:mo><mml:mi>p</mml:mi><mml:mo>+</mml:mo><mml:mo>&#x3BC;</mml:mo><mml:msup><mml:mo>&#x2207;</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mi mathvariant="bold">u</mml:mi><mml:mtext>&#xA0;</mml:mtext><mml:mo>+</mml:mo><mml:mtext>&#xA0;</mml:mtext><mml:mo>&#x3B2;</mml:mo><mml:mo>&#x3C1;</mml:mo><mml:mo stretchy="false">(</mml:mo><mml:mi>T</mml:mi><mml:mtext>&#xA0;</mml:mtext><mml:mo>&#x2212;</mml:mo><mml:mtext>&#xA0;</mml:mtext><mml:msub><mml:mi>T</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>a</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo stretchy="false">)</mml:mo><mml:mo>g</mml:mo><mml:mtext>&#xA0;</mml:mtext><mml:mo>+</mml:mo><mml:mtext>&#xA0;</mml:mtext><mml:munder><mml:mo>&#x2211;</mml:mo><mml:mi>i</mml:mi></mml:munder><mml:msub><mml:mi mathvariant="bold">f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x3B4;</mml:mo><mml:mo stretchy="false">(</mml:mo><mml:mi mathvariant="bold">x</mml:mi><mml:mtext>&#xA0;</mml:mtext><mml:mo>&#x2212;</mml:mo><mml:mtext>&#xA0;</mml:mtext><mml:msub><mml:mi mathvariant="bold">x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:semantics></mml:math></disp-formula>
+        where <inline-formula><mml:math id="mm27" display="block"><mml:semantics><mml:mrow><mml:mi>D</mml:mi><mml:mo>/</mml:mo><mml:mi>D</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> is the convective derivative, <italic>p</italic> and <italic>T</italic> are the pressure and temperature, and <inline-formula><mml:math id="mm28" display="block"><mml:semantics><mml:mrow><mml:mi>&#x3BC;</mml:mi><mml:mo>=</mml:mo><mml:mi>&#x3BD;</mml:mi><mml:mi>&#x3C1;</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> the dynamic viscosity. The continuity equation reads as in Equation (<xref ref-type="disp-formula" rid="FD1-applsci-10-08242">1</xref>) in the case of small bubble volume fraction.</p>
+        <p>The Navier&#x2013;Stokes equations are solved using a finite difference numerical code in cylindrical coordinates based on direct numerical simulation (DNS). Direct numerical simulation is a methodology in computational fluid dynamics in which the whole range of spatial and temporal scales of the coherent structures are resolved without any turbulence model. The flow field is calculated by means of the fractional step method and an approximate-factorization technique, in which the non-linear terms are treated explicitly, whereas the viscous terms are computed implicitly. The fractional step is a method of approximation of the evolution equations based on the decomposition of the operators. The role played by the pressure is a projection operator that projects an arbitrary velocity field into a divergence-free velocity field. The general procedure for projection methods is a predictor&#x2013;corrector approach. In the first step, a preliminary velocity field is computed using the momentum equation. This velocity does not satisfy the continuity equation because in this step the pressure value is not updated. In a second step, a Poisson-type equation for the pressure is solved, which is derived using the continuity equation. In the last step, the preliminary velocity field is projected in a divergence-free velocity field using the computed pressure [<xref ref-type="bibr" rid="B27-applsci-10-08242">27</xref>]. We used the second-order explicit Adams&#x2013;Bashforth scheme for the convective terms and the second-order-implicit Crank&#x2013;Nicholson scheme for the viscous terms. Implicit treatment of the viscous terms eliminates the numerical viscous stability constraint. This constraint is strong for the flow with low-Reynolds number and it is relevant near boundaries where stretched meshes are used. The implicit treatment of the viscous terms requires the inversion of large sparse matrices. In order to face this numerical problem, the viscous terms are split into three tridiagonal matrices by a factorized procedure. The time advancement of the solution is obtained by a 3rd order Runge&#x2013;Kutta. The simulations were carried out using a grid with 33 &#xD7; 25 &#xD7; 80 nodes in the azimuthal, radial and axial directions, respectively. We checked the grid resolution with a finer grid of 33 &#xD7; 40 &#xD7; 120 nodes finding differences in the value of the Nusselt number within <inline-formula><mml:math id="mm29" display="block"><mml:semantics><mml:mrow><mml:mn>1.5</mml:mn><mml:mo>%</mml:mo></mml:mrow></mml:semantics></mml:math></inline-formula>, [<xref ref-type="bibr" rid="B28-applsci-10-08242">28</xref>]. Moreover, the viscous and the thermal layers were resolved since the points clustered toward each boundaries are 15 in the case of single phase flow and 6 in the case of multi-phase flow.</p>
+      </sec>
+      <sec id="sec2dot2-applsci-10-08242">
+        <title>2.2. Dispersed Phase</title>
+        <p>The bubbles were considered to be point-like.</p>
+        <p>The single bubble is located at the coordinate <inline-formula><mml:math id="mm30" display="block"><mml:semantics><mml:msub><mml:mi mathvariant="bold">x</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> and the force <inline-formula><mml:math id="mm31" display="block"><mml:semantics><mml:msub><mml:mi mathvariant="bold">f</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> that it induce on the continuum phase reads as follows:<disp-formula id="FD3-applsci-10-08242"><label>(3)</label><mml:math id="mm32" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi mathvariant="bold">f</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mfrac><mml:mn>4</mml:mn><mml:mn>3</mml:mn></mml:mfrac><mml:mi>&#x3C0;</mml:mi><mml:msubsup><mml:mi>R</mml:mi><mml:mrow><mml:mi>b</mml:mi><mml:mi>i</mml:mi></mml:mrow><mml:mn>3</mml:mn></mml:msubsup><mml:mi>&#x3C1;</mml:mi><mml:mfenced separators="" open="(" close=")"><mml:msub><mml:mfenced separators="" open="" close="|"><mml:mfrac><mml:mrow><mml:mi>D</mml:mi><mml:mi mathvariant="bold">u</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac></mml:mfenced><mml:msub><mml:mi mathvariant="bold">x</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mi mathvariant="bold">g</mml:mi></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula>
+        in which <inline-formula><mml:math id="mm33" display="block"><mml:semantics><mml:msub><mml:mi>R</mml:mi><mml:mrow><mml:mi>b</mml:mi><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:semantics></mml:math></inline-formula> is the radius of the <italic>i</italic>-th bubble.</p>
+        <p>The continuum phase energy equation is:<disp-formula id="FD4-applsci-10-08242"><label>(4)</label><mml:math id="mm34" display="block"><mml:semantics><mml:mrow><mml:mi>&#x3C1;</mml:mi><mml:msub><mml:mi>c</mml:mi><mml:mi>p</mml:mi></mml:msub><mml:mfrac><mml:mrow><mml:mi>D</mml:mi><mml:mi>T</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mi>k</mml:mi><mml:msup><mml:mo>&#x2207;</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mi>T</mml:mi><mml:mo>+</mml:mo><mml:munder><mml:mo>&#x2211;</mml:mo><mml:mi>i</mml:mi></mml:munder><mml:msub><mml:mi>Q</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mi>&#x3B4;</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi mathvariant="bold">x</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi mathvariant="bold">x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></disp-formula>
+        where <inline-formula><mml:math id="mm35" display="block"><mml:semantics><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mi>&#x3BA;</mml:mi><mml:mi>&#x3C1;</mml:mi><mml:msub><mml:mi>c</mml:mi><mml:mi>p</mml:mi></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula> is the liquid thermal conductivity and <inline-formula><mml:math id="mm36" display="block"><mml:semantics><mml:msub><mml:mi>Q</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> is the energy source or sink due to phase change of the <italic>i</italic>-th bubble.</p>
+        <p>We take into account the thermal balance between each bubble and the surrounding fluid by means of a heat transfer coefficient <inline-formula><mml:math id="mm37" display="block"><mml:semantics><mml:msub><mml:mi>h</mml:mi><mml:mrow><mml:mi>b</mml:mi><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:semantics></mml:math></inline-formula>
+        <disp-formula id="FD5-applsci-10-08242"><label>(5)</label><mml:math id="mm38" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>Q</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>4</mml:mn><mml:mi>&#x3C0;</mml:mi><mml:msubsup><mml:mi>R</mml:mi><mml:mrow><mml:mi>b</mml:mi><mml:mi>i</mml:mi></mml:mrow><mml:mn>2</mml:mn></mml:msubsup><mml:msub><mml:mi>h</mml:mi><mml:mrow><mml:mi>b</mml:mi><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>a</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></disp-formula>
+        where <inline-formula><mml:math id="mm39" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>T</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mi>T</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi mathvariant="bold">x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:mi>t</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> is the liquid temperature evaluated at the position of each bubble center. In the previous equation we assume that the phase change is slow and the temperature at the bubble surface is kept at the saturated conditions.</p>
+        <p>The equation of motion for each bubble balances added mass, drag, lift and buoyancy,
+        <disp-formula id="FD6-applsci-10-08242"><label>(6)</label><mml:math id="mm40" display="block"><mml:semantics><mml:mtable displaystyle="true"><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mi>A</mml:mi></mml:msub><mml:mfrac><mml:mrow><mml:mi>d</mml:mi><mml:mi mathvariant="bold">v</mml:mi></mml:mrow><mml:mrow><mml:mi>d</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mrow><mml:mo>(</mml:mo><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:msub><mml:mi>C</mml:mi><mml:mi>A</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mfrac><mml:mrow><mml:mi>D</mml:mi><mml:mi mathvariant="bold">u</mml:mi></mml:mrow><mml:mrow><mml:mi>D</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac><mml:mo>&#x2212;</mml:mo><mml:mfrac><mml:mrow><mml:mn>3</mml:mn><mml:msub><mml:mi>C</mml:mi><mml:mi>A</mml:mi></mml:msub></mml:mrow><mml:msub><mml:mi>R</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:mfrac><mml:mrow><mml:mo>(</mml:mo><mml:mi mathvariant="bold">v</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mi mathvariant="bold">u</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mfrac><mml:mrow><mml:mi>d</mml:mi><mml:msub><mml:mi>R</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:mrow><mml:mrow><mml:mi>d</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mfrac><mml:mn>3</mml:mn><mml:mn>8</mml:mn></mml:mfrac><mml:mfrac><mml:msub><mml:mi>C</mml:mi><mml:mi>D</mml:mi></mml:msub><mml:msub><mml:mi>R</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:mfrac><mml:mrow><mml:mo>|</mml:mo><mml:mi mathvariant="bold">v</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mi mathvariant="bold">u</mml:mi><mml:mo>|</mml:mo></mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mi mathvariant="bold">v</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mi mathvariant="bold">u</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mi mathvariant="bold">g</mml:mi></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mo>+</mml:mo><mml:msub><mml:mi>C</mml:mi><mml:mi>L</mml:mi></mml:msub><mml:mtext>&#xA0;</mml:mtext><mml:mo>(</mml:mo><mml:mo>&#x2207;</mml:mo><mml:mo>&#xD7;</mml:mo><mml:mi mathvariant="bold">u</mml:mi><mml:mo>)</mml:mo><mml:mtext>&#xA0;</mml:mtext><mml:mo>(</mml:mo><mml:mi mathvariant="bold">v</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mi mathvariant="bold">u</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:mtd></mml:mtr></mml:mtable></mml:semantics></mml:math></disp-formula>
+        in which <inline-formula><mml:math id="mm41" display="block"><mml:semantics><mml:msub><mml:mi>C</mml:mi><mml:mi>A</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm42" display="block"><mml:semantics><mml:msub><mml:mi>C</mml:mi><mml:mi>L</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, and <inline-formula><mml:math id="mm43" display="block"><mml:semantics><mml:msub><mml:mi>C</mml:mi><mml:mi>D</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> are the added mass, lift, and drag coefficients, respectively. The bubble radius <inline-formula><mml:math id="mm44" display="block"><mml:semantics><mml:msub><mml:mi>R</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> is calculated by balancing the latent heat associated to evaporation or condensation with the heat exchanged with the liquid
+        <disp-formula id="FD7-applsci-10-08242"><label>(7)</label><mml:math id="mm45" display="block"><mml:semantics><mml:mrow><mml:mfrac><mml:mrow><mml:mi>d</mml:mi><mml:msub><mml:mi>R</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:mrow><mml:mrow><mml:mi>d</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mfrac><mml:msub><mml:mi>h</mml:mi><mml:mi>b</mml:mi></mml:msub><mml:mrow><mml:mi>L</mml:mi><mml:msub><mml:mi>&#x3C1;</mml:mi><mml:mi>V</mml:mi></mml:msub></mml:mrow></mml:mfrac><mml:mrow><mml:mo>(</mml:mo><mml:mi>T</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>a</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></disp-formula>
+        in which <inline-formula><mml:math id="mm46" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3C1;</mml:mi><mml:mi>V</mml:mi></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msub><mml:mi>&#x3C1;</mml:mi><mml:mi>V</mml:mi></mml:msub><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>T</mml:mi><mml:mrow><mml:mi>s</mml:mi><mml:mi>a</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>.</p>
+        <p>We take <inline-formula><mml:math id="mm47" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mi>A</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, the standard potential-flow value for a sphere and we model the drag coefficient as suggested by [<xref ref-type="bibr" rid="B29-applsci-10-08242">29</xref>]:<disp-formula id="FD8-applsci-10-08242"><label>(8)</label><mml:math id="mm48" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mi>D</mml:mi></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mfrac><mml:mn>16</mml:mn><mml:mrow><mml:mi>R</mml:mi><mml:msub><mml:mi>e</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:mrow></mml:mfrac><mml:mfenced separators="" open="[" close="]"><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:mfrac><mml:mrow><mml:mi>R</mml:mi><mml:msub><mml:mi>e</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:mrow><mml:mrow><mml:mn>8</mml:mn><mml:mo>+</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mn>2</mml:mn></mml:mfrac><mml:mrow><mml:mo>(</mml:mo><mml:mi>R</mml:mi><mml:msub><mml:mi>e</mml:mi><mml:mi>b</mml:mi></mml:msub><mml:mo>+</mml:mo><mml:mn>3.315</mml:mn><mml:msqrt><mml:mrow><mml:mi>R</mml:mi><mml:msub><mml:mi>e</mml:mi><mml:mi>b</mml:mi></mml:msub></mml:mrow></mml:msqrt><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:mfrac></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula>
+        in which <inline-formula><mml:math id="mm49" display="block"><mml:semantics><mml:mrow><mml:mi>R</mml:mi><mml:msub><mml:mi>e</mml:mi><mml:mi>b</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>2</mml:mn><mml:msub><mml:mi>R</mml:mi><mml:mi>b</mml:mi></mml:msub><mml:mrow><mml:mo>|</mml:mo><mml:mi mathvariant="bold">v</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mi mathvariant="bold">u</mml:mi><mml:mo>|</mml:mo></mml:mrow><mml:mo>/</mml:mo><mml:mi>&#x3BD;</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> is the bubble Reynolds number.</p>
+        <p>The equation of the dispersed phase and continuum phase are solved numerically according to the following procedure:</p>
+        <p>Upon integration of the fluid momentum and energy equations over a computational cell, the effect of the particles is localized at their position and this effect must be replaced by an equivalent one located at the computational nodes. This task is achieved by a second-order-accurate interpolation. The interpolation preserves the resultant and the couple of the particle forces, as well as the total amount of heat that each particle exchanges with the fluid. The numerical integration of the dispersed phase follows three steps:</p>
+        <p>(i) the equation of the thermal balance at the vapor surface is solved by means the 2nd order Adam&#x2013;Bashfort scheme and the radius of the bubble is updated; (ii) the momentum equation is solved using the 2nd order Adam&#x2013;Bashfort scheme too, whereas the implicit 2nd order Crank&#x2013;Nicholson method has been used for the drag force (iii) the bubble position is updated by Adam&#x2013;Bashfort 2nd order. The implicit 2nd order scheme for the bubble momentum equation makes the solution stable with the smallest bubbles since they have a fast time evolution.</p>
+        <p>When a bubble reaches the top of the cell, it is removed from the calculation and a new bubble is re-injected at a random position on the bottom plate with a velocity equal to that of the surrounding fluid.</p>
+        <p>Each bubble is injected with its initial diameter as it is not estimated using any nucleation model. The mesh independence study and both the experimental and numerical validations were reported in Lakkaraju et al. [<xref ref-type="bibr" rid="B26-applsci-10-08242">26</xref>]. More details were reported by the authors&#x2014;in the numerical code by Oresta et al. [<xref ref-type="bibr" rid="B28-applsci-10-08242">28</xref>].</p>
+      </sec>
+    </sec>
+    <sec sec-type="results" id="sec3-applsci-10-08242">
+      <title>3. Results</title>
+      <sec id="sec3dot1-applsci-10-08242">
+        <title>3.1. Convection Enhancement Induced by Vapor Bubbles Nucleation</title>
+        <p>The control parameter quantifying the convection is the time evolution of the Nusselt number <inline-formula><mml:math id="mm50" display="block"><mml:semantics><mml:mrow><mml:mi>N</mml:mi><mml:mi>u</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> (heat flux transferred through the plates normalized by its purely conductive value) as shown in <xref ref-type="fig" rid="applsci-10-08242-f001">Figure 1</xref>. No bubbles flow manifested itself with a single roll that fills the whole domain and the Nusselt number shows a stationary behavior with a constant value equal to 4.718. Such a laminar flow gets highly non-stationary behavior induced by the dispersion of vapor bubbles nucleated at the bottom plate. The rising motion of bubbles increases the fluid energy in terms of both momentum and heat. Those enhancements of the flow energy flow are function of the Jakob number.</p>
+        <p>The Jakob number is a dimensionless parameter that takes into account the bubble ability to increase its own volume due to the heat transfer with the surrounding fluid. To increase the Jakob number, the bubbles enlarge more and more, traveling in the vertical direction towards the upper plate. Under this condition, the presence of bubbles increases the time averaged Nusselt number from 4.718 (no bubble flow) to 13.13 (two-way coupling flow). It should be pointed out that the bubble becoming bigger compared to its initial size changes its dynamics, which can be described by means of the point-like approximation. Moreover, the bubbles are responsible of the fluctuations in time of the Nusselt number, as their irregular rising motion generates small vortical structures characterized by highly non-stationary regime with high frequencies of the control parameter signal.</p>
+        <p>The dispersion of bubbles causes a strongly non-linear change in the heat transfer. In <xref ref-type="fig" rid="applsci-10-08242-f001">Figure 1</xref> two flow cases, with and without bubbles, are shown for a computational domain with aspect ratio <inline-formula><mml:math id="mm51" display="block"><mml:semantics><mml:mrow><mml:mo>&#x393;</mml:mo><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>. The average value of the heat transfer trend of the flow with bubbles is much enhanced, with respect to non bubble flow and it is worth noting how the fluctuations determined the transition to a turbulent-like behavior. In <xref ref-type="fig" rid="applsci-10-08242-f001">Figure 1</xref>b, the probability density function of the Nusselt number fluctuations is shown</p>
+        <p>As we see, the probability density function of Nu nicely agrees with the Gaussian distribution. This statement underline the role played by the rare events of the distribution tail superimposed to the mainstream circulation. The rare events due to the nucleation, growth, and rising motion of the bubbles, are independent because ruled by the Gaussian distribution. The bubbles are not clustered by the flow if we consider the average time at which any random configuration is allowed. Instead, if we look at the instantaneous displacement of the bubbles (<xref ref-type="fig" rid="applsci-10-08242-f002">Figure 2</xref>) they are preferentially located into the ascending stream.</p>
+        <p>How can the bubbles behave differently? The answer is in the wind reversal, which instantaneously pushes the particles to the ascending stream, but also sweeps over the azimuthal direction, and in doing so, avoiding any preferential marker in the average thermodynamical parameters. In fact, they follow the Gaussian distribution such as the Nusselt number.</p>
+        <p>The following investigation was based on the evidence that the Nusselt number shows higher frequencies mainly because of small structures induced by the bubbles rather than the large-scale circulation.</p>
+      </sec>
+      <sec id="sec3dot2-applsci-10-08242">
+        <title>3.2. Wind Reversal: Detection and Analysis</title>
+        <p>The bulk dynamics is characterized by the angular orientation <inline-formula><mml:math id="mm52" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> of the large-scale circulation (LSC) plane and by the amplitude of the temperature fluctuation <inline-formula><mml:math id="mm53" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> in the azimuthal direction. Typically, <inline-formula><mml:math id="mm54" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> is a measure of the magnitude of the LSC.</p>
+        <p>Taking advantage of the data accessibility provided by the direct numerical simulation, the flow dynamics were explored.</p>
+        <p>Several numerical probes are placed within the fluid volume, allowing point-wise velocity and temperature time series to be extracted. The eight probes (<xref ref-type="fig" rid="applsci-10-08242-f003">Figure 3</xref>) are located along the azimuthal direction every <inline-formula><mml:math id="mm55" display="block"><mml:semantics><mml:mrow><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> rad starting from <inline-formula><mml:math id="mm56" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> rad on the horizontal plane midway between the two plates (cold and hot) at a radial location <inline-formula><mml:math id="mm57" display="block"><mml:semantics><mml:mrow><mml:mi>r</mml:mi><mml:mo>/</mml:mo><mml:mi>H</mml:mi><mml:mo>=</mml:mo><mml:mn>0.125</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> (where, <italic>r</italic> the radial coordinate and <italic>H</italic> the height of the cylindrical domain).</p>
+        <p>According to Brown et al. [<xref ref-type="bibr" rid="B30-applsci-10-08242">30</xref>], we fitted the adimensional probe temperature <inline-formula><mml:math id="mm58" display="block"><mml:semantics><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> i = 0, ...7, separately at each time, using the following function:<disp-formula id="FD9-applsci-10-08242"><label>(9)</label><mml:math id="mm59" display="block"><mml:semantics><mml:mrow><mml:msubsup><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi><mml:mo>*</mml:mo></mml:msubsup><mml:mo>=</mml:mo><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>m</mml:mi></mml:msub><mml:mo>+</mml:mo><mml:mi>&#x3B4;</mml:mi><mml:mi>c</mml:mi><mml:mi>o</mml:mi><mml:mi>s</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></disp-formula>
+        where <inline-formula><mml:math id="mm60" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>m</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>8</mml:mn><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow><mml:mn>7</mml:mn></mml:msubsup><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula> is the average temperature of the eight probes. The <inline-formula><mml:math id="mm61" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm62" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> are estimated by enforcing the minimum of the square error function <inline-formula><mml:math id="mm63" display="block"><mml:semantics><mml:mrow><mml:mi>E</mml:mi><mml:msub><mml:mi>r</mml:mi><mml:mi>&#x3C8;</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow><mml:mn>7</mml:mn></mml:msubsup><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msubsup><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi><mml:mo>*</mml:mo></mml:msubsup><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>. In order to avoid the non-linearity of the error function due to the cosine of <inline-formula><mml:math id="mm64" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> (coming from Equation (<xref ref-type="disp-formula" rid="FD9-applsci-10-08242">9</xref>)), that equation is rewritten as follows.
+        <disp-formula id="FD10-applsci-10-08242"><label>(10)</label><mml:math id="mm65" display="block"><mml:semantics><mml:mrow><mml:msubsup><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi><mml:mo>*</mml:mo></mml:msubsup><mml:mo>=</mml:mo><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>m</mml:mi></mml:msub><mml:mo>+</mml:mo><mml:mi>A</mml:mi><mml:mo>&#xB7;</mml:mo><mml:mi>s</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn><mml:mo>)</mml:mo></mml:mrow><mml:mo>+</mml:mo><mml:mi>B</mml:mi><mml:mo>&#xB7;</mml:mo><mml:mi>c</mml:mi><mml:mi>o</mml:mi><mml:mi>s</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>i</mml:mi><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn><mml:mo>)</mml:mo></mml:mrow><mml:mo>;</mml:mo><mml:mspace width="14.22636pt"/><mml:mi>&#x3B4;</mml:mi><mml:mo>=</mml:mo><mml:msqrt><mml:mrow><mml:msup><mml:mi>A</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mo>+</mml:mo><mml:msup><mml:mi>B</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:msqrt><mml:mo>,</mml:mo><mml:mspace width="14.22636pt"/><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mi>a</mml:mi><mml:mi>r</mml:mi><mml:mi>c</mml:mi><mml:mi>t</mml:mi><mml:mi>g</mml:mi><mml:mfenced separators="" open="(" close=")"><mml:mfrac><mml:mi>A</mml:mi><mml:mi>B</mml:mi></mml:mfrac></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula>
+        <disp-formula id="FD11-applsci-10-08242"><label>(11)</label><mml:math id="mm66" display="block"><mml:semantics><mml:mrow><mml:mfenced separators="" open="{" close=""><mml:mtable><mml:mtr><mml:mtd columnalign="left"><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mrow><mml:mi>E</mml:mi><mml:msub><mml:mi>r</mml:mi><mml:mi>&#x3C8;</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow><mml:mn>7</mml:mn></mml:munderover><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msubsup><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi><mml:mo>*</mml:mo></mml:msubsup><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:mstyle></mml:mtd></mml:mtr><mml:mtr><mml:mtd/></mml:mtr><mml:mtr><mml:mtd columnalign="left"><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mrow><mml:mfrac><mml:mrow><mml:mo>&#x2202;</mml:mo><mml:mi>E</mml:mi><mml:msub><mml:mi>r</mml:mi><mml:mi>&#x3C8;</mml:mi></mml:msub></mml:mrow><mml:mrow><mml:mo>&#x2202;</mml:mo><mml:mi>A</mml:mi></mml:mrow></mml:mfrac><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow></mml:mstyle></mml:mtd></mml:mtr><mml:mtr><mml:mtd/></mml:mtr><mml:mtr><mml:mtd columnalign="left"><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mrow><mml:mfrac><mml:mrow><mml:mo>&#x2202;</mml:mo><mml:mi>E</mml:mi><mml:msub><mml:mi>r</mml:mi><mml:mi>&#x3C8;</mml:mi></mml:msub></mml:mrow><mml:mrow><mml:mo>&#x2202;</mml:mo><mml:mi>B</mml:mi></mml:mrow></mml:mfrac><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow></mml:mstyle></mml:mtd></mml:mtr></mml:mtable></mml:mfenced><mml:mspace width="1.em"/><mml:mo>&#x27F9;</mml:mo><mml:mo>&#x2003;</mml:mo><mml:mfenced separators="" open="{" close=""><mml:mtable><mml:mtr><mml:mtd columnalign="left"><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mrow><mml:mi>A</mml:mi><mml:mo>=</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mn>4</mml:mn></mml:mfrac><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow><mml:mn>7</mml:mn></mml:munderover><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mi>s</mml:mi><mml:mi>i</mml:mi><mml:mi>n</mml:mi><mml:mfenced separators="" open="(" close=")"><mml:mi>i</mml:mi><mml:mfrac><mml:mi>&#x3C0;</mml:mi><mml:mn>4</mml:mn></mml:mfrac></mml:mfenced></mml:mrow></mml:mstyle></mml:mtd></mml:mtr><mml:mtr><mml:mtd/></mml:mtr><mml:mtr><mml:mtd/></mml:mtr><mml:mtr><mml:mtd/></mml:mtr><mml:mtr><mml:mtd columnalign="left"><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mrow><mml:mi>B</mml:mi><mml:mo>=</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mn>4</mml:mn></mml:mfrac><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow><mml:mn>7</mml:mn></mml:munderover><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mi>c</mml:mi><mml:mi>o</mml:mi><mml:mi>s</mml:mi><mml:mfenced separators="" open="(" close=")"><mml:mi>i</mml:mi><mml:mfrac><mml:mi>&#x3C0;</mml:mi><mml:mn>4</mml:mn></mml:mfrac></mml:mfenced></mml:mrow></mml:mstyle></mml:mtd></mml:mtr></mml:mtable></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula></p>
+        <p><xref ref-type="fig" rid="applsci-10-08242-f004">Figure 4</xref> shows the <inline-formula><mml:math id="mm68" display="block"><mml:semantics><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> and the corresponding fit <inline-formula><mml:math id="mm69" display="block"><mml:semantics><mml:msubsup><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi><mml:mo>*</mml:mo></mml:msubsup></mml:semantics></mml:math></inline-formula> at three time instants with <xref ref-type="fig" rid="applsci-10-08242-f004">Figure 4</xref>a corresponding to the beginning of the phenomenon. The parameters <inline-formula><mml:math id="mm70" display="block"><mml:semantics><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>m</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm71" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm72" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> have been listed in <xref ref-type="table" rid="applsci-10-08242-t001">Table 1</xref>.</p>
+        <p>The fitted temperature <inline-formula><mml:math id="mm73" display="block"><mml:semantics><mml:msubsup><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi><mml:mo>*</mml:mo></mml:msubsup></mml:semantics></mml:math></inline-formula> shows a good agreement with the sampled temperature <inline-formula><mml:math id="mm74" display="block"><mml:semantics><mml:msub><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> sampled; moreover, we observe that <inline-formula><mml:math id="mm75" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm76" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> are strongly dependent on time.</p>
+        <p>The reorientation of the LSC was observed in turbulent convection but its dynamics is still only partially understood. An interesting aspect of the LSC observed in literature is its spontaneous changing in direction, due either to an azimuthal rotation of the entire structure without a significant change of the flow speed, or the reverse flow direction without a significant rotation of the circulation plane. We are referring to the latter process as motion cessation since it determines a momentary vanishing of the flow speed, and to both combined processes as reorientation. The reorientation cause by both mechanisms corresponds to a continuous range <inline-formula><mml:math id="mm77" display="block"><mml:semantics><mml:mrow><mml:mo>&#x394;</mml:mo><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula>.</p>
+        <p>The reorientation of LSC happens several times in the thermal flow forced by bubbles. We analyzed the time evolution of <inline-formula><mml:math id="mm78" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm79" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> in a time interval close to 528.78 (<xref ref-type="fig" rid="applsci-10-08242-f005">Figure 5</xref>). For this time instant, <inline-formula><mml:math id="mm80" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> shows a minimum value corresponding to a quick variation of <inline-formula><mml:math id="mm81" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>. This means that the fluctuation of the temperature vanishing and simultaneously the LSC is reoriented. Another proof of this behavior is provided by the time evolution of the flow axial velocity recorded in two symmetric positions (probes 3 and 7): its sign changes at the instant for which <inline-formula><mml:math id="mm82" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> shows a minimum in connection with the sharp variation of <inline-formula><mml:math id="mm83" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>.</p>
+        <p>The presence of large-scale structures and their reorientation it is very clear if we observe the flow axial velocity plotted in the horizontal section of the cylindrical domain at <inline-formula><mml:math id="mm84" display="block"><mml:semantics><mml:mrow><mml:mi>z</mml:mi><mml:mo>=</mml:mo><mml:mn>0.5</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> (<xref ref-type="fig" rid="applsci-10-08242-f006">Figure 6</xref>). In the same figure, the orientation of the LCS is reported at time 521.8 and 530. The presence of the large-scale and its orientation suggest a strong relation between the effects of the bubbles and the bulk dynamics of the thermal flow at high Rayleigh numbers without bubbles.</p>
+        <p>The bubble distribution is highly inhomogeneous (<xref ref-type="fig" rid="applsci-10-08242-f002">Figure 2</xref>) showing clustering and preferential sampling of the up-flow region (<xref ref-type="fig" rid="applsci-10-08242-f002">Figure 2</xref>b) before the reversal involving a random re-mixing process of the bubbles. This phenomenon is confirmed by the strong variation of the Stokes number related to the growing and shrinking process of each bubble as it shown in <xref ref-type="fig" rid="applsci-10-08242-f007">Figure 7</xref>. In the same figure, the volume fraction has a small fluctuation with an averaged value of 0.2.</p>
+      </sec>
+      <sec id="sec3dot3-applsci-10-08242">
+        <title>3.3. Description of the Flow Coherent Structures</title>
+        <p>A quantitative way of characterizing the mean flow is determining its energy content: by performing a Fourier transform of the velocity field, its spectrum of <italic>n</italic> azimuthal modes can be obtained as well as their energy contents; namely, if <inline-formula><mml:math id="mm85" display="block"><mml:semantics><mml:mrow><mml:mi mathvariant="bold">u</mml:mi><mml:mo>(</mml:mo><mml:mi>&#x3B8;</mml:mi><mml:mo>,</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>z</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:semantics></mml:math></inline-formula> is the velocity field, its FFT in the azimuthal direction return the matrix <inline-formula><mml:math id="mm86" display="block"><mml:semantics><mml:mrow><mml:mi mathvariant="bold-sans-serif">&#xFB;</mml:mi><mml:mo>(</mml:mo><mml:mi>n</mml:mi><mml:mo>,</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>z</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:semantics></mml:math></inline-formula>, where <italic>n</italic> the azimuthal wavenumber; the azimuthal energy modes are then obtained by integrating <inline-formula><mml:math id="mm87" display="block"><mml:semantics><mml:mrow><mml:mi mathvariant="bold-sans-serif">&#xFB;</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>n</mml:mi><mml:mo>,</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>z</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:msup><mml:mrow><mml:mi mathvariant="bold-sans-serif">&#xFB;</mml:mi></mml:mrow><mml:mo>*</mml:mo></mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:mi>n</mml:mi><mml:mo>,</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>z</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> in <italic>r</italic> and <italic>z</italic>, for each wavenumber <italic>n</italic>, <inline-formula><mml:math id="mm88" display="block"><mml:semantics><mml:msup><mml:mrow><mml:mi mathvariant="bold-sans-serif">&#xFB;</mml:mi></mml:mrow><mml:mo>*</mml:mo></mml:msup></mml:semantics></mml:math></inline-formula> being the complex conjugate of <bold>&#xFB;</bold>. This decomposition is particularly significant since the <inline-formula><mml:math id="mm89" display="block"><mml:semantics><mml:mrow><mml:mi>n</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> mode corresponds to the axial symmetric toroidal structures, the <inline-formula><mml:math id="mm90" display="block"><mml:semantics><mml:mrow><mml:mi>n</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> mode contains the energy of the large-scale structures spanning the cell, and the <inline-formula><mml:math id="mm91" display="block"><mml:semantics><mml:mrow><mml:mi>n</mml:mi><mml:mo>&#x2265;</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> mode are the structures with <inline-formula><mml:math id="mm92" display="block"><mml:semantics><mml:mrow><mml:mi>n</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mi>f</mml:mi><mml:mi>o</mml:mi><mml:mi>l</mml:mi><mml:mi>d</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> azimuthal symmetry.</p>
+        <p>In <xref ref-type="fig" rid="applsci-10-08242-f008">Figure 8</xref> time history of the ratio between the first and zero mode azimuthal energy: solid line indicates the no bubble flow whereas the dashed line refers to the two-way coupling case. The first mode has higher amount of energy respect to the zero mode only for the flow without bubbles. On the contrary, the dispersion of bubbles makes the amount of energy <inline-formula><mml:math id="mm93" display="block"><mml:semantics><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm94" display="block"><mml:semantics><mml:msub><mml:mi>E</mml:mi><mml:mn>0</mml:mn></mml:msub></mml:semantics></mml:math></inline-formula> comparable at every instant of time in the other case. This means that the large-scale is characterized by a big roll filling the whole domain that temporarily in time switches to structures characterized by a roll coexisting with an axisymmetric vortex. For instance, the flow exhibits these two flow structures at the time 530 when the <inline-formula><mml:math id="mm95" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>/</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>&#x2243;</mml:mo><mml:mn>2.5</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> (<xref ref-type="fig" rid="applsci-10-08242-f009">Figure 9</xref>). The vertical plane crossing the axis at azimuthal position <inline-formula><mml:math id="mm96" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> keep the vortex filling the whole domain: that corresponds to the first mode. Instead, the vertical plane Instead, the vertical plane crossing axis at azimuthal position <inline-formula><mml:math id="mm97" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>+</mml:mo><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> keeps the axisymmetric vortex, and that corresponds to the zero mode.</p>
+        <p>In addition to the effect of the bubbles on the velocity field, the temperature field also deeply changes in the force of the moving bubbles, as shown in <xref ref-type="fig" rid="applsci-10-08242-f010">Figure 10</xref>. In the case of stationary thermal flow without bubble (<xref ref-type="fig" rid="applsci-10-08242-f010">Figure 10</xref>a), the thermal field shows a fluctuation of the temperature in the azimuthal direction that decreases with the two-way coupling because of its re-mixing. Moreover, the bubbles generate elongated structures attached to the upper plate commonly called &#x201C;thermal plume&#x201D;. These plumes are like emissions of hot (cold) fluid from bottom (top) thermal boundary layers and are carried by their buoyancy. This observation is another aspect concerning the connection of the thermal flow at high Rayleigh numbers with the effects due to the bubbles dispersed in a stationary convective flow.</p>
+      </sec>
+    </sec>
+    <sec sec-type="conclusions" id="sec4-applsci-10-08242">
+      <title>4. Conclusions</title>
+      <p>The Multi-phase Rayleigh&#x2013;B&#xE9;nard convection was investigated in a confined slender cylindrical domain. At moderate Rayleigh number, the single-phase flow shows a stationary state of the large-scale circulation characterized by a single roll filling the domain. When this coherent structure becomes unsteady, it causes the nucleation of vapor bubbles.</p>
+      <p>The time history of the Nusselt number shows a Gaussian distribution where the rare tail events connected with the bubble dynamics overlap with the average main stream flow.</p>
+      <p>This phenomenon apparently disagrees with the instantaneous clustering of the bubbles that preferentially place themselves in the ascending flow. Those effects coexist, since the LSC changes its azimuthal position in time, so sweeping the whole section area trough quasi-stationary azimuthal configurations.</p>
+      <p>The numerical approach could detect the wind reversal induced by the bubble dispersion showing that, by considering an averaged dynamics, the Nusselt number is randomly affected by the bubbles, even though it shows instantaneous preferential interaction with the flow structure populating the cylindrical domain.</p>
+    </sec>
+  </body>
+  <back>
+    <notes>
+      <title>Author Contributions</title>
+      <p>Conceptualization, P.O., L.F. and G.V.; Data curation, L.F.; Formal analysis, P.O.; Methodology, P.O.; Software, P.O.; Supervision, G.V.; Writing&#x2014;original draft, P.O.; Writing&#x2014;review &amp; editing, L.F. and G.V. All authors have read and agreed to the published version of the manuscript.</p>
+    </notes>
+    <notes>
+      <title>Funding</title>
+      <p>This research received no external funding.</p>
+    </notes>
+    <notes notes-type="COI-statement">
+      <title>Conflicts of Interest</title>
+      <p>The authors declare no conflict of interest.</p>
+    </notes>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1-applsci-10-08242">
+        <label>1.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Weidauer</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Pauluis</surname>
+              <given-names>O.</given-names>
+            </name>
+            <name>
+              <surname>Schumacher</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Rayleigh-b&#xE9;nard convection with phase changes in a Galerkin model</article-title>
+          <source>Phys. Rev. E</source>
+          <year>2011</year>
+          <volume>84</volume>
+          <fpage>046303</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevE.84.046303</pub-id>
+          <pub-id pub-id-type="pmid">22181257</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B2-applsci-10-08242">
+        <label>2.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Schumacher</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Pauluis</surname>
+              <given-names>O.</given-names>
+            </name>
+          </person-group>
+          <article-title>Buoyancy statistics in moist turbulent Rayleigh-B&#xE8;nard convection</article-title>
+          <source>J. Fluid Mech.</source>
+          <year>2010</year>
+          <volume>648</volume>
+          <fpage>509</fpage>
+          <lpage>519</lpage>
+          <pub-id pub-id-type="doi">10.1017/S0022112010000030</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B3-applsci-10-08242">
+        <label>3.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Boffetta</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Mazzino</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Musacchio</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Vozella</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Polymer heat transport enhancement in thermal convection: The case of rayleigh-taylor turbulence</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2010</year>
+          <volume>104</volume>
+          <fpage>184501</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevLett.104.184501</pub-id>
+          <pub-id pub-id-type="pmid">20482177</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B4-applsci-10-08242">
+        <label>4.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Biferale</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Perlekar</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Sbragaglia</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Toschi</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Convection in multiphase fluid flows using lattice Boltzmann methods</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2012</year>
+          <volume>108</volume>
+          <fpage>104502</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevLett.108.104502</pub-id>
+          <pub-id pub-id-type="pmid">22463414</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B5-applsci-10-08242">
+        <label>5.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhong</surname>
+              <given-names>J.Q.</given-names>
+            </name>
+            <name>
+              <surname>Funfschilling</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Ahlers</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>Enhanced heat transport by turbulent two-phase rayleigh-b&#xE9;nard convection</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2009</year>
+          <volume>102</volume>
+          <fpage>124501</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevLett.102.124501</pub-id>
+          <pub-id pub-id-type="pmid">19392283</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B6-applsci-10-08242">
+        <label>6.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Oresta</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Prosperetti</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Effects of particle settling on rayleigh-b&#xE9;nard convection</article-title>
+          <source>Phys. Rev. E</source>
+          <year>2013</year>
+          <volume>87</volume>
+          <fpage>063014</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevE.87.063014</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B7-applsci-10-08242">
+        <label>7.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Shaw</surname>
+              <given-names>R.A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Particle-turbulence interaction in atmospheric clouds</article-title>
+          <source>Ann. Rev. Fluid Mech.</source>
+          <year>2003</year>
+          <volume>35</volume>
+          <fpage>183</fpage>
+          <lpage>227</lpage>
+          <pub-id pub-id-type="doi">10.1146/annurev.fluid.35.101101.161125</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B8-applsci-10-08242">
+        <label>8.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Jellinek</surname>
+              <given-names>A.M.</given-names>
+            </name>
+            <name>
+              <surname>Kerr</surname>
+              <given-names>R.C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Magma dynamics, crystallization, and chemical differentiation of the 1959 Kilauea Iki lava lake, Hawaii, revisited</article-title>
+          <source>J. Volcanol. Geotherm. Res.</source>
+          <year>2001</year>
+          <volume>110</volume>
+          <fpage>253</fpage>
+          <lpage>263</lpage>
+          <pub-id pub-id-type="doi">10.1016/S0377-0273(01)00212-8</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9-applsci-10-08242">
+        <label>9.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Molina</surname>
+              <given-names>I.</given-names>
+            </name>
+            <name>
+              <surname>Burgisser</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Oppenheimer</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Numerical simulations of convection in crystal-bearing magmas: A case study of the magmatic system at Erebus, Antarctica</article-title>
+          <source>J. Geophys. Res. Solid Earth</source>
+          <year>2012</year>
+          <volume>117</volume>
+          <fpage>B07209</fpage>
+          <pub-id pub-id-type="doi">10.1029/2011JB008760</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B10-applsci-10-08242">
+        <label>10.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Dhir</surname>
+              <given-names>V.K.</given-names>
+            </name>
+          </person-group>
+          <article-title>Boiling heat transfer</article-title>
+          <source>Ann. Rev. Fluid Mech.</source>
+          <year>1998</year>
+          <volume>30</volume>
+          <fpage>365</fpage>
+          <lpage>402</lpage>
+          <pub-id pub-id-type="doi">10.1146/annurev.fluid.30.1.365</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B11-applsci-10-08242">
+        <label>11.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Kim</surname>
+              <given-names>J.-K.</given-names>
+            </name>
+            <name>
+              <surname>Smith</surname>
+              <given-names>R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Cooling water system design</article-title>
+          <source>Chem. Eng. Sci.</source>
+          <year>2001</year>
+          <volume>56</volume>
+          <fpage>3641</fpage>
+          <lpage>3658</lpage>
+          <pub-id pub-id-type="doi">10.1016/S0009-2509(01)00091-4</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B12-applsci-10-08242">
+        <label>12.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hwang</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Eaton</surname>
+              <given-names>J.K.</given-names>
+            </name>
+          </person-group>
+          <article-title>Homogeneous and isotropic turbulence modulation by small heavy (St &#x223C; 50) particles</article-title>
+          <source>J. Fluid Mech.</source>
+          <year>2006</year>
+          <volume>564</volume>
+          <fpage>361</fpage>
+          <lpage>393</lpage>
+          <pub-id pub-id-type="doi">10.1017/S0022112006001431</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B13-applsci-10-08242">
+        <label>13.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Elghobashi</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Truesdell</surname>
+              <given-names>G.C.</given-names>
+            </name>
+          </person-group>
+          <article-title>On the two-way interaction between homogeneous turbulence and dispersed solid particles. I: Turbulence modification</article-title>
+          <source>Phys. Fluids</source>
+          <year>1992</year>
+          <volume>A5</volume>
+          <fpage>1790</fpage>
+          <lpage>1801</lpage>
+          <pub-id pub-id-type="doi">10.1063/1.858854</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B14-applsci-10-08242">
+        <label>14.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ferrante</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Elghobashi</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>On the physical mechanisms of two-way coupling in particle-laden isotropic turbulence</article-title>
+          <source>Phys. Fluids</source>
+          <year>2003</year>
+          <volume>15</volume>
+          <fpage>315</fpage>
+          <lpage>329</lpage>
+          <pub-id pub-id-type="doi">10.1063/1.1532731</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B15-applsci-10-08242">
+        <label>15.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Marchioli</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Soldati</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Mechanisms for particle transfer and segregation in a turbulent boundary layer</article-title>
+          <source>J. Fluid Mech.</source>
+          <year>2002</year>
+          <volume>468</volume>
+          <fpage>283</fpage>
+          <lpage>315</lpage>
+          <pub-id pub-id-type="doi">10.1017/S0022112002001738</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B16-applsci-10-08242">
+        <label>16.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ciliberto</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Cioni</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Laroche</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Large-scale flow properties of turbulent thermal convection</article-title>
+          <source>Phys. Rev. E</source>
+          <year>1996</year>
+          <volume>54</volume>
+          <fpage>R5901</fpage>
+          <lpage>R5904</lpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevE.54.R5901</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B17-applsci-10-08242">
+        <label>17.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Petschel</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Stellmach</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Wilczek</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>L&#xFC;lff</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Hansen</surname>
+              <given-names>U.</given-names>
+            </name>
+          </person-group>
+          <article-title>Dissipation layers in rayleigh-b&#xE9;nard convection: A unifying view</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2013</year>
+          <volume>110</volume>
+          <fpage>114502</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevLett.110.114502</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B18-applsci-10-08242">
+        <label>18.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhou</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Xia</surname>
+              <given-names>K.-Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Physical and geometrical properties of thermal plumes in turbulent rayleigh? @ Sb&#xE9;nard convection</article-title>
+          <source>New J. Phys.</source>
+          <year>2010</year>
+          <volume>12</volume>
+          <fpage>075006</fpage>
+          <pub-id pub-id-type="doi">10.1088/1367-2630/12/7/075006</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B19-applsci-10-08242">
+        <label>19.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Petschel</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Wilczek</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Breuer</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Friedrich</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Hansen</surname>
+              <given-names>U.</given-names>
+            </name>
+          </person-group>
+          <article-title>Statistical analysis of global wind dynamics in vigorous rayleigh-b&#xE9;nard convection</article-title>
+          <source>Phys. Rev. E</source>
+          <year>2011</year>
+          <volume>84</volume>
+          <fpage>026309</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevE.84.026309</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B20-applsci-10-08242">
+        <label>20.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Shishkina</surname>
+              <given-names>O.</given-names>
+            </name>
+            <name>
+              <surname>Wagner</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Analysis of sheet-like thermal plumes in turbulent rayleigh? @ Sb&#xE9;nard convection</article-title>
+          <source>J. Fluid Mech.</source>
+          <year>2008</year>
+          <volume>599</volume>
+          <fpage>383</fpage>
+          <lpage>404</lpage>
+          <pub-id pub-id-type="doi">10.1017/S002211200800013X</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B21-applsci-10-08242">
+        <label>21.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Gasteuil</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Shew</surname>
+              <given-names>W.L.</given-names>
+            </name>
+            <name>
+              <surname>Gibert</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Chill&#xE1;</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Castaing</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Pinton</surname>
+              <given-names>J.F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Lagrangian temperature, velocity, and local heat flux measurement in rayleigh-b&#xE9;nard convection</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2007</year>
+          <volume>99</volume>
+          <fpage>234302</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevLett.99.234302</pub-id>
+          <pub-id pub-id-type="pmid">18233369</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B22-applsci-10-08242">
+        <label>22.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Stevens</surname>
+              <given-names>R.J.A.M.</given-names>
+            </name>
+            <name>
+              <surname>Zhou</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Grossmann</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Verzicco</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Xia</surname>
+              <given-names>K.Q.</given-names>
+            </name>
+            <name>
+              <surname>Lohse</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Thermal boundary layer profiles in turbulent rayleigh-b&#xE9;nard convection in a cylindrical sample</article-title>
+          <source>Phys. Rev. E</source>
+          <year>2012</year>
+          <volume>85</volume>
+          <fpage>027301</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevE.85.027301</pub-id>
+          <pub-id pub-id-type="pmid">22463362</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B23-applsci-10-08242">
+        <label>23.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ching</surname>
+              <given-names>E.S.C.</given-names>
+            </name>
+            <name>
+              <surname>Guo</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Shang</surname>
+              <given-names>X.-D.</given-names>
+            </name>
+            <name>
+              <surname>Tong</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Xia</surname>
+              <given-names>K.-Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Extraction of plumes in turbulent thermal convection</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2004</year>
+          <volume>93</volume>
+          <fpage>124501</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevLett.93.124501</pub-id>
+          <pub-id pub-id-type="pmid">15447267</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B24-applsci-10-08242">
+        <label>24.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Fontenele</surname>
+              <given-names>A.F.</given-names>
+            </name>
+            <name>
+              <surname>Grossmann</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Lohse</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Wind reversals in turbulent Rayleigh-B&#xE9;nard convection</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2005</year>
+          <volume>95</volume>
+          <fpage>084502</fpage>
+        </element-citation>
+      </ref>
+      <ref id="B25-applsci-10-08242">
+        <label>25.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Puits</surname>
+              <given-names>R.D.</given-names>
+            </name>
+            <name>
+              <surname>Resagk</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Tilgner</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Busse</surname>
+              <given-names>F.H.</given-names>
+            </name>
+            <name>
+              <surname>Thess</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Structure of thermal boundary layers in turbulent Rayleig-&#xE8;nard convection</article-title>
+          <source>J. Fluid Mech.</source>
+          <year>2007</year>
+          <volume>572</volume>
+          <fpage>231</fpage>
+          <lpage>254</lpage>
+          <pub-id pub-id-type="doi">10.1017/S0022112006003569</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B26-applsci-10-08242">
+        <label>26.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lakkaraju</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Stevens</surname>
+              <given-names>R.J.A.M.</given-names>
+            </name>
+            <name>
+              <surname>Oresta</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Verzicco</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Lohse</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Prosperetti</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Heat transport in bubbling turbulent Rayleigh-B&#xE9;nard convection</article-title>
+          <source>Proc. Nat. Acad. Sci. USA</source>
+          <year>2013</year>
+          <volume>110</volume>
+          <fpage>9237</fpage>
+          <lpage>9242</lpage>
+          <pub-id pub-id-type="doi">10.1073/pnas.1217546110</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B27-applsci-10-08242">
+        <label>27.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Verzicco</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Orlandi</surname>
+              <given-names>P.</given-names>
+            </name>
+          </person-group>
+          <article-title>A finite-difference scheme for three-dimensional incompressible flows in cylindrical coordinates</article-title>
+          <source>J. Comp. Phys.</source>
+          <year>1996</year>
+          <volume>123</volume>
+          <fpage>402</fpage>
+          <lpage>414</lpage>
+          <pub-id pub-id-type="doi">10.1006/jcph.1996.0033</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B28-applsci-10-08242">
+        <label>28.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Oresta</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Verzicco</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Lohse</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Prosperetti</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Heat transfer mechanisms in bubbly Rayleigh-B&#xE8;nard convection</article-title>
+          <source>Phys. Rev.</source>
+          <year>2009</year>
+          <volume>E80</volume>
+          <fpage>026304</fpage>
+        </element-citation>
+      </ref>
+      <ref id="B29-applsci-10-08242">
+        <label>29.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Mei</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Klausner</surname>
+              <given-names>J.F.</given-names>
+            </name>
+            <name>
+              <surname>Lawrence</surname>
+              <given-names>C.J.</given-names>
+            </name>
+          </person-group>
+          <article-title>A note on the history force on a spherical bubble at finite Reynolds number</article-title>
+          <source>Phys. Fluids</source>
+          <year>1994</year>
+          <volume>6</volume>
+          <fpage>418</fpage>
+          <lpage>420</lpage>
+          <pub-id pub-id-type="doi">10.1063/1.868039</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B30-applsci-10-08242">
+        <label>30.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Brown</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Nikolaenko</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Ahlers</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>Reorentation of the large-scale circulation in turbulent rayleigh-b&#xE9;nard convection</article-title>
+          <source>Phys. Rev. Lett.</source>
+          <year>2005</year>
+          <volume>95</volume>
+          <fpage>084503</fpage>
+          <pub-id pub-id-type="doi">10.1103/PhysRevLett.95.084503</pub-id>
+        </element-citation>
+      </ref>
+    </ref-list>
+    <sec sec-type="display-objects">
+      <title>Figures and Table</title>
+      <fig id="applsci-10-08242-f001" position="float">
+        <label>Figure 1</label>
+        <caption>
+          <p>(<bold>a</bold>) Nusselt number time history number for <inline-formula><mml:math id="mm98" display="block"><mml:semantics><mml:mrow><mml:mo>&#x393;</mml:mo><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm99" display="block"><mml:semantics><mml:mrow><mml:mi>R</mml:mi><mml:mi>a</mml:mi><mml:mo>=</mml:mo><mml:mn>2</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mn>5</mml:mn></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm100" display="block"><mml:semantics><mml:mrow><mml:mi>P</mml:mi><mml:mi>r</mml:mi><mml:mo>=</mml:mo><mml:mn>1.65</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>. Solid line indicates the flow without bubbles and the dashed line indicates the two-way coupling case. (<bold>b</bold>) Probability density function (pdf) of the Nusselt number time series compare with the Gaussian distribution.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g001.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f002" position="float">
+        <label>Figure 2</label>
+        <caption>
+          <p>Bubbles location in the domain for three time instants: (<bold>a</bold>) time = 500&#x2014;phenomenon beginning; (<bold>b</bold>) time = 520&#x2014;before the reversal; (<bold>c</bold>) time = 530&#x2014;after the reversal. The bubbles size is considered at each time.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g002.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f003" position="float">
+        <label>Figure 3</label>
+        <caption>
+          <p>Probe location in the horizontal plane midway between the lower and upper plates.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g003.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f004" position="float">
+        <label>Figure 4</label>
+        <caption>
+          <p>Dots indicates the mean temperature of eight probes, <inline-formula><mml:math id="mm101" display="block"><mml:semantics><mml:mi>&#x3C8;</mml:mi></mml:semantics></mml:math></inline-formula>, solid line refers to temperature fitted by Equation (<xref ref-type="disp-formula" rid="FD9-applsci-10-08242">9</xref>). Three time instants are considered: (<bold>a</bold>) Time = 500; (<bold>b</bold>) Time = 521.8; (<bold>c</bold>) Time = 530.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g004.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f005" position="float">
+        <label>Figure 5</label>
+        <caption>
+          <p>(<bold>a</bold>) <inline-formula><mml:math id="mm102" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mn>0</mml:mn></mml:msub></mml:semantics></mml:math></inline-formula> orientation (&#x2299;) (radiant) and <inline-formula><mml:math id="mm103" display="block"><mml:semantics><mml:mi>&#x3B4;</mml:mi></mml:semantics></mml:math></inline-formula> amplitude (&#x2022;); (<bold>b</bold>) flow axial velocity time history sampled at two symmetric points in the azimuthal direction <inline-formula><mml:math id="mm104" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mn>3</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>3</mml:mn><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> (solid line) and <inline-formula><mml:math id="mm105" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mn>7</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>7</mml:mn><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> (dashed line). The wind reversal for the rotation shown in (<bold>a</bold>) it is in agreement with the switching of the flow axial velocity as shown in (<bold>b</bold>).</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g005.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f006" position="float">
+        <label>Figure 6</label>
+        <caption>
+          <p>Instantaneous snapshots of the flow axial velocity in a horizontal plane midway between the cold and hot plates: (<bold>a</bold>) time equal to 521.8, <inline-formula><mml:math id="mm106" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>2.942</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> rad: (<bold>b</bold>) time equal to 530, <inline-formula><mml:math id="mm107" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>4.124</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> rad.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g006.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f007" position="float">
+        <label>Figure 7</label>
+        <caption>
+          <p>Time-history of bubble Stokes number and time evolution of the void fraction are shown on the left and right side, respectively.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g007.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f008" position="float">
+        <label>Figure 8</label>
+        <caption>
+          <p>Behaviour of the ratio between the first mode and the zero mode of the azimuthal energy is reported for <inline-formula><mml:math id="mm108" display="block"><mml:semantics><mml:mrow><mml:mo>&#x393;</mml:mo><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm109" display="block"><mml:semantics><mml:mrow><mml:mi>R</mml:mi><mml:mi>a</mml:mi><mml:mo>=</mml:mo><mml:mn>2</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mn>5</mml:mn></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm110" display="block"><mml:semantics><mml:mrow><mml:mi>P</mml:mi><mml:mi>r</mml:mi><mml:mo>=</mml:mo><mml:mn>1.65</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>. Solid line indicates the flow without bubbles and the dashed line indicates the two-way coupling.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g008.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f009" position="float">
+        <label>Figure 9</label>
+        <caption>
+          <p>Instantaneous snapshots of flow axial velocity in a vertical plane through the diameter for (<bold>a</bold>) flow without bubbles and (<bold>b</bold>,<bold>c</bold>) flow with bubbles. The sections (<bold>b</bold>,<bold>c</bold>) refer to the azimuthal location <inline-formula><mml:math id="mm111" display="block"><mml:semantics><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm112" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B8;</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:mo>+</mml:mo><mml:mi>&#x3C0;</mml:mi><mml:mo>/</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> for the time equal to 530, respectively.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g009.tif"/>
+      </fig>
+      <fig id="applsci-10-08242-f010" position="float">
+        <label>Figure 10</label>
+        <caption>
+          <p>Temperature plot on the vertical plane (<inline-formula><mml:math id="mm113" display="block"><mml:semantics><mml:mrow><mml:mi>&#x3B8;</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>): (<bold>a</bold>) Flow without bubble; (<bold>b</bold>) flow with bubble (two-way coupling).</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="applsci-10-08242-g010.tif"/>
+      </fig>
+      <table-wrap id="applsci-10-08242-t001" position="float">
+        <object-id pub-id-type="pii">applsci-10-08242-t001_Table 1</object-id>
+        <label>Table 1</label>
+        <caption>
+          <p>Parameters values of the fit function <inline-formula><mml:math id="mm114" display="block"><mml:semantics><mml:msubsup><mml:mi>&#x3C8;</mml:mi><mml:mi>i</mml:mi><mml:mo>*</mml:mo></mml:msubsup></mml:semantics></mml:math></inline-formula> at three time instants. The&#xA0;time (T) is adimensionalized by means of the free fall velocity and the height of the cylindrical domain.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Dimensionless Time</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">
+                <inline-formula>
+                  <mml:math id="mm115" display="block">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:msub>
+                          <mml:mi mathvariant="bold-italic">&#x3C8;</mml:mi>
+                          <mml:mi mathvariant="bold-italic">m</mml:mi>
+                        </mml:msub>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">
+                <inline-formula>
+                  <mml:math id="mm116" display="block">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:mi mathvariant="bold-italic">&#x3B4;</mml:mi>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">
+                <inline-formula>
+                  <mml:math id="mm117" display="block">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:msub>
+                          <mml:mi mathvariant="bold-italic">&#x3B8;</mml:mi>
+                          <mml:mi mathvariant="bold-italic">c</mml:mi>
+                        </mml:msub>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">500.0</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm118" display="block">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>5.019</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mn>10</mml:mn>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>1</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm119" display="block">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>1.037</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mn>10</mml:mn>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>1</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">6.141</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">521.8</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm120" display="block">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>4.547</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mn>10</mml:mn>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>1</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm121" display="block">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>5.404</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mn>10</mml:mn>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>2</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">2.942</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">530.0</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm122" display="block">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>4.960</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mn>10</mml:mn>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>1</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm123" display="block">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>6.910</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mn>10</mml:mn>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>3</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">4.124</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+    </sec>
+    <fn-group>
+      <fn>
+        <p><bold>Publisher&#x2019;s Note:</bold> MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p>
+      </fn>
+    </fn-group>
+  </back>
+</article>
