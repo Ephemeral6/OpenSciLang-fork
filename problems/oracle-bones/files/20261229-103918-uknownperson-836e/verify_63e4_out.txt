@@ -1,0 +1,47 @@
+verify_63e4.py independent audit output (PYTHONHASHSEED=0, single-threaded)
+
+=== counts ===
+dec total= 1049 {'1': 208, '16+': 348, '2': 108, '3-15': 385}
+  dedup pools: {1: 184, 2: 175, 4: 147, 8: 98}
+und total= 528 {'1': 300, '16+': 22, '2': 74, '3-15': 132}
+  dedup pools: {1: 112, 2: 54, 4: 19, 8: 10}
+Wilson 95% CI for 1055/1200 (m=10): [0.5725, 0.9753]
+Wilson 95% CI for 1055/1200 (m=1200): [0.8595, 0.8964]
+
+=== sets12 (reliability.py RNG scheme, independent scorer) ===
+dec-1  pool=184 sets=[(1, 202, 205, 234), (2, 190, 196, 207)] sum_ctx=392 sum_whole=401 sum_both=441 (36.8%)
+dec-2  pool=175 sets=[(1, 268, 261, 297), (2, 290, 265, 304)] sum_ctx=558 sum_whole=526 sum_both=601 (50.1%)
+dec-4  pool=147 sets=[(1, 358, 315, 378), (2, 382, 337, 401)] sum_ctx=740 sum_whole=652 sum_both=779 (64.9%)
+dec-8  pool= 98 sets=[(1, 478, 418, 503), (2, 472, 433, 501)] sum_ctx=950 sum_whole=851 sum_both=1004 (83.7%)
+und-1  pool=112 sets=[(1, 200, 210, 223), (2, 200, 235, 233)] sum_ctx=400 sum_whole=445 sum_both=456 (38.0%)
+und-2  pool= 54 sets=[(1, 361, 371, 397), (2, 358, 367, 398)] sum_ctx=719 sum_whole=738 sum_both=795 (66.2%)
+und-4  pool= 19 sets=[(1, 435, 432, 494), (2, 437, 446, 492)] sum_ctx=872 sum_whole=878 sum_both=986 (82.2%)
+und-8  pool= 10 sets=[(1, 522, 428, 523), (2, 516, 441, 532)] sum_ctx=1038 sum_whole=869 sum_both=1055 (87.9%)
+
+=== seeds 3..10 (combined only) ===
+dec-1  seeds3-10=[219, 223, 215, 208, 206, 228, 210, 212] mean=35.854%  (note: 63e4 reports 209 on seed 9; reliability.py + HASHSEED 0..4 all give 210; 18 nonzero ties < 1e-12 and 56 zero ties in 9-1-True)
+dec-4  seeds3-10=[408, 408, 408, 398, 377, 420, 402, 406] mean=67.229%
+dec-8  seeds3-10=[498, 489, 495, 484, 490, 492, 491, 491] mean=81.875%
+und-1  seeds3-10=[232, 225, 217, 213, 224, 214, 222, 216] mean=36.729%
+und-4  seeds3-10=[492, 489, 497, 497, 495, 515, 495, 497] mean=82.854%
+und-8  seeds3-10=[531, 525, 520, 528, 531, 503, 517, 517] mean=86.917%
+
+=== fresh 6 seeds (w5-1..w5-6, 600 per cell, total 3600 per row) ===
+dec-1  ctx=31.4% wh=33.5% both=36.7% (200-228) diff_orig=-0.1pp rand=21.0% neg=19.7% both<best=0/6
+dec-2  ctx=44.5% wh=43.6% both=49.1% (283-301) diff_orig=-1.0pp rand=19.4% neg=19.6% both<best=0/6
+dec-4  ctx=62.6% wh=55.3% both=66.2% (378-407) diff_orig=+1.3pp rand=19.7% neg=19.4% both<best=0/6
+dec-8  ctx=78.9% wh=69.2% both=82.3% (475-508) diff_orig=-1.4pp rand=20.7% neg=18.8% both<best=0/6
+und-1  ctx=33.0% wh=36.7% both=37.5% (216-236) diff_orig=-0.5pp rand=19.3% neg=19.2% both<best=2/6
+und-2  ctx=60.8% wh=60.7% both=66.0% (390-404) diff_orig=-0.2pp rand=20.1% neg=18.8% both<best=0/6
+und-4  ctx=73.3% wh=74.7% both=82.4% (481-506) diff_orig=+0.2pp rand=21.1% neg=15.0% both<best=0/6
+und-8  ctx=86.0% wh=74.2% both=87.5% (518-539) diff_orig=-0.4pp rand=21.0% neg=10.3% both<best=1/6
+
+=== nodedup control (seed w5-1, 600 per cell) ===
+dec-1  pool=180 ctx=213 whole=209 both=236 rand=137 neg=113/597 (vs dedup w5-1 both=226, +10)
+dec-2  pool=171 ctx=287 whole=317 both=325 rand=123 neg=126/598 (vs dedup w5-1 both=287, +38)
+dec-4  pool=141 ctx=435 whole=388 both=445 rand=128 neg=114/597 (vs dedup w5-1 both=406, +39)
+dec-8  pool=104 ctx=508 whole=488 both=528 rand=108 neg=118/596 (vs dedup w5-1 both=487, +41)
+und-1  pool=122 ctx=239 whole=283 both=287 rand=129 neg=124/594 (vs dedup w5-1 both=224, +63)
+und-2  pool= 62 ctx=403 whole=396 both=428 rand=129 neg=122/589 (vs dedup w5-1 both=403, +25)
+und-4  pool= 22 ctx=483 whole=493 both=524 rand=115 neg=101/566 (vs dedup w5-1 both=499, +25)
+und-8  pool= 12 ctx=487 whole=497 both=526 rand=119 neg=81/537  (vs dedup w5-1 both=522, +4)
