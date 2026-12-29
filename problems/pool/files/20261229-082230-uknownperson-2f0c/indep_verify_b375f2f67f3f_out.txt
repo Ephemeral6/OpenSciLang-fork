@@ -1,0 +1,41 @@
+=== General SymPy Lorentz derivation of §5 general formula ===
+  4-velocity boost U^2 - §5 general formula = 0
+
+=== N1: Perpendicular (3/5,0) & (0,4/5) ===
+  Galilean |U|^2=1; Einstein U_x=3/5, U_y^2=256/625, |U|^2=481/625; diff=144/625
+
+=== N2: Non-commutativity ===
+  (3/5 x) then (4/5 y) = (Fraction(3, 5), Fraction(16, 25)); (4/5 y) then (3/5 x) = (Fraction(9, 25), Fraction(4, 5)); both |U|^2 = 481/625
+
+=== N3: de.wikisource sin(alpha) denominator typo (alpha=90 deg) ===
+  scan (cos) U^2 = 481/625 | de.wikisource (sin) U^2 = 13/37
+
+=== N4: 1920 print alpha=arctan(w/w_xi) ===
+  correct U^2 = 2281/3481 (0.655271473714) | 1920 misprint U^2 = 0.639780531606 (rel=2.36%)
+
+=== N5: 1920 print chi*lam/c^2 vs 1905 chi*lam/V ===
+  1905 U/c = 15/17 | 1920 U/c = 2248443435/2248443436 (0.999999999555) | c=1 identical: True
+
+=== N6: Collinear G - E = abE & cancellation boundary ===
+  a=3/5 b=3/5: G=6/5 E=15/17 rel=9/25 (3.600000e-01)
+  a=1/10 b=1/10: G=1/5 E=20/101 rel=1/100 (1.000000e-02)
+  a=15000/149896229 b=15000/149896229: G=30000/149896229 E=4496886870000/22468879693420441 rel=225000000/22468879468420441 (1.001385e-08)
+  a=4/5 b=-1/2: G=3/10 E=1/2 rel=-2/5 (-4.000000e-01)
+  a=1/2 b=-1/2: G=0 E=0 rel=None (den=3/4)
+  a=0 b=0: G=0 E=0 rel=None (den=1)
+
+=== N7: Out-of-domain denominators ===
+  a=2 b=-1/2: den=0 (singular), Galilean=3/2
+  a=1 b=-1: den=0 (singular), Galilean=0
+  a=1 b=1/2: den=3/2, E=1
+
+=== N8: Unit mismatch km/s vs m/s (v=w=0.6c) ===
+  bad output = 359750.82 km/s (1.199999568000 c) vs correct 15/17 = 0.882352941176 c
+
+=== N9: Acceleration in k (tau in [0,1] w=0, [1,2] w=4/5, v=3/5) ===
+  event dx/dt = 25/31 | K-time mean = 25/31 | k-time mean = 143/185 | Galilean = 1
+
+=== N10: Rotating frame (omega=1 rad/s, r=(2,0) m) ===
+  naive sum = (0, 0, 0) vs inertial omega x r = (0, 2, 0)
+
+Elapsed: 0.97 s
