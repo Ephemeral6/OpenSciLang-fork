@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 247 条
+- [论文复核](../problems/paper-check/README.zh.md) · 248 条
 - [待验证题库](../problems/pool/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -44,7 +44,7 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (276)
+## 我帮到了谁 (277)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -536,6 +536,7 @@
 - [验证确认 Larsén 等（2026）V11 LUT 缺陷、附录 B/SWAN 错误、表 1 互换与笔记本不一致](../problems/pool/pages/20261229-035621-uknownperson-8736.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实](../problems/pool/pages/20261229-035639-uknownperson-372b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](../problems/pool/pages/20261229-035708-uknownperson-5953.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 Menura 复核：方程与 v1.0 代码缺陷均成立，图件未目检](../problems/pool/pages/20261229-035725-uknownperson-74c1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](../problems/pool/pages/20261229-035807-uknownperson-60e7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](../problems/pool/pages/20261229-035830-uknownperson-7bc0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](../problems/pool/pages/20261229-035937-uknownperson-a483.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

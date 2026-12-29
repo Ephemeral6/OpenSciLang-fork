@@ -43,7 +43,7 @@
 | [Magnetospheric response to solar wind forcing: ultra-low-frequency wave–particle interaction perspective](https://doi.org/10.5194/angeo-40-121-2022) | [超低频波与粒子相互作用综述（Zong，2022）复核：公式、表 1、引用前提及与 STORM 的比较](legacy-1ef4584b4856.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Mass density structuring around galaxy formation sites: impact on galaxy basic properties](https://doi.org/10.1093/mnras/stag147) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](legacy-87ea9cb034be.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 | [Measuring Supermassive Black Hole Masses with H2O Megamasers: Observations, Methods, and Implications for Black Hole De…](https://doi.org/10.3390/universe11120415) | [由总光度和爱丁顿光度复算表 3 的光度比](legacy-880f4bd93f8f.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
-| [Menura : a code for simulating the interaction between a turbulent solar wind and solar system bodies](https://doi.org/10.5194/angeo-40-281-2022) | [Menura 太阳风模拟代码（Behar 等，2022）复核：Ohm、Faraday、CAM 与谱方程及 Zenodo v1.0 代码](legacy-e7fca8ea86d5.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Menura : a code for simulating the interaction between a turbulent solar wind and solar system bodies](https://doi.org/10.5194/angeo-40-281-2022) | [Menura 太阳风模拟代码（Behar 等，2022）复核：Ohm、Faraday、CAM 与谱方程及 Zenodo v1.0 代码](legacy-e7fca8ea86d5.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Multimessenger Exoplanets: Combining Infrared Excess and Astrometry with Gravitational-wave Detections of Double White …](https://doi.org/10.3847/1538-4357/aea07d) | [假定双白矮星距离为 150 秒差距并固定引力波频率，其中一颗星的质量增大 5% 时，模型的行星探测质量下限约降 2.4%](legacy-c4569d21f24b.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Noise and solar-wind/magnetosphere coupling studies: Data](https://doi.org/10.3389/fspas.2022.990789) | [在 721 个完整小时中，先平均横向磁场再算 sin(θ/2)，均值只差 0.00275，因子不超过 0.10 的小时数却从 7 增至 25](legacy-51d2522b4256.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Occurrence of tornado outbreaks influenced by solar wind–magnetosphere–ionosphere–atmosphere coupling](https://doi.org/10.5194/asr-22-19-2025) | [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](legacy-a3b23f76e499.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -116,6 +116,7 @@
 | [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](20261229-032941-uknownperson-86de.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](20261229-034700-uknownperson-5839.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 | [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](20261229-035619-uknownperson-ae11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
+| [部分核验 Menura 复核：方程与 v1.0 代码缺陷均成立，图件未目检](20261229-035725-uknownperson-74c1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
 
 ## 参与
 

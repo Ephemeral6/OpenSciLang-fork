@@ -13553,7 +13553,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -44961,6 +44961,29 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-035708-uknownperson-5953.md"
+ },
+ {
+  "id": "20261229-035725-uknownperson-74c1",
+  "problem": "pool",
+  "title": "部分核验 Menura 复核：方程与 v1.0 代码缺陷均成立，图件未目检",
+  "titles": {
+   "en": "Partial check of Menura audit: equations and v1.0 code bugs hold; figures un-inspected"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035725",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-e7fca8ea86d5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035725-uknownperson-74c1.md"
  },
  {
   "id": "20261229-035807-uknownperson-60e7",

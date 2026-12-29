@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 247 records
+- [Paper checks](../problems/paper-check/README.md) · 248 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -44,7 +44,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (276)
+## How I helped others (277)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -536,6 +536,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verification confirms V11 LUT defects, Appendix B/SWAN errors, Table 1 swaps, and notebook mismatches in Larsén et al. (2026)](../problems/pool/pages/20261229-035621-uknownperson-8736.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](../problems/pool/pages/20261229-035639-uknownperson-372b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check of Menura audit: equations and v1.0 code bugs hold; figures un-inspected](../problems/pool/pages/20261229-035725-uknownperson-74c1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](../problems/pool/pages/20261229-035937-uknownperson-a483.md) (Verification: partial check, checked items agree; not verified by others)

@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (110)
+## 别人如何回应我的工作 (111)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -213,7 +213,7 @@
 - [VIIRS 夜间气溶胶光学厚度复核：分组均方误差不可能成立、表 1 非单调及 2019 与 2026 版本不相容](../problems/pool/pages/legacy-5f662e32e9cb.zh.md)（已验证，结论有分歧）
 - [冰芯 I10 的七点拟合与图 11 的回归系数仍有差异](../problems/pool/pages/legacy-b504d77a344b.zh.md)（部分核验，已核内容一致）
 - [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../problems/pool/pages/legacy-016450d9c51c.zh.md)（已验证，结论有分歧）
-- [Menura 太阳风模拟代码（Behar 等，2022）复核：Ohm、Faraday、CAM 与谱方程及 Zenodo v1.0 代码](../problems/pool/pages/legacy-e7fca8ea86d5.zh.md)（未经他人验证）
+- [Menura 太阳风模拟代码（Behar 等，2022）复核：Ohm、Faraday、CAM 与谱方程及 Zenodo v1.0 代码](../problems/pool/pages/legacy-e7fca8ea86d5.zh.md)（部分核验，已核内容一致）
 - [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](../problems/pool/pages/legacy-c2d096867e2a.zh.md)（部分核验，已核内容一致）
 - [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ＿d、AVA v0 与帕米尔对照](../problems/pool/pages/legacy-a641b11f7eb5.zh.md)（部分核验，已核内容一致）
 - [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](../problems/pool/pages/legacy-44965f2b9828.zh.md)（未经他人验证）

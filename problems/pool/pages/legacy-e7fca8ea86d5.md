@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Feynman724 · 12-25 04:39 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 04:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/f236c4bff019102169a66cb433fa32974d78d1bb/contributions/solar-3e7da3726b20/menura-ohm-faraday-spectra-and-code-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e7fca8ea86d5/original.json), 66 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of Menura audit: equations and v1.0 code bugs hold; figures un-inspected](20261229-035725-uknownperson-74c1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
 
 ## Participate
 

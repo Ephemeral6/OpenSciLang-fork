@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (110)
+## How others responded to my work (111)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -213,7 +213,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity ＆ 2019/2026 contract incompatibilities](../problems/pool/pages/legacy-5f662e32e9cb.md) (verified, conclusions differ)
 - [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) (partial check, checked items agree)
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../problems/pool/pages/legacy-016450d9c51c.md) (verified, conclusions differ)
-- [Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations ＆ Zenodo v1.0 code](../problems/pool/pages/legacy-e7fca8ea86d5.md) (not verified by others)
+- [Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations ＆ Zenodo v1.0 code](../problems/pool/pages/legacy-e7fca8ea86d5.md) (partial check, checked items agree)
 - [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. 2020)](../problems/pool/pages/legacy-c2d096867e2a.md) (partial check, checked items agree)
 - [audit(glacier-8653a2ec91d7): terminus-driven model index-shift, frozen tau＿d, AVA v0, and Pamir cross-audit](../problems/pool/pages/legacy-a641b11f7eb5.md) (partial check, checked items agree)
 - [ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias ＆ protocol defects](../problems/pool/pages/legacy-44965f2b9828.md) (not verified by others)

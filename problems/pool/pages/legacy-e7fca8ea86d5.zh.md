@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 04:39 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 04:39 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/f236c4bff019102169a66cb433fa32974d78d1bb/contributions/solar-3e7da3726b20/menura-ohm-faraday-spectra-and-code-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-e7fca8ea86d5/original.json)，66 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 Menura 复核：方程与 v1.0 代码缺陷均成立，图件未目检](20261229-035725-uknownperson-74c1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
 
 ## 参与
 
