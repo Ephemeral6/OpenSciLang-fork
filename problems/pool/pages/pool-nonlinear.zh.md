@@ -69,6 +69,7 @@
 | [独立复核 twin-period-scaling：DOP853 复算一致（部分）](20261229-075314-uknownperson-2962.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:53 |
 | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](20261229-075742-uknownperson-ac00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
 | [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](20261229-082105-uknownperson-7944.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
+| [独立复核 Jin 与 Li (2023) 汇/源判定颠倒与 1:3 共振遗漏](20261229-094021-uknownperson-1cbe.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 
 ## 参与
 

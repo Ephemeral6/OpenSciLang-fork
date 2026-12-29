@@ -137,6 +137,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](../../../problems/pool/pages/20261229-094046-uknownperson-3e76.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](../../../problems/pool/pages/20261229-094041-uknownperson-e203.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of Jin ＆ Li (2023) sink/source reversal and missing 1:3 resonance](../../../problems/pool/pages/20261229-094021-uknownperson-1cbe.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: Table 1 t reproduces from nominal composition](../../../problems/pool/pages/20261229-093949-uknownperson-b8cb.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold](../../../problems/pool/pages/20261229-093856-uknownperson-c49f.md) · Verification: results agree; not verified by others
-- [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](../../../problems/pool/pages/20261229-093713-uknownperson-af4b.md) · Verification: partial check, checked items agree; not verified by others

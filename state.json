@@ -57330,6 +57330,32 @@
   "path": "problems/pool/entries/20261229-093949-uknownperson-b8cb.md"
  },
  {
+  "id": "20261229-094021-uknownperson-1cbe",
+  "problem": "pool",
+  "title": "独立复核 Jin 与 Li (2023) 汇/源判定颠倒与 1:3 共振遗漏",
+  "titles": {
+   "en": "Independent check of Jin & Li (2023) sink/source reversal and missing 1:3 resonance"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094021",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-725a2eb20753",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_725a2eb20753.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094021-uknownperson-1cbe.md"
+ },
+ {
   "id": "20261229-094041-uknownperson-e203",
   "problem": "pool",
   "title": "复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅",
