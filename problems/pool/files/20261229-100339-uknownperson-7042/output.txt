@@ -1,0 +1,34 @@
+﻿=== [1] Budget & VLM_local (Sec. 3.3, pp. 2094-2096) ===
+STERO + BARY + GIA = 2.47 (rounding band [2.455, 2.485]) vs printed Sum=2.57 ([2.565, 2.575])
+STERO + BARY = 2.58
+GIA / Sum = -4.2802% (paper prints 'approximately 0.04 %')
+STERO / Sum = 28.40%, BARY / Sum = 71.98%
+VLM_local = Sum - OBS = -2.70 (band [-2.710, -2.690]) vs printed -2.67
+sqrt(0.35^2 + 0.46^2) = 0.5780 (rounds to 0.58)
+  sigma_diff=0.595 => implied trend-estimate corr rho = -0.0619
+  sigma_diff=0.600 => implied trend-estimate corr rho = -0.0804
+  sigma_diff=0.605 => implied trend-estimate corr rho = -0.0991
+OBS - Satellite = 2.51 vs Sect. 4 'approximately 2.67 mm yr-1'
+sqrt(0.46^2 + 0.42^2) = 0.6229
+
+=== [2] Taylor identity & rounding-band bounds (Sec. 3.2, p. 2093) ===
+Satellite (so=0.16, sm=0.10, r=0.71): cRMSE = 0.1135 m (vs printed 0.04 m)
+Satellite rounding-band min cRMSE (so in [0.155,0.165], sm in [0.095,0.105]) = 0.1085 m
+Satellite feasible paired so count (with sm fixed in [0.095,0.105], r<=0.715, RMSE<=0.045) = 0
+Min possible cRMSE for sm=0.095, r=0.715 (any so) = 0.0664 m
+Analytic max so (sm free, r<=0.715, RMSE<=0.045) = 0.0644 m
+HYCOM (r=-0.08<=0, RMSE=0.10): requires paired so <= 0.105 m (printed 0.16 m)
+HYCOM-S (r=-0.39<=0, RMSE=0.12): requires paired so <= 0.125 m (2018-2022 not printed in paper)
+  HYCOM-S if paired so=0.155 m -> cRMSE >= 0.155 vs 0.125 m: IMPOSSIBLE
+  HYCOM-S if paired so=0.132 m -> cRMSE >= 0.132 vs 0.125 m: IMPOSSIBLE
+  HYCOM-S if paired so=0.047 m -> cRMSE >= 0.047 vs 0.125 m: FEASIBLE
+
+=== [3] Fig. 12a unit check ===
+BARY 1.85 mm/yr * 18.8 yr = 34.78 mm = 3.48 cm (~4 axis units if labelled [mm] instead of [cm])
+
+=== [4] QC counts (Sec. 3.1 & Table 3, pp. 2091-2093) ===
+1,011,584 - 165,702 = 845,882 (claimed 886,128)
+bad flags sum = 93,184 (prose '93 184')
+good + bad = 886,218 (prose 886,128, diff=+90)
+good + bad + NaN = 1,051,920 = 7305 * 144 (1,051,920)
+Range 1121 + 815 = 1936 vs Table 3 1725
