@@ -1,0 +1,56 @@
+Environment: Python 3.12.3, numpy 2.5.5
+
+=== 1. MONOTONICITY & E*l SCALING ===
+Table 2 strict row monotonicity (E decreases with n): True
+Table 2 strict col monotonicity (E decreases with l): True
+n= 2: E*l=[274.5, 259.6, 269.6, 259.2, 269.6] max/min=1.059 slope=-1.0092 R2=0.99919
+n= 4: E*l=[149.9, 138.4, 158.8, 177.6, 160.8] max/min=1.283 slope=-0.9245 R2=0.99282
+n= 6: E*l=[105.3, 103.6, 104.4, 103.2, 106.4] max/min=1.031 slope=-0.9988 R2=0.99979
+n= 8: E*l=[73.9, 76.6, 77.6, 76.8, 78.4] max/min=1.061 slope=-0.9764 R2=0.99985
+n=10: E*l=[59.1, 57.0, 57.2, 58.8, 57.6] max/min=1.037 slope=-1.0050 R2=0.99965
+45deg T6: E*l=[298.8, 286.4, 310.0, 285.0, 274.4] max/min=1.130 slope=-1.0266 R2=0.99774
+
+=== 2. MODEL COMPARISON: E=C(n)/l vs Eq 15 (Table 4) & Eq 25 ===
+  n= 2: C=266.50, E=C/l maxrel=0.0291, Eq15(Table4) maxrel=0.2767, Eq15[l=100]=2.198 vs T2=2.745
+  n= 4: C=157.10, E=C/l maxrel=0.1351, Eq15(Table4) maxrel=0.3373, Eq15[l=100]=1.558 vs T2=1.499
+  n= 6: C=104.58, E=C/l maxrel=0.0171, Eq15(Table4) maxrel=0.1904, Eq15[l=100]=1.048 vs T2=1.053
+  n= 8: C=76.66, E=C/l maxrel=0.0373, Eq15(Table4) maxrel=0.1577, Eq15[l=100]=0.729 vs T2=0.739
+  n=10: C=57.94, E=C/l maxrel=0.0196, Eq15(Table4) maxrel=0.2534, Eq15[l=100]=0.581 vs T2=0.591
+  45deg: C=290.92, E=C/l maxrel=0.0615, Eq25 maxrel=0.2836
+
+=== 3. EQ 6 REFIT (LOG-LOG) vs TABLE 3 ===
+  l=100: a=5.475 (T3 5.201), b=0.953 (T3 0.908)
+  l=200: a=2.487 (T3 2.404), b=0.913 (T3 0.889)
+  l=400: a=1.381 (T3 1.258), b=0.952 (T3 0.853)
+  l=600: a=0.916 (T3 0.790), b=0.940 (T3 0.828)
+  l=800: a=0.691 (T3 0.625), b=0.947 (T3 0.821)
+
+=== 4. EQ 8, EQ 9, EQ 18/19 ===
+  Eq 8 l=100: printed=-127.986, with 1e-4=0.9011
+  Eq 8 l=800: printed=-1030.286, with 1e-4=0.8109
+  Eq 9 max rel err = 0.2456
+  Eq19 0.0108 max rel err = 0.3185
+  Eq18 0.011 max rel err = 0.3173
+
+=== 5. CONCLUSION 1-4 vs BODY & TABLE 2 ===
+  Concl.1 (with parens): at (2,100)=12.72047 (T2=2.745), maxrel=9.45837 at (8, 200)
+  Concl.2 (product reading, original record): maxrel=21.30588 at (10, 200) (pred=6.35717 vs T2=0.285)
+  Concl.2 (nested reading, printed PDF p.9):  maxrel=10.68908 at (10, 800) (pred=0.84161 vs T2=0.072)
+  Concl.3 L(n)=-28.98n+978.442: [920.5, 862.5, 804.6, 746.6, 688.6] vs Eq23 [457.3, 434.7, 412.2, 389.7, 367.2] vs T5 [450.34, 439.29, 419.93, 388.48, 363.17]
+  Concl.4 Ew(n)=-0.143n+2.321: [2.035, 1.749, 1.463, 1.177, 0.891] vs Eq24 [0.464, 0.292, 0.223, 0.184, 0.158] vs T5 [0.455, 0.32, 0.215, 0.174, 0.153]
+
+=== 6. THRESHOLD GAMMA (EQ 22 & TABLE 5) & SAME n/l PAIRS & C/l THRESHOLD ===
+  n= 2: gamma=5.000099e-04 GPa/mm, CEM=0.455 (T5 0.455)
+  n= 4: gamma=4.999837e-04 GPa/mm, CEM=0.320 (T5 0.320)
+  n= 6: gamma=5.000075e-04 GPa/mm, CEM=0.215 (T5 0.215)
+  n= 8: gamma=4.999861e-04 GPa/mm, CEM=0.174 (T5 0.174)
+  n=10: gamma=4.999970e-04 GPa/mm, CEM=0.153 (T5 0.153)
+  n/l=0.0200: E(2,100)=2.745 E(4,200)=0.692 ratio=3.967
+  n/l=0.0200: E(4,200)=0.692 E(8,400)=0.194 ratio=3.567
+  n/l=0.0100: E(2,200)=1.298 E(4,400)=0.397 ratio=3.270
+  n/l=0.0050: E(2,400)=0.674 E(4,800)=0.201 ratio=3.353
+  E=C/l with gamma=5e-4, n= 2: C=266.50, l_c=730.1 mm, E(l_c)=0.365 GPa
+  E=C/l with gamma=5e-4, n= 4: C=157.10, l_c=560.5 mm, E(l_c)=0.280 GPa
+  E=C/l with gamma=5e-4, n= 6: C=104.58, l_c=457.3 mm, E(l_c)=0.229 GPa
+  E=C/l with gamma=5e-4, n= 8: C=76.66, l_c=391.6 mm, E(l_c)=0.196 GPa
+  E=C/l with gamma=5e-4, n=10: C=57.94, l_c=340.4 mm, E(l_c)=0.170 GPa
