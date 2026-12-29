@@ -1,0 +1,10 @@
+gap 10: S=0.1153846154, S*gap=1.153846154, ext_du=2.885e-01
+gap 1000: S=0.00149551346, S*gap=1.49551346, ext_du=3.739e-03
+gap 1e+06: S=1.4999955e-06, S*gap=1.4999955, ext_du=3.750e-06
+gap 1e+09: S=1.499999995e-09, S*gap=1.499999995, ext_du=3.750e-09
+frustum exact=7.130141451e-03 ohm, simpson=7.130141451e-03 ohm
+  ends_mean: 4.278084870e-03 ohm, ratio=0.600000
+  mid: 5.347606088e-03 ohm, ratio=0.750000
+  len_mean_area: 4.936251773e-03 ohm, ratio=0.692308
+  min_area: 2.139042435e-02 ohm, ratio=3.000000
+PASS: 36 independent checks passed.
