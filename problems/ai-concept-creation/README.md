@@ -111,7 +111,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 10"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 11"]
   e1["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 1"]
   e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
@@ -130,11 +130,13 @@ graph LR
 | [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
 | [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
+| [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |

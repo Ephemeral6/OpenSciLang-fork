@@ -9,7 +9,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - [Records awaiting independent verification](../problems/pool/README.md) · 34 records
 - [Paper checks](../problems/paper-check/README.md) · 344 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 10 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 11 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -681,6 +681,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Check of the three cited background papers: metadata and summaries match with one nuance noted](../problems/ai-concept-creation/pages/background-source-check.md) (not verified by others)
 - [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](../problems/pool/pages/20261229-060145-uknownperson-9005.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](../problems/pool/pages/20261229-060201-uknownperson-de24.md) (Verification: partial check, checked items agree; not verified by others)
+- [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](../problems/ai-concept-creation/pages/controlled-pretraining-probes.md) (not verified by others)
 - [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](../problems/pool/pages/20261229-060258-uknownperson-34cb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](../problems/pool/pages/20261229-060421-uknownperson-ae72.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage match record](../problems/pool/pages/20261229-060617-uknownperson-39f8.md) (Verification: partial check, checked items agree; not verified by others)

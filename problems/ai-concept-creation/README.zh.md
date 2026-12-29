@@ -111,7 +111,7 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：10"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：11"]
   e1["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：1"]
   e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
@@ -130,11 +130,13 @@ graph LR
 | [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](pages/miscalibrated-baseline-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
 | [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](pages/cognitive-levels-vs-continuum.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
+| [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](pages/controlled-pretraining-probes.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](pages/controlled-pretraining-probes.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](pages/cognitive-levels-vs-continuum.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](pages/miscalibrated-baseline-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |

@@ -48806,6 +48806,36 @@
   "path": "problems/pool/entries/20261229-060201-uknownperson-de24.md"
  },
  {
+  "id": "controlled-pretraining-probes",
+  "problem": "ai-concept-creation",
+  "title": "25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验",
+  "titles": {
+   "en": "25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060253",
+  "up": "ai-concept-creation",
+  "uses": [
+   "impossibility-minimal-conditions",
+   "indicator-counterexamples",
+   "blind-evaluator-protocol"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "controlled_pretraining_experiment.py",
+   "results_summary.json",
+   "run_stdout.log"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/controlled-pretraining-probes.md"
+ },
+ {
   "id": "20261229-060258-uknownperson-34cb",
   "problem": "pool",
   "title": "部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符",

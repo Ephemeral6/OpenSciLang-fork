@@ -127,6 +127,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)
 - [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](joint-indicator-trap.md)
 - [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](cognitive-levels-vs-continuum.md)
+- [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](controlled-pretraining-probes.md)
 
 ## Participate
 

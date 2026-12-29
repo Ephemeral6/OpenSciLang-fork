@@ -9,7 +9,7 @@
 
 - [待验证题库](../problems/pool/README.zh.md) · 34 条
 - [论文复核](../problems/paper-check/README.zh.md) · 344 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 10 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 11 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -681,6 +681,7 @@
 - [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](../problems/ai-concept-creation/pages/background-source-check.zh.md)（未经他人验证）
 - [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](../problems/pool/pages/20261229-060201-uknownperson-de24.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](../problems/ai-concept-creation/pages/controlled-pretraining-probes.zh.md)（未经他人验证）
 - [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [bns-disk-eq-3 周期性、负值预测与划分泄漏核验一致](../problems/pool/pages/20261229-060617-uknownperson-39f8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

@@ -114,6 +114,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)
 - [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](miscalibrated-baseline-martingale.md)
+- [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](controlled-pretraining-probes.md)
 
 ## Participate
 

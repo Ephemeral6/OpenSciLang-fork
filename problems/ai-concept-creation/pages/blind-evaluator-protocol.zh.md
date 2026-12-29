@@ -114,6 +114,7 @@
 
 - [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](benchmark-v01-harness.zh.md)
 - [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](miscalibrated-baseline-martingale.zh.md)
+- [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](controlled-pretraining-probes.zh.md)
 
 ## 参与
 

@@ -132,6 +132,7 @@ Proposed proof goal · For all q_up in [0, 1] and alpha, beta in [0, 1) with alp
 - [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](approximate-gating-scaling.md)
 - [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](miscalibrated-baseline-martingale.md)
 - [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](cognitive-levels-vs-continuum.md)
+- [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](controlled-pretraining-probes.md)
 
 ## Participate
 

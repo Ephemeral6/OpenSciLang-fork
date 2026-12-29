@@ -132,6 +132,7 @@
 - [近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界](approximate-gating-scaling.zh.md)
 - [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](miscalibrated-baseline-martingale.zh.md)
 - [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](cognitive-levels-vs-continuum.zh.md)
+- [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](controlled-pretraining-probes.zh.md)
 
 ## 参与
 
