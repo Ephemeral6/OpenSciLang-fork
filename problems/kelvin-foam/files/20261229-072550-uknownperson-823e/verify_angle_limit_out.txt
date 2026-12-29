@@ -1,0 +1,27 @@
+=== 1. Asymptotic constants & reference shapes ===
+s = 4.835975862049, d = 0.201533262693, K = 9.461640092814
+5*a in (7.69077111570531800, 7.69077111570531801): True
+A0 = 6.2869554776469 (matches 6.2869554776469...)
+Truncated octahedron S = 5.314739700 (matches 5.314739699...)
+Pyramid(H=10000) D/S^2 = 0.201533222 (d = 0.201533263)
+Regular tetrahedron D/S^2 = 0.203513743 > d : True
+Triangular prism limit D/S^2 = 3d/4 = 0.151149947
+
+=== 2. Unit-cube positive control ===
+Cube: V=8, E=12, F=6, S=6.000000, D=6.283185307 (=2*pi)
+
+=== 3. Exact 88-hedra reconstruction ===
+T-88 (8 seeds): V=172, E=258, F=88, faces={5: 12, 6: 76}
+  S = 4.893150218864 in (4.893150218863, 4.893150218864): True
+ -D = 24.835876086277 in (24.835876086276, 24.835876086277): True
+  n=5702 (H=45069.8256): sum_D=+1.7229, S_bar=5.0392920705 (<5.0393: True)
+  n=5701 (H=45061.9200): sum_D=+1.7226, S_bar=5.0393048096 (<5.0393: False)
+  T-88 quadratic root q = 5700.30719 (< 5700.30732: True)
+planes88: V=172, E=258, F=88, faces={5: 12, 6: 76}, S=4.893153958, -D=24.839850304, q=5701.524
+
+=== 4. threshold.md §2 scalar supply bounds ===
+  0.205*(Z+0.19)^2/0.19 = 29.504440 < 30 : True
+  0.205*(Z+50)^2/50 = 12.420231 < 30 : True
+  g'(v>=50) >= 0.151486 > 0; g(580) = 118.938131 in (30, 120): True
+
+ALL CHECKS PASSED in 2.86s
