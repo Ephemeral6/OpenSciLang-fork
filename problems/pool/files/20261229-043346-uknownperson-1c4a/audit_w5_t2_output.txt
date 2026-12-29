@@ -1,0 +1,23 @@
+=== [1] All-sky vs conditional cloudy-only CRH (Eq. 1, p. 4090) ===
+  Open ocean / deserts     f=0.20: all=-0.1000, cond=-0.5000, infl=5.000x (+400.0%)
+  Marine stratocumulus     f=0.60: all=-1.2000, cond=-2.0000, infl=1.667x (+66.7%)
+  Tropical mean            f=0.70: all=+0.7000, cond=+1.0000, infl=1.429x (+42.9%)
+  ITCZ / deep convection   f=0.90: all=+1.3500, cond=+1.5000, infl=1.111x (+11.1%)
+  ENSO (df=+0.25, dHR=+1.50): all-sky anom=+0.375 vs cond=+0.000 K/d
+
+=== [2] Eq. (2) missing 10^3 g/kg factor ===
+  z=11280 m mean-profile: rho=0.3554 kg/m^3, lit=2.5266e-06 kg/m^3, x1000=0.002527 g/m^3
+
+=== [3] NOAA ERSSTv5 ONI v5 vs calcSat.py L22-23 ===
+  code counts: ENSOP=11 (sat excl 2009-12 -> 10), ENSON=22
+  oni/v5/ page: ENSOP=10 (excl 2009-12 -> 9), ENSON=25
+  ENSOP extra=[(2007, 2), (2009, 6)], missing=[(2010, 3)]
+  ENSON extra=[], missing=[(2008, 6), (2008, 11), (2009, 3)]
+  oni.ascii.txt (1-dp rounded): ENSOP=10, ENSON=24, diff vs oni/v5/: neg=[(2007, 6)]
+
+=== [4] Regridding coordinate shifts & area weighting ===
+  vertical shift: bin-center +240 m, bottom-edge +120 m (all 43 levels)
+  longitude shift T511: mean(1..359)=-0.9965 deg, bin0=-0.8516 deg
+  longitude shift T255: mean(1..359)=-0.9926 deg, bin0=-0.8516 deg
+  sat lat range(-30,31): 61 bins, 1/cos(30)=1.1547x
+ALL T2 INDEPENDENT CHECKS PASSED.
