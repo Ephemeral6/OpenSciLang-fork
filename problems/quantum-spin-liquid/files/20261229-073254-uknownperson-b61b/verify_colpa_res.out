@@ -1,0 +1,15 @@
+36-case check (36): max |n_rs - n_k| = 1.443e-15, max site spread = 3.442e-15
+Neg (c1) dup NN bond: rs=0.0965187 k=0.0977114 diff=1.193e-03
+Neg (c2) swap B kx,ky: nan
+Neg (c3) collinear g=0.3: CHOLESKY_FAILED
+Neg (c3) collinear g=0.45: CHOLESKY_FAILED
+Neg (c3) neel g=0.7: CHOLESKY_FAILED
+eps=1e-02: rn=+3.197e-02 (rn/(eps*ell^2)=+0.1508)  rc=+7.572e-02 (rc/sqrt(eps)=+0.7572)
+eps=1e-04: rn=+1.045e-03 (rn/(eps*ell^2)=+0.1232)  rc=+8.267e-03 (rc/sqrt(eps)=+0.8267)
+eps=1e-06: rn=+2.202e-05 (rn/(eps*ell^2)=+0.1154)  rc=+8.398e-04 (rc/sqrt(eps)=+0.8398)
+eps=1e-08: rn=+3.789e-07 (rn/(eps*ell^2)=+0.1117)  rc=+8.418e-05 (rc/sqrt(eps)=+0.8418)
+eps=1e-10: rn=+5.806e-09 (rn/(eps*ell^2)=+0.1095)  rc=+8.420e-06 (rc/sqrt(eps)=+0.8420)
+eps=1e-12: rn=+8.258e-11 (rn/(eps*ell^2)=+0.1082)  rc=+8.398e-07 (rc/sqrt(eps)=+0.8398)
+eps=1e-13: rn=+9.692e-12 (rn/(eps*ell^2)=+0.1082)  rc=+2.657e-07 (rc/sqrt(eps)=+0.8401)
+eps=1e-14: rn=+1.180e-12 (rn/(eps*ell^2)=+0.1135)  rc=+8.610e-08 (rc/sqrt(eps)=+0.8610)
+d12=42.4064512253, p_fit_run3=42.5957307061, diff=+0.1893
