@@ -1,0 +1,115 @@
+=== 1. PRIMARY SOURCE CHECKSUMS & CROSSREF CORRIGENDA ===
+  essd_xml.xml: 188403 B, SHA-256=ba28545f0a395335655db374eae28083e3cd0a683a248b715b8df26b09bb21c4
+  glamos_r2021.zip: 1239864 B, SHA-256=8c7d271b812a3d25c411a214e0a9b441801cedfb2fc3ae09820bd62879adfeeb
+  peng_htm.html: 559943 B, SHA-256=fa21084148b71df5effdd1ef3fb3e5731cfad8d988525c7fffafc3b11929f370
+  Crossref Geibel2022: DOI=10.5194/essd-14-3293-2022, update-to=None, updated-by=None
+  Crossref Peng2022: DOI=10.3390/w14192982, update-to=None, updated-by=None
+
+=== 2. ESSD XML EQUATIONS & TEXT CHECKS ===
+  Ch1.E1 (stripped text): 1ρ=258+1.22⋅t+0.01⋅z+0.14⋅d.
+  Ch1.E2 (stripped text): 2σpoint=σreading2+σdensity2⋅b,
+  Ch1.E2 has <mml:msup> on sigma_reading: False
+  Ch1.E2 has <mml:msup> on b: False
+  Ch1.E2 raw tail around b: </mml:mi><mml:mn mathvariant="normal">2</mml:mn></mml:msubsup><mml:mo>⋅</mml:mo><mml:mi>b</mml:mi></mml:mrow></mml:msqrt><mml:mo>,</mml:mo></mml:mrow></mml:math
+  Abstract 0.07: FOUND: typical error of 0.07 m water equivalent
+  Sect 4.1 totals: FOUND: 63 individual glaciers with 62 304 data points
+  Sect 4.1 annual/winter/inter: FOUND: 10 433 observations are available for 55 different glaciers, 39 873 point measurements for the winter period a
+  Sect 3.2.3 815: FOUND: 815 direct snow density measurements with a water equivalent of more than 0.1 m w.e. (344 for the annual perio
+  Sect 3.2.3 539: FOUND: end-of-summer snow density (539 kg m - 3 )
+  Sect 3.2.3 R2: NOT FOUND
+  Table 2 weighted mean: ann=532.62 (n=310), win=423.98 (n=448)
+
+=== 3. FULL GLAMOS r2021 ARCHIVE AUDIT ===
+  Files: 145 (ann=55, win=44, int=46)
+  Glaciers: 63 (ann=55, win=44, int=46)
+  Rows: 62146 (ann=10433, win=39715, int=11998), malformed=0
+  Production dates (rows): {'20200415': 4756, '20210415': 10320, '20211117': 47070}
+  Production dates (files): {'20200415': 29, '20210415': 69, '20211117': 47}
+  Peak annual glaciers: 30 in 2014
+  Mean annual pts/glacier/yr: 1961-1980=18.30, 2001-2020=7.20
+  Quadrature mb_error (<=1.5 mm): 62146/62146 (max_diff=1.3785)
+  Reading error model (standard codes, <=1.5 mm): 61717/61775 (99.91%)
+    Exceptions (58): {'intermediate/cantun_intermediate.dat': 44, 'annual/otemma_annual.dat': 9, 'annual/pers_annual.dat': 2, 'annual/pizol_annual.dat': 1, 'winter/aletsch_winter.dat': 1, 'winter/silvretta_winter.dat': 1}
+  Undocumented meas_t (not in Table 1): total=370, {5: 3, 8: 309, 9: 58}
+  Undocumented meas_q (not in Table 1): total=342, {4: 282, 5: 49, 6: 10, 8: 1}
+
+  [C1] Negative b rows: all=14917, annual=7713
+  [C1] Literal Eq.(2) negative radicands (Table 1 %): all=3053, annual=1512
+  [C1] Literal Eq.(2) negative radicands (Archive %): all=3595, annual=2001
+  [C1] rhone_annual.dat:L517: b=-8730.0 mm, sr=50.0, dq=5, lit_rad=-0.084800, fixed=874.43, stored=874.0
+
+  [C1] Density quality empirical pct (against |mb_raw|*rho/100):
+    dens_q=0 (n=212, T1=12.0%, diff>=2mm vs T1=211): exact<=1mm {'10.0%': 212, '12.0%': 1}
+    dens_q=1 (n=10333, T1=1.5%, diff>=2mm vs T1=7912): exact<=1mm {'1.5%': 1757, '2.0%': 10331, '5.0%': 553, '8.0%': 126, '10.0%': 126, '12.0%': 66}
+    dens_q=2 (n=821, T1=5.0%, diff>=2mm vs T1=75): exact<=1mm {'1.5%': 18, '2.0%': 18, '5.0%': 768, '8.0%': 68, '10.0%': 16, '12.0%': 10}
+    dens_q=3 (n=36472, T1=8.0%, diff>=2mm vs T1=0): exact<=1mm {'1.5%': 30, '2.0%': 30, '5.0%': 43, '8.0%': 36472, '10.0%': 59, '12.0%': 32}
+    dens_q=4 (n=1044, T1=12.0%, diff>=2mm vs T1=964): exact<=1mm {'1.5%': 23, '2.0%': 23, '5.0%': 31, '8.0%': 230, '10.0%': 894, '12.0%': 79}
+    dens_q=5 (n=2047, T1=10.0%, diff>=2mm vs T1=59): exact<=1mm {'1.5%': 58, '2.0%': 72, '5.0%': 65, '8.0%': 102, '10.0%': 2026, '12.0%': 146}
+    dens_q=6 (n=11217, T1=12.0%, diff>=2mm vs T1=9676): exact<=1mm {'1.5%': 637, '2.0%': 637, '5.0%': 825, '8.0%': 1606, '10.0%': 11217, '12.0%': 1558}
+  Total dens_err differing from Table 1 (pct*|mb_we|) by >=2 mm: 18897/62146 (30.41%)
+  [C1] Union of rows with Table-1-conflicting/missing code: 22942/62146 (36.92%)
+  [C1] meas_t=7 matches 2.0 cm: 1012/1012
+  [C1] corvatsch_annual.dat:L34 (mq=3): [(273.0, 900.0, 1, 1)]
+  [C1] date_q=2,3 rows with date error > 0.25 m w.e.: dq=2: 51, dq=3: 381 (sum=432)
+  Witness annual/morteratsch_annual.dat:L28: raw=-517.0, rho=900.0, we=-4653.0, dq=0, dens_q=1, mq=1, mt=1, z=2100.0, rerr=327.0, derr=93.0, merr=340.0
+  Witness annual/aletsch_annual.dat:L1352: raw=-370.0, rho=900.0, we=-3330.0, dq=2, dens_q=1, mq=1, mt=1, z=2395.3, rerr=327.0, derr=66.0, merr=333.0
+  Witness intermediate/rhone_intermediate.dat:L1465: raw=-10.0, rho=900.0, we=-90.0, dq=1, dens_q=1, mq=1, mt=7, z=2238.0, rerr=18.0, derr=1.0, merr=18.0
+  Witness annual/adler_annual.dat:L5: raw=-288.0, rho=900.0, we=-2590.0, dq=1, dens_q=1, mq=1, mt=1, z=3045.0, rerr=45.0, derr=51.0, merr=68.0
+  Witness winter/aletsch_winter.dat:L12: raw=600.0, rho=431.0, we=2586.0, dq=1, dens_q=6, mq=1, mt=1, z=3350.0, rerr=21.0, derr=258.0, merr=259.0
+  Witness annual/aletsch_annual.dat:L11: raw=350.0, rho=518.0, we=1813.0, dq=0, dens_q=6, mq=2, mt=6, z=2802.0, rerr=800.0, derr=181.0, merr=820.0
+  Witness annual/unteraar_annual.dat:L48: raw=-8022.0, rho=900.0, we=-7220.0, dq=1, dens_q=1, mq=1, mt=1, z=2177.3, rerr=45.0, derr=1443.0, merr=1444.0
+  Witness annual/gries_annual.dat:L149: raw=-140.0, rho=1000.0, we=-140.0, dq=1, dens_q=5, mq=1, mt=1, z=2471.1, rerr=50.0, derr=140.0, merr=148.0
+  Witness annual/tiefen_annual.dat:L5: raw=433.0, rho=900.0, we=-3900.0, dq=1, dens_q=1, mq=1, mt=1, z=2549.0, rerr=45.0, derr=77.0, merr=89.0
+  Witness annual/blauschnee_annual.dat:L40: raw=0.0, rho=1000.0, we=290.0, dq=1, dens_q=5, mq=1, mt=1, z=2307.0, rerr=50.0, derr=0.0, merr=50.0
+  Witness intermediate/joeri_intermediate.dat:L40: raw=10.0, rho=830.0, we=580.0, dq=1, dens_q=2, mq=1, mt=1, z=2812.0, rerr=41.0, derr=4.0, merr=41.0
+
+  [C2] dens_q=6 density model check:
+    Total dens_q=6: 11217
+    winter: n=2774, README<=2: 2667 (96.14%), med/max=0.56/149.58; Eq1<=2: 35 (1.26%), med/max=39.12/409.48
+    annual: n=1763, README<=2: 1753 (99.43%), med/max=0.48/21.57; Eq1<=2: 0 (0.00%), med/max=98.21/314.16
+      annual vs 539: eq539=8, <539=1707 (96.8%), mean_rho=522.07, range=480-584, mean_we_bias=-22.98, min_we_bias=-612.0
+    intermediate: n=6680, README<=2: 6680 (100.00%), med/max=0.39/0.91; Eq1<=2: 113 (1.69%), med/max=59.83/499.94
+
+  [C3] Unteraar 10x bug & data integrity checks:
+    unteraar_annual.dat: n=109, raw*rho/100/mb_we range=[9.9910, 10.0000]
+    unteraar mb_err: mean_arch=796.50, mean_true2%=92.65, mean_true1.5%=75.92
+    unteraar ratio of means (arch/true2%): 8.5970x; median per-row ratio: 8.7267x; min/max per-row ratio: 2.9640x / 9.5471x
+    unteraar L48 single-row ratio: 9.5471x
+    1990s annual (n=612): arch=257.77, fix=132.41, inflation=+94.68%, med_arch=125.0, med_fix=88.0
+    140-yr annual (n=10433): arch=130.97, fix=123.61 (+7.35 mm), fix_int=123.61, med_arch=73.0, no_nivo_unt_mean=108.48
+    annual ablation (n=7713): arch=134.01, fix=124.06 (+9.95 mm)
+    Sign flips (mb_raw*mb_we<0): 9 ({'annual/blauschnee_annual.dat': 3, 'annual/tiefen_annual.dat': 1, 'intermediate/joeri_intermediate.dat': 5})
+    mb_raw=0 & mb_we!=0: 14
+    Other |mb_we - mb_raw*rho/100| > 15 mm (excl. unteraar/sign_flips/raw0): 180
+    cantun_intermediate.dat period==-9.0: 44
+
+  [C4] Direct snow density (dens_q=2, mb_we > 100 mm):
+    winter n=285 (paper 471), annual n=338 (paper 344)
+    1951-2020: winter n=277 (Table 2: 448), annual n=305 (Table 2: 310)
+    Decadal breakdown (winter homogenized to 30 Apr via +1.22*(120-doy)):
+      1951-1960: win n=41 (395.6±42.0) | ann n=15 (517.9±67.7)
+      1961-1970: win n=40 (409.7±30.3) | ann n=50 (516.5±39.8)
+      1971-1980: win n=19 (417.4±28.5) | ann n=40 (511.7±60.5)
+      1981-1990: win n=14 (435.7±32.9) | ann n=34 (542.2±41.4)
+      1991-2000: win n=11 (433.4±30.6) | ann n=37 (584.3±96.7)
+      2001-2010: win n=48 (440.8±42.2) | ann n=54 (543.3±45.8)
+      2011-2020: win n=104 (446.4±38.2) | ann n=75 (532.6±61.2)
+    OLS winter dens_q=2 (n=285): rho = 212.44 + 1.1301*t + 0.0148*z + 0.1154*d (R2=0.3933)
+
+=== 4. [C5] PENG ET AL. (2022) WATER HTML AUDIT ===
+  Area 1.558 & 1993 split: FOUND: 1993. UG1 had an area of 1.558
+  Annual total & mean: FOUND: 19,776 mm w.e., and the average annual value was −482
+  Annual sub-periods: FOUND: −262 mm w.e.a −1 , with obvious volatility features. In the second stage (1994–2020), the annual glacier balance was significantly negative 
+  Summer -696 & sub-periods: FOUND: −696 mm w.e.a −1 ). Among them, the average summer mass loss in the second stage (−774 mm w.e.a −1 ) was nearly twice as high as the average
+  Winter +154 & sub-periods: FOUND: 154 mm w.e.a −1 ), the inter-annual change was negligible, and the overall trend was somewhat upward. The annual average mass balance (170 m
+  Station 3593: FOUND: 3593 m
+  Station 3539: FOUND: 3539 m
+  MK downhill: FOUND: trending downhill
+  Data Availability body: FOUND: Data Availability Statement Not applicable. Conflicts of Inter
+  Arithmetic: -19776/41=-482.34; sub_ann=-482.61
+  Closure printed: -696 + 154 = -542 (gap vs -482: -60 mm w.e./a)
+  Summer sub-period weighted mean: -26106/41 = -636.73 (gap vs -696: -59.27)
+  Restored closure: -482.73 vs -482.34 (diff=-0.39)
+  Winter sub-period weighted mean: 6430/41 = 156.83 (vs printed 154: +2.83)
+
+ALL INDEPENDENT CHECKS COMPLETE
