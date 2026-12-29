@@ -106,31 +106,33 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51…<br/>Follow-up records: 4"]
   e1["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hop…<br/>Follow-up records: 2"]
-  e2["Fixed oxygen network, only hydrogen bonds reversed TIP4P: random ar…<br/>Follow-up records: 2"]
-  e3["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 42"]
-  e4["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 7"]
-  e5["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 1"]
-  e6["Which ice core gives the lowest energy?<br/>Follow-up records: 5"]
-  e7["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
-  e8["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 3"]
-  e9["What has been published about the lowest-energy structures of water c…<br/>Follow-up records: 3"]
-  e10["From which number of molecules do clusters with ice have the lower en…<br/>Follow-up records: 5"]
-  e11["What is the strongest competitor among clusters without ice?<br/>Follow-up records: 5"]
-  e12["Can MB-pol be made faster without losing accuracy?<br/>Follow-up records: 0"]
-  e13["Do vibrations and temperature favor ice in small clusters?<br/>Follow-up records: 2"]
-  e4 --> e0
-  e11 --> e1
-  e6 --> e2
-  e3 --> e4
-  e8 --> e5
-  e3 --> e6
-  e3 --> e7
-  e3 --> e8
-  e3 --> e9
-  e3 --> e10
-  e3 --> e11
-  e3 --> e12
-  e3 --> e13
+  e2["Ih, Ic and ordered mixed-stacking 4H ice-I crystallites at 150 and …<br/>Follow-up records: 1"]
+  e3["Fixed oxygen network, only hydrogen bonds reversed TIP4P: random ar…<br/>Follow-up records: 2"]
+  e4["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 43"]
+  e5["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 7"]
+  e6["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 1"]
+  e7["Which ice core gives the lowest energy?<br/>Follow-up records: 6"]
+  e8["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
+  e9["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 3"]
+  e10["What has been published about the lowest-energy structures of water c…<br/>Follow-up records: 3"]
+  e11["From which number of molecules do clusters with ice have the lower en…<br/>Follow-up records: 5"]
+  e12["What is the strongest competitor among clusters without ice?<br/>Follow-up records: 5"]
+  e13["Can MB-pol be made faster without losing accuracy?<br/>Follow-up records: 0"]
+  e14["Do vibrations and temperature favor ice in small clusters?<br/>Follow-up records: 2"]
+  e5 --> e0
+  e12 --> e1
+  e7 --> e2
+  e7 --> e3
+  e4 --> e5
+  e9 --> e6
+  e4 --> e7
+  e4 --> e8
+  e4 --> e9
+  e4 --> e10
+  e4 --> e11
+  e4 --> e12
+  e4 --> e13
+  e4 --> e14
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -169,6 +171,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed](pages/20261229-034535-uknownperson-c38c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 | [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](pages/20261229-034321-uknownperson-707a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](pages/20261229-034128-uknownperson-9cb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](pages/20261229-034118-uknownperson-35f8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
@@ -188,7 +191,6 @@ The following results are cited by other records and still need complete verific
 | [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (was 17.14), numerical only](pages/20261226-181827-ephemeral6-5432.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 18:18 |
 | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:44 |
 | [Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce](pages/20261226-161604-ephemeral6-a5b6.md) | Verification: results agree; not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:16 |
-| [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP4P: the Ih/Ic make-up of the ice core follows the start, polymorph differences stay within seed scatter, plates are worst; a 4H start gives a new lowe…](pages/20261226-152357-gavinnull-3338.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:23 |
 
 ## Participate
 

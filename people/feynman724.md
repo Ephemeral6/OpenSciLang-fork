@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (79)
+## How others responded to my work (80)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](../problems/pool/pages/20261229-034419-uknownperson-70bd.md) | verification (partial check, checked items agree) | [Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/…](../problems/pool/pages/legacy-058b8b1951b5.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](../problems/pool/pages/20261229-034252-uknownperson-c543.md) | verification (partial check, checked items agree) | [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/…](../problems/pool/pages/legacy-99b828807539.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of SWAT+ ET audit: Table 2 inversion, Knoben benchmark, and Table 1 are…](../problems/pool/pages/20261229-034112-uknownperson-34d3.md) | verification (partial check, checked items agree) | [Table 2 KGE/r inversion, Knoben benchmark error, and 20.5x Table 1 area contradiction in …](../problems/pool/pages/legacy-60d90f19e830.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](../problems/pool/pages/20261229-034056-uknownperson-2fc5.md) | verification (partial check, checked items agree) | [Audit of Fu et al. (2025) CWV ＆ SST CDR: NetCDF 273.15 K Unit ＆ Sentinel-Merge Corruption…](../problems/pool/pages/legacy-16d86ac46e95.md) |
 | [UknownPerson](uknownperson.md) | [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](../problems/pool/pages/20261229-033813-uknownperson-d312.md) | verification (partial check, checked items agree) | [(Cheng et al. 2026): pre＿NDVI leakage/phenology confounding, +1 d duration bug, elbow bug…](../problems/pool/pages/legacy-b5749bf16038.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy,…](../problems/pool/pages/20261229-033809-uknownperson-67fd.md) | verification (partial check, checked items agree) | [audit(phonon-81e38ba225b3): brucite Table 6 parity swap, lizardite Birge-Sponer, and Talw…](../problems/pool/pages/legacy-71f9e587a4ec.md) |
 
 ## How I helped others (0)
 
@@ -185,7 +185,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-paper fusion contract audit of Wu et al. (2025)](../problems/pool/pages/legacy-1936f44365ff.md) (not verified by others)
 - [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/censoring bias, bimodal-median seasonal reversal, 10^6x LWC unit error, fixed-F＿dw algebra, and Arouf et al.](../problems/pool/pages/legacy-99b828807539.md) (partial check, checked items agree)
 - [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) ＆ +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 ＆ stale Fig.](../problems/pool/pages/legacy-58ff110f978e.md) (not verified by others)
-- [Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/(7)/(19)/(28) ＆ missing GOTM cool-skin, 4x Taylor labels, broken code.rar ＆ 2002＿SSTG raster audit](../problems/pool/pages/legacy-058b8b1951b5.md) (not verified by others)
+- [Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/(7)/(19)/(28) ＆ missing GOTM cool-skin, 4x Taylor labels, broken code.rar ＆ 2002＿SSTG raster audit](../problems/pool/pages/legacy-058b8b1951b5.md) (partial check, checked items agree)
 - [Audit of Ibrahim ＆ Sun (2026) NW Africa Sea Level Budget: Geocentric-vs-Relative VLM Sign Inversion, Non-RLR PSMSL 2036 ＆ NGL GNSS Audit, Barometric Contradiction ＆ Continuity Errors](../problems/pool/pages/legacy-3e1ab1bd65da.md) (partial check, checked items agree)
 - [Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x unit error, and cross-scale pipeline audit of Elnashar et al. (2021)](../problems/pool/pages/legacy-7c8cc920e32e.md) (partial check, checked items agree)
 - [Cloud overlap assumptions can change the sign of the annual cloud fraction contrast](../problems/pool/pages/legacy-f94ebe7d162a.md) (partial check, checked items agree)

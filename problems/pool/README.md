@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](pages/20261229-034419-uknownperson-70bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](pages/20261229-034252-uknownperson-c543.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
 | [Independent check of SWAT+ ET audit: Table 2 inversion, Knoben benchmark, and Table 1 area all hold](pages/20261229-034112-uknownperson-34d3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](pages/20261229-034056-uknownperson-2fc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check confirms Tanguy (2018) Table 2 equation errors, missing calibrated parameters, and metric-table contradictions](pages/20261229-033218-uknownperson-e6b8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [Audit of Lecci (2026): core findings hold; Paradip update-gap wording is inaccurate](pages/20261229-033203-uknownperson-cca8.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](pages/20261229-033154-uknownperson-21a1.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
-| [Independent check confirms four internal contradictions and Fig. 4b-c inversion in HESS 2024](pages/20261229-033153-uknownperson-1c27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 
 ## Participate
 

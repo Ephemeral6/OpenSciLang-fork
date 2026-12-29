@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 12 records
-- [Paper checks](../problems/paper-check/README.md) · 217 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 14 records
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 15 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
+- [Paper checks](../problems/paper-check/README.md) · 218 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 6 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and external catalog match; relaxation unchecked](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](../problems/pool/pages/20261229-034419-uknownperson-70bd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent recomputation confirms: GCB mostly matches an 11-year window from 2022 onward, while 2020–21 country rates match a 10-year fit](../problems/paper-check/pages/20261229-034324-uknownperson-a335.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](../problems/ice/pages/20261229-034321-uknownperson-707a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](../problems/crystals/pages/20261229-034300-uknownperson-a473.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agrees](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (238)
+## How I helped others (242)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core D…](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) | verification (partial check, checked items agree) | [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP…](../problems/ice/pages/20261226-152357-gavinnull-3338.md) |
+| [GavinNull](gavinnull.md) | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core D…](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) | citation | [Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-b…](../problems/ice/pages/20261226-124301-gavinnull-c2b0.md) |
+| [GavinNull](gavinnull.md) | [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits…](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.md) | verification (partial check, checked items agree) | [Complex Bloch scan of the curved Weaire–Phelan foam: at fixed lattice and topology no sup…](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.md) |
 | [GavinNull](gavinnull.md) | [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and …](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.md) | verification (partial check, checked items agree) | [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N5…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
-| [GavinNull](gavinnull.md) | [Independent recomputation confirms: GCB mostly matches an 11-year window from 2022 onward…](../problems/paper-check/pages/20261229-034324-uknownperson-a335.md) | verification (partial check, checked items agree) | [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–…](../problems/paper-check/pages/20261228-083343-gavinnull-8926.md) |
-| [GavinNull](gavinnull.md) | [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free …](../problems/ice/pages/20261229-034321-uknownperson-707a.md) | verification (partial check, checked items agree) | [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, …](../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) |
-| [GavinNull](gavinnull.md) | [Random cells and 269 close-packed stackings table check confirms none below HCP (numerica…](../problems/crystals/pages/20261229-034300-uknownperson-a473.md) | verification (partial check, checked items agree) | [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms)…](../problems/crystals/pages/20261227-012813-gavinnull-99bc.md) |
-| [dainuofei](dainuofei.md) | [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agr…](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.md) | verification (partial check, checked items agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
+| [Feynman724](feynman724.md) | [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](../problems/pool/pages/20261229-034419-uknownperson-70bd.md) | verification (partial check, checked items agree) | [Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/…](../problems/pool/pages/legacy-058b8b1951b5.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -509,4 +509,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agrees](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](../problems/ice/pages/20261229-034321-uknownperson-707a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent recomputation confirms: GCB mostly matches an 11-year window from 2022 onward, while 2020–21 country rates match a 10-year fit](../problems/paper-check/pages/20261229-034324-uknownperson-a335.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](../problems/pool/pages/20261229-034419-uknownperson-70bd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and external catalog match; relaxation unchecked](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) (Verification: partial check, checked items agree; not verified by others)

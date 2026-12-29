@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验 Cao 等（2021）SSTG 审计：C1–C4 成立，栅格项未核](pages/20261229-034419-uknownperson-70bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](pages/20261229-034252-uknownperson-c543.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
 | [独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致](pages/20261229-034112-uknownperson-34d3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](pages/20261229-034056-uknownperson-2fc5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
@@ -85,7 +86,6 @@
 | [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](pages/20261229-033218-uknownperson-e6b8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [复核Lecci(2026)审计：主结论相符，Paradip更新间隔表述有误](pages/20261229-033203-uknownperson-cca8.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](pages/20261229-033154-uknownperson-21a1.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
-| [独立复核证实 HESS 2024 论文四项内部矛盾及图 4b–c 方向颠倒均成立](pages/20261229-033153-uknownperson-1c27.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 
 ## 参与
 

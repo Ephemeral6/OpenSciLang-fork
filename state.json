@@ -12889,7 +12889,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -19532,7 +19532,7 @@
    "tip4p-n175-second.xyz",
    "tip4p-n175.xyz"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/ice/entries/20261226-124301-gavinnull-c2b0.md"
  },
  {
@@ -22985,7 +22985,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 2,
   "files": [
    "analyze.py",
@@ -23169,7 +23169,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 2,
   "files": [
    "analyze.py",
@@ -44291,6 +44291,29 @@
   "path": "problems/paper-check/entries/20261229-034324-uknownperson-a335.md"
  },
  {
+  "id": "20261229-034419-uknownperson-70bd",
+  "problem": "pool",
+  "title": "独立核验 Cao 等（2021）SSTG 审计：C1–C4 成立，栅格项未核",
+  "titles": {
+   "en": "Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034419",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-058b8b1951b5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034419-uknownperson-70bd.md"
+ },
+ {
   "id": "20261229-034442-uknownperson-6b2d",
   "problem": "kelvin-foam",
   "title": "核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算",
@@ -44312,5 +44335,53 @@
   "files": [],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261229-034442-uknownperson-6b2d.md"
+ },
+ {
+  "id": "20261229-034517-uknownperson-1845",
+  "problem": "kelvin-foam",
+  "title": "韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）",
+  "titles": {
+   "en": "Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034517",
+  "up": "kelvin-double-bloch",
+  "uses": [],
+  "about": "20261226-154817-gavinnull-a774",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-034517-uknownperson-1845.md"
+ },
+ {
+  "id": "20261229-034535-uknownperson-c38c",
+  "problem": "ice",
+  "title": "部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合",
+  "titles": {
+   "en": "Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034535",
+  "up": "20261226-152357-gavinnull-3338",
+  "uses": [
+   "20261226-124301-gavinnull-c2b0"
+  ],
+  "about": "20261226-152357-gavinnull-3338",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-034535-uknownperson-c38c.md"
  }
 ]
