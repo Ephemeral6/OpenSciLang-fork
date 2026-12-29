@@ -1,0 +1,124 @@
+﻿{
+  "xml_sha256_prefix": "d3e9d60ef6bc0e94",
+  "xml_quotes": {
+    "euro_cordex_11deg": true,
+    "gcm_100_500_km2": true,
+    "series_15yr_2005_2020": true,
+    "smaller_var_larger_range": true,
+    "rcp_2006_2099": true,
+    "tableA2_within_range": true,
+    "tableA2_nums": true,
+    "tableA1_nums": true,
+    "table2_100km2_nums": true
+  },
+  "finding1_sheppard": {
+    "boundary_rho1": {
+      "0.5": 1.0,
+      "0.8": 1.0,
+      "0.9": 1.0
+    },
+    "cases": {
+      "a=0.5,ri=0.5": {
+        "true_rho_g": 0.707107,
+        "printed_eq4": 0.333333,
+        "rel_err_pct": -52.86
+      },
+      "a=0.9,ri=0.2": {
+        "true_rho_g": 0.424656,
+        "printed_eq4": 0.079958,
+        "rel_err_pct": -81.17
+      },
+      "a=0.9,ri=0.4": {
+        "true_rho_g": 0.690733,
+        "printed_eq4": 0.185039,
+        "rel_err_pct": -73.21
+      },
+      "a=0.9,ri=0.5": {
+        "true_rho_g": 0.788146,
+        "printed_eq4": 0.248906,
+        "rel_err_pct": -68.42
+      },
+      "a=0.9,ri=0.9": {
+        "true_rho_g": 0.991731,
+        "printed_eq4": 0.654055,
+        "rel_err_pct": -34.05
+      }
+    }
+  },
+  "finding2_matrix_order": {
+    "pub_cov_frob": 0.247361,
+    "pub_diag": [
+      1.113318,
+      0.861158,
+      1.072778
+    ],
+    "pub_corr_frob": 0.077457,
+    "pub_corr_offdiag": [
+      0.874871,
+      0.626282,
+      0.708884
+    ],
+    "fix_cov_frob": 3.706e-15
+  },
+  "finding3_eqA1": {
+    "c_printed": 0.9999961949,
+    "one_minus_c": 3.805e-06,
+    "c_small_gap_05": 1.0000076103,
+    "z_exp": 27.5114,
+    "z_lin": 25.2072
+  },
+  "finding4_tableA2": {
+    "min_diff_pct": -22.34,
+    "max_diff_pct": 21.76
+  },
+  "finding5_variograms": {
+    "C1": {
+      "sill_inc_pct": 46.23,
+      "h_cross_km": 96.95,
+      "at_100km": [
+        1.0625,
+        1.0469
+      ],
+      "at_200km": [
+        1.3967,
+        1.0598
+      ]
+    },
+    "C2": {
+      "sill_inc_pct": 1.01,
+      "h_cross_km": 78.48,
+      "at_100km": [
+        0.9972,
+        0.99
+      ],
+      "at_200km": [
+        1.0,
+        0.99
+      ]
+    },
+    "C3": {
+      "sill_inc_pct": 4.95,
+      "h_cross_km": 96.66,
+      "at_100km": [
+        1.0142,
+        1.0094
+      ],
+      "at_200km": [
+        1.058,
+        1.01
+      ]
+    }
+  },
+  "secondary": {
+    "arf_1024_over_1_shift_pct": {
+      "1h": 3.28,
+      "2h": 9.24,
+      "24h": 0.47
+    },
+    "gumbel_y_5yr": 1.49994,
+    "side_100_500_km": [
+      10.0,
+      22.36
+    ]
+  }
+}
