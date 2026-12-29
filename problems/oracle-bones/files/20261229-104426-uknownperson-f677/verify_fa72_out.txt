@@ -1,0 +1,24 @@
+verify_fa72.py independent audit output (PYTHONHASHSEED=0, single-threaded)
+
+=== main (orig vs dedup exact string) ===
+pools: orig=252 dedup=249 shared=243 removed=9 added=6
+set 1-20: {'main': 1036, 'ties': 0, 'no_idf_raw_tf': 944, 'only_pm1': 1017, 'rand': 252, 'neg_swap': 229, 'whole': 930, 'comb': 1073, 'dup_s': 184, 'dup_s_ok': 175, 'nodup_s_ok': 861, 'dup_t': 183, 'dup_t_ok': 174, 'dedup_main': 1002}
+set 21-40: {'main': 1034, 'ties': 0, 'no_idf_raw_tf': 931, 'only_pm1': 1002, 'rand': 209, 'neg_swap': 239, 'whole': 970, 'comb': 1075, 'dup_s': 192, 'dup_s_ok': 187, 'nodup_s_ok': 847, 'dup_t': 192, 'dup_t_ok': 187, 'dedup_main': 1028}
+note on only_pm1 seeds 1-20: 1017 vs 1018 in fa72 due to 1-ULP near-tie at seed 3 q30 (魚, true=2, pred=4): [0.0, 0.0, 0.14452018203909792, 0.0, 0.14452018203909794] (diff = 2.78e-17).
+string-vs-token dup mismatch (1 question total):
+  seed=19 q=42 char=豭
+  H21543: ['辛', '亥', '□', '其', '至', '三', '伯', '豕', '父甲', '豭']
+  H21758: ['辛', '亥', '□', '其', '至', '三', '伯', '豕', '父', '甲', '豭']
+chars=252 total=2400 acc=0.8625 boot95=[0.8422, 0.8822] (2000 reps, rng seed 2026)
+perfect_chars=113
+worst_8: [('兔', '1/7', 0.14), ('眔', '1/7', 0.14), ('廿', '1/5', 0.2), ('左', '2/9', 0.22), ('求', '2/5', 0.4), ('亦', '4/9', 0.44), ('先', '4/9', 0.44), ('同', '4/9', 0.44)]
+
+=== paired exact-dedup comparison (shared pool = 243) ===
+paired 1-20: {'orig': 1024, 'dedup': 1018, 'only_orig': 108, 'only_dedup': 102}
+paired 21-40: {'orig': 1023, 'dedup': 998, 'only_orig': 124, 'only_dedup': 99}
+paired ALL: {'orig': 2047, 'dedup': 2016, 'only_orig': 232, 'only_dedup': 201} diff=0.01292
+paired mean=0.01292 se_q=0.00867 se_exam=0.00791 se_char_boot=0.00701 boot95=[-0.00086, 0.02674] (groups=243, 2000 reps)
+
+=== git diff check ===
+git diff --stat 499fa94 HEAD -- problems/oracle-bones/data/corpus.json problems/oracle-bones/tools/exam.py problems/oracle-bones/tools/usage.py
+corpus.json: unchanged; exam.py and usage.py: only bilingual docstrings/CLI strings and UTF-8 stream setup changed.
