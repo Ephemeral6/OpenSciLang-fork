@@ -1,0 +1,37 @@
+Independent verification summary for legacy-674c80b24a8c (Ohm S=A/L -> V=IR & kernel voltage)
+
+Primary-source erratum:
+  Wikisource 1841 djvu/499 (p. 487): "...exercises no sensible influence, according to §22"
+  TextGrid 1827 DE (316458 B, sha256=8e7b5eb9a235644328fa70ebda91b3117eaa1873c018a73d66baafa85c0667d4) p. 198 (§29): "auf die aber die umgebende Luft einen fühlbaren Ein- fluſs ausübt, nach No. 22."
+
+Pinned kernel files at Ephemeral6/OpenSciLang@dea53ea7 (byte-identical SHA-256):
+  kernel/src/lib.rt: 721 B, 26 lines, sha256=846fc29b8534a4889ab7d8784dfd9b2135a921cc5dfcf7e20dbb2b03f808d4a8
+  kernel/specs/Lib.antt: 339 B, 11 lines, sha256=805708ce5b9df086a9c15ea424ecbcecf0d92f73de6eb08c56776dfce9683c58
+  kernel/proofs/Lib.antt: 856 B, 19 lines, sha256=74d5b277964d0a149ae8aaff3fe1f137af3eabb88125f25586f8f5fbaccb36e8
+
+Regime 1 (air-leakage PDE u'' = beta^2 u):
+  1%:  beta*L=0.1413038, I0*l/du=1.006647, IL*l/du=0.996680
+  10%: beta*L=0.4435683, I0*l/du=1.064740, IL*l/du=0.967945
+  2x:  beta*L=1.3169579, I0*l/du=1.520692, IL*l/du=0.760346
+  beta*L=1, Rc=1000, V=10: matched I0/IL=2.718282 (e), VL=3.6788 V; open I0=7.6159 mA, VL=6.4805 V
+
+Regime 2 (3D geometry & 2D FV Laplace SOR):
+  Frustum R1D/Rmid: k=1 -> 1, k=2 -> 9/8, k=4 -> 25/16 (1.5625), k=8 -> 81/32 (2.53125), k=10 -> 121/40 (3.025)
+  45-deg spherical cap factor: 1.207107
+  Cylindrical shell r2/r1=10: R_cyl/R_prism=1.407135, inner_half_V=74.04%
+  2D Laplace (W1=1 -> W2=4, R_1D=1.25):
+    n=8:  R=1.5698617, spread=0.304911
+    n=16: R=1.5604878, spread=0.320477
+    n=32: R=1.5567801, spread=0.328246
+    conv_ratio=2.5282, p=1.3381, Richardson=1.554354, excess=+24.542%
+  Control W2=W1 (n=16): R=2.0000000, spread=0.00e+00
+
+Regimes 3 & 4:
+  Active element (E=12, r=2): I=0 -> 12 vs 0; I=3 -> 6 vs 6; I=6 -> 0 vs 12; I=-2 -> 16 vs 4
+  Uniform EMF ring (R=12, A=24, S=2): du=0 on all arcs vs S*lam=[2, 6, 12, 18]
+  Faraday finite RV=10M (R1=2, R2=6, eps=16): Vl=+4.000001200, Vr=-11.999998800, diff=16 (exact)
+
+Regime 5 (dead-zone, IEC E12, full 16,777,216-pair census):
+  Dead-zone worst loss at 65535 Ohm: round=32701.965 V, trunc=65469.465 V
+  IEC E12(84): >65535=26, nonint=11, unrep_u16=37, unrep_u8=66; E12(85): >65535=27, unrep_u16=38
+  Image: 6250397/16711426 (37.4019%), first_gap=65537, col_pct=81.3414%, max_mult=68 at V=720720 (ties=1), V=240 mult=20
