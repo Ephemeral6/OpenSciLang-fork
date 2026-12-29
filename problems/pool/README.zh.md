@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](pages/20261229-094940-uknownperson-6695.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
+| [独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式](pages/20261229-094423-uknownperson-22cf.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 | [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](pages/20261229-094418-uknownperson-6245.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 | [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](pages/20261229-094332-uknownperson-f927.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
 | [独立复核：按文中区间GAIA湿度Sobol指数约0.52](pages/20261229-094256-uknownperson-2c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
@@ -84,8 +86,6 @@
 | [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](pages/20261229-093431-uknownperson-14df.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [部分复核：LIG综述与ref49前提成立，APL全文403](pages/20261229-093418-uknownperson-8c10.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [独立核验：双端衰减迫使η为奇函数，加偶对称则η≡μ≡0](pages/20261229-093356-uknownperson-946f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:33 |
-| [部分复核相符：四组光伏参数两组自洽，[47]、[32] 不自洽](pages/20261229-093259-uknownperson-7055.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
-| [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](pages/20261229-093229-uknownperson-96f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 
 ## 参与
 

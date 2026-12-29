@@ -57510,5 +57510,56 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-094418-uknownperson-6245.md"
+ },
+ {
+  "id": "20261229-094423-uknownperson-22cf",
+  "problem": "pool",
+  "title": "独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式",
+  "titles": {
+   "en": "Independent verification: unit-binding, poles, and duplicates in 17 halo models"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094423",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-02637ca91379",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_halo17.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094423-uknownperson-22cf.md"
+ },
+ {
+  "id": "20261229-094940-uknownperson-6695",
+  "problem": "pool",
+  "title": "独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本",
+  "titles": {
+   "en": "Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094940",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-406113f254d9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_glacier_pinn.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094940-uknownperson-6695.md"
  }
 ]

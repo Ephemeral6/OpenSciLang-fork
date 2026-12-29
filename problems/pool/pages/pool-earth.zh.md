@@ -386,6 +386,7 @@
 | [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](20261229-094136-uknownperson-25a0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
 | [独立复核：按文中区间GAIA湿度Sobol指数约0.52](20261229-094256-uknownperson-2c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
 | [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](20261229-094418-uknownperson-6245.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
+| [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](20261229-094940-uknownperson-6695.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 
 ## 参与
 

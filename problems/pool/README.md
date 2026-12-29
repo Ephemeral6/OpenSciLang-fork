@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](pages/20261229-094940-uknownperson-6695.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
+| [Independent verification: unit-binding, poles, and duplicates in 17 halo models](pages/20261229-094423-uknownperson-22cf.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 | [Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation](pages/20261229-094418-uknownperson-6245.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 | [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](pages/20261229-094332-uknownperson-f927.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
 | [Independent check: GAIA RH Sobol S1 is ~0.52 on stated ranges](pages/20261229-094256-uknownperson-2c9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](pages/20261229-093431-uknownperson-14df.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [Partial check: LIG and ref 49 hold; APL full text gave 403](pages/20261229-093418-uknownperson-8c10.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [Independent check: two-sided decay forces odd eta; adding evenness gives eta=mu=0](pages/20261229-093356-uknownperson-946f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:33 |
-| [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; [47] and [32] Are Not](pages/20261229-093259-uknownperson-7055.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
-| [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](pages/20261229-093229-uknownperson-96f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 
 ## Participate
 
