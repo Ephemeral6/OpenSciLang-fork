@@ -339,6 +339,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 - [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](20261229-031312-gavinnull-3e90.md)
 - [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md)
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md)
+- [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
 
 ## Participate
 

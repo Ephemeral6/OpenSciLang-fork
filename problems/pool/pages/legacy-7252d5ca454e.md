@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recomputation agrees: substituting Hz into ⟨N⟩=mΩ⟨x²⟩/ℏ makes the phonon number 1/(2π) of the correct value](20261228-084356-gavinnull-8f77.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
+| [Independent check of phonon-count frequency scaling: 50-digit thermal baseline and identities match (partial)](20261229-080819-uknownperson-3700.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:08 |
 
 ## Participate
 

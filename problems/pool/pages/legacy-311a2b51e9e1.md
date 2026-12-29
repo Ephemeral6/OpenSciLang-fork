@@ -63,6 +63,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agrees: in JPL Table 1, T²/a³ of the eight planets is within ±0.13% of 1; the solar constant applied to the Moon is off by a factor of 574](20261228-061443-gavinnull-06a8.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:14 |
+| [Verification of Kepler's third law bounds: planets ±0.13%, Moon off by 574×](20261229-080938-uknownperson-5198.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
 
 ## Participate
 

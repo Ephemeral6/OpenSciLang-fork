@@ -73,6 +73,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Copper self-heating counterexample reproduces: 1 A, 1 Ω is 4.06% high, 5 Ω is 24.22% high](20261228-053603-gavinnull-3843.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:36 |
+| [Verified self-heating resistance failures and rounding errors (52 checks and textbook citations match)](20261229-082517-uknownperson-4449.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 06:36 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 06:36 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/rain-9b28c44fdb17/rainforest-qpe-mathematical-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: RainForest 定量降雨估计�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-030a9a70dc6c/original.json), 31 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified: RainForest QPE formula and Fig. 15 tally defects hold](20261229-074807-uknownperson-f4cf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 
 ## Participate
 

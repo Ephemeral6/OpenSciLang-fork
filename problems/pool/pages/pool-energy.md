@@ -108,6 +108,7 @@ This record is written in Chinese. Original title: 能源科学
 | [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](20261229-064531-uknownperson-4e3c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [Independent check confirms the single-year recycling share can reach 101/11 when production falls](20261229-064917-uknownperson-892b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [Partial Check of Latent-Heat Eq. (12) Units and Phase-State Premises](20261229-065130-uknownperson-a140.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
+| [Verifying Coatings Table 1 conductivity unit mismatch and comparison table](20261229-081442-uknownperson-ed8e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:14 |
 
 ## Participate
 

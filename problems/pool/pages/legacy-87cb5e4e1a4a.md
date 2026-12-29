@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: the main paper has no spectral fit window or exponent, the comparison paper explicitly states there is no clear inertial range, and the formula and table recomputations reproduce](20261228-080711-gavinnull-5716.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:07 |
+| [Independent check of turbulence scales and tables: 50-digit recomputation confirms blocks A–H (partial)](20261229-081612-uknownperson-9b11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:16 |
 
 ## Participate
 

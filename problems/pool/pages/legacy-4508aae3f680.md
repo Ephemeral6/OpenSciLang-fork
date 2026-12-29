@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Confirmed: BODC station data reproduce all 48 numbers in Table 1, and the noon warm bias comes only from station 15](20261226-184131-ephemeral6-fe82.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:41 |
+| [Verified: BODC reproduces Table 1; noon warmth is Station 15](20261229-081938-uknownperson-e4fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:19 |
 
 ## Participate
 

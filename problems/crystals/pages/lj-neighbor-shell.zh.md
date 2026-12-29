@@ -210,6 +210,7 @@ Control rejected: large scaled residual
 - [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](20261229-033423-uknownperson-e4dd.zh.md)
 - [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](20261229-070500-uknownperson-0bec.zh.md)
 - [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](20261229-071318-uknownperson-b878.zh.md)
+- [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](20261229-071511-gavinnull-9d90.zh.md)
 
 ## 参与
 

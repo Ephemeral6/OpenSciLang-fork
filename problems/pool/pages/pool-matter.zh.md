@@ -80,6 +80,7 @@
 | [全息圆柱单区间纠缠熵标度与符号差的部分核验](20261229-064928-uknownperson-327f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [复核 Gupta 2020 两能隙下界：γλ≥1323/425 成立](20261229-075645-uknownperson-14f2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](20261229-080231-uknownperson-06fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
+| [独立复核声子数角频率换算：50 位热基线与缩放恒等式一致（部分）](20261229-080819-uknownperson-3700.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:08 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**部分核验，已核内容一致** · Ephemeral6 · 12-19 09:01 UTC
+**已验证，结果一致** · Ephemeral6 · 12-19 09:01 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ns-159c847b957a/vegetation-drag-power.json)。
 
@@ -42,6 +42,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [Zou 等（Water 2019）只用波高衰减表示耗散，未量化数值耗散；原记录数值全部复现](20261228-063515-gavinnull-3b15.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 06:35 |
+| [独立复核植被阻力与功率提案：原文引述、算例及格式耗散全一致](20261229-075910-uknownperson-ea15.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:59 |
 
 ## 参与
 

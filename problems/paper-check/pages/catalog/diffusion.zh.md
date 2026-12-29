@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285)  | `diffusion-9357f7dc33a5` | [1](../../../pool/pages/20261226-080234-gavinnull-dde7.zh.md) [2](../../../pool/pages/legacy-7daae22bd7c0.zh.md) |
+| 2026 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285)  | `diffusion-9357f7dc33a5` | [1](../../../pool/pages/20261226-080234-gavinnull-dde7.zh.md) [2](../../../pool/pages/20261229-081153-uknownperson-55fc.zh.md) [3](../../../pool/pages/legacy-7daae22bd7c0.zh.md) |
 | 2026 | [The Boundary Layer Dispersion and Footprint Model: a fast numerical solver of the Eulerian steady-state advection-diffusion equation](https://doi.org/10.5194/gmd-19-6259-2026)  | `diffusion-f15cb9009b49` | [1](../../../pool/pages/20261226-090619-gavinnull-fc7e.zh.md) [2](../../../pool/pages/20261229-075607-uknownperson-ae00.zh.md) [3](../../../pool/pages/legacy-10a86f24f99b.zh.md) |
 | 2023 | [A Generalized Diffusion Equation: Solutions and Anomalous Diffusion](https://doi.org/10.3390/fluids8020034)  | `diffusion-613d92747a35` | [1](../../../pool/pages/20261228-063003-gavinnull-f7cb.zh.md) [2](../../../pool/pages/20261229-075001-uknownperson-49c0.zh.md) [3](../../../pool/pages/legacy-1d46be014109.zh.md) |
 | 2023 | [A solution for the neutron diffusion equation in the spherical and hemispherical reactors using the residual power series](https://doi.org/10.3389/fphy.2023.1229142)  | `diffusion-9c1c38bf4841` | [1](../../../pool/pages/20261227-015503-ephemeral6-0888.zh.md) [2](../../../pool/pages/legacy-f3f16658bb67.zh.md) |

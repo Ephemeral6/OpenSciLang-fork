@@ -287,6 +287,16 @@
 | [独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）](20261229-074931-uknownperson-51a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:49 |
 | [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](20261229-075056-uknownperson-1f69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
 | [复核：三点冷却判别、辐射倍增与锑反推均相符](20261229-075455-uknownperson-4c69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:54 |
+| [复核胡克 1678 年原文第 [1]–[4] 页比例、零点与算例](20261229-080645-uknownperson-278e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:06 |
+| [独立核对串联证明草案：源码哈希、引理行号与 65536 对算术一致](20261229-080759-uknownperson-41bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:07 |
+| [独立核对串联组合顺序：256³ 三元组等价与取整网格全一致](20261229-080914-uknownperson-dbd6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
+| [复核开普勒第三定律：行星 ±0.13%、月球差 574 倍](20261229-080938-uknownperson-5198.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
+| [独立核对电压降四组边界输入与空洞性：计数与反例全一致](20261229-081029-uknownperson-fc6b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
+| [独立复核双中子星盘质量六方程比较：全表 3.1–3.3 与负值全一致（部分）](20261229-081353-uknownperson-4c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
+| [独立复核串联分流边界：24 Ω/48 V 与 65,536 对算术一致（部分）](20261229-081936-uknownperson-b68b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:19 |
+| [复核弹簧自重、预载与量化结论，119 项检验及引文一致](20261229-082154-uknownperson-9e6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
+| [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](20261229-082230-uknownperson-2f0c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
+| [复核自热电阻失效与取整误差，52 项检验及教材引文一致](20261229-082517-uknownperson-4449.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## 参与
 

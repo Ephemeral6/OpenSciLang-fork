@@ -108,6 +108,7 @@
 | [复核：式 (24) 积分为 2 且非负，式 (29) 两行有误](20261229-075001-uknownperson-49c0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
 | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](20261229-075607-uknownperson-ae00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](20261229-075721-uknownperson-fe08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
+| [独立复核径向扩散格式：一阶时间阶、雅可比发散及脉冲负值均一致（部分）](20261229-081153-uknownperson-55fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:11 |
 
 ## 参与
 

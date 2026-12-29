@@ -136,7 +136,7 @@
 | [Probabilistic downscaling of EURO-CORDEX precipitation data for the assessment of future areal precipitation extremes f…](https://doi.org/10.5194/hess-29-1335-2025) | [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](legacy-2ffb2db02450.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024) | [PyEt 蒸散公式与代码及评价指标的对照](legacy-b4c689839523.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Quantifying the potential of using Soil Moisture Active Passive (SMAP) soil moisture variability to predict subsurface …](https://doi.org/10.5194/hess-29-215-2025) | [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T_opt 差一错误](legacy-86ba988d2f86.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [RainForest: a random forest algorithm for quantitative precipitation estimation over Switzerland](https://doi.org/10.5194/amt-14-3169-2021) | [RainForest 定量降雨估计的公式与实现](legacy-030a9a70dc6c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [RainForest: a random forest algorithm for quantitative precipitation estimation over Switzerland](https://doi.org/10.5194/amt-14-3169-2021) | [RainForest 定量降雨估计的公式与实现](legacy-030a9a70dc6c.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Reassessment of shortwave surface cloud radiative forcing in the Arctic: consideration of surface-albedo–cloud interact…](https://doi.org/10.5194/acp-20-9895-2020) | [ACLOUD 的 230353 条有云高冰覆盖记录中，短波订正均值为 −30.45 W m⁻²](legacy-0e192bbe4026.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [Recent advances in aerosol optical depth measurements in polar regions: insights from the Polar-AOD Program](https://doi.org/10.5194/acp-26-1809-2026) | [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](legacy-4709653c4dc1.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Recent glacier mass balance and area changes in the Kangri Karpo Mountains from DEMs and glacier inventories](https://doi.org/10.5194/tc-12-103-2018) | [若两段共用权重与 2000 年高程，下调该高程约 4.312 米可使损失速率相等](legacy-eb49c8599c9f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -359,9 +359,11 @@
 | [部分核验 Gaona (2025)：TCA、合并、相关性与趋势缺陷成立](20261229-070951-uknownperson-5bc0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 | [复核 POSP 公式、辐射传输及表 2 审计结论（已核一致）](20261229-071820-uknownperson-13bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](20261229-072023-uknownperson-dcf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
+| [复核 RainForest 降雨估计公式及图 15 计分缺陷（已核一致）](20261229-074807-uknownperson-f4cf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 | [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](20261229-075055-uknownperson-0c33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
 | [复核一致：Vernagtferner 五项缺陷与 SIA 复算](20261229-080405-uknownperson-e9ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 | [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](20261229-080429-uknownperson-48a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
+| [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](20261229-081938-uknownperson-e4fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:19 |
 
 ## 参与
 

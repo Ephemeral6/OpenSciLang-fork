@@ -212,6 +212,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md)
 - [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](20261229-070500-uknownperson-0bec.md)
 - [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](20261229-071318-uknownperson-b878.md)
+- [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
 
 ## Participate
 

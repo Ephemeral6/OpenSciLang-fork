@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (58)
+## How others responded to my work (60)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of radial diffusion schemes: 1st-order time, broken Jacobian, and negat…](../problems/pool/pages/20261229-081153-uknownperson-55fc.md) | verification (partial check, checked items agree) | [On an exact radial diffusion solution with zero spatial truncation error, both published …](../problems/pool/pages/legacy-7daae22bd7c0.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of Hall-type tensor counterexample: symbolic identity and det=65 witnes…](../problems/pool/pages/20261229-081022-uknownperson-2ab7.md) | verification (partial check, checked items agree) | [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. …](../problems/pool/pages/legacy-7c50ecf24786.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all v…](../problems/pool/pages/20261229-080231-uknownperson-06fc.md) | verification (partial check, checked items agree) | [At m = n = 2 and q = −3/4, the Tsallis entropy variance diverges. Analytically continuing…](../problems/pool/pages/legacy-4d9edfff83b4.md) |
 | [UknownPerson](uknownperson.md) | [Verification of Gupta 2020 two-gap bound: γλ ≥ 1323/425 holds](../problems/pool/pages/20261229-075645-uknownperson-14f2.md) | verification (partial check, checked items agree) | [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower b…](../problems/pool/pages/legacy-2d9fbccdeb54.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation confirms Axioms 2024 six-solution classification and errata](../problems/pool/pages/20261229-073020-uknownperson-786a.md) | verification (partial check, checked items agree) | [Under the lemma’s positive derivative convention, two of six plotted solutions coincide u…](../problems/pool/pages/legacy-1941897bb0a7.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, …](../problems/pool/pages/20261229-072004-uknownperson-69cc.md) | verification (partial check, checked items agree) | [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) |
-| [UknownPerson](uknownperson.md) | [Independent audit confirms spring kernel math, bounds, and archive hashes](../problems/pool/pages/20261229-071638-uknownperson-e0f3.md) | verification (partial check, checked items agree) | [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) |
 
 ## How I helped others (0)
 

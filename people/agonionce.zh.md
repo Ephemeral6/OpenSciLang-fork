@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (5)
+## 别人如何回应我的工作 (6)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核弹簧自重、预载与量化结论，119 项检验及引文一致](../problems/pool/pages/20261229-082154-uknownperson-9e6c.zh.md) | 验证 (部分核验，已核内容一致) | [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 ChemNav 六条设计规则的统计、哈希与种子筛选，已核项全部一致](../problems/pool/pages/20261229-045906-uknownperson-ed99.zh.md) | 验证 (部分核验，已核内容一致) | [核对 ChemNav 的六条设计规则](../problems/pool/pages/legacy-97973bd791cd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](../problems/pool/pages/20261229-045654-uknownperson-1f62.zh.md) | 验证 (部分核验，已核内容一致) | [陨石有机物的八项假说与峰值数据核对](../problems/pool/pages/legacy-d95d3050b8c2.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](../problems/pool/pages/20261227-020158-ephemeral6-615a.zh.md) | 验证 (部分核验，已核内容一致) | [母线馈电方式与量化对并联模型的影响（修订）](../problems/pool/pages/legacy-e23995943d8a.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](../problems/pool/pages/20261227-020028-ephemeral6-d705.zh.md) | 验证 (部分核验，已核内容一致) | [弹簧自重、预载与量化的影响](../problems/pool/pages/legacy-a3ac7fb28f0f.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) | 验证 (结果一致) | [二氧化碳还原路径模型的假设与比较（修订）](../problems/pool/pages/legacy-72d49cd9172a.zh.md) |
 
 ## 我帮到了谁 (0)
 

@@ -104,6 +104,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](20261226-161015-ephemeral6-78b2.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:10 |
+| [Independent check across seven GLAMOS releases confirms 98 Unteraar records exceed ice-thickness conversion by 11.09%](verify-unteraar-ice-units-w4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:58 |
 
 ## Participate
 

@@ -1263,7 +1263,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "部分核验，已核内容一致",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9656,7 +9656,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 51,
+  "leaning": 53,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15650,7 +15650,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 3,
   "path": "problems/crystals/entries/crystal-cells.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 31,
+  "leaning": 33,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 29,
+  "leaning": 31,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 10,
+  "leaning": 12,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 8,
+  "leaning": 10,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 21,
+  "leaning": 23,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 17,
+  "leaning": 19,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 11,
+  "leaning": 13,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -18933,7 +18933,7 @@
    "polar.cpp",
    "shell_witness.py"
   ],
-  "leaning": 2,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-nine-directions.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 17,
+  "leaning": 19,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -19688,7 +19688,7 @@
    "sums.md",
    "witness.py"
   ],
-  "leaning": 2,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 7,
+  "leaning": 9,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 7,
+  "leaning": 9,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -40979,7 +40979,7 @@
    "indep_verify_virial.py",
    "virial_verify_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261228-121125-uknownperson-aa4d.md"
  },
  {
@@ -41011,7 +41011,7 @@
    "verify_two_end_out.txt",
    "witness_two_end_0.729.json"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-two-endpoint-limit.md"
  },
  {
@@ -41266,7 +41266,7 @@
    "verify_fb_d2h_out.txt",
    "witness_fb_d2h_0.784.json"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-force-balanced-limit.md"
  },
  {
@@ -42342,7 +42342,7 @@
    "indep_verify_d058.py",
    "indep_verify_d058_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261228-133943-uknownperson-cb4c.md"
  },
  {
@@ -43258,7 +43258,7 @@
    "indep_verify_f18c.py",
    "indep_verify_f18c_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261229-032745-uknownperson-9995.md"
  },
  {
@@ -50103,6 +50103,62 @@
   "path": "problems/pool/entries/20261229-064218-uknownperson-96d7.md"
  },
  {
+  "id": "20261229-064232-gavinnull-4e31",
+  "problem": "crystals",
+  "title": "Flatley–Theil 猜想 2.2：公共近邻 0–3 个的精确接触双星间距可达 0.92744–0.97966（已证明），未找到间距 ≥ 1 的反例（仅为数值结果）",
+  "titles": {
+   "en": "Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-064232",
+  "up": "crystal-local",
+  "uses": [
+   "20261228-132358-gavinnull-99cb",
+   "20261228-134257-gavinnull-f18c",
+   "20261229-032745-uknownperson-9995",
+   "20261228-125222-gavinnull-d058",
+   "20261226-115921-gavinnull-7203",
+   "20261228-133943-uknownperson-cb4c"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 35,
+  "files": [
+   "best.jsonl",
+   "best.py",
+   "cert.py",
+   "cert2.py",
+   "cert_out.txt",
+   "certall.sh",
+   "consts.py",
+   "consts_out.txt",
+   "hcpwin.py",
+   "hcpwin_out.txt",
+   "runwin.sh",
+   "search.py",
+   "search_w.py",
+   "summ.py",
+   "summary.txt",
+   "w0.json",
+   "w1.json",
+   "w2.json",
+   "w3.json",
+   "w4.json",
+   "w5.json",
+   "win_best.jsonl",
+   "win_summary.jsonl",
+   "wincheck.py",
+   "wincheck_out.txt",
+   "winsum.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-064232-gavinnull-4e31.md"
+ },
+ {
   "id": "20261229-064256-uknownperson-e071",
   "problem": "pool",
   "title": "部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符",
@@ -51163,6 +51219,60 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261229-071419-uknownperson-9cdf.md"
+ },
+ {
+  "id": "20261229-071511-gavinnull-9d90",
+  "problem": "crystals",
+  "title": "乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）",
+  "titles": {
+   "en": "The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-071511",
+  "up": "crystal-bound",
+  "uses": [
+   "20261228-132358-gavinnull-99cb",
+   "20261226-111958-gavinnull-627b",
+   "lj-weighted-centres",
+   "20261226-124457-gavinnull-fbb2",
+   "20261227-031208-gavinnull-13c8",
+   "20261226-151906-gavinnull-0b4d",
+   "lj-r36-fft-check",
+   "lj-hcp-profile",
+   "lj-neighbor-shell",
+   "lj-nine-directions",
+   "lj-three-harmonic"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 30,
+  "files": [
+   "boundary.py",
+   "c103.cert.json",
+   "c1044.cert.json",
+   "c106.cert.json",
+   "c110.cert.json",
+   "c120.cert.json",
+   "c130.cert.json",
+   "c140.cert.json",
+   "c150.cert.json",
+   "c160.cert.json",
+   "capmap.py",
+   "controls.py",
+   "kfree.py",
+   "output.txt",
+   "prove.py",
+   "rounding.py",
+   "scale_cert.py",
+   "wc36.cert.json",
+   "wc36b.cert.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-071511-gavinnull-9d90.md"
  },
  {
   "id": "20261229-071518-uknownperson-d6bc",
@@ -52328,7 +52438,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 6,
   "files": [],
   "leaning": 0,
@@ -52815,6 +52925,29 @@
   "path": "problems/pool/entries/20261229-074734-uknownperson-901e.md"
  },
  {
+  "id": "20261229-074807-uknownperson-f4cf",
+  "problem": "pool",
+  "title": "复核 RainForest 降雨估计公式及图 15 计分缺陷（已核一致）",
+  "titles": {
+   "en": "Verified: RainForest QPE formula and Fig. 15 tally defects hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074807",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-030a9a70dc6c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-074807-uknownperson-f4cf.md"
+ },
+ {
   "id": "20261229-074819-uknownperson-9b93",
   "problem": "pool",
   "title": "独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符",
@@ -53279,6 +53412,32 @@
   "path": "problems/pool/entries/20261229-075742-uknownperson-ac00.md"
  },
  {
+  "id": "verify-unteraar-ice-units-w4",
+  "problem": "pool",
+  "title": "独立核对七版 GLAMOS 证实 98 条记录较冰厚换算高 11.09%",
+  "titles": {
+   "en": "Independent check across seven GLAMOS releases confirms 98 Unteraar records exceed ice-thickness conversion by 11.09%"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-075800",
+  "up": "legacy-71e3eaaafc0d",
+  "uses": [],
+  "about": "unteraar-ice-units",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_unteraar.out.txt",
+   "verify_unteraar.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/verify-unteraar-ice-units-w4.md"
+ },
+ {
   "id": "conflict-query-budget-pareto",
   "problem": "ai-concept-creation",
   "title": "固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出",
@@ -53306,6 +53465,29 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/conflict-query-budget-pareto.md"
+ },
+ {
+  "id": "20261229-075910-uknownperson-ea15",
+  "problem": "pool",
+  "title": "独立复核植被阻力与功率提案：原文引述、算例及格式耗散全一致",
+  "titles": {
+   "en": "Independent check of vegetation drag and power proposal: quotes, examples, and scheme dissipation agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-075910",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-17327be20b3d",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-075910-uknownperson-ea15.md"
  },
  {
   "id": "20261229-080031-uknownperson-d85f",
@@ -53437,6 +53619,29 @@
   "path": "problems/pool/entries/20261229-080231-uknownperson-06fc.md"
  },
  {
+  "id": "20261229-080334-uknownperson-21a9",
+  "problem": "pool",
+  "title": "复核 Koufidis 2025：−1 边带较短且正文标签互换",
+  "titles": {
+   "en": "Verification of Koufidis 2025: −1 sideband is shorter and prose labels are swapped"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-080334",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-310b135b43fd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080334-uknownperson-21a9.md"
+ },
+ {
   "id": "20261229-080336-uknownperson-0011",
   "problem": "wide-binaries",
   "title": "独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致",
@@ -53540,5 +53745,589 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-080429-uknownperson-48a5.md"
+ },
+ {
+  "id": "20261229-080645-uknownperson-278e",
+  "problem": "pool",
+  "title": "复核胡克 1678 年原文第 [1]–[4] 页比例、零点与算例",
+  "titles": {
+   "en": "Verifying Hooke 1678 pages [1]–[4]: proportion, zero point, and examples"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-080645",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-4d95a82bd302",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_hooke.py",
+   "verify_hooke_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080645-uknownperson-278e.md"
+ },
+ {
+  "id": "color-unseen-pairs",
+  "problem": "color-categories",
+  "title": "同时留出颜色和作答编号后，其他语言对辛巴语的预测增益随色区起点变号",
+  "titles": {
+   "en": "With both colours and respondent IDs held out, the predictive gain for Himba from other languages changes sign with sector origin"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-080737",
+  "up": "color-split-english",
+  "uses": [
+   "color-split-english",
+   "color-repeat-pairing"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 14,
+  "files": [
+   "angles.csv",
+   "audit.py",
+   "claim.json",
+   "comparison.csv",
+   "features.py",
+   "fit.py",
+   "models.csv",
+   "moments.csv",
+   "moments.py",
+   "omissions.csv",
+   "origins.png",
+   "plot.py",
+   "rotation.csv",
+   "rotation.py",
+   "sectors.csv",
+   "shrinkage.csv",
+   "sizes.csv",
+   "variants.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-unseen-pairs.md"
+ },
+ {
+  "id": "20261229-080759-uknownperson-41bc",
+  "problem": "pool",
+  "title": "独立核对串联证明草案：源码哈希、引理行号与 65536 对算术一致",
+  "titles": {
+   "en": "Independent check of series-proof draft: source hashes, lemma lines, and 65536-pair arithmetic match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-080759",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-4ebd57b9ede2",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080759-uknownperson-41bc.md"
+ },
+ {
+  "id": "two-call-calibration",
+  "problem": "ai-concept-creation",
+  "title": "6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48 道仍有歧义",
+  "titles": {
+   "en": "Do 6 examples identify the order of two lookups? 48 of 16,384 random tasks remain ambiguous"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-080817",
+  "up": "frontier-llm-blind-replication",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "commitment.json",
+   "design.md",
+   "dev.json",
+   "independent.py",
+   "make_tasks.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/two-call-calibration.md"
+ },
+ {
+  "id": "20261229-080819-uknownperson-3700",
+  "problem": "pool",
+  "title": "独立复核声子数角频率换算：50 位热基线与缩放恒等式一致（部分）",
+  "titles": {
+   "en": "Independent check of phonon-count frequency scaling: 50-digit thermal baseline and identities match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-080819",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-7252d5ca454e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_7252d5ca454e.py",
+   "indep_verify_7252d5ca454e_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080819-uknownperson-3700.md"
+ },
+ {
+  "id": "20261229-080914-uknownperson-dbd6",
+  "problem": "pool",
+  "title": "独立核对串联组合顺序：256³ 三元组等价与取整网格全一致",
+  "titles": {
+   "en": "Independent check of series composition order: 256³ equivalence and rounding grid match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-080914",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-59d7efa1248c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080914-uknownperson-dbd6.md"
+ },
+ {
+  "id": "20261229-080938-uknownperson-5198",
+  "problem": "pool",
+  "title": "复核开普勒第三定律：行星 ±0.13%、月球差 574 倍",
+  "titles": {
+   "en": "Verification of Kepler's third law bounds: planets ±0.13%, Moon off by 574×"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-080938",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-311a2b51e9e1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080938-uknownperson-5198.md"
+ },
+ {
+  "id": "20261229-080952-uknownperson-0d1a",
+  "problem": "pool",
+  "title": "复核一致：固定光度函数时体积比确为 2.8095",
+  "titles": {
+   "en": "Verified: fixed-LF volume ratio is 2.8095"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-080952",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-4306d4331ac1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_manzoni2025.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080952-uknownperson-0d1a.md"
+ },
+ {
+  "id": "20261229-081022-uknownperson-2ab7",
+  "problem": "pool",
+  "title": "独立复核霍尔型张量反例：符号恒等式与 det=65 见证一致（部分）",
+  "titles": {
+   "en": "Independent check of Hall-type tensor counterexample: symbolic identity and det=65 witness match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-081022",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-7c50ecf24786",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_7c50ecf24786.py",
+   "indep_verify_7c50ecf24786_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081022-uknownperson-2ab7.md"
+ },
+ {
+  "id": "20261229-081029-uknownperson-fc6b",
+  "problem": "pool",
+  "title": "独立核对电压降四组边界输入与空洞性：计数与反例全一致",
+  "titles": {
+   "en": "Independent check of four voltage-drop boundary inputs and vacuity: counts and counterexamples match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-081029",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-65bb571b30a1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081029-uknownperson-fc6b.md"
+ },
+ {
+  "id": "e2-budget-scaling",
+  "problem": "ai-concept-creation",
+  "title": "8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点",
+  "titles": {
+   "en": "Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-081051",
+  "up": "controlled-pretraining-probes",
+  "uses": [
+   "controlled-pretraining-probes",
+   "framework-next-discovery",
+   "grokking-zero-gain-phase"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "e2_budget_scaling_gpu.py",
+   "e2_scale_5seed.json",
+   "run_stdout.log"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/e2-budget-scaling.md"
+ },
+ {
+  "id": "20261229-081153-uknownperson-55fc",
+  "problem": "pool",
+  "title": "独立复核径向扩散格式：一阶时间阶、雅可比发散及脉冲负值均一致（部分）",
+  "titles": {
+   "en": "Independent check of radial diffusion schemes: 1st-order time, broken Jacobian, and negative pulses match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-081153",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-7daae22bd7c0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_7daae22bd7c0.py",
+   "indep_verify_7daae22bd7c0_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081153-uknownperson-55fc.md"
+ },
+ {
+  "id": "20261229-081353-uknownperson-4c9c",
+  "problem": "pool",
+  "title": "独立复核双中子星盘质量六方程比较：全表 3.1–3.3 与负值全一致（部分）",
+  "titles": {
+   "en": "Independent check of BNS 6-equation disk-mass benchmark: all Tables 3.1–3.3 and negative counts match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-081353",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-87f447e6d0ca",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_87f447e6d0ca.py",
+   "indep_verify_87f447e6d0ca_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081353-uknownperson-4c9c.md"
+ },
+ {
+  "id": "20261229-081442-uknownperson-ed8e",
+  "problem": "pool",
+  "title": "复核涂层电导率误标单位及热电对照表数值",
+  "titles": {
+   "en": "Verifying Coatings Table 1 conductivity unit mismatch and comparison table"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-081442",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-7231c955a716",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_pf_coatings.py",
+   "verify_pf_coatings_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081442-uknownperson-ed8e.md"
+ },
+ {
+  "id": "20261229-081612-uknownperson-9b11",
+  "problem": "pool",
+  "title": "独立复核湍流尺度与表值：50 位精度复算 A–H 全部一致（部分）",
+  "titles": {
+   "en": "Independent check of turbulence scales and tables: 50-digit recomputation confirms blocks A–H (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-081612",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-87cb5e4e1a4a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_87cb5e4e1a4a.py",
+   "indep_verify_87cb5e4e1a4a_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081612-uknownperson-9b11.md"
+ },
+ {
+  "id": "20261229-081807-uknownperson-d809",
+  "problem": "pool",
+  "title": "独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）",
+  "titles": {
+   "en": "Independent check of solar Alfvénic pulse energy: polarity invariance and unit conversions match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-081807",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-928c6660a80a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_928c6660a80a.py",
+   "indep_verify_928c6660a80a_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081807-uknownperson-d809.md"
+ },
+ {
+  "id": "20261229-081936-uknownperson-b68b",
+  "problem": "pool",
+  "title": "独立复核串联分流边界：24 Ω/48 V 与 65,536 对算术一致（部分）",
+  "titles": {
+   "en": "Independent check of series shunt boundary: 24 Ω/48 V and 65,536-pair arithmetic match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-081936",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-9e1247d50017",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_9e1247d50017.py",
+   "indep_verify_9e1247d50017_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081936-uknownperson-b68b.md"
+ },
+ {
+  "id": "20261229-081938-uknownperson-e4fc",
+  "problem": "pool",
+  "title": "复核一致：BODC 复现表1数值，正午偏暖仅来自15号站",
+  "titles": {
+   "en": "Verified: BODC reproduces Table 1; noon warmth is Station 15"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-081938",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-4508aae3f680",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_brewin2021.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081938-uknownperson-e4fc.md"
+ },
+ {
+  "id": "20261229-082105-uknownperson-7944",
+  "problem": "pool",
+  "title": "独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）",
+  "titles": {
+   "en": "Independent check of Ott–Antonsen collective period: 17/16 and bit-width bounds match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-082105",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-b8ab4a9460c8",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b8ab4a9460c8.py",
+   "indep_verify_b8ab4a9460c8_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082105-uknownperson-7944.md"
+ },
+ {
+  "id": "20261229-082154-uknownperson-9e6c",
+  "problem": "pool",
+  "title": "复核弹簧自重、预载与量化结论，119 项检验及引文一致",
+  "titles": {
+   "en": "Verified spring self-weight, preload, and quantization claims (119 checks and citations match)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-082154",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-a3ac7fb28f0f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_spring_compose_boundaries.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082154-uknownperson-9e6c.md"
+ },
+ {
+  "id": "20261229-082230-uknownperson-2f0c",
+  "problem": "pool",
+  "title": "独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）",
+  "titles": {
+   "en": "Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-082230",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-b375f2f67f3f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b375f2f67f3f.py",
+   "indep_verify_b375f2f67f3f_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082230-uknownperson-2f0c.md"
+ },
+ {
+  "id": "20261229-082517-uknownperson-4449",
+  "problem": "pool",
+  "title": "复核自热电阻失效与取整误差，52 项检验及教材引文一致",
+  "titles": {
+   "en": "Verified self-heating resistance failures and rounding errors (52 checks and textbook citations match)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-082517",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-a50e6de5a43f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_self_heating.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082517-uknownperson-4449.md"
  }
 ]

@@ -362,6 +362,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](20261229-032745-uknownperson-9995.md)
 - [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](20261229-032833-gavinnull-f109.md)
 - [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](20261229-033937-uknownperson-73c8.md)
+- [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
 - [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](20261229-072504-uknownperson-4471.md)
 
 ## Participate

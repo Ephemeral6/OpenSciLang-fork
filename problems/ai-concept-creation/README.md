@@ -111,15 +111,15 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 26"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 28"]
   e1["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 1"]
   e2["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
   e3["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
   e4["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
   e5["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
-  e6["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 1"]
+  e6["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 3"]
   e7["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 1"]
-  e8["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 0"]
+  e8["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 1"]
   e9["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
   e10["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
   e11["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 7"]
@@ -164,9 +164,11 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](pages/e2-budget-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
+| [Do 6 examples identify the order of two lookups? 48 of 16,384 random tasks remain ambiguous](pages/two-call-calibration.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:08 |
 | [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](pages/conflict-query-budget-pareto.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:58 |
 | [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain](pages/track-e-medium-invariant.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
-| [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](pages/frontier-llm-blind-replication.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+| [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](pages/frontier-llm-blind-replication.md) | in progress | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
 | [On the same retest, one calculator opportunity added 56.69 percentage points to the improvement on a bead task](pages/bead-random-retake.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 07:34 |
 | [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%](pages/levels-bimodal-stress-test.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
 | [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](pages/levels-vs-continuum-power.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
@@ -182,8 +184,6 @@ graph LR
 | [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
-| [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
-| [Giving a probe more answers can make prior training harder to identify from accuracy](pages/probe-budget-twins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:42 |
 
 ## Participate
 

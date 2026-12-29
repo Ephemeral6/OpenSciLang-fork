@@ -114,7 +114,8 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](frontier-llm-blind-replication.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+| [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](frontier-llm-blind-replication.md) | in progress | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+| [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](e2-budget-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 
 ## Cited by
 

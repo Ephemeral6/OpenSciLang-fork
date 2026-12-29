@@ -106,6 +106,7 @@
 | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](20261229-064531-uknownperson-4e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [复核确认产量下降时单年回收份额可达 101/11](20261229-064917-uknownperson-892b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [潜热储热 Eq.(12) 单位与相变状态前提的部分核验](20261229-065130-uknownperson-a140.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
+| [复核涂层电导率误标单位及热电对照表数值](20261229-081442-uknownperson-ed8e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:14 |
 
 ## 参与
 

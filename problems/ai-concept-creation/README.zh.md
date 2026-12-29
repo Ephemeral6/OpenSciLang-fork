@@ -111,15 +111,15 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：26"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：28"]
   e1["24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>后续记录：1"]
   e2["封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡<br/>后续记录：1"]
   e3["单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层…<br/>后续记录：2"]
   e4["等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益<br/>后续记录：1"]
   e5["重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>后续记录：2"]
-  e6["25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直…<br/>后续记录：1"]
+  e6["25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直…<br/>后续记录：3"]
   e7["同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升<br/>后续记录：1"]
-  e8["如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>后续记录：0"]
+  e8["如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>后续记录：1"]
   e9["硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>后续记录：4"]
   e10["如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>后续记录：0"]
   e11["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：7"]
@@ -164,9 +164,11 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点](pages/e2-budget-scaling.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
+| [6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48 道仍有歧义](pages/two-call-calibration.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 08:08 |
 | [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](pages/conflict-query-budget-pareto.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:58 |
 | [扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1.5pp](pages/track-e-medium-invariant.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
-| [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](pages/frontier-llm-blind-replication.zh.md) | 待研究 | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+| [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](pages/frontier-llm-blind-replication.zh.md) | 研究中 | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
 | [在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点](pages/bead-random-retake.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 07:34 |
 | [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](pages/levels-bimodal-stress-test.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
 | [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](pages/levels-vs-continuum-power.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
@@ -182,8 +184,6 @@ graph LR
 | [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](pages/controlled-pretraining-probes.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](pages/cognitive-levels-vs-continuum.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
-| [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](pages/miscalibrated-baseline-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
-| [测验给的答案越多，有时越难从准确率看出网络学过哪条规则](pages/probe-budget-twins.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 05:42 |
 
 ## 参与
 

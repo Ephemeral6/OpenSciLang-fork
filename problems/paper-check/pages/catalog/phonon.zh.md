@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004)  | `phonon-ec2896383a03` | [1](../../../pool/pages/20261228-084356-gavinnull-8f77.zh.md) [2](../../../pool/pages/legacy-7252d5ca454e.zh.md) |
+| 2026 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004)  | `phonon-ec2896383a03` | [1](../../../pool/pages/20261228-084356-gavinnull-8f77.zh.md) [2](../../../pool/pages/20261229-080819-uknownperson-3700.zh.md) [3](../../../pool/pages/legacy-7252d5ca454e.zh.md) |
 | 2024 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semiconductors](https://doi.org/10.3390/app14051686)  | `phonon-c25cbada5385` | [1](../../../pool/pages/20261228-062703-gavinnull-4ce0.zh.md) [2](../../../pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | 2024 | [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002)  | `phonon-77c345125c1a` | [1](../../../pool/pages/20261229-045829-uknownperson-07d0.zh.md) [2](../../../pool/pages/legacy-bb1da2abc10f.zh.md) |
 | 2023 | [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850)  | `phonon-541414ea9561` | [1](../../../pool/pages/20261226-070028-gavinnull-f97e.zh.md) [2](../../../pool/pages/legacy-ec71e390ed7b.zh.md) [3](../../../pool/pages/verify-6-raman-occupation.zh.md) |

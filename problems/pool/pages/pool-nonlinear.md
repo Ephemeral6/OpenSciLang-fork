@@ -70,6 +70,7 @@ This record is written in Chinese. Original title: 非线性系统
 | [Partial verification of line-equilibrium variational FTLE and LE9 equivalence](20261229-074657-uknownperson-ad4a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](20261229-075314-uknownperson-2962.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:53 |
 | [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](20261229-075742-uknownperson-ac00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
+| [Independent check of Ott–Antonsen collective period: 17/16 and bit-width bounds match (partial)](20261229-082105-uknownperson-7944.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 
 ## Participate
 

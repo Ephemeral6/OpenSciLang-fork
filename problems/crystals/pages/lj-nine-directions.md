@@ -464,6 +464,7 @@ Results cited directly or indirectly still awaiting complete verification: 6.
 ## Cited by
 
 - [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](20261228-132358-gavinnull-99cb.md)
+- [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
 
 ## Participate
 

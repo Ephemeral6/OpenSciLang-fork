@@ -124,6 +124,7 @@ python -B plot.py out pairing.png
 ## 被引用
 
 - [拆开英语样本改善辛巴语最差组合，1137 对中 949 对平均绝对误差不变](color-split-english.zh.md)
+- [同时留出颜色和作答编号后，其他语言对辛巴语的预测增益随色区起点变号](color-unseen-pairs.zh.md)
 
 ## 参与
 

@@ -65,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Hooke's 1678 text on pp. [1]–[4] on the proportion, the zero and the scope agrees with the original record](20261228-055124-gavinnull-53bc.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:51 |
+| [Verifying Hooke 1678 pages [1]–[4]: proportion, zero point, and examples](20261229-080645-uknownperson-278e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:06 |
 
 ## Participate
 

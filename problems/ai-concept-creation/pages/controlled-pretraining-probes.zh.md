@@ -114,7 +114,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](frontier-llm-blind-replication.zh.md) | 待研究 | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+| [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](frontier-llm-blind-replication.zh.md) | 研究中 | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+| [8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点](e2-budget-scaling.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 
 ## 被引用
 

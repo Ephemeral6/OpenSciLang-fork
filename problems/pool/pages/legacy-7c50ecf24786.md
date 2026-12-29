@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does not force symmetry](20261227-022912-ephemeral6-27a4.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [Independent check of Hall-type tensor counterexample: symbolic identity and det=65 witness match (partial)](20261229-081022-uknownperson-2ab7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 
 ## Participate
 

@@ -62,6 +62,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring](20261227-020028-ephemeral6-d705.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:00 |
+| [Verified spring self-weight, preload, and quantization claims (119 checks and citations match)](20261229-082154-uknownperson-9e6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 
 ## Participate
 

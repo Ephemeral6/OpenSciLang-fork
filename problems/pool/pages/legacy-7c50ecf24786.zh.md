@@ -42,6 +42,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：霍尔型张量 det=65 且耗散为正，可逆性推不出对称](20261227-022912-ephemeral6-27a4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [独立复核霍尔型张量反例：符号恒等式与 det=65 见证一致（部分）](20261229-081022-uknownperson-2ab7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 
 ## 参与
 

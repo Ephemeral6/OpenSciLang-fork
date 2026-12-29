@@ -43,7 +43,9 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - Check the claim and its scope · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
+- Check the claim and its scope · [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was foun…](../../../problems/crystals/pages/20261229-064232-gavinnull-4e31.md) · not verified by others
 - Check the claim and its scope · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - Check the claim and its scope · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - Check the claim and its scope · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../../../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others
@@ -129,5 +131,5 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 - [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](../../../problems/crystals/pages/20261229-072504-uknownperson-4471.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match](../../../problems/crystals/pages/20261229-072038-uknownperson-d712.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent static and exact-arithmetic check of Lean 4 lower-bound package (holds, uncompiled)](../../../problems/crystals/pages/20261229-071729-uknownperson-6f41.md) · Verification: partial check, checked items agree; not verified by others
+- [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](../../../problems/crystals/pages/20261229-071318-uknownperson-b878.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check: HCP 12.5% local bound core steps, constants, and sample match (partial)](../../../problems/crystals/pages/20261229-071113-uknownperson-6263.md) · Verification: partial check, checked items agree; not verified by others

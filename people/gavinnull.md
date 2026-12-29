@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 61 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 63 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -23,33 +23,33 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 ## Recent work
 
+- 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-29 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
+- 2026-12-29 · [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](../problems/crystals/pages/20261229-064232-gavinnull-4e31.md) · not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
-- 2026-12-29 · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others
-- 2026-12-28 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · partial check, checked items agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (391)
+## How others responded to my work (393)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified: BODC reproduces Table 1; noon warmth is Station 15](../problems/pool/pages/20261229-081938-uknownperson-e4fc.md) | verification (partial check, checked items agree) | [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of BNS 6-equation disk-mass benchmark: all Tables 3.1–3.3 and negative …](../problems/pool/pages/20261229-081353-uknownperson-4c9c.md) | verification (partial check, checked items agree) | [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of GG34 assemblies, RNA metadata, Pfam, and statistics (checked parts h…](../problems/pool/pages/20261229-074536-uknownperson-3ddf.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis c…](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) | verification (partial check, checked items agree) | [Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis c…](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) | citation | [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations…](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) | verification (results agree) | [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exac…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
-| [UknownPerson](uknownperson.md) | [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/4 law unde…](../problems/turbulence-limit/pages/verify-tlim-793e-w4.md) | verification (partial check, checked items agree) | [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolve…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
 
-## How I helped others (512)
+## How I helped others (522)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [UknownPerson](uknownperson.md) | [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of it…](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
-| [UknownPerson](uknownperson.md) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
-| [UknownPerson](uknownperson.md) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
-| [Ephemeral6](ephemeral6.md) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) | citation | [Verified independently that 9R (3 atoms per cell) has a proven energy below FCC (≤ −8.610…](../problems/crystals/pages/20261226-151825-ephemeral6-278c.md) |
-| [UknownPerson](uknownperson.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
+| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
+| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
+| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
+| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
+| [UknownPerson](uknownperson.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -577,4 +577,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) (not verified by others)
 - [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) (not verified by others)
 - [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) (not verified by others)
+- [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](../problems/crystals/pages/20261229-064232-gavinnull-4e31.md) (not verified by others)
 - [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) (not verified by others)
+- [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) (not verified by others)

@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recheck agrees: the ten §5 velocity-composition examples and the transcription and translation problems they cite all reproduce; the quoted subscripts of the original's angle definition differ slightly](20261228-051527-gavinnull-db09.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:15 |
+| [Independent check of Einstein §5 velocity addition: all ten cases N1–N10 match (partial)](20261229-082230-uknownperson-2f0c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 
 ## Participate
 

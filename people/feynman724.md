@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (199)
+## How others responded to my work (200)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Verified: Vernagtferner five defects and SIA checks](../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) | verification (partial check, checked items agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) | verification (partial check, checked items agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of cross-kernel vacuity witnesses: V1–V5, constant drift, and audit …](../problems/pool/pages/20261229-074652-uknownperson-47e4.md) | verification (partial check, checked items agree) | [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census ＆ audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.md) |
+| [UknownPerson](uknownperson.md) | [Verified: RainForest QPE formula and Fig. 15 tally defects hold](../problems/pool/pages/20261229-074807-uknownperson-f4cf.md) | verification (partial check, checked items agree) | [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) |
 
 ## How I helped others (0)
 
@@ -66,7 +66,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) (partial check, checked items agree)
 - [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) (partial check, checked items agree)
 - [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) (partial check, checked items agree)
-- [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (not verified by others)
+- [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (partial check, checked items agree)
 - [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (partial check, checked items agree)
 - [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (verified, conclusions differ)
 - [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) (verified, results agree)
@@ -181,7 +181,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆ 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.](../problems/pool/pages/legacy-ed35ed5e46b9.md) (partial check, checked items agree)
 - [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](../problems/pool/pages/legacy-31ab5e3a2a4b.md) (partial check, checked items agree)
 - [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC＿CeEC＿NS gustiness leakage ＆ Yao-Shi (2026) comparison](../problems/pool/pages/legacy-f5ce607196e0.md) (partial check, checked items agree)
-- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.md) (verified, conclusions differ); follow-up research by others: [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md), [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md)
+- [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.md) (verified, conclusions differ); follow-up research by others: [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md), [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md), [Independent check across seven GLAMOS releases confirms 98 Unteraar records exceed ice-thickness conversion by 11.09%](../problems/pool/pages/verify-unteraar-ice-units-w4.md)
 - [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-paper fusion contract audit of Wu et al. (2025)](../problems/pool/pages/legacy-1936f44365ff.md) (partial check, checked items agree)
 - [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/censoring bias, bimodal-median seasonal reversal, 10^6x LWC unit error, fixed-F＿dw algebra, and Arouf et al.](../problems/pool/pages/legacy-99b828807539.md) (partial check, checked items agree)
 - [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) ＆ +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 ＆ stale Fig.](../problems/pool/pages/legacy-58ff110f978e.md) (partial check, checked items agree)

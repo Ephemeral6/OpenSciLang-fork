@@ -55,7 +55,7 @@ Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrati
 
 Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 14 · Disputed or needing review 0.
+Research results (16) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 15 · Disputed or needing review 0.
 
 Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 341 · Unchecked 59 · Disputed or needing review 29.
+Research results (530) · Full agreement 102 · Partial checks in agreement 341 · Unchecked 58 · Disputed or needing review 29.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Verifying seismic moment 1e-15 floor unit dependence and distance bins](../../problems/pool/pages/20261229-080429-uknownperson-48a5.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious edges match (partial)](../../problems/pool/pages/20261229-080407-uknownperson-02af.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of Ott–Antonsen collective period: 17/16 and bit-width bounds match (partial)](../../problems/pool/pages/20261229-082105-uknownperson-7944.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified: BODC reproduces Table 1; noon warmth is Station 15](../../problems/pool/pages/20261229-081938-uknownperson-e4fc.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-29 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
-- 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree

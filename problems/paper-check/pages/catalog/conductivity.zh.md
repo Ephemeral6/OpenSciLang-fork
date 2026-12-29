@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/20261227-022912-ephemeral6-27a4.zh.md) [2](../../../pool/pages/legacy-7c50ecf24786.zh.md) |
+| 2025 | [On the Symmetric Character of the Thermal Conductivity Tensor via Tensor Analysis](https://doi.org/10.3390/sym17101744)  | `conductivity-a1f5d35a2c88` | [1](../../../pool/pages/20261227-022912-ephemeral6-27a4.zh.md) [2](../../../pool/pages/20261229-081022-uknownperson-2ab7.zh.md) [3](../../../pool/pages/legacy-7c50ecf24786.zh.md) |
 | 2024 | [Estimating the Thermal Conductivity of Unsaturated Sand](https://doi.org/10.3390/app14093673)  | `conductivity-f1e400c3a910` | [1](../../../pool/pages/20261226-181357-ephemeral6-48cb.zh.md) [2](../../../pool/pages/legacy-1a3be4525251.zh.md) |
 | 2024 | [Simultaneous Measurement of Thermal Conductivity and Volumetric Heat Capacity of Thermal Interface Materials Using Thermoreflectance](https://doi.org/10.1021/acsaelm.4c00691)  | `conductivity-bf6779cee717` | [1](../../../pool/pages/20261227-023518-ephemeral6-ece1.zh.md) [2](../../../pool/pages/legacy-bf3218bc7638.zh.md) |
 | 2023 | [Thermal Flow Meter with Integrated Thermal Conductivity Sensor](https://doi.org/10.3390/mi14071280)  | `conductivity-deed1c4559cd` | [1](../../../pool/pages/cross-7-gas-gap.zh.md) [2](../../../pool/pages/legacy-1e6d6120e980.zh.md) |

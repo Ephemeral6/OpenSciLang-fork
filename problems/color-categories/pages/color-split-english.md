@@ -133,6 +133,12 @@ For two equally likely predictions symmetric about their mean, if the target is 
 
 Results cited directly or indirectly still awaiting complete verification: 13.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [With both colours and respondent IDs held out, the predictive gain for Himba from other languages changes sign with sector origin](color-unseen-pairs.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:07 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

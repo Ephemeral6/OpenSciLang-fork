@@ -124,6 +124,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 ## Cited by
 
 - [Separating English samples improves the worst Himba pairing but leaves mean absolute error unchanged for 949 of 1137 colour pairs](color-split-english.md)
+- [With both colours and respondent IDs held out, the predictive gain for Himba from other languages changes sign with sector origin](color-unseen-pairs.md)
 
 ## Participate
 

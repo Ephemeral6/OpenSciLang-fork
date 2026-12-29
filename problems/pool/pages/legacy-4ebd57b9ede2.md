@@ -85,6 +85,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification agrees: the series contract, proof-file state, upstream lemma lines and the values 510 / 9 bits / 65025 all reproduce](20261228-054231-gavinnull-d9ea.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:42 |
+| [Independent check of series-proof draft: source hashes, lemma lines, and 65536-pair arithmetic match](20261229-080759-uknownperson-41bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:07 |
 
 ## Participate
 

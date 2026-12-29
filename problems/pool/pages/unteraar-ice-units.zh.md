@@ -102,6 +102,7 @@ python3 -I problems/pool/files/unteraar-ice-units/unteraar.py .cache/ua-fetch
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](20261226-161015-ephemeral6-78b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:10 |
+| [独立核对七版 GLAMOS 证实 98 条记录较冰厚换算高 11.09%](verify-unteraar-ice-units-w4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:58 |
 
 ## 参与
 

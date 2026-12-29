@@ -69,6 +69,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verified, results agree: the four caller-side misuse inputs for the voltage kernel and the no-vacuous-contract finding reproduce at the reference-model level](20261228-051400-gavinnull-492f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:14 |
+| [Independent check of four voltage-drop boundary inputs and vacuity: counts and counterexamples match](20261229-081029-uknownperson-fc6b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 
 ## Participate
 

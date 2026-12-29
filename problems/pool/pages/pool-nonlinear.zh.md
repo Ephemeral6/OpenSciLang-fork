@@ -68,6 +68,7 @@
 | [线平衡系统变分有限时间增长率与 LE9 等价性部分核验](20261229-074657-uknownperson-ad4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [独立复核 twin-period-scaling：DOP853 复算一致（部分）](20261229-075314-uknownperson-2962.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:53 |
 | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](20261229-075742-uknownperson-ac00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
+| [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](20261229-082105-uknownperson-7944.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 
 ## 参与
 

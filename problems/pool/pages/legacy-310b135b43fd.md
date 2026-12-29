@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: v3 Eq. (7) and Fig. 2 both give a shorter −1 sideband length, with +1 about 3 times longer](20261228-085736-gavinnull-05be.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
+| [Verification of Koufidis 2025: −1 sideband is shorter and prose labels are swapped](20261229-080334-uknownperson-21a9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:03 |
 
 ## Participate
 

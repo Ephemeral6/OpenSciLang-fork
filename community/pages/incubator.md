@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 26 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 28 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (24) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 24 · Disputed or needing review 0.
+Research results (26) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 26 · Disputed or needing review 0.
 
-- **Finding** · [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](../../problems/ai-concept-creation/pages/conflict-query-budget-pareto.md) · not verified by others
-  - Labeled vs. unlabeled screening: Here identifying conflict rows assumes querying candidates costs 1 unit each; if unlabeled input filtering is free and only target-model calls are…
-- **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · open
+- **Finding** · [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](../../problems/ai-concept-creation/pages/e2-budget-scaling.md) · not verified by others
+  - Delayed grokking is not ruled out: grokking-zero-gain-phase showed flat train＿acc = 1.000 plateaus lasting 5,500–9,400 steps before generalization in mod-59 addition. Although 2,0…
+- **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/conflict-query-budget-pareto.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/e2-budget-scaling.md)
 
 </details>

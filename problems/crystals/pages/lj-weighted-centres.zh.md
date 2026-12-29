@@ -337,6 +337,7 @@ python tools/hub.py replay lj-weighted-centres --strict --auto-mutate
 - [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](20261229-031312-gavinnull-3e90.zh.md)
 - [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](20261229-032833-gavinnull-f109.zh.md)
 - [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](20261229-033423-uknownperson-e4dd.zh.md)
+- [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](20261229-071511-gavinnull-9d90.zh.md)
 
 ## 参与
 
