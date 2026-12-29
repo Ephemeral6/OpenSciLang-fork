@@ -1,0 +1,33 @@
+﻿== [1] D3Q27 F16 even-moment double-shift & negative populations ==
+  vf_code      : m0=1 m1x=0 g000=8/27 g100=2/27 g110=1/54 g111=1/216
+  paper_literal: m0=1 m1x=0 g000=7/27 g100=-2/27 g110=5/54 g111=1/108
+  paper_zero_eq: m0=1 m1x=0 g000=26/27 g100=-4/27 g110=2/27 g111=1/216
+  flowing u=(0.05,-0.03,0.02): min(g*) paper_literal=-0.076847 vs vf_code=+0.003410
+
+== [2] Appendix B iMEM Eq. (B8) lattice sum & 1/c error ==
+  bottom-wall sums: i^2=1/18, k^2=1/18, l^2=1/6
+  CNBL (G=5.0 m/s, Ma=0.1): missing dt/dx factor c=86.60x
+  GABLS1 (G=8.0 m/s, Ma=0.1): missing dt/dx factor c=138.56x
+
+== [3] Appendix C 3D Gaussian hill & Pe=10^5 supersonic check ==
+  Pe=1 T_end=0.3*s0/U: Eq.(C2) 2D peak=0.625000 vs exact 3D=0.494106 (+26.49%, mass x1.2649)
+  Pe=1e+05 Ma_3D(N=2,4,8,16)=[1.5, 0.75, 0.375, 0.1875]
+  Pe=1e+04 Ma_3D(N=2,4,8,16)=[0.15, 0.075, 0.0375, 0.01875]
+
+== [4] Table D1 vs Zenodo 20512678 scaling files ==
+  strong 1 GPU: arch=1.81231 printed=1.81 diff=-0.00231 (-0.46 half-ULPs)
+  strong 2 GPU: arch=1.08844 printed=1.09 diff=+0.00156 (+0.31 half-ULPs)
+  strong 4 GPU: arch=0.63200 printed=0.63 diff=-0.00200 (-0.40 half-ULPs)
+  strong 8 GPU: arch=0.61401 printed=0.55 diff=-0.06401 (-12.80 half-ULPs)
+  sref   1 GPU: arch=1.81231 printed=1.81 diff=-0.00231 (-0.46 half-ULPs)
+  sref   2 GPU: arch=0.91198 printed=0.92 diff=+0.00802 (+1.60 half-ULPs)
+  sref   4 GPU: arch=0.44491 printed=0.45 diff=+0.00509 (+1.02 half-ULPs)
+  sref   8 GPU: arch=0.22666 printed=0.23 diff=+0.00334 (+0.67 half-ULPs)
+  8-GPU eff: archived=36.91% vs Table D1=41.82% (interval [40.54%, 43.12%])
+  weak area ratios (3060x3600): [2.35, 4.71, 9.41]
+
+== [5] GABLS1 plane.csv node 0/1/2 buoyancy flux & u_* ==
+  node 0 (z=1 m): u_*=0.26786  buoy_flux*1e4=4.05435
+  node 1 (z=3 m): u_*=0.26563  buoy_flux*1e4=4.02384
+  node 2 (z=5 m): u_*=0.26330  buoy_flux*1e4=3.97155
+DONE.
