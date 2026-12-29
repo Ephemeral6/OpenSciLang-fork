@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 250 · Unchecked 155 · Disputed or needing review 28.
+Research results (530) · Full agreement 97 · Partial checks in agreement 251 · Unchecked 154 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -135,7 +135,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../../../problems/pool/pages/20261229-043421-uknownperson-49ee.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, and table defects hold](../../../problems/pool/pages/20261229-043420-uknownperson-0bf7.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](../../../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](../../../problems/pool/pages/20261229-043146-uknownperson-862e.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of SEVIRI multi-layer AOD audit: Planck biases, CAD inversion, and Table 4 pooling conflicts hold](../../../problems/pool/pages/20261229-043109-uknownperson-f347.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](../../../problems/pool/pages/20261229-042809-uknownperson-734a.md) · Verification: partial check, checked items agree; not verified by others

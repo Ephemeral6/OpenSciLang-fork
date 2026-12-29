@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 16:38 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 16:38 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/5dd58170b72d6ecbe540cbe17eec4ab06194dfb7/contributions/rain-d15fd52f9f8e/euro-cordex-downscaling-math-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-2ffb2db02450/original.json)，49 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](20261229-043420-uknownperson-0bf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 
 ## 参与
 

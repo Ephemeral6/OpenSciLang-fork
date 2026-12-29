@@ -10624,7 +10624,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46438,6 +46438,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043346-uknownperson-1c4a.md"
+ },
+ {
+  "id": "20261229-043420-uknownperson-0bf7",
+  "problem": "pool",
+  "title": "部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立",
+  "titles": {
+   "en": "Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, and table defects hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043420",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-2ffb2db02450",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_hess_downscaling_audit.out.json",
+   "verify_hess_downscaling_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043420-uknownperson-0bf7.md"
  },
  {
   "id": "20261229-043421-uknownperson-49ee",

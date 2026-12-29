@@ -67,6 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](pages/20261229-043421-uknownperson-49ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
+| [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](pages/20261229-043420-uknownperson-0bf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](pages/20261229-043346-uknownperson-1c4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:33 |
 | [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](pages/20261229-043244-uknownperson-fd9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 | [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](pages/20261229-043146-uknownperson-862e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
@@ -85,7 +86,6 @@
 | [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](pages/20261229-042133-uknownperson-77b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](pages/20261229-042132-uknownperson-6483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
-| [复核Heselschwerdt(2026)审计：泄漏、阈值、时段与表S4均相符](pages/20261229-042051-uknownperson-8ba1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:20 |
 
 ## 参与
 
