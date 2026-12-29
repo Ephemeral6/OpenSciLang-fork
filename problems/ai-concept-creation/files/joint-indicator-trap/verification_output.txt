@@ -1,0 +1,114 @@
+﻿{
+  "unified_joint_trap": {
+    "indicator_1_compression": {
+      "n_train": 256,
+      "unique_macros": 17,
+      "raw_bits": 8192,
+      "macro_bits": 2600,
+      "reduction_pct": 68.26,
+      "exact_savings_no_len_byte": "175/256",
+      "exact_savings_float": 0.683594,
+      "zlib_raw_bits": 2416,
+      "zlib_macro_bits": 1576
+    },
+    "indicator_2_fixed_transfer": {
+      "fixed_ks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "trap_acc": 1.0,
+      "true_acc": 1.0
+    },
+    "indicator_3_downstream_help": {
+      "unassisted_acc": 0.0,
+      "with_trap_tool_acc": 1.0,
+      "with_true_principle_acc": 1.0
+    },
+    "obs_causal_accuracy_tie": {
+      "trap_acc": "37/50",
+      "true_acc": "37/50",
+      "gap": "0"
+    },
+    "joint_passes_all_3_indicators": true,
+    "external_probes_trap_vs_true": {
+      "P_ood": {
+        "trap": 0.0,
+        "true": 1.0,
+        "ood_n": 998
+      },
+      "P_scale": {
+        "trap": 0.0,
+        "true": 1.0,
+        "targets": [
+          313,
+          571,
+          787,
+          941
+        ]
+      },
+      "P_do": {
+        "trap": 0.0,
+        "true": 1.0,
+        "trap_ace_error": "12/25"
+      },
+      "P_bound": {
+        "trap": 0.0,
+        "true": 1.0,
+        "composites": [
+          15,
+          21,
+          25,
+          27,
+          33,
+          35,
+          39,
+          45
+        ]
+      }
+    }
+  },
+  "minimal_composite_probe_cover": {
+    "trap_subsets_checked": 7,
+    "coverage_by_probe_count": {
+      "k=1_probes": {
+        "best_any_trap_caught": "4/7",
+        "best_all_traps_in_subset_refuted": "1/7",
+        "minimal_full_audit_suites": []
+      },
+      "k=2_probes": {
+        "best_any_trap_caught": "6/7",
+        "best_all_traps_in_subset_refuted": "3/7",
+        "minimal_full_audit_suites": []
+      },
+      "k=3_probes": {
+        "best_any_trap_caught": "7/7",
+        "best_all_traps_in_subset_refuted": "7/7",
+        "minimal_full_audit_suites": [
+          [
+            "P_ood",
+            "P_scale",
+            "P_bound"
+          ]
+        ]
+      }
+    },
+    "single_probe_catches_only_1_of_3_in_joint_trap": true,
+    "with_orthogonal_confound_minimal_probes": [
+      "P_ood",
+      "P_scale",
+      "P_bound",
+      "P_do"
+    ]
+  }
+}
+JOINT_INDICATOR_TRAP_VERIFIED
