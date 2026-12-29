@@ -1,0 +1,49 @@
+=== 1. Scientific Memoirs Vol. II (1841), Wikisource transcription ===
+Page: Page:Scientific Memoirs, Vol. 2 (1841).djvu/489 | revid=15265092 | sha256_16=7517b2044cbeaa3c | len=2414
+  Printed page header check (477): True
+  Contains section C: True
+  Contains §24 start: True
+  Contains S = omega*chi*du/dx: True
+  Contains du/dy = A/L: True
+  Contains dy/dx = 1/(chi*omega): True
+Page: Page:Scientific Memoirs, Vol. 2 (1841).djvu/490 | revid=15265093 | sha256_16=f92c3720cf9dc1ef | len=2504
+  Printed page header check (478): True
+  Contains S = A/L: True
+  Contains 'entire reduced length': True
+  Contains 'sum of all its tensions': True
+  Contains steady-state / prismatic / atmosphere / section conditions: True
+  Contains Property I (uniform current, open circuit L->inf): True
+
+=== 2. Ohm (1827) German TEI XML, TextGrid textgrid:4bpj1.0 ===
+Source: https://textgridlab.org/1.0/tgcrud-public/rest/textgrid:4bpj1.0/data | sha256_16=8e7b5eb9a2356443 | len=311006
+  [25] mentions Spannungen GH / Sinken direction: True
+  [26] mentions positive/negative sum of tensions: True
+  [177] has C) Erscheinungen des elektrischen Stromes & 24): True
+  [177] uses 'Gröſse des elektrischen Stro-' and Leitungsvermögen κ: True
+  [177] formula tags empty (<formula/>): True
+  [178] has exact phrase 'ganze reduzirte Länge': True
+  [178] has 'Summe aller ihrer Spannungen': True
+  [178] has prismatic / bleibenden Zustand / umgebenden Luft / einerlei elektroskopische Kraft: True
+  [178] formula tags empty (<formula/>): True
+  [179] has Property I (gleicher Gröſse, offene Kette L->∞): True
+  Occurrences of 'ganze reduzirte Länge' in TEI: 3
+    char_offset=73665, nearest_page_n=55
+    char_offset=223217, nearest_page_n=178
+    char_offset=224930, nearest_page_n=179
+
+=== 3. Exact algebraic substitution check (§24) ===
+  chi=5/3, omega=7/2, A=10, L=5
+  S_local = 2, S_global = A/L = 2, match=True
+
+=== 4. Modern equivalent circuit example & negative controls ===
+  Positive control: R1=2 ohm, R2=3 ohm, E=10 V
+    L_eq = R1+R2 = 5 ohm
+    S_eq = I = E/L_eq = 2 A
+    Rearrangement check: I*L_eq = 10 V == E (True)
+    Local drops: V1=4 V, V2=6 V, V1+V2=10 V == E (True)
+  Negative control 1 (assigning 10 V directly to one resistor):
+    On R1=2 ohm: implied I=5 A != 2 A; total drop=25 V != 10 V
+    On R2=3 ohm: implied I=10/3 A != 2 A; total drop=50/3 V != 10 V
+  Negative control 2 (L=0): raises ZeroDivisionError (S = A/L undefined)
+
+ALL_CHECKS_PASSED
