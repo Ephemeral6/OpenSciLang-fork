@@ -32,6 +32,7 @@ Specify how to handle ties, missing bins and small samples in advance. A constan
 ## Cited by
 
 - [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](color-region-holdout.md)
+- [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](color-unseen-wcs.md)
 
 ## Participate
 

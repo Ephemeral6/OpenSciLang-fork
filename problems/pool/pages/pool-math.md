@@ -111,6 +111,7 @@ This record is written in Chinese. Original title: 数学物理
 | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](20261229-075607-uknownperson-ae00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](20261229-075721-uknownperson-fe08.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
 | [Independent check of radial diffusion schemes: 1st-order time, broken Jacobian, and negative pulses match (partial)](20261229-081153-uknownperson-55fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:11 |
+| [Verifying Ahmady Tables V–VII: 2 single-column typos in 121 rows](20261229-083026-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:30 |
 | [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](20261229-083830-uknownperson-cc2b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
 
 ## Participate

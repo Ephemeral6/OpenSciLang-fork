@@ -61,6 +61,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Kepler 1619 numbers, ring model and 5-body runs reproduce; the 2x of Item XII is relative to the true mean motion](20261227-020417-ephemeral6-18bb.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:04 |
+| [Verified: Kepler 1619 scans, ring integral, and 5-body checks](20261229-083603-uknownperson-f655.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 
 ## Participate
 

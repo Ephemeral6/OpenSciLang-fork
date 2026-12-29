@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Confirmed: GW190425 source-frame chirp mass ±0.02 comes almost entirely from distance](20261226-182029-ephemeral6-3c23.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:20 |
+| [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](20261229-084125-uknownperson-aaef.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:41 |
 
 ## Participate
 

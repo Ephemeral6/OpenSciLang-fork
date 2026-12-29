@@ -123,6 +123,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 ## Cited by
 
 - [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](color-donor-mix.md)
+- [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](color-unseen-wcs.md)
 
 ## Participate
 

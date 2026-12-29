@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (61)
+## 别人如何回应我的工作 (62)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：开普勒1619扫描页、圆环积分与五体数值相符](../problems/pool/pages/20261229-083603-uknownperson-f655.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算证实：Axioms 2023 图 9 指标、少数类界与公式缺陷成立](../problems/pool/pages/20261229-081353-uknownperson-78c7.zh.md) | 验证 (部分核验，已核内容一致) | [图 9 的 TSS 为 0.980434](../problems/pool/pages/legacy-9e2e0258ddaf.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核径向扩散格式：一阶时间阶、雅可比发散及脉冲负值均一致（部分）](../problems/pool/pages/20261229-081153-uknownperson-55fc.zh.md) | 验证 (部分核验，已核内容一致) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核霍尔型张量反例：符号恒等式与 det=65 见证一致（部分）](../problems/pool/pages/20261229-081022-uknownperson-2ab7.zh.md) | 验证 (部分核验，已核内容一致) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) | 验证 (部分核验，已核内容一致) | [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 Gupta 2020 两能隙下界：γλ≥1323/425 成立](../problems/pool/pages/20261229-075645-uknownperson-14f2.zh.md) | 验证 (部分核验，已核内容一致) | [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](../problems/pool/pages/legacy-2d9fbccdeb54.zh.md) |
 
 ## 我帮到了谁 (0)
 

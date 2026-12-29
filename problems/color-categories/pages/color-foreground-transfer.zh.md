@@ -116,6 +116,7 @@ python -B -X utf8 plot.py out new.png
 ## 被引用
 
 - [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](color-region-holdout.zh.md)
+- [同时留出作答者和色片后，其他地区的命名差异仍让 79 种语言中的 67 种预测改善](color-unseen-wcs.zh.md)
 
 ## 参与
 

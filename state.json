@@ -54645,6 +54645,79 @@
   "path": "problems/ai-concept-creation/entries/bead-feedback-choice.md"
  },
  {
+  "id": "20261229-083026-uknownperson-cb5c",
+  "problem": "pool",
+  "title": "复核 Ahmady 表 V–VII：121 行仅两行各错一列",
+  "titles": {
+   "en": "Verifying Ahmady Tables V–VII: 2 single-column typos in 121 rows"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-083026",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-7daa7fbe2201",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ahmady_tables.py",
+   "verify_ahmady_tables_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-083026-uknownperson-cb5c.md"
+ },
+ {
+  "id": "color-unseen-wcs",
+  "problem": "color-categories",
+  "title": "同时留出作答者和色片后，其他地区的命名差异仍让 79 种语言中的 67 种预测改善",
+  "titles": {
+   "en": "Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-083100",
+  "up": "color-unseen-pairs",
+  "uses": [
+   "color-unseen-pairs",
+   "color-region-holdout",
+   "color-foreground-transfer",
+   "color-switch-counts",
+   "color-boundaries"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 15,
+  "files": [
+   "analysis.py",
+   "audit.py",
+   "claim.json",
+   "deletions.csv",
+   "edges.csv",
+   "enumeration.csv",
+   "inputs.py",
+   "languages.csv",
+   "losses.py",
+   "plot.py",
+   "regions.csv",
+   "rotations.csv",
+   "single.csv",
+   "sizes.csv",
+   "stress.csv",
+   "training.csv",
+   "transfer.png",
+   "variants.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-unseen-wcs.md"
+ },
+ {
   "id": "20261229-083103-uknownperson-5112",
   "problem": "pool",
   "title": "独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）",
@@ -54775,6 +54848,32 @@
   "path": "problems/pool/entries/20261229-083534-uknownperson-3da6.md"
  },
  {
+  "id": "20261229-083603-uknownperson-f655",
+  "problem": "pool",
+  "title": "复核一致：开普勒1619扫描页、圆环积分与五体数值相符",
+  "titles": {
+   "en": "Verified: Kepler 1619 scans, ring integral, and 5-body checks"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-083603",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-b1836bb0a992",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_kepler1619.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-083603-uknownperson-f655.md"
+ },
+ {
   "id": "20261229-083635-uknownperson-c387",
   "problem": "pool",
   "title": "独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）",
@@ -54878,5 +54977,54 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-084005-uknownperson-f22a.md"
+ },
+ {
+  "id": "20261229-084125-uknownperson-aaef",
+  "problem": "pool",
+  "title": "GW190425 源系啁啾质量 1.44±0.02 独立复核一致",
+  "titles": {
+   "en": "Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-084125",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-f29af32afa5e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084125-uknownperson-aaef.md"
+ },
+ {
+  "id": "20261229-084201-uknownperson-f9b4",
+  "problem": "pool",
+  "title": "独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）",
+  "titles": {
+   "en": "Independent check of series-resistance domain: bounds, shunts, rounding, and citations match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084201",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-f76d64e22988",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_f76d64e22988.out.txt",
+   "indep_verify_f76d64e22988.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084201-uknownperson-f9b4.md"
  }
 ]

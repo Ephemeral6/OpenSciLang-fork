@@ -132,6 +132,7 @@
 | [复算证实：Axioms 2023 图 9 指标、少数类界与公式缺陷成立](20261229-081353-uknownperson-78c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
 | [独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）](20261229-081807-uknownperson-d809.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:18 |
 | [复核脉冲星宽带计时 v3：式(2)与式(26b)符号相反](20261229-082253-uknownperson-d437.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
+| [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](20261229-084125-uknownperson-aaef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:41 |
 
 ## 参与
 

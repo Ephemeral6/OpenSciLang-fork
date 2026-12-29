@@ -144,6 +144,7 @@ Average the total variation distance between name frequencies for the same respo
 - [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](color-donor-count.md)
 - [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](color-donor-mix.md)
 - [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](color-repeat-neighbors.md)
+- [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](color-unseen-wcs.md)
 
 ## Participate
 

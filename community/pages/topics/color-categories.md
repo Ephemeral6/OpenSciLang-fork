@@ -11,13 +11,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (16) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 15 · Disputed or needing review 0.
+Research results (17) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 16 · Disputed or needing review 0.
 
 - **Finding** · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
   - Chinese original · - 这里的“换词”指对两张色片给出了不同的记录代码。没有同人重复测量，无法分清稳定分类、偶然用词和记录误差。不能由此推断视觉辨别阈值或语言差异的成因。
   - [2026-12-27 · partial check, checked items agree](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Three transcription controls, RMSE values and several Brier scores remain unchecked.
-- **Recent finding** · [With both colours and respondent IDs held out, the predictive gain for Himba from other languages changes sign with sector origin](../../../problems/color-categories/pages/color-unseen-pairs.md) · not verified by others
-  - This failure concerns one chart, a complete-ID subsample and specified linear models. IDs need not represent independent people. Completeness selection, online versus offline oral…
+- **Recent finding** · [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](../../../problems/color-categories/pages/color-unseen-wcs.md) · not verified by others
+  - Testing needs responses on the same chart from other regions and responses on other chips in the target language. The Himba study differs in chart, collection method, language sel…
 - **Open question** · [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
   - Given only the distribution of names for each chip, how small or large could the fraction of people switching terms be? First assume that the same people each answered once per ch…
 
@@ -31,8 +31,8 @@ Research results (16) · Full agreement 0 · Partial checks in agreement 1 · Un
 
 ## Recent records
 
+- [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](../../../problems/color-categories/pages/color-unseen-wcs.md) · not verified by others
 - [With both colours and respondent IDs held out, the predictive gain for Himba from other languages changes sign with sector origin](../../../problems/color-categories/pages/color-unseen-pairs.md) · not verified by others
 - [Separating English samples improves the worst Himba pairing but leaves mean absolute error unchanged for 949 of 1137 colour pairs](../../../problems/color-categories/pages/color-split-english.md) · not verified by others
 - [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](../../../problems/color-categories/pages/color-repeat-neighbors.md) · not verified by others
 - [With name counts fixed by ID and colour, rearranging all French responses can narrow the pairing gap by at most 30.60%](../../../problems/color-categories/pages/color-repeat-margins.md) · not verified by others
-- [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](../../../problems/color-categories/pages/color-repeat-pairing.md) · not verified by others
