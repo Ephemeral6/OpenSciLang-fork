@@ -1,0 +1,54 @@
+=== 1. M10A derived timing parameters ===
+f_M = 0.002219665091 Msun (paper: 0.0022196651(14))
+Pdot = -3.455839e-21 s/s (paper: -3.456(11)e-21)
+
+=== 2. M10A total mass from omdot (Eq. 1) ===
+Table 1 (fixed parallax, fit PM): omdot=0.00090(13) -> Mtot=2.5471 +/- 0.5519 (lin), direct=[2.0156, 3.1184]
+unconstrained: omdot=0.00101(11) -> Mtot=3.0280 +/- 0.4947 (lin), direct=[2.5471, 3.5359]
+fixed GC parallax & PM: omdot=0.00079(11) -> Mtot=2.0947 +/- 0.4375 (lin), direct=[1.6728, 2.5471]
+
+=== 3. M10A Mc,min at i=90 deg ===
+Mtot=1.9 -> Mc,min=0.200108, Mp,max=1.699892
+Mtot=2.5 -> Mc,min=0.240283, Mp,max=2.259717
+Mtot=3.1 -> Mc,min=0.277334, Mp,max=2.822666
+Linear prop Mtot=2.5+/-0.6 to Mc: 0.201837
+Mtot giving Mc,min in [0.195, 0.205): [1.8277, 1.9701)
+Example 0.000896(134): Mtot=2.5301 +/- 0.5676, lo=1.9625, hi=3.0977, Mc,lo=0.2045, hi-lo=2.8932
+10^-7 grid (10000 pairs): linear-prop gives 0.20 in 743 cases; direct (omdot-sig) gives 0.20 in 0 cases
+
+=== 3b. Direct omdot-sig example at 0.00077 ===
+omdot=0.00077 -> Mtot=2.0156, Mc,min=0.2081
+
+=== 3c. Linear prop from printed 0.00090, 0.00013 ===
+0.00090(13) lin: Mtot=2.5471 +/- 0.5519, Mc,lo=0.2067
+
+=== 4. M92B mass function and companion mass ===
+f_M92B (computed, T_sun=4.925490947e-6) = 0.003550301816
+f_M92B (x-0.5e-6, Pb+0.5e-9)            = 0.003550299759
+f_M92B (x-1sig,   Pb+1sig)              = 0.003550289483
+T_sun (G=6.67430e-11, Msun=1.98847e30)  = 4.925639894 us -> f_M92B = 0.003550194458
+M92B Mc(90 deg) printed f = 0.204733
+M92B Mc(90 deg) comp    f = 0.204735
+M92B Mc(60 deg) printed f = 0.239963
+M92B Mc(60 deg) comp    f = 0.239966
+
+=== 5. Exact rational feasibility tests at m = 0.210 Msun ===
+M10A Mtot=2.5: f*M^2=0.013873, m^3=0.009261, feasible=False
+M10A Mtot=1.9: f*M^2=0.008013, m^3=0.009261, feasible=True
+M92B Mp=1.35 (T=1.35+0.210): f*M^2=0.008640, m^3=0.009261, feasible=True
+M10A Mtot=2.5 millesimal min feasible c = 241 (Mc = 0.241)
+
+=== 6. u64 bounds & synthetic boundary ===
+LHS_max = 46,772,193,842,550,000 (fits u64=True)
+RHS_max = 68,590,000,000,000,000 (fits u64=True)
+(20000000, 2000, 200): 80000000000000 <= 80000000000000 -> True
+(20000001, 2000, 200): 80000004000000 <= 80000000000000 -> False
+
+=== 7. Legacy sensitivity check (3.14 - Mc(3.14)) ===
+Mtot=3.14 -> Mc=0.279715, Mp=2.860285
+
+=== 8. M92B inverse bracket check ===
+M92B 90 deg (computed f): first feasible 1e-6 Msun = 0.204736 (prev=0.204735)
+M92B 90 deg (printed  f): first feasible 1e-6 Msun = 0.204734 (prev=0.204733)
+M92B 60 deg (computed f): first feasible 1e-6 Msun = 0.239966 (prev=0.239965)
+M92B 60 deg (printed  f): first feasible 1e-6 Msun = 0.239964 (prev=0.239963)
