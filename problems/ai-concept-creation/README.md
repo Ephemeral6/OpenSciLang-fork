@@ -108,7 +108,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 3"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 4"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -119,11 +119,13 @@ graph LR
 | [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |
 | [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
 | [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](pages/blind-evaluator-protocol.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
+| [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](pages/blind-evaluator-protocol.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
 | [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |

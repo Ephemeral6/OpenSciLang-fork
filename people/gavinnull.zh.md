@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (329)
+## 别人如何回应我的工作 (330)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证 (部分核验，已核内容一致) | [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md) | 验证 (部分核验，已核内容一致) | [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验自由费米子环与高斯态比较：V≤20 全枚举及 V=32–34 翻转均相符](../problems/pool/pages/20261229-052442-uknownperson-f625.zh.md) | 验证 (部分核验，已核内容一致) | [自由费米子环与高斯态的体积律系数能否直接比较](../problems/pool/pages/legacy-63ef7db8aa29.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](../problems/pool/pages/20261229-052142-uknownperson-2585.zh.md) | 验证 (部分核验，已核内容一致) | [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) | 验证 (部分核验，已核内容一致) | [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -101,7 +101,7 @@
 - [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md)（已验证，结果一致）
 - [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md)（未经他人验证）
 - [轴子暗物质排除区间对两种晕模型的依赖](../problems/pool/pages/legacy-d02caa95deff.zh.md)（未经他人验证）
-- [自由费米子环与高斯态的体积律系数能否直接比较](../problems/pool/pages/legacy-63ef7db8aa29.zh.md)（未经他人验证）
+- [自由费米子环与高斯态的体积律系数能否直接比较](../problems/pool/pages/legacy-63ef7db8aa29.zh.md)（部分核验，已核内容一致）
 - [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md)（部分核验，已核内容一致）
 - [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md)（部分核验，已核内容一致）
 - [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md)（部分核验，已核内容一致）

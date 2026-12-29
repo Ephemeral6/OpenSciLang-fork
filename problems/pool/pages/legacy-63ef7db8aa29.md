@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · GavinNull · 12-22 08:29 UTC
+**partial check, checked items agree** · GavinNull · 12-22 08:29 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/entropy-748a54a2a697/equal-size-crossover.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 自由费米子环与高斯态�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-63ef7db8aa29/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of free-fermion ring vs. Gaussian state comparison: V＜=20 exact enumeration and V=32-34 crossover match](20261229-052442-uknownperson-f625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:24 |
 
 ## Participate
 

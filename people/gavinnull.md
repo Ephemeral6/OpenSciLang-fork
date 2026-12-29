@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 34. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (329)
+## How others responded to my work (330)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked it…](../problems/pool/pages/20261229-053127-uknownperson-0989.md) | verification (partial check, checked items agree) | [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) |
 | [UknownPerson](uknownperson.md) | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; chec…](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) | verification (partial check, checked items agree) | [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) |
 | [UknownPerson](uknownperson.md) | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checke…](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) | verification (partial check, checked items agree) | [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification of free-fermion ring vs. Gaussian state comparison: V＜=20 exact enum…](../problems/pool/pages/20261229-052442-uknownperson-f625.md) | verification (partial check, checked items agree) | [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directl…](../problems/pool/pages/legacy-63ef7db8aa29.md) |
 | [UknownPerson](uknownperson.md) | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked ite…](../problems/pool/pages/20261229-052142-uknownperson-2585.md) | verification (partial check, checked items agree) | [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) |
-| [UknownPerson](uknownperson.md) | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked…](../problems/pool/pages/20261229-051907-uknownperson-2c74.md) | verification (partial check, checked items agree) | [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) |
 
 ## How I helped others (498)
 
@@ -101,7 +101,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs](../problems/pool/pages/legacy-12847fbf4f37.md) (verified, results agree)
 - [Effect of increasing voltage on the exponential term in a ferroelectric switching time formula](../problems/pool/pages/legacy-b224ee15004c.md) (not verified by others)
 - [Dependence of axion dark matter exclusion ranges on two halo models](../problems/pool/pages/legacy-d02caa95deff.md) (not verified by others)
-- [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directly?](../problems/pool/pages/legacy-63ef7db8aa29.md) (not verified by others)
+- [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directly?](../problems/pool/pages/legacy-63ef7db8aa29.md) (partial check, checked items agree)
 - [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal the CA efficiency?](../problems/pool/pages/legacy-61737a0ab294.md) (partial check, checked items agree)
 - [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) (partial check, checked items agree)
 - [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) (partial check, checked items agree)

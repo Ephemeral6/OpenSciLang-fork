@@ -118,6 +118,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 ## Cited by
 
 - [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](blind-evaluator-protocol.md)
+- [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)
 
 ## Participate
 

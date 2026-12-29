@@ -110,6 +110,10 @@ Proposed proof goal · For all rationals p_max in (1/2, 1] and gamma in (0, 1], 
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Cited by
+
+- [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -46,7 +46,7 @@
 | [Temperature-Compensated Solution Concentration Measurements Using Photonic Crystal Fiber-Tip Sensors](https://doi.org/10.3390/s23187703) | [由稳态散布与 3 秒 Allan 偏差分别复算乙醇检出限](legacy-cd53afb87836.zh.md) | 复核 | 部分核验，已核内容一致 | UknownPerson |
 | [Temporal Entanglement from Holographic Entanglement Entropy](https://doi.org/10.1103/qlsv-gp22) | [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](legacy-69e698631b51.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Ultrabroadband phonon laser frequency comb](https://doi.org/10.1117/1.ap.8.2.026004) | [在经典极限下，误用普通频率代替角频率会使声子数估计值缩小到原来的 1/(2π)](legacy-7252d5ca454e.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
-| [Volume-Law Entanglement Entropy of Typical Pure Quantum States](https://doi.org/10.1103/prxquantum.3.030201) | [自由费米子环与高斯态的体积律系数能否直接比较](legacy-63ef7db8aa29.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [Volume-Law Entanglement Entropy of Typical Pure Quantum States](https://doi.org/10.1103/prxquantum.3.030201) | [自由费米子环与高斯态的体积律系数能否直接比较](legacy-63ef7db8aa29.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
 
 ## 后续研究
 
@@ -71,6 +71,7 @@
 | [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](20261228-084356-gavinnull-8f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](20261229-033809-uknownperson-67fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](20261229-045829-uknownperson-07d0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
+| [部分核验自由费米子环与高斯态比较：V≤20 全枚举及 V=32–34 翻转均相符](20261229-052442-uknownperson-f625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:24 |
 
 ## 参与
 

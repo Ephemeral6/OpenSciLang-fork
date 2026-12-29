@@ -8409,7 +8409,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47636,6 +47636,31 @@
   "path": "problems/pool/entries/20261229-052142-uknownperson-2585.md"
  },
  {
+  "id": "20261229-052442-uknownperson-f625",
+  "problem": "pool",
+  "title": "部分核验自由费米子环与高斯态比较：V≤20 全枚举及 V=32–34 翻转均相符",
+  "titles": {
+   "en": "Partial verification of free-fermion ring vs. Gaussian state comparison: V<=20 exact enumeration and V=32-34 crossover match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-052442",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-63ef7db8aa29",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_entropy_crossover.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-052442-uknownperson-f625.md"
+ },
+ {
   "id": "20261229-052514-uknownperson-e24b",
   "problem": "pool",
   "title": "复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致",
@@ -47715,6 +47740,35 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-052844-uknownperson-cb5c.md"
+ },
+ {
+  "id": "benchmark-v01-harness",
+  "problem": "ai-concept-creation",
+  "title": "可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用",
+  "titles": {
+   "en": "Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-053124",
+  "up": "ai-concept-creation",
+  "uses": [
+   "impossibility-minimal-conditions",
+   "indicator-counterexamples",
+   "blind-evaluator-protocol"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "benchmark_v01.py",
+   "calibration_report.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/benchmark-v01-harness.md"
  },
  {
   "id": "20261229-053127-uknownperson-0989",

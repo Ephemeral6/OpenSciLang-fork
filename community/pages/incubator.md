@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 3 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 4 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,11 +20,11 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
+Research results (4) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 0.
 
-- **Finding** · [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](../../problems/ai-concept-creation/pages/blind-evaluator-protocol.md) · not verified by others
-  - Transition parameters for L3/L4 (p＿detect＿pre, p＿confirm, traj＿ambiguous) are stylized sensitivity choices illustrating tradeoffs among FPR, FNR, and unresolved share — not empiri…
+- **Finding** · [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](../../problems/ai-concept-creation/pages/benchmark-v01-harness.md) · not verified by others
+  - No real LLM/Agent API runner is wired into this version; primitive＿search＿agent and genuine＿discovery＿agent are parameterized reference implementations exercising the evaluation p…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/blind-evaluator-protocol.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/benchmark-v01-harness.md)
 
 </details>
