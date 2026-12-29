@@ -1,0 +1,101 @@
+﻿== 1. Symbolic Eq. (1) Sign-Flip Invariance & Magnitude Bound ==
+  rCRE(-c1, -c3) - rCRE(c1, c3) = 0 (exact symbolic identity)
+  rCRE(s*c1, s*c3) - rCRE(c1, c3) = 0 for any nonzero scale s
+  Magnitude bound: 100 - rCRE(p1, p3) = 100*p1/p3 >= 0 for p1>=0, p3>0
+
+== 2. Digitized Fig. 9 & Fig. A2 Bar Heights vs Ratio CRE1D/CRE3D ==
+  control Fig.9a 27Jun SZA5 F1D up : digitized=-18.62%, text=-19.00% (diff=+0.38%)
+  control Fig.9a 18Aug SZA5 F1D up : digitized=-32.23%, text=-32.48% (diff=+0.25%)
+  control Fig.9b 27Jun SZA5 F1D dn : digitized=-14.09%, text=-14.50% (diff=+0.41%)
+  control Fig.9b 18Aug SZA5 F1D dn : digitized=-25.10%, text=-25.10% (diff=+0.00%)
+  control Fig.9b 18Aug SZA5 F1D* dn: digitized=-3.72%, text=-4.12% (diff=+0.40%)
+  Fig.9a  27Jun SZA60 F1D  up : rCRE=  +9.6%, CRE1D/CRE3D=+0.904 [same sign]
+  Fig.9a  27Jun SZA60 F1D* up : rCRE=  +7.6%, CRE1D/CRE3D=+0.924 [same sign]
+  Fig.9a  18Aug SZA60 F1D  up : rCRE=  +5.3%, CRE1D/CRE3D=+0.947 [same sign]
+  Fig.9a  18Aug SZA60 F1D* up : rCRE=  +6.3%, CRE1D/CRE3D=+0.937 [same sign]
+  Fig.9b  27Jun SZA60 F1D  dn : rCRE= +13.4%, CRE1D/CRE3D=+0.866 [same sign]
+  Fig.9b  27Jun SZA60 F1D* dn : rCRE= +10.8%, CRE1D/CRE3D=+0.891 [same sign]
+  Fig.9b  18Aug SZA60 F1D  dn : rCRE= +10.8%, CRE1D/CRE3D=+0.891 [same sign]
+  Fig.9b  18Aug SZA60 F1D* dn : rCRE= +11.2%, CRE1D/CRE3D=+0.888 [same sign]
+  Fig.9c  27Jun SZA60 F1D  abs: rCRE=+584.9%, CRE1D/CRE3D=-4.849 [OPPOSITE SIGN (excludes magnitude-only)]
+  Fig.9c  27Jun SZA60 F1D* abs: rCRE=+534.7%, CRE1D/CRE3D=-4.347 [OPPOSITE SIGN (excludes magnitude-only)]
+  Fig.9c  18Aug SZA60 F1D  abs: rCRE= +80.3%, CRE1D/CRE3D=+0.197 [same sign]
+  Fig.9c  18Aug SZA60 F1D* abs: rCRE= +67.8%, CRE1D/CRE3D=+0.322 [same sign]
+  Fig.A2a 27Jun SZA60 F1D  up : rCRE= +52.6%, CRE1D/CRE3D=+0.474 [same sign]
+  Fig.A2a 27Jun SZA60 F1D* up : rCRE= +54.2%, CRE1D/CRE3D=+0.458 [same sign]
+  Fig.A2a 18Aug SZA60 F1D  up : rCRE= +35.2%, CRE1D/CRE3D=+0.648 [same sign]
+  Fig.A2a 18Aug SZA60 F1D* up : rCRE= +33.0%, CRE1D/CRE3D=+0.670 [same sign]
+  Fig.A2b 27Jun SZA60 F1D  dn : rCRE= +54.7%, CRE1D/CRE3D=+0.453 [same sign]
+  Fig.A2b 27Jun SZA60 F1D* dn : rCRE= +55.2%, CRE1D/CRE3D=+0.448 [same sign]
+  Fig.A2b 18Aug SZA60 F1D  dn : rCRE= +39.4%, CRE1D/CRE3D=+0.606 [same sign]
+  Fig.A2b 18Aug SZA60 F1D* dn : rCRE= +36.2%, CRE1D/CRE3D=+0.638 [same sign]
+  Fig.A2c 27Jun SZA60 F1D  abs: rCRE=+352.9%, CRE1D/CRE3D=-2.529 [OPPOSITE SIGN (excludes magnitude-only)]
+  Fig.A2c 27Jun SZA60 F1D* abs: rCRE=+237.0%, CRE1D/CRE3D=-1.370 [OPPOSITE SIGN (excludes magnitude-only)]
+  Fig.A2c 18Aug SZA60 F1D  abs: rCRE= +88.2%, CRE1D/CRE3D=+0.118 [same sign]
+  Fig.A2c 18Aug SZA60 F1D* abs: rCRE= +73.1%, CRE1D/CRE3D=+0.269 [same sign]
+
+== 3. Table 3 Exact Fraction Checks ==
+  INC ratio 684.1/1363 = 0.501908 vs cos60/cos5 = 0.501910
+  ALL  27Jun SZA 5 1Dstar: sum=1362.97, resid=-0.03
+  ALL  27Jun SZA 5 3D    : sum=1362.95, resid=-0.05
+  ALL  27Jun SZA 5 1D    : sum=1362.95, resid=-0.05
+  ALL  27Jun SZA60 1Dstar: sum= 684.07, resid=-0.03
+  ALL  27Jun SZA60 3D    : sum= 684.05, resid=-0.05
+  ALL  27Jun SZA60 1D    : sum= 684.12, resid=+0.02
+  ALL  18Aug SZA 5 1Dstar: sum=1362.86, resid=-0.14
+  ALL  18Aug SZA 5 3D    : sum=1362.88, resid=-0.12
+  ALL  18Aug SZA 5 1D    : sum=1362.83, resid=-0.17
+  ALL  18Aug SZA60 1Dstar: sum= 683.98, resid=-0.12
+  ALL  18Aug SZA60 3D    : sum= 684.01, resid=-0.09
+  ALL  18Aug SZA60 1D    : sum= 684.01, resid=-0.09
+  ALL closure residual range: -0.17 .. +0.02 W m^-2
+  SUCC-ONLY (8 cols) closure residual range: -0.16 .. +0.04 W m^-2
+
+  Delta F1 = F3D - F1D*, Delta F2 = F3D - F1D:
+    27Jun SZA 5 up : dF1=  +0.49, dF2=  -9.44
+    27Jun SZA 5 dn : dF1=  -0.18, dF2=  +8.03
+    27Jun SZA 5 abs: dF1=  -0.33, dF2=  +1.41
+    27Jun SZA60 up : dF1=  +3.65, dF2=  +4.83
+    27Jun SZA60 dn : dF1=  -5.24, dF2=  -6.61
+    27Jun SZA60 abs: dF1=  +1.57, dF2=  +1.71
+    18Aug SZA 5 up : dF1=  -6.48, dF2= -46.58
+    18Aug SZA 5 dn : dF1=  +6.91, dF2= +42.04
+    18Aug SZA 5 abs: dF1=  -0.41, dF2=  +4.59
+    18Aug SZA60 up : dF1=  +8.88, dF2=  +7.08
+    18Aug SZA60 dn : dF1= -15.97, dF2= -15.39
+    18Aug SZA60 abs: dF1=  +7.12, dF2=  +8.31
+  Discrepancy confirmed: 18Aug SZA5 dF1_dn = 6.91 vs body text 6.81 W m^-2
+  All four SZA5 F1D vs F1D* text differences (9.93, 40.1, 8.21, 35.13) exact match.
+
+  Low-sun reflection/transmission directions (F_1D - F_3D):
+    27Jun SZA60 1Dstar: up=-3.65, dn=+5.24
+    27Jun SZA60 1D    : up=-4.83, dn=+6.61
+    18Aug SZA60 1Dstar: up=-8.88, dn=+15.97
+    18Aug SZA60 1D    : up=-7.08, dn=+15.39
+
+  Back-solved domain-mean equivalent delta_F / (rCRE/100) [sign only]:
+    27Jun up : via F1D*=  +50.52, via F1D=  +49.68, rel_diff=1.67%
+    27Jun dn : via F1D*=  -54.55, via F1D=  -55.38, rel_diff=1.51%
+    27Jun abs: via F1D*=   +5.45, via F1D=   +5.50, rel_diff=0.81%
+    18Aug up : via F1D= +143.41; implied rCRE(F1D*)=-4.52% (text: less than 5%)
+    18Aug dn : via F1D*= -167.72, via F1D= -167.49, rel_diff=0.14%
+    18Aug abs: via F1D*=  +23.70, via F1D=  +24.04, rel_diff=1.43%
+    18Aug dn via F1D* if text 6.81 used:  -165.29
+    27Jun SZA60 abs (digitized 534.7% / 584.9%): via F1D*=+0.294, via F1D=+0.292 W m^-2 (tiny!)
+
+== 4. Table 2 Exact Count & Percentage Checks ==
+  27Jun SZA 5: ok+fail=4179/4179, sum(cats)=513 vs printed fail=509 [MISMATCH (513 != 509)]
+  27Jun SZA60: ok+fail=4179/4179, sum(cats)=2079 vs printed fail=2079 [MATCH]
+  18Aug SZA 5: ok+fail=2441/2441, sum(cats)=97 vs printed fail=97 [MATCH]
+  18Aug SZA60: ok+fail=2441/2441, sum(cats)=1073 vs printed fail=1073 [MATCH]
+   509/4179: exact=12.1799%, trunc2=12.17%, round2=12.18%, printed=12.17%
+  2100/4179: exact=50.2513%, trunc2=50.25%, round2=50.25%, printed=50.16%
+  2079/4179: exact=49.7487%, trunc2=49.74%, round2=49.75%, printed=49.74%
+    63/4179: exact= 1.5075%, trunc2= 1.50%, round2= 1.51%, printed=1.41%
+    59/4179: exact= 1.4118%, trunc2= 1.41%, round2= 1.41%, printed=1.41%
+  2344/2441: exact=96.0262%, trunc2=96.02%, round2=96.03%, printed=96.02%
+   339/2441: exact=13.8878%, trunc2=13.88%, round2=13.89%, printed=13.88%
+   556/2441: exact=22.7776%, trunc2=22.77%, round2=22.78%, printed=22.77%
+    29/2441: exact= 1.1880%, trunc2= 1.18%, round2= 1.19%, printed=1.188%
+  1035/4179: exact=24.7667%, trunc2=24.76%, round2=24.77%, printed=24.77%
+  1073/2441: exact=43.9574%, trunc2=43.95%, round2=43.96%, printed=43.96%
