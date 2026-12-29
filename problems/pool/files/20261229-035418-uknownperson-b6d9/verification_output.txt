@@ -1,0 +1,42 @@
+Independent verification summary for legacy-f33ab5bd585d (Kmec & Sir, 2024, HESS 28, 4947-4970)
+Source integrity: Crossref updated-by=None, update-to=None, vol=28, page=4947-4970.
+Exact SHA-256 matches (byte-identical to original record):
+  hess-28-4947-2024.xml: 287545 B, 810c9244f69dc75a6538efdcf71d890a1cf3ed5649e820b912c8d23940867177
+  Zenodo 10117915 main.py: 38152 B, e02ac3fc319452d104ca059a410f33b6a0d9ca9c38c2e014ae237e5b794a2c43
+  Zenodo 10117915 retention_curves.py: 4136 B, ec250db69af8fecca61f598637df9aa68807442f42c35885b8c86a3b9f9d1d74
+  Zenodo 10117915 random_perm_defined.npy: 320128 B, 7f432379d024d782b3da5ba960082b424f7fa34d3ab4ea1c4a98e21137a9f062
+  Zenodo 10117915 readMe.txt: 728 B, dc59425b844903f15a59562c0801fc4b1c981dfabd956e7e9fe06bee1d5cb52a
+  Zenodo 13768956 readMe.txt: 6487 B, 791a73e9e63398f21e249cdfb90834377ce36721a725b77ae5fe056722feba49
+
+Passing controls:
+  PC1: K_S(code)=15.0000000000 cm/min, K_S(Table 1)=15.0028 cm/min, a=0.300000
+  PC2: Appendix A3 row z=120 theoretical S_tail: q=7.5 -> 0.854016 (0.8540), q=10.0 -> 0.921758 (0.9218); 1D Eq.(9) roots: 0.751100, 0.842166, 0.910097
+  PC3: k(0.05)/k(0.01)=168.3078 (~170x)
+  PC4: C1=-576.89 Pa, C2=-1346.50 Pa
+  PC6: Dry-limit exponents geom=1.4000, harm=2.9912, arith=-0.1912
+
+Finding 1 (Eq. 8 & main.py lines 576-579):
+  Literal Eq. (8) [cm/min]: S=0.05 -> -0.0211, S=0.50 -> -28.5342, S=0.99 -> -266.3615, S=1.00 -> -231.9855
+  Passive source read confirms main.py lines 576-579 double negation.
+  Clean-room N=6 saturated column (0.40 s, q_top=15 cm/min):
+    buggy BC: S_bot=0.31144, P_bot=-1388.37 Pa, peak Q_bot=667.83 cm/min
+    free gravity BC: S_bot=0.99948, P_bot=-456.69 Pa, peak Q_bot=14.94 cm/min
+
+Finding 2 (Top-flux clamping & Figs 9/12):
+  Chamber V_max(50cm)=17.325 cm, V_sat(40cm)=13.853 cm, exact 1D t50=69.265 s (vs 187 s -> 2.70x)
+  Fig 12 Panel 4 (q=15, t=150s, z=40cm): V_nom=37.50 cm (2.16x chamber), lost=63.06%
+  main.py line 589 logs post-clamp Q_Z[0,:,:]
+
+Finding 3 (Equations, code, figures):
+  retention_curves.py line 51 supplies missing rho*g/100=98.1 Pa/cm (S=0.5: -5.8806 cm vs -576.89 Pa)
+  Eq. (4) at S=1.0: Pw=-403.82 Pa, Pd=-942.55 Pa
+  Fig 11 arith min: unscaled=310.89 @ S2=0.575 | scaled_diff=93.27 @ S2=0.575 (3.333x) | literal Eq.(11)=306.00 @ S2=0.355
+  random_perm_defined.npy: shape=(200,200,1) <f8, zero_count=0, nasob mean=1.01011515 (+1.0115% bias), max/min=3.8807
+  Exact Jensen excess (x=1/5): 61/60
+  main.py lines 528-538 evaluate Pw/Pd at old S; lines 256-258/291-293 omit x==0; local Z_number shadowing (353/405/435/518); dead sat_exceeded (499/644/647)
+  Fig 9a x-axis literally labeled 'Vertical distance [m]' (0-40, 100x error)
+  main.py lines 36/841-842 & 13768956 readMe.txt swap horizontal Z and vertical Y/X labels
+
+Finding 4 (Porous-track connectivity probe, theta=0.35):
+  4:1 contrast: k_par=1.2500, k_ser=0.8000, par/ser=1.5625x, geom/ser=1.2500x
+  100:1 contrast: k_par=5.0500, k_ser=0.1980, par/ser=25.5025x, geom/ser=5.0500x
