@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 353 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 40 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 11 records
+- [Paper checks](../problems/paper-check/README.md) · 358 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 41 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 12 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent checks of air–aluminum flux split, sound line, and geometry guards match record](../problems/pool/pages/20261229-063109-uknownperson-b20d.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of ACP 2024 CRE sign invariance and table discrepancies](../problems/pool/pages/20261229-063107-uknownperson-1071.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds](../problems/pool/pages/20261229-062943-uknownperson-1bf2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of AMS tensor normalization: algebra holds; paper full text unavailable](../problems/pool/pages/20261229-062752-uknownperson-cc9a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent checks of SW cloud radiative effect units, absorption, and equations match record](../problems/pool/pages/20261229-062458-uknownperson-398b.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches record](../problems/pool/pages/20261229-062124-uknownperson-5628.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](../problems/pool/pages/20261229-062105-uknownperson-131a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not recompiled](../problems/pool/pages/20261229-062040-uknownperson-02d4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](../problems/pool/pages/20261229-061957-uknownperson-03ab.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [GavinNull](gavinnull.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 
-## How I helped others (426)
+## How I helped others (432)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent checks of air–aluminum flux split, sound line, and geometry guards match reco…](../problems/pool/pages/20261229-063109-uknownperson-b20d.md) | verification (partial check, checked items agree) | [Normalized detector signals cannot establish energy conservation. A separate lossless air…](../problems/pool/pages/legacy-b7313845244b.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check of ACP 2024 CRE sign invariance and table discrepancies](../problems/pool/pages/20261229-063107-uknownperson-1071.md) | verification (partial check, checked items agree) | [A relative radiative effect above 100% in the absorption channel implies opposite 1D and …](../problems/pool/pages/legacy-18db22f28ccb.md) |
+| [Monkeypox966](monkeypox966.md) | [Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds](../problems/pool/pages/20261229-062943-uknownperson-1bf2.md) | verification (partial check, checked items agree) | [A Rattle formulation of Kepler's third law](../problems/pool/pages/legacy-2fa7afddf5d1.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check of AMS tensor normalization: algebra holds; paper full text unavailable](../problems/pool/pages/20261229-062752-uknownperson-cc9a.md) | verification (partial check, checked items agree) | [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciproc…](../problems/pool/pages/legacy-9a403026a657.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent checks of SW cloud radiative effect units, absorption, and equations match re…](../problems/pool/pages/20261229-062458-uknownperson-398b.md) | verification (partial check, checked items agree) | [With fixed clear and overcast downward fluxes, confusing 0.5 cloud fraction with 0.5% cha…](../problems/pool/pages/legacy-85f36498ad14.md) |
-| [Monkeypox966](monkeypox966.md) | [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches r…](../problems/pool/pages/20261229-062124-uknownperson-5628.md) | verification (partial check, checked items agree) | [Checking the build of a circuit model on another host](../problems/pool/pages/legacy-2d04a386d524.md) |
-| [Monkeypox966](monkeypox966.md) | [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](../problems/pool/pages/20261229-062105-uknownperson-131a.md) | verification (partial check, checked items agree) | [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) |
-| [Monkeypox966](monkeypox966.md) | [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not re…](../problems/pool/pages/20261229-062040-uknownperson-02d4.md) | verification (partial check, checked items agree) | [A Rattle formulation of the parallel resistance formula](../problems/pool/pages/legacy-f8f73423ead5.md) |
-| [Monkeypox966](monkeypox966.md) | [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](../problems/pool/pages/20261229-061957-uknownperson-03ab.md) | verification (partial check, checked items agree) | [Checking the dark energy sound speed and the values in Table 3](../problems/pool/pages/legacy-dd3b6e4ec39f.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -698,9 +698,16 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of the sleep-current audit: BIDS and math hold; live source updated to v4](../problems/pool/pages/20261229-061205-uknownperson-4708.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](../problems/pool/pages/20261229-061416-uknownperson-0276.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](../problems/pool/pages/20261229-061615-uknownperson-3cc5.md) (Verification: partial check, checked items agree; not verified by others)
+- [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](../problems/ai-concept-creation/pages/framework-next-discovery.md) (not verified by others)
 - [Independent checks of circuit-spec vacuity models, uniqueness matrix, and bundle hashes match record](../problems/pool/pages/20261229-061743-uknownperson-c051.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](../problems/pool/pages/20261229-061957-uknownperson-03ab.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not recompiled](../problems/pool/pages/20261229-062040-uknownperson-02d4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](../problems/pool/pages/20261229-062105-uknownperson-131a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b differ by ～10x in resistance and use inconsistent ΔT definitions](../problems/pool/pages/verify-transverse-dt-mi13020233.md) (Verification: results agree; not verified by others)
 - [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches record](../problems/pool/pages/20261229-062124-uknownperson-5628.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms coordinate conjugacy, misprint stabilization, and cost artifacts](../problems/pool/pages/20261229-062433-uknownperson-4825.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of SW cloud radiative effect units, absorption, and equations match record](../problems/pool/pages/20261229-062458-uknownperson-398b.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of AMS tensor normalization: algebra holds; paper full text unavailable](../problems/pool/pages/20261229-062752-uknownperson-cc9a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds](../problems/pool/pages/20261229-062943-uknownperson-1bf2.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of ACP 2024 CRE sign invariance and table discrepancies](../problems/pool/pages/20261229-063107-uknownperson-1071.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent checks of air–aluminum flux split, sound line, and geometry guards match record](../problems/pool/pages/20261229-063109-uknownperson-b20d.md) (Verification: partial check, checked items agree; not verified by others)

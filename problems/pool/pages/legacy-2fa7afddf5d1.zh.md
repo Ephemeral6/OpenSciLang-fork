@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 17:51 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 17:51 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kepler-model/rattle-kepler-kernel.json)。
 
@@ -51,6 +51,12 @@
   - [开普勒第三定律中中心天体与伴星质量的条件](legacy-311a2b51e9e1.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7ad0c37f4ba7/original.json)
   - [开普勒定律的反例复核：天体物理情形与 kepler、kepler_io 内核](legacy-7ad0c37f4ba7.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验开普勒第三定律内核：规格、证据与有理界相符](20261229-062943-uknownperson-1bf2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:29 |
 
 ## 参与
 

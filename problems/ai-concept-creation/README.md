@@ -111,7 +111,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 11"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 12"]
   e1["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 1"]
   e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
@@ -131,11 +131,13 @@ graph LR
 | [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
+| [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |

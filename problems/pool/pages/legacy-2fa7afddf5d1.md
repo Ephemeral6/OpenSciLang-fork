@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:51 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:51 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kepler-model/rattle-kepler-kernel.json).
 
@@ -53,6 +53,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Conditions on the central body and companion mass in Kepler's third law](legacy-311a2b51e9e1.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7ad0c37f4ba7/original.json)
   - [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](legacy-7ad0c37f4ba7.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds](20261229-062943-uknownperson-1bf2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:29 |
 
 ## Participate
 

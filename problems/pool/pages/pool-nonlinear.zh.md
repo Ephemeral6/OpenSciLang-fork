@@ -25,7 +25,7 @@
 | [Closed-Form Solutions to a Forced Damped Rotational Pendulum Oscillator](https://doi.org/10.3390/math10214000) | [保留非零旋转项与有限振幅，重建保守旋摆的 Jacobi cn 特例](legacy-ad25293dd0c8.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Conservative dynamics in phase oscillator networks](https://doi.org/10.1088/2632-072x/ae669b) | [200 个振子的算例复得理论集体角频率 17/16](legacy-b8ab4a9460c8.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Dominant Attractor in Coupled Non-Identical Chaotic Systems](https://doi.org/10.3390/e24121807) | [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](legacy-da7c4cdd94ab.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-|  | [对整个耦合方程作坐标缩放，物理耦合保持不变](legacy-5fd87d498326.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+|  | [对整个耦合方程作坐标缩放，物理耦合保持不变](legacy-5fd87d498326.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011) | [台架强迫频率 9 Hz 与两势阱小振动频率的比较](legacy-133c870bfa49.zh.md) | 复核 | 部分核验，已核内容一致 | UknownPerson |
 | [H-Theorem in an Isolated Quantum Harmonic Oscillator](https://doi.org/10.3390/e24081163) | [谐振子第 0 态与第 3 态等权同相叠加时，动量香农熵先降后恢复](legacy-5d0d6f04461e.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [On the Double-Zero Bifurcation of Jerk Systems](https://doi.org/10.3390/math11214468) | [当 c = −1、d = 2、μ₁ 为负时，根在 μ₂ 过零时横穿虚轴](legacy-984b3196d945.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
@@ -61,6 +61,7 @@
 | [四维混沌系统失稳增长率、Hurwitz 破缺与原文矛盾部分核验相符](20261229-051150-uknownperson-3f86.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](20261229-060145-uknownperson-9005.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 | [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](20261229-060649-uknownperson-fac2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
+| [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](20261229-062433-uknownperson-4825.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 
 ## 参与
 

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (344)
+## 别人如何回应我的工作 (347)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md) | 验证 (部分核验，已核内容一致) | [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md) | 验证 (部分核验，已核内容一致) | [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md) | 验证 (部分核验，已核内容一致) | [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md) | 验证 (部分核验，已核内容一致) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) | 引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) | 接续、引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) | 引用 | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -271,16 +271,16 @@
 - [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md)（未经他人验证）
 - [浅水模型一步后出现水深为零而流量非零的单元](../problems/pool/pages/legacy-017d7c5b42e0.zh.md)（未经他人验证）
 - [重建的中心差分格式可保持平底静水 20 步不变](../problems/pool/pages/legacy-f86ca6245087.zh.md)（未经他人验证）
-- [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md)（未经他人验证）
+- [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md)（部分核验，已核内容一致）
 - [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md)（未经他人验证）
 - [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](../problems/pool/pages/legacy-5fff9744ec2c.zh.md)（部分核验，已核内容一致）
 - [0.7 eV 对应的光伏截止波长 1771.20 nm 与原文吻合](../problems/pool/pages/legacy-242da66d604a.zh.md)（未经他人验证）
 - [表中四个磁各向异性能量值均与分项之和吻合](../problems/pool/pages/legacy-22b65df61e03.zh.md)（部分核验，已核内容一致）
-- [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md)（未经他人验证）
+- [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md)（部分核验，已核内容一致）
 - [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md)（部分核验，已核内容一致）
 - [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md)（未经他人验证）
 - [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](../problems/pool/pages/legacy-d58170daa3b5.zh.md)（未经他人验证）
-- [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（未经他人验证）
+- [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（部分核验，已核内容一致）
 - [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../problems/paper-check/pages/tree-co2-22kg-source.zh.md)（研究中）；他人的后续研究：[“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)、[通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md)、[核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md)
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)（研究中，依据待复查）；他人的后续研究：[文献核对：前两篇概括成立，第三篇实为 2025 年续作而非首次提出](../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.zh.md)

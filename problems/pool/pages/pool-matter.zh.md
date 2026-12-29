@@ -27,7 +27,7 @@
 | [Hollow-Core Photonic Crystal Fiber Mach–Zehnder Interferometer for Gas Sensing](https://doi.org/10.3390/s20102807) | [在等间距的合成光谱中，删掉回到氮气的那一帧，按最近波谷追踪会把 +1,220 pm 的红移读成 −480 pm 的蓝移](legacy-ef16115206c0.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Integrated photonic crystal selective emitter for thermophotovoltaics](https://doi.org/10.1117/1.jnp.10.016014) | [0.7 eV 对应的光伏截止波长 1771.20 nm 与原文吻合](legacy-242da66d604a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Large Uniaxial Magnetic Anisotropy of Hexagonal Fe-Hf-Sb Alloys](https://doi.org/10.3390/cryst10060430) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](legacy-b0867ae5aee7.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
-| [Magnetic Anisotropy in Single Crystals: A Review](https://doi.org/10.3390/geosciences8080302) | [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](legacy-9a403026a657.zh.md) | 未得到结论 | 未经他人验证 | Ephemeral6 |
+| [Magnetic Anisotropy in Single Crystals: A Review](https://doi.org/10.3390/geosciences8080302) | [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](legacy-9a403026a657.zh.md) | 未得到结论 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Measuring the Electron–Phonon Interaction in Two-Dimensional Superconductors with He-Atom Scattering](https://doi.org/10.3390/condmat5040079) | [高温近似下，氦散射强度的对数温度斜率约束有效层数与电子声子耦合的乘积](legacy-4f4d7ce6f985.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Molecular overtones and two-phonon combination bands in the near-infrared spectra of talc, brucite and lizardite](https://doi.org/10.5194/ejm-34-627-2022) | [近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性](legacy-71f9e587a4ec.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Multiband Superconductivity, Polarons, Jahn-Teller Polarons, Heterogeneity, and High-Temperature Superconductivity](https://doi.org/10.3390/condmat9040056) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](legacy-c21aa80b48ac.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
@@ -74,6 +74,7 @@
 | [部分核验自由费米子环与高斯态比较：V≤20 全枚举及 V=32–34 翻转均相符](20261229-052442-uknownperson-f625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:24 |
 | [复核确认五处晶格常数列表与位置顺序相反，倒序配对时有效折射率一致](verify-lattice-order-polym12040802.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 | [部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符](20261229-055211-uknownperson-7705.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
+| [独立复核磁化率归一化：代数结论成立，原文全文未取得](20261229-062752-uknownperson-cc9a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:27 |
 
 ## 参与
 

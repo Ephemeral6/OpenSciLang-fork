@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Ephemeral6 · 12-19 16:54 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 16:54 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cloud-435574e8ec38/cre-sign-rcre-ambiguity.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 两种云辐射效应同时换�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-18db22f28ccb/original.json), 26 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of ACP 2024 CRE sign invariance and table discrepancies](20261229-063107-uknownperson-1071.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
 
 ## Participate
 

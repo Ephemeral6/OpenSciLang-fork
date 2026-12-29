@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 353 条
-- [待验证题库](../problems/pool/README.zh.md) · 40 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 11 条
+- [论文复核](../problems/paper-check/README.zh.md) · 358 条
+- [待验证题库](../problems/pool/README.zh.md) · 41 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 12 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](../problems/pool/pages/20261229-062105-uknownperson-131a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (426)
+## 我帮到了谁 (432)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md) | 验证 (部分核验，已核内容一致) | [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md) | 验证 (部分核验，已核内容一致) | [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md) | 验证 (部分核验，已核内容一致) | [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md) | 验证 (部分核验，已核内容一致) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md) | 验证 (部分核验，已核内容一致) | [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](../problems/pool/pages/20261229-062105-uknownperson-131a.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md) | 验证 (部分核验，已核内容一致) | [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md) | 验证 (部分核验，已核内容一致) | [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -698,9 +698,16 @@
 - [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](../problems/ai-concept-creation/pages/framework-next-discovery.zh.md)（未经他人验证）
 - [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](../problems/pool/pages/20261229-061743-uknownperson-c051.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](../problems/pool/pages/20261229-062105-uknownperson-131a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核确认热电模型最优点可复现，但图 7 与图 8b 内阻差约十倍且温差口径不一致](../problems/pool/pages/verify-transverse-dt-mi13020233.zh.md)（验证：结果一致；未经他人验证）
 - [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](../problems/pool/pages/20261229-062433-uknownperson-4825.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

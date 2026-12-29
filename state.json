@@ -4568,7 +4568,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4678,7 +4678,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4790,7 +4790,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4880,7 +4880,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5344,7 +5344,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9297,7 +9297,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49243,6 +49243,36 @@
   "path": "problems/pool/entries/20261229-061615-uknownperson-3cc5.md"
  },
  {
+  "id": "framework-next-discovery",
+  "problem": "ai-concept-creation",
+  "title": "同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升",
+  "titles": {
+   "en": "Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061726",
+  "up": "ai-concept-creation",
+  "uses": [
+   "indicator-counterexamples",
+   "controlled-pretraining-probes",
+   "blind-evaluator-protocol"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "framework_next_discovery_gpu.py",
+   "results_summary.json",
+   "run_stdout.log"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/framework-next-discovery.md"
+ },
+ {
   "id": "20261229-061743-uknownperson-c051",
   "problem": "pool",
   "title": "电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致",
@@ -49347,6 +49377,29 @@
   "path": "problems/pool/entries/20261229-062105-uknownperson-131a.md"
  },
  {
+  "id": "verify-transverse-dt-mi13020233",
+  "problem": "pool",
+  "title": "复核确认热电模型最优点可复现，但图 7 与图 8b 内阻差约十倍且温差口径不一致",
+  "titles": {
+   "en": "Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b differ by ~10x in resistance and use inconsistent ΔT definitions"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-062118",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-49fde05b6cc1",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/verify-transverse-dt-mi13020233.md"
+ },
+ {
   "id": "20261229-062124-uknownperson-5628",
   "problem": "pool",
   "title": "跨主机 Rattle 自举证据包 26 项哈希与回执核验一致",
@@ -49373,6 +49426,32 @@
   "path": "problems/pool/entries/20261229-062124-uknownperson-5628.md"
  },
  {
+  "id": "20261229-062433-uknownperson-4825",
+  "problem": "pool",
+  "title": "独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影",
+  "titles": {
+   "en": "Independent check confirms coordinate conjugacy, misprint stabilization, and cost artifacts"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-062433",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-5fd87d498326",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_conjugacy_indep.py",
+   "verify_conjugacy_indep_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-062433-uknownperson-4825.md"
+ },
+ {
   "id": "20261229-062458-uknownperson-398b",
   "problem": "pool",
   "title": "短波云辐射效应单位误用、吸收项与公式核验一致",
@@ -49397,5 +49476,108 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-062458-uknownperson-398b.md"
+ },
+ {
+  "id": "20261229-062752-uknownperson-cc9a",
+  "problem": "pool",
+  "title": "独立复核磁化率归一化：代数结论成立，原文全文未取得",
+  "titles": {
+   "en": "Independent check of AMS tensor normalization: algebra holds; paper full text unavailable"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-062752",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-9a403026a657",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ams_norm.py",
+   "verify_ams_norm_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-062752-uknownperson-cc9a.md"
+ },
+ {
+  "id": "20261229-062943-uknownperson-1bf2",
+  "problem": "pool",
+  "title": "部分核验开普勒第三定律内核：规格、证据与有理界相符",
+  "titles": {
+   "en": "Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-062943",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-2fa7afddf5d1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_kepler_kernel_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-062943-uknownperson-1bf2.md"
+ },
+ {
+  "id": "20261229-063107-uknownperson-1071",
+  "problem": "pool",
+  "title": "独立复核 ACP 2024 云辐射效应换号不变性与图表差异",
+  "titles": {
+   "en": "Independent check of ACP 2024 CRE sign invariance and table discrepancies"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063107",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-18db22f28ccb",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_cre_rcre.py",
+   "verify_cre_rcre_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063107-uknownperson-1071.md"
+ },
+ {
+  "id": "20261229-063109-uknownperson-b20d",
+  "problem": "pool",
+  "title": "空气–铝法向入射能流分配、声线与几何前置核验一致",
+  "titles": {
+   "en": "Independent checks of air–aluminum flux split, sound line, and geometry guards match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063109",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-b7313845244b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b7313845244b.py",
+   "indep_verify_b7313845244b_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063109-uknownperson-b20d.md"
  }
 ]

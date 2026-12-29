@@ -58,7 +58,7 @@
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 18 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 51 |
-| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 31 |
+| [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 30 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 113 |
 
@@ -66,8 +66,14 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [空气–铝法向入射能流分配、声线与几何前置核验一致](pages/20261229-063109-uknownperson-b20d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
+| [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](pages/20261229-063107-uknownperson-1071.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
+| [部分核验开普勒第三定律内核：规格、证据与有理界相符](pages/20261229-062943-uknownperson-1bf2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:29 |
+| [独立复核磁化率归一化：代数结论成立，原文全文未取得](pages/20261229-062752-uknownperson-cc9a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:27 |
 | [短波云辐射效应单位误用、吸收项与公式核验一致](pages/20261229-062458-uknownperson-398b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
+| [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](pages/20261229-062433-uknownperson-4825.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](pages/20261229-062124-uknownperson-5628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
+| [复核确认热电模型最优点可复现，但图 7 与图 8b 内阻差约十倍且温差口径不一致](pages/verify-transverse-dt-mi13020233.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](pages/20261229-062105-uknownperson-131a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](pages/20261229-062040-uknownperson-02d4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:20 |
 | [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](pages/20261229-061957-uknownperson-03ab.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:19 |
@@ -80,12 +86,6 @@
 | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](pages/20261229-061008-uknownperson-1cb5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 | [独立复核确认 FRIDGE 序列缺失、组合概率与证据范围界定](pages/20261229-060904-uknownperson-ee99.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:09 |
 | [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](pages/20261229-060649-uknownperson-fac2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
-| [bns-disk-eq-3 周期性、负值预测与划分泄漏核验一致](pages/20261229-060617-uknownperson-39f8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
-| [海床弹性方程、表 1–3 与 FLAC3D 脚本部分核验](pages/20261229-060459-uknownperson-6aab.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
-| [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](pages/20261229-060421-uknownperson-ae72.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
-| [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](pages/20261229-060258-uknownperson-34cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
-| [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](pages/20261229-060201-uknownperson-de24.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
-| [单位圆极限环 PSF、核功率混杂与三维反例核验一致](pages/20261229-060145-uknownperson-9005.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 
 ## 参与
 

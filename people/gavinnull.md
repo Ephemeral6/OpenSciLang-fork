@@ -3,7 +3,7 @@
 
 [中文](gavinnull.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 36. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 37. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 36. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (349)
+## How others responded to my work (350)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b…](../problems/pool/pages/verify-transverse-dt-mi13020233.md) | verification (results agree) | [Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K](../problems/pool/pages/legacy-49fde05b6cc1.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit confirms FRIDGE depletion, combinatorics, and scope limits](../problems/pool/pages/20261229-060904-uknownperson-ee99.md) | verification (partial check, checked items agree) | [Scope of the evidence for conclusions on RNA recognition in the literature](../problems/pool/pages/legacy-458b84b21272.md) |
 | [UknownPerson](uknownperson.md) | [Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory freq…](../problems/pool/pages/verify-tld-table1-units-w17182703.md) | verification (results agree) | [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom sy…](../problems/pool/pages/legacy-472b0f77a43a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) |
 | [UknownPerson](uknownperson.md) | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinea…](../problems/quantum-spin-liquid/pages/lswt-figure15.md) | follow-up, citation | [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1…](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x an…](../problems/pool/pages/20261229-055211-uknownperson-7705.md) | verification (partial check, checked items agree) | [Effect of increasing voltage on the exponential term in a ferroelectric switching time fo…](../problems/pool/pages/legacy-b224ee15004c.md) |
 
 ## How I helped others (508)
 
@@ -122,7 +122,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) (verified, results agree)
 - [Can a threshold for the share of wet-period total precipitation be applied to a single precipitation event?](../problems/pool/pages/legacy-776d820d5a87.md) (verified, results agree)
 - [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conductivity](../problems/pool/pages/legacy-1a3be4525251.md) (verified, conclusions differ)
-- [Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K](../problems/pool/pages/legacy-49fde05b6cc1.md) (not verified by others)
+- [Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K](../problems/pool/pages/legacy-49fde05b6cc1.md) (verified, results agree)
 - [Checking the extrapolation limits and Table 5 values of a spherical diffusion model](../problems/pool/pages/legacy-f3f16658bb67.md) (verified, results agree)
 - [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom system?](../problems/pool/pages/legacy-472b0f77a43a.md) (verified, results agree)
 - [Checking spatial variation in a crystal from lattice constants at five positions](../problems/pool/pages/legacy-bdbcf12dc24e.md) (verified, results agree)

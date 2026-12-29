@@ -76,7 +76,7 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 ### Inconclusive records
 
 - [Comparison of twenty-two rules for catalytic reactions](../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
-- [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
+- [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../problems/pool/pages/legacy-9a403026a657.md) · partial check, checked items agree
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
 - [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../problems/pool/pages/legacy-f45b4b35517f.md) · not verified by others
 - [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../problems/pool/pages/legacy-96c790ebebd3.md) · verified, results agree

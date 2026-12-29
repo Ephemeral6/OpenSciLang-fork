@@ -37,7 +37,7 @@
 | [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
 | [Electrical Modelling and Mismatch Effects of Thermoelectric Modules on Performance of a Thermoelectric Generator for En…](https://doi.org/10.3390/en14113189) | [串并联热电模块何时能达到逐片独立匹配的总功率](legacy-1196386c231a.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791) | [用名义组分复算钙钛矿表 1 的容忍因子](legacy-88d9f52b14fc.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
-| [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer …](https://doi.org/10.3390/mi13020233) | [复核 300 K 下的热电优值最优角度与组分](legacy-49fde05b6cc1.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer …](https://doi.org/10.3390/mi13020233) | [复核 300 K 下的热电优值最优角度与组分](legacy-49fde05b6cc1.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Global Supply of Secondary Lithium from Lithium-Ion Battery Recycling](https://doi.org/10.3390/recycling10040122) | [产量下降时，单年回收模型的份额可达 101/11](legacy-a29dadb46b71.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Interannual variability of wind climates and wind turbine annual energy production](https://doi.org/10.5194/wes-3-651-2018) | [风气候与风机年发电量的年际变率（Pryor 等，2018）复核：总发电量的 0.60 倍错误、式 (1)、四分位距减半与存档差异](legacy-37798b870a64.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Irradiance and cloud optical properties from solar photovoltaic systems](https://doi.org/10.5194/amt-16-4975-2023) | [光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档](legacy-03fc4294fe54.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -102,6 +102,7 @@
 | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](20261229-042809-uknownperson-734a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
 | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](20261229-044726-uknownperson-cf6e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
+| [复核确认热电模型最优点可复现，但图 7 与图 8b 内阻差约十倍且温差口径不一致](verify-transverse-dt-mi13020233.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 
 ## 参与
 

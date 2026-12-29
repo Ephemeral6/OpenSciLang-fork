@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 11 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 12 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,11 +20,11 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (11) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 11 · Disputed or needing review 0.
+Research results (12) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 12 · Disputed or needing review 0.
 
-- **Finding** · [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](../../problems/ai-concept-creation/pages/controlled-pretraining-probes.md) · not verified by others
-  - E4＿explicit receives twice as many supervised＿tokens (819,200) as E0..E3 (409,600) because intermediate z is supervised; although forward＿tokens matches exactly (2,867,200), E4 se…
+- **Finding** · [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](../../problems/ai-concept-creation/pages/framework-next-discovery.md) · not verified by others
+  - The Stage-2 novel invariant ((g(x1,x2)+g(x2,x3))＊x1)%17 remained at the floor (～0.09–0.10, slightly above 1/17 ≈ 0.059) for all three groups within 256 steps; this study cannot ru…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/controlled-pretraining-probes.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/framework-next-discovery.md)
 
 </details>

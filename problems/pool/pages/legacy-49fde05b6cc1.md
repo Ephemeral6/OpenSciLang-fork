@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · GavinNull · 12-24 01:24 UTC
+**verified, results agree** · GavinNull · 12-24 01:24 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/thermoelectric-f2ef13f4dfca/transverse-dt-mismatch.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 复核 300 K 下的热电优值
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-49fde05b6cc1/original.json), 10 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b differ by ~10x in resistance and use inconsistent ΔT definitions](verify-transverse-dt-mi13020233.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 
 ## Participate
 

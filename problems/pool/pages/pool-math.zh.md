@@ -42,7 +42,7 @@
 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641) | [先将场变换到介质共动系，应用本构关系再变回实验室系](legacy-eb0363e24647.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Low-Complexity Numerical Approach for the Diffusion Equation with Variable Diffusion Coefficient](https://doi.org/10.3390/math14020285) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](legacy-7daae22bd7c0.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](legacy-6bc6b683131e.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
-| [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997) | [归一化测点信号不足以检验能流守恒](legacy-b7313845244b.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Modulation of Surface Elastic Waves and Surface Acoustic Waves by Acoustic–Elastic Metamaterials](https://doi.org/10.3390/cryst14110997) | [归一化测点信号不足以检验能流守恒](legacy-b7313845244b.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [New Stable, Explicit, Shifted-Hopscotch Algorithms for the Heat Equation](https://doi.org/10.3390/mca26030061) | [精确的双节点反例表明，五阶段 S3 的局部凸更新仍可改变绝热无源链的热容加权能量](legacy-088c445a756d.zh.md) | 反例 | 部分核验，已核内容一致 | UknownPerson |
 | [Nondestructive Evaluation of Thermal Aging in Al6061 Alloy by Measuring Acoustic Nonlinearity of Laser-Generated Surfac…](https://doi.org/10.3390/met10010038) | [三种收发方式都在 20 分钟、2 小时和 100 小时出现局部谷值](legacy-6ac615011cf3.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Numerical Simulation of Feller’s Diffusion Equation](https://doi.org/10.3390/math7111067) | [按印刷显式格式取 γ = 0，固定累计概率仍允许节点加权和改变](legacy-3d665f36b6ef.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
@@ -101,6 +101,7 @@
 | [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](20261228-133806-uknownperson-e267.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:38 |
 | [部分复核确认 Gunell（2021）双群体电子温度、极点阶数与阻尼长度反例](20261229-050059-uknownperson-c2c5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](20261229-061008-uknownperson-1cb5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
+| [空气–铝法向入射能流分配、声线与几何前置核验一致](20261229-063109-uknownperson-b20d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
 
 ## 参与
 

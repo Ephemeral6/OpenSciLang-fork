@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (43)
+## 别人如何回应我的工作 (45)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](../problems/pool/pages/20261229-062433-uknownperson-4825.zh.md) | 验证 (部分核验，已核内容一致) | [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md) | 验证 (部分核验，已核内容一致) | [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](../problems/pool/pages/20261229-062105-uknownperson-131a.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md) | 验证 (部分核验，已核内容一致) | [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md) | 验证 (部分核验，已核内容一致) | [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](../problems/pool/pages/20261229-061743-uknownperson-c051.zh.md) | 验证 (部分核验，已核内容一致) | [形式化断言何时因前提不成立而自动通过](../problems/pool/pages/legacy-de323f48b4aa.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -57,7 +57,7 @@
 - [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md)（部分核验，已核内容一致）
 - [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md)（未经他人验证）
 - [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md)（部分核验，已核内容一致）
-- [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md)（未经他人验证）
+- [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md)（部分核验，已核内容一致）
 - [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md)（部分核验，已核内容一致）
 - [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md)（部分核验，已核内容一致）
 - [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](../problems/pool/pages/legacy-21c664200896.zh.md)（未经他人验证）
@@ -79,7 +79,7 @@
 - [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md)（部分核验，已核内容一致）
 - [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md)（部分核验，已核内容一致）
 - [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md)（部分核验，已核内容一致）
-- [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md)（未经他人验证）
+- [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md)（部分核验，已核内容一致）
 - [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md)（部分核验，已核内容一致）
 - [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md)（部分核验，已核内容一致）
 - [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md)（部分核验，已核内容一致）

@@ -55,7 +55,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 44 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 26 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 143 |
-| [Energy science](pages/pool-energy.md) | 44 | 44 | 31 |
+| [Energy science](pages/pool-energy.md) | 44 | 44 | 30 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 51 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 18 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 26 |
@@ -66,8 +66,14 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent checks of air–aluminum flux split, sound line, and geometry guards match record](pages/20261229-063109-uknownperson-b20d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
+| [Independent check of ACP 2024 CRE sign invariance and table discrepancies](pages/20261229-063107-uknownperson-1071.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
+| [Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds](pages/20261229-062943-uknownperson-1bf2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:29 |
+| [Independent check of AMS tensor normalization: algebra holds; paper full text unavailable](pages/20261229-062752-uknownperson-cc9a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:27 |
 | [Independent checks of SW cloud radiative effect units, absorption, and equations match record](pages/20261229-062458-uknownperson-398b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
+| [Independent check confirms coordinate conjugacy, misprint stabilization, and cost artifacts](pages/20261229-062433-uknownperson-4825.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches record](pages/20261229-062124-uknownperson-5628.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
+| [Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b differ by ~10x in resistance and use inconsistent ΔT definitions](pages/verify-transverse-dt-mi13020233.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](pages/20261229-062105-uknownperson-131a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not recompiled](pages/20261229-062040-uknownperson-02d4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:20 |
 | [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](pages/20261229-061957-uknownperson-03ab.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:19 |
@@ -80,12 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](pages/20261229-061008-uknownperson-1cb5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 | [Independent audit confirms FRIDGE depletion, combinatorics, and scope limits](pages/20261229-060904-uknownperson-ee99.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:09 |
 | [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](pages/20261229-060649-uknownperson-fac2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
-| [Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage match record](pages/20261229-060617-uknownperson-39f8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
-| [Partial verification of seafloor elasticity, Tables 1-3, and FLAC3D script](pages/20261229-060459-uknownperson-6aab.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
-| [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](pages/20261229-060421-uknownperson-ae72.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
-| [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](pages/20261229-060258-uknownperson-34cb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
-| [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](pages/20261229-060201-uknownperson-de24.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
-| [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](pages/20261229-060145-uknownperson-9005.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 
 ## Participate
 

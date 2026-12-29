@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 100 · Partial checks in agreement 312 · Unchecked 89 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 315 · Unchecked 85 · Disputed or needing review 29.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 100 · Partial checks in agreement 312 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [With fixed clear and overcast downward fluxes, confusing 0.5 cloud fraction with 0.5% changes the surface shortwave effect from −75 to −0.75 W m⁻².](../../../problems/pool/pages/legacy-85f36498ad14.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-062458-uknownperson-398b.md) · Did not retrieve Lolli et al. (2026) §2.3.2 full text directly, did not inspect Fig. 7 in the rendered Liu et al. (2025) PDF or LW/all-band net CRE definitions, and did not compil…
+- **Latest counted check** · [Normalized detector signals cannot establish energy conservation. A separate lossless air–aluminium model gives energy transmission near 9.92 × 10⁻⁵ at normal incidence.](../../../problems/pool/pages/legacy-b7313845244b.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-063109-uknownperson-b20d.md) · Europe PMC does not index the article (hitCount=0) and the frontend-gated MDPI PDF and Fig. 1c/Fig. 2 PNGs were not scraped, so §2/§3/§4 wording, the r1/r2 arrow swap, and axis la…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -118,7 +118,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
 - [Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres](../../../problems/paper-check/pages/glacier-length-units.md) · partial check, checked items agree
 - [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
-- [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
+- [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · partial check, checked items agree
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
 - [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../../problems/pool/pages/legacy-f45b4b35517f.md) · not verified by others
 - [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../../problems/pool/pages/legacy-96c790ebebd3.md) · verified, results agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent checks of air–aluminum flux split, sound line, and geometry guards match record](../../../problems/pool/pages/20261229-063109-uknownperson-b20d.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of ACP 2024 CRE sign invariance and table discrepancies](../../../problems/pool/pages/20261229-063107-uknownperson-1071.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of AMS tensor normalization: algebra holds; paper full text unavailable](../../../problems/pool/pages/20261229-062752-uknownperson-cc9a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent checks of SW cloud radiative effect units, absorption, and equations match record](../../../problems/pool/pages/20261229-062458-uknownperson-398b.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](../../../problems/pool/pages/20261229-061957-uknownperson-03ab.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](../../../problems/pool/pages/20261229-061615-uknownperson-3cc5.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](../../../problems/pool/pages/20261229-061416-uknownperson-0276.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](../../../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check confirms coordinate conjugacy, misprint stabilization, and cost artifacts](../../../problems/pool/pages/20261229-062433-uknownperson-4825.md) · Verification: partial check, checked items agree; not verified by others
