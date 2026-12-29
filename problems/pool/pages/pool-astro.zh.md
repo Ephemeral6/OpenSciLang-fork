@@ -146,6 +146,7 @@
 | [独立复核：J1023+0038与J16、B20频差1.777σ和0.089σ](20261229-100649-uknownperson-5db5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](20261229-101733-uknownperson-7258.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
 | [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](20261229-102305-uknownperson-558d.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
+| [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](20261229-102506-uknownperson-0f06.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 
 ## 参与
 

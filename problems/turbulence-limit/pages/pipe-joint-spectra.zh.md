@@ -149,6 +149,10 @@ python -B plot.py out joint.png
 |---|---|---|---|---|
 | [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](pipe-smooth-extension.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 09:52 |
 
+## 被引用
+
+- [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](pipe-energy-envelope.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

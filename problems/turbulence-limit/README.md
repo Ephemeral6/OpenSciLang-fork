@@ -42,6 +42,7 @@ Give file names, release, tabulated $Re_\tau$, peak extraction rule, fit weights
 ## Reusable methods
 
 - Difference in mean absolute error across two equally weighted conditions · [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](pages/20261226-132117-uknownperson-8a08.md)
+- Minimum remainder required for a target RMS peak · [Stationary energy balance bounds continuous pipe peaks, with mean flow and spectra using at least 73% of the gradient budget in five cases](pages/pipe-energy-envelope.md)
 - Normalized vertex location for three unevenly spaced points · [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](pages/pipe-figure-seven.md)
 - Relative standard error of a fitted coefficient in percent · [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](pages/pipe-fit-errors.md)
 - Bound the wall distance of the axis from the last three known cell centers · [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](pages/pipe-grid-check.md)
@@ -64,49 +65,51 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 49"]
-  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 30"]:::changed
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 50"]
+  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 31"]:::changed
   e2["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data…<br/>Follow-up records: 5"]:::changed
   e3["Snapshot shell numbers reproduce exactly azimuthal low modes are 2.5…<br/>Follow-up records: 9"]:::changed
   e4["Chen–Sreenivasan peak law with published constants sits about 0.21 ab…<br/>Follow-up records: 2"]:::changed
   e5["The azimuthal low-mode excess of the shell variance is a coherent imp…<br/>Follow-up records: 6"]:::changed
   e6["Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F<br/>Follow-up records: 2"]:::changed
   e7["Pipe cases C and F have peak discrepancies, but the budget grids agre…<br/>Follow-up records: 4"]:::changed
-  e8["Both variance limits admit full two-dimensional spectra in five pipe …<br/>Follow-up records: 1"]:::changed
+  e8["Both variance limits admit full two-dimensional spectra in five pipe …<br/>Follow-up records: 2"]:::changed
   e9["Wall gradients predict broad variations of short-wave energy on one p…<br/>Follow-up records: 1"]:::changed
   e10["Axially varying velocity contributes to low azimuthal correlations in…<br/>Follow-up records: 4"]:::changed
   e11["Slopes from five lower Reynolds numbers reduce squared-fluctuation pr…<br/>Follow-up records: 5"]:::changed
   e12["Wavelength changes reduce errors in six pipe cases but do not establi…<br/>Follow-up records: 3"]:::changed
-  e13["Two pipe spectra recover mean velocity from their difference, but zer…<br/>Follow-up records: 3"]:::changed
-  e14["Wall gradients predict broad velocity patterns near the peak in one p…<br/>Follow-up records: 2"]:::changed
-  e15["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 13"]:::changed
-  e16["Entry-level task: check that the three papers cited in the topic back…<br/>Follow-up records: 1"]:::changed
-  e17["Reading task: write down the exact Chen–Sreenivasan prediction for th…<br/>Follow-up records: 4"]:::changed
-  e18["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 6"]:::changed
-  e19["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
-  e20["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
-  e21["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 58"]
-  e21 --> e0
+  e13["Smooth solenoidal fields attain both variance endpoints in five pipe …<br/>Follow-up records: 1"]:::changed
+  e14["Two pipe spectra recover mean velocity from their difference, but zer…<br/>Follow-up records: 4"]:::changed
+  e15["Wall gradients predict broad velocity patterns near the peak in one p…<br/>Follow-up records: 2"]:::changed
+  e16["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 14"]:::changed
+  e17["Entry-level task: check that the three papers cited in the topic back…<br/>Follow-up records: 1"]:::changed
+  e18["Reading task: write down the exact Chen–Sreenivasan prediction for th…<br/>Follow-up records: 4"]:::changed
+  e19["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 6"]:::changed
+  e20["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
+  e21["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
+  e22["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 59"]
+  e22 --> e0
   e0 --> e1
-  e15 --> e2
+  e16 --> e2
   e1 --> e3
-  e18 --> e4
+  e19 --> e4
   e3 --> e5
   e7 --> e6
-  e20 --> e7
-  e13 --> e8
-  e14 --> e9
+  e21 --> e7
+  e14 --> e8
+  e15 --> e9
   e11 --> e10
   e5 --> e11
   e10 --> e12
-  e15 --> e13
-  e12 --> e14
-  e1 --> e15
-  e21 --> e16
-  e2 --> e17
-  e0 --> e18
-  e21 --> e19
-  e0 --> e20
+  e8 --> e13
+  e16 --> e14
+  e12 --> e15
+  e1 --> e16
+  e22 --> e17
+  e2 --> e18
+  e0 --> e19
+  e22 --> e20
+  e0 --> e21
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -114,9 +117,9 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 28)
+- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law](pages/20261226-084215-gavinnull-793e.md) (citing records: 29)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](pages/20261226-143259-gavinnull-5860.md) (citing records: 16)
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 14)
+- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](pages/pipe-y5197-drift.md) (citing records: 15)
 - [Verification holds: the fluctuation columns of the C and F summary-table rows disagree with the profiles, and neither normalisation, other files nor peak-extraction variants explain it](pages/20261228-023739-gavinnull-1eab.md) (citing records: 11)
 - [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error and cannot test the S1/S2 error model](pages/20261226-145806-gavinnull-d1a0.md) (citing records: 8)
 
@@ -138,6 +141,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Stationary energy balance bounds continuous pipe peaks, with mean flow and spectra using at least 73% of the gradient budget in five cases](pages/pipe-energy-envelope.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 10:13 |
 | [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](pages/pipe-smooth-extension.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 09:52 |
 | [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](pages/20261229-090514-uknownperson-69ef.md) | Verification: results partly agree; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
 | [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/4 law under a common offset](pages/verify-tlim-793e-w4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
@@ -157,7 +161,6 @@ The following results are cited by other records and still need complete verific
 | [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](pages/20261228-131734-uknownperson-653e.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:17 |
 | [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](pages/20261228-131558-uknownperson-448e.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:15 |
 | [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](pages/20261228-121952-uknownperson-f6bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:19 |
-| [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](pages/pipe-peak-ranking.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
 
 ## Participate
 

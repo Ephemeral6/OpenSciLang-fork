@@ -67,6 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复核松岛冰架双峰模态筛选与精确容差界](pages/20261229-102540-uknownperson-3718.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
+| [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](pages/20261229-102506-uknownperson-0f06.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 | [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](pages/20261229-102305-uknownperson-558d.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
 | [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](pages/20261229-102256-uknownperson-7a45.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
 | [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](pages/20261229-101733-uknownperson-7258.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
@@ -85,7 +86,6 @@
 | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](pages/20261229-100454-uknownperson-6863.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](pages/20261229-100426-uknownperson-2aa3.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](pages/20261229-100339-uknownperson-7042.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
-| [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](pages/20261229-095648-uknownperson-4c6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 
 ## 参与
 

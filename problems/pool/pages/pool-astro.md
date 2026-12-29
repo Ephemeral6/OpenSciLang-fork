@@ -148,6 +148,7 @@ This record is written in Chinese. Original title: 天体物理
 | [Independent check: J1023+0038 vs J16 and B20 are 1.777σ and 0.089σ](20261229-100649-uknownperson-5db5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values agree](20261229-101733-uknownperson-7258.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
 | [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](20261229-102305-uknownperson-558d.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
+| [Verified: with Gaia DR3 errors the J0437−4715 declination offset drops to 1.181σ](20261229-102506-uknownperson-0f06.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 
 ## Participate
 

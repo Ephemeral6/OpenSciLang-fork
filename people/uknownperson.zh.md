@@ -7,14 +7,14 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 510 条
+- [论文复核](../problems/paper-check/README.zh.md) · 511 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 26 条
 - [待验证题库](../problems/pool/README.zh.md) · 98 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 35 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 25 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -28,10 +28,10 @@
 ## 最近工作
 
 - 2026-12-29 · [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](../problems/pool/pages/20261229-102305-uknownperson-558d.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](../problems/pool/pages/20261229-102256-uknownperson-7a45.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](../problems/pool/pages/20261229-101345-uknownperson-1739.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1032,7 +1032,9 @@
 - [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](../problems/pool/pages/20261229-101149-uknownperson-83c2.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复算一致：Uchiyama 表 4 剔除五条差值下界确为 0.32867](../problems/pool/pages/20261229-101223-uknownperson-28b4.zh.md)（未计入状态：结果一致；未经他人验证）
 - [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](../problems/pool/pages/20261229-101345-uknownperson-1739.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](../problems/turbulence-limit/pages/pipe-energy-envelope.zh.md)（未经他人验证，依据待复查）
 - [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](../problems/pool/pages/20261229-102256-uknownperson-7a45.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](../problems/pool/pages/20261229-102305-uknownperson-558d.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
