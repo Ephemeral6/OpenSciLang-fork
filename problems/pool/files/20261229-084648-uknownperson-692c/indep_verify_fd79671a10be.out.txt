@@ -1,0 +1,35 @@
+[A] Table I-II arithmetic & MDL complexity checks
+  MISPRINT CHECK Pantheon+ esr-expansion-i-2: printed k=9 (9*ln2=6.238) vs k_tree=5 (5*ln3=5.4931 == 5.49)
+  All 9 rows pass Residuals+Function+Parameter=Total (±0.01) & k_tree*ln(n)=Function (±0.005).
+
+[B] Flat-FLRW kinematics & 401-pt benchmark windows
+  CC        lcdm-cc            H0=68.160 q0=-0.5216 w0=-0.6811 z_tr= 0.6224 z_DEC=    NONE R(zw)=1.0000 dev= 0.00% lgR1100=+0.000e+00 lgRbbn=+0
+  CC        esr-expansion-i-2  H0=63.106 q0=-0.0881 w0=-0.3921 z_tr= 0.5210 z_DEC=  223.32 R(zw)=0.9433 dev= 7.41% lgR1100=+2.256e+00 lgRbbn=+156.8
+  CC        esr-expansion-i-3  H0=67.548 q0=-0.4144 w0=-0.6096 z_tr= 0.7077 z_DEC=    4.12 R(zw)=1.0487 dev= 4.87% lgR1100=+2.754e+02 lgRbbn=+2.543e+08
+  CC        esr-expansion-i-5  H0=62.313 q0=+0.0001 w0=-0.3332 z_tr=   NONE z_DEC=    NONE R(zw)=0.8999 dev=10.01% lgR1100=-1.258e+00 lgRbbn=-1.585
+  Pantheon+ lcdm-pantheon      H0=73.244 q0=-0.5041 w0=-0.6694 z_tr= 0.5939 z_DEC=    NONE R(zw)=1.0000 dev= 0.00% lgR1100=+0.000e+00 lgRbbn=+0
+  Pantheon+ esr-expansion-ii-1 H0=73.110 q0=-0.5000 w0=-0.6667 z_tr= 0.4547 z_DEC=    1.90 R(zw)=1.9676 dev=96.76% lgR1100=+1.670e+03 lgRbbn=+4.5e+09
+  Pantheon+ esr-expansion-i-2  H0=72.664 q0=-0.3143 w0=-0.5428 z_tr= 9.5686 z_DEC=10138.73 R(zw)=0.6952 dev=30.48% lgR1100=-4.788e-01 lgRbbn=+36.14
+  Pantheon+ esr-expansion-i-3  H0=72.779 q0=-0.4303 w0=-0.6202 z_tr= 0.7553 z_DEC=    4.27 R(zw)=1.0342 dev= 3.83% lgR1100=+2.678e+02 lgRbbn=+2.474e+08
+  Pantheon+ esr-expansion-ii-5 H0=73.908 q0=-0.4362 w0=-0.6241 z_tr= 0.6326 z_DEC=    2.72 R(zw)=1.2768 dev=27.68% lgR1100=+7.360e+62 lgRbbn=dbl-log(see [D])
+  raw CC [0.07, 1.965] 401-pt max dev%: {'esr-expansion-i-2': 5.421, 'esr-expansion-i-3': 4.431, 'esr-expansion-i-5': 9.595}
+  ii-1 phantom min w_eff at x=e^-2: -1.045112
+
+[C] Exact i-3 extrema (lambda x^3 - 3 x^2 + lambda A/B = 0)
+  CC       : z1=0.302160 (R=1.004988), z2=1.056691 (R=0.989801), R(z_win)=1.048712
+  Pantheon+: z1=0.180842 (R=0.999790), z2=1.223266 (R=0.961681), R(z_win)=1.034172
+
+[D] 50-digit mpmath ii-5 BBN (z=10^9) & CMB (z=1100)
+  ii-5 z=10^9 exact: lg(lg R)=56904851.60800989, lg(lg y)=56904851.90903988, diff=0.30103
+  ii-5 z=1100: log10 R = 7.36e+62
+  ii-5 float64 overflow: y at z=33.68, H at z=38.97, 1.14^x at x=5417.02
+
+[E] Display-rounding sensitivity
+  II-2 z_tr (theta1 in [0.155,0.165]): [12.996, 7.166]
+  I-3 R(2) at theta1=0.3051: 1.0741
+  II-5 log10 R(1100) [1.135, 1.145]: [5.822e+60, 9.109e+64]
+
+[F] arXiv:2211.11461v2 PDF SHA-256 check
+  bytes=1224674, sha256=592f0aa261cd38ff3df56c6f1d9db0eeba0e72a96ef35a455cb9c80d0d136941, match=True
+
+ALL CHECKS COMPLETED.
