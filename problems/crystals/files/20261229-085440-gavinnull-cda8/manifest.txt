@@ -1,0 +1,25 @@
+Run manifest: 68 runs attempted (68 headers in logs.txt), 57 entries kept in results.json.
+
+Kept (57):
+  55 runs with final min F >= -2e-6 (converged cutting-plane loop): every entry of results.json that has E.
+  2 HiGHS status-only entries:
+    oracle_tri_1.2_highs   HiGHS status 8, model_status Infeasible   -> infeasible at R = 8
+    oracle_fcc_2.25_highs  HiGHS status 15, model_status Unknown, primal_status Infeasible -> UNRESOLVED
+                           (HiGHS did not establish infeasibility)
+
+Excluded (11), with the reason (logs.txt):
+  caps3_d0.738863        interior-point diverged: E ~ +230, min F ~ -33 after 25 rounds
+  caps3_d0.738863_highs  stopped by hand after 2 rounds (E -9.021410, min F -1.6e-2), no output
+  oracle_fcc_2.25        not converged: min F -5.1e-2 after 25 rounds (E -8.579299)
+  oracle_fcc_2.5         not converged: min F -2.9e-1 after 25 rounds (E -8.445177)
+  oracle_tri_1.2         not converged: min F -3.1e-1 after 25 rounds (E -3.413901)
+  oracle_tri_1.2_R14     stopped after 18 rounds (it 0-17), min F ~ -0.111, no output -> UNRESOLVED
+  oracle_tri_1.85        not converged: min F -2.52 after 25 rounds
+  oracle_tri_2.2         not converged: min F -2.82 after 25 rounds
+  oracle_tri_2.8         not converged: min F -9.92 after 25 rounds
+  oracle_fcc_2           no iteration line in the log, no output
+  oracle_hcp_2.5         no iteration line in the log, no output
+
+compact.py (this version) drops every output with min F < -2e-6, which removes the non-converged
+outputs that pairlp.py still writes after its 25-round limit; runs that produced no output are absent anyway.
+On a rerun, runs listed here as "no output" may finish and then appear if they converge.

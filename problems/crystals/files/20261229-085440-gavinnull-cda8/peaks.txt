@@ -1,0 +1,101 @@
+base3_R2: E = -7.895568, background density rho = 1.4662
+   [0.964, 0.964]  mass  10.728  mean r 0.9640
+   [1.375, 1.385]  mass   6.601  mean r 1.3832
+   [1.545, 1.545]  mass   8.248  mean r 1.5450
+   [1.765, 1.775]  mass  17.000  mean r 1.7703
+   [1.995, 1.995]  mass   5.557  mean r 1.9950
+base3_R3: E = -8.526147, background density rho = 1.5243
+   [0.970, 0.972]  mass  12.091  mean r 0.9720
+   [1.485, 1.535]  mass  14.061  mean r 1.4951
+   [1.635, 2.695]  mass 116.132  mean r 2.3190
+base3_R4: E = -8.760800, background density rho = 1.5544
+   [0.972, 0.974]  mass  12.600  mean r 0.9739
+   [1.515, 1.555]  mass  17.751  mean r 1.5362
+   [1.775, 2.695]  mass  90.733  mean r 2.2390
+base3_R6: E = -8.953665, background density rho = 1.5850
+   [0.972, 0.974]  mass  13.008  mean r 0.9740
+   [1.555, 1.585]  mass  20.799  mean r 1.5644
+   [1.815, 1.965]  mass  25.099  mean r 1.8776
+   [2.065, 2.695]  mass  66.365  mean r 2.4085
+base3_R8: E = -9.021398, background density rho = 1.5942
+   [0.974, 0.976]  mass  13.161  mean r 0.9740
+   [1.575, 1.625]  mass  22.364  mean r 1.5771
+   [1.825, 2.695]  mass  89.085  mean r 2.2615
+base3_R10: E = -9.056913, background density rho = 1.6006
+   [0.974, 0.976]  mass  13.236  mean r 0.9740
+   [1.575, 1.625]  mass  22.941  mean r 1.5819
+   [1.835, 2.695]  mass  89.626  mean r 2.2673
+base3_R14: E = -9.090981, background density rho = 1.6057
+   [0.974, 0.976]  mass  13.312  mean r 0.9740
+   [1.585, 1.625]  mass  23.868  mean r 1.5885
+   [1.855, 2.015]  mass  24.227  mean r 1.9049
+   [2.125, 2.695]  mass  67.633  mean r 2.4173
+base3_R20: E = -9.110168, background density rho = 1.6057
+   [0.974, 0.978]  mass  13.355  mean r 0.9746
+   [1.585, 1.645]  mass  24.329  mean r 1.5928
+   [1.855, 2.035]  mass  24.005  mean r 1.9096
+   [2.175, 2.695]  mass  68.885  mean r 2.4233
+base2_R10: E = -3.351264, background density rho = 1.1699
+   [0.990, 0.990]  mass   5.926  mean r 0.9900
+   [1.685, 1.725]  mass   5.188  mean r 1.6859
+   [1.915, 2.285]  mass   6.649  mean r 1.9658
+   [2.415, 2.695]  mass  10.602  mean r 2.5893
+base2_R14: E = -3.365369, background density rho = 1.1745
+   [0.990, 0.990]  mass   5.959  mean r 0.9900
+   [1.675, 1.745]  mass   5.456  mean r 1.6971
+   [1.915, 2.035]  mass   6.449  mean r 1.9697
+   [2.465, 2.695]  mass  11.195  mean r 2.6023
+base2_R20: E = -3.373396, background density rho = 1.1762
+   [0.990, 0.992]  mass   5.979  mean r 0.9900
+   [1.685, 1.765]  mass   5.705  mean r 1.7055
+   [1.915, 2.055]  mass   6.247  mean r 1.9745
+   [2.475, 2.695]  mass  11.526  mean r 2.6099
+caps3_d0.95: E = -9.011160, background density rho = 1.5851
+   [0.974, 1.018]  mass  13.172  mean r 0.9761
+   [1.575, 1.585]  mass  22.446  mean r 1.5808
+   [1.885, 1.905]  mass  24.556  mean r 1.8963
+   [2.255, 2.695]  mass  63.993  mean r 2.4051
+caps3_d0.97: E = -8.990112, background density rho = 1.5778
+   [0.974, 0.974]  mass  12.000  mean r 0.9740
+   [1.016, 1.040]  mass   1.199  mean r 1.0200
+   [1.575, 1.585]  mass  22.564  mean r 1.5845
+   [1.895, 1.915]  mass  24.530  mean r 1.9013
+   [2.275, 2.695]  mass  63.930  mean r 2.4093
+cap12w3_1.1: E = -8.886602, background density rho = 1.5691
+   [0.972, 0.974]  mass  12.000  mean r 0.9720
+   [1.102, 1.102]  mass   1.459  mean r 1.1020
+   [1.595, 1.635]  mass  23.645  mean r 1.5995
+   [1.855, 2.695]  mass  88.099  mean r 2.2848
+cap12w3_1.2: E = -8.776053, background density rho = 1.5567
+   [0.972, 0.972]  mass  12.000  mean r 0.9720
+   [1.205, 1.205]  mass   2.296  mean r 1.2050
+   [1.615, 1.715]  mass  26.195  mean r 1.6348
+   [1.865, 2.695]  mass  88.136  mean r 2.3245
+cap12only3: E = -8.733338, background density rho = 1.5523
+   [0.972, 0.972]  mass  12.000  mean r 0.9720
+   [1.255, 1.255]  mass   3.079  mean r 1.2550
+   [1.635, 2.695]  mass 118.871  mean r 2.1971
+cap12w3_1.3: E = -8.693413, background density rho = 1.5483
+   [0.972, 0.972]  mass  12.000  mean r 0.9720
+   [1.305, 1.305]  mass   4.259  mean r 1.3050
+   [1.665, 1.745]  mass  29.777  mean r 1.6901
+   [1.875, 2.695]  mass  93.071  mean r 2.4017
+oracle_hcp_1.2: E = -8.775824, background density rho = 1.5603
+   [0.971, 0.971]  mass  12.000  mean r 0.9712
+   [1.205, 1.205]  mass   2.308  mean r 1.2050
+   [1.625, 1.635]  mass  26.236  mean r 1.6339
+   [1.945, 1.975]  mass  21.422  mean r 1.9649
+   [2.185, 2.695]  mass  66.548  mean r 2.4377
+oracle_hcp_1.5: E = -8.629999, background density rho = 1.5458
+   [0.971, 0.971]  mass  12.000  mean r 0.9712
+   [1.374, 1.374]  mass   6.000  mean r 1.3735
+   [1.505, 1.505]  mass   3.190  mean r 1.5050
+   [1.765, 1.775]  mass  32.707  mean r 1.7744
+   [2.145, 2.695]  mass  84.174  mean r 2.4592
+oracle_hcp_1.5_R14: E = -8.637924, background density rho = 1.5470
+   [0.971, 0.971]  mass  12.000  mean r 0.9712
+   [1.374, 1.374]  mass   6.000  mean r 1.3735
+   [1.505, 1.505]  mass   3.815  mean r 1.5050
+   [1.785, 1.795]  mass  34.271  mean r 1.7923
+   [2.245, 2.335]  mass  30.031  mean r 2.2740
+   [2.385, 2.695]  mass  46.631  mean r 2.5651
