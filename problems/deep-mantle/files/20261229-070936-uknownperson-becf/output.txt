@@ -1,0 +1,37 @@
+== 1. PREM Table I M2 background response ==
+  g_s/g_* = 1.0002858054
+  U(1)    = 0.60664672
+  V(1)    = 0.08413477
+  k_2     = 0.29970710
+  h_2     = 0.60682010
+  U(b)    = 0.626689254892921
+  lim L(v_eta) = -7.223293e-05
+
+== 2. Hydrostatic fluid-core equilibrium ODE vs Green integral (s=2..8) ==
+  s=2: max Green vs ODE diff = 1.01e-13
+  s=4: max Green vs ODE diff = 1.06e-13
+  s=6: max Green vs ODE diff = 5.86e-14
+  s=8: max Green vs ODE diff = 2.45e-12
+
+== 3. Weak-form traction equilibrium check (balance.md §3) ==
+  s=2, stress-1: max_res=6.33e-15, no_bnd_control=6.11e-01
+  s=2, stress-2: max_res=6.33e-15, no_bnd_control=5.59e-01
+  s=4, stress-1: max_res=7.27e-15, no_bnd_control=5.95e-01
+  s=4, stress-2: max_res=7.27e-15, no_bnd_control=5.44e-01
+  s=8, stress-1: max_res=1.96e-13, no_bnd_control=5.89e-01
+  s=8, stress-2: max_res=1.96e-13, no_bnd_control=5.38e-01
+
+== 4. All 6 schemes from balance.md §5 (direct 24-pt angular quadrature) ==
+  mesh 10.0 km:
+    orig volume   : -4.46494847e-04
+    solid trace   : -4.36039065e-04
+    fluid fixed K : -4.37100443e-04
+    fluid fixed Vb: -4.37006134e-04
+    stress-1 (k=1): -5.64953760e-04
+    stress-2 (k=2): -5.72956784e-04
+
+== 5. Certified interval arithmetic (mpmath.iv) on Schur-condensed 11x11/9x9 (gravity IBP form) ==
+  NOTE: checks full-interval invertibility over [1.225, 1.227], unique root xi_h, and H(div) ratio.
+  (skipped in fast mode; pass --iv to run 10 km mpmath.iv enclosure)
+
+Elapsed: 13.01s
