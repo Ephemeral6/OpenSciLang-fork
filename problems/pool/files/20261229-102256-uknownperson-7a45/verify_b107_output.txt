@@ -1,0 +1,49 @@
+Loaded 42 rows
+Max |v_b + v_a - v_T| = 0.0100 permille
+Mean v_T (42 rows) = 59.7862 permille; printed Eq.(10) at 59.79 = 0.9877 MPa
+Missing rate/E_f rows = [13, 14, 25, 26, 27, 28]
+
+=== PRINTED RATIO MINIMUM ===
+u* analytical = 39.475416 permille
+u* brentq     = 39.475416 permille
+Last-digit rounding range = [39.0451, 39.9119] permille
+
+=== DESCRIPTIVE NUMBERS (eps=1e-5 s^-1) ===
+Pred at u* = 405.1870 ue; at 31.56 permille = 407.2355 ue (+0.5056%)
+  eps=1e-06: grid argmin=39.4750 permille, val=599.3154 ue
+  eps=1e-05: grid argmin=39.4750 permille, val=405.1870 ue
+  eps=1e-04: grid argmin=39.4750 permille, val=273.9400 ue
+Valid n=36; left n=6 [20, 3, 34, 5, 6, 2], range=329.33-599.01 ue; right n=30
+Pairs (same T, depth): left dec 2/3, right inc 27/41
+Pairs (rate ratio <=2): left dec 1/1, right inc 5/8
+Spearman left:  rho=-0.5429, p=0.2657, n=6
+Spearman right: rho=0.2067, p=0.2732, n=30
+
+=== EQ (10) REFIT (n=42) ===
+Log-linear: A=2.9885, B=4.5321, R2_lin=0.6241, R2_log=0.6359
+Nonlinear:  A=2.8637, B=4.3144, R2_lin=0.6268, R2_log=0.6324
+
+=== EQ (13) REFIT ===
+Printed Eq.(13) on 36 rows: R2_lin=0.4469, R2_log=0.1951
+[All valid, n=36]
+  NL:  a=32.5946, b=-0.013441, c=0.1648, R2_lin=0.4886, u*(B=4.53)=28.40, u*(B_ll)=28.43
+  Log: a=52.4407, b=-0.023274, c=0.1686, R2_lin=0.3736, R2_log=0.3552, u*(B=4.53)=9.47
+[Drop vT>90, n=34]
+  NL:  a=32.1659, b=-0.012417, c=0.1686, R2_lin=0.5292, u*(B=4.53)=33.27, u*(B_ll)=33.31
+  Log: a=61.5818, b=-0.020335, c=0.1969, R2_lin=0.4610, R2_log=0.4318, u*(B=4.53)=12.41
+[Drop Ef<0.5, n=32]
+  NL:  a=18.0031, b=-0.007435, c=0.1335, R2_lin=0.4829, u*(B=4.53)=92.81, u*(B_ll)=92.90
+  Log: a=16.8928, b=-0.007496, c=0.1309, R2_lin=0.4692, R2_log=0.4126, u*(B=4.53)=91.30
+[Drop row 38, n=35]
+  NL:  a=27.3663, b=-0.010822, c=0.1604, R2_lin=0.4922, u*(B=4.53)=43.81, u*(B_ll)=43.85
+  Log: a=39.4625, b=-0.015605, c=0.1781, R2_lin=0.4463, R2_log=0.3575, u*(B=4.53)=21.07
+[Drop row 32, n=35]
+  NL:  a=37.9327, b=-0.014862, c=0.1730, R2_lin=0.5292, u*(B=4.53)=23.23, u*(B_ll)=23.25
+  Log: a=89.9986, b=-0.028522, c=0.1936, R2_lin=0.3678, R2_log=0.4417, u*(B=4.53)=6.31
+u*(both NL refit: B=4.3144, b=-0.013441) = 25.7595 permille
+Rounding perturbation (n=300): b in [-0.013475, -0.013397]
+
+=== BOOTSTRAP 2000 (Eq.10 log-linear + Eq.13 NL, valid=1998, fail/nonneg=2) ===
+u* 2.5/50/97.5 pct = 8.34 / 26.03 / 163.84 permille; in [30,95] = 34.6%
+=== BOOTSTRAP 2000 (both NL, valid=1998, fail/nonneg=2) ===
+u* 2.5/50/97.5 pct = 7.46 / 23.40 / 160.09 permille; in [30,95] = 31.1%
