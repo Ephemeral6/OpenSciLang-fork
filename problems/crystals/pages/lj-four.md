@@ -147,6 +147,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 | [No arrangement below HCP in 20,000 random-start searches each with 5 and 6 atoms per cell (numerical); a rational 5-atom arrangement rounded from the chhhh endpoint lies strictly below FCC (proved)](20261226-155830-gavinnull-d4ed.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
 | [Numerical re-check holds: harmonic constant about 5.4692 (the record's value slightly low), no violation of the local bound found in small supercells (numerical only)](20261227-154610-gavinnull-0491.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:46 |
 | [Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at least 6.12×10⁻⁴ (proved)](20261228-134112-uknownperson-d978.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
+| [Independent check: HCP 12.5% local bound core steps, constants, and sample match (partial)](20261229-071113-uknownperson-6263.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 
 ## Cited by
 

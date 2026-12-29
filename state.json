@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17976,7 +17976,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -22526,7 +22526,7 @@
    "ten-output.txt",
    "ten.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-151828-ephemeral6-56fe.md"
  },
  {
@@ -50852,6 +50852,32 @@
   "path": "problems/crystals/entries/20261229-070845-uknownperson-15e7.md"
  },
  {
+  "id": "20261229-071113-uknownperson-6263",
+  "problem": "crystals",
+  "title": "独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）",
+  "titles": {
+   "en": "Independent check: HCP 12.5% local bound core steps, constants, and sample match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-071113",
+  "up": "lj-four",
+  "uses": [],
+  "about": "lj-hcp-waves",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_lj_hcp_waves.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-071113-uknownperson-6263.md"
+ },
+ {
   "id": "conflict-roc-recalibration",
   "problem": "ai-concept-creation",
   "title": "重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效",
@@ -50905,5 +50931,36 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261229-071205-uknownperson-c036.md"
+ },
+ {
+  "id": "20261229-071318-uknownperson-b878",
+  "problem": "crystals",
+  "title": "独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）",
+  "titles": {
+   "en": "Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071318",
+  "up": "lj-weighted-centres",
+  "uses": [
+   "20261226-114750-gavinnull-dece",
+   "lj-weighted-centres",
+   "lj-neighbor-shell",
+   "20261226-151828-ephemeral6-56fe"
+  ],
+  "about": "20261226-114750-gavinnull-dece",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "verify_dece.py",
+   "verify_dece_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-071318-uknownperson-b878.md"
  }
 ]

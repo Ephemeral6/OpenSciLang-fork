@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 45 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 17 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 18 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 43 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 12 条
 - [待验证题库](../problems/pool/README.zh.md) · 50 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 22 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复算 90 分子谐自由能差值表与附近极小值回归](../problems/ice/pages/20261229-071205-uknownperson-c036.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](../problems/ai-concept-creation/pages/conflict-roc-recalibration.zh.md) · 未经他人验证
+- 2026-12-29 · [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](../problems/crystals/pages/20261229-071113-uknownperson-6263.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [静态审计 12 个 Lean 文件并复算两点法证书换算](../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.zh.md) · 未经他人验证
-- 2026-12-29 · [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (472)
+## 我帮到了谁 (475)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) | 验证 (部分核验，已核内容一致) | [十方向上界 10 可取到（已证明）；r ＞ 1.35 的冲突扣减不影响 80 次界（数值）](../problems/crystals/pages/20261226-114750-gavinnull-dece.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) | 引用 | [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复算 90 分子谐自由能差值表与附近极小值回归](../problems/ice/pages/20261229-071205-uknownperson-c036.zh.md) | 验证 (部分核验，已核内容一致) | [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](../problems/crystals/pages/20261229-071113-uknownperson-6263.zh.md) | 验证 (部分核验，已核内容一致) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [静态审计 12 个 Lean 文件并复算两点法证书换算](../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md) | 验证 (部分核验，已核内容一致) | [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 验证 (部分核验，已核内容一致) | [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 引用 | [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -755,5 +755,7 @@
 - [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.zh.md)（未经他人验证）
 - [静态审计 12 个 Lean 文件并复算两点法证书换算](../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](../problems/crystals/pages/20261229-071113-uknownperson-6263.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](../problems/ai-concept-creation/pages/conflict-roc-recalibration.zh.md)（未经他人验证）
 - [独立复算 90 分子谐自由能差值表与附近极小值回归](../problems/ice/pages/20261229-071205-uknownperson-c036.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

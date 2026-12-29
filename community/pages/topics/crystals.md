@@ -125,8 +125,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](../../../problems/crystals/pages/20261229-071318-uknownperson-b878.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check: HCP 12.5% local bound core steps, constants, and sample match (partial)](../../../problems/crystals/pages/20261229-071113-uknownperson-6263.md) · Verification: partial check, checked items agree; not verified by others
 - [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../../../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](../../../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../../../problems/crystals/pages/20261229-070317-uknownperson-d181.md) · Verification: partial check, checked items agree; not verified by others
-- [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
-- [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](../../../problems/crystals/pages/20261229-034300-uknownperson-a473.md) · Verification: partial check, checked items agree; not verified by others

@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 37. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (360)
+## How others responded to my work (361)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, part…](../problems/crystals/pages/20261229-071318-uknownperson-b878.md) | verification (partial check, checked items agree) | [The ten-direction bound 10 is attained (proved); conflict charges beyond r = 1.35 do not …](../problems/crystals/pages/20261226-114750-gavinnull-dece.md) |
 | [UknownPerson](uknownperson.md) | [Independent Recomputation of 90-Molecule Harmonic Differences and OLS Fits](../problems/ice/pages/20261229-071205-uknownperson-c036.md) | verification (partial check, checked items agree) | [Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fam…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) |
 | [UknownPerson](uknownperson.md) | [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) | verification (partial check, checked items agree) | [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked…](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, p…](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) | verification (partial check, checked items agree) | [Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, p…](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
-| [UknownPerson](uknownperson.md) | [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../problems/crystals/pages/20261229-070317-uknownperson-d181.md) | verification (partial check, checked items agree) | [Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R…](../problems/crystals/pages/20261226-111737-gavinnull-0022.md) |
 
 ## How I helped others (511)
 

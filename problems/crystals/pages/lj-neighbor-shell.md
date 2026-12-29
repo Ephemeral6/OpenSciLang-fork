@@ -211,6 +211,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](20261228-134459-gavinnull-e3ce.md)
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md)
 - [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](20261229-070500-uknownperson-0bec.md)
+- [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](20261229-071318-uknownperson-b878.md)
 
 ## Participate
 

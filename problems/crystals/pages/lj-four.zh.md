@@ -145,6 +145,7 @@ python3 problems/crystals/tools/crystal.py upper "$d/hcp.json" --radius 40
 | [五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](20261226-155830-gavinnull-d4ed.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 15:58 |
 | [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](20261227-154610-gavinnull-0491.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:46 |
 | [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](20261228-134112-uknownperson-d978.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
+| [独立复核：HCP 12.5% 局部界核心推导与样例一致（部分核验）](20261229-071113-uknownperson-6263.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 
 ## 被引用
 
