@@ -220,6 +220,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) · Verification: results partly agree; not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review

@@ -18,8 +18,8 @@
 - **分歧与复查** · [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
-- **最近一次计入的核验** · [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · 部分核验，已核内容一致，依据待复查
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.zh.md) · 未下载核对 Pirozzoli 等 (2021) JFM 论文表 1–2 的三向加密数值与 Pirozzoli (2024) 第 2 节/附录 A 原文引句；未复算 p=1/2/4 网格偏差模型、C 替换检验、B–G 联合拟合下的 F→G 协方差与所需平均时间 T 反算、以及第 8 节合成/蒙特卡洛对照
+- **最近一次计入的核验** · [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) · 已验证，结论有分歧，依据待复查
+  - [2026-12-29 · 部分一致](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) · 原记录称“z 向 m≥1 模态基本不含这一分量（与大尺度速度相干的分量）”、β 拟合使用“72 个模态”，且 G0 高斯相对标准误公式给出 0.13/0.17/0.49/0.21/0.18。独立完整三项分解（ΣM/ΣG = 相干+残差+交叉）显示 z 向前 4 个模态中与 βû 相关的“相干+交叉”项占 ΣM 的 12.8%–57.0%（B 45.5%、C…
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -27,6 +27,7 @@
 
 ## 正在征集和待核查的问题
 
+- [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
 - [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
 - [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../../../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) · 未经他人验证，依据待复查
@@ -69,8 +70,8 @@
 
 ## 最近更新
 
+- [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核工况 B 壳面、全部剖面与情景修正校准](../../../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
-- [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查

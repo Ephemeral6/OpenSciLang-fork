@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 28,
+  "leaning": 29,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -20896,7 +20896,7 @@
    "shell_stream.py",
    "stream_logs.txt"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/turbulence-limit/entries/20261226-145806-gavinnull-d1a0.md"
  },
  {
@@ -24805,7 +24805,7 @@
    "reduced/G.npz",
    "synth_file.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/turbulence-limit/entries/20261226-182410-ephemeral6-27ed.md"
  },
  {
@@ -55880,6 +55880,35 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261229-090405-uknownperson-fd92.md"
+ },
+ {
+  "id": "20261229-090514-uknownperson-69ef",
+  "problem": "turbulence-limit",
+  "title": "独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项",
+  "titles": {
+   "en": "Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090514",
+  "up": "20261226-182410-ephemeral6-27ed",
+  "uses": [
+   "20261226-182410-ephemeral6-27ed",
+   "20261226-145806-gavinnull-d1a0"
+  ],
+  "about": "20261227-020439-ephemeral6-33ca",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 2,
+  "files": [
+   "indep_verify_33ca.out.txt",
+   "indep_verify_33ca.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261229-090514-uknownperson-69ef.md"
  },
  {
   "id": "20261229-090530-uknownperson-6d27",
