@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (413)
+## How others responded to my work (414)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](../problems/pool/pages/20261229-094332-uknownperson-f927.md) | verification (partial check, checked items agree) | [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: GAIA RH Sobol S1 is ～0.52 on stated ranges](../problems/pool/pages/20261229-094256-uknownperson-2c9c.md) | verification (partial check, checked items agree) | [Sobol indices of the GAIA model recalculated from linear coefficients and variances under…](../problems/pool/pages/legacy-12847fbf4f37.md) |
 | [UknownPerson](uknownperson.md) | [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](../problems/pool/pages/20261229-094046-uknownperson-3e76.md) | verification (partial check, checked items agree) | [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its period…](../problems/pool/pages/legacy-d6cc05efe486.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Jin ＆ Li (2023) sink/source reversal and missing 1:3 resonance](../problems/pool/pages/20261229-094021-uknownperson-1cbe.md) | verification (partial check, checked items agree) | [Is the stability interval of the positive fixed point compatible with the condition for a…](../problems/pool/pages/legacy-725a2eb20753.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: Table 1 t reproduces from nominal composition](../problems/pool/pages/20261229-093949-uknownperson-b8cb.md) | verification (partial check, checked items agree) | [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) |
-| [UknownPerson](uknownperson.md) | [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](../problems/pool/pages/20261229-093713-uknownperson-af4b.md) | verification (partial check, checked items agree) | [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) |
 
 ## How I helped others (529)
 

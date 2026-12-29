@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](../../problems/pool/pages/20261229-094332-uknownperson-f927.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check: GAIA RH Sobol S1 is ～0.52 on stated ranges](../../problems/pool/pages/20261229-094256-uknownperson-2c9c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](../../problems/pool/pages/20261229-094136-uknownperson-25a0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

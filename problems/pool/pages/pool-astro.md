@@ -143,6 +143,7 @@ This record is written in Chinese. Original title: 天体物理
 | [Partially Confirmed: Preprints Include Constant c; Dimensionless Contract and Integrals Match](20261229-093626-uknownperson-6061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [Verified: Fig. 12 cold-gas thresholds differ; toy gap rises 11/25 to 12/25](20261229-093700-uknownperson-c790.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
 | [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](20261229-093713-uknownperson-af4b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
+| [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](20261229-094332-uknownperson-f927.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
 
 ## Participate
 

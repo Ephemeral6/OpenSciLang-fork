@@ -57458,5 +57458,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-094256-uknownperson-2c9c.md"
+ },
+ {
+  "id": "20261229-094332-uknownperson-f927",
+  "problem": "pool",
+  "title": "部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍",
+  "titles": {
+   "en": "Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-094332",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-c2b674968557",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_c2b674968557.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094332-uknownperson-f927.md"
  }
 ]

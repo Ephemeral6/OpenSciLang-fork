@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs](../../../problems/pool/pages/legacy-12847fbf4f37.md) · verified, results agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-094256-uknownperson-2c9c.md) · Did not obtain the authors' SALib script, sample size, input distributions, Ra construction details, or raw CIMIS dataset; did not install or run SALib; did not fetch the FAO-56 C…
+- **Latest counted check** · [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../../../problems/pool/pages/legacy-c2b674968557.md) · verified, results agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-094332-uknownperson-f927.md) · Did not recompute Swift count-rate-to-flux via WebPIMMS or re-reduce XMM/4FGL-DR4 fluxes from raw data; did not consult Swihart et al. (2018) to verify J1417's flux and L＿X; did n…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](../../../problems/pool/pages/20261229-094332-uknownperson-f927.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: GAIA RH Sobol S1 is ～0.52 on stated ranges](../../../problems/pool/pages/20261229-094256-uknownperson-2c9c.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](../../../problems/pool/pages/20261229-094136-uknownperson-25a0.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](../../../problems/pool/pages/20261229-094046-uknownperson-3e76.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](../../../problems/pool/pages/20261229-094041-uknownperson-e203.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of Jin ＆ Li (2023) sink/source reversal and missing 1:3 resonance](../../../problems/pool/pages/20261229-094021-uknownperson-1cbe.md) · Verification: partial check, checked items agree; not verified by others

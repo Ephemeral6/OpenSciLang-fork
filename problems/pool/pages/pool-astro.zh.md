@@ -141,6 +141,7 @@
 | [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](20261229-093626-uknownperson-6061.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](20261229-093700-uknownperson-c790.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
 | [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](20261229-093713-uknownperson-af4b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
+| [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](20261229-094332-uknownperson-f927.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
 
 ## 参与
 

@@ -20,7 +20,7 @@
 | 2026 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444)  | `pulsar-225330b9e0b0` | [1](../../../pool/pages/20261228-092510-gavinnull-57ec.zh.md) [2](../../../pool/pages/20261229-082253-uknownperson-d437.zh.md) [3](../../../pool/pages/legacy-a65ae5aa799c.zh.md) |
 | 2025 | [Identifying Companions in Pulsar Binary Systems via Gaia Data](https://doi.org/10.3390/universe11110358)  | `pulsar-89983e3da5f2` | [1](../../../pool/pages/20261226-084241-gavinnull-64c7.zh.md) [2](../../../pool/pages/legacy-dc7f1bb922b0.zh.md) |
 | 2025 | [Polarized Multiwavelength Emission from Pulsar Wind—Accretion Disk Interaction in a Transitional Millisecond Pulsar](https://doi.org/10.3847/2041-8213/add7d2)  | `pulsar-a3972f4a25b1` | [1](../../../pool/pages/20261228-091409-gavinnull-8dac.zh.md) [2](../../../pool/pages/legacy-f0af94331486.zh.md) |
-| 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/20261227-015943-ephemeral6-64ee.zh.md) [2](../../../pool/pages/legacy-c2b674968557.zh.md) |
+| 2025 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897)  | `pulsar-79e9e045961b` | [1](../../../pool/pages/20261227-015943-ephemeral6-64ee.zh.md) [2](../../../pool/pages/20261229-094332-uknownperson-f927.zh.md) [3](../../../pool/pages/legacy-c2b674968557.zh.md) |
 
 ## 其他候选论文
 
