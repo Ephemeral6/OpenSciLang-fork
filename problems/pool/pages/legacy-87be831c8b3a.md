@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account](20261226-060851-gavinnull-6b45.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
+| [Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)/(8) are confirmed, and Fig. 4(b) used them once the square root is taken into account](20261226-060851-gavinnull-6b45.md) | Verification: partial check, checked items agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 06:08 |
 
 ## Participate
 

@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核：Makar 2021 指数减半与平方根回归均成立](../../../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../../../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../../../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../../../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md) · 验证：结果一致；未经他人验证
-- [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](../../../problems/pool/pages/20261229-095648-uknownperson-4c6c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../../../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](../../../problems/pool/pages/20261229-094627-uknownperson-7627.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](../../../problems/pool/pages/20261229-100339-uknownperson-7042.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

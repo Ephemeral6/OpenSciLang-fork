@@ -66,8 +66,11 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：Makar 2021 指数减半与平方根回归均成立](pages/20261229-100659-uknownperson-b072.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
+| [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](pages/20261229-100544-uknownperson-baf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](pages/20261229-100454-uknownperson-6863.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](pages/20261229-100426-uknownperson-2aa3.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
+| [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](pages/20261229-100339-uknownperson-7042.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 | [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](pages/20261229-095648-uknownperson-4c6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](pages/20261229-094940-uknownperson-6695.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](pages/20261229-094627-uknownperson-7627.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
@@ -83,9 +86,6 @@
 | [独立复核 Jin 与 Li (2023) 汇/源判定颠倒与 1:3 共振遗漏](pages/20261229-094021-uknownperson-1cbe.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [独立复核：钙钛矿表1容忍因子可由名义组分复现](pages/20261229-093949-uknownperson-b8cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
 | [独立复核：电池四分类召回率冲突与图10差异均成立](pages/20261229-093856-uknownperson-c49f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
-| [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](pages/20261229-093713-uknownperson-af4b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
-| [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](pages/20261229-093700-uknownperson-c790.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
-| [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 
 ## 参与
 

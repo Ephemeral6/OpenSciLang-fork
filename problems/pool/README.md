@@ -66,8 +66,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](pages/20261229-100659-uknownperson-b072.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
+| [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](pages/20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](pages/20261229-100454-uknownperson-6863.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](pages/20261229-100426-uknownperson-2aa3.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
+| [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](pages/20261229-100339-uknownperson-7042.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](pages/20261229-095648-uknownperson-4c6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](pages/20261229-094940-uknownperson-6695.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](pages/20261229-094627-uknownperson-7627.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Jin & Li (2023) sink/source reversal and missing 1:3 resonance](pages/20261229-094021-uknownperson-1cbe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [Independent check: Table 1 t reproduces from nominal composition](pages/20261229-093949-uknownperson-b8cb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
 | [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold](pages/20261229-093856-uknownperson-c49f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
-| [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](pages/20261229-093713-uknownperson-af4b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
-| [Verified: Fig. 12 cold-gas thresholds differ; toy gap rises 11/25 to 12/25](pages/20261229-093700-uknownperson-c790.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
-| [Independent check of Moomkesh (2026) Table 2 delay reductions and NCC metric](pages/20261229-093629-uknownperson-bfe2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 
 ## Participate
 

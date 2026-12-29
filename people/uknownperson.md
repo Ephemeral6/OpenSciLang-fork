@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 492 records
+- [Paper checks](../problems/paper-check/README.md) · 495 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 29 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../problems/pool/pages/20261229-100544-uknownperson-baf7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) · Verification: results agree; not verified by others
-- 2026-12-29 · [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) · Verification: results agree; not verified by others
+- 2026-12-29 · [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](../problems/pool/pages/20261229-100339-uknownperson-7042.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (744)
+## How I helped others (747)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) | verification (partial check, checked items agree) | [Makar et al. (2021) vehicle-induced turbulence: the halved Gaussian exponents of Eqs. (4)…](../problems/pool/pages/20261226-060851-gavinnull-6b45.md) |
+| [GavinNull](gavinnull.md) | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../problems/pool/pages/20261229-100544-uknownperson-baf7.md) | verification (partial check, checked items agree) | [Han et al. (2021) TP ETa: whole-plateau, spring and summer trends not significant under t…](../problems/pool/pages/20261226-072815-gavinnull-43d4.md) |
 | [GavinNull](gavinnull.md) | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) | verification (partial check, checked items agree) | [Re-check of legacy-bd2ed6ba47e8: Table 4 bias dilution confirmed from Zenodo data; claime…](../problems/pool/pages/20261226-060834-gavinnull-0d06.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) | verification (results agree) | [In one soliton test, rederiving β₂ with a changed sign on the γa term reduces the finite …](../problems/pool/pages/legacy-05ad608040cf.md) |
-| [Ephemeral6](ephemeral6.md) | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) | verification (partial check, checked items agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
-| [Ephemeral6](ephemeral6.md) | [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unpro…](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) | verification (partial check, checked items agree) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) | verification (results agree) | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
+| [GavinNull](gavinnull.md) | [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bo…](../problems/pool/pages/20261229-100339-uknownperson-7042.md) | verification (partial check, checked items agree) | [Re-check of legacy-77e96c1c5afc (Jeong et al. 2025, I-ORS sea level): budget, VLM central…](../problems/pool/pages/20261226-061210-gavinnull-8b6e.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1014,5 +1014,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) (Verification: results agree; not verified by others)
 - [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](../problems/pool/pages/20261229-100339-uknownperson-7042.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) (Verification: results agree; not verified by others)
 - [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../problems/pool/pages/20261229-100454-uknownperson-6863.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../problems/pool/pages/20261229-100544-uknownperson-baf7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../problems/pool/pages/20261229-100659-uknownperson-b072.md) (Verification: partial check, checked items agree; not verified by others)

@@ -16355,7 +16355,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "digitize_fig4b.py",
@@ -16380,7 +16380,7 @@
   "uses": [],
   "about": "legacy-77e96c1c5afc",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "check_arith.py",
@@ -16843,7 +16843,7 @@
   "uses": [],
   "about": "legacy-be0220429f34",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "digitize.py",
@@ -58080,6 +58080,32 @@
   "path": "problems/crystals/entries/20261229-100218-uknownperson-1998.md"
  },
  {
+  "id": "20261229-100339-uknownperson-7042",
+  "problem": "pool",
+  "title": "独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束",
+  "titles": {
+   "en": "Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100339",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "20261226-061210-gavinnull-8b6e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_8b6e.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100339-uknownperson-7042.md"
+ },
+ {
   "id": "20261229-100426-uknownperson-2aa3",
   "problem": "pool",
   "title": "独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零",
@@ -58128,5 +58154,56 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-100454-uknownperson-6863.md"
+ },
+ {
+  "id": "20261229-100544-uknownperson-baf7",
+  "problem": "pool",
+  "title": "复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做",
+  "titles": {
+   "en": "Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100544",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "20261226-072815-gavinnull-43d4",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_han2021_eta.py",
+   "verify_han2021_eta.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100544-uknownperson-baf7.md"
+ },
+ {
+  "id": "20261229-100659-uknownperson-b072",
+  "problem": "pool",
+  "title": "独立复核：Makar 2021 指数减半与平方根回归均成立",
+  "titles": {
+   "en": "Independent audit: Makar 2021 halved exponents and sqrt regression both hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100659",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "20261226-060851-gavinnull-6b45",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_6b45.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100659-uknownperson-b072.md"
  }
 ]
