@@ -1,0 +1,30 @@
+﻿=== 1. Table 8 conversion chain ===
+  t_o       : calc=18.6916  printed=18.6916  rel=6.000e-07
+  beta_star : calc=5.26752  printed=5.2675  rel=3.417e-06
+  g_star    : calc=171369  printed=171370  rel=7.711e-06
+  u         : calc=0.913563  printed=0.9136  rel=4.063e-05
+  u_star    : calc=853.797  printed=853.798  rel=1.662e-06
+  tau_e     : calc=0.774359  printed=0.7744  rel=5.298e-05
+  t_ls      : calc=1.74953e+06  printed=1.7495e+06  rel=1.870e-05
+  g_ls      : calc=2.23948e-05  printed=2.2395e-05  rel=8.660e-06
+  u_ls      : calc=0.195206  printed=0.1952  rel=2.942e-05
+  nu_ls     : calc=0.0666667  printed=0.066667  rel=5.000e-06
+  alpha_ls  : calc=0.091453  printed=0.091453  rel=9.346e-08
+  Pr        : calc=0.728972  printed=0.72897  rel=2.692e-06
+  m_o_phys=9.6e-06 (printed 9.6e-6), m_o_ls=6.4e+07 (printed 6.4e7), T_room*=0.192445 (printed 0.1924)
+  Ra=999996.56 (rel to 1e6=3.439e-06), sqrt(Ra*Pr)=853.7971
+  max rel diff (12 core entries)=5.298e-05
+
+=== 2. Linear Boussinesq density factor (Eq. 96) ===
+  Table 8: dT=1251.12 K, T_ref=923.71 K, beta*dT=4.2538, factor=[-1.1269, 3.1269]
+  Sec 2.2: dT=202.0 K, T_ref=399.0 K, beta*dT=0.6868, factor=[0.6566, 1.3434]
+
+=== 3. Equivalent dT=10 K rescaling ===
+  dT=10 K, Tw=308.15 K -> H2=0.10003 m, beta*dT=0.0340, factor=1 +/- 0.0170
+  g_ls*beta_ls*dTheta_ls = 9.52632051e-05 == u_ls^2/N = 9.52632051e-05
+  g_ls ratio=125.1120, beta_ls=1.0477, T_east*=0.9675
+  OK domain negative controls
+
+=== 4. Exact rational D2Q9 BGK + Luo forcing moment check ===
+  OK mass=1, d(rho*ux)=3/1000000, d(rho*uy)=7/100000; missing 1/c_s^2 control gives Fy/3
+ALL CHECKS PASSED
