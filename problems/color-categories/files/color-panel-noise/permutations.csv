@@ -1,0 +1,13 @@
+n,case,permutations,mean,variance
+4,arbitrary,24,1/84,309145/21168
+4,regions,24,-1/56,2123/37632
+4,constant,24,-1/21,0
+5,arbitrary,120,0,10099/2205
+5,regions,120,-51/175,2823/61250
+5,constant,120,37/21,0
+6,arbitrary,720,11/7,0
+6,regions,720,-1/90,5653/88200
+6,constant,720,-11/21,0
+7,arbitrary,5040,0,186692/6615
+7,regions,5040,18/343,258667/7058940
+7,constant,5040,44/21,0
