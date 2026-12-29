@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../../../problems/pool/pages/20261229-084526-uknownperson-7625.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](../../../problems/pool/pages/20261229-084333-uknownperson-36cd.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../../../problems/pool/pages/20261229-084125-uknownperson-aaef.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](../../../problems/pool/pages/20261229-084005-uknownperson-f22a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](../../../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../../../problems/pool/pages/20261229-083635-uknownperson-c387.md) · Verification: partial check, checked items agree; not verified by others

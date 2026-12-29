@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: at t=0.6 the interval heat content Q≈0.2013888109441](20261228-062836-gavinnull-9921.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:28 |
+| [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](20261229-084526-uknownperson-7625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 
 ## Participate
 

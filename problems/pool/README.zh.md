@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](pages/20261229-084526-uknownperson-7625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](pages/20261229-084333-uknownperson-36cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
 | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](pages/20261229-084235-uknownperson-6a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 | [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](pages/20261229-084201-uknownperson-f9b4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
@@ -73,6 +74,7 @@
 | [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](pages/20261229-084005-uknownperson-f22a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
 | [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](pages/20261229-083830-uknownperson-cc2b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
 | [独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）](pages/20261229-083635-uknownperson-c387.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
+| [复核 n=4 置信区间：[1.37,9.76] 变 [0,5.76]](pages/20261229-083606-uknownperson-df0e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [复核一致：开普勒1619扫描页、圆环积分与五体数值相符](pages/20261229-083603-uknownperson-f655.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [复核降水饱和模型与原刊 PDF，48 项检验及图表系数一致](pages/20261229-083534-uknownperson-3da6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:35 |
 | [独立复核光学湍流 HTS 分辨率基线：原文、波纹与斜率反号一致（部分）](pages/20261229-083436-uknownperson-5ea4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
@@ -84,8 +86,6 @@
 | [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](pages/20261229-082910-uknownperson-bf8a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [复核一致：基尔霍夫1845原文与网孔法复算完全相符](pages/20261229-082744-uknownperson-3480.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
 | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](pages/20261229-082549-uknownperson-8d01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
-| [独立复核双面光伏 30% 引文与能量积分复算（已核部分一致）](pages/20261229-082521-uknownperson-3229.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
-| [复核自热电阻失效与取整误差，52 项检验及教材引文一致](pages/20261229-082517-uknownperson-4449.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## 参与
 

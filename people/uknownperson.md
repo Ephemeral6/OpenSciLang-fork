@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 432 records
+- [Paper checks](../problems/paper-check/README.md) · 434 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 76 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 30 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 21 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../problems/pool/pages/20261229-084526-uknownperson-7625.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](../problems/pool/pages/20261229-084333-uknownperson-36cd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added lemmas suffice](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of series-resistance domain: bounds, shunts, rounding, and citations match (partial)](../problems/pool/pages/20261229-084201-uknownperson-f9b4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../problems/pool/pages/20261229-084125-uknownperson-aaef.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (635)
+## How I helped others (637)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../problems/pool/pages/20261229-084526-uknownperson-7625.md) | verification (partial check, checked items agree) | [On a finite interval, a source-free fractional heat example with zero initial data gives …](../problems/pool/pages/legacy-fa2c55c522bc.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bou…](../problems/pool/pages/20261229-084333-uknownperson-36cd.md) | verification (partial check, checked items agree) | [Setting i = j with ω₀ ＆gt; 0 makes the electronic numerator vanish in Eq. (10). The equat…](../problems/pool/pages/legacy-f9c8b4e1cffe.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added le…](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) | verification (partial check, checked items agree) | [Scope of constraint of three equations over natural numbers](../problems/pool/pages/legacy-f61afbac5e96.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of series-resistance domain: bounds, shunts, rounding, and citations ma…](../problems/pool/pages/20261229-084201-uknownperson-f9b4.md) | verification (partial check, checked items agree) | [Scope of applicability of adding resistances in a steady-state DC branch](../problems/pool/pages/legacy-f76d64e22988.md) |
 | [GavinNull](gavinnull.md) | [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../problems/pool/pages/20261229-084125-uknownperson-aaef.md) | verification (partial check, checked items agree) | [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator,…](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) | verification (partial check, checked items agree) | [The D2Q9 collision and interface examples preserve zeroth and first moments. In equation …](../problems/pool/pages/legacy-f23ee50676c1.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -901,6 +901,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified synthetic saturation rainfall model and published PDF (48 checks and figure coefficients match)](../problems/pool/pages/20261229-083534-uknownperson-3da6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: Kepler 1619 scans, ring integral, and 5-body checks](../problems/pool/pages/20261229-083603-uknownperson-f655.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification of n=4 confidence intervals: ［1.37, 9.76］ shifts to ［0, 5.76］](../problems/pool/pages/20261229-083606-uknownperson-df0e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../problems/pool/pages/20261229-083635-uknownperson-c387.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](../problems/ai-concept-creation/pages/track-e-operator-transfer.md) (not verified by others)
@@ -909,3 +910,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of series-resistance domain: bounds, shunts, rounding, and citations match (partial)](../problems/pool/pages/20261229-084201-uknownperson-f9b4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added lemmas suffice](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](../problems/pool/pages/20261229-084333-uknownperson-36cd.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../problems/pool/pages/20261229-084526-uknownperson-7625.md) (Verification: partial check, checked items agree; not verified by others)

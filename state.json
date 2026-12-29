@@ -54899,6 +54899,29 @@
   "path": "problems/pool/entries/20261229-083603-uknownperson-f655.md"
  },
  {
+  "id": "20261229-083606-uknownperson-df0e",
+  "problem": "pool",
+  "title": "复核 n=4 置信区间：[1.37,9.76] 变 [0,5.76]",
+  "titles": {
+   "en": "Verification of n=4 confidence intervals: [1.37, 9.76] shifts to [0, 5.76]"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-083606",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-a8a41e81832c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-083606-uknownperson-df0e.md"
+ },
+ {
   "id": "20261229-083635-uknownperson-c387",
   "problem": "pool",
   "title": "独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）",
@@ -55100,5 +55123,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-084333-uknownperson-36cd.md"
+ },
+ {
+  "id": "20261229-084526-uknownperson-7625",
+  "problem": "pool",
+  "title": "独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）",
+  "titles": {
+   "en": "Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084526",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-fa2c55c522bc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_fa2c55c522bc.out.txt",
+   "indep_verify_fa2c55c522bc.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084526-uknownperson-7625.md"
  }
 ]

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (440)
+## 别人如何回应我的工作 (442)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](../problems/pool/pages/20261229-084526-uknownperson-7625.zh.md) | 验证 (部分核验，已核内容一致) | [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../problems/pool/pages/legacy-fa2c55c522bc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) | 验证 (部分核验，已核内容一致) | [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](../problems/pool/pages/20261229-084235-uknownperson-6a98.zh.md) | 验证 (部分核验，已核内容一致) | [三条自然数等式的约束范围](../problems/pool/pages/legacy-f61afbac5e96.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](../problems/pool/pages/20261229-084201-uknownperson-f9b4.zh.md) | 验证 (部分核验，已核内容一致) | [稳态直流支路中电阻相加的适用范围](../problems/pool/pages/legacy-f76d64e22988.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](../problems/pool/pages/20261229-084005-uknownperson-f22a.zh.md) | 验证 (部分核验，已核内容一致) | [D2Q9 碰撞和界面重构算例均保持零阶与一阶矩](../problems/pool/pages/legacy-f23ee50676c1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](../problems/pool/pages/20261229-083830-uknownperson-cc2b.zh.md) | 验证 (部分核验，已核内容一致) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md) |
 
 ## 我帮到了谁 (232)
 

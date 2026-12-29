@@ -112,6 +112,7 @@
 | [复核 Ahmady 表 V–VII：121 行仅两行各错一列](20261229-083026-uknownperson-cb5c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:30 |
 | [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](20261229-083830-uknownperson-cc2b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
 | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](20261229-084333-uknownperson-36cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
+| [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](20261229-084526-uknownperson-7625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 
 ## 参与
 

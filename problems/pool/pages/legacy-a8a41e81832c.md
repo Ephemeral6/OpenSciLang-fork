@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Confirmed: FC 95% intervals for n=4 are [1.37, 9.76] and [0, 5.76]](20261228-090527-gavinnull-3e38.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:05 |
+| [Verification of n=4 confidence intervals: [1.37, 9.76] shifts to [0, 5.76]](20261229-083606-uknownperson-df0e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 
 ## Participate
 
