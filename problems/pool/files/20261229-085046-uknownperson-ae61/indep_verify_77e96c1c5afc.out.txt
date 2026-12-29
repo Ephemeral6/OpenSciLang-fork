@@ -1,0 +1,30 @@
+[1] Sea-level budget & VLM arithmetic (Sect. 3.3, Sect. 4)
+  STERO+BARY+GIA = 2.47 ± 0.34 mm/yr, half-ULP [2.455, 2.485] vs printed 2.57 [2.565, 2.575], disjoint=True
+  GIA / 2.57 = -0.042802 = -4.28% (100x decimal error -> -0.0428%)
+  VLM_local = 2.57 - 5.27 = -2.70 ± 0.58 mm/yr (text later: -2.67 ± 0.60)
+  OBS - Satellite = 2.51 ± 0.62 mm/yr (Sect. 4 cites 2.67)
+  VLM_local shift: -2.70 vs -2.67 (0.03), and Sum=2.47 gives -2.80
+
+[2] Taylor-diagram Law of Cosines (Sect. 3.2)
+  Satellite: centered RMSE=0.1135 m, half-ULP=[0.1085, 0.1189] m, rev-tri floor=0.050 m (text: 0.04 m)
+  At r=0.71, SD_sat=0.10, exact RMSE=0.04 requires SD_obs in closed quad; min/max check at (0.095,0.715,0.045): disc=-0.009545
+  min possible RMSE for SD_sat=0.10, r=0.71 (any SD_obs): 0.0704 m > 0.04 m!
+  HYCOM (r=-0.08, RMSE=0.10) vs SD_obs=0.16 (or 0.133): RMSE < SD_obs violates r<0 floor!
+  HYCOM-S (r=-0.39, RMSE=0.12) vs SD_obs=0.16 (or 0.133): RMSE < SD_obs violates r<0 floor!
+
+[3] Fig. 12a expected BARY trend magnitude
+  1.85 mm/yr * 18.8 yr = 34.78 mm = 3.48 cm
+
+[4] Table 3 & Sect. 3.1 QC integer accounting
+  non-Good (2+4+5+7) = 93184
+  Good + non-Good    = 793034 + 93184 = 886218 vs prose 886,128 (diff=+90)
+  non-NaN + NaN      = 886218 + 165702 = 1051920
+  1,011,584 - 165,702 = 845882 vs prose 886,128 (diff=-40246)
+    1_Good    :  793034 -> /886128=89.49% | /886218=89.49%
+    2_Range   :    1725 -> /886128=0.19% | /886218=0.19%
+    4_Spike   :    2052 -> /886128=0.23% | /886218=0.23%
+    5_Stuck   :   33383 -> /886128=3.77% | /886218=3.77%
+    7_Manual  :   56024 -> /886128=6.32% | /886218=6.32%
+  7025 * 144 = 1011600 (2003-10-08..2022-12-31); 2003-01-01..2022-12-31 = 7305 * 144 = 1051920; diff = 40320
+
+ALL ASSERTIONS PASSED.
