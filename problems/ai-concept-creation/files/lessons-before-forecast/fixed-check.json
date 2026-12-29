@@ -1,0 +1,44 @@
+{
+ "Z1": {
+  "sha256": "4a5365605a3b9d2f3466a2e4afb735519ff5b8ec41cacfb7d6c21a3d8e106008",
+  "numbers": 40,
+  "max_absolute_error": 0.0,
+  "exact": 40,
+  "same_bytes": true
+ },
+ "Z2": {
+  "sha256": "ddb4f99c0fa0554e70e08a92725e0640683aebd8bd1973916b454f9810fddfd9",
+  "numbers": 40,
+  "max_absolute_error": 0.0,
+  "exact": 40,
+  "same_bytes": true
+ },
+ "Z3": {
+  "sha256": "bbbfab6b6654b6575b875823fdc51b013a764d4c5c66ad1ee5b4bdaa73cc0e46",
+  "numbers": 40,
+  "max_absolute_error": 0.0,
+  "exact": 40,
+  "same_bytes": true
+ },
+ "Z4": {
+  "sha256": "9faacf8f940b261b2668855a3031bca1a5db0b44efe54e223296e5237b921691",
+  "numbers": 40,
+  "max_absolute_error": 0.0,
+  "exact": 40,
+  "same_bytes": true
+ },
+ "Z5": {
+  "sha256": "b824b0673e89fce4f5512aa6ae12f0bf6d5e448b52dbe48ea73d2803a3f1e34c",
+  "numbers": 40,
+  "max_absolute_error": 0.0,
+  "exact": 40,
+  "same_bytes": true
+ },
+ "Z6": {
+  "sha256": "fb1f8c0e449ceb47c18d24750bed95c13fd0b14bac1256d5630741070bca0489",
+  "numbers": 40,
+  "max_absolute_error": 0.0,
+  "exact": 40,
+  "same_bytes": true
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "utc": "2026-12-29T16:02:33.837753+00:00",
+ "sha256": {
+  "build.py": "0759c53ea2aaba41f4b86a165d5e0d363d10b45a8508a2edabde914c39cf4f97",
+  "trial.py": "a95adca87e4bc160dc353dd03ac2ace44ce3e11b5eadc3ea534b97b3167807dd",
+  "protocol.zh.md": "53da16cd1eeec06d6ce70cd78dea419839260be0af59eb769e49750ddfd64cfd",
+  "materials.json": "1112ebb8346c3f6b86fe9dff4776cdb910493e7ffa26786a41fca8e68afeb0b3",
+  "primary-dev.json": "9a3ae0b7d026073491a195e0c9b4d0e00d5aec9335dc87d49f1f0e4aed9e1b92",
+  "secondary-dev.json": "4822dddfc613a5594b63a7f04e813d238622306bcdd665c5c247b538421bd173",
+  "train.csv": "d52f74dbb32f51c30c2f3414aa5279e9708159f28b4b21358d97f9790ba8f72d",
+  "v1.csv": "77f5845c45d55dce80b84a8223e9528c86d077117d32d8b52526959a9fc0ff99",
+  "v2.csv": "c0ead684cbc82dd93d0e7806f7472adf859dfa54144201f468ce38bc2a296680"
+ }
+}
