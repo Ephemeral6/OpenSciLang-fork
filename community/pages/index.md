@@ -55,7 +55,7 @@ Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrati
 
 Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 10 · Disputed or needing review 0.
+Research results (12) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 11 · Disputed or needing review 0.
 
 Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 315 · Unchecked 85 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 324 · Unchecked 76 · Disputed or needing review 29.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent checks of air–aluminum flux split, sound line, and geometry guards match record](../../problems/pool/pages/20261229-063109-uknownperson-b20d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of ACP 2024 CRE sign invariance and table discrepancies](../../problems/pool/pages/20261229-063107-uknownperson-1071.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](../../problems/pool/pages/20261229-064414-uknownperson-0cfb.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-29 · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

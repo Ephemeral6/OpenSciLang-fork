@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 15:41 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 15:41 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/shallow-c83f79a2fad4/editorial-no-update-rule.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-017d7c5b42e0/original.json)，15 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分复核：浅水社论元信息与全部替代有理算例及反例一致](20261229-063437-uknownperson-cf55.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:34 |
 
 ## 参与
 

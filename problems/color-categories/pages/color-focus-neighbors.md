@@ -111,6 +111,10 @@ For chips adjacent to personal foci, selecting one word per language by particip
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Cited by
+
+- [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](color-repeat-pairing.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

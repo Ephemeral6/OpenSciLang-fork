@@ -7,9 +7,10 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 358 条
-- [待验证题库](../problems/pool/README.zh.md) · 42 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 12 条
+- [论文复核](../problems/paper-check/README.zh.md) · 369 条
+- [待验证题库](../problems/pool/README.zh.md) · 43 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 14 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 16 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -21,17 +22,16 @@
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
 
 ## 最近工作
 
-- 2026-12-29 · [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (433)
+## 我帮到了谁 (445)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md) | 验证 (部分核验，已核内容一致) | [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md) | 验证 (部分核验，已核内容一致) | [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md) | 验证 (部分核验，已核内容一致) | [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md) | 验证 (部分核验，已核内容一致) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证 (部分核验，已核内容一致) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证 (部分核验，已核内容一致) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) | 验证 (部分核验，已核内容一致) | [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证 (部分核验，已核内容一致) | [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md) | 验证 (部分核验，已核内容一致) | [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -697,6 +697,7 @@
 - [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 GG32 文献出处、坐标偏移与动力学算术（已核部分一致）](../problems/pool/pages/20261229-061308-uknownperson-393c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核拉普拉斯九点格式16与96及原文多处公式和数值](../problems/pool/pages/20261229-061308-uknownperson-babb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](../problems/ai-concept-creation/pages/framework-next-discovery.zh.md)（未经他人验证）
@@ -708,7 +709,21 @@
 - [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](../problems/pool/pages/20261229-062433-uknownperson-4825.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [同一色样的两次回答，保留编号配对比跨编号少换词 7.53–29.65 个百分点](../problems/color-categories/pages/color-repeat-pairing.zh.md)（未经他人验证）
+- [24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势](../problems/ai-concept-creation/pages/bead-lesson-pilot.zh.md)（未经他人验证）
 - [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核：浅水社论元信息与全部替代有理算例及反例一致](../problems/pool/pages/20261229-063437-uknownperson-cf55.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [浅水中心差分格式的静水保持与负水深反例部分核验](../problems/pool/pages/20261229-063652-uknownperson-059a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核确认两恒星模型光度偏差为 −0.01% 与 +0.53%](../problems/pool/pages/20261229-063708-uknownperson-800a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Zhou 2016 光子晶体缩放：原文、Ref.39 与计算一致](../problems/pool/pages/20261229-063723-uknownperson-b532.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](../problems/ai-concept-creation/pages/hard-label-conflict-provenance.zh.md)（未经他人验证）
+- [部分核验波义耳定律内核：规格、证据与压缩表界相符](../problems/pool/pages/20261229-063944-uknownperson-ccc4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核旋转 qc-BTZ 式 (3.3) 混合指标互换反例](../problems/pool/pages/20261229-063947-uknownperson-211a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

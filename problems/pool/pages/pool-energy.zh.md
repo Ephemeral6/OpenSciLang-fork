@@ -33,7 +33,7 @@
 | [Direct integration of non-axisymmetric Gaussian wind-turbine wake including yaw and wind-veer effects](https://doi.org/10.5194/wes-10-511-2025) | [非轴对称高斯风机尾流的直接积分：积分方程与 REWS.py 的反例](legacy-a8815f96df10.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Dynamics of floating-wind-turbine wakes in a wind tunnel setup](https://doi.org/10.5194/wes-11-3401-2026) | [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k_y 假象、阻塞与叶尖速比](legacy-447be93e1a20.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Effect of Composition Adjustment on the Thermoelectric Properties of Mg3Bi2-Based Thermoelectric Materials](https://doi.org/10.3390/mi14101844) | [按标称配方匹配两张图，功率因子比在 303 K 低于 1.57，在 423 K 高于 3.03](legacy-48f74d48a8dd.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
-| [Effectiveness of Thermal Properties in Thermal Energy Storage Modeling](https://doi.org/10.3389/fmech.2021.690793) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](legacy-7b04ae243188.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [Effectiveness of Thermal Properties in Thermal Energy Storage Modeling](https://doi.org/10.3389/fmech.2021.690793) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](legacy-7b04ae243188.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Efficiency Ranking of Photovoltaic Microinverters and Energy Yield Estimations for Photovoltaic Balcony Power Plants](https://doi.org/10.3390/en17225551) | [表 4 各光伏配置与基准日发电量的回归方向](legacy-1bf947d3cd92.zh.md) | 提案 | 已验证，结论有分歧 | GavinNull |
 | [Electrical Modelling and Mismatch Effects of Thermoelectric Modules on Performance of a Thermoelectric Generator for En…](https://doi.org/10.3390/en14113189) | [串并联热电模块何时能达到逐片独立匹配的总功率](legacy-1196386c231a.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791) | [用名义组分复算钙钛矿表 1 的容忍因子](legacy-88d9f52b14fc.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
@@ -103,6 +103,7 @@
 | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](20261229-044726-uknownperson-cf6e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 | [复核确认热电模型最优点可复现，但图 7 与图 8b 内阻差约十倍且温差口径不一致](verify-transverse-dt-mi13020233.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
+| [复核相态分段吸热得 349 kJ 并确认原文口径冲突](20261229-064531-uknownperson-4e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 
 ## 参与
 

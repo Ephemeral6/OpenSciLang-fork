@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:40 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:40 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/boyle-source/rattle-boyle-kernel.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Recalculating the 25 products in Boyle's compression table of 1662](legacy-b3a7665a5b4c.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d17f63efd/original.json)
   - [Scope of Boyle's law for real gases and adiabatic conditions](legacy-d95d17f63efd.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Boyle's law kernel specs, evidence bundle, and compression-table bounds](20261229-063944-uknownperson-ccc4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:39 |
 
 ## Participate
 

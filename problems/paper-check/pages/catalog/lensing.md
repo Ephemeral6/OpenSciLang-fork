@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Is Earendel a Star? Investigating the Sunrise Arc Using JWST Strong and Weak Gravitational Lensing Analyses](https://doi.org/10.3847/1538-4357/ae07da)  | `lensing-47aa8bfd8b93` | [1](../../../pool/pages/legacy-32b469a35645.md) |
-| 2024 | [Chemistry does general relativity: reaction-diffusion waves can model gravitational lensing](https://doi.org/10.3389/fphy.2023.1315966)  | `lensing-a7aa97c73eec` | [1](../../../pool/pages/legacy-ddff65d831ad.md) |
+| 2024 | [Chemistry does general relativity: reaction-diffusion waves can model gravitational lensing](https://doi.org/10.3389/fphy.2023.1315966)  | `lensing-a7aa97c73eec` | [1](../../../pool/pages/20261229-061308-uknownperson-babb.md) [2](../../../pool/pages/legacy-ddff65d831ad.md) |
 | 2024 | [Unveiling lens light complexity with a novel multi-Gaussian expansion approach for strong gravitational lensing](https://doi.org/10.1093/mnras/stae1577)  | `lensing-332e3f553b72` | [1](../../../paper-check/pages/20261227-123112-gavinnull-35f5.md) [2](../../../paper-check/pages/lens-epl-einstein-convention.md) |
 | 2023 | [Strong Gravitational Lensing of Gravitational Waves: A Review](https://doi.org/10.3390/universe9050200)  | `lensing-4015463013cc` | [1](../../../pool/pages/cross-5-lens-constant.md) [2](../../../pool/pages/legacy-441bb5e458f7.md) |
 | 2018 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042)  | `lensing-165762f5a9a2` | [1](../../../pool/pages/20261228-091525-gavinnull-41e0.md) [2](../../../pool/pages/legacy-41667c019caa.md) |

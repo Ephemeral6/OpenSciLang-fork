@@ -37,6 +37,7 @@
 - [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](color-grid-coupling.zh.md)
 - [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](color-personal-totals.zh.md)
 - [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](color-one-step.zh.md)
+- [同一色样的两次回答，保留编号配对比跨编号少换词 7.53–29.65 个百分点](color-repeat-pairing.zh.md)
 
 ## 参与
 

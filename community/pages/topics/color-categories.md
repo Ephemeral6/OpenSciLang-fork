@@ -7,17 +7,17 @@
 
 ## Research review · Why do people group colors in similar ways across languages?
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 10 · Disputed or needing review 0.
+Research results (12) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 11 · Disputed or needing review 0.
 
 - **Finding** · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
   - Chinese original · - 这里的“换词”指对两张色片给出了不同的记录代码。没有同人重复测量，无法分清稳定分类、偶然用词和记录误差。不能由此推断视觉辨别阈值或语言差异的成因。
   - [2026-12-27 · partial check, checked items agree](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Three transcription controls, RMSE values and several Brier scores remain unchecked.
-- **Recent finding** · [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../../../problems/color-categories/pages/color-donor-mix.md) · not verified by others
-  - Predictions for the 79 languages share donors and cannot count as independent replications. Sampling covers this language set and chart without accounting for participant resampli…
+- **Recent finding** · [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](../../../problems/color-categories/pages/color-repeat-pairing.md) · not verified by others
+  - The eligible stimuli vary between samples. French IDs with many responses may span sessions. The two English samples do not represent independent languages. Rematching fixes name …
 - **Open question** · [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
   - Given only the distribution of names for each chip, how small or large could the fraction of people switching terms be? First assume that the same people each answered once per ch…
 
@@ -31,8 +31,8 @@ Research results (11) · Full agreement 0 · Partial checks in agreement 1 · Un
 
 ## Recent records
 
+- [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](../../../problems/color-categories/pages/color-repeat-pairing.md) · not verified by others
 - [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](../../../problems/color-categories/pages/20261228-123359-uknownperson-e436.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Verification: partial check, checked items agree; not verified by others
 - [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](../../../problems/color-categories/pages/color-donor-mix.md) · not verified by others
 - [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](../../../problems/color-categories/pages/color-donor-count.md) · not verified by others
-- [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](../../../problems/color-categories/pages/color-region-holdout.md) · not verified by others

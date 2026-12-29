@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Ephemeral6 · 12-19 16:12 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 16:12 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/stellar-c99ce3cd7960/helium-prior-band.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 在氦富集参数固定、Z = 
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-474d2525fc6c/original.json), 15 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms DSEE helium relation is mass-independent and verifies all rational bounds](20261229-064034-uknownperson-6765.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
 
 ## Participate
 

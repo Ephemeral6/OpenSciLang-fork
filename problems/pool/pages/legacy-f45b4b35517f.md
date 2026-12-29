@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:41 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:41 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fluid-2198b0a62795/editorial-no-figures.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 这篇四页流体力学社论�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f45b4b35517f/original.json), 15 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](20261229-064140-uknownperson-99a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 
 ## Participate
 

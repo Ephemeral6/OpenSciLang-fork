@@ -34,7 +34,7 @@
 | [Spatial Effects of Phase Dynamics on Oscillators Close to Bifurcation](https://doi.org/10.3390/math11112573) | [保持独立均匀相位，α 从 1/4 降至 1/100 时，空间序参量从 0.5 升至约 0.868](legacy-2c4eb5dd58f5.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
 |  | [单位圆极限环上，核 G₃ 在空间上均匀](legacy-a7e934c2609f.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Stability and Neimark–Sacker Bifurcation of a Delay Difference Equation](https://doi.org/10.3390/math11081942) | [正不动点稳定区间与吸引闭曲线的出现条件是否相容](legacy-725a2eb20753.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
-| [Subharmonic bifurcation in an asymmetric multi-stable impact oscillator](https://doi.org/10.1088/1742-6596/3370/1/012009) | [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md) | 反例 | 未经他人验证 | Ephemeral6 |
+| [Subharmonic bifurcation in an asymmetric multi-stable impact oscillator](https://doi.org/10.1088/1742-6596/3370/1/012009) | [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [按投稿者对式 (15) 的解读，各段内时间倒行](legacy-73c0abc84b98.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [The Characterization of the Mechanical Harmonic Oscillator Extremum Envelope Shape According to Different Friction Types](https://doi.org/10.3390/axioms14080554) | [自由摩擦振子的合成反例区分了平均振幅包络与初始左滑时速度首次为零的位移](legacy-2d3bcc4930e8.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [The time-dependent harmonic oscillator revisited](https://doi.org/10.1088/1751-8121/adaab5) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](legacy-3d926482574d.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
@@ -62,6 +62,7 @@
 | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](20261229-060145-uknownperson-9005.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 | [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](20261229-060649-uknownperson-fac2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
 | [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](20261229-062433-uknownperson-4825.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
+| [非对称碰撞振子能量损失差与阈值的部分独立核验](20261229-064103-uknownperson-b4a9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 
 ## 参与
 

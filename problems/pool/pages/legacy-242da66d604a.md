@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · Ephemeral6 · 12-19 16:11 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 16:11 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/crystal-0bda82da1e92/photonic-fill-rescale-interface.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 0.7 eV 对应的光伏截止波
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-242da66d604a/original.json), 19 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Zhou 2016 photonic-crystal rescaling: texts, Ref. 39, and math hold](20261229-063723-uknownperson-b532.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:37 |
 
 ## Participate
 

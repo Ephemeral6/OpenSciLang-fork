@@ -37,6 +37,7 @@ Check the method on both examples above. Document pair selection, matched sample
 - [Using one assignment across 320 chips accounts for at most 2.24% of observed excess term changes](color-grid-coupling.md)
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](color-personal-totals.md)
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](color-one-step.md)
+- [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](color-repeat-pairing.md)
 
 ## Participate
 

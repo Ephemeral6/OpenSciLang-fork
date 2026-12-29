@@ -111,9 +111,11 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 12"]
-  e1["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 1"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 14"]
+  e1["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 2"]
+  e2["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 1"]
   e0 --> e1
+  e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -132,11 +134,14 @@ graph LR
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
+| [All 24 sessions improved on a second attempt, but too little room remained to test the planned lesson advantage](pages/bead-lesson-pilot.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Hard-label conflict filtering fails to recover wide-net provenance; one-sided filtering spikes false positives](pages/hard-label-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
+| [All 24 sessions improved on a second attempt, but too little room remained to test the planned lesson advantage](pages/bead-lesson-pilot.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
 | [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |

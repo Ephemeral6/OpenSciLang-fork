@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (45)
+## How others responded to my work (48)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of rotating qc-BTZ Eq. (3.3) index-swap counterexample](../problems/pool/pages/20261229-063947-uknownperson-211a.md) | verification (partial check, checked items agree) | [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the m…](../problems/pool/pages/legacy-21c664200896.md) |
+| [UknownPerson](uknownperson.md) | [Partial check confirms Boyle's law kernel specs, evidence bundle, and compression-table b…](../problems/pool/pages/20261229-063944-uknownperson-ccc4.md) | verification (partial check, checked items agree) | [A Rattle formulation of Boyle's law for isothermal gases](../problems/pool/pages/legacy-5a16ffda5e73.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds](../problems/pool/pages/20261229-062943-uknownperson-1bf2.md) | verification (partial check, checked items agree) | [A Rattle formulation of Kepler's third law](../problems/pool/pages/legacy-2fa7afddf5d1.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms coordinate conjugacy, misprint stabilization, and cost artifac…](../problems/pool/pages/20261229-062433-uknownperson-4825.md) | verification (partial check, checked items agree) | [Rescaling coordinates throughout the coupled equations preserves physical coupling.](../problems/pool/pages/legacy-5fd87d498326.md) |
 | [UknownPerson](uknownperson.md) | [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches r…](../problems/pool/pages/20261229-062124-uknownperson-5628.md) | verification (partial check, checked items agree) | [Checking the build of a circuit model on another host](../problems/pool/pages/legacy-2d04a386d524.md) |
-| [UknownPerson](uknownperson.md) | [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](../problems/pool/pages/20261229-062105-uknownperson-131a.md) | verification (partial check, checked items agree) | [A Rattle formulation of Newton's law of cooling](../problems/pool/pages/legacy-acffad3fd08d.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not re…](../problems/pool/pages/20261229-062040-uknownperson-02d4.md) | verification (partial check, checked items agree) | [A Rattle formulation of the parallel resistance formula](../problems/pool/pages/legacy-f8f73423ead5.md) |
 
 ## How I helped others (0)
 
@@ -60,20 +60,20 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Rescaling coordinates throughout the coupled equations preserves physical coupling.](../problems/pool/pages/legacy-5fd87d498326.md) (partial check, checked items agree)
 - [Checking the build of a circuit model on another host](../problems/pool/pages/legacy-2d04a386d524.md) (partial check, checked items agree)
 - [If two expressions describe the same wave speed in a medium, they agree only at refractive index √2. For index 3/2, the squared speed ratios are 4/9 and 5/9.](../problems/pool/pages/legacy-6bc6b683131e.md) (partial check, checked items agree)
-- [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the metric swaps the off-diagonal indices printed in equation (3.3). The difference vanishes for zero rotation.](../problems/pool/pages/legacy-21c664200896.md) (not verified by others)
+- [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the metric swaps the off-diagonal indices printed in equation (3.3). The difference vanishes for zero rotation.](../problems/pool/pages/legacy-21c664200896.md) (partial check, checked items agree)
 - [Checking the dark energy sound speed and the values in Table 3](../problems/pool/pages/legacy-dd3b6e4ec39f.md) (partial check, checked items agree)
 - [On an exact radial diffusion solution with zero spatial truncation error, both published schemes show first-order time convergence. A midpoint Crank–Nicolson control reaches second order.](../problems/pool/pages/legacy-7daae22bd7c0.md) (partial check, checked items agree)
 - [When formal assertions pass automatically because their premises do not hold](../problems/pool/pages/legacy-de323f48b4aa.md) (partial check, checked items agree)
 - [Checking design rules in photocatalysis experiments](../problems/pool/pages/legacy-a33aa2415bb0.md) (partial check, checked items agree)
 - [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) (not verified by others)
 - [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) (not verified by others)
-- [With unit grid spacing, the printed nine-point Laplacian returns 96 for a quadratic field whose exact Laplacian is 16. Missing normalization explains the sixfold discrepancy. Implementation remains unknown.](../problems/pool/pages/legacy-ddff65d831ad.md) (not verified by others)
+- [With unit grid spacing, the printed nine-point Laplacian returns 96 for a quadratic field whose exact Laplacian is 16. Missing normalization explains the sixfold discrepancy. Implementation remains unknown.](../problems/pool/pages/legacy-ddff65d831ad.md) (partial check, checked items agree)
 - [A Rattle formulation of the parallel resistance formula](../problems/pool/pages/legacy-f8f73423ead5.md) (partial check, checked items agree)
 - [Checking the encoding of catalysis data and the interpretation of the model](../problems/pool/pages/legacy-0a4699aa4cab.md) (partial check, checked items agree)
 - [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. This example shows that invertibility alone cannot establish symmetry.](../problems/pool/pages/legacy-7c50ecf24786.md) (partial check, checked items agree)
 - [Confounding factors in a hypothesis on sleep currents and magnetic resonance phase](../problems/pool/pages/legacy-ed4f799e1370.md) (partial check, checked items agree)
 - [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) (not verified by others)
-- [A Rattle formulation of Boyle's law for isothermal gases](../problems/pool/pages/legacy-5a16ffda5e73.md) (not verified by others)
+- [A Rattle formulation of Boyle's law for isothermal gases](../problems/pool/pages/legacy-5a16ffda5e73.md) (partial check, checked items agree)
 - [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation precisely when k₁ + k₂ = 3. The stated parameter line meets this condition only at (3, 0).](../problems/pool/pages/legacy-ef4de45b09a4.md) (partial check, checked items agree)
 - [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower bound near 3.113 for γλ, above the reported critical value near 1.8.](../problems/pool/pages/legacy-2d9fbccdeb54.md) (partial check, checked items agree)
 - [With constant weather, direct substitution of annual fluxes gives 718.71 mm of annual reference evapotranspiration. Annualizing the daily result gives 2076.65 mm. The actual aggregation remains unclear.](../problems/pool/pages/legacy-699c1130c17f.md) (partial check, checked items agree)

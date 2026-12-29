@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:41 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:41 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/shallow-c83f79a2fad4/editorial-no-update-rule.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 浅水模型一步后出现水�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-017d7c5b42e0/original.json), 15 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check: shallow-water editorial metadata and all rational examples match](20261229-063437-uknownperson-cf55.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:34 |
 
 ## Participate
 

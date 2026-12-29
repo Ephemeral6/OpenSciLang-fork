@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (347)
+## 别人如何回应我的工作 (356)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
-| [UknownPerson](uknownperson.zh.md) | [空气–铝法向入射能流分配、声线与几何前置核验一致](../problems/pool/pages/20261229-063109-uknownperson-b20d.zh.md) | 验证 (部分核验，已核内容一致) | [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](../problems/pool/pages/20261229-063107-uknownperson-1071.zh.md) | 验证 (部分核验，已核内容一致) | [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核磁化率归一化：代数结论成立，原文全文未取得](../problems/pool/pages/20261229-062752-uknownperson-cc9a.zh.md) | 验证 (部分核验，已核内容一致) | [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [短波云辐射效应单位误用、吸收项与公式核验一致](../problems/pool/pages/20261229-062458-uknownperson-398b.zh.md) | 验证 (部分核验，已核内容一致) | [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) | 引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证 (部分核验，已核内容一致) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证 (部分核验，已核内容一致) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) | 验证 (部分核验，已核内容一致) | [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证 (部分核验，已核内容一致) | [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md) | 验证 (部分核验，已核内容一致) | [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -259,27 +259,27 @@
 - [两条光伏预测的归一化功率平均绝对误差相同，日电量误差却可分别为零和 −20%](../problems/pool/pages/legacy-e42340a01de6.zh.md)（部分核验，已核内容一致）
 - [产量下降时，单年回收模型的份额可达 101/11](../problems/pool/pages/legacy-a29dadb46b71.zh.md)（未经他人验证）
 - [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md)（已验证，结果一致）
-- [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md)（未经他人验证）
+- [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md)（部分核验，已核内容一致）
 - [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md)（未经他人验证）
 - [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](../problems/pool/pages/legacy-69e698631b51.zh.md)（未经他人验证）
 - [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md)（未经他人验证）
 - [取 b = 0.2，变分计算得到单一方向的有限时间增长率 0.06574](../problems/pool/pages/legacy-49885d34faa8.zh.md)（未经他人验证）
 - [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](../problems/pool/pages/legacy-da7c4cdd94ab.zh.md)（未经他人验证）
 - [保持独立均匀相位，α 从 1/4 降至 1/100 时，空间序参量从 0.5 升至约 0.868](../problems/pool/pages/legacy-2c4eb5dd58f5.zh.md)（未经他人验证）
-- [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md)（未经他人验证）
+- [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md)（部分核验，已核内容一致）
 - [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](../problems/pool/pages/legacy-72a84cdb18cd.zh.md)（未经他人验证）
-- [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md)（未经他人验证）
-- [浅水模型一步后出现水深为零而流量非零的单元](../problems/pool/pages/legacy-017d7c5b42e0.zh.md)（未经他人验证）
-- [重建的中心差分格式可保持平底静水 20 步不变](../problems/pool/pages/legacy-f86ca6245087.zh.md)（未经他人验证）
+- [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md)（部分核验，已核内容一致）
+- [浅水模型一步后出现水深为零而流量非零的单元](../problems/pool/pages/legacy-017d7c5b42e0.zh.md)（部分核验，已核内容一致）
+- [重建的中心差分格式可保持平底静水 20 步不变](../problems/pool/pages/legacy-f86ca6245087.zh.md)（部分核验，已核内容一致）
 - [归一化测点信号不足以检验能流守恒](../problems/pool/pages/legacy-b7313845244b.zh.md)（部分核验，已核内容一致）
-- [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md)（未经他人验证）
+- [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md)（部分核验，已核内容一致）
 - [若归一化工作频率对应 4.28 GHz，可推得晶格常数约 37.4334 mm](../problems/pool/pages/legacy-5fff9744ec2c.zh.md)（部分核验，已核内容一致）
-- [0.7 eV 对应的光伏截止波长 1771.20 nm 与原文吻合](../problems/pool/pages/legacy-242da66d604a.zh.md)（未经他人验证）
+- [0.7 eV 对应的光伏截止波长 1771.20 nm 与原文吻合](../problems/pool/pages/legacy-242da66d604a.zh.md)（部分核验，已核内容一致）
 - [表中四个磁各向异性能量值均与分项之和吻合](../problems/pool/pages/legacy-22b65df61e03.zh.md)（部分核验，已核内容一致）
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../problems/pool/pages/legacy-9a403026a657.zh.md)（部分核验，已核内容一致）
 - [固定晴空与全阴下行通量，若把 0.5 的云量分数误填成 0.5%，示例中的地表短波效应就从 −75 变为 −0.75 W m⁻²](../problems/pool/pages/legacy-85f36498ad14.zh.md)（部分核验，已核内容一致）
-- [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md)（未经他人验证）
-- [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](../problems/pool/pages/legacy-d58170daa3b5.zh.md)（未经他人验证）
+- [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md)（部分核验，已核内容一致）
+- [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](../problems/pool/pages/legacy-d58170daa3b5.zh.md)（部分核验，已核内容一致）
 - [两种云辐射效应同时换号，相对效应不变](../problems/pool/pages/legacy-18db22f28ccb.zh.md)（部分核验，已核内容一致）
 - [数值复核：堆垛门槛 0.56180723 与第 3–6 节常数、反例全部吻合（仅为数值结果）](../problems/crystals/pages/20261226-150104-ephemeral6-38fb.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../problems/paper-check/pages/tree-co2-22kg-source.zh.md)（研究中）；他人的后续研究：[“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)、[通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md)、[核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md)

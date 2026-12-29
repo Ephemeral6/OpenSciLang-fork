@@ -111,9 +111,11 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：12"]
-  e1["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：1"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：14"]
+  e1["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：2"]
+  e2["测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>后续记录：1"]
   e0 --> e1
+  e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -132,11 +134,14 @@ graph LR
 | [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](pages/controlled-pretraining-probes.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](pages/framework-next-discovery.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
+| [24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势](pages/bead-lesson-pilot.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](pages/hard-label-conflict-provenance.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
+| [24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势](pages/bead-lesson-pilot.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
 | [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](pages/framework-next-discovery.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](pages/controlled-pretraining-probes.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |

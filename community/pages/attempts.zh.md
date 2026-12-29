@@ -77,8 +77,8 @@
 
 - [比较二十二条催化反应规律](../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../../problems/pool/pages/legacy-9a403026a657.zh.md) · 部分核验，已核内容一致
-- [浅水模型一步后出现水深为零而流量非零的单元](../../problems/pool/pages/legacy-017d7c5b42e0.zh.md) · 未经他人验证
-- [这篇四页流体力学社论没有图表或边界平衡式](../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · 未经他人验证
+- [浅水模型一步后出现水深为零而流量非零的单元](../../problems/pool/pages/legacy-017d7c5b42e0.zh.md) · 部分核验，已核内容一致
+- [这篇四页流体力学社论没有图表或边界平衡式](../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · 部分核验，已核内容一致
 - [由实度和弦长反推两组风洞试验的叶片半径](../../problems/pool/pages/legacy-96c790ebebd3.zh.md) · 已验证，结果一致
 - [综述用前一夜的基础温度定义白天海温异常](../../problems/pool/pages/legacy-f7559f30ae6a.zh.md) · 部分核验，已核内容一致
 - [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../../problems/pool/pages/legacy-61ac00803816.zh.md) · 已验证，结果一致

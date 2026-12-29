@@ -119,6 +119,12 @@ python crosscheck.py
 
 直接和间接引用的结果中，有 2 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](hard-label-conflict-provenance.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

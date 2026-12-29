@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:22 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:22 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/lensing-a7aa97c73eec/rd-lensing-stencil-and-metric-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 网格步长为 1 时，二次�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ddff65d831ad/original.json), 35 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified 9-point Laplacian 16 vs 96 and other Cohen-Cobos (2024) checks](20261229-061308-uknownperson-babb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:13 |
 
 ## Participate
 

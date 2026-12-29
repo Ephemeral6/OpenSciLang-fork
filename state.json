@@ -4192,7 +4192,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4458,7 +4458,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4502,7 +4502,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4524,7 +4524,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4546,7 +4546,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4590,7 +4590,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4634,7 +4634,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4722,7 +4722,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4744,7 +4744,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4858,7 +4858,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5044,7 +5044,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5186,7 +5186,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49217,6 +49217,32 @@
   "path": "problems/pool/entries/20261229-061308-uknownperson-393c.md"
  },
  {
+  "id": "20261229-061308-uknownperson-babb",
+  "problem": "pool",
+  "title": "复核拉普拉斯九点格式16与96及原文多处公式和数值",
+  "titles": {
+   "en": "Verified 9-point Laplacian 16 vs 96 and other Cohen-Cobos (2024) checks"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061308",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-ddff65d831ad",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_cohen2024.py",
+   "verify_cohen2024_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061308-uknownperson-babb.md"
+ },
+ {
   "id": "20261229-061416-uknownperson-0276",
   "problem": "pool",
   "title": "chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致",
@@ -49504,6 +49530,92 @@
   "path": "problems/pool/entries/20261229-062458-uknownperson-398b.md"
  },
  {
+  "id": "color-repeat-pairing",
+  "problem": "color-categories",
+  "title": "同一色样的两次回答，保留编号配对比跨编号少换词 7.53–29.65 个百分点",
+  "titles": {
+   "en": "At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-062514",
+  "up": "color-switch-counts",
+  "uses": [
+   "color-switch-counts",
+   "color-speakers",
+   "color-categories",
+   "color-focus-neighbors"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "analyze.py",
+   "blocks.csv",
+   "claim.json",
+   "extremes.csv",
+   "matching.py",
+   "pairing.png",
+   "plot.py",
+   "primary.csv",
+   "samples.csv",
+   "screen.csv",
+   "screen.py",
+   "source.py",
+   "tails.csv",
+   "variants.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-repeat-pairing.md"
+ },
+ {
+  "id": "bead-lesson-pilot",
+  "problem": "ai-concept-creation",
+  "title": "24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势",
+  "titles": {
+   "en": "All 24 sessions improved on a second attempt, but too little room remained to test the planned lesson advantage"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-062528",
+  "up": "ai-concept-creation",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "anneal.cpp",
+   "arms.json",
+   "audit.py",
+   "cache_worlds.py",
+   "draw.json",
+   "draw.py",
+   "feeds.py",
+   "four.cpp",
+   "guide.md",
+   "held.json",
+   "loom.py",
+   "plan.md",
+   "ratings.json",
+   "referee.py",
+   "search-plan.md",
+   "search.jsonl",
+   "search_audit.py",
+   "sessions.json",
+   "student-four.jsonl",
+   "summary.py",
+   "teacher-four.jsonl"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/bead-lesson-pilot.md"
+ },
+ {
   "id": "20261229-062752-uknownperson-cc9a",
   "problem": "pool",
   "title": "独立复核磁化率归一化：代数结论成立，原文全文未取得",
@@ -49605,5 +49717,319 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-063109-uknownperson-b20d.md"
+ },
+ {
+  "id": "20261229-063437-uknownperson-cf55",
+  "problem": "pool",
+  "title": "部分复核：浅水社论元信息与全部替代有理算例及反例一致",
+  "titles": {
+   "en": "Partial check: shallow-water editorial metadata and all rational examples match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063437",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-017d7c5b42e0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_shallow_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063437-uknownperson-cf55.md"
+ },
+ {
+  "id": "20261229-063652-uknownperson-059a",
+  "problem": "pool",
+  "title": "浅水中心差分格式的静水保持与负水深反例部分核验",
+  "titles": {
+   "en": "Partial Check of Still-Water Preservation and Negative-Depth Counterexamples"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063652",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-f86ca6245087",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_f86ca6245087.py",
+   "indep_verify_f86ca6245087_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063652-uknownperson-059a.md"
+ },
+ {
+  "id": "20261229-063708-uknownperson-800a",
+  "problem": "pool",
+  "title": "复核确认两恒星模型光度偏差为 −0.01% 与 +0.53%",
+  "titles": {
+   "en": "Independent check confirms −0.01% and +0.53% luminosity offsets for two stellar models"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063708",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-d58170daa3b5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_zhou2025_indep.py",
+   "verify_zhou2025_indep_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063708-uknownperson-800a.md"
+ },
+ {
+  "id": "20261229-063723-uknownperson-b532",
+  "problem": "pool",
+  "title": "独立复核 Zhou 2016 光子晶体缩放：原文、Ref.39 与计算一致",
+  "titles": {
+   "en": "Independent check of Zhou 2016 photonic-crystal rescaling: texts, Ref. 39, and math hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063723",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-242da66d604a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_zhou16.py",
+   "verify_zhou16_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063723-uknownperson-b532.md"
+ },
+ {
+  "id": "hard-label-conflict-provenance",
+  "problem": "ai-concept-creation",
+  "title": "硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升",
+  "titles": {
+   "en": "Hard-label conflict filtering fails to recover wide-net provenance; one-sided filtering spikes false positives"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063811",
+  "up": "probe-budget-twins",
+  "uses": [
+   "probe-budget-twins",
+   "controlled-pretraining-probes",
+   "indicator-counterexamples"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "conflict_hard_label_provenance.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/hard-label-conflict-provenance.md"
+ },
+ {
+  "id": "20261229-063944-uknownperson-ccc4",
+  "problem": "pool",
+  "title": "部分核验波义耳定律内核：规格、证据与压缩表界相符",
+  "titles": {
+   "en": "Partial check confirms Boyle's law kernel specs, evidence bundle, and compression-table bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063944",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-5a16ffda5e73",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_boyle_kernel_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063944-uknownperson-ccc4.md"
+ },
+ {
+  "id": "20261229-063947-uknownperson-211a",
+  "problem": "pool",
+  "title": "独立复核旋转 qc-BTZ 式 (3.3) 混合指标互换反例",
+  "titles": {
+   "en": "Independent check of rotating qc-BTZ Eq. (3.3) index-swap counterexample"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063947",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-21c664200896",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_qc_btz.py",
+   "verify_qc_btz_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063947-uknownperson-211a.md"
+ },
+ {
+  "id": "20261229-064034-uknownperson-6765",
+  "problem": "pool",
+  "title": "复核确认 DSEE 初始氦式不含质量项及全部有理边界",
+  "titles": {
+   "en": "Independent check confirms DSEE helium relation is mass-independent and verifies all rational bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064034",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-474d2525fc6c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_dsee_helium_indep.py",
+   "verify_dsee_helium_indep_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064034-uknownperson-6765.md"
+ },
+ {
+  "id": "20261229-064103-uknownperson-b4a9",
+  "problem": "pool",
+  "title": "非对称碰撞振子能量损失差与阈值的部分独立核验",
+  "titles": {
+   "en": "Partial Check of Impact Energy Loss Gap and Thresholds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064103",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-4423be796255",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_4423be796255.py",
+   "indep_verify_4423be796255_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064103-uknownperson-b4a9.md"
+ },
+ {
+  "id": "20261229-064140-uknownperson-99a8",
+  "problem": "pool",
+  "title": "部分复核：流体社论元信息与两层泊肃叶控制体平衡一致",
+  "titles": {
+   "en": "Partial check: fluids editorial metadata and two-layer Poiseuille CV match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064140",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-f45b4b35517f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_twolayer_cv.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064140-uknownperson-99a8.md"
+ },
+ {
+  "id": "20261229-064414-uknownperson-0cfb",
+  "problem": "pool",
+  "title": "独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致",
+  "titles": {
+   "en": "Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064414",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-da1192296918",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_shi26.py",
+   "verify_shi26_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064414-uknownperson-0cfb.md"
+ },
+ {
+  "id": "20261229-064531-uknownperson-4e3c",
+  "problem": "pool",
+  "title": "复核相态分段吸热得 349 kJ 并确认原文口径冲突",
+  "titles": {
+   "en": "Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064531",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-7b04ae243188",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_tes_split_indep.py",
+   "verify_tes_split_indep_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064531-uknownperson-4e3c.md"
  }
 ]

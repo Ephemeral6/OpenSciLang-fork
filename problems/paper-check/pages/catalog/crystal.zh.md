@@ -22,7 +22,7 @@
 | 2020 | [Hollow-Core Photonic Crystal Fiber Mach–Zehnder Interferometer for Gas Sensing](https://doi.org/10.3390/s20102807)  | `crystal-fd821b106aaf` | [1](../../../pool/pages/legacy-ef16115206c0.zh.md) |
 | 2020 | [Position Dependence of Emission Wavelength of a SiO2 Colloidal Photonic-Crystal Laser](https://doi.org/10.3390/polym12040802)  | `crystal-12e4b2e5c0b7` | [1](../../../pool/pages/legacy-bdbcf12dc24e.zh.md) [2](../../../pool/pages/verify-lattice-order-polym12040802.zh.md) |
 | 2019 | [Photonic Topological States in a Two-Dimensional Gyrotropic Photonic Crystal](https://doi.org/10.3390/cryst9030137)  | `crystal-97a908afe78b` | [1](../../../pool/pages/legacy-5fff9744ec2c.zh.md) [2](../../../pool/pages/verify-6-lattice-scale.zh.md) |
-| 2016 | [Integrated photonic crystal selective emitter for thermophotovoltaics](https://doi.org/10.1117/1.jnp.10.016014)  | `crystal-0bda82da1e92` | [1](../../../pool/pages/legacy-242da66d604a.zh.md) |
+| 2016 | [Integrated photonic crystal selective emitter for thermophotovoltaics](https://doi.org/10.1117/1.jnp.10.016014)  | `crystal-0bda82da1e92` | [1](../../../pool/pages/20261229-063723-uknownperson-b532.zh.md) [2](../../../pool/pages/legacy-242da66d604a.zh.md) |
 
 ## 其他候选论文
 
