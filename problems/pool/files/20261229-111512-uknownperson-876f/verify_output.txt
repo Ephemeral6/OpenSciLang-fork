@@ -1,0 +1,44 @@
+=== 1. Integer division irreversibility (A in 0..255, L in 1..255) ===
+  total_pairs=65280
+  floor: exact=1712, max_loss=254 at (A=254, L=255, q=0)
+  round: exact=1712, max_abs=127 at (A=127, L=254, q=1)
+
+=== 2. Absolute rounding error bounds (half-up, u8 x u16) ===
+  abs_sup(1,1) = 5/4 = 1.2500 V
+  abs_sup(0,255) = 511/4 = 127.7500 V
+  abs_sup(255,510) = 1531/4 = 382.7500 V
+  abs_sup(255,65535) = 131581/4 = 32895.2500 V
+  bounded_inputs: inner_hi_sup=131577/4 (32894.25), top_edge_max=65535/2 (32767.50), corner_lo=131579/4 (32894.75 V at I=254.5, R=65534.5)
+  unattainability verified for eps in {1e-1, 1e-2, 1e-4}
+
+=== 3. Relative error closed form & comparison ===
+  pairs checked (1<=i<60, 1<=r<600): 35341, mismatches=0
+  (1,1) at I=R=0.5: rel_err = 3 (300%)
+  r=65535:
+    i=  1: sup=1.000015 (100.002%) | corr=1.000008 | old=0.500008
+    i=  2: sup=0.333344 ( 33.334%) | corr=0.333341 | old=0.250008
+    i= 10: sup=0.052640 (  5.264%) | corr=0.052639 | old=0.050008
+    i= 50: sup=0.010109 (  1.011%) | corr=0.010109 | old=0.010008
+    i=100: sup=0.005033 (  0.503%) | corr=0.005033 | old=0.005008
+    i=255: sup=0.001972 (  0.197%) | corr=0.001972 | old=0.001968
+  r=510:
+    i=  1: sup=1.001963 (100.196%) | corr=1.000981 | old=0.500980
+    i=  2: sup=0.334642 ( 33.464%) | corr=0.334315 | old=0.250980
+    i= 10: sup=0.053665 (  5.366%) | corr=0.053613 | old=0.050980
+    i= 50: sup=0.011092 (  1.109%) | corr=0.011082 | old=0.010980
+    i=100: sup=0.006011 (  0.601%) | corr=0.006006 | old=0.005980
+    i=255: sup=0.002948 (  0.295%) | corr=0.002946 | old=0.002941
+
+=== 4. Relative error threshold counts (N=16711425) ===
+  <=  1%: 13406035 / 16711425 (80.22%)
+  <=  5%: 16052831 / 16711425 (96.06%)
+  <= 10%: 16382329 / 16711425 (98.03%)
+  r<=510, <=1%: 82635 / 130050 (63.54%)
+
+=== 5. OpenStax Ex. 9.8, split rounding, battery & u16xu16 ===
+  Ex 9.8a: 3 mA -> u8 A=0, V=0; u16 mA=3 -> mV=9000
+  Ex 9.8b: 9V/2940ohm = 3.061224 mA -> round=3 mA -> 8820 mV (err=2.0%)
+  split_round (R1=R2=1.4, I=10): sep=20 V, sum=30 V, true=28 V
+  grid [0,10] step 0.05: total=40401, diff=10000, max_ohm=1
+  battery (12V, 1ohm, 2A): terminal=10 V, voltage(2,1)=2 V, load=5 ohm
+  u16xu16=4294836225, u32max=4294967295, fits=True, bits=32, max_mA_as_A=65.535
