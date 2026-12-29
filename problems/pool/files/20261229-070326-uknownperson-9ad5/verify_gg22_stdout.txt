@@ -1,0 +1,86 @@
+﻿=== 1. NCBI Datasets v2 (14 chondrichthyan + 3 jawless assemblies) ===
+  total_count=16, returned=16
+  GCF_028641065.1 | Leucoraja erinaceus | SAMN23457310 | 2023-02-22 | haploid | Chromosome | 2190844947 bp
+  GCF_048418815.1 | Hemitrygon akajei | SAMN46069045 | 2025-03-05 | haploid | Chromosome | 4229631903 bp
+  GCF_020745735.1 | Hemiscyllium ocellatum | SAMN22550098 | 2021-11-05 | haploid | Chromosome | 3983466396 bp
+  GCF_047496885.1 | Scyliorhinus torazame | SAMN45957921 | 2025-02-07 | haploid | Chromosome | 6451259511 bp
+  GCA_035128595.1 | Eptatretus atami | SAMN34122694 | 2024-01-09 | haploid | Chromosome | 2517612418 bp
+  GCA_052327205.1 | Somniosus microcephalus | SAMN47384478 | 2025-08-28 | haploid | Chromosome | 6448606148 bp
+  GCA_054367945.1 | Fontitrygon garouaensis | SAMN50484349 | 2026-01-06 | haploid | Chromosome | 4164957080 bp
+  GCF_030684315.1 | Stegostoma tigrinum | SAMN35823397 | 2023-08-08 | haploid | Chromosome | 3198515386 bp
+  GCF_030144855.1 | Hypanus sabinus | SAMN32745077 | 2023-06-05 | haploid | Chromosome | 4044869043 bp
+  GCF_036365525.1 | Heterodontus francisci | SAMN39432692 | 2024-02-06 | haploid | Chromosome | 6013048672 bp
+  GCA_037043375.1 | Chiloscyllium plagiosum | SAMN37669969 | 2024-03-06 | haploid | Scaffold | 4757323865 bp
+  GCF_018977255.1 | Callorhinchus milii | SAMN12905446 | 2021-06-21 | haploid | Scaffold | 991519186 bp
+  GCA_030144785.1 | Hypanus sabinus | SAMN32745077 | 2023-06-05 | haploid | Chromosome | 3635158545 bp
+  GCA_036365495.1 | Heterodontus francisci | SAMN39432692 | 2024-02-06 | haploid | Chromosome | 5196885747 bp
+  GCA_046128765.1 | Petromyzon marinus | SAMN44345394 | 2024-12-17 | haploid | Contig | 1591696297 bp
+  GCA_020745765.1 | Hemiscyllium ocellatum | SAMN22550098 | 2021-11-05 | alternate-pseudohaplotype | Scaffold | 4149461884 bp
+  missing=['GCF_015708825.1']
+  chondrichthyans: 14 assemblies, 11 species, 11 BioSamples
+  paired BioSamples: ['SAMN22550098', 'SAMN32745077', 'SAMN39432692']; dates=2021-06-21..2026-01-06
+  GCF_015708825.1 individual query: {}
+
+=== 2. ENA Portal API RNA-seq metadata ===
+  DRR400779 | PRJDB14248 | Chlamydoselachus anguineus | RNA-Seq/PAIRED | reads=28085764 | tissue='Muscle' | sex='female' | stage='' | title='Chlamydoselachus anguineus adult Muscle rep1'
+  DRR400780 | PRJDB14248 | Chlamydoselachus anguineus | RNA-Seq/PAIRED | reads=28754065 | tissue='Muscle' | sex='female' | stage='' | title='Chlamydoselachus anguineus adult Muscle rep2'
+  ERR6338398 | PRJEB36280 | Scyliorhinus canicula | RNA-Seq/PAIRED | reads=117281664 | tissue='' | sex='' | stage='' | title='DTOL_RD8092158'
+  ERR6338413 | PRJEB36280 | Scyliorhinus canicula | RNA-Seq/PAIRED | reads=125134668 | tissue='' | sex='' | stage='' | title='DTOL_RD8092173'
+  ERR6338424 | PRJEB36280 | Scyliorhinus canicula | RNA-Seq/PAIRED | reads=113593674 | tissue='' | sex='' | stage='' | title='DTOL_RD8092184'
+  ERR6338425 | PRJEB36280 | Scyliorhinus canicula | RNA-Seq/PAIRED | reads=115840746 | tissue='' | sex='' | stage='' | title='DTOL_RD8092185'
+  SRR19140257 | PRJNA703743 | Stegostoma tigrinum | RNA-Seq/PAIRED | reads=9442888 | tissue='Olfactory epithelium' | sex='female' | stage='juvenile' | title='zebra shark sSteFas3 Olfactory epithelium'
+  SRR19140278 | PRJNA703743 | Stegostoma tigrinum | RNA-Seq/PAIRED | reads=10885995 | tissue='Olfactory bulb' | sex='female' | stage='juvenile' | title='zebra shark sSteFas3 Olfactory bulb'
+  DRR111831 | PRJDB6260 | Scyliorhinus torazame | RNA-Seq/SINGLE | reads=8628267 | tissue='olfactory sac' | sex='male' | stage='adult' | title='cloudy catshark adult olfactory epithelium No'
+  DRR111742 | PRJDB6260 | Chiloscyllium punctatum | RNA-Seq/SINGLE | reads=7559442 | tissue='olfactory sac' | sex='male' | stage='juvenile' | title='brownbanded bamboo shark juvenile olfactory s'
+  PROJECT PRJDB14248 (frilled_shark): total_runs=21, rna_runs=21
+    species_counts={'Scyliorhinus torazame': 2, 'Chlamydoselachus anguineus': 17, 'Mustelus griseus': 2}, has_nose_or_olfactory=False
+  PROJECT PRJNA703743 (zebra_shark): total_runs=69, rna_runs=39
+    Stegostoma rna_runs=24: ['Blood', 'Cerebellum', 'Cerebrum', 'Colon', 'Diencephalon', 'Embryo', 'Embryo', 'Eye', 'Fallopian tube', 'Gallbladder', 'Gill', 'Heart', 'Intestine', 'Kidney', 'Liver', 'Medulla oblong', 'Mesencephalon', 'Muscle', 'Olfactory bulb', 'Olfactory epithelium', 'Ovary', 'Rectal gland', 'Spleen', 'Stomach']
+
+=== 3. NCBI SRA E-utilities (Greenland shark SRP580788) ===
+  SRP580788 count=77, ids_returned=50
+  SRR33286451: strat=RNA-Seq | spots=67311900 | title='RNA-seq of Greenland shark: GS23_10_olfactoryrosette'
+  SRR33286464: strat=RNA-Seq | spots=66965706 | title='RNA-seq of Greenland shark: GS23_9_olfactoryrosette'
+  SRR33286394: strat=RNA-Seq | spots=27870750 | title='RNA-seq of Greenland shark: GS23_7_testis'
+  SRR33286396: strat=WGS | spots=1846266 | title='PacBio DNA sequencing of Greenland shark: GS21_2_brain'
+  SRR33286397: strat=WGS | spots=511003 | title='PacBio DNA sequencing of Greenland shark: GS21_2_brain'
+  SRR33286398: strat=RNA-Seq | spots=24284148 | title='RNA-seq of Greenland shark: GS23_7_brain'
+  SRR33286421: strat=RNA-Seq | spots=26249125 | title='RNA-seq of Greenland shark: GS24_6_testis'
+  SRR33286429: strat=RNA-Seq | spots=25020109 | title='RNA-seq of Greenland shark: GS24_10_testis'
+
+=== 4. Europe PMC metadata & fullTextXML key term checks ===
+  Sharma 2019 (PMC6368271): 2019 | abs_len=1689 | The Chemosensory Receptor Repertoire of a True Shark Is Domi
+  Syed 2023 (PMC10116579): 2023 | abs_len=1623 | Ancient and Nonuniform Loss of Olfactory Receptor Expression
+  Policarpo 2024 (PMC10869828): 2024 | abs_len=1336 | Diversity and evolution of the vertebrate chemoreceptor gene
+  Mayeur 2024 (PMC11979771): 2024 | abs_len=1498 | The Sensory Shark: High-quality Morphological, Genomic and T
+  Hara 2018 (30297745): 2018 | abs_len=1197 | Shark genomes provide insights into elasmobranch evolution a
+  Marra 2019 (PMC6410855): 2019 | abs_len=1723 | White shark genome reveals ancient elasmobranch adaptations 
+  Liu 2015 (26349500): 2015 | abs_len=1737 | GPR139, an Orphan Receptor Highly Enriched in the Habenula a
+  Greer 2016 (PMC4912422): 2016 | abs_len=1111 | A Family of non-GPCR Chemosensors Defines an Alternative Log
+  Yun 2015 (26337547): 2015 | abs_len=1420 | Prevertebrate Local Gene Duplication Facilitated Expansion o
+  Rinne 2019 (PMC6504862): 2019 | abs_len=1144 | Cartography of rhodopsin-like G protein-coupled receptors ac
+  XML PMC6368271: len=73653, hits={'V2RL': True, 'TAS1R': True, 'TAS2R': True}
+  XML PMC10116579: len=156672, hits={'5.94': True, '2.76': True, 'cross-react': True, 'ciliated neurons': True}
+  XML PMC10869828: len=214013, hits={'43.8': True, '1,527': True, '2,210': False}
+  XML PMC11979771: len=396997, hits={'PRJEB35946': True, 'PRJEB36280': True, 'ERR6338398': False, 'moxd2': True, 'trpc2': True, 's100z': True}
+
+=== 5. Exact Fraction & statistical recomputation ===
+  Fig3a zebra_shark: 4080/141=1360/47 (~28.9362x), share=1360/1407 (~96.66%), x50=3939, 2-gene>1969.5
+  Fig3a catshark: 2423/101=2423/101 (~23.9901x), share=2423/2524 (~96.00%), x50=2322, 2-gene>1161.0
+  Fig3a frilled_shark: 1110/91=1110/91 (~12.1978x), share=1110/1201 (~92.42%), x50=1019, 2-gene>509.5
+  TR 24-42x -> 96.00%-97.67%
+  Web 92-98% -> 11.5x-49x; +GPRC6A 85% -> 17/3 (~5.67x)
+  zebra GPR139-like/gene = 408/127 (~3.21); classical proxies: 20:7.05, 43.8:3.22, 54:2.61, 62:2.27
+  MS4A 2-gene threshold vs zebra GPR139-like/gene = 166751/272 (~613.06x)
+  TPM B->2B: G_new=4080000000/1995779 (~2044.31) vs exact half=2040
+  Epaulette shark Fig 5d: 3704/52=926/13 (~71.23x), share=926/939 (~98.62%)
+  Zebra nose/max-4 = 1360/49 (~27.76x), 4/19 = 21.05%
+  Illustrative testis 10-45%: zebra 408-1836 TPM (2.89-13.02x), catshark 242.30-1090.35 TPM (2.40-10.80x)
+  Fig4a SVG dashed slopes: m1=1.581243, m2=0.632443, ratio=2.500216
+  Fig4a contig: fold=1.088x, r4=0.9987, p4=0.0013, top2_mono=True, LOO=[d1:r=0.9959,p=0.0580; d2:r=0.9996,p=0.0183; d3:r=0.9995,p=0.0211; d4:r=0.9981,p=0.0398]
+  Fig4a raw_read: fold=1.532x, r4=0.9631, p4=0.0369, top2_mono=False, LOO=[d1:r=0.8698,p=0.3285; d2:r=0.9617,p=0.1768; d3:r=0.9957,p=0.0590; d4:r=0.9962,p=0.0557]
+  Mixing counterexample: ratios={Fraction(68, 7)}, fold=1.00x
+  Fig4b comparators: min=6.9, median=14.6, gmean=13.65, max=34.2
+  Fig4b zebra gap=115/4 (28.75x), catshark gap=345/7 (49.29x)
+  Fig4b +GPR139: zebra implied=473/12 (39.42x), catshark implied=183/7 (26.14x), cat rem gap=69/38 (1.82x)
+  Wilson 95% CI (10/30): [19.23%, 51.22%]
