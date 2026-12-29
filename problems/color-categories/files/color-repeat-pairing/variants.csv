@@ -1,0 +1,21 @@
+sample,mode,chips,ids,contrast
+American English,no_time,101,223,0.27483498349834984
+American English,all_groups,101,223,0.27483498349834984
+American English,short,101,223,0.27483498349834984
+American English,twenty,24,49,0.3229166666666667
+American English,larger,18,57,
+British English,no_time,91,208,0.2965201465201465
+British English,all_groups,91,208,0.2965201465201465
+British English,short,91,208,0.2965201465201465
+British English,twenty,18,38,
+British English,larger,22,70,0.2606060606060606
+French,no_time,403,90,0.20060951593209658
+French,all_groups,505,91,0.23086208671887598
+French,short,0,0,
+French,twenty,0,0,
+French,larger,267,88,0.2194593068188574
+Greek,no_time,62,142,0.07526881720430108
+Greek,all_groups,62,142,0.07526881720430108
+Greek,short,62,142,0.07526881720430108
+Greek,twenty,17,38,
+Greek,larger,14,46,
