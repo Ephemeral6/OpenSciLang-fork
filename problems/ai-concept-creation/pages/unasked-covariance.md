@@ -96,6 +96,7 @@ Results cited directly or indirectly still awaiting complete verification: 22.
 ## Cited by
 
 - [Two sessions independently chose the same seven excursions. Were they measuring the same thing?](same-walk-different-questions.md)
+- [Six first programs aced the original tasks. Five handled later questions from peers, one failed all 60 transfers](first-program-later-questions.md)
 
 ## Participate
 

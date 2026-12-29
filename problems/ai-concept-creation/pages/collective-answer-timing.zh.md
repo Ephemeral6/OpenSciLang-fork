@@ -87,6 +87,7 @@ $$
 
 - [受教组在原题上的领先早于授课，换题后两组各赢三对](lessons-before-forecast.zh.md)
 - [两个会话独立想出同样的七次往返，测到的是同一件事吗？](same-walk-different-questions.zh.md)
+- [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](first-program-later-questions.zh.md)
 
 ## 参与
 

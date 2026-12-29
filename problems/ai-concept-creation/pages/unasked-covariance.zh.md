@@ -96,6 +96,7 @@ Z3 第二轮另问，在一个窗口内，$Q$ 与 $R$ 的逐分钟增量倾向�
 ## 被引用
 
 - [两个会话独立想出同样的七次往返，测到的是同一件事吗？](same-walk-different-questions.zh.md)
+- [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](first-program-later-questions.zh.md)
 
 ## 参与
 
