@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](pages/20261229-033259-uknownperson-8a2c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
+| [部分核验一致：式(3)含双重代数错，图S1混淆R²与r，图14c红线斜率差5.8倍](pages/20261229-033256-uknownperson-7806.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
+| [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](pages/20261229-033218-uknownperson-e6b8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](pages/20261229-033154-uknownperson-21a1.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](pages/20261229-033027-uknownperson-092e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](pages/20261229-033019-uknownperson-09e6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
@@ -83,9 +86,6 @@
 | [核验 95bb45e7：ESSD 2024 公式、表1、训练集R与趋势矛盾相符](pages/20261228-134455-uknownperson-04ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [部分核验一致：式(1)缺平方且 Jensen 上界排除刊发值，log(0.24)＜0 与面积冲突成立](pages/20261228-134404-uknownperson-827f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [独立复核79N冰川与Malles审计：已核核心缺陷与数据一致](pages/20261228-134350-uknownperson-e5a8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
-| [独立核验：Zhao 2026 索引错误、辐射放大与公式误差均证实](pages/20261228-134349-uknownperson-8265.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
-| [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](pages/20261228-134328-uknownperson-098b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
-| [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](pages/20261228-134239-uknownperson-309a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
 
 ## 参与
 

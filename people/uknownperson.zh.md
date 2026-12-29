@@ -7,7 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 196 条
+- [论文复核](../problems/paper-check/README.zh.md) · 199 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 36 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
@@ -16,7 +17,6 @@
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 10 条
 - [待验证题库](../problems/pool/README.zh.md) · 3 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 19 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 4 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](../problems/pool/pages/20261229-033259-uknownperson-8a2c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验一致：式(3)含双重代数错，图S1混淆R²与r，图14c红线斜率差5.8倍](../problems/pool/pages/20261229-033256-uknownperson-7806.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](../problems/pool/pages/20261229-033218-uknownperson-e6b8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](../problems/pool/pages/20261229-033154-uknownperson-21a1.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-29 · [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](../problems/pool/pages/20261229-033018-uknownperson-43fd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (198)
+## 我帮到了谁 (202)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](../problems/pool/pages/20261229-033259-uknownperson-8a2c.zh.md) | 验证 (部分核验，已核内容一致) | [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) | 验证 (部分核验，已核内容一致) | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验一致：式(3)含双重代数错，图S1混淆R²与r，图14c红线斜率差5.8倍](../problems/pool/pages/20261229-033256-uknownperson-7806.zh.md) | 验证 (部分核验，已核内容一致) | [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](../problems/pool/pages/legacy-4709653c4dc1.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](../problems/pool/pages/20261229-033218-uknownperson-e6b8.zh.md) | 验证 (部分核验，已核内容一致) | [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](../problems/pool/pages/legacy-98ef89078314.zh.md) |
 | [Feynman724](feynman724.zh.md) | [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](../problems/pool/pages/20261229-033154-uknownperson-21a1.zh.md) | 验证 (部分一致) | [VIIRS 夜间气溶胶光学厚度复核：分组均方误差不可能成立、表 1 非单调及 2019 与 2026 版本不相容](../problems/pool/pages/legacy-5f662e32e9cb.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) | 验证 (部分核验，已核内容一致) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md) |
-| [Feynman724](feynman724.zh.md) | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md) | 验证 (部分核验，已核内容一致) | [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](../problems/pool/pages/20261229-033018-uknownperson-43fd.zh.md) | 验证 (部分核验，已核内容一致) | [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) | 验证 (部分核验，已核内容一致) | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -475,3 +475,7 @@
 - [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](../problems/pool/pages/20261229-033154-uknownperson-21a1.zh.md)（验证：部分一致；未经他人验证）
+- [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](../problems/pool/pages/20261229-033218-uknownperson-e6b8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验一致：式(3)含双重代数错，图S1混淆R²与r，图14c红线斜率差5.8倍](../problems/pool/pages/20261229-033256-uknownperson-7806.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](../problems/pool/pages/20261229-033259-uknownperson-8a2c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

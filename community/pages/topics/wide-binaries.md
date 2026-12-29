@@ -7,19 +7,19 @@
 
 ## Research review · Does Newton's law of gravity still hold where gravity is extremely weak?
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (32) · Full agreement 0 · Partial checks in agreement 17 · Unchecked 15 · Disputed or needing review 0.
+Research results (32) · Full agreement 0 · Partial checks in agreement 18 · Unchecked 14 · Disputed or needing review 0.
 
 - **Finding** · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
   - The text of the originals was extracted with pypdf, and quotations follow the extracted text. Formula layout gets scrambled: the extracted text of Chae Eq. (23) is incomplete, and…
   - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
 - **Recent finding** · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · not verified by others
   - Only the current arXiv HTML versions (2402.05720v4, 2311.03436v4, 2504.07569v2) were read; journal-typeset PDFs and page numbers were not checked.
-- **Latest counted check** · [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)](../../../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · (1) Did not re-run the original large-sample main runs (4e6 / 1.6e7) or tail＿refine.py (2.56e8 systems, 64-block jackknife tail ratios), using lightweight samples (2.5e5-4e5) and …
+- **Latest counted check** · [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wid…](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.md) · Zenodo 4435257 API returned HTTP 403 and the 1.4 GB all＿columns＿catalog.fits.gz was not downloaded under lightweight constraints, so full 1,817,594-row Eq. (2) compliance, sep＿AU …
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
   - Chinese original · 1. 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿…
 
@@ -34,8 +34,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 17 · U
 
 ## Recent records
 
+- [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sample, and lightweight MC match; FITS unchecked](../../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../../../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · Verification: partial check, checked items agree; not verified by others
 - [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others
 - [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Verification: partial check, checked items agree; not verified by others

@@ -89,7 +89,7 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (32) · Full agreement 0 · Partial checks in agreement 17 · Unchecked 15 · Disputed or needing review 0.
+Research results (32) · Full agreement 0 · Partial checks in agreement 18 · Unchecked 14 · Disputed or needing review 0.
 
 Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 165 · Unchecked 245 · Disputed or needing review 24.
+Research results (530) · Full agreement 96 · Partial checks in agreement 168 · Unchecked 242 · Disputed or needing review 24.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](../../problems/pool/pages/20261229-033154-uknownperson-21a1.md) · Verification: results partly agree; not verified by others
-- 2026-12-29 · [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../../problems/pool/pages/20261229-033027-uknownperson-092e.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](../../problems/pool/pages/20261229-033259-uknownperson-8a2c.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sample, and lightweight MC match; FITS unchecked](../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · not verified by others
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

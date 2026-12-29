@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](pages/20261229-033259-uknownperson-8a2c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
+| [Partial Verification Holds: Double Error in Eq. (3), R² vs r in Fig. S1, and 5.8× Slope Gap in Fig. 14c](pages/20261229-033256-uknownperson-7806.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
+| [Independent check confirms Tanguy (2018) Table 2 equation errors, missing calibrated parameters, and metric-table contradictions](pages/20261229-033218-uknownperson-e6b8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](pages/20261229-033154-uknownperson-21a1.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](pages/20261229-033027-uknownperson-092e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](pages/20261229-033019-uknownperson-09e6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](pages/20261228-134455-uknownperson-04ac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismatch holds](pages/20261228-134404-uknownperson-827f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [Independent verification of 79N Glacier and Malles audits: checked core defects and data hold](pages/20261228-134350-uknownperson-e5a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
-| [Independent check: Zhao 2026 indexing bug, radiation inflation, and equation errors confirmed](pages/20261228-134349-uknownperson-8265.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
-| [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](pages/20261228-134328-uknownperson-098b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
-| [Independent check of non-axisymmetric Gaussian wake equations and REWS.py audit](pages/20261228-134239-uknownperson-309a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
 
 ## Participate
 

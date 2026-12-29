@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 03:14 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 03:14 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/4b98c25854950eb9e6541902424c99cface01a74/contributions/ocean-53e7ecb0da3b/dincae-v1-dropout-seasonal-table2-loss-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-495b0761e3ad/original.json), 70 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](20261229-033259-uknownperson-8a2c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 
 ## Participate
 

@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (59)
+## 别人如何回应我的工作 (62)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](../problems/pool/pages/20261229-033259-uknownperson-8a2c.zh.md) | 验证 (部分核验，已核内容一致) | [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验一致：式(3)含双重代数错，图S1混淆R²与r，图14c红线斜率差5.8倍](../problems/pool/pages/20261229-033256-uknownperson-7806.zh.md) | 验证 (部分核验，已核内容一致) | [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](../problems/pool/pages/legacy-4709653c4dc1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](../problems/pool/pages/20261229-033218-uknownperson-e6b8.zh.md) | 验证 (部分核验，已核内容一致) | [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](../problems/pool/pages/legacy-98ef89078314.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](../problems/pool/pages/20261229-033154-uknownperson-21a1.zh.md) | 验证 (部分一致) | [VIIRS 夜间气溶胶光学厚度复核：分组均方误差不可能成立、表 1 非单调及 2019 与 2026 版本不相容](../problems/pool/pages/legacy-5f662e32e9cb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) | 验证 (部分核验，已核内容一致) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md) | 验证 (部分核验，已核内容一致) | [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](../problems/pool/pages/20261229-033018-uknownperson-43fd.zh.md) | 验证 (部分核验，已核内容一致) | [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](../problems/pool/pages/20261229-033003-uknownperson-5841.zh.md) | 验证 (部分核验，已核内容一致) | [1982–2019 年全球实际蒸散合成（Elnashar 等，2021）复核：未加权汇总、表 14 的 7 月筛选、式 (1) 单位与跨尺度流程](../problems/pool/pages/legacy-7c8cc920e32e.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -196,7 +196,7 @@
 - [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](../problems/pool/pages/legacy-45b9865f9cab.zh.md)（未经他人验证）
 - [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md)（部分核验，已核内容一致）
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md)（已验证，结论有分歧）
-- [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md)（未经他人验证）
+- [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md)（部分核验，已核内容一致）
 - [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md)（部分核验，已核内容一致）
 - [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md)（部分核验，已核内容一致）
 - [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](../problems/pool/pages/legacy-f33ab5bd585d.zh.md)（未经他人验证）
@@ -207,7 +207,7 @@
 - [横向混合与反应实验复核：pH 式 (8) 与图 4b、4c 颠倒、Nernst-Planck 式 (12) 通量比及表 2 矛盾](../problems/pool/pages/legacy-e463023b61a1.zh.md)（未经他人验证）
 - [近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性](../problems/pool/pages/legacy-71f9e587a4ec.zh.md)（未经他人验证）
 - [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](../problems/pool/pages/legacy-3f377687a2b2.zh.md)（部分核验，已核内容一致）
-- [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](../problems/pool/pages/legacy-98ef89078314.zh.md)（未经他人验证）
+- [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](../problems/pool/pages/legacy-98ef89078314.zh.md)（部分核验，已核内容一致）
 - [超低频波与粒子相互作用综述（Zong，2022）复核：公式、表 1、引用前提及与 STORM 的比较](../problems/pool/pages/legacy-1ef4584b4856.zh.md)（部分核验，已核内容一致）
 - [风机尾流的格子玻尔兹曼致动线模拟（Asmuth 等，2020）复核：核函数、松弛、累积量、限制器与第 7 节矛盾](../problems/pool/pages/legacy-7301fde84a99.zh.md)（未经他人验证）
 - [VIIRS 夜间气溶胶光学厚度复核：分组均方误差不可能成立、表 1 非单调及 2019 与 2026 版本不相容](../problems/pool/pages/legacy-5f662e32e9cb.zh.md)（已验证，结论有分歧）
@@ -225,7 +225,7 @@
 - [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md)（未经他人验证）
 - [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md)（部分核验，已核内容一致）
 - [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md)（未经他人验证）
-- [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](../problems/pool/pages/legacy-4709653c4dc1.zh.md)（未经他人验证）
+- [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](../problems/pool/pages/legacy-4709653c4dc1.zh.md)（部分核验，已核内容一致）
 - [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](../problems/pool/pages/legacy-0293bd5ad897.zh.md)（部分核验，已核内容一致）；他人的后续研究：[2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md)、[取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](../problems/pool/pages/el-paso-dgnss.zh.md)
 - [新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值](../problems/pool/pages/legacy-84e89c0f1180.zh.md)（部分核验，已核内容一致）
 - [CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md)（部分核验，已核内容一致）

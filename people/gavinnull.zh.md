@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (293)
+## 别人如何回应我的工作 (294)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) | 验证 (部分核验，已核内容一致) | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) | 验证 (部分核验，已核内容一致) | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) | 验证 (部分核验，已核内容一致) | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 验证 (部分核验，已核内容一致) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 引用 | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -300,7 +300,7 @@
 - [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md)（部分核验，已核内容一致）
 - [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](../problems/crystals/pages/20261227-035722-gavinnull-7632.zh.md)（部分核验，已核内容一致）；他人的后续研究：[双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](../problems/crystals/pages/lj-two-endpoint-limit.zh.md)、[双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md)、[独立核验 d058：受力平衡下界 ＞ 0.738863 及 0.7675 见证（已证明）](../problems/crystals/pages/20261228-133943-uknownperson-cb4c.zh.md)
 - [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)（未经他人验证）
-- [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md)（未经他人验证）
+- [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md)（部分核验，已核内容一致）
 - [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](../problems/kelvin-foam/pages/20261227-093827-gavinnull-e643.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：深度项为等距项的 0.72–0.91 倍，视向速度扣不掉；“约四成”依赖轨道分布](../problems/wide-binaries/pages/20261227-093931-gavinnull-add9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.74](../problems/ice/pages/20261227-093957-gavinnull-dad7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

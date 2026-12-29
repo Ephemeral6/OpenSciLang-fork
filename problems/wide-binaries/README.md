@@ -66,13 +66,13 @@ graph LR
   e0["Projection check passes: face-on circular orbits give u=1, a 4x mass …<br/>Follow-up records: 14"]
   e1["Independent recount confirms wide-shift-audit: 2.287% shifted-control…<br/>Follow-up records: 2"]
   e2["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distri…<br/>Follow-up records: 10"]
-  e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 7"]
-  e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 5"]
-  e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 3"]
+  e3["Perspective velocity difference grows as s^1.5/d about 10% of the ci…<br/>Follow-up records: 8"]
+  e4["The line-of-sight depth term is as large as the equal-distance perspe…<br/>Follow-up records: 6"]
+  e5["A parallax-consistency cut weakens the depth term only for nearby pai…<br/>Follow-up records: 4"]
   e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 9"]
   e7["Two lists of 36 wide binaries share only 32 pairs and differ by two t…<br/>Follow-up records: 7"]
   e8["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 2"]
-  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 64"]
+  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 65"]
   e10["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 14"]
   e11["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 1"]
   e12["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
@@ -84,7 +84,7 @@ graph LR
   e18["Within inclination sectors, the archive for pair 17 matches an angula…<br/>Follow-up records: 1"]
   e19["More fast Gaia eDR3 pairs than predicted by projection alone in all t…<br/>Follow-up records: 11"]
   e20["With separate distances and bounded errors 35 of 4762 Gaia pairs admi…<br/>Follow-up records: 8"]
-  e21["Programming task: how large is the perspective effect relative to the…<br/>Follow-up records: 10"]
+  e21["Programming task: how large is the perspective effect relative to the…<br/>Follow-up records: 11"]
   e22["Do two Proxima histograms allow a true anomaly interval as wide as 25…<br/>Follow-up records: 1"]
   e23["With bounded errors Gaia radial velocity differences rule out binding…<br/>Follow-up records: 2"]
   e24["With a single thermal eccentricity model, switching lists of 36 binar…<br/>Follow-up records: 6"]
@@ -153,6 +153,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sample, and lightweight MC match; FITS unchecked](pages/20261229-033258-uknownperson-8442.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](pages/20261228-133132-uknownperson-4633.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:31 |
 | [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](pages/20261228-133016-uknownperson-3164.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
 | [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](pages/20261228-131604-uknownperson-b48b.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
@@ -172,7 +173,6 @@ The following results are cited by other records and still need complete verific
 | [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold crossings at common velocities and masses](pages/wide-36-members.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 05:45 |
 | [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and tail changes agree within errors](pages/20261228-023421-gavinnull-c497.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:34 |
 | [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](pages/20261228-014136-gavinnull-0eaa.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 01:41 |
-| [Recheck agrees: the slight rise then fall of the high-velocity fraction reproduces independently; only 1b15's absolute median values are half a bin too low](pages/20261227-155114-gavinnull-9533.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:51 |
 
 ## Participate
 

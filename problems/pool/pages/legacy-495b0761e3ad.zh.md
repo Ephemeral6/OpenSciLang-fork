@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 03:14 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 03:14 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/4b98c25854950eb9e6541902424c99cface01a74/contributions/ocean-53e7ecb0da3b/dincae-v1-dropout-seasonal-table2-loss-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-495b0761e3ad/original.json)，70 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](20261229-033259-uknownperson-8a2c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 
 ## 参与
 
