@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "statement": "两个正径向区间中，固定下端较大的一个在下端，再把它在另一方向上的投影截到另一区间，即得到最小距离。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261229-084732-gavinnull-fae4.md",
+    "version": "20261229-084732-gavinnull-fae4",
+    "locator": "研究过程的间距与四边最小化。此处改用一次投影。"
+  },
+  "assumptions": [
+    "有向夹角余弦在闭区间 [-1,1]。",
+    "正半径以势阱处距离为单位。"
+  ],
+  "falsifier": "任一合格区间对若其矩形边界最小值不同于单次投影所得值，即可否定该化简。",
+  "limitations": [
+    "仅覆盖单对几何。未检查点集覆盖、密度或频谱。"
+  ],
+  "method": {
+    "name": "按较大下端固定的距离平方",
+    "description": "把距离平方配方，取垂直分量平方，加上投影到闭区间的距离平方。",
+    "variables": {
+      "r": {
+        "type": "rational",
+        "unit": "1",
+        "description": "较大下端"
+      },
+      "l": {
+        "type": "rational",
+        "unit": "1",
+        "description": "另一区间下端"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "另一区间上端"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "方向内积"
+      }
+    },
+    "domain": "0 < l <= r and u >= l and -1 <= c <= 1",
+    "expression": "r**2-(c*r)**2+max(max(l-c*r,c*r-u),0)**2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "closest observed pair",
+      "kind": "positive",
+      "inputs": {
+        "r": "4399/100",
+        "l": "4363/100",
+        "u": "873/20",
+        "c": "8294557515531163927872702833/8295635606190736350479026545"
+      },
+      "expected": "283288674693301784032816522357/460868644788374241693279252500"
+    },
+    {
+      "name": "overlap and same direction",
+      "kind": "negative",
+      "inputs": {
+        "r": 3,
+        "l": 2,
+        "u": 4,
+        "c": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "interior projection",
+      "kind": "positive",
+      "inputs": {
+        "r": 5,
+        "l": 1,
+        "u": 4,
+        "c": "3/5"
+      },
+      "expected": 16
+    },
+    {
+      "name": "negative projection",
+      "kind": "positive",
+      "inputs": {
+        "r": 5,
+        "l": 2,
+        "u": 4,
+        "c": "-3/5"
+      },
+      "expected": 41
+    },
+    {
+      "name": "antipodal",
+      "kind": "example",
+      "inputs": {
+        "r": 7,
+        "l": 3,
+        "u": 9,
+        "c": -1
+      },
+      "expected": 100
+    },
+    {
+      "name": "perpendicular",
+      "kind": "example",
+      "inputs": {
+        "r": 2,
+        "l": 1,
+        "u": 1,
+        "c": 0
+      },
+      "expected": 5
+    },
+    {
+      "name": "reversed interval",
+      "kind": "invalid",
+      "inputs": {
+        "r": 4,
+        "l": 3,
+        "u": 2,
+        "c": 0
+      }
+    },
+    {
+      "name": "wrong order",
+      "kind": "invalid",
+      "inputs": {
+        "r": 2,
+        "l": 3,
+        "u": 4,
+        "c": 0
+      }
+    },
+    {
+      "name": "nonunit dot",
+      "kind": "invalid",
+      "inputs": {
+        "r": 2,
+        "l": 2,
+        "u": 4,
+        "c": "6/5"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "只试下端",
+      "expression": "r**2+l**2-2*r*l*c"
+    },
+    {
+      "name": "忽略投影越界",
+      "expression": "r**2*(1-c**2)"
+    },
+    {
+      "name": "只试上端",
+      "expression": "r**2+u**2-2*r*u*c"
+    }
+  ]
+}
