@@ -19,7 +19,7 @@
 | 2021 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042)  | `ns-92616df6e603` | [1](../../../pool/pages/20261228-073120-gavinnull-707b.zh.md) [2](../../../pool/pages/legacy-e60bd2b40b7a.zh.md) |
 | 2020 | [Stable and causal relativistic Navier-Stokes equations](https://doi.org/10.1007/jhep06%282020%29067)  | `ns-f4342eea3386` | [1](../../../pool/pages/20261228-072926-gavinnull-a7cd.zh.md) [2](../../../pool/pages/legacy-45e4f5a85c8e.zh.md) |
 | 2019 | [Numerical Simulations of Non-Breaking, Breaking and Broken Wave Interaction with Emerged Vegetation Using Navier-Stokes Equations](https://doi.org/10.3390/w11122561)  | `ns-159c847b957a` | [1](../../../pool/pages/20261228-063515-gavinnull-3b15.zh.md) [2](../../../pool/pages/legacy-17327be20b3d.zh.md) |
-| 2018 | [Derivation of New Staggered Compact Schemes with Application to Navier-Stokes Equations](https://doi.org/10.3390/app8071066)  | `ns-e5cfc731620b` | [1](../../../pool/pages/legacy-2c2b25ee397c.zh.md) |
+| 2018 | [Derivation of New Staggered Compact Schemes with Application to Navier-Stokes Equations](https://doi.org/10.3390/app8071066)  | `ns-e5cfc731620b` | [1](../../../pool/pages/20261229-050756-uknownperson-2eb6.zh.md) [2](../../../pool/pages/legacy-2c2b25ee397c.zh.md) |
 
 ## 其他候选论文
 

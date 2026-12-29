@@ -3,7 +3,7 @@
 
 [English](gavinnull.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：33 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：34 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (322)
+## 别人如何回应我的工作 (323)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) | 验证 (部分核验，已核内容一致) | [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](../problems/pool/pages/20261229-050756-uknownperson-2eb6.zh.md) | 验证 (结果一致) | [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](../problems/pool/pages/20261229-050004-uknownperson-aec9.zh.md) | 验证 (部分核验，已核内容一致) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](../problems/pool/pages/20261229-045829-uknownperson-07d0.zh.md) | 验证 (部分核验，已核内容一致) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](../problems/pool/pages/20261229-045220-uknownperson-c5de.zh.md) | 验证 (部分核验，已核内容一致) | [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](../problems/pool/pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证 (部分核验，已核内容一致) | [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -117,7 +117,7 @@
 - [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md)（部分核验，已核内容一致）
 - [表 6 中晴空长波辐射差异趋势占比的复算](../problems/pool/pages/legacy-e2b47aa0f6fc.zh.md)（部分核验，已核内容一致）
 - [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md)（部分核验，已核内容一致）
-- [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md)（未经他人验证）
+- [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md)（已验证，结果一致）
 - [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md)（已验证，结果一致）
 - [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md)（已验证，结果一致）
 - [湿期总降水份额的阈值能否沿用到单次降水](../problems/pool/pages/legacy-776d820d5a87.zh.md)（已验证，结果一致）

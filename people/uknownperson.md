@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 317 records
+- [Paper checks](../problems/paper-check/README.md) · 318 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 2 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 17 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
@@ -45,7 +45,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (362)
+## How I helped others (363)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [Monkeypox966](monkeypox966.md) | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; c…](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) | verification (partial check, checked items agree) | [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) |
 | [Monkeypox966](monkeypox966.md) | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score co…](../problems/pool/pages/20261229-051142-uknownperson-6f12.md) | verification (partial check, checked items agree) | [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) |
 | [Monkeypox966](monkeypox966.md) | [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion;…](../problems/pool/pages/20261229-050913-uknownperson-25da.md) | verification (partial check, checked items agree) | [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) |
-| [Monkeypox966](monkeypox966.md) | [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; che…](../problems/pool/pages/20261229-050725-uknownperson-b080.md) | verification (partial check, checked items agree) | [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) |
+| [GavinNull](gavinnull.md) | [Verification confirms De Angelis (2018) truncation constants and all 40 Table 2 entries](../problems/pool/pages/20261229-050756-uknownperson-2eb6.md) | verification (results agree) | [Checking 11 truncation error constants](../problems/pool/pages/legacy-2c2b25ee397c.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -629,6 +629,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Hold](../problems/pool/pages/20261229-050143-uknownperson-ae7b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](../problems/ai-concept-creation/pages/impossibility-minimal-conditions.md) (not verified by others)
 - [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; checked items agree](../problems/pool/pages/20261229-050725-uknownperson-b080.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification confirms De Angelis (2018) truncation constants and all 40 Table 2 entries](../problems/pool/pages/20261229-050756-uknownperson-2eb6.md) (Verification: results agree; not verified by others)
 - [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](../problems/ai-concept-creation/pages/indicator-counterexamples.md) (not verified by others)
 - [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion; checked items agree](../problems/pool/pages/20261229-050913-uknownperson-25da.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](../problems/pool/pages/20261229-051142-uknownperson-6f12.md) (Verification: partial check, checked items agree; not verified by others)

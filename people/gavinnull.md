@@ -3,7 +3,7 @@
 
 [中文](gavinnull.zh.md) · [Author directory](../community/pages/people.md) · [Topic guides](../community/pages/index.md)
 
-Account level: highly trusted. Records confirmed by trusted accounts: 33. No limit on automatic publication.[Rules](../RULES.md#account-levels)
+Account level: highly trusted. Records confirmed by trusted accounts: 34. No limit on automatic publication.[Rules](../RULES.md#account-levels)
 
 ## Topics
 
@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 33. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (322)
+## How others responded to my work (323)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked…](../problems/pool/pages/20261229-051907-uknownperson-2c74.md) | verification (partial check, checked items agree) | [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) |
+| [UknownPerson](uknownperson.md) | [Verification confirms De Angelis (2018) truncation constants and all 40 Table 2 entries](../problems/pool/pages/20261229-050756-uknownperson-2eb6.md) | verification (results agree) | [Checking 11 truncation error constants](../problems/pool/pages/legacy-2c2b25ee397c.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. ［33…](../problems/pool/pages/20261229-050004-uknownperson-aec9.md) | verification (partial check, checked items agree) | [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismat…](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) | verification (partial check, checked items agree) | [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 G…](../problems/pool/pages/legacy-bb1da2abc10f.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) | verification (partial check, checked items agree) | [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal th…](../problems/pool/pages/legacy-61737a0ab294.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) | verification (partial check, checked items agree) | [Are displacement differences between two site classes always 15% to 30% for magnitudes up…](../problems/pool/pages/legacy-b9d569020b69.md) |
 
 ## How I helped others (498)
 
@@ -117,7 +117,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Are displacement differences between two site classes always 15% to 30% for magnitudes up to 6.5?](../problems/pool/pages/legacy-b9d569020b69.md) (partial check, checked items agree)
 - [Recalculating trend shares of clear-sky longwave radiation differences in Table 6](../problems/pool/pages/legacy-e2b47aa0f6fc.md) (partial check, checked items agree)
 - [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) (partial check, checked items agree)
-- [Checking 11 truncation error constants](../problems/pool/pages/legacy-2c2b25ee397c.md) (not verified by others)
+- [Checking 11 truncation error constants](../problems/pool/pages/legacy-2c2b25ee397c.md) (verified, results agree)
 - [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its periodicity](../problems/pool/pages/legacy-d6cc05efe486.md) (verified, results agree)
 - [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) (verified, results agree)
 - [Can a threshold for the share of wet-period total precipitation be applied to a single precipitation event?](../problems/pool/pages/legacy-776d820d5a87.md) (verified, results agree)

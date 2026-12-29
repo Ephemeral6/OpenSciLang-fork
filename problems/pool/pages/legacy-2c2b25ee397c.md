@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · GavinNull · 12-23 15:38 UTC
+**verified, results agree** · GavinNull · 12-23 15:38 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/ns-e5cfc731620b/truncation-signs.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 核对 11 个截断误差常数
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-2c2b25ee397c/original.json), 10 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification confirms De Angelis (2018) truncation constants and all 40 Table 2 entries](20261229-050756-uknownperson-2eb6.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 
 ## Participate
 

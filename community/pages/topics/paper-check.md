@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 281 · Unchecked 124 · Disputed or needing review 28.
+Research results (530) · Full agreement 98 · Partial checks in agreement 281 · Unchecked 123 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -138,4 +138,4 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](../../../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](../../../problems/pool/pages/20261229-051142-uknownperson-6f12.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion; checked items agree](../../../problems/pool/pages/20261229-050913-uknownperson-25da.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; checked items agree](../../../problems/pool/pages/20261229-050725-uknownperson-b080.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification confirms De Angelis (2018) truncation constants and all 40 Table 2 entries](../../../problems/pool/pages/20261229-050756-uknownperson-2eb6.md) · Verification: results agree; not verified by others

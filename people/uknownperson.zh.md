@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 317 条
+- [论文复核](../problems/paper-check/README.zh.md) · 318 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 2 条
 - [待验证题库](../problems/pool/README.zh.md) · 17 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
@@ -45,7 +45,7 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (362)
+## 我帮到了谁 (363)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -53,7 +53,7 @@
 | [Monkeypox966](monkeypox966.zh.md) | [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](../problems/pool/pages/20261229-051619-uknownperson-a6b9.zh.md) | 验证 (部分核验，已核内容一致) | [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](../problems/pool/pages/20261229-051142-uknownperson-6f12.zh.md) | 验证 (部分核验，已核内容一致) | [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [复核 Milne 类模型的开放参数、年龄、冗余度与单位曲率反转，已核项全部一致](../problems/pool/pages/20261229-050913-uknownperson-25da.zh.md) | 验证 (部分核验，已核内容一致) | [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [复核指数膨胀模型的运动学、视界坍缩、DEC 与 MDL 算术，已核项全部一致](../problems/pool/pages/20261229-050725-uknownperson-b080.zh.md) | 验证 (部分核验，已核内容一致) | [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](../problems/pool/pages/20261229-050756-uknownperson-2eb6.zh.md) | 验证 (结果一致) | [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -629,6 +629,7 @@
 - [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](../problems/pool/pages/20261229-050143-uknownperson-ae7b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上限律与三组不可比较的最小充分条件](../problems/ai-concept-creation/pages/impossibility-minimal-conditions.zh.md)（未经他人验证）
 - [复核指数膨胀模型的运动学、视界坍缩、DEC 与 MDL 算术，已核项全部一致](../problems/pool/pages/20261229-050725-uknownperson-b080.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](../problems/pool/pages/20261229-050756-uknownperson-2eb6.zh.md)（验证：结果一致；未经他人验证）
 - [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](../problems/ai-concept-creation/pages/indicator-counterexamples.zh.md)（未经他人验证）
 - [复核 Milne 类模型的开放参数、年龄、冗余度与单位曲率反转，已核项全部一致](../problems/pool/pages/20261229-050913-uknownperson-25da.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](../problems/pool/pages/20261229-051142-uknownperson-6f12.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
