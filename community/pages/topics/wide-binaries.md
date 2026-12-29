@@ -18,8 +18,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 18 · U
   - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
 - **Recent finding** · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · not verified by others
   - Only the current arXiv HTML versions (2402.05720v4, 2311.03436v4, 2504.07569v2) were read; journal-typeset PDFs and page numbers were not checked.
-- **Latest counted check** · [Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)](../../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) · Did not query Zenodo record 4435257 to verify the two catalog byte sizes reported in the original Uncertainties section (1,419,826,533 and 354,073,286 bytes); did not execute the …
+- **Latest counted check** · [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases the true u distribution upward](../../../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) · To keep local CPU usage low, the independent simulation used 60,000 kept systems per distance (vs. ～318,000 in the original), did not rerun the non-control n=2 and n=6 sweep cells…
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
   - Chinese original · 1. 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿…
 
@@ -34,8 +34,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 18 · U
 
 ## Recent records
 
+- [Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)](../../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: projection controls, circular analytic grid, and projection-only u distributions all agree, with u always below √2](../../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sample, and lightweight MC match; FITS unchecked](../../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../../../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) · Verification: partial check, checked items agree; not verified by others
-- [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · proposed answer; not verified by others

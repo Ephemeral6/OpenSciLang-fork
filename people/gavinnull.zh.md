@@ -3,7 +3,7 @@
 
 [English](gavinnull.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：37 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：38 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (386)
+## 别人如何回应我的工作 (387)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) | 验证 (结果一致) | [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) | 验证 (部分核验，已核内容一致) | [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.zh.md) | 验证 (部分核验，已核内容一致) | [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) | 验证 (部分核验，已核内容一致) | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) | 引用 | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md) | 验证 (部分核验，已核内容一致) | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
 
 ## 我帮到了谁 (511)
 
@@ -150,7 +150,7 @@
 - [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md)（验证：结果一致；未经他人验证）
 - [复算一致：合并行若只去掉五条，至少一条差值绝对值超过 0.32866（RMSE 按 N）](../problems/pool/pages/20261226-073716-gavinnull-ea8d.zh.md)（验证：结果一致；未经他人验证）
 - [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md)（部分核验，已核内容一致）；他人的后续研究：[编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)、[开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](../problems/quantum-spin-liquid/pages/20261227-022140-ephemeral6-26bf.zh.md)
+- [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md)（已验证，结果一致）；他人的后续研究：[编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)、[开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](../problems/quantum-spin-liquid/pages/20261227-022140-ephemeral6-26bf.zh.md)
 - [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)（部分核验，已核内容一致）；他人的后续研究：[宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../problems/wide-binaries/pages/wide-shift-audit.zh.md)、[宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)、[编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../problems/wide-binaries/pages/wide-perspective.zh.md)、[数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)、[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)
 - [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)（已验证，结论有分歧）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)、[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)、[调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../problems/turbulence-limit/pages/turb-exp-peaks.zh.md)、[读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)
 - [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md)（验证：结果一致；未经他人验证）

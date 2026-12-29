@@ -99,9 +99,9 @@
 
 在相同几何和精度下，分别估计交错磁序消失和键强度出现周期性排列的位置。判断两者之间的间隔在尺寸增大时是趋于零、保持非零，还是现有精度无法分辨。
 
-共 14 项研究结果。整项核验一致 1 项，部分核验相符 10 项，尚待核验 3 项，有分歧或需复查 0 项。
+共 14 项研究结果。整项核验一致 2 项，部分核验相符 9 项，尚待核验 3 项，有分歧或需复查 0 项。
 
-研究结果 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 已验证，结果一致
+研究结果 · [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 已验证，结果一致
 
 [研究要求和全部记录](../../problems/quantum-spin-liquid/README.zh.md) · [读综述，找下一步](topics/quantum-spin-liquid.zh.md)
 
@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-29 · [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier 标记（部分）](../../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) · 未经他人验证
 - 2026-12-29 · [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

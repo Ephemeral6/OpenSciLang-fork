@@ -11,15 +11,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (14) · Full agreement 1 · Partial checks in agreement 10 · Unchecked 3 · Disputed or needing review 0.
+Research results (14) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 3 · Disputed or needing review 0.
 
-- **Finding** · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree
-  - Chinese original · - 上表的界来自有理端点的能差异号。浮点求解器只为证书提出候选，结论依赖模型、程序和整数运算正确，未做形式化验证。开边界基准表含舍入的绝对误差小于 ＄10^{-9}＄。图的采样折线没有逐段误差保证。
-  - [2026-12-26 · results agree](../../../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) · Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds
+- **Finding** · [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · verified, results agree
+  - Chinese original · - 以上都是 ＄N=16＄、开放边界下的有限系统精确值。数值误差约 ＄10^{-12}＄，由残差和两种构造的一致性给出；没有统计误差，也没有截断误差。这些数不包含任何无限尺寸信息，不能用来定位相变，也不能判断中间相是否存在。
+  - [2026-12-29 · results agree](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree
 - **Recent finding** · [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](../../../problems/quantum-spin-liquid/pages/lswt-figure15.md) · not verified by others
   - The authors' raw plotting points, mesh, interpolation and clipping are unknown. Vertices are geometric locations in a vector graphic and need not be sampled values. Extra decimals…
-- **Latest counted check** · [On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossi…](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) · Under the single-process ＜20 s CPU and ＜150 MB RAM budget, did not independently recompute the 24-spin 4×6 and 6×4 exact diagonalisations (Sz=0 dim 2,704,156; original run require…
 - **Partial check** · [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0…](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · partial check, checked items agree
   - [2026-12-29 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) · Did not rerun the 32-spin Lanczos ED code ed48.c (beyond local CPU/RAM budget); did not rerun the 4×4 and 4×6 controls in ctrl.sh or the DUPBOND=1 negative control; did not indepe…
 - **Open question** · [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refere…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · in progress
@@ -36,8 +34,8 @@ Research results (14) · Full agreement 1 · Partial checks in agreement 10 · U
 
 ## Recent records
 
+- [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Verification: results agree; not verified by others
 - [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification: collinear zero 0.5127051 and Néel divergence match](../../../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.md) · Verification: partial check, checked items agree; not verified by others
 - [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](../../../problems/quantum-spin-liquid/pages/lswt-figure15.md) · not verified by others
 - [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](../../../problems/quantum-spin-liquid/pages/lswt-half-expansion.md) · not verified by others
-- [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agrees](../../../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.md) · Verification: partial check, checked items agree; not verified by others

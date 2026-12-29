@@ -17042,7 +17042,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "部分核验，已核内容一致",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "bonds_4x4.csv",
@@ -20263,7 +20263,7 @@
   "coverage": "partial",
   "review_state": "excluded",
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "core.py",
    "cross.py",
@@ -21063,7 +21063,7 @@
   "about": null,
   "result": null,
   "status": "研究中",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/qsl-q-torus-4x4.md"
@@ -22698,7 +22698,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "cert.py",
    "cross.py",
@@ -23264,7 +23264,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "tamper_models.py",
    "vbound.py",
@@ -25941,7 +25941,7 @@
   "result": "holds",
   "answer": true,
   "status": "部分核验，已核内容一致",
-  "unchecked": 5,
+  "unchecked": 4,
   "files": [
    "band.py",
    "barriers.csv",
@@ -28130,7 +28130,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "criteria.md",
    "ed.py",
@@ -29285,7 +29285,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "analyze.py",
    "analyze44.txt",
@@ -29383,7 +29383,7 @@
   "about": null,
   "result": null,
   "status": "部分核验，已核内容一致",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "clusters.py",
    "controls.txt",
@@ -35671,7 +35671,7 @@
   "reported_result": "holds",
   "coverage": "partial",
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "criteria.md",
    "dup.py",
@@ -52329,5 +52329,54 @@
   "files": [],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261229-074003-uknownperson-51b7.md"
+ },
+ {
+  "id": "20261229-074110-uknownperson-634f",
+  "problem": "quantum-spin-liquid",
+  "title": "独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致",
+  "titles": {
+   "en": "Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074110",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": "qsl-ed-2x2-4x4-open",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-074110-uknownperson-634f.md"
+ },
+ {
+  "id": "20261229-074149-uknownperson-e3e1",
+  "problem": "wide-binaries",
+  "title": "独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）",
+  "titles": {
+   "en": "Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074149",
+  "up": "20261226-174321-ephemeral6-b4e4",
+  "uses": [],
+  "about": "20261227-015556-ephemeral6-a3a9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_a3a9.py",
+   "indep_verify_a3a9_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-074149-uknownperson-e3e1.md"
  }
 ]

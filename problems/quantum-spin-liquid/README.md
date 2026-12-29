@@ -64,7 +64,7 @@ graph LR
   e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 8"]
   e9["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 7"]
   e10["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 4"]
-  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 42"]
+  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 43"]
   e11 --> e0
   e11 --> e1
   e8 --> e2
@@ -84,17 +84,17 @@ graph LR
 The following results are cited by other records and still need complete verification.
 
 - [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds](pages/20261226-103047-gavinnull-abf5.md) (citing records: 5)
-- [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](pages/qsl-ed-2x2-4x4-open.md) (citing records: 5)
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](pages/qsl-open-audit.md) (citing records: 4)
 - [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code](pages/20261226-135133-gavinnull-6c5f.md) (citing records: 3)
 - [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures](pages/20261226-161039-ephemeral6-e3c4.md) (citing records: 2)
+- [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)](pages/20261226-171302-ephemeral6-3224.md) (citing records: 2)
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:44 |
-| [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](pages/qsl-ed-2x2-4x4-open.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 07:46 |
+| [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](pages/qsl-ed-2x2-4x4-open.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 07:46 |
 | [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds](pages/20261226-103047-gavinnull-abf5.md) | Verification: results agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 | [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](pages/j1j2-cylinder-holdout.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:14 |
 | [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](pages/qsl-open-audit.md) | Verification: partial check, checked items agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
@@ -106,6 +106,7 @@ The following results are cited by other records and still need complete verific
 | [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary reference](pages/qsl-q-torus-4x4.md) | in progress | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](pages/20261227-024511-ephemeral6-4cd5.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](pages/20261228-033810-gavinnull-68a7.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:38 |
+| [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](pages/20261229-074110-uknownperson-634f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 
 ## Cited by
 
@@ -116,6 +117,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](pages/20261229-074110-uknownperson-634f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 | [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](pages/20261229-073805-uknownperson-746e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 | [Verification: collinear zero 0.5127051 and Néel divergence match](pages/20261229-073254-uknownperson-b61b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:32 |
 | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](pages/lswt-figure15.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:53 |
@@ -135,7 +137,6 @@ The following results are cited by other records and still need complete verific
 | [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](pages/20261227-024511-ephemeral6-4cd5.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [Exact diagonalization of the 4×8 cylinder: Q_4 = 0.272494(3), T_4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0.025](pages/20261227-024313-gavinnull-5179.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:43 |
 | [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated](pages/20261227-024004-ephemeral6-499e.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-27 02:40 |
-| [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction](pages/qsl-torus-4x6.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
 
 ## Participate
 

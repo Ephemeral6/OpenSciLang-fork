@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (387)
+## 别人如何回应我的工作 (388)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) | 验证 (部分核验，已核内容一致) | [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier 标记（部分）](../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) | 验证 (部分核验，已核内容一致) | [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) | 引用 | [“张开手的人”多用在受王命、协王事的人名位置，66 片中 32 片，334 字中第一](../problems/oracle-bones/pages/20261227-015712-ephemeral6-e772.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位](../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.zh.md) | 验证 (部分一致) | [更严的两字单位规则下，“般”“乘”仍在前 6，2lep3 仍第一；“占曰”类删不掉](../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位](../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.zh.md) | 引用 | [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) |
 
 ## 我帮到了谁 (232)
 

@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 21 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 22 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 11 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 10 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 25 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 23 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 25 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent verification: projection controls, circular analytic grid, and projection-only u distributions all agree, with u always below √2](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of PWT export-share anomalies: full reproduction plus i＿outlier audit (partial)](../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly (partial)](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · open
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (538)
+## How I helped others (540)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check of a3a9: parallax cut effect, six controls, and own-distance table matc…](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) | verification (partial check, checked items agree) | [A parallax-consistency cut weakens the depth term only for nearby pairs, and it biases th…](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.md) |
+| [GavinNull](gavinnull.md) | [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations…](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) | verification (results agree) | [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exac…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
 | [GavinNull](gavinnull.md) | [Independent verification: projection controls, circular analytic grid, and projection-onl…](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) | verification (partial check, checked items agree) | [Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projec…](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of PWT export-share anomalies: full reproduction plus i＿outlier audit (…](../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.md) | verification (partial check, checked items agree) | [Recomputed: PWT export shares are three to four orders of magnitude lower in some years f…](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.md) |
 | [GavinNull](gavinnull.md) | [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency…](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) | verification (partial check, checked items agree) | [On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less tha…](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly …](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) | verification (partial check, checked items agree) | [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 on…](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly …](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) | citation | [Matching each distractor's catalogue-stratum composition to the correct group (not a sing…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -809,3 +809,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of PWT export-share anomalies: full reproduction plus i＿outlier audit (partial)](../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent verification: projection controls, circular analytic grid, and projection-only u distributions all agree, with u always below √2](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) (Verification: results agree; not verified by others)
+- [Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) (Verification: partial check, checked items agree; not verified by others)

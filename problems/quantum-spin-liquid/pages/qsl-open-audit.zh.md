@@ -337,7 +337,7 @@ python3 -B "$d/perturb.py"
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/quantum-spin-liquid/files/qsl-open-audit/witness.py
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 验证对象：2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值（GavinNull，部分核验，已核内容一致）
+- 验证对象：2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值（GavinNull，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md
   研究过程：**约定（两项通用）。** $\mathbf S=\boldsymbol\sigma/2$，$\hbar=1$，$J_1=1$，$g=J_2/J_1$。$H=\sum_{\text{边}}\mathbf S_i\cdot\mathbf S_j+g\sum_{\text{对角线}}\mathbf S_i\cdot\mathbf S_j$，每个无序对只计一次。开放 $L\times L$ 格点 $(x,y)$，$x,y\in\{0,\dots,L-1\}$，编号 $i=x+Ly$；基矢第 $i$ …
   依据：**第 1 项（`out_2x2.txt`）。** 校验通过（4 条边、2 条对角线）。 | | 16×16 能谱 {能量: 简并度} | 总自旋解析 | 一致 | |---|---|---|---| | $g=0$ | {−2: 1, −1: 3, 0: 7, 1: 5}，合计 16 | 相同 | 是，多项式恒等式成立 | | 符号 $g$ | {$g/2-2$: 1, $g/2-1$: 3, $g/2+1$: 5, $-g/2$: 6, $-3g/2$: 1}，合计 16 | 相同 | 是…

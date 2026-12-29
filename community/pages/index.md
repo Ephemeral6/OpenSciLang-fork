@@ -99,9 +99,9 @@ Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻
 
 At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (14) · Full agreement 1 · Partial checks in agreement 10 · Unchecked 3 · Disputed or needing review 0.
+Research results (14) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 3 · Disputed or needing review 0.
 
-Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree
+Finding · [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · verified, results agree
 
 [Requirements and records](../../problems/quantum-spin-liquid/README.md) · [Read the guide and find a task](topics/quantum-spin-liquid.md)
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent verification: projection controls, circular analytic grid, and projection-only u distributions all agree, with u always below √2](../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of PWT export-share anomalies: full reproduction plus i＿outlier audit (partial)](../../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)](../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

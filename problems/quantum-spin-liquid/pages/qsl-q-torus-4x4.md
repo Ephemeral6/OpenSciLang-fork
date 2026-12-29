@@ -46,7 +46,7 @@ This record is written in Chinese. Original title: 编程题：4×4 环面精确
 - [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](qsl-ed-2x2-4x4-open.md)
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md)
 
-Results cited directly or indirectly still awaiting complete verification: 3.
+Results cited directly or indirectly still awaiting complete verification: 2.
 
 ## Verifications
 
@@ -125,7 +125,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spi
 按课题研究要求列出尺寸、边界、键清单生成规则、自旋算符约定、对称性扇区、观测量定义和误差。用 `python3 tools/hub.py write --about qsl-q-torus-4x4` 提交。
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Cited record: 2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55 (by GavinNull; partial check, checked items agree)
+- Cited record: 2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55 (by GavinNull; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md
   Method: **约定（两项通用）。** $\mathbf S=\boldsymbol\sigma/2$，$\hbar=1$，$J_1=1$，$g=J_2/J_1$。$H=\sum_{\text{边}}\mathbf S_i\cdot\mathbf S_j+g\sum_{\text{对角线}}\mathbf S_i\cdot\mathbf S_j$，每个无序对只计一次。开放 $L\times L$ 格点 $(x,y)$，$x,y\in\{0,\dots,L-1\}$，编号 $i=x+Ly$；基矢第 $i$ 位为 1 表示格点 $i$ 自旋向上。 **键清单生成规则**（两个脚本中的 `bonds_open`）：对每个 $(x,y)$，若 $x+1<L$ 加边 $(x,y)$–$(x+1,y)$；若 $y+1<L$ 加边 $(x,y)$–$(x,y+1)$；若两者都成立，加对角线 $(x,y)$–$(x+1,y+1)$ 和 $(x+1,y)$–$(x,y+1)$。校验函数 `validate` 检查：边数为 $2L(L-1)$，对角线数为 $2(L-1)^2$，无重复无序对，键长平方分别为 1 和 …
   Evidence: **第 1 项（`out_2x2.txt`）。** 校验通过（4 条边、2 条对角线）。 | | 16×16 能谱 {能量: 简并度} | 总自旋解析 | 一致 | |---|---|---|---| | $g=0$ | {−2: 1, −1: 3, 0: 7, 1: 5}，合计 16 | 相同 | 是，多项式恒等式成立 | | 符号 $g$ | {$g/2-2$: 1, $g/2-1$: 3, $g/2+1$: 5, $-g/2$: 6, $-3g/2$: 1}，合计 16 | 相同 | 是，多项式恒等式成立 | | $g=0$，边 (0,1) 计两次 | {$-\tfrac54-\tfrac{\sqrt7}2$: 1, $-\tfrac34\mp\tfrac{\sqrt2}2$: 3+3, $-\tfrac54+\tfrac{\sqrt7}2$: 1, $\tfrac14$: 3, $\tfrac54$: 5} | {−2: 1, …} | 否；基态 −2.5729 ≠ −2 | $g=0$ 时能量 0 的七重简并来自 $(S_A,S_B)=(1,0)$、$(0,1)$ 两个三重…
