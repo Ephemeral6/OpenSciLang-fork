@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 950 · **Contributing accounts** 5 · **Imports excluded** 599
+**Records in sample** 956 · **Contributing accounts** 5 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 244 / 950 · **Chosen by AI** 706 / 950
+**Chosen by the user** 249 / 956 · **Chosen by AI** 707 / 956
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,24 +19,24 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 94 / 950 | 4 |
-| Direct citation | 225 / 950 | 5 |
-| Valid cross-account check | 579 / 950 | 313 |
-| Checks agreeing on a subset only | 364 / 579 | 188 |
-| Checks disagreeing with the original result | 35 / 579 | 22 |
+| Direct follow-up | 94 / 956 | 4 |
+| Direct citation | 225 / 956 | 5 |
+| Valid cross-account check | 585 / 956 | 319 |
+| Checks agreeing on a subset only | 369 / 585 | 193 |
+| Checks disagreeing with the original result | 36 / 585 | 23 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last two rows use only valid checks. Discrepancies include partial agreement (`partly`) and disagreement (`fails`). Partial checks that agree count as checks without adding a disagreement.
 
 We compare the new author's account with the original author's. Checks cover research results and exclude self-corrections, authors endorsing checks agreeing with their own results, answers to questions, version updates and overturned checks.
 
-**Checks by the importer of the original record**　76 / 579 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
+**Checks by the importer of the original record**　82 / 585 of all valid cross-account checks. The importer may have seen the result. Different accounts do not guarantee independence.
 
 ## Inspect and reproduce
 
 Compare the original evidence with what the checker repeated. The example shows the latest disagreement when available.
 
-- Original · [audit(sea-3ec376093386): PSMSL primary-data falsification of annual OLS, GIA baseline, and VLM contract](../../problems/pool/pages/legacy-f757617442c7.md)
-- Check · results partly agree · [Audit of Lecci (2026): core findings hold; Paradip update-gap wording is inaccurate](../../problems/pool/pages/20261229-033203-uknownperson-cca8.md)
+- Original · [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../../problems/pool/pages/legacy-3292398fa71a.md)
+- Check · results partly agree · [Independent check of lidar/turbulence audit: four main defects match, but 6×16 grid understates 1D coherence](../../problems/pool/pages/20261229-033513-uknownperson-b145.md)
 
 Run `python3 tools/hub.py study --json` at the same revision to inspect sample IDs, numerators, denominators and direct links. The `--topic` filter uses the new record's topic.
 

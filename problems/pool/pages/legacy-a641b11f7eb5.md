@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 04:39 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 04:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/01628dc471f3a3dbd57c6d2a52eadb5665870e28/contributions/glacier-8653a2ec91d7/terminus-model-index-shift-and-frozen-td-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a641b11f7eb5/original.json), 58 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of Greenland glacier audit: code, tables, and Pamir contradictions hold; rasters un-replayed](20261229-033456-uknownperson-006e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 
 ## Participate
 

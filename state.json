@@ -13079,7 +13079,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13339,7 +13339,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13601,7 +13601,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13817,7 +13817,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14080,7 +14080,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14342,7 +14342,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -43468,6 +43468,31 @@
   "path": "problems/pool/entries/20261229-033137-uknownperson-1a98.md"
  },
  {
+  "id": "20261229-033153-uknownperson-1c27",
+  "problem": "pool",
+  "title": "独立复核证实 HESS 2024 论文四项内部矛盾及图 4b–c 方向颠倒均成立",
+  "titles": {
+   "en": "Independent check confirms four internal contradictions and Fig. 4b-c inversion in HESS 2024"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033153",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-e463023b61a1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_hess2024.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033153-uknownperson-1c27.md"
+ },
+ {
   "id": "20261229-033154-uknownperson-21a1",
   "problem": "pool",
   "title": "VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转",
@@ -43684,5 +43709,120 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-033438-uknownperson-e8cd.md"
+ },
+ {
+  "id": "20261229-033456-uknownperson-006e",
+  "problem": "pool",
+  "title": "部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放",
+  "titles": {
+   "en": "Partial check of Greenland glacier audit: code, tables, and Pamir contradictions hold; rasters un-replayed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033456",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-a641b11f7eb5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033456-uknownperson-006e.md"
+ },
+ {
+  "id": "20261229-033513-uknownperson-b145",
+  "problem": "pool",
+  "title": "独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性",
+  "titles": {
+   "en": "Independent check of lidar/turbulence audit: four main defects match, but 6×16 grid understates 1D coherence"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033513",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-3292398fa71a",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033513-uknownperson-b145.md"
+ },
+ {
+  "id": "20261229-033553-uknownperson-5368",
+  "problem": "pool",
+  "title": "部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾",
+  "titles": {
+   "en": "Partial Verification Holds: Eq. (2) Sign and Precedence Errors, Eq. (4) 180° Flip, and Pre-Tilt vs Fig. 2a Conflict"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033553",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-101ef731f430",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033553-uknownperson-5368.md"
+ },
+ {
+  "id": "20261229-033607-uknownperson-71b7",
+  "problem": "pool",
+  "title": "部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认",
+  "titles": {
+   "en": "Partial check confirms seven core defects in Keshtgar et al. (2023)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033607",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-45b9865f9cab",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033607-uknownperson-71b7.md"
+ },
+ {
+  "id": "20261229-033631-uknownperson-14d2",
+  "problem": "pool",
+  "title": "核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核",
+  "titles": {
+   "en": "Independent check of Berg et al. 2026 audit: paper, figures, Table S1, and arithmetic match; Zenodo HTTP 403 unchecked"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-033631",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-aabfc5245fea",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033631-uknownperson-14d2.md"
  }
 ]

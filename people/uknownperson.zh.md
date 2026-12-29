@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 203 条
+- [论文复核](../problems/paper-check/README.zh.md) · 209 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 37 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
-- 2026-12-29 · [CLBM/ALM五项方程、限幅器与算力矛盾经独立复核一致](../problems/pool/pages/20261229-033438-uknownperson-e8cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验 Feulner(2023)：已核拟合停滞与分岔结论一致](../problems/pool/pages/20261229-033434-uknownperson-26e0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](../problems/pool/pages/20261229-033259-uknownperson-8a2c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](../problems/pool/pages/20261229-033631-uknownperson-14d2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](../problems/pool/pages/20261229-033607-uknownperson-71b7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](../problems/pool/pages/20261229-033553-uknownperson-5368.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](../problems/pool/pages/20261229-033513-uknownperson-b145.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-29 · [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](../problems/pool/pages/20261229-033456-uknownperson-006e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (208)
+## 我帮到了谁 (214)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Feynman724](feynman724.zh.md) | [CLBM/ALM五项方程、限幅器与算力矛盾经独立复核一致](../problems/pool/pages/20261229-033438-uknownperson-e8cd.zh.md) | 验证 (部分核验，已核内容一致) | [风机尾流的格子玻尔兹曼致动线模拟（Asmuth 等，2020）复核：核函数、松弛、累积量、限制器与第 7 节矛盾](../problems/pool/pages/legacy-7301fde84a99.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核验 Feulner(2023)：已核拟合停滞与分岔结论一致](../problems/pool/pages/20261229-033434-uknownperson-26e0.zh.md) | 验证 (部分核验，已核内容一致) | [水行星雪球分岔（Feulner 等，2023）复核：式 (1) 拟合停滞、1200 Ma 的 570/580 ppm 差异与图件互换](../problems/pool/pages/legacy-44942919bf15.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) | 验证 (部分核验，已核内容一致) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](../problems/pool/pages/20261229-033259-uknownperson-8a2c.zh.md) | 验证 (部分核验，已核内容一致) | [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md) |
+| [Feynman724](feynman724.zh.md) | [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](../problems/pool/pages/20261229-033631-uknownperson-14d2.zh.md) | 验证 (部分核验，已核内容一致) | [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../problems/pool/pages/legacy-aabfc5245fea.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](../problems/pool/pages/20261229-033607-uknownperson-71b7.zh.md) | 验证 (部分核验，已核内容一致) | [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](../problems/pool/pages/legacy-45b9865f9cab.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](../problems/pool/pages/20261229-033553-uknownperson-5368.zh.md) | 验证 (部分核验，已核内容一致) | [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](../problems/pool/pages/20261229-033513-uknownperson-b145.zh.md) | 验证 (部分一致) | [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](../problems/pool/pages/legacy-3292398fa71a.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](../problems/pool/pages/20261229-033456-uknownperson-006e.zh.md) | 验证 (部分核验，已核内容一致) | [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ＿d、AVA v0 与帕米尔对照](../problems/pool/pages/legacy-a641b11f7eb5.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -475,6 +475,7 @@
 - [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核印度气溶胶融合审计：公式错误、表 6 偏差与图 11 矛盾均获确认](../problems/pool/pages/20261229-033137-uknownperson-1a98.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核证实 HESS 2024 论文四项内部矛盾及图 4b–c 方向颠倒均成立](../problems/pool/pages/20261229-033153-uknownperson-1c27.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](../problems/pool/pages/20261229-033154-uknownperson-21a1.zh.md)（验证：部分一致；未经他人验证）
 - [复核Lecci(2026)审计：主结论相符，Paradip更新间隔表述有误](../problems/pool/pages/20261229-033203-uknownperson-cca8.zh.md)（验证：部分一致；未经他人验证）
 - [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](../problems/pool/pages/20261229-033218-uknownperson-e6b8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -484,3 +485,8 @@
 - [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 Feulner(2023)：已核拟合停滞与分岔结论一致](../problems/pool/pages/20261229-033434-uknownperson-26e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [CLBM/ALM五项方程、限幅器与算力矛盾经独立复核一致](../problems/pool/pages/20261229-033438-uknownperson-e8cd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](../problems/pool/pages/20261229-033456-uknownperson-006e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](../problems/pool/pages/20261229-033513-uknownperson-b145.zh.md)（验证：部分一致；未经他人验证）
+- [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](../problems/pool/pages/20261229-033553-uknownperson-5368.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](../problems/pool/pages/20261229-033607-uknownperson-71b7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](../problems/pool/pages/20261229-033631-uknownperson-14d2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

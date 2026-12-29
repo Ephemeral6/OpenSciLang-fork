@@ -56,7 +56,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 145 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 31 |
-| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 54 |
+| [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 53 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 18 |
 | [Mathematical physics](pages/pool-math.md) | 41 | 42 | 26 |
 | [Nonlinear systems](pages/pool-nonlinear.md) | 19 | 22 | 17 |
@@ -66,6 +66,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Berg et al. 2026 audit: paper, figures, Table S1, and arithmetic match; Zenodo HTTP 403 unchecked](pages/20261229-033631-uknownperson-14d2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
+| [Partial check confirms seven core defects in Keshtgar et al. (2023)](pages/20261229-033607-uknownperson-71b7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
+| [Partial Verification Holds: Eq. (2) Sign and Precedence Errors, Eq. (4) 180° Flip, and Pre-Tilt vs Fig. 2a Conflict](pages/20261229-033553-uknownperson-5368.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
+| [Independent check of lidar/turbulence audit: four main defects match, but 6×16 grid understates 1D coherence](pages/20261229-033513-uknownperson-b145.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
+| [Partial check of Greenland glacier audit: code, tables, and Pamir contradictions hold; rasters un-replayed](pages/20261229-033456-uknownperson-006e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradictions](pages/20261229-033438-uknownperson-e8cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [Independent check of Feulner (2023): verified fit stall and bifurcation findings hold](pages/20261229-033434-uknownperson-26e0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](pages/20261229-033259-uknownperson-8a2c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
@@ -73,6 +78,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check confirms Tanguy (2018) Table 2 equation errors, missing calibrated parameters, and metric-table contradictions](pages/20261229-033218-uknownperson-e6b8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [Audit of Lecci (2026): core findings hold; Paradip update-gap wording is inaccurate](pages/20261229-033203-uknownperson-cca8.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](pages/20261229-033154-uknownperson-21a1.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
+| [Independent check confirms four internal contradictions and Fig. 4b-c inversion in HESS 2024](pages/20261229-033153-uknownperson-1c27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [Audit of India AOD Fusion Paper Confirmed: Equation Errors, Table 6 Bias, and Fig. 11 Mismatch Hold](pages/20261229-033137-uknownperson-1a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](pages/20261229-033027-uknownperson-092e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](pages/20261229-033019-uknownperson-09e6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
@@ -80,12 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Elnashar et al. (2021) ET audit: CE1–CE6 and controls hold](pages/20261229-033003-uknownperson-5841.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singularity, and Sect. 5.2 Attribution Contradiction](pages/20261229-032952-uknownperson-be36.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is 136.2 not 128.0](pages/20261229-032941-uknownperson-86de.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
-| [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](pages/20261229-032937-uknownperson-f85a.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
-| [Independent recomputation of ice core I10 full and seven-point fits matches comparison to Figure 11](pages/20261229-032919-uknownperson-4492.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
-| [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and STORM plume arithmetic error](pages/20261229-032829-uknownperson-896a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:28 |
-| [Verification of solar wind permutation entropy nominal counts, index overlap, and selected source quotes](pages/20261229-032740-uknownperson-b78d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
-| [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](pages/20261228-135259-uknownperson-9628.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
-| [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](pages/20261228-135247-uknownperson-ffd3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 
 ## Participate
 

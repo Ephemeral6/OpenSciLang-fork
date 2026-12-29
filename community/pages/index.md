@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 171 · Unchecked 238 · Disputed or needing review 25.
+Research results (530) · Full agreement 96 · Partial checks in agreement 176 · Unchecked 232 · Disputed or needing review 26.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradictions](../../problems/pool/pages/20261229-033438-uknownperson-e8cd.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Feulner (2023): verified fit stall and bifurcation findings hold](../../problems/pool/pages/20261229-033434-uknownperson-26e0.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of Berg et al. 2026 audit: paper, figures, Table S1, and arithmetic match; Zenodo HTTP 403 unchecked](../../problems/pool/pages/20261229-033631-uknownperson-14d2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check confirms seven core defects in Keshtgar et al. (2023)](../../problems/pool/pages/20261229-033607-uknownperson-71b7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · not verified by others
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · partial check, checked items agree
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

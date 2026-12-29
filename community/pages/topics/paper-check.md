@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 171 · Unchecked 238 · Disputed or needing review 25.
+Research results (530) · Full agreement 96 · Partial checks in agreement 176 · Unchecked 232 · Disputed or needing review 26.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 96 · Partial checks in agreement 171 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [CLBM/ALM kernel, relaxation, cumulant, limiter ＆ Sect. 7 contradictions (Asmuth et al. 2020)](../../../problems/pool/pages/legacy-7301fde84a99.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-033438-uknownperson-e8cd.md) · Did not download or inspect the comparison paper Watanabe and Hu (2024, DOI 10.1088/1742-6596/2767/5/052020) or its Eq. (7); did not independently recompute the third-order cumula…
+- **Latest counted check** · [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../../../problems/pool/pages/legacy-aabfc5245fea.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-033631-uknownperson-14d2.md) · All three Zenodo archives (21820004, 21786366, 21774506) returned HTTP 403 Forbidden for both API and HTML endpoints from this network, so no source code (.cpp, .py, .ipynb), .rvi…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -87,6 +87,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · in progress
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../../problems/pool/pages/unteraar-ice-units.md) · partial check, checked items agree; evidence needs review
 - [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../../../problems/pool/pages/legacy-a0dd3e9acf7c.md) · verified, conclusions differ
+- [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../../../problems/pool/pages/legacy-3292398fa71a.md) · verified, conclusions differ
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
 - [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity ＆ 2019/2026 contract incompatibilities](../../../problems/pool/pages/legacy-5f662e32e9cb.md) · verified, conclusions differ
@@ -131,8 +132,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
-- [Independent check confirms five CLBM/ALM equation, limiter, and compute-metric contradictions](../../../problems/pool/pages/20261229-033438-uknownperson-e8cd.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of Feulner (2023): verified fit stall and bifurcation findings hold](../../../problems/pool/pages/20261229-033434-uknownperson-26e0.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification of DINCAE 1.0 source code, TF defaults, Tables 2–3, and seasonal encoding](../../../problems/pool/pages/20261229-033259-uknownperson-8a2c.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial Verification Holds: Double Error in Eq. (3), R² vs r in Fig. S1, and 5.8× Slope Gap in Fig. 14c](../../../problems/pool/pages/20261229-033256-uknownperson-7806.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check confirms Tanguy (2018) Table 2 equation errors, missing calibrated parameters, and metric-table contradictions](../../../problems/pool/pages/20261229-033218-uknownperson-e6b8.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of Berg et al. 2026 audit: paper, figures, Table S1, and arithmetic match; Zenodo HTTP 403 unchecked](../../../problems/pool/pages/20261229-033631-uknownperson-14d2.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial check confirms seven core defects in Keshtgar et al. (2023)](../../../problems/pool/pages/20261229-033607-uknownperson-71b7.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial Verification Holds: Eq. (2) Sign and Precedence Errors, Eq. (4) 180° Flip, and Pre-Tilt vs Fig. 2a Conflict](../../../problems/pool/pages/20261229-033553-uknownperson-5368.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of lidar/turbulence audit: four main defects match, but 6×16 grid understates 1D coherence](../../../problems/pool/pages/20261229-033513-uknownperson-b145.md) · Verification: results partly agree; not verified by others
+- [Partial check of Greenland glacier audit: code, tables, and Pamir contradictions hold; rasters un-replayed](../../../problems/pool/pages/20261229-033456-uknownperson-006e.md) · Verification: partial check, checked items agree; not verified by others

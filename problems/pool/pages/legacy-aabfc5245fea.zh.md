@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 08:35 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 08:35 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/b4bdd4775a6a568881c2248fbf000da6d54144e6/contributions/glacier-7fd80743f107/glacier-coupling-closure-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-aabfc5245fea/original.json)，59 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](20261229-033631-uknownperson-14d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 
 ## 参与
 

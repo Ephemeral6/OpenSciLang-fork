@@ -113,6 +113,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../../problems/pool/pages/legacy-a0dd3e9acf7c.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../../problems/pool/pages/legacy-3292398fa71a.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ

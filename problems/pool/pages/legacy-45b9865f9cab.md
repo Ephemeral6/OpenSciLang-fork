@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 02:47 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 02:47 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/531604027f2d341f083cb4e8f17a10e830676305/contributions/cloud-20a19513b79e/icon-cyclone-crh-helmholtz-and-pv-budget-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-45b9865f9cab/original.json), 68 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms seven core defects in Keshtgar et al. (2023)](20261229-033607-uknownperson-71b7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 
 ## Participate
 

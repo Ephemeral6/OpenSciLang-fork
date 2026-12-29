@@ -57,7 +57,7 @@
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 45 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 18 |
-| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 54 |
+| [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 53 |
 | [能源科学](pages/pool-energy.zh.md) | 44 | 44 | 31 |
 | [非线性系统](pages/pool-nonlinear.zh.md) | 19 | 22 | 17 |
 | [经典著作、模型与科学猜想](pages/pool-classic.zh.md) | 54 | 131 | 113 |
@@ -66,6 +66,11 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](pages/20261229-033631-uknownperson-14d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
+| [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](pages/20261229-033607-uknownperson-71b7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
+| [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](pages/20261229-033553-uknownperson-5368.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
+| [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](pages/20261229-033513-uknownperson-b145.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
+| [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](pages/20261229-033456-uknownperson-006e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [CLBM/ALM五项方程、限幅器与算力矛盾经独立复核一致](pages/20261229-033438-uknownperson-e8cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [独立核验 Feulner(2023)：已核拟合停滞与分岔结论一致](pages/20261229-033434-uknownperson-26e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](pages/20261229-033259-uknownperson-8a2c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
@@ -73,6 +78,7 @@
 | [独立复核证实Tanguy（2018）表2方程错误、标定参数缺漏及指标表矛盾](pages/20261229-033218-uknownperson-e6b8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [复核Lecci(2026)审计：主结论相符，Paradip更新间隔表述有误](pages/20261229-033203-uknownperson-cca8.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 | [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](pages/20261229-033154-uknownperson-21a1.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
+| [独立复核证实 HESS 2024 论文四项内部矛盾及图 4b–c 方向颠倒均成立](pages/20261229-033153-uknownperson-1c27.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [复核印度气溶胶融合审计：公式错误、表 6 偏差与图 11 矛盾均获确认](pages/20261229-033137-uknownperson-1a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](pages/20261229-033027-uknownperson-092e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](pages/20261229-033019-uknownperson-09e6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
@@ -80,12 +86,6 @@
 | [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](pages/20261229-033003-uknownperson-5841.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](pages/20261229-032952-uknownperson-be36.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](pages/20261229-032941-uknownperson-86de.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
-| [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](pages/20261229-032937-uknownperson-f85a.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
-| [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](pages/20261229-032919-uknownperson-4492.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
-| [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](pages/20261229-032829-uknownperson-896a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:28 |
-| [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](pages/20261229-032740-uknownperson-b78d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
-| [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](pages/20261228-135259-uknownperson-9628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
-| [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](pages/20261228-135247-uknownperson-ffd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 04:39 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 04:39 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/01628dc471f3a3dbd57c6d2a52eadb5665870e28/contributions/glacier-8653a2ec91d7/terminus-model-index-shift-and-frozen-td-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-a641b11f7eb5/original.json)，58 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](20261229-033456-uknownperson-006e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 
 ## 参与
 
