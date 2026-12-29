@@ -1,0 +1,21 @@
+﻿1. Super-Plummer polytrope analysis & RK4 convergence (state=[Psi, dPsi/dt])
+  n = 6.632 (85.9 spreads of 0.019 above nu=3.5 / n=5)
+  Eq.(B4) damping (n-5)/(n-1) = +0.28977
+  lambda = 0.35511, gamma_out = 2.35511, M(<r) ~ r^0.64489
+  hat_rho(0) = 15.8087, hat_sigma_r(0) = 0.361977
+  Halo 02: gamma(R200m) = 1.6377, Mhat_vir = 0.6069
+  At xi=1e7 (r=66466.1 Mpc): gamma = 2.19285, Mhat = 2035.15 (3353.3x M_vir)
+  Grid conv diffs: dg_vir=1.10e-08, dm_vir=5.00e-09, rel_dm_end=2.39e-12
+  Vs reference Mhat_vir=1.8890 (pysr-ratio, not re-integrated here): ratio=0.3213, deficit=67.9%
+  -0.019 (nu=5.113, n=6.613): gamma_out=2.35632, gamma(R200m)=1.6372, Mhat_vir=0.6034, Mhat(1e7)=1992.7
+  +0.019 (nu=5.151, n=6.651): gamma_out=2.35392, gamma(R200m)=1.6382, Mhat_vir=0.6104, Mhat(1e7)=2078.1
+
+2. Form 1 proxy regression on 400-point grid [0.031, 0.996]
+  Fixed C=0.391: nu_opt=5.1175 (diff vs 5.132: -0.0145), proxy MSLE=0.5292
+  Free C & nu  : C_free=0.13334, nu_free=4.4345, n=5.9345, gamma_out=2.4053, M~r^0.5947, proxy MSLE=0.4349 (2.56x > 0.170)
+  Free-C Halo02: gamma(R200m)=2.1904, Mhat_vir=0.7270, Mhat(1e7)=1472.8
+  Endpoint eps=0.996: Form1=803.37, fixed-C power law=0.3831
+
+3. Comparison with pysr-power (nu=ln 10, C=0.391) & Table 2 score
+  pysr-power: n=3.803, r_trunc=52.42 kpc (0.123 R_vir)
+  Score=0.849 (dC=2): exp(2*0.849) = 5.463x; Av. Halo MSLE 2.658/0.483 = 5.503x; 0.483/0.170 = 2.84x
