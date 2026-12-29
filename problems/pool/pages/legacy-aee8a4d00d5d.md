@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-20 08:49 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-20 08:49 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/pysr-power/polytrope-subvirial-truncation-and-intercept-audit.json).
 
@@ -50,6 +50,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Comparison of four PySR halo models](legacy-82e5d9cab30d.md)
   - [Total mass and intercept of the super-Plummer model](legacy-8aa4436c4dc5.md)
   - [Boundary curves, logarithm base and one-to-one correspondence in halo models](legacy-8c9f9decab29.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](20261229-051619-uknownperson-a6b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
 
 ## Participate
 
