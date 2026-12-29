@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 27,
+  "leaning": 28,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 29,
+  "leaning": 30,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 27,
+  "leaning": 28,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -17976,7 +17976,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -18685,7 +18685,7 @@
    "output.txt",
    "ten.cpp"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-112017-gavinnull-d223.md"
  },
  {
@@ -19194,7 +19194,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -21984,7 +21984,7 @@
    "hold.py",
    "verify_drift.log"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md"
  },
  {
@@ -57646,6 +57646,32 @@
   "path": "problems/pool/entries/20261229-094423-uknownperson-22cf.md"
  },
  {
+  "id": "20261229-094503-uknownperson-8061",
+  "problem": "pool",
+  "title": "复核一致：牛顿推论一恒等式、i16 界与证据包（部分核验）",
+  "titles": {
+   "en": "Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094503",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-fe8e5f3f3f5b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_newton_rattle.py",
+   "verify_newton_rattle_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094503-uknownperson-8061.md"
+ },
+ {
   "id": "20261229-094627-uknownperson-7627",
   "problem": "pool",
   "title": "部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）",
@@ -57781,6 +57807,44 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-094940-uknownperson-6695.md"
+ },
+ {
+  "id": "pipe-smooth-extension",
+  "problem": "turbulence-limit",
+  "title": "五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界",
+  "titles": {
+   "en": "Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-095201",
+  "up": "pipe-joint-spectra",
+  "uses": [
+   "pipe-joint-spectra",
+   "pipe-spectrum-mean",
+   "20261226-132117-uknownperson-8a08"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 6,
+  "files": [
+   "between.csv",
+   "check_field.py",
+   "claim.json",
+   "example.csv",
+   "hidden.py",
+   "lift.py",
+   "numerical.csv",
+   "plot.py",
+   "rings.csv",
+   "toys.csv",
+   "unseen.png"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-smooth-extension.md"
  },
  {
   "id": "20261229-095256-uknownperson-cdd8",
@@ -57935,5 +57999,58 @@
   ],
   "leaning": 0,
   "path": "problems/public-data-errors/entries/20261229-095821-uknownperson-3c59.md"
+ },
+ {
+  "id": "20261229-100106-uknownperson-d012",
+  "problem": "crystals",
+  "title": "九方向锐界部分复核验证：例子与引理一致，十点排除未证",
+  "titles": {
+   "en": "Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100106",
+  "up": "crystals",
+  "uses": [
+   "lj-nine-directions"
+  ],
+  "about": "20261226-152246-ephemeral6-4a4a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "verify_nine_partial.py",
+   "verify_nine_partial.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-100106-uknownperson-d012.md"
+ },
+ {
+  "id": "20261229-100218-uknownperson-1998",
+  "problem": "crystals",
+  "title": "复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）",
+  "titles": {
+   "en": "Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100218",
+  "up": "lj-hcp-profile",
+  "uses": [],
+  "about": "20261226-162313-ephemeral6-696b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_hcp_cap.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-100218-uknownperson-1998.md"
  }
 ]

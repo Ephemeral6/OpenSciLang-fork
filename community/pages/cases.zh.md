@@ -220,6 +220,8 @@
 
 ### 公开征集与分歧
 
+- [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](../../problems/turbulence-limit/pages/pipe-smooth-extension.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) · 验证：部分一致；未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查

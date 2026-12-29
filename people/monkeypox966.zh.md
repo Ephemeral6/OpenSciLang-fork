@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (66)
+## 别人如何回应我的工作 (67)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：牛顿推论一恒等式、i16 界与证据包（部分核验）](../problems/pool/pages/20261229-094503-uknownperson-8061.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](../problems/pool/pages/20261229-084754-uknownperson-d9d1.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](../problems/pool/pages/20261229-084733-uknownperson-bceb.zh.md) | 验证 (部分核验，已核内容一致) | [三组光滑通道流都在内部某点满足速度拉普拉斯为零且流速为正](../problems/pool/pages/legacy-2c5d9c28a528.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.zh.md) | 验证 (部分核验，已核内容一致) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：开普勒1619扫描页、圆环积分与五体数值相符](../problems/pool/pages/20261229-083603-uknownperson-f655.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分复核一致：年通量配日常数900确得718.71与2076.65](../problems/pool/pages/20261229-081852-uknownperson-c4ec.zh.md) | 验证 (部分核验，已核内容一致) | [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md) |
 
 ## 我帮到了谁 (0)
 

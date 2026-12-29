@@ -109,7 +109,7 @@ Finding · [2×2 spectrum matches total-spin levels and a double-counted edge is
 
 Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (25) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 24.
+Research results (26) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 25.
 
 Finding · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) · Verification: results agree; not verified by others
-- 2026-12-29 · [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](../../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../../problems/crystals/pages/20261229-100218-uknownperson-1998.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../../problems/crystals/pages/20261229-100106-uknownperson-d012.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-29 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

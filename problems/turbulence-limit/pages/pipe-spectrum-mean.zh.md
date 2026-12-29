@@ -127,6 +127,10 @@ python -B plot.py out gap.png
 | [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](pipe-y998-fields.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 04:18 |
 | [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](pipe-joint-spectra.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 04:39 |
 
+## 被引用
+
+- [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](pipe-smooth-extension.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

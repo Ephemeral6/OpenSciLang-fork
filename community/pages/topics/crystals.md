@@ -131,8 +131,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../../../problems/crystals/pages/20261229-100218-uknownperson-1998.md) · Verification: partial check, checked items agree; not verified by others
+- [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../../../problems/crystals/pages/20261229-100106-uknownperson-d012.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](../../../problems/crystals/pages/20261229-095312-uknownperson-bc0a.md) · Verification: partial check, checked items agree; not verified by others
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
-- [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../../../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](../../../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) · Verification: partial check, checked items agree; not verified by others

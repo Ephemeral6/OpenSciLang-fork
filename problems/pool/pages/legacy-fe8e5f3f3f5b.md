@@ -65,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Re-check of legacy-fe8e5f3f3f5b: Corollary I quotes, all algebraic identities and i16 overflow bounds reproduce; the Rattle build itself was not rerun](20261227-022824-ephemeral6-a035.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)](20261229-094503-uknownperson-8061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
 
 ## Participate
 

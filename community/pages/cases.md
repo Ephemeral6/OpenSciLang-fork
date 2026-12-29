@@ -220,6 +220,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](../../problems/turbulence-limit/pages/pipe-smooth-extension.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review

@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (499)
+## How others responded to my work (501)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) | verification (partial check, checked items agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
+| [UknownPerson](uknownperson.md) | [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unpro…](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) | verification (partial check, checked items agree) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) |
 | [UknownPerson](uknownperson.md) | [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) | verification (results agree) | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
 | [UknownPerson](uknownperson.md) | [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.md) | verification (partial check, checked items agree) | [Recomputed: 611 Crossref DOIs have publication years exactly ten years after registration](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.md) |
 | [UknownPerson](uknownperson.md) | [Recomputed consistent: independent check of ～3.01x Sudan 2017 cgdpe gap across two PWT ar…](../problems/public-data-errors/pages/20261229-094907-uknownperson-4ff3.md) | verification (partial check, checked items agree) | [Recomputed: Sudan's 2017 cgdpe differs threefold between two PWT archives after a documen…](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.md) |
-| [UknownPerson](uknownperson.md) | [Verified: Table 1 solidity implies R1=0.42 m and R2≈0.3857 m](../problems/pool/pages/20261229-094316-uknownperson-faed.md) | verification (partial check, checked items agree) | [The wind tunnel study reports rotational speed without power measurements. Treating print…](../problems/pool/pages/legacy-96c790ebebd3.md) |
-| [UknownPerson](uknownperson.md) | [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](../problems/pool/pages/20261229-094136-uknownperson-25a0.md) | verification (partial check, checked items agree) | [Taking uplift as positive, adding land motion to relative sea level change reproduces the…](../problems/pool/pages/legacy-8c022465a346.md) |
 
 ## How I helped others (232)
 

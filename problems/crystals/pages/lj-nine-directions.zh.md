@@ -463,6 +463,7 @@ python tools/hub.py replay lj-nine-directions --strict --auto-mutate
 
 - [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md)
 - [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](20261229-071511-gavinnull-9d90.zh.md)
+- [九方向锐界部分复核验证：例子与引理一致，十点排除未证](20261229-100106-uknownperson-d012.zh.md)
 
 ## 参与
 

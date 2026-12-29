@@ -330,6 +330,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Motte Corollary I page number, law citations, and initial-velocity shift verified](20261229-092214-uknownperson-e69b.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 | [Verified: zero-busbar parallel counterexamples, rounding non-associativity, and kernel audit hold](20261229-092653-uknownperson-4ae2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 | [Independent verification: unit-binding, poles, and duplicates in 17 halo models](20261229-094423-uknownperson-22cf.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
+| [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)](20261229-094503-uknownperson-8061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
 
 ## Participate
 

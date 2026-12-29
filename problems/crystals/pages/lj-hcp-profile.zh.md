@@ -347,6 +347,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 |---|---|---|---|---|
 | [截顶取 0.050 时，HCP 轴比损失的二次系数最大为 19.549064…（已证明）](20261226-162313-ephemeral6-696b.zh.md) | 已验证，结果一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:23 |
 | [复核一致：截顶 0.050 的最大二次系数为 19.54906443043…（已证明）](20261227-122223-gavinnull-d988.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:22 |
+| [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](20261229-100218-uknownperson-1998.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:02 |
 
 ## 被引用
 

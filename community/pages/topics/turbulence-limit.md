@@ -11,22 +11,23 @@ Latest topic record · 2026-12-29
 
 **Goal**　Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (25) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 24.
+Research results (26) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 25.
 
 - **Finding** · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
   - Although full HTML texts were fetched for all three papers, our verification focused on abstracts, definitions, Refs. 24–26, and the original Table 1 PNG; we did not read every se…
-- **Dispute or recheck** · [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
+- **Dispute or recheck** · [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](../../../problems/turbulence-limit/pages/pipe-smooth-extension.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
-  - Affected evidence · [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
+  - Affected evidence · [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
 - **Latest counted check** · [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially uniform large-scale velocity modes; axial low modes match the Gaussian prediction](../../../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) · verified, conclusions differ; evidence needs review
   - [2026-12-29 · results partly agree](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) · The original record states that z-direction m≥1 modes "contain virtually none of this ［coherent］ component", that the β fit uses "72 modes", and reports G0 Gaussian relative s.e. …
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-smooth-extension.md)
 
 ## Open calls and checks
 
+- [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](../../../problems/turbulence-limit/pages/pipe-smooth-extension.md) · not verified by others; evidence needs review
 - [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
 - [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
@@ -70,8 +71,8 @@ Research results (25) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](../../../problems/turbulence-limit/pages/pipe-smooth-extension.md) · not verified by others; evidence needs review
 - [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) · Verification: results partly agree; not verified by others; evidence needs review
 - [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/4 law under a common offset](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of case B shell, all six profiles, and scenario calibrations](../../../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.md) · Verification: partial check, checked items agree; not verified by others
-- [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
