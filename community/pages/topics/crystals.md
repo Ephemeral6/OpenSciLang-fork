@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are pro…](../../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - Check the claim and its scope · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - Check the claim and its scope · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - Check the claim and its scope · [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method above −9.124146 (proved)](../../../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) · not verified by others
@@ -133,7 +134,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 ## Recent records
 
 - [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../../../problems/crystals/pages/20261229-103514-uknownperson-d060.md) · Excluded from status: partial check, checked items agree; not verified by others
+- [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are pro…](../../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../../../problems/crystals/pages/20261229-100218-uknownperson-1998.md) · Verification: partial check, checked items agree; not verified by others
 - [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../../../problems/crystals/pages/20261229-100106-uknownperson-d012.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](../../../problems/crystals/pages/20261229-095312-uknownperson-bc0a.md) · Verification: partial check, checked items agree; not verified by others
-- [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others

@@ -56908,6 +56908,59 @@
   "path": "problems/pool/entries/20261229-092214-uknownperson-e69b.md"
  },
  {
+  "id": "20261229-092215-uknownperson-47ce",
+  "problem": "pool",
+  "title": "复核 Betz 审计：代数与有理数反例全相符，原刊 PDF 返回 403",
+  "titles": {
+   "en": "Verified Betz audit math: exact rational checks match; publisher PDFs returned HTTP 403"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-092215",
+  "up": "pool-energy",
+  "uses": [
+   "legacy-d76ec0ac0cc9"
+  ],
+  "about": "legacy-d76ec0ac0cc9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_betz_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092215-uknownperson-47ce.md"
+ },
+ {
+  "id": "20261229-092219-uknownperson-65ae",
+  "problem": "pool",
+  "title": "部分复核一致：介质波速两式仅在n=√2时相容",
+  "titles": {
+   "en": "Partial verification agrees: the two medium wave-speed expressions agree only at n=√2"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092219",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-6bc6b683131e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_maxwell_reggia.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092219-uknownperson-65ae.md"
+ },
+ {
   "id": "color-donor-frontier",
   "problem": "color-categories",
   "title": "世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步",
@@ -58853,6 +58906,58 @@
   "path": "problems/pool/entries/20261229-101406-uknownperson-a3b9.md"
  },
  {
+  "id": "20261229-101456-gavinnull-4d1d",
+  "problem": "crystals",
+  "title": "每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证",
+  "titles": {
+   "en": "One atom per cell: a numerical check agrees with Luo–Wei's \"FCC is optimal at free scale\"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-101456",
+  "up": "crystal-cells",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bct_X03.json",
+   "bnb.py",
+   "cert_bct.py",
+   "cert_bct_out.txt",
+   "cert_fcc.py",
+   "cert_fcc_out.txt",
+   "cert_tail.py",
+   "cert_tail_out.txt",
+   "check_numbers.py",
+   "check_numbers_out.txt",
+   "check_thresholds.py",
+   "check_thresholds_out.txt",
+   "crystal_py_out.txt",
+   "ewald.py",
+   "fcc.json",
+   "globalsearch.py",
+   "run_search.sh",
+   "search_F.txt",
+   "search_R.txt",
+   "search_V=1.0.txt",
+   "search_V=1.05.txt",
+   "search_V=1.07.txt",
+   "search_V=1.08.txt",
+   "small/search_F.txt",
+   "small/search_R.txt",
+   "small/search_V=1.05.txt",
+   "small/search_V=1.07.txt",
+   "t_bnb.py",
+   "t_bnb_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-101456-gavinnull-4d1d.md"
+ },
+ {
   "id": "20261229-101733-uknownperson-7258",
   "problem": "pool",
   "title": "独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致",
@@ -59338,6 +59443,42 @@
   "path": "problems/crystals/entries/20261229-103514-uknownperson-d060.md"
  },
  {
+  "id": "discovery-hard-principle-easy",
+  "problem": "ai-concept-creation",
+  "title": "发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应",
+  "titles": {
+   "en": "Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named Frontier Models"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-103555",
+  "up": "ai-concept-creation",
+  "uses": [
+   "named-models-teaching-gap",
+   "frontier-teaching-gap-blind",
+   "controlled-pretraining-probes",
+   "multiclass-evalue-martingale"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "acg_gen.py",
+   "frontier_stats.py",
+   "g5_acg_manifest_6w.json",
+   "g5_acg_results.jsonl",
+   "g5_analysis.json",
+   "g5_eval_helper.py",
+   "g5_identifiability.json",
+   "verify_g5_identifiability.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/discovery-hard-principle-easy.md"
+ },
+ {
   "id": "20261229-103622-uknownperson-a14c",
   "problem": "pool",
   "title": "复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上",
@@ -59525,5 +59666,34 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261229-104535-uknownperson-baa0.md"
+ },
+ {
+  "id": "20261229-104740-uknownperson-dcfb",
+  "problem": "oracle-bones",
+  "title": "复核一致：整条用字1900题复现，去重1–2条差距小且方向不一",
+  "titles": {
+   "en": "Check holds: 1,900 reproduced; dedup 1–2 examples show small mixed gaps"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-104740",
+  "up": "best-reader",
+  "uses": [
+   "20261224-154809-uknownperson-9d32"
+  ],
+  "about": "20261226-103058-gavinnull-d27c",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_d27c.py",
+   "verify_d27c_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-104740-uknownperson-dcfb.md"
  }
 ]

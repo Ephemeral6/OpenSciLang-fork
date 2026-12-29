@@ -7,12 +7,12 @@
 
 ## 参与的课题
 
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 31 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 30 条
-- [论文复核](../problems/paper-check/README.zh.md) · 527 条
+- [论文复核](../problems/paper-check/README.zh.md) · 529 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 38 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 56 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 37 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 26 条
 - [待验证题库](../problems/pool/README.zh.md) · 99 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
@@ -27,25 +27,25 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：2070/2400精确吻合，固定字池去重约降1.3点](../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：11条题干优53题，3×1起步平分更优及3.12求和验证](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：Tam等2026五项核查与图A1c读数均一致](../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：频次与基准数吻合，另抽6种子每组1条约37%](../problems/oracle-bones/pages/20261229-103918-uknownperson-836e.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (314)
+## 别人如何回应我的工作 (315)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (777)
+## 我帮到了谁 (779)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -969,6 +969,8 @@
 - [核对一致：改用式9半径后凌星时长为6.743h](../problems/pool/pages/20261229-092131-uknownperson-a8dc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](../problems/pool/pages/20261229-092211-uknownperson-d7bb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Motte译本推论一页码、定律引用与初速度偏移核验一致](../problems/pool/pages/20261229-092214-uknownperson-e69b.zh.md)（验证：结果一致；未经他人验证）
+- [复核 Betz 审计：代数与有理数反例全相符，原刊 PDF 返回 403](../problems/pool/pages/20261229-092215-uknownperson-47ce.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核一致：介质波速两式仅在n=√2时相容](../problems/pool/pages/20261229-092219-uknownperson-65ae.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步](../problems/color-categories/pages/color-donor-frontier.zh.md)（未经他人验证）
 - [核对一致：高斯初值范数预算与P5失稳时刻](../problems/pool/pages/20261229-092355-uknownperson-50e3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核伽利略奇数律前提：反例全符但页码系国家版标注](../problems/pool/pages/20261229-092401-uknownperson-bb50.zh.md)（验证：部分一致；未经他人验证）
@@ -1056,6 +1058,7 @@
 - [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：两点法上限−8.878496与下界−9.144303均成立](../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](../problems/ai-concept-creation/pages/discovery-hard-principle-easy.zh.md)（未经他人验证）
 - [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：频次与基准数吻合，另抽6种子每组1条约37%](../problems/oracle-bones/pages/20261229-103918-uknownperson-836e.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
@@ -1063,3 +1066,4 @@
 - [复核一致：11条题干优53题，3×1起步平分更优及3.12求和验证](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：2070/2400精确吻合，固定字池去重约降1.3点](../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）

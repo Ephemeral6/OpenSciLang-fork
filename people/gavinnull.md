@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 40. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 67 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 68 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 40. No lim
 
 ## Recent work
 
+- 2026-12-29 · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-29 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - 2026-12-29 · [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method above −9.124146 (proved)](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) · not verified by others
 - 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
-- 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../problems/crystals/pages/20261229-103514-uknownperson-d060.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) | verification (partial check, checked items agree) | [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and t…](../problems/pool/pages/20261226-085740-gavinnull-f988.md) |
 
-## How I helped others (539)
+## How I helped others (540)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"…](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
 | [UknownPerson](uknownperson.md) | [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no countere…](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
 | [UknownPerson](uknownperson.md) | [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no countere…](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [UknownPerson](uknownperson.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
 | [UknownPerson](uknownperson.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
-| [UknownPerson](uknownperson.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -584,3 +584,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method above −9.124146 (proved)](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) (not verified by others)
 - [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) (not verified by others)
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) (not verified by others)
+- [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) (not verified by others)

@@ -111,7 +111,7 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：37"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：38"]
   e1["给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点<br/>后续记录：1"]
   e2["24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>后续记录：3"]
   e3["在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点<br/>后续记录：2"]
@@ -173,11 +173,13 @@ graph LR
 | [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](pages/controlled-pretraining-probes.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](pages/framework-next-discovery.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势](pages/bead-lesson-pilot.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
+| [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](pages/discovery-hard-principle-easy.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](pages/discovery-hard-principle-easy.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 | [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](pages/effort-missing-bounds.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 10:32 |
 | [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](pages/named-models-teaching-gap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:29 |
 | [子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127](pages/bead-tied-witness.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 10:01 |
@@ -197,7 +199,6 @@ graph LR
 | [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](pages/levels-vs-continuum-power.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](pages/multiclass-evalue-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](pages/conflict-matched-slice-size.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
-| [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](pages/conflict-roc-recalibration.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 
 ## 参与
 

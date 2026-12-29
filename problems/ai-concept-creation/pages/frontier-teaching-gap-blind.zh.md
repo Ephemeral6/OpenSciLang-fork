@@ -136,6 +136,10 @@
 |---|---|---|---|---|
 | [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](named-models-teaching-gap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:29 |
 
+## 被引用
+
+- [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](discovery-hard-principle-easy.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

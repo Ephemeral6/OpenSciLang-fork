@@ -111,7 +111,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 37"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 38"]
   e1["Showing how many pairs each candidate table separates raised subagent…<br/>Follow-up records: 1"]
   e2["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 3"]
   e3["On the same retest, one calculator opportunity added 56.69 percentage…<br/>Follow-up records: 2"]
@@ -173,11 +173,13 @@ graph LR
 | [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [All 24 sessions improved on a second attempt, but too little room remained to test the planned lesson advantage](pages/bead-lesson-pilot.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
+| [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named Frontier Models](pages/discovery-hard-principle-easy.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named Frontier Models](pages/discovery-hard-principle-easy.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 | [A low-setting teaching gap of at least 22.5 points in the sample, but no completion of 3 missing replies can meet the planned test](pages/effort-missing-bounds.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:32 |
 | [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](pages/named-models-teaching-gap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:29 |
 | [Subagents chose correctly on 78/80 items before examples, and a rule-blind short-word method got 124/127 on held-out items](pages/bead-tied-witness.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:01 |
@@ -197,7 +199,6 @@ graph LR
 | [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](pages/levels-vs-continuum-power.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](pages/multiclass-evalue-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real](pages/conflict-matched-slice-size.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
-| [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](pages/conflict-roc-recalibration.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 
 ## Participate
 

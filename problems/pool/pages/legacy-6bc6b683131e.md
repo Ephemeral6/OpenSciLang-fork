@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Re-check agrees: in a medium Eqs. 5.8 and 5.10 agree only at n = √2, and the paper's own Sect. 4 rule allows t-space waves only for n = 1](20261226-180043-ephemeral6-688a.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:00 |
+| [Partial verification agrees: the two medium wave-speed expressions agree only at n=√2](20261229-092219-uknownperson-65ae.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 
 ## Participate
 

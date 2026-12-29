@@ -171,9 +171,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-29 · [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：2070/2400精确吻合，固定字池去重约降1.3点](../../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
 - 2026-12-29 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
-- 2026-12-29 · [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

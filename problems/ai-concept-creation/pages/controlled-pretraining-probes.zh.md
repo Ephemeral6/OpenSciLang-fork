@@ -126,6 +126,7 @@
 - [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](track-e-operator-transfer.zh.md)
 - [不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差](frontier-teaching-gap-blind.zh.md)
 - [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](named-models-teaching-gap.zh.md)
+- [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](discovery-hard-principle-easy.zh.md)
 
 ## 参与
 
