@@ -1,0 +1,64 @@
+=== 1. AUDIT af90.md vs attachments (hess_out, summary_table, family, controls) ===
+Loaded: hess=16, family=16, fixG=4
+JSONL formula issues (4n+6, 3n+7, rank/tangent/dof): []
+max_constraint=4.25e-14, max|S-S_json|=6.22e-15
+kkt_rel range=[1.69e-15, 1.43e-08]
+lam_shift max=1.80e-12, h_shift max=1.65e-10
+sv_gap kept min=0.0050, dropped max=1.20e-13
+gauge_in_tangent max=2.67e-16, gauge_rayleigh max=1.02e-09
+no_curv eig_min range=[-0.5458, -0.1052]
+curves n=80, ratio range=[0.99836, 1.00132]
+family repro_x0 max=1.06e-13, planarity max=8.75e-10, sv kept min=0.0025, drop max=7.10e-11
+fixG drops: kelvin: 5, n20:Phys27: 5, n20:Phys18: 3, n20:Phys26: 3
+fixG sv kept min=1.72e-04, drop max=6.91e-10
+af90.md main table mismatches vs hess_out.jsonl: ['N02 dof_mod_gauge: md=70 vs jsonl=64 (tangent_dim=70)']
+
+=== 2. INDEPENDENT TOY NEGATIVE CONTROL (f=x3 on S^2, dup constraint) ===
+  toy min: min_norm=[0.9999999999999997, 0.9999999999999997], shifted=[0.9999999999999998, 0.9999999999999998], no_curv=[0.0, 0.0]
+  toy max: min_norm=[-0.9999999999999997, -0.9999999999999997], shifted=[-0.9999999999999998, -0.9999999999999998], no_curv=[0.0, 0.0]
+
+[kelvin-free.json] n=2 faces=14 verts=12 vars=101 cons=89 (0.96s)
+  S=5.314739699971958 (json=5.314739699971957, diff=+8.88e-16), max_c=4.72e-16, j_err=1.05e-10
+  rank=82, sv_gap=[0.2073, 1.90e-14], tangent=19, dof=13, kkt_rel=2.27e-15
+  gauge_in_T=2.06e-16, gauge_rayleigh_max=5.67e-12
+  eig_min=0.140501, 2nd=0.140501, max=0.509042, n_neg=0
+  lam_nullity=7, eig_shift_lam2=1.18e-12, eig_shift_h=3.12e-10
+  no_curv: n_neg=5, eig_min=-0.435800
+  curves (mu, [t=2e-3, 1e-3]): [(0.1405, [0.99896, 0.99948]), (0.32409, [1.00002, 1.00001]), (0.30562, [0.99977, 0.99989])]
+  family(fixG=False): repro=2.22e-16, plan_err=3.42e-10, noVol=14/14, eqVol=13/13, sv_gap=[2.0388e+00, 4.39e-10]
+  family(fixG=True): repro=2.22e-16, plan_err=3.42e-10, noVol=9/14, eqVol=8/13, sv_gap=[2.1013e+00, 1.84e-10]
+
+[n20_Phys27-free.json] n=8 faces=54 verts=46 vars=363 cons=339 (6.27s)
+  S=5.296950417263703 (json=5.296950417263703, diff=+0.00e+00), max_c=1.78e-15, j_err=1.30e-10
+  rank=326, sv_gap=[0.0745, 3.08e-14], tangent=37, dof=31, kkt_rel=2.20e-09
+  gauge_in_T=3.11e-16, gauge_rayleigh_max=8.45e-11
+  eig_min=0.090610, 2nd=0.094201, max=0.384870, n_neg=0
+  lam_nullity=13, eig_shift_lam2=3.15e-13, eig_shift_h=1.93e-10
+  no_curv: n_neg=5, eig_min=-0.296802
+  curves (mu, [t=2e-3, 1e-3]): [(0.09061, [0.99989, 0.99985]), (0.18497, [0.99994, 0.99995]), (0.18101, [0.99997, 0.99997])]
+  family(fixG=False): repro=8.88e-16, plan_err=8.91e-10, noVol=38/38, eqVol=31/31, sv_gap=[1.5965e+00, 1.91e-09]
+  family(fixG=True): repro=8.88e-16, plan_err=8.91e-10, noVol=33/38, eqVol=26/31, sv_gap=[1.8776e+00, 3.35e-09]
+
+[n20_Phys18-free.json] n=7 faces=47 verts=40 vars=317 cons=295 (7.61s)
+  S=5.312246703392950 (json=5.312246703392948, diff=+1.78e-15), max_c=1.33e-15, j_err=1.96e-10
+  rank=283, sv_gap=[0.0723, 3.35e-14], tangent=34, dof=28, kkt_rel=9.82e-10
+  gauge_in_T=3.03e-16, gauge_rayleigh_max=6.58e-11
+  eig_min=0.066247, 2nd=0.081052, max=0.403202, n_neg=0
+  lam_nullity=12, eig_shift_lam2=1.40e-13, eig_shift_h=2.97e-10
+  no_curv: n_neg=5, eig_min=-0.340554
+  curves (mu, [t=2e-3, 1e-3]): [(0.06625, [1.00011, 1.00007]), (0.2159, [0.99999, 0.99997]), (0.21755, [1.00001, 0.99999])]
+  family(fixG=False): repro=6.66e-16, plan_err=9.77e-10, noVol=34/34, eqVol=28/28, sv_gap=[1.8984e+00, 2.01e-09]
+  family(fixG=True): repro=6.66e-16, plan_err=9.77e-10, noVol=31/34, eqVol=25/28, sv_gap=[7.0108e-03, 1.17e-09]
+
+[n20_Phys18-nostretch.json] n=7 faces=47 verts=40 vars=317 cons=295 (6.93s)
+  S=5.312292978449626 (json=5.312292978449626, diff=+0.00e+00), max_c=1.30e-15, j_err=1.42e-10
+  rank=283, sv_gap=[0.0851, 3.31e-14], tangent=34, dof=28, kkt_rel=7.91e-04
+  gauge_in_T=3.15e-16, gauge_rayleigh_max=2.01e-05
+  eig_min=0.085563, 2nd=0.104173, max=0.405538, n_neg=0
+  lam_nullity=12, eig_shift_lam2=3.44e-13, eig_shift_h=2.11e-10
+  no_curv: n_neg=5, eig_min=-0.319042
+  nostretch -grad move: [(0.001, True, '-2.671e-06', '-2.716e-06'), (0.0001, True, '-2.712e-07', '-2.716e-07')]
+
+[n20_N02-free.json first-order check] n=19 faces=127 verts=108 vars=841 cons=795 S=5.321558247478642 max_c=7.77e-15 kkt_rel=5.02e-09 rank=771 tangent=70 dof_mod_gauge=64
+
+Total runtime: 35.26s
