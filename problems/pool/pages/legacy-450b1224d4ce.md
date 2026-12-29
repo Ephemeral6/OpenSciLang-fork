@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Exact Airy-function solutions reproduce the result: P0–P2 conserve the norm, P3 and P4 decrease, P5 breaks down at t≈1.96036](20261228-061638-gavinnull-f9bc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:16 |
+| [Holds: Gaussian norm budget and P5 blow-up time](20261229-092355-uknownperson-50e3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:23 |
 
 ## Participate
 

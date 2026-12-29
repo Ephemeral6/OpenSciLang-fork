@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (437)
+## 别人如何回应我的工作 (438)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：Tam等2026五项核查与图A1c读数均一致](../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) | 验证 (部分核验，已核内容一致) | [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.zh.md) | 验证 (部分核验，已核内容一致) | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：两点法上限−8.878496与下界−9.144303均成立](../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) | 验证 (部分核验，已核内容一致) | [Meng 等（2021）复核的公式、图注、程序行与栅格统计均可重现，图 4c 另有疑点](../problems/pool/pages/20261226-085740-gavinnull-f988.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证 (部分核验，已核内容一致) | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) |
 
 ## 我帮到了谁 (539)
 
@@ -175,7 +175,7 @@
 - [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md)（验证：结果一致；未经他人验证）
 - [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
-- [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+- [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../problems/pool/pages/unteraar-ice-units.zh.md)、[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](../problems/pool/pages/20261226-093644-gavinnull-fc72.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [复核成立：表 1 五个载荷均值为 1308.61 N，不是表中的 1228.79 N](../problems/paper-check/pages/20261226-093755-gavinnull-6ec0.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md)

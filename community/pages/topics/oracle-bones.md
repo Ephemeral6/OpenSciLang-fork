@@ -90,8 +90,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Check holds: 2,070/2,400 exact; fixed-pool dedup drops ～1.3 points](../../../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed](../../../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Check holds: counts and baseline match; 6 fresh seeds give ～37% at 1 example](../../../problems/oracle-bones/pages/20261229-103918-uknownperson-836e.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unchecked](../../../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no single-difference pair](../../../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly (partial)](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Verification: partial check, checked items agree; not verified by others

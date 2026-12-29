@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：Tam等2026五项核查与图A1c读数均一致](pages/20261229-104207-uknownperson-8e0b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:42 |
 | [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](pages/20261229-103622-uknownperson-a14c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
 | [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](pages/20261229-103340-uknownperson-5290.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
@@ -79,13 +80,12 @@
 | [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](pages/20261229-102305-uknownperson-558d.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
 | [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](pages/20261229-102256-uknownperson-7a45.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
 | [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](pages/20261229-101733-uknownperson-7258.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
+| [独立复核：Schiaparelli 冰川雷达数据与图 3、4 反例一致](pages/20261229-101406-uknownperson-a3b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:14 |
 | [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](pages/20261229-101345-uknownperson-1739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
 | [复算一致：Uchiyama 表 4 剔除五条差值下界确为 0.32867](pages/20261229-101223-uknownperson-28b4.zh.md) | 未计入状态：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
 | [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](pages/20261229-101149-uknownperson-83c2.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [独立复核 CAMELE 摘要 RMSE 矛盾、式 (27) 与表 4 加粗异常](pages/20261229-101109-uknownperson-26d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](pages/20261229-101100-uknownperson-c996.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
-| [独立复核表 2 与表 4 检验：互换两列及 7/8 峰值结论成立](pages/20261229-101039-uknownperson-0388.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:10 |
-| [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](pages/20261229-101030-uknownperson-ed81.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:10 |
 
 ## 参与
 

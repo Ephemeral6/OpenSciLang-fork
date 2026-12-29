@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](../../../problems/pool/pages/20261229-104207-uknownperson-8e0b.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](../../../problems/pool/pages/20261229-103622-uknownperson-a14c.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../../../problems/pool/pages/20261229-103340-uknownperson-5290.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](../../../problems/pool/pages/20261229-103311-uknownperson-1a1a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: Fig. 8 NWM flux anomaly is ～96 vs. 125 in text; most table-text issues hold](../../../problems/pool/pages/20261229-103113-uknownperson-7044.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of GLAMOS r2021 error quadrature and Unteraar inflation distribution](../../../problems/pool/pages/20261229-103000-uknownperson-0a38.md) · Verification: partial check, checked items agree; not verified by others

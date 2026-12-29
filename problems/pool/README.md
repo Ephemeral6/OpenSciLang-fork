@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](pages/20261229-104207-uknownperson-8e0b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:42 |
 | [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](pages/20261229-103622-uknownperson-a14c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
 | [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](pages/20261229-103340-uknownperson-5290.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](pages/20261229-103311-uknownperson-1a1a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
@@ -79,13 +80,12 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](pages/20261229-102305-uknownperson-558d.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
 | [Verified: 39.48‰ follows exactly from printed coefficients, Table 2 fails to reproduce Eq. (13), and the minimum is unstable](pages/20261229-102256-uknownperson-7a45.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
 | [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values agree](pages/20261229-101733-uknownperson-7258.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
+| [Independent Check: Schiaparelli Glacier GPR & Figs. 3–4 Hold](pages/20261229-101406-uknownperson-a3b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:14 |
 | [Independent recomputation: corrected standard and alternative schemes are first order in time, CN second order](pages/20261229-101345-uknownperson-1739.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
 | [Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)](pages/20261229-101223-uknownperson-28b4.md) | Excluded from status: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
 | [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](pages/20261229-101149-uknownperson-83c2.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [Independent check of CAMELE abstract RMSE contradiction, Eq. (27), and Table 4 bolding](pages/20261229-101109-uknownperson-26d1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [Independent check: same-source current preserves Gauss residual; filtering drifts](pages/20261229-101100-uknownperson-c996.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
-| [Independent verification of Table 2 vs Table 4 tests: column swap and 7/8 peak count hold](pages/20261229-101039-uknownperson-0388.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:10 |
-| [Independent check holds: lower bound 3.113 holds and the 1.8 point error bar spans the full axis](pages/20261229-101030-uknownperson-ed81.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:10 |
 
 ## Participate
 

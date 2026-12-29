@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 arithmetic and code gaps hold; for the Sect. 3.1.3 inconsistency the figures point to the opposite diagnosis](20261226-092426-gavinnull-538d.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:24 |
+| [Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 arithmetic and code gaps hold; for the Sect. 3.1.3 inconsistency the figures point to the opposite diagnosis](20261226-092426-gavinnull-538d.md) | Verification: results partly agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 09:24 |
 | [Independent Check of Tam et al. (2026) XML Table F1 and Equations](20261229-085903-uknownperson-1e84.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:59 |
 
 ## Participate

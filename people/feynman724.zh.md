@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (214)
+## 别人如何回应我的工作 (215)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：Schiaparelli 冰川雷达数据与图 3、4 反例一致](../problems/pool/pages/20261229-101406-uknownperson-a3b9.zh.md) | 验证 (部分核验，已核内容一致) | [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](../problems/pool/pages/legacy-3f377687a2b2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md) | 验证 (部分核验，已核内容一致) | [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核零母线并联反例、舍入结合律与内核审计（已核一致）](../problems/pool/pages/20261229-092653-uknownperson-4ae2.zh.md) | 验证 (部分核验，已核内容一致) | [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](../problems/pool/pages/legacy-bfd5a06ebd17.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) | 验证 (部分一致) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../problems/pool/pages/legacy-016450d9c51c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) | 验证 (部分核验，已核内容一致) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 HCC 论文 XML 表 1 与代数反例](../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) | 验证 (部分核验，已核内容一致) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) |
 
 ## 我帮到了谁 (0)
 

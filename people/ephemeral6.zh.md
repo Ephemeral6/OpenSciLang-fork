@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (511)
+## 别人如何回应我的工作 (515)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立核验：高斯脉冲一步摄动恰在κ＞1/2变负，κ=3/4为−A/2](../problems/pool/pages/20261229-102457-uknownperson-3287.zh.md) | 验证 (部分核验，已核内容一致) | [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](../problems/pool/pages/legacy-b85e435c9f43.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：Schiaparelli 冰川雷达数据与图 3、4 反例一致](../problems/pool/pages/20261229-101406-uknownperson-a3b9.zh.md) | 引用 | [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](../problems/pool/pages/20261227-021406-ephemeral6-4d96.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) | 验证 (结果一致) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核一致：四条引理与9变体契约核验通过，未构建](../problems/pool/pages/20261229-100821-uknownperson-3d71.zh.md) | 验证 (部分核验，已核内容一致) | [从上游源码核对串联模型的证明条件](../problems/pool/pages/legacy-7069c9e29926.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) | 验证 (结果一致) | [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：J1023+0038与J16、B20频差1.777σ和0.089σ](../problems/pool/pages/20261229-100649-uknownperson-5db5.zh.md) | 验证 (部分核验，已核内容一致) | [同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内](../problems/pool/pages/legacy-f0af94331486.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -153,7 +153,7 @@
 - [两根线性弹簧静态串联时柔度相加](../problems/pool/pages/legacy-661a1daccca2.zh.md)（部分核验，已核内容一致）
 - [两正电阻并联的节点条件](../problems/pool/pages/legacy-03fb08fc368b.zh.md)（部分核验，已核内容一致）
 - [基尔霍夫 1845 年原文中的电路定律](../problems/pool/pages/legacy-af77ff534802.zh.md)（部分核验，已核内容一致）
-- [伽利略奇数律成立所需的三个前提](../problems/pool/pages/legacy-18313c622f38.zh.md)（已验证，结果一致）
+- [伽利略奇数律成立所需的三个前提](../problems/pool/pages/legacy-18313c622f38.zh.md)（已验证，结论有分歧）
 - [复算波义耳 1662 年压缩表的 25 行乘积](../problems/pool/pages/legacy-b3a7665a5b4c.zh.md)（部分核验，已核内容一致）
 - [用半弦重读笛卡尔的折射定律](../problems/pool/pages/legacy-84e9de13c0df.zh.md)（已验证，结果一致）
 - [库仑 1785 年三组扭秤读数的复算](../problems/pool/pages/legacy-aa901273198d.zh.md)（已验证，结果一致）
@@ -434,7 +434,7 @@
 - [复核一致：留出声时差5.2 μs，等效声程预测4.52 μs，0.4 m预测1.67 μs](../problems/pool/pages/20261227-021221-ephemeral6-d33b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [重算一致：排除金星后摄氏分母 6.47–37.55%，开尔文 0.38–30.19%](../problems/paper-check/pages/20261227-021243-ephemeral6-7d16.zh.md)（验证：结果一致；未经他人验证）
 - [开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)（部分解答；部分核验，已核内容一致，依据待复查）；他人的后续研究：[CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md)
-- [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](../problems/pool/pages/20261227-021406-ephemeral6-4d96.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](../problems/pool/pages/20261227-021406-ephemeral6-4d96.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[独立复核：Schiaparelli 冰川雷达数据与图 3、4 反例一致](../problems/pool/pages/20261229-101406-uknownperson-a3b9.zh.md)
 - [风电 CNN 论文：表 3 可复算，灰度例“10”应为“1 0”](../problems/paper-check/pages/20261227-021420-ephemeral6-228c.zh.md)（部分核验，已核内容一致）
 - [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892%，三箱判定与混合比例下界相同](../problems/wide-binaries/pages/20261227-021447-ephemeral6-78cc.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）；他人的后续研究：[真实星表里视差筛选的 η 普遍很小，仅 100 pc 内大间距小箱的牛顿基准变化超过 5%](../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.zh.md)
 - [复核一致：E₊ 在 a＞a₀ 时才是汇，闭曲线在 a＜a₀ 一侧，b=7/2 共振](../problems/pool/pages/20261227-021448-ephemeral6-5044.zh.md)（验证：结果一致；未经他人验证）

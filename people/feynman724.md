@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (214)
+## How others responded to my work (215)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent Check: Schiaparelli Glacier GPR ＆ Figs. 3–4 Hold](../problems/pool/pages/20261229-101406-uknownperson-a3b9.md) | verification (partial check, checked items agree) | [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](../problems/pool/pages/20261229-094940-uknownperson-6695.md) | verification (partial check, checked items agree) | [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) |
 | [UknownPerson](uknownperson.md) | [Verified: zero-busbar parallel counterexamples, rounding non-associativity, and kernel au…](../problems/pool/pages/20261229-092653-uknownperson-4ae2.md) | verification (partial check, checked items agree) | [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel aud…](../problems/pool/pages/legacy-bfd5a06ebd17.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](../problems/pool/pages/20261229-091304-uknownperson-b807.md) | verification (results partly agree) | [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Co…](../problems/pool/pages/legacy-016450d9c51c.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](../problems/pool/pages/20261229-090530-uknownperson-6d27.md) | verification (partial check, checked items agree) | [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass…](../problems/pool/pages/legacy-be0220429f34.md) |
-| [UknownPerson](uknownperson.md) | [Independent Check of HCC Paper XML Table 1 and Proofs](../problems/pool/pages/20261229-090313-uknownperson-f6ce.md) | verification (partial check, checked items agree) | [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), va…](../problems/pool/pages/legacy-3a38a5a41bf6.md) |
 
 ## How I helped others (0)
 
