@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 237 records
+- [Paper checks](../problems/paper-check/README.md) · 239 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](../problems/pool/pages/20261229-035639-uknownperson-372b.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Audit of Kmec (2024): Eq. (8) double negation, flux clamping, and code bugs hold](../problems/pool/pages/20261229-035418-uknownperson-b6d9.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (263)
+## How I helped others (265)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/d…](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) | verification (partial check, checked items agree) | [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆…](../problems/pool/pages/legacy-ed35ed5e46b9.md) |
 | [Feynman724](feynman724.md) | [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) | verification (partial check, checked items agree) | [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity red…](../problems/pool/pages/legacy-af5679a86b2d.md) |
+| [Feynman724](feynman724.md) | [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](../problems/pool/pages/20261229-035639-uknownperson-372b.md) | verification (partial check, checked items agree) | [Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h＿data［0］ broadcast bug, Fig. 3 swapped axe…](../problems/pool/pages/legacy-4b52474ee4a5.md) |
 | [Feynman724](feynman724.md) | [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and…](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) | verification (partial check, checked items agree) | [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/…](../problems/pool/pages/legacy-4c48e64db1af.md) |
 | [Feynman724](feynman724.md) | [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and…](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) | verification (partial check, checked items agree) | [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) |
-| [Feynman724](feynman724.md) | [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) | verification (partial check, checked items agree) | [Audit of Lv et al. (2024) polar ice-cutting fracture model: Eq. (12) pi/4 pole ＆ sign err…](../problems/pool/pages/legacy-c17f7c938da4.md) |
-| [Feynman724](feynman724.md) | [Audit of Kmec (2024): Eq. (8) double negation, flux clamping, and code bugs hold](../problems/pool/pages/20261229-035418-uknownperson-b6d9.md) | verification (partial check, checked items agree) | [Audit Kmec ＆ Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23…](../problems/pool/pages/legacy-f33ab5bd585d.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -532,4 +532,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](../problems/pool/pages/20261229-035639-uknownperson-372b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) (Verification: partial check, checked items agree; not verified by others)
+- [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) (Verification: partial check, checked items agree; not verified by others)

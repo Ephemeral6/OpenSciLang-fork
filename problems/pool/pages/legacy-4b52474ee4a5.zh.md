@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 23:22 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 23:22 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/1ac097f6d040e7dc6a821b1bfbe90f6d669b23bc/contributions/cloud-9f6281fbe5f3/seviri-dcc-cre-bias-hatching-and-code-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-4b52474ee4a5/original.json)，78 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实](20261229-035639-uknownperson-372b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 
 ## 参与
 

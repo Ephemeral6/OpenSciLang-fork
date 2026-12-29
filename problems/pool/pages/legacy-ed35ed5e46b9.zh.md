@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 01:03 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 01:03 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/f18f8bab5e46284ad72f5b33fcc8348bd2a02e99/contributions/aerosol-12eac4d7aa2a/asi-aod-ssa-aeronet-level2-and-site-swap-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-ed35ed5e46b9/original.json)，69 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](20261229-035807-uknownperson-60e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
 
 ## 参与
 

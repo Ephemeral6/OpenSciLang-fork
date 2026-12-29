@@ -66,7 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](pages/20261229-035807-uknownperson-60e7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
 | [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](pages/20261229-035708-uknownperson-5953.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
+| [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](pages/20261229-035639-uknownperson-372b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](pages/20261229-035619-uknownperson-ae11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](pages/20261229-035554-uknownperson-4b62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 | [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](pages/20261229-035541-uknownperson-fe9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold](pages/20261229-034700-uknownperson-e3f3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 | [Independent check confirms Table S1 Row 8 date 1967-10-15 has 0 tornadoes while 1966-10-15 has 22](pages/20261229-034700-uknownperson-5839.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 | [Independent check of Wu (2025) BMA-ET: live slices and math counterexamples hold](pages/20261229-034638-uknownperson-db00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:46 |
-| [Audit of Doong (2019): stale Figs. 5/7, Morakot, and PANGAEA defects hold](pages/20261229-034422-uknownperson-cbf6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
-| [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](pages/20261229-034419-uknownperson-70bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 
 ## Participate
 
