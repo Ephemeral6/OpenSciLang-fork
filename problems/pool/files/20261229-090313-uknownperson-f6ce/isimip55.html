@@ -1,0 +1,822 @@
+
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ISIMIP Repository - ISIMIP3a: Errors in coastal water levels (HCC) dataset</title>
+
+        
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+        <meta property="og:title" content="ISIMIP Repository" />
+        <meta property="og:url" content="data.isimip.org" />
+
+        <link rel="shortcut icon" href="/static/images/favicons/favicon.ico" type="image/png" />
+
+        
+        <link  rel="stylesheet" href="/static/assets/bootstrap-Baf29TBD.css" />
+<script type="module" crossorigin="" src="/static/js/bootstrap-DTwufpBa.js"></script>
+<link href="/static/chunks/bootstrap.esm-CclMNsuv.js" type="text/javascript" crossorigin="anonymous" rel="modulepreload" as="script" />
+        <link  rel="stylesheet" href="/static/assets/base-Blajnvig.css" />
+<script type="module" crossorigin="" src="/static/js/base-DJ_2mcF2.js"></script>
+        
+    </head>
+    <body>
+        
+
+
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            <img src="/static/images/logo-white.png">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar"
+                aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+            
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item ">
+                    <a class="nav-link" href="/search/">Search</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link" href="/doi/">DOI</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link" href="/metadata/">Metadata</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link" href="/issues-and-notes/">Issues & Notes</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav">
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="https://www.isimip.org/outputdata/isimip-repository/" target="_blank">Documentation</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="https://www.isimip.org/outputdata/isimip-repository/preservation-policy/" target="_blank">Policies</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="https://www.isimip.org/gettingstarted/terms-of-use/#general-terms-of-use-for-all-isimip-data-on-the-esg-server" target="_blank">Terms of Use</a>
+                </li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+        
+
+
+        <main>
+            
+
+            
+
+<div class="container">
+    <header class="wide">
+        <h1>ISIMIP3a: Errors in coastal water levels (HCC) dataset <span class="text-muted">#55</span></h1>
+    </header>
+
+    <div class="row">
+        <div class="col-md-9">
+            <h3>issue</h3>
+            <div class="card mb-2">
+                <div class="card-header">
+                    <div class="d-flex align-items-center">
+                        <span class="me-auto">
+                            <strong>Matthias Büchner</strong> reported on April 4, 2024.
+                        </span>
+                        
+                    </div>
+                </div>
+                <div class="card-body">
+                    Two significant issues have been identified in the Hourly Coastal water levels with Counterfactual (HCC) dataset, which require immediate attention and action.<br><br>Firstly, we have found an issue with the vertical datum used in the dataset. Specifically, the datum should be aligned with the Mean Dynamic Topography (MDT) dataset provided by the E.U. Copernicus Marine Service Information (CMEMS) <a href="https://doi.org/10.48670/moi-00150" rel="nofollow">https://doi.org/10.48670/moi-00150</a>. Unfortunately, due to an oversight, the current dataset does not adhere to this specification. If you used the HCC dataset in combination to another dataset and aligned them with a common <br>reference system, this error will affect your analysis.<br><br>Additionally, we identified an issue regarding the handling of the crustal response to present-day ice melt. This has resulted in inaccuracies within the annual signal of the final dataset. This error might influence your analysis if it includes inter-annual sea level variability. The faulty signal is below 5cm for most of the stations. In the attached figure we illustrate the magnitude of this signal on a global map.<br><br>We sincerely apologize for any inconvenience these issues may have caused. We are actively working to correct these errors and will release an updated version of the dataset as soon as possible. We appreciate your understanding and patience as we work to resolve these matters. <br><br>If you have any questions or require further information, please do not hesitate to contact us.
+                </div>
+            </div>
+
+            
+            
+
+<div class="row">
+    
+    <div class="col-md-12">
+        <div class="card mb-2">
+            <div class="card-body">
+                <div class="card-text text-center">
+                    <a href="/media/figures/figure_crustalPD_bug.png" data-toggle="modal" data-target="#figure-modal-1">
+                        <img class="img-fluid" src="/media/figures/figure_crustalPD_bug.png" alt="Crustal response to present-day ice melt">
+                    </a>
+                </div>
+                <div class="mt-1">
+                    <strong>Crustal response to present-day ice melt</strong>
+                </div>
+                
+                <div class="text-muted mt-1">Credit: Simon Treu</div>
+                
+            </div>
+        </div>
+
+        <div class="modal" id="figure-modal-1" tabindex="-1"
+             role="dialog" aria-labelledby="previewModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+              <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                  <span aria-hidden="true">&times;</span>
+                </button>
+                <div class="card-text text-center mb-3">
+                    <img class="img-fluid" src="/media/figures/figure_crustalPD_bug.png" alt="Crustal response to present-day ice melt">
+                </div>
+                
+                
+                <div class="text-muted mt-1">Credit: Simon Treu</div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+    
+</div>
+
+            
+
+            
+            <div class="card mb-2" id="comment-37">
+                <div class="card-header">
+                    <div class="d-flex align-items-center">
+                        <span class="me-auto">
+                            <strong>Matthias Büchner</strong> commented on Feb. 19, 2025.
+                        </span>
+                        
+                        
+                    </div>
+                </div>
+                <div class="card-body">
+                    This issue has been resolved by fixing and replacing the data on 2025-02-19. The associated DOI was updated to <a href="https://doi.org/10.48364/ISIMIP.749905.1" rel="nofollow">https://doi.org/10.48364/ISIMIP.749905.1</a> as well.
+                </div>
+            </div>
+            
+
+            
+        </div>
+
+        <div class="col-md-3">
+            <h3>Details</h3>
+            <div class="card">
+                <div class="card-body">
+                    
+
+                    
+
+                    
+                    <p class="mb-2">
+                        <span class="text-danger">
+    Please use the replaced datasets for new simulations or research.
+</span>
+
+                    </p>
+                    
+
+                    
+                    <p class="mb-2">
+                        <strong class="me-2">Severity</strong><span class="badge rounded-pill border border-danger text-danger">
+    high
+</span>
+
+                    </p>
+                    
+
+                    
+                    <p class="mb-2">
+                        <strong class="me-2">Status</strong><span class="badge rounded-pill border border-success text-success">
+    resolved
+</span>
+
+                    </p>
+                    
+
+                    <dl>
+                        <dt>Versions</dt>
+                        <dd>
+                            
+
+
+before <span class="badge text-bg-dark">
+    20240404
+</span>
+
+
+                        </dd>
+                        
+                        <dt>Data product</dt>
+                        <dd>
+                            Input Data
+                        </dd>
+                        
+                        <dt>Input subcategory</dt>
+                        <dd>
+                            Sea level
+                        </dd>
+                        
+                        <dt>Simulation round</dt>
+                        <dd>
+                            ISIMIP3a
+                        </dd>
+                        
+                    </dl>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+
+    
+    <h3>Affected datasets</h3>
+    <div class="row">
+        <div class="col-sm-12">
+            <div class="card mb-2">
+                <div class="card-body">
+                    <p>
+                        There are 8 datasets affected by this issue.  You can download a complete list of all the <a href="/api/v1/caveats/55/datasets/">datasets</a>, or <a href="/api/v1/caveats/55/files/">files</a> affected by this issue as JSON. Alternatively,  can also download a list the files <a href="/api/v1/caveats/55/filelist/">as a flat file</a> suitable for Wget. You can use the search interface to further restrict your <a class="break-link" href="https://data.isimip.org/search/all/true/before/20240404/product/InputData/subcategory/sealevel/simulation_round/ISIMIP3a/" target="_blank">query</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+
+<div class="card">
+    <ul class="list-group list-group-flush">
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/67f66502-d087-4288-a2d6-f34d12121a6c/" target="_blank">
+                    hcc<wbr />_counterclim<wbr />_geocentricwaterlevel<wbr />_global<wbr />_hourly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    45.2 GB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/01c6246d-a710-4d90-aeeb-5ef8efb4fdc2/" target="_blank">
+                    hcc<wbr />_counterclim<wbr />_waterlevel<wbr />_global<wbr />_hourly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    45.2 GB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/49ae8aa2-8c0c-4f3f-b5ac-16d4fa42e7f0/" target="_blank">
+                    hcc<wbr />_counterclim<wbr />_geocentricwaterlevel<wbr />_global<wbr />_monthly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    134.0 MB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/276a30ec-aa20-497f-a9a9-58e36d243e39/" target="_blank">
+                    hcc<wbr />_counterclim<wbr />_waterlevel<wbr />_global<wbr />_monthly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    134.0 MB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/aa90cda6-ef57-4c91-92a5-d7defd3f88be/" target="_blank">
+                    hcc<wbr />_obsclim<wbr />_geocentricwaterlevel<wbr />_global<wbr />_hourly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    45.2 GB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/700ebf7b-bd22-40f2-ade7-c267a98ff7b9/" target="_blank">
+                    hcc<wbr />_obsclim<wbr />_waterlevel<wbr />_global<wbr />_hourly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    45.2 GB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/50e4f7b4-eb97-44e4-9dfc-e34cbe3f60c5/" target="_blank">
+                    hcc<wbr />_obsclim<wbr />_geocentricwaterlevel<wbr />_global<wbr />_monthly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    134.0 MB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+        <li class="list-group-item">
+            <div class="d-md-flex gap-2 align-items-center mb-1">
+                <a class="d-block" href="/datasets/019aafa9-b65a-45ce-835b-8ab40ae85c8b/" target="_blank">
+                    hcc<wbr />_obsclim<wbr />_waterlevel<wbr />_global<wbr />_monthly
+                </a>
+
+                <div class="d-none d-md-block me-auto"></div>
+
+                
+                <div>
+                    134.0 MB
+                </div>
+            </div>
+
+            <div class="d-md-flex gap-1 align-items-center">
+                
+<span class="badge badge-simulation_round"
+    data-bs-toggle="tooltip" data-bs-placement="bottom" title="Simulation round">
+    ISIMIP3a
+</span>
+
+
+<span class="badge badge-product"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Product">
+    InputData
+</span>
+
+
+<span class="badge badge-category"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Category">
+    climate
+</span>
+
+
+
+
+
+
+
+
+<span class="me-auto"></span>
+
+
+<span class="badge text-bg-danger cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="This dataset is archived and currently not available for download. Please contact support if you need this version of the dataset.">
+    Archived
+</span>
+
+
+
+
+
+<span class="badge text-bg-dark cursor-help"
+      data-bs-toggle="tooltip" data-bs-placement="bottom" title="Version">
+    20231206
+</span>
+
+
+            </div>
+        </li>
+        
+    </ul>
+</div>
+
+    
+</div>
+
+
+        </main>
+
+        
+
+
+<footer>
+    <nav>
+        <ul class="nav">
+            <li class="nav-item">
+                <a class="nav-link" href="https://www.isimip.org/newsletter/">Newsletter</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://www.isimip.org/supporters/">Supporters</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://www.isimip.org/news/">News</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="https://www.isimip.org/impressum/">Impressum &amp; Privacy</a>
+            </li>
+        </ul>
+    </nav>
+    <hr />
+    <div class="logos">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-3 mb-4">
+                    <div class="row">
+                        <div class="col-10 offset-1 col-md-12 offset-md-0 col-lg-10">
+                            <p>
+                                <img src="/static/images/logo-neutral-dark.png" class="img-fluid">
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4 mb-md-0 text-center">
+                    <p>
+                        <a href="https://isimip.org">ISIMIP</a> offers a framework for consistently projecting the impacts of climate change across affected sectors and spatial scales. An international network of climate-impact modellers contribute to a comprehensive and consistent picture of the world under different climate-change.
+                    </p>
+                    <p>
+                        If you want to get notified, when we find issues in the ISIMIP input and output data, please
+                        <a href="https://www.listserv.dfn.de/sympa/subscribe/isimip-data-issues-notes">subscribe to our data
+                        issues and notes mailing list</a>.
+                    </p>
+                    <p>
+                        The ISIMIP repository is a service by the <a href="https://www.pik-potsdam.de">Potsdam Institute for Climate Impact Research (PIK)</a>.
+                    </p>
+                </div>
+                <div class="col-md-3">
+                    <p>
+                        <a href="https://www.bildung-forschung.digital/digitalezukunft/de/wissen/forschungsdaten/vorstellung-12-foerderprojekte-sstandards-von-forschungsdaten/vorstellung-12-foerderprojekte-sstandards-von-forschungsdaten.html" target="_blank">
+                            <img src="/static/images/bmbf.jpeg" class="img-fluid opacity-75">
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    </body>
+</html>
