@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (154)
+## 别人如何回应我的工作 (155)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核成立：lj-four 四类界与能量一致（精确/区间与数值）](../problems/crystals/pages/20261229-105144-uknownperson-780b.zh.md) | 引用 | [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) | 验证 (部分核验，已核内容一致) | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：甲骨语料与字框分类全部重现，外部文献未核](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.zh.md) | 验证 (部分核验，已核内容一致) | [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md) | 验证 (部分核验，已核内容一致) | [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md) | 验证 (部分核验，已核内容一致) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) |
 
 ## 我帮到了谁 (161)
 

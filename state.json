@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -18061,7 +18061,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ai-collaboration/entries/20261226-100732-gavinnull-430c.md"
  },
  {
@@ -18591,7 +18591,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -20045,7 +20045,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "arb_refs.py",
@@ -20652,7 +20652,7 @@
    "output.txt",
    "plan.md"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ai-collaboration/entries/20261226-143646-gavinnull-7af1.md"
  },
  {
@@ -21704,7 +21704,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "output.txt",
@@ -59886,6 +59886,35 @@
   "path": "problems/crystals/entries/20261229-104951-uknownperson-6137.md"
  },
  {
+  "id": "20261229-105144-uknownperson-780b",
+  "problem": "crystals",
+  "title": "独立复核成立：lj-four 四类界与能量一致（精确/区间与数值）",
+  "titles": {
+   "en": "Independent check holds: lj-four bounds and energies match (exact/interval and numerical)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-105144",
+  "up": "crystal-counterexample",
+  "uses": [
+   "lj-four",
+   "20261226-132810-gavinnull-0b7f"
+  ],
+  "about": "20261226-132810-gavinnull-0b7f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "output.txt",
+   "verify_0b7f.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-105144-uknownperson-780b.md"
+ },
+ {
   "id": "20261229-105217-uknownperson-8fac",
   "problem": "ice",
   "title": "独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致",
@@ -59969,5 +59998,34 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261229-105406-uknownperson-a606.md"
+ },
+ {
+  "id": "20261229-105627-uknownperson-60cc",
+  "problem": "ai-collaboration",
+  "title": "复核一致：Sonnet错4/216，共错比值1.19对1.18",
+  "titles": {
+   "en": "Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-105627",
+  "up": "ai-models",
+  "uses": [
+   "macro-review-16",
+   "20261226-143646-gavinnull-7af1"
+  ],
+  "about": "20261226-150802-ephemeral6-0f28",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "verify_0f28.py",
+   "verify_0f28_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261229-105627-uknownperson-60cc.md"
  }
 ]

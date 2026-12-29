@@ -44,8 +44,8 @@
 
 ## 最近更新
 
+- [复核一致：Sonnet错4/216，共错比值1.19对1.18](../../../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](../../../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../../../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](../../../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.zh.md) · 验证：部分一致；未经他人验证
 - [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：5次“只是没核完”的部分一致及状态改变均可重现](../../../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

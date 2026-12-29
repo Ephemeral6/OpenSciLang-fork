@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](../../problems/crystals/pages/20261229-105312-uknownperson-2a19.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are pro…](../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

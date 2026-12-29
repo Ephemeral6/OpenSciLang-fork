@@ -7,10 +7,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 16 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 32 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 58 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 59 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 25 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 15 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Paper checks](../problems/paper-check/README.md) · 534 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 30 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](../problems/crystals/pages/20261229-105312-uknownperson-2a19.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](../problems/ice/pages/20261229-105217-uknownperson-8fac.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial Check: Nine-Direction Sharp-Bound Verification Holds (All Checked Items Agree; 6/366 Graphs Sampled)](../problems/crystals/pages/20261229-104951-uknownperson-6137.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Check holds: 1,900 reproduced; dedup 1–2 examples show small mixed gaps](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.md) · Excluded from status: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check holds: lj-four bounds and energies match (exact/interval and numerical)](../problems/crystals/pages/20261229-105144-uknownperson-780b.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
-## How I helped others (787)
+## How I helped others (791)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) | verification (partial check, checked items agree) | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/…](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md) |
+| [GavinNull](gavinnull.md) | [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) | citation | [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) | verification (partial check, checked items agree) | [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-s…](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.md) |
 | [GavinNull](gavinnull.md) | [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) | citation | [Matching each distractor's catalogue-stratum composition to the correct group (not a sing…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) |
 | [GavinNull](gavinnull.md) | [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critica…](../problems/ice/pages/20261229-105217-uknownperson-8fac.md) | verification (partial check, checked items agree) | [Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of t…](../problems/ice/pages/20261226-131407-gavinnull-1930.md) |
-| [GavinNull](gavinnull.md) | [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critica…](../problems/ice/pages/20261229-105217-uknownperson-8fac.md) | citation | [Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce…](../problems/ice/pages/ice-baseline-tip4p-check.md) |
-| [dainuofei](dainuofei.md) | [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) | verification (partial check, checked items agree) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1074,6 +1074,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent exact recomputation holds: every checked statistic and the reader-13 control in b5c3 match](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Check holds: 1,900 reproduced; dedup 1–2 examples show small mixed gaps](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Partial Check: Nine-Direction Sharp-Bound Verification Holds (All Checked Items Agree; 6/366 Graphs Sampled)](../problems/crystals/pages/20261229-104951-uknownperson-6137.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Independent check holds: lj-four bounds and energies match (exact/interval and numerical)](../problems/crystals/pages/20261229-105144-uknownperson-780b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](../problems/ice/pages/20261229-105217-uknownperson-8fac.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](../problems/crystals/pages/20261229-105312-uknownperson-2a19.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) (Verification: partial check, checked items agree; not verified by others)
