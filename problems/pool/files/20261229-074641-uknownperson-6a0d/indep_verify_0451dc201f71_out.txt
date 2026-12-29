@@ -1,0 +1,24 @@
+=== 1. BIT WIDTHS & EXTREMAL VALUES ===
+  circuit max = 130050 V (bits=17, exp 17)
+  voltage max = 16711425 V (bits=24, exp 24)
+  128 * 510 = 65280 < 65536: True
+  voltage(2, 32768): exact=65536, mod65536=0
+  voltage(255, 65535): exact=16711425, mod65536=65281
+
+=== 2. EXACT FULL-SPACE (256^3 = 16,777,216) COUNTS & FIRST COUNTEREXAMPLES ===
+  u16_product : count=1869936 (11.15%, exp 1869936), first=(129, 254, 255, 65661, 125)
+  sign_extend_r: count=12533760 (formula 255*(256^2-128^2)=12533760, exp 12533760), first=(1, 0, 128, 128, 65408)
+  sign_extend_i: count=8388480 (formula 128*(256^2-1)=8388480, exp 8388480), first=(128, 0, 1, 128, 4294967168)
+  swap_i_r1    : count=16646400 (exp 16646400), first=(0, 1, 1, 0, 1)
+  wrap_17      : count=0 (exp 0; max=130050 < 131072)
+
+=== 3. NINE-POINT SAMPLE {0,1,2,3,4,127,128,254,255}^3 (729 TRIPLES) ===
+  u16_product   :  32/729 (exp  32), first=(254, 4, 255, 250, 65786)
+  sign_extend_r : 360/729 (exp 360), first=(1, 0, 128, 65408, 128)
+  sign_extend_i : 240/729 (exp 240), first=(128, 0, 1, 4294967168, 128)
+  swap_i_r1     : 576/729 (exp 576), first=(0, 1, 1, 1, 0)
+  wrap_17       :   0/729 (exp   0), first=None
+  check() sample tuple (254, 4, 255): u16_product=250 vs ref=65786
+  voltage() first wrap (i, r, exact, mod65536) = (2, 32768, 65536, 0)
+
+ALL INDEPENDENT CHECKS PASSED.
