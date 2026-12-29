@@ -1,0 +1,43 @@
+{
+  "arm_sha256": "8d63d16a184b2041bdf19569b9e05045f7b7c767c00e2c214fe9c584dccd95e4",
+  "seeds": {
+    "H1": 917896568,
+    "H2": 2015982284,
+    "H3": 1928582914,
+    "H4": 3683876194
+  },
+  "order": {
+    "H1": [
+      "lesson",
+      "blank",
+      "wrong",
+      "exhort",
+      "ablated",
+      "generic"
+    ],
+    "H2": [
+      "exhort",
+      "lesson",
+      "blank",
+      "ablated",
+      "wrong",
+      "generic"
+    ],
+    "H3": [
+      "ablated",
+      "lesson",
+      "exhort",
+      "wrong",
+      "generic",
+      "blank"
+    ],
+    "H4": [
+      "lesson",
+      "generic",
+      "ablated",
+      "exhort",
+      "wrong",
+      "blank"
+    ]
+  }
+}
