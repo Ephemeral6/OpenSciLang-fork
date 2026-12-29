@@ -1,0 +1,31 @@
+﻿Goal B JSON bytes=1817706, sha256=1a70abe424ed1fc6c62d67a3ddcd033a5ab9e1552e4cf2f7859cec071e2584bc
+Top-level keys: ['P', 'a_min', 'bits', 'blocks', 'bridge', 'bridge_sha256', 'c0', 'caps', 'cells', 'dimension', 'flint', 'goal', 'grid', 'k', 'knots', 'local_bounds', 'local_matrices_sha256', 'master_sha256', 'mu_cert', 'oriented_links', 'padding', 'panels', 'patches', 'pieces', 'pins', 'robin', 'source_sha256', 'status', 'subdivisions', 'tau', 'threshold', 'triangles', 'uniform', 'uniqueness', 'volume_rank', 'volume_rows', 'witness_sha256']
+local_matrices_sha256: 4088c6f4dba44079a8bb19c260bc718cddbcbb444cfb815ee58e679008ebf411
+
+=== [1] Three-film hexagon coupling inequality ===
+1/sqrt(3) = 0.577350269189 < 0.58 ? True
+3 * 0.58^2 = 2523/2500 = 1.0092 > 1
+(2/sqrt(3))*0.23*0.97^(-0.36) = 0.268509329434 < 0.27 ? True
+Neg ctrl (no trace u=(1,0,0)): ratio=1.0 > 1/sqrt(3) (breaks inequality)
+Neg ctrl (const=0.57 at d=1.732*h): 0.57737 > 0.57
+Hexagon vertex (1,-1,0) eigvals of (1/sqrt3)I - diag(q) on sum u=0: (0.00e+00, 1.154701)
+
+=== [2] Geometry factor z & vertex planar scaling ===
+z = sqrt(1+0.175^2) = 1.015197025212 <= 1.016 ? True
+planar g ratio = 0.58; planar m ratio = 0.58 * 0.8 = 0.4640
+Young 0.35 constants: 27/7 = 3.857143, 27/10 = 2.700000
+
+=== [3] Section 6 transfer constants (exact values from cert/66f3) ===
+Per-block +++: Gamma=3.1661995841 (<3.17: True), D_v=0.0025460087 (<0.00255: True)
+Per-block ++-: Gamma=1.0499871001, D_v=0.0007280089
+2*g1+2*g2 = 8.432373 (<8.4324: True), 2*d1+2*d2 = 0.00654804 (<0.006549: True)
+JSON[caps]: [[['1831070334977/281474976710656', '20064702361271/70368744177664', '53382497470917/140737488355328', '2778869309445161/281474976710656'], ['951744987137/281474976710656', '62036643484815/281474976710656', '82459887864171/281474976710656',
+
+--- Check transfer formula consistency with 66f3 ---
+At lam=0.18: 0.18 - 0.1554834003 = 0.0245165997
+At lam=0.10: 0.10 - 0.0754916    = 0.0245084
+At lam=0.18, Gamma=3.17, D_v=0.00255: sqrt(G*D) = 0.0899082866
+Full-space sqrt(8.4324*0.006549) = 0.2349974204
+
+=== [4] Shear-control second derivative (numeric finite diff vs formula) ===
+Shear area d2/dt2: numeric=0.5290523575, analytic=0.5290527014, rel_diff=6.50e-07
