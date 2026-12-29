@@ -1,0 +1,54 @@
+﻿Data window (h=0.7): [0.428571, 4.285714] Mpc
+Residual gap next-lowest (R3=601.3) minus R22 (399.38) = 201.92
+
+1. Unit absorption checks (length s=1/0.7, density c=2.0)
+  R1 : len_err=6.311e+00 (NO ), dens_err=3.092e+00 (NO )
+  R3 : len_err=4.639e+00 (NO ), dens_err=9.433e-01 (NO )
+  R4 : len_err=1.951e+01 (NO ), dens_err=8.302e+00 (NO )
+  R5 : len_err=2.366e+00 (NO ), dens_err=1.656e+00 (NO )
+  R6 : len_err=2.220e-16 (YES), dens_err=4.441e-16 (YES)
+  R7 : len_err=4.441e-16 (YES), dens_err=0.000e+00 (YES)
+  R8 : len_err=6.842e-01 (NO ), dens_err=1.330e+00 (NO )
+  R9 : len_err=5.535e-01 (NO ), dens_err=1.330e+00 (NO )
+  R10: len_err=2.220e-16 (YES), dens_err=8.882e-16 (YES)
+  R22: len_err=6.911e-01 (NO ), dens_err=8.882e-16 (YES)
+  R32: len_err=0.000e+00 (YES), dens_err=0.000e+00 (YES)
+  R21: len_err=8.766e-01 (NO ), dens_err=5.362e-01 (NO )
+  R38: len_err=1.110e-16 (YES), dens crosses 1 for (p=1.2,q=1.5,c=2): [0.709, 1.610] (NO )
+  R2 : len implied ln(q') at [0.7, 1.4, 2.0] = [0.4319, 1.5084, 3.3896] (NO ), dens YES (t0->t0/c)
+  R49: len_err=0.000e+00 (YES), dens NO  (lim r->inf is 1 for q>1, independent of p,q)
+  R50: len_err=0.000e+00 (YES), dens NO  (lim r->inf is 1 for q>1, independent of p,q)
+  R53: len_err=0.000e+00 (YES), dens NO  (lim r->inf is 1 for q<1, independent of p,q)
+
+2. Ranks 3 & 9 force rho(0+) = 1
+  R3(r=1e-6, p=2.5, q=3.7) = 0.9999986917
+  R9(r=1e-6, p=2.5, q=3.7) = 0.9999848763
+
+3. Rank 2 pole range: q(r) = r^(r^(-r)) on [R_MIN, R_MAX]
+  q(R_MIN) = 0.29574393  (exact (3/7)^((7/3)^(3/7)) = 0.29574393)
+  q(R_MAX) = 1.00285034
+  q_max    = 1.24884377 at r = 1.55913350 (double pole tangency)
+
+4. Rank 22 pole range: r + (t1 - r)/r = 0 <=> t1 = r - r^2
+  t1(R_MIN) = 0.244898, t1(R_MAX) = -14.081633 (-690/49 = -14.081633)
+  t1_max    = 0.250000 at r = 0.5 (double pole)
+  Double pole sign (t0=1, t1=0.25): r=0.4 -> 40.0000, r=0.6 -> 60.0000
+
+5. Rank 32 extremum and sign change
+  t0=+4.0: min at r=2.000000, rho(0.5r)=1.2500, rho(r)=0.7500, rho(2r)=1.0625
+  t0=-8.0: zero at r=2.000000, rho(0.9r)=0.0836, rho(1.1r)=-0.0684
+
+6. Duplicate pairs
+  max |R7(r,q,p) - R10(r,p,q)|    = 2.776e-17  (T1 residuals: 623.3 vs 623.8; T3 no.2: 623.76)
+  max |R50(r,p,1/q) - R53(r,p,q)| = 0.000e+00  (T2 residuals: 756.02 vs 759.10, diff=3.08)
+
+7. Large-r log(|rho|) checks (r=20, 50)
+  R2  (q=0.5, rho<0)      : ln(rho(20))=-2.996e+00, ln(rho(50))=-3.912e+00
+  R38 (p=3, q=0.5)        : ln(rho(20))=-1.048e-06, ln(rho(50))=-9.758e-16
+  R38 (p=3, q=1.5)        : ln(rho(20))=-3.653e+03, ln(rho(50))=-7.005e+08
+  R49 (p=2, q=1.5)        : ln(rho(20))=-1.109e-03, ln(rho(50))=-7.222e-09
+  R49 (p=2, q=0.8)        : ln(rho(20))=-3.200e+02, ln(rho(50))=-3.227e+05
+  R50 (p=2, q=1.5)        : ln(rho(20))=+6.925e-04, ln(rho(50))=+5.048e-09
+  R50 (p=2, q=0.8)        : ln(rho(20))=+1.997e+02, ln(rho(50))=+2.255e+05
+  R53 (p=2, q=0.5)        : ln(rho(20))=+2.196e-06, ln(rho(50))=+2.859e-15
+  R53 (p=2, q=1.2)        : ln(rho(20))=+8.828e+01, ln(rho(50))=+2.929e+04
