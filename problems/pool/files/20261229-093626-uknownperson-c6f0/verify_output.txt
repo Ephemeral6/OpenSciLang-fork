@@ -1,0 +1,40 @@
+=== 1. Eq. (1) profile weighting (0-70 cm) ===
+weights sum = 70; SM0-70 = 6/25 = 0.240000 cm3 cm-3
+
+=== 2. Eqs. (2)-(3) L4 profile weighting ===
+sm0-5=0.20, sm0-100=0.30 -> sm5-100=29/95, sm0-70=198/665 = 0.297744361
+Negative control (sm0-5=1, sm0-100=0): sm5-100=-1/19 < 0 (rejected)
+
+=== 3. Eq. (4) SWI positive affine invariance (exact rational) ===
+SWI: ['3/13', '9/13', '0', '6/13', '1', '5/13', '2/13']
+theta - 0.021 identical: True
+0.8*theta + 0.03 identical: True
+100 random exact-rational positive affine trials identical: True
+Negative control (a=-1, 1-theta): equal=False, equals 1-SWI=True
+Negative control (single outlier): equal=False
+Negative control (shift +0.7 clipped to [0,1]): equal=False
+SWI + ExpF positive affine invariant: True
+
+=== 4. Eqs. (5)-(6) ExpF closed-form gain & EWM equivalence ===
+uniform K_n: ['1', '2/3', '4/7', '8/15', '16/31', '32/63', '64/127']
+K == (1-q)/(1-q^(n+1)): True; SWI_m == EWM: True
+irregular K_n: ['1', '2/3', '4/7', '32/39', '64/103', '128/231', '256/487']
+irregular SWI_m == EWM(q^(t_n-t_j)): True
+constant fixed point ok: True; raw ExpF affine equivariance: True
+
+=== 5. Float check: T = 3.5 d, dt = 1 d ===
+q = 0.751477293075286, K_inf = 0.248522706924714
+K_n: [1.0, 0.570947, 0.431743, 0.364888, 0.326853, 0.303111, 0.287421]
+SWI_m: [0.230769, 0.494283, 0.28088, 0.3468, 0.560301, 0.507049, 0.405531]
+T= 1.5 d: total variation = 1.384290
+T= 3.5 d: total variation = 0.911107
+T=12.5 d: total variation = 0.687833
+T=20.0 d: total variation = 0.658960
+
+=== 6. Domain rejection checks ===
+constant_swi rejected: theta_max == theta_min
+dt=0 rejected: non-increasing time
+dt<0 rejected: non-increasing time
+empty rejected: empty or mismatched lengths
+
+ALL CHECKS PASSED
