@@ -1,0 +1,63 @@
+﻿=== 0. FILE SHA-256 ===
+  Table S1.pdf: 121560 bytes sha256=75c0ee90d1f88bcc1d81706c1b0c08998a2f5bd7b5e2acb59458199ab2fbd13f
+  nhess-26-5957-2026.xml: 256748 bytes sha256=bcd1d7c4295e5540b8f19ef2ae3e5ff685e1246e206774da7879bb425f7d3e03
+  supplement.zip: 17369858 bytes sha256=089a0d073099b7cd7bca96d301352664a99a156d838288baa5154963a259d1a8
+
+=== 1. EQ. (13) vs EQ. (1) MULTILAYER EFFECTIVE BED COUPLING ===
+  Eq.(13) upper layer j=1 coeff on h_2: 2.90 vs true 1.00 (+190%)
+  Eq.(13) lower layer j=2 coeff on h_1: 0.00 vs true rho1/rho2=0.5263 (100% omission of water overburden)
+  Sanyang buoyancy inflation: 1/(1 - 1000/1900) = 2.1111x (19/9 = 2.1111x)
+  Krvavica-style (1000 vs 1020 kg/m3): rho1/(rho2-rho1) = 50.0x, 1/(1-rho1/rho2) = 51.0x
+
+=== 2. XML EQUATION & TABLE 2 AUDIT ===
+  [Ch1.E1] 1 ∂ t h j + ∂ x h j u j = Q if j = debris flow 0 else if j = water ∂ t h j u j + ∂ x h j u j 2 + g h j 2 / 2 + g h j ∂ x z + ∑ k &gt; j h k + ∑ k &lt; j ρ k ρ j h k = - S f ,
+  [Ch1.E2] 2 S f = S debris + S interface if j = debris flow S interface + S manning else if j = water ,
+  [Ch1.E3] 3 S debris = μ g h j + g u j 2 ξ ,
+  [Ch1.E5] 5 S manning = g n 2 u 2 h water 1 / 3 ,
+  [Ch1.E10] 10 F i + 1 / 2 = F q i + 1 / 2 - , q i - 1 / 2 + , F i - 1 / 2 = F q i - 1 / 2 - , q i - 1 / 2 + ,
+  [Ch1.E11] 11 q i + 1 / 2 - = h i + 1 / 2 - h i + 1 / 2 - u i , r , q i - 1 / 2 + = h i + 1 / 2 + h i + 1 / 2 + u i , l ,
+  [Ch1.E13] 13 z j , i = z i + ∑ k &gt; j h k , i + ∑ k &gt; j ρ k ρ j h k , i ,
+  [Ch1.E24] 24 A i q i n + 1 = A i q i n - Δ t F i - S i - Sc i - Sf i - J i ,
+  [Ch1.E25] 25 Sf i = Q S f .
+  [Ch1.E30] 30 D Δ t = I - Δ t ∂ Sf ∂ q i n ,
+  Table 2 'Manning coefficient n 0.01 [–]': True
+  Table 2 'd z / d t d 0.01 [m s −1 ]': True
+  XML prose '400 to 1500 m s −2': True
+  Table S1 rows with xi=2000: 2
+
+=== 3. TABLE 4 AUDIT (20 ROWS, y = a*x: UNCENTERED vs CENTERED R^2) ===
+  h_max->dist : a= 38.393 (pub  38.393, d=-0.000) | R2_unc=0.973 (pub 0.973, d=+0.000) | R2_cen=0.895 (infl=+0.078)
+  h_max->amp1 : a=  0.246 (pub   0.246, d=+0.000) | R2_unc=0.905 (pub 0.905, d=-0.000) | R2_cen=0.725 (infl=+0.179)
+  h_max->crest: a=  0.363 (pub   0.363, d=-0.000) | R2_unc=0.921 (pub 0.921, d=-0.000) | R2_cen=0.784 (infl=+0.137)
+  v_max->dist : a= 19.578 (pub  19.578, d=+0.000) | R2_unc=0.894 (pub 0.894, d=+0.000) | R2_cen=0.588 (infl=+0.306)
+  v_max->amp1 : a=  0.128 (pub   0.128, d=+0.000) | R2_unc=0.867 (pub 0.867, d=-0.000) | R2_cen=0.616 (infl=+0.251)
+  v_max->crest: a=  0.183 (pub   0.183, d=+0.000) | R2_unc=0.828 (pub 0.828, d=+0.000) | R2_cen=0.532 (infl=+0.296)
+  m_max->dist : a= 12.281 (pub  12.279, d=+0.002) | R2_unc=0.965 (pub 0.964, d=+0.001) | R2_cen=0.863 (infl=+0.102)
+  m_max->amp1 : a=  0.083 (pub   0.083, d=-0.000) | R2_unc=0.986 (pub 0.985, d=+0.001) | R2_cen=0.959 (infl=+0.027)
+  m_max->crest: a=  0.120 (pub   0.120, d=+0.000) | R2_unc=0.983 (pub 0.983, d=+0.000) | R2_cen=0.954 (infl=+0.029)
+
+=== 4. TABLE 5 AUDIT (HIGH=118m vs FLOOD=119m: PEARSON r^2 vs PREDICTIVE R^2) ===
+  HI h_max->dist : RMSE= 13.341 (pub  13.341, d=+0.000) | r^2=0.953 (pub 0.953, d=-0.000) | R2_pred=0.926 (infl=+0.027)
+  FL h_max->dist : RMSE= 16.991 (pub  16.991, d=+0.000) | r^2=0.892 (pub 0.892, d=-0.000) | R2_pred=0.852 (infl=+0.040)
+  HI h_max->amp1 : RMSE=  0.161 (pub   0.161, d=+0.000) | r^2=0.811 (pub 0.811, d=-0.000) | R2_pred=0.706 (infl=+0.105)
+  FL h_max->amp1 : RMSE=  0.218 (pub   0.218, d=-0.000) | r^2=0.892 (pub 0.892, d=-0.000) | R2_pred=0.710 (infl=+0.182)
+  HI h_max->crest: RMSE=  0.272 (pub   0.272, d=-0.000) | r^2=0.876 (pub 0.876, d=+0.000) | R2_pred=0.784 (infl=+0.092)
+  FL h_max->crest: RMSE=  0.237 (pub   0.237, d=-0.000) | r^2=0.870 (pub 0.870, d=-0.000) | R2_pred=0.773 (infl=+0.097)
+  HI v_max->dist : RMSE= 33.602 (pub  33.602, d=-0.000) | r^2=0.573 (pub 0.573, d=+0.000) | R2_pred=0.529 (infl=+0.044)
+  FL v_max->dist : RMSE= 26.622 (pub  26.622, d=-0.000) | r^2=0.872 (pub 0.872, d=-0.000) | R2_pred=0.637 (infl=+0.235)
+  HI v_max->amp1 : RMSE=  0.160 (pub   0.160, d=-0.000) | r^2=0.809 (pub 0.809, d=+0.000) | R2_pred=0.711 (infl=+0.098)
+  FL v_max->amp1 : RMSE=  0.278 (pub   0.278, d=-0.000) | r^2=0.869 (pub 0.869, d=+0.000) | R2_pred=0.527 (infl=+0.342)
+  HI v_max->crest: RMSE=  0.415 (pub   0.415, d=+0.000) | r^2=0.612 (pub 0.612, d=-0.000) | R2_pred=0.497 (infl=+0.115)
+  FL v_max->crest: RMSE=  0.330 (pub   0.330, d=+0.000) | r^2=0.882 (pub 0.882, d=+0.000) | R2_pred=0.558 (infl=+0.324)
+  HI m_max->dist : RMSE= 13.060 (pub  13.071, d=-0.011) | r^2=0.958 (pub 0.958, d=+0.000) | R2_pred=0.929 (infl=+0.029)
+  FL m_max->dist : RMSE= 21.002 (pub  20.982, d=+0.020) | r^2=0.996 (pub 0.996, d=-0.000) | R2_pred=0.774 (infl=+0.222)
+  HI m_max->amp1 : RMSE=  0.070 (pub   0.073, d=-0.003) | r^2=0.973 (pub 0.971, d=+0.002) | R2_pred=0.944 (infl=+0.027)
+  FL m_max->amp1 : RMSE=  0.078 (pub   0.076, d=+0.002) | r^2=0.989 (pub 0.989, d=+0.000) | R2_pred=0.963 (infl=+0.026)
+  HI m_max->crest: RMSE=  0.106 (pub   0.109, d=-0.003) | r^2=0.990 (pub 0.990, d=+0.000) | R2_pred=0.967 (infl=+0.023)
+  FL m_max->crest: RMSE=  0.128 (pub   0.126, d=+0.002) | r^2=0.994 (pub 0.994, d=+0.000) | R2_pred=0.934 (infl=+0.060)
+
+=== 5. TABLE 5 MONOTONICITY IMPOSSIBILITIES ===
+  HI m_max->dist (pub R2=0.958, RMSE=13.071) vs FL m_max->dist (pub R2=0.996, RMSE=20.982): higher R2 despite larger RMSE!
+  HI h_max->amp1 (pub R2=0.811, RMSE=0.161) vs FL h_max->amp1 (pub R2=0.892, RMSE=0.218): higher R2 despite larger RMSE!
+
+=== DONE ===
