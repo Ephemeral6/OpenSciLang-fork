@@ -79,9 +79,11 @@
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 1"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 2"]
   e2["2 · 跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按…<br/>成果 · 引用 1"]
+  e3["3 · 新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵…<br/>成果 · 引用 1, 2"]
   e1 --> e2
+  e1 --> e3
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -89,17 +91,20 @@ graph LR
 |---|---|---|---|
 | 1 · [高热度公众悬案与科学谜题选题池（孵化区）](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
 | 2 · [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化…](pages/untapped-high-heat-catalog.zh.md) · [待解决](pages/untapped-high-heat-catalog.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md) | — |
+| 3 · [新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵化库扩至 125 项](pages/untapped-high-heat-catalog-vol2.zh.md) · [待解决](pages/untapped-high-heat-catalog-vol2.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md), [2](pages/untapped-high-heat-catalog.zh.md) | — |
 
 ## 后续研究
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](pages/untapped-high-heat-catalog.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
+| [新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项](pages/untapped-high-heat-catalog-vol2.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项](pages/untapped-high-heat-catalog-vol2.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
 | [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](pages/untapped-high-heat-catalog.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
 
 ## 参与

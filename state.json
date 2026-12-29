@@ -60707,5 +60707,30 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/unknown-scale-verification.md"
+ },
+ {
+  "id": "untapped-high-heat-catalog-vol2",
+  "problem": "mystery-incubator",
+  "title": "新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项",
+  "titles": {
+   "en": "Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (#76–#125), Bringing the Incubator Pool to 125 Candidates"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-153811",
+  "up": "mystery-incubator",
+  "uses": [
+   "mystery-incubator",
+   "untapped-high-heat-catalog"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  }
 ]

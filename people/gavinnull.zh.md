@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 1 条
+- [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 2 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 68 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵化库扩至 125 项](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.zh.md) · 未经他人验证
 - 2026-12-29 · [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](../problems/mystery-incubator/pages/untapped-high-heat-catalog.zh.md) · 未经他人验证
 - 2026-12-29 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
 - 2026-12-29 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
 - 2026-12-29 · [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) · 未经他人验证
-- 2026-12-29 · [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -588,3 +588,4 @@
 - [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md)（未经他人验证）
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md)（研究中）
 - [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](../problems/mystery-incubator/pages/untapped-high-heat-catalog.zh.md)（未经他人验证）
+- [新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵化库扩至 125 项](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.zh.md)（未经他人验证）

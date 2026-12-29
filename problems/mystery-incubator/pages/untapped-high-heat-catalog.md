@@ -172,6 +172,10 @@ None of the 75 candidate topics below currently exist as standalone topics in `a
 
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../README.md)
 
+## Cited by
+
+- [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (#76–#125), Bringing the Incubator Pool to 125 Candidates](untapped-high-heat-catalog-vol2.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
