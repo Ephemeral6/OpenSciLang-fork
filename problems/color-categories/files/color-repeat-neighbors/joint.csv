@@ -1,0 +1,5 @@
+neighbours,edges,ids,comparisons,components,cycle_rank,max_component,max_slots,unresolved
+5,37,40,76,70,0,3,30,0
+10,66,47,136,113,4,4,30,0
+20,121,58,254,187,9,6,60,1
+40,260,70,543,252,51,36,60,1
