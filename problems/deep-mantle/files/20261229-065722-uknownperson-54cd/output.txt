@@ -1,0 +1,66 @@
+== 1. Load cst-coef.dat ==
+9 modes total real components: 220 (s=2: 45)
+Error all: min=0.13, med=0.43, max=2.01 uHz
+Error s=2: min=0.17, med=0.57, max=1.30 uHz
+
+== 2. PREM 1s Stoneley modes & splitting kernels (max_h=60 km) ==
+Built PREM model: 117 elements, g_surf=0.625566
+ Mode smax     f_uHz  df_KDR13       H2    B100    B191    B391
+1S11     6  2347.536    -0.044   -0.634   0.086   0.144   0.803
+1S12     4  2555.053    -0.037   -0.733   0.109   0.222   1.126
+1S13     4  2766.248    -0.032   -0.794   0.125   0.299   1.428
+1S14     6  2975.838    +0.008   -0.752   0.127   0.343   1.536
+2S15    10  3241.024    +0.114   -0.617   0.083   0.352   1.710
+2S16     6  3443.505    -0.005   -0.994   0.161   0.666   2.898
+2S17     2  3657.432     (n/a)   -1.150   0.208   0.906   3.659
+2S25     6  5398.291    -0.009   -1.571   0.733   3.233   8.296
+3S26     4  5620.504    -0.066   -1.756   0.931   4.030   9.885
+Max |f - KDR13 Table 2|: 0.1143 uHz
+
+== 3. Finite-difference kernel self-test (1S11, s=0, h=0..391 km) ==
+  1S11 s=0 vp : ker=  302.6194, fd=  302.6194, rel_err=2.50e-08
+  1S11 s=0 vs : ker=  386.5143, fd=  386.5143, rel_err=4.57e-09
+  1S11 s=0 rho: ker=   93.0246, fd=   93.0251, rel_err=4.75e-06
+
+== 4. SP12RTS zero-degree term & layered net density table ==
+SP12RTS 2850 km zero-degree term (pct): +0.18829%
+Low-vel area (< -0.10%): keep deg0=25.05%, drop deg0 first=33.08%
+SP12RTS 2850 km sector area: Africa=10.98%, Pacific=14.07%, Combined=25.05%
+SP12RTS net density (%, using R_LL=3.224 fixed / 1.883 lifted from paper):
+  0-200 def (+0.3)        : Africa=-0.192%, Pacific=-0.219%, Combined=-0.207%
+  0-200 heavy (-2)        : Africa=+0.542%, Pacific=+0.878%, Combined=+0.731%
+  200-391 fixed (3.224)   : Africa=-1.115%, Pacific=-1.554%, Combined=-1.361%
+  200-591 lifted (1.883)  : Africa=-0.675%, Pacific=-0.890%, Combined=-0.796%
+
+== 5. TX2011 layer-by-layer mask & 9-mode responses ==
+TX2011 blocks: 22; bottom two boundaries at depths 2500.5, 2650.5 km
+  TX2011 bot Africa  : area=13.09%, mean_dvs=-1.795%, net_rho=-0.181% -> +0.554%
+  TX2011 bot Pacific : area=13.38%, mean_dvs=-1.740%, net_rho=-0.176% -> +0.560%
+  TX2011 bot Combined: area=26.47%, mean_dvs=-1.767%, net_rho=-0.178% -> +0.557%
+D100 / D191 Africa  : 0.500 / 2.207
+D100 / D191 Pacific : 0.406 / 1.791
+D100 / D191 Combined: 0.906 / 3.998
+Count > 1 err at 100 / 191 km: 0 / 8 (s=2: 7)
+Minimax CMB relief only vs 191 km (fixed mask): D=3.99813 (exact pair check below)
+Minimax per-harmonic free CMB relief vs 191 km: D=1.43752
+  2S25/1S13 s=2 Re c22: H_ratio=1.978471, d_b191=+1.37167, e_sum=0.95419, ratio=1.43752
+Minimax 391 km vs 191 km: a=0.395800, D=0.849915
+Joint 391 km + single-mask relief: a=0.330535, b=-0.338832 km, D=0.710951
+Joint 391 km + per-harmonic relief: a=0.588769, D=0.164630, |h|_max_ub=0.793282 km
+Toy net anomaly (100 km vs -0.2%): max|diff|/e = 0.986
+Toy net anomaly (191 km vs -0.2%): max|diff|/e = 4.350
+Toy net anomaly (191 km vs +0.14%): max|diff|/e = 0.858
+
+== 6. 7-mode thickness selection / 2-mode holdout (TX2011 mask, no figure reading) ==
+  TX2011  : best_d=391 km | test2 misfit 0->391: 0.42134 -> 0.27826
+  S20RTS  : best_d=191 km | test2 misfit 0->191: 0.00683 -> 0.00740
+  S40RTS  : best_d=  0 km | test2 misfit 0->0: 0.00663 -> 0.00663
+  SP12RTS : best_d=  0 km | test2 misfit 0->0: 0.01055 -> 0.01055
+
+== 7. Forward-modeled 5-mode holdout (SP12RTS, zero figure reading) & TX2011 swap slope ==
+  alpha=0.00 (fwd SP12RTS): dF=-0.003453 (R=2.173->2.988), dL=+0.001352 (R=1.323->1.758), Q=+0.004805
+  alpha=0.25 (fwd SP12RTS): dF=-0.009385 (R=0.375->1.190), dL=-0.010492 (R=0.351->0.787), Q=-0.001106
+  alpha=0.30 (fwd SP12RTS): dF=-0.010572 (R=0.015->0.830), dL=-0.012860 (R=0.157->0.593), Q=-0.002288
+  dQ/dalpha (TX2011 - SP12RTS elastic shift, independent of baseline): -0.023643
+
+Elapsed: 29.36s
