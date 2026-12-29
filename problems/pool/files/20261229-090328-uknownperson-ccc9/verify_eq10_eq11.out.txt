@@ -1,0 +1,58 @@
+=== 1. Symbolic Derivation (SymPy) ===
+d(m^2)/dt* from Eq.(10): 2*K*(C0 - Cfun(tstar))/C0
+Exact E1: m(t*)^2 = -2*C*K*tstar/C0 + 2*K*tstar + m0**2
+ODE substitution residual for E1: 0
+(m^2 - m0^2) / Eq.(11)_RHS = 2
+m^2 / Eq.(11)_RHS = (-C0*m0**2 + 2*K*tstar*(C - C0))/(K*tstar*(C - C0))
+E2: tb* = -C0*(-Mpar + m0)*(Mpar + m0)/(2*K*(-C + C0))
+E3: tb*(C=2)/tb*(C=1) = (C0 - 1)/(C0 - 2)
+E3 - 1 = 1/(C0 - 2) (strictly > 0 for all C0 > 2)
+
+=== 2. Independent Numerical ODE Integration (SciPy solve_ivp RK45) ===
+[Pos 1] Constant C=1, C0=3, K*=1, m0=0.1, T=10:
+  solve_ivp m(10)       = 3.652852766446428
+  E1 exact m(10)        = 3.652852766446156
+  |num - exact|         = 2.718e-13
+  Eq.(11) sqrt(a*T)     = 2.581988897471612
+  (m^2 - m0^2)/Eq11_RHS = 2.000000000000298
+  m^2 / Eq11_RHS        = 2.001500000000298
+[Pos 2] Lucas-Washburn C=0, m0=0.5, K*=1, T=8:
+  solve_ivp m(8)        = 4.031128874149619
+  exact sqrt(0.25+16)   = 4.031128874149275
+  |num - exact|         = 3.446e-13
+  (m^2 - m0^2)/Eq11_RHS = 2.000000000000347
+[Pos 3] Time-varying C(t*)=1+0.5*(1-exp(-t*/5)), C0=3, K*=1.2, m0=0.2, T=12:
+  solve_ivp m(12)       = 4.032190979284504
+  exact sqrt(m0^2+2I)   = 4.032190979284237
+  |num - exact|         = 2.673e-13 (quad err 7.50e-14)
+  (m^2 - m0^2)/Eq11_RHS = 2.000000000000266
+[Neg 1a] C=C0=2, m0=0.5, T=5: m(5) = 0.500000000000000 (unchanged, dm/dt*=0)
+[Neg 1b] C=2.5>C0=2, m0=0.5, T=0.4: m(0.4) = 0.223606797751265 (exact 0.223606797749979), hits m=0 at t*=0.500000
+
+=== 3. Exact Rational Checks (E2, E3, Three Regimes, Domain Guards) ===
+Finite m0=1, Mpar=4, K*=1, C0=3: tb*(C=1)=45/4, tb*(C=2)=45/2, ratio=2
+[Neg 2] Unchecked E2 at Mpar=4, m0=5, K*=1, C=1, C0=3 gives unphysical -27/4
+C0 | tb*_opp(Eq10) | tb*_ali(Eq10) | tb*_opp(Eq11) | ratio ali/opp | (C0-1)/(C0-2)
+  1 |          None |          None |          None |          None | None
+3/2 |            24 |          None |            48 |          None | None
+  2 |            16 |          None |            32 |          None | None
+  3 |            12 |            24 |            24 |             2 | 2
+  4 |          32/3 |            16 |          64/3 |           3/2 | 3/2
+ 10 |          80/9 |            10 |         160/9 |           9/8 | 9/8
+K* invariance verified at C0=3 for K* in {1/7, 1, 5}: ratio = 2
+Crystal-like (Mpar=6) vs Crystal-like* (Mpar=4) Mpar^2 ratio (m0->0+): 9/4 = 2.25
+
+=== 4. Table I Arithmetic Check (arXiv:2107.11149v1, p. 5) ===
+Case          | zeta | 1/zeta exact | tbl | ell_d | 1/(zeta*ell_d) | tbl
+Random        | 0.03 |       33.333 |  33 |   9.3 |         3.5842 |  3.6
+Random        | 0.06 |       16.667 |  16 |   7.6 |         2.1930 |  2.2
+Random        | 0.10 |       10.000 |  10 |   6.9 |         1.4493 |  1.5
+Crystal-like  | 0.03 |       33.333 |  32 |  16.0 |         2.0833 |  2.0
+Crystal-like  | 0.06 |       16.667 |  16 |   8.0 |         2.0833 |  2.0
+Crystal-like* | 0.06 |       16.667 |  16 |   4.0 |         4.1667 |  4.0
+Using exact zeta=1/32, ld=16 -> 1/(zeta*ld) = 2
+Using exact zeta=1/16, ld=8  -> 1/(zeta*ld) = 2
+Using exact zeta=1/16, ld=4  -> 1/(zeta*ld) = 4
+42 * 28.6 = 1201.2 (note: literal '1200' is NOT in arXiv:2107.11149v1)
+
+ALL CHECKS PASSED
