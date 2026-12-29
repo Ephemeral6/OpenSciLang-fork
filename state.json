@@ -7188,7 +7188,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49059,6 +49059,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-060649-uknownperson-fac2.md"
+ },
+ {
+  "id": "20261229-060904-uknownperson-ee99",
+  "problem": "pool",
+  "title": "独立复核确认 FRIDGE 序列缺失、组合概率与证据范围界定",
+  "titles": {
+   "en": "Independent audit confirms FRIDGE depletion, combinatorics, and scope limits"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060904",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-458b84b21272",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_fridge_mn908685.py",
+   "verify_fridge_mn908685_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-060904-uknownperson-ee99.md"
  },
  {
   "id": "20261229-061008-uknownperson-1cb5",

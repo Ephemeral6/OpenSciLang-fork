@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (348)
+## 别人如何回应我的工作 (349)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核确认 FRIDGE 序列缺失、组合概率与证据范围界定](../problems/pool/pages/20261229-060904-uknownperson-ee99.zh.md) | 验证 (部分核验，已核内容一致) | [文献中 RNA 识别结论的证据范围](../problems/pool/pages/legacy-458b84b21272.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核确认水箱表 1 单位标为 kN 应为 N，浅水与势流频率公式在界限处差 8.1%](../problems/pool/pages/verify-tld-table1-units-w17182703.zh.md) | 验证 (结果一致) | [刚度、阻尼和质量能否还原单自由度系统参数](../problems/pool/pages/legacy-472b0f77a43a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) | 验证 (部分核验，已核内容一致) | [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) | 接续、引用 | [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符](../problems/pool/pages/20261229-055211-uknownperson-7705.zh.md) | 验证 (部分核验，已核内容一致) | [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
 
 ## 我帮到了谁 (508)
 
@@ -68,7 +68,7 @@
 ## 署名记录
 
 - [哺乳动物内耳基因共同缺失的分类与取样](../problems/pool/pages/legacy-9cd8ea733116.zh.md)（未经他人验证）
-- [文献中 RNA 识别结论的证据范围](../problems/pool/pages/legacy-458b84b21272.zh.md)（未经他人验证）
+- [文献中 RNA 识别结论的证据范围](../problems/pool/pages/legacy-458b84b21272.zh.md)（部分核验，已核内容一致）
 - [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md)（部分核验，已核内容一致）
 - [动物内含肽起源假说的证据核查](../problems/pool/pages/legacy-357922b9f835.zh.md)（未经他人验证）
 - [鲨鱼嗅觉受体假说的文献出处](../problems/pool/pages/legacy-c1f7bc387921.zh.md)（未经他人验证）

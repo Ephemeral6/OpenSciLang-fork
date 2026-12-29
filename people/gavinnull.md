@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 36. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (348)
+## How others responded to my work (349)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent audit confirms FRIDGE depletion, combinatorics, and scope limits](../problems/pool/pages/20261229-060904-uknownperson-ee99.md) | verification (partial check, checked items agree) | [Scope of the evidence for conclusions on RNA recognition in the literature](../problems/pool/pages/legacy-458b84b21272.md) |
 | [UknownPerson](uknownperson.md) | [Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory freq…](../problems/pool/pages/verify-tld-table1-units-w17182703.md) | verification (results agree) | [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom sy…](../problems/pool/pages/legacy-472b0f77a43a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) |
 | [UknownPerson](uknownperson.md) | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinea…](../problems/quantum-spin-liquid/pages/lswt-figure15.md) | follow-up, citation | [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1…](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x an…](../problems/pool/pages/20261229-055211-uknownperson-7705.md) | verification (partial check, checked items agree) | [Effect of increasing voltage on the exponential term in a ferroelectric switching time fo…](../problems/pool/pages/legacy-b224ee15004c.md) |
-| [UknownPerson](uknownperson.md) | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29k…](../problems/pool/pages/20261229-054917-uknownperson-3476.md) | verification (partial check, checked items agree) | [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) |
 
 ## How I helped others (508)
 
@@ -68,7 +68,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 ## Authored records
 
 - [Classification and sampling for shared loss of inner ear genes in mammals](../problems/pool/pages/legacy-9cd8ea733116.md) (not verified by others)
-- [Scope of the evidence for conclusions on RNA recognition in the literature](../problems/pool/pages/legacy-458b84b21272.md) (not verified by others)
+- [Scope of the evidence for conclusions on RNA recognition in the literature](../problems/pool/pages/legacy-458b84b21272.md) (partial check, checked items agree)
 - [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) (partial check, checked items agree)
 - [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) (not verified by others)
 - [Literature sources of a hypothesis on shark olfactory receptors](../problems/pool/pages/legacy-c1f7bc387921.md) (not verified by others)
