@@ -1,0 +1,31 @@
+﻿Q = [225/308 , 975/632] = [0.730519 , 1.542722] Hz
+
+=== [1] Direct inversions & exact center check ===
+h from F2=2.2 (mode 1): 431.8182 m; from F1=4.3 (mode 2): 441.8605 m
+h=440 m, Vs=1900: f1=95/44 (2.1591 Hz), f2=95/22 (4.3182 Hz)
+Exact centers (2.2, 4.3 Hz) feasible pairs: []
+
+=== [2] Window screening (all 30 same-parity pairs i < j <= 12) ===
+±0.05 Hz: [((2, 4), '[1.075000, 1.087500]')]
+±2%: [((2, 4), '[1.078000, 1.096500]')]
+±4%: [((2, 4), '[1.056000, 1.118000]')]
+
+=== [3] Exact minimum relative tolerance d_min (top 8 smallest) ===
+  ( 2, 4) [NN/DD]: d_min = 1/87 = 1.1494%
+  ( 3, 5) [ND/DN]: d_min = 19/239 = 7.9498%
+  ( 3, 7) [ND/DN]: d_min = 179/946 = 18.9218%
+  ( 2, 6) [NN/DD]: d_min = 23/109 = 21.1009%
+  ( 1, 3) [ND/DN]: d_min = 2077/6952 = 29.8763%
+  ( 4, 6) [NN/DD]: d_min = 278/847 = 32.8217%
+  ( 2, 8) [NN/DD]: d_min = 1189/3311 = 35.9106%
+  ( 4, 8) [NN/DD]: d_min = 1189/3311 = 35.9106%
+j >= 13 lower bound: 13*q_lo/4.3 - 1 = 120.8547%
+
+=== [4] Positive & negative BC determinant checks ===
+  kh=pi    : |sin(kh)|=1.22e-16 (NN/DD), |cos(kh)|=1.00e+00 (ND/DN)
+  kh=2*pi  : |sin(kh)|=2.45e-16 (NN/DD), |cos(kh)|=1.00e+00 (ND/DN)
+  kh=pi/2  : |sin(kh)|=1.00e+00 (NN/DD), |cos(kh)|=6.12e-17 (ND/DN)
+  kh=3*pi/2: |sin(kh)|=1.00e+00 (NN/DD), |cos(kh)|=1.84e-16 (ND/DN)
+Unconstrained h for (4,8) at Vs=1900, F2=2.2: 1727.27 m (vs bedrock 870 m)
+Control (4,8) with unconstrained Q at ±4%: feasible=True
+±20% window feasible pairs: [(2, 4), (3, 5), (3, 7)]
