@@ -56393,5 +56393,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-091800-uknownperson-e256.md"
+ },
+ {
+  "id": "20261229-091855-uknownperson-51e0",
+  "problem": "pool",
+  "title": "核对一致：库仑1785年三组扭秤读数独立复算",
+  "titles": {
+   "en": "Holds: Independent recomputation of Coulomb 1785 torsion-balance readings"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091855",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-aa901273198d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_coulomb_1785.py",
+   "verify_coulomb_1785_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091855-uknownperson-51e0.md"
  }
 ]

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (466)
+## 别人如何回应我的工作 (467)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [核对一致：库仑1785年三组扭秤读数独立复算](../problems/pool/pages/20261229-091855-uknownperson-51e0.zh.md) | 验证 (部分核验，已核内容一致) | [库仑 1785 年三组扭秤读数的复算](../problems/pool/pages/legacy-aa901273198d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md) | 验证 (部分核验，已核内容一致) | [用半弦重读笛卡尔的折射定律](../problems/pool/pages/legacy-84e9de13c0df.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md) | 验证 (部分核验，已核内容一致) | [扩展共线速度合成的数值检验](../problems/pool/pages/legacy-277711e6b5e0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](../problems/pool/pages/20261229-091732-uknownperson-4b3e.zh.md) | 验证 (结果一致) | [电压驱动的两种电路模型如何接入串联计算](../problems/pool/pages/legacy-30c240d976fb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md) | 验证 (部分核验，已核内容一致) | [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md) | 验证 (部分核验，已核内容一致) | [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.zh.md) |
 
 ## 我帮到了谁 (232)
 

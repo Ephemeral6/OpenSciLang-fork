@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [核对一致：库仑1785年三组扭秤读数独立复算](pages/20261229-091855-uknownperson-51e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 | [独立复核笛卡尔半弦折射律与临界角浮点越界](pages/20261229-091800-uknownperson-e256.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 | [独立复核共线速度合成反例：全部数值与边界结论一致](pages/20261229-091736-uknownperson-f80d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](pages/20261229-091732-uknownperson-4b3e.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
@@ -85,7 +86,6 @@
 | [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](pages/20261229-085903-uknownperson-1e84.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:59 |
 | [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](pages/20261229-085607-uknownperson-c817.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
 | [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](pages/20261229-085518-uknownperson-8d64.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:55 |
-| [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](pages/20261229-085427-uknownperson-f095.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
 
 ## 参与
 
