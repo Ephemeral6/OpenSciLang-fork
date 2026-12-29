@@ -134,6 +134,12 @@ python3 tools/hub.py replay qbo-sampling-envelope --strict --auto-mutate
 
 直接和间接引用的结果中，有 3 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](qbo-matched-neighbours.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 18:58 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

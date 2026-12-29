@@ -140,6 +140,10 @@ python -B plot.py out sampling.png
 |---|---|---|---|---|
 | [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](qbo-sampling-envelope.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 18:07 |
 
+## 被引用
+
+- [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](qbo-matched-neighbours.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

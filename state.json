@@ -61182,5 +61182,55 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-sampling-envelope.md"
+ },
+ {
+  "id": "qbo-matched-neighbours",
+  "problem": "qbo-disruptions",
+  "title": "2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外",
+  "titles": {
+   "en": "Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-185848",
+  "up": "qbo-sampling-envelope",
+  "uses": [
+   "qbo-sampling-envelope",
+   "qbo-bufr-thinning",
+   "qbo-igra-paired-days",
+   "qbo-disruptions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "archive_scan.py",
+   "audit.csv",
+   "calendar_bands.csv",
+   "calendars.csv",
+   "cases.csv",
+   "claim.json",
+   "fetch.py",
+   "groups.csv",
+   "independent.py",
+   "intersection.csv",
+   "matched.csv",
+   "on_calendar.csv",
+   "overlap.py",
+   "paired_sites.py",
+   "partners.png",
+   "plot.py",
+   "pressure.csv",
+   "quality.csv",
+   "region.py",
+   "screen.csv",
+   "sites.csv",
+   "sizes.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-matched-neighbours.md"
  }
 ]

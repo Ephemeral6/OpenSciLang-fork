@@ -142,6 +142,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](../../ai-concept-creation/pages/blind-consequence-cost.md)
 - [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../../ai-concept-creation/pages/blind-measure-transfer.md)
 - [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](qbo-sampling-envelope.md)
+- [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](qbo-matched-neighbours.md)
 
 ## Participate
 

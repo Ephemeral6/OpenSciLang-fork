@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 4 条
+- [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 5 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 47 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 63 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 28 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
 - 2026-12-29 · [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](../problems/qbo-disruptions/pages/qbo-sampling-envelope.zh.md) · 未经他人验证
 - 2026-12-29 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](../problems/ai-concept-creation/pages/collective-answer-timing.zh.md) · 未经他人验证
 - 2026-12-29 · [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证
 - 2026-12-29 · [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [智能体主动提出的一个区别，连评审后来加的检验也看不见](../problems/ai-concept-creation/pages/unasked-covariance.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1108,3 +1108,4 @@
 - [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md)（未经他人验证）
 - [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](../problems/ai-concept-creation/pages/collective-answer-timing.zh.md)（未经他人验证）
 - [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](../problems/qbo-disruptions/pages/qbo-sampling-envelope.zh.md)（未经他人验证）
+- [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md)（未经他人验证）

@@ -134,6 +134,12 @@ With three valid days and two observations per day, arbitrary within-day weights
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](qbo-matched-neighbours.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 18:58 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
