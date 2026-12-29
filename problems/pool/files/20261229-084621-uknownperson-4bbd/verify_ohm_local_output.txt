@@ -1,0 +1,167 @@
+{
+  "ohm_and_nonohmic": {
+    "L_zero": "ZeroDivisionError",
+    "c3_battery_load": {
+      "A": "10",
+      "L": "5",
+      "S": "2",
+      "closure": "0",
+      "segments": [
+        {
+          "S_lambda": "2",
+          "du": "-8",
+          "lambda": "1",
+          "tension": "10"
+        },
+        {
+          "S_lambda": "8",
+          "du": "8",
+          "lambda": "4",
+          "tension": "0"
+        }
+      ]
+    },
+    "c3_four_segment": {
+      "A": "7",
+      "L": "15",
+      "S": "7/15",
+      "closure": "0",
+      "segments": [
+        {
+          "S_lambda": "14/15",
+          "du": "-31/15",
+          "lambda": "2",
+          "tension": "3"
+        },
+        {
+          "S_lambda": "7/3",
+          "du": "7/3",
+          "lambda": "5",
+          "tension": "0"
+        },
+        {
+          "S_lambda": "7/15",
+          "du": "-53/15",
+          "lambda": "1",
+          "tension": "4"
+        },
+        {
+          "S_lambda": "49/15",
+          "du": "49/15",
+          "lambda": "7",
+          "tension": "0"
+        }
+      ]
+    },
+    "c6_net_zero_jump": {
+      "S_times_2": "4",
+      "first_two_du_sum": "4",
+      "matches_passive_formula": true,
+      "profile": {
+        "A": "10",
+        "L": "5",
+        "S": "2",
+        "closure": "0",
+        "segments": [
+          {
+            "S_lambda": "2",
+            "du": "-3",
+            "lambda": "1",
+            "tension": "5"
+          },
+          {
+            "S_lambda": "2",
+            "du": "7",
+            "lambda": "1",
+            "tension": "-5"
+          },
+          {
+            "S_lambda": "6",
+            "du": "-4",
+            "lambda": "3",
+            "tension": "10"
+          }
+        ]
+      }
+    },
+    "nonohmic_chords": [
+      "1",
+      "2",
+      "3"
+    ],
+    "nonohmic_single_int_r": [],
+    "random_200_circuits_ok": true
+  },
+  "rounding": {
+    "abs_bound_violations": 0,
+    "case_0.4_1000": {
+      "est": 0,
+      "rel": "1"
+    },
+    "grid_points": 20301,
+    "negative_control_ceil_violates_rel_bound": {
+      "exceeds_3": true,
+      "i": "1/100",
+      "r": "1/100",
+      "rel_err": "9999"
+    },
+    "negative_control_floor_violates_abs_bound": {
+      "abs_err": "2601/100",
+      "exceeds": true,
+      "half_up_bound": "57/4",
+      "i": "99/10",
+      "r": "199/10"
+    },
+    "random_abs_violations": 0,
+    "random_rel_violations": 0,
+    "random_trials": 5000,
+    "rel_bound_violations": 0,
+    "round_half_even_at_0.5_0.5": 0,
+    "series_bound_violations": 0,
+    "series_grid_points": 68921,
+    "series_worst_abs_error_V": "39/2",
+    "tight_0.5_0.5_rel": "3",
+    "worst_abs_at": [
+      "19/2",
+      "39/2",
+      10,
+      20,
+      "741/4",
+      200
+    ],
+    "worst_abs_error_V": "59/4",
+    "worst_rel_at": [
+      "1/2",
+      "1/2",
+      1,
+      1,
+      "1/4",
+      1
+    ],
+    "worst_rel_error": "3"
+  },
+  "widths": {
+    "circuit_max_V": 130050,
+    "first_r_u8_narrow": [
+      1,
+      256,
+      256,
+      0
+    ],
+    "first_u16_wrap": [
+      2,
+      32768,
+      65536,
+      0
+    ],
+    "fits_u32": true,
+    "max_u8_u16": 16711425,
+    "mismatch": 0,
+    "rejected_out_of_domain": 6,
+    "sampled_pairs": 5006,
+    "series_max_r": 510,
+    "u16_x_u16_margin": 131070,
+    "u16_x_u16_max": 4294836225,
+    "u32_max": 4294967295
+  }
+}
