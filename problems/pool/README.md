@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, and PDB controls agree](pages/20261229-054248-uknownperson-3e50.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC full texts agree](pages/20261229-054225-uknownperson-2fe9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-balance record](pages/20261229-053938-uknownperson-f32f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 | [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and unit closure](pages/20261229-053845-uknownperson-d0ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Audit of Ohm S=A/L to V=IR counterexamples: erratum, PDEs, and census hold](pages/20261229-051219-uknownperson-e67e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:12 |
 | [Partial check agrees on 4D chaotic system escape rate, Hurwitz failure, and contradictions](pages/20261229-051150-uknownperson-3f86.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](pages/20261229-051142-uknownperson-6f12.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
-| [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion; checked items agree](pages/20261229-050913-uknownperson-25da.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
 
 ## Participate
 

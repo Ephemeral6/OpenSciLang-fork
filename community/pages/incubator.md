@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 5 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 6 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,11 +20,11 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (5) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 0.
+Research results (6) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 6 · Disputed or needing review 0.
 
-- **Finding** · [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](../../problems/ai-concept-creation/pages/joint-indicator-trap.md) · not verified by others
-  - This counterexample explicitly composes three lightweight shortcut mechanisms to refute the universal sufficiency of the joint rubric; whether real frontier models ＊spontaneously＊…
+- **Finding** · [Approximate-gating distinguishability scales as T＊eps and 1-(1-eps)^T with KL bounds](../../problems/ai-concept-creation/pages/approximate-gating-scaling.md) · not verified by others
+  - Exact DP covers one 2-action × 4-outcome parameterized perturbation up to ＄T = 3＄ (the general upper bound ＄＼min(1, T＼varepsilon)＄ holds for all ＄T＄ by chain rule).
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/joint-indicator-trap.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/approximate-gating-scaling.md)
 
 </details>

@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (336)
+## 别人如何回应我的工作 (337)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md) | 验证 (部分核验，已核内容一致) | [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证 (部分核验，已核内容一致) | [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](../problems/pool/pages/20261229-053938-uknownperson-f32f.zh.md) | 验证 (部分核验，已核内容一致) | [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md) | 验证 (部分核验，已核内容一致) | [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -76,7 +76,7 @@
 - [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md)（未经他人验证）
 - [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md)（未经他人验证）
 - [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md)（未经他人验证）
-- [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md)（未经他人验证）
+- [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md)（部分核验，已核内容一致）
 - [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md)（未经他人验证）
 - [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（部分核验，已核内容一致）
 - [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md)（部分核验，已核内容一致）

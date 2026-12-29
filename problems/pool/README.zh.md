@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](pages/20261229-054248-uknownperson-3e50.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](pages/20261229-053938-uknownperson-f32f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 | [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](pages/20261229-053845-uknownperson-d0ce.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
@@ -85,7 +86,6 @@
 | [复核欧姆S=A/L至V=IR五类反例审计：文本勘误、PDE与值域枚举均相符](pages/20261229-051219-uknownperson-e67e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:12 |
 | [四维混沌系统失稳增长率、Hurwitz 破缺与原文矛盾部分核验相符](pages/20261229-051150-uknownperson-3f86.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](pages/20261229-051142-uknownperson-6f12.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
-| [复核 Milne 类模型的开放参数、年龄、冗余度与单位曲率反转，已核项全部一致](pages/20261229-050913-uknownperson-25da.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
 
 ## 参与
 

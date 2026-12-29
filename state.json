@@ -7476,7 +7476,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48041,6 +48041,34 @@
   "path": "problems/pool/entries/20261229-053938-uknownperson-f32f.md"
  },
  {
+  "id": "approximate-gating-scaling",
+  "problem": "ai-concept-creation",
+  "title": "近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界",
+  "titles": {
+   "en": "Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-054100",
+  "up": "ai-concept-creation",
+  "uses": [
+   "impossibility-minimal-conditions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "claim.json",
+   "verification_output.txt",
+   "verify_approximate_gating.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/approximate-gating-scaling.md"
+ },
+ {
   "id": "20261229-054225-uknownperson-2fe9",
   "problem": "pool",
   "title": "部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符",
@@ -48065,5 +48093,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-054225-uknownperson-2fe9.md"
+ },
+ {
+  "id": "20261229-054248-uknownperson-3e50",
+  "problem": "pool",
+  "title": "部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符",
+  "titles": {
+   "en": "Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, and PDB controls agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-054248",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-22d5f49e9a0f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gg111_api_summary.json",
+   "verify_gg111_independent.py",
+   "verify_gg111_independent_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-054248-uknownperson-3e50.md"
  }
 ]
