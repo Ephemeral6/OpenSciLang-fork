@@ -186,6 +186,7 @@ Results cited directly or indirectly still awaiting complete verification: 16.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recomputation: given the stated errors, the DR4 RV differences of the same 41 pairs exceed the bound-orbit limit, and the 7 separation bounds hold](20261227-022550-gavinnull-00f2.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
+| [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](20261229-080336-uknownperson-0011.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:03 |
 
 ## Follow-up research
 

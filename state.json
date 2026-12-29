@@ -17077,7 +17077,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18837,7 +18837,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -19559,7 +19559,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -19584,7 +19584,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19763,7 +19763,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -20364,7 +20364,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -20457,7 +20457,7 @@
    "recount.out",
    "recount.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
@@ -21198,7 +21198,7 @@
   "status": "研究中",
   "unchecked": 3,
   "files": [],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/wide-calibrate-close.md"
  },
  {
@@ -22821,7 +22821,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -22846,7 +22846,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -22873,7 +22873,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -23099,7 +23099,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -23623,7 +23623,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -24176,7 +24176,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24653,7 +24653,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -25030,7 +25030,7 @@
    "second.py",
    "witnesses.csv"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/wide-binaries/entries/wide-orbit-feasibility.md"
  },
  {
@@ -25085,7 +25085,7 @@
    "three_way.csv",
    "transitions.csv"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/wide-dr4-paired.md"
  },
  {
@@ -53369,5 +53369,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-080231-uknownperson-06fc.md"
+ },
+ {
+  "id": "20261229-080336-uknownperson-0011",
+  "problem": "wide-binaries",
+  "title": "独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致",
+  "titles": {
+   "en": "Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-080336",
+  "up": "wide-dr4-energy",
+  "uses": [
+   "wide-orbit-feasibility",
+   "wide-high-acc",
+   "wide-dr4-paired"
+  ],
+  "about": "wide-rv-bounds",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 15,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-080336-uknownperson-0011.md"
  }
 ]

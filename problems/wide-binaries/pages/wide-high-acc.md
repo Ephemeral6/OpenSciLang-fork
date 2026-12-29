@@ -248,6 +248,7 @@ Results cited directly or indirectly still awaiting complete verification: 12.
 - [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](wide-all-e-tail.md)
 - [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](20261228-014136-gavinnull-0eaa.md)
 - [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](20261229-080031-uknownperson-d85f.md)
+- [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](20261229-080336-uknownperson-0011.md)
 
 ## Participate
 

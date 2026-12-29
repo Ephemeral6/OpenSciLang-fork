@@ -140,6 +140,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 - [Independent recomputation from the Gaia archive agrees with wide-rv-epochs on the SB1 phase correction, the amplitude scan, the 12-pair epoch table and the 888354 period; spectra not rechecked](20261227-024118-gavinnull-bc9e.md)
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](20261227-041144-gavinnull-432f.md)
 - [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](20261228-133132-uknownperson-4633.md)
+- [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](20261229-080336-uknownperson-0011.md)
 
 ## Participate
 
