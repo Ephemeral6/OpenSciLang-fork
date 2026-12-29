@@ -1,0 +1,73 @@
+=== 1. Attention Ratio Bounds from Eqs. (7)-(14) ===
+  exp(2/6) [N=6, non-diag j>=1]: 1.3956
+  exp(3/6) [N=6, involving j=0]: 1.6487
+  exp(2/11) [N=11, non-diag j>=1]: 1.1994
+
+=== 2. HESS XML Tables (T1, T2, T3, TC1) ===
+  Table 1 rows: 20, sand+silt+clay != 100: []
+  Table 1 Monahans coords: [('Monahans-6-ENE', '31.62', '102.81')]
+  Great-circle distance between +102.81 and -102.81 at printed lat: 12483.8 km
+  Table 2 (0.20 m) NLNN vs best LSTM:
+    1d: KG=0.397, SA=0.431, LSTM_T=0.356, LSTM_I=0.357 | KG/best-1=11.5%, SA/best-1=21.1%, min(NLNN/LSTM)-1=11.2%
+    3d: KG=0.607, SA=0.648, LSTM_T=0.558, LSTM_I=0.547 | KG/best-1=11.0%, SA/best-1=18.5%, min(NLNN/LSTM)-1=8.8%
+    7d: KG=0.900, SA=0.947, LSTM_T=0.844, LSTM_I=0.787 | KG/best-1=14.4%, SA/best-1=20.3%, min(NLNN/LSTM)-1=6.6%
+  Table 2 depth CV (sample std / mean, and pop std / mean):
+    KG-NLNN : sample=[0.45%, 0.70%], pop=[0.40%, 0.62%]
+    SA-NLNN : sample=[1.48%, 1.62%], pop=[1.32%, 1.45%]
+    LSTM_T  : sample=[34.11%, 41.37%], pop=[30.51%, 37.01%]
+    LSTM_I  : sample=[42.01%, 46.30%], pop=[37.58%, 41.41%]
+  Table C1 wins (80 cells): {'KG-NLNN': 11, 'SA-NLNN': 4, 'LSTM_T': 26, 'LSTM_I': 39} (LSTM total=65/80)
+  Table C1 LSTM_I wins in 3/7/15d (60 cells): 39/60
+  Table C1 bold mismatches (8): [('0.05', 'het', '1d', ['LSTM_T'], ['KG-NLNN', 'LSTM_T']), ('0.20', '2lay', '15d', ['LSTM_I'], ['KG-NLNN']), ('1.00', 'hom', '3d', ['LSTM_T'], ['KG-NLNN']), ('1.00', 'het', '3d', ['LSTM_T'], ['LSTM_I']), ('1.00', '2lay', '3d', ['LSTM_T'], ['LSTM_I']), ('1.00', '2lay', '15d', ['LSTM_T'], ['SA-NLNN']), ('1.00', 'root', '3d', ['LSTM_T'], ['LSTM_I']), ('1.00', 'root', '7d', ['LSTM_T'], ['LSTM_I'])]
+  Table 3 (0.05m KG) vs Table C1 hom: ['+39.1%', '+43.7%', '+49.0%', '+51.6%']
+  Table 3 depths listed: ['0.05', '0.10', '0.20', '0.50', '1.00']
+
+=== 3. van Genuchten Units & Ross Water Balance ===
+  At |h|=330 cm: Se(alpha=3.6)/Se(alpha=0.036) - 1 = -92.36%
+  Se=0.5 for alpha=3.6 cm^-1 occurs at |h| = 0.87 cm
+  Ross rows=1097, sum(P)=4924.7 mm, max(P)=93.91 mm
+  Max dS: day 276, dS=89.21 mm (P=93.91 mm), ratio to 2.5 mm/d = 35.7x
+  Both-dry (th_bot>0.25) day 283: q_lb=5.05 mm/d, Ks_end=22.82 cm/d (91.3x printed 0.25)
+  Both-dry (th_bot>0.25) day 345: q_lb=1.20 mm/d, Ks_end=21.05 cm/d (84.2x printed 0.25)
+  Both-dry (th_bot>0.25) day 284: q_lb=3.74 mm/d, Ks_end=20.03 cm/d (80.1x printed 0.25)
+  Both-dry (th_bot>0.25) day 283: q_lb=5.05 mm/d, Ks_avg=20.78 cm/d
+  Both-dry (th_bot>0.25) day 345: q_lb=1.20 mm/d, Ks_avg=20.49 cm/d
+  Both-dry (th_bot>0.25) day 297: q_lb=2.53 mm/d, Ks_avg=18.49 cm/d
+  Check day 138: q_lb=5.03 mm/d, Ks_end=18.54 cm/d (74.2x), Ks_avg=16.93 cm/d
+  Check day 283: q_lb=5.05 mm/d, Ks_end=22.82 cm/d (91.3x), Ks_avg=20.78 cm/d
+  Any-dry-day max: Ks_end=25.35 cm/d (day 282), Ks_avg=23.07 cm/d (day 137)
+
+=== 4. 20 Station CSVs: Min-Max Split Audit (6:2:2) ===
+  Station CSV count: 20
+  Contains Kenai-29-ENE.csv: False; Spickard.csv: True
+  Falkenberg sm columns: ['sm_0.080000_0.080000', 'sm_0.150000_0.150000', 'sm_0.300000_0.300000', 'sm_0.450000_0.450000', 'sm_0.900000_0.900000']
+  Pooled SM test outside TRAIN (7/20):
+    Darrington-21-NNE : train=[0.76, 49.45]%, test=[0.65, 39.38]%
+    Falkenberg        : train=[4.16, 35.28]%, test=[3.70, 33.80]%
+    Joplin-24-N       : train=[7.35, 58.49]%, test=[10.36, 63.89]%
+    LittleRiver       : train=[1.71, 37.77]%, test=[1.70, 36.43]%
+    Monahans-6-ENE    : train=[0.00, 9.97]%, test=[0.00, 12.89]%
+    Spickard          : train=[8.28, 47.40]%, test=[0.00, 47.30]%
+    Weslaco           : train=[15.50, 40.06]%, test=[14.40, 44.40]%
+  Pooled SM test outside TRAIN+VAL (4/20):
+    Falkenberg        : tr+val=[4.16, 35.28]%, test=[3.70, 33.80]%
+    Joplin-24-N       : tr+val=[7.35, 62.55]%, test=[10.36, 63.89]%
+    LittleRiver       : tr+val=[1.71, 39.36]%, test=[1.70, 36.43]%
+    Weslaco           : tr+val=[13.93, 40.06]%, test=[14.40, 44.40]%
+  Per-depth SM test outside TRAIN: 17/20
+  Met vars (p,ta,SW,LW,WS,RH, >=1) test outside TRAIN: 18/20
+    all 6 met (raw): 18/20
+    all 6 met (drop -999): 17/20
+    5 non-p met (drop -999): 17/20
+
+=== 5. Fig. 9 (hess-30-2973-2026-f09.png) Pixel Audit ===
+  Image size: 1836 x 679
+  Gridlines: RMSE=2 at row 234.99, RMSE=1 at row 428.93 -> 193.93 px per 1%
+  Legend blue (SA): [107. 201. 241.], green (KG): [141. 186.  83.]
+  Panel (e) vertical gridline ticks x: [1481.0, 1540.5, 1617.5, 1774.0, 1829.0]
+  1d: Table 2 SA-NLNN MAE=0.422% maps to row 541.02
+  3d: Table 2 SA-NLNN MAE=0.641% maps to row 498.55
+  1d (x=1540.5): KG center=0.4192% (row 541.56, margin below Table 2 SA 0.422% = +0.0028% / -0.54 px), blue below=1.28 px, above=0.06 px
+  3d (x=1617.5): KG center (left-extrap)=0.6272%, (flank)=0.6164% (row 503.33, margin below Table 2 SA 0.641% = +0.0246% / -4.78 px), blue below=1.30 px, above=0.06 px
+
+ALL CHECKS COMPLETED
