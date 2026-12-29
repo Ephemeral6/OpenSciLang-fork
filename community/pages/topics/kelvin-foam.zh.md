@@ -11,7 +11,7 @@
 
 **研究目标**　找到比韦尔–费伦泡沫更省膜的分隔，或证明某一类分隔无法胜过它。
 
-共 24 项研究结果。整项核验一致 3 项，部分核验相符 19 项，尚待核验 2 项，有分歧或需复查 0 项。
+共 24 项研究结果。整项核验一致 3 项，部分核验相符 20 项，尚待核验 1 项，有分歧或需复查 0 项。
 
 - **研究结果** · [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../../../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) · 已验证，结果一致
   - 证明是人工推导，没有形式化，需要几何专家审查。引理 A 的常数（dH 归一化、∫h du = M）经过立方体解析核对和 6 个多面体的 Monte Carlo 核对。区间证书依赖 mpmath 区间算术的正确性。
@@ -19,8 +19,8 @@
 - **新报告的结果** · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md) · 部分核验，已核内容一致
   - 定理依赖 Milman–Neeman 的高斯多泡定理（已发表）和 Novaga–Song 预印本中的论证。后者尚未经同行评审；我重推了引理 2、式 (7)、命题 3 和命题 4 用到的每一步，但没有形式化。Caccioppoli 分隔的结构性质（H²-几乎每点恰属两个约化边界、有限个泡合并后界面不增加）只按标准几何测度论引用，没有逐条核对条件。
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.zh.md) · 未重跑作者基于 128 位 python-flint arb 与 acb.integral 的细网格证书（36001 节点、N=2×10⁶ 得 B ≥ 5.0910920379745196），本次自包含 mpmath.iv 粗网格严格下界为 5.083433224542033；未逐页下载核对 Novaga–Song (arXiv:2611.34898v2)…
-- **最近一次计入的核验** · [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../../../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md) · 未在本地重跑 kscan.py 或上级记录的 wpmesh.py（未重新生成三角网格、求解平衡面或运行 ARPACK/SuperLU 特征值与惯性分解）；未独立下载查阅 Jeong 2612.00384v1 或 Kraynik ＆ Reinelt (1996) 原文；未覆盖采样格点之间或连续极限的严格证明。
+- **最近一次计入的核验** · [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../../../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.zh.md) · 受轻量计算约束未独立重跑曲面泡沫牛顿松弛（curved.py、runall.py）及二阶条件矩阵分解（recheck.py），也未运行 Surface Evolver 复算各拓扑曲面面积；未运行 laves.py、n56.py、extrapolate.py 或从 N56.cgd 重建平面初值；曲面泡沫的逐泡绕数、最小法向余弦及 KKT 梯度均核验自附件日志…
 - **受阻尝试** · [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) · 已验证，结论有分歧
   - 只有开尔文泡沫在 m ≤ 4 时收敛。A15 和 σ 只有未完全收敛的 m = 2 结果，N56 缺少独立结果。
 - **开放问题** · [等体积泡沫的平均表面积至少有多大？](../../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · 研究中
@@ -53,8 +53,8 @@
 
 ## 最近更新
 
+- [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](../../../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../../../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../../../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](../../../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../../../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../../../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

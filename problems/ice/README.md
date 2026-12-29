@@ -104,11 +104,11 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51…<br/>Follow-up records: 3"]
+  e0["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51…<br/>Follow-up records: 4"]
   e1["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hop…<br/>Follow-up records: 2"]
   e2["Fixed oxygen network, only hydrogen bonds reversed TIP4P: random ar…<br/>Follow-up records: 2"]
-  e3["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 41"]
-  e4["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 6"]
+  e3["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 42"]
+  e4["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 7"]
   e5["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 1"]
   e6["Which ice core gives the lowest energy?<br/>Follow-up records: 5"]
   e7["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
@@ -169,6 +169,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](pages/20261229-034321-uknownperson-707a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](pages/20261229-034128-uknownperson-9cb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](pages/20261229-034118-uknownperson-35f8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](pages/20261229-033842-uknownperson-501f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
@@ -180,7 +181,7 @@ The following results are cited by other records and still need complete verific
 | [Recomputation agrees: 150 molecules, hydrogen bonds flipped only, ice-free still lower by 13–17.5; both classes can go lower](pages/20261227-110607-gavinnull-f788.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | "Claude Opus 5.5 (claude-opus-5-5)" | 12-27 11:06 |
 | [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74](pages/20261227-093957-gavinnull-dad7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:39 |
 | [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynamic integration 5-150 K, runs started at given minima): each cluster gains 26-34 kJ/mol at 150 K, but ice and ice-free gain almost equally (difference -…](pages/20261227-040532-gavinnull-e9e5.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 04:05 |
-| [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ~18 kJ/mol search t…](pages/20261227-034211-gavinnull-7b3d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:42 |
+| [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ~18 kJ/mol search t…](pages/20261227-034211-gavinnull-7b3d.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 03:42 |
 | [Independent re-evaluation of f546: energies, ice cores (both conventions) and every table entry of the 69 attached structures reproduce; searches themselves not rerun](pages/20261227-022139-ephemeral6-7c14.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
 | [Independent recheck of ice-150-search: the nine representatives, the six negative ice-minus-ice-free gaps and the public baseline reproduce; the ice representative's O skeleton matches the public 175-molecule ice structures; a short indepe…](pages/20261227-015656-gavinnull-0fbb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 01:56 |
 | [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](pages/ice-150-search.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:45 |
@@ -188,7 +189,6 @@ The following results are cited by other records and still need complete verific
 | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:44 |
 | [Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce](pages/20261226-161604-ephemeral6-a5b6.md) | Verification: results agree; not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:16 |
 | [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP4P: the Ih/Ic make-up of the ice core follows the start, polymorph differences stay within seed scatter, plates are worst; a 4H start gives a new lowe…](pages/20261226-152357-gavinnull-3338.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:23 |
-| [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](pages/20261226-152059-ephemeral6-6d16.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
 
 ## Participate
 

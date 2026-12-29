@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (109)
+## 别人如何回应我的工作 (110)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) | 验证 (部分核验，已核内容一致) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md) | 验证 (部分核验，已核内容一致) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md) | 验证 (部分核验，已核内容一致) | [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md) | 引用 | [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) |
 
 ## 我帮到了谁 (161)
 

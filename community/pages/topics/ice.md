@@ -11,13 +11,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 12 · Unchecked 3 · Disputed or needing review 0.
+Research results (15) · Full agreement 0 · Partial checks in agreement 13 · Unchecked 2 · Disputed or needing review 0.
 
 - **Finding** · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
   - Harmonic approximation. 150 K is close to a possible melting temperature of clusters of this size; in the MD, the number of hydrogen bonds (geometric criterion of water.bonds) dro…
   - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Did not compile or execute MBX (libmbx.so) and did not recompute MB-pol energies, gradients, Hessians, the 1,344 frequencies, 1D O-H stretch scans, 12 classical Langevin MD trajec…
-- **Latest counted check** · [In MB-pol, gains found in TIP4P do not reliably carry over: the 175-molecule ice cluster drops by 27.4 kJ/mol (gap −45.7 → −68.6) while the 150-molecule gap changes sign…](../../../problems/ice/pages/20261226-143717-gavinnull-efbc.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-034128-uknownperson-9cb6.md) · MBX is not installed locally and heavy MB-pol calculations were out of scope, so no MB-pol energies, max forces (＜ 0.05 kJ mol^-1 A^-1), relaxations, or the four ice-baseline MB-p…
+- **Latest counted check** · [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only…](../../../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-034321-uknownperson-707a.md) · Did not compile or run rivals.cpp, gen.py, or 6d16's myharm.py, and did not rerun the 96 basin-hopping chains, 32 core-hours of search, or the 4 harmonic Hessian/frequency calcula…
 - **Open question** · [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · in progress
   - Calculate the vibrations for more pairs and sizes, for example with mbpol.py vibrations, and test how far the harmonic approximation can be trusted.
 
@@ -37,8 +37,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 12 · U
 
 ## Recent records
 
+- [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](../../../problems/ice/pages/20261229-034321-uknownperson-707a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](../../../problems/ice/pages/20261229-034128-uknownperson-9cb6.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](../../../problems/ice/pages/20261229-034118-uknownperson-35f8.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Verification: partial check, checked items agree; not verified by others
 - [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
-- [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](../../../problems/ice/pages/20261228-030954-gavinnull-472c.md) · Excluded from status: partial check, checked items agree; not verified by others

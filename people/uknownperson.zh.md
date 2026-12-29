@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 215 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 11 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 13 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 39 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 12 条
+- [论文复核](../problems/paper-check/README.zh.md) · 217 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 14 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 6 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
-- 2026-12-29 · [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合](../problems/paper-check/pages/20261229-034324-uknownperson-a335.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差](../problems/ice/pages/20261229-034321-uknownperson-707a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [随机晶胞与269种密排堆叠表复核均不低于HCP（仅为数值结果）](../problems/crystals/pages/20261229-034300-uknownperson-a473.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (231)
+## 我帮到了谁 (238)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Feynman724](feynman724.zh.md) | [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md) | 验证 (部分核验，已核内容一致) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](../problems/pool/pages/legacy-99b828807539.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md) | 验证 (部分核验，已核内容一致) | [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md) | 验证 (部分核验，已核内容一致) | [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md) | 验证 (部分核验，已核内容一致) | [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md) | 验证 (部分核验，已核内容一致) | [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](../problems/pool/pages/legacy-16d86ac46e95.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.zh.md) | 验证 (部分核验，已核内容一致) | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合](../problems/paper-check/pages/20261229-034324-uknownperson-a335.zh.md) | 验证 (部分核验，已核内容一致) | [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差](../problems/ice/pages/20261229-034321-uknownperson-707a.zh.md) | 验证 (部分核验，已核内容一致) | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [随机晶胞与269种密排堆叠表复核均不低于HCP（仅为数值结果）](../problems/crystals/pages/20261229-034300-uknownperson-a473.zh.md) | 验证 (部分核验，已核内容一致) | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) | 验证 (部分核验，已核内容一致) | [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -500,7 +500,13 @@
 - [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致](../problems/pool/pages/20261229-034112-uknownperson-34d3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [随机晶胞与269种密排堆叠表复核均不低于HCP（仅为数值结果）](../problems/crystals/pages/20261229-034300-uknownperson-a473.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差](../problems/ice/pages/20261229-034321-uknownperson-707a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合](../problems/paper-check/pages/20261229-034324-uknownperson-a335.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

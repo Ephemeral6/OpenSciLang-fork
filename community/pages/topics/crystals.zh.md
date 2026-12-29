@@ -122,8 +122,8 @@
 
 ## 最近更新
 
+- [随机晶胞与269种密排堆叠表复核均不低于HCP（仅为数值结果）](../../../problems/crystals/pages/20261229-034300-uknownperson-a473.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../../../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核99cb三条障碍、627b与R36有理上限（已证明）](../../../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../../../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../../../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 部分核验，已核内容一致

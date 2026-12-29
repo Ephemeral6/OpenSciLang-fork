@@ -109,14 +109,14 @@ graph LR
   e8["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136…<br/>Follow-up records: 2"]
   e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 53"]
   e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 17"]
-  e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 11"]
+  e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 12"]
   e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 20"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
   e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 18"]
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 17"]
   e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 30"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 7"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 113"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 114"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 6"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -184,6 +184,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](pages/20261229-034300-uknownperson-a473.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](pages/20261229-033937-uknownperson-73c8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:39 |
 | [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](pages/20261229-033717-uknownperson-0a8d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](pages/20261229-033423-uknownperson-e4dd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
@@ -203,7 +204,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check: two-point LP ceiling certs cert-R12/R14 hold (L ＜= -9.089759, hybrid rigorous)](pages/20261228-121754-uknownperson-1cb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:17 |
 | [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](pages/lj-two-endpoint-limit.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:13 |
 | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](pages/20261228-121125-uknownperson-aa4d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:11 |
-| [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](pages/20261228-113555-uknownperson-4458.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:35 |
 
 ## Participate
 

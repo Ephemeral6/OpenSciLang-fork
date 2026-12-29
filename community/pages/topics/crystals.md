@@ -122,8 +122,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](../../../problems/crystals/pages/20261229-034300-uknownperson-a473.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../../../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../../../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../../../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](../../../problems/crystals/pages/20261229-032745-uknownperson-9995.md) · Verification: partial check, checked items agree; not verified by others
-- [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · partial check, checked items agree

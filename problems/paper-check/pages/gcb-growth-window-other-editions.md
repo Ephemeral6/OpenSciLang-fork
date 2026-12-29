@@ -64,7 +64,8 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](20261228-083343-gavinnull-8926.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
+| [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](20261228-083343-gavinnull-8926.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
+| [Independent recomputation confirms: GCB mostly matches an 11-year window from 2022 onward, while 2020–21 country rates match a 10-year fit](20261229-034324-uknownperson-a335.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 
 ## Participate
 

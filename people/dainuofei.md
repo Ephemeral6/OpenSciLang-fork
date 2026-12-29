@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (109)
+## How others responded to my work (110)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agr…](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.md) | verification (partial check, checked items agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
 | [UknownPerson](uknownperson.md) | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positi…](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [UknownPerson](uknownperson.md) | [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, wi…](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) | verification (partial check, checked items agree) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) |
 | [GavinNull](gavinnull.md) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and …](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.md) | verification (partial check, checked items agree) | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with varia…](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and …](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.md) | citation | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) |
 
 ## How I helped others (161)
 

@@ -90,11 +90,12 @@ C15 的通用优化结果 5.327903886321882 与精确幂图值一致。σ 与 Z 
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](kelvin-curved-tcp.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
+| [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](kelvin-curved-tcp.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
 | [平面最优的 Z、σ、C14 泡沫不是幂图，但拉伸一个等体积幂图即可精确得到](20261226-163706-ephemeral6-154e.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:37 |
 | [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](20261226-173006-ephemeral6-3954.zh.md) | 部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 17:30 |
 | [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](20261227-093827-gavinnull-e643.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:38 |
 | [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](20261227-094539-gavinnull-d8d6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 09:45 |
+| [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](20261229-034442-uknownperson-6b2d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 
 ## 被引用
 

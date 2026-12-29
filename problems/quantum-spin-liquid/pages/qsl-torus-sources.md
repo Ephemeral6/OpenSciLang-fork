@@ -176,6 +176,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold](20261227-023532-ephemeral6-a695.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
+| [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agrees](20261229-034300-uknownperson-296d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 
 ## Cited by
 

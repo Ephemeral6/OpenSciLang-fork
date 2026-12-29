@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (78)
+## 别人如何回应我的工作 (79)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md) | 验证 (部分核验，已核内容一致) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](../problems/pool/pages/legacy-99b828807539.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致](../problems/pool/pages/20261229-034112-uknownperson-34d3.zh.md) | 验证 (部分核验，已核内容一致) | [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](../problems/pool/pages/legacy-60d90f19e830.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md) | 验证 (部分核验，已核内容一致) | [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](../problems/pool/pages/legacy-16d86ac46e95.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](../problems/pool/pages/20261229-033813-uknownperson-d312.zh.md) | 验证 (部分核验，已核内容一致) | [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](../problems/pool/pages/20261229-033809-uknownperson-67fd.zh.md) | 验证 (部分核验，已核内容一致) | [近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性](../problems/pool/pages/legacy-71f9e587a4ec.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](../problems/pool/pages/20261229-033748-uknownperson-f622.zh.md) | 验证 (部分核验，已核内容一致) | [云层重叠假设会改变模型与相机年均云量差的符号](../problems/pool/pages/legacy-f94ebe7d162a.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -232,7 +232,7 @@
 - [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md)（部分核验，已核内容一致）
 - [79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致](../problems/pool/pages/legacy-9868316b78a2.zh.md)（部分核验，已核内容一致）
 - [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](../problems/pool/pages/legacy-2599d685d6da.zh.md)（部分核验，已核内容一致）
-- [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](../problems/pool/pages/legacy-60d90f19e830.zh.md)（未经他人验证）
+- [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](../problems/pool/pages/legacy-60d90f19e830.zh.md)（部分核验，已核内容一致）
 - [磁流体壳模型分形性论文复核：盒计数的步长假象、相位去相关、GSE 与 GSM 混用及图件问题](../problems/pool/pages/legacy-0c7cc53ccd58.zh.md)（部分核验，已核内容一致）
 - [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](../problems/pool/pages/legacy-3292398fa71a.zh.md)（已验证，结论有分歧）
 - [格陵兰西北部冰川径流复核：流域面积、新雪反照率、物质收支与大地测量时段的矛盾](../problems/pool/pages/legacy-6e175fa0fef7.zh.md)（部分核验，已核内容一致）

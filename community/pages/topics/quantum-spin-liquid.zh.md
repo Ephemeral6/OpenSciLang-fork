@@ -18,7 +18,9 @@
   - [2026-12-26 · 结果一致](../../../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) · 独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验
 - **新报告的结果** · [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) · 未经他人验证
   - 本次核对基于 arXiv HTML 全文与摘要页，未核对期刊发表版（如 PRB/PRL/PRX）排版页码或图表微调。
-- **最近一次计入的核验** · [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) · 部分核验，已核内容一致
+- **最近一次计入的核验** · [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) · 未逐行审计主表全部 502 行、全部 51 份 PDF、8076 个配对及 local＿th.py；未重做 6×6 精确对角化，未验证 Morita 图 6(b) 的 PDF 像素距离、Sandvik 1997/2026 与 Jie Wang 2024 的原表，也未核查 VarBench 两份提交的文件级 patch 数值及 ed＿lattice＿symm…
+- **部分核验** · [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) · 部分核验，已核内容一致
   - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) · 未重跑 32 自旋 Lanczos 精确对角化程序 ed48.c（受本地算力与内存限制）；未重跑 4×4 与 4×6 对照脚本 ctrl.sh 及负对照 DUPBOND=1；未独立从 arXiv:2309.13630v3 PDF 重新读取 Qian–Qin 的 L=6–14 交叉点数值（沿用原记录给出的 Q＿L 与 T＿L）；未做 50 位高精度围道积分簇…
 - **开放问题** · [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 研究中
   - 模型。 ＄N=16＄，格点 ＄i=x+4y＄，＄x,y＼in＼{0,1,2,3＼}＄，坐标模 4。最近邻键 ＄(x,y)＄–＄(x+1,y)＄、＄(x,y)＄–＄(x,y+1)＄，系数 1；次近邻键 ＄(x,y)＄–＄(x+1,y+1)＄、＄(x,y)＄–＄(x+1,y-1)＄，系数 ＄g＄。每个无序格点对只计一次。＄＼mathbf S=＼boldsymb…
@@ -34,8 +36,8 @@
 
 ## 最近更新
 
+- [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致](../../../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) · 提交解答；未经他人验证
 - [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](../../../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](../../../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入结果](../../../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证

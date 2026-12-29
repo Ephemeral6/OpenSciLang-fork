@@ -14032,7 +14032,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -19142,7 +19142,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 1,
   "files": [
    "build_log.txt",
@@ -26110,7 +26110,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "compact.py",
@@ -29140,7 +29140,7 @@
    "lit4.py",
    "lit4.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/quantum-spin-liquid/entries/20261227-023532-ephemeral6-a695.md"
  },
  {
@@ -30549,7 +30549,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 4,
   "files": [
    "check.txt",
@@ -39244,7 +39244,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "data_sha256_prefix.txt",
@@ -44071,6 +44071,29 @@
   "path": "problems/pool/entries/20261229-034056-uknownperson-2fc5.md"
  },
  {
+  "id": "20261229-034112-uknownperson-34d3",
+  "problem": "pool",
+  "title": "独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致",
+  "titles": {
+   "en": "Independent check of SWAT+ ET audit: Table 2 inversion, Knoben benchmark, and Table 1 area all hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034112",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-60d90f19e830",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034112-uknownperson-34d3.md"
+ },
+ {
   "id": "20261229-034118-uknownperson-35f8",
   "problem": "ice",
   "title": "复核 90 分子经典非谐 MC 原始块平均与热力学积分",
@@ -44161,5 +44184,133 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-034252-uknownperson-c543.md"
+ },
+ {
+  "id": "20261229-034300-uknownperson-296d",
+  "problem": "quantum-spin-liquid",
+  "title": "独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致",
+  "titles": {
+   "en": "Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agrees"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-034300",
+  "up": "qsl-q-benchmark-table",
+  "uses": [
+   "quantum-spin-liquid",
+   "20261227-023532-ephemeral6-a695"
+  ],
+  "about": "qsl-torus-sources",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "ed_4x4_j1j2_torus.py",
+   "ed_4x4_j1j2_torus_out.txt",
+   "indep_verify_qsl_torus_extra.py",
+   "indep_verify_qsl_torus_extra_out.txt",
+   "indep_verify_qsl_torus_sources.py",
+   "indep_verify_qsl_torus_sources_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-034300-uknownperson-296d.md"
+ },
+ {
+  "id": "20261229-034300-uknownperson-a473",
+  "problem": "crystals",
+  "title": "随机晶胞与269种密排堆叠表复核均不低于HCP（仅为数值结果）",
+  "titles": {
+   "en": "Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034300",
+  "up": "crystal-counterexample",
+  "uses": [],
+  "about": "20261227-012813-gavinnull-99bc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-034300-uknownperson-a473.md"
+ },
+ {
+  "id": "20261229-034321-uknownperson-707a",
+  "problem": "ice",
+  "title": "复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差",
+  "titles": {
+   "en": "Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034321",
+  "up": "20261226-112844-gavinnull-7592",
+  "uses": [],
+  "about": "20261227-034211-gavinnull-7b3d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-034321-uknownperson-707a.md"
+ },
+ {
+  "id": "20261229-034324-uknownperson-a335",
+  "problem": "paper-check",
+  "title": "独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合",
+  "titles": {
+   "en": "Independent recomputation confirms: GCB mostly matches an 11-year window from 2022 onward, while 2020–21 country rates match a 10-year fit"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034324",
+  "up": "gcb-growth-window-other-editions",
+  "uses": [],
+  "about": "20261228-083343-gavinnull-8926",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_gcb.py",
+   "verify_gcb_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261229-034324-uknownperson-a335.md"
+ },
+ {
+  "id": "20261229-034442-uknownperson-6b2d",
+  "problem": "kelvin-foam",
+  "title": "核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算",
+  "titles": {
+   "en": "Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and external catalog match; relaxation unchecked"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-034442",
+  "up": "kelvin-flat-tcp",
+  "uses": [],
+  "about": "kelvin-curved-tcp",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-034442-uknownperson-6b2d.md"
  }
 ]
