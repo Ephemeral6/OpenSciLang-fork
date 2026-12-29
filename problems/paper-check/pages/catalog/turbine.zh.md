@@ -33,7 +33,7 @@
 | 2019 | [Wake Effect of a Horizontal Axis Wind Turbine on the Performance of a Downstream Turbine](https://doi.org/10.3390/en12122395)  | `turbine-395ba838a551` | [1](../../../pool/pages/20261227-021142-ephemeral6-ce3a.zh.md) [2](../../../pool/pages/legacy-71a28fa40767.zh.md) |
 | 2018 | [Interannual variability of wind climates and wind turbine annual energy production](https://doi.org/10.5194/wes-3-651-2018)  | `turbine-fd757ad43aa5` | [1](../../../pool/pages/legacy-37798b870a64.zh.md) |
 | 2018 | [Wind tunnel experiments on wind turbine wakes in yaw: redefining the wake width](https://doi.org/10.5194/wes-3-257-2018)  | `turbine-093d577e09a2` | [1](../../../pool/pages/legacy-d277551a780f.zh.md) |
-| 2017 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908)  | `turbine-6d98952724df` | [1](../../../pool/pages/legacy-aa414a0469e8.zh.md) |
+| 2017 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908)  | `turbine-6d98952724df` | [1](../../../pool/pages/20261229-044430-uknownperson-9b1d.zh.md) [2](../../../pool/pages/legacy-aa414a0469e8.zh.md) |
 
 ## 其他候选论文
 

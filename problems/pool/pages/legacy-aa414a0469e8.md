@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · GavinNull · 12-24 01:40 UTC
+**partial check, checked items agree** · GavinNull · 12-24 01:40 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbine-6d98952724df/friction-line-rounding.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 从额定点与空载点重建�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-aa414a0469e8/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](20261229-044430-uknownperson-9b1d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 
 ## Participate
 

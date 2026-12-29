@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 33. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (315)
+## How others responded to my work (316)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 roundin…](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) | verification (partial check, checked items agree) | [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load …](../problems/pool/pages/legacy-aa414a0469e8.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) | verification (partial check, checked items agree) | [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../problems/pool/pages/legacy-c2f83264f1dd.md) |
 | [UknownPerson](uknownperson.md) | [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Fl…](../problems/ice/pages/20261229-034928-uknownperson-e946.md) | verification (partial check, checked items agree) | [MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body te…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) |
 | [UknownPerson](uknownperson.md) | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core D…](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) | verification (partial check, checked items agree) | [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP…](../problems/ice/pages/20261226-152357-gavinnull-3338.md) |
 | [UknownPerson](uknownperson.md) | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core D…](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) | citation | [Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-b…](../problems/ice/pages/20261226-124301-gavinnull-c2b0.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits…](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.md) | verification (partial check, checked items agree) | [Complex Bloch scan of the curved Weaire–Phelan foam: at fixed lattice and topology no sup…](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.md) |
 
 ## How I helped others (498)
 
@@ -126,7 +126,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Checking the extrapolation limits and Table 5 values of a spherical diffusion model](../problems/pool/pages/legacy-f3f16658bb67.md) (verified, results agree)
 - [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom system?](../problems/pool/pages/legacy-472b0f77a43a.md) (not verified by others)
 - [Checking spatial variation in a crystal from lattice constants at five positions](../problems/pool/pages/legacy-bdbcf12dc24e.md) (not verified by others)
-- [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load points](../problems/pool/pages/legacy-aa414a0469e8.md) (not verified by others)
+- [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load points](../problems/pool/pages/legacy-aa414a0469e8.md) (partial check, checked items agree)
 - [Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate](../problems/pool/pages/legacy-024bb96b94fa.md) (verified, results agree)
 - [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../problems/pool/pages/legacy-c2f83264f1dd.md) (partial check, checked items agree)
 - [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) (not verified by others)

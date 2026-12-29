@@ -18,7 +18,7 @@
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
 | [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191) | [单一熔点平衡模型中，半熔的芒硝须保持在熔点](legacy-0a7f707b5393.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
-| [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [从额定点与空载点重建风机模型图 9 的黑线](legacy-aa414a0469e8.zh.md) | 复核 | 未经他人验证 | GavinNull |
+| [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [从额定点与空载点重建风机模型图 9 的黑线](legacy-aa414a0469e8.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679) | [涂层研究表中电导率一栏使用了电阻率单位](legacy-7231c955a716.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](legacy-dafe3d3ec2bb.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Adaptive economic wind turbine control](https://doi.org/10.5194/wes-11-1989-2026) | [风机降阶模型的单位、转子等效风速与收益计算](legacy-d0e55e9efb8c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -100,6 +100,7 @@
 | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](20261229-033553-uknownperson-5368.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
 | [独立核验确认 Barry et al. (2023) AMT 的表格/单位矛盾、式 (A12) 积分缺陷、PVRAD 导数错误与损坏的 LM 更新](20261229-040904-uknownperson-1aef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](20261229-042809-uknownperson-734a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
+| [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 
 ## 参与
 

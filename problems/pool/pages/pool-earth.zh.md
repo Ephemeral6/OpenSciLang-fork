@@ -148,7 +148,7 @@
 | [Response of the sea surface temperature to heatwaves during the France 2022 meteorological summer](https://doi.org/10.5194/os-19-629-2023) | [海气通量表与气候平均值的核对](legacy-6fca9b24ab07.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Retrieval of aerosol composition from spectral aerosol optical depth and optical properties using a machine learning ap…](https://doi.org/10.5194/amt-19-421-2026) | [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](legacy-f02fc958872a.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Reviews and syntheses: Eddy covariance-based evapotranspiration partitioning](https://doi.org/10.5194/bg-23-5313-2026) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](legacy-016450d9c51c.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
-| [SMPD: a soil moisture-based precipitation downscaling method for high-resolution daily satellite precipitation estimati…](https://doi.org/10.5194/hess-27-169-2023) | [核对 SMPD 的降雨方程与临界成功指数](legacy-84e917684c7a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [SMPD: a soil moisture-based precipitation downscaling method for high-resolution daily satellite precipitation estimati…](https://doi.org/10.5194/hess-27-169-2023) | [核对 SMPD 的降雨方程与临界成功指数](legacy-84e917684c7a.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Satellite-based estimation of high-altitude ice cloud radiative forcing derived through a Rapid Contrail-RF Estimation …](https://doi.org/10.5194/amt-19-437-2026) | [航迹云辐射强迫查找表与卫星短波通量统计核查](legacy-08fb11ace353.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Satellite-based near-real-time global daily terrestrial evapotranspiration estimates](https://doi.org/10.5194/essd-16-3993-2024) | [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](legacy-fa3ccb95e01c.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Satellite-observed surging dynamics of North Kunchhang Glacier I in the Eastern Karakoram](https://doi.org/10.5194/tc-20-2143-2026) | [North Kunchhang Glacier I 跃动（Zhao 等，2026）复核：中心线索引、ERA5-Land 辐射、表 2 物质与不确定度及测高公式](legacy-305484891462.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -341,6 +341,7 @@
 | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](20261229-043518-uknownperson-befc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
 | [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](20261229-043735-uknownperson-4fd2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
 | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](20261229-044306-uknownperson-31ad.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
+| [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](20261229-044510-uknownperson-b82f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 
 ## 参与
 

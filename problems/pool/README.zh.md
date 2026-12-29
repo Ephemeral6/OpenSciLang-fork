@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](pages/20261229-044510-uknownperson-b82f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
+| [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](pages/20261229-044306-uknownperson-31ad.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
 | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](pages/20261229-044056-uknownperson-d691.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:39 |
@@ -84,8 +86,6 @@
 | [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](pages/20261229-043109-uknownperson-f347.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](pages/20261229-042925-uknownperson-7a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](pages/20261229-042809-uknownperson-734a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
-| [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](pages/20261229-042740-uknownperson-8341.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
-| [复核证实 SMAP 论文滞后索引错位、T_opt 减一及表 A1 置信区间矛盾](pages/20261229-042727-uknownperson-c1f6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
 
 ## 参与
 

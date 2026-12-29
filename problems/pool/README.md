@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verifying SMPD (2023): Eqs. (12) & (10), CSI, and Table 1 Contradictions Hold](pages/20261229-044510-uknownperson-b82f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
+| [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](pages/20261229-044430-uknownperson-9b1d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](pages/20261229-044306-uknownperson-31ad.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
 | [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](pages/20261229-044056-uknownperson-d691.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 | [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bounds at dea53ea7](pages/20261229-043950-uknownperson-6ba4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:39 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial verification of SEVIRI multi-layer AOD audit: Planck biases, CAD inversion, and Table 4 pooling conflicts hold](pages/20261229-043109-uknownperson-f347.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretization](pages/20261229-042925-uknownperson-7a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 | [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](pages/20261229-042809-uknownperson-734a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
-| [Partial check of zero-shunt series breakdown: four physical regimes and kernel defects hold](pages/20261229-042740-uknownperson-8341.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
-| [Audit confirms SMAP lag index-shift, T_opt off-by-one, and Table A1 CI flaws](pages/20261229-042727-uknownperson-c1f6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
 
 ## Participate
 
