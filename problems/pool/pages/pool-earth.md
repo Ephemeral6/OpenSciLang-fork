@@ -384,6 +384,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](20261229-092211-uknownperson-d7bb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 | [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](20261229-093440-uknownperson-b867.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [Verified: SWI is invariant under whole-series positive affine transforms with recomputed unclipped extrema](20261229-093626-uknownperson-c6f0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
+| [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](20261229-094041-uknownperson-e203.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 
 ## Participate
 

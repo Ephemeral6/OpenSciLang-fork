@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (409)
+## How others responded to my work (411)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](../problems/pool/pages/20261229-094046-uknownperson-3e76.md) | verification (partial check, checked items agree) | [A 26-term odd-harmonic approximate solution of the Maxwell–Bloch equations and its period…](../problems/pool/pages/legacy-d6cc05efe486.md) |
+| [UknownPerson](uknownperson.md) | [Independent check: Table 1 t reproduces from nominal composition](../problems/pool/pages/20261229-093949-uknownperson-b8cb.md) | verification (partial check, checked items agree) | [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](../problems/pool/pages/20261229-093713-uknownperson-af4b.md) | verification (partial check, checked items agree) | [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in…](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) | citation | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
 | [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | citation | [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N5…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
-| [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
-| [UknownPerson](uknownperson.md) | [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, su…](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.md) | verification (partial check, checked items agree) | [Three papers infer different density quantities; in a toy two-layer average the sign flip…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 
 ## How I helped others (529)
 

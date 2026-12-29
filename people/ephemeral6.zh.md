@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (492)
+## 别人如何回应我的工作 (494)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](../problems/pool/pages/20261229-094041-uknownperson-e203.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：电池四分类召回率冲突与图10差异均成立](../problems/pool/pages/20261229-093856-uknownperson-c49f.zh.md) | 验证 (结果一致) | [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](../problems/pool/pages/20261229-093700-uknownperson-c790.zh.md) | 验证 (部分核验，已核内容一致) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](../problems/pool/pages/legacy-87ea9cb034be.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证 (部分核验，已核内容一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](../problems/pool/pages/20261229-093626-uknownperson-c6f0.zh.md) | 验证 (部分核验，已核内容一致) | [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](../problems/pool/pages/legacy-1fc986f87dd5.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md) | 验证 (部分核验，已核内容一致) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md) |
 
 ## 我帮到了谁 (232)
 

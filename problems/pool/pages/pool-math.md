@@ -117,6 +117,8 @@ This record is written in Chinese. Original title: 数学物理
 | [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](20261229-084526-uknownperson-7625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](20261229-084529-uknownperson-4fea.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [Verified finite-memory Caputo truncation bounds and source paper (37 checks match)](20261229-091006-uknownperson-b73e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [Independent check: two-sided decay forces odd eta; adding evenness gives eta=mu=0](20261229-093356-uknownperson-946f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:33 |
+| [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](20261229-094046-uknownperson-3e76.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 
 ## Participate
 

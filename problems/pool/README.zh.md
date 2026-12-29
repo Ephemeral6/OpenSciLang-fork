@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](pages/20261229-094046-uknownperson-3e76.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
+| [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](pages/20261229-094041-uknownperson-e203.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
+| [独立复核：钙钛矿表1容忍因子可由名义组分复现](pages/20261229-093949-uknownperson-b8cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
 | [独立复核：电池四分类召回率冲突与图10差异均成立](pages/20261229-093856-uknownperson-c49f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
 | [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](pages/20261229-093713-uknownperson-af4b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
 | [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](pages/20261229-093700-uknownperson-c790.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
@@ -75,6 +78,7 @@
 | [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](pages/20261229-093440-uknownperson-b867.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](pages/20261229-093431-uknownperson-14df.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [部分复核：LIG综述与ref49前提成立，APL全文403](pages/20261229-093418-uknownperson-8c10.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
+| [独立核验：双端衰减迫使η为奇函数，加偶对称则η≡μ≡0](pages/20261229-093356-uknownperson-946f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:33 |
 | [部分复核相符：四组光伏参数两组自洽，[47]、[32] 不自洽](pages/20261229-093259-uknownperson-7055.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](pages/20261229-093229-uknownperson-96f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](pages/20261229-093136-uknownperson-3a68.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
@@ -82,10 +86,6 @@
 | [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](pages/20261229-092959-uknownperson-1498.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](pages/20261229-092952-uknownperson-193f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [独立复核：低Pr下McAdams式高估Nu约一倍](pages/20261229-092921-uknownperson-ef57.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
-| [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](pages/20261229-092810-uknownperson-5b46.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:28 |
-| [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
-| [独立核对断裂力学社论 XML：仅两处行内记号无公式](pages/20261229-092614-uknownperson-c204.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
-| [Motte译本推论一页码、定律引用与初速度偏移核验一致](pages/20261229-092214-uknownperson-e69b.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 
 ## 参与
 

@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: the AOD paper gives neither wavelength nor hold-out grouping, and 42.167% is the validation-set reduction](20261228-092810-gavinnull-27da.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 09:28 |
+| [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](20261229-094041-uknownperson-e203.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 
 ## Participate
 

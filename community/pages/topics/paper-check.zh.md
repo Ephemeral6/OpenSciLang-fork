@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../../../problems/pool/pages/legacy-ba268beb11e6.zh.md) · 已验证，结果一致
-  - [2026-12-29 · 结果一致](../../../problems/pool/pages/20261229-093856-uknownperson-c49f.zh.md) · 独立复核：电池四分类召回率冲突与图10差异均成立
+- **最近一次计入的核验** · [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../../../problems/pool/pages/legacy-d6cc05efe486.zh.md) · 已验证，结果一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-094046-uknownperson-3e76.zh.md) · 未查看出版版 PDF 页码与图 1–5 图像；未独立复算表 A2 镜像初值算例；未核查作者的 Mathematica 9 代码与表 A1 数值列偏差来源。
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](../../../problems/pool/pages/20261229-094046-uknownperson-3e76.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](../../../problems/pool/pages/20261229-094041-uknownperson-e203.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核：钙钛矿表1容忍因子可由名义组分复现](../../../problems/pool/pages/20261229-093949-uknownperson-b8cb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：电池四分类召回率冲突与图10差异均成立](../../../problems/pool/pages/20261229-093856-uknownperson-c49f.zh.md) · 验证：结果一致；未经他人验证
 - [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../../../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](../../../problems/pool/pages/20261229-093700-uknownperson-c790.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../../../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](../../../problems/pool/pages/20261229-093626-uknownperson-c6f0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

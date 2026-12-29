@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agrees: Eq. (A1) is anti-periodic with period 51.83 vs true 13.49 and fails after t = 21.22; Table A1 numerical column is off by 6.5e-6](20261227-021807-ephemeral6-9493.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:18 |
+| [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](20261229-094046-uknownperson-3e76.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 
 ## Participate
 

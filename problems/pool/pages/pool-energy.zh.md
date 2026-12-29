@@ -113,6 +113,7 @@
 | [部分复核相符：四组光伏参数两组自洽，[47]、[32] 不自洽](20261229-093259-uknownperson-7055.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](20261229-093629-uknownperson-bfe2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [独立复核：电池四分类召回率冲突与图10差异均成立](20261229-093856-uknownperson-c49f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
+| [独立复核：钙钛矿表1容忍因子可由名义组分复现](20261229-093949-uknownperson-b8cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
 
 ## 参与
 

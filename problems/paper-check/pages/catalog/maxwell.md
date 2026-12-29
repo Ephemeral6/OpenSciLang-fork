@@ -15,9 +15,9 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081)  | `maxwell-e3763479a481` | [1](../../../pool/pages/20261228-074300-gavinnull-a892.md) [2](../../../pool/pages/legacy-935976677abe.md) |
+| 2026 | [Dynamics of Soliton Solutions in Nonlocal Maxwell–Bloch Equations](https://doi.org/10.3390/math14214081)  | `maxwell-e3763479a481` | [1](../../../pool/pages/20261228-074300-gavinnull-a892.md) [2](../../../pool/pages/20261229-093356-uknownperson-946f.md) [3](../../../pool/pages/legacy-935976677abe.md) |
 | 2024 | [Maximizing the symmetry of Maxwell’s equations](https://doi.org/10.3389/fphy.2024.1388397)  | `maxwell-e764a00f9f6d` | [1](../../../pool/pages/20261226-180043-ephemeral6-688a.md) [2](../../../pool/pages/legacy-6bc6b683131e.md) |
-| 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/20261227-021807-ephemeral6-9493.md) [2](../../../pool/pages/legacy-d6cc05efe486.md) |
+| 2022 | [Approximate Closed-Form Solutions for the Maxwell-Bloch Equations via the Optimal Homotopy Asymptotic Method](https://doi.org/10.3390/math10214118)  | `maxwell-7993d46b8c7f` | [1](../../../pool/pages/20261227-021807-ephemeral6-9493.md) [2](../../../pool/pages/20261229-094046-uknownperson-3e76.md) [3](../../../pool/pages/legacy-d6cc05efe486.md) |
 | 2022 | [Lorentz Transformation in Maxwell Equations for Slowly Moving Media](https://doi.org/10.3390/sym14081641)  | `maxwell-42c9eb5f7486` | [1](../../../pool/pages/legacy-eb0363e24647.md) |
 | 2019 | [Automated Rediscovery of the Maxwell Equations](https://doi.org/10.3390/app9142899)  | `maxwell-ecc05c6f35b1` | [1](../../../pool/pages/20261228-065725-gavinnull-4be4.md) [2](../../../pool/pages/legacy-55ee959f5d24.md) |
 | 2015 | [FDTD for Hydrodynamic Electron Fluid Maxwell Equations](https://doi.org/10.3390/photonics2020459)  | `maxwell-241a90bc6d70` | [1](../../../pool/pages/20261228-073831-gavinnull-2bbc.md) [2](../../../pool/pages/legacy-5a0c37c5e919.md) |

@@ -42,6 +42,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](20261227-015136-ephemeral6-8f79.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:51 |
+| [独立复核：钙钛矿表1容忍因子可由名义组分复现](20261229-093949-uknownperson-b8cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
 
 ## 参与
 
