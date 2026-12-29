@@ -1,0 +1,422 @@
+﻿{
+  "files": {
+    "gmd-18-2569-2025.xml": {
+      "bytes": 172409,
+      "sha256_prefix": "4b9fe2e17170d17d",
+      "match": true
+    },
+    "save_kernel_alllev.py": {
+      "bytes": 8888,
+      "sha256_prefix": "097fe517665561b0",
+      "match": true
+    },
+    "era5mlsm2_run_rrtmg_sw_alllev_as_eachmon_eachlev.py": {
+      "bytes": 26026,
+      "sha256_prefix": "9a00b6aac785b20e",
+      "match": true
+    },
+    "era5mlsm2_run_rrtmg_lw_alllev_eachmon_eachlev.py": {
+      "bytes": 20274,
+      "sha256_prefix": "64ff21cce1fd1bf7",
+      "match": true
+    },
+    "m2_run_rrtmg_sw_200hpa_srf_as.py": {
+      "bytes": 20076,
+      "sha256_prefix": "5dc07ceb4734c5a9",
+      "match": true
+    },
+    "m2_run_rrtmg_lw_200hpa_srf.py": {
+      "bytes": 16460,
+      "sha256_prefix": "cfee0f7ff23489b8",
+      "match": true
+    },
+    "rrtmg_sw_instructions.txt": {
+      "bytes": 40628,
+      "sha256_prefix": "9368544de7e57ab4",
+      "match": true
+    },
+    "lw_strat_4emist_kernel.nc": {
+      "bytes": 12141680,
+      "sha256_prefix": "32c20356a0dfa399",
+      "match": true
+    }
+  },
+  "code_and_docs": {
+    "save_kernel_dup_912_7": [
+      [
+        22,
+        "513.2, 621.8, 753.3, 912.7, 912.7])"
+      ]
+    ],
+    "save_kernel_delp_div": [
+      [
+        76,
+        "neta_ker_t[i] = (neta[:,i] - neta0)/(1e-5/delp*10000)"
+      ],
+      [
+        78,
+        "hra_ker_t[i] = (hra[:,i] - hra0)/(1e-5/delp*10000)"
+      ],
+      [
+        95,
+        "nets_ker_t[i] = (nets[:,i] - nets0)/(0.1*dsaod[i]/delp*10000)"
+      ],
+      [
+        97,
+        "hrs_ker_t[i] = (hrs[:,i] - hrs0)/(0.1*dsaod[i]/delp*10000)"
+      ],
+      [
+        114,
+        "netc_ker_t[i] = (netc[:,i] - netc0)/(0.1*dcod[i]/delp*10000)"
+      ],
+      [
+        116,
+        "hrc_ker_t[i] = (hrc[:,i] - hrc0)/(0.1*dcod[i]/delp*10000)"
+      ],
+      [
+        128,
+        "ds = xr.Dataset({'aaod550':(['time','lev','lat'],aaod/delp*10000),"
+      ],
+      [
+        129,
+        "'saod550':(['time','lev','lat'],saod/delp*10000),"
+      ],
+      [
+        130,
+        "'cod550':(['time','lev','lat'],cod/delp*10000),"
+      ]
+    ],
+    "sw_sza_87_clamp": [
+      [
+        47,
+        "if theta > 87:  # will raise error for sza>87"
+      ],
+      [
+        48,
+        "theta = 87"
+      ],
+      [
+        57,
+        "mdpn = np.array([2925,3625,4325,4900,5650,6925,7875,10450,14425,19325,25825,33500,44000,1710]) # unit: cm-1"
+      ]
+    ],
+    "sw_ssa_overwrite_5e5": [
+      [
+        161,
+        "if AOD0[9,l] < 0.00005:"
+      ],
+      [
+        178,
+        "if AOD0[9,l] < 0.00005:"
+      ],
+      [
+        229,
+        "if COD0[9,l] < 0.00005:"
+      ],
+      [
+        246,
+        "if COD0[9,l] < 0.00005:"
+      ]
+    ],
+    "sw_ssa_1_line": [],
+    "sw_co2_line": [
+      [
+        342,
+        "co2 = 525*29/44*1e-6*np.ones(lenp)   # constant co2 for RCP4.5"
+      ]
+    ],
+    "sw_inso_scon": [
+      [
+        415,
+        "inso = inso0[ti%12,th,i]"
+      ]
+    ],
+    "sw_cld_pert_lev": [
+      [
+        545,
+        "ptb_lev = xr.DataArray(top_p[::-1][9:26],coords=[np.arange(17)],dims=['perturbed_lev'])"
+      ],
+      [
+        622,
+        "'up_flx':(['band','time','perturbed_lev','lev','lat'],output1[2]),"
+      ],
+      [
+        623,
+        "'difdn_flx':(['band','time','perturbed_lev','lev','lat'],output1[3]),"
+      ],
+      [
+        624,
+        "'dirdn_flx':(['band','time','perturbed_lev','lev','lat'],output1[4]),"
+      ],
+      [
+        625,
+        "'dn_flx':(['band','time','perturbed_lev','lev','lat'],output1[5]),"
+      ],
+      [
+        626,
+        "'net_flx':(['band','time','perturbed_lev','lev','lat'],output1[6]),"
+      ],
+      [
+        627,
+        "'heat_rate':(['band','time','perturbed_lev','lev','lat'],output1[7]),"
+      ],
+      [
+        628,
+        "'od':(['band','time','perturbed_lev','lev','lat'],od1),"
+      ],
+      [
+        629,
+        "'ssa':(['band','time','perturbed_lev','lev','lat'],ssa1),"
+      ],
+      [
+        630,
+        "'g':(['band','time','perturbed_lev','lev','lat'],g1)},"
+      ],
+      [
+        631,
+        "coords={'lev':lev,'band':band,'time':time,'lat':latt,'perturbed_lev':ptb_lev})"
+      ],
+      [
+        639,
+        "'up_flx':(['time','perturbed_lev','lev','lat'],output1[2]),"
+      ],
+      [
+        640,
+        "'difdn_flx':(['time','perturbed_lev','lev','lat'],output1[3]),"
+      ],
+      [
+        641,
+        "'dirdn_flx':(['time','perturbed_lev','lev','lat'],output1[4]),"
+      ],
+      [
+        642,
+        "'dn_flx':(['time','perturbed_lev','lev','lat'],output1[5]),"
+      ],
+      [
+        643,
+        "'net_flx':(['time','perturbed_lev','lev','lat'],output1[6]),"
+      ],
+      [
+        644,
+        "'heat_rate':(['time','perturbed_lev','lev','lat'],output1[7]),"
+      ],
+      [
+        645,
+        "'od550':(['time','perturbed_lev','lev','lat'],od1),"
+      ],
+      [
+        648,
+        "coords={'lev':lev,'time':time,'lat':latt,'perturbed_lev':ptb_lev})"
+      ]
+    ],
+    "sw_top_p0": [
+      [
+        328,
+        "top_p[0] = p[0] - np.abs(p[0]-p[1])/2"
+      ],
+      [
+        471,
+        "%(p[0],t[0],top_p[0],top_t[0],top_p[1],top_t[1])"
+      ],
+      [
+        538,
+        "top_p[0] = p[0] - np.abs(p[0]-p[1])/2"
+      ]
+    ],
+    "lw_mdpn_5850": [
+      [
+        28,
+        "mdpn = np.array([180,425,565,665,760,900,1030,1130,1285,1435,1640,1940,2165,2315,2490,5850]) # unit: cm-1"
+      ]
+    ],
+    "lw_emis_1_minus_fal": [],
+    "lw_cld_pert_lev": [
+      [
+        439,
+        "ptb_lev = xr.DataArray(top_p[::-1][9:26],coords=[np.arange(17)],dims=['perturbed_lev'])"
+      ],
+      [
+        491,
+        "'up_flx':(['band','time','perturbed_lev','lev','lat'],output1[2]),"
+      ],
+      [
+        492,
+        "'dn_flx':(['band','time','perturbed_lev','lev','lat'],output1[3]),"
+      ],
+      [
+        493,
+        "'net_flx':(['band','time','perturbed_lev','lev','lat'],output1[4]),"
+      ],
+      [
+        494,
+        "'heat_rate':(['band','time','perturbed_lev','lev','lat'],output1[5]),"
+      ],
+      [
+        495,
+        "'od':(['band','time','perturbed_lev','lev','lat'],od1)},"
+      ],
+      [
+        496,
+        "coords={'lev':lev,'band':band,'time':time7,'lat':latt,'perturbed_lev':ptb_lev})"
+      ],
+      [
+        502,
+        "'up_flx':(['time','perturbed_lev','lev','lat'],output1[2]),"
+      ],
+      [
+        503,
+        "'dn_flx':(['time','perturbed_lev','lev','lat'],output1[3]),"
+      ],
+      [
+        504,
+        "'net_flx':(['time','perturbed_lev','lev','lat'],output1[4]),"
+      ],
+      [
+        505,
+        "'heat_rate':(['time','perturbed_lev','lev','lat'],output1[5]),"
+      ],
+      [
+        506,
+        "'od10':(['time','perturbed_lev','lev','lat'],od1)},"
+      ],
+      [
+        507,
+        "coords={'lev':lev,'time':time7,'lat':latt,'perturbed_lev':ptb_lev})"
+      ]
+    ],
+    "sw200_L157": "line += '%7.4f'%aodt[n,l]*dx",
+    "lw200_L139": "abc = (b0+b1*D+b2*(D**2)+b3*(D**3))/(a0*D+a1/(D**2)+a2/(D**3))",
+    "rrtmg_sw_scon_zero_default": true
+  },
+  "lw_netcdf": {
+    "keys": [
+      "aod10",
+      "aod_heat_rate",
+      "aod_net_flx",
+      "aod_net_ker",
+      "aod_rhr_ker",
+      "cod10",
+      "cod_heat_rate",
+      "cod_net_flx",
+      "cod_net_ker",
+      "cod_rhr_ker",
+      "emisT",
+      "lat",
+      "lev",
+      "perturbed_lev",
+      "time"
+    ],
+    "lat_len": 15,
+    "lat_spacing_deg": [
+      4.0
+    ],
+    "lat_min_max": [
+      -28.0,
+      28.0
+    ],
+    "lev_len": 29,
+    "aod_net_shape": [
+      4,
+      12,
+      17,
+      29,
+      15
+    ],
+    "ref_max_flux_div_err_Kd": 1.01e-05,
+    "lev0_nan_fraction": "12240/12240",
+    "cod_net_nonfinite": "274320/354960 (77.28%)",
+    "cod_rhr_nonfinite": "274320/354960 (77.28%)",
+    "cod_ptb4_to_16_nonfinite": "271440/271440",
+    "delp_span_200_over_1p1": 121.24,
+    "lw_ptb4_p_hPa": 91.27,
+    "lw_ptb4_raw_err_pct": 29.27,
+    "lw_ptb4_fix_err_pct": 0.35,
+    "lw_ptb4_diag_rhr": 13.1709,
+    "lw_ptb4_div_raw": 9.3152,
+    "lw_ptb4_div_fix": 13.2174,
+    "lw_ptb16_ratio_raw_200_over_1p1": 147.76,
+    "lw_ptb16_fix_1p1_vs_200": [
+      -3.216,
+      -3.92
+    ],
+    "lw_diag_spread": [
+      {
+        "p_hPa": 200.0,
+        "min": -0.65,
+        "max": 13.93,
+        "spread_pct_of_mean": 204.9
+      },
+      {
+        "p_hPa": 91.27,
+        "min": 5.92,
+        "max": 19.39,
+        "spread_pct_of_mean": 96.3
+      },
+      {
+        "p_hPa": 19.66,
+        "min": -7.18,
+        "max": 2.55,
+        "spread_pct_of_mean": 628.0
+      }
+    ]
+  },
+  "xml_and_theory": {
+    "xml_markers": {
+      "fig3_positive_upward": true,
+      "sect32_manually_set_zero": true,
+      "sect41_5deg": true,
+      "sect41_lw_no_time_loc": true,
+      "sect51_close_to_0": true,
+      "sect51_libRadtran": true,
+      "eq5_K_minus_2": false,
+      "rrtmg_sw_825": true
+    },
+    "table3_sb": {
+      "300": {
+        "Te_calc": 269.698,
+        "Te_table3": 269.7,
+        "match_0p1K": true
+      },
+      "290": {
+        "Te_calc": 267.422,
+        "Te_table3": 267.4,
+        "match_0p1K": true
+      },
+      "200": {
+        "Te_calc": 243.699,
+        "Te_table3": 243.7,
+        "match_0p1K": true
+      },
+      "140": {
+        "Te_calc": 222.91,
+        "Te_table3": 222.9,
+        "match_0p1K": true
+      }
+    },
+    "fig6_double_cos": {
+      "T09_30S": {
+        "cos": 0.752,
+        "S0_cos": 1059.1,
+        "S0_cos2": 796.6
+      },
+      "T09_0": {
+        "cos": 0.659,
+        "S0_cos": 927.6,
+        "S0_cos2": 611.1
+      },
+      "T09_30N": {
+        "cos": 0.389,
+        "S0_cos": 547.6,
+        "S0_cos2": 213.0
+      },
+      "T12_30N": {
+        "cos": 0.625,
+        "S0_cos": 880.3,
+        "S0_cos2": 550.4
+      }
+    },
+    "precedence_bug_int": " 0.0123 0.0123",
+    "precedence_bug_float_typeerror": true,
+    "co2_ppmv": 346.02
+  }
+}
