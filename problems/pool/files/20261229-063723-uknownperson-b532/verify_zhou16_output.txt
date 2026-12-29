@@ -1,0 +1,9 @@
+[CHECK 1] hc/e=1239.8419843320 eV*nm; lam0(0.7 eV)=1771.202835 nm (paper: 1771 nm)
+[CHECK 2] inferred empty um: r0=0.380184, d0=3.091112, a0=0.927976; r/a=0.409692, d/a=3.331026; a/lam0 filled=0.358852, empty=0.523924
+[CHECK 3] Ref39 r: 0.397/1.46=0.271918 um vs 2016 0.2604 um (+4.423%, ratio=1.52458, strict_gap=True)
+[CHECK 3] Ref39 d: 3.228/1.46=2.210959 um vs 2016 2.1172 um (+4.428%, ratio=1.52466, strict_gap=True)
+[CHECK 3] Ref39 a: 0.969/1.46=0.663699 um vs 2016 0.6356 um (+4.421%, ratio=1.52454, strict_gap=True)
+[CHECK 4] Malitson 20C: n(1300)=1.44692, n(1771.2)=1.44125, n(3500)=1.40589; 1.46 vs ns0: +1.301% / -1.284%; a0/ns0=0.64387 um
+[CHECK 5] QWS (unchirped inf): lam0 bilayer=480.41 nm; 497 nm QW center=1832.37 nm (dL=313.76, dH=183.24); 1st gap QW=[1567.2, 2205.5], eq-thick=[1711.2, 2339.9]
+[CHECK 6] All 8 negative-control rejections passed; med=1213.15 nm -> 1.022 eV; double-scale a=0.43534 um; TiO2 a=0.37119 um
+ALL CHECKS PASSED
