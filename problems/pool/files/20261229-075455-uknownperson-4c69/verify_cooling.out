@@ -1,0 +1,38 @@
+=== A. Rational 3-sample discrimination ===
+  geo: ['4', '2', '1', '1/2'] geom? True arith? False
+  lin: ['4', '2', '0', '-2'] geom? False arith? True
+
+=== B. Omitting ambient temperature ===
+  correct: [100.0, 60.0, 40.0, 30.0]
+  wrong_C: [100.0, 50.0, 25.0, 12.5]
+  wrong_K: [100.0, -86.575, -179.8625, -226.50625]
+
+=== C. Explicit Euler stability (k=1, dT0=80) ===
+  dt=0.5: factor=+0.5, step4=+5.0000, exact=10.826823
+  dt=1.0: factor=+0.0, step4=+0.0000, exact=1.465251
+  dt=1.5: factor=-0.5, step4=+5.0000, exact=0.198300
+  dt=2.0: factor=-1.0, step4=+80.0000, exact=0.026837
+  dt=2.5: factor=-1.5, step4=+405.0000, exact=0.003632
+
+=== D. Radiative equivalent coefficient h_rad (eps=0.8, Ta=10C, sigma=5.67e-8) ===
+  h0 = 4.118914 W/(m^2 K)
+  T=  20 C: h_rad=4.3423 (1.0542x h0)
+  T=  50 C: h_rad=5.0768 (1.2326x h0)
+  T= 232 C: h_rad=11.9912 (2.9113x h0)
+  T= 327 C: h_rad=17.6434 (4.2835x h0)
+  T= 631 C: h_rad=48.3444 (11.7372x h0)
+  T=1000 C: h_rad=120.0860 (29.1548x h0)
+  Pure-convection check at h=100, T=1000 C: limit h0/h=0.0412, actual h_rad/h=1.2009
+
+=== E. Iron plate (V/A=0.005 m, rho=7870, c=450) Euler + independent midpoint integral ===
+  h= 10: Euler(.01) Sb=389.8 Pb=292.7 hot=94.4s cold=869.3s ratio=9.21 | Euler(.001) Sb=389.8 Pb=292.7 | Midpt Sb=389.80 Pb=292.73
+  h= 25: Euler(.01) Sb=450.8 Pb=305.5 hot=84.6s cold=421.5s ratio=4.98 | Euler(.001) Sb=450.8 Pb=305.5 | Midpt Sb=450.76 Pb=305.47
+  h= 50: Euler(.01) Sb=503.2 Pb=313.7 hot=72.2s cold=226.8s ratio=3.14 | Euler(.001) Sb=503.2 Pb=313.7 | Midpt Sb=503.20 Pb=313.68
+  h=100: Euler(.01) Sb=549.8 Pb=319.4 hot=55.8s cold=117.9s ratio=2.11 | Euler(.001) Sb=549.8 Pb=319.4 | Midpt Sb=549.83 Pb=319.44
+
+=== F. Historical scale conversions (12=36C or 33=100C) ===
+   72 parts: (12=36C) 216.0 C, (33=100C) 218.2 C
+   96 parts: (12=36C) 288.0 C, (33=100C) 290.9 C
+   97 parts: (12=36C) 291.0 C, (33=100C) 293.9 C
+  145 parts: (12=36C) 435.0 C, (33=100C) 439.4 C
+  146 parts: (12=36C) 438.0 C, (33=100C) 442.4 C
