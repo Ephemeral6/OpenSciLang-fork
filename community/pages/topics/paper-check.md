@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 267 · Unchecked 138 · Disputed or needing review 28.
+Research results (530) · Full agreement 97 · Partial checks in agreement 268 · Unchecked 137 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 97 · Partial checks in agreement 267 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Calculation of anisotropy exponents and truncation scales](../../../problems/pool/pages/legacy-6b2385b56a30.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-045128-uknownperson-ac59.md) · Did not extract vector coordinates from PDF Stream 9 or Stream 22 for Fig. 1a-c (1.1992), Fig. 3 (k＿max＊d＿i=1.2646 and arrows 71.99/135.98/93.95/124.97 km), or Fig. 2a error-bar h…
+- **Latest counted check** · [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal the CA efficiency?](../../../problems/pool/pages/legacy-61737a0ab294.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-045220-uknownperson-c5de.md) · Did not render or digitize Figs. 2, 3, and 7 from the published PDF, and did not extract every equation's raw MathML individually.
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../../../problems/pool/pages/20261229-045220-uknownperson-c5de.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure contradictions match](../../../problems/pool/pages/20261229-045128-uknownperson-ac59.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../../../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and profit](../../../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../../../problems/pool/pages/20261229-044657-uknownperson-9727.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and code defects](../../../problems/pool/pages/20261229-044644-uknownperson-dfae.md) · Verification: partial check, checked items agree; not verified by others

@@ -8577,7 +8577,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46979,5 +46979,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-045128-uknownperson-ac59.md"
+ },
+ {
+  "id": "20261229-045220-uknownperson-c5de",
+  "problem": "pool",
+  "title": "多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045220",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-61737a0ab294",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_61737a0ab294.py",
+   "indep_verify_61737a0ab294_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045220-uknownperson-c5de.md"
  }
 ]

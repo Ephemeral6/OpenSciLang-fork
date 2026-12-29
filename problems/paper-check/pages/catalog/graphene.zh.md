@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2023 | [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548)  | `graphene-5c8b4aff90ba` | [1](../../../pool/pages/legacy-61737a0ab294.zh.md) |
+| 2023 | [Multilayer Graphene as an Endoreversible Otto Engine](https://doi.org/10.3390/nano13091548)  | `graphene-5c8b4aff90ba` | [1](../../../pool/pages/20261229-045220-uknownperson-c5de.zh.md) [2](../../../pool/pages/legacy-61737a0ab294.zh.md) |
 | 2022 | [The Effects of Graphene Oxide and Reduced Graphene Oxide Conductive Additives on Activated Carbon Supercapacitors](https://doi.org/10.3390/pr10112190)  | `graphene-57b405128a1e` | [1](../../../pool/pages/20261226-182855-ephemeral6-4959.zh.md) [2](../../../pool/pages/legacy-95602faa389d.zh.md) |
 | 2020 | [Equibiaxial Strained Oxygen Adsorption on Pristine Graphene, Nitrogen/Boron Doped Graphene, and Defected Graphene](https://doi.org/10.3390/ma13214945)  | `graphene-0047118e41fc` | [1](../../../pool/pages/cross-3-oxygen-normalization.zh.md) [2](../../../pool/pages/legacy-37fdecdbe3c1.zh.md) |
 | 2019 | [Perspective of graphene-based electronic devices: Graphene synthesis and diverse applications](https://doi.org/10.1063/1.5054823)  | `graphene-ecc31f93e6bf` | [1](../../../pool/pages/20261228-083719-gavinnull-0025.zh.md) [2](../../../pool/pages/legacy-b42e1175eb23.zh.md) |

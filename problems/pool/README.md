@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](pages/20261229-045220-uknownperson-c5de.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:52 |
 | [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure contradictions match](pages/20261229-045128-uknownperson-ac59.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](pages/20261229-044959-uknownperson-c7a3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 | [Partial check agrees on Anand & Bottasso (2026) wind turbine ROM units, Table 1, and profit](pages/20261229-044726-uknownperson-cf6e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, and table defects hold](pages/20261229-043420-uknownperson-0bf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](pages/20261229-043346-uknownperson-1c4a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:33 |
 | [Verified Bedmap Himalayas data contamination, dv/dt flip, and clutter-code bugs](pages/20261229-043251-uknownperson-1ba5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
-| [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](pages/20261229-043244-uknownperson-fd9d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 
 ## Participate
 

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 303 records
+- [Paper checks](../problems/paper-check/README.md) · 304 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 16 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 19 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure contradictions match](../problems/pool/pages/20261229-045128-uknownperson-ac59.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and profit](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects match](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (346)
+## How I helped others (347)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) | verification (partial check, checked items agree) | [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal th…](../problems/pool/pages/legacy-61737a0ab294.md) |
 | [Feynman724](feynman724.md) | [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure…](../problems/pool/pages/20261229-045128-uknownperson-ac59.md) | verification (partial check, checked items agree) | [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) |
 | [GavinNull](gavinnull.md) | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) | verification (partial check, checked items agree) | [Are displacement differences between two site classes always 15% to 30% for magnitudes up…](../problems/pool/pages/legacy-b9d569020b69.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and prof…](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) | verification (partial check, checked items agree) | [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) |
 | [Feynman724](feynman724.md) | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects…](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) | verification (partial check, checked items agree) | [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) |
-| [GavinNull](gavinnull.md) | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) | verification (partial check, checked items agree) | [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -615,3 +615,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and profit](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure contradictions match](../problems/pool/pages/20261229-045128-uknownperson-ac59.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) (Verification: partial check, checked items agree; not verified by others)

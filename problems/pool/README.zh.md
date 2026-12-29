@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](pages/20261229-045220-uknownperson-c5de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:52 |
 | [部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符](pages/20261229-045128-uknownperson-ac59.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 | [Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
@@ -85,7 +86,6 @@
 | [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](pages/20261229-043420-uknownperson-0bf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](pages/20261229-043346-uknownperson-1c4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:33 |
 | [核实 Bedmap Himalayas 数据污染、dv/dt反向与杂波代码缺陷](pages/20261229-043251-uknownperson-1ba5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
-| [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](pages/20261229-043244-uknownperson-fd9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 
 ## 参与
 
