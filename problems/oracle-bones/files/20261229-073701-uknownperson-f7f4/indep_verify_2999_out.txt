@@ -1,0 +1,44 @@
+=== 1. CORPUS & STRATA === total=10077, counts={'HD': 164, 'P1': 5998, 'P1附': 643, 'P2': 1294, 'P3': 808, 'P4': 807, 'P5': 363}
+
+=== 2. LAMBDA GRID (Set 1 & Set 2, real vs shuffled) ===
+  lam=   0: Set1=3045.73 (ref 3045.73, sh=3045.73), Set2=3076.07 (ref 3076.07)
+  lam=0.05: Set1=3132.48 (ref 3132.48, sh=3041.65), Set2=3183.28 (ref 3183.28)
+  lam= 0.1: Set1=3192.98 (ref 3192.98, sh=3012.65), Set2=3220.20 (ref 3220.20)
+  lam=0.15: Set1=3233.57 (ref 3233.57, sh=3005.07), Set2=3257.20 (ref 3257.20)
+  lam= 0.2: Set1=3254.82 (ref 3254.82, sh=2976.65), Set2=3272.20 (ref 3272.20)
+  lam= 0.3: Set1=3272.65 (ref 3272.65, sh=2899.32), Set2=3282.37 (ref 3282.37)
+  lam= 0.4: Set1=3282.15 (ref 3282.15, sh=2850.40), Set2=3284.70 (ref 3284.70)
+  lam= 0.5: Set1=3283.65 (ref 3283.65, sh=2797.40), Set2=3271.28 (ref 3271.28)
+  lam= 0.6: Set1=3261.65 (ref 3261.65, sh=2731.40), Set2=3248.28 (ref 3248.28)
+  lam= 0.8: Set1=3227.65 (ref 3227.65, sh=2620.40), Set2=3217.28 (ref 3217.28)
+  lam=   1: Set1=3202.65 (ref 3202.65, sh=2516.40), Set2=3206.28 (ref 3206.28)
+  lam=1.25: Set1=3175.65 (ref 3175.65, sh=2386.40), Set2=3170.28 (ref 3170.28)
+  lam= 1.5: Set1=3144.65 (ref 3144.65, sh=2300.40), Set2=3140.28 (ref 3140.28)
+  lam=   2: Set1=3105.65 (ref 3105.65, sh=2170.40), Set2=3095.28 (ref 3095.28)
+  lam=   3: Set1=3037.65 (ref 3037.65, sh=1961.40), Set2=3036.28 (ref 3036.28)
+  lam=   5: Set1=2965.65 (ref 2965.65, sh=1726.40), Set2=2979.28 (ref 2979.28)
+  Selected lambda on Set 1 = 0.5 (score 3283.65, matches ref 0.5: True)
+
+=== 3. POOLED 8 CELLS (lam=0.5, exact vs ref output.json) ===
+  dec=True  sz=1: U_first= 441 U=440.53 S=423.35 C=498.10 (dU=+4.80, dS=+6.23) | sh_S=20.3% sh_C=388.80 | same=725 cross=475 noHD=683
+  dec=True  sz=2: U_first= 601 U=601.10 S=481.13 C=665.03 (dU=+5.33, dS=+15.32) | sh_S=18.8% sh_C=519.00 | same=1024 cross=176 noHD=332
+  dec=True  sz=4: U_first= 779 U=779.00 S=590.73 C=836.00 (dU=+4.75, dS=+20.44) | sh_S=18.9% sh_C=684.00 | same=1187 cross=13 noHD=249
+  dec=True  sz=8: U_first=1004 U=1004.00 S=634.00 C=1007.00 (dU=+0.25, dS=+31.08) | sh_S=19.5% sh_C=954.00 | same=1200 cross=0 noHD=148
+  dec=False sz=1: U_first= 456 U=461.17 S=472.58 C=585.80 (dU=+10.39, dS=+9.43) | sh_S=18.8% sh_C=392.75 | same=761 cross=439 noHD=386
+  dec=False sz=2: U_first= 795 U=795.00 S=478.85 C=853.00 (dU=+4.83, dS=+31.18) | sh_S=18.0% sh_C=707.00 | same=1110 cross=90 noHD=529
+  dec=False sz=4: U_first= 986 U=986.00 S=706.57 C=1030.00 (dU=+3.67, dS=+26.95) | sh_S=21.8% sh_C=971.00 | same=1194 cross=6 noHD=128
+  dec=False sz=8: U_first=1055 U=1055.00 S=817.42 C=1080.00 (dU=+2.08, dS=+21.88) | sh_S=14.1% sh_C=1000.00 | same=1200 cross=0 noHD=145
+
+=== 4. UNDEC sz=1 SAME/CROSS & BREAK-EVEN ===
+  same (761/1200=63.4%): gain=+20.96 pp; cross (439/1200): loss=-7.95 pp; break-even=27.50% (ref ~27.5%)
+  undec sz=1 2000-boot CI (seed=42): C-U=[6.35, 14.61] (ref [6.36, 14.52]), C-S=[5.04, 14.01] (ref [4.89, 14.24])
+
+=== 5. TWO-CHOICE DEMO (HD206 vs H33134/H8058 and HD264) ===
+  given HD206: 丁丑卜在◎[yhwcw]其助舞戉若不用; opt1 H33134: 癸卯貞旬亡祸在◎; opt2 HD264: 己未卜在◎其[dciu8]佑疒
+    U=0.150 vs 0.381, S=0.000 vs 1.000, C=0.150 vs 0.881
+  given HD206: 丁丑卜在◎[yhwcw]其助舞戉若不用; opt1 H8058: □入五在◎; opt2 HD264: 己未卜在◎其[dciu8]佑疒
+    U=0.171 vs 0.381, S=0.000 vs 1.000, C=0.171 vs 0.881
+
+=== 6. SET 2 STANDALONE === U=3076.07, S=2293.67, C=3271.28, C-U=+4.07 pp (ref +4.1 pp)
+
+ALL INDEPENDENT CHECKS PASSED.
