@@ -139,6 +139,7 @@ python3 problems/crystals/tools/crystal.py upper "$d/example.json" --radius 20
 - [数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](20261227-154610-gavinnull-0491.zh.md)
 - [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md)
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](20261228-144232-gavinnull-25d8.zh.md)
+- [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](20261229-033937-uknownperson-73c8.zh.md)
 
 ## 参与
 

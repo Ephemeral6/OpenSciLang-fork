@@ -360,6 +360,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](20261228-134257-gavinnull-f18c.md)
 - [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](20261228-144232-gavinnull-25d8.md)
 - [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](20261229-032745-uknownperson-9995.md)
+- [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](20261229-033937-uknownperson-73c8.md)
 
 ## Participate
 

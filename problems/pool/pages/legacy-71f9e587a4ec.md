@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · Feynman724 · 12-25 03:41 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 03:41 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/7a6747b6a8f8dbae545fa58b2a1eda0aa7dd07fe/contributions/phonon-81e38ba225b3/brucite-overtone-parity-and-birge-sponer-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-71f9e587a4ec/original.json), 72 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy, and Talwar Eqs. (6)–(7) unitarity failures](20261229-033809-uknownperson-67fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 
 ## Participate
 

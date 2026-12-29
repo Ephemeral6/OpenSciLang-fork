@@ -30,7 +30,8 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower](20261228-082315-gavinnull-28cf.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
+| [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower](20261228-082315-gavinnull-28cf.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
+| [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](20261229-033842-uknownperson-501f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 
 ## Participate
 

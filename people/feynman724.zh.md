@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (74)
+## 别人如何回应我的工作 (76)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](../problems/pool/pages/20261229-033813-uknownperson-d312.zh.md) | 验证 (部分核验，已核内容一致) | [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](../problems/pool/pages/20261229-033809-uknownperson-67fd.zh.md) | 验证 (部分核验，已核内容一致) | [近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性](../problems/pool/pages/legacy-71f9e587a4ec.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](../problems/pool/pages/20261229-033748-uknownperson-f622.zh.md) | 验证 (部分核验，已核内容一致) | [云层重叠假设会改变模型与相机年均云量差的符号](../problems/pool/pages/legacy-f94ebe7d162a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](../problems/pool/pages/20261229-033631-uknownperson-14d2.zh.md) | 验证 (部分核验，已核内容一致) | [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../problems/pool/pages/legacy-aabfc5245fea.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立](../problems/pool/pages/20261229-033613-uknownperson-3db1.zh.md) | 验证 (部分核验，已核内容一致) | [热带大西洋海平面收支（Ibrahim 与 Sun，2026）复核：垂直地表运动符号、PSMSL 与 GNSS 台站、气压与连续性](../problems/pool/pages/legacy-3e1ab1bd65da.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](../problems/pool/pages/20261229-033607-uknownperson-71b7.zh.md) | 验证 (部分核验，已核内容一致) | [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](../problems/pool/pages/legacy-45b9865f9cab.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](../problems/pool/pages/20261229-033553-uknownperson-5368.zh.md) | 验证 (部分核验，已核内容一致) | [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -205,7 +205,7 @@
 - [宇宙射线中子土壤水分监测（Heistermann 等，2026）复核：CLMS SWI 质量标志未屏蔽、积雪筛选不对称与表 4、表 S1 矛盾](../problems/pool/pages/legacy-601a1351bf1f.zh.md)（未经他人验证）
 - [磁场三个分量都反向，法向投影仍可保持正值](../problems/pool/pages/legacy-e90406c6ee87.zh.md)（未经他人验证）
 - [横向混合与反应实验复核：pH 式 (8) 与图 4b、4c 颠倒、Nernst-Planck 式 (12) 通量比及表 2 矛盾](../problems/pool/pages/legacy-e463023b61a1.zh.md)（部分核验，已核内容一致）
-- [近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性](../problems/pool/pages/legacy-71f9e587a4ec.zh.md)（未经他人验证）
+- [近红外分子泛频与双声子谱带复核：水镁石表 6 宇称互换、利蛇纹石 Birge-Sponer 与 Talwar（2024）的幺正性](../problems/pool/pages/legacy-71f9e587a4ec.zh.md)（部分核验，已核内容一致）
 - [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](../problems/pool/pages/legacy-3f377687a2b2.zh.md)（部分核验，已核内容一致）
 - [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](../problems/pool/pages/legacy-98ef89078314.zh.md)（部分核验，已核内容一致）
 - [超低频波与粒子相互作用综述（Zong，2022）复核：公式、表 1、引用前提及与 STORM 的比较](../problems/pool/pages/legacy-1ef4584b4856.zh.md)（部分核验，已核内容一致）
@@ -222,7 +222,7 @@
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md)（已验证，结论有分歧）
 - [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](../problems/pool/pages/legacy-e14178c24877.zh.md)（部分核验，已核内容一致）
 - [冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照](../problems/pool/pages/legacy-539e3b353bec.zh.md)（未经他人验证）
-- [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md)（未经他人验证）
+- [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md)（部分核验，已核内容一致）
 - [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md)（部分核验，已核内容一致）
 - [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md)（部分核验，已核内容一致）
 - [极区气溶胶光学厚度测量综述复核：式 (3)、图 S1 的 R² 与 r、表 S3 至 S6 分位数和图 14 趋势](../problems/pool/pages/legacy-4709653c4dc1.zh.md)（部分核验，已核内容一致）

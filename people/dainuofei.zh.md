@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (108)
+## 别人如何回应我的工作 (109)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md) | 验证 (部分核验，已核内容一致) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md) | 验证 (部分核验，已核内容一致) | [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](../problems/kelvin-foam/pages/kelvin-bv-lattice.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md) | 引用 | [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md) | 引用 | [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) |
 
 ## 我帮到了谁 (161)
 
@@ -63,7 +63,7 @@
 - [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)、[编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)、[编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)、[九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md)、[独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)
 - [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md)、[独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](../problems/quantum-spin-liquid/pages/20261226-155505-gavinnull-15ea.zh.md)
 - [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md)（部分核验，已核内容一致）
-- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)（部分核验，已核内容一致）；他人的后续研究：[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)、[数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md)、[下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md)、[每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md)
+- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)（部分核验，已核内容一致）；他人的后续研究：[加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)、[数值复核成立：谐波常数约 5.4692（原记录略低），小超胞未见违反局部界（仅数值）](../problems/crystals/pages/20261227-154610-gavinnull-0491.zh.md)、[下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md)、[每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md)、[复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md)
 - [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)（部分核验，已核内容一致）
 - [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)（部分核验，已核内容一致）；他人的后续研究：[不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](../problems/wide-binaries/pages/wide-all-e-tail.zh.md)
 - [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](../problems/pool/pages/bowdoin-timing.zh.md)（验证：结果一致；未经他人验证）

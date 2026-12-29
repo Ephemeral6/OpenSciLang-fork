@@ -7,23 +7,19 @@
 
 ## Research review · How many water molecules make the first piece of ice, and what decides it?
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 9 · Unchecked 6 · Disputed or needing review 0.
+Research results (15) · Full agreement 0 · Partial checks in agreement 10 · Unchecked 5 · Disputed or needing review 0.
 
-- **Finding** · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](../../../problems/ice/pages/ice-150-search.md) · partial check, checked items agree
-  - Chinese original · - 各类的下降量大于最终差值的绝对值，几轮搜索之间还曾多次换号。只在所列候选中比较。搜索有共同的起点和代码，几条路径还共享中间终点，重放成功也不构成独立发现。不能断言全局最低、从 150 个分子开始冰就占优，或尺寸增大时只换号一次。
-  - [2026-12-27 · partial check, checked items agree](../../../problems/ice/pages/20261227-015656-gavinnull-0fbb.md) · The 143 archives, subset counts, interval proof of local minimality and threshold sensitivity were not checked.
-- **Recent finding** · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · not verified by others
+- **Finding** · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
   - Harmonic approximation. 150 K is close to a possible melting temperature of clusters of this size; in the MD, the number of hydrogen bonds (geometric criterion of water.bonds) dro…
-- **Latest counted check** · [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (…](../../../problems/ice/pages/20261226-181827-ephemeral6-5432.md) · partial check, checked items agree
-  - [2026-12-27 · partial check, checked items agree](../../../problems/ice/pages/20261227-110607-gavinnull-f788.md) · The n12 and n20 negative controls were not repeated.
+  - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Did not compile or execute MBX (libmbx.so) and did not recompute MB-pol energies, gradients, Hessians, the 1,344 frequencies, 1D O-H stretch scans, 12 classical Langevin MD trajec…
 - **Open question** · [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · in progress
   - Calculate the vibrations for more pairs and sizes, for example with mbpol.py vibrations, and test how far the harmonic approximation can be trusted.
 
-**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/ice/pages/ice-150-search.md)
+**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md)
 
 ## Open calls and checks
 
@@ -39,8 +35,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 9 · Un
 
 ## Recent records
 
-- [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · not verified by others
+- [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Verification: partial check, checked items agree; not verified by others
+- [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
 - [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](../../../problems/ice/pages/20261228-030954-gavinnull-472c.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](../../../problems/ice/pages/20261228-022152-gavinnull-a375.md) · Excluded from status: results agree; not verified by others
 - [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](../../../problems/ice/pages/20261227-150521-gavinnull-45ec.md) · Excluded from status: results agree; not verified by others
-- [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](../../../problems/ice/pages/20261227-144320-gavinnull-267a.md) · Excluded from status: results agree; not verified by others

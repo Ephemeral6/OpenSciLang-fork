@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 178 · Unchecked 230 · Disputed or needing review 26.
+Research results (530) · Full agreement 96 · Partial checks in agreement 180 · Unchecked 228 · Disputed or needing review 26.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 96 · Partial checks in agreement 178 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Cloud overlap assumptions can change the sign of the annual cloud fraction contrast](../../../problems/pool/pages/legacy-f94ebe7d162a.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-033748-uknownperson-f622.md) · Did not download the 1.02 GB ACCESS＿AM2＿daily.zip or 22.1 GB ACCESS＿AM2＿hourly.zip archives, so the 701-day max/random overlap means (0.8172 and 0.9159), rsuscs/rsdscs albedo pert…
+- **Latest counted check** · [(Cheng et al. 2026): pre＿NDVI leakage/phenology confounding, +1 d duration bug, elbow bugs, and Fig. 4/Sect. 3.3 discrepancies](../../../problems/pool/pages/legacy-b5749bf16038.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-033813-uknownperson-d312.md) · Zenodo record 21395256 file downloads returned an HTTP 403 unusual-traffic restriction page (offering /unblock); following guidelines, no retry or bypass was attempted. Consequent…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -132,8 +132,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](../../../problems/pool/pages/20261229-033813-uknownperson-d312.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy, and Talwar Eqs. (6)–(7) unitarity failures](../../../problems/pool/pages/20261229-033809-uknownperson-67fd.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Pei (2023) cloud normalization and Tables 1-2: verified claims hold](../../../problems/pool/pages/20261229-033748-uknownperson-f622.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Berg et al. 2026 audit: paper, figures, Table S1, and arithmetic match; Zenodo HTTP 403 unchecked](../../../problems/pool/pages/20261229-033631-uknownperson-14d2.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Ibrahim ＆ Sun (2026) sea-level audit: C1–C5 and controls hold](../../../problems/pool/pages/20261229-033613-uknownperson-3db1.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check confirms seven core defects in Keshtgar et al. (2023)](../../../problems/pool/pages/20261229-033607-uknownperson-71b7.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial Verification Holds: Eq. (2) Sign and Precedence Errors, Eq. (4) 180° Flip, and Pre-Tilt vs Fig. 2a Conflict](../../../problems/pool/pages/20261229-033553-uknownperson-5368.md) · Verification: partial check, checked items agree; not verified by others

@@ -112,11 +112,11 @@ graph LR
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 11"]
   e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 20"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
-  e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 17"]
+  e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 18"]
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 17"]
   e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 30"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 7"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 112"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 113"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 6"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -184,10 +184,11 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](pages/20261229-033937-uknownperson-73c8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:39 |
 | [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](pages/20261229-033717-uknownperson-0a8d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](pages/20261229-033423-uknownperson-e4dd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](pages/20261229-032745-uknownperson-9995.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
-| [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](pages/20261228-144232-gavinnull-25d8.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 14:42 |
+| [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](pages/20261228-144232-gavinnull-25d8.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 14:42 |
 | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](pages/20261228-134459-gavinnull-e3ce.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 13:44 |
 | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](pages/20261228-134257-gavinnull-f18c.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 13:42 |
 | [Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at least 6.12×10⁻⁴ (proved)](pages/20261228-134112-uknownperson-d978.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
@@ -203,7 +204,6 @@ The following results are cited by other records and still need complete verific
 | [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728 found none (numerical)](pages/lj-two-endpoint-limit.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:13 |
 | [Independent interval check: virial transfer stays 1.8e-4 below HCP at spacing 0.9712 (proved)](pages/20261228-121125-uknownperson-aa4d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:11 |
 | [Independent exact verification passes: minimal distance ＞ 0.707136 and two companion proved results agree](pages/20261228-113555-uknownperson-4458.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 11:35 |
-| [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](pages/lj-lean-weighted.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 06:50 |
 
 ## Participate
 

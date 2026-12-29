@@ -7,9 +7,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 11 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
-- [Paper checks](../problems/paper-check/README.md) · 211 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 38 records
+- [Paper checks](../problems/paper-check/README.md) · 213 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 20 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 17 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
@@ -22,15 +23,14 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 10 records
 
 ## Recent work
 
+- 2026-12-29 · [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, with matching sensitivity and overlap](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Pei (2023) cloud normalization and Tables 1-2: verified claims hold](../problems/pool/pages/20261229-033748-uknownperson-f622.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Berg et al. 2026 audit: paper, figures, Table S1, and arithmetic match; Zenodo HTTP 403 unchecked](../problems/pool/pages/20261229-033631-uknownperson-14d2.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Ibrahim ＆ Sun (2026) sea-level audit: C1–C5 and controls hold](../problems/pool/pages/20261229-033613-uknownperson-3db1.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](../problems/pool/pages/20261229-033813-uknownperson-d312.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy, and Talwar Eqs. (6)–(7) unitarity failures](../problems/pool/pages/20261229-033809-uknownperson-67fd.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (220)
+## How I helped others (225)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positi…](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) | verification (partial check, checked items agree) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) |
+| [dainuofei](dainuofei.md) | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positi…](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
+| [GavinNull](gavinnull.md) | [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmoni…](../problems/ice/pages/20261229-033842-uknownperson-501f.md) | verification (partial check, checked items agree) | [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K d…](../problems/ice/pages/20261228-082315-gavinnull-28cf.md) |
 | [dainuofei](dainuofei.md) | [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, wi…](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) | verification (partial check, checked items agree) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) |
-| [Feynman724](feynman724.md) | [Independent check of Pei (2023) cloud normalization and Tables 1-2: verified claims hold](../problems/pool/pages/20261229-033748-uknownperson-f622.md) | verification (partial check, checked items agree) | [Cloud overlap assumptions can change the sign of the annual cloud fraction contrast](../problems/pool/pages/legacy-f94ebe7d162a.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) | verification (partial check, checked items agree) | [Survey of literature methods for the lower bound: over ten families compared, three obstr…](../problems/crystals/pages/20261228-132358-gavinnull-99cb.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) | citation | [Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) |
-| [GavinNull](gavinnull.md) | [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) | citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
+| [Feynman724](feynman724.md) | [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](../problems/pool/pages/20261229-033813-uknownperson-d312.md) | verification (partial check, checked items agree) | [(Cheng et al. 2026): pre＿NDVI leakage/phenology confounding, +1 d duration bug, elbow bug…](../problems/pool/pages/legacy-b5749bf16038.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -493,4 +493,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Berg et al. 2026 audit: paper, figures, Table S1, and arithmetic match; Zenodo HTTP 403 unchecked](../problems/pool/pages/20261229-033631-uknownperson-14d2.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Pei (2023) cloud normalization and Tables 1-2: verified claims hold](../problems/pool/pages/20261229-033748-uknownperson-f622.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy, and Talwar Eqs. (6)–(7) unitarity failures](../problems/pool/pages/20261229-033809-uknownperson-67fd.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](../problems/pool/pages/20261229-033813-uknownperson-d312.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, with matching sensitivity and overlap](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](../problems/ice/pages/20261229-033842-uknownperson-501f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) (Verification: partial check, checked items agree; not verified by others)

@@ -19,7 +19,7 @@
 | 2024 | [Competition between Electron–Phonon and Spin–Phonon Interaction on the Band Gap and Phonon Spectrum in Magnetic Semiconductors](https://doi.org/10.3390/app14051686)  | `phonon-c25cbada5385` | [1](../../../pool/pages/20261228-062703-gavinnull-4ce0.zh.md) [2](../../../pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | 2024 | [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002)  | `phonon-77c345125c1a` | [1](../../../pool/pages/legacy-bb1da2abc10f.zh.md) |
 | 2023 | [Phonon–Phonon Interactions in the Polarization Dependence of Raman Scattering](https://doi.org/10.1021/acs.jpcc.3c03850)  | `phonon-541414ea9561` | [1](../../../pool/pages/20261226-070028-gavinnull-f97e.zh.md) [2](../../../pool/pages/legacy-ec71e390ed7b.zh.md) [3](../../../pool/pages/verify-6-raman-occupation.zh.md) |
-| 2022 | [Molecular overtones and two-phonon combination bands in the near-infrared spectra of talc, brucite and lizardite](https://doi.org/10.5194/ejm-34-627-2022)  | `phonon-81e38ba225b3` | [1](../../../pool/pages/legacy-71f9e587a4ec.zh.md) |
+| 2022 | [Molecular overtones and two-phonon combination bands in the near-infrared spectra of talc, brucite and lizardite](https://doi.org/10.5194/ejm-34-627-2022)  | `phonon-81e38ba225b3` | [1](../../../pool/pages/20261229-033809-uknownperson-67fd.zh.md) [2](../../../pool/pages/legacy-71f9e587a4ec.zh.md) |
 | 2020 | [Measuring the Electron–Phonon Interaction in Two-Dimensional Superconductors with He-Atom Scattering](https://doi.org/10.3390/condmat5040079)  | `phonon-191545d1da3f` | [1](../../../pool/pages/legacy-4f4d7ce6f985.zh.md) |
 
 ## 其他候选论文
