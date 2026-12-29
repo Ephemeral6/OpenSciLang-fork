@@ -1,0 +1,59 @@
+XML file: acp-26-4289-2026.xml (226338 bytes, SHA-256=26e44104109b30e075be3908184881697aa58facbc611c8dd4b999ff95dfac1c)
+
+[1] Text/metadata checks directly from acp-26-4289-2026.xml
+  license URIs: ['creativecommons.org/licenses/by/4.0/']
+  keyword 'shortwave': 1 hits
+  keyword 'longwave': 0 hits
+  keyword 'smooth': 0 hits
+  keyword 'running mean': 0 hits
+  keyword 'moving average': 0 hits
+  keyword 'rolling mean': 0 hits
+  keyword '60-month': 0 hits
+  keyword '5-year': 0 hits
+  keyword '4417809': 2 hits
+  keyword '19208551': 0 hits
+  Sect. 3.1.3 snippet: 0.49, 0.42, 0.18 Wm −2 K −1 ). However, the full range of observational estimates of EIS-driven pattern effect ranges from 0.69–1.13
+  Zenodo ref snippet: e Low-Cloud Radiative Feedback Pattern Effect and its Uncertainty, Zenodo [code], 10.5281/zenodo.4417809 , 2026. Tang et al.(2019a)Tang, Rumbold, Ellis, Kelley, Mulcahy, Sellar, Walton, and Jone
+  Eq. (2) text snippet: summing all local responses. Since the meteorological kernels are local, they are invariant to changes in the pattern of surface warming. The impac
+
+[2] Eq. (1) sign convention collision (downward-positive flux)
+  F_2x=3.7, lam_hist=-1.8, d_lam=+0.6 => lam_eq=-1.2 W m^-2 K^-1
+  Physical -F_2x/lam: hist=+2.0556 K -> eq=+3.0833 K (dECS=+1.0278 K)
+  Literal  +F_2x/lam: hist=-2.0556 K -> eq=-3.0833 K (dECS=-1.0278 K)
+  At Table F1 AMIP lam=-0.37: +F_2x/lam=-10.00 K vs -F_2x/lam=+10.00 K
+
+[3] Eq. (4) variance-partition algebraic witnesses (exact Fractions)
+  3a (C'=0, K1=K2): 2*Cov(A1,A2)=2, Var(lam)=4, Var(A)=4, eps_Eq4=0
+  3b (1-CCF K'=C'=(-1,0,0,1)): Var(lam)=9/4, 2*Cov(A,B)=1, Var(D)=1/4, eps_Eq4=5/4 vs Var(lam)-Var(A+B)=1/4
+  3c (control, Cov(A,B)=0): both formulas identically equal Var(D)=1
+
+[4] Table F1 parsed directly from acp-26-4289-2026.xml
+  AMIP: 7-row mean=-0.4929 [-0.4979,-0.4879] vs printed=-0.51 compat=False | sd0=[0.2232,0.2317] sd1=[0.2411,0.2503] printed_SD=0.24
+  Hist: 7-row mean=-0.0229 [-0.0279,-0.0179] vs printed=-0.02 compat=True | sd0=[0.1331,0.1390] sd1=[0.1437,0.1502] printed_SD=0.14
+  Fast: 7-row mean=+0.1514 [+0.1464,+0.1564] vs printed=+0.15 compat=True | sd0=[0.0831,0.0902] sd1=[0.0897,0.0974] printed_SD=0.09
+  Slow: 7-row mean=+0.3729 [+0.3679,+0.3779] vs printed=+0.39 compat=False | sd0=[0.0964,0.1043] sd1=[0.1041,0.1127] printed_SD=0.10
+  Exact rounding-interval gap: AMIP=1/140 (0.00714), Slow=1/140 (0.00714) W m^-2 K^-1
+  120-subset search (ddof=0): 3 matches -> [['modelavg × mod'], ['mod × modelavg'], ['mod × mod']]
+  120-subset search (ddof=1): 0 matches -> []
+  Bilinear symmetry check (Row 2 vs Row 3):
+    AMIP: mod × modelavg=-0.34 vs modelavg × mod=-0.35 | strictly_disjoint=False
+    Hist: mod × modelavg=-0.01 vs modelavg × mod=+0.01 | strictly_disjoint=True
+    Fast: mod × modelavg=+0.13 vs modelavg × mod=+0.13 | strictly_disjoint=False
+    Slow: mod × modelavg=+0.28 vs modelavg × mod=+0.29 | strictly_disjoint=False
+
+[5] Pattern effect Delta_lambda = lambda_eq - lambda_hist
+  mod × mod         : Fast-Hist=+0.17, Slow-Hist=+0.33, Slow-AMIP=+0.66
+  mod × modelavg    : Fast-Hist=+0.14, Slow-Hist=+0.29, Slow-AMIP=+0.62
+  modelavg × mod    : Fast-Hist=+0.12, Slow-Hist=+0.28, Slow-AMIP=+0.64
+  CERES × mod       : Fast-Hist=+0.20, Slow-Hist=+0.45, Slow-AMIP=+0.98
+  MODIS × mod       : Fast-Hist=+0.29, Slow-Hist=+0.62, Slow-AMIP=+1.30
+  ISCCP × mod       : Fast-Hist=+0.20, Slow-Hist=+0.45, Slow-AMIP=+1.05
+  PATMOS × mod      : Fast-Hist=+0.10, Slow-Hist=+0.35, Slow-AMIP=+0.81
+
+[6] 60-month centered rolling-mean boundary loss & OLS slope distortion
+  AMIP/Hist (27 yr): drops 59/324 (18.21%)
+  4xCO2-fast (20 yr): drops 59/240 (24.58%)
+  4xCO2-slow slice(240,1752) (126 yr): drops 59/1512 (3.90%)
+  20-yr exp T_g (tau=4 yr) + linear CCF: dTg/dt bias=-15.99%, dCCF/dTg inflation=+19.04%
+
+ALL CHECKS PASSED.
