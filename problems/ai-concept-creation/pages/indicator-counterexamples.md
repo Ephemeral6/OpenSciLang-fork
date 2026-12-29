@@ -115,6 +115,12 @@ Proposed proof goal · For all rationals c0 ＞= 0, h_schema ＞ c0, k_abs ＞= 
 
 Results cited directly or indirectly still awaiting complete verification: 1.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Giving a probe more answers can make prior training harder to identify from accuracy](probe-budget-twins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:42 |
+
 ## Cited by
 
 - [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](blind-evaluator-protocol.md)

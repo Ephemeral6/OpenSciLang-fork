@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](pages/20261229-060421-uknownperson-ae72.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
+| [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](pages/20261229-060258-uknownperson-34cb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](pages/20261229-060145-uknownperson-9005.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T_2 range match record](pages/20261229-055621-uknownperson-f51a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](pages/20261229-055536-uknownperson-f285.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:55 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-balance record](pages/20261229-053938-uknownperson-f32f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 | [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and unit closure](pages/20261229-053845-uknownperson-d0ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [Partial verification of axion halo-model exclusion: red exceedance, 7 spans, and blue/red ratio match](pages/20261229-053816-uknownperson-6296.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
-| [Partial check of cooling law and kernel audit: counterexamples, quantization, 1701 enumeration, and doc bug agree](pages/20261229-053806-uknownperson-c06d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
-| [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](pages/20261229-053332-uknownperson-4681.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 
 ## Participate
 

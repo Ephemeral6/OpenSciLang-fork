@@ -111,7 +111,9 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 9"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 10"]
+  e1["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 1"]
+  e0 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -136,6 +138,7 @@ graph LR
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
+| [Giving a probe more answers can make prior training harder to identify from accuracy](pages/probe-budget-twins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:42 |
 | [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](pages/approximate-gating-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
 | [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |

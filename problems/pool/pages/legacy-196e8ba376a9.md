@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:13 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:13 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/hsc-halo-rank-21/tail-projection-dimension-and-domain-audit.json).
 
@@ -45,6 +45,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-02637ca91379/original.json)
   - [Comparison of seventeen weak-lensing halo models](legacy-02637ca91379.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](20261229-060421-uknownperson-ae72.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
 
 ## Participate
 

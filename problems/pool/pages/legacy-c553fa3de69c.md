@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:40 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:40 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kirchhoff-source/rattle-kirchhoff-kernel.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Scope of applicability from Maxwell's equations to lumped circuits](legacy-bdaf1ce6967d.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c553fa3de69c/original.json)
   - [Circuit laws in Kirchhoff's original text of 1845](legacy-af77ff534802.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](20261229-060258-uknownperson-34cb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 
 ## Participate
 

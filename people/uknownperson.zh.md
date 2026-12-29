@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 338 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 9 条
-- [待验证题库](../problems/pool/README.zh.md) · 31 条
+- [论文复核](../problems/paper-check/README.zh.md) · 339 条
+- [待验证题库](../problems/pool/README.zh.md) · 32 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 10 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](../problems/ai-concept-creation/pages/background-source-check.zh.md) · 未经他人验证
 - 2026-12-29 · [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](../problems/ai-concept-creation/pages/cognitive-levels-vs-continuum.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (400)
+## 我帮到了谁 (402)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.zh.md) | [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md) | 验证 (部分核验，已核内容一致) | [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md) | 验证 (部分核验，已核内容一致) | [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) | 验证 (部分核验，已核内容一致) | [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](../problems/pool/pages/20261229-055242-uknownperson-6d63.zh.md) | 验证 (部分核验，已核内容一致) | [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md) | 验证 (部分核验，已核内容一致) | [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -662,6 +662,7 @@
 - [近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界](../problems/ai-concept-creation/pages/approximate-gating-scaling.zh.md)（未经他人验证）
 - [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [测验给的答案越多，有时越难从准确率看出网络学过哪条规则](../problems/ai-concept-creation/pages/probe-budget-twins.zh.md)（未经他人验证）
 - [六个内核契约强度、锚点行号与速度舍入误差部分核验相符](../problems/pool/pages/20261229-054328-uknownperson-dead.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -677,3 +678,5 @@
 - [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](../problems/ai-concept-creation/pages/background-source-check.zh.md)（未经他人验证）
 - [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

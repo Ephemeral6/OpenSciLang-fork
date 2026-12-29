@@ -5482,7 +5482,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5618,7 +5618,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48193,6 +48193,48 @@
   "path": "problems/pool/entries/20261229-054248-uknownperson-3e50.md"
  },
  {
+  "id": "probe-budget-twins",
+  "problem": "ai-concept-creation",
+  "title": "测验给的答案越多，有时越难从准确率看出网络学过哪条规则",
+  "titles": {
+   "en": "Giving a probe more answers can make prior training harder to identify from accuracy"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-054255",
+  "up": "indicator-counterexamples",
+  "uses": [
+   "indicator-counterexamples"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "analysis.py",
+   "blocks.jsonl",
+   "cross.json",
+   "crosscheck.py",
+   "dev.jsonl",
+   "fresh.jsonl",
+   "guide.md",
+   "holdout-plan.md",
+   "holdout.py",
+   "plan.md",
+   "precision-plan.md",
+   "precision.jsonl",
+   "precision.py",
+   "scale-plan.md",
+   "scale.py",
+   "scales.jsonl",
+   "twins.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/probe-budget-twins.md"
+ },
+ {
   "id": "20261229-054328-uknownperson-dead",
   "problem": "pool",
   "title": "六个内核契约强度、锚点行号与速度舍入误差部分核验相符",
@@ -48585,5 +48627,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-060145-uknownperson-9005.md"
+ },
+ {
+  "id": "20261229-060258-uknownperson-34cb",
+  "problem": "pool",
+  "title": "部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符",
+  "titles": {
+   "en": "Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060258",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-c553fa3de69c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_kirchhoff_independent.py",
+   "verify_kirchhoff_independent_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-060258-uknownperson-34cb.md"
+ },
+ {
+  "id": "20261229-060421-uknownperson-ae72",
+  "problem": "pool",
+  "title": "hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致",
+  "titles": {
+   "en": "Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060421",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-196e8ba376a9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_196e8ba376a9.py",
+   "indep_verify_196e8ba376a9_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-060421-uknownperson-ae72.md"
  }
 ]

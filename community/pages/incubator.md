@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 9 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 10 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,7 +20,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (9) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 9 · Disputed or needing review 0.
+Research results (10) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 10 · Disputed or needing review 0.
 
 - **Finding** · [Check of the three cited background papers: metadata and summaries match with one nuance noted](../../problems/ai-concept-creation/pages/background-source-check.md) · not verified by others
   - Only public abstract pages and .bib metadata were inspected; full PDF text, quantitative tables, statistical tests, and potential revisions (e.g., differences between the arXiv pr…

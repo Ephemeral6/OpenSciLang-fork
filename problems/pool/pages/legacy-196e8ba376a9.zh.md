@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 18:13 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:13 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/hsc-halo-rank-21/tail-projection-dimension-and-domain-audit.json)。
 
@@ -43,6 +43,12 @@
 
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-02637ca91379/original.json)
   - [比较十七个弱引力透镜晕模型](legacy-02637ca91379.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](20261229-060421-uknownperson-ae72.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
 
 ## 参与
 

@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 18:40 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:40 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kirchhoff-source/rattle-kirchhoff-kernel.json)。
 
@@ -47,6 +47,12 @@
   - [从麦克斯韦方程到集总电路的适用范围](legacy-bdaf1ce6967d.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c553fa3de69c/original.json)
   - [基尔霍夫 1845 年原文中的电路定律](legacy-af77ff534802.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](20261229-060258-uknownperson-34cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 
 ## 参与
 

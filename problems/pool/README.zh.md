@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](pages/20261229-060421-uknownperson-ae72.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
+| [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](pages/20261229-060258-uknownperson-34cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](pages/20261229-060145-uknownperson-9005.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
 | [pysr-ratio 分界线跃变、对数底相变与 T_2 值域核验一致](pages/20261229-055621-uknownperson-f51a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](pages/20261229-055536-uknownperson-f285.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:55 |
@@ -84,8 +86,6 @@
 | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](pages/20261229-053938-uknownperson-f32f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 | [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](pages/20261229-053845-uknownperson-d0ce.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](pages/20261229-053816-uknownperson-6296.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
-| [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](pages/20261229-053806-uknownperson-c06d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
-| [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](pages/20261229-053332-uknownperson-4681.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 
 ## 参与
 

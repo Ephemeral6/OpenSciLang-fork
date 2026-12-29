@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (26)
+## 别人如何回应我的工作 (28)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md) | 验证 (部分核验，已核内容一致) | [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md) | 验证 (部分核验，已核内容一致) | [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](../problems/pool/pages/20261229-055242-uknownperson-6d63.zh.md) | 验证 (部分核验，已核内容一致) | [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md) | 验证 (部分核验，已核内容一致) | [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](../problems/pool/pages/20261229-053845-uknownperson-d0ce.zh.md) | 验证 (部分核验，已核内容一致) | [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -84,13 +84,13 @@
 - [若背景加速度 a 为正的常量，式 (24) 的旋转速度在远处随 √(ar) 增长](../problems/pool/pages/legacy-c6be26e1807d.zh.md)（部分核验，已核内容一致）
 - [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md)（未经他人验证）
 - [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md)（部分核验，已核内容一致）
-- [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md)（未经他人验证）
+- [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md)（部分核验，已核内容一致）
 - [表 3 计数行的 Z = 1.90 即使计入舍入，双侧标准正态 p 值也大于 0.0567](../problems/pool/pages/legacy-fe9211986637.zh.md)（部分核验，已核内容一致）
 - [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md)（未经他人验证）
 - [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md)（部分核验，已核内容一致）
 - [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md)（未经他人验证）
 - [按 100 mW/cm² 辐照度和所报电压、填充因子，两种电流密度即使计入舍入也算不出 30.98% 效率](../problems/pool/pages/legacy-cb9962fcd82e.zh.md)（部分核验，已核内容一致）
-- [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md)（未经他人验证）
+- [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md)（部分核验，已核内容一致）
 - [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md)（部分核验，已核内容一致）
 - [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md)（未经他人验证）
 - [胡克弹性定律的 Rattle 表述](../problems/pool/pages/legacy-a37a6dd73d2f.zh.md)（未经他人验证）
