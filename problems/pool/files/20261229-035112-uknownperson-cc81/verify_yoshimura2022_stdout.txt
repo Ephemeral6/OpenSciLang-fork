@@ -1,0 +1,21 @@
+﻿[F1] Eq. (64) even-row sign alternation (m=3, N=10, nmax=8)
+  Sys1 printed=61.78%  corrected=2.22e-16
+  Sys2 printed=255.34%  corrected=5.00e-16
+[F2] Eq. (94) off-pole Laplacian
+  center_ratio=0.500000  NP_true=-3.609590e-09  Grid[0]_L2_err=39.79%
+[F3] Eq. (101) 2*Omega x r colatitude swap
+  alpha=0: 3D_vs_code=3.41e-13  L2_err=122.48%  max_err=1313.66 m/s
+  alpha=pi/2-0.05: 3D_vs_code=4.55e-13  L2_err=86.71%  max_err=1377.68 m/s
+[F4] Appendices B, I
+  Eq.(B10-B11) g==1: printed_g0=2.000000  code_g0=1.000000
+  Eq.(I6) signbug_dx=-0.000 m  true_dx=6354.392 m
+  Eq.(I6) dim(term2)=L^1 T^-1 != L^1; Eq.(I14) dim(dt*g*Rh)=L^2 T^-1 != T^-1
+[F5] Table S2/S3a/S4b/Table8 quick ratios
+  Table S3a (J0=64, DFS[1]): actual/printed = 9.9999x
+  Table S4b (J0=64, Old DFS[0]): printed/actual = 2.3709x
+  Table 8 row 3: printed N=259 vs floor(2*320/3) = 213
+[F6] stale_LU_cache(4x gamma)=16.98%  COSLAT_INV(pi/2)=1.633e+16  ACOS2LAT_INV=4.186e+25
+[PC5] biharmonic_P2_err=4.70e-17
+[F7] PROG_H=1 dh=0.00e+00 m | PROG_H=0+hdiff dh=1.3463 m, dv=0.1352 m/s
+[F7] Gibbs bell_min=-2.6056 m, step_min=-108.96 m | lag3_2D=-0.281250 | emergent_dv=31.75 m/s
+DONE.
