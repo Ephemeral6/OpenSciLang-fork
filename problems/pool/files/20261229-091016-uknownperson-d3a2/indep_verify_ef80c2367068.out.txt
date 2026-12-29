@@ -1,0 +1,20 @@
+[1] Einstein §5 collinear formula (c = 1)
+  u = 3/5, v = 3/5 -> (u+v)/(1+uv) = 15/17 (~0.8823529412 c)
+
+[2] 1+1D Lorentz boost matrix multiplication L(v) @ L(u)
+  gamma_u = gamma_v = 5/4, gamma_comp = 17/8, gamma_comp*beta_comp = 15/8, w = 15/17
+
+[3] Rapidity addition tanh(atanh(u) + atanh(v))
+  exp(2*phi_u)=4, exp(2*phi_w)=16, exact (r-1)/(r+1)=15/17, float=0.8823529411764706
+
+[4] Worldline Lorentz transformation (x' = u t' -> lab frame)
+  (x',t')=(3,5) -> (x,t)=(15/2,17/2) -> x/t = 15/17
+
+[5] Galilean sum vs naive clamp min(u+v, 1) vs Einstein §5
+  Galilean=6/5 (1.2000 c, exceeds c by 1/5); clamp=1 (error vs exact = +2/17 = +0.117647 c)
+
+[6] Rational formula, subluminal gap identity, exhaustive q,s<=30 grid & controls
+  Verified 77284 reduced rational pairs (0 <= p/q, r/s < 1, q,s <= 30): ALL subluminal & exact.
+  Controls: 1/3 (+) 1/3 = 3/5; 3/5 (+) (-3/5) = 0; 3/5 (+) 0 = 3/5; 1 (+) 3/5 = 1 (ALL PASS)
+
+ALL CHECKS PASSED.
