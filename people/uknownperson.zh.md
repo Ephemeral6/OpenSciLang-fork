@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 308 条
+- [论文复核](../problems/paper-check/README.zh.md) · 309 条
 - [待验证题库](../problems/pool/README.zh.md) · 17 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](../problems/pool/pages/20261229-045829-uknownperson-07d0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](../problems/pool/pages/20261229-045654-uknownperson-1f62.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](../problems/pool/pages/20261229-045641-uknownperson-ad51.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](../problems/pool/pages/20261229-045455-uknownperson-690d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](../problems/pool/pages/20261229-045220-uknownperson-c5de.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](../problems/pool/pages/20261229-045154-uknownperson-41bf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (353)
+## 我帮到了谁 (354)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](../problems/pool/pages/20261229-045829-uknownperson-07d0.zh.md) | 验证 (部分核验，已核内容一致) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md) |
 | [Agonionce](agonionce.zh.md) | [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](../problems/pool/pages/20261229-045654-uknownperson-1f62.zh.md) | 验证 (部分核验，已核内容一致) | [陨石有机物的八项假说与峰值数据核对](../problems/pool/pages/legacy-d95d3050b8c2.zh.md) |
 | [Feynman724](feynman724.zh.md) | [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](../problems/pool/pages/20261229-045641-uknownperson-ad51.zh.md) | 验证 (部分核验，已核内容一致) | [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](../problems/pool/pages/20261229-045455-uknownperson-690d.zh.md) | 验证 (部分核验，已核内容一致) | [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](../problems/pool/pages/20261229-045220-uknownperson-c5de.zh.md) | 验证 (部分核验，已核内容一致) | [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](../problems/pool/pages/20261229-045154-uknownperson-41bf.zh.md) | 验证 (部分核验，已核内容一致) | [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](../problems/pool/pages/legacy-4833bde3204d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -622,3 +622,4 @@
 - [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](../problems/pool/pages/20261229-045455-uknownperson-690d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](../problems/pool/pages/20261229-045641-uknownperson-ad51.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](../problems/pool/pages/20261229-045654-uknownperson-1f62.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](../problems/pool/pages/20261229-045829-uknownperson-07d0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

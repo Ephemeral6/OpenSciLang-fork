@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (319)
+## 别人如何回应我的工作 (320)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](../problems/pool/pages/20261229-045829-uknownperson-07d0.zh.md) | 验证 (部分核验，已核内容一致) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](../problems/pool/pages/20261229-045220-uknownperson-c5de.zh.md) | 验证 (部分核验，已核内容一致) | [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](../problems/pool/pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证 (部分核验，已核内容一致) | [震级不超过 6.5 时，两类场地位移差是否都在 15% 至 30% 之间](../problems/pool/pages/legacy-b9d569020b69.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) | 验证 (部分核验，已核内容一致) | [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证 (部分核验，已核内容一致) | [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -106,7 +106,7 @@
 - [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md)（未经他人验证）
 - [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md)（部分核验，已核内容一致）
 - [复核 GW190425 源参考系中的啁啾质量](../problems/pool/pages/legacy-f29af32afa5e.zh.md)（部分核验，已核内容一致）
-- [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md)（未经他人验证）
+- [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md)（部分核验，已核内容一致）
 - [由总光度和爱丁顿光度复算表 3 的光度比](../problems/pool/pages/legacy-880f4bd93f8f.zh.md)（已验证，结果一致）
 - [正不动点稳定区间与吸引闭曲线的出现条件是否相容](../problems/pool/pages/legacy-725a2eb20753.zh.md)（已验证，结果一致）
 - [用两种代入方式复算表 2 的活度系数与过量吉布斯能](../problems/pool/pages/legacy-dafe3d3ec2bb.zh.md)（部分核验，已核内容一致）

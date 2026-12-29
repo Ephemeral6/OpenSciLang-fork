@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 33. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (319)
+## How others responded to my work (320)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismat…](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) | verification (partial check, checked items agree) | [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 G…](../problems/pool/pages/legacy-bb1da2abc10f.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) | verification (partial check, checked items agree) | [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal th…](../problems/pool/pages/legacy-61737a0ab294.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) | verification (partial check, checked items agree) | [Are displacement differences between two site classes always 15% to 30% for magnitudes up…](../problems/pool/pages/legacy-b9d569020b69.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) | verification (partial check, checked items agree) | [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 roundin…](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) | verification (partial check, checked items agree) | [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load …](../problems/pool/pages/legacy-aa414a0469e8.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) | verification (partial check, checked items agree) | [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../problems/pool/pages/legacy-c2f83264f1dd.md) |
 
 ## How I helped others (498)
 
@@ -106,7 +106,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) (not verified by others)
 - [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) (partial check, checked items agree)
 - [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) (partial check, checked items agree)
-- [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 GHz?](../problems/pool/pages/legacy-bb1da2abc10f.md) (not verified by others)
+- [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 GHz?](../problems/pool/pages/legacy-bb1da2abc10f.md) (partial check, checked items agree)
 - [Luminosity ratios in Table 3 recalculated from total and Eddington luminosities](../problems/pool/pages/legacy-880f4bd93f8f.md) (verified, results agree)
 - [Is the stability interval of the positive fixed point compatible with the condition for an attracting closed curve?](../problems/pool/pages/legacy-725a2eb20753.md) (verified, results agree)
 - [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substitutions](../problems/pool/pages/legacy-dafe3d3ec2bb.md) (partial check, checked items agree)

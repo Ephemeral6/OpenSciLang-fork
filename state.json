@@ -8673,7 +8673,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47172,5 +47172,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-045654-uknownperson-1f62.md"
+ },
+ {
+  "id": "20261229-045829-uknownperson-07d0",
+  "problem": "pool",
+  "title": "铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045829",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-bb1da2abc10f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_phonon.py",
+   "indep_verify_phonon_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045829-uknownperson-07d0.md"
  }
 ]

@@ -23,7 +23,7 @@
 | [Direct Imaging of Nanoscale Ferroelectric Domains and Polarization Reversal in Ferroelectric Capacitors](https://doi.org/10.1021/acs.nanolett.5c05032) | [相反极化区域的应变相差 0.12 个百分点](legacy-2d8bccab471a.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Electron Correlation and High-Temperature Superconductivity](https://doi.org/10.3390/condmat11010004) | [库珀对间距增加 10% 时，库仑能变化的精算值为 −11.86 meV，线性近似为 −13 meV](legacy-d29da9063c3f.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Helicity Enhanced Torsion Sensor Based on Liquid Filled Twisted Photonic Crystal Fibers](https://doi.org/10.3390/s20051490) | [两种单调模型都符合八个已测设置，在未测组合 (3.925, 1.488) 分别预测 254 和 307 nm·mm/rad](legacy-591fa01ab7c2.zh.md) | 反例 | 未经他人验证 | UknownPerson |
-| [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](legacy-bb1da2abc10f.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [High-gain lithium niobate brillouin laser with tunable phonon frequency of 1∼31 GHz](https://doi.org/10.3389/fphy.2024.1402002) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](legacy-bb1da2abc10f.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Hollow-Core Photonic Crystal Fiber Mach–Zehnder Interferometer for Gas Sensing](https://doi.org/10.3390/s20102807) | [在等间距的合成光谱中，删掉回到氮气的那一帧，按最近波谷追踪会把 +1,220 pm 的红移读成 −480 pm 的蓝移](legacy-ef16115206c0.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Integrated photonic crystal selective emitter for thermophotovoltaics](https://doi.org/10.1117/1.jnp.10.016014) | [0.7 eV 对应的光伏截止波长 1771.20 nm 与原文吻合](legacy-242da66d604a.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Large Uniaxial Magnetic Anisotropy of Hexagonal Fe-Hf-Sb Alloys](https://doi.org/10.3390/cryst10060430) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](legacy-b0867ae5aee7.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
@@ -70,6 +70,7 @@
 | [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](20261228-083822-gavinnull-3a52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:38 |
 | [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](20261228-084356-gavinnull-8f77.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:43 |
 | [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](20261229-033809-uknownperson-67fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
+| [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](20261229-045829-uknownperson-07d0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
 
 ## 参与
 

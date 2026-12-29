@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · GavinNull · 12-23 14:25 UTC
+**partial check, checked items agree** · GavinNull · 12-23 14:25 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/phonon-77c345125c1a/width-floor.json).
 
@@ -39,6 +39,12 @@ The import notes are in Chinese. Original title: 铌酸锂环形波导的声子�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-bb1da2abc10f/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](20261229-045829-uknownperson-07d0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
 
 ## Participate
 
