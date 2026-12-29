@@ -1,0 +1,65 @@
+=== 1. NCBI Datasets v2 (13 cited assemblies) ===
+  total_count=13, returned=13
+  GCA_003991215.1 | Morbakka virulenta | 2019-01-03 | Scaffold | 0.95 Gb
+  GCA_021229015.1 | Solen grandis | 2021-12-19 | Chromosome | 1.32 Gb
+  GCA_038502155.1 | Parochlus steinenii | 2024-04-26 | Contig | 0.14 Gb
+  GCA_046119055.2 | Gorgonocephalus arcticus | 2025-07-18 | Scaffold | 2.62 Gb
+  GCA_051362365.1 | Solen grandis | 2025-07-15 | Chromosome | 1.22 Gb
+  GCA_907163375.1 | Prostheceraeus crozeri | 2022-07-16 | Scaffold | 2.07 Gb
+  GCA_964187785.1 | Amphiscolops sp. MND2022 | 2024-06-18 | Chromosome | 1.07 Gb
+  GCA_964266695.1 | Phyllidia flava | 2024-09-25 | Chromosome | 1.90 Gb
+  GCA_965120465.1 | Ophioderma longicauda | 2025-02-11 | Chromosome | 3.24 Gb
+  GCA_973358045.1 | Acrocnida brachiata | 2025-10-26 | Chromosome | 1.66 Gb
+  GCA_977019725.1 | Tylodina perversa | 2025-11-08 | Chromosome | 1.54 Gb
+  GCA_978679055.1 | Tylodina rafinesquii | 2026-02-26 | Chromosome | 1.51 Gb
+  GCF_964204645.1 | Tubulanus polymorphus | 2024-12-06 | Chromosome | 0.27 Gb
+
+=== 2. ENA Portal API (11 sampled sequencing runs) ===
+  SRR6155949 | Podonomus sp. Cul2 (taxid=2038289) | RNA-Seq/PAIRED | reads=45964937 | pub=2017-12-12 | title='Invertebrate sample from Podonomus sp. C'
+  SRR6155952 | Telmatogeton pectinata (taxid=2038290) | RNA-Seq/PAIRED | reads=17486638 | pub=2017-12-12 | title='Invertebrate sample from Telmatogeton pe'
+  ERR14986701 | Amphiscolops sp. MND2022 (taxid=2979135) | RNA-Seq/PAIRED | reads=135321192 | pub=2025-05-17 | title='8a00e929-1496-454f-96ab-c3e8d69f3af0-asg'
+  ERR13385455 | Phyllidia flava (taxid=2934182) | WGS/SINGLE | reads=12457817 | pub=2024-07-22 | title='7669c3a2-5c12-49bc-ab62-e58e6a0619f0-erg'
+  ERR13385457 | Phyllidia flava (taxid=2934182) | WGS/SINGLE | reads=4597322 | pub=2024-07-22 | title='27816c6c-a2b4-4481-8cc8-9faad17474eb-erg'
+  ERR13762718 | Acrocnida brachiata (taxid=82558) | WGS/SINGLE | reads=4673693 | pub=2024-10-04 | title='948638c4-5bfe-4ad3-bd5c-912ec4fe5685-dto'
+  ERR15564197 | Iphione sp. A-MEVVRFRX5 (taxid=3449502) | WGS/SINGLE | reads=12415790 | pub=2025-09-20 | title='sample of Iphione fimbriata collected du'
+  SRR33745536 | Austrognathia christianae (taxid=338289) | Targeted-Capture/PAIRED | reads=21593027 | pub=2025-11-23 | title='Invertebrate sample from Austrognathia c'
+  ERR15466313 | Mesochaetopterus rogeri (taxid=326179) | WGS/SINGLE | reads=10562014 | pub=2025-09-03 | title='7bedbc5a-e1d6-4d3e-9ad3-9043b3fd3574-ERG'
+  SRR15211944 | Mactra antiquata (taxid=2302425) | RNA-Seq/PAIRED | reads=87338730 | pub=2021-10-09 | title='Invertebrate sample from Mactra antiquat'
+  SRR8217824 | Clathrolucina costata (taxid=1899378) | RNA-Seq/PAIRED | reads=16855220 | pub=2019-11-15 | title='Invertebrate sample from Clathrolucina c'
+
+=== 3. InterPro Pfam models & RCSB PDB 2CW7 ===
+  PF14890: name=Intein_splicing | type=family | integrated=None
+  PF05203: name=Hom_end_hint | type=domain | integrated=IPR007868
+  PF05204: name=Hom_end | type=domain | integrated=IPR007869
+  PDB 2CW7: title='Crystal structure of intein homing endonuclease II' | rel=2006-04-18
+
+=== 4. Europe PMC (4 papers) & Crossref (2 papers) ===
+  EPMC Jeong 2023 (10.1093/molbev/msad274): 2023 | abs_len=1708
+  EPMC Krupovic 2024 (10.1073/pnas.2405771121): 2024 | abs_len=1658
+  EPMC Gallot-Lavallee 2023 (10.1073/pnas.2306381120): 2023 | abs_len=1051 | 45-103=True
+  EPMC Green 2018 (10.1186/s13100-018-0111-x): 2018 | abs_len=1773 | metazoan_absent=False
+  CR Kapitonov & Jurka 2006 (10.1073/pnas.0600833103): 2006 | Proceedings of the National Academy of Sciences | 'Self-synthesizing DNA transposons in eukaryotes'
+  CR Narayanan Kutty 2018 (10.1111/syen.12285): 2018 | Systematic Entomology | 'A phylogenomic analysis of Culicomorpha (Diptera) resol'
+
+=== 5. Exact Fraction & statistical recomputation ===
+  Overlap 2025-09-03..2026-02-06: 156 d (incl 157 d)
+  Yoon intact 1659/4802 = 237/686 (~34.55%), non-intact=3143/4802 (~65.45%)
+  Excision 571/574 (~99.48%), gapped 3/574 (~0.52%)
+  Phyllidia displayed ratios: pre=13/370 (~0.0351), post=13/430 (~0.0302), mid=13/400 (0.0325)
+  Main (3/7)              : 3/7 (42.86%, CP95 [9.90%, 81.59%])
+  Main clear (2/7)        : 2/7 (28.57%, CP95 [3.67%, 70.96%])
+  Repeat (5/16)           : 5/16 (31.25%, CP95 [11.02%, 58.66%])
+  Repeat (5/20)           : 1/4 (25.00%, CP95 [8.66%, 49.10%])
+  Repeat strong (3/16)    : 3/16 (18.75%, CP95 [4.05%, 45.65%])
+  Repeat strong (3/20)    : 3/20 (15.00%, CP95 [3.21%, 37.89%])
+  Repeat +nonsyn (1/5)    : 1/5 (20.00%, CP95 [0.51%, 71.64%])
+  Repeat cond (1/16)      : 1/16 (6.25%, CP95 [0.16%, 30.23%])
+  Repeat cond (1/20)      : 1/20 (5.00%, CP95 [0.13%, 24.87%])
+  Short-read (2/20)       : 1/10 (10.00%, CP95 [1.23%, 31.70%])
+  Scenario (10/43)        : 10/43 (23.26%, CP95 [11.76%, 38.63%])
+  Scenario (10/47)        : 10/47 (21.28%, CP95 [10.70%, 35.66%])
+  PURExpress (1/5)        : 1/5 (20.00%, CP95 [0.51%, 71.64%])
+  Control attrition 4/(5+4) = 4/9 (~44.44%)
+  Splicing residues: intact 1/200..1/100 (Poisson P<=1|100 ~ 3.757e-42), disrupted=7/24 (~29.17%, 175/6..175/3x = ~29.17x..58.33x)
+  RNA-seq Phyllidia 68/71 (~95.77%, p~5.058e-17); Tylodina 210/222=35/37 (~94.59%, p~6.953e-48, 30%=63)
+  Podonomus 199/199 vs 0/14: Fisher p=1/C(213,14) (~3.409e-22)
