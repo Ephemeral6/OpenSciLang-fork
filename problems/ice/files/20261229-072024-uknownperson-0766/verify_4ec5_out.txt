@@ -1,0 +1,58 @@
+﻿=== 1. Positive Controls (10 Starting Structures from control.txt) ===
+n12.xyz                  tip4p      n= 12 E= -492.9082 hb= 20 dang= 4 c4= 0 st= 0 grad=7.11e-06 dRef=2.7e-05
+n20.xyz                  tip4p      n= 20 E= -872.9887 hb= 34 dang= 6 c4= 0 st= 0 grad=7.88e-06 dRef=1.7e-05
+tip4p-n90.xyz            tip4p      n= 90 E=-4396.5961 hb=166 dang=14 c4= 0 st= 0 grad=1.00e-05 dRef=3.7e-05
+tip4p-n90-ice.xyz        tip4p      n= 90 E=-4342.2518 hb=161 dang=19 c4=12 st=11 grad=1.03e-05 dRef=2.7e-05
+n140-ice-B-s2.xyz        tip4p      n=140 E=-6903.9782 hb=261 dang=19 c4=11 st= 9 grad=7.69e-06 dRef=4.7e-05
+n140-noice-D-s2.xyz      tip4p      n=140 E=-6907.2875 hb=264 dang=16 c4= 0 st= 1 grad=1.10e-05 dRef=2.6e-05
+tip4p-n160-ice.xyz       tip4p      n=160 E=-7936.1618 hb=298 dang=22 c4=13 st= 5 grad=9.16e-06 dRef=3.6e-05
+tip4p-n160-noice.xyz     tip4p      n=160 E=-7937.6459 hb=300 dang=20 c4= 0 st= 0 grad=5.87e-06 dRef=2.0e-05
+tip4p-ice-n123-ice.xyz   tip4p-ice  n=123 E=-7251.5695 hb=230 dang=16 c4=10 st= 7 grad=5.31e-04 dRef=4.0e-05
+tip4p-2005-n123.xyz      tip4p-2005 n=123 E=-6660.4509 hb=231 dang=15 c4= 0 st= 0 grad=6.23e-04 dRef=5.0e-05
+Positive control mismatches vs control.txt: 0
+
+=== 2. All 7 Rearranged Attached Structures (vs water-check.txt) ===
+tip4p-n140-ice.xyz           E=-6909.0368 hb=261 dang=19 Ih=13 Ic= 1 c4=13 st=11 grad=5.89e-05
+tip4p-n140-noice.xyz         E=-6909.4127 hb=264 dang=16 Ih= 1 Ic= 0 c4= 1 st= 1 grad=9.62e-05
+tip4p-n160-ice-seed8.xyz     E=-7937.5807 hb=298 dang=22 Ih=13 Ic= 0 c4=13 st= 5 grad=8.80e-05
+tip4p-n160-ice.xyz           E=-7940.2468 hb=299 dang=21 Ih=11 Ic= 0 c4=11 st= 5 grad=7.74e-05
+tip4p-n160-noice-seed8.xyz   E=-7938.8621 hb=300 dang=20 Ih= 0 Ic= 0 c4= 0 st= 0 grad=4.28e-05
+tip4p-n160-noice.xyz         E=-7939.9270 hb=300 dang=20 Ih= 0 Ic= 0 c4= 0 st= 0 grad=9.78e-05
+tip4p-n90-ice.xyz            E=-4343.9800 hb=161 dang=19 Ih=11 Ic= 0 c4=10 st=10 grad=7.06e-05
+Max |E - water-check.txt|: 4.095e-05 | max_grad=9.78e-05 | max_shift=1.31e-10 A | min_OO=2.6576 A | mismatches=0
+
+=== 3. Rearrangement Structural Diffs (Start -> End) & LJ/Coulomb Breakdown ===
+90 ice s7    : dE=-1.7282 (dLJ= +4.84, dCoul= -6.57) | c4 12->10 st 11->10 | Omax=0.473A Orms=0.108A | don_chg= 6 und_diff= 0 d_dang=+0
+140 ice s7   : dE=-5.0586 (dLJ= +8.43, dCoul=-13.48) | c4 11->13 st  9->11 | Omax=0.344A Orms=0.114A | don_chg=28 und_diff= 0 d_dang=+0
+140 noice s7 : dE=-2.1253 (dLJ= +1.05, dCoul= -3.18) | c4  0-> 1 st  1-> 1 | Omax=0.179A Orms=0.042A | don_chg= 5 und_diff= 0 d_dang=+0
+160 ice s7   : dE=-4.0850 (dLJ= +3.84, dCoul= -7.93) | c4 13->11 st  5-> 5 | Omax=0.384A Orms=0.113A | don_chg=25 und_diff= 1 d_dang=-1
+160 noice s7 : dE=-2.2811 (dLJ= -2.64, dCoul= +0.36) | c4  0-> 0 st  0-> 0 | Omax=0.364A Orms=0.092A | don_chg=18 und_diff= 0 d_dang=+0
+160 ice s8   : dE=-1.4188 (dLJ= -2.47, dCoul= +1.05) | c4 13->13 st  5-> 5 | Omax=0.317A Orms=0.075A | don_chg= 9 und_diff= 0 d_dang=+0
+160 noice s8 : dE=-1.2162 (dLJ= +0.49, dCoul= -1.71) | c4  0-> 0 st  0-> 0 | Omax=0.374A Orms=0.075A | don_chg=12 und_diff= 0 d_dang=+0
+
+=== 4. Audit All 10 Greedy JSON Logs ===
+greedy-g-n12.json                : start= -492.9082 | rounds= 20 sec=   8 | E@600s= -492.9082 end= -492.9082 | acc=0 zero_gain=0 []
+greedy-g-n20.json                : start= -872.9887 | rounds= 40 sec=  32 | E@600s= -872.9887 end= -872.9887 | acc=0 zero_gain=17 []
+greedy-g-tip4p-n140-ice.json     : start=-6903.9782 | rounds= 55 sec=1203 | E@600s=-6906.7987 end=-6909.0368 | acc=3 zero_gain=1 [ring(13):-2.8206, ring(5):-0.5546, ring(10):-1.6834]
+greedy-g-tip4p-n140-noice.json   : start=-6907.2875 | rounds= 58 sec=1203 | E@600s=-6909.4127 end=-6909.4127 | acc=1 zero_gain=1 [ring(5):-2.1253]
+greedy-g-tip4p-n160-ice.json     : start=-7936.1618 | rounds= 40 sec=1209 | E@600s=-7940.2262 end=-7940.2468 | acc=5 zero_gain=0 [ring(10):-1.9967, ring(6):-0.8325, ring(5):-0.6209, ring(4):-0.6143, ring(6):-0.0206]
+greedy-g-tip4p-n160-noice.json   : start=-7937.6459 | rounds= 38 sec=1212 | E@600s=-7938.9920 end=-7939.9270 | acc=3 zero_gain=0 [chain(8):-1.3460, ring(6):-0.7644, ring(5):-0.1706]
+greedy-g-tip4p-n90-ice.json      : start=-4342.2518 | rounds= 47 sec= 609 | E@600s=-4343.9800 end=-4343.9800 | acc=1 zero_gain=1 [ring(6):-1.7282]
+greedy-g-tip4p-n90-noice.json    : start=-4396.5961 | rounds= 55 sec= 606 | E@600s=-4396.5961 end=-4396.5961 | acc=0 zero_gain=0 []
+greedy-g8-tip4p-n160-ice.json    : start=-7936.1618 | rounds= 18 sec= 612 | E@600s=-7937.5807 end=-7937.5807 | acc=2 zero_gain=0 [ring(6):-0.8863, ring(5):-0.5325]
+greedy-g8-tip4p-n160-noice.json  : start=-7937.6459 | rounds= 18 sec= 625 | E@600s=-7938.8621 end=-7938.8621 | acc=1 zero_gain=0 [ring(12):-1.2162]
+Total greedy wall/CPU seconds (summed across 10 logs): 7319 s (2.03 h)
+
+=== 5. Reconstructed Gap Table (ice - no-ice, kJ/mol) ===
+n=90 : prior=+54.3443 (+54.34) | s7@600s=+52.6161 (+52.62)
+n=140: prior=+3.3093 (+3.31) | s7@600s=+2.6140 (+2.61) | s7@1200s=+0.3760 (+0.38)
+n=160: prior=+1.4841 (+1.48) | s7@600s=-1.2342 (-1.23) | s7@1200s=-0.3198 (-0.32) | s8@600s=+1.2814 (+1.28) | combined=-0.3198 (-0.32)
+
+=== 6. Audit All 6 Random-Sampling JSON Logs (E - E_start_relaxed) ===
+sample-n90-ice-mixed.json     : N=20 K= 30 min=+131.41 med=+186.63 max=+236.13 | kept= 0/20 max_force=9.9e-05
+sample-n90-ice-rings.json     : N=20 K= 30 min=+32.69 med=+58.04 max=+69.44 | kept= 6/20 max_force=9.9e-05
+sample-n90-ice-rings10.json   : N=10 K= 10 min=+17.00 med=+39.87 max=+61.05 | kept= 7/10 max_force=9.9e-05
+sample-n90-ice-rings100.json  : N=10 K=100 min=+23.61 med=+55.49 max=+78.79 | kept= 5/10 max_force=9.8e-05
+sample-n90-ice-rings300.json  : N=10 K=300 min=+40.19 med=+59.18 max=+73.26 | kept= 2/10 max_force=9.8e-05
+sample-n90-noice-rings100.json: N=10 K=100 min=+39.39 med=+73.10 max=+86.70 | kept= 0/10 max_force=8.9e-05
+Total sampling seconds: 167.3 s (2.08 h combined)
