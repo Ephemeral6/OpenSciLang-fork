@@ -1,0 +1,33 @@
+n=18, df=16, S_xx=484.5, |t_crit(0.05)|=2.119905
+
+=== 1. Algebraic conditional t-test (from published slope and +-SD) ===
+  Entire (SD=23): t=-1.4296, p_two=0.1721, p_one=0.0860, max_SD_for_p05=16.53
+  Entire (SD=22): t=-1.5036, p_two=0.1522, p_one=0.0761, max_SD_for_p05=16.53
+  Spring (SD=10): t=-1.9476, p_two=0.0692, p_one=0.0346, max_SD_for_p05=9.35
+  Summer (SD=12): t=-1.5016, p_two=0.1527, p_one=0.0763, max_SD_for_p05=9.01
+
+=== 2. Arithmetic checks (Sections 3.2, 3.3, 5) ===
+  140+256+84+34 = 514 mm (Sec 5: 515, Sec 3.2: 496, diff=18)
+  1287.5/2.5 = 515.00 mm; 1238.3/2.5 = 495.32 mm
+  (140+256)/496 = 79.84%; (140+256)/514 = 77.04% (paper: 75.7%)
+  (-5.52 + 2.62)/2 = -1.450 (paper whole-TP: -1.45)
+
+=== 3. Eq. (8) flat-terrain (lambda=0) self-consistency ===
+  h=100.0, z0m=0.05, z0h=0.005
+  ratio ln(h/(2z0m)+1)/ln(h/z0m+1) = 0.908879
+  z0h_eff = 0.011575 m (relative change: +131.50%)
+
+=== 4. OLS & Mann-Kendall on digitized Fig. 7 TSV ===
+  Entire : slope=-1.453, sd_s=22.35, sd_p=21.72, t=-1.480, p_t=0.1584, p_MK=0.2255
+    lag-1 residual autocorr=0.2484, NW(lag-1) t=-1.508, p=0.1510
+  West   : slope=-5.514, sd_s=47.17, sd_p=45.84, t=-3.194, p_t=0.0056, p_MK=0.0280
+  East   : slope=+2.605, sd_s=21.92, sd_p=21.30, t=+3.284, p_t=0.0047, p_MK=0.0100
+  Spring : slope=-0.812, sd_s=10.93, sd_p=10.62, t=-1.727, p_t=0.1034, p_MK=0.0956
+  Summer : slope=-0.802, sd_s=11.87, sd_p=11.53, t=-1.547, p_t=0.1413, p_MK=0.4954
+  Autumn : slope=+0.048, sd_s=4.67, sd_p=4.54, t=+0.220, p_t=0.8290, p_MK=0.6224
+  Winter : slope=+0.063, sd_s=3.77, sd_p=3.66, t=+0.358, p_t=0.7254, p_MK=0.9396
+
+=== 5. West/East combination weight ===
+  OLS w = 0.4994, RMS = 0.223 mm
+  RMS at w=0.408 = 5.187 mm
+  Reweighted (0.408/0.592): slope=-0.707, t=-0.800, p=0.4354
