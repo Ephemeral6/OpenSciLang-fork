@@ -61722,5 +61722,60 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/time-direction-without-labels.md"
+ },
+ {
+  "id": "curvature-without-response",
+  "problem": "ai-concept-creation",
+  "title": "没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零",
+  "titles": {
+   "en": "An unprompted program continues along the tangent beyond a boundary, yet the cross-group curvature test gives zero"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-214157",
+  "up": "principle-before-lesson",
+  "uses": [
+   "principle-before-lesson"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 21,
+  "files": [
+   "assemble.py",
+   "before_submission.py",
+   "candidate-early.json",
+   "candidate-initial.txt",
+   "crosscheck.json",
+   "data.py",
+   "evaluate_B.py",
+   "experiment.py",
+   "extension.json",
+   "extension.py",
+   "grab.py",
+   "guide.md",
+   "host-L21-r1.json",
+   "inputs.json",
+   "later.zh.md",
+   "notes.json",
+   "panels.json",
+   "programs.txt",
+   "random.json",
+   "response.py",
+   "reviewed.json",
+   "sampling.py",
+   "snap-lock.json",
+   "snap-plan.zh.md",
+   "trace-errata.zh.md",
+   "trace-lock.json",
+   "trace-plan.zh.md",
+   "trace.py",
+   "unpack.py",
+   "validate.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/curvature-without-response.md"
  }
 ]

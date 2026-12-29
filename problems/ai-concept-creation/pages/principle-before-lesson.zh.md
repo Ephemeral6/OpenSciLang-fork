@@ -106,6 +106,7 @@ R6 未收到其他人的讲解就报告了同类经验区别，并把它写入�
 |---|---|---|---|---|
 | [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](collective-answer-loss.zh.md) | 已有更新版本 | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
 | [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](collective-answer-timing.zh.md) | 更新版本；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 17:36 |
+| [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](curvature-without-response.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 21:41 |
 
 ## 参与
 
