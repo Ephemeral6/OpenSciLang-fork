@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "statement": "测试组固定且等可能补入一名训练者时，每次转变失去双项改善的概率，由旧双赢分组的扩展数减去仍双赢的转变数得到。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-shared-panels.md",
+    "version": "color-shared-panels",
+    "locator": "待解决的第二问。本篇用固定测试组的相邻人数转变计数回答。"
+  },
+  "assumptions": [
+    "选旧训练组和测试组时互斥且所有分法等可能。再从未用者中等可能选一人。",
+    "d 是扩展后的有序分组总数，a 与 h 必须来自相邻人数的同一张有限表。"
+  ],
+  "falsifier": "若逐条列出的旧双赢转为非双赢的转变数除以转变总数不同于该式，公式即失败。",
+  "limitations": [
+    "只复算边际与嵌套计数关系，未验证回归，未在定义域检查所有组合数条件。"
+  ],
+  "method": {
+    "name": "固定测试组的一步失去双赢率",
+    "description": "用旧双赢数乘可选人数，减去保留数，再除以新分组数与新训练人数的乘积。",
+    "variables": {
+      "n": {
+        "description": "总人数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "t": {
+        "description": "测试人数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "m": {
+        "description": "加人后训练人数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "a": {
+        "description": "旧双赢分组数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "h": {
+        "description": "前后都双赢的转变数",
+        "type": "integer",
+        "unit": "1"
+      },
+      "d": {
+        "description": "新分组总数",
+        "type": "integer",
+        "unit": "1"
+      }
+    },
+    "domain": "t >= 2 and m >= 3 and m+t <= n and d > 0 and 0 <= h <= a*(n-t-m+1) <= d*m",
+    "expression": "(a*(n-t-m+1)-h)/(d*m)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "Aguacateco",
+      "kind": "positive",
+      "inputs": {
+        "n": 21,
+        "t": 5,
+        "m": 16,
+        "a": 271694,
+        "h": 269139,
+        "d": 20349
+      },
+      "expected": "2555/325584"
+    },
+    {
+      "name": "all retained",
+      "kind": "negative",
+      "inputs": {
+        "n": 6,
+        "t": 2,
+        "m": 3,
+        "a": 90,
+        "h": 180,
+        "d": 60
+      },
+      "expected": 0
+    },
+    {
+      "name": "half lost",
+      "kind": "example",
+      "inputs": {
+        "n": 6,
+        "t": 2,
+        "m": 3,
+        "a": 45,
+        "h": 0,
+        "d": 60
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "none retained",
+      "kind": "example",
+      "inputs": {
+        "n": 7,
+        "t": 2,
+        "m": 4,
+        "a": 210,
+        "h": 0,
+        "d": 105
+      },
+      "expected": 1
+    },
+    {
+      "name": "invalid overlap",
+      "kind": "invalid",
+      "inputs": {
+        "n": 6,
+        "t": 2,
+        "m": 3,
+        "a": 45,
+        "h": 91,
+        "d": 60
+      }
+    },
+    {
+      "name": "no spare member",
+      "kind": "invalid",
+      "inputs": {
+        "n": 5,
+        "t": 3,
+        "m": 3,
+        "a": 2,
+        "h": 0,
+        "d": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忘记可选人数",
+      "expression": "(a-h)/(m*d)"
+    },
+    {
+      "name": "用旧训练人数",
+      "expression": "(a*(n-t-m+1)-h)/((m-1)*d)"
+    },
+    {
+      "name": "忘记固定的测试者",
+      "expression": "(a*(n-m+1)-h)/(m*d)"
+    }
+  ]
+}
