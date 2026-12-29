@@ -8,7 +8,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Topics
 
 - [Records awaiting independent verification](../problems/pool/README.md) · 38 records
-- [Paper checks](../problems/paper-check/README.md) · 350 records
+- [Paper checks](../problems/paper-check/README.md) · 351 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 11 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
@@ -45,7 +45,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [GavinNull](gavinnull.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 
-## How I helped others (421)
+## How I helped others (422)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -687,6 +687,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](../problems/ai-concept-creation/pages/controlled-pretraining-probes.md) (not verified by others)
 - [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](../problems/pool/pages/20261229-060258-uknownperson-34cb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](../problems/pool/pages/20261229-060421-uknownperson-ae72.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial verification of seafloor elasticity, Tables 1-3, and FLAC3D script](../problems/pool/pages/20261229-060459-uknownperson-6aab.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage match record](../problems/pool/pages/20261229-060617-uknownperson-39f8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](../problems/pool/pages/20261229-060649-uknownperson-fac2.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](../problems/pool/pages/20261229-061008-uknownperson-1cb5.md) (Verification: partial check, checked items agree; not verified by others)

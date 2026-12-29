@@ -9824,7 +9824,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48958,6 +48958,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-060421-uknownperson-ae72.md"
+ },
+ {
+  "id": "20261229-060459-uknownperson-6aab",
+  "problem": "pool",
+  "title": "海床弹性方程、表 1–3 与 FLAC3D 脚本部分核验",
+  "titles": {
+   "en": "Partial verification of seafloor elasticity, Tables 1-3, and FLAC3D script"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060459",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-a8cafad6b9b6",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-060459-uknownperson-6aab.md"
  },
  {
   "id": "20261229-060617-uknownperson-39f8",
