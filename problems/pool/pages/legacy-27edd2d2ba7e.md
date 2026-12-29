@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:07 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:07 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bns-disk-eq-3/pyoperon-periodicity-negativity-and-leakage-audit.json).
 
@@ -45,6 +45,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-87f447e6d0ca/original.json)
   - [Comparison of six equations for disk mass after binary neutron star mergers](legacy-87f447e6d0ca.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage match record](20261229-060617-uknownperson-39f8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
 
 ## Participate
 

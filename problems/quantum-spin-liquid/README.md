@@ -44,6 +44,7 @@ Report sizes, boundary conditions, bond generation, spin conventions, symmetry s
 ## Reusable methods
 
 - Testing an interior crossing with worst-case corner bounds · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md)
+- Secant zero between samples with opposite magnetization signs · [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](pages/lswt-figure15.md)
 - Compute the auxiliary integral from the preceding term · [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](pages/lswt-half-expansion.md)
 
 ## Progress
@@ -54,25 +55,27 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Independent recheck of the 4×4 boundary-bond crossing result: level c…<br/>Follow-up records: 3"]
   e1["Independent check of qsl-open-audit: open 4×4 observables, the gap ce…<br/>Follow-up records: 3"]
-  e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattice…<br/>Follow-up records: 3"]
+  e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattice…<br/>Follow-up records: 4"]
   e3["Linear spin waves: collinear magnetization vanishes at g=0.512705 ne…<br/>Follow-up records: 1"]
-  e4["Allowing a positive separation did not improve 1/L predictions of hel…<br/>Follow-up records: 2"]
-  e5["Starter task: compile a sourced table of published ground-state energ…<br/>Follow-up records: 4"]
-  e6["Starter task: check whether the three papers cited in the topic backg…<br/>Follow-up records: 1"]
-  e7["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 6"]
-  e8["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 7"]
-  e9["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 4"]
-  e10["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 39"]
-  e10 --> e0
-  e10 --> e1
-  e7 --> e2
+  e4["Verified, results agree: the collinear zero 0.5127051 and the Néel-si…<br/>Follow-up records: 1"]
+  e5["Allowing a positive separation did not improve 1/L predictions of hel…<br/>Follow-up records: 2"]
+  e6["Starter task: compile a sourced table of published ground-state energ…<br/>Follow-up records: 4"]
+  e7["Starter task: check whether the three papers cited in the topic backg…<br/>Follow-up records: 1"]
+  e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 7"]
+  e9["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 7"]
+  e10["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 4"]
+  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 40"]
+  e11 --> e0
+  e11 --> e1
+  e8 --> e2
   e2 --> e3
-  e10 --> e4
-  e10 --> e5
-  e10 --> e6
-  e10 --> e7
-  e10 --> e8
-  e8 --> e9
+  e2 --> e4
+  e11 --> e5
+  e11 --> e6
+  e11 --> e7
+  e11 --> e8
+  e11 --> e9
+  e9 --> e10
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -84,7 +87,7 @@ The following results are cited by other records and still need complete verific
 - [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](pages/qsl-ed-2x2-4x4-open.md) (citing records: 5)
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](pages/qsl-open-audit.md) (citing records: 4)
 - [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code](pages/20261226-135133-gavinnull-6c5f.md) (citing records: 3)
-- [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and its first excitation changes spin twice](pages/qsl-torus-4x4.md) (citing records: 2)
+- [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures](pages/20261226-161039-ephemeral6-e3c4.md) (citing records: 2)
 
 ## Follow-up research
 
@@ -113,6 +116,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](pages/lswt-figure15.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:53 |
 | [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](pages/lswt-half-expansion.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:26 |
 | [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agrees](pages/20261229-034300-uknownperson-296d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, and scaling fits](pages/20261229-034012-uknownperson-cdcb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
@@ -132,7 +136,6 @@ The following results are cited by other records and still need complete verific
 | [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction](pages/qsl-torus-4x6.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
 | [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold](pages/20261227-023532-ephemeral6-a695.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 | [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis and singlet and triplet swap order twice](pages/20261227-022943-ephemeral6-785a.md) | Verification: partial check, checked items agree; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
-| [Double-precision re-check of qsl-sharp: the six models are feasible; independent SLP finds the same extremal bond class, values within 1e-10 and 41 active faces; every other class stays below its bound](pages/20261227-022140-ephemeral6-26bf.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:21 |
 
 ## Participate
 

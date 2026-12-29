@@ -66,10 +66,13 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](pages/20261229-060649-uknownperson-fac2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
+| [Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage match record](pages/20261229-060617-uknownperson-39f8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
 | [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](pages/20261229-060421-uknownperson-ae72.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
 | [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](pages/20261229-060258-uknownperson-34cb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](pages/20261229-060201-uknownperson-de24.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](pages/20261229-060145-uknownperson-9005.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:01 |
+| [Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Statistical Defects Hold](pages/20261229-055729-uknownperson-dff5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T_2 range match record](pages/20261229-055621-uknownperson-f51a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](pages/20261229-055536-uknownperson-f285.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:55 |
 | [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, and k=9 typo](pages/20261229-055242-uknownperson-6d63.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check agrees on six-kernel contract strength, proof anchors, and velocity rounding](pages/20261229-054328-uknownperson-dead.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:43 |
 | [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, and PDB controls agree](pages/20261229-054248-uknownperson-3e50.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC full texts agree](pages/20261229-054225-uknownperson-2fe9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
-| [Partial verification of GlaTE equations, stencil, and 2019 code](pages/20261229-054034-uknownperson-7b8b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:40 |
-| [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-balance record](pages/20261229-053938-uknownperson-f32f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
-| [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and unit closure](pages/20261229-053845-uknownperson-d0ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 
 ## Participate
 

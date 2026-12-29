@@ -230,6 +230,10 @@ If b_n is the integral of the hyperbolic secant raised to 2n on the positive hal
 
 Results cited directly or indirectly still awaiting complete verification: 4.
 
+## Cited by
+
+- [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](lswt-figure15.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

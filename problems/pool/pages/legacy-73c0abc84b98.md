@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · Monkeypox966 · 12-19 18:36 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 18:36 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bifurcation-01baa3d6b138/pdf-verification-and-eq15-reversal.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [With one impact per side per cycle and positive ρ, doubling the right impact loss gives the first-order total only for equal boundary potentials.](legacy-4423be796255.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-73c0abc84b98/original.json)
   - [With one impact per side per cycle and positive ρ, doubling the right impact loss gives the first-order total only for equal boundary potentials.](legacy-4423be796255.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree](20261229-060649-uknownperson-fac2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
 
 ## Participate
 

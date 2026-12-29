@@ -5434,7 +5434,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5572,7 +5572,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9920,7 +9920,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -48497,6 +48497,46 @@
   "path": "problems/pool/entries/20261229-055242-uknownperson-6d63.md"
  },
  {
+  "id": "lswt-figure15",
+  "problem": "quantum-spin-liquid",
+  "title": "自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284",
+  "titles": {
+   "en": "Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-055311",
+  "up": "20261227-123518-gavinnull-fffb",
+  "uses": [
+   "20261227-123518-gavinnull-fffb",
+   "lswt-half-expansion",
+   "20261226-171302-ephemeral6-3224"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "claim.json",
+   "endpoint.csv",
+   "extract.py",
+   "intercepts.csv",
+   "intercepts.png",
+   "mesh_scan.csv",
+   "model.py",
+   "ordinate_tests.csv",
+   "plot.py",
+   "segments.csv",
+   "spacing.csv",
+   "spacing.py",
+   "vertices_sample.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-figure15.md"
+ },
+ {
   "id": "cognitive-levels-vs-continuum",
   "problem": "ai-concept-creation",
   "title": "单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力",
@@ -48576,6 +48616,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-055621-uknownperson-f51a.md"
+ },
+ {
+  "id": "20261229-055729-uknownperson-dff5",
+  "problem": "pool",
+  "title": "复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立",
+  "titles": {
+   "en": "Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Statistical Defects Hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055729",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-7137ec14f938",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-055729-uknownperson-dff5.md"
  },
  {
   "id": "background-source-check",
@@ -48705,5 +48768,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-060421-uknownperson-ae72.md"
+ },
+ {
+  "id": "20261229-060617-uknownperson-39f8",
+  "problem": "pool",
+  "title": "bns-disk-eq-3 周期性、负值预测与划分泄漏核验一致",
+  "titles": {
+   "en": "Independent checks of bns-disk-eq-3 periodicity, negative outputs, and split leakage match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060617",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-27edd2d2ba7e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_27edd2d2ba7e.py",
+   "indep_verify_27edd2d2ba7e_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-060617-uknownperson-39f8.md"
+ },
+ {
+  "id": "20261229-060649-uknownperson-fac2",
+  "problem": "pool",
+  "title": "部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符",
+  "titles": {
+   "en": "Partial check of Eq. (15) reversal audit: PDF formulas, quadrature, and RK4 agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-060649",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-73c0abc84b98",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_eq15_independent.py",
+   "verify_eq15_independent_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-060649-uknownperson-fac2.md"
  }
 ]

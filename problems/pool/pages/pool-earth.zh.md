@@ -161,7 +161,7 @@
 | [Spectral aerosol optical depth from SI-traceable spectral solar irradiance measurements](https://doi.org/10.5194/amt-16-4667-2023) | [错用 1020 nm 时间戳仍配出 292 对，实际全部超出 120 秒窗口](legacy-ed1985f9649e.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Statistical Tests for Extreme Precipitation Volumes](https://doi.org/10.3390/math7070648) | [湿期总降水份额的阈值能否沿用到单次降水](legacy-776d820d5a87.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [Study on the influence of the seafloor soft soil layer on seismic ground motion](https://doi.org/10.5194/nhess-21-577-2021) | [海床弹性方程与 FLAC3D 模型的对照](legacy-a8cafad6b9b6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Supercooled liquid water clouds observed over Dome C, Antarctica: temperature sensitivity and cloud radiative forcing](https://doi.org/10.5194/acp-24-613-2024) | [核对南极 Dome C 过冷液态云水和辐射收支](legacy-7137ec14f938.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Supercooled liquid water clouds observed over Dome C, Antarctica: temperature sensitivity and cloud radiative forcing](https://doi.org/10.5194/acp-24-613-2024) | [核对南极 Dome C 过冷液态云水和辐射收支](legacy-7137ec14f938.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Synergistic Fusion of Aerosol Optical Depth over India from multi-sensor satellite retrievals with ground-based measure…](https://doi.org/10.5194/amt-19-3687-2026) | [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](legacy-e14178c24877.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Synthesis of global actual evapotranspiration from 1982 to 2019](https://doi.org/10.5194/essd-13-447-2021) | [1982–2019 年全球实际蒸散合成（Elnashar 等，2021）复核：未加权汇总、表 14 的 7 月筛选、式 (1) 单位与跨尺度流程](legacy-7c8cc920e32e.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [THE VERTICAL LAND MOTION OF TIDE GAUGE AND ABSOLUTE SEA LEVEL RISE IN BOHAI SEA](https://doi.org/10.5194/isprs-annals-iv-2-w5-601-2019) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](legacy-024bb96b94fa.zh.md) | 复核 | 已验证，结果一致 | GavinNull |
@@ -349,6 +349,7 @@
 | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
 | [GlaTE 方程、离散算子与 2019 代码部分核验](20261229-054034-uknownperson-7b8b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:40 |
 | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 [1,20]](20261229-054844-uknownperson-bfab.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:48 |
+| [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](20261229-055729-uknownperson-dff5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 
 ## 参与
 

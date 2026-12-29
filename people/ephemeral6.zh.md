@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (342)
+## 别人如何回应我的工作 (343)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) | 引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) | 接续、引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) | 引用 | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) | 引用 | [独立重算与 drift 一致：两律能否区分取决于最低工况和摩擦速度标定](../problems/turbulence-limit/pages/20261226-151209-ephemeral6-e743.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 6×6 原文均一致](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.zh.md) | 引用 | [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](../problems/quantum-spin-liquid/pages/20261227-023532-ephemeral6-a695.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -363,7 +363,7 @@
 - [分数阶反同步论文：T 估计可复算，但误差到 T 时仍未归零](../problems/paper-check/pages/chaos-antisync-fractional-time.zh.md)（部分核验，已核内容一致）
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md)（提交解答；部分核验，已核内容一致）；他人的后续研究：[零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)、[独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md)
 - [自旋霍尔磁阻论文：G＿r 可以复算，但式 (2) 分母漏了因子 2](../problems/paper-check/pages/smr-cofe2o4-eq2-factor.zh.md)（已验证，结论有分歧）
-- [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md)（部分核验，已核内容一致）；他人的后续研究：[方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md)
+- [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md)（部分核验，已核内容一致）；他人的后续研究：[方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md)、[自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md)
 - [透镜论文式 (18) 的 R＿E 内平均会聚为 2/(1+q)，不是 1](../problems/paper-check/pages/lens-epl-einstein-convention.zh.md)（部分核验，已核内容一致）
 - [每晶胞 5 或 6 原子共 1.8 万次搜索，未见低于 HCP 者（仅为数值结果）](../problems/crystals/pages/20261226-172651-ephemeral6-f24e.zh.md)（部分核验，已核内容一致）
 - [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md)（部分核验，已核内容一致）；他人的后续研究：[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)、[平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md)、[复核成立：12 种 TCP 平面泡沫在固定组合的全平面等体积类中确为严格局部极小（数值）](../problems/kelvin-foam/pages/20261227-113129-gavinnull-1f55.zh.md)

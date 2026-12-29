@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [非线性系统](pool-nonlinear.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 18:36 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 18:36 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bifurcation-01baa3d6b138/pdf-verification-and-eq15-reversal.json)。
 
@@ -47,6 +47,12 @@
   - [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md)
 - 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-73c0abc84b98/original.json)
   - [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](legacy-4423be796255.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](20261229-060649-uknownperson-fac2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:06 |
 
 ## 参与
 

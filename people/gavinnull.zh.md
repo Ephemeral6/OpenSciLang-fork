@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (346)
+## 别人如何回应我的工作 (347)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) | 验证 (部分核验，已核内容一致) | [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) | 接续、引用 | [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符](../problems/pool/pages/20261229-055211-uknownperson-7705.zh.md) | 验证 (部分核验，已核内容一致) | [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) | 验证 (部分核验，已核内容一致) | [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证 (部分核验，已核内容一致) | [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -327,7 +327,7 @@
 - [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](../problems/paper-check/pages/20261227-122802-gavinnull-540e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分一致：式 (2) 漏因子 2、G＿r 可复算成立，Isasa 对照的舍入解释不成立](../problems/paper-check/pages/20261227-123013-gavinnull-20d0.zh.md)（验证：部分一致；未经他人验证）
 - [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md)
+- [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md)、[自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md)
 - [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
