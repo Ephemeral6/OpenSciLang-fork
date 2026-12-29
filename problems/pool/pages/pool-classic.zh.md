@@ -321,6 +321,7 @@
 | [独立复算零欧姆串联边界与分流误差：1658 万组全符](20261229-091617-uknownperson-8281.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
 | [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](20261229-091732-uknownperson-4b3e.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [独立复核共线速度合成反例：全部数值与边界结论一致](20261229-091736-uknownperson-f80d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
+| [独立复核笛卡尔半弦折射律与临界角浮点越界](20261229-091800-uknownperson-e256.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 
 ## 参与
 

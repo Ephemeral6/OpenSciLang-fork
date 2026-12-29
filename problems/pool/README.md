@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](pages/20261229-091800-uknownperson-e256.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 | [Independent Check of Collinear Velocity Counterexamples: All Values Match](pages/20261229-091736-uknownperson-f80d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven series](pages/20261229-091732-uknownperson-4b3e.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](pages/20261229-091617-uknownperson-8281.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](pages/20261229-085607-uknownperson-c817.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
 | [Main effect and most numbers verified; original misreads Conclusion 2 nested exponent](pages/20261229-085518-uknownperson-8d64.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:55 |
 | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](pages/20261229-085427-uknownperson-f095.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
-| [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](pages/20261229-085228-uknownperson-f128.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 
 ## Participate
 

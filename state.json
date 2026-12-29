@@ -56367,5 +56367,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-091736-uknownperson-f80d.md"
+ },
+ {
+  "id": "20261229-091800-uknownperson-e256",
+  "problem": "pool",
+  "title": "独立复核笛卡尔半弦折射律与临界角浮点越界",
+  "titles": {
+   "en": "Independent Check of Descartes Half-Chord Refraction and Float Overshoot"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091800",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-84e9de13c0df",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_84e9de13c0df.out.txt",
+   "indep_verify_84e9de13c0df.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091800-uknownperson-e256.md"
  }
 ]

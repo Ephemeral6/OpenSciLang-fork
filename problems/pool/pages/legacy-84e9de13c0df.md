@@ -57,6 +57,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The half-chord reading of Descartes, its solvability precondition and the 45° total-reflection example reproduce; float counts depend on the platform](20261228-060310-gavinnull-7205.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:03 |
+| [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](20261229-091800-uknownperson-e256.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
 
 ## Participate
 

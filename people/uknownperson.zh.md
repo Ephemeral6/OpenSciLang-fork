@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 90 条
+- [待验证题库](../problems/pool/README.zh.md) · 91 条
 - [论文复核](../problems/paper-check/README.zh.md) · 452 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 24 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](../problems/pool/pages/20261229-091732-uknownperson-4b3e.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (687)
+## 我帮到了谁 (688)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md) | 验证 (部分核验，已核内容一致) | [用半弦重读笛卡尔的折射定律](../problems/pool/pages/legacy-84e9de13c0df.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md) | 验证 (部分核验，已核内容一致) | [扩展共线速度合成的数值检验](../problems/pool/pages/legacy-277711e6b5e0.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](../problems/pool/pages/20261229-091732-uknownperson-4b3e.zh.md) | 验证 (结果一致) | [电压驱动的两种电路模型如何接入串联计算](../problems/pool/pages/legacy-30c240d976fb.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md) | 验证 (部分核验，已核内容一致) | [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md) | 验证 (部分核验，已核内容一致) | [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -955,3 +955,4 @@
 - [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](../problems/pool/pages/20261229-091732-uknownperson-4b3e.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
