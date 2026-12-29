@@ -1,0 +1,18 @@
+=== [1] Endpoint conversion check ===
+  Sigma=0.4 -> alpha=-0.4286; Sigma=3.2 -> alpha=+0.5238
+  alpha=-0.65 -> Sigma=0.2121; alpha=+0.51 -> Sigma=3.0816
+
+=== [2] Reproduce Table 2 (17 omega values, 10-pt GL quadrature) ===
+  All 17 Table 2 omega values matched; max|diff|=1.792e-06 rad
+
+=== [3] 0.2 deg crossings for Eqs. (14), (15), (16) ===
+  Eq.(14): Sigma*=274.45 (alpha*=0.9927)
+  Eq.(15): Sigma*=0.39995 (alpha*=-0.4286), err(0.4)=0.20007 deg
+  Eq.(16): Sigma*=[0.2063, 3.1386], alpha*=[-0.6580, 0.5167]
+  Eq.(16) err(0.4)=0.0345 deg, err(3.2)=0.2132 deg
+
+=== [4] Tables 3-5 bracketed beta=0 values & FE discrepancy ===
+  Table 3 FE alpha=-0.99: min gap = 0.303 deg (> 0.2 deg)
+  Table 3 [25] alpha=+0.8: min gap = 0.554 deg (> 0.5 deg)
+  Table 5 alpha=0.998 from delta=6.33202: 15.558 vs printed 15.559
+ALL W6-T3 CHECKS PASSED.
