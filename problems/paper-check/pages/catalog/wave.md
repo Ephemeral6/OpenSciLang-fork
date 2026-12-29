@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [Analytical Benchmark Verification of Central Difference Time Integration and Explicit FEM Models for the One-Dimensional Wave Equation](https://doi.org/10.3390/math14173124)  | `wave-5000d702a817` | [1](../../../pool/pages/20261226-095708-gavinnull-6def.md) [2](../../../pool/pages/legacy-ffbd2121f048.md) |
-| 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/20261228-063940-gavinnull-a102.md) [2](../../../pool/pages/legacy-20c01e9c2f1d.md) |
+| 2022 | [Existence and Uniqueness Theorem for Uncertain Wave Equation](https://doi.org/10.3390/sym14020191)  | `wave-80d07db4aaf1` | [1](../../../pool/pages/20261228-063940-gavinnull-a102.md) [2](../../../pool/pages/20261229-075721-uknownperson-fe08.md) [3](../../../pool/pages/legacy-20c01e9c2f1d.md) |
 | 2021 | [Spherical One-Way Wave Equation](https://doi.org/10.3390/acoustics3020021)  | `wave-06b1e978e6c8` | [1](../../../pool/pages/cross-1-spherical-impedance.md) [2](../../../pool/pages/legacy-2c70e51114c6.md) |
 | 2020 | [On the Fractional Wave Equation](https://doi.org/10.3390/math8060874)  | `wave-6fda25e2f20d` | [1](../../../pool/pages/20261228-065820-gavinnull-7ce4.md) [2](../../../pool/pages/legacy-cbfcd8035d93.md) |
 | 2020 | [One-Way Wave Equation Derived from Impedance Theorem](https://doi.org/10.3390/acoustics2010012)  | `wave-9ee2f9b9a2bb` | [1](../../../pool/pages/cross-1-wave-residual.md) [2](../../../pool/pages/legacy-50854689ef78.md) |

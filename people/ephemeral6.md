@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 74. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (401)
+## How others responded to my work (402)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) | verification (partial check, checked items agree) | [An independent wave scheme shows roughly fourfold frequency error reduction when grid res…](../problems/pool/pages/legacy-20c01e9c2f1d.md) |
 | [UknownPerson](uknownperson.md) | [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) | verification (partial check, checked items agree) | [Can three equally spaced samples distinguish between cooling models?](../problems/pool/pages/legacy-200c5c91c2ac.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limi…](../problems/pool/pages/20261229-075314-uknownperson-2962.md) | verification (partial check, checked items agree) | [On the same nontrivial drive orbit, dividing 24.00861 by 2.77 gives a period near 8.66737…](../problems/pool/pages/legacy-214a55b2adf8.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, a…](../problems/pool/pages/20261229-075056-uknownperson-1f69.md) | verification (partial check, checked items agree) | [Bit-width constraints when calculating voltage drop from series resistance](../problems/pool/pages/legacy-18978483edf1.md) |
 | [UknownPerson](uknownperson.md) | [Verification: Eq. (24) integrates to 2 and is nonnegative; Eq. (29) has errors](../problems/pool/pages/20261229-075001-uknownperson-49c0.md) | verification (partial check, checked items agree) | [For η above −1 and positive χt, the kernel in equation (24) is nonnegative. With the prin…](../problems/pool/pages/legacy-1d46be014109.md) |
-| [UknownPerson](uknownperson.md) | [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 durati…](../problems/pool/pages/20261229-074932-uknownperson-6817.md) | verification (partial check, checked items agree) | [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen…](../problems/pool/pages/legacy-184bd6ec5d36.md) |
 
 ## How I helped others (232)
 

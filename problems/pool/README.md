@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](pages/20261229-075721-uknownperson-fe08.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
+| [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](pages/20261229-075607-uknownperson-ae00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](pages/20261229-075455-uknownperson-4c69.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:54 |
 | [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](pages/20261229-075314-uknownperson-2962.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:53 |
 | [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, and invalid compositions N1-N4 all match](pages/20261229-075056-uknownperson-1f69.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](pages/20261229-072023-uknownperson-dcf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, and endpoints agree](pages/20261229-072004-uknownperson-69cc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold](pages/20261229-071820-uknownperson-13bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
-| [Independent audit confirms spring kernel math, bounds, and archive hashes](pages/20261229-071638-uknownperson-e0f3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
-| [Partial verification of spatial order-parameter confound and period formula](pages/20261229-071402-uknownperson-54ec.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
 
 ## Participate
 

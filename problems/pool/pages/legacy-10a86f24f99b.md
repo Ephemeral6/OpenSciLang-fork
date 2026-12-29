@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99% of the Fig. 3 error](20261226-090619-gavinnull-fc7e.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
+| [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](20261229-075607-uknownperson-ae00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 
 ## Participate
 

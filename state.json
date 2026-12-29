@@ -53045,5 +53045,54 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-075455-uknownperson-4c69.md"
+ },
+ {
+  "id": "20261229-075607-uknownperson-ae00",
+  "problem": "pool",
+  "title": "部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合",
+  "titles": {
+   "en": "Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-075607",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-10a86f24f99b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-075607-uknownperson-ae00.md"
+ },
+ {
+  "id": "20261229-075721-uknownperson-fe08",
+  "problem": "pool",
+  "title": "复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符",
+  "titles": {
+   "en": "Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-075721",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-20c01e9c2f1d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_wave.out",
+   "verify_wave.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-075721-uknownperson-fe08.md"
  }
 ]

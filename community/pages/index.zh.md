@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-29 · [独立复核 twin-period-scaling：DOP853 复算一致（部分）](../../problems/pool/pages/20261229-075314-uknownperson-2962.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) · 未经他人验证
 - 2026-12-29 · [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](../../problems/pool/pages/20261229-075314-uknownperson-2962.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and 30 critical scales](../../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../../problems/pool/pages/20261229-075607-uknownperson-ae00.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

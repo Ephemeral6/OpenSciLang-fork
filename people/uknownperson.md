@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 394 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
-- [Paper checks](../problems/paper-check/README.md) · 392 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 28 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 25 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](../problems/pool/pages/20261229-075314-uknownperson-2962.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and 30 critical scales](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, and invalid compositions N1-N4 all match](../problems/pool/pages/20261229-075056-uknownperson-1f69.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (565)
+## How I helped others (567)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) | verification (partial check, checked items agree) | [An independent wave scheme shows roughly fourfold frequency error reduction when grid res…](../problems/pool/pages/legacy-20c01e9c2f1d.md) |
+| [Feynman724](feynman724.md) | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) | verification (partial check, checked items agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [Ephemeral6](ephemeral6.md) | [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) | verification (partial check, checked items agree) | [Can three equally spaced samples distinguish between cooling models?](../problems/pool/pages/legacy-200c5c91c2ac.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limi…](../problems/pool/pages/20261229-075314-uknownperson-2962.md) | verification (partial check, checked items agree) | [On the same nontrivial drive orbit, dividing 24.00861 by 2.77 gives a period near 8.66737…](../problems/pool/pages/legacy-214a55b2adf8.md) |
 | [dainuofei](dainuofei.md) | [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and…](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.md) | verification (partial check, checked items agree) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, a…](../problems/pool/pages/20261229-075056-uknownperson-1f69.md) | verification (partial check, checked items agree) | [Bit-width constraints when calculating voltage drop from series resistance](../problems/pool/pages/legacy-18978483edf1.md) |
-| [Feynman724](feynman724.md) | [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) | verification (partial check, checked items agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -837,3 +837,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and 30 critical scales](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](../problems/pool/pages/20261229-075314-uknownperson-2962.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) (Verification: partial check, checked items agree; not verified by others)

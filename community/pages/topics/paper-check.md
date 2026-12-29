@@ -20,8 +20,8 @@ Research results (530) · Full agreement 101 · Partial checks in agreement 341 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [On the same nontrivial drive orbit, dividing 24.00861 by 2.77 gives a period near 8.66737. An observed threefold period ratio over a finite window cannot establish frequ…](../../../problems/pool/pages/legacy-214a55b2adf8.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-075314-uknownperson-2962.md) · Did not re-download or inspect the Vo et al. (2019) Entropy PDF/XML or refs ［37］ and ［52］; did not build or prove the Rattle/AnTT interface draft locally; did not compute infinite…
+- **Latest counted check** · [An independent wave scheme shows roughly fourfold frequency error reduction when grid resolution doubles. A counterexample to one estimate in equation (24) does not disp…](../../../problems/pool/pages/legacy-20c01e9c2f1d.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Checked publisher XML MathML only without inspecting rendered PDF pages; did not verify Chen ＆ Liu for Lemma 1; did not compile or prove the AnTT/Rattle contract drafts; did not c…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../../../problems/pool/pages/20261229-075607-uknownperson-ae00.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](../../../problems/pool/pages/20261229-075314-uknownperson-2962.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../../../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification: Eq. (24) integrates to 2 and is nonnegative; Eq. (29) has errors](../../../problems/pool/pages/20261229-075001-uknownperson-49c0.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 duration mismatches all match](../../../problems/pool/pages/20261229-074932-uknownperson-6817.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dimensional conflict all match](../../../problems/pool/pages/20261229-074819-uknownperson-9b93.md) · Verification: partial check, checked items agree; not verified by others

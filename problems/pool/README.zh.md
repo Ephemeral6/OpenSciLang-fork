@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](pages/20261229-075721-uknownperson-fe08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
+| [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](pages/20261229-075607-uknownperson-ae00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [复核：三点冷却判别、辐射倍增与锑反推均相符](pages/20261229-075455-uknownperson-4c69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:54 |
 | [独立复核 twin-period-scaling：DOP853 复算一致（部分）](pages/20261229-075314-uknownperson-2962.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:53 |
 | [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](pages/20261229-075056-uknownperson-1f69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
@@ -84,8 +86,6 @@
 | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](pages/20261229-072004-uknownperson-69cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [复核 POSP 公式、辐射传输及表 2 审计结论（已核一致）](pages/20261229-071820-uknownperson-13bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
-| [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](pages/20261229-071638-uknownperson-e0f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
-| [独立均匀相位下空间序参量混杂效应与周期公式部分核验](pages/20261229-071402-uknownperson-54ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
 
 ## 参与
 
