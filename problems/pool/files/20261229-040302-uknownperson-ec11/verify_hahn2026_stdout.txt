@@ -1,0 +1,37 @@
+﻿== [F1] Error-propagation covariance & gauge-invariance audit (Eqs. A9-A15) ==
+  theta_ref=30: exact=2809/36 (78.0278) lit=1157/18 (64.2778) A12fix=2989/36 (83.0278)
+  theta_ref=40: exact=2809/36 (78.0278) lit=2197/18 (122.0556) A12fix=2369/36 (65.8056)
+  theta_ref=50: exact=2809/36 (78.0278) lit=693/2 (346.5000) A12fix=861/4 (215.2500)
+  gauge swing: exact=1.0000x  lit=5.3907x  A12fix=3.2710x
+  wet_ref (40,40,40, u=1): SD_ex=1.624% SD_lit=3.007% (var 3.430x) SD_fix=1.624% (var 1.000x)
+  dry_cancel (25,25,25, u=0): SD_ex=1.624% SD_lit=3.649% (var 5.050x) SD_fix=3.649% (var 5.050x)
+  mid_wet_far (52,63,63, u=0.5): SD_ex=5.076% SD_lit=3.476% (var 0.469x) SD_fix=3.238% (var 0.407x)
+  Eq.(A10) beam-only slope ratio (A10/exact or exact/A10):
+    (25, 34, 34): exact/A10=2.4545x  A10/exact=0.4074x
+    (34, 45, 45): exact/A10=0.1860x  A10/exact=5.3750x
+    (55, 65, 65): exact/A10=2.8644x  A10/exact=0.3491x
+
+== [F2] Eq. (2) Hamming filter vs centered radial Hamming ==
+  w(0)=0.08  w(X/2)=1.00  lit_width/X=0.527714
+  X=14 km (claim 15): lit=7.388 km (-50.7%)  radial=14.776 km
+  X=24 km (claim 25): lit=12.665 km (-49.3%)  radial=25.330 km
+
+== [F3] Eqs. (9)-(10) moving window vs prose ==
+  Eqs. (9)-(10): [-21, +20] -> 42 months inclusive (Aug 2015 -> Nov 2013..Apr 2017)
+  Prose +/-42: [-42, +42] -> 85 months inclusive (Aug 2015 -> Feb 2012..Feb 2019)
+
+== [F4] MAD predicate on negative dB land backscatter ==
+  median=-11.9 dB  MAD=0.20 dB  lit(>3*MAD)=[]  centered=[-2.0]
+
+== [F5/PC1] Eq. (6) unwrapped lon & fibgrid v0.0.10 8/8 GPI check ==
+  N=6,600,000 max |lon_i| = 2.563e+07 rad; shift@45deg=+0.1923 deg
+  GPI 1117026: (42.8002, 12.3542) vs ref (42.80, 12.35) err=0.0042 deg
+  GPI 1116477: (42.7743, -95.8833) vs ref (42.77, -95.88) err=0.0043 deg
+  GPI 1258693: (49.9051, 19.9446) vs ref (49.91, 19.94) err=0.0049 deg
+  GPI 1259680: (49.9581, 19.7814) vs ref (49.96, 19.78) err=0.0019 deg
+  GPI 1260057: (49.9783, 19.3544) vs ref (49.98, 19.35) err=0.0044 deg
+  GPI 1260222: (49.9872, 10.5733) vs ref (49.99, 10.57) err=0.0033 deg
+  GPI 1260311: (49.9920, 12.3823) vs ref (49.99, 12.38) err=0.0023 deg
+  GPI 1260455: (49.9997, 11.2643) vs ref (50.00, 11.26) err=0.0043 deg
+  max 8/8 GPI err = 0.0049 deg
+DONE.
