@@ -1,0 +1,58 @@
+== 1. Models & Results (123 x 4,762 = 585,726 entries) ==
+  Totals: Z=577138, W=2200, feasible(Z+W)=579338, N=6388, sum=585726
+  Model mismatches vs models.csv: 0
+  witnesses.csv rows: 2202 (main=2200 == tot_W=2200: True, depth=['911596:limit813', '1765948:limit15'])
+
+== 2. Subgroups, Proxies, Corners, Parallax, Transitions ==
+  subgroups.csv (31 rows): mismatches=0
+  proxies.csv (8 rows): mismatches=0
+  corners.csv (16 rows): mismatches=0, H(0,7,56,63)=(35,34,100,50), DiD=-49
+  parallax.csv (8 rows): mismatches=0
+  transitions.csv (142 rows): mismatches=0
+
+== 3. All 192 edges & exact 720-permutation Shapley effects ==
+  edges.csv (192 edges): mismatches=0
+  sky          (A): net in [ +0,  +0], mean=+0.0000000
+  parallax     (P): net in [-45, +11], mean=-16.2833333
+  motion       (M): net in [-13,  -5], mean=-8.4500000
+  sigma_p      (E): net in [ +0, +55], mean=+28.2166667
+  sigma_mu     (W): net in [ +8, +17], mean=+11.9666667
+  correlation  (C): net in [ -2,  +1], mean=-0.4500000
+  effects.csv mismatches=0, sum of mean nets = 15.0
+
+== 4. Logic truth table (logic.csv, 128 pairs) ==
+  ever_excl=128, always_excl=15, logic.csv mismatches=0
+  12 exits breakdown: {'M': 10, '445339:P': 1, '934046:PME': 1}
+  12 both-required entries: {'MW': 4, 'PE': 6, 'PMEWC': 2}
+  row 923494: vars=PMEWC, a_f1002=1, a_f1005=0, a_diagonal=0
+  flips 1.000->1.002: [], flips 1.002->1.005: [923494]
+
+== 5. Cross-star correlation outer-enclosure bound ==
+  rho=1/10, h_max=13/10 => lo_fac=9/10 (0.9), hi_fac=1859/1000 (1.859)
+  EDR3 [hi, lo]=[26, 35], DR4 [hi, lo]=[39, 54]
+  Net range=[4, 28], guar_enter=16, guar_exit=7
+  e_f150: N=23
+  e_f160: N=23
+  a_f150: N=35
+  a_f160: N=32
+
+== 6. All 30 critical scale thresholds (thresholds.csv) ==
+  EDR3 changing=12, AGIS changing=18, disjoint=True, strict_order=True
+  Common-scale net range: [9, 17]
+  Per-pair scale net range: [-3, 27]
+  A_15=[1.489952, 1.489954), A_16=[1.519050, 1.519052)
+  q_0 in (1.479327, 1.479332), q_1 in (1.508218, 1.508223)
+
+== 7. Depth, RV-free, fixed-mass, float32, main R/lambda grid ==
+  EDR3 depth-needed: [205511, 733730, 771672, 911596]; DR4 depth-needed: [911596, 1765948] (depth.csv: [911596, 1765948])
+  fixed-mass diffs: EDR3=0, DR4=0; a_float32 vs x63 diffs=0
+  RV-free: EDR3=12, DR4=21
+  e_r3    ->a_r3    : 115 -> 160 (net +45)
+  e_r3plus->a_r3plus: 108 -> 152 (net +44)
+  e_r5    ->a_r5    :  37 ->  56 (net +19)
+  x00     ->x63     :  35 ->  50 (net +15)
+  e_r8    ->a_r8    :  27 ->  41 (net +14)
+  e_r8plus->a_r8plus:  23 ->  32 (net +9)
+  6-grid net range: [9, 45]
+
+Elapsed: 0.80s
