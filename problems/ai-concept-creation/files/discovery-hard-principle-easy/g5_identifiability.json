@@ -1,0 +1,128 @@
+[
+  {
+    "world_id": 1,
+    "family": "CondReg-S3",
+    "n_train": 32,
+    "param_space_size": 18,
+    "param_matches": [
+      {
+        "k1": 0,
+        "k2": 2,
+        "cond2_neg": false
+      }
+    ],
+    "param_unique": true,
+    "token_perm_space_size": 24,
+    "token_perm_matches": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "token_perm_unique": true
+  },
+  {
+    "world_id": 2,
+    "family": "CondReg-S3",
+    "n_train": 32,
+    "param_space_size": 18,
+    "param_matches": [
+      {
+        "k1": 1,
+        "k2": 0,
+        "cond2_neg": false
+      }
+    ],
+    "param_unique": true,
+    "token_perm_space_size": 24,
+    "token_perm_matches": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "token_perm_unique": true
+  },
+  {
+    "world_id": 3,
+    "family": "Pivot-Jump-Rel",
+    "n_train": 32,
+    "param_space_size": 16,
+    "param_matches": [
+      {
+        "rank_mode": "2nd_max",
+        "dir_sign": 1,
+        "omit_mirror": false
+      }
+    ],
+    "param_unique": true
+  },
+  {
+    "world_id": 4,
+    "family": "Pivot-Jump-Rel",
+    "n_train": 32,
+    "param_space_size": 16,
+    "param_matches": [
+      {
+        "rank_mode": "2nd_min",
+        "dir_sign": -1,
+        "omit_mirror": false
+      }
+    ],
+    "param_unique": true
+  },
+  {
+    "world_id": 5,
+    "family": "Gauge-Ledger",
+    "n_train": 32,
+    "param_space_size": 128,
+    "param_matches": [
+      {
+        "step1": 1,
+        "step2": 2,
+        "step3": 3,
+        "uncond_flip": false
+      }
+    ],
+    "param_unique": true,
+    "token_perm_space_size": 24,
+    "token_perm_matches": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "token_perm_unique": true
+  },
+  {
+    "world_id": 6,
+    "family": "Gauge-Ledger",
+    "n_train": 32,
+    "param_space_size": 128,
+    "param_matches": [
+      {
+        "step1": 1,
+        "step2": 3,
+        "step3": 2,
+        "uncond_flip": false
+      }
+    ],
+    "param_unique": true,
+    "token_perm_space_size": 24,
+    "token_perm_matches": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "token_perm_unique": true
+  }
+]
