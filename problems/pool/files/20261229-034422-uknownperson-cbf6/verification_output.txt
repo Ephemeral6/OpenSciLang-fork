@@ -1,0 +1,49 @@
+Independent verification summary for legacy-772512430d46 (Doong et al., 2019, ESSD 11, 323-340)
+Source integrity: Crossref updated-by=None, update-to=None.
+SHA-256 matches (byte-identical to original record):
+  essd-11-323-2019.xml: 184452 B, b20cbcc2ec7c4e8043c57e3cd5a3ef92bcc1342c0bee92a2e85983cb2aa6af20
+  essd-11-323-2019.pdf: 7795730 B, b2d4f0cde04294a0fe777698e0ad230e4eb365f9289000c673430466fc41f0d6
+  All 11 inner files of PANGAEA.895002?format=zip match SHA-256 byte-for-byte.
+
+Passing controls:
+  Table 3 (43 rows): max |dSST/dur_drop - reported rate| = 0.00500 C/h
+  Means: dSST=6.1372 C, dur_drop=23.9535 h, dur_rec=26.0698 h, rate=0.3160 C/h
+  Categories: TS=4, I=8, II=7, III=8, IV=8, V=8
+  Tracks: A=3 (2.80), B=20 (7.63), C=10 (6.37), D=6 (4.22), E=4 (3.48); B+C=30/43=69.77%
+  Usagi 2013 parity (Fig2 Longdong Buoy vs main.tab): 331/331 non-empty match (5 blank rows omitted in main.tab)
+  ADCP Fungwong 70-deg offshore normal [cm/s]: 4m pre=+0.38 drop=+16.79; 8m pre=+1.52 drop=+11.39; 16m pre=+3.81 drop=-1.97; 20m pre=+4.62 drop=-2.52
+
+C1 (Table 3 OLS vs Figs 5/7):
+  main.tab citation: "during 34 typhoons along north-east Taiwan"
+  Wind n=43: r=+0.50429, R2=0.25431, p=5.647e-04 (Spearman rho=+0.51108, p=4.615e-04)
+  Wind n=34: r=+0.43509, R2=0.18930, p=1.012e-02
+  Hs n=43: r=+0.47550, R2=0.22610, p=1.271e-03
+  Speed n=43: r=-0.24150, R2=0.05832, p=1.187e-01; 5 storms >30 km/h (Kai-tak 38.2, Xangsane 33.1, Utor 33.1, Chanchu 42.8, Trami 46.1)
+
+C2 (Morakot 2009):
+  Hualien: pre_mean=29.377 C, min<=Aug11=24.6 C (drop 4.78 C), min=24.1 C at Aug13T21/Aug14T03 (drop 5.28 C)
+  Min timestamps: Suao 09T01 (17.9), Linshanbi 09T07-09 (26.9), Keelung 09T08 (24.6), Longdong 09T09 (16.1), Fulong 09T22-10T00 (20.7), Guishandao 10T03 (19.9)
+  Implied speeds from LD: Keelung 0.529 (N), Fulong 2.493 (S), Guishandao 2.588 (S), Suao 2.473 m/s (S)
+
+C3 (PANGAEA & editorial QC):
+  Unique event keys in main.tab: 42 (Fungwong_Longdong merges 2008 & 2014, 666 rows, 53593 h gap)
+  Xangane_Longdong: 12 dup pairs on 2000-10-30 (max diff 1.9 C), 0 rows on 2000-11-03; raw dSST=2.5124 (n=89), restored dSST=2.7857 (n=77, mean=24.1857)
+  Taitak_Longdong: -142.0 h jump (2000-07-15T22:00 -> 2000-07-10T00:00)
+  Fungwong 2008 Fig3 vs main: 28.4 C displaced 40 h (07-28T08:00 vs 07-30T00:00)
+  All 9 temperature .tab files encode Depth water [m] = 0
+  Fig7.tab holds Fig. 9 ADCP currents (192 rows)
+  Bilis 2000: Fig. 8a onset 23 Aug 10:00 -> main.tab min 24 Aug 04:00 = 18 h (0.556 C/h, #4 behind Fungwong 0.74, Morakot 0.62, Nesat 0.57)
+  Mean archived Tmin = 21.4442 C; strictly >10 C = 4, >=10 C = 6
+  ODB dist = 60.57 km; z(16.1 C) linear = 162.79 m, quad = 147.71 m
+  Table 1: Price 1981 = 2 C (text 3 C); Bingham 2007 = NE Pacific (N Carolina)
+
+Ocean track probe:
+  Pre-drop < 166 h: 26/43
+  B1 7d pre-start  : mean=6.108, max=12.47, <2=0, >=10=3
+  B2 3d pre-start  : mean=6.068, max=12.70, <2=0, >=10=5
+  B3 24h pre-start : mean=5.672, max=12.49, <2=3 (Babs 1.96, Xangsane 1.62, Nari 1.54), >=10=5
+  B4 7d pre-min    : mean=5.666, max=11.81, <2=0, >=10=2
+  B5 14d all       : mean=5.335, max=11.03, <2=2, >=10=2
+  Worst B3-B1 swings: Nesat -3.18 (5.82->2.64), Bilis 2006 -2.40, Usagi -2.12
+  Recovery >=1.0 C below T_bg at t_min+dur_rec: 30/43; never reach T_bg: 10/43
+  Exact rational witnesses: Morakot n7=168 sum10=47748 n24=24 sum10=6616 shift=359/420; Nesat n7=168 sum10=49769 n24=24 sum10=6346 shift=5347/1680
