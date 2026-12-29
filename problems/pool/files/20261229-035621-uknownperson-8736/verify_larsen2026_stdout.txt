@@ -1,0 +1,87 @@
+﻿=== 0. FILE SHA-256 ===
+  coord_10m.m: 7577152 bytes sha256=0094a564dda8ca2eb7c5b3c5f809beb8b41ed7ce432e7d85f66c290b37176750
+  lut_100m.m: 6376014 bytes sha256=b1d962ae5275adea4ecea6512bd9d02096cc86499e420c20ca8cd46a2f92bc65
+  lut_10m.m: 6306379 bytes sha256=fa18077318001890354f7bb9d70c698db8f0718bb6860fdd598333159df451a2
+  lut_150m.m: 6383076 bytes sha256=0c6e693b9e9872cb5a0a5aea292dedc6d9885d73ad046956926b9ff26132dd49
+  lut_200m.m: 6387278 bytes sha256=ba3aa612e8bfc7d1edc21af237219e0513a278ffe48bc5ebe8b43548fe12b74d
+  lut_50m.m: 6359245 bytes sha256=dc3fff8d506aca85589c9b5a92bc75c55d9b8452a88e5dfab131ddcb1bc42778
+  notebook.nb: 48027 bytes sha256=6f5c80dc0c71b6c1327f8b20f7efb6ec063fbdf0f75496f7f6e8e79c0147e185
+  wes-11-1853-2026.xml: 206024 bytes sha256=b6c85a453fe1c28dd3be5d96929b0789aea9237de520edc6f96fb27bffb7714c
+  wes-9-2001-2024.xml: 90107 bytes sha256=d6ceba123b8fb331381d7768b9a70a68a44b5a4ff93450f2ea9c25251fb09b53
+
+=== 1. LOAD COORDINATES & ALL FIVE V11 LUTS ===
+  n_u10=55 [0.1..45.0], n_cp=62 [0.1..30.6], n_zeta=80 [-3.0..3.0], total_TI=1364000
+  Entry tuple order in LUT file: (cp, u10, TI[80], U_N); neutral zeta=0.0 at k=39
+
+=== 2. MACHINE-PRECISION RECONSTRUCTION OF ALL 1,364,000 ENTRIES ===
+  z= 10m: uN_rel=4.80e-12 | unscaled psi_m(10/L) max_rel=4.795e-12 max_abs=7.055e-12 | MOST psi_m(z/L) max_rel=4.795e-12
+  z= 50m: uN_rel=4.98e-12 | unscaled psi_m(10/L) max_rel=4.982e-12 max_abs=6.285e-12 | MOST psi_m(z/L) max_rel=2.461e+00
+  z=100m: uN_rel=5.06e-12 | unscaled psi_m(10/L) max_rel=5.055e-12 max_abs=6.286e-12 | MOST psi_m(z/L) max_rel=5.384e+00
+  z=150m: uN_rel=5.10e-12 | unscaled psi_m(10/L) max_rel=5.095e-12 max_abs=6.287e-12 | MOST psi_m(z/L) max_rel=8.242e+00
+  z=200m: uN_rel=5.12e-12 | unscaled psi_m(10/L) max_rel=5.124e-12 max_abs=6.286e-12 | MOST psi_m(z/L) max_rel=1.106e+01
+  GLOBAL unscaled reconstruction: max_rel=5.124e-12, max_abs=7.055e-12
+  Eq.(14) beta check @ z=10m, u10=4.0, cp=10.1, z/L=-1: obs=1.098056024818, beta=16 diff=3.24e-03, beta=15 diff=2.22e-16
+
+=== 3. COUNTEREXAMPLE 1: ELEVATED STABILITY ERRORS & 2D FLOOR VIOLATION ===
+  Ref cell: u10=10.0, cp=10.1
+  z=100m z10/L=+0.05: LUT=0.05122 MOST=0.04365 err= +17.35%
+  z=100m z10/L=+0.10: LUT=0.05025 MOST=0.03749 err= +34.04%
+  z=100m z10/L=+0.50: LUT=0.04365 MOST=0.01761 err=+147.82%
+  z=100m z10/L=+1.00: LUT=0.03749 MOST=0.01059 err=+253.93%
+  z=100m z10/L=-0.10: LUT=0.05336 MOST=0.05709 err=  -6.53%
+  z=100m z10/L=-0.50: LUT=0.05557 MOST=0.06212 err= -10.53%
+  z=100m z10/L=-1.00: LUT=0.05709 MOST=0.06502 err= -12.20%
+  z=200m z10/L=+0.05: LUT=0.04569 MOST=0.03390 err= +34.76%
+  z=200m z10/L=+0.10: LUT=0.04487 MOST=0.02666 err= +68.28%
+  z=200m z10/L=+0.50: LUT=0.03923 MOST=0.00984 err=+298.47%
+  z=200m z10/L=+1.00: LUT=0.03390 MOST=0.00550 err=+515.90%
+  z=200m z10/L=-0.10: LUT=0.04749 MOST=0.05221 err=  -9.03%
+  z=200m z10/L=-0.50: LUT=0.04936 MOST=0.05721 err= -13.73%
+  z=200m z10/L=-1.00: LUT=0.05063 MOST=0.06003 err= -15.66%
+  2D floor @ z=10m, U10=0.1, cp=0.1, z/L=+3: TI=1.2342, implied sigma_U=0.1234 vs sigma_2D=0.3252 (2.635x below floor)
+  Wind mis-indexing @ z=10m, U_N=9.0, cp=10.1, z/L=+3: Eq.(11) actual U=21.69 m/s (2.410x U_N)
+
+=== 4. COUNTEREXAMPLE 2: VISCOSITY mu=1.81e-5, UNCOUPLED PASS, SIGN REVERSAL, kappa=0.40 ===
+  All 3,410 pairs nu_imp: min=1.8099999999e-05, max=1.8100000001e-05, max|nu-1.81e-5|=1.285e-15
+  LUT U10 levels with dz0/dcp < 0: [0.1, 0.30000000000000004, 0.5, 0.7000000000000001, 0.9, 1.1, 1.3000000000000003] (count=7)
+  Coupled Eq.(17) U10 levels with dz0/dcp < 0: [] (count=0)
+  u10= 0.1, cp= 0.1: z0_LUT/c40=2.527x, TI3D=+10.11%, TI_tot(vs k=0.41)= -0.02%
+  u10= 1.1, cp= 0.1: z0_LUT/c40=1.496x, TI3D= +3.40%, TI_tot(vs k=0.41)= +0.03%
+  u10= 9.0, cp=10.1: z0_LUT/c40=1.000x, TI3D= +0.00%, TI_tot(vs k=0.41)= -2.46%
+  u10=24.0, cp=10.1: z0_LUT/c40=1.000x, TI3D= -0.00%, TI_tot(vs k=0.41)= -2.96%
+  u10=45.0, cp=10.1: z0_LUT/c40=1.000x, TI3D= +0.00%, TI_tot(vs k=0.41)= -2.92%
+
+=== 5. COUNTEREXAMPLE 3: APPENDIX B EQ.(B3), 3D VARIANCE INVERSION, FIG. 2(b) ===
+  50m B2 (0.02403*U_N+0.4797) max_err=1.998e-15
+  50m B3 (>32 m/s): max_err from 1.24866=1.110e-15 | printed B3=1.29 vs B2(32)=1.248 (+3.37%)
+  100m alpha_exec: slope=0.03500000, intercept=0.03720000, cap=1.26220000..1.26220000
+  150m alpha_exec: slope=0.03111111, intercept=0.03306667, cap=1.12195556..1.12195556
+  200m alpha_exec: slope=0.02916667, intercept=0.03100000, cap=1.05183333..1.05183333
+  High-wind var3D @ U10=45.0, cp=10.1: 10m=19.59, 50m=25.25, 100m=25.59 (100/10=1.3064x)
+  Fig.2(b) ISO z= 50m: plotted=0.4926, U^2 ratio=1.33x, full Eq.2(U10/10)/plotted=1.46x, Eq.2(U_z)/plotted=1.69x
+  Fig.2(b) ISO z=100m: plotted=0.3631, U^2 ratio=1.49x, full Eq.2(U10/10)/plotted=1.70x, Eq.2(U_z)/plotted=2.07x
+  Fig.2(b) ISO z=150m: plotted=0.3038, U^2 ratio=1.59x, full Eq.2(U10/10)/plotted=1.85x, Eq.2(U_z)/plotted=2.33x
+  Fig.2(b) ISO z=200m: plotted=0.2676, U^2 ratio=1.66x, full Eq.2(U10/10)/plotted=1.96x, Eq.2(U_z)/plotted=2.52x
+
+=== 6. COUNTEREXAMPLE 4: SWAN C_D, SEC 2.4, 1-H VS 10-MIN CUTOFF ===
+  SWAN C_D printed: peak @ 10.57 m/s, zero @ 25.90 m/s, C_D(31.5)=-9.053e-04
+  SWAN C_D Zijlema: peak @ 31.39 m/s (2.030e-03)
+  2D variance (f2=10 Hz): 1 h=0.10580, 10 min=0.03192, ratio=3.314x
+
+=== 7. COUNTEREXAMPLE 5: TABLE 1 VS JEANS (2024) TABLE 2 (XML VERIFIED) ===
+  SWAP Dogger Bank West  : dist=61.95 km
+  SWAP Dogger Bank East  : dist=61.95 km
+  SWAP Kentish Flats     : dist=260.68 km
+  SWAP Egmond aan Zee    : dist=260.68 km
+  Table 1 vs Jeans Table 2: 7/11 exact, 4/11 swapped
+
+=== 8. COUNTEREXAMPLE 6: NOTEBOOK AUDIT ===
+  V10 refs=24, V11 refs=0
+  mean_sector_wind_wave_vars_era5.nc refs=3
+  frein refs=8
+  U_N( 50m) @ u10=45.0: cp=0.1 -> 51.346, cp=30.6 -> 54.321 (+5.79%)
+  U_N(100m) @ u10=45.0: cp=0.1 -> 54.079, cp=30.6 -> 58.335 (+7.87%)
+  U_N(150m) @ u10=45.0: cp=0.1 -> 55.678, cp=30.6 -> 60.683 (+8.99%)
+  U_N(200m) @ u10=45.0: cp=0.1 -> 56.812, cp=30.6 -> 62.349 (+9.75%)
+
+=== DONE: ALL INDEPENDENT CHECKS COMPLETED ===
