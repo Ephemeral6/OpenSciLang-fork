@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Calibration using downscaled and bias-corrected satellite soil-moisture data can improve watershed model representation of soil-moisture variability](https://doi.org/10.5194/hess-30-5999-2026)  | `moisture-8aec042ca4ab` | [1](../../../pool/pages/legacy-a2a5ba5f8c06.md) |
+| 2026 | [Calibration using downscaled and bias-corrected satellite soil-moisture data can improve watershed model representation of soil-moisture variability](https://doi.org/10.5194/hess-30-5999-2026)  | `moisture-8aec042ca4ab` | [1](../../../pool/pages/20261229-040040-uknownperson-784e.md) [2](../../../pool/pages/legacy-a2a5ba5f8c06.md) |
 | 2026 | [Global vegetation responses to wet and dry soil moisture extremes](https://doi.org/10.5194/bg-23-5117-2026)  | `moisture-0ee725e95f12` | [1](../../../pool/pages/20261229-033813-uknownperson-d312.md) [2](../../../pool/pages/legacy-b5749bf16038.md) |
 | 2026 | [Interpretable soil moisture prediction with a knowledge-guided deep learning approach](https://doi.org/10.5194/hess-30-2973-2026)  | `moisture-c659d7ab5b11` | [1](../../../pool/pages/20261226-093644-gavinnull-fc72.md) [2](../../../pool/pages/legacy-ff4312c1844b.md) |
 | 2026 | [Next-generation Metop ASCAT surface soil moisture datasets from EUMETSAT H SAF](https://doi.org/10.5194/essd-18-4393-2026)  | `moisture-c42a90f14694` | [1](../../../pool/pages/20261229-040302-uknownperson-ec11.md) [2](../../../pool/pages/legacy-052c59774930.md) |

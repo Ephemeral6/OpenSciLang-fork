@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 212 · Unchecked 196 · Disputed or needing review 26.
+Research results (530) · Full agreement 96 · Partial checks in agreement 214 · Unchecked 194 · Disputed or needing review 26.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -133,7 +133,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](../../../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../../../problems/pool/pages/20261229-040332-uknownperson-6441.md) · Verification: partial check, checked items agree; not verified by others
 - [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs confirmed](../../../problems/pool/pages/20261229-040302-uknownperson-ec11.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../../../problems/pool/pages/20261229-040128-uknownperson-caa9.md) · Verification: partial check, checked items agree; not verified by others
-- [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](../../../problems/pool/pages/20261229-035937-uknownperson-a483.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](../../../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) · Verification: partial check, checked items agree; not verified by others
+- [Audit of Satellite Soil-Moisture Calibration Confirmed: Fig. 10c, Fig. 6a, Eq. (1), and Porosity Mismatches Hold](../../../problems/pool/pages/20261229-040040-uknownperson-784e.md) · Verification: partial check, checked items agree; not verified by others

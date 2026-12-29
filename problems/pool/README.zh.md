@@ -67,8 +67,11 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
+| [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](pages/20261229-040332-uknownperson-6441.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
+| [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](pages/20261229-040322-uknownperson-dd7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实](pages/20261229-040302-uknownperson-ec11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](pages/20261229-040128-uknownperson-caa9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
+| [复核卫星土壤水分模型校准审计：图 10c、图 6a、式 (1) 与孔隙率矛盾成立](pages/20261229-040040-uknownperson-784e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:00 |
 | [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](pages/20261229-035937-uknownperson-a483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:59 |
 | [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](pages/20261229-035830-uknownperson-7bc0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
 | [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](pages/20261229-035807-uknownperson-60e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
@@ -83,9 +86,6 @@
 | [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](pages/20261229-035300-uknownperson-5771.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 | [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](pages/20261229-035202-uknownperson-176a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:52 |
 | [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](pages/20261229-035112-uknownperson-cc81.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
-| [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
-| [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](pages/20261229-035042-uknownperson-eca3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
-| [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](pages/20261229-034930-uknownperson-a1b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 
 ## 参与
 

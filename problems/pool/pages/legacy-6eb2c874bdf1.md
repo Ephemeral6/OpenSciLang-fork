@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 21:16 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 21:16 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/bac38a30fca4c50987eb39929c229a315748cdb5/contributions/cloud-4ce7c40a734a/so-cloud-shap-ml-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6eb2c874bdf1/original.json), 71 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](20261229-040332-uknownperson-6441.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## Participate
 

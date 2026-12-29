@@ -7,7 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 245 records
+- [Paper checks](../problems/paper-check/README.md) · 247 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
@@ -17,7 +18,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 20 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 3 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 3 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
@@ -27,10 +27,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Recent work
 
 - 2026-12-29 · [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms circuit-proof overflow atlas, weakening witnesses, and 7 pinned SHA-256 hashes](../problems/pool/pages/20261229-040322-uknownperson-dd7b.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs confirmed](../problems/pool/pages/20261229-040302-uknownperson-ec11.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](../problems/pool/pages/20261229-035937-uknownperson-a483.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (273)
+## How I helped others (276)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Feynman724](feynman724.md) | [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) …](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) | verification (partial check, checked items agree) | [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar…](../problems/pool/pages/legacy-331de3bfa620.md) |
+| [Feynman724](feynman724.md) | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) | verification (partial check, checked items agree) | [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) |
+| [Feynman724](feynman724.md) | [Independent check confirms circuit-proof overflow atlas, weakening witnesses, and 7 pinne…](../problems/pool/pages/20261229-040322-uknownperson-dd7b.md) | verification (partial check, checked items agree) | [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample …](../problems/pool/pages/legacy-6ba1cbf3d059.md) |
 | [Feynman724](feynman724.md) | [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs …](../problems/pool/pages/20261229-040302-uknownperson-ec11.md) | verification (partial check, checked items agree) | [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of H…](../problems/pool/pages/legacy-052c59774930.md) |
 | [Feynman724](feynman724.md) | [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) | verification (partial check, checked items agree) | [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK…](../problems/pool/pages/legacy-e5f48e0d6e03.md) |
-| [Feynman724](feynman724.md) | [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confi…](../problems/pool/pages/20261229-035937-uknownperson-a483.md) | verification (partial check, checked items agree) | [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.md) |
-| [Feynman724](feynman724.md) | [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, ta…](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) | verification (partial check, checked items agree) | [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mea…](../problems/pool/pages/legacy-dfb272cc4a6f.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -539,6 +539,9 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](../problems/pool/pages/20261229-035937-uknownperson-a483.md) (Verification: partial check, checked items agree; not verified by others)
+- [Audit of Satellite Soil-Moisture Calibration Confirmed: Fig. 10c, Fig. 6a, Eq. (1), and Porosity Mismatches Hold](../problems/pool/pages/20261229-040040-uknownperson-784e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs confirmed](../problems/pool/pages/20261229-040302-uknownperson-ec11.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms circuit-proof overflow atlas, weakening witnesses, and 7 pinned SHA-256 hashes](../problems/pool/pages/20261229-040322-uknownperson-dd7b.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) (Verification: partial check, checked items agree; not verified by others)

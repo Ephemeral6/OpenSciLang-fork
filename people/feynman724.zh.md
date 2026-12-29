@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (107)
+## 别人如何回应我的工作 (110)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [验证确认 Keshtgar 等（2024）dp［::-1］ 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证 (部分核验，已核内容一致) | [理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)](../problems/pool/pages/legacy-331de3bfa620.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](../problems/pool/pages/20261229-040332-uknownperson-6441.zh.md) | 验证 (部分核验，已核内容一致) | [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](../problems/pool/pages/20261229-040322-uknownperson-dd7b.zh.md) | 验证 (部分核验，已核内容一致) | [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实](../problems/pool/pages/20261229-040302-uknownperson-ec11.zh.md) | 验证 (部分核验，已核内容一致) | [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](../problems/pool/pages/legacy-052c59774930.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](../problems/pool/pages/20261229-040128-uknownperson-caa9.zh.md) | 验证 (部分核验，已核内容一致) | [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](../problems/pool/pages/20261229-035937-uknownperson-a483.zh.md) | 验证 (部分核验，已核内容一致) | [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](../problems/pool/pages/legacy-763f2650e6f1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](../problems/pool/pages/20261229-035830-uknownperson-7bc0.zh.md) | 验证 (部分核验，已核内容一致) | [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](../problems/pool/pages/legacy-dfb272cc4a6f.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -140,10 +140,10 @@
 - [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md)（未经他人验证）
 - [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（未经他人验证）
 - [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](../problems/pool/pages/legacy-d3c717982296.zh.md)（未经他人验证）
-- [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（未经他人验证）
+- [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（部分核验，已核内容一致）
 - [Bedmap Himalayas 复核：数据集、dv/dt 符号与杂波代码](../problems/pool/pages/legacy-43ac205dabf7.zh.md)（未经他人验证）
 - [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](../problems/pool/pages/legacy-f0a483106e3d.zh.md)（未经他人验证）
-- [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md)（未经他人验证）
+- [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md)（部分核验，已核内容一致）
 - [光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档](../problems/pool/pages/legacy-03fc4294fe54.zh.md)（未经他人验证）
 - [欧姆 1827 年与 1841 年文本勘误、高斯定律对浮动电势的反驳与第 18 至 29 节复核](../problems/pool/pages/legacy-81d8e41be91a.zh.md)（未经他人验证）
 - [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](../problems/pool/pages/legacy-dfb272cc4a6f.zh.md)（部分核验，已核内容一致）
@@ -217,7 +217,7 @@
 - [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](../problems/pool/pages/legacy-c2d096867e2a.zh.md)（部分核验，已核内容一致）
 - [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ＿d、AVA v0 与帕米尔对照](../problems/pool/pages/legacy-a641b11f7eb5.zh.md)（部分核验，已核内容一致）
 - [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](../problems/pool/pages/legacy-44965f2b9828.zh.md)（未经他人验证）
-- [用卫星土壤水分校准模型复核：图 10c 与表 1 不符、图 6a 的 R² 误报、式 (1) 与孔隙率失效边界](../problems/pool/pages/legacy-a2a5ba5f8c06.zh.md)（未经他人验证）
+- [用卫星土壤水分校准模型复核：图 10c 与表 1 不符、图 6a 的 R² 误报、式 (1) 与孔隙率失效边界](../problems/pool/pages/legacy-a2a5ba5f8c06.zh.md)（部分核验，已核内容一致）
 - [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md)（部分核验，已核内容一致）
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md)（已验证，结论有分歧）
 - [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](../problems/pool/pages/legacy-e14178c24877.zh.md)（部分核验，已核内容一致）

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 05:11 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 05:11 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/2cf18b656859ce19e33859d7ab1a035f727c0bb5/contributions/moisture-8aec042ca4ab/fig10-fig6-eq1-failure-boundaries-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-a2a5ba5f8c06/original.json)，63 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核卫星土壤水分模型校准审计：图 10c、图 6a、式 (1) 与孔隙率矛盾成立](20261229-040040-uknownperson-784e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:00 |
 
 ## 参与
 

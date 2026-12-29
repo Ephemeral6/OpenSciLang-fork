@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 20:51 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 20:51 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/52745a6fd1b73e7e638c50ddf32e0b1c27b0232a/contributions/circuit-proof/trust-chain-and-soundness-audit.json)。
 
@@ -78,6 +78,12 @@
   - [基线电路库中契约的覆盖范围](legacy-94cd85bb17d0.zh.md)
 - 历史复核 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-6ba1cbf3d059/original.json)
   - [电路组合后的契约能否覆盖各项前提](legacy-b2df096e9c48.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](20261229-040322-uknownperson-dd7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## 参与
 

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (107)
+## How others responded to my work (110)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) …](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) | verification (partial check, checked items agree) | [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar…](../problems/pool/pages/legacy-331de3bfa620.md) |
+| [UknownPerson](uknownperson.md) | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) | verification (partial check, checked items agree) | [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) |
+| [UknownPerson](uknownperson.md) | [Independent check confirms circuit-proof overflow atlas, weakening witnesses, and 7 pinne…](../problems/pool/pages/20261229-040322-uknownperson-dd7b.md) | verification (partial check, checked items agree) | [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample …](../problems/pool/pages/legacy-6ba1cbf3d059.md) |
 | [UknownPerson](uknownperson.md) | [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs …](../problems/pool/pages/20261229-040302-uknownperson-ec11.md) | verification (partial check, checked items agree) | [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of H…](../problems/pool/pages/legacy-052c59774930.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) | verification (partial check, checked items agree) | [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK…](../problems/pool/pages/legacy-e5f48e0d6e03.md) |
-| [UknownPerson](uknownperson.md) | [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confi…](../problems/pool/pages/20261229-035937-uknownperson-a483.md) | verification (partial check, checked items agree) | [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.md) |
-| [UknownPerson](uknownperson.md) | [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, ta…](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) | verification (partial check, checked items agree) | [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mea…](../problems/pool/pages/legacy-dfb272cc4a6f.md) |
 
 ## How I helped others (0)
 
@@ -140,10 +140,10 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-counting](../problems/pool/pages/legacy-1d31852d6324.md) (not verified by others)
 - [Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects](../problems/pool/pages/legacy-f4e7a97cc242.md) (not verified by others)
 - [Quantitative ＆ code-vs-paper audit of van der Laan et al. (2026, WES 11, 2647-2668)](../problems/pool/pages/legacy-d3c717982296.md) (not verified by others)
-- [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](../problems/pool/pages/legacy-6ba1cbf3d059.md) (not verified by others)
+- [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](../problems/pool/pages/legacy-6ba1cbf3d059.md) (partial check, checked items agree)
 - [Bedmap Himalayas dataset, dv/dt sign, and clutter-code audit](../problems/pool/pages/legacy-43ac205dabf7.md) (not verified by others)
 - [Audit of Debeire et al. (2025): NetCDF label scrambling, invalid quadratic p-values, F1/asymmetry ＆ quantile defects](../problems/pool/pages/legacy-f0a483106e3d.md) (not verified by others)
-- [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) (not verified by others)
+- [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) (partial check, checked items agree)
 - [Audit Barry et al. (2023) AMT PV irradiance/COD model, PVRAD code, and Zenodo archive](../problems/pool/pages/legacy-03fc4294fe54.md) (not verified by others)
 - [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) (not verified by others)
 - [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mean/median ＆ PANGAEA join defects](../problems/pool/pages/legacy-dfb272cc4a6f.md) (partial check, checked items agree)
@@ -217,7 +217,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. 2020)](../problems/pool/pages/legacy-c2d096867e2a.md) (partial check, checked items agree)
 - [audit(glacier-8653a2ec91d7): terminus-driven model index-shift, frozen tau＿d, AVA v0, and Pamir cross-audit](../problems/pool/pages/legacy-a641b11f7eb5.md) (partial check, checked items agree)
 - [ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias ＆ protocol defects](../problems/pool/pages/legacy-44965f2b9828.md) (not verified by others)
-- [Fig. 10c/Table 1 mismatch, Fig. 6a R² misreporting, Eq. 1 ＆ porosity failure boundaries](../problems/pool/pages/legacy-a2a5ba5f8c06.md) (not verified by others)
+- [Fig. 10c/Table 1 mismatch, Fig. 6a R² misreporting, Eq. 1 ＆ porosity failure boundaries](../problems/pool/pages/legacy-a2a5ba5f8c06.md) (partial check, checked items agree)
 - [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/regional trend contradictions](../problems/pool/pages/legacy-95bb45e73b0b.md) (partial check, checked items agree)
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) (verified, conclusions differ)
 - [AOD fusion equations, Tables 4-6 bias/ULP, Fig. 11 LOOCV, and GEO-LEO comparison](../problems/pool/pages/legacy-e14178c24877.md) (partial check, checked items agree)

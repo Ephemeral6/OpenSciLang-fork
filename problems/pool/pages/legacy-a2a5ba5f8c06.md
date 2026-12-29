@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 05:11 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 05:11 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/2cf18b656859ce19e33859d7ab1a035f727c0bb5/contributions/moisture-8aec042ca4ab/fig10-fig6-eq1-failure-boundaries-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a2a5ba5f8c06/original.json), 63 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit of Satellite Soil-Moisture Calibration Confirmed: Fig. 10c, Fig. 6a, Eq. (1), and Porosity Mismatches Hold](20261229-040040-uknownperson-784e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:00 |
 
 ## Participate
 

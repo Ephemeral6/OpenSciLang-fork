@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 20:51 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 20:51 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/52745a6fd1b73e7e638c50ddf32e0b1c27b0232a/contributions/circuit-proof/trust-chain-and-soundness-audit.json).
 
@@ -80,6 +80,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Coverage of contracts in the baseline circuit library](legacy-94cd85bb17d0.md)
 - Historical check to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-6ba1cbf3d059/original.json)
   - [Do contracts still cover all premises after circuits are composed?](legacy-b2df096e9c48.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms circuit-proof overflow atlas, weakening witnesses, and 7 pinned SHA-256 hashes](20261229-040322-uknownperson-dd7b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 
 ## Participate
 
