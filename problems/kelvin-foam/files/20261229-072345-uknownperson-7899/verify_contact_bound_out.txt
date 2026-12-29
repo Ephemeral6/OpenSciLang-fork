@@ -1,0 +1,44 @@
+=== 1. Transport Constants & Inequalities (transport.md §1-3) ===
+kappa = 19/20 (<= 0.95: True)
+phi(0) = 1.268238935950 (< chi=1.27: True)
+phi(d0^2) left==right = 1.176591797521, exact match: True
+omega'(d0^2) = 1.084944659091 (> 0: True)
+C < 2*h*t*sqrt(pi): True (margin = 1.458e-08)
+D < b*pi*t^2:       True (margin = 1.436e-08)
+Multiplicity 12 > 9(1+e)^2 = 9.01125352; |w1+w2|^2 <= 0.00500156 < 1
+Window coeff: 127/143 + 1 = 270/143; cube 6*270/143 = 1620/143
+
+--- Void-gap lower bound (eq. 1 divided by V, before wall loss) ---
+  G/V=1e-8, sqrt(e)=0.012: bound in [[5.10970555555555555555555555555555555555536565, 5.10970555555555555555555555555555555555536565], [5.10970555555555555555555555555555555555573299, 5.10970555555555555555555555555555555555573299]]
+  G/V=1e-7, sqrt(e)=0.025: bound in [[5.07803615616712442747360575356894986362457675, 5.07803615616712442747360575356894986362457675], [5.07803615616712442747360575356894986362494409, 5.07803615616712442747360575356894986362494409]]
+  G/V=1e-6, sqrt(e)=0.025: bound in [[4.92439999999999999999999999999999999999994078, 4.92439999999999999999999999999999999999994078], [4.92440000000000000000000000000000000000030813, 4.92440000000000000000000000000000000000030813]]
+
+=== 2. 29-Polygon Prism Counterexample (prisms.md) ===
+  Exterior turn cos at U: 0.5144957554 (> 0.5: True)
+  Exterior turn cos at V: 0.6507913735 (> 0.5: True)
+  Exterior turn cos at W: 0.6 (> 0.5: True)
+  Closed forms: 3/sqrt(34)=0.5144957554, 6/sqrt(85)=0.6507913735, 3/5=0.6
+  Heptagon perimeter at m=4: 0.9566280384 (< 1.1: True)
+  S_C(m=34) = 136.001730 (> 137.5: False)
+  S_C(m=35) = 140.001633 (> 137.5: True)
+  m=   4: total_cells=29 area=1 period=1600 four_edges>=2.07 avg_net>=1.66
+  m=  64: total_cells=29 area=1 period=409600 four_edges>=33.51 avg_net>=26.8
+  m=1024: total_cells=29 area=1 period=104857600 four_edges>=536.16 avg_net>=428.93
+
+=== 3. Closed-Form Bounds, Cube Controls & Finite-Window Table ===
+  Fejes Toth (432/pi)^(1/3) = 5.1615240829686 (> 5.1615: True)
+  Unit ball (36*pi)^(1/3)   = 4.8359758620494
+  Flat Kelvin S             = 5.31473969997195749
+  Flat A15 S                = 5.29695041726370448 (in [5.2969504172, 5.2969504173]: True)
+  Cantor slice limit        = 1.2515047691664 (< 5.1326: True)
+  Unit cube cap = 6.394644019
+    aligned: omega=5.9263961 <= strip=5.9814719 <= cap? True
+    shifted: omega=6.0771842 <= strip=6.1506186 <= cap? True
+    WRONG full-face aligned=6.4562934 > cap? True; shifted=6.6135816 > cap? True
+  averages.md §3 finite-window table:
+    z'=5.13, s=1/430: H=17625194.96, wall_coeff=1.93646e+20
+    z'=5.1325, s=1/11000: H=9996360005.0, wall_coeff=3.53292e+28
+
+=== 4. Independent mpmath.iv Check at Witness Point (u=5.11, r=0.98, beta=0.25) ===
+  z=5.1326: H=1.155508 m0=0.228396 L0=0.971646 alpha=0.936934 cond21=True lhs22=0.905248 rhs22=0.899944 gap=+0.005303 excluded=True
+  z=5.14: H=1.157739 m0=0.225271 L0=0.971646 alpha=0.925911 cond21=True lhs22=0.897755 rhs22=0.905368 gap=-0.007613 excluded=False
