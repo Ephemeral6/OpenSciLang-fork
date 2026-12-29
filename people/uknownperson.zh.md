@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 221 条
+- [论文复核](../problems/paper-check/README.zh.md) · 223 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 15 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
@@ -27,10 +27,10 @@
 ## 最近工作
 
 - 2026-12-29 · [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](../problems/pool/pages/20261229-034748-uknownperson-024e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](../problems/pool/pages/20261229-034700-uknownperson-e3f3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](../problems/pool/pages/20261229-034700-uknownperson-5839.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](../problems/pool/pages/20261229-034638-uknownperson-db00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (245)
+## 我帮到了谁 (247)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Feynman724](feynman724.zh.md) | [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](../problems/pool/pages/20261229-034748-uknownperson-024e.zh.md) | 验证 (部分核验，已核内容一致) | [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](../problems/pool/pages/legacy-58ff110f978e.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](../problems/pool/pages/20261229-034700-uknownperson-e3f3.zh.md) | 验证 (部分核验，已核内容一致) | [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](../problems/pool/pages/legacy-c2d096867e2a.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](../problems/pool/pages/20261229-034700-uknownperson-5839.zh.md) | 验证 (部分核验，已核内容一致) | [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](../problems/pool/pages/20261229-034638-uknownperson-db00.zh.md) | 验证 (部分核验，已核内容一致) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](../problems/pool/pages/legacy-1936f44365ff.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) | 验证 (部分核验，已核内容一致) | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) | 引用 | [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.zh.md) | 验证 (部分核验，已核内容一致) | [曲面韦尔–费伦泡沫的复 Bloch 扫描：指数 ≤ 12 的超胞都不能二阶省膜（数值）](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -515,4 +515,6 @@
 - [韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](../problems/pool/pages/20261229-034638-uknownperson-db00.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](../problems/pool/pages/20261229-034700-uknownperson-5839.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](../problems/pool/pages/20261229-034700-uknownperson-e3f3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](../problems/pool/pages/20261229-034748-uknownperson-024e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

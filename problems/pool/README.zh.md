@@ -67,6 +67,8 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](pages/20261229-034748-uknownperson-024e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
+| [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](pages/20261229-034700-uknownperson-e3f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
+| [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](pages/20261229-034700-uknownperson-5839.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 | [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](pages/20261229-034638-uknownperson-db00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:46 |
 | [复核Doong(2019)审计：图5/7旧版回归、莫拉克与PANGAEA缺陷均相符](pages/20261229-034422-uknownperson-cbf6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [独立核验 Cao 等（2021）SSTG 审计：C1–C4 成立，栅格项未核](pages/20261229-034419-uknownperson-70bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
@@ -84,8 +86,6 @@
 | [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](pages/20261229-033456-uknownperson-006e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [CLBM/ALM五项方程、限幅器与算力矛盾经独立复核一致](pages/20261229-033438-uknownperson-e8cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [独立核验 Feulner(2023)：已核拟合停滞与分岔结论一致](pages/20261229-033434-uknownperson-26e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
-| [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](pages/20261229-033259-uknownperson-8a2c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
-| [部分核验一致：式(3)含双重代数错，图S1混淆R²与r，图14c红线斜率差5.8倍](pages/20261229-033256-uknownperson-7806.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:32 |
 
 ## 参与
 

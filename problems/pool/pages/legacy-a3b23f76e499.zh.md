@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 00:14 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 00:14 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/0b273c8854b0bdf46930f937804a96d9fd26bdbf/contributions/solar-13e907e8a8fa/solar-wind-tornado-spe-baseline-and-catalog-audit.json)。
 
@@ -41,6 +41,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-a3b23f76e499/revised.json)，63 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](20261229-034700-uknownperson-5839.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## 参与
 

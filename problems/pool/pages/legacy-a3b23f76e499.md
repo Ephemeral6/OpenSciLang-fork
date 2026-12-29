@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Feynman724 · 12-25 00:14 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 00:14 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/0b273c8854b0bdf46930f937804a96d9fd26bdbf/contributions/solar-13e907e8a8fa/solar-wind-tornado-spe-baseline-and-catalog-audit.json).
 
@@ -43,6 +43,12 @@ The import notes are in Chinese. Original title: 龙卷风补表所列 1967 年 
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [revised.json](../files/legacy-a3b23f76e499/revised.json), 63 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms Table S1 Row 8 date 1967-10-15 has 0 tornadoes while 1966-10-15 has 22](20261229-034700-uknownperson-5839.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## Participate
 

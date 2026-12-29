@@ -12580,7 +12580,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -13577,7 +13577,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -44431,6 +44431,55 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-034638-uknownperson-db00.md"
+ },
+ {
+  "id": "20261229-034700-uknownperson-5839",
+  "problem": "pool",
+  "title": "独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次",
+  "titles": {
+   "en": "Independent check confirms Table S1 Row 8 date 1967-10-15 has 0 tornadoes while 1966-10-15 has 22"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-034700",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-a3b23f76e499",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_a3b23f76e499.py",
+   "indep_verify_a3b23f76e499_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034700-uknownperson-5839.md"
+ },
+ {
+  "id": "20261229-034700-uknownperson-e3f3",
+  "problem": "pool",
+  "title": "部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立",
+  "titles": {
+   "en": "Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034700",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-c2d096867e2a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034700-uknownperson-e3f3.md"
  },
  {
   "id": "20261229-034748-uknownperson-024e",

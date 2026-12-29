@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-25 04:39 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 04:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/809a29dd5d158e4832d9b2d7d9c5a47b6c59a1dc/contributions/boltzmann-d7e7b887a3e4/eq4-mass-loss-tables-code-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c2d096867e2a/original.json), 61 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold](20261229-034700-uknownperson-e3f3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## Participate
 

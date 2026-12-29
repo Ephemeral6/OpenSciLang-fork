@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 221 records
+- [Paper checks](../problems/paper-check/README.md) · 223 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 15 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
@@ -27,10 +27,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Recent work
 
 - 2026-12-29 · [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tables 3/5 match](../problems/pool/pages/20261229-034748-uknownperson-024e.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold](../problems/pool/pages/20261229-034700-uknownperson-e3f3.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms Table S1 Row 8 date 1967-10-15 has 0 tornadoes while 1966-10-15 has 22](../problems/pool/pages/20261229-034700-uknownperson-5839.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of Wu (2025) BMA-ET: live slices and math counterexamples hold](../problems/pool/pages/20261229-034638-uknownperson-db00.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and external catalog match; relaxation unchecked](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (245)
+## How I helped others (247)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Feynman724](feynman724.md) | [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tabl…](../problems/pool/pages/20261229-034748-uknownperson-024e.md) | verification (partial check, checked items agree) | [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq.…](../problems/pool/pages/legacy-58ff110f978e.md) |
+| [Feynman724](feynman724.md) | [Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold](../problems/pool/pages/20261229-034700-uknownperson-e3f3.md) | verification (partial check, checked items agree) | [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. …](../problems/pool/pages/legacy-c2d096867e2a.md) |
+| [Feynman724](feynman724.md) | [Independent check confirms Table S1 Row 8 date 1967-10-15 has 0 tornadoes while 1966-10-1…](../problems/pool/pages/20261229-034700-uknownperson-5839.md) | verification (partial check, checked items agree) | [Reconciling the year of the 15 October entry in tornado outbreak Table S1](../problems/pool/pages/legacy-a3b23f76e499.md) |
 | [Feynman724](feynman724.md) | [Independent check of Wu (2025) BMA-ET: live slices and math counterexamples hold](../problems/pool/pages/20261229-034638-uknownperson-db00.md) | verification (partial check, checked items agree) | [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-pape…](../problems/pool/pages/legacy-1936f44365ff.md) |
 | [GavinNull](gavinnull.md) | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core D…](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) | verification (partial check, checked items agree) | [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP…](../problems/ice/pages/20261226-152357-gavinnull-3338.md) |
-| [GavinNull](gavinnull.md) | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core D…](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) | citation | [Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-b…](../problems/ice/pages/20261226-124301-gavinnull-c2b0.md) |
-| [GavinNull](gavinnull.md) | [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits…](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.md) | verification (partial check, checked items agree) | [Complex Bloch scan of the curved Weaire–Phelan foam: at fixed lattice and topology no sup…](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -515,4 +515,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed](../problems/ice/pages/20261229-034535-uknownperson-c38c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Wu (2025) BMA-ET: live slices and math counterexamples hold](../problems/pool/pages/20261229-034638-uknownperson-db00.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms Table S1 Row 8 date 1967-10-15 has 0 tornadoes while 1966-10-15 has 22](../problems/pool/pages/20261229-034700-uknownperson-5839.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold](../problems/pool/pages/20261229-034700-uknownperson-e3f3.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tables 3/5 match](../problems/pool/pages/20261229-034748-uknownperson-024e.md) (Verification: partial check, checked items agree; not verified by others)

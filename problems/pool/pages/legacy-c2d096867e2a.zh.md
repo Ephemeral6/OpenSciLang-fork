@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 04:39 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 04:39 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/809a29dd5d158e4832d9b2d7d9c5a47b6c59a1dc/contributions/boltzmann-d7e7b887a3e4/eq4-mass-loss-tables-code-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-c2d096867e2a/original.json)，61 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](20261229-034700-uknownperson-e3f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## 参与
 
