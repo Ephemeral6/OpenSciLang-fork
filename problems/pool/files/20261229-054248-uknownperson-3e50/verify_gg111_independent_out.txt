@@ -1,0 +1,8 @@
+﻿[CTRL] Fisher [[3,0],[0,3]] = 1/10 (exact 0.1000)
+[COMMON] short=992638298600 (992.64 Gb), total=1806186183838 (1806.19 Gb); CP LB: n=5 54.93%, n=4 47.29%, HWE 27.40%, hom 68.77%
+[PYGMY] nonRAD=735422882377 (735.42 Gb), +RAD=770230767817 (770.23 Gb); Poisson P(0|26)=5.11e-12, P(0|33)=4.66e-15, joint=2.38e-26; CP UB: 0/2 77.64%, 0/4 52.71%
+[REFSEQ] 2/9=22.22%, net_del=1091 nt, CH2=2+109*3+1=330, A93=codon31_pos3=exon95
+[RNASEQ] 3571/13324=26.80% Wilson=[26.06%, 27.56%]; 79%/share=2.95x, 79%/39%=2.03x; A93 OR=59328 p=3.80e-269; Pos44 p=8.06e-07; Pos47 OR=264/7 (37.71) p=3.08e-07
+[STRUCT] top4 median=12/25 (0.48), mean=167/400 (0.4175), ratio_vs_0.14=3.43x, cattle_fail=1/3 (33.33%)
+[COMP] IgG=90.24% (22/23=95.65%), CH1+ whale=98.51%, rum=99.00%, comb=98.80%
+ALL INDEPENDENT CHECKS PASSED
