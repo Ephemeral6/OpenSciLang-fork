@@ -1,0 +1,12 @@
+[0] Closed-form Fisher & binomial controls PASSED
+[1] A. ipaensis: 88/134 (65.67%) vs 9/896 (1.00%), OR=39028/207=188.54, p=1.127e-81
+    BC1 diffs: hm=95-6=89pp, ctrl=100-91=9pp, net=80pp; A.ipaensis Y4-Araip1.1=131709053 bp
+[2] IpaDur2: 64/98 (65.31%), 1/98, 33/98 mid; ctrl 295 vs 317 /15480 p=0.3960
+    OR=97184/1003=96.89, Fisher p=6.111e-82, dir p=3.578e-18, Tet1=63/64 (98.4375%), 49v0 p=3.55e-15
+[3] Outcrosses: funnel=4349->35 (0.80%)->4 (0.092%); Fig4a overlap=2 vs Fig4b=8 (gap=6)
+    pooled 20v1: p=11/524288=2.0981e-05; Tif 13v0: p=1/4096=2.4414e-04; YH 7v1: p=9/128=0.0703125
+    YH-flipped 14v7: ratio=2.0x (<5x), p=24805/131072=0.1892; Fig4b 8/8->0/8
+    pooled vs ctrl: OR=1640/9=182.22, p=9.6668e-16; Fig4b 8/8 vs 3/18 (16.67%): p=1.0562e-04; iid=162/7225=0.02242
+[4] S.ang: 17/327 vs 2/650 OR=2754/155=17.77 p=5.167e-07; excl 6: 11/321 OR=1782/155=11.50 p=1.775e-04
+    S.gui: 11/283 vs 1/179 OR=979/136=7.20 p=0.0338; shared=7 sites (peanut=181 pairs, distinct units); phasing 0/4 vs 6/6
+ALL CHECKS PASSED
