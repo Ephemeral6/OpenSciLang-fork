@@ -1,0 +1,29 @@
+﻿=== 1. PRIMARY SOURCE (arXiv:2211.11461v2 main.tex) ===
+main.tex: 92032 bytes, sha256=b24693dc0ab3454d3aae4160bc083c87b17274c48167d1433e0309f8b6a11e92
+   1 & $\theta_{0} x^{2}$ & 5 & 3883.44 & - & -  & 8.36 & 5.49 & 2.53 & 16.39 \\
+   5 & $x^{2} \left(\theta_{0} + x\right)$ & 7 & 3881.85 & - & -  & 8.36 & 9.70 & 2.53 & 20.60 \\
+   39 & $\theta_{0} + \theta_{1} x^{3}$ & 9 & 3164.02 & 1481.71 & -  & 7.28 & 12.48 & 3.76 & 23.51 \\
+Occurrences of Table I Rank 5 expression / 3881.85 in main.tex: 1
+
+=== 2. SYMBOLIC KINEMATICS (SYMPY) ===
+q(x) = x/(2*(theta_0 + x))
+j(x) = x/(theta_0 + x)
+
+=== 3. OPEN FRIEDMANN DECOMPOSITION & COSMIC AGE ===
+H0=62.3125 km/s/Mpc, Om0=2.575428e-04 (1238.4x below LCDM 0.3189), Ok0=0.999742, OL0=0
+q0=+0.000129, j0=+0.000258, z_eq=3880.85
+CMB z=1089: Om(1089)=21.92%, H=76857.4 vs LCDM 1385228.3 (18.02x lower)
+H0*t0=0.99901442 (quad diff=0.00e+00), t0=15.6763 Gyr (LCDM 13.5947, diff=+2.0815)
+
+=== 4. RANK 1 VS RANK 5 REDUNDANCY & MDL ===
+Max |H_R5 - H_R1|/H_R1 on z in [0, 1.965]: 0.0177% at z=1.965
+MDL Function: 7*ln(4)=9.7041 vs 5*ln(3)=5.4931, diff=4.2110
+Total sum: 8.36 + 9.70 + 2.53 = 20.59 (printed 20.60, rounding 0.01)
+
+=== 5. UNIT RESCALING & CURVATURE-SIGN INVERSION ===
+  km/s/Mpc : y(1)=3.8828e+03 => th0=+3881.850000, Om0=2.5754e-04, Ok0=+9.9974e-01, a_max=inf
+  h=H/100  : y(1)=3.8828e-01 => th0=-0.611715, Om0=2.5754e+00, Ok0=-1.5754e+00, a_max=1.6347
+  Gyr^-1   : y(1)=4.0612e-03 => th0=-0.995939, Om0=2.4623e+02, Ok0=-2.4523e+02, a_max=1.0041
+  SI s^-1  : y(1)=4.0780e-36 => th0=-1.000000, Om0=2.4522e+35, Ok0=-2.4522e+35, a_max=1.0000
+  Unit scale for Planck Om0=0.315: s* = 34.973 km/s/Mpc
+ALL CHECKS PASSED.
