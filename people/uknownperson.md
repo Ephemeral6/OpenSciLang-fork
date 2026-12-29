@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 185 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 17 records
-- [Paper checks](../problems/paper-check/README.md) · 184 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 35 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verification of solar wind permutation entropy nominal counts, index overlap, and selected source quotes](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../problems/turbulence-limit/pages/pipe-ring-coverage.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../problems/turbulence-limit/pages/pipe-ring-energy.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../problems/turbulence-limit/pages/pipe-wall-gradient.md) · not verified by others; evidence needs review
 - 2026-12-28 · [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometimes opposed by the squared uniform component](../problems/turbulence-limit/pages/pipe-shell-bands.md) · not verified by others; evidence needs review
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (183)
+## How I helped others (184)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Verification of solar wind permutation entropy nominal counts, index overlap, and selecte…](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) | verification (partial check, checked items agree) | [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) |
 | [GavinNull](gavinnull.md) | [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a …](../problems/turbulence-limit/pages/pipe-wall-gradient.md) | citation | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
 | [Ephemeral6](ephemeral6.md) | [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometime…](../problems/turbulence-limit/pages/pipe-shell-bands.md) | citation | [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially unif…](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) |
 | [GavinNull](gavinnull.md) | [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometime…](../problems/turbulence-limit/pages/pipe-shell-bands.md) | citation | [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimutha…](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
-| [Feynman724](feynman724.md) | [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) | verification (partial check, checked items agree) | [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-mon…](../problems/pool/pages/legacy-d1bd74829857.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -461,3 +461,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../problems/turbulence-limit/pages/pipe-wall-gradient.md) (not verified by others; evidence needs review)
 - [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../problems/turbulence-limit/pages/pipe-ring-energy.md) (not verified by others; evidence needs review)
 - [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../problems/turbulence-limit/pages/pipe-ring-coverage.md) (not verified by others; evidence needs review)
+- [Verification of solar wind permutation entropy nominal counts, index overlap, and selected source quotes](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) (Verification: partial check, checked items agree; not verified by others)

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (48)
+## How others responded to my work (49)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification of solar wind permutation entropy nominal counts, index overlap, and selecte…](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) | verification (partial check, checked items agree) | [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) | verification (partial check, checked items agree) | [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-mon…](../problems/pool/pages/legacy-d1bd74829857.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line…](../problems/pool/pages/20261228-134518-uknownperson-84a1.md) | verification (partial check, checked items agree) | [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flota…](../problems/pool/pages/legacy-21ea86e28c83.md) |
 | [UknownPerson](uknownperson.md) | [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](../problems/pool/pages/20261228-134455-uknownperson-04ac.md) | verification (partial check, checked items agree) | [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/region…](../problems/pool/pages/legacy-95bb45e73b0b.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees: Eq. (1) misses exponent 2, log(0.24) ＜ 0, and TDX area/count mismat…](../problems/pool/pages/20261228-134404-uknownperson-827f.md) | verification (partial check, checked items agree) | [audit(glacier-23c864be9f4c): Eq. (1) Rolstad/GPR uncertainty, log(0.24) noise variance, g…](../problems/pool/pages/legacy-43d2af436dcb.md) |
 
 ## How I helped others (0)
 
@@ -198,7 +198,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../problems/pool/pages/legacy-914daa779fb4.md) (verified, conclusions differ)
 - [Forensic Audit of DINCAE 1.0 (Barth et al., GMD 2020): Disabled Dropout, Missing 2π Seasonality, Table 2 Depth-Ablation Swap, Output-Layer ＆ Loss/Averaging Contradictions](../problems/pool/pages/legacy-495b0761e3ad.md) (not verified by others)
 - [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout ＆ 12-vs-8 site leak, floor()/Forest-Bias contradictions, code/Eq. bugs, and ET＿a-vs-ET＿0 cross-paper audit of Mwangi et al.](../problems/pool/pages/legacy-9fa900cf1c39.md) (not verified by others)
-- [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) (not verified by others)
+- [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) (partial check, checked items agree)
 - [Audit Kmec ＆ Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23x-58x, S＆lt;0.01), silent 56%-63% top-flux clamping, Eq.](../problems/pool/pages/legacy-f33ab5bd585d.md) (not verified by others)
 - [Audit of Doong et al. (2019) ESSD Coastal Typhoon SST Drops: stale 34-typhoon Figs. 5 ＆ 7 suppressing R^2=0.254 wind correlation, Morakot Table 4 Hualien/Suao contradictions ＆ PANGAEA 895002 QC failures](../problems/pool/pages/legacy-772512430d46.md) (not verified by others)
 - [audit(sea-3ec376093386): PSMSL primary-data falsification of annual OLS, GIA baseline, and VLM contract](../problems/pool/pages/legacy-f757617442c7.md) (not verified by others)

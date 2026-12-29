@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (48)
+## 别人如何回应我的工作 (49)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md) | 验证 (部分核验，已核内容一致) | [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k＿y 假象、阻塞与叶尖速比](../problems/pool/pages/legacy-447be93e1a20.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](../problems/pool/pages/20261228-135247-uknownperson-ffd3.zh.md) | 验证 (部分核验，已核内容一致) | [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](../problems/pool/pages/legacy-d1bd74829857.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](../problems/pool/pages/20261228-134518-uknownperson-84a1.zh.md) | 验证 (部分核验，已核内容一致) | [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](../problems/pool/pages/legacy-21ea86e28c83.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验 95bb45e7：ESSD 2024 公式、表1、训练集R与趋势矛盾相符](../problems/pool/pages/20261228-134455-uknownperson-04ac.zh.md) | 验证 (部分核验，已核内容一致) | [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验一致：式(1)缺平方且 Jensen 上界排除刊发值，log(0.24)＜0 与面积冲突成立](../problems/pool/pages/20261228-134404-uknownperson-827f.zh.md) | 验证 (部分核验，已核内容一致) | [用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积](../problems/pool/pages/legacy-43d2af436dcb.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -198,7 +198,7 @@
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md)（已验证，结论有分歧）
 - [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md)（未经他人验证）
 - [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md)（未经他人验证）
-- [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md)（未经他人验证）
+- [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md)（部分核验，已核内容一致）
 - [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](../problems/pool/pages/legacy-f33ab5bd585d.zh.md)（未经他人验证）
 - [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](../problems/pool/pages/legacy-772512430d46.zh.md)（未经他人验证）
 - [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](../problems/pool/pages/legacy-f757617442c7.zh.md)（未经他人验证）

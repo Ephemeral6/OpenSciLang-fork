@@ -51,7 +51,7 @@
 | [One-Dimensional Convolutional Neural Networks for Detecting Transiting Exoplanets](https://doi.org/10.3390/axioms12040348) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](legacy-99e16f9ce75f.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 |  | [图 9 的 TSS 为 0.980434](legacy-9e2e0258ddaf.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 | [PSR J1947−1120: A New Huntsman Millisecond Pulsar Binary](https://doi.org/10.3847/1538-4357/ada897) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](legacy-c2b674968557.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
-| [Permutation entropy and complexity analysis of large-scale solar wind structures and streams](https://doi.org/10.5194/angeo-42-163-2024) | [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](legacy-98d0077434fc.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Permutation entropy and complexity analysis of large-scale solar wind structures and streams](https://doi.org/10.5194/angeo-42-163-2024) | [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](legacy-98d0077434fc.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Polarized Multiwavelength Emission from Pulsar Wind—Accretion Disk Interaction in a Transitional Millisecond Pulsar](https://doi.org/10.3847/2041-8213/add7d2) | [同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内](legacy-f0af94331486.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137) | [复核 GW190425 源参考系中的啁啾质量](legacy-f29af32afa5e.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444) | [预印本第 3 版中，按式（2）对色散量求脉冲相位的导数，所得符号与式（26b）相反](legacy-a65ae5aa799c.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
@@ -111,6 +111,7 @@
 | [复核相符：arXiv v3 中式(2) 对 D 的导数与式(26b) 符号相反](20261228-092510-gavinnull-57ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
 | [独立复核磁流体壳模型分形论文：步长假象、相位去相关与坐标混用核实](20261228-134010-uknownperson-72fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](20261228-134206-uknownperson-a74f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
+| [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](20261229-032740-uknownperson-b78d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
 
 ## 参与
 

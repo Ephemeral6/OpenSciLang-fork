@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 185 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
-- [论文复核](../problems/paper-check/README.zh.md) · 184 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 35 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](../problems/turbulence-limit/pages/pipe-ring-coverage.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../problems/turbulence-limit/pages/pipe-ring-energy.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) · 未经他人验证，依据待复查
 - 2026-12-28 · [加入波长变化使六个圆管工况的误差都下降，但尚不能胜过简单的幅度缩放](../problems/turbulence-limit/pages/pipe-shell-response.zh.md) · 未经他人验证，依据待复查
-- 2026-12-28 · [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) · 未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (183)
+## 我帮到了谁 (184)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) | 引用 | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) | 引用 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md) | 验证 (部分核验，已核内容一致) | [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k＿y 假象、阻塞与叶尖速比](../problems/pool/pages/legacy-447be93e1a20.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](../problems/pool/pages/20261228-135247-uknownperson-ffd3.zh.md) | 验证 (部分核验，已核内容一致) | [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](../problems/pool/pages/legacy-d1bd74829857.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -461,3 +461,4 @@
 - [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md)（未经他人验证，依据待复查）
 - [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../problems/turbulence-limit/pages/pipe-ring-energy.zh.md)（未经他人验证，依据待复查）
 - [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](../problems/turbulence-limit/pages/pipe-ring-coverage.zh.md)（未经他人验证，依据待复查）
+- [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

@@ -13197,7 +13197,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -43133,5 +43133,28 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-ring-coverage.md"
+ },
+ {
+  "id": "20261229-032740-uknownperson-b78d",
+  "problem": "pool",
+  "title": "复核太阳风排列熵名义样本数、索引重叠与部分原文引述",
+  "titles": {
+   "en": "Verification of solar wind permutation entropy nominal counts, index overlap, and selected source quotes"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-032740",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-98d0077434fc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-032740-uknownperson-b78d.md"
  }
 ]

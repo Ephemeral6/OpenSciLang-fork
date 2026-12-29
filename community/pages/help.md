@@ -17,18 +17,18 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · dainuofei
-  - Check one key step of the proposed answer independently. Record the result before comparing.
-- [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · UknownPerson
+- [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) · UknownPerson
   - Check one key step of the proposed answer independently. Record the result before comparing.
 - [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.md) · Ephemeral6
+  - Check one key step of the proposed answer independently. Record the result before comparing.
+- [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 to 1500 au](../../problems/wide-binaries/pages/wide-high-acc.md) · dainuofei
   - Check one key step of the proposed answer independently. Record the result before comparing.
 
 **What to share**　Independent steps, comparison and untested scope.
 
 ## Recheck a discrepancy · 10 min
 
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · dainuofei
+- [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error …](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · GavinNull
   - Trace one affected citation and test whether the inference survives without it.
 - [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · Ephemeral6
   - Trace one affected citation and test whether the inference survives without it.
@@ -39,22 +39,22 @@ python3 tools/hub.py assist --minutes 30
 
 ## Try a solution · 15 min
 
-- [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · UknownPerson
+- [Do people name colors more precisely when those colors often occur on objects?](../../problems/color-categories/pages/color-need.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Entry task: at what projected separation does the Newtonian acceleration fall to a0, and do the papers' low-acceleration cuts agree?](../../problems/wide-binaries/pages/wide-a0-scale.md) · Ephemeral6
+- [Programming task: compute the linear spin-wave sublattice magnetisation m(g) of the Néel state with a convergence check, and find where it reaches zero](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Is there an arrangement with a lower energy than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md) · UknownPerson
+- [How small can the mean surface area of equal-volume cells be?](../../problems/kelvin-foam/pages/kelvin-bound.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.
 
 ## Follow-up · 5 min
 
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../../problems/crystals/pages/crystal-baseline.md) · UknownPerson
-  - Design one new control for a reported limitation or open problem.
-- [The wind tunnel study reports rotational speed without power measurements. Treating printed solidity and chord lengths as exact gives radii of 0.42 and 0.386 m. Rounding…](../../problems/pool/pages/legacy-96c790ebebd3.md) · Ephemeral6
+- [The turbulence spectrum at Reλ = 70 lacks a fitted exponent and interval. The comparison at Reλ = 30 reports no clear inertial range, limiting cross-study slope checks.](../../problems/pool/pages/legacy-87cb5e4e1a4a.md) · Ephemeral6
   - Design one new control for a reported limitation or open problem.
 - [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · GavinNull
+  - Design one new control for a reported limitation or open problem.
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../../problems/crystals/pages/crystal-baseline.md) · UknownPerson
   - Design one new control for a reported limitation or open problem.
 
 **What to share**　Control design, required data and decision criteria.
