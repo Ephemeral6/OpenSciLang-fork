@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "statement": "在给定相邻取样点间距 d 及两端磁化 a、b 时，异号端点之间的直线插值零点离左端的距离是 da/(a−b)。",
+  "source": {
+    "url": "https://arxiv.org/pdf/cond-mat/9402061v2#page=49",
+    "version": "cond-mat/9402061v2",
+    "locator": "图 15 两支自旋波曲线的横轴交点。本记录的折线模型为敏感性对照。"
+  },
+  "assumptions": [
+    "两端不同时为零，在两点之间作直线插值。",
+    "d 是正的无量纲耦合间隔。"
+  ],
+  "falsifier": "若计算得到的位置代回直线后磁化非零，则公式不成立。",
+  "limitations": [
+    "不确定原图的取点方案，也不能把折线交点当成连续积分零点。"
+  ],
+  "method": {
+    "name": "异号磁化样点之间的割线零点",
+    "description": "取 d 与 a 的乘积，除以 a−b 得到相对左端的位移。",
+    "variables": {
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "横轴步长"
+      },
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "左端值"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "右端值"
+      }
+    },
+    "domain": "d > 0 and a*b <= 0 and a != b",
+    "expression": "d*a/(a-b)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "rising",
+      "kind": "positive",
+      "inputs": {
+        "d": "1/20",
+        "a": -3,
+        "b": 1
+      },
+      "expected": "3/80"
+    },
+    {
+      "name": "decreasing unequal",
+      "kind": "negative",
+      "inputs": {
+        "d": "1/10",
+        "a": 1,
+        "b": -4
+      },
+      "expected": "1/50"
+    },
+    {
+      "name": "nonunit interval",
+      "kind": "example",
+      "inputs": {
+        "d": 2,
+        "a": -2,
+        "b": 3
+      },
+      "expected": "4/5"
+    },
+    {
+      "name": "same sign",
+      "kind": "invalid",
+      "inputs": {
+        "d": 1,
+        "a": 2,
+        "b": 3
+      }
+    },
+    {
+      "name": "both zero",
+      "kind": "invalid",
+      "inputs": {
+        "d": 2,
+        "a": 0,
+        "b": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "总取中点",
+      "expression": "d/2"
+    },
+    {
+      "name": "误报右端位移",
+      "expression": "d*b/(b-a)"
+    },
+    {
+      "name": "丢失步长",
+      "expression": "a/(a-b)"
+    }
+  ]
+}
