@@ -1,0 +1,4 @@
+k=0 tau_saved=0.078229656696997 s-1=1.00e-15 tau'=78229656697e-12 sep>=1:True deg=(12,12) common=0 margin=0.3035
+k=1 tau_saved=0.061212684783717 s-1=1.00e-15 tau'=61212684784e-12 sep>=1:True deg=(12,12) common=1 margin=0.2205
+k=2 tau_saved=0.033776900694553 s-1=1.00e-15 tau'=33776900695e-12 sep>=1:True deg=(12,12) common=2 margin=0.2458
+k=3 tau_saved=0.019968772184411 s-1=1.00e-15 tau'=19968772185e-12 sep>=1:True deg=(12,12) common=3 margin=0.3605

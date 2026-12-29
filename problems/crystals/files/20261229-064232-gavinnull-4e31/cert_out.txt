@@ -1,0 +1,45 @@
+k=0 points=24 float_opt=0.9274462020 den=1000000000000
+exact unit neighbours: x=12 y=12 common=0
+float min non-designated distance of rational witness = 0.9274462020 at (3, 12)
+float min non-designated distance to a centre = 1.281463 (certified >= 6/5)
+certified: every non-designated pair >= 11593/12500 : True
+k=0 points=24  all checks pass: True  (min non-designated d^2 >= 0.860156457623)
+
+k=1 points=23 float_opt=0.9421614058 den=1000000000000
+exact unit neighbours: x=12 y=12 common=1
+float min non-designated distance of rational witness = 0.9421614058 at (18, 19)
+float min non-designated distance to a centre = 1.212931 (certified >= 6/5)
+certified: every non-designated pair >= 11777/12500 : True
+k=1 points=23  all checks pass: True  (min non-designated d^2 >= 0.88766811466)
+
+k=2 points=22 float_opt=0.9658708662 den=1000000000000
+exact unit neighbours: x=12 y=12 common=2
+float min non-designated distance of rational witness = 0.9658708662 at (15, 20)
+float min non-designated distance to a centre = 1.267264 (certified >= 6/5)
+certified: every non-designated pair >= 96587/100000 : True
+k=2 points=22  all checks pass: True  (min non-designated d^2 >= 0.932906530199)
+
+k=3 points=21 float_opt=0.9796620537 den=1000000000000
+exact unit neighbours: x=12 y=12 common=3
+float min non-designated distance of rational witness = 0.9796620537 at (10, 11)
+float min non-designated distance to a centre = 1.362919 (certified >= 6/5)
+certified: every non-designated pair >= 48983/50000 : True
+k=3 points=21  all checks pass: True  (min non-designated d^2 >= 0.959737739464)
+
+k=4 points=20 float_opt=1.0012059105 den=1000000000000
+exact unit neighbours: x=12 y=12 common=4
+float min non-designated distance of rational witness = 1.0012059105 at (2, 3)
+float min non-designated distance to a centre = 1.414640 (certified >= 6/5)
+certified: every non-designated pair >= 2503/2500 : True
+k=4 points=20  all checks pass: True  (min non-designated d^2 >= 1.00241327526)
+
+k=5 points=19 float_opt=1.0180739209 den=1000000000000
+exact unit neighbours: x=12 y=12 common=5
+float min non-designated distance of rational witness = 1.0180739209 at (2, 3)
+float min non-designated distance to a centre = 1.653435 (certified >= 6/5)
+certified: every non-designated pair >= 509/500 : True
+k=5 points=19  all checks pass: True  (min non-designated d^2 >= 1.03647450843)
+
+negative control: k=3 with LB = 0.9796621
+certified: every non-designated pair >= 9796621/10000000 : False
+k=3 points=21  all checks pass: False  (min non-designated d^2 >= 0.959737739464)
