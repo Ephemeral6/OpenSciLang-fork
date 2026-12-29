@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 39 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 11 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
@@ -18,7 +19,6 @@
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 10 条
 - [待验证题库](../problems/pool/README.zh.md) · 3 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 4 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 15 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](../problems/ice/pages/20261229-033842-uknownperson-501f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](../problems/pool/pages/20261229-033813-uknownperson-d312.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](../problems/pool/pages/20261229-033809-uknownperson-67fd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (225)
+## 我帮到了谁 (226)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) | 验证 (部分核验，已核内容一致) | [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) | 验证 (部分核验，已核内容一致) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](../problems/ice/pages/20261229-033842-uknownperson-501f.zh.md) | 验证 (部分核验，已核内容一致) | [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md) | 验证 (部分核验，已核内容一致) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) |
-| [Feynman724](feynman724.zh.md) | [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](../problems/pool/pages/20261229-033813-uknownperson-d312.zh.md) | 验证 (部分核验，已核内容一致) | [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -498,3 +498,4 @@
 - [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](../problems/ice/pages/20261229-033842-uknownperson-501f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

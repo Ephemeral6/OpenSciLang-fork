@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 11 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
@@ -18,7 +19,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 10 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 3 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 15 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, and scaling fits](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, with matching sensitivity and overlap](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](../problems/pool/pages/20261229-033813-uknownperson-d312.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy, and Talwar Eqs. (6)–(7) unitarity failures](../problems/pool/pages/20261229-033809-uknownperson-67fd.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (225)
+## How I helped others (226)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, and scalin…](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) | verification (partial check, checked items agree) | [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicte…](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) |
 | [GavinNull](gavinnull.md) | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positi…](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) | verification (partial check, checked items agree) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) |
 | [dainuofei](dainuofei.md) | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positi…](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [GavinNull](gavinnull.md) | [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmoni…](../problems/ice/pages/20261229-033842-uknownperson-501f.md) | verification (partial check, checked items agree) | [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K d…](../problems/ice/pages/20261228-082315-gavinnull-28cf.md) |
 | [dainuofei](dainuofei.md) | [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, wi…](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) | verification (partial check, checked items agree) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) |
-| [Feynman724](feynman724.md) | [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](../problems/pool/pages/20261229-033813-uknownperson-d312.md) | verification (partial check, checked items agree) | [(Cheng et al. 2026): pre＿NDVI leakage/phenology confounding, +1 d duration bug, elbow bug…](../problems/pool/pages/legacy-b5749bf16038.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -498,3 +498,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, with matching sensitivity and overlap](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](../problems/ice/pages/20261229-033842-uknownperson-501f.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, and scaling fits](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) (Verification: partial check, checked items agree; not verified by others)

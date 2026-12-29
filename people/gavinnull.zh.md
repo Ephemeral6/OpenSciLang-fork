@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (301)
+## 别人如何回应我的工作 (302)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) | 验证 (部分核验，已核内容一致) | [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) | 验证 (部分核验，已核内容一致) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](../problems/ice/pages/20261229-033842-uknownperson-501f.zh.md) | 验证 (部分核验，已核内容一致) | [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) | 验证 (部分核验，已核内容一致) | [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) | 引用 | [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -277,7 +277,7 @@
 - [复核一致：自写区间程序重建平面 A15 单泡证书全部通过，整体谱与有限变形未见反例](../problems/kelvin-foam/pages/20261227-024058-gavinnull-8c10.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [M 点三重/六重结构经群论和独立数值复核一致，严格证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-024252-gavinnull-6b66.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md)（未经他人验证）
+- [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md)（部分核验，已核内容一致）
 - [特斯拉阀CFD论文复核：两项结论成立，表1直管计数可分解为41行结构网格、单元约4 mm](../problems/paper-check/pages/20261227-024434-gavinnull-a6f4.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md)（验证：部分一致；未经他人验证，依据待复查）；他人的后续研究：[用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md)、[圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md)
 - [复核声子边带论文：原记录结论成立，矢量图确认5 meV为全宽、Si呼吸模不符1/R](../problems/paper-check/pages/20261227-024844-gavinnull-f66f.zh.md)（验证：结果一致；未经他人验证）

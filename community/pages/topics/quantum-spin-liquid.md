@@ -7,25 +7,23 @@
 
 ## Research review · At absolute zero, can spins on a square grid stay disordered like a liquid?
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (12) · Full agreement 1 · Partial checks in agreement 9 · Unchecked 2 · Disputed or needing review 0.
+Research results (12) · Full agreement 1 · Partial checks in agreement 10 · Unchecked 1 · Disputed or needing review 0.
 
 - **Finding** · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree
   - Chinese original · - 上表的界来自有理端点的能差异号。浮点求解器只为证书提出候选，结论依赖模型、程序和整数运算正确，未做形式化验证。开边界基准表含舍入的绝对误差小于 ＄10^{-9}＄。图的采样折线没有逐段误差保证。
   - [2026-12-26 · results agree](../../../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) · Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds
 - **Recent finding** · [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](../../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) · not verified by others
   - Checks used the arXiv HTML full texts and abstract pages; journal-published PDFs and page numbers were not checked.
-- **Latest counted check** · [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site dir…](../../../problems/quantum-spin-liquid/pages/qsl-torus-4x6.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) · Due to host CPU load constraints, the full-axis 201-point scan was aborted, leaving the following unchecked: (1) full-axis scan across all 24 blocks at u=0,0.005,...,1 (201 points…
-- **Partial check** · [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md) · partial check, checked items agree
-  - [2026-12-27 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.md) · The review did not cover the triplet momenta.
+- **Latest counted check** · [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0…](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) · Did not rerun the 32-spin Lanczos ED code ed48.c (beyond local CPU/RAM budget); did not rerun the 4×4 and 4×6 controls in ctrl.sh or the DUPBOND=1 negative control; did not indepe…
 - **Open question** · [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, with momentum-resolved low-lying levels and the same observables as the open-boundary refere…](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.md) · in progress
   - Chinese original · 模型。 ＄N=16＄，格点 ＄i=x+4y＄，＄x,y＼in＼{0,1,2,3＼}＄，坐标模 4。最近邻键 ＄(x,y)＄–＄(x+1,y)＄、＄(x,y)＄–＄(x,y+1)＄，系数 1；次近邻键 ＄(x,y)＄–＄(x+1,y+1)＄、＄(x,y)＄–＄(x+1,y-1)＄，系数 ＄g＄。每个无序格点对只计一次。＄…
 
-**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.md)
+**Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md)
 
 ## Open calls and checks
 
@@ -36,8 +34,8 @@ Research results (12) · Full agreement 1 · Partial checks in agreement 9 · Un
 
 ## Recent records
 
+- [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, and scaling fits](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) · Verification: partial check, checked items agree; not verified by others
 - [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](../../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) · proposed answer; not verified by others
 - [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](../../../problems/quantum-spin-liquid/pages/20261228-130521-uknownperson-8afe.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](../../../problems/quantum-spin-liquid/pages/20261228-124541-uknownperson-341c.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](../../../problems/quantum-spin-liquid/pages/20261228-033810-gavinnull-68a7.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [Verification agrees: on the 4×4 torus the ground state is unique on the whole axis g≥0, singlet and triplet swap order twice, and every number checked was independently …](../../../problems/quantum-spin-liquid/pages/20261228-032506-gavinnull-baac.md) · Verification: partial check, checked items agree; not verified by others
