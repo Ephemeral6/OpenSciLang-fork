@@ -107,6 +107,7 @@ Results cited directly or indirectly still awaiting complete verification: 22.
 ## Cited by
 
 - [A direction proposed independently by three sessions wins in all 13 complete groups but must lose on the later 8 taken together](direction-with-missing-bands.md)
+- [Predictions changed for all 79 curves, yet both versions already distinguish every training table](changing-without-refining.md)
 
 ## Participate
 

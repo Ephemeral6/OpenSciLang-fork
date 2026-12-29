@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 55 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 56 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 29 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 63 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](../problems/ai-concept-creation/pages/changing-without-refining.zh.md) · 未经他人验证
 - 2026-12-29 · [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](../problems/ai-concept-creation/pages/direction-with-missing-bands.zh.md) · 未经他人验证
 - 2026-12-29 · [不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别](../problems/ai-concept-creation/pages/five-new-directions.zh.md) · 未经他人验证
 - 2026-12-29 · [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](../problems/ai-concept-creation/pages/curvature-without-response.zh.md) · 未经他人验证
 - 2026-12-29 · [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](../problems/ai-concept-creation/pages/time-direction-without-labels.zh.md) · 未经他人验证
-- 2026-12-29 · [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](../problems/ai-concept-creation/pages/hidden-error-direction.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1118,3 +1118,4 @@
 - [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](../problems/ai-concept-creation/pages/curvature-without-response.zh.md)（未经他人验证）
 - [不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别](../problems/ai-concept-creation/pages/five-new-directions.zh.md)（未经他人验证）
 - [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](../problems/ai-concept-creation/pages/direction-with-missing-bands.zh.md)（未经他人验证）
+- [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](../problems/ai-concept-creation/pages/changing-without-refining.zh.md)（未经他人验证）

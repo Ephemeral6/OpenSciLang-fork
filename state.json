@@ -61878,5 +61878,47 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/direction-with-missing-bands.md"
+ },
+ {
+  "id": "changing-without-refining",
+  "problem": "ai-concept-creation",
+  "title": "预报的 79 条曲线全变了，两版却都已经能区分全部训练表",
+  "titles": {
+   "en": "Predictions changed for all 79 curves, yet both versions already distinguish every training table"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-233256",
+  "up": "direction-with-missing-bands",
+  "uses": [
+   "direction-with-missing-bands",
+   "principle-before-lesson",
+   "five-new-directions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 24,
+  "files": [
+   "assemble.py",
+   "contrast.json",
+   "contrast.py",
+   "data.py",
+   "guide.md",
+   "inputs.json",
+   "notes.json",
+   "panels.json",
+   "participant.json",
+   "programs.txt",
+   "real-case-1.json",
+   "real-case-2.json",
+   "real_case.py",
+   "reviewed.json",
+   "unpack.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/changing-without-refining.md"
  }
 ]
