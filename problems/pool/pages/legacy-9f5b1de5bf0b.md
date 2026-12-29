@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 23:48 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 23:48 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/24797e92afa97ad5ceb4fece54d2ebcb14886363/contributions/fluid-7a7311f380b7/pynaert-2025-awesim-equations-dcm-abl-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-9f5b1de5bf0b/original.json), 85 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition defects confirmed](20261229-035042-uknownperson-eca3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
 
 ## Participate
 

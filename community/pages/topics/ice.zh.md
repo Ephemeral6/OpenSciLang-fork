@@ -11,13 +11,13 @@
 
 **研究目标**　解释 90 这个数。 找出是什么决定了冰从多少个分子开始出现，或者说明应当换一种方式提出这个问题。
 
-共 15 项研究结果。整项核验一致 0 项，部分核验相符 14 项，尚待核验 1 项，有分歧或需复查 0 项。
+共 15 项研究结果。整项核验一致 0 项，部分核验相符 15 项，尚待核验 0 项，有分歧或需复查 0 项。
 
 - **研究结果** · [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md) · 部分核验，已核内容一致
   - 谐振子近似。 150 K 接近这一尺寸团簇可能的熔化温度，分子动力学中氢键数（按 water.bonds 的几何判据）从 278 和 281 降到 254–272（有冰）和 245–268（无冰）。两项非谐检验都很粗：伸缩只用一维局域模型，没有模式耦合和 H 弯曲；经典 MD 每个温度只有 3 条 8 ps 的抽样，U＿anh 差的标准误为 3.3 和 6…
   - [2026-12-29 · 部分核验，已核内容一致](../../../problems/ice/pages/20261229-033842-uknownperson-501f.zh.md) · 未编译或运行 MBX（libmbx.so），未对附件 .xyz 坐标重算 MB-pol 能量、梯度、Hessian、1344 个振动频率、一维 O–H 伸缩势能面扫描、12 条经典 Langevin MD 轨迹或 36 次淬火；未重算 CHILL+ 冰核识别或氧骨架叠合分组（families.txt，因未运行坐标/氢键分析），亦未逐键核对 stretch-…
-- **最近一次计入的核验** · [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../../../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) · 未重跑作者的 build.py 或 c2b0 的 rivals.cpp（未重建晶块或重做 basin hopping 搜索与跨模型局部松弛）；未逐帧对 relaxed-all.xyz、ends-round1.xyz、ends-round2.xyz 中的其余 224 个辅助结构运行 water.py check（仅审计存档 check.txt 并从 XYZ …
+- **最近一次计入的核验** · [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../../../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) · 未编译或重跑 MBX（C++ 编译耗时约 1 小时）、decomp.cpp、dipoles.cpp 或 mbpol.py check；未从原始笛卡尔坐标重新执行逐分子氢键与 CHILL+ 分类以重算 DDAA 子组均值（仅从 raw dipoles.txt 核验单体偶极与全团簇均值，并交叉核对 dipstats.txt 比值与 hbonds.txt 差值）…
 - **开放问题** · [振动和温度是否使小团簇更容易成为冰？](../../../problems/ice/pages/ice-vibrations.zh.md) · 研究中
   - 计算更多结构和分子数的振动，例如使用 mbpol.py vibrations，并检验简谐近似在多大程度上可靠。
 
@@ -37,8 +37,8 @@
 
 ## 最近更新
 
+- [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../../../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../../../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差](../../../problems/ice/pages/20261229-034321-uknownperson-707a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../../../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../../../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](../../../problems/ice/pages/20261229-033842-uknownperson-501f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

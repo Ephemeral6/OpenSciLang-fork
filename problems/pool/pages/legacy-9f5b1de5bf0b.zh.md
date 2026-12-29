@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 23:48 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 23:48 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/24797e92afa97ad5ceb4fece54d2ebcb14886363/contributions/fluid-7a7311f380b7/pynaert-2025-awesim-equations-dcm-abl-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-9f5b1de5bf0b/original.json)，85 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](20261229-035042-uknownperson-eca3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
 
 ## 参与
 

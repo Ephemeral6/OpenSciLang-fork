@@ -108,12 +108,12 @@ graph LR
   e1["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hop…<br/>Follow-up records: 2"]
   e2["Ih, Ic and ordered mixed-stacking 4H ice-I crystallites at 150 and …<br/>Follow-up records: 1"]
   e3["Fixed oxygen network, only hydrogen bonds reversed TIP4P: random ar…<br/>Follow-up records: 2"]
-  e4["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 43"]
+  e4["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 44"]
   e5["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 7"]
-  e6["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 1"]
+  e6["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 2"]
   e7["Which ice core gives the lowest energy?<br/>Follow-up records: 6"]
   e8["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
-  e9["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 3"]
+  e9["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 4"]
   e10["What has been published about the lowest-energy structures of water c…<br/>Follow-up records: 3"]
   e11["From which number of molecules do clusters with ice have the lower en…<br/>Follow-up records: 5"]
   e12["What is the strongest competitor among clusters without ice?<br/>Follow-up records: 5"]
@@ -143,8 +143,8 @@ The following results are cited by other records and still need complete verific
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) (citing records: 19)
 - [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](pages/20261226-152059-ephemeral6-6d16.md) (citing records: 4)
 - [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) (citing records: 4)
+- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](pages/ice-charge-window.md) (citing records: 4)
 - [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](pages/20261226-082525-gavinnull-4894.md) (citing records: 3)
-- [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](pages/20261226-115759-gavinnull-f546.md) (citing records: 3)
 
 ## Follow-up research
 
@@ -171,6 +171,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](pages/20261229-034928-uknownperson-e946.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 | [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed](pages/20261229-034535-uknownperson-c38c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 | [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](pages/20261229-034321-uknownperson-707a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](pages/20261229-034128-uknownperson-9cb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
@@ -190,7 +191,6 @@ The following results are cited by other records and still need complete verific
 | [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](pages/ice-150-search.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:45 |
 | [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice cluster lowered 3.1–4.2, ice-free 0.1–2.2 kJ/mol; the ice-free cluster stays lower by 15.16 (was 17.14), numerical only](pages/20261226-181827-ephemeral6-5432.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 18:18 |
 | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 17:44 |
-| [Independent recheck: all 72 cross-model relaxations land on the same 54 original and 13 new minima; the 150-molecule gaps +16.70 (TIP4P) and +23.21 (TIP4P/2005) and both ice-core conventions reproduce](pages/20261226-161604-ephemeral6-a5b6.md) | Verification: results agree; not verified by others | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:16 |
 
 ## Participate
 

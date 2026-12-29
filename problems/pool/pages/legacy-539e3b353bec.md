@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 05:42 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 05:42 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/ddd3c4fe446a02e9343a84a2c0604d95845adf02/contributions/glacier-9e71e9bcfea8/frontal-ablation-effective-pressure-coulomb-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-539e3b353bec/original.json), 64 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified Otero (2026) frontal ablation, Coulomb units, and Pramanik code mismatches](20261229-034836-uknownperson-6123.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
 
 ## Participate
 

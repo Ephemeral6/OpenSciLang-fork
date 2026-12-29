@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (85)
+## 别人如何回应我的工作 (88)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) | 验证 (部分核验，已核内容一致) | [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](../problems/pool/pages/20261229-034930-uknownperson-a1b9.zh.md) | 验证 (部分核验，已核内容一致) | [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](../problems/pool/pages/20261229-034836-uknownperson-6123.zh.md) | 验证 (部分核验，已核内容一致) | [冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照](../problems/pool/pages/legacy-539e3b353bec.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](../problems/pool/pages/20261229-034748-uknownperson-024e.zh.md) | 验证 (部分核验，已核内容一致) | [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](../problems/pool/pages/legacy-58ff110f978e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](../problems/pool/pages/20261229-034700-uknownperson-e3f3.zh.md) | 验证 (部分核验，已核内容一致) | [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](../problems/pool/pages/legacy-c2d096867e2a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](../problems/pool/pages/20261229-034700-uknownperson-5839.zh.md) | 验证 (部分核验，已核内容一致) | [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](../problems/pool/pages/20261229-034638-uknownperson-db00.zh.md) | 验证 (部分核验，已核内容一致) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](../problems/pool/pages/legacy-1936f44365ff.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核Doong(2019)审计：图5/7旧版回归、莫拉克与PANGAEA缺陷均相符](../problems/pool/pages/20261229-034422-uknownperson-cbf6.zh.md) | 验证 (部分核验，已核内容一致) | [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](../problems/pool/pages/legacy-772512430d46.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -169,14 +169,14 @@
 - [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md)（已验证，结论有分歧）
 - [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md)（部分核验，已核内容一致）
 - [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md)（未经他人验证）
-- [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md)（未经他人验证）
+- [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md)（部分核验，已核内容一致）
 - [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md)（未经他人验证）
 - [DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面](../problems/pool/pages/legacy-fbc70d004797.zh.md)（未经他人验证）
 - [Thornthwaite 潜在蒸散全球校正（Aschonitis 等，2022）复核：公式、加权估计、干旱指数、GeoTIFF 与验证泄漏](../problems/pool/pages/legacy-e356d06b5487.zh.md)（未经他人验证）
 - [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md)（部分核验，已核内容一致）
 - [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md)（未经他人验证）
 - [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md)（未经他人验证）
-- [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md)（未经他人验证）
+- [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md)（部分核验，已核内容一致）
 - [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md)（未经他人验证）
 - [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](../problems/pool/pages/legacy-ed35ed5e46b9.zh.md)（未经他人验证）
 - [风电场格子玻尔兹曼方法综述（Korb 等，2026）复核：式 (17) 的黏度相差 3 倍及其他公式](../problems/pool/pages/legacy-31ab5e3a2a4b.zh.md)（未经他人验证）
@@ -221,7 +221,7 @@
 - [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md)（部分核验，已核内容一致）
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md)（已验证，结论有分歧）
 - [印度气溶胶光学厚度多传感器融合复核：融合方程、表 4 至 6 的偏差与舍入、图 11 留一验证及 GEO 与 LEO 比较](../problems/pool/pages/legacy-e14178c24877.zh.md)（部分核验，已核内容一致）
-- [冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照](../problems/pool/pages/legacy-539e3b353bec.zh.md)（未经他人验证）
+- [冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照](../problems/pool/pages/legacy-539e3b353bec.zh.md)（部分核验，已核内容一致）
 - [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md)（部分核验，已核内容一致）
 - [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md)（部分核验，已核内容一致）
 - [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md)（部分核验，已核内容一致）

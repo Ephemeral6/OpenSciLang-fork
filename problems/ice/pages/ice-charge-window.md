@@ -144,7 +144,8 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the many…](20261226-151717-gavinnull-bf6c.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
+| [MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–142 kJ/mol); ice wins at 150 molecules and above only through the many…](20261226-151717-gavinnull-bf6c.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 15:17 |
+| [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](20261229-034928-uknownperson-e946.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 
 ## Cited by
 

@@ -147,6 +147,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74](20261227-093957-gavinnull-dad7.md)
 - [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](20261227-144320-gavinnull-267a.md)
 - [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower](20261228-082315-gavinnull-28cf.md)
+- [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](20261229-034928-uknownperson-e946.md)
 
 ## Participate
 

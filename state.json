@@ -12486,7 +12486,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12675,7 +12675,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13745,7 +13745,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -18774,7 +18774,7 @@
    "water-check-tip4p-ice.txt",
    "water-check-tip4p.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/ice/entries/20261226-112844-gavinnull-7592.md"
  },
  {
@@ -18977,7 +18977,7 @@
    "xyz/n20.xyz",
    "xyz/relaxed.xyz"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/ice/entries/ice-charge-window.md"
  },
  {
@@ -22239,7 +22239,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 3,
   "files": [
    "check.txt",
@@ -44503,5 +44503,103 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-034748-uknownperson-024e.md"
+ },
+ {
+  "id": "20261229-034836-uknownperson-6123",
+  "problem": "pool",
+  "title": "核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异",
+  "titles": {
+   "en": "Verified Otero (2026) frontal ablation, Coulomb units, and Pramanik code mismatches"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034836",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-539e3b353bec",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034836-uknownperson-6123.md"
+ },
+ {
+  "id": "20261229-034928-uknownperson-e946",
+  "problem": "ice",
+  "title": "部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负",
+  "titles": {
+   "en": "Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034928",
+  "up": "ice-charge-window",
+  "uses": [
+   "ice-baseline",
+   "ice-charge-window"
+  ],
+  "about": "20261226-151717-gavinnull-bf6c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-034928-uknownperson-e946.md"
+ },
+ {
+  "id": "20261229-034930-uknownperson-a1b9",
+  "problem": "pool",
+  "title": "部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致",
+  "titles": {
+   "en": "Partial check confirms SLRv2.nc non-PSD covariance and equation defects"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034930",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-86b8edf4fd5b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034930-uknownperson-a1b9.md"
+ },
+ {
+  "id": "20261229-035042-uknownperson-eca3",
+  "problem": "pool",
+  "title": "独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致",
+  "titles": {
+   "en": "Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition defects confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035042",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-9f5b1de5bf0b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_9f5b.py",
+   "verify_9f5b_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035042-uknownperson-eca3.md"
  }
 ]

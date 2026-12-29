@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (85)
+## How others responded to my work (88)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition …](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) | verification (partial check, checked items agree) | [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CF…](../problems/pool/pages/legacy-9f5b1de5bf0b.md) |
+| [UknownPerson](uknownperson.md) | [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](../problems/pool/pages/20261229-034930-uknownperson-a1b9.md) | verification (partial check, checked items agree) | [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman …](../problems/pool/pages/legacy-86b8edf4fd5b.md) |
+| [UknownPerson](uknownperson.md) | [Verified Otero (2026) frontal ablation, Coulomb units, and Pramanik code mismatches](../problems/pool/pages/20261229-034836-uknownperson-6123.md) | verification (partial check, checked items agree) | [frontal ablation 8-yr volume error, Coulomb units, artificial flotation ＆ ISSM comparison](../problems/pool/pages/legacy-539e3b353bec.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tabl…](../problems/pool/pages/20261229-034748-uknownperson-024e.md) | verification (partial check, checked items agree) | [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq.…](../problems/pool/pages/legacy-58ff110f978e.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold](../problems/pool/pages/20261229-034700-uknownperson-e3f3.md) | verification (partial check, checked items agree) | [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. …](../problems/pool/pages/legacy-c2d096867e2a.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms Table S1 Row 8 date 1967-10-15 has 0 tornadoes while 1966-10-1…](../problems/pool/pages/20261229-034700-uknownperson-5839.md) | verification (partial check, checked items agree) | [Reconciling the year of the 15 October entry in tornado outbreak Table S1](../problems/pool/pages/legacy-a3b23f76e499.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of Wu (2025) BMA-ET: live slices and math counterexamples hold](../problems/pool/pages/20261229-034638-uknownperson-db00.md) | verification (partial check, checked items agree) | [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-pape…](../problems/pool/pages/legacy-1936f44365ff.md) |
-| [UknownPerson](uknownperson.md) | [Audit of Doong (2019): stale Figs. 5/7, Morakot, and PANGAEA defects hold](../problems/pool/pages/20261229-034422-uknownperson-cbf6.md) | verification (partial check, checked items agree) | [Audit of Doong et al. (2019) ESSD Coastal Typhoon SST Drops: stale 34-typhoon Figs. 5 ＆ 7…](../problems/pool/pages/legacy-772512430d46.md) |
 
 ## How I helped others (0)
 
@@ -169,14 +169,14 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../problems/pool/pages/legacy-3a38a5a41bf6.md) (verified, conclusions differ)
 - [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) (partial check, checked items agree)
 - [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p＆lt;0.01 failure in Sigl et al. (2022)](../problems/pool/pages/legacy-ba7383bcc6be.md) (not verified by others)
-- [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (not verified by others)
+- [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (partial check, checked items agree)
 - [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl ＆ Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.md) (not verified by others)
 - [Audit of Depsky et al. (2023) DSCIM-Coastal v1.1 ＆ Guaraglia et al. (2026): 1000x seawall land-rent bug, movefactor/GDP errors, lookup/collapse bugs, datum/VLM contract](../problems/pool/pages/legacy-fbc70d004797.md) (not verified by others)
 - [Equation, p.w.a. estimator, aridity-index, PANGAEA GeoTIFF, validation-leakage, and Thornthwaite contract audit of Aschonitis et al. (2022)](../problems/pool/pages/legacy-e356d06b5487.md) (not verified by others)
 - [Reconciling the year of the 15 October entry in tornado outbreak Table S1](../problems/pool/pages/legacy-a3b23f76e499.md) (partial check, checked items agree)
 - [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK4 Eq. (37)-(44) tau contradiction, topography ＆ L2-norm errors, live TMCORE v1.0 bugs](../problems/pool/pages/legacy-e5f48e0d6e03.md) (not verified by others)
 - [Audit of Lv et al. (2024) polar ice-cutting fracture model: Eq. (12) pi/4 pole ＆ sign error, missing N=3 in Eq. (13) (p=2.1e-9), Fig. 12-13 swaps/rake inversion ＆ LEFM size effect](../problems/pool/pages/legacy-c17f7c938da4.md) (not verified by others)
-- [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman Forcing Omission, Jump/VLM Contamination ＆ Modeler Contract](../problems/pool/pages/legacy-86b8edf4fd5b.md) (not verified by others)
+- [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman Forcing Omission, Jump/VLM Contamination ＆ Modeler Contract](../problems/pool/pages/legacy-86b8edf4fd5b.md) (partial check, checked items agree)
 - [Antarctic cross-hemisphere weights were checked in three month and grid combinations](../problems/pool/pages/legacy-19e06a14e214.md) (not verified by others)
 - [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆ 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.](../problems/pool/pages/legacy-ed35ed5e46b9.md) (not verified by others)
 - [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](../problems/pool/pages/legacy-31ab5e3a2a4b.md) (not verified by others)
@@ -221,7 +221,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/regional trend contradictions](../problems/pool/pages/legacy-95bb45e73b0b.md) (partial check, checked items agree)
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) (verified, conclusions differ)
 - [AOD fusion equations, Tables 4-6 bias/ULP, Fig. 11 LOOCV, and GEO-LEO comparison](../problems/pool/pages/legacy-e14178c24877.md) (partial check, checked items agree)
-- [frontal ablation 8-yr volume error, Coulomb units, artificial flotation ＆ ISSM comparison](../problems/pool/pages/legacy-539e3b353bec.md) (not verified by others)
+- [frontal ablation 8-yr volume error, Coulomb units, artificial flotation ＆ ISSM comparison](../problems/pool/pages/legacy-539e3b353bec.md) (partial check, checked items agree)
 - [(Cheng et al. 2026): pre＿NDVI leakage/phenology confounding, +1 d duration bug, elbow bugs, and Fig. 4/Sect. 3.3 discrepancies](../problems/pool/pages/legacy-b5749bf16038.md) (partial check, checked items agree)
 - [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, and AAOD cross-audit](../problems/pool/pages/legacy-905d967f5bda.md) (partial check, checked items agree)
 - [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt ＆ FOWT confounding](../problems/pool/pages/legacy-101ef731f430.md) (partial check, checked items agree)

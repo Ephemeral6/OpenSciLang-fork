@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (312)
+## 别人如何回应我的工作 (313)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) | 验证 (部分核验，已核内容一致) | [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) | 验证 (部分核验，已核内容一致) | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md) | 引用 | [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）](../problems/kelvin-foam/pages/20261229-034517-uknownperson-1845.zh.md) | 验证 (部分核验，已核内容一致) | [曲面韦尔–费伦泡沫的复 Bloch 扫描：指数 ≤ 12 的超胞都不能二阶省膜（数值）](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](../problems/kelvin-foam/pages/20261229-034442-uknownperson-6b2d.zh.md) | 验证 (部分核验，已核内容一致) | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复算证实：GCB 2022年起多符合11年窗口，2020–21各国符合10年拟合](../problems/paper-check/pages/20261229-034324-uknownperson-a335.zh.md) | 验证 (部分核验，已核内容一致) | [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -244,7 +244,7 @@
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)（部分核验，已核内容一致）
 - [独立复算一致：半长轴有上限时，热分布高速比例最多升 0.294% 后下降](../problems/wide-binaries/pages/20261226-151503-gavinnull-07a4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md)（部分核验，已核内容一致）
-- [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md)（未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
+- [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 5.46≤γ＜5.47 均已证明](../problems/crystals/pages/20261226-151726-gavinnull-4efb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)（部分核验，已核内容一致）；他人的后续研究：[复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
 - [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md)（部分核验，已核内容一致）；他人的后续研究：[部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md)

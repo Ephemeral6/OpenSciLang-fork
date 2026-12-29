@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 05:42 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 05:42 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/ddd3c4fe446a02e9343a84a2c0604d95845adf02/contributions/glacier-9e71e9bcfea8/frontal-ablation-effective-pressure-coulomb-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-539e3b353bec/original.json)，64 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](20261229-034836-uknownperson-6123.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
 
 ## 参与
 

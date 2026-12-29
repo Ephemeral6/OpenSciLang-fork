@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 01:03 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 01:03 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/4aa17b2349ea5a96abca0e2a1ace26027eead93d/contributions/sea-35c7391114fc/kalman-cov-vlm-and-slrv2-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-86b8edf4fd5b/original.json)，68 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](20261229-034930-uknownperson-a1b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 
 ## 参与
 

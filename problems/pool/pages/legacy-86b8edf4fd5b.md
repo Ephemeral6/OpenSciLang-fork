@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 01:03 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 01:03 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/4aa17b2349ea5a96abca0e2a1ace26027eead93d/contributions/sea-35c7391114fc/kalman-cov-vlm-and-slrv2-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-86b8edf4fd5b/original.json), 68 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](20261229-034930-uknownperson-a1b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 
 ## Participate
 

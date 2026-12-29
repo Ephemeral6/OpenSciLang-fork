@@ -11,13 +11,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 14 · Unchecked 1 · Disputed or needing review 0.
+Research results (15) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 0 · Disputed or needing review 0.
 
 - **Finding** · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
   - Harmonic approximation. 150 K is close to a possible melting temperature of clusters of this size; in the MD, the number of hydrogen bonds (geometric criterion of water.bonds) dro…
   - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Did not compile or execute MBX (libmbx.so) and did not recompute MB-pol energies, gradients, Hessians, the 1,344 frequencies, 1D O-H stretch scans, 12 classical Langevin MD trajec…
-- **Latest counted check** · [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP4P: the Ih/Ic make-up of the ice core follows the start, polymorph differences s…](../../../problems/ice/pages/20261226-152357-gavinnull-3338.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-034535-uknownperson-c38c.md) · Did not re-run build.py or c2b0's rivals.cpp (no crystallite rebuild, basin-hopping search, or cross-model local relaxation re-execution); did not individually run water.py check …
+- **Latest counted check** · [MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body terms the ice-free cluster is lower at every size from 90 to 293 molecules (by 64–…](../../../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-034928-uknownperson-e946.md) · Did not compile or re-run MBX (～1 hr C++ build), decomp.cpp, dipoles.cpp, or mbpol.py check; did not re-run per-molecule H-bond/CHILL+ classification from raw Cartesian coordinate…
 - **Open question** · [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · in progress
   - Calculate the vibrations for more pairs and sizes, for example with mbpol.py vibrations, and test how far the harmonic approximation can be trusted.
 
@@ -37,8 +37,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 14 · U
 
 ## Recent records
 
+- [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](../../../problems/ice/pages/20261229-034928-uknownperson-e946.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial Verification Holds: Four New Structures Match water.py, Stacking Means and Core Distributions Confirmed](../../../problems/ice/pages/20261229-034535-uknownperson-c38c.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](../../../problems/ice/pages/20261229-034321-uknownperson-707a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](../../../problems/ice/pages/20261229-034128-uknownperson-9cb6.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](../../../problems/ice/pages/20261229-034118-uknownperson-35f8.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Verification: partial check, checked items agree; not verified by others
