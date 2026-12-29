@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-29 · [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) · 未经他人验证
 - 2026-12-29 · [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

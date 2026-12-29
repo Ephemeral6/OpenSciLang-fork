@@ -36,6 +36,6 @@ Research results (14) · Full agreement 2 · Partial checks in agreement 9 · Un
 
 - [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Verification: results agree; not verified by others
 - [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification: 16/18/20-site torus crossings and holdout failure match](../../../problems/quantum-spin-liquid/pages/20261229-073655-uknownperson-8816.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification: collinear zero 0.5127051 and Néel divergence match](../../../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.md) · Verification: partial check, checked items agree; not verified by others
 - [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](../../../problems/quantum-spin-liquid/pages/lswt-figure15.md) · not verified by others
-- [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](../../../problems/quantum-spin-liquid/pages/lswt-half-expansion.md) · not verified by others

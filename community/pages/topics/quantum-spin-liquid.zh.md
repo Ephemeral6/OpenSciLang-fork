@@ -36,6 +36,6 @@
 
 - [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) · 验证：结果一致；未经他人验证
 - [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核：16/18/20 点环面交叉与留出失效均相符](../../../problems/quantum-spin-liquid/pages/20261229-073655-uknownperson-8816.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核：共线零点 0.5127051 与 Néel 发散系数相符](../../../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../../../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) · 未经他人验证
-- [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../../../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md) · 未经他人验证

@@ -19584,7 +19584,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -52231,6 +52231,36 @@
   "path": "problems/ai-concept-creation/entries/frontier-llm-blind-replication.md"
  },
  {
+  "id": "20261229-073655-uknownperson-8816",
+  "problem": "quantum-spin-liquid",
+  "title": "复核：16/18/20 点环面交叉与留出失效均相符",
+  "titles": {
+   "en": "Verification: 16/18/20-site torus crossings and holdout failure match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-073655",
+  "up": "qsl-torus-4x4",
+  "uses": [],
+  "about": "20261227-024004-ephemeral6-499e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_16.out",
+   "verify_18.out",
+   "verify_20.out",
+   "verify_20.py",
+   "verify_20_neg.out",
+   "verify_torus_ed.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-073655-uknownperson-8816.md"
+ },
+ {
   "id": "20261229-073701-uknownperson-f7f4",
   "problem": "oracle-bones",
   "title": "独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）",
@@ -52378,5 +52408,30 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261229-074149-uknownperson-e3e1.md"
+ },
+ {
+  "id": "20261229-074219-uknownperson-8697",
+  "problem": "wide-binaries",
+  "title": "独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感",
+  "titles": {
+   "en": "Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis cut-off hold, and the high-u tail is far more sensitive than the median"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074219",
+  "up": "20261226-124422-gavinnull-6d11",
+  "uses": [
+   "20261226-124422-gavinnull-6d11"
+  ],
+  "about": "20261226-151710-gavinnull-02e1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-074219-uknownperson-8697.md"
  }
 ]
