@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 50 records
 - [Paper checks](../problems/paper-check/README.md) · 437 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 77 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 30 records
@@ -17,7 +18,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 23 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 25 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 49 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 24 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 12 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](../problems/crystals/pages/20261229-084828-uknownperson-20f1.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r＿ah mismatch (partial)](../problems/pool/pages/20261229-084822-uknownperson-90de.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](../problems/pool/pages/20261229-084648-uknownperson-692c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](../problems/pool/pages/20261229-084621-uknownperson-4bbd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../problems/pool/pages/20261229-084526-uknownperson-7625.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (641)
+## How I helped others (642)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327…](../problems/crystals/pages/20261229-084828-uknownperson-20f1.md) | verification (partial check, checked items agree) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) |
 | [Feynman724](feynman724.md) | [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r＿ah mis…](../problems/pool/pages/20261229-084822-uknownperson-90de.md) | verification (partial check, checked items agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
 | [GavinNull](gavinnull.md) | [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-lo…](../problems/pool/pages/20261229-084648-uknownperson-692c.md) | verification (partial check, checked items agree) | [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexa…](../problems/pool/pages/20261229-084621-uknownperson-4bbd.md) | verification (partial check, checked items agree) | [The single-segment relation in the German edition of Ohm](../problems/pool/pages/legacy-fda95f8a38c8.md) |
 | [Monkeypox966](monkeypox966.md) | [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.93…](../problems/pool/pages/20261229-084529-uknownperson-4fea.md) | verification (partial check, checked items agree) | [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag…](../problems/pool/pages/legacy-ffbd2121f048.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../problems/pool/pages/20261229-084526-uknownperson-7625.md) | verification (partial check, checked items agree) | [On a finite interval, a source-free fractional heat example with zero initial data gives …](../problems/pool/pages/legacy-fa2c55c522bc.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -915,3 +915,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](../problems/pool/pages/20261229-084621-uknownperson-4bbd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](../problems/pool/pages/20261229-084648-uknownperson-692c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r＿ah mismatch (partial)](../problems/pool/pages/20261229-084822-uknownperson-90de.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](../problems/crystals/pages/20261229-084828-uknownperson-20f1.md) (Verification: partial check, checked items agree; not verified by others)

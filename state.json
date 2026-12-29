@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 25,
+  "leaning": 26,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -19812,7 +19812,7 @@
    "output.txt",
    "verify_r6.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  },
  {
@@ -22587,7 +22587,7 @@
    "verify_dual.py",
    "witness.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-151906-gavinnull-0b4d.md"
  },
  {
@@ -43185,7 +43185,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 19,
   "files": [
    "cert2d.py",
@@ -55253,5 +55253,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-084822-uknownperson-90de.md"
+ },
+ {
+  "id": "20261229-084828-uknownperson-20f1",
+  "problem": "crystals",
+  "title": "独立整数验证二维LJ全部五份证书：下界−3.382174327477成立",
+  "titles": {
+   "en": "Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084828",
+  "up": "crystal-local",
+  "uses": [
+   "lj-r36-fft-check"
+  ],
+  "about": "20261229-031312-gavinnull-3e90",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "verify_2dlj.py",
+   "verify_2dlj_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-084828-uknownperson-20f1.md"
  }
 ]

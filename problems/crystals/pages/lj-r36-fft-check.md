@@ -106,6 +106,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 - [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](20261228-134459-gavinnull-e3ce.md)
 - [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](20261229-031312-gavinnull-3e90.md)
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
+- [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](20261229-084828-uknownperson-20f1.md)
 
 ## Participate
 

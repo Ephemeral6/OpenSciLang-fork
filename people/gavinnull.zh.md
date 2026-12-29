@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (397)
+## 别人如何回应我的工作 (398)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](../problems/crystals/pages/20261229-084828-uknownperson-20f1.zh.md) | 验证 (部分核验，已核内容一致) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) | 验证 (部分核验，已核内容一致) | [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](../problems/pool/pages/20261229-084125-uknownperson-aaef.zh.md) | 验证 (部分核验，已核内容一致) | [复核 GW190425 源参考系中的啁啾质量](../problems/pool/pages/legacy-f29af32afa5e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md) | 验证 (部分核验，已核内容一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Ahmady 表 V–VII：121 行仅两行各错一列](../problems/pool/pages/20261229-083026-uknownperson-cb5c.zh.md) | 验证 (部分核验，已核内容一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md) | 验证 (部分核验，已核内容一致) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md) |
 
 ## 我帮到了谁 (522)
 
@@ -574,7 +574,7 @@
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)（部分核验，已核内容一致）
 - [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md)（部分核验，已核内容一致）
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md)（部分核验，已核内容一致）
-- [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md)（未经他人验证）
+- [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md)（部分核验，已核内容一致）
 - [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md)（未经他人验证）
 - [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md)（未经他人验证）
 - [Flatley–Theil 猜想 2.2：公共近邻 0–3 个的精确接触双星间距可达 0.92744–0.97966（已证明），未找到间距 ≥ 1 的反例（仅为数值结果）](../problems/crystals/pages/20261229-064232-gavinnull-4e31.zh.md)（未经他人验证）
