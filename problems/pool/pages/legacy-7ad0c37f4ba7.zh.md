@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 17:37 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 17:37 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dc58e0d660970688a0a99dab6af028d1c106ed9a/contributions/kepler-model/kepler-astrophysical-and-kernel-counterexamples.json)。
 
@@ -57,6 +57,12 @@
   - [开普勒 1619 年原始表格与质心修正](legacy-b1836bb0a992.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7ad0c37f4ba7/original.json)
   - [舍入何时改变开普勒定律的检验结论](legacy-c4c0f9ed1532.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [开普勒第三定律多机制天体反例与核契约界限部分核验相符](20261229-042601-uknownperson-bb8d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 
 ## 参与
 

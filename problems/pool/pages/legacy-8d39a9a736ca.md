@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 19:58 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:58 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/44bff195234b5fb93dae6c7382057e9140b20a02/contributions/evap-7d3a683e050e/tseb-uav-equations-tables-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-8d39a9a736ca/original.json), 74 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confirmed](20261229-042617-uknownperson-f6f7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 
 ## Participate
 

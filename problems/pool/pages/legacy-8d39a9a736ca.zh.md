@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:58 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:58 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/44bff195234b5fb93dae6c7382057e9140b20a02/contributions/evap-7d3a683e050e/tseb-uav-equations-tables-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-8d39a9a736ca/original.json)，74 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](20261229-042617-uknownperson-f6f7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 
 ## 参与
 

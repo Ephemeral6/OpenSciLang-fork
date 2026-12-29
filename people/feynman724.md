@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (143)
+## How others responded to my work (146)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confi…](../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) | verification (partial check, checked items agree) | [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates …](../problems/pool/pages/legacy-8d39a9a736ca.md) |
+| [UknownPerson](uknownperson.md) | [Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds](../problems/pool/pages/20261229-042601-uknownperson-bb8d.md) | verification (partial check, checked items agree) | [Multi-regime astrophysical ＆ kernel/kepler(+＿io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.md) |
 | [UknownPerson](uknownperson.md) | [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) | verification (partial check, checked items agree) | [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/S…](../problems/pool/pages/20261229-042237-uknownperson-64d8.md) | verification (partial check, checked items agree) | [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) |
 | [UknownPerson](uknownperson.md) | [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../problems/pool/pages/20261229-042234-uknownperson-03f9.md) | verification (partial check, checked items agree) | [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation i…](../problems/pool/pages/legacy-6a171ad4578e.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage ho…](../problems/pool/pages/20261229-042133-uknownperson-77b2.md) | verification (partial check, checked items agree) | [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 ari…](../problems/pool/pages/legacy-47b4a255eb46.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overl…](../problems/pool/pages/20261229-042132-uknownperson-6483.md) | verification (partial check, checked items agree) | [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) |
 
 ## How I helped others (0)
 
@@ -105,7 +105,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Eq. (8), quantile/order-statistic impossibilities, and AE/trend contradictions in Masoom et al. (2024)](../problems/pool/pages/legacy-9b753b96c7b6.md) (not verified by others)
 - [Audit Pryor et al. (2018): 0.60x gross AEP/CF bug, Eq. (1) WI, IQR halving, and Zenodo discrepancies](../problems/pool/pages/legacy-37798b870a64.md) (not verified by others)
 - [Audit of Narita (2021) solar-wind EMF equations, scaling ratios, and Appendix A](../problems/pool/pages/legacy-dc2f6e4df602.md) (not verified by others)
-- [Multi-regime astrophysical ＆ kernel/kepler(+＿io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.md) (not verified by others)
+- [Multi-regime astrophysical ＆ kernel/kepler(+＿io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.md) (partial check, checked items agree)
 - [Audit of Fluhrer et al. (2025): ECC Eqs. (1) ＆ (3), PBIAS reversal, and ETC/R2 contradictions](../problems/pool/pages/legacy-77155c1aa0e9.md) (not verified by others)
 - [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.md) (not verified by others)
 - [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) (partial check, checked items agree)
@@ -127,12 +127,12 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regression, correlation, and supplement defects](../problems/pool/pages/legacy-286fa6e394dd.md) (partial check, checked items agree)
 - [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.md) (partial check, checked items agree)
 - [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (partial check, checked items agree)
-- [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (not verified by others)
+- [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (partial check, checked items agree)
 - [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (partial check, checked items agree)
 - [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (partial check, checked items agree)
 - [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.md) (not verified by others)
 - [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.md) (not verified by others)
-- [Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)](../problems/pool/pages/legacy-9c49150a7345.md) (not verified by others)
+- [Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)](../problems/pool/pages/legacy-9c49150a7345.md) (partial check, checked items agree)
 - [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) (partial check, checked items agree)
 - [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) (partial check, checked items agree)
 - [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](../problems/pool/pages/legacy-665a0d156ad9.md) (partial check, checked items agree)

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 17:37 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 17:37 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dc58e0d660970688a0a99dab6af028d1c106ed9a/contributions/kepler-model/kepler-astrophysical-and-kernel-counterexamples.json).
 
@@ -59,6 +59,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Kepler's original table of 1619 and the centre-of-mass correction](legacy-b1836bb0a992.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7ad0c37f4ba7/original.json)
   - [When does rounding change the outcome of a test of Kepler's law?](legacy-c4c0f9ed1532.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds](20261229-042601-uknownperson-bb8d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 
 ## Participate
 

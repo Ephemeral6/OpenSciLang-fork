@@ -10960,7 +10960,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11482,7 +11482,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11602,7 +11602,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45907,6 +45907,31 @@
   "path": "problems/pool/entries/20261229-041925-uknownperson-a293.md"
  },
  {
+  "id": "20261229-042051-uknownperson-8ba1",
+  "problem": "pool",
+  "title": "复核Heselschwerdt(2026)审计：泄漏、阈值、时段与表S4均相符",
+  "titles": {
+   "en": "Audit of Heselschwerdt (2026): leakage, threshold, period, and Table S4 hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042051",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-9c49150a7345",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042051-uknownperson-8ba1.md"
+ },
+ {
   "id": "20261229-042125-uknownperson-8f5d",
   "problem": "pool",
   "title": "Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)",
@@ -46058,5 +46083,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-042258-uknownperson-fb1d.md"
+ },
+ {
+  "id": "20261229-042601-uknownperson-bb8d",
+  "problem": "pool",
+  "title": "开普勒第三定律多机制天体反例与核契约界限部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042601",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-7ad0c37f4ba7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_7ad0c37f4ba7.py",
+   "indep_verify_7ad0c37f4ba7_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042601-uknownperson-bb8d.md"
+ },
+ {
+  "id": "20261229-042617-uknownperson-f6f7",
+  "problem": "pool",
+  "title": "复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实",
+  "titles": {
+   "en": "Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042617",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-8d39a9a736ca",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_bates2026.py",
+   "verify_bates2026_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042617-uknownperson-f6f7.md"
  }
 ]

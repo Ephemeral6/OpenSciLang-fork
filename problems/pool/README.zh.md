@@ -66,12 +66,15 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](pages/20261229-042617-uknownperson-f6f7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
+| [开普勒第三定律多机制天体反例与核契约界限部分核验相符](pages/20261229-042601-uknownperson-bb8d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](pages/20261229-042258-uknownperson-fb1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](pages/20261229-042237-uknownperson-64d8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](pages/20261229-042234-uknownperson-03f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](pages/20261229-042133-uknownperson-77b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](pages/20261229-042132-uknownperson-6483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
+| [复核Heselschwerdt(2026)审计：泄漏、阈值、时段与表S4均相符](pages/20261229-042051-uknownperson-8ba1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:20 |
 | [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](pages/20261229-041925-uknownperson-a293.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [独立复核SWEET v1.0审计：REXI符号、图8/9及浅水不变量均一致](pages/20261229-041907-uknownperson-5f3d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
@@ -83,9 +86,6 @@
 | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](pages/20261229-041523-uknownperson-e1ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [Daves et al. (2026) 误差传播、日历界限与文本矛盾部分核验相符](pages/20261229-041449-uknownperson-ef60.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 | [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](pages/20261229-041437-uknownperson-7e2f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
-| [复核 Korb 等 (2026)：F16、iMEM、高斯山、VirtualFluids 与表 D1 矛盾获证实](pages/20261229-041427-uknownperson-55c6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
-| [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](pages/20261229-041355-uknownperson-b872.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
-| [部分核验 series 形式化审计：归档回执、位宽溢出、负对照缺口与突变矩阵成立](pages/20261229-041312-uknownperson-8cc2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 
 ## 参与
 
