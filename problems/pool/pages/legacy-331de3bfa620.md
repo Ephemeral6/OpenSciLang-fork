@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 21:48 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 21:48 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/5cf167febb93c3c8e1b3b35166b49e83352707a2/contributions/cloud-d788cefc78c2/cyclone-crh-mass-weight-and-grid-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-331de3bfa620/original.json), 75 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification confirms reversed dp[::-1] mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](20261229-040404-uknownperson-b7b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
 
 ## Participate
 

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (105)
+## How others responded to my work (107)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) …](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) | verification (partial check, checked items agree) | [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar…](../problems/pool/pages/legacy-331de3bfa620.md) |
+| [UknownPerson](uknownperson.md) | [Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs …](../problems/pool/pages/20261229-040302-uknownperson-ec11.md) | verification (partial check, checked items agree) | [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of H…](../problems/pool/pages/legacy-052c59774930.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) | verification (partial check, checked items agree) | [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK…](../problems/pool/pages/legacy-e5f48e0d6e03.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confi…](../problems/pool/pages/20261229-035937-uknownperson-a483.md) | verification (partial check, checked items agree) | [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, ta…](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) | verification (partial check, checked items agree) | [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mea…](../problems/pool/pages/legacy-dfb272cc4a6f.md) |
-| [UknownPerson](uknownperson.md) | [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/d…](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) | verification (partial check, checked items agree) | [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆…](../problems/pool/pages/legacy-ed35ed5e46b9.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) | verification (partial check, checked items agree) | [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity red…](../problems/pool/pages/legacy-af5679a86b2d.md) |
 
 ## How I helped others (0)
 
@@ -148,7 +148,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) (not verified by others)
 - [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mean/median ＆ PANGAEA join defects](../problems/pool/pages/legacy-dfb272cc4a6f.md) (partial check, checked items agree)
 - [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) (not verified by others)
-- [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar et al. (2024)](../problems/pool/pages/legacy-331de3bfa620.md) (not verified by others)
+- [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar et al. (2024)](../problems/pool/pages/legacy-331de3bfa620.md) (partial check, checked items agree)
 - [Audit Larsén et al. (2026) offshore TI LUT stability, roughness, Appendix B, Table 1, and code defects](../problems/pool/pages/legacy-6d012860f77a.md) (partial check, checked items agree)
 - [Zero-busbar counterexamples, rounding/IEEE-754 non-associativity, and kernel/parallel audit](../problems/pool/pages/legacy-bfd5a06ebd17.md) (partial check, checked items agree)
 - [Audit of Gardner et al. (2023) GEMB v1.0: MO stability bugs, SmbFAC /1000 error, Eq. 7-8 defects ＆ compaction/hysteresis failures](../problems/pool/pages/legacy-e2017c44dce9.md) (not verified by others)
@@ -162,7 +162,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) ＆ dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.md) (not verified by others)
 - [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy ＆ paired Ra-Nu proof](../problems/pool/pages/legacy-af5679a86b2d.md) (partial check, checked items agree)
 - [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 ＆ Table B2 errors, omitted VLM](../problems/pool/pages/legacy-b3f1d256ff41.md) (partial check, checked items agree)
-- [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of Hahn et al. (2026) H SAF ASCAT SSM](../problems/pool/pages/legacy-052c59774930.md) (not verified by others)
+- [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of Hahn et al. (2026) H SAF ASCAT SSM](../problems/pool/pages/legacy-052c59774930.md) (partial check, checked items agree)
 - [Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h＿data［0］ broadcast bug, Fig. 3 swapped axes, Fig. 8 5-core leak, Fig. S4 16.9x error bars, and 60x cooling-rate error in Jones et al. (2024)](../problems/pool/pages/legacy-4b52474ee4a5.md) (partial check, checked items agree)
 - [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supplement Table S2 energy-as-mass mislabeling, Helmholtz cache bug, and lake-at-rest / wet-dry probe](../problems/pool/pages/legacy-b1e3a8366e91.md) (partial check, checked items agree)
 - [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/OCS truncation, Fig. 13 0.02 AU (4x flux) error ＆ Zenodo archive defects](../problems/pool/pages/legacy-4c48e64db1af.md) (partial check, checked items agree)

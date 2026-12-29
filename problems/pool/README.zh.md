@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
+| [复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实](pages/20261229-040302-uknownperson-ec11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](pages/20261229-040128-uknownperson-caa9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 | [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](pages/20261229-035937-uknownperson-a483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:59 |
 | [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](pages/20261229-035830-uknownperson-7bc0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
@@ -84,8 +86,6 @@
 | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](pages/20261229-035042-uknownperson-eca3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
 | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](pages/20261229-034930-uknownperson-a1b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
-| [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](pages/20261229-034836-uknownperson-6123.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
-| [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](pages/20261229-034748-uknownperson-024e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## 参与
 

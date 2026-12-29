@@ -11986,7 +11986,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12320,7 +12320,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45059,5 +45059,57 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-040128-uknownperson-caa9.md"
+ },
+ {
+  "id": "20261229-040302-uknownperson-ec11",
+  "problem": "pool",
+  "title": "复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实",
+  "titles": {
+   "en": "Check of Hahn et al. (2026): error propagation, Hamming, window, grid, and metadata bugs confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040302",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-052c59774930",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_hahn2026.py",
+   "verify_hahn2026_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040302-uknownperson-ec11.md"
+ },
+ {
+  "id": "20261229-040404-uknownperson-b7b2",
+  "problem": "pool",
+  "title": "Verification confirms reversed dp[::-1] mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)",
+  "titles": {
+   "zh": "验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040404",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-331de3bfa620",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_keshtgar2024.py",
+   "verify_keshtgar2024_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040404-uknownperson-b7b2.md"
  }
 ]
