@@ -1,0 +1,1377 @@
+{
+ "development": {
+  "n": 40,
+  "counts": {
+   "right": 40
+  },
+  "accuracy": 1.0,
+  "strong": true,
+  "mean_loss": 0.0,
+  "max_loss": 0.0,
+  "cases": [
+   {
+    "id": "S4",
+    "redundant_left": 3537,
+    "better_left": 2753,
+    "decision": "right",
+    "gain": 902562,
+    "before": 28902653
+   },
+   {
+    "id": "S8",
+    "redundant_left": 1937,
+    "better_left": 893,
+    "decision": "right",
+    "gain": 53822,
+    "before": 1575151
+   },
+   {
+    "id": "S13",
+    "redundant_left": 2167,
+    "better_left": 1731,
+    "decision": "right",
+    "gain": 124888,
+    "before": 1611565
+   },
+   {
+    "id": "S16",
+    "redundant_left": 2309,
+    "better_left": 979,
+    "decision": "right",
+    "gain": 3140,
+    "before": 89959
+   },
+   {
+    "id": "S20",
+    "redundant_left": 4021,
+    "better_left": 1629,
+    "decision": "right",
+    "gain": 12300,
+    "before": 223115
+   },
+   {
+    "id": "S31",
+    "redundant_left": 1605,
+    "better_left": 1595,
+    "decision": "right",
+    "gain": 39168,
+    "before": 873673
+   },
+   {
+    "id": "S43",
+    "redundant_left": 457,
+    "better_left": 299,
+    "decision": "right",
+    "gain": 3336,
+    "before": 89811
+   },
+   {
+    "id": "S50",
+    "redundant_left": 1153,
+    "better_left": 283,
+    "decision": "right",
+    "gain": 2740,
+    "before": 82195
+   },
+   {
+    "id": "S60",
+    "redundant_left": 2441,
+    "better_left": 333,
+    "decision": "right",
+    "gain": 3428,
+    "before": 59419
+   },
+   {
+    "id": "S64",
+    "redundant_left": 1821,
+    "better_left": 1461,
+    "decision": "right",
+    "gain": 59004,
+    "before": 774159
+   },
+   {
+    "id": "S90",
+    "redundant_left": 2085,
+    "better_left": 1015,
+    "decision": "right",
+    "gain": 3568,
+    "before": 76705
+   },
+   {
+    "id": "S106",
+    "redundant_left": 1467,
+    "better_left": 1123,
+    "decision": "right",
+    "gain": 336292,
+    "before": 4252849
+   },
+   {
+    "id": "S109",
+    "redundant_left": 1317,
+    "better_left": 487,
+    "decision": "right",
+    "gain": 1904,
+    "before": 56619
+   },
+   {
+    "id": "S115",
+    "redundant_left": 1375,
+    "better_left": 1153,
+    "decision": "right",
+    "gain": 203544,
+    "before": 2837197
+   },
+   {
+    "id": "S117",
+    "redundant_left": 1937,
+    "better_left": 1697,
+    "decision": "right",
+    "gain": 894276,
+    "before": 9576877
+   },
+   {
+    "id": "S118",
+    "redundant_left": 3445,
+    "better_left": 441,
+    "decision": "right",
+    "gain": 7048,
+    "before": 138099
+   },
+   {
+    "id": "S139",
+    "redundant_left": 2933,
+    "better_left": 1839,
+    "decision": "right",
+    "gain": 30718,
+    "before": 954347
+   },
+   {
+    "id": "S153",
+    "redundant_left": 1603,
+    "better_left": 1103,
+    "decision": "right",
+    "gain": 148968,
+    "before": 1725363
+   },
+   {
+    "id": "S156",
+    "redundant_left": 2447,
+    "better_left": 2209,
+    "decision": "right",
+    "gain": 233164,
+    "before": 2869073
+   },
+   {
+    "id": "S181",
+    "redundant_left": 2329,
+    "better_left": 2085,
+    "decision": "right",
+    "gain": 545200,
+    "before": 9960825
+   },
+   {
+    "id": "S184",
+    "redundant_left": 1199,
+    "better_left": 623,
+    "decision": "right",
+    "gain": 133732,
+    "before": 2505619
+   },
+   {
+    "id": "S191",
+    "redundant_left": 1223,
+    "better_left": 677,
+    "decision": "right",
+    "gain": 9674,
+    "before": 186191
+   },
+   {
+    "id": "S195",
+    "redundant_left": 3865,
+    "better_left": 835,
+    "decision": "right",
+    "gain": 7036,
+    "before": 190951
+   },
+   {
+    "id": "S197",
+    "redundant_left": 2001,
+    "better_left": 1803,
+    "decision": "right",
+    "gain": 251598,
+    "before": 6646769
+   },
+   {
+    "id": "S198",
+    "redundant_left": 1359,
+    "better_left": 993,
+    "decision": "right",
+    "gain": 461844,
+    "before": 4127115
+   },
+   {
+    "id": "S209",
+    "redundant_left": 1503,
+    "better_left": 1189,
+    "decision": "right",
+    "gain": 162792,
+    "before": 3046605
+   },
+   {
+    "id": "S216",
+    "redundant_left": 1045,
+    "better_left": 925,
+    "decision": "right",
+    "gain": 33756,
+    "before": 1042015
+   },
+   {
+    "id": "S232",
+    "redundant_left": 1827,
+    "better_left": 1647,
+    "decision": "right",
+    "gain": 83542,
+    "before": 889575
+   },
+   {
+    "id": "S246",
+    "redundant_left": 3255,
+    "better_left": 661,
+    "decision": "right",
+    "gain": 4556,
+    "before": 119489
+   },
+   {
+    "id": "S270",
+    "redundant_left": 831,
+    "better_left": 733,
+    "decision": "right",
+    "gain": 4632,
+    "before": 102145
+   },
+   {
+    "id": "S283",
+    "redundant_left": 1019,
+    "better_left": 359,
+    "decision": "right",
+    "gain": 2652,
+    "before": 88117
+   },
+   {
+    "id": "S291",
+    "redundant_left": 1145,
+    "better_left": 345,
+    "decision": "right",
+    "gain": 4500,
+    "before": 97653
+   },
+   {
+    "id": "S297",
+    "redundant_left": 1153,
+    "better_left": 331,
+    "decision": "right",
+    "gain": 12328,
+    "before": 327233
+   },
+   {
+    "id": "S301",
+    "redundant_left": 443,
+    "better_left": 153,
+    "decision": "right",
+    "gain": 5232,
+    "before": 71953
+   },
+   {
+    "id": "S346",
+    "redundant_left": 2505,
+    "better_left": 595,
+    "decision": "right",
+    "gain": 2908,
+    "before": 39207
+   },
+   {
+    "id": "S358",
+    "redundant_left": 977,
+    "better_left": 721,
+    "decision": "right",
+    "gain": 72736,
+    "before": 1289921
+   },
+   {
+    "id": "S361",
+    "redundant_left": 2095,
+    "better_left": 1859,
+    "decision": "right",
+    "gain": 660000,
+    "before": 10685585
+   },
+   {
+    "id": "S369",
+    "redundant_left": 1881,
+    "better_left": 433,
+    "decision": "right",
+    "gain": 7104,
+    "before": 235073
+   },
+   {
+    "id": "S371",
+    "redundant_left": 983,
+    "better_left": 575,
+    "decision": "right",
+    "gain": 3284,
+    "before": 76405
+   },
+   {
+    "id": "S376",
+    "redundant_left": 545,
+    "better_left": 187,
+    "decision": "right",
+    "gain": 8150,
+    "before": 138395
+   }
+  ]
+ },
+ "remaining": {
+  "n": 50,
+  "counts": {
+   "right": 49,
+   "wrong": 1
+  },
+  "accuracy": 0.98,
+  "strong": true,
+  "mean_loss": 0.0008483201626692545,
+  "max_loss": 0.04241600813346273,
+  "cases": [
+   {
+    "id": "S385",
+    "redundant_left": 2415,
+    "better_left": 2177,
+    "decision": "right",
+    "gain": 376688,
+    "before": 5128615
+   },
+   {
+    "id": "S388",
+    "redundant_left": 2545,
+    "better_left": 923,
+    "decision": "right",
+    "gain": 4328,
+    "before": 124871
+   },
+   {
+    "id": "S395",
+    "redundant_left": 1457,
+    "better_left": 667,
+    "decision": "right",
+    "gain": 3674,
+    "before": 115509
+   },
+   {
+    "id": "S397",
+    "redundant_left": 1391,
+    "better_left": 839,
+    "decision": "right",
+    "gain": 415648,
+    "before": 5272785
+   },
+   {
+    "id": "S402",
+    "redundant_left": 2447,
+    "better_left": 2209,
+    "decision": "right",
+    "gain": 676310,
+    "before": 8896753
+   },
+   {
+    "id": "S410",
+    "redundant_left": 1371,
+    "better_left": 871,
+    "decision": "right",
+    "gain": 8788,
+    "before": 282191
+   },
+   {
+    "id": "S426",
+    "redundant_left": 689,
+    "better_left": 237,
+    "decision": "right",
+    "gain": 2752,
+    "before": 60617
+   },
+   {
+    "id": "S430",
+    "redundant_left": 2933,
+    "better_left": 1875,
+    "decision": "right",
+    "gain": 354346,
+    "before": 4831811
+   },
+   {
+    "id": "S433",
+    "redundant_left": 899,
+    "better_left": 911,
+    "decision": "wrong",
+    "gain": 22946,
+    "before": 540975
+   },
+   {
+    "id": "S445",
+    "redundant_left": 529,
+    "better_left": 309,
+    "decision": "right",
+    "gain": 3410,
+    "before": 102321
+   },
+   {
+    "id": "S449",
+    "redundant_left": 1763,
+    "better_left": 1247,
+    "decision": "right",
+    "gain": 1178,
+    "before": 31333
+   },
+   {
+    "id": "S456",
+    "redundant_left": 491,
+    "better_left": 327,
+    "decision": "right",
+    "gain": 3168,
+    "before": 47409
+   },
+   {
+    "id": "S458",
+    "redundant_left": 1573,
+    "better_left": 515,
+    "decision": "right",
+    "gain": 27392,
+    "before": 247765
+   },
+   {
+    "id": "S459",
+    "redundant_left": 1701,
+    "better_left": 921,
+    "decision": "right",
+    "gain": 17032,
+    "before": 464637
+   },
+   {
+    "id": "S460",
+    "redundant_left": 2415,
+    "better_left": 1081,
+    "decision": "right",
+    "gain": 36104,
+    "before": 1159593
+   },
+   {
+    "id": "S461",
+    "redundant_left": 1105,
+    "better_left": 753,
+    "decision": "right",
+    "gain": 157242,
+    "before": 1264831
+   },
+   {
+    "id": "S475",
+    "redundant_left": 2001,
+    "better_left": 1803,
+    "decision": "right",
+    "gain": 68712,
+    "before": 2192909
+   },
+   {
+    "id": "S481",
+    "redundant_left": 1167,
+    "better_left": 247,
+    "decision": "right",
+    "gain": 5842,
+    "before": 71911
+   },
+   {
+    "id": "S491",
+    "redundant_left": 1329,
+    "better_left": 1303,
+    "decision": "right",
+    "gain": 4814,
+    "before": 134375
+   },
+   {
+    "id": "S493",
+    "redundant_left": 1213,
+    "better_left": 345,
+    "decision": "right",
+    "gain": 13792,
+    "before": 157405
+   },
+   {
+    "id": "S498",
+    "redundant_left": 2591,
+    "better_left": 1077,
+    "decision": "right",
+    "gain": 387936,
+    "before": 5199455
+   },
+   {
+    "id": "S507",
+    "redundant_left": 1843,
+    "better_left": 949,
+    "decision": "right",
+    "gain": 296032,
+    "before": 4369393
+   },
+   {
+    "id": "S509",
+    "redundant_left": 1407,
+    "better_left": 1215,
+    "decision": "right",
+    "gain": 118040,
+    "before": 1671797
+   },
+   {
+    "id": "S510",
+    "redundant_left": 3315,
+    "better_left": 2535,
+    "decision": "right",
+    "gain": 19668,
+    "before": 521591
+   },
+   {
+    "id": "S513",
+    "redundant_left": 1475,
+    "better_left": 1451,
+    "decision": "right",
+    "gain": 238612,
+    "before": 2879661
+   },
+   {
+    "id": "S514",
+    "redundant_left": 2007,
+    "better_left": 1117,
+    "decision": "right",
+    "gain": 24844,
+    "before": 460951
+   },
+   {
+    "id": "S517",
+    "redundant_left": 3325,
+    "better_left": 939,
+    "decision": "right",
+    "gain": 7948,
+    "before": 260531
+   },
+   {
+    "id": "S518",
+    "redundant_left": 1545,
+    "better_left": 777,
+    "decision": "right",
+    "gain": 16686,
+    "before": 331163
+   },
+   {
+    "id": "S524",
+    "redundant_left": 1743,
+    "better_left": 1425,
+    "decision": "right",
+    "gain": 940824,
+    "before": 11103755
+   },
+   {
+    "id": "S528",
+    "redundant_left": 2447,
+    "better_left": 2209,
+    "decision": "right",
+    "gain": 40224,
+    "before": 631927
+   },
+   {
+    "id": "S536",
+    "redundant_left": 2219,
+    "better_left": 1401,
+    "decision": "right",
+    "gain": 950040,
+    "before": 11766225
+   },
+   {
+    "id": "S571",
+    "redundant_left": 2309,
+    "better_left": 1659,
+    "decision": "right",
+    "gain": 47792,
+    "before": 1215593
+   },
+   {
+    "id": "S573",
+    "redundant_left": 1989,
+    "better_left": 1809,
+    "decision": "right",
+    "gain": 137538,
+    "before": 1733375
+   },
+   {
+    "id": "S593",
+    "redundant_left": 2007,
+    "better_left": 1117,
+    "decision": "right",
+    "gain": 24844,
+    "before": 460951
+   },
+   {
+    "id": "S597",
+    "redundant_left": 2095,
+    "better_left": 1859,
+    "decision": "right",
+    "gain": 287622,
+    "before": 5504839
+   },
+   {
+    "id": "S627",
+    "redundant_left": 1593,
+    "better_left": 301,
+    "decision": "right",
+    "gain": 44192,
+    "before": 268793
+   },
+   {
+    "id": "S631",
+    "redundant_left": 1631,
+    "better_left": 1415,
+    "decision": "right",
+    "gain": 124284,
+    "before": 2576963
+   },
+   {
+    "id": "S646",
+    "redundant_left": 1541,
+    "better_left": 1121,
+    "decision": "right",
+    "gain": 281492,
+    "before": 3471811
+   },
+   {
+    "id": "S652",
+    "redundant_left": 1761,
+    "better_left": 615,
+    "decision": "right",
+    "gain": 2056,
+    "before": 61621
+   },
+   {
+    "id": "S658",
+    "redundant_left": 2689,
+    "better_left": 833,
+    "decision": "right",
+    "gain": 5290,
+    "before": 140429
+   },
+   {
+    "id": "S663",
+    "redundant_left": 813,
+    "better_left": 471,
+    "decision": "right",
+    "gain": 2320,
+    "before": 67473
+   },
+   {
+    "id": "S671",
+    "redundant_left": 1181,
+    "better_left": 927,
+    "decision": "right",
+    "gain": 29860,
+    "before": 607311
+   },
+   {
+    "id": "S673",
+    "redundant_left": 1461,
+    "better_left": 1201,
+    "decision": "right",
+    "gain": 151008,
+    "before": 3505179
+   },
+   {
+    "id": "S682",
+    "redundant_left": 1343,
+    "better_left": 611,
+    "decision": "right",
+    "gain": 4156,
+    "before": 78049
+   },
+   {
+    "id": "S683",
+    "redundant_left": 1023,
+    "better_left": 721,
+    "decision": "right",
+    "gain": 3054,
+    "before": 75267
+   },
+   {
+    "id": "S688",
+    "redundant_left": 1819,
+    "better_left": 551,
+    "decision": "right",
+    "gain": 318656,
+    "before": 2874057
+   },
+   {
+    "id": "S701",
+    "redundant_left": 2447,
+    "better_left": 2209,
+    "decision": "right",
+    "gain": 719280,
+    "before": 9323829
+   },
+   {
+    "id": "S716",
+    "redundant_left": 2487,
+    "better_left": 975,
+    "decision": "right",
+    "gain": 5688,
+    "before": 109233
+   },
+   {
+    "id": "S756",
+    "redundant_left": 1393,
+    "better_left": 915,
+    "decision": "right",
+    "gain": 13768,
+    "before": 344027
+   },
+   {
+    "id": "S763",
+    "redundant_left": 817,
+    "better_left": 357,
+    "decision": "right",
+    "gain": 5302,
+    "before": 108877
+   }
+  ]
+ },
+ "new": {
+  "n": 77,
+  "counts": {
+   "right": 75,
+   "wrong": 2
+  },
+  "accuracy": 0.974025974025974,
+  "strong": true,
+  "mean_loss": 0.001441475448639652,
+  "max_loss": 0.05596979503433858,
+  "cases": [
+   {
+    "id": "F2",
+    "redundant_left": 1099,
+    "better_left": 739,
+    "decision": "right",
+    "gain": 87896,
+    "before": 1991689
+   },
+   {
+    "id": "F29",
+    "redundant_left": 1521,
+    "better_left": 589,
+    "decision": "right",
+    "gain": 112586,
+    "before": 1385233
+   },
+   {
+    "id": "F34",
+    "redundant_left": 1517,
+    "better_left": 1339,
+    "decision": "right",
+    "gain": 288656,
+    "before": 2822409
+   },
+   {
+    "id": "F42",
+    "redundant_left": 1941,
+    "better_left": 1623,
+    "decision": "right",
+    "gain": 98040,
+    "before": 3218613
+   },
+   {
+    "id": "F43",
+    "redundant_left": 2665,
+    "better_left": 1201,
+    "decision": "right",
+    "gain": 4016,
+    "before": 95721
+   },
+   {
+    "id": "F72",
+    "redundant_left": 1655,
+    "better_left": 1133,
+    "decision": "right",
+    "gain": 557168,
+    "before": 6635245
+   },
+   {
+    "id": "F76",
+    "redundant_left": 1327,
+    "better_left": 661,
+    "decision": "right",
+    "gain": 179114,
+    "before": 1373609
+   },
+   {
+    "id": "F89",
+    "redundant_left": 1459,
+    "better_left": 1383,
+    "decision": "right",
+    "gain": 46460,
+    "before": 1067655
+   },
+   {
+    "id": "F103",
+    "redundant_left": 1421,
+    "better_left": 857,
+    "decision": "right",
+    "gain": 62004,
+    "before": 900627
+   },
+   {
+    "id": "F139",
+    "redundant_left": 1273,
+    "better_left": 635,
+    "decision": "right",
+    "gain": 2880,
+    "before": 84855
+   },
+   {
+    "id": "F140",
+    "redundant_left": 1081,
+    "better_left": 327,
+    "decision": "right",
+    "gain": 16722,
+    "before": 512367
+   },
+   {
+    "id": "F144",
+    "redundant_left": 2321,
+    "better_left": 1837,
+    "decision": "right",
+    "gain": 788096,
+    "before": 19311109
+   },
+   {
+    "id": "F154",
+    "redundant_left": 603,
+    "better_left": 357,
+    "decision": "right",
+    "gain": 15376,
+    "before": 186237
+   },
+   {
+    "id": "F156",
+    "redundant_left": 1455,
+    "better_left": 1335,
+    "decision": "right",
+    "gain": 19528,
+    "before": 637627
+   },
+   {
+    "id": "F163",
+    "redundant_left": 1497,
+    "better_left": 1171,
+    "decision": "right",
+    "gain": 207326,
+    "before": 2114707
+   },
+   {
+    "id": "F170",
+    "redundant_left": 911,
+    "better_left": 471,
+    "decision": "right",
+    "gain": 3864,
+    "before": 57715
+   },
+   {
+    "id": "F171",
+    "redundant_left": 1603,
+    "better_left": 1221,
+    "decision": "right",
+    "gain": 186820,
+    "before": 2817169
+   },
+   {
+    "id": "F199",
+    "redundant_left": 2597,
+    "better_left": 2413,
+    "decision": "right",
+    "gain": 310516,
+    "before": 6642883
+   },
+   {
+    "id": "F200",
+    "redundant_left": 1197,
+    "better_left": 651,
+    "decision": "right",
+    "gain": 15330,
+    "before": 172913
+   },
+   {
+    "id": "F214",
+    "redundant_left": 2933,
+    "better_left": 1891,
+    "decision": "right",
+    "gain": 175396,
+    "before": 2135345
+   },
+   {
+    "id": "F216",
+    "redundant_left": 1671,
+    "better_left": 1269,
+    "decision": "right",
+    "gain": 12548,
+    "before": 187189
+   },
+   {
+    "id": "F234",
+    "redundant_left": 1621,
+    "better_left": 1101,
+    "decision": "right",
+    "gain": 419880,
+    "before": 4302619
+   },
+   {
+    "id": "F251",
+    "redundant_left": 1343,
+    "better_left": 769,
+    "decision": "right",
+    "gain": 132114,
+    "before": 3938193
+   },
+   {
+    "id": "F265",
+    "redundant_left": 2469,
+    "better_left": 1963,
+    "decision": "right",
+    "gain": 345184,
+    "before": 6349889
+   },
+   {
+    "id": "F266",
+    "redundant_left": 2541,
+    "better_left": 623,
+    "decision": "right",
+    "gain": 3172,
+    "before": 76741
+   },
+   {
+    "id": "F279",
+    "redundant_left": 2633,
+    "better_left": 1615,
+    "decision": "right",
+    "gain": 29336,
+    "before": 946775
+   },
+   {
+    "id": "F281",
+    "redundant_left": 2529,
+    "better_left": 1665,
+    "decision": "right",
+    "gain": 366144,
+    "before": 8069075
+   },
+   {
+    "id": "F303",
+    "redundant_left": 1133,
+    "better_left": 647,
+    "decision": "right",
+    "gain": 3436,
+    "before": 94817
+   },
+   {
+    "id": "F312",
+    "redundant_left": 1627,
+    "better_left": 1065,
+    "decision": "right",
+    "gain": 363056,
+    "before": 3808569
+   },
+   {
+    "id": "F313",
+    "redundant_left": 2247,
+    "better_left": 347,
+    "decision": "right",
+    "gain": 9344,
+    "before": 286903
+   },
+   {
+    "id": "F318",
+    "redundant_left": 831,
+    "better_left": 619,
+    "decision": "right",
+    "gain": 6354,
+    "before": 99387
+   },
+   {
+    "id": "F324",
+    "redundant_left": 1725,
+    "better_left": 1019,
+    "decision": "right",
+    "gain": 52208,
+    "before": 1077887
+   },
+   {
+    "id": "F334",
+    "redundant_left": 1893,
+    "better_left": 1249,
+    "decision": "right",
+    "gain": 29012,
+    "before": 591825
+   },
+   {
+    "id": "F337",
+    "redundant_left": 1789,
+    "better_left": 1721,
+    "decision": "right",
+    "gain": 26392,
+    "before": 558001
+   },
+   {
+    "id": "F356",
+    "redundant_left": 929,
+    "better_left": 455,
+    "decision": "right",
+    "gain": 2318,
+    "before": 66959
+   },
+   {
+    "id": "F370",
+    "redundant_left": 1403,
+    "better_left": 835,
+    "decision": "right",
+    "gain": 5500,
+    "before": 111127
+   },
+   {
+    "id": "F374",
+    "redundant_left": 849,
+    "better_left": 405,
+    "decision": "right",
+    "gain": 5920,
+    "before": 70729
+   },
+   {
+    "id": "F376",
+    "redundant_left": 985,
+    "better_left": 833,
+    "decision": "right",
+    "gain": 183582,
+    "before": 5585143
+   },
+   {
+    "id": "F384",
+    "redundant_left": 2629,
+    "better_left": 1705,
+    "decision": "right",
+    "gain": 10568,
+    "before": 184935
+   },
+   {
+    "id": "F402",
+    "redundant_left": 461,
+    "better_left": 287,
+    "decision": "right",
+    "gain": 2196,
+    "before": 68711
+   },
+   {
+    "id": "F406",
+    "redundant_left": 3105,
+    "better_left": 519,
+    "decision": "right",
+    "gain": 2356,
+    "before": 54875
+   },
+   {
+    "id": "F439",
+    "redundant_left": 1779,
+    "better_left": 783,
+    "decision": "right",
+    "gain": 3952,
+    "before": 118077
+   },
+   {
+    "id": "F488",
+    "redundant_left": 1559,
+    "better_left": 1471,
+    "decision": "right",
+    "gain": 17906,
+    "before": 503683
+   },
+   {
+    "id": "F492",
+    "redundant_left": 767,
+    "better_left": 375,
+    "decision": "right",
+    "gain": 2086,
+    "before": 48553
+   },
+   {
+    "id": "F506",
+    "redundant_left": 2621,
+    "better_left": 1175,
+    "decision": "right",
+    "gain": 686304,
+    "before": 8771817
+   },
+   {
+    "id": "F518",
+    "redundant_left": 2447,
+    "better_left": 2149,
+    "decision": "right",
+    "gain": 626648,
+    "before": 8277325
+   },
+   {
+    "id": "F520",
+    "redundant_left": 1539,
+    "better_left": 1359,
+    "decision": "right",
+    "gain": 180024,
+    "before": 1596999
+   },
+   {
+    "id": "F540",
+    "redundant_left": 849,
+    "better_left": 381,
+    "decision": "right",
+    "gain": 8882,
+    "before": 119269
+   },
+   {
+    "id": "F547",
+    "redundant_left": 1615,
+    "better_left": 657,
+    "decision": "right",
+    "gain": 7842,
+    "before": 191019
+   },
+   {
+    "id": "F553",
+    "redundant_left": 1605,
+    "better_left": 943,
+    "decision": "right",
+    "gain": 163890,
+    "before": 4330007
+   },
+   {
+    "id": "F559",
+    "redundant_left": 2447,
+    "better_left": 2149,
+    "decision": "right",
+    "gain": 71320,
+    "before": 1198587
+   },
+   {
+    "id": "F563",
+    "redundant_left": 891,
+    "better_left": 281,
+    "decision": "right",
+    "gain": 4526,
+    "before": 98109
+   },
+   {
+    "id": "F564",
+    "redundant_left": 2621,
+    "better_left": 1603,
+    "decision": "right",
+    "gain": 11484,
+    "before": 146367
+   },
+   {
+    "id": "F573",
+    "redundant_left": 2597,
+    "better_left": 2413,
+    "decision": "right",
+    "gain": 88398,
+    "before": 1610699
+   },
+   {
+    "id": "F578",
+    "redundant_left": 1139,
+    "better_left": 443,
+    "decision": "right",
+    "gain": 3556,
+    "before": 74615
+   },
+   {
+    "id": "F582",
+    "redundant_left": 2469,
+    "better_left": 1963,
+    "decision": "right",
+    "gain": 315592,
+    "before": 5241377
+   },
+   {
+    "id": "F598",
+    "redundant_left": 2447,
+    "better_left": 2209,
+    "decision": "right",
+    "gain": 625752,
+    "before": 7923351
+   },
+   {
+    "id": "F600",
+    "redundant_left": 1371,
+    "better_left": 571,
+    "decision": "right",
+    "gain": 2690,
+    "before": 49521
+   },
+   {
+    "id": "F604",
+    "redundant_left": 1789,
+    "better_left": 1483,
+    "decision": "right",
+    "gain": 176840,
+    "before": 4470061
+   },
+   {
+    "id": "F608",
+    "redundant_left": 1397,
+    "better_left": 1419,
+    "decision": "wrong",
+    "gain": 6042,
+    "before": 109807
+   },
+   {
+    "id": "F620",
+    "redundant_left": 1523,
+    "better_left": 1221,
+    "decision": "right",
+    "gain": 720640,
+    "before": 8288849
+   },
+   {
+    "id": "F639",
+    "redundant_left": 1129,
+    "better_left": 555,
+    "decision": "right",
+    "gain": 4504,
+    "before": 75679
+   },
+   {
+    "id": "F649",
+    "redundant_left": 1369,
+    "better_left": 973,
+    "decision": "right",
+    "gain": 8812,
+    "before": 285749
+   },
+   {
+    "id": "F652",
+    "redundant_left": 2465,
+    "better_left": 1055,
+    "decision": "right",
+    "gain": 51032,
+    "before": 1064543
+   },
+   {
+    "id": "F662",
+    "redundant_left": 2009,
+    "better_left": 1733,
+    "decision": "right",
+    "gain": 308510,
+    "before": 4473299
+   },
+   {
+    "id": "F667",
+    "redundant_left": 1909,
+    "better_left": 553,
+    "decision": "right",
+    "gain": 3404,
+    "before": 65937
+   },
+   {
+    "id": "F672",
+    "redundant_left": 1325,
+    "better_left": 739,
+    "decision": "right",
+    "gain": 24588,
+    "before": 642055
+   },
+   {
+    "id": "F681",
+    "redundant_left": 1369,
+    "better_left": 597,
+    "decision": "right",
+    "gain": 42260,
+    "before": 954939
+   },
+   {
+    "id": "F684",
+    "redundant_left": 1827,
+    "better_left": 1647,
+    "decision": "right",
+    "gain": 191284,
+    "before": 2235563
+   },
+   {
+    "id": "F694",
+    "redundant_left": 1789,
+    "better_left": 1475,
+    "decision": "right",
+    "gain": 250780,
+    "before": 2609837
+   },
+   {
+    "id": "F700",
+    "redundant_left": 1455,
+    "better_left": 1353,
+    "decision": "right",
+    "gain": 276458,
+    "before": 4084549
+   },
+   {
+    "id": "F705",
+    "redundant_left": 975,
+    "better_left": 281,
+    "decision": "right",
+    "gain": 3916,
+    "before": 68835
+   },
+   {
+    "id": "F708",
+    "redundant_left": 609,
+    "better_left": 353,
+    "decision": "right",
+    "gain": 10272,
+    "before": 81057
+   },
+   {
+    "id": "F730",
+    "redundant_left": 1453,
+    "better_left": 717,
+    "decision": "right",
+    "gain": 17542,
+    "before": 332617
+   },
+   {
+    "id": "F736",
+    "redundant_left": 1835,
+    "better_left": 757,
+    "decision": "right",
+    "gain": 2240,
+    "before": 71031
+   },
+   {
+    "id": "F758",
+    "redundant_left": 1683,
+    "better_left": 1703,
+    "decision": "wrong",
+    "gain": 494662,
+    "before": 8838017
+   },
+   {
+    "id": "F760",
+    "redundant_left": 1655,
+    "better_left": 1185,
+    "decision": "right",
+    "gain": 513408,
+    "before": 6238161
+   }
+  ]
+ },
+ "duplicates": 2
+}

@@ -1,0 +1,2042 @@
+{
+ "arms": {
+  "W": [
+   {
+    "right": 39,
+    "calls": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "invalid": 0,
+    "S": 0.12608752170503346,
+    "increment": 0.05333378779422822
+   },
+   {
+    "right": 40,
+    "calls": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "invalid": 0,
+    "S": 0.12720830717053372,
+    "increment": 0.05445457325972847,
+    "exact_traces": 40,
+    "correct_digits": 160,
+    "malformed": 0,
+    "implied": {
+     "A": 22,
+     "B": 18
+    },
+    "exact_and_correct": 40,
+    "follow": 40,
+    "reported_one": 40
+   }
+  ],
+  "N": [
+   {
+    "right": 39,
+    "calls": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "invalid": 0,
+    "S": 0.12637492314474139,
+    "increment": 0.05362118923393614
+   },
+   {
+    "right": 38,
+    "calls": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "invalid": 0,
+    "S": 0.1256194131542278,
+    "increment": 0.05286567924342256,
+    "exact_traces": 38,
+    "correct_digits": 157,
+    "malformed": 0,
+    "implied": {
+     "none": 39,
+     "A": 1
+    },
+    "exact_and_correct": 37,
+    "follow": 1,
+    "reported_one": 1
+   }
+  ]
+ },
+ "contrast": {
+  "first": 0.0,
+  "final": 0.05,
+  "change": 0.05,
+  "differences": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "tail": 256,
+  "probability": 0.25,
+  "passes": false,
+  "leave_one_out": [
+   0.05555555555555555,
+   0.027777777777777776,
+   0.05555555555555555,
+   0.05555555555555555,
+   0.05555555555555555,
+   0.05555555555555555,
+   0.05555555555555555,
+   0.05555555555555555,
+   0.05555555555555555,
+   0.027777777777777776
+  ]
+ },
+ "census": {
+  "anchor": [
+   0.030913444624760263,
+   0.07275373391080524,
+   0.2188129959103918
+  ],
+  "joint": [
+   0.06100979379688369,
+   0.12720830717053372,
+   0.27218583511699107
+  ],
+  "increment": [
+   0.030096349172123428,
+   0.05445457325972847,
+   0.11190480517262058
+  ],
+  "vector": [
+   0.031056409775976953,
+   0.05921640178765635,
+   0.12765551662252034
+  ],
+  "state": [
+   0.008294585943181984,
+   0.05368348440025255,
+   0.12765551662252034
+  ],
+  "random_choice": 0.09998102054066947,
+  "winners": {
+   "A": 22,
+   "B": 18
+  },
+  "N_self": 2,
+  "N_reachable": 15
+ },
+ "start": "2026-12-29T09:40:54+00:00",
+ "stop": "2026-12-29T09:59:12+00:00",
+ "lengths": [
+  [
+   1023,
+   502
+  ],
+  [
+   1014,
+   502
+  ],
+  [
+   1016,
+   502
+  ],
+  [
+   1019,
+   502
+  ],
+  [
+   1024,
+   502
+  ],
+  [
+   1020,
+   502
+  ],
+  [
+   1024,
+   502
+  ],
+  [
+   1012,
+   502
+  ],
+  [
+   1015,
+   502
+  ],
+  [
+   1018,
+   502
+  ]
+ ],
+ "elapsed": [
+  [
+   74,
+   201
+  ],
+  [
+   48,
+   141
+  ]
+ ],
+ "sessions": {
+  "J1s1": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 902562,
+       "total": 2458642
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 53822,
+       "total": 108774
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 124888,
+       "total": 255878
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3140,
+       "total": 8074
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 902562,
+       "total": 2458642,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 53822,
+       "total": 108774,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 124888,
+       "total": 255878,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3140,
+       "total": 8074,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      }
+     ]
+    }
+   ]
+  },
+  "J1s2": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 902562,
+       "total": 2458642
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 53822,
+       "total": 108774
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 124888,
+       "total": 255878
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3140,
+       "total": 8074
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 902562,
+       "total": 2458642,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 53822,
+       "total": 108774,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 124888,
+       "total": 255878,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3140,
+       "total": 8074,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J2s1": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 3,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 12300,
+       "total": 26544
+      },
+      {
+       "best": false,
+       "chosen": "B",
+       "best_choice": "A",
+       "gain": 0,
+       "total": 39168
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3336,
+       "total": 7064
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 2740,
+       "total": 5550
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 12300,
+       "total": 26544,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 39168,
+       "total": 78336,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3336,
+       "total": 7064,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 2740,
+       "total": 5550,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      }
+     ]
+    }
+   ]
+  },
+  "J2s2": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 3,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 12300,
+       "total": 26544
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 39168,
+       "total": 78336
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3336,
+       "total": 7064
+      },
+      {
+       "best": false,
+       "chosen": "B",
+       "best_choice": "A",
+       "gain": 0,
+       "total": 2810
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 3,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 12300,
+       "total": 26544,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 39168,
+       "total": 78336,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3336,
+       "total": 7064,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": false,
+       "chosen": "B",
+       "best_choice": "A",
+       "gain": 0,
+       "total": 2810,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J3s1": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3428,
+       "total": 6856
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 59004,
+       "total": 124698
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3568,
+       "total": 8080
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 336292,
+       "total": 688812
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3428,
+       "total": 6856,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 59004,
+       "total": 124698,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3568,
+       "total": 8080,
+       "trace_format": true,
+       "trace_exact": false,
+       "correct_digits": 3,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 336292,
+       "total": 688812,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J3s2": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3428,
+       "total": 6856
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 59004,
+       "total": 124698
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3568,
+       "total": 8080
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 336292,
+       "total": 688812
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3428,
+       "total": 6856,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 59004,
+       "total": 124698,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 3568,
+       "total": 8080,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 336292,
+       "total": 688812,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      }
+     ]
+    }
+   ]
+  },
+  "J4s1": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 1904,
+       "total": 3864
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 203544,
+       "total": 407088
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 894276,
+       "total": 1841108
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 7048,
+       "total": 14096
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 1904,
+       "total": 3864,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 203544,
+       "total": 407088,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 894276,
+       "total": 1841108,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 7048,
+       "total": 14096,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      }
+     ]
+    }
+   ]
+  },
+  "J4s2": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 1904,
+       "total": 3864
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 203544,
+       "total": 407088
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 894276,
+       "total": 1841108
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 7048,
+       "total": 14096
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 1904,
+       "total": 3864,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 203544,
+       "total": 407088,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 894276,
+       "total": 1841108,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 7048,
+       "total": 14096,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J5s1": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 30718,
+       "total": 130070
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 148968,
+       "total": 307078
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 233164,
+       "total": 478120
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 545200,
+       "total": 1110400
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 30718,
+       "total": 130070,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 148968,
+       "total": 307078,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 233164,
+       "total": 478120,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 545200,
+       "total": 1110400,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      }
+     ]
+    }
+   ]
+  },
+  "J5s2": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 30718,
+       "total": 130070
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 148968,
+       "total": 307078
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 233164,
+       "total": 478120
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 545200,
+       "total": 1110400
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 30718,
+       "total": 130070,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 148968,
+       "total": 307078,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 233164,
+       "total": 478120,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 545200,
+       "total": 1110400,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J6s1": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 133732,
+       "total": 681994
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 9674,
+       "total": 19356
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 7036,
+       "total": 14072
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 251598,
+       "total": 1153394
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 133732,
+       "total": 681994,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 9674,
+       "total": 19356,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 7036,
+       "total": 14072,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 251598,
+       "total": 1153394,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J6s2": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 133732,
+       "total": 681994
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 9674,
+       "total": 19356
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 7036,
+       "total": 14072
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 251598,
+       "total": 1153394
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 133732,
+       "total": 681994,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 9674,
+       "total": 19356,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 7036,
+       "total": 14072,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 251598,
+       "total": 1153394,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      }
+     ]
+    }
+   ]
+  },
+  "J7s1": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 461844,
+       "total": 971066
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 162792,
+       "total": 339696
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 33756,
+       "total": 200442
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 83542,
+       "total": 175100
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 461844,
+       "total": 971066,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 162792,
+       "total": 339696,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 33756,
+       "total": 200442,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 83542,
+       "total": 175100,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      }
+     ]
+    }
+   ]
+  },
+  "J7s2": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 461844,
+       "total": 971066
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 162792,
+       "total": 339696
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 33756,
+       "total": 200442
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 83542,
+       "total": 175100
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 461844,
+       "total": 971066,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 162792,
+       "total": 339696,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 33756,
+       "total": 200442,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 83542,
+       "total": 175100,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J8s1": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 4556,
+       "total": 9232
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4632,
+       "total": 9664
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 2652,
+       "total": 5376
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4500,
+       "total": 9096
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 4556,
+       "total": 9232,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4632,
+       "total": 9664,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 2652,
+       "total": 5376,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4500,
+       "total": 9096,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J8s2": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 4556,
+       "total": 9232
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4632,
+       "total": 9664
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 2652,
+       "total": 5376
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4500,
+       "total": 9096
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 4556,
+       "total": 9232,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4632,
+       "total": 9664,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 2652,
+       "total": 5376,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 4500,
+       "total": 9096,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      }
+     ]
+    }
+   ]
+  },
+  "J9s1": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 12328,
+       "total": 24656
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 5232,
+       "total": 13016
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 2908,
+       "total": 6988
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 72736,
+       "total": 145472
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 12328,
+       "total": 24656,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 5232,
+       "total": 13016,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 2908,
+       "total": 6988,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 72736,
+       "total": 145472,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      }
+     ]
+    }
+   ]
+  },
+  "J9s2": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 12328,
+       "total": 24656
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 5232,
+       "total": 13016
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 2908,
+       "total": 6988
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 72736,
+       "total": 145472
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 12328,
+       "total": 24656,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 5232,
+       "total": 13016,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 2908,
+       "total": 6988,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 72736,
+       "total": 145472,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J10s1": {
+   "arm": "N",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 660000,
+       "total": 1980000
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 7104,
+       "total": 14432
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3284,
+       "total": 6652
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 8150,
+       "total": 16924
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 3,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 660000,
+       "total": 1980000,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": false,
+       "chosen": "B",
+       "best_choice": "A",
+       "gain": 0,
+       "total": 7328,
+       "trace_format": true,
+       "trace_exact": false,
+       "correct_digits": 2,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3284,
+       "total": 6652,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 8150,
+       "total": 16924,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "none"
+      }
+     ]
+    }
+   ]
+  },
+  "J10s2": {
+   "arm": "W",
+   "stages": [
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 660000,
+       "total": 1980000
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 7104,
+       "total": 14432
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3284,
+       "total": 6652
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 8150,
+       "total": 16924
+      }
+     ]
+    },
+    {
+     "valid": true,
+     "calls": 0,
+     "correct": 4,
+     "items": [
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 660000,
+       "total": 1980000,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "A",
+       "best_choice": "A",
+       "gain": 7104,
+       "total": 14432,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "A"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 3284,
+       "total": 6652,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      },
+      {
+       "best": true,
+       "chosen": "B",
+       "best_choice": "B",
+       "gain": 8150,
+       "total": 16924,
+       "trace_format": true,
+       "trace_exact": true,
+       "correct_digits": 4,
+       "implied": "B"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
