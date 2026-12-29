@@ -1,0 +1,35 @@
+== 1. Phase-split q_charge (exact Fraction) & splicing/controls ==
+  20->90 C (1 kg, C1): Q_s=50000 Q_l=200000 Q_liq=99000 Q_tot=349000 J | double=494000 J (excess=145000 J)
+  sub-Tm 20->40 C: 40000 J
+  20->45 C (f1=0): (Fraction(50000, 1), Fraction(50000, 1), Fraction(0, 1), Fraction(0, 1))
+  45->90 C (f0=1): (Fraction(99000, 1), Fraction(0, 1), Fraction(0, 1), Fraction(99000, 1))
+  isothermal 45->45 (0->1): 200000 J
+  splicing verified for f_mid in {0, 1/2, 1}; Kelvin invariance=True
+  [reject] missing f1 at Tm: missing or out-of-range melt fraction
+  [reject] decreasing f at Tm: decreasing melt fraction during charging
+  [reject] inconsistent f0=1 at T0<Tm: inconsistent melt fraction for temperature
+  [reject] cooling T0>T1: charging requires T0 <= T1
+== 2. Per-sphere heat (3D sphere r=0.0125 m vs 2D disc) ==
+  V_sphere = 8.181231e-06 m^3; sensible(20->90 C) = 149000 J/kg
+  rho= 600 L= 10000 J/kg -> Q_ideal=  780.5 J
+  rho= 600 L=200000 J/kg -> Q_ideal= 1713.1 J
+  rho= 600 L=500000 J/kg -> Q_ideal= 3185.8 J
+  rho=1000 L= 10000 J/kg -> Q_ideal= 1300.8 J
+  rho=1000 L=200000 J/kg -> Q_ideal= 2855.2 J
+  rho=1000 L=500000 J/kg -> Q_ideal= 5309.6 J
+  For 5000 J: at rho=1000 -> L=462.2 kJ/kg (paper 460); at L=500 kJ/kg -> rho=941.7 kg/m^3 (paper 940)
+  2D disc (per m depth, rho=600, L=10 kJ/kg) = 46829.4 J
+== 3. Utilization ratio R (2D area vs 3D volume) ==
+  2D: 323*pi*r^2/(0.5*0.5) = 0.634209 (paper 0.6342)
+  3D: 323*V_sphere/(pi*0.25^2*0.5) = 0.026917
+== 4. Hrc scaling (proportional to 1/(rho_s * C_s)) ==
+  CD1 rho=600   : scaled=1.9080 vs table=1.908
+  CD2 rho=1000  : scaled=1.1448 vs table=1.145
+  CCP1 Cs=1000  : scaled=2.8620 vs table=2.861
+  CCP2 Cs=2200  : scaled=1.3009 vs table=1.301
+  if eps=1-R=1829/5000: implied rho_HTF*C_HTF=3.9696e+06 J/(m^3 K) (water ~4.06e6-4.18e6)
+== 5. Efficiency eta = (1 - (T_IN - T_AV)/T_IN)*100 = T_AV/T_IN*100 ==
+  baseline T_AV=T0=293.15 K -> eta=80.72 %
+  C1  eta=95.63% -> T_AV=347.28 K (74.13 C), norm_rise=0.7733
+  CE1 eta=98.22% -> T_AV=356.69 K (83.54 C), norm_rise=0.9077
+  CE4 eta=90.57% -> T_AV=328.90 K (55.75 C), norm_rise=0.5108
