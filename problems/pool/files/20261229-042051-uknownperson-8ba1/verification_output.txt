@@ -1,0 +1,37 @@
+Independent verification summary for legacy-9c49150a7345 (Heselschwerdt et al., 2026, ESD 17, 811-827)
+Source integrity: Crossref updated-by=None, update-to=None.
+Exact SHA-256 matches (byte-identical to original record):
+  esd-17-811-2026.xml: 204158 B, 4e7d4e6bee20e928c3b1db8b100666a9b26f1df5945a2ef541d5c873a1b2fbe6
+  esd-17-811-2026.pdf: 4111602 B, 5bae1d1cb46c1bac721570562fc399112848ef05b460711ec72a13cf75e7dd7c
+  esd-17-811-2026-supplement.pdf: 3798863 B, 65597bf527cc5a1d0e8e1b4fa6145978d2ff9e6a9736d9299fc2561440a105aa
+  bgws_analysis-v1.1.0.zip: 229586 B, eff018a7e0b20aaf4ecd71878ce3d5d851b95623b2acb25bc58d17ff4f869404
+
+Read-only code confirmations (Zenodo 20783899):
+  - compute_statistics.py L1462-1484, L1517, L175-185: OBS & ERA5_land appended and never excluded -> 14-dataset average.
+  - regression_analysis.py L2068, L2083-2095 + notebook min_agreement=0.80 -> boolean mean / 12 enforces >=10/12 (min_models=9 dead code).
+  - compute_statistics.py L530-531/615/1536 & load_data.py L188-192/413-415/516-518/613-617: (2070, 2099) vs published 2071-2100.
+  - compute_statistics.py L218-219, L393-403: skipna=True across mismatched land-model masks.
+  - global_maps_and_tabels.py L5274-5275: unweighted np.nanmean; L7706: label 'SSP3-7.0 (2071-2100) BGWS [%]'.
+  - process_data.py: L114-122 (-90.5 deg boundary), L283 (always truthy), L322 (missing 1000 g/kg), L352-353 (/1e3 then *1e3 no-op), L597 (liquid Buck), L724 (WUE [0.1, 10.0]), L2026-2029 (BGWS clamping).
+  - regression_analysis.py: L957-965 (stale symbol/color), L1756-1763 (missing 'ensemble median' exclusion).
+  - compute_variables_indices.ipynb: calls compute_wue/compute_vpd/compute_evapo/compute_RX5day (renamed in process_data.py).
+
+Table S4 independent check (Supp. PDF p. 14):
+  BGWS_h: m12=2.5342, printed=2.95, diff=+0.4158 (FAIL)
+  BGWS_f: m12=3.8108, printed=4.29, diff=+0.4792 (FAIL)
+  BGWS_d: m12=1.2750, printed=1.35, diff=+0.0750 (FAIL)
+  P_h:    m12=2.9800, printed=2.98, diff=+0.0000 (PASS)
+  P_f:    m12=3.1100, printed=3.11, diff=+0.0000 (PASS)
+  P_d:    m12=0.1275, printed=0.13, diff=+0.0025 (PASS)
+  R_h:    m12=1.1083, printed=1.13, diff=+0.0217 (FAIL)
+  R_f:    m12=1.1967, printed=1.23, diff=+0.0333 (FAIL)
+  R_d:    m12=0.0867, printed=0.09, diff=+0.0033 (PASS)
+  Et_h:   m12=0.8175, printed=0.82, diff=+0.0025 (PASS)
+  Et_f:   m12=0.7825, printed=0.78, diff=-0.0025 (PASS)
+  Et_d:   m12=-0.0325, printed=-0.04, diff=-0.0075 (PASS)
+  Ratio-of-means BGWS: Hist 10.40%, Future 14.47%.
+
+Additional analytical checks:
+  Blue/green mean cell area ratio (45.7/6338)/(54.3/5810) = 0.7715 (blue 22.85% smaller).
+  Zero-skill leakage algebra (using original ratios 3.49, 3.86): rho_EO=0 -> 0.2493/0.2757; rho_EO=0.6 -> 0.4147/0.4253.
+  Buck (1996) water vs ice overestimate: 0C +0.01%, -10C +10.24%, -20C +21.59%, -30C +34.09%.
