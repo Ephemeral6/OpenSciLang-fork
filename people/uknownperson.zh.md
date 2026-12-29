@@ -14,8 +14,8 @@
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 32 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
+- [待验证题库](../problems/pool/README.zh.md) · 80 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 22 条
-- [待验证题库](../problems/pool/README.zh.md) · 79 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
@@ -45,7 +45,7 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (673)
+## 我帮到了谁 (674)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -921,6 +921,7 @@
 - [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](../problems/pool/pages/20261229-084754-uknownperson-d9d1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](../problems/crystals/pages/20261229-084828-uknownperson-20f1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核弹簧串联柔度相加、文献与位宽计数（已核部分一致）](../problems/pool/pages/20261229-084902-uknownperson-9eac.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核暗物质 3 GeV 序列冻入：κ＿II≥1.01×10⁻¹²](../problems/pool/pages/20261229-085027-uknownperson-1896.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
