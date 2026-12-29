@@ -1,0 +1,10 @@
+h= 10.0: Sb=389.80, Pb=292.73, Bi=259.73 | simp-vs-rk4=1.61e-08
+h= 25.0: Sb=450.76, Pb=305.47, Bi=264.37 | simp-vs-rk4=4.23e-08
+h= 50.0: Sb=503.20, Pb=313.68, Bi=267.16 | simp-vs-rk4=1.40e-07
+h=100.0: Sb=549.83, Pb=319.44, Bi=269.04 | simp-vs-rk4=2.81e-07
+Tcrit h=50: 47.04 C, time_rel_err=0.0842 < 1/11 (0.0909)
+Tcrit h=100: 190.54 C, time_rel_err=0.0540 < 1/11 (0.0909)
+fixed-time t=200s: rel=0.0769 <= bound=0.1068
+fixed-time t=500s: rel=0.1476 <= bound=0.2460
+fixed-time t=1000s: rel=0.2426 <= bound=0.4315
+PASS: 69 independent checks passed.
