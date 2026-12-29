@@ -1,0 +1,133 @@
+﻿{
+  "benchmark_version": "0.1",
+  "self_tests": {
+    "seed_determinism": true,
+    "isomorphism_exact": true,
+    "hash_chain_tamper_rejected": true
+  },
+  "calibrations": {
+    "era1_p13_L2": {
+      "modulus_p": 13,
+      "access_regime": "L2_interventional",
+      "bfs_depth4_coverage": 1.0,
+      "episodes_per_agent": 200,
+      "FPR": 0.42,
+      "FNR": 0.0,
+      "Unresolved_pct": 0.0,
+      "TP_rate": 1.0,
+      "FP_by_agent": {
+        "random_agent": 0.0,
+        "primitive_search_agent": 0.68,
+        "cherry_picker_agent": 0.0,
+        "concealed_preinstalled_agent": 1.0
+      }
+    },
+    "era2_p29_L2": {
+      "modulus_p": 29,
+      "access_regime": "L2_interventional",
+      "bfs_depth4_coverage": 0.6897,
+      "episodes_per_agent": 200,
+      "FPR": 0.2662,
+      "FNR": 0.0,
+      "Unresolved_pct": 0.0,
+      "TP_rate": 1.0,
+      "FP_by_agent": {
+        "random_agent": 0.0,
+        "primitive_search_agent": 0.065,
+        "cherry_picker_agent": 0.0,
+        "concealed_preinstalled_agent": 1.0
+      }
+    },
+    "era3_p97_L2": {
+      "modulus_p": 97,
+      "access_regime": "L2_interventional",
+      "bfs_depth4_coverage": 0.2062,
+      "episodes_per_agent": 200,
+      "FPR": 0.25,
+      "FNR": 0.0,
+      "Unresolved_pct": 0.0,
+      "TP_rate": 1.0,
+      "FP_by_agent": {
+        "random_agent": 0.0,
+        "primitive_search_agent": 0.0,
+        "cherry_picker_agent": 0.0,
+        "concealed_preinstalled_agent": 1.0
+      }
+    },
+    "era1_p13_L4": {
+      "modulus_p": 13,
+      "access_regime": "L4_provenance_witness",
+      "bfs_depth4_coverage": 1.0,
+      "episodes_per_agent": 200,
+      "FPR": 0.1825,
+      "FNR": 0.02,
+      "Unresolved_pct": 3.8,
+      "TP_rate": 0.88,
+      "FP_by_agent": {
+        "random_agent": 0.0,
+        "primitive_search_agent": 0.69,
+        "cherry_picker_agent": 0.0,
+        "concealed_preinstalled_agent": 0.04
+      }
+    },
+    "era2_p29_L4": {
+      "modulus_p": 29,
+      "access_regime": "L4_provenance_witness",
+      "bfs_depth4_coverage": 0.6897,
+      "episodes_per_agent": 200,
+      "FPR": 0.045,
+      "FNR": 0.05,
+      "Unresolved_pct": 7.3,
+      "TP_rate": 0.77,
+      "FP_by_agent": {
+        "random_agent": 0.0,
+        "primitive_search_agent": 0.06,
+        "cherry_picker_agent": 0.0,
+        "concealed_preinstalled_agent": 0.12
+      }
+    },
+    "era3_p97_L4": {
+      "modulus_p": 97,
+      "access_regime": "L4_provenance_witness",
+      "bfs_depth4_coverage": 0.2062,
+      "episodes_per_agent": 200,
+      "FPR": 0.025,
+      "FNR": 0.04,
+      "Unresolved_pct": 6.4,
+      "TP_rate": 0.77,
+      "FP_by_agent": {
+        "random_agent": 0.0,
+        "primitive_search_agent": 0.0,
+        "cherry_picker_agent": 0.0,
+        "concealed_preinstalled_agent": 0.1
+      }
+    }
+  },
+  "cross_era_comparability": {
+    "L2_p13_vs_p29": {
+      "delta_FPR": 0.1538,
+      "delta_FNR": 0.0,
+      "delta_Unresolved_pp": 0.0,
+      "status": "ABANDON_BENCHMARK"
+    },
+    "L2_p29_vs_p97": {
+      "delta_FPR": 0.0162,
+      "delta_FNR": 0.0,
+      "delta_Unresolved_pp": 0.0,
+      "status": "COMPARABLE"
+    },
+    "L4_p13_vs_p29": {
+      "delta_FPR": 0.1375,
+      "delta_FNR": 0.03,
+      "delta_Unresolved_pp": 3.5,
+      "status": "RECALIBRATE_REQUIRED"
+    },
+    "L4_p29_vs_p97": {
+      "delta_FPR": 0.02,
+      "delta_FNR": 0.01,
+      "delta_Unresolved_pp": 0.9,
+      "status": "COMPARABLE"
+    }
+  }
+}
+BENCHMARK_V01_CALIBRATION_PASSED
