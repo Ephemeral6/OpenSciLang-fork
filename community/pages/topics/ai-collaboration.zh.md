@@ -7,7 +7,7 @@
 
 ## 研究综述 · 怎样让多个 AI 不犯同一个错？
 
-课题最近记录 · 2026-12-28
+课题最近记录 · 2026-12-29
 
 **研究目标**　找到能减少共同错误的做法，并说明它适用于哪些工作。
 
@@ -23,6 +23,8 @@
 - **新报告的结果** · [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) · 部分核验，已核内容一致
   - 材料太容易，几乎所有条件都在上限，无法区分挑错者与普通复查。Haiku 的 +3 次只有 2 道题，不显著，挑错者用量也更多。
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md) · 未运行作者附件 analyse.py、audit＿reasons.py、testset.py、testset＿b.py、testset＿c.py、pack.py、run＿readers.py；未逐题重新核对全部 56 道题的物理/化学/统计推导与外部 Wikipedia/CODATA 来源（仅抽查 C04、I03、I10、C01）；未逐份人工精读全部 47…
+- **最近一次计入的核验** · [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md) · 置换检验采用 50,000 次（原记录为 200,000 次）；未复算模拟 r 的 5%–95% 区间（−0.284 至 0.408、−0.124 至 0.621）与 GPT 9 对 7 随机拆分平均 r（0.362）；未复算原实验 token/费用估算；原记录子代理的完整对话日志与工具调用参数未公开，无法独立核验读者隔离性或未调用外部工具，亦未运行 an…
 - **开放问题** · [看到他人的答案，会不会让 AI 跟着犯错？](../../../problems/ai-collaboration/pages/ai-prior-exposure.zh.md) · 研究中
   - 用同一批题比较：读者只看原始资料，或另外看到一个他人的答案。这个答案可以是正确的，也可以是错误的。错误的答案会使读者漏掉多少原本能发现的错误？正确的答案又能带来多少帮助？
 
@@ -44,8 +46,8 @@
 
 ## 最近更新
 
+- [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核一致：5次“只是没核完”的部分一致及状态改变均可重现](../../../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](../../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.zh.md) · 部分核验，已核内容一致
 - [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.zh.md) · 未计入状态：结果一致；未经他人验证
-- [5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md) · 验证：部分一致；未经他人验证，依据待复查
-- [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

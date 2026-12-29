@@ -17,7 +17,7 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
-| [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191) | [单一熔点平衡模型中，半熔的芒硝须保持在熔点](legacy-0a7f707b5393.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
+| [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191) | [单一熔点平衡模型中，半熔的芒硝须保持在熔点](legacy-0a7f707b5393.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [从额定点与空载点重建风机模型图 9 的黑线](legacy-aa414a0469e8.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679) | [涂层研究表中电导率一栏使用了电阻率单位](legacy-7231c955a716.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](legacy-dafe3d3ec2bb.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
@@ -105,6 +105,7 @@
 | [复核确认热电模型最优点可复现，但图 7 与图 8b 内阻差约十倍且温差口径不一致](verify-transverse-dt-mi13020233.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](20261229-064531-uknownperson-4e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [复核确认产量下降时单年回收份额可达 101/11](20261229-064917-uknownperson-892b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
+| [潜热储热 Eq.(12) 单位与相变状态前提的部分核验](20261229-065130-uknownperson-a140.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
 
 ## 参与
 

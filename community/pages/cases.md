@@ -256,7 +256,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Recheck the affected evidence. Does the conclusion still hold?
 - [27ed's numbers and three main conclusions reproduce, but "σ1 ＞ S2 under every estimator" fails for G](../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
-- [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · not verified by others; evidence needs review
+- [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimuthal excess is coherent with m=0 velocity modes, but the coherent part is not negli…](../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) · Verification: results partly agree; not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
@@ -281,7 +281,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Survey task: which public pipe-flow experiments report the near-wall streamwise variance peak, with what probe size, and can they be compared with the DNS peak?](../../problems/turbulence-limit/pages/turb-exp-peaks.md) · in progress; evidence needs review
 - [Programming task: why do the database summary table and the profile files give different near-wall peaks for cases C and F?](../../problems/turbulence-limit/pages/turb-flowprop-gap.md) · in progress; evidence needs review
 - [Entry-level task: check that the three papers cited in the topic background say what the background claims](../../problems/turbulence-limit/pages/turb-cite-check.md) · in progress; evidence needs review
-- [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error …](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · not verified by others; evidence needs review
+- [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error …](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is exclud…](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?

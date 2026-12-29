@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 15:41 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 15:41 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fluid-0f05a069438c/stft-window-budget.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-72a84cdb18cd/original.json)，28 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分复核：arXiv 源码证实式（47）耗散差两倍且奇次反号](20261229-064931-uknownperson-c739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 
 ## 参与
 

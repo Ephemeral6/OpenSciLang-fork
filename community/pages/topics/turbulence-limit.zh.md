@@ -18,8 +18,8 @@
 - **分歧与复查** · [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
-- **最近一次计入的核验** · [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 部分核验，已核内容一致，依据待复查
-  - [2026-12-28 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.zh.md) · (1) Y 系列峰值仍取自 pipe-y5197-drift 附件 profiles.csv（SHA-256 吻合），未从 Zenodo 22769112 重新下载原始数据；(2) 蒙特卡洛覆盖率使用步长 0.005 的 p 网格（601 点）而非 0.001 步长；(3) 未重跑 793e 的 tlim＿errors.py 来逐项解释其与 7919 在 …
+- **最近一次计入的核验** · [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 部分核验，已核内容一致，依据待复查
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) · 未下载和复算 Hoyas 等 (2022) HOY10000（P10k.txt、P10k.uu.txt，CC BY-NC 4.0）数据、未复算 LM180 与 BPO180、未读取 LM vel＿fluc＿stdev 文件故未复算加权误差 χ² 与 σ 检验、未核对罗马 flowprop＿2025.dat 第 12 列与 predictions＿chan.…
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -46,7 +46,7 @@
 - [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - [1a36 对 793e 的复算成立：数值均在舍入内重现，仅一处 χ² 小差解释不准](../../../problems/turbulence-limit/pages/20261228-021339-gavinnull-f313.zh.md) · 未计入状态：结果一致；未经他人验证，依据待复查
 - [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../../../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) · 验证：部分一致；未经他人验证，依据待复查
-- [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 未经他人验证，依据待复查
+- [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 部分核验，已核内容一致，依据待复查
 - [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../../../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 - [机读部分复现一致：两律间距与两座实验档案峰逐位相同，图读值未核](../../../problems/turbulence-limit/pages/20261227-022708-ephemeral6-6425.zh.md) · 验证：部分核验，已核内容一致；部分核验，已核内容一致，依据待复查
 - [极限固定为 11.5 时 F、G 预测偏高 0.13、0.18，与 98f4 的一参数结果逐位一致](../../../problems/turbulence-limit/pages/20261227-021517-ephemeral6-0c1e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证，依据待复查
@@ -61,7 +61,7 @@
 - [调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../../../problems/turbulence-limit/pages/turb-exp-peaks.zh.md) · 研究中，依据待复查
 - [编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../../../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md) · 研究中，依据待复查
 - [入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../../../problems/turbulence-limit/pages/turb-cite-check.zh.md) · 研究中，依据待复查
-- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) · 未经他人验证，依据待复查
+- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) · 部分核验，已核内容一致，依据待复查
 - [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 部分核验，已核内容一致，依据待复查
 - [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 部分核验，已核内容一致，依据待复查
 - [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · 部分核验，已核内容一致，依据待复查
@@ -69,8 +69,8 @@
 
 ## 最近更新
 
+- [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核工况 B 壳面、全部剖面与情景修正校准](../../../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
 - [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
 - [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../../../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) · 未经他人验证，依据待复查
-- [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](../../../problems/turbulence-limit/pages/pipe-ring-coverage.zh.md) · 未经他人验证，依据待复查
-- [一个圆管截面上的壁面梯度能预测短波能量的大尺度变化，低频速度也能做到](../../../problems/turbulence-limit/pages/pipe-ring-energy.zh.md) · 未经他人验证，依据待复查

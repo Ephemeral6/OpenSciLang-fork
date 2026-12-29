@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-proof/goal-audit.json).
 
@@ -78,6 +78,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](legacy-6ba1cbf3d059.md)
 - Historical citation from · [Evidence](https://github.com/Ephemeral6/OpenSciLang/pull/37)
   - [Coverage of contracts in the baseline circuit library](legacy-94cd85bb17d0.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of circuit baseline receipt, pinned lines, and arithmetic](20261229-064958-uknownperson-9672.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 
 ## Participate
 

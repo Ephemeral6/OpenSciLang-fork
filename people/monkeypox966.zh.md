@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (49)
+## 别人如何回应我的工作 (52)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](../problems/pool/pages/20261229-065251-uknownperson-43eb.zh.md) | 验证 (部分核验，已核内容一致) | [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验伽利略运动学内核：规格、证据与离散界相符](../problems/pool/pages/20261229-065116-uknownperson-dc31.zh.md) | 验证 (部分核验，已核内容一致) | [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符](../problems/pool/pages/20261229-064256-uknownperson-e071.zh.md) | 验证 (部分核验，已核内容一致) | [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) | 验证 (部分核验，已核内容一致) | [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核旋转 qc-BTZ 式 (3.3) 混合指标互换反例](../problems/pool/pages/20261229-063947-uknownperson-211a.zh.md) | 验证 (部分核验，已核内容一致) | [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](../problems/pool/pages/legacy-21c664200896.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验波义耳定律内核：规格、证据与压缩表界相符](../problems/pool/pages/20261229-063944-uknownperson-ccc4.zh.md) | 验证 (部分核验，已核内容一致) | [用 Rattle 表述波义耳等温气体定律](../problems/pool/pages/legacy-5a16ffda5e73.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](../problems/pool/pages/20261229-062433-uknownperson-4825.zh.md) | 验证 (部分核验，已核内容一致) | [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -65,14 +65,14 @@
 - [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md)（部分核验，已核内容一致）
 - [形式化断言何时因前提不成立而自动通过](../problems/pool/pages/legacy-de323f48b4aa.zh.md)（部分核验，已核内容一致）
 - [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md)（部分核验，已核内容一致）
-- [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md)（未经他人验证）
+- [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md)（部分核验，已核内容一致）
 - [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md)（部分核验，已核内容一致）
 - [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](../problems/pool/pages/legacy-ddff65d831ad.zh.md)（部分核验，已核内容一致）
 - [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md)（部分核验，已核内容一致）
 - [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md)（部分核验，已核内容一致）
 - [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md)（部分核验，已核内容一致）
 - [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md)（部分核验，已核内容一致）
-- [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md)（未经他人验证）
+- [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md)（部分核验，已核内容一致）
 - [用 Rattle 表述波义耳等温气体定律](../problems/pool/pages/legacy-5a16ffda5e73.zh.md)（部分核验，已核内容一致）
 - [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md)（部分核验，已核内容一致）
 - [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](../problems/pool/pages/legacy-2d9fbccdeb54.zh.md)（部分核验，已核内容一致）
@@ -98,7 +98,7 @@
 - [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md)（部分核验，已核内容一致）
 - [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md)（部分核验，已核内容一致）
 - [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.zh.md)（未经他人验证）
-- [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md)（未经他人验证）
+- [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md)（部分核验，已核内容一致）
 - [核对反应路径与实验覆盖范围](../problems/pool/pages/legacy-f94a0f9eb8ed.zh.md)（部分核验，已核内容一致）
 - [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md)（未经他人验证）
 - [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md)（部分核验，已核内容一致）

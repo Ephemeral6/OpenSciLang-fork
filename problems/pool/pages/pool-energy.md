@@ -19,7 +19,7 @@ This record is written in Chinese. Original title: 能源科学
 
 | Paper | Record | Type | Status | Original author |
 |---|---|---|---|---|
-| [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191) | [In the equilibrium model, half-melted Glauber’s salt stays at its melting point. Forcing a 10 K increase in this example changes the calculated energy by 35,500 J/kg.](legacy-0a7f707b5393.md) | proposal | not verified by others | Ephemeral6 |
+| [A Comprehensive Review of Thermal Energy Storage](https://doi.org/10.3390/su10010191) | [In the equilibrium model, half-melted Glauber’s salt stays at its melting point. Forcing a 10 K increase in this example changes the calculated energy by 35,500 J/kg.](legacy-0a7f707b5393.md) | proposal | partial check, checked items agree | Ephemeral6 |
 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load points](legacy-aa414a0469e8.md) | replication | partial check, checked items agree | GavinNull |
 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679) | [The coating study labels a resistivity unit as conductivity. Recalculating the Seebeck coefficient gives 133.54 μV/K, with the reported 132.35 μV/K inside the range allowed by slope rounding.](legacy-7231c955a716.md) | proposal | partial check, checked items agree | Ephemeral6 |
 | [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [Activity coefficients and excess Gibbs energy in Table 2 recalculated with two substitutions](legacy-dafe3d3ec2bb.md) | counterexample | partial check, checked items agree | GavinNull |
@@ -107,6 +107,7 @@ This record is written in Chinese. Original title: 能源科学
 | [Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b differ by ~10x in resistance and use inconsistent ΔT definitions](verify-transverse-dt-mi13020233.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 | [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](20261229-064531-uknownperson-4e3c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [Independent check confirms the single-year recycling share can reach 101/11 when production falls](20261229-064917-uknownperson-892b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
+| [Partial Check of Latent-Heat Eq. (12) Units and Phase-State Premises](20261229-065130-uknownperson-a140.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
 
 ## Participate
 

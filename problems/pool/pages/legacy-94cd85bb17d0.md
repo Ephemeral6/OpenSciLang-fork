@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Ephemeral6 · 12-19 08:35 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 08:35 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-proof/contract-chain-audit.json).
 
@@ -80,6 +80,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Reviewing the build and verification records of a circuit baseline library](legacy-87bdd825fbf0.md)
 - Historical correction from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b2df096e9c48/original.json)
   - [Do contracts still cover all premises after circuits are composed?](legacy-b2df096e9c48.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of circuit contract weakening, 15 variants, and build rules](20261229-065312-uknownperson-4912.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 
 ## Participate
 

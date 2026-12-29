@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-20 03:59 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-20 03:59 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/astroagents-gemini-1-four/toluene-hallucination-pah-taxonomy-and-table-audit.json)。
 
@@ -45,6 +45,12 @@
   - [陨石有机物的八项假说与峰值数据核对](legacy-d95d3050b8c2.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d3050b8c2/original.json)
   - [陨石有机物的八项假说与峰值数据核对](legacy-d95d3050b8c2.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符](20261229-064256-uknownperson-e071.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
 
 ## 参与
 

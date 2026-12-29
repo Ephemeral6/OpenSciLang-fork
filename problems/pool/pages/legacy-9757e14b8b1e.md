@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-20 03:59 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-20 03:59 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/astroagents-gemini-1-four/toluene-hallucination-pah-taxonomy-and-table-audit.json).
 
@@ -47,6 +47,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking eight hypotheses and peak data for organic matter in meteorites](legacy-d95d3050b8c2.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d3050b8c2/original.json)
   - [Checking eight hypotheses and peak data for organic matter in meteorites](legacy-d95d3050b8c2.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and Table 1-2 errors agree](20261229-064256-uknownperson-e071.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
 
 ## Participate
 

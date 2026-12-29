@@ -110,6 +110,12 @@
 
 直接和间接引用的结果中，有 2 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](historical-breakthrough-backtest.zh.md) | 待研究 | UknownPerson | Gemini (Antigravity) | 12-29 06:54 |
+
 ## 被引用
 
 - [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](benchmark-v01-harness.zh.md)

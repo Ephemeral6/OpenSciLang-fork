@@ -128,6 +128,7 @@ python crosscheck.py
 ## 被引用
 
 - [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](symmetric-conflict-provenance.zh.md)
+- [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](grokking-zero-gain-phase.zh.md)
 
 ## 参与
 

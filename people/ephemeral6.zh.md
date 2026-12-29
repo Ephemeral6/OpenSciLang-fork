@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (359)
+## 别人如何回应我的工作 (366)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
-| [UknownPerson](uknownperson.zh.md) | [全息圆柱单区间纠缠熵标度与符号差的部分核验](../problems/pool/pages/20261229-064928-uknownperson-327f.zh.md) | 验证 (部分核验，已核内容一致) | [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](../problems/pool/pages/legacy-69e698631b51.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核确认产量下降时单年回收份额可达 101/11](../problems/pool/pages/20261229-064917-uknownperson-892b.zh.md) | 验证 (部分核验，已核内容一致) | [产量下降时，单年回收模型的份额可达 101/11](../problems/pool/pages/legacy-a29dadb46b71.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) | 验证 (部分核验，已核内容一致) | [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证 (部分核验，已核内容一致) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证 (部分核验，已核内容一致) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核电路契约削弱反例、15 种规格变体与上游规则](../problems/pool/pages/20261229-065312-uknownperson-4912.zh.md) | 验证 (部分核验，已核内容一致) | [基线电路库中契约的覆盖范围](../problems/pool/pages/legacy-94cd85bb17d0.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](../problems/pool/pages/20261229-065235-uknownperson-74c7.zh.md) | 验证 (部分核验，已核内容一致) | [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [潜热储热 Eq.(12) 单位与相变状态前提的部分核验](../problems/pool/pages/20261229-065130-uknownperson-a140.zh.md) | 验证 (部分核验，已核内容一致) | [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：5次“只是没核完”的部分一致及状态改变均可重现](../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.zh.md) | 验证 (部分核验，已核内容一致) | [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核电路基线库构建回执、上游固定行号与反例算术](../problems/pool/pages/20261229-064958-uknownperson-9672.zh.md) | 验证 (部分核验，已核内容一致) | [复查电路基线库的构建与验证记录](../problems/pool/pages/legacy-87bdd825fbf0.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -145,8 +145,8 @@
 - [电压模型的两类物理前提失效](../problems/pool/pages/legacy-bf91c0143051.zh.md)（部分核验，已核内容一致）
 - [牛顿力的平行四边形原文与译文比较](../problems/pool/pages/legacy-7371c281723c.zh.md)（已验证，结果一致）
 - [Motte 英译本推论一的页码与证明前提](../problems/pool/pages/legacy-7a764e1d68cc.zh.md)（已验证，结果一致）
-- [复查电路基线库的构建与验证记录](../problems/pool/pages/legacy-87bdd825fbf0.zh.md)（未经他人验证）
-- [基线电路库中契约的覆盖范围](../problems/pool/pages/legacy-94cd85bb17d0.zh.md)（未经他人验证）
+- [复查电路基线库的构建与验证记录](../problems/pool/pages/legacy-87bdd825fbf0.zh.md)（部分核验，已核内容一致）
+- [基线电路库中契约的覆盖范围](../problems/pool/pages/legacy-94cd85bb17d0.zh.md)（部分核验，已核内容一致）
 - [扩展共线速度合成的数值检验](../problems/pool/pages/legacy-277711e6b5e0.zh.md)（已验证，结果一致）
 - [用乘法表示共线速度合成](../problems/pool/pages/legacy-53fa449cd8ce.zh.md)（已验证，结果一致）
 - [胡克 1678 年原文的比例关系](../problems/pool/pages/legacy-4d95a82bd302.zh.md)（部分核验，已核内容一致）
@@ -249,7 +249,7 @@
 - [太阳天顶角 70° 时，式 (5) 的臭氧气团质量比瑞利气团质量小约 1.92%](../problems/pool/pages/legacy-4973ba32219e.zh.md)（部分核验，已核内容一致）
 - [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md)（已验证，结果一致）
 - [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md)（部分核验，已核内容一致）
-- [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md)（未经他人验证）
+- [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md)（部分核验，已核内容一致）
 - [凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97](../problems/paper-check/pages/transit-figure-9.zh.md)（已验证，结果一致）；他人的后续研究：[凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../problems/paper-check/pages/transit-tss-two-groups.zh.md)、[部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](../problems/ai-collaboration/pages/20261227-110821-gavinnull-e579.zh.md)、[复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md)
 - [两组温度同幅平移时卫星偏差不变](../problems/pool/pages/legacy-f08598874b88.zh.md)（部分核验，已核内容一致）
 - [综述用前一夜的基础温度定义白天海温异常](../problems/pool/pages/legacy-f7559f30ae6a.zh.md)（部分核验，已核内容一致）
@@ -260,14 +260,14 @@
 - [产量下降时，单年回收模型的份额可达 101/11](../problems/pool/pages/legacy-a29dadb46b71.zh.md)（部分核验，已核内容一致）
 - [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md)（已验证，结果一致）
 - [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md)（部分核验，已核内容一致）
-- [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md)（未经他人验证）
+- [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md)（部分核验，已核内容一致）
 - [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](../problems/pool/pages/legacy-69e698631b51.zh.md)（部分核验，已核内容一致）
 - [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md)（部分核验，已核内容一致）
 - [取 b = 0.2，变分计算得到单一方向的有限时间增长率 0.06574](../problems/pool/pages/legacy-49885d34faa8.zh.md)（未经他人验证）
 - [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](../problems/pool/pages/legacy-da7c4cdd94ab.zh.md)（未经他人验证）
 - [保持独立均匀相位，α 从 1/4 降至 1/100 时，空间序参量从 0.5 升至约 0.868](../problems/pool/pages/legacy-2c4eb5dd58f5.zh.md)（未经他人验证）
 - [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md)（部分核验，已核内容一致）
-- [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](../problems/pool/pages/legacy-72a84cdb18cd.zh.md)（未经他人验证）
+- [双周期流动模型中，式（6）和（25）推得的耗散项与印刷式（47）相差两倍，m = 1 时符号也相反，原因待核](../problems/pool/pages/legacy-72a84cdb18cd.zh.md)（部分核验，已核内容一致）
 - [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md)（部分核验，已核内容一致）
 - [浅水模型一步后出现水深为零而流量非零的单元](../problems/pool/pages/legacy-017d7c5b42e0.zh.md)（部分核验，已核内容一致）
 - [重建的中心差分格式可保持平底静水 20 步不变](../problems/pool/pages/legacy-f86ca6245087.zh.md)（部分核验，已核内容一致）
@@ -317,7 +317,7 @@
 - [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)、[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)
 - [复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数吻合](../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.zh.md)（部分核验，已核内容一致）
-- [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)（已验证，结论有分歧）；他人的后续研究：[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)
+- [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)（已验证，结论有分歧）；他人的后续研究：[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)、[复核一致：5次“只是没核完”的部分一致及状态改变均可重现](../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.zh.md)
 - [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.zh.md)（已验证，结果一致）；他人的后续研究：[复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md)
 - [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md)（部分核验，已核内容一致）
 - [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md)（已验证，结果一致）
@@ -332,7 +332,7 @@
 - [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)（部分核验，已核内容一致）
 - [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)、[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)
-- [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)
+- [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)、[一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md)
 - [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)、[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)

@@ -110,6 +110,12 @@ Proposed proof goal · For all rationals p_max in (1/2, 1] and gamma in (0, 1], 
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](historical-breakthrough-backtest.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 06:54 |
+
 ## Cited by
 
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)

@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 328 · Unchecked 72 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 332 · Unchecked 68 · Disputed or needing review 29.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](../../problems/pool/pages/20261229-064928-uknownperson-327f.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms the single-year recycling share can reach 101/11 when production falls](../../problems/pool/pages/20261229-064917-uknownperson-892b.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../../problems/crystals/pages/20261229-070317-uknownperson-d181.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
-- 2026-12-29 · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree

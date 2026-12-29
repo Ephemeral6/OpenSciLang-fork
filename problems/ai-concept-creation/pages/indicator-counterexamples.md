@@ -120,6 +120,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Giving a probe more answers can make prior training harder to identify from accuracy](probe-budget-twins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:42 |
+| [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](grokking-zero-gain-phase.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
 
 ## Cited by
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:41 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:41 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/fluid-0f05a069438c/stft-window-budget.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 双周期流动模型中，式�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-72a84cdb18cd/original.json), 28 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check: arXiv source confirms Eq. (47) factor-of-2 and odd-m sign mismatch](20261229-064931-uknownperson-c739.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 
 ## Participate
 

@@ -128,6 +128,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Identical surface tide derivatives can hide more than a 1500-fold difference in the fluid core response on the same mesh](tidal-depth.md) | partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 16:39 |
 | [Independent reproduction: on the same mesh the surface derivatives can be made equal, while the ratio of first-order fluid-core norms reaches 1532.7 on the finest mesh](20261227-095028-gavinnull-60f8.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 09:50 |
 | [Confirmed: an independent recomputation of the bottom-100-km density weights of three modes in the Cowling approximation matches the verified record](20261227-143815-gavinnull-962d.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:38 |
+| [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](20261229-065722-uknownperson-54cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
 
 ## Cited by
 

@@ -7,7 +7,7 @@
 
 ## Research review · How can several AIs avoid making the same mistake?
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　Find methods that reduce shared mistakes, and the kinds of work for which they do so.
 
@@ -23,6 +23,8 @@ Research results (7) · Full agreement 1 · Partial checks in agreement 3 · Unc
 - **Recent finding** · [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) · partial check, checked items agree
   - The material is too easy. Almost every condition is at the ceiling, so it cannot distinguish the critic from a plain re-check. The Haiku +3 comes from only 2 items, is not signifi…
   - [2026-12-28 · partial check, checked items agree](../../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) · Did not execute author scripts analyse.py, audit＿reasons.py, testset.py, testset＿b.py, testset＿c.py, pack.py, or run＿readers.py; did not re-verify all 56 items' domain derivations…
+- **Latest counted check** · [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Ran 50,000 permutations instead of 200,000; did not recompute simulated r 5%–95% intervals (−0.284 to 0.408, −0.124 to 0.621) or the 9-vs-7 GPT split mean r (0.362); did not verif…
 - **Open question** · [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
   - Compare two conditions on the same problems: the reader sees only the original material, or also an answer from someone else, which may be right or wrong. How many errors that wou…
 
@@ -44,8 +46,8 @@ Research results (7) · Full agreement 1 · Partial checks in agreement 3 · Unc
 
 ## Recent records
 
+- [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified: All 5 scope-only "partly" checks and counterfactual status changes reproduce](../../../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](../../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) · Verification: partial check, checked items agree; not verified by others
 - [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) · partial check, checked items agree
 - [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Excluded from status: results agree; not verified by others
-- [The 5 "just not fully checked" cases all reproduce with three new blinded coders, but S changes to Q 3–5 times rather than 1–2](../../../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.md) · Verification: results partly agree; not verified by others; evidence needs review
-- [Results agree: the 5 "only incomplete" verifications among the 22 partly results reproduce independently; the S/Q split differs on 2–3 items](../../../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.md) · Verification: partial check, checked items agree; not verified by others

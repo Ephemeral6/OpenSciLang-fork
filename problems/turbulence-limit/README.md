@@ -63,11 +63,11 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 44"]
-  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 27"]:::changed
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 46"]
+  e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 28"]:::changed
   e2["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data…<br/>Follow-up records: 5"]:::changed
   e3["Snapshot shell numbers reproduce exactly azimuthal low modes are 2.5…<br/>Follow-up records: 8"]:::changed
-  e4["Chen–Sreenivasan peak law with published constants sits about 0.21 ab…<br/>Follow-up records: 1"]:::changed
+  e4["Chen–Sreenivasan peak law with published constants sits about 0.21 ab…<br/>Follow-up records: 2"]:::changed
   e5["The azimuthal low-mode excess of the shell variance is a coherent imp…<br/>Follow-up records: 6"]:::changed
   e6["Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F<br/>Follow-up records: 2"]:::changed
   e7["Pipe cases C and F have peak discrepancies, but the budget grids agre…<br/>Follow-up records: 4"]:::changed
@@ -80,10 +80,10 @@ graph LR
   e14["Distinguishing two growth laws for the near-wall peak in pipe DNS dep…<br/>Follow-up records: 12"]:::changed
   e15["Entry-level task: check that the three papers cited in the topic back…<br/>Follow-up records: 1"]:::changed
   e16["Reading task: write down the exact Chen–Sreenivasan prediction for th…<br/>Follow-up records: 4"]:::changed
-  e17["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 5"]:::changed
+  e17["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 6"]:::changed
   e18["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
   e19["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
-  e20["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 53"]
+  e20["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 55"]
   e20 --> e0
   e0 --> e1
   e14 --> e2
@@ -135,6 +135,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](pages/20261229-065722-uknownperson-c7c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
+| [Independent check of case B shell, all six profiles, and scenario calibrations](pages/20261229-065610-uknownperson-7376.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:56 |
 | [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](pages/pipe-joint-spectra.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 04:39 |
 | [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](pages/pipe-y998-fields.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 04:18 |
 | [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](pages/pipe-spectrum-mean.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 03:54 |
@@ -153,8 +155,6 @@ The following results are cited by other records and still need complete verific
 | [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](pages/pipe-fit-errors.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:36 |
 | [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](pages/pipe-figure-seven.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:03 |
 | [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](pages/pipe-spectral-scale.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 10:44 |
-| [Pipe cases C and F have peak discrepancies, but the budget grids agree with their headers](pages/pipe-grid-check.md) | Verification: results partly agree; not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 10:31 |
-| [Recheck agrees: 6425's Rome gaps, the peaks of the two archives and the arithmetic reproduce; the negative difference at y+=15 depends on the interpolation stencil](pages/20261228-031527-gavinnull-d65f.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 03:15 |
 
 ## Participate
 

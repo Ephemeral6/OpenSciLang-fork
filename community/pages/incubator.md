@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 15 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 17 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,11 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 15 · Disputed or needing review 0.
+Research results (16) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 16 · Disputed or needing review 0.
 
-- **Finding** · [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](../../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md) · not verified by others
-  - Threshold not recalibrated to slice size: conflict＿AB＿sym shrinks the test slice to ～1/8 (1,536 → 188.8), raising sampling variance of accuracy differences by ～8×; a fixed thresho…
+- **Finding** · [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](../../problems/ai-concept-creation/pages/grokking-zero-gain-phase.md) · not verified by others
+  - Seed 43 right-censoring: Seed 43 reached val＿acc = 0.6686 with a +3,200-step Fourier lead by step 13,000 without crossing val95; it was not extended post hoc to avoid selective st…
+- **Open question** · [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](../../problems/ai-concept-creation/pages/historical-breakthrough-backtest.md) · open
+  - Positives (later-confirmed concept/framework breakthroughs): Strip modern standard names, textbook labels, and citation trails, retaining only contemporaneous predictions, evidenc…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/grokking-zero-gain-phase.md)
 
 </details>

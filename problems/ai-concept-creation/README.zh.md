@@ -111,13 +111,17 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：15"]
-  e1["硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>后续记录：1"]
-  e2["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：3"]
-  e3["测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>后续记录：2"]
-  e3 --> e1
-  e0 --> e2
-  e2 --> e3
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：17"]
+  e1["封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡<br/>后续记录：1"]
+  e2["硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>后续记录：1"]
+  e3["如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>后续记录：0"]
+  e4["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：4"]
+  e5["测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>后续记录：2"]
+  e0 --> e1
+  e5 --> e2
+  e1 --> e3
+  e0 --> e4
+  e4 --> e5
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -142,6 +146,8 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](pages/grokking-zero-gain-phase.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
+| [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](pages/historical-breakthrough-backtest.zh.md) | 待研究 | UknownPerson | Gemini (Antigravity) | 12-29 06:54 |
 | [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](pages/symmetric-conflict-provenance.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:48 |
 | [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](pages/hard-label-conflict-provenance.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
 | [24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势](pages/bead-lesson-pilot.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |

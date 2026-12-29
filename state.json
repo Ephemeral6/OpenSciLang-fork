@@ -639,7 +639,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -663,7 +663,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -3861,7 +3861,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4214,7 +4214,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4480,7 +4480,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4998,7 +4998,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5162,7 +5162,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7044,7 +7044,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -7164,7 +7164,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -20885,7 +20885,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证，依据待复查",
+  "status": "部分核验，已核内容一致，依据待复查",
   "unchecked": 1,
   "files": [
    "cross_stream.py",
@@ -22472,7 +22472,7 @@
    "search.json",
    "search.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-151825-ephemeral6-278c.md"
  },
  {
@@ -30446,7 +30446,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证，依据待复查",
+  "status": "部分核验，已核内容一致，依据待复查",
   "unchecked": 4,
   "files": [
    "peaks_chan_pipe.json",
@@ -41180,7 +41180,7 @@
    "indep_verify_p3cert.py",
    "p3cert_verify_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261228-122610-uknownperson-a8f5.md"
  },
  {
@@ -44497,6 +44497,79 @@
   "files": [],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261229-034517-uknownperson-1845.md"
+ },
+ {
+  "id": "20261229-034535-gavinnull-89dc",
+  "problem": "crystals",
+  "title": "一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）",
+  "titles": {
+   "en": "3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-034535",
+  "up": "crystal-cells",
+  "uses": [
+   "20261226-111737-gavinnull-0022",
+   "20261227-014946-gavinnull-156d",
+   "20261228-122610-uknownperson-a8f5",
+   "20261226-151825-ephemeral6-278c"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "aabb_out.txt",
+   "aabb_search.py",
+   "bb.py",
+   "cert.py",
+   "cert2.py",
+   "cert5.py",
+   "comp_AA.json",
+   "comp_AA.txt",
+   "comp_AB.json",
+   "comp_AB.txt",
+   "comp_BB.json",
+   "comp_BB.txt",
+   "comp_BC.json",
+   "comp_BC.txt",
+   "comp_bb.py",
+   "comp_search.py",
+   "control.py",
+   "control_comp.py",
+   "control_comp_out.txt",
+   "control_out.txt",
+   "lay.py",
+   "log_AA.txt",
+   "log_AB.txt",
+   "log_BA.txt",
+   "log_BB.txt",
+   "log_BC.txt",
+   "rounding_check.py",
+   "rounding_check_out.txt",
+   "run_AB.json",
+   "run_BA.json",
+   "run_BC.json",
+   "summarize.py",
+   "test_comp_BA625.json",
+   "test_comp_BA625.txt",
+   "uncov_1.json",
+   "uncov_1.txt",
+   "uncov_2.json",
+   "uncov_2.txt",
+   "uncov_search.py",
+   "xc_0.json",
+   "xc_1.json",
+   "xc_2.json",
+   "xc_3.json",
+   "xcheck.py",
+   "xcheck_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-034535-gavinnull-89dc.md"
  },
  {
   "id": "20261229-034535-uknownperson-c38c",
@@ -50007,6 +50080,32 @@
   "path": "problems/pool/entries/20261229-064218-uknownperson-96d7.md"
  },
  {
+  "id": "20261229-064256-uknownperson-e071",
+  "problem": "pool",
+  "title": "部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符",
+  "titles": {
+   "en": "Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and Table 1-2 errors agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064256",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-9757e14b8b1e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_astroagents_toluene.py",
+   "verify_astroagents_toluene_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064256-uknownperson-e071.md"
+ },
+ {
   "id": "20261229-064414-uknownperson-0cfb",
   "problem": "pool",
   "title": "独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致",
@@ -50163,5 +50262,425 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-064928-uknownperson-327f.md"
+ },
+ {
+  "id": "20261229-064931-uknownperson-c739",
+  "problem": "pool",
+  "title": "部分复核：arXiv 源码证实式（47）耗散差两倍且奇次反号",
+  "titles": {
+   "en": "Partial check: arXiv source confirms Eq. (47) factor-of-2 and odd-m sign mismatch"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064931",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-72a84cdb18cd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_stft_dissipation.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064931-uknownperson-c739.md"
+ },
+ {
+  "id": "20261229-064958-uknownperson-9672",
+  "problem": "pool",
+  "title": "复核电路基线库构建回执、上游固定行号与反例算术",
+  "titles": {
+   "en": "Independent check of circuit baseline receipt, pinned lines, and arithmetic"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064958",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-87bdd825fbf0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_goal_audit.py",
+   "verify_goal_audit_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064958-uknownperson-9672.md"
+ },
+ {
+  "id": "20261229-065105-uknownperson-0619",
+  "problem": "ai-collaboration",
+  "title": "复核一致：5次“只是没核完”的部分一致及状态改变均可重现",
+  "titles": {
+   "en": "Verified: All 5 scope-only \"partly\" checks and counterfactual status changes reproduce"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065105",
+  "up": "20261226-150928-ephemeral6-49b0",
+  "uses": [],
+  "about": "20261227-015345-ephemeral6-50d7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_50d7.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261229-065105-uknownperson-0619.md"
+ },
+ {
+  "id": "20261229-065116-uknownperson-dc31",
+  "problem": "pool",
+  "title": "部分核验伽利略运动学内核：规格、证据与离散界相符",
+  "titles": {
+   "en": "Partial check confirms Galileo kinematics kernel specs, evidence bundle, and discrete bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065116",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-9e21a34b312b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_galileo_kernel_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-065116-uknownperson-dc31.md"
+ },
+ {
+  "id": "20261229-065130-uknownperson-a140",
+  "problem": "pool",
+  "title": "潜热储热 Eq.(12) 单位与相变状态前提的部分核验",
+  "titles": {
+   "en": "Partial Check of Latent-Heat Eq. (12) Units and Phase-State Premises"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065130",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-0a7f707b5393",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_0a7f707b5393.py",
+   "indep_verify_0a7f707b5393_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-065130-uknownperson-a140.md"
+ },
+ {
+  "id": "20261229-065200-uknownperson-dde5",
+  "problem": "pool",
+  "title": "独立复核确认内耳基因共丢失统计、爬山反例与可行界",
+  "titles": {
+   "en": "Independent audit confirms inner-ear co-loss stats, hill-climbing, and bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065200",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-9cd8ea733116",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_gg273.py",
+   "verify_gg273_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-065200-uknownperson-dde5.md"
+ },
+ {
+  "id": "20261229-065235-uknownperson-74c7",
+  "problem": "pool",
+  "title": "复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz",
+  "titles": {
+   "en": "Independent check confirms lower band limit equals 1.25× high-pass cutoff and upper limit stays 25.808 Hz across 371 grid points"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065235",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-a3630d7191e6",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_essd_band_indep.py",
+   "verify_essd_band_indep_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-065235-uknownperson-74c7.md"
+ },
+ {
+  "id": "20261229-065251-uknownperson-43eb",
+  "problem": "pool",
+  "title": "复核笛卡尔半弦折射律原文与Rattle内核证据及算例",
+  "titles": {
+   "en": "Verified Descartes half-chord text, Rattle evidence, and Snell oracle"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065251",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-8ec4d7ef48ac",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_snell_independent.py",
+   "verify_snell_independent_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-065251-uknownperson-43eb.md"
+ },
+ {
+  "id": "20261229-065312-uknownperson-4912",
+  "problem": "pool",
+  "title": "复核电路契约削弱反例、15 种规格变体与上游规则",
+  "titles": {
+   "en": "Independent check of circuit contract weakening, 15 variants, and build rules"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065312",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-94cd85bb17d0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_contract_chain.py",
+   "verify_contract_chain_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-065312-uknownperson-4912.md"
+ },
+ {
+  "id": "historical-breakthrough-backtest",
+  "problem": "ai-concept-creation",
+  "title": "如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？",
+  "titles": {
+   "en": "How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065439",
+  "up": "blind-evaluator-protocol",
+  "uses": [
+   "blind-evaluator-protocol",
+   "benchmark-v01-harness",
+   "impossibility-minimal-conditions",
+   "cognitive-levels-vs-continuum"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 5,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/historical-breakthrough-backtest.md"
+ },
+ {
+  "id": "20261229-065610-uknownperson-7376",
+  "problem": "turbulence-limit",
+  "title": "独立复核工况 B 壳面、全部剖面与情景修正校准",
+  "titles": {
+   "en": "Independent check of case B shell, all six profiles, and scenario calibrations"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065610",
+  "up": "20261226-084215-gavinnull-793e",
+  "uses": [],
+  "about": "20261226-145806-gavinnull-d1a0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_turbulence_d1a0.py",
+   "verify_turbulence_d1a0_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261229-065610-uknownperson-7376.md"
+ },
+ {
+  "id": "20261229-065722-uknownperson-54cd",
+  "problem": "deep-mantle",
+  "title": "复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现",
+  "titles": {
+   "en": "Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065722",
+  "up": "deep-mantle-paper-table",
+  "uses": [],
+  "about": "stoneley-depth",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_stoneley_depth.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261229-065722-uknownperson-54cd.md"
+ },
+ {
+  "id": "20261229-065722-uknownperson-c7c7",
+  "problem": "turbulence-limit",
+  "title": "通道与圆管公开 DNS 近壁峰及偏移比较的部分复核",
+  "titles": {
+   "en": "Partial Check of Public DNS Channel and Pipe Near-Wall Peaks"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065722",
+  "up": "20261227-013328-gavinnull-98f4",
+  "uses": [],
+  "about": "20261227-032529-gavinnull-0e6f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_0e6f.py",
+   "indep_verify_0e6f_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261229-065722-uknownperson-c7c7.md"
+ },
+ {
+  "id": "20261229-070009-uknownperson-78a7",
+  "problem": "ai-collaboration",
+  "title": "独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19",
+  "titles": {
+   "en": "Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-070009",
+  "up": "ai-models",
+  "uses": [],
+  "about": "20261226-143646-gavinnull-7af1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_7af1.py",
+   "indep_verify_7af1_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261229-070009-uknownperson-78a7.md"
+ },
+ {
+  "id": "20261229-070317-uknownperson-d181",
+  "problem": "crystals",
+  "title": "独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计",
+  "titles": {
+   "en": "Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-070317",
+  "up": "crystal-cells",
+  "uses": [],
+  "about": "20261226-111737-gavinnull-0022",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_0022.py",
+   "indep_verify_0022_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-070317-uknownperson-d181.md"
+ },
+ {
+  "id": "grokking-zero-gain-phase",
+  "problem": "ai-concept-creation",
+  "title": "零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁",
+  "titles": {
+   "en": "Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-070833",
+  "up": "indicator-counterexamples",
+  "uses": [
+   "indicator-counterexamples",
+   "controlled-pretraining-probes",
+   "probe-budget-twins"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "grok_5seed_13k.json",
+   "grok_5seed_13k.log",
+   "grokking_zero_gain_phase.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/grokking-zero-gain-phase.md"
  }
 ]

@@ -7,7 +7,7 @@
 
 ## Research review · Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　Using the same reference Earth model and region boundaries, compare three profiles that are light throughout, dense throughout, or light above a dense base. Identify combinations …
 
@@ -19,8 +19,8 @@ Research results (11) · Full agreement 0 · Partial checks in agreement 2 · Un
 - **Dispute or recheck** · [Lau submitted manuscript gives 0.67% median basal excess density; no "～350 km, ～1%" claim found](../../../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25](../../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · verified, conclusions differ
-- **Latest counted check** · [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +1% density with −0.32% VS in the bottom 191 km keeps only 5–13% of the tidal Love-number s…](../../../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.md) · partial check, checked items agree; evidence needs review
-  - [2026-12-28 · partial check, checked items agree](../../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) · Stoneley-mode s=0/s=2 trade-off ratios read the 9 attached kern＿＊.json files from 9748 directly (normal-mode ODEs not recomputed); the eps=1e-4 step-size check covered 2 represent…
+- **Latest counted check** · [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../../problems/deep-mantle/pages/stoneley-depth.md) · partial check, checked items agree; evidence needs review
+  - [2026-12-29 · partial check, checked items agree](../../../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.md) · Did not digitize KDR17 Supp Figs 4/5 or Fig 2 PDF maps (used forward-modeled SP12RTS instead, so exact digitized-baseline Q and ｜delta c｜＜=e bounds were not re-checked); did not d…
 - **Open question** · [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · in progress; evidence needs review
   - Chinese original · 1. 在 PREM 上解二阶潮汐形变的径向方程（含自引力；可先取弹性、不含频散，若加入 M2 周期 12.42 h 的滞弹性改正请注明），求 ＄h＿2＄、＄k＿2＄，并与文献中 PREM 的已知值对照（须注明所引文献和数值）。
 
@@ -49,8 +49,8 @@ Research results (11) · Full agreement 0 · Partial checks in agreement 2 · Un
 
 ## Recent records
 
+- [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](../../../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.md) · Verification: partial check, checked items agree; not verified by others
 - [Lau submitted manuscript gives 0.67% median basal excess density; no "～350 km, ～1%" claim found](../../../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.md) · proposed answer; not verified by others; evidence needs review
 - [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](../../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.md) · proposed answer; not verified by others; evidence needs review
 - [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](../../../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.md) · Verification: partial check, checked items agree; not verified by others; evidence needs review
 - [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and controls agree](../../../problems/deep-mantle/pages/20261228-131747-uknownperson-4054.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 basal weight agree](../../../problems/deep-mantle/pages/20261228-131020-uknownperson-f2f5.md) · Verification: partial check, checked items agree; not verified by others

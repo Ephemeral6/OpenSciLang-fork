@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 08:35 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 08:35 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/circuit-proof/goal-audit.json)。
 
@@ -76,6 +76,12 @@
   - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](legacy-6ba1cbf3d059.zh.md)
 - 历史引用 来自 · [依据](https://github.com/Ephemeral6/OpenSciLang/pull/37)
   - [基线电路库中契约的覆盖范围](legacy-94cd85bb17d0.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核电路基线库构建回执、上游固定行号与反例算术](20261229-064958-uknownperson-9672.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 
 ## 参与
 

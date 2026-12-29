@@ -73,6 +73,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Cited by
+
+- [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](historical-breakthrough-backtest.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

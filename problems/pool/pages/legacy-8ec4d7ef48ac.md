@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:16 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:16 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/snell-model/rattle-snell-kernel.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Rereading Descartes' law of refraction in terms of half-chords](legacy-84e9de13c0df.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cd116c321af1/original.json)
   - [Quantization and dispersion near the critical angle](legacy-cd116c321af1.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](20261229-065251-uknownperson-43eb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
 
 ## Participate
 

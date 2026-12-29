@@ -111,13 +111,17 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 15"]
-  e1["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 1"]
-  e2["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 3"]
-  e3["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 2"]
-  e3 --> e1
-  e0 --> e2
-  e2 --> e3
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 17"]
+  e1["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
+  e2["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 1"]
+  e3["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
+  e4["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 4"]
+  e5["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 2"]
+  e0 --> e1
+  e5 --> e2
+  e1 --> e3
+  e0 --> e4
+  e4 --> e5
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -142,6 +146,8 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](pages/grokking-zero-gain-phase.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
+| [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](pages/historical-breakthrough-backtest.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 06:54 |
 | [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](pages/symmetric-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:48 |
 | [Hard-label conflict filtering fails to recover wide-net provenance; one-sided filtering spikes false positives](pages/hard-label-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
 | [All 24 sessions improved on a second attempt, but too little room remained to test the planned lesson advantage](pages/bead-lesson-pilot.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |

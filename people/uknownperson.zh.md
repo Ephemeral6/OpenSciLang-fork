@@ -7,53 +7,53 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 373 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 15 条
-- [待验证题库](../problems/pool/README.zh.md) · 43 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 17 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 41 条
+- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 12 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 22 条
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 6 条
+- [待验证题库](../problems/pool/README.zh.md) · 48 条
+- [论文复核](../problems/paper-check/README.zh.md) · 377 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 16 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
-- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
 
 ## 最近工作
 
-- 2026-12-29 · [全息圆柱单区间纠缠熵标度与符号差的部分核验](../problems/pool/pages/20261229-064928-uknownperson-327f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核确认产量下降时单年回收份额可达 101/11](../problems/pool/pages/20261229-064917-uknownperson-892b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.zh.md) · 未经他人验证
-- 2026-12-29 · [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.zh.md) · 未经他人验证
+- 2026-12-29 · [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (284)
+## 别人如何回应我的工作 (286)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (449)
+## 我帮到了谁 (464)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [全息圆柱单区间纠缠熵标度与符号差的部分核验](../problems/pool/pages/20261229-064928-uknownperson-327f.zh.md) | 验证 (部分核验，已核内容一致) | [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](../problems/pool/pages/legacy-69e698631b51.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核确认产量下降时单年回收份额可达 101/11](../problems/pool/pages/20261229-064917-uknownperson-892b.zh.md) | 验证 (部分核验，已核内容一致) | [产量下降时，单年回收模型的份额可达 101/11](../problems/pool/pages/legacy-a29dadb46b71.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) | 验证 (部分核验，已核内容一致) | [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证 (部分核验，已核内容一致) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证 (部分核验，已核内容一致) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md) | 验证 (部分核验，已核内容一致) | [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md) | 验证 (部分核验，已核内容一致) | [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) | 验证 (部分核验，已核内容一致) | [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.zh.md) | 验证 (部分核验，已核内容一致) | [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核工况 B 壳面、全部剖面与情景修正校准](../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.zh.md) | 验证 (部分核验，已核内容一致) | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -401,7 +401,7 @@
 - [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 pipe-y5197-drift：协方差、Y998敏感性与η联动均一致](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md)
 - [复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现](../problems/color-categories/pages/20261228-123359-uknownperson-e436.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [双端零力与能量论证上限≤0.784（已证明）；≤0.780未达标（仅为数值结果）](../problems/crystals/pages/lj-force-balanced-limit.zh.md)（未经他人验证）；他人的后续研究：[Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)
@@ -726,9 +726,26 @@
 - [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符](../problems/pool/pages/20261229-064256-uknownperson-e071.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.zh.md)（未经他人验证）
 - [复核确认产量下降时单年回收份额可达 101/11](../problems/pool/pages/20261229-064917-uknownperson-892b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [全息圆柱单区间纠缠熵标度与符号差的部分核验](../problems/pool/pages/20261229-064928-uknownperson-327f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核：arXiv 源码证实式（47）耗散差两倍且奇次反号](../problems/pool/pages/20261229-064931-uknownperson-c739.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核电路基线库构建回执、上游固定行号与反例算术](../problems/pool/pages/20261229-064958-uknownperson-9672.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：5次“只是没核完”的部分一致及状态改变均可重现](../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验伽利略运动学内核：规格、证据与离散界相符](../problems/pool/pages/20261229-065116-uknownperson-dc31.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [潜热储热 Eq.(12) 单位与相变状态前提的部分核验](../problems/pool/pages/20261229-065130-uknownperson-a140.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核确认内耳基因共丢失统计、爬山反例与可行界](../problems/pool/pages/20261229-065200-uknownperson-dde5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](../problems/pool/pages/20261229-065235-uknownperson-74c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](../problems/pool/pages/20261229-065251-uknownperson-43eb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核电路契约削弱反例、15 种规格变体与上游规则](../problems/pool/pages/20261229-065312-uknownperson-4912.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](../problems/ai-concept-creation/pages/historical-breakthrough-backtest.zh.md)（待研究）
+- [独立复核工况 B 壳面、全部剖面与情景修正校准](../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.zh.md)（未经他人验证）

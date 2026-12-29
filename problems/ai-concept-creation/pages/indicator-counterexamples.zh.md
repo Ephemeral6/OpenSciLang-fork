@@ -120,6 +120,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [测验给的答案越多，有时越难从准确率看出网络学过哪条规则](probe-budget-twins.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 05:42 |
+| [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](grokking-zero-gain-phase.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
 
 ## 被引用
 

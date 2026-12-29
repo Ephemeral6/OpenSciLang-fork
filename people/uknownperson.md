@@ -7,53 +7,53 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 373 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 15 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 43 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 17 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 41 records
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 12 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 22 records
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 6 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 48 records
+- [Paper checks](../problems/paper-check/README.md) · 377 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 16 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 20 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 3 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
 
 ## Recent work
 
-- 2026-12-29 · [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](../problems/pool/pages/20261229-064928-uknownperson-327f.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms the single-year recycling share can reach 101/11 when production falls](../problems/pool/pages/20261229-064917-uknownperson-892b.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md) · not verified by others
-- 2026-12-29 · [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](../problems/pool/pages/20261229-064730-uknownperson-ed48.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.md) · not verified by others
+- 2026-12-29 · [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../problems/crystals/pages/20261229-070317-uknownperson-d181.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (284)
+## How others responded to my work (286)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
+| [GavinNull](gavinnull.md) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
-| [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
-| [GavinNull](gavinnull.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 
-## How I helped others (449)
+## How I helped others (464)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](../problems/pool/pages/20261229-064928-uknownperson-327f.md) | verification (partial check, checked items agree) | [For a vacuum half-circle at equal time and fixed cutoff, doubling the cylinder radius rai…](../problems/pool/pages/legacy-69e698631b51.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check confirms the single-year recycling share can reach 101/11 when producti…](../problems/pool/pages/20261229-064917-uknownperson-892b.md) | verification (partial check, checked items agree) | [The annual recycling model allows a share of 101/11 when production falls. Limiting colle…](../problems/pool/pages/legacy-a29dadb46b71.md) |
-| [Ephemeral6](ephemeral6.md) | [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](../problems/pool/pages/20261229-064730-uknownperson-ed48.md) | verification (partial check, checked items agree) | [Under long-time diffusion, bounds on operator and product-state annealed Rényi entropies …](../problems/pool/pages/legacy-292c5d306045.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) | verification (partial check, checked items agree) | [Heating 1 kg from 20 to 90 °C gives 349 kJ in a proposed phase-by-phase calculation. Appl…](../problems/pool/pages/legacy-7b04ae243188.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](../problems/pool/pages/20261229-064414-uknownperson-0cfb.md) | verification (partial check, checked items agree) | [Neglecting intrinsic plasma frequency gives a wavelength of 17.20 dᵢ. A two-wavelength in…](../problems/pool/pages/legacy-da1192296918.md) |
+| [GavinNull](gavinnull.md) | [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../problems/crystals/pages/20261229-070317-uknownperson-d181.md) | verification (partial check, checked items agree) | [Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R…](../problems/crystals/pages/20261226-111737-gavinnull-0022.md) |
+| [GavinNull](gavinnull.md) | [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) | verification (partial check, checked items agree) | [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) |
+| [GavinNull](gavinnull.md) | [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.md) | verification (partial check, checked items agree) | [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 ab…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) |
+| [dainuofei](dainuofei.md) | [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.md) | verification (partial check, checked items agree) | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
+| [GavinNull](gavinnull.md) | [Independent check of case B shell, all six profiles, and scenario calibrations](../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.md) | verification (partial check, checked items agree) | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -401,7 +401,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of pipe-y5197-drift: covariance, Y998 sensitivity, and eta table all match](../problems/turbulence-limit/pages/20261228-121952-uknownperson-f6bd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of 1c0f: theorems and 8-structure numerics hold (partial coverage)](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.md) (Verification: partial check, checked items agree; not verified by others)
-- [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (proved)](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) (Verification: partial check, checked items agree; not verified by others); follow-up research by others: [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md)
 - [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](../problems/color-categories/pages/20261228-123359-uknownperson-e436.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417... both hold](../problems/kelvin-foam/pages/20261228-123549-uknownperson-bd01.md) (Verification: partial check, checked items agree; not verified by others)
 - [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../problems/crystals/pages/lj-force-balanced-limit.md) (not verified by others); follow-up research by others: [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md)
@@ -726,9 +726,26 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial Check of Impact Energy Loss Gap and Thresholds](../problems/pool/pages/20261229-064103-uknownperson-b4a9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](../problems/pool/pages/20261229-064140-uknownperson-99a8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](../problems/pool/pages/20261229-064218-uknownperson-96d7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and Table 1-2 errors agree](../problems/pool/pages/20261229-064256-uknownperson-e071.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](../problems/pool/pages/20261229-064414-uknownperson-0cfb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](../problems/pool/pages/20261229-064730-uknownperson-ed48.md) (Verification: partial check, checked items agree; not verified by others)
 - [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md) (not verified by others)
 - [Independent check confirms the single-year recycling share can reach 101/11 when production falls](../problems/pool/pages/20261229-064917-uknownperson-892b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](../problems/pool/pages/20261229-064928-uknownperson-327f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check: arXiv source confirms Eq. (47) factor-of-2 and odd-m sign mismatch](../problems/pool/pages/20261229-064931-uknownperson-c739.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of circuit baseline receipt, pinned lines, and arithmetic](../problems/pool/pages/20261229-064958-uknownperson-9672.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: All 5 scope-only "partly" checks and counterfactual status changes reproduce](../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check confirms Galileo kinematics kernel specs, evidence bundle, and discrete bounds](../problems/pool/pages/20261229-065116-uknownperson-dc31.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial Check of Latent-Heat Eq. (12) Units and Phase-State Premises](../problems/pool/pages/20261229-065130-uknownperson-a140.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent audit confirms inner-ear co-loss stats, hill-climbing, and bounds](../problems/pool/pages/20261229-065200-uknownperson-dde5.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms lower band limit equals 1.25× high-pass cutoff and upper limit stays 25.808 Hz across 371 grid points](../problems/pool/pages/20261229-065235-uknownperson-74c7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](../problems/pool/pages/20261229-065251-uknownperson-43eb.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of circuit contract weakening, 15 variants, and build rules](../problems/pool/pages/20261229-065312-uknownperson-4912.md) (Verification: partial check, checked items agree; not verified by others)
+- [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](../problems/ai-concept-creation/pages/historical-breakthrough-backtest.md) (open)
+- [Independent check of case B shell, all six profiles, and scenario calibrations](../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../problems/crystals/pages/20261229-070317-uknownperson-d181.md) (Verification: partial check, checked items agree; not verified by others)
+- [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.md) (not verified by others)

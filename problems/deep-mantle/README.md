@@ -48,10 +48,10 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Independent recomputation holds: under SP12RTS, raising the layer top…<br/>Follow-up records: 4"]
   e1["In nine Stoneley modes, the predicted signal of a 1% denser basal lay…<br/>Follow-up records: 2"]:::changed
-  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 32"]
+  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 33"]
   e3["Programming task: with an independent formulation Woodhouse/Dahlen-T…<br/>Follow-up records: 3"]:::changed
   e4["Starter reading: which figure or table in Lau et al. 2017 supports '~…<br/>Follow-up records: 1"]:::changed
-  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 27"]
+  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 28"]
   e6["Starter check: in Richards et al. 2023 Table S3, how many of the 15 c…<br/>Follow-up records: 1"]:::changed
   e7["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of t…<br/>Follow-up records: 9"]
   e8["Programming task: what fraction of the M2 body-tide density sensitivi…<br/>Follow-up records: 4"]:::changed
@@ -99,6 +99,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](pages/20261229-065722-uknownperson-54cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
 | [Lau submitted manuscript gives 0.67% median basal excess density; no "~350 km, ~1%" claim found](pages/20261228-133538-uknownperson-9e01.md) | proposed answer; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:35 |
 | [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](pages/20261228-132153-uknownperson-1904.md) | proposed answer; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |
 | [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and fractions agree](pages/20261228-132111-uknownperson-5dc9.md) | Verification: partial check, checked items agree; not verified by others; evidence needs review | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |
@@ -118,7 +119,6 @@ The following results are cited by other records and still need complete verific
 | [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](pages/stoneley-woodhouse.md) | proposed answer; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
 | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](pages/deep-mantle-table-audit.md) | Verification: results partly agree; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial model yet opposite density changes can give identical readings](pages/m2-love-kernels.md) | Verification: partial check, checked items agree; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:21 |
-| [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensitivity of the body-tide Love numbers h2 and k2, versus 0.05-0.11 for Stoneley modes](pages/20261226-165712-ephemeral6-2a0b.md) | proposed answer; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 16:57 |
 
 ## Participate
 

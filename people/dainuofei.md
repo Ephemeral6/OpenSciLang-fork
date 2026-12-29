@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (116)
+## How others responded to my work (117)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.md) | verification (partial check, checked items agree) | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
 | [UknownPerson](uknownperson.md) | [Both variance limits admit full two-dimensional spectra in five pipe flows, so directiona…](../problems/turbulence-limit/pages/pipe-joint-spectra.md) | citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [UknownPerson](uknownperson.md) | [Only one column swap passes the Y998 covariance check, but it fits the three public veloc…](../problems/turbulence-limit/pages/pipe-y998-fields.md) | citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [UknownPerson](uknownperson.md) | [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints s…](../problems/turbulence-limit/pages/pipe-spectrum-mean.md) | follow-up, citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [UknownPerson](uknownperson.md) | [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Fl…](../problems/ice/pages/20261229-034928-uknownperson-e946.md) | citation | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agr…](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.md) | verification (partial check, checked items agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
 
 ## How I helped others (161)
 

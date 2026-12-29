@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:34 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:34 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/galileo-attack/rattle-galileo-kernel.json).
 
@@ -47,6 +47,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Effects of drag, rolling and radial gravity on a falling-body model](legacy-b23435ea19d8.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b23435ea19d8/original.json)
   - [Effects of drag, rolling and radial gravity on a falling-body model](legacy-b23435ea19d8.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Galileo kinematics kernel specs, evidence bundle, and discrete bounds](20261229-065116-uknownperson-dc31.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
 
 ## Participate
 
