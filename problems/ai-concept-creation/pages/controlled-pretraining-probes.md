@@ -110,6 +110,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](frontier-llm-blind-replication.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+
 ## Cited by
 
 - [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](framework-next-discovery.md)

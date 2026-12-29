@@ -7,7 +7,7 @@
 
 ## Research review · How many errors do widely cited scientific databases contain?
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　Establish or rule out specific errors. Recompute values and check original sources or upstream files. Trace the first affected release, flags and corrections. Finding that the doc…
 
@@ -16,15 +16,15 @@ Research results (6) · Full agreement 4 · Partial checks in agreement 2 · Unc
 - **Finding** · [Mechanism established: eight WALS 95A–97A combinations were left behind after their component values were deleted or reassigned](../../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.md) · verified, results agree
   - Chinese original · - 本记录确定的是数据变化机制：8 个值均早于对应的组成值删除/改挂，且都能由当时的组成值精确派生。尚无维护方对这 8 个值的明确回复，因此不称为“已确认错误”。issue ＃34 中 Dryer 称 fni 的三个值为“necessarily erroneous”，这也只直接覆盖 fni。
   - [2026-12-27 · results agree](../../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) · Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned
-- **Partial check** · [Recomputed: PWT export shares are three to four orders of magnitude lower in some years for Iraq, Zimbabwe and Georgia](../../../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.md) · partial check, checked items agree
-  - [2026-12-27 · partial check, checked items agree](../../../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.md) · The review did not cover the PWT 10.0 changelog and original outliers reference.
+- **Latest counted check** · [Recomputed: PWT export shares are three to four orders of magnitude lower in some years for Iraq, Zimbabwe and Georgia](../../../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.md) · Did not obtain PWT 11.0 (dataverse.nl API returned HTTP 404; anti-bot pages were not bypassed), GGDC Trade Detail files, or inspect the two GGDC PDFs; did not verify the exact int…
 
 **Next step**　Compare the source and partial check, then test an uncovered condition or control. [Open source](../../../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.md)
 
 ## Recent records
 
+- [Independent check of PWT export-share anomalies: full reproduction plus i＿outlier audit (partial)](../../../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](../../../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](../../../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.md) · Verification: results agree; not verified by others
 - [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned](../../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.md) · Verification: results agree; not verified by others
 - [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](../../../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.md) · Verification: results agree; not verified by others
-- [Recomputation agrees: 18 COD volumes do not fit the current cells but fit the old values in COD's comments; 3 more of the same kind](../../../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.md) · Verification: partial check, checked items agree; not verified by others

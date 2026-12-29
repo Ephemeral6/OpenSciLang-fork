@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 06:36 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 06:36 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-a6352d0c2b8c/posp-angstrom-rtm-table2-and-claims-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: POSP 的 Ångström 指数、�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-68db47bc16a1/original.json), 50 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold](20261229-071820-uknownperson-13bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 
 ## Participate
 

@@ -123,6 +123,7 @@
 - [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](controlled-pretraining-probes.zh.md)
 - [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](framework-next-discovery.zh.md)
 - [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](multiclass-evalue-martingale.zh.md)
+- [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](frontier-llm-blind-replication.zh.md)
 
 ## 参与
 

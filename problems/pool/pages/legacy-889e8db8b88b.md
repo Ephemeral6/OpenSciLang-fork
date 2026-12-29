@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-20 03:47 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-20 03:47 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/flex-gpt-vs-c04130/anhydride-mislabel-defluorination-and-concentration-audit.json).
 
@@ -45,6 +45,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - Same primary source · https://arxiv.org/pdf/2611.40689v2#page=7
   - [Comparison of model judgements for fifteen electrolyte additives](legacy-b600f5120f99.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, and endpoints agree](20261229-072004-uknownperson-69cc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 
 ## Participate
 

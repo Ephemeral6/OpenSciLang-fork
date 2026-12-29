@@ -94,6 +94,6 @@
 
 - [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：A–E全部排名与两项错误注入逐格重现](../../../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../../../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位](../../../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.zh.md) · 验证：部分一致；未经他人验证
 - [复核一致：2lep3在66片中32片占人名位，334字第一](../../../problems/oracle-bones/pages/20261229-073328-uknownperson-1cde.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：yo5h3与tq26t无同片分属两批，7个扎堆字全数重现](../../../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

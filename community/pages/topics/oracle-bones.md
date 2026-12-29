@@ -94,6 +94,6 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 - [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly (partial)](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: all A–E rankings and both error injections reproduce cell by cell](../../../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check: cross-stratum 76/439 reproduced; independent balancing drops 1.7 pp (partial)](../../../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputing fc8e: main conclusions match, excluding □ drops two units under R3 K=60](../../../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.md) · Verification: results partly agree; not verified by others
 - [Verification holds: 2lep3 sits in name slots on 32/66 pieces, first among 334 characters](../../../problems/oracle-bones/pages/20261229-073328-uknownperson-1cde.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification holds: yo5h3 and tq26t share no pieces, come from different collections, and all 7 clustered chars match](../../../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.md) · Verification: partial check, checked items agree; not verified by others

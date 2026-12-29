@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-20 03:47 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-20 03:47 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/flex-gpt-vs-c04130/anhydride-mislabel-defluorination-and-concentration-audit.json)。
 
@@ -43,6 +43,12 @@
 
 - 主文献相同 · https://arxiv.org/pdf/2611.40689v2#page=7
   - [比较十五种电解液添加剂的模型判断](legacy-b600f5120f99.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](20261229-072004-uknownperson-69cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 
 ## 参与
 

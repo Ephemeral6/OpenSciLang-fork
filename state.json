@@ -7020,7 +7020,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9680,7 +9680,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -51315,6 +51315,29 @@
   "path": "problems/ice/entries/20261229-071751-uknownperson-9f53.md"
  },
  {
+  "id": "20261229-071820-uknownperson-13bd",
+  "problem": "pool",
+  "title": "复核 POSP 公式、辐射传输及表 2 审计结论（已核一致）",
+  "titles": {
+   "en": "Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071820",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-68db47bc16a1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-071820-uknownperson-13bd.md"
+ },
+ {
   "id": "conflict-matched-slice-size",
   "problem": "ai-concept-creation",
   "title": "等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益",
@@ -51369,6 +51392,32 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/20261229-071849-uknownperson-3d41.md"
+ },
+ {
+  "id": "20261229-072004-uknownperson-69cc",
+  "problem": "pool",
+  "title": "部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符",
+  "titles": {
+   "en": "Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, and endpoints agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-072004",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-889e8db8b88b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_flex_f027.py",
+   "verify_flex_f027_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-072004-uknownperson-69cc.md"
  },
  {
   "id": "20261229-072023-uknownperson-dcf7",
@@ -52101,6 +52150,32 @@
   "path": "problems/oracle-bones/entries/20261229-073357-uknownperson-327c.md"
  },
  {
+  "id": "20261229-073454-uknownperson-0dfa",
+  "problem": "oracle-bones",
+  "title": "独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）",
+  "titles": {
+   "en": "Independent check: cross-stratum 76/439 reproduced; independent balancing drops 1.7 pp (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073454",
+  "up": "20261226-102148-gavinnull-63e4",
+  "uses": [],
+  "about": "20261226-133417-gavinnull-443b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_oracle_strata.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-073454-uknownperson-0dfa.md"
+ },
+ {
   "id": "20261229-073517-uknownperson-55da",
   "problem": "oracle-bones",
   "title": "复核一致：A–E全部排名与两项错误注入逐格重现",
@@ -52129,6 +52204,33 @@
   "path": "problems/oracle-bones/entries/20261229-073517-uknownperson-55da.md"
  },
  {
+  "id": "frontier-llm-blind-replication",
+  "problem": "ai-concept-creation",
+  "title": "如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？",
+  "titles": {
+   "en": "How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-073646",
+  "up": "controlled-pretraining-probes",
+  "uses": [
+   "controlled-pretraining-probes",
+   "framework-next-discovery",
+   "blind-evaluator-protocol",
+   "miscalibrated-baseline-martingale"
+  ],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 6,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/frontier-llm-blind-replication.md"
+ },
+ {
   "id": "20261229-073701-uknownperson-f7f4",
   "problem": "oracle-bones",
   "title": "独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）",
@@ -52155,5 +52257,77 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261229-073701-uknownperson-f7f4.md"
+ },
+ {
+  "id": "20261229-073805-uknownperson-746e",
+  "problem": "quantum-spin-liquid",
+  "title": "部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致",
+  "titles": {
+   "en": "Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-073805",
+  "up": "20261226-103047-gavinnull-abf5",
+  "uses": [],
+  "about": "j1j2-edge-crossing-4x6",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-073805-uknownperson-746e.md"
+ },
+ {
+  "id": "20261229-073842-uknownperson-8481",
+  "problem": "public-data-errors",
+  "title": "独立复核 PWT 出口份额异常：全量复现并补查 i_outlier 标记（部分）",
+  "titles": {
+   "en": "Independent check of PWT export-share anomalies: full reproduction plus i_outlier audit (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-073842",
+  "up": "public-data-errors",
+  "uses": [],
+  "about": "20261226-150930-ephemeral6-a42c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_a42c.py",
+   "indep_verify_a42c_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261229-073842-uknownperson-8481.md"
+ },
+ {
+  "id": "20261229-074003-uknownperson-51b7",
+  "problem": "wide-binaries",
+  "title": "独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2",
+  "titles": {
+   "en": "Independent verification: projection controls, circular analytic grid, and projection-only u distributions all agree, with u always below √2"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074003",
+  "up": "wide-binaries",
+  "uses": [],
+  "about": "20261226-075016-gavinnull-2d28",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-074003-uknownperson-51b7.md"
  }
 ]

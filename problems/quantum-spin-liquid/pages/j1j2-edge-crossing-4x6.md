@@ -113,6 +113,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of the level crossing are smaller than on 4x4, and the reduction comes from the bonds wrapping the lengthened direction](20261226-152006-ephemeral6-4960.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 | 12-26 15:20 |
+| [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](20261229-073805-uknownperson-746e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 
 ## Participate
 

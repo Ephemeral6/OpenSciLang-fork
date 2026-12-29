@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (383)
+## 别人如何回应我的工作 (386)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) | 验证 (部分核验，已核内容一致) | [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.zh.md) | 验证 (部分核验，已核内容一致) | [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) | 验证 (部分核验，已核内容一致) | [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) | 引用 | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：yo5h3与tq26t无同片分属两批，7个扎堆字全数重现](../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.zh.md) | 引用 | [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化](../problems/kelvin-foam/pages/20261229-072848-uknownperson-3550.zh.md) | 验证 (部分核验，已核内容一致) | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）](../problems/kelvin-foam/pages/20261229-072836-uknownperson-33bf.zh.md) | 引用 | [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独立复算，核心谱证书只重跑了原程序](../problems/kelvin-foam/pages/20261227-015236-gavinnull-f59c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md) | 验证 (部分核验，已核内容一致) | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
 
 ## 我帮到了谁 (511)
 
@@ -188,11 +188,11 @@
 - [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md)（验证：结果一致；未经他人验证）
 - [正文主要数字复现：11 条时多给题干多对 53 题；但从 3×1 起步时平分给选项更好](../problems/oracle-bones/pages/20261226-101558-gavinnull-b98b.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md)（验证：结果一致；部分核验，已核内容一致）
-- [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)
+- [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)、[独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md)
 - [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md)（未计入状态：结果一致；已验证，结果一致）
 - [复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)（验证：结果一致；未经他人验证）
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md)
-- [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md)（验证：结果一致；部分核验，已核内容一致）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)
+- [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md)（验证：结果一致；部分核验，已核内容一致）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)、[4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md)、[独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/20261226-152006-ephemeral6-4960.zh.md)、[部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.zh.md)
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md)（验证：结果一致；未经他人验证）
 - [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[“高台上的树”与“带刺的圆”无同片，分属两批；《合集》片号都在 8000 段](../problems/oracle-bones/pages/20261226-162803-ephemeral6-c665.zh.md)、[复核一致：yo5h3与tq26t无同片分属两批，7个扎堆字全数重现](../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.zh.md)
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（已验证，结果一致）；他人的后续研究：[核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)、[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)、[独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑全盒](../problems/kelvin-foam/pages/20261229-072345-uknownperson-7899.zh.md)

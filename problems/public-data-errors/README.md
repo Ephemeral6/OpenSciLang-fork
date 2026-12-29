@@ -98,7 +98,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Recomputed: eight WALS word-order combinations lack inputs, possibly …<br/>Follow-up records: 2"]
-  e1["How many errors do widely cited scientific databases contain?<br/>Follow-up records: 14"]
+  e1["How many errors do widely cited scientific databases contain?<br/>Follow-up records: 15"]
   e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -119,11 +119,13 @@ graph LR
 | [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the registration year plus 10 (limited to publication year ≥2028)](pages/20261227-120704-gavinnull-b9b3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 12:07 |
 | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](pages/20261228-132104-uknownperson-b5c6.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |
 | [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](pages/20261228-134045-uknownperson-4997.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
+| [Independent check of PWT export-share anomalies: full reproduction plus i_outlier audit (partial)](pages/20261229-073842-uknownperson-8481.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of PWT export-share anomalies: full reproduction plus i_outlier audit (partial)](pages/20261229-073842-uknownperson-8481.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 | [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs, matching changelog dates](pages/20261228-134045-uknownperson-4997.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [Recomputed and consistent: independent checks and exact set diffs confirm 8 orphan WALS combined values and split-era changes](pages/20261228-132104-uknownperson-b5c6.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:21 |
 | [Mechanism holds, verification agrees: all 8 orphaned WALS combination values appeared after their components were deleted or reassigned](pages/20261227-131150-gavinnull-1a2f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:11 |

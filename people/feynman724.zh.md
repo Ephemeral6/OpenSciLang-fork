@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (193)
+## 别人如何回应我的工作 (194)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](../problems/pool/pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证 (部分核验，已核内容一致) | [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核 POSP 公式、辐射传输及表 2 审计结论（已核一致）](../problems/pool/pages/20261229-071820-uknownperson-13bd.zh.md) | 验证 (部分核验，已核内容一致) | [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 Gaona (2025)：TCA、合并、相关性与趋势缺陷成立](../problems/pool/pages/20261229-070951-uknownperson-5bc0.zh.md) | 验证 (部分核验，已核内容一致) | [土壤水分产品与业务干旱监测（Gaona 等，2025）复核：三重组合分析、合并、相关性与趋势](../problems/pool/pages/legacy-862ef80c6dfc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核Jin等(2023)气溶胶同化审计：五项缺陷获证实，并区分高斯尾部与支持集](../problems/pool/pages/20261229-064502-uknownperson-52fa.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ＿g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核波义耳定律真实气体、绝热过程及内核边界结论（已核一致）](../problems/pool/pages/20261229-063341-uknownperson-cf3d.zh.md) | 验证 (部分核验，已核内容一致) | [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [海床弹性方程、表 1–3 与 FLAC3D 脚本部分核验](../problems/pool/pages/20261229-060459-uknownperson-6aab.zh.md) | 验证 (部分核验，已核内容一致) | [海床弹性方程与 FLAC3D 模型的对照](../problems/pool/pages/legacy-a8cafad6b9b6.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -67,7 +67,7 @@
 - [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md)（部分核验，已核内容一致）
 - [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md)（部分核验，已核内容一致）
 - [RainForest 定量降雨估计的公式与实现](../problems/pool/pages/legacy-030a9a70dc6c.zh.md)（未经他人验证）
-- [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md)（未经他人验证）
+- [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md)（部分核验，已核内容一致）
 - [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md)（已验证，结论有分歧）
 - [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md)（已验证，结果一致）
 - [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md)（部分核验，已核内容一致）

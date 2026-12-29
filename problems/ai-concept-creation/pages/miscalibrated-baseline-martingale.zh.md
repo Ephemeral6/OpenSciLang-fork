@@ -115,6 +115,10 @@
 |---|---|---|---|---|
 | [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](multiclass-evalue-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 
+## 被引用
+
+- [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](frontier-llm-blind-replication.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

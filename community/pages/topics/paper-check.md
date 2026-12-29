@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 337 · Unchecked 63 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 339 · Unchecked 61 · Disputed or needing review 29.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -137,6 +137,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Partial verification of Lyapunov exponent scaling for positive-scaled fields](../../../problems/pool/pages/20261229-072924-uknownperson-eaf3.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](../../../problems/pool/pages/20261229-072023-uknownperson-dcf7.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, and endpoints agree](../../../problems/pool/pages/20261229-072004-uknownperson-69cc.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold](../../../problems/pool/pages/20261229-071820-uknownperson-13bd.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of spatial order-parameter confound and period formula](../../../problems/pool/pages/20261229-071402-uknownperson-54ec.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial verification of Gaona (2025): TCA, merging, correlation, and trend defects hold](../../../problems/pool/pages/20261229-070951-uknownperson-5bc0.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check confirms lower band limit equals 1.25× high-pass cutoff and upper limit stays 25.808 Hz across 371 grid points](../../../problems/pool/pages/20261229-065235-uknownperson-74c7.md) · Verification: partial check, checked items agree; not verified by others

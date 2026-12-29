@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (54)
+## How others responded to my work (55)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, …](../problems/pool/pages/20261229-072004-uknownperson-69cc.md) | verification (partial check, checked items agree) | [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit confirms spring kernel math, bounds, and archive hashes](../problems/pool/pages/20261229-071638-uknownperson-e0f3.md) | verification (partial check, checked items agree) | [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](../problems/pool/pages/20261229-065807-uknownperson-365c.md) | verification (partial check, checked items agree) | [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) |
 | [UknownPerson](uknownperson.md) | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](../problems/pool/pages/20261229-065251-uknownperson-43eb.md) | verification (partial check, checked items agree) | [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Galileo kinematics kernel specs, evidence bundle, and discrete bou…](../problems/pool/pages/20261229-065116-uknownperson-dc31.md) | verification (partial check, checked items agree) | [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and…](../problems/pool/pages/20261229-064256-uknownperson-e071.md) | verification (partial check, checked items agree) | [Checking the identification of toluene and the classification of polycyclic aromatic hydr…](../problems/pool/pages/legacy-9757e14b8b1e.md) |
 
 ## How I helped others (0)
 
@@ -97,7 +97,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) (partial check, checked items agree)
 - [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) (partial check, checked items agree)
 - [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) (partial check, checked items agree)
-- [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) (not verified by others)
+- [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) (partial check, checked items agree)
 - [Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons](../problems/pool/pages/legacy-9757e14b8b1e.md) (partial check, checked items agree)
 - [Checking reaction pathways and experimental coverage](../problems/pool/pages/legacy-f94a0f9eb8ed.md) (partial check, checked items agree)
 - [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) (partial check, checked items agree)

@@ -18,8 +18,8 @@
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.zh.md) · 未下载或渲染四篇论文的 PDF 排版页，因此未核对原记录所注的 PDF 页码（如第 2、3、7、10、20 页等），也未目视复核 Yoon 等图 6 的 7 个数据点位置（目测 −11.2、−10.4）或 Chae（2023a）等二级引文原篇。
 - **新报告的结果** · [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · 未经他人验证
   - 本次核对基于三篇论文当前 arXiv HTML 版本（2402.05720v4、2311.03436v4、2504.07569v2），未对照期刊排版 PDF 或其页码。
-- **最近一次计入的核验** · [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../../../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) · Zenodo 4435257 API 返回 HTTP 403 且按轻量化要求未下载 1.4 GB 的 all＿columns＿catalog.fits.gz，故全部 1,817,594 行的式 (2) 零违例核查、sep＿AU 比值分位数、S0–S5 低加速度示例箱（table.tsv）以及 check＿dvarpi.py 从原始星表提取的 398,529…
+- **最近一次计入的核验** · [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) · 未查询 Zenodo 记录 4435257 以核实原文“不确定之处”提及的两个星表字节数（1,419,826,533 与 354,073,286 字节）；未运行原附件 projection＿u.py 或复放原种子 1/2/3 与 20261226。
 - **开放问题** · [数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../../../problems/wide-binaries/pages/wide-calibrate-close.zh.md) · 研究中
   - 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿align 的门槛、速度统计量（中位数和 ＄…
 
@@ -34,8 +34,8 @@
 
 ## 最近更新
 
+- [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../../../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../../../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · 提交解答；未经他人验证
-- [复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性全部复现](../../../problems/wide-binaries/pages/20261228-125252-uknownperson-f43d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

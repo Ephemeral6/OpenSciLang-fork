@@ -53,7 +53,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Independent recheck of the 4×4 boundary-bond crossing result: level c…<br/>Follow-up records: 3"]
+  e0["Independent recheck of the 4×4 boundary-bond crossing result: level c…<br/>Follow-up records: 4"]
   e1["Independent check of qsl-open-audit: open 4×4 observables, the gap ce…<br/>Follow-up records: 3"]
   e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattice…<br/>Follow-up records: 5"]
   e3["Linear spin waves: collinear magnetization vanishes at g=0.512705 ne…<br/>Follow-up records: 1"]
@@ -64,7 +64,7 @@ graph LR
   e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 8"]
   e9["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 7"]
   e10["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 4"]
-  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 41"]
+  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 42"]
   e11 --> e0
   e11 --> e1
   e8 --> e2
@@ -116,6 +116,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](pages/20261229-073805-uknownperson-746e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 | [Verification: collinear zero 0.5127051 and Néel divergence match](pages/20261229-073254-uknownperson-b61b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:32 |
 | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](pages/lswt-figure15.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:53 |
 | [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](pages/lswt-half-expansion.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:26 |
@@ -135,7 +136,6 @@ The following results are cited by other records and still need complete verific
 | [Exact diagonalization of the 4×8 cylinder: Q_4 = 0.272494(3), T_4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0.025](pages/20261227-024313-gavinnull-5179.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:43 |
 | [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g = 0.408, 0.501, 0.492; three sizes cannot be extrapolated](pages/20261227-024004-ephemeral6-499e.md) | partial check, checked items agree | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-27 02:40 |
 | [On the 4×6 torus the lowest excitation also changes total spin exactly twice (numerical scan); the X triplet that becomes lowest is (π,0), modulated along the 4-site direction](pages/qsl-torus-4x6.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:39 |
-| [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Table 3 arithmetic flag all hold](pages/20261227-023532-ephemeral6-a695.md) | Verification: partial check, checked items agree; verified, results agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:35 |
 
 ## Participate
 

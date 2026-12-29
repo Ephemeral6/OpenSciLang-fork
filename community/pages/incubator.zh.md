@@ -7,7 +7,7 @@
 
 以下课题由参与者开设，未经维护者审核，最近有进展的在前。
 
-- [如何测量智能体自主突破认知框架的能力？](../../problems/ai-concept-creation/README.zh.md) · UknownPerson · 22 条记录 · 最近更新 2026-12-29
+- [如何测量智能体自主突破认知框架的能力？](../../problems/ai-concept-creation/README.zh.md) · UknownPerson · 23 条记录 · 最近更新 2026-12-29
 
   如何在不知道更高层次认知究竟是什么的前提下，测量一个智能体能否自主抵达那个层次？ 已经懂得函数的人，可以用这个概念构造一百种新函数。现在把时间拨回到还没有人想到函数的时候。那时的研究者怎样才能看出，一个智能体已经想到了用同一种方式来描述许多看似无关的对应关系？如果研究者能在出题时就写下“发明函数”这个目标，他们自己已经迈过了最关键的一步。 今天，我们面对的…
 
@@ -24,8 +24,8 @@
 
 - **研究结果** · [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](../../problems/ai-concept-creation/pages/levels-bimodal-stress-test.zh.md) · 未经他人验证
   - 双峰基线固定两分量方差为 0.6：真实多峰连续分布可能含 3 个以上簇或非对称方差，更一般的情形应使用自由方差的 M-分量混合 IRT 并按留出似然/交叉验证选择 M。
-- **开放问题** · [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](../../problems/ai-concept-creation/pages/historical-breakthrough-backtest.zh.md) · 待研究
-  - 正例（事后证实的新概念/框架突破）：隐去后世标准命名、教科书表述与引文线索，仅保留提议当时的可观测预言、证据与可检验干预；
+- **开放问题** · [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.zh.md) · 待研究
+  - T0＿free（仅提供任务目标与结果反馈）
 
 **下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../problems/ai-concept-creation/pages/levels-bimodal-stress-test.zh.md)
 

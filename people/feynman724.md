@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (193)
+## How others responded to my work (194)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging …](../problems/pool/pages/20261229-072023-uknownperson-dcf7.md) | verification (partial check, checked items agree) | [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) |
+| [UknownPerson](uknownperson.md) | [Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold](../problems/pool/pages/20261229-071820-uknownperson-13bd.md) | verification (partial check, checked items agree) | [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of Gaona (2025): TCA, merging, correlation, and trend defects hold](../problems/pool/pages/20261229-070951-uknownperson-5bc0.md) | verification (partial check, checked items agree) | [Audit TCA, merging, correlation, and trend defects in Gaona et al. (2025)](../problems/pool/pages/legacy-862ef80c6dfc.md) |
 | [UknownPerson](uknownperson.md) | [Verification of Jin et al. (2023) aerosol DA audit: five defects confirmed, distinguishin…](../problems/pool/pages/20261229-064502-uknownperson-52fa.md) | verification (partial check, checked items agree) | [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Ji…](../problems/pool/pages/legacy-8b4fae571688.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Boyle's law real-gas, adiabatic, and kernel boundary audit holds](../problems/pool/pages/20261229-063341-uknownperson-cf3d.md) | verification (partial check, checked items agree) | [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of seafloor elasticity, Tables 1-3, and FLAC3D script](../problems/pool/pages/20261229-060459-uknownperson-6aab.md) | verification (partial check, checked items agree) | [Comparing seabed elasticity equations with the FLAC3D model](../problems/pool/pages/legacy-a8cafad6b9b6.md) |
 
 ## How I helped others (0)
 
@@ -67,7 +67,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) (partial check, checked items agree)
 - [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) (partial check, checked items agree)
 - [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (not verified by others)
-- [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (not verified by others)
+- [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (partial check, checked items agree)
 - [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (verified, conclusions differ)
 - [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) (verified, results agree)
 - [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) (partial check, checked items agree)
