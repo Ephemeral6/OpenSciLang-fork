@@ -1,0 +1,6 @@
+sample,rows,retained,distinct_ids,chips,terms,single,double,greater,different_time,ids_with_pair,ids_multi_pair,primary_chips
+American English,9522,9522,526,600,492,8624,449,0,449,449,0,101
+British English,9372,9372,544,600,510,8544,414,0,414,414,0,91
+French,11729,11729,92,600,276,6560,1460,634,1460,91,86,403
+Greek,7342,7342,426,600,356,6662,340,0,340,340,0,62
+Himba,32087,32087,55,600,24,32087,0,0,0,0,0,0

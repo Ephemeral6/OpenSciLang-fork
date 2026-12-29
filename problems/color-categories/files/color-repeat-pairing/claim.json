@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "statement": "在同一色样的 n 个编号上各有两条回答。若全部无序回答对中有 K 对不同词，而同编号内有 w 对不同词，则异编号减同编号的不一致率为 (K−(2n−1)w)/(2n(n−1))。",
+  "source": {
+    "url": "https://doi.org/10.17605/OSF.IO/3BQMP",
+    "version": "SCF.zip v1",
+    "locator": "processed_combined_data.csv 的同色样重复记录。本记录定义条件比较。"
+  },
+  "assumptions": [
+    "n 至少为 2，各编号恰有 2 条回答。",
+    "同编号内等权，跨编号时均匀选两编号再各均匀选一次回答。输入须来自同一组回答。"
+  ],
+  "falsifier": "若逐个枚举跨编号回答对和同编号回答对得到的比例差与公式不等，则恒等式失效。",
+  "limitations": [
+    "重放只测配对计数恒等式，不判断编号定义或重呈现流程。"
+  ],
+  "method": {
+    "name": "在同一色样内比较两种配对的不一致率",
+    "description": "从全部不同词对数 K 扣除同编号的 w，除以跨编号对数 2n(n−1)，再减去 w/n。",
+    "variables": {
+      "K": {
+        "type": "rational",
+        "unit": "1",
+        "description": "全部不同词的无序对数"
+      },
+      "w": {
+        "type": "rational",
+        "unit": "1",
+        "description": "同编号内的不同词对数"
+      },
+      "n": {
+        "type": "rational",
+        "unit": "1",
+        "description": "有效编号总数"
+      }
+    },
+    "domain": "n >= 2 and w >= 0 and w <= n and K >= w and K-w <= 2*n*(n-1)",
+    "expression": "(K-w)/(2*n*(n-1))-w/n",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "two consistent IDs",
+      "kind": "positive",
+      "inputs": {
+        "K": 4,
+        "w": 0,
+        "n": 2
+      },
+      "expected": 1
+    },
+    {
+      "name": "two switchers",
+      "kind": "negative",
+      "inputs": {
+        "K": 4,
+        "w": 2,
+        "n": 2
+      },
+      "expected": "-1/2"
+    },
+    {
+      "name": "one label only",
+      "kind": "example",
+      "inputs": {
+        "K": 0,
+        "w": 0,
+        "n": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "three IDs",
+      "kind": "example",
+      "inputs": {
+        "K": 12,
+        "w": 2,
+        "n": 3
+      },
+      "expected": "1/6"
+    },
+    {
+      "name": "no partner",
+      "kind": "invalid",
+      "inputs": {
+        "K": 1,
+        "w": 1,
+        "n": 1
+      }
+    },
+    {
+      "name": "inconsistent totals",
+      "kind": "invalid",
+      "inputs": {
+        "K": 1,
+        "w": 2,
+        "n": 3
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略同人对已计入总数",
+      "expression": "K/(2*n*(n-1))-w/n"
+    },
+    {
+      "name": "只算同人",
+      "expression": "w/n"
+    },
+    {
+      "name": "错误分母",
+      "expression": "(K-w)/(n*(n-1))-w/n"
+    }
+  ]
+}

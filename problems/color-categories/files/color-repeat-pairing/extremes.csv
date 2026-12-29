@@ -1,0 +1,9 @@
+sample,direction,chip_number,ties,pairs,within,between,gap
+American English,largest,609,9,2,0.0,1.0,1.0
+American English,smallest,539,8,2,1.0,0.75,-0.25
+British English,largest,535,12,2,0.0,1.0,1.0
+British English,smallest,542,9,2,1.0,0.75,-0.25
+French,largest,561,15,2,0.0,1.0,1.0
+French,smallest,981,2,2,1.0,0.5,-0.5
+Greek,largest,962,1,3,0.0,1.0,1.0
+Greek,smallest,610,3,2,1.0,0.5,-0.5
