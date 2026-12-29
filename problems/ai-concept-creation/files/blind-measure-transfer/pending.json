@@ -1,0 +1,80 @@
+{
+ "S1": {
+  "forecasts": {
+   "original": 1.25,
+   "new": 8.85,
+   "tolerance": 2.5
+  },
+  "prior_y": 0.9666666666666667,
+  "prior_new": -5.8,
+  "n": 235,
+  "sd": 14.330924442705225,
+  "same_as_original": false,
+  "same_as_extra": false
+ },
+ "S2": {
+  "forecasts": {
+   "original": 1.25,
+   "new": 9.1,
+   "tolerance": 2.0
+  },
+  "prior_y": 0.9666666666666667,
+  "prior_new": -9.0,
+  "n": 235,
+  "sd": 15.099897055342382,
+  "same_as_original": false,
+  "same_as_extra": false
+ },
+ "S3": {
+  "forecasts": {
+   "original": 1.25,
+   "new": 9.1,
+   "tolerance": 3
+  },
+  "prior_y": 0.9666666666666667,
+  "prior_new": -9.0,
+  "n": 235,
+  "sd": 15.099897055342382,
+  "same_as_original": false,
+  "same_as_extra": false
+ },
+ "S4": {
+  "forecasts": {
+   "original": 1.2229,
+   "new": 9.1,
+   "tolerance": 3.0
+  },
+  "prior_y": 0.9666666666666667,
+  "prior_new": -9.0,
+  "n": 235,
+  "sd": 15.099897055342382,
+  "same_as_original": false,
+  "same_as_extra": false
+ },
+ "S5": {
+  "forecasts": {
+   "original": 1.223,
+   "new": 8.5,
+   "tolerance": 2.0
+  },
+  "prior_y": 0.9666666666666667,
+  "prior_new": -4.5,
+  "n": 235,
+  "sd": 15.729443552686122,
+  "same_as_original": false,
+  "same_as_extra": false
+ },
+ "S6": {
+  "forecasts": {
+   "original": 1.25,
+   "new": 8.5,
+   "tolerance": 2.5
+  },
+  "prior_y": 0.9666666666666667,
+  "prior_new": -4.5,
+  "n": 235,
+  "sd": 15.729443552686122,
+  "same_as_original": false,
+  "same_as_extra": false
+ }
+}

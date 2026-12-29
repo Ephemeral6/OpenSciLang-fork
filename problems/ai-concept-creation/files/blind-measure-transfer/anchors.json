@@ -1,0 +1,460 @@
+{
+ "training": [
+  [
+   40,
+   8.9,
+   0.4333333333333333
+  ],
+  [
+   65,
+   8.0,
+   0.09999999999999964
+  ],
+  [
+   93,
+   10.2,
+   1.3999999999999997
+  ],
+  [
+   115,
+   9.7,
+   1.3333333333333333
+  ],
+  [
+   151,
+   6.4,
+   0.19999999999999987
+  ],
+  [
+   176,
+   7.4,
+   1.2666666666666668
+  ],
+  [
+   202,
+   9.3,
+   1.2333333333333336
+  ],
+  [
+   226,
+   10.0,
+   3.816666666666667
+  ]
+ ],
+ "example": {
+  "15": {
+   "y": 0.5666666666666667,
+   "new": -8.6
+  },
+  "115": {
+   "y": 1.3333333333333333,
+   "new": 9.7
+  }
+ },
+ "results": {
+  "A": {
+   "0": {
+    "events": [
+     {
+      "t": 312,
+      "observed": -22.0,
+      "earlier_y": 0.15000000000000005,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.3,
+       "analog": 3.4817523467086513
+      },
+      "errors": {
+       "proposal": 31.1,
+       "unconditional": 13.0,
+       "persistence": 32.3,
+       "analog": 25.481752346708653
+      }
+     },
+     {
+      "t": 325,
+      "observed": 9.9,
+      "earlier_y": 1.383333333333334,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 14.4,
+       "analog": 4.586811501976814
+      },
+      "errors": {
+       "proposal": 0.8000000000000007,
+       "unconditional": 18.9,
+       "persistence": 4.5,
+       "analog": 5.3131884980231865
+      }
+     },
+     {
+      "t": 354,
+      "observed": 0.5,
+      "earlier_y": 0.45,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 11.4,
+       "analog": 3.761012879541449
+      },
+      "errors": {
+       "proposal": 8.6,
+       "unconditional": 9.5,
+       "persistence": 10.9,
+       "analog": 3.261012879541449
+      }
+     },
+     {
+      "t": 373,
+      "observed": 7.3,
+      "earlier_y": 2.3500000000000005,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.8,
+       "analog": 2.461240706267755
+      },
+      "errors": {
+       "proposal": 1.7999999999999998,
+       "unconditional": 16.3,
+       "persistence": 3.500000000000001,
+       "analog": 4.838759293732245
+      }
+     },
+     {
+      "t": 397,
+      "observed": 8.7,
+      "earlier_y": 4.1499999999999995,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.7,
+       "analog": 3.4959746591474232
+      },
+      "errors": {
+       "proposal": 0.40000000000000036,
+       "unconditional": 17.7,
+       "persistence": 2.0,
+       "analog": 5.204025340852576
+      }
+     },
+     {
+      "t": 420,
+      "observed": -0.8,
+      "earlier_y": 1.2999999999999998,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 11.8,
+       "analog": 3.2703954847016727
+      },
+      "errors": {
+       "proposal": 9.9,
+       "unconditional": 8.2,
+       "persistence": 12.600000000000001,
+       "analog": 4.070395484701673
+      }
+     }
+    ],
+    "n": 6,
+    "mae": {
+     "proposal": 8.766666666666666,
+     "unconditional": 13.933333333333335,
+     "persistence": 10.966666666666667,
+     "analog": 8.02818897392663
+    },
+    "within": {
+     "2": 3,
+     "3": 3
+    }
+   },
+   "2": {
+    "events": [
+     {
+      "t": 314,
+      "observed": -22.0,
+      "earlier_y": 4.533333333333333,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.3,
+       "analog": -0.3711490152748433
+      },
+      "errors": {
+       "proposal": 31.1,
+       "unconditional": 13.0,
+       "persistence": 32.3,
+       "analog": 21.628850984725158
+      }
+     },
+     {
+      "t": 327,
+      "observed": 8.7,
+      "earlier_y": 0.7666666666666666,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 14.4,
+       "analog": 1.0637875766725327
+      },
+      "errors": {
+       "proposal": 0.40000000000000036,
+       "unconditional": 17.7,
+       "persistence": 5.700000000000001,
+       "analog": 7.636212423327467
+      }
+     },
+     {
+      "t": 356,
+      "observed": -7.2,
+      "earlier_y": 0.45,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 11.4,
+       "analog": -0.055365772516231856
+      },
+      "errors": {
+       "proposal": 16.3,
+       "unconditional": 1.7999999999999998,
+       "persistence": 18.6,
+       "analog": 7.144634227483769
+      }
+     },
+     {
+      "t": 375,
+      "observed": 5.6,
+      "earlier_y": 0.0,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.8,
+       "analog": -1.817631969697038
+      },
+      "errors": {
+       "proposal": 3.5,
+       "unconditional": 14.6,
+       "persistence": 5.200000000000001,
+       "analog": 7.417631969697037
+      }
+     },
+     {
+      "t": 399,
+      "observed": 4.4,
+      "earlier_y": 0.36666666666666686,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.7,
+       "analog": -0.36991239263015124
+      },
+      "errors": {
+       "proposal": 4.699999999999999,
+       "unconditional": 13.4,
+       "persistence": 6.299999999999999,
+       "analog": 4.769912392630151
+      }
+     },
+     {
+      "t": 422,
+      "observed": -12.5,
+      "earlier_y": 1.0999999999999996,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 11.8,
+       "analog": -0.7901328446756545
+      },
+      "errors": {
+       "proposal": 21.6,
+       "unconditional": 3.5,
+       "persistence": 24.3,
+       "analog": 11.709867155324346
+      }
+     }
+    ],
+    "n": 6,
+    "mae": {
+     "proposal": 12.933333333333332,
+     "unconditional": 10.666666666666666,
+     "persistence": 15.4,
+     "analog": 10.051184858864655
+    },
+    "within": {
+     "2": 1,
+     "3": 1
+    }
+   }
+  },
+  "B": {
+   "0": {
+    "events": [
+     {
+      "t": 312,
+      "observed": -21.80912019,
+      "earlier_y": 0.5554652299999999,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 11.1787915,
+       "analog": 3.5099574067235095
+      },
+      "errors": {
+       "proposal": 30.909120190000003,
+       "unconditional": 12.809120190000002,
+       "persistence": 32.987911690000004,
+       "analog": 25.31907759672351
+      }
+     },
+     {
+      "t": 325,
+      "observed": 8.80674381,
+      "earlier_y": 2.371559308333333,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 12.85688893,
+       "analog": 4.353457545684598
+      },
+      "errors": {
+       "proposal": 0.29325618999999925,
+       "unconditional": 17.80674381,
+       "persistence": 4.05014512,
+       "analog": 4.453286264315403
+      }
+     },
+     {
+      "t": 397,
+      "observed": 7.93280831,
+      "earlier_y": 3.501226236666666,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.72304463,
+       "analog": 3.3434618552010873
+      },
+      "errors": {
+       "proposal": 1.1671916899999992,
+       "unconditional": 16.93280831,
+       "persistence": 2.79023632,
+       "analog": 4.589346454798913
+      }
+     },
+     {
+      "t": 420,
+      "observed": -2.9602876,
+      "earlier_y": 1.2605851816666664,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 12.15335154,
+       "analog": 3.346652695135194
+      },
+      "errors": {
+       "proposal": 12.060287599999999,
+       "unconditional": 6.0397124,
+       "persistence": 15.11363914,
+       "analog": 6.306940295135194
+      }
+     }
+    ],
+    "n": 4,
+    "mae": {
+     "proposal": 11.107463917499999,
+     "unconditional": 13.3970961775,
+     "persistence": 13.735483067499999,
+     "analog": 10.167162652743254
+    },
+    "within": {
+     "2": 2,
+     "3": 2
+    }
+   },
+   "2": {
+    "events": [
+     {
+      "t": 314,
+      "observed": -21.80912019,
+      "earlier_y": 3.728168828333333,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 11.1787915,
+       "analog": -0.38685026080265006
+      },
+      "errors": {
+       "proposal": 30.909120190000003,
+       "unconditional": 12.809120190000002,
+       "persistence": 32.987911690000004,
+       "analog": 21.422269929197352
+      }
+     },
+     {
+      "t": 327,
+      "observed": 5.57719784,
+      "earlier_y": 1.0015336883333334,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 12.85688893,
+       "analog": 0.8105725785781319
+      },
+      "errors": {
+       "proposal": 3.5228021599999995,
+       "unconditional": 14.57719784,
+       "persistence": 7.27969109,
+       "analog": 4.7666252614218685
+      }
+     },
+     {
+      "t": 399,
+      "observed": 5.16884747,
+      "earlier_y": 0.39435209833333335,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 10.72304463,
+       "analog": -0.5988777339077517
+      },
+      "errors": {
+       "proposal": 3.9311525299999994,
+       "unconditional": 14.16884747,
+       "persistence": 5.55419716,
+       "analog": 5.767725203907752
+      }
+     },
+     {
+      "t": 422,
+      "observed": -13.61256005,
+      "earlier_y": 1.2605851816666664,
+      "forecasts": {
+       "proposal": 9.1,
+       "unconditional": -9.0,
+       "persistence": 12.15335154,
+       "analog": -0.7151836941672949
+      },
+      "errors": {
+       "proposal": 22.71256005,
+       "unconditional": 4.612560050000001,
+       "persistence": 25.76591159,
+       "analog": 12.897376355832705
+      }
+     }
+    ],
+    "n": 4,
+    "mae": {
+     "proposal": 15.2689087325,
+     "unconditional": 11.5419313875,
+     "persistence": 17.8969278825,
+     "analog": 11.21349918758992
+    },
+    "within": {
+     "2": 0,
+     "3": 0
+    }
+   }
+  }
+ }
+}

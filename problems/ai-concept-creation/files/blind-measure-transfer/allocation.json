@@ -1,0 +1,17 @@
+{
+ "seed": 466570222679879883186063,
+ "arms": {
+  "S1": "question",
+  "S2": "numbers",
+  "S3": "card",
+  "S4": "question",
+  "S5": "card",
+  "S6": "numbers"
+ },
+ "sha256": {
+  "data.csv": "7e31140598dd72feb672a5a9f2af042d30c9a48b407fc3cef8ffd4ca1ac92dad",
+  "labels.csv": "33113d628093eaa03adac160193befb106e780b2b6b73f26fcd64503781ec2ca",
+  "P1-question.txt": "e475594b45e33095adb92c0e1edb6283adfd30e594694978526ef44eab935fa6",
+  "P1-lesson.txt": "d63ee92bd86a7a17a33de2220977df3d6aa207f96f136d4fb226797afe153d2f"
+ }
+}
