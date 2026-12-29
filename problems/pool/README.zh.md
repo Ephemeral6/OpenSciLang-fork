@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](pages/20261229-061743-uknownperson-c051.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](pages/20261229-061615-uknownperson-3cc5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:16 |
 | [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](pages/20261229-061416-uknownperson-0276.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
 | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](pages/20261229-061205-uknownperson-4708.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:12 |
@@ -85,7 +86,6 @@
 | [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](pages/20261229-055242-uknownperson-6d63.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [smeft-1 的 EWPO 灵敏度、LEP_Brw_2013 拟合与树级 Γ_Z 复核一致](pages/20261229-055229-uknownperson-01bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符](pages/20261229-055211-uknownperson-7705.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
-| [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](pages/20261229-054917-uknownperson-3476.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 
 ## 参与
 

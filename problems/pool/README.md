@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent checks of circuit-spec vacuity models, uniqueness matrix, and bundle hashes match record](pages/20261229-061743-uknownperson-c051.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](pages/20261229-061615-uknownperson-3cc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:16 |
 | [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](pages/20261229-061416-uknownperson-0276.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
 | [Independent check of the sleep-current audit: BIDS and math hold; live source updated to v4](pages/20261229-061205-uknownperson-4708.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:12 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, and k=9 typo](pages/20261229-055242-uknownperson-6d63.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [Independent checks of smeft-1 EWPO sensitivity, LEP_Brw_2013 fit, and tree-level Γ_Z match record](pages/20261229-055229-uknownperson-01bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x and 29x short and Merz values match](pages/20261229-055211-uknownperson-7705.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
-| [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](pages/20261229-054917-uknownperson-3476.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 
 ## Participate
 

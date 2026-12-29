@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:11 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:11 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kernel-vacuity-attack/real-rattle-vacuity-proof.json).
 
@@ -75,6 +75,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census & audit.py blind spots](legacy-ad6e39a778ff.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-de323f48b4aa/original.json)
   - [Scope of constraint of three equations over natural numbers](legacy-f61afbac5e96.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of circuit-spec vacuity models, uniqueness matrix, and bundle hashes match record](20261229-061743-uknownperson-c051.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 
 ## Participate
 

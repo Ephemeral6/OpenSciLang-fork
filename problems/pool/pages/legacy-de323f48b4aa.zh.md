@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 17:11 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 17:11 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kernel-vacuity-attack/real-rattle-vacuity-proof.json)。
 
@@ -73,6 +73,12 @@
   - [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](legacy-ad6e39a778ff.zh.md)
 - 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-de323f48b4aa/original.json)
   - [三条自然数等式的约束范围](legacy-f61afbac5e96.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](20261229-061743-uknownperson-c051.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 
 ## 参与
 

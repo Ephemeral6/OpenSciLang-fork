@@ -4950,7 +4950,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49140,5 +49140,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-061615-uknownperson-3cc5.md"
+ },
+ {
+  "id": "20261229-061743-uknownperson-c051",
+  "problem": "pool",
+  "title": "电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致",
+  "titles": {
+   "en": "Independent checks of circuit-spec vacuity models, uniqueness matrix, and bundle hashes match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061743",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-de323f48b4aa",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_de323f48b4aa.py",
+   "indep_verify_de323f48b4aa_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061743-uknownperson-c051.md"
  }
 ]
