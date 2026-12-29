@@ -1,0 +1,32 @@
+=== POSITIVE CONTROL (ALL 3 PREMISES SATISFIED) ===
+  dt=1:   d=['1', '3', '5', '7'], ratios=['1', '3', '5', '7']
+  dt=1/2: d=['1/4', '3/4', '5/4', '7/4'], ratios=['1', '3', '5', '7']
+
+=== COUNTEREXAMPLE A: v0 != 0 ===
+  v0=1, a=2, [0..4]: d=['2', '4', '6', '8'], ratios=['1', '2', '3', '4']
+  v0=0, a=2, [1..5]: d=['3', '5', '7', '9'], ratios=['1', '5/3', '7/3', '3']
+  v0=1/10: d=['11/10', '31/10', '51/10', '71/10'], ratios=['1', '31/11', '51/11', '71/11']
+  v0=1/100: d=['101/100', '301/100', '501/100', '701/100'], ratios=['1', '301/101', '501/101', '701/101']
+  v0 in {0, 1/8, ..., 2} with d2/d1 == 3: ['0']
+
+=== COUNTEREXAMPLE B: UNEQUAL INTERVALS ===
+  bounds=0,1,3: d=['1', '8'], ratios=['1', '8']
+  bounds=0,1,3,6: d=['1', '8', '27'], ratios=['1', '8', '27']
+
+=== COUNTEREXAMPLE C: LINEAR DRAG (g=10, k=1, v0=0) ===
+  d1 exact = 10/e = 3.678794411714 (matches s(1): True)
+  d  = [3.678794, 7.674558, 9.144518, 9.685286]
+  ratios = [1.0, 2.086161, 2.485738, 2.632734]
+  monotone increasing: True
+  rational bound: e < 3 => d1 > 10/3 => 3*d1 > 10 (=10 > d2), 5*d1 > 50/3 (>10 > d3)
+  d2/d1 < 3 across k in [1e-06, 0.001, 0.1, 1.0, 5.0, 50.0, 1000.0]: True
+
+=== COUNTEREXAMPLE D: NUMERICAL INTEGRATION (v0=0, a=2) ===
+  method=L, steps/s=1: d=['0', '2', '4', '6'], ratios=d1=0 (undefined)
+  method=L, steps/s=4: d=['3/4', '11/4', '19/4', '27/4'], ratios=['1', '11/3', '19/3', '9']
+  method=R, steps/s=1: d=['2', '4', '6', '8'], ratios=['1', '2', '3', '4']
+  method=R, steps/s=4: d=['5/4', '13/4', '21/4', '29/4'], ratios=['1', '13/5', '21/5', '29/5']
+  method=T, steps/s=1: d=['1', '3', '5', '7'], ratios=['1', '3', '5', '7']
+  method=T, steps/s=4: d=['1', '3', '5', '7'], ratios=['1', '3', '5', '7']
+
+ALL INDEPENDENT CHECKS COMPLETE
