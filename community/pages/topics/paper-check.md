@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 236 · Unchecked 170 · Disputed or needing review 27.
+Research results (530) · Full agreement 97 · Partial checks in agreement 239 · Unchecked 167 · Disputed or needing review 27.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 97 · Partial checks in agreement 236 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 arithmetic, and Zenodo L3S leakage in Zhao et al. (2026)](../../../problems/pool/pages/legacy-47b4a255eb46.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-042133-uknownperson-77b2.md) · Did not download or visually inspect published PDF figures (Figs. 4, 6b, 10a/b, 11, 12a, 13, 14 SST colorbars and missing PSD curves); did not fetch Preprint v1 (egusphere-2025-48…
+- **Latest counted check** · [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../../../problems/pool/pages/legacy-d13b4a6181f2.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) · To respect low local CPU/RAM limits, the 220 MB CRISP＿2022.nc data cube was not downloaded, so its 29,200,000-cell empirical statistics (0 NaNs, 7,054,134 zeroed cells, 1,025,911 …
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -133,8 +133,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../../../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/SZA code bugs, and text conflicts hold](../../../problems/pool/pages/20261229-042237-uknownperson-64d8.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](../../../problems/pool/pages/20261229-042133-uknownperson-77b2.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap](../../../problems/pool/pages/20261229-042132-uknownperson-6483.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)](../../../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, and two E-CCM code bugs hold](../../../problems/pool/pages/20261229-041925-uknownperson-a293.md) · Verification: partial check, checked items agree; not verified by others
-- [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](../../../problems/pool/pages/20261229-041919-uknownperson-7ecc.md) · Verification: partial check, checked items agree; not verified by others

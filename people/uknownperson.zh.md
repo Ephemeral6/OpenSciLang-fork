@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 271 条
+- [论文复核](../problems/paper-check/README.zh.md) · 274 条
 - [待验证题库](../problems/pool/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](../problems/pool/pages/20261229-042133-uknownperson-77b2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](../problems/pool/pages/20261229-042132-uknownperson-6483.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (304)
+## 我帮到了谁 (307)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md) | 验证 (部分核验，已核内容一致) | [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md) | 验证 (部分核验，已核内容一致) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](../problems/pool/pages/20261229-042133-uknownperson-77b2.zh.md) | 验证 (部分核验，已核内容一致) | [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](../problems/pool/pages/legacy-47b4a255eb46.zh.md) |
 | [Feynman724](feynman724.zh.md) | [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](../problems/pool/pages/20261229-042132-uknownperson-6483.zh.md) | 验证 (部分核验，已核内容一致) | [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](../problems/pool/pages/legacy-f02fc958872a.zh.md) |
 | [Feynman724](feynman724.zh.md) | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证 (部分核验，已核内容一致) | [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md) | 验证 (部分核验，已核内容一致) | [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证 (部分核验，已核内容一致) | [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -569,8 +569,11 @@
 - [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核SWEET v1.0审计：REXI符号、图8/9及浅水不变量均一致](../problems/pool/pages/20261229-041907-uknownperson-5f3d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](../problems/pool/pages/20261229-042132-uknownperson-6483.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](../problems/pool/pages/20261229-042133-uknownperson-77b2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

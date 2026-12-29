@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (137)
+## 别人如何回应我的工作 (140)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md) | 验证 (部分核验，已核内容一致) | [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md) | 验证 (部分核验，已核内容一致) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](../problems/pool/pages/20261229-042133-uknownperson-77b2.zh.md) | 验证 (部分核验，已核内容一致) | [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](../problems/pool/pages/legacy-47b4a255eb46.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](../problems/pool/pages/20261229-042132-uknownperson-6483.zh.md) | 验证 (部分核验，已核内容一致) | [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](../problems/pool/pages/legacy-f02fc958872a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证 (部分核验，已核内容一致) | [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](../problems/pool/pages/20261229-041925-uknownperson-a293.zh.md) | 验证 (部分核验，已核内容一致) | [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证 (部分核验，已核内容一致) | [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -117,7 +117,7 @@
 - [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md)（部分核验，已核内容一致）
 - [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](../problems/pool/pages/legacy-5a8d49722259.zh.md)（部分核验，已核内容一致）
 - [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](../problems/pool/pages/legacy-2091fb45ea1e.zh.md)（部分核验，已核内容一致）
-- [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md)（未经他人验证）
+- [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md)（部分核验，已核内容一致）
 - [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md)（部分核验，已核内容一致）
 - [浮力驱动岩脉的连续塑性与断裂模型（Li 等，2025）复核：孔隙线弹性断裂标度、尖端应力式 (F1) 与代码缺陷](../problems/pool/pages/legacy-d58cea28c83d.zh.md)（部分核验，已核内容一致）
 - [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](../problems/pool/pages/legacy-cdf4ad9020a1.zh.md)（未经他人验证）
@@ -133,7 +133,7 @@
 - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md)（未经他人验证）
 - [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](../problems/pool/pages/legacy-5e0c06afb17f.zh.md)（未经他人验证）
 - [极端降水对蓝绿水分配的影响（Heselschwerdt 等，2026）复核：基准泄漏、符号一致阈值、时段不一致与表 S4](../problems/pool/pages/legacy-9c49150a7345.zh.md)（未经他人验证）
-- [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md)（未经他人验证）
+- [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md)（部分核验，已核内容一致）
 - [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md)（部分核验，已核内容一致）
 - [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](../problems/pool/pages/legacy-665a0d156ad9.zh.md)（部分核验，已核内容一致）
 - [爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md)（部分核验，已核内容一致）
@@ -154,7 +154,7 @@
 - [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](../problems/pool/pages/legacy-e2017c44dce9.zh.md)（部分核验，已核内容一致）
 - [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](../problems/pool/pages/legacy-763f2650e6f1.zh.md)（部分核验，已核内容一致）
 - [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md)（部分核验，已核内容一致）
-- [SWEET v1.0 浅水方程测试环境（GMD，2026）复核：REXI 式 (5) 符号、Polvani 算例、基准差异与静水和干湿不变量](../problems/pool/pages/legacy-2192839b2af5.zh.md)（未经他人验证）
+- [SWEET v1.0 浅水方程测试环境（GMD，2026）复核：REXI 式 (5) 符号、Polvani 算例、基准差异与静水和干湿不变量](../problems/pool/pages/legacy-2192839b2af5.zh.md)（部分核验，已核内容一致）
 - [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md)（部分核验，已核内容一致）
 - [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.zh.md)（部分核验，已核内容一致）
 - [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md)（部分核验，已核内容一致）

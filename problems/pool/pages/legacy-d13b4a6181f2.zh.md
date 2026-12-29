@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:02 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:02 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/847598d5cae2fd5791f5ff39a266612e15ef92ef/contributions/rain-2b8b5185d1f2/crisp-acqr-csi-phase-netcdf-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-d13b4a6181f2/original.json)，68 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](20261229-042258-uknownperson-fb1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 20:26 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 20:26 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/05e4dc6d93af90bbdaf28ba9a4511ab3752af397/contributions/cloud-37f37c990a26/delp-ssa-sza-kernel-defects.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d439d36c7cf4/original.json), 73 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/SZA code bugs, and text conflicts hold](20261229-042237-uknownperson-64d8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 
 ## Participate
 

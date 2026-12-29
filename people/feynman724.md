@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (137)
+## How others responded to my work (140)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) | verification (partial check, checked items agree) | [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/S…](../problems/pool/pages/20261229-042237-uknownperson-64d8.md) | verification (partial check, checked items agree) | [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage ho…](../problems/pool/pages/20261229-042133-uknownperson-77b2.md) | verification (partial check, checked items agree) | [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 ari…](../problems/pool/pages/legacy-47b4a255eb46.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overl…](../problems/pool/pages/20261229-042132-uknownperson-6483.md) | verification (partial check, checked items agree) | [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R…](../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) | verification (partial check, checked items agree) | [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table …](../problems/pool/pages/legacy-c5c155d5c537.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, an…](../problems/pool/pages/20261229-041925-uknownperson-a293.md) | verification (partial check, checked items agree) | [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) |
-| [UknownPerson](uknownperson.md) | [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](../problems/pool/pages/20261229-041919-uknownperson-7ecc.md) | verification (partial check, checked items agree) | [Contrail radiative forcing, cloud height and what CERES shortwave summaries reveal about …](../problems/pool/pages/legacy-08fb11ace353.md) |
 
 ## How I helped others (0)
 
@@ -117,7 +117,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2](../problems/pool/pages/legacy-c5c155d5c537.md) (partial check, checked items agree)
 - [Multi-regime mechanical, dynamical, geometric ＆ formal-kernel counterexample audit](../problems/pool/pages/legacy-5a8d49722259.md) (partial check, checked items agree)
 - [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../problems/pool/pages/legacy-2091fb45ea1e.md) (partial check, checked items agree)
-- [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) (not verified by others)
+- [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) (partial check, checked items agree)
 - [Contrail radiative forcing, cloud height and what CERES shortwave summaries reveal about paired zeros](../problems/pool/pages/legacy-08fb11ace353.md) (partial check, checked items agree)
 - [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects in Li et al. (2025)](../problems/pool/pages/legacy-d58cea28c83d.md) (partial check, checked items agree)
 - [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](../problems/pool/pages/legacy-cdf4ad9020a1.md) (not verified by others)
@@ -133,7 +133,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.md) (not verified by others)
 - [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.md) (not verified by others)
 - [Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)](../problems/pool/pages/legacy-9c49150a7345.md) (not verified by others)
-- [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) (not verified by others)
+- [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) (partial check, checked items agree)
 - [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) (partial check, checked items agree)
 - [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](../problems/pool/pages/legacy-665a0d156ad9.md) (partial check, checked items agree)
 - [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in Daves et al. (ESSD 2026)](../problems/pool/pages/legacy-b3c3cda62ce2.md) (partial check, checked items agree)
@@ -154,7 +154,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Gardner et al. (2023) GEMB v1.0: MO stability bugs, SmbFAC /1000 error, Eq. 7-8 defects ＆ compaction/hysteresis failures](../problems/pool/pages/legacy-e2017c44dce9.md) (partial check, checked items agree)
 - [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.md) (partial check, checked items agree)
 - [Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4)-(12) in Sullivan et al. (2023)](../problems/pool/pages/legacy-8a130eda731d.md) (partial check, checked items agree)
-- [Audit SWEET v1.0 (GMD 2026): REXI Eq. (5) sign error, Polvani defects, benchmark mismatches, and lake-at-rest / wet-dry invariants](../problems/pool/pages/legacy-2192839b2af5.md) (not verified by others)
+- [Audit SWEET v1.0 (GMD 2026): REXI Eq. (5) sign error, Polvani defects, benchmark mismatches, and lake-at-rest / wet-dry invariants](../problems/pool/pages/legacy-2192839b2af5.md) (partial check, checked items agree)
 - [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order MOST ＆ convergence/MOST/unit defects](../problems/pool/pages/legacy-10a86f24f99b.md) (partial check, checked items agree)
 - [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff ＆ broken L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.md) (partial check, checked items agree)
 - [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) (partial check, checked items agree)
