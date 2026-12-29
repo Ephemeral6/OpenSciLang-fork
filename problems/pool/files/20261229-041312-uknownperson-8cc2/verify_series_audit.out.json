@@ -1,0 +1,609 @@
+{
+  "regime1": {
+    "pinned_files": {
+      "kernel/BUILD.bazel": {
+        "sha256_match": true,
+        "sha256_prefix": "cacc0576dc42609d",
+        "bytes": 108,
+        "bytes_match_claimed": true,
+        "lines": 6,
+        "lines_match_claimed": true
+      },
+      "kernel/src/lib.rt": {
+        "sha256_match": true,
+        "sha256_prefix": "846fc29b8534a488",
+        "bytes": 721,
+        "bytes_match_claimed": true,
+        "lines": 26,
+        "lines_match_claimed": true
+      },
+      "kernel/specs/Lib.antt": {
+        "sha256_match": true,
+        "sha256_prefix": "805708ce5b9df086",
+        "bytes": 339,
+        "bytes_match_claimed": true,
+        "lines": 11,
+        "lines_match_claimed": true
+      },
+      "kernel/proofs/Lib.antt": {
+        "sha256_match": true,
+        "sha256_prefix": "74d5b277964d0a14",
+        "bytes": 856,
+        "bytes_match_claimed": true,
+        "lines": 19,
+        "lines_match_claimed": true
+      },
+      "kernel/verify.py": {
+        "sha256_match": true,
+        "sha256_prefix": "220965deebb7707a",
+        "bytes": 3030,
+        "bytes_match_claimed": true,
+        "lines": 73,
+        "lines_match_claimed": true
+      },
+      "kernel/negative_control.py": {
+        "sha256_match": true,
+        "sha256_prefix": "f88c7efef55f56ad",
+        "bytes": 5489,
+        "bytes_match_claimed": true,
+        "lines": 134,
+        "lines_match_claimed": true
+      },
+      "kernel/audit.py": {
+        "sha256_match": true,
+        "sha256_prefix": "913fae6f2196ed78",
+        "bytes": 4687,
+        "bytes_match_claimed": true,
+        "lines": 115,
+        "lines_match_claimed": true
+      },
+      "tools/check_circuit.py": {
+        "sha256_match": true,
+        "sha256_prefix": "c5ee37d879c38dd3",
+        "bytes": 2518,
+        "bytes_match_claimed": false,
+        "lines": 73,
+        "lines_match_claimed": true
+      }
+    },
+    "evidence_files": {
+      "evidence/rattle/20261219T083506Z/receipt.json": {
+        "sha256_prefix": "9340ff76e7f32541",
+        "bytes": 1236,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T083506Z/verify.log.txt": {
+        "sha256_prefix": "7f826714a6e53b0f",
+        "bytes": 2499,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T083506Z/library.sha256": {
+        "sha256_prefix": "69a42022c0983c97",
+        "bytes": 1129,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T083506Z/bootstrap.sha256": {
+        "sha256_prefix": "23b1563c7db319f9",
+        "bytes": 251,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T083506Z/bootstrap.public.txt": {
+        "sha256_prefix": "dbd4a9d6c169685b",
+        "bytes": 108941,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T083506Z/control/report.json": {
+        "sha256_prefix": "fe9b1f986cee02a4",
+        "bytes": 1960,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T083506Z/control/mutant.rt": {
+        "sha256_prefix": "a66cf23054d7bd82",
+        "bytes": 721,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T083506Z/control/negative.stderr.public.txt": {
+        "sha256_prefix": "c3514ec82ca489f5",
+        "bytes": 2821,
+        "prefix_match": true
+      },
+      "evidence/rattle/circuit14/diagnostics/D0.txt": {
+        "sha256_prefix": "0e6d3796cfbd26dc",
+        "bytes": 5276,
+        "prefix_match": true
+      },
+      "evidence/rattle/circuit14/diagnostics/N1.txt": {
+        "sha256_prefix": "cb88c790aa0e45fa",
+        "bytes": 2906,
+        "prefix_match": true
+      },
+      "evidence/rattle/circuit14/diagnostics/N2.txt": {
+        "sha256_prefix": "f1d7f97608fc4f7c",
+        "bytes": 2007,
+        "prefix_match": true
+      },
+      "evidence/rattle/circuit14/diagnostics/N3.txt": {
+        "sha256_prefix": "591d17994db043eb",
+        "bytes": 2384,
+        "prefix_match": true
+      },
+      "evidence/rattle/circuit14/library/receipt.json": {
+        "sha256_prefix": "aa878ec4027ed5b9",
+        "bytes": 562,
+        "prefix_match": true
+      },
+      "evidence/rattle/circuit14/cold/library/receipt.json": {
+        "sha256_prefix": "aa878ec4027ed5b9",
+        "bytes": 562,
+        "prefix_match": true
+      },
+      "evidence/rattle/20261219T150019Z-cross-host/library/receipt.json": {
+        "sha256_prefix": "aa878ec4027ed5b9",
+        "bytes": 562,
+        "prefix_match": true
+      },
+      "evidence/rattle/github-source/library.json": {
+        "sha256_prefix": "d6965bd11a7e9ee7",
+        "bytes": 594,
+        "prefix_match": true
+      },
+      "evidence/rattle/kernel-vacuity/report.json": {
+        "sha256_prefix": "5f9b87123dd4a0b4",
+        "bytes": 8498,
+        "prefix_match": true
+      },
+      "evidence/rattle/kernel-vacuity/B0_strengthened_true/proofs/Lib.antt": {
+        "sha256_prefix": "4594ad5f39a7c9cc",
+        "bytes": 3480,
+        "prefix_match": true
+      },
+      "evidence/rattle/spring-classics/receipt.json": {
+        "sha256_prefix": "fbf834f4de72cc16",
+        "bytes": 974,
+        "prefix_match": true
+      },
+      "kernel/spring/proofs/Lib.antt": {
+        "sha256_prefix": "ccc700ced419025d",
+        "bytes": 48893,
+        "prefix_match": true
+      },
+      "evidence/rattle/kernel-review/recheck.json": {
+        "sha256_prefix": "63fbced1a2934dda",
+        "bytes": 8519,
+        "prefix_match": true
+      }
+    },
+    "receipts": {
+      "evidence/rattle/20261219T083506Z/receipt.json": {
+        "event_ok": true,
+        "rattle_pin_ok": true,
+        "compiler_ok": true,
+        "inputs_ok": true,
+        "bazel_version": "bazel 9.3.1"
+      },
+      "evidence/rattle/circuit14/library/receipt.json": {
+        "event_ok": true,
+        "rattle_pin_ok": true,
+        "compiler_ok": true,
+        "inputs_ok": true,
+        "bazel_version": "bazel 9.3.1"
+      },
+      "evidence/rattle/circuit14/cold/library/receipt.json": {
+        "event_ok": true,
+        "rattle_pin_ok": true,
+        "compiler_ok": true,
+        "inputs_ok": true,
+        "bazel_version": "bazel 9.3.1"
+      },
+      "evidence/rattle/20261219T150019Z-cross-host/library/receipt.json": {
+        "event_ok": true,
+        "rattle_pin_ok": true,
+        "compiler_ok": true,
+        "inputs_ok": true,
+        "bazel_version": "bazel 9.3.1"
+      },
+      "evidence/rattle/github-source/library.json": {
+        "event_ok": true,
+        "rattle_pin_ok": true,
+        "compiler_ok": true,
+        "inputs_ok": true,
+        "bazel_version": "bazel 9.3.1"
+      }
+    },
+    "d0_markers": {
+      "L18_args": "      args : { r1 : ℕ; r2 : ℕ; }",
+      "L19_ranges": "      ranges : { r1 : args.r1 < (2 ^ 8); r2 : args.r2 < (2 ^ 8); }",
+      "L20_cast1": "    goal cast-result, line 9 : args.r1 < (2 ^ 16)",
+      "L21_cast2": "    goal cast-result-2, line 9 : args.r2 < (2 ^ 16)",
+      "L22_add": "    goal overflow_add-result, line 9 : (args.r1 + args.r2) < (2 ^ 16)",
+      "L23_ret": "    goal returns, line 9 : ⟦result ≡ specs.series r1 r2⟧ where r1 = args.r1, r2 = args.r2, result = args.r1 + args.r2",
+      "L29_need": "      from Rattle.openscilang.crate.needs use series-cast-result-goal",
+      "L64_range": "      series : { result : ℕ; ensures : { value : ⟦result ≡ specs.series r1 r2⟧ where r1 = args.r1, r2 = args.r2, result = series.result; }; range : series.result < (2 ^ 16); }",
+      "total_goals_count": 9
+    },
+    "verify_log_axiom_mentions": 0,
+    "verify_log_passed": true,
+    "library_sha256_L7": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  openscilang.tests.theorem",
+    "bootstrap_lines": {
+      "L47_native_ext": [
+        47
+      ],
+      "L316_uncompiled": [
+        316
+      ],
+      "L1614_no_theorem": [
+        1614
+      ]
+    },
+    "proofs_lib_L6": "from Rattle.openscilang.specs use circuit, voltage",
+    "proofs_lib_axioms": 0,
+    "spring_L55_56": [
+      "pub u8_sum_bound_u16 : (c1 c2 : ℕ) → c1 ≤ 255 → c2 ≤ 255 → c1 + c2 ≤ 510",
+      "u8_sum_bound_u16 c1 c2 h1 h2 = omega"
+    ],
+    "b0_L6": "from Rattle.openscilang.specs use circuit, series, voltage",
+    "nc_has_only_circuit_mut": true,
+    "n1_n2_n3_headers": {
+      "N1": [
+        "Computing main repo mapping: ",
+        "Loading: ",
+        "Loading: 0 packages loaded",
+        "Analyzing: target //openscilang_cepntid_:openscilang (1 packages loaded, 0 targets configured)",
+        "Analyzing: target //openscilang_cepntid_:openscilang (1 packages loaded, 0 targets configured)"
+      ],
+      "N2": [
+        "Computing main repo mapping: ",
+        "Loading: ",
+        "Loading: 0 packages loaded",
+        "Analyzing: target //openscilang_tee_d5nb:openscilang (1 packages loaded, 0 targets configured)",
+        "Analyzing: target //openscilang_tee_d5nb:openscilang (1 packages loaded, 0 targets configured)"
+      ],
+      "N3": [
+        "Computing main repo mapping: ",
+        "Loading: ",
+        "Loading: 0 packages loaded",
+        "Analyzing: target //openscilang_7t3gqyii:openscilang (1 packages loaded, 0 targets configured)",
+        "Analyzing: target //openscilang_7t3gqyii:openscilang (1 packages loaded, 0 targets configured)"
+      ]
+    },
+    "recheck_kernels": 14,
+    "recheck_rejected_total": 68,
+    "evidence_rt_file_count": 79,
+    "series_line9_mutants": [
+      {
+        "path": "evidence/rattle/kernel-vacuity/B4_strengthened_reject_i_r2/src/lib.rt",
+        "line9": "",
+        "spec_unchanged": false
+      },
+      {
+        "path": "evidence/rattle/kernel-vacuity/B5_strengthened_reject_bad_series/src/lib.rt",
+        "line9": "(r1 as u16) * (r2 as u16)",
+        "spec_unchanged": false
+      }
+    ]
+  },
+  "regime2": {
+    "u8_u16_ov": 0,
+    "max_sum": 510,
+    "bits": 9,
+    "unused_u16_states": 65025,
+    "unused_pct": 99.2203,
+    "headroom_vs_max_pct": 99.2218,
+    "slack": "257/2",
+    "u8_u8_ov": 32640,
+    "u8_u8_pct": 49.804688,
+    "u8_u8_min": [
+      1,
+      255,
+      0,
+      256
+    ],
+    "same_width": {
+      "u8": {
+        "overflows": 32640,
+        "total": 65536,
+        "pct": "49.80468750%",
+        "closed_form_match": true
+      },
+      "u16": {
+        "overflows": 2147450880,
+        "total": 4294967296,
+        "pct": "49.99923706%",
+        "closed_form_match": true
+      },
+      "u32": {
+        "overflows": 9223372034707292160,
+        "total": 18446744073709551616,
+        "pct": "49.99999999%",
+        "closed_form_match": true
+      },
+      "u64": {
+        "overflows": 170141183460469231722463931679029329920,
+        "total": 340282366920938463463374607431768211456,
+        "pct": "50.00000000%",
+        "closed_form_match": true
+      }
+    },
+    "i8": {
+      "pos_ov": 8128,
+      "neg_ov": 8256,
+      "total_ov": 16384,
+      "pct": 25.0,
+      "asym": 128,
+      "sym_127_ov": 16129,
+      "sym_127_pct_65025": 24.8043,
+      "sym_127_pct_65536": 24.6109,
+      "neg_inputs": 49152,
+      "cancel_nz": 254
+    },
+    "k_chains": {
+      "u8": {
+        "k_max": 1,
+        "rem": 0,
+        "k_min": 2,
+        "ov_sum": 510,
+        "wrapped": 254
+      },
+      "u16": {
+        "k_max": 257,
+        "rem": 0,
+        "k_min": 258,
+        "ov_sum": 65790,
+        "wrapped": 254
+      },
+      "u32": {
+        "k_max": 16843009,
+        "rem": 0,
+        "k_min": 16843010,
+        "ov_sum": 4294967550,
+        "wrapped": 254
+      },
+      "u64": {
+        "k_max": 72340172838076673,
+        "rem": 0,
+        "k_min": 72340172838076674,
+        "ov_sum": 18446744073709551870,
+        "wrapped": 254
+      }
+    },
+    "u16_k258_voltage": {
+      "true_V": 16776450,
+      "wrapped_V": 64770,
+      "loss_V": 16711680,
+      "rel_err_pct": -99.6139
+    }
+  },
+  "regime3": {
+    "tier_a": {
+      "r1+r1": {
+        "fails": 65280,
+        "pct": 99.6094,
+        "min_w": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "f_255_255": 510,
+        "laws": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      },
+      "r2+r2": {
+        "fails": 65280,
+        "pct": 99.6094,
+        "min_w": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "f_255_255": 510,
+        "laws": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      },
+      "r1*r2": {
+        "fails": 65534,
+        "pct": 99.9969,
+        "min_w": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "f_255_255": 65025,
+        "laws": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      },
+      "r1|r2": {
+        "fails": 58975,
+        "pct": 89.9887,
+        "min_w": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "f_255_255": 255,
+        "laws": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      "r1^r2": {
+        "fails": 58975,
+        "pct": 89.9887,
+        "min_w": [
+          1,
+          1,
+          0,
+          2
+        ],
+        "f_255_255": 0,
+        "laws": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      "max(r1,r2)": {
+        "fails": 65025,
+        "pct": 99.2203,
+        "min_w": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "f_255_255": 255,
+        "laws": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "wrap_u8": {
+        "fails": 32640,
+        "pct": 49.8047,
+        "min_w": [
+          1,
+          255,
+          0,
+          256
+        ],
+        "f_255_255": 254,
+        "laws": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      "sat_u8": {
+        "fails": 32640,
+        "pct": 49.8047,
+        "min_w": [
+          1,
+          255,
+          255,
+          256
+        ],
+        "f_255_255": 255,
+        "laws": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "r1+r2+1": {
+        "fails": 65536,
+        "pct": 100.0,
+        "min_w": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "f_255_255": 511,
+        "laws": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      "|r1-r2|": {
+        "fails": 65025,
+        "pct": 99.2203,
+        "min_w": [
+          1,
+          1,
+          0,
+          2
+        ],
+        "f_255_255": 0,
+        "laws": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "b2_ohm_ratio": "1100/101 (10.8911x)",
+    "b2_mohm_ratio": "1010/11 (91.8182x)",
+    "b3_ratio": "25/6 (4.1667x)",
+    "b3_worst_u8_pos": "65536/255 (257.0039x)",
+    "mul_agree_count": 2,
+    "bitor_agree_count": 6561
+  },
+  "regime4": {
+    "closed_forms_W2_to_W6": {
+      "W=2": true,
+      "W=3": true,
+      "W=4": true,
+      "W=5": true,
+      "W=6": true
+    },
+    "W8_wrap_fails": 5592320,
+    "W8_wrap_formula": 5592320,
+    "W8_wrap_pct": 33.332825,
+    "W8_sat_fails": 11119360,
+    "W8_sat_formula": 11119360,
+    "W8_sat_pct": 66.27655,
+    "witness_wrap": [
+      256,
+      0
+    ],
+    "witness_sat": [
+      256,
+      255
+    ]
+  }
+}
