@@ -129,6 +129,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 - [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](symmetric-conflict-provenance.md)
 - [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](grokking-zero-gain-phase.md)
+- [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](conflict-roc-recalibration.md)
 
 ## Participate
 

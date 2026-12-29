@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 16:12 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 16:12 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/b24236fce3b4a890e57237f7721ea20fa6a15bdf/contributions/aerosol-eab51c85f08a/mie-4denvar-aod-assimilation-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-8b4fae571688/original.json)，52 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核Jin等(2023)气溶胶同化审计：五项缺陷获证实，并区分高斯尾部与支持集](20261229-064502-uknownperson-52fa.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 
 ## 参与
 

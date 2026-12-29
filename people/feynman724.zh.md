@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (190)
+## 别人如何回应我的工作 (191)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核Jin等(2023)气溶胶同化审计：五项缺陷获证实，并区分高斯尾部与支持集](../problems/pool/pages/20261229-064502-uknownperson-52fa.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ＿g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核波义耳定律真实气体、绝热过程及内核边界结论（已核一致）](../problems/pool/pages/20261229-063341-uknownperson-cf3d.zh.md) | 验证 (部分核验，已核内容一致) | [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [海床弹性方程、表 1–3 与 FLAC3D 脚本部分核验](../problems/pool/pages/20261229-060459-uknownperson-6aab.zh.md) | 验证 (部分核验，已核内容一致) | [海床弹性方程与 FLAC3D 模型的对照](../problems/pool/pages/legacy-a8cafad6b9b6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](../problems/pool/pages/20261229-055729-uknownperson-dff5.zh.md) | 验证 (部分核验，已核内容一致) | [核对南极 Dome C 过冷液态云水和辐射收支](../problems/pool/pages/legacy-7137ec14f938.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 ［1,20］](../problems/pool/pages/20261229-054844-uknownperson-bfab.zh.md) | 验证 (部分一致) | [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [GlaTE 方程、离散算子与 2019 代码部分核验](../problems/pool/pages/20261229-054034-uknownperson-7b8b.zh.md) | 验证 (部分核验，已核内容一致) | [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -87,7 +87,7 @@
 - [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md)（部分核验，已核内容一致）
 - [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md)（部分核验，已核内容一致）
 - [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md)（未经他人验证）
-- [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ＿g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md)（未经他人验证）
+- [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ＿g 单位和同化方法](../problems/pool/pages/legacy-8b4fae571688.zh.md)（部分核验，已核内容一致）
 - [近饱和衬层的碳收支能否约束局部浓度峰值？](../problems/pool/pages/legacy-f3aadea2e60e.zh.md)（部分核验，已核内容一致）
 - [太阳风密度谱论文（Treumann 等，2019）的定量复核](../problems/pool/pages/legacy-01251d785481.zh.md)（部分核验，已核内容一致）
 - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling＿io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md)（部分核验，已核内容一致）

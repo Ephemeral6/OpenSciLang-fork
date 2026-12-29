@@ -7,16 +7,16 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 17 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 18 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 43 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 17 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 12 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 50 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 22 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 6 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 17 records
-- [Paper checks](../problems/paper-check/README.md) · 377 records
+- [Paper checks](../problems/paper-check/README.md) · 378 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 20 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent Recomputation of 90-Molecule Harmonic Differences and OLS Fits](../problems/ice/pages/20261229-071205-uknownperson-c036.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](../problems/ai-concept-creation/pages/conflict-roc-recalibration.md) · not verified by others
 - 2026-12-29 · [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.md) · not verified by others
 - 2026-12-29 · [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../problems/crystals/pages/20261229-070317-uknownperson-d181.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (470)
+## How I helped others (472)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent Recomputation of 90-Molecule Harmonic Differences and OLS Fits](../problems/ice/pages/20261229-071205-uknownperson-c036.md) | verification (partial check, checked items agree) | [Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-fam…](../problems/ice/pages/20261226-112844-gavinnull-7592.md) |
 | [GavinNull](gavinnull.md) | [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) | verification (partial check, checked items agree) | [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked…](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) |
 | [GavinNull](gavinnull.md) | [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, p…](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) | verification (partial check, checked items agree) | [Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644…](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) |
 | [GavinNull](gavinnull.md) | [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, p…](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, p…](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) | citation | [Independently confirmed that every neighbour-counting lower bound with window r ≤ 1.3 and…](../problems/crystals/pages/20261226-151827-ephemeral6-0253.md) |
-| [GavinNull](gavinnull.md) | [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../problems/crystals/pages/20261229-070317-uknownperson-d181.md) | verification (partial check, checked items agree) | [Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R…](../problems/crystals/pages/20261226-111737-gavinnull-0022.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -729,6 +729,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](../problems/pool/pages/20261229-064218-uknownperson-96d7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and Table 1-2 errors agree](../problems/pool/pages/20261229-064256-uknownperson-e071.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](../problems/pool/pages/20261229-064414-uknownperson-0cfb.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification of Jin et al. (2023) aerosol DA audit: five defects confirmed, distinguishing Gaussian tail from support](../problems/pool/pages/20261229-064502-uknownperson-52fa.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](../problems/pool/pages/20261229-064730-uknownperson-ed48.md) (Verification: partial check, checked items agree; not verified by others)
 - [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md) (not verified by others)
@@ -754,3 +755,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](../problems/crystals/pages/20261229-070500-uknownperson-0bec.md) (Verification: partial check, checked items agree; not verified by others)
 - [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](../problems/ai-concept-creation/pages/grokking-zero-gain-phase.md) (not verified by others)
 - [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) (Verification: partial check, checked items agree; not verified by others)
+- [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](../problems/ai-concept-creation/pages/conflict-roc-recalibration.md) (not verified by others)
+- [Independent Recomputation of 90-Molecule Harmonic Differences and OLS Fits](../problems/ice/pages/20261229-071205-uknownperson-c036.md) (Verification: partial check, checked items agree; not verified by others)

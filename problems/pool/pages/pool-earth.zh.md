@@ -90,7 +90,7 @@
 | [Halving of Swiss glacier volume since 1931 observed from terrestrial image photogrammetry](https://doi.org/10.5194/tc-16-3249-2022) | [哪些瑞士冰川消失了？按新旧轮廓有无交叠和按现代编号有无缺失筛选，101 个旧轮廓的归属不同](legacy-1e8edd650e40.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
 | [High-resolution global atmospheric moisture connections from evaporation to precipitation](https://doi.org/10.5194/essd-12-3177-2020) | [南极跨半球权重的检查只覆盖三种月份与分辨率组合](legacy-19e06a14e214.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Historical gridded reconstruction of potential evapotranspiration for the UK](https://doi.org/10.5194/essd-10-951-2018) | [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](legacy-98ef89078314.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [How aerosol size matters in aerosol optical depth (AOD) assimilation and the optimization using the Ångström exponent](https://doi.org/10.5194/acp-23-1641-2023) | [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ_g 单位和同化方法](legacy-8b4fae571688.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [How aerosol size matters in aerosol optical depth (AOD) assimilation and the optimization using the Ångström exponent](https://doi.org/10.5194/acp-23-1641-2023) | [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ_g 单位和同化方法](legacy-8b4fae571688.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [How does cloud-radiative heating over the North Atlantic change with grid spacing, convective parameterization, and mic…](https://doi.org/10.5194/gmd-16-3535-2023) | [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](legacy-8a130eda731d.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [How does the lifetime of detrained cirrus impact the high-cloud radiative effect in the tropics?](https://doi.org/10.5194/acp-25-5617-2025) | [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](legacy-f4e7a97cc242.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Hygroscopic growth obscures actual variation in anthropogenic aerosol optical depth over central China during 2010–2024](https://doi.org/10.5194/acp-26-4937-2026) | [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](legacy-905d967f5bda.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -354,6 +354,7 @@
 | [海床弹性方程、表 1–3 与 FLAC3D 脚本部分核验](20261229-060459-uknownperson-6aab.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:04 |
 | [短波云辐射效应单位误用、吸收项与公式核验一致](20261229-062458-uknownperson-398b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [独立复核 ACP 2024 云辐射效应换号不变性与图表差异](20261229-063107-uknownperson-1071.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
+| [复核Jin等(2023)气溶胶同化审计：五项缺陷获证实，并区分高斯尾部与支持集](20261229-064502-uknownperson-52fa.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](20261229-065235-uknownperson-74c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
 
 ## 参与

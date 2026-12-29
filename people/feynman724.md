@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (190)
+## How others responded to my work (191)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification of Jin et al. (2023) aerosol DA audit: five defects confirmed, distinguishin…](../problems/pool/pages/20261229-064502-uknownperson-52fa.md) | verification (partial check, checked items agree) | [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Ji…](../problems/pool/pages/legacy-8b4fae571688.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Boyle's law real-gas, adiabatic, and kernel boundary audit holds](../problems/pool/pages/20261229-063341-uknownperson-cf3d.md) | verification (partial check, checked items agree) | [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of seafloor elasticity, Tables 1-3, and FLAC3D script](../problems/pool/pages/20261229-060459-uknownperson-6aab.md) | verification (partial check, checked items agree) | [Comparing seabed elasticity equations with the FLAC3D model](../problems/pool/pages/legacy-a8cafad6b9b6.md) |
 | [UknownPerson](uknownperson.md) | [Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Stati…](../problems/pool/pages/20261229-055729-uknownperson-dff5.md) | verification (partial check, checked items agree) | [Checking supercooled liquid cloud water and the radiation budget at Dome C, Antarctica](../problems/pool/pages/legacy-7137ec14f938.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms CAELIS audit core findings; CE6b integer range is ［1,20］, not ［1,29］](../problems/pool/pages/20261229-054844-uknownperson-bfab.md) | verification (results partly agree) | [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of GlaTE equations, stencil, and 2019 code](../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) | verification (partial check, checked items agree) | [Checking the GlaTE equations and their discretization](../problems/pool/pages/legacy-a4345350f1ed.md) |
 
 ## How I helped others (0)
 
@@ -87,7 +87,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) (partial check, checked items agree)
 - [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) (partial check, checked items agree)
 - [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) (not verified by others)
-- [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (not verified by others)
+- [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (partial check, checked items agree)
 - [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) (partial check, checked items agree)
 - [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) (partial check, checked items agree)
 - [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿io audit](../problems/pool/pages/legacy-c5d0575f6e36.md) (partial check, checked items agree)

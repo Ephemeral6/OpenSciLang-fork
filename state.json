@@ -10530,7 +10530,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -50155,6 +50155,29 @@
   "path": "problems/pool/entries/20261229-064414-uknownperson-0cfb.md"
  },
  {
+  "id": "20261229-064502-uknownperson-52fa",
+  "problem": "pool",
+  "title": "复核Jin等(2023)气溶胶同化审计：五项缺陷获证实，并区分高斯尾部与支持集",
+  "titles": {
+   "en": "Verification of Jin et al. (2023) aerosol DA audit: five defects confirmed, distinguishing Gaussian tail from support"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064502",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-8b4fae571688",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064502-uknownperson-52fa.md"
+ },
+ {
   "id": "20261229-064531-uknownperson-4e3c",
   "problem": "pool",
   "title": "复核相态分段吸热得 349 kJ 并确认原文口径冲突",
@@ -50827,5 +50850,60 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-070845-uknownperson-15e7.md"
+ },
+ {
+  "id": "conflict-roc-recalibration",
+  "problem": "ai-concept-creation",
+  "title": "重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效",
+  "titles": {
+   "en": "After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071136",
+  "up": "symmetric-conflict-provenance",
+  "uses": [
+   "symmetric-conflict-provenance",
+   "hard-label-conflict-provenance",
+   "probe-budget-twins"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "conflict_roc_recalibration.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/conflict-roc-recalibration.md"
+ },
+ {
+  "id": "20261229-071205-uknownperson-c036",
+  "problem": "ice",
+  "title": "独立复算 90 分子谐自由能差值表与附近极小值回归",
+  "titles": {
+   "en": "Independent Recomputation of 90-Molecule Harmonic Differences and OLS Fits"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071205",
+  "up": "ice-90",
+  "uses": [],
+  "about": "20261226-112844-gavinnull-7592",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_7592.py",
+   "indep_verify_7592_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-071205-uknownperson-c036.md"
  }
 ]

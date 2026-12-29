@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 16:12 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 16:12 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/b24236fce3b4a890e57237f7721ea20fa6a15bdf/contributions/aerosol-eab51c85f08a/mie-4denvar-aod-assimilation-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-8b4fae571688/original.json), 52 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification of Jin et al. (2023) aerosol DA audit: five defects confirmed, distinguishing Gaussian tail from support](20261229-064502-uknownperson-52fa.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 
 ## Participate
 

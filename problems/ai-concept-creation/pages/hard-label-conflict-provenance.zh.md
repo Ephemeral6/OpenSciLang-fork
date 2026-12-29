@@ -109,6 +109,10 @@
 |---|---|---|---|---|
 | [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](symmetric-conflict-provenance.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:48 |
 
+## 被引用
+
+- [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](conflict-roc-recalibration.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
