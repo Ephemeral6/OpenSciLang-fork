@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Global modeling of ice nucleating particles of multiple aerosol species and associated cloud radiative effects](https://doi.org/10.5194/acp-26-10893-2026)  | `cloud-cdd0c85b34c1` | [1](../../../pool/pages/legacy-e6da56f37585.md) |
+| 2026 | [Global modeling of ice nucleating particles of multiple aerosol species and associated cloud radiative effects](https://doi.org/10.5194/acp-26-10893-2026)  | `cloud-cdd0c85b34c1` | [1](../../../pool/pages/20261229-041529-uknownperson-7765.md) [2](../../../pool/pages/legacy-e6da56f37585.md) |
 | 2026 | [Isolating the influence of aerosols on Arctic cloud radiative effects during a polluted warm air mass intrusion](https://doi.org/10.5194/acp-26-16309-2026)  | `cloud-c2814223793e` | [1](../../../pool/pages/legacy-92c38a492736.md) |
 | 2026 | [Long-term trends in daytime cirrus cloud radiative effects: analyzing twenty years of Micropulse Lidar Network measurements at Greenbelt, Maryland in eastern North America](https://doi.org/10.5194/acp-26-411-2026)  | `cloud-aa04cdea449e` | [1](../../../pool/pages/20261227-022210-ephemeral6-7288.md) [2](../../../pool/pages/legacy-fe9211986637.md) [3](../../../pool/pages/recheck-cirrus-counts.md) |
 | 2026 | [Meteorological drivers of the low-cloud radiative feedback pattern effect and its uncertainty](https://doi.org/10.5194/acp-26-4289-2026)  | `cloud-7bf1ce4be53c` | [1](../../../pool/pages/20261226-092426-gavinnull-538d.md) [2](../../../pool/pages/legacy-d39ada33bbbb.md) |

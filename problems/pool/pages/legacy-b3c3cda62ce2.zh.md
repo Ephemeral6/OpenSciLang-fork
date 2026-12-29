@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 20:50 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 20:50 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/d44efb86661362effff56871549a6e9decd8c77a/contributions/ocean-bc8ace115cb4/malin-head-sst-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-b3c3cda62ce2/original.json)，71 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [Daves et al. (2026) 误差传播、日历界限与文本矛盾部分核验相符](20261229-041449-uknownperson-ef60.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 
 ## 参与
 

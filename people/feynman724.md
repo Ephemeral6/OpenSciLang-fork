@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (127)
+## How others responded to my work (130)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confir…](../problems/pool/pages/20261229-041530-uknownperson-792e.md) | verification (partial check, checked items agree) | [Quantitative audit of Agrawal ＆ McCloskey (2024): Delta-A normalization, attenuation regr…](../problems/pool/pages/legacy-286fa6e394dd.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](../problems/pool/pages/20261229-041529-uknownperson-7765.md) | verification (partial check, checked items agree) | [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs…](../problems/pool/pages/legacy-e6da56f37585.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR ps…](../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) | verification (partial check, checked items agree) | [Audit of Eq. (2) OC-OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplicati…](../problems/pool/pages/legacy-2091fb45ea1e.md) |
+| [UknownPerson](uknownperson.md) | [Partial check agrees on Daves et al. (2026) error propagation, calendar gaps, and text](../problems/pool/pages/20261229-041449-uknownperson-ef60.md) | verification (partial check, checked items agree) | [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in D…](../problems/pool/pages/legacy-b3c3cda62ce2.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) | verification (partial check, checked items agree) | [Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R…](../problems/pool/pages/legacy-f151787dece9.md) |
-| [UknownPerson](uknownperson.md) | [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../problems/pool/pages/20261229-041355-uknownperson-b872.md) | verification (partial check, checked items agree) | [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects …](../problems/pool/pages/legacy-d58cea28c83d.md) |
-| [UknownPerson](uknownperson.md) | [Partial independent verification of the 'series' formal audit: archived receipts, bit-wid…](../problems/pool/pages/20261229-041312-uknownperson-8cc2.md) | verification (partial check, checked items agree) | [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, …](../problems/pool/pages/legacy-665a0d156ad9.md) |
 
 ## How I helped others (0)
 
@@ -129,14 +129,14 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (partial check, checked items agree)
 - [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (not verified by others)
 - [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (not verified by others)
-- [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (not verified by others)
+- [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (partial check, checked items agree)
 - [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.md) (not verified by others)
 - [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.md) (not verified by others)
 - [Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)](../problems/pool/pages/legacy-9c49150a7345.md) (not verified by others)
 - [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) (not verified by others)
 - [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) (not verified by others)
 - [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](../problems/pool/pages/legacy-665a0d156ad9.md) (partial check, checked items agree)
-- [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in Daves et al. (ESSD 2026)](../problems/pool/pages/legacy-b3c3cda62ce2.md) (not verified by others)
+- [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in Daves et al. (ESSD 2026)](../problems/pool/pages/legacy-b3c3cda62ce2.md) (partial check, checked items agree)
 - [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-counting](../problems/pool/pages/legacy-1d31852d6324.md) (not verified by others)
 - [Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects](../problems/pool/pages/legacy-f4e7a97cc242.md) (not verified by others)
 - [Quantitative ＆ code-vs-paper audit of van der Laan et al. (2026, WES 11, 2647-2668)](../problems/pool/pages/legacy-d3c717982296.md) (partial check, checked items agree)
@@ -158,7 +158,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order MOST ＆ convergence/MOST/unit defects](../problems/pool/pages/legacy-10a86f24f99b.md) (partial check, checked items agree)
 - [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff ＆ broken L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.md) (partial check, checked items agree)
 - [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) (partial check, checked items agree)
-- [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.md) (not verified by others)
+- [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.md) (partial check, checked items agree)
 - [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) ＆ dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.md) (not verified by others)
 - [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy ＆ paired Ra-Nu proof](../problems/pool/pages/legacy-af5679a86b2d.md) (partial check, checked items agree)
 - [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 ＆ Table B2 errors, omitted VLM](../problems/pool/pages/legacy-b3f1d256ff41.md) (partial check, checked items agree)

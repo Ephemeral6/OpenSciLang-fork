@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Large-eddy simulation of thermally stratified atmospheric boundary layers with a lattice Boltzmann method](https://doi.org/10.5194/wes-11-2567-2026)  | `boltzmann-c8f79d2e419c` | [1](../../../pool/pages/legacy-d0ecd12e6c00.zh.md) |
+| 2026 | [Large-eddy simulation of thermally stratified atmospheric boundary layers with a lattice Boltzmann method](https://doi.org/10.5194/wes-11-2567-2026)  | `boltzmann-c8f79d2e419c` | [1](../../../pool/pages/20261229-041427-uknownperson-55c6.zh.md) [2](../../../pool/pages/legacy-d0ecd12e6c00.zh.md) |
 | 2026 | [Lattice Boltzmann Methods for compressible magnetohydrodynamics](https://doi.org/10.1093/mnras/stag1979)  | `boltzmann-0c6f46f20ccd` | [1](../../../pool/pages/20261228-081654-gavinnull-b055.zh.md) [2](../../../pool/pages/legacy-d063c0b564b2.zh.md) |
 | 2026 | [The lattice Boltzmann method for wind farm simulations: a review](https://doi.org/10.5194/wes-11-983-2026)  | `boltzmann-eb0ed7e4a9a0` | [1](../../../pool/pages/20261229-034721-uknownperson-3f77.zh.md) [2](../../../pool/pages/legacy-31ab5e3a2a4b.zh.md) |
 | 2025 | [Study on Spontaneous Capillary Imbibition in Irregular Geometries Using the Lattice Boltzmann Approach](https://doi.org/10.3390/pr13113527)  | `boltzmann-1bb028487556` | [1](../../../pool/pages/20261228-072627-gavinnull-ebdd.zh.md) [2](../../../pool/pages/legacy-0d72691a09af.zh.md) |

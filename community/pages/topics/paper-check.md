@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 227 · Unchecked 179 · Disputed or needing review 27.
+Research results (530) · Full agreement 97 · Partial checks in agreement 230 · Unchecked 176 · Disputed or needing review 27.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -134,7 +134,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](../../../problems/pool/pages/20261229-041530-uknownperson-792e.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](../../../problems/pool/pages/20261229-041529-uknownperson-7765.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)](../../../problems/pool/pages/20261229-041523-uknownperson-e1ee.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial check agrees on Daves et al. (2026) error propagation, calendar gaps, and text](../../../problems/pool/pages/20261229-041449-uknownperson-ef60.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](../../../problems/pool/pages/20261229-041437-uknownperson-7e2f.md) · Verification: partial check, checked items agree; not verified by others
-- [Audit confirms five poro-LEFM scaling, Eq. (F1), and code defects in Li et al. (2025)](../../../problems/pool/pages/20261229-041355-uknownperson-b872.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](../../../problems/pool/pages/20261229-041234-uknownperson-0502.md) · Verification: partial check, checked items agree; not verified by others

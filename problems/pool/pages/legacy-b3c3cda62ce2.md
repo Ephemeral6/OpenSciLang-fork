@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 20:50 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 20:50 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/d44efb86661362effff56871549a6e9decd8c77a/contributions/ocean-bc8ace115cb4/malin-head-sst-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b3c3cda62ce2/original.json), 71 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on Daves et al. (2026) error propagation, calendar gaps, and text](20261229-041449-uknownperson-ef60.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 
 ## Participate
 

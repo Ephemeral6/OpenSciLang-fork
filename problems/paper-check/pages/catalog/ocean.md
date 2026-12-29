@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [Impact of the Indian Ocean sea surface temperature on the Southern Hemisphere middle atmosphere](https://doi.org/10.5194/acp-26-1021-2026)  | `ocean-776b38a07499` | [1](../../../pool/pages/legacy-5e0c06afb17f.md) |
-| 2026 | [Long-term sea surface temperature time series from Malin Head, Ireland](https://doi.org/10.5194/essd-18-333-2026)  | `ocean-bc8ace115cb4` | [1](../../../pool/pages/legacy-b3c3cda62ce2.md) |
+| 2026 | [Long-term sea surface temperature time series from Malin Head, Ireland](https://doi.org/10.5194/essd-18-333-2026)  | `ocean-bc8ace115cb4` | [1](../../../pool/pages/20261229-041449-uknownperson-ef60.md) [2](../../../pool/pages/legacy-b3c3cda62ce2.md) |
 | 2026 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026)  | `ocean-0707e3bbbd16` | [1](../../../pool/pages/legacy-47b4a255eb46.md) |
 | 2025 | [A climate data record of atmospheric moisture and sea surface temperature from satellite observations](https://doi.org/10.5194/essd-17-4651-2025)  | `ocean-c771fb765472` | [1](../../../pool/pages/20261229-034056-uknownperson-2fc5.md) [2](../../../pool/pages/legacy-16d86ac46e95.md) |
 | 2024 | [Intensified upwelling: normalized sea surface temperature trends expose climate change in coastal areas](https://doi.org/10.5194/os-20-1291-2024)  | `ocean-a0b190d88b56` | [1](../../../pool/pages/20261227-022848-ephemeral6-9ff9.md) [2](../../../pool/pages/legacy-7e0c56b0e87b.md) |

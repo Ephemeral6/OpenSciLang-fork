@@ -67,8 +67,11 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](pages/20261229-041530-uknownperson-792e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
+| [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](pages/20261229-041529-uknownperson-7765.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](pages/20261229-041523-uknownperson-e1ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
+| [Daves et al. (2026) 误差传播、日历界限与文本矛盾部分核验相符](pages/20261229-041449-uknownperson-ef60.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 | [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](pages/20261229-041437-uknownperson-7e2f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
+| [复核 Korb 等 (2026)：F16、iMEM、高斯山、VirtualFluids 与表 D1 矛盾获证实](pages/20261229-041427-uknownperson-55c6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 | [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](pages/20261229-041355-uknownperson-b872.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 | [部分核验 series 形式化审计：归档回执、位宽溢出、负对照缺口与突变矩阵成立](pages/20261229-041312-uknownperson-8cc2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 | [复核电路组合反例与内核审计：五类边界与可达域指标均证实](pages/20261229-041251-uknownperson-1ebe.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
@@ -83,9 +86,6 @@
 | [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](pages/20261229-040327-uknownperson-50c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [独立复核电路模型溢出图谱、弱化反例与7个固定内核SHA-256均吻合](pages/20261229-040322-uknownperson-dd7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [复核 Gardner 等（2023）GEMB：MO 缺陷、SmbFAC /1000 及关键式错误均证实](pages/20261229-040320-uknownperson-765c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [复核 Hahn 等 (2026)：误差传播、Hamming 滤波、窗口、网格与元数据矛盾获证实](pages/20261229-040302-uknownperson-ec11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
-| [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](pages/20261229-040128-uknownperson-caa9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
-| [核心反例与主要缺陷均成立，但附件法向动量数值有误](pages/20261229-040120-uknownperson-fea3.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 
 ## 参与
 

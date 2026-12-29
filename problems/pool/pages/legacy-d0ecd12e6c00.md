@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 19:59 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:59 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/26fef5585f0d42ecf764f775e57d52b8b2cbe766/contributions/boltzmann-c8f79d2e419c/stratified-abl-lbm-f16-imem-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d0ecd12e6c00/original.json), 72 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check of Korb et al. (2026): F16, iMEM, Gaussian hill, VirtualFluids, and Table D1 bugs confirmed](20261229-041427-uknownperson-55c6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 22:51 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 22:51 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/6242185f03422af32dfa0611c0e8f0492dc9e27a/contributions/cloud-cdd0c85b34c1/inp-scaling-particle-conservation-and-cre-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e6da56f37585/original.json), 69 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](20261229-041529-uknownperson-7765.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 
 ## Participate
 
