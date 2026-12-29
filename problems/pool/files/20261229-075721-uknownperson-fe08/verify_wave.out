@@ -1,0 +1,37 @@
+=== A. Symbolic Eq.(13)/(14)/(16) identities ===
+  eq16 - eq14(n=1) = 0
+  eq14(n=0) - eq13 = 0
+
+=== B. Eq.(14) infinite series closed form ===
+  series(P=1,Q=1,tau=10,s=1/3) = 96.1285241275151
+  closed(P=1,Q=1,tau=10,s=1/3) = 96.1285241275151
+  limit s->0 of closed         = 2*P + Q*tau
+
+=== C. Counterexample to Eq.(24) RHS ===
+  K_g=  0.0, L=1.000e-08: |X|=10.000000, rhs=4.004002, violated=True
+  K_g=  1.0, L=5.000e-09: |X|=10.000000, rhs=4.004002, violated=True
+  K_g=100.0, L=9.901e-11: |X|=10.000000, rhs=4.004002, violated=True
+  Fixed L=1e-8, K_g=100: |X|=10.000000, rhs=4.040402, violated=True
+
+=== D. Example 2 non-vacuity (P=1, Q=1, g=0, h=1) ===
+  L=  0: eq8=True, eq9_grid=False
+  L=1/2: eq8=True, eq9_grid=False
+  L=  1: eq8=True, eq9_grid=True
+  L=  2: eq8=True, eq9_grid=True
+
+=== E. Positive CFL predicate ===
+  [((1, 1, 1), True), ((1, 1, 2), True), ((2, 1, 1), False), ((255, 255, 65025), True), ((0, 1, 0), False)]
+
+=== F. Leapfrog dispersion & forcing decoupling (a=1, k=1, T0=2.5) ===
+  r=0.5 N=32: omega_err=-1.20551e-03 disp_exact=-1.20551e-03 diff_forcing=5.55e-16 k0=0.059160 exact_k0=0.058734
+  r=0.5 N=64: omega_err=-3.01242e-04 disp_exact=-3.01242e-04 diff_forcing=3.89e-15 k0=0.073812 exact_k0=0.073679
+    N32/N64 error ratio = 4.0018
+  r=0.9 N=32: omega_err=-3.06140e-04 disp_exact=-3.06140e-04 diff_forcing=1.11e-16 k0=0.066128 exact_k0=0.064593
+  r=0.9 N=64: omega_err=-7.63610e-05 disp_exact=-7.63610e-05 diff_forcing=2.22e-16 k0=0.064973 exact_k0=0.064593
+    N32/N64 error ratio = 4.0091
+  r=1.0 N=32: omega_err=+0.00000e+00 disp_exact=+0.00000e+00 diff_forcing=1.11e-16 k0=0.092066 exact_k0=0.089434
+  r=1.0 N=64: omega_err=-2.22045e-16 disp_exact=+0.00000e+00 diff_forcing=3.33e-16 k0=0.059160 exact_k0=0.058734
+    N32/N64 error ratio = nan
+
+=== G. CFL violation (r=1.05, N=64, T=40) ===
+  r=1.05 N=64 T=39.9964: |A_k1|=1.029e+71
