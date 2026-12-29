@@ -1,0 +1,49 @@
+﻿=== 1. Benchmark 1 (Tables 1 & 2, r=0.5, L=10 m, c=5000 m/s, T=8e-4 s) ===
+  N= 20 n= 16: u_grid=0.30993873 (tab 0.30993873), E_N=9.21732e-04 (tab 9.2173e-04), ratio=nan, p=nan
+  N= 40 n= 32: u_grid=0.30924739 (tab 0.30924739), E_N=2.30394e-04 (tab 2.3039e-04), ratio=4.000682, p=2.00025
+  N= 80 n= 64: u_grid=0.30907459 (tab 0.30907459), E_N=5.75960e-05 (tab 5.7596e-05), ratio=4.000171, p=2.00006 [exact=4.000171->4.0002, tab-div=4.000104->4.0001 vs printed 4.0001]
+  N=160 n=128: u_grid=0.30903139 (tab 0.30903139), E_N=1.43988e-05 (tab 1.4399e-05), ratio=4.000043, p=2.00002
+
+=== 2. Benchmark 2 (Table 4 PAK-Multiphysics, r=0.5, T=0.02 s) ===
+  -- Using printed V0=1570.796 --
+    N= 20: Emax=0.024274 (PAK 0.024275, p=nan) | ERMS=0.010044 (PAK 0.010044, p=nan) | ERMS_rel=1.4222% (PAK 1.4222%) | EA=0.1796% (asymp 0.1799%) | max|grid-closed|=3.66e-15
+    N= 40: Emax=0.006064 (PAK 0.006064, p=2.001) | ERMS=0.002507 (PAK 0.002507, p=2.002) | ERMS_rel=0.3547% (PAK 0.3547%) | EA=0.0449% (asymp 0.0450%) | max|grid-closed|=5.72e-15
+    N= 80: Emax=0.001515 (PAK 0.001515, p=2.000) | ERMS=0.000626 (PAK 0.000626, p=2.001) | ERMS_rel=0.0886% (PAK 0.0886%) | EA=0.0112% (asymp 0.0112%) | max|grid-closed|=1.43e-14
+    N=160: Emax=0.000379 (PAK 0.000383, p=2.000) | ERMS=0.000156 (PAK 0.000156, p=2.001) | ERMS_rel=0.0221% (PAK 0.0221%) | EA=0.0028% (asymp 0.0028%) | max|grid-closed|=2.93e-14
+  -- Using exact V0=500*pi --
+    N= 20: Emax=0.024274 (PAK 0.024275, p=nan) | ERMS=0.010044 (PAK 0.010044, p=nan) | ERMS_rel=1.4222% (PAK 1.4222%) | EA=0.1796% (asymp 0.1799%) | max|grid-closed|=2.72e-15
+    N= 40: Emax=0.006064 (PAK 0.006064, p=2.001) | ERMS=0.002507 (PAK 0.002507, p=2.002) | ERMS_rel=0.3547% (PAK 0.3547%) | EA=0.0450% (asymp 0.0450%) | max|grid-closed|=9.35e-15
+    N= 80: Emax=0.001515 (PAK 0.001515, p=2.000) | ERMS=0.000626 (PAK 0.000626, p=2.001) | ERMS_rel=0.0886% (PAK 0.0886%) | EA=0.0112% (asymp 0.0112%) | max|grid-closed|=1.73e-14
+    N=160: Emax=0.000379 (PAK 0.000383, p=2.000) | ERMS=0.000157 (PAK 0.000156, p=2.000) | ERMS_rel=0.0221% (PAK 0.0221%) | EA=0.0028% (asymp 0.0028%) | max|grid-closed|=2.05e-14
+
+=== 3. Table 4 LS-DYNA trends & conditional damping fit ===
+  N= 20: p(Emax)=nan, p(ERMS)=nan, p(ERMS_rel)=nan, p(EA)=nan, ERMS/Emax=0.42989
+  N= 40: p(Emax)=0.9551, p(ERMS)=0.9570, p(ERMS_rel)=0.9588, p(EA)=0.8631, ERMS/Emax=0.42934
+  N= 80: p(Emax)=0.9744, p(ERMS)=0.9746, p(ERMS_rel)=0.9755, p(EA)=0.9356, ERMS/Emax=0.42930
+  N=160: p(Emax)=0.9863, p(ERMS)=0.9865, p(ERMS_rel)=0.9868, p(EA)=0.9691, ERMS/Emax=0.42924
+  N=160 ratio LS-DYNA/PAK: Emax=37.8956x, ERMS=39.9359x
+  f(t)=t*sin(500*pi*t): t*=0.01902130 s, |f(t*)|=0.0190106544, j*=3043 (t=0.01901875 s)
+  ERMS/Emax exact: cont=0.429168, disc3201=0.429104 | /0.019: cont=0.429408, disc3201=0.429341, cycle-avg=0.429735
+  Damped-CD fit from Emax at t=0.019 s (using printed V0=1570.796):
+    N= 20: alpha=6.2006 s^-1, Q_eff=0.05026, pred ERMS=0.047775 (tab 0.047088), pred EA=1.0532% (tab 1.0284%), exp(-2*alpha*0.019) loss=20.99%
+    N= 40: alpha=3.0845 s^-1, Q_eff=0.05000, pred ERMS=0.024325 (tab 0.024257), pred EA=0.5699% (tab 0.5654%), exp(-2*alpha*0.019) loss=11.06%
+    N= 80: alpha=1.5415 s^-1, Q_eff=0.04998, pred ERMS=0.012348 (tab 0.012344), pred EA=0.2965% (tab 0.2956%), exp(-2*alpha*0.019) loss=5.69%
+    N=160: alpha=0.7710 s^-1, Q_eff=0.04999, pred ERMS=0.006231 (tab 0.006230), pred EA=0.1513% (tab 0.1510%), exp(-2*alpha*0.019) loss=2.89%
+  Implied squared-amplitude drop 1-(1-0.014514)^2 = 2.8817% (ratio to 0.0025% = 1152.69x)
+
+=== 4. Wave-track probe (k=pi/10, N=20, dx=0.5 m, T=8e-4 s) ===
+  r=1.000 (dt=1.00e-04 s, n= 8): dphi=-2.220446049e-16 rad, B1_grid_E20=3.8858e-16, B2_amp_overshoot=0.41242%
+  r=0.500 (dt=5.00e-05 s, n=16): dphi=-9.693193786e-04 rad, B1_grid_E20=9.2173e-04, B2_amp_overshoot=0.18000%
+  r=0.250 (dt=2.50e-05 s, n=32): dphi=-1.211019045e-03 rad, B1_grid_E20=1.1515e-03, B2_amp_overshoot=0.12214%
+  r=0.125 (dt=1.25e-05 s, n=64): dphi=-1.271404718e-03 rad, B1_grid_E20=1.2089e-03, B2_amp_overshoot=0.10770%
+  r->0+  (semi-discrete): dphi=-1.291529790e-03 rad
+  Phase lag increase r=0.5 -> r=0.25: +24.934988%
+  Phase lag increase r=0.5 -> r->0+:  +33.240892%
+
+=== 5. Positive & Negative Controls ===
+  [POS] Exact Fraction r=1 recurrence (N=4 mode-2, 1 period): PASS (exact identity)
+  [NEG] CFL violated r=1.05 checkerboard after 40 steps: max|u|=2.439e+10 (unstable)
+  [NEG] Pure phase-drift g(t)=t*cos(500*pi*t): disc3201 ERMS/Emax=0.40869, cycle-avg 1/sqrt(6)=0.40825 (vs linear damping 0.42910)
+  [NEG] B2 r=1, N=20: u1=V0*dt gives amp=1.004124, u1=sin(w1*dt) gives amp=1.000000000000000
+
+ALL ASSERTIONS PASSED.
