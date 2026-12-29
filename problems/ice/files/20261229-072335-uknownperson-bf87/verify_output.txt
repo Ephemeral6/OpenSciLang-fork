@@ -1,0 +1,99 @@
+=== 1. OpenAlex DOI metadata & quote verification ===
+OpenAlex batch fetched 15/15 works (HTTP 200)
+[Takeuchi 2008] (2008) title='Development of an Efficient Geometry Optimization Method for Water Clusters' ab_len=603
+    quote 'TIP4P clusters of 25, 28, 29, and 30 molecules': MATCH
+    quote 'failed to reproduce the previously reported global mini': MATCH
+[Kazachenko & Thakkar 2010] (2010) title='Are there any magic numbers for water nanodroplets, (H2O)n, in the range 36 ≤n≤ 50?' ab_len=543
+    quote 'Clusters of 43, 46, and 48 water molecules appear to be': MATCH
+    quote 'clathrate-like structure with a coiled water heptamer i': MATCH
+[Kazachenko & Thakkar 2013] (2013) title='Water nanodroplets: Predictions of five model potentials' ab_len=732
+    quote 'n = 51 cluster': MATCH
+    quote 'exceptionally stable for all five potentials': MATCH
+    quote 'inner core': MATCH
+[Kazimirski & Buch 2003] (2003) title='Search for Low Energy Structures of Water Clusters (H2O)n, n = 20−22, 48, 123, and 29' ab_len=925
+    quote 'n = 48 and 123, crystallinity was lost': MATCH
+    quote 'n = 293': MATCH
+    quote 'crystal core': MATCH
+[Buch et al. 2004] (2004) title='Solid water clusters in the size range of tens–thousands of H 2 O: a combined computa' ab_len=1253
+    quote 'crystal core': MATCH
+    quote 'a few hundred': MATCH
+    quote 'compact-amorphous': MATCH
+[Bandow & Hartke 2006] (2006) title='Larger Water Clusters with Edges and Corners on Their Way to Ice: Structural Trends E' ab_len=1353
+    quote 'may start to be competitive already at cluster sizes ab': MATCH
+[Farrell & Wales 2014] (2014) title='Clusters of Coarse-Grained Water Molecules' ab_len=1086
+    quote 'rather patchy': MATCH
+    quote 'premature emergence of bulk-like structure': MATCH
+[Johnston & Molinero 2012] (2012) title='Crystallization, Melting, and Structure of Water Nanoparticles at Atmospherically Rel' ab_len=1772
+    quote 'Gibbs': MATCH
+[Pradzynski et al. 2012] (2012) title='A Fully Size-Resolved Perspective on the Crystallization of Water Clusters' ab_len=939
+    quote '275': MATCH
+    quote 'onset of crystallization': MATCH
+[Buck et al. 2014] (2014) title='A size resolved investigation of large water clusters' ab_len=988
+    quote 'below n = 200 at higher temperatures': MATCH
+    quote 'above n = 400 at lower temperatures': MATCH
+[Moberg et al. 2019] (2019) title='The end of ice I' ab_len=953
+    quote '90': MATCH
+[Lanza 2023] (2023) title='Water model for hydrophobic cavities: structure and energy from quantum-chemical calc' ab_len=1292
+[Abella et al. 2023] (2023) title='Many-Body Contributions in Water Nanoclusters' ab_len=1033
+    quote '5%': MATCH
+[Hartke 2024] (2024) title='On the brink of self-hydration: the water heptadecamer' ab_len=805
+    quote 'contradicting results': MATCH
+[Hernandez-Rojas et al. 2026] (2026) title='Energy landscapes of the water hexamer and octamer for the MB-pol and TIP4P/2005 pote' ab_len=1304
+    quote 'including the global minimum itself': MATCH
+
+=== 2. Europe PMC full-text verification (Moberg 2019 & Jordan 2019) ===
+[Moberg 2019] PMC6900515 HTTP=ERR:The read operation timed out
+[Jordan 2019] PMC6900708 HTTP=ERR:The read operation timed out
+
+=== 3. CCD TIP4P page + water.py positive control ===
+CCD TIP4P page HTTP=200 len=9127
+  contains '-872.98875': True
+  contains '-916.70743': True
+  contains 'TIP4P-20': True
+  contains 'TIP4P-21': True
+  TIP4P xyz links: min=2, max=21, count=20
+  license mention ('CC BY'|'GPL'|'MIT'|'license'): False
+  download TIP4P-20.xyz HTTP=200 len=2389
+  download TIP4P-21.xyz HTTP=200 len=2506
+  water.py exit=0
+    TIP4P-20.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+    TIP4P-21.xyz: tip4p  n = 21  E = -916.7075 kJ/mol  per molecule -43.6527  hydrogen bonds 37  Ih 0  Ic 0  largest group 0  ice core: no
+
+=== 4. Hartke group TTM2-F water clusters page ===
+Hartke page HTTP=200 len=53197
+  contains '-1629.658': True
+  total .xyz href links: 29, sample=['http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/06.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/07.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/08.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/09.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/10.xyz'] ... ['http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/30.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/31.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/32.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/33.xyz', 'http://ravel.pctc.uni-kiel.de/wp-content/uploads/ttm2-f-water-clusters/34.xyz']
+  mentions '90' or '105' xyz link: False
+
+=== 5. OpenAlex counterexample searches (n > 55 TIP4P/TIP4P-2005/TIP4P-Ice/MB-pol global minima) ===
+  Query: TIP4P "global minimum" water cluster "60" OR "80" OR "100" OR "123" -> HTTP=200
+    (2018) Exploring the Rich Potential Energy Surface of (H2O)11 and Its Physical Implications | https://doi.org/10.1021/acs.jctc.7b00938
+    (2009) The thermodynamic and ground state properties of the TIP4P water octamer | https://doi.org/10.1063/1.3259047
+    (2008) The importance of multipole moments when describing water and hydrated amino acid cluster  | https://doi.org/10.1080/00268970802060708
+    (2007) Global Potential Energy Minima of (H2O)nClusters on Graphite | https://doi.org/10.1021/jp074249f
+    (2010) Free energy changes in water clusters | https://doi.org/10.23860/diss-2404
+  Query: "TIP4P/2005" "global minima" water cluster -> HTTP=200
+    (2010) Nuclear Quantum Effects in Water Clusters: The Role of the Molecular Flexibility | https://doi.org/10.1021/jp910770y
+    (2013) Water nanodroplets: Predictions of five model potentials | https://doi.org/10.1063/1.4804399
+    (2026) Energy landscapes of the water hexamer and octamer for the MB-pol and TIP4P/2005 potential | https://doi.org/10.1063/5.0317247
+    (2023) Rotational dive into the water clusters on a simple sugar substrate | https://doi.org/10.1073/pnas.2214970120
+    (2026) Ionic doping effects on the thermodynamics and infrared spectra of water clusters | https://doi.org/10.1016/j.cplett.2026.143178
+  Query: "TIP4P/Ice" "global minimum" water cluster -> HTTP=200
+    (2018) Developing water and methane potentials for MD simulations of methane clathrate hydrate | None
+    (2023) An extensive assessment of the performance of pairwise and many-body interaction potential | https://doi.org/10.1039/d2cp03241d
+    (2012) Computational Studies of Chemical Systems: I. A Molecular Dynamics Simulation of Methane H | None
+    (2020) Study of phase transformation of matter through topological coordinates | https://doi.org/10.70675/b219df95zaf25z430cz9880z5b94c6b69566
+    (2018) The quantum mechanics-based polarizable force field for water simulations | https://doi.org/10.1063/1.5042658
+  Query: "MB-pol" "global minimum" water cluster -> HTTP=200
+    (2016) On the accuracy of the MB-pol many-body potential for water: Interaction energies, vibrati | https://doi.org/10.1063/1.4967719
+    (2015) On the representation of many-body interactions in water | https://doi.org/10.1063/1.4930194
+    (2019) Machine learning coarse grained models for water | https://doi.org/10.1038/s41467-018-08222-6
+    (2026) Energy landscapes of the water hexamer and octamer for the MB-pol and TIP4P/2005 potential | https://doi.org/10.1063/5.0317247
+    (2026) Energy Landscapes of the Water Hexamer and Octamer for the MB-pol and TIP4P/2005 potential | https://doi.org/10.60893/figshare.jcp.c.8258485
+
+=== 6. Exact unit-conversion check on Lanza 2023 quote (0.1-0.5% vs 0.06-0.23 kcal/mol) ===
+  E_123/123 = -49.0094 kJ/mol = -11.7135 kcal/mol
+  0.1-0.5% of |E/n| = 0.0117-0.0586 kcal/mol/mol (total 6.03-30.14 kJ/mol)
+  0.06-0.23 kcal/mol/mol = 0.51%-1.96% of |E/n| (total 30.88-118.37 kJ/mol)
+
+DONE
