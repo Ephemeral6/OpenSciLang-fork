@@ -11842,7 +11842,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45407,6 +45407,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-040904-uknownperson-8e0d.md"
+ },
+ {
+  "id": "20261229-041234-uknownperson-0502",
+  "problem": "pool",
+  "title": "核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾",
+  "titles": {
+   "en": "Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041234",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-f0a483106e3d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041234-uknownperson-0502.md"
  },
  {
   "id": "20261229-041251-uknownperson-1ebe",

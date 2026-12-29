@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 21:16 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 21:16 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/7c34114b83645d79c3d84890f072aecc01190bf1/contributions/rain-47ae436d6c51/causal-weighting-label-scramble-pvalue-and-quantile-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-f0a483106e3d/original.json)，80 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](20261229-041234-uknownperson-0502.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 
 ## 参与
 

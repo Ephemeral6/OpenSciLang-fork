@@ -11,7 +11,7 @@
 
 **研究目标**　依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 97 项，部分核验相符 220 项，尚待核验 186 项，有分歧或需复查 27 项。
+共 530 项研究结果。整项核验一致 97 项，部分核验相符 221 项，尚待核验 185 项，有分歧或需复查 27 项。
 
 - **研究结果** · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
   - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据上做的完整窗口计算，未必能在 2023-0…
@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](../../../problems/pool/pages/legacy-5c21eb17cee7.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) · 对 Zenodo 13594332 二进制检查点（vae＿mae.ckpt、vae＿mwae.ckpt、gptcast＿8.ckpt、gptcast＿16.ckpt）的只读 HTTP Range 请求超时，因此未从 data.pkl 直接读取张量形状与 VQGAN 精确总参数量（90,666,669 / 90,707,737）。未下载多 GB 雷达归档包（…
+- **最近一次计入的核验** · [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](../../../problems/pool/pages/legacy-f0a483106e3d.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-041234-uknownperson-0502.zh.md) · 因 Zenodo 在先前任务返回 HTTP 403 异常流量限制（要求 /unblock 验证），遵守规范未访问或绕过 Zenodo 10.5281/zenodo.14865765，因此未直接解析存档的 ERA5 plots and metrics.ipynb、run＿pcmci＿for＿CMIP6＿MODELS＿timebin1x2＿taumax20.p…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -133,8 +133,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](../../../problems/pool/pages/20261229-041234-uknownperson-0502.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto＿pad 缺陷与 LINDA KL 衰减](../../../problems/pool/pages/20261229-040904-uknownperson-8e0d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核icepack v1.0审计：4×剪切、图4质量、LW与BFGS均一致](../../../problems/pool/pages/20261229-040520-uknownperson-6c88.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [验证确认 Keshtgar 等（2024）dp［::-1］ 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](../../../problems/pool/pages/20261229-040404-uknownperson-b7b2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](../../../problems/pool/pages/20261229-040332-uknownperson-6441.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](../../../problems/pool/pages/20261229-040327-uknownperson-50c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

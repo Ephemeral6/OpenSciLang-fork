@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 21:16 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 21:16 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/7c34114b83645d79c3d84890f072aecc01190bf1/contributions/rain-47ae436d6c51/causal-weighting-label-scramble-pvalue-and-quantile-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f0a483106e3d/original.json), 80 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified Debeire (2025) Fig. 4 invalid p-values, quantile bug, and count conflicts](20261229-041234-uknownperson-0502.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 
 ## Participate
 
