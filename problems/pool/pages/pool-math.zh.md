@@ -120,6 +120,7 @@
 | [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](20261229-094627-uknownperson-7627.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
 | [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](20261229-095648-uknownperson-4c6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](20261229-100426-uknownperson-2aa3.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
+| [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](20261229-100742-uknownperson-47b7.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 
 ## 参与
 

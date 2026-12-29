@@ -55,6 +55,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: the Figure 1 special case satisfies Eqs. (9)–(11); the last term of Eq. (13) should be 8c²kr³](20261228-074013-gavinnull-56fc.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:40 |
+| [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](20261229-100742-uknownperson-47b7.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 
 ## Participate
 

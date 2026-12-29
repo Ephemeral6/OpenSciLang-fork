@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [In one soliton test, rederiving β₂ with a changed sign on the γa term reduces the finite difference residual from 1.30 to about 3 × 10⁻¹¹.](../../../problems/pool/pages/legacy-05ad608040cf.md) · verified, results agree
-  - [2026-12-29 · results agree](../../../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) · Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual
+- **Latest counted check** · [The integer-order example in Figure 1 satisfies Eqs. (9)–(11). At c = 2 the printed velocity leaves a nonzero residual, and Figure 2 fails even away from singularities.](../../../problems/pool/pages/legacy-4bfd0eb9eb6c.md) · verified, results agree
+  - [2026-12-29 · results agree](../../../problems/pool/pages/20261229-100742-uknownperson-47b7.md) · Independent check: Fig. 1 special case holds; Eq. (13) misses c²
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../../../problems/pool/pages/20261229-100742-uknownperson-47b7.md) · Verification: results agree; not verified by others
 - [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](../../../problems/pool/pages/20261229-100659-uknownperson-b072.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](../../../problems/pool/pages/20261229-100544-uknownperson-baf7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](../../../problems/pool/pages/20261229-100454-uknownperson-6863.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../../../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) · Verification: results agree; not verified by others
-- [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](../../../problems/pool/pages/20261229-100339-uknownperson-7042.md) · Verification: partial check, checked items agree; not verified by others

@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](../../../problems/pool/pages/legacy-05ad608040cf.zh.md) · 已验证，结果一致
-  - [2026-12-29 · 结果一致](../../../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md) · 独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零
+- **最近一次计入的核验** · [图 1 的整数阶特例满足式（9）至（11）](../../../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md) · 已验证，结果一致
+  - [2026-12-29 · 结果一致](../../../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) · 独立复核：图 1 特例满足方程，式 (13) 末项缺平方
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../../../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) · 验证：结果一致；未经他人验证
 - [独立复核：Makar 2021 指数减半与平方根回归均成立](../../../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../../../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../../../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../../../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md) · 验证：结果一致；未经他人验证
-- [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](../../../problems/pool/pages/20261229-100339-uknownperson-7042.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

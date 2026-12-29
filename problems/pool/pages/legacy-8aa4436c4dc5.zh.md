@@ -52,6 +52,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：表 2 幂律分布函数是 n=6.63 多方球，质量无界，42 个数值全部复现](20261227-024101-ephemeral6-173c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
+| [独立复核：超Plummer幂律模型质量发散与截距回归均成立](20261229-095531-uknownperson-2ed8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 
 ## 参与
 

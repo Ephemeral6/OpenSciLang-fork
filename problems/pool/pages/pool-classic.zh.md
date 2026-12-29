@@ -329,6 +329,7 @@
 | [复核零母线并联反例、舍入结合律与内核审计（已核一致）](20261229-092653-uknownperson-4ae2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 | [独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式](20261229-094423-uknownperson-22cf.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 | [复核一致：牛顿推论一恒等式、i16 界与证据包（部分核验）](20261229-094503-uknownperson-8061.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
+| [独立复核：超Plummer幂律模型质量发散与截距回归均成立](20261229-095531-uknownperson-2ed8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 
 ## 参与
 

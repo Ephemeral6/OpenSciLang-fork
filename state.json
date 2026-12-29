@@ -57898,6 +57898,32 @@
   "path": "problems/crystals/entries/20261229-095312-uknownperson-bc0a.md"
  },
  {
+  "id": "20261229-095531-uknownperson-2ed8",
+  "problem": "pool",
+  "title": "独立复核：超Plummer幂律模型质量发散与截距回归均成立",
+  "titles": {
+   "en": "Independent verification: super-Plummer mass divergence and intercept regression hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-095531",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-8aa4436c4dc5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_super_plummer.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-095531-uknownperson-2ed8.md"
+ },
+ {
   "id": "20261229-095533-uknownperson-1ff8",
   "problem": "oracle-bones",
   "title": "独立复核：甲骨语料与字框分类全部重现，外部文献未核",
@@ -58205,5 +58231,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-100659-uknownperson-b072.md"
+ },
+ {
+  "id": "20261229-100742-uknownperson-47b7",
+  "problem": "pool",
+  "title": "独立复核：图 1 特例满足方程，式 (13) 末项缺平方",
+  "titles": {
+   "en": "Independent check: Fig. 1 special case holds; Eq. (13) misses c²"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100742",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-4bfd0eb9eb6c",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_fsh.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100742-uknownperson-47b7.md"
  }
 ]

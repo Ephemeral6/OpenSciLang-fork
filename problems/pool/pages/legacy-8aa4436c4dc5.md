@@ -54,6 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42 Halo 02 numbers match](20261227-024101-ephemeral6-173c.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:41 |
+| [Independent verification: super-Plummer mass divergence and intercept regression hold](20261229-095531-uknownperson-2ed8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 
 ## Participate
 

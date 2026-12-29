@@ -66,12 +66,14 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](pages/20261229-100742-uknownperson-47b7.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](pages/20261229-100659-uknownperson-b072.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](pages/20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](pages/20261229-100454-uknownperson-6863.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](pages/20261229-100426-uknownperson-2aa3.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](pages/20261229-100339-uknownperson-7042.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](pages/20261229-095648-uknownperson-4c6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
+| [Independent verification: super-Plummer mass divergence and intercept regression hold](pages/20261229-095531-uknownperson-2ed8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](pages/20261229-094940-uknownperson-6695.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](pages/20261229-094627-uknownperson-7627.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
 | [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)](pages/20261229-094503-uknownperson-8061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](pages/20261229-094046-uknownperson-3e76.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](pages/20261229-094041-uknownperson-e203.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [Independent check of Jin & Li (2023) sink/source reversal and missing 1:3 resonance](pages/20261229-094021-uknownperson-1cbe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
-| [Independent check: Table 1 t reproduces from nominal composition](pages/20261229-093949-uknownperson-b8cb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
-| [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold](pages/20261229-093856-uknownperson-c49f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
 
 ## Participate
 
