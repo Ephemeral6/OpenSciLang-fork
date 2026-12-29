@@ -66,8 +66,11 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](pages/20261229-041523-uknownperson-e1ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
+| [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](pages/20261229-041437-uknownperson-7e2f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 | [复核电路组合反例与内核审计：五类边界与可达域指标均证实](pages/20261229-041251-uknownperson-1ebe.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
 | [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](pages/20261229-041234-uknownperson-0502.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
+| [独立核验确认 Barry et al. (2023) AMT 的表格/单位矛盾、式 (A12) 积分缺陷、PVRAD 导数错误与损坏的 LM 更新](pages/20261229-040904-uknownperson-1aef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto_pad 缺陷与 LINDA KL 衰减](pages/20261229-040904-uknownperson-8e0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [独立复核icepack v1.0审计：4×剪切、图4质量、LW与BFGS均一致](pages/20261229-040520-uknownperson-6c88.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 | [验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](pages/20261229-040404-uknownperson-b7b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
@@ -83,9 +86,6 @@
 | [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](pages/20261229-035937-uknownperson-a483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:59 |
 | [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](pages/20261229-035830-uknownperson-7bc0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
 | [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](pages/20261229-035807-uknownperson-60e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
-| [部分核验 Menura 复核：方程与 v1.0 代码缺陷均成立，图件未目检](pages/20261229-035725-uknownperson-74c1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
-| [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](pages/20261229-035708-uknownperson-5953.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:57 |
-| [复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实](pages/20261229-035639-uknownperson-372b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Feynman724 · 12-24 21:16 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 21:16 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/99d88fc8605efa36266cd780a26bb394667d5191/contributions/photovoltaic-3420dc37af8f/pvrad-uncertainty-lm-integral-tables-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-03fc4294fe54/original.json), 68 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification confirms Barry et al. (2023) AMT table/unit contradictions, Eq. (A12) integral flaw, PVRAD derivative bug, and broken LM update](20261229-040904-uknownperson-1aef.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 
 ## Participate
 

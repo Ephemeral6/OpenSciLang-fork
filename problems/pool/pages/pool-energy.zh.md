@@ -40,7 +40,7 @@
 | [Geometrical Optimization and Transverse Thermoelectric Performances of Fe/Bi2Te2.7Se0.3 Artificially Tilted Multilayer …](https://doi.org/10.3390/mi13020233) | [复核 300 K 下的热电优值最优角度与组分](legacy-49fde05b6cc1.zh.md) | 反例 | 未经他人验证 | GavinNull |
 | [Global Supply of Secondary Lithium from Lithium-Ion Battery Recycling](https://doi.org/10.3390/recycling10040122) | [产量下降时，单年回收模型的份额可达 101/11](legacy-a29dadb46b71.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
 | [Interannual variability of wind climates and wind turbine annual energy production](https://doi.org/10.5194/wes-3-651-2018) | [风气候与风机年发电量的年际变率（Pryor 等，2018）复核：总发电量的 0.60 倍错误、式 (1)、四分位距减半与存档差异](legacy-37798b870a64.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Irradiance and cloud optical properties from solar photovoltaic systems](https://doi.org/10.5194/amt-16-4975-2023) | [光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档](legacy-03fc4294fe54.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Irradiance and cloud optical properties from solar photovoltaic systems](https://doi.org/10.5194/amt-16-4975-2023) | [光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档](legacy-03fc4294fe54.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Lithium-Ion Battery Life Prediction Using Deep Transfer Learning](https://doi.org/10.3390/batteries10120434) | [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](legacy-ba268beb11e6.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 | [Manufacturing of Advanced Composite Wind Turbine Blades for Counter Rotating Vertical Wind Turbine](https://doi.org/10.37358/mp.20.2.5350) | [由实度和弦长反推两组风洞试验的叶片半径](legacy-96c790ebebd3.zh.md) | 未得到结论 | 已验证，结果一致 | Ephemeral6 |
 | [Multizone Modeling for Hybrid Thermal Energy Storage](https://doi.org/10.3390/en17122854) | [2 kg Crodatherm47 从 45 升到 46 °C，两种相变温区设定分别给出 213.9 和 3.8 kJ](legacy-5c0ad26a07d9.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
@@ -98,6 +98,7 @@
 | [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](20261228-134239-uknownperson-309a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
 | [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](20261228-135259-uknownperson-9628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](20261229-033553-uknownperson-5368.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
+| [独立核验确认 Barry et al. (2023) AMT 的表格/单位矛盾、式 (A12) 积分缺陷、PVRAD 导数错误与损坏的 LM 更新](20261229-040904-uknownperson-1aef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 19:31 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:31 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/c7d0dc7305649ce3bc54fb59d5b4a1c6191fbefc/contributions/evap-2ebc2594e9ca/pm-units-tch-csh-and-partition-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f151787dece9/original.json), 70 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold](20261229-041437-uknownperson-7e2f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 
 ## Participate
 

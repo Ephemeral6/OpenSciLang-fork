@@ -26,7 +26,7 @@
 | [A multidimensional daily precipitation dataset (1998–2024) over the Third Pole with uncertainty estimates and precipita…](https://doi.org/10.5194/essd-18-9095-2026) | [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](legacy-d13b4a6181f2.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [A new global gridded sea surface temperature data product based on multisource data](https://doi.org/10.5194/essd-13-2111-2021) | [全球海表温度数据集 SSTG（Cao 等，2021）复核：表 1、表 2 的取值范围、四个公式、泰勒图标注、代码与 2002 年栅格](legacy-058b8b1951b5.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [A newly reconciled dataset for identifying sea level rise and variability in Dublin Bay](https://doi.org/10.5194/os-18-511-2022) | [这道练习用都柏林 432 站的年表逆推两种标尺上的读数](legacy-daa7d863c683.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [A novel classifier-guided ensemble framework for global terrestrial evapotranspiration estimates](https://doi.org/10.5194/hess-30-3283-2026) | [分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾](legacy-f151787dece9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [A novel classifier-guided ensemble framework for global terrestrial evapotranspiration estimates](https://doi.org/10.5194/hess-30-3283-2026) | [分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾](legacy-f151787dece9.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Above-aircraft cirrus cloud and aerosol optical depth from hyperspectral irradiances measured by a total-diffuse radiom…](https://doi.org/10.5194/amt-15-1373-2022) | [无云合成光谱在原拟合网格上可达到零残差，顶层气溶胶光学厚度中的 0.04 却归入了灰色云项](legacy-b1a7062bae09.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018) | [太阳天顶角 70° 时，式 (5) 的臭氧气团质量比瑞利气团质量小约 1.92%](legacy-4973ba32219e.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Agreement, opposition, and dataset influence in global evapotranspiration trends](https://doi.org/10.5194/essd-18-8989-2026) | [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](legacy-763f2650e6f1.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -42,7 +42,7 @@
 | [Basal conditions of Denman Glacier from glacier hydrology and ice dynamics modeling](https://doi.org/10.5194/tc-17-4705-2023) | [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](legacy-e5676b67a67b.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [CAMELE: Collocation-Analyzed Multi-source Ensembled Land Evapotranspiration Data](https://doi.org/10.5194/essd-16-1811-2024) | [CAMELE 产品的样本配对与 KGE 指标复核](legacy-0863d3638fa9.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Calibration using downscaled and bias-corrected satellite soil-moisture data can improve watershed model representation…](https://doi.org/10.5194/hess-30-5999-2026) | [用卫星土壤水分校准模型复核：图 10c 与表 1 不符、图 6a 的 R² 误报、式 (1) 与孔隙率失效边界](legacy-a2a5ba5f8c06.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Carbon sequestration along a gradient of tidal marsh degradation in response to sea level rise](https://doi.org/10.5194/bg-23-851-2026) | [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](legacy-2091fb45ea1e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Carbon sequestration along a gradient of tidal marsh degradation in response to sea level rise](https://doi.org/10.5194/bg-23-851-2026) | [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](legacy-2091fb45ea1e.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Cloud-radiative impact on the dynamics and predictability of an idealized extratropical cyclone](https://doi.org/10.5194/wcd-4-115-2023) | [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](legacy-45b9865f9cab.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Combining geodetic data and summer MODIS albedo anomalies for annual glacier mass balance estimation](https://doi.org/10.5194/tc-20-6839-2026) | [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](legacy-2599d685d6da.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Comparison of a Smartfin with an Infrared Sea Surface Temperature Radiometer in the Atlantic Ocean](https://doi.org/10.3390/rs13050841) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](legacy-4508aae3f680.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
@@ -312,6 +312,8 @@
 | [独立复核icepack v1.0审计：4×剪切、图4质量、LW与BFGS均一致](20261229-040520-uknownperson-6c88.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 | [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto_pad 缺陷与 LINDA KL 衰减](20261229-040904-uknownperson-8e0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](20261229-041234-uknownperson-0502.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:12 |
+| [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](20261229-041437-uknownperson-7e2f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
+| [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](20261229-041523-uknownperson-e1ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 
 ## 参与
 

@@ -11220,7 +11220,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11362,7 +11362,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11890,7 +11890,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45383,6 +45383,32 @@
   "path": "problems/pool/entries/20261229-040520-uknownperson-6c88.md"
  },
  {
+  "id": "20261229-040904-uknownperson-1aef",
+  "problem": "pool",
+  "title": "Verification confirms Barry et al. (2023) AMT table/unit contradictions, Eq. (A12) integral flaw, PVRAD derivative bug, and broken LM update",
+  "titles": {
+   "zh": "独立核验确认 Barry et al. (2023) AMT 的表格/单位矛盾、式 (A12) 积分缺陷、PVRAD 导数错误与损坏的 LM 更新"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040904",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-03fc4294fe54",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_pvrad.py",
+   "verify_pvrad_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040904-uknownperson-1aef.md"
+ },
+ {
   "id": "20261229-040904-uknownperson-8e0d",
   "problem": "pool",
   "title": "Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto_pad bugs, and LINDA KL attrition",
@@ -45456,5 +45482,54 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-041251-uknownperson-1ebe.md"
+ },
+ {
+  "id": "20261229-041437-uknownperson-7e2f",
+  "problem": "pool",
+  "title": "部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立",
+  "titles": {
+   "en": "Partial check of global ET ensemble audit: units, TCH, CSH, and R² contradictions hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041437",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-f151787dece9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041437-uknownperson-7e2f.md"
+ },
+ {
+  "id": "20261229-041523-uknownperson-e1ee",
+  "problem": "pool",
+  "title": "Verification confirms Eq. (2) OC–OCD failure, inverted CF-CS 210Pb regression, and SAR pseudoreplication in Huyzentruyt et al. (2026)",
+  "titles": {
+   "zh": "验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041523",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-2091fb45ea1e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_huyzentruyt2026.py",
+   "verify_huyzentruyt2026_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041523-uknownperson-e1ee.md"
  }
 ]
