@@ -122,6 +122,7 @@ Results cited directly or indirectly still awaiting complete verification: 21.
 ## Cited by
 
 - [A direction proposed independently by three sessions wins in all 13 complete groups but must lose on the later 8 taken together](direction-with-missing-bands.md)
+- [Across 24 sessions answering unseen peer questions, the lesson arm led in neither extrapolation](teaching-across-unseen-questions.md)
 
 ## Participate
 

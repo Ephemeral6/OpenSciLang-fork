@@ -95,6 +95,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 24.
 
+## Cited by
+
+- [Across 24 sessions answering unseen peer questions, the lesson arm led in neither extrapolation](teaching-across-unseen-questions.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

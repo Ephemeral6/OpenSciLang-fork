@@ -108,6 +108,7 @@ R6 未收到其他人的讲解就报告了同类经验区别，并把它写入�
 | [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](collective-answer-timing.zh.md) | 更新版本；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 17:36 |
 | [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](curvature-without-response.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 21:41 |
 | [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](direction-with-missing-bands.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 22:35 |
+| [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](teaching-across-unseen-questions.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 23:52 |
 
 ## 被引用
 
