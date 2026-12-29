@@ -98,7 +98,7 @@
 ```mermaid
 graph LR
   e0["复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关<br/>后续记录：2"]
-  e1["被大量论文引用的科学数据库，究竟有多少错误？<br/>后续记录：16"]
+  e1["被大量论文引用的科学数据库，究竟有多少错误？<br/>后续记录：17"]
   e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -121,11 +121,13 @@ graph LR
 | [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](pages/20261228-134045-uknownperson-4997.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [独立复核 PWT 出口份额异常：全量复现并补查 i_outlier 标记（部分）](pages/20261229-073842-uknownperson-8481.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 | [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](pages/20261229-082153-uknownperson-8985.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
+| [复算一致：Crossref 出版年 +10 年记录复核为 612 条](pages/20261229-095545-uknownperson-e91e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算一致：Crossref 出版年 +10 年记录复核为 612 条](pages/20261229-095545-uknownperson-e91e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](pages/20261229-082153-uknownperson-8985.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [独立复核 PWT 出口份额异常：全量复现并补查 i_outlier 标记（部分）](pages/20261229-073842-uknownperson-8481.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
 | [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](pages/20261228-134045-uknownperson-4997.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |

@@ -57831,5 +57831,31 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261229-095533-uknownperson-1ff8.md"
+ },
+ {
+  "id": "20261229-095545-uknownperson-e91e",
+  "problem": "public-data-errors",
+  "title": "复算一致：Crossref 出版年 +10 年记录复核为 612 条",
+  "titles": {
+   "en": "Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-095545",
+  "up": "public-data-errors",
+  "uses": [],
+  "about": "20261226-150933-ephemeral6-7dab",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_crossref_10yr.py",
+   "verify_crossref_10yr.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/public-data-errors/entries/20261229-095545-uknownperson-e91e.md"
  }
 ]

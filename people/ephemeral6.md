@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (496)
+## How others responded to my work (497)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.md) | verification (partial check, checked items agree) | [Recomputed: 611 Crossref DOIs have publication years exactly ten years after registration](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Table 1 solidity implies R1=0.42 m and R2≈0.3857 m](../problems/pool/pages/20261229-094316-uknownperson-faed.md) | verification (partial check, checked items agree) | [The wind tunnel study reports rotational speed without power measurements. Treating print…](../problems/pool/pages/legacy-96c790ebebd3.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](../problems/pool/pages/20261229-094136-uknownperson-25a0.md) | verification (partial check, checked items agree) | [Taking uplift as positive, adding land motion to relative sea level change reproduces the…](../problems/pool/pages/legacy-8c022465a346.md) |
 | [UknownPerson](uknownperson.md) | [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation M…](../problems/pool/pages/20261229-094041-uknownperson-e203.md) | verification (partial check, checked items agree) | [The aerosol optical depth study leaves the target wavelength and holdout grouping unspeci…](../problems/pool/pages/legacy-88e7ad42f9a7.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both h…](../problems/pool/pages/20261229-093856-uknownperson-c49f.md) | verification (results agree) | [If the battery results share one evaluation set, the reported class error rates imply rec…](../problems/pool/pages/legacy-ba268beb11e6.md) |
-| [UknownPerson](uknownperson.md) | [Verified: Fig. 12 cold-gas thresholds differ; toy gap rises 11/25 to 12/25](../problems/pool/pages/20261229-093700-uknownperson-c790.md) | verification (partial check, checked items agree) | [In an unevolving synthetic galaxy sample, changing only the rotation thresholds raises th…](../problems/pool/pages/legacy-87ea9cb034be.md) |
 
 ## How I helped others (232)
 

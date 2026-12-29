@@ -16,8 +16,8 @@
 - **研究结果** · [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](../../../problems/public-data-errors/pages/20261227-051738-uknownperson-3da0.zh.md) · 已验证，结果一致
   - 本记录确定的是数据变化机制：8 个值均早于对应的组成值删除/改挂，且都能由当时的组成值精确派生。尚无维护方对这 8 个值的明确回复，因此不称为“已确认错误”。issue ＃34 中 Dryer 称 fni 的三个值为“necessarily erroneous”，这也只直接覆盖 fni。
   - [2026-12-27 · 结果一致](../../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md) · 机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现
-- **最近一次计入的核验** · [复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数吻合](../../../problems/public-data-errors/pages/20261226-150925-ephemeral6-14c3.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md) · 未扫描 COD 全库（未复核第一轮所称 31 条中的其余 13 条，也未检索全库带修订注释条目）；未查 COD SVN 版本历史以确认机制顺序；未访问维护者补查所引 COD 数据字典和 IUCr CELLV01 网页；未判断现行晶胞参数本身的晶体学正确性；未向 COD 报告；未运行或导入作者程序 cod＿volume＿check.py。
+- **最近一次计入的核验** · [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](../../../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.zh.md) · 已验证，结果一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.zh.md) · 未逐字段比对 b10.csv 中 611 条记录的所有列值（仅比对 DOI 集合与全部汇总统计）；未访问各期刊落地页或 OAI-PMH 接口核实真实出版日期及是否确实运行 Janeway；未审查 Janeway 源码或定位 +10 年机制；未查 OpenAlex 等下游数据库是否沿用该年份；未核查偏移 90/100 年组出现同月日聚集的原因；未向维护方报告。
 - **部分核验** · [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../../../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md) · 部分核验，已核内容一致
   - [2026-12-29 · 部分核验，已核内容一致](../../../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.zh.md) · 因 dataverse.nl 返回 404/反爬拦截未取得 PWT 11.0，也未取得 GGDC Trade Detail 贸易明细文件或逐页核查两份指南/更新日志 PDF，未核实汇率折算剩余约 0.15–0.32 对数单位差异的内部机制，未联系 GGDC 确认，也未逐项复核原记录提及的第一轮 WDI 名义占比对照。
 
@@ -25,8 +25,8 @@
 
 ## 最近更新
 
+- [复算一致：Crossref 出版年 +10 年记录复核为 612 条](../../../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](../../../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier 标记（部分）](../../../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期吻合](../../../problems/public-data-errors/pages/20261228-134045-uknownperson-4997.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](../../../problems/public-data-errors/pages/20261228-132104-uknownperson-b5c6.zh.md) · 验证：结果一致；未经他人验证
-- [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](../../../problems/public-data-errors/pages/20261227-131150-gavinnull-1a2f.zh.md) · 验证：结果一致；未经他人验证
