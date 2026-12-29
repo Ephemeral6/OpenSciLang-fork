@@ -1,0 +1,119 @@
+# Output for record 20261229-084732-gavinnull-fae4 (remote Linux server, Intel Xeon Gold 6530; Python 3.12.3, NumPy 2.5.5, SciPy 1.18.1)
+# Run in one directory containing cert-R36.json (from record 20261227-031208-gavinnull-13c8) and the scripts.
+
+## 1. Construction for a = 0.784 (attached point table pts-a0784.npz)
+$ python construct.py cert-R36.json --a 784/1000 --rho0 361/10 --W 10 --cand 40 --seed 2 --out full_a784.npz
+slots 2171  lam' = 0.999996268885  rho_t <= 1.605800758  g = 1.085069  a = 0.784
+slot 0 shell r=0.974 n=14 total 14 attempts 1 (0s)
+slot 100 ramp r=4.700 n=25 total 806 attempts 3 (5s)
+slot 200 ramp r=6.700 n=12 total 2127 attempts 1 (9s)
+slot 300 ramp r=8.700 n=34 total 4606 attempts 2 (13s)
+slot 400 ramp r=10.700 n=48 total 8515 attempts 1 (18s)
+slot 500 ramp r=12.699 n=67 total 14075 attempts 1 (27s)
+slot 600 ramp r=14.699 n=81 total 21764 attempts 1 (37s)
+slot 700 ramp r=16.699 n=114 total 31817 attempts 1 (49s)
+slot 800 ramp r=18.699 n=141 total 44473 attempts 1 (65s)
+slot 900 ramp r=20.699 n=178 total 60312 attempts 1 (84s)
+slot 1000 ramp r=22.699 n=200 total 79394 attempts 1 (107s)
+slot 1100 ramp r=24.699 n=262 total 102131 attempts 1 (135s)
+slot 1200 ramp r=26.699 n=290 total 128886 attempts 1 (167s)
+slot 1300 ramp r=28.699 n=324 total 159962 attempts 1 (205s)
+slot 1400 ramp r=30.699 n=354 total 195673 attempts 1 (249s)
+slot 1500 ramp r=32.699 n=421 total 236319 attempts 1 (298s)
+slot 1600 ramp r=34.699 n=476 total 282279 attempts 1 (354s)
+slot 1700 tail r=36.690 n=590 total 335244 attempts 2 (458s)
+slot 1800 tail r=38.690 n=656 total 397588 attempts 2 (705s)
+slot 1900 tail r=40.690 n=726 total 466705 attempts 2 (972s)
+slot 2000 tail r=42.690 n=799 total 542955 attempts 2 (1269s)
+slot 2100 tail r=44.690 n=875 total 626684 attempts 2 (1591s)
+done: 689933 points, 0 failed slots, 1843s
+
+## 2. Exact checks for a = 0.784, the same points for a = 0.738863, and controls
+$ python pack.py full_a784.npz 2171 pts-a0784.npz
+689933 points packed; max |X|,|Y| = 16768626 16772350
+$ python verify_pts.py cert-R36.json pts-a0784.npz --a 784/1000 --rho0 361/10 --W 10 --procs 16
+slots 2171; points 689933; lam' = 0.999996268885; rho_t <= 1.605800758; g = W/(W-a) = 1.085069
+(1) every slot has n >= required count (total required 689933)
+(2) 689933 exact rational unit vectors; all radial intervals lie in r >= a
+(3) candidate pairs (nominal distance < a + 0.1): 1443935
+    all pairs have worst-case distance >= a; smallest worst-case distance^2 = 0.614684201 (a^2 = 0.614656000)
+(4) FCC density sqrt2/a^3 >= 2.934720 >= 1.742406 >= g*rho_t
+(5) lam' = lam/(1-eta) (F >= eta from lj-r36-fft-check): (1/2) int V dm at c = c_lo is exactly <= -9.124146198961
+(5) lam (F > 0 from 13c8 verify.py): (1/2) int V dm at c = c_lo is exactly <= -9.124145925245
+VALID (12s)
+$ python verify_pts.py cert-R36.json pts-a0784.npz --a 738863/1000000 --rho0 361/10 --W 10 --procs 16   (same points, smaller hard core of d058)
+slots 2171; points 689933; lam' = 0.999996268885; rho_t <= 1.605800758; g = W/(W-a) = 1.079781
+(1) every slot has n >= required count (total required 688116)
+(2) 689933 exact rational unit vectors; all radial intervals lie in r >= a
+(3) candidate pairs (nominal distance < a + 0.1): 826624
+    all pairs have worst-case distance >= a; smallest worst-case distance^2 = 0.614684201 (a^2 = 0.545918533)
+(4) FCC density sqrt2/a^3 >= 3.506091 >= 1.733914 >= g*rho_t
+(5) lam' = lam/(1-eta) (F >= eta from lj-r36-fft-check): (1/2) int V dm at c = c_lo is exactly <= -9.124146198961
+(5) lam (F > 0 from 13c8 verify.py): (1/2) int V dm at c = c_lo is exactly <= -9.124145925245
+VALID (9s)
+$ python verify_pts.py cert-R36.json pts-a0784.npz --a 784/1000 --rho0 361/10 --W 10 --procs 16 --corrupt   (negative control)
+slots 2171; points 689933; lam' = 0.999996268885; rho_t <= 1.605800758; g = W/(W-a) = 1.085069
+(1) every slot has n >= required count (total required 689933)
+(2) 689933 exact rational unit vectors; all radial intervals lie in r >= a
+(3) candidate pairs (nominal distance < a + 0.1): 1443933
+NOT VALID: 1 pairs closer than a, e.g. [(0, 1, 0.0)]
+$ python verify_pts.py cert-R36.json pts-a0784.npz --a 785/1000 --rho0 361/10 --W 10 --procs 16   (negative control: larger hard core)
+AssertionError: slots with too few points: [1672, 1683, 1694, 1708, 1728, 1806, 1809, 1828, 1841, 1854]
+$ python verify_pts.py cert-R36.json pts-a0784.npz --a 784/1000 --rho0 361/10 --W 5 --procs 16   (negative control: shorter junction)
+AssertionError
+
+## 3. Failed first attempt for a = 0.784 (default --cand 10 --seed 1): two inner slots could not be filled
+$ python construct.py cert-R36.json --a 784/1000 --rho0 361/10 --W 10 --out full_a784.npz
+slots 2171  lam' = 0.999996268885  rho_t <= 1.605800758  g = 1.085069  a = 0.784
+FAIL slot 11 ramp [2.5399,2.5599] need 10, best 7
+FAIL slot 38 ramp [3.4599,3.4798] need 22, best 18
+done: 689901 points, 2 failed slots, 2504s
+
+## 4. Separate construction for a = 0.738863 (point table not attached; superseded by the a = 0.784 table, which also passes for a = 0.738863 above)
+# Section 4 was run with an earlier verify_pts.py whose line (4) printed round-to-nearest values; the two VALID runs in section 2 were rerun with the attached version (directed rounding).
+$ python construct.py cert-R36.json --rho0 361/10 --W 4 --out full_W4.npz
+slots 1871  lam' = 0.999996268885  rho_t <= 1.605800758  g = 1.226566  a = 0.738863
+slot 0 shell r=0.974 n=14 total 14 attempts 1 (0s)
+slot 100 ramp r=4.700 n=25 total 806 attempts 2 (1s)
+slot 200 ramp r=6.700 n=12 total 2127 attempts 2 (2s)
+slot 300 ramp r=8.700 n=34 total 4606 attempts 1 (4s)
+slot 400 ramp r=10.700 n=48 total 8515 attempts 2 (7s)
+slot 500 ramp r=12.699 n=67 total 14075 attempts 1 (12s)
+slot 600 ramp r=14.699 n=81 total 21764 attempts 2 (19s)
+slot 700 ramp r=16.699 n=114 total 31817 attempts 2 (27s)
+slot 800 ramp r=18.699 n=141 total 44473 attempts 2 (39s)
+slot 900 ramp r=20.699 n=178 total 60312 attempts 2 (54s)
+slot 1000 ramp r=22.699 n=200 total 79394 attempts 1 (71s)
+slot 1100 ramp r=24.699 n=262 total 102131 attempts 2 (92s)
+slot 1200 ramp r=26.699 n=290 total 128886 attempts 2 (116s)
+slot 1300 ramp r=28.699 n=324 total 159962 attempts 2 (145s)
+slot 1400 ramp r=30.699 n=354 total 195673 attempts 2 (180s)
+slot 1500 ramp r=32.699 n=421 total 236319 attempts 1 (219s)
+slot 1600 ramp r=34.699 n=476 total 282279 attempts 2 (264s)
+slot 1700 tail r=36.690 n=667 total 337591 attempts 3 (331s)
+slot 1800 tail r=38.690 n=742 total 408053 attempts 4 (604s)
+done: 461912 points, 0 failed slots, 813s
+461912 points packed; max |X|,|Y| = 16772601 16776752
+pts-a0738863.npz: 3350949 bytes (directory listing line shortened)
+$ python verify_pts.py cert-R36.json pts-a0738863.npz --a 738863/1000000 --rho0 361/10 --W 4 --procs 16
+slots 1871; points 461912; lam' = 0.999996268885; rho_t <= 1.605800758; g = W/(W-a) = 1.226566
+(1) every slot has n >= required count (total required 461912)
+(2) 461912 exact rational unit vectors; all radial intervals lie in r >= a
+(3) candidate pairs (nominal distance < a + 0.1): 790111
+    all pairs have worst-case distance >= a; smallest worst-case distance^2 = 0.545947172 (a^2 = 0.545918533)
+(4) FCC density sqrt2/a^3 >= 3.506091 >= g*rho_t = 1.969621
+(5) lam' = lam/(1-eta) (F >= eta from lj-r36-fft-check): (1/2) int V dm at c = c_lo is exactly <= -9.124146198961
+(5) lam (F > 0 from 13c8 verify.py): (1/2) int V dm at c = c_lo is exactly <= -9.124145925245
+VALID (8s)
+$ python verify_pts.py cert-R36.json pts-a0738863.npz --W 4 --procs 16 --corrupt   (negative control)
+slots 1871; points 461912; lam' = 0.999996268885; rho_t <= 1.605800758; g = W/(W-a) = 1.226566
+(1) every slot has n >= required count (total required 461912)
+(2) 461912 exact rational unit vectors; all radial intervals lie in r >= a
+(3) candidate pairs (nominal distance < a + 0.1): 790111
+NOT VALID: 1 pairs closer than a, e.g. [(0, 1, 0.0)]
+$ python verify_pts.py cert-R36.json pts-a0738863.npz --W 3 --procs 16   (negative control: wider junction demand)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+$ python verify_pts.py cert-R36.json pts-a0738863.npz --a 7389/10000 --W 4 --procs 16   (negative control: larger hard core)
+           ^^^^^^^^^
+AssertionError: slots with too few points: [1828, 1870]
