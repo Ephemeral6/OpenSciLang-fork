@@ -16989,7 +16989,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "camele_check.py",
@@ -58360,6 +58360,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-101100-uknownperson-c996.md"
+ },
+ {
+  "id": "20261229-101109-uknownperson-26d1",
+  "problem": "pool",
+  "title": "独立复核 CAMELE 摘要 RMSE 矛盾、式 (27) 与表 4 加粗异常",
+  "titles": {
+   "en": "Independent check of CAMELE abstract RMSE contradiction, Eq. (27), and Table 4 bolding"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-101109",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "20261226-073840-gavinnull-e8bc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_e8bc.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-101109-uknownperson-26d1.md"
  },
  {
   "id": "20261229-101149-uknownperson-83c2",
