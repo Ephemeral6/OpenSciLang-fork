@@ -1,0 +1,171 @@
+﻿=== 1. ZENODO v1 vs v2 METADATA ===
+  Z1 (17903676): created= 2026-03-12T19:59:42.023987+00:00 pub= 2026-03-12 n= 47
+  Z2 (21049346): created= 2026-07-11T19:06:06.695825+00:00 pub= 2026-06-29 n= 47
+  Z2 desc snippet:  Daily, 4km estimates of surface flux equilibrium (SFE) ET across CONUS from McCormick et al. (2026) : McCormick, E. L., Sanders, L. E., McColl, K. A., &amp; Konings, A. G. (2026). Triple collocation validates CONUS-wide
+
+=== 2. READ-ONLY CODE LINES (commit dce524d9cb13) ===
+  [tc.py:138-143]
+    138:     # For days when any dataset is NaN, drop data for that day for all datasets
+    139:     # This SFE mask is already applied when SFE is created, so this step is somewhat redundant.
+    140:     sfe_mask = et['sfe'] < 0
+    141:     et_masked = et.where(~sfe_mask)
+    142:     return et_masked
+    143: 
+  [tc.py:319-323]
+    319:         #list_of_pairs = [(0, 1), (0, 2), (1, 2)], Q12 = 0, Q13 = 1, Q23 = 2
+    320:         correlations[0] = np.sqrt((covariances[0] * covariances[1]) / (variances[0] * covariances[2]))
+    321:         correlations[1] = np.sqrt((covariances[0] * covariances[2]) / (variances[1] * covariances[1]))
+    322:         correlations[2] = np.sqrt((covariances[1] * covariances[2]) / (variances[2] * covariances[0]))
+    323: 
+  [sfe.py:36-43]
+     36:     RV = 461.5 #J kg^-1 K^-1
+     37:     CP = 1005 #J kg^-1 K^-1
+     38:     LAMBDA = 2500800 #J kg^-1 
+     39: 
+     40:     # Open gridMET
+     41:     qa = xarray.open_mfdataset(paths = gridmet_dir + "/specific_humidity/sph*" +  str(year)  + ".nc") 
+     42:     qa = qa['specific_humidity'] #kg/kg 
+     43: 
+  [sfe.py:52-56]
+     52:     return bowen_ratio
+     53: 
+     54:    
+     55: def calculate_et(year, bowen_ds, era5_dir, ground_heat_flux):
+     56:     WATER_VAPORIZATION = 2260000 #J /kg
+  [era5land_process_LE.py:72-76]
+     72:             # Dividing latent heat of vaporization by seconds in a day gives units of W/kg
+     73:             # W/m2 divided by W/kg gives kg/m2/day which is mm/day
+     74:             latent_heat_of_vaporization = 2.45e6 # J/kg
+     75:             seconds_in_a_day = 86400 # seconds
+     76:             ds_daily['ET'] = ds_daily['slhf_Wm2_hourly'] / (latent_heat_of_vaporization / seconds_in_a_day)
+  [era5land_utils.py:88-91]
+     88:     # Convert the local_array to an xarray DataArray
+     89:     local_array_da = xr.DataArray(local_array, coords=[local_array[:,0,0], lat, lon], dims=['time_local', 'latitude', 'longitude'])
+     90: 
+     91:     # Create a new dataset with the updated time dimension
+  [era5land_utils.py:101-103]
+    101:     new_ds = new_ds.assign_coords({dim: ds.coords[dim] for dim in ds.coords if dim != time_name})
+    102:     new_ds = new_ds.assign_coords(time_local=local_array_da['time_local'])
+    103: 
+
+=== 3. SAVED NOTEBOOK CELLS (READ-ONLY) ===
+  Total notebook cells: 104
+  -- Cell 3 (code) --
+    SRC: lakes = lakes.head(4)
+  -- Cell 37 (code) --
+    SRC: sfe_rmse_rank = xr.DataArray(
+    SRC:     name='sfe_rmse_rank'
+  -- Cell 38 (code) --
+    SRC: sfe_rmse_rank_max = xr.DataArray(
+    SRC:     name='sfe_rmse_rank_max'
+    SRC: sfe_rank_max_renamed = sfe_rmse_rank_max.rename({'lon': 'x', 'lat': 'y'})
+    SRC: conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+    OUT: 
+    OUT:   conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+  -- Cell 39 (code) --
+    SRC: sfe_rank_renamed = sfe_rmse_rank.rename({'lon': 'x', 'lat': 'y'})
+    SRC: conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+    OUT: 
+    OUT:   conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+  -- Cell 42 (code) --
+    SRC: sfe_corr_rank = xr.DataArray(
+    SRC:     name='sfe_corr_rank'
+  -- Cell 43 (code) --
+    SRC: sfe_rank_renamed_corr = sfe_corr_rank.rename({'lon': 'x', 'lat': 'y'})
+    SRC: conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+    OUT: 
+    OUT:   conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+  -- Cell 44 (code) --
+    SRC: sfe_corr_rank_min = xr.DataArray(
+    SRC:     name='sfe_corr_rank_min'
+    SRC: sfe_rank_renamed_corr_min = sfe_corr_rank_min.rename({'lon': 'x', 'lat': 'y'})
+    SRC: conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+    OUT: 
+    OUT:   conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+  -- Cell 45 (code) --
+    SRC: print("Best dataset by correlation coefficient, where 1 is SFE, 2 is GLEAM, 3 is FLUXCOM, and 4 is ERA5:")
+    SRC: sfe_rank_renamed_corr_df = sfe_rank_renamed_corr.to_dataframe(name='sfe_corr_rank').reset_index()
+    SRC: print(sfe_rank_renamed_corr_df.groupby('sfe_corr_rank').count())
+    SRC: print("Best dataset by RMSE, where 1 is SFE, 2 is GLEAM, 3 is FLUXCOM, and 4 is ERA5:")
+    SRC: sfe_rank_renamed_rmse_df = sfe_rank_renamed.to_dataframe(name='sfe_rmse_rank').reset_index()
+    SRC: print(sfe_rank_renamed_rmse_df.groupby('sfe_rmse_rank').count())
+    OUT: Best dataset by correlation coefficient, where 1 is SFE, 2 is GLEAM, 3 is FLUXCOM, and 4 is ERA5:
+    OUT:                   y     x  spatial_ref
+    OUT: sfe_corr_rank                         
+    OUT: 0              2120  2120         2120
+    OUT: 1               115   115          115
+    OUT: 2               159   159          159
+    OUT: 3                33    33           33
+    OUT: 4              2725  2725         2725
+    OUT: Best dataset by RMSE, where 1 is SFE, 2 is GLEAM, 3 is FLUXCOM, and 4 is ERA5:
+    OUT:                   y     x  spatial_ref
+    OUT: sfe_rmse_rank                         
+    OUT: 0              2120  2120         2120
+    OUT: 1               164   164          164
+    OUT: 2                17    17           17
+  -- Cell 48 (code) --
+    SRC: conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+    OUT: 
+    OUT:   conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+  -- Cell 50 (code) --
+    SRC: sfe_corr_rank_index = ranks_corr[0, :, :]  # shape: (lat, lon)
+    SRC: sfe_corr_rank = xr.DataArray(
+    SRC:     sfe_corr_rank_index + 1,
+    SRC:     name='sfe_corr_rank'
+    SRC: sfe_rank_renamed_corr = sfe_corr_rank.rename({'lon': 'x', 'lat': 'y'})
+    SRC: conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+    OUT: 
+    OUT:   conus_inner = conus.buffer(-0.4)
+    OUT:   return data.astype(dtype, **kwargs)
+  -- Cell 51 (code) --
+    SRC: print("Best dataset by RMSE, where 1 is where SFE is best, 2nd is 2nd, etc.")
+    SRC: sfe_rank_renamed_corr_df = sfe_rank_renamed.to_dataframe(name='sfe_corr_rank').reset_index()
+    SRC: print(sfe_rank_renamed_corr_df.groupby('sfe_corr_rank').count())
+    SRC: print("Best dataset by correlation coefficient, where 1 is where SFE is best, 2nd is 2nd, etc.")
+    SRC: sfe_rank_renamed_rmse_df = sfe_rank_renamed_corr.to_dataframe(name='sfe_rmse_rank').reset_index()
+    SRC: print(sfe_rank_renamed_rmse_df.groupby('sfe_rmse_rank').count())
+    OUT: Best dataset by RMSE, where 1 is where SFE is best, 2nd is 2nd, etc.
+    OUT:                   y     x  spatial_ref
+    OUT: sfe_corr_rank                         
+    OUT: 0              2120  2120         2120
+    OUT: 1               156   156          156
+    OUT: 2              2206  2206         2206
+    OUT: 3               646   646          646
+    OUT: 4                24    24           24
+    OUT: Best dataset by correlation coefficient, where 1 is where SFE is best, 2nd is 2nd, etc.
+    OUT:                   y     x  spatial_ref
+    OUT: sfe_rmse_rank                         
+    OUT: 0              2120  2120         2120
+    OUT: 1               111   111          111
+    OUT: 2              1286  1286         1286
+  -- Cell 62 (code) --
+    SRC:     df_melt['elv_binned'] = pd.cut(df_melt['elv'], bins=(0, 250, 500, 1000, 1500, 2000, np.inf), labels=['0-250', '250-500', '500-1000', '1000-1500', '1500-2000
+    SRC:     df_melt['dst_binned'] = pd.cut(df_melt['dst_km'], bins = [0, 4*5, 4*10, 4*20, 4*40, np.inf], labels = ['0–20', '20–40', '40–80', '80-120', '>120'])
+
+=== 4. TABLE 1 ARITHMETIC & NaN-RANKING CHECK ===
+  All 4 Table 1 columns sum to N=3032
+  Printed gap (Top SFE - Bot 1st): sigma_eps=+53, R_T=-41
+  Unswapped gap:                   sigma_eps=+8, R_T=+4
+  True SFE 1st+2nd share: sigma_eps=77.90%, R_T=46.08% (<50%!)
+  True SFE 3rd+4th share: sigma_eps=22.10%, R_T=53.92%
+  NaN demo [NaN, 1, 2, 3]: argmin=argmax=0 (SFE Best AND Worst), argsort ranks=[4, 1, 2, 3] (SFE=4th)
+
+=== 5. tc.py:321 FORMULA & THERMODYNAMIC CHECKS ===
+  tc.py:321 at beta=(1,1.4,0.9): Eq7 R_T2=0.9417, code R_T2=0.6010 (-36.18%)
+  lambda ratios: 2.5008/2.26=1.10655 (+10.65%), 2.45/2.26=1.08407 (+8.41%), 2.56/2.26=1.13274 (+13.27%)
+  SFE probe (20 C, RH=50%, Rn-G=135 W/m^2): B(q_a)=0.9182 (LE=70.4), B(RH=0.5)=0.0133 (LE=133.2, 98.7% of Rn-G), ratio=69.2x, E_eq=92.5, PET_PT=116.6 W/m^2
+  buffer(-0.4) in EPSG:4326 at 40 N: N-S=44.5 km, E-W=34.1 km (vs 4 km = 8.5-11.1x)
+  Coastal bin edge 4*40 = 160 km (labeled 80-120)
+  T_max-T_mean=+7 K at 293.15 K: B factor = 1.0483 (+4.83%)
+  Fig. 7 vs Fig. 8 GLEAM-only count check: 2914 vs 2904 (diff=10); 46/47 = 0.9787 (-2.13%)
