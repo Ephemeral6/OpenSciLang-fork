@@ -1,0 +1,1 @@
+﻿problems\ice\files\ice-charge-window\xyz\n20.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
