@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "statement": "设对数半径间隔为 l，两端的轴向脉动均方根上限为 a、b。若中间达到 p 且 p 不低于两端上限，则剩余无量纲梯度预算至少为 8(p−a)(p−b)/l。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-smooth-extension.md",
+    "version": "pipe-smooth-extension",
+    "locator": "连续峰反例之后的柯西界。本文推广到非零端点及扣除模态最低代价后的余量。"
+  },
+  "assumptions": [
+    "l 为正。速度按摩擦速度归一，长度按半径归一。",
+    "a、b、p 为均方根，非方差。预算用截面平均的无量纲速度梯度平方。",
+    "按文中正交恒等式扣除模态最低代价，保留的预算覆盖两端为零的残差。"
+  ],
+  "falsifier": "若满足边界约束的函数可在更小余量内达到 p，则必要条件失败。",
+  "limitations": [
+    "只重放由峰高反求最低预算的公式，不检查稳态假设或档案数据。"
+  ],
+  "method": {
+    "name": "目标均方根峰所需最低余量",
+    "description": "峰值超过左右端点上限的两个差相乘，乘以 8，再除以正的对数半径间隔。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "左端均方根上限"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "右端均方根上限"
+      },
+      "p": {
+        "type": "rational",
+        "unit": "1",
+        "description": "待判定的均方根峰"
+      },
+      "l": {
+        "type": "rational",
+        "unit": "1",
+        "description": "对数半径长度"
+      }
+    },
+    "domain": "l > 0 and p >= a and p >= b and a >= 0 and b >= 0",
+    "expression": "8*(p-a)*(p-b)/l",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "tent",
+      "kind": "positive",
+      "inputs": {
+        "a": 0,
+        "b": 0,
+        "p": 1,
+        "l": 1
+      },
+      "expected": 8
+    },
+    {
+      "name": "unequal",
+      "kind": "example",
+      "inputs": {
+        "a": 1,
+        "b": 2,
+        "p": 3,
+        "l": "1/10"
+      },
+      "expected": 160
+    },
+    {
+      "name": "one half",
+      "kind": "example",
+      "inputs": {
+        "a": "3/4",
+        "b": "5/4",
+        "p": "7/4",
+        "l": "1/4"
+      },
+      "expected": 16
+    },
+    {
+      "name": "smaller target",
+      "kind": "negative",
+      "inputs": {
+        "a": 1,
+        "b": "1/2",
+        "p": "3/2",
+        "l": 2
+      },
+      "expected": 2
+    },
+    {
+      "name": "bad length",
+      "kind": "invalid",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "p": 2,
+        "l": 0
+      }
+    },
+    {
+      "name": "below endpoint",
+      "kind": "invalid",
+      "inputs": {
+        "a": 1,
+        "b": 3,
+        "p": 2,
+        "l": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉系数",
+      "expression": "(p-a)*(p-b)/l"
+    },
+    {
+      "name": "误用对称端点",
+      "expression": "8*(p-a)**2/l"
+    },
+    {
+      "name": "丢掉间隔",
+      "expression": "8*(p-a)*(p-b)"
+    }
+  ]
+}
