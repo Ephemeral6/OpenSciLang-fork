@@ -1,0 +1,24 @@
+=== [1] Eq. (12) single-summation denominator ===
+  alternating n=  4: true=1.0000, Eq.(12)=2.0000
+  alternating n=100: true=1.0000, Eq.(12)=10.0000
+  linear n=10: true=1.0000, Eq.(12)=2.3731
+  orthogonal n=4: true=0.0000, Eq.(12)=0/0
+
+=== [2] Eqs. (9)-(11) 1/n mean-rate loss & Jensen gap ===
+  target=20.00, mean(p^m)=12.00: Eq.(10)-(11)=12.08 (restores 1%), corrected=20.00
+  Jensen gap: p_10(mean)=13.2934 vs mean(p_1)=13.0567 (diff=-0.2367 mm/d)
+
+=== [3] Fig. 7b & Fig. 8 CSI identity & Jensen bounds ===
+  Fig.7a Orig (0.84,0.52,0.44): exact=0.43979
+  Fig.7b Down (0.88,0.47,0.48): exact=1166/2359=0.49428, box=[0.48837, 0.50022] > 0.485
+  Fig.8 Orig Jensen: rep=21/46=0.45652, worst=0.46219 < 0.465; pt@FAR=0.535: 0.42845 < 0.435
+
+=== [4] Table 1 monthly vs Fig. 7 overall ===
+  Table 1 RMS RMSE: Orig=4.9918 (Fig.7a=4.99), Down=4.8291 (Fig.7b=4.83)
+  Table 1 mean POD: 0.8867 -> 0.8392 (12/12 dropped)
+  Convex-hull breaches: Down POD 0.88>0.865, Down FAR 0.47>0.455, Orig CSI 0.44<0.455
+
+=== [5] Station count & Yan et al. (2021) RMSE ===
+  Sect 4.3.2 RMSE counts: 886 - 728 = 158 (15.38%)
+  Yan et al. 6.06 vs SMPD 4.83: +25.5% higher
+ALL W6-T2 CHECKS PASSED.
