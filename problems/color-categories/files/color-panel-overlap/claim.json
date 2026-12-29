@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "statement": "固定五人组，另一五人组替换一人。原分组上两项都改善的概率减去替换前邻边和替换后外圈都改善的概率，可由四人、五人子集的改善次数乘积和恢复。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-shared-panels.md",
+    "version": "color-shared-panels",
+    "locator": "只固定一个角色及子集计数。按交集恰为四人作反演是本记录的新推导。"
+  },
+  "assumptions": [
+    "每次训练和测试各五人，组内不同人，两个组不重叠。两次共用一组，另一组从原组均匀移出一人、从两组之外均匀补入一人。",
+    "在给定的固定侧逐组求和，d 为可能的初始分法总数，j 和 h 是另一侧子集的统计。"
+  ],
+  "falsifier": "若按有序分法对逐一计算的两概率差不同于下述式子，则该反演不成立。",
+  "limitations": [
+    "只核对计数式，未从颜色词重做回归。"
+  ],
+  "method": {
+    "name": "扣除两次选到同组的四人子集计数",
+    "description": "四人子集的乘积和扣去五倍同组计数得到恰好重合四人的跨任务计数，再以原两项改善率减去归一化后的跨任务计数。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "该语言完整作答人数"
+      },
+      "d": {
+        "type": "integer",
+        "unit": "1",
+        "description": "有序训练与测试分组总数"
+      },
+      "h": {
+        "type": "integer",
+        "unit": "1",
+        "description": "五人子集乘积和，即原两项都改善的次数"
+      },
+      "j": {
+        "type": "integer",
+        "unit": "1",
+        "description": "四人子集乘积和"
+      }
+    },
+    "domain": "n > 10 and d > 0 and h >= 0 and h <= d and j >= 5*h and j-5*h <= 5*(n-10)*d",
+    "expression": "(h*5*(n-9)-j)/(5*(n-10)*d)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "same membership",
+      "kind": "positive",
+      "inputs": {
+        "n": 11,
+        "d": 2772,
+        "h": 1260,
+        "j": 11340
+      },
+      "expected": "1/11"
+    },
+    {
+      "name": "opposite membership",
+      "kind": "negative",
+      "inputs": {
+        "n": 11,
+        "d": 2772,
+        "h": 0,
+        "j": 1260
+      },
+      "expected": "-1/11"
+    },
+    {
+      "name": "fixed member",
+      "kind": "example",
+      "inputs": {
+        "n": 11,
+        "d": 2772,
+        "h": 1260,
+        "j": 12600
+      },
+      "expected": 0
+    },
+    {
+      "name": "larger group",
+      "kind": "example",
+      "inputs": {
+        "n": 12,
+        "d": 16632,
+        "h": 6930,
+        "j": 90090
+      },
+      "expected": "1/12"
+    },
+    {
+      "name": "no replacement",
+      "kind": "invalid",
+      "inputs": {
+        "n": 10,
+        "d": 252,
+        "h": 0,
+        "j": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "未扣同组",
+      "expression": "(5*(n-10)*h-j)/(5*(n-10)*d)"
+    },
+    {
+      "name": "调转比较",
+      "expression": "(j-(5*(n-10)+5)*h)/(5*(n-10)*d)"
+    },
+    {
+      "name": "遗漏五种移出选项",
+      "expression": "((5*(n-10)+5)*h-j)/((n-10)*d)"
+    }
+  ]
+}
