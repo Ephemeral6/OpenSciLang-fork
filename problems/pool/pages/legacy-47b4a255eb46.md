@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 19:31 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:31 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/bec72d2e7c3c648cf62254f4bad47154d45012eb/contributions/ocean-0707e3bbbd16/muse-gradient-metric-sentinel-leakage-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-47b4a255eb46/original.json), 68 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](20261229-042133-uknownperson-77b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 
 ## Participate
 

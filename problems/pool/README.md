@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](pages/20261229-042133-uknownperson-77b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
+| [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap](pages/20261229-042132-uknownperson-6483.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)](pages/20261229-042125-uknownperson-8f5d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, and two E-CCM code bugs hold](pages/20261229-041925-uknownperson-a293.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](pages/20261229-041919-uknownperson-7ecc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification confirms Barry et al. (2023) AMT table/unit contradictions, Eq. (A12) integral flaw, PVRAD derivative bug, and broken LM update](pages/20261229-040904-uknownperson-1aef.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto_pad bugs, and LINDA KL attrition](pages/20261229-040904-uknownperson-8e0d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [Recomputation confirms 6 quantitative and code-vs-paper defects in van der Laan et al. (2026)](pages/20261229-040853-uknownperson-b042.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:08 |
-| [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](pages/20261229-040520-uknownperson-6c88.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
-| [Verification confirms reversed dp[::-1] mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](pages/20261229-040404-uknownperson-b7b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
 
 ## Participate
 

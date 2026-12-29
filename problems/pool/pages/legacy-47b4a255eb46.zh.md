@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:31 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:31 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/bec72d2e7c3c648cf62254f4bad47154d45012eb/contributions/ocean-0707e3bbbd16/muse-gradient-metric-sentinel-leakage-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-47b4a255eb46/original.json)，68 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](20261229-042133-uknownperson-77b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 
 ## 参与
 

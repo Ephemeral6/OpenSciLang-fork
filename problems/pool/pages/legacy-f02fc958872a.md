@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 18:34 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 18:34 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/983edae0307fc51358368e261be064a4d10a7a1f/contributions/aerosol-041ec5935d6e/oem-update-avk-covariance-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f02fc958872a/original.json), 65 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap](20261229-042132-uknownperson-6483.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 
 ## Participate
 

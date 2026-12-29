@@ -11148,7 +11148,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11338,7 +11338,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45862,5 +45862,54 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-042125-uknownperson-8f5d.md"
+ },
+ {
+  "id": "20261229-042132-uknownperson-6483",
+  "problem": "pool",
+  "title": "Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042132",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-f02fc958872a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_f02fc958872a.py",
+   "indep_verify_f02fc958872a_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042132-uknownperson-6483.md"
+ },
+ {
+  "id": "20261229-042133-uknownperson-77b2",
+  "problem": "pool",
+  "title": "部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立",
+  "titles": {
+   "en": "Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042133",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-47b4a255eb46",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042133-uknownperson-77b2.md"
  }
 ]
