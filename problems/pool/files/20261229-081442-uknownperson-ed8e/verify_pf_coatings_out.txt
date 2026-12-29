@@ -1,0 +1,34 @@
+== 1. Contract positive & Table 1 unit-mismatch cases ==
+  S=+-100 uV/K, sigma=1e5 S/m: PF=1/1000 W/(m K^2) = 1.0000 mW/(m K^2), sym=True
+  4-probe positive: sigma=25000 S/m
+  Cr20Ni80 rho=1.16e-06 Ohm*m -> sigma=25000000/29 = 862068.97 S/m, rel_dev=5.45%
+  Ni rho=7.57e-08 Ohm*m -> sigma=13210039.63 S/m, rel_dev=8.30%
+  Cr20Ni80 rho mistakenly passed as sigma: PF_bad=1.1600e-14 vs PF_ok=8.620690e-03, ratio=743162901307.9667
+
+== 2. Symbolic + exact-rational proof of Eq. (3)-(5) & (8) ==
+  SymPy eq5_diff=0, eq8_diff=0
+  exact rational draws=996, eq5_ok=996, eq8_ok=996
+
+== 3. Sec. 4 HMS coating @ 150 C ==
+  inferred Sp=23.64, Sn=-17.63, STC=41.27 uV/K
+  kp/kn = 0.724138
+  Eq.8 with slope=0.727 -> 133.542 uV/K (reported 132.35, diff +1.192)
+  Eq.8 with slope=kp/kn -> 131.974 uV/K
+  Eq.8 slope needed for 132.35 -> 0.72483
+  Eq.8 with 0.727 read as dUn/dUp -> -127.532 uV/K (wrong sign!)
+  rounding interval over +-0.0005 mV/K & +-0.0005 slope: [130.11, 136.99] uV/K
+  paper Sn_poly(150)=17.6776, Sn_poly(423.15)=20.1444 uV/K
+  mean=129.453, pop_sd=2.113 (paper: 2.11), sample_sd=2.588
+  ITS-90 K ref: E(100)=4.0962, E(150)=6.1383, E(200)=8.1385 mV, STC(150)=40.279 uV/K
+    Eq.8(0.727)=129.863, Eq.7(Sn+145)=127.322, Eq.6(STC+Sn+105)=127.601 uV/K
+
+== 4. Comparison paper Table 1 (ACS AEM 2026, PMC12895412) ==
+  S1-BMII   : PF_b=1.3751, PF_a=1.9538 uW/(m K^2), ratio=1.4208 [1.42029,1.42128] (tbl 1.42), dS%=-11.2335 (tbl -11.23), dsig%=80.3145 (tbl 80.31)
+  S2-BMII   : PF_b=1.9892, PF_a=2.9733 uW/(m K^2), ratio=1.4947 [1.49435,1.49510] (tbl 1.50), dS%=-3.3724 (tbl -3.37), dsig%=60.0877 (tbl 60.08)
+  S1-BMITFSI: PF_b=0.3217, PF_a=0.3371 uW/(m K^2), ratio=1.0480 [1.04687,1.04910] (tbl 1.05), dS%=-3.6504 (tbl -3.65), dsig%=12.8902 (tbl 12.89)
+  S2-BMITFSI: PF_b=1.2582, PF_a=1.1160 uW/(m K^2), ratio=0.8870 [0.88661,0.88732] (tbl 0.89), dS%=-2.9565 (tbl -2.95), dsig%=-5.8169 (tbl -5.81)
+  mean PF after BMII: 2.4635 [2.46322,2.46383] (text: 2.47)
+  mean ratio BMII: 1.4578 (text: 1.46)
+  mean |S| before: 191.0375 (text: 191.03); mean sigma before: 33.4500 (text: 33.45)
+  S2-BMII interior point ratio=1.4950223 (rounds to 1.50), dsig%=60.10597% (not 60.08%)
+  S2-BMII upper bound if dS%=-3.37% & dsig%=60.08%: 1.4949255 (< 1.495)
