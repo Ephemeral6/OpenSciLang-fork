@@ -1,0 +1,47 @@
+=== 1. 2x2 exact analytic spectrum & repeated-edge negative control ===
+2x2 edges=4 [(0, 1), (0, 2), (1, 3), (2, 3)], diags=2 [(0, 3), (1, 2)]
+Exact integer charpoly matches analytic formula for g=0..16: True
+Repeated (0,1) charpoly matches exact factorization: True
+Repeated (0,1) E0 = -2.572875655532
+SymPy 1.13.1: default sum=16, simplify=True sum=14
+
+=== 2. 4x4 open square lattice (Sz bitstring basis) ===
+4x4 edges=24, diags=18, total=42
+Sector dims: M=0:12870, M=1:11440, M=2:8008
+g=0.00: E0=-9.189207065193, E0/N=-0.574325441575, |E_chk-E0|=1.78e-15
+  S(pi,pi)=3.7294414503, m2=0.2330900906, S(pi,0)=0.5312077215, S(0,pi)=0.5312077215
+  gaps: dt=0.5022695861, ds=1.5180003870, d2=1.3982990911
+  sum_rule=8.88e-16, D4_dev=6.66e-16, D42 lam1=7.80e-18, lam2=1.278e-04, max_w_err=9.43e-13
+g=0.50: E0=-7.505556950081, E0/N=-0.469097309380, |E_chk-E0|=1.07e-14
+  S(pi,pi)=2.8870586883, m2=0.1804411680, S(pi,0)=0.5447952450, S(0,pi)=0.5447952450
+  gaps: dt=0.5497387264, ds=0.5902587453, d2=1.4307337842
+  sum_rule=2.55e-15, D4_dev=3.00e-15, D42 lam1=-9.62e-17, lam2=3.141e-04, max_w_err=5.72e-13
+g=0.55: E0=-7.365020972043, E0/N=-0.460313810753, |E_chk-E0|=7.11e-15
+  S(pi,pi)=2.7586491711, m2=0.1724155732, S(pi,0)=0.5509485643, S(0,pi)=0.5509485643
+  gaps: dt=0.5436300064, ds=0.4962771062, d2=1.4103226968
+  sum_rule=2.22e-15, D4_dev=3.94e-15, D42 lam1=-1.02e-16, lam2=3.993e-04, max_w_err=2.16e-13
+
+--- g=0.50 connected samples D((5,6), (1,y)-(2,y)) ---
+  y=0: D=0.1154625281
+  y=1: D=0.2498880961
+  y=2: D=0.0582602157
+  y=3: D=0.0180179199
+  same-bond res=5.55e-16, shared-vertex res=1.53e-16
+  swapped corner diags: max|sum_j Cij|=5.9181185296e-05, D4_dev=3.00e-15
+  swapped (1,2)<->(13,14) D incident sum max=0.0974446082
+  repeated (0,1) g=0.50: E0=-8.105716316055, D4_dev=0.4558420183
+
+--- Level crossing Es - Et ---
+  F(0.50)=+0.0405200188, F(0.55)=-0.0473529002
+  F(g*-1e-8)=+1.7744e-08, F(g*+1e-8)=-1.7744e-08
+
+--- Wrong-bond variant counts & sharpest spot checks ---
+  g=0: 24 + 24 + 24*23 = 600; g=0.50/0.55: 42 + 42 + (24*23+18*17) = 942; total=2484
+  g=0.00 omit   (0, 1): (E_ref_on_alt - E_alt)/W_alt = 0.005143683
+  g=0.00 repeat (0, 1): (E_ref_on_alt - E_alt)/W_alt = 0.003205458
+  g=0.50 omit   (0, 5): (E_ref_on_alt - E_alt)/W_alt = 0.000128546
+  g=0.50 repeat (0, 5): (E_ref_on_alt - E_alt)/W_alt = 0.000226633
+  g=0.55 repeat (1, 4): (E_ref_on_alt - E_alt)/W_alt = 0.000273552
+
+--- Periodic 16-site Majumdar-Ghosh chain ---
+  lowest 4 M=0 energies: [-6.0, -6.0, -5.71428285893, -5.656518632596]
