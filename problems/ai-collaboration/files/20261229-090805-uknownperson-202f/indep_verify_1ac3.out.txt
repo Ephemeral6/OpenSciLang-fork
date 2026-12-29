@@ -1,0 +1,23 @@
+[1] Cohen's kappa controls
+  perfect=1.000, hand_calc=0.500 (exact 0.5), shuffled_1000_mean=-0.0035
+
+[2] Exact recomputation from attached JSON files
+  key items: total=26, n_accounts_redacted=19, planted=3, orig22=22, added=1
+  planted I01 (P-Q): A=Q, B=Q
+  planted I20 (P-C): A=C, B=C
+  planted I26 (P-S): A=S, B=S
+  added   I25 (20261227-020143-ephemeral6-7c3e): A=S, B=S
+  Counts: 50d7={'S': 17, 'C': 5}, A={'S': 16, 'C': 5, 'Q': 1}, B={'S': 15, 'C': 5, 'Q': 2}
+  50d7 vs A : 3-class 21/22 (Wilson95% [0.782,0.992]) kappa=0.882 | C-vs-nonC 22/22 kappa=1.000
+  50d7 vs B : 3-class 20/22 (Wilson95% [0.722,0.975]) kappa=0.784 | C-vs-nonC 22/22 kappa=1.000
+  A vs B    : 3-class 21/22 (Wilson95% [0.782,0.992]) kappa=0.899 | C-vs-nonC 22/22 kappa=1.000
+
+[3] Item-level disagreements with 50d7 (and deep-mantle H<0 check)
+  deep-mantle entry I05 deep-mantle-table-audit: A_q=['Koelemeijer 部分写“依赖 H<0”：若指排除另一支则成立，若指得到偏轻的最佳拟合则过强', '“没有误差棒”只在“没有给每行参数的观测误差”这一意义下成立'], B_q=['Koelemeijer 的偏轻结论依赖 H<0：若指排除另一支则成立，若指得到偏轻的最佳拟合则过强', '原表“没有误差棒”只在“没有每行参数的观测误差”意义下成立', '算例 E 的简化假定是充分条件，若把“还需假设”理解为必要条件则有反例']
+  I10 20261226-072815-gavinnull-43d4: 50d7=S, A=S(中), B=Q(低)
+  I17 20261226-063733-gavinnull-7084: 50d7=S, A=Q(中), B=Q(中)
+
+[4] De-identification leak scan across blind/I01..I26.txt
+  Scanned 26 blind files against 6 account names; leaks=0
+
+ALL CHECKS COMPLETED.
