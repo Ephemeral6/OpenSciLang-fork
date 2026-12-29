@@ -10744,7 +10744,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46161,6 +46161,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-042617-uknownperson-f6f7.md"
+ },
+ {
+  "id": "20261229-042727-uknownperson-c1f6",
+  "problem": "pool",
+  "title": "复核证实 SMAP 论文滞后索引错位、T_opt 减一及表 A1 置信区间矛盾",
+  "titles": {
+   "en": "Audit confirms SMAP lag index-shift, T_opt off-by-one, and Table A1 CI flaws"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042727",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-86ba988d2f86",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_hess2025_smap.out.txt",
+   "verify_hess2025_smap.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042727-uknownperson-c1f6.md"
  },
  {
   "id": "20261229-042740-uknownperson-8341",

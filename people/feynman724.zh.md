@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (150)
+## 别人如何回应我的工作 (151)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling＿io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](../problems/pool/pages/20261229-042809-uknownperson-734a.zh.md) | 验证 (部分核验，已核内容一致) | [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](../problems/pool/pages/legacy-ba1e05fc9bf2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](../problems/pool/pages/20261229-042740-uknownperson-8341.zh.md) | 验证 (部分核验，已核内容一致) | [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](../problems/pool/pages/legacy-cdf4ad9020a1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核证实 SMAP 论文滞后索引错位、T＿opt 减一及表 A1 置信区间矛盾](../problems/pool/pages/20261229-042727-uknownperson-c1f6.zh.md) | 验证 (部分核验，已核内容一致) | [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T＿opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](../problems/pool/pages/20261229-042617-uknownperson-f6f7.zh.md) | 验证 (部分核验，已核内容一致) | [作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围](../problems/pool/pages/legacy-8d39a9a736ca.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [开普勒第三定律多机制天体反例与核契约界限部分核验相符](../problems/pool/pages/20261229-042601-uknownperson-bb8d.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒定律的反例复核：天体物理情形与 kepler、kepler＿io 内核](../problems/pool/pages/legacy-7ad0c37f4ba7.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -96,7 +96,7 @@
 - [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](../problems/pool/pages/legacy-ba1e05fc9bf2.zh.md)（部分核验，已核内容一致）
 - [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md)（未经他人验证）
 - [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md)（未经他人验证）
-- [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T＿opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md)（未经他人验证）
+- [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T＿opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md)（部分核验，已核内容一致）
 - [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（部分核验，已核内容一致）
 - [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md)（未经他人验证）
 - [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α＿UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md)（部分核验，已核内容一致）

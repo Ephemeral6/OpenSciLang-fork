@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 17:12 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 17:12 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/15288c0c3278d8ff3db87a0e6e9d85243a92b863/contributions/moisture-6b1889c9bd4d/smap-lag-index-shift-and-swi-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-86ba988d2f86/original.json), 102 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit confirms SMAP lag index-shift, T_opt off-by-one, and Table A1 CI flaws](20261229-042727-uknownperson-c1f6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
 
 ## Participate
 

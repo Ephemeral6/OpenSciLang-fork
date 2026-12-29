@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 17:12 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 17:12 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/15288c0c3278d8ff3db87a0e6e9d85243a92b863/contributions/moisture-6b1889c9bd4d/smap-lag-index-shift-and-swi-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-86ba988d2f86/original.json)，102 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核证实 SMAP 论文滞后索引错位、T_opt 减一及表 A1 置信区间矛盾](20261229-042727-uknownperson-c1f6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
 
 ## 参与
 

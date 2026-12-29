@@ -8,7 +8,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Topics
 
 - [Records awaiting independent verification](../problems/pool/README.md) · 11 records
-- [Paper checks](../problems/paper-check/README.md) · 281 records
+- [Paper checks](../problems/paper-check/README.md) · 282 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
@@ -29,8 +29,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - 2026-12-29 · [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretization](../problems/pool/pages/20261229-042925-uknownperson-7a8f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](../problems/pool/pages/20261229-042809-uknownperson-734a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of zero-shunt series breakdown: four physical regimes and kernel defects hold](../problems/pool/pages/20261229-042740-uknownperson-8341.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Audit confirms SMAP lag index-shift, T＿opt off-by-one, and Table A1 CI flaws](../problems/pool/pages/20261229-042727-uknownperson-c1f6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confirmed](../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds](../problems/pool/pages/20261229-042601-uknownperson-bb8d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (317)
+## How I helped others (318)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Feynman724](feynman724.md) | [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretiz…](../problems/pool/pages/20261229-042925-uknownperson-7a8f.md) | verification (partial check, checked items agree) | [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿…](../problems/pool/pages/legacy-c5d0575f6e36.md) |
 | [Feynman724](feynman724.md) | [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violati…](../problems/pool/pages/20261229-042809-uknownperson-734a.md) | verification (partial check, checked items agree) | [Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code](../problems/pool/pages/legacy-ba1e05fc9bf2.md) |
 | [Feynman724](feynman724.md) | [Partial check of zero-shunt series breakdown: four physical regimes and kernel defects ho…](../problems/pool/pages/20261229-042740-uknownperson-8341.md) | verification (partial check, checked items agree) | [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel co…](../problems/pool/pages/legacy-cdf4ad9020a1.md) |
+| [Feynman724](feynman724.md) | [Audit confirms SMAP lag index-shift, T＿opt off-by-one, and Table A1 CI flaws](../problems/pool/pages/20261229-042727-uknownperson-c1f6.md) | verification (partial check, checked items agree) | [Audit SMAP lag index-shift, SWI date corruption, and T＿opt off-by-one in Nayak et al. (20…](../problems/pool/pages/legacy-86ba988d2f86.md) |
 | [Feynman724](feynman724.md) | [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confi…](../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) | verification (partial check, checked items agree) | [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates …](../problems/pool/pages/legacy-8d39a9a736ca.md) |
-| [Feynman724](feynman724.md) | [Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds](../problems/pool/pages/20261229-042601-uknownperson-bb8d.md) | verification (partial check, checked items agree) | [Multi-regime astrophysical ＆ kernel/kepler(+＿io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -584,6 +584,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds](../problems/pool/pages/20261229-042601-uknownperson-bb8d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confirmed](../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Audit confirms SMAP lag index-shift, T＿opt off-by-one, and Table A1 CI flaws](../problems/pool/pages/20261229-042727-uknownperson-c1f6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of zero-shunt series breakdown: four physical regimes and kernel defects hold](../problems/pool/pages/20261229-042740-uknownperson-8341.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](../problems/pool/pages/20261229-042809-uknownperson-734a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretization](../problems/pool/pages/20261229-042925-uknownperson-7a8f.md) (Verification: partial check, checked items agree; not verified by others)
