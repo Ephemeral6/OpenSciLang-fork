@@ -1,0 +1,12 @@
+[1] CO*-CH2* explicit mentions: total=2, network/tables/Results/Methods=0
+[2] Manifolds: Fig1=6(+CO*), Fig2a=5(hdr 4), Fig2b=4, p5=5, Fig5b=3(incl MeOH); Fig 4 missing; Table 1 R5==R1[1:]
+[3] Fig. 5a independent digitization (scale=8.15714 px/pp):
+    Cu:Fe 4:1: 6.04% -> 16.09% (delta=+10.05 pp, 2.66x)
+    Cu:Fe 3:1: 10.08% -> 30.07% (delta=+19.99 pp, 2.98x)
+    Cu:Fe 2:1: 15.11% -> 28.11% (delta=+13.00 pp, 1.86x)
+    Cu:Fe 1:1: 30.07% -> 32.15% (delta=+2.08 pp, 1.07x)
+    3:1 shift / 1:1 shift = 9.61x; synth 0.90x current ratio = 0.9623
+[4] Fig. 5c (labeled pH 6.8): HCO3-=(4:1 6.03%, 1:1 32.11%), PO4^3-=(5.05%, 20.05%), Cl-=(9.07%, 12.11%)
+    1:1 HCO3- gap vs 5a pH 6.8 = +2.04 pp; vs 5a pH 7.5 = -0.04 pp
+[5] Fig. 5b pH 7.5 outer totals=[33.4, 35.4, 38.4, 38.4]% -> unplotted=[66.6, 64.6, 61.6, 61.6]% (~0.3 pp/px uncertainty); UMA delta=+0.13 eV
+ALL CHECKS PASSED
