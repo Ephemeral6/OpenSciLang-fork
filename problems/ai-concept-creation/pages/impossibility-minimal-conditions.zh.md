@@ -123,6 +123,10 @@
 
 待证明的命题 · （非中文原文）For all q_up in [0, 1] and alpha, beta in [0, 1) with alpha + beta ＜ 1, sup { p in [0, 1] : alpha + p * (1 - alpha - beta) ＜= q_up } equals min(1, max(0, (q_up - alpha) / (1 - alpha - beta))) when the feasible set is nonempty, and 0 otherwise.
 
+## 被引用
+
+- [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](indicator-counterexamples.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

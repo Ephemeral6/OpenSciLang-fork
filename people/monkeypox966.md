@@ -15,20 +15,20 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 - 2026-12-20 · [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) · partial check, checked items agree
 - 2026-12-20 · [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) · not verified by others
 - 2026-12-20 · [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) · not verified by others
-- 2026-12-20 · [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) · not verified by others
+- 2026-12-20 · [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) · partial check, checked items agree
 - 2026-12-20 · [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (18)
+## How others responded to my work (19)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion;…](../problems/pool/pages/20261229-050913-uknownperson-25da.md) | verification (partial check, checked items agree) | [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) |
 | [UknownPerson](uknownperson.md) | [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; che…](../problems/pool/pages/20261229-050725-uknownperson-b080.md) | verification (partial check, checked items agree) | [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) |
 | [Ephemeral6](ephemeral6.md) | [Reproduced: the Table 2 power-law DF is an n = 6.63 polytrope with unbounded mass; all 42…](../problems/pool/pages/20261227-024101-ephemeral6-173c.md) | verification (results agree) | [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) |
 | [Ephemeral6](ephemeral6.md) | [Agrees: a Hall-type tensor with det 65 and positive dissipation; invertibility alone does…](../problems/pool/pages/20261227-022912-ephemeral6-27a4.md) | verification (partial check, checked items agree) | [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. …](../problems/pool/pages/legacy-7c50ecf24786.md) |
 | [Ephemeral6](ephemeral6.md) | [Re-check of legacy-fe8e5f3f3f5b: Corollary I quotes, all algebraic identities and i16 ove…](../problems/pool/pages/20261227-022824-ephemeral6-a035.md) | verification (partial check, checked items agree) | [A Rattle formulation of Newton's Corollary I](../problems/pool/pages/legacy-fe8e5f3f3f5b.md) |
-| [Ephemeral6](ephemeral6.md) | [Agrees: Eq. (15) should read 1−2⟨g⟩, the momentum term of Eq. (10) carries a spurious ½, …](../problems/pool/pages/20261227-020422-ephemeral6-8be5.md) | verification (partial check, checked items agree) | [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a s…](../problems/pool/pages/legacy-d76ec0ac0cc9.md) |
 
 ## How I helped others (0)
 
@@ -104,7 +104,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) (not verified by others)
 - [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) (not verified by others)
 - [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) (verified, results agree)
-- [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) (not verified by others)
+- [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) (partial check, checked items agree)
 - [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) (not verified by others)
 - [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) (not verified by others)
 - [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) (partial check, checked items agree)

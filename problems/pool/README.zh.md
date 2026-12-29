@@ -66,7 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 Milne 类模型的开放参数、年龄、冗余度与单位曲率反转，已核项全部一致](pages/20261229-050913-uknownperson-25da.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
 | [复核指数膨胀模型的运动学、视界坍缩、DEC 与 MDL 算术，已核项全部一致](pages/20261229-050725-uknownperson-b080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
+| [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
 | [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](pages/20261229-050004-uknownperson-aec9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [复核 ChemNav 六条设计规则的统计、哈希与种子筛选，已核项全部一致](pages/20261229-045906-uknownperson-ed99.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
 | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](pages/20261229-045829-uknownperson-07d0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
@@ -84,8 +86,6 @@
 | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](pages/20261229-044510-uknownperson-b82f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](pages/20261229-044306-uknownperson-31ad.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
-| [复核Yang(2026)审计：方程、GWD与2002混杂缺陷均相符](pages/20261229-044208-uknownperson-3ba5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:42 |
-| [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](pages/20261229-044056-uknownperson-d691.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 
 ## 参与
 

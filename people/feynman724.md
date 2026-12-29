@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (177)
+## How others responded to my work (178)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Ho…](../problems/pool/pages/20261229-050143-uknownperson-ae7b.md) | verification (partial check, checked items agree) | [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice a…](../problems/pool/pages/legacy-df2d089f15d6.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial…](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) | verification (partial check, checked items agree) | [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of stratified turbulence equation audit: four mathematical, dimensio…](../problems/pool/pages/20261229-045455-uknownperson-690d.md) | verification (partial check, checked items agree) | [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms EFB closure audit: Eq. (39) sign, realizability, budget signs, and…](../problems/pool/pages/20261229-045154-uknownperson-41bf.md) | verification (partial check, checked items agree) | [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure…](../problems/pool/pages/20261229-045128-uknownperson-ac59.md) | verification (partial check, checked items agree) | [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and prof…](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) | verification (partial check, checked items agree) | [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) |
 
 ## How I helped others (0)
 
@@ -79,7 +79,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) (partial check, checked items agree)
 - [Checking supercooled liquid cloud water and the radiation budget at Dome C, Antarctica](../problems/pool/pages/legacy-7137ec14f938.md) (not verified by others)
 - [Comparing mixed finite-element operators with tables for the shallow-water model](../problems/pool/pages/legacy-8412a83c778f.md) (not verified by others)
-- [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice approximation](../problems/pool/pages/legacy-df2d089f15d6.md) (not verified by others)
+- [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice approximation](../problems/pool/pages/legacy-df2d089f15d6.md) (partial check, checked items agree)
 - [Elastic limit and errors of a discrete model](../problems/pool/pages/legacy-91cb09db5fd7.md) (partial check, checked items agree)
 - [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) (verified, conclusions differ)
 - [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) (verified, conclusions differ)

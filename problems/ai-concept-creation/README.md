@@ -99,6 +99,7 @@ The literature descriptions draw on the public abstracts. The first two papers u
 ## Reusable methods
 
 - Upper-bound inversion under false positives and missed detections · [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md)
+- Exact MDL crossover sample count between abstraction and flat memorization · [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md)
 
 ## Progress
 
@@ -106,7 +107,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 1"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 2"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -115,11 +116,13 @@ graph LR
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |
+| [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
 | [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:02 |
 
 ## Participate

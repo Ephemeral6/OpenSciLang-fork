@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 07:34 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 07:34 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/glacier-6dc4bbd5d3e1/sia-stencil-adjoint-units-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 浅冰近似的差分格式、�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-df2d089f15d6/original.json), 46 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Hold](20261229-050143-uknownperson-ae7b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
 
 ## Participate
 

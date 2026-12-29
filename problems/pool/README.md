@@ -66,7 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion; checked items agree](pages/20261229-050913-uknownperson-25da.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
 | [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; checked items agree](pages/20261229-050725-uknownperson-b080.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
+| [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Hold](pages/20261229-050143-uknownperson-ae7b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
 | [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. [33] typo](pages/20261229-050004-uknownperson-aec9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agree](pages/20261229-045906-uknownperson-ed99.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
 | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](pages/20261229-045829-uknownperson-07d0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verifying SMPD (2023): Eqs. (12) & (10), CSI, and Table 1 Contradictions Hold](pages/20261229-044510-uknownperson-b82f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](pages/20261229-044430-uknownperson-9b1d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](pages/20261229-044306-uknownperson-31ad.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
-| [Audit of Yang (2026): equation, GWD, and 2002 confounder defects hold](pages/20261229-044208-uknownperson-3ba5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:42 |
-| [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](pages/20261229-044056-uknownperson-d691.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 
 ## Participate
 

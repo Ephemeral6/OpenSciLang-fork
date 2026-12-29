@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-20 09:16 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-20 09:16 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/esr-expansion-i-5/milne-unit-curvature-inversion-and-zero-accel-audit.json)。
 
@@ -47,6 +47,12 @@
   - [伸缩指数模型的运动学公式与单位](legacy-371691a0ded6.zh.md)
   - [指数模型的视界、能量条件与描述长度](legacy-8f158ebb18fd.zh.md)
   - [比较五个宇宙膨胀历史模型](legacy-fd79671a10be.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Milne 类模型的开放参数、年龄、冗余度与单位曲率反转，已核项全部一致](20261229-050913-uknownperson-25da.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
 
 ## 参与
 

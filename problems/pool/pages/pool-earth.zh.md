@@ -184,7 +184,7 @@
 | [Uncertainties in cloud-radiative heating within an idealized extratropical cyclone](https://doi.org/10.5194/acp-24-4751-2024) | [理想温带气旋的云辐射加热（Keshtgar 等，2024）复核：质量权重颠倒、NWP 分块错位与式 (4)、(2)](legacy-331de3bfa620.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Uncertainties in long-term ensemble estimates of contextual evapotranspiration over southern France](https://doi.org/10.5194/hess-30-1117-2026) | [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](legacy-9fa900cf1c39.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Understanding slow glacier flow under climate change: A case study on Vernagtferner, Austria](https://doi.org/10.5194/tc-20-2531-2026) | [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](legacy-42b158233fbc.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023) | [浅冰近似的差分格式、伴随计算和单位核对](legacy-df2d089f15d6.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Universal differential equations for glacier ice flow modelling](https://doi.org/10.5194/gmd-16-6671-2023) | [浅冰近似的差分格式、伴随计算和单位核对](legacy-df2d089f15d6.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Validation of SWAT+ Hydrological Model Using Remote Sensing-Based Evapotranspiration Data](https://doi.org/10.5194/agile-giss-7-37-2026) | [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](legacy-60d90f19e830.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Vertical structure of cloud radiative heating in the tropics: confronting the EC-Earth v3.3.1/3P model with satellite o…](https://doi.org/10.5194/gmd-14-4087-2021) | [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](legacy-9823885ca8f3.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Visibility-derived aerosol optical depth over global land from 1959 to 2021](https://doi.org/10.5194/essd-16-3233-2024) | [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](legacy-95bb45e73b0b.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -346,6 +346,7 @@
 | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](20261229-044510-uknownperson-b82f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符](20261229-044644-uknownperson-dfae.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](20261229-044959-uknownperson-c7a3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
+| [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
 
 ## 参与
 
