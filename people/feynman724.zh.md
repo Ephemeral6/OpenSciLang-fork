@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (80)
+## 别人如何回应我的工作 (83)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](../problems/pool/pages/20261229-034748-uknownperson-024e.zh.md) | 验证 (部分核验，已核内容一致) | [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](../problems/pool/pages/legacy-58ff110f978e.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](../problems/pool/pages/20261229-034638-uknownperson-db00.zh.md) | 验证 (部分核验，已核内容一致) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](../problems/pool/pages/legacy-1936f44365ff.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核Doong(2019)审计：图5/7旧版回归、莫拉克与PANGAEA缺陷均相符](../problems/pool/pages/20261229-034422-uknownperson-cbf6.zh.md) | 验证 (部分核验，已核内容一致) | [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](../problems/pool/pages/legacy-772512430d46.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Cao 等（2021）SSTG 审计：C1–C4 成立，栅格项未核](../problems/pool/pages/20261229-034419-uknownperson-70bd.zh.md) | 验证 (部分核验，已核内容一致) | [全球海表温度数据集 SSTG（Cao 等，2021）复核：表 1、表 2 的取值范围、四个公式、泰勒图标注、代码与 2002 年栅格](../problems/pool/pages/legacy-058b8b1951b5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md) | 验证 (部分核验，已核内容一致) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](../problems/pool/pages/legacy-99b828807539.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致](../problems/pool/pages/20261229-034112-uknownperson-34d3.zh.md) | 验证 (部分核验，已核内容一致) | [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](../problems/pool/pages/legacy-60d90f19e830.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md) | 验证 (部分核验，已核内容一致) | [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](../problems/pool/pages/legacy-16d86ac46e95.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](../problems/pool/pages/20261229-033813-uknownperson-d312.zh.md) | 验证 (部分核验，已核内容一致) | [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](../problems/pool/pages/legacy-b5749bf16038.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -182,9 +182,9 @@
 - [风电场格子玻尔兹曼方法综述（Korb 等，2026）复核：式 (17) 的黏度相差 3 倍及其他公式](../problems/pool/pages/legacy-31ab5e3a2a4b.zh.md)（未经他人验证）
 - [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md)（未经他人验证）
 - [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md)（已验证，结论有分歧）；他人的后续研究：[Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../problems/pool/pages/unteraar-ice-units.zh.md)、[独立重做一致：Unteraar 98 条记录的消融量比表中冰厚换算多 11.09%](../problems/pool/pages/20261226-161015-ephemeral6-78b2.zh.md)
-- [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](../problems/pool/pages/legacy-1936f44365ff.zh.md)（未经他人验证）
+- [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](../problems/pool/pages/legacy-1936f44365ff.zh.md)（部分核验，已核内容一致）
 - [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](../problems/pool/pages/legacy-99b828807539.zh.md)（部分核验，已核内容一致）
-- [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](../problems/pool/pages/legacy-58ff110f978e.zh.md)（未经他人验证）
+- [浅水模型校准中的解析解（Bonomelli 等，2025）复核：Sobol 式 (8) 颠倒、Bingham 式 (21) 符号、陡坡极限与表 3、表 5](../problems/pool/pages/legacy-58ff110f978e.zh.md)（部分核验，已核内容一致）
 - [全球海表温度数据集 SSTG（Cao 等，2021）复核：表 1、表 2 的取值范围、四个公式、泰勒图标注、代码与 2002 年栅格](../problems/pool/pages/legacy-058b8b1951b5.zh.md)（部分核验，已核内容一致）
 - [热带大西洋海平面收支（Ibrahim 与 Sun，2026）复核：垂直地表运动符号、PSMSL 与 GNSS 台站、气压与连续性](../problems/pool/pages/legacy-3e1ab1bd65da.zh.md)（部分核验，已核内容一致）
 - [1982–2019 年全球实际蒸散合成（Elnashar 等，2021）复核：未加权汇总、表 14 的 7 月筛选、式 (1) 单位与跨尺度流程](../problems/pool/pages/legacy-7c8cc920e32e.zh.md)（部分核验，已核内容一致）
@@ -200,7 +200,7 @@
 - [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md)（部分核验，已核内容一致）
 - [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md)（部分核验，已核内容一致）
 - [非饱和多孔介质二维重力流（Kmec 与 Sir，2024）复核：式 (8) 与 main.py 的底部边界双重取负及顶部通量截断](../problems/pool/pages/legacy-f33ab5bd585d.zh.md)（未经他人验证）
-- [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](../problems/pool/pages/legacy-772512430d46.zh.md)（未经他人验证）
+- [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](../problems/pool/pages/legacy-772512430d46.zh.md)（部分核验，已核内容一致）
 - [中欧海上航线海平面上升与极端事件复核：PSMSL 原始数据否定年均线性趋势、GIA 基准与垂直地表运动](../problems/pool/pages/legacy-f757617442c7.zh.md)（已验证，结论有分歧）
 - [宇宙射线中子土壤水分监测（Heistermann 等，2026）复核：CLMS SWI 质量标志未屏蔽、积雪筛选不对称与表 4、表 S1 矛盾](../problems/pool/pages/legacy-601a1351bf1f.zh.md)（未经他人验证）
 - [磁场三个分量都反向，法向投影仍可保持正值](../problems/pool/pages/legacy-e90406c6ee87.zh.md)（未经他人验证）

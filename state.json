@@ -12817,7 +12817,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12865,7 +12865,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13245,7 +13245,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -44314,6 +44314,31 @@
   "path": "problems/pool/entries/20261229-034419-uknownperson-70bd.md"
  },
  {
+  "id": "20261229-034422-uknownperson-cbf6",
+  "problem": "pool",
+  "title": "复核Doong(2019)审计：图5/7旧版回归、莫拉克与PANGAEA缺陷均相符",
+  "titles": {
+   "en": "Audit of Doong (2019): stale Figs. 5/7, Morakot, and PANGAEA defects hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034422",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-772512430d46",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034422-uknownperson-cbf6.md"
+ },
+ {
   "id": "20261229-034442-uknownperson-6b2d",
   "problem": "kelvin-foam",
   "title": "核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算",
@@ -44383,5 +44408,51 @@
   "files": [],
   "leaning": 0,
   "path": "problems/ice/entries/20261229-034535-uknownperson-c38c.md"
+ },
+ {
+  "id": "20261229-034638-uknownperson-db00",
+  "problem": "pool",
+  "title": "独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致",
+  "titles": {
+   "en": "Independent check of Wu (2025) BMA-ET: live slices and math counterexamples hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034638",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-1936f44365ff",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034638-uknownperson-db00.md"
+ },
+ {
+  "id": "20261229-034748-uknownperson-024e",
+  "problem": "pool",
+  "title": "核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致",
+  "titles": {
+   "en": "Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tables 3/5 match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-034748",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-58ff110f978e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034748-uknownperson-024e.md"
  }
 ]

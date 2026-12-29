@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-25 01:35 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 01:35 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/05cbd77a54f444b8e747ceab0b726a0023956327/contributions/shallow-baba3ce72be9/bonomelli-2025-swe-debris-flow-calibration-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-58ff110f978e/original.json), 83 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tables 3/5 match](20261229-034748-uknownperson-024e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## Participate
 

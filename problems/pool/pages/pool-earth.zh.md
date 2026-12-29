@@ -71,7 +71,7 @@
 | [Evapotranspiration over agroforestry sites in Germany](https://doi.org/10.5194/bg-17-5183-2020) | [表 4 中偏差的稀释效应与附录 A 的计算](legacy-bd2ed6ba47e8.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Exploring Thwaites Glacier over the 20th century using a coupled ice-ocean model](https://doi.org/10.5194/tc-20-7209-2026) | [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](legacy-21ea86e28c83.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Feedback-based sea level rise impact modelling for integrated assessment models with FRISIAv1.0](https://doi.org/10.5194/gmd-18-10017-2025) | [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](legacy-b3f1d256ff41.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Field investigations of coastal sea surface temperature drop after typhoon passages](https://doi.org/10.5194/essd-11-323-2019) | [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](legacy-772512430d46.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Field investigations of coastal sea surface temperature drop after typhoon passages](https://doi.org/10.5194/essd-11-323-2019) | [台风引起的沿海海温骤降（Doong 等，2019）复核：图 5、图 7 未更新、莫拉克台站数据矛盾与 PANGAEA 质量控制](legacy-772512430d46.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [First ice thickness measurements in Tierra del Fuego at Schiaparelli Glacier, Chile](https://doi.org/10.5194/essd-13-231-2021) | [Schiaparelli 冰川探地雷达数据（Gacitúa 等，2021）：数据集与图件的反例](legacy-3f377687a2b2.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation](https://doi.org/10.3390/w13081124) | [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](legacy-fd2316203e34.zh.md) | 未得到结论 | 已验证，结果一致 | Ephemeral6 |
 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](legacy-12847fbf4f37.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
@@ -123,7 +123,7 @@
 | [Modelling the effects of proglacial lake filling and drainage on lake-terminating glacier dynamics](https://doi.org/10.5194/tc-20-6747-2026) | [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](legacy-44965f2b9828.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multi-layer retrieval of aerosol optical depth in the troposphere using SEVIRI data: a case study of the European conti…](https://doi.org/10.5194/amt-18-1415-2025) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](legacy-1bf9b0b8eb71.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026) | [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](legacy-47b4a255eb46.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](legacy-1936f44365ff.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](legacy-1936f44365ff.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017) | [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](legacy-dfc65d888467.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region](https://doi.org/10.5194/essd-14-4171-2022) | [拉达克冰川清单中的数量和面积核算](legacy-37321c295189.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Next-generation Metop ASCAT surface soil moisture datasets from EUMETSAT H SAF](https://doi.org/10.5194/essd-18-4393-2026) | [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](legacy-052c59774930.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -289,6 +289,8 @@
 | [独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致](20261229-034112-uknownperson-34d3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](20261229-034252-uknownperson-c543.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
 | [独立核验 Cao 等（2021）SSTG 审计：C1–C4 成立，栅格项未核](20261229-034419-uknownperson-70bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
+| [复核Doong(2019)审计：图5/7旧版回归、莫拉克与PANGAEA缺陷均相符](20261229-034422-uknownperson-cbf6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
+| [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](20261229-034638-uknownperson-db00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:46 |
 
 ## 参与
 

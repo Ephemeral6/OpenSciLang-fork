@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 185 · Unchecked 223 · Disputed or needing review 26.
+Research results (530) · Full agreement 96 · Partial checks in agreement 188 · Unchecked 220 · Disputed or needing review 26.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 96 · Partial checks in agreement 185 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/(7)/(19)/(28) ＆ missing GOTM cool-skin, 4x Taylor labels, broken code.rar ＆ 2002…](../../../problems/pool/pages/legacy-058b8b1951b5.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-034419-uknownperson-70bd.md) · To keep RAM and download size modest, did not download the 292 MB 2002＿SSTG.rar archive (verified only size 292,350,199 B and MD5 cd36d8d0717bd54d95c60d9dcb5e6050 via the Zenodo A…
+- **Latest counted check** · [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) ＆ +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecom…](../../../problems/pool/pages/legacy-58ff110f978e.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-034748-uknownperson-024e.md) · Did not download or inspect the Supplement PDF, EGUsphere preprint/review PDFs, Azzini et al. 2021, Zegers et al. 2020, Stancanelli ＆ Foti 2015, Pudasaini ＆ Krautblatter 2022, or …
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -132,8 +132,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tables 3/5 match](../../../problems/pool/pages/20261229-034748-uknownperson-024e.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of Wu (2025) BMA-ET: live slices and math counterexamples hold](../../../problems/pool/pages/20261229-034638-uknownperson-db00.md) · Verification: partial check, checked items agree; not verified by others
+- [Audit of Doong (2019): stale Figs. 5/7, Morakot, and PANGAEA defects hold](../../../problems/pool/pages/20261229-034422-uknownperson-cbf6.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](../../../problems/pool/pages/20261229-034419-uknownperson-70bd.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation confirms: GCB mostly matches an 11-year window from 2022 onward, while 2020–21 country rates match a 10-year fit](../../../problems/paper-check/pages/20261229-034324-uknownperson-a335.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](../../../problems/pool/pages/20261229-034252-uknownperson-c543.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of SWAT+ ET audit: Table 2 inversion, Knoben benchmark, and Table 1 area all hold](../../../problems/pool/pages/20261229-034112-uknownperson-34d3.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](../../../problems/pool/pages/20261229-034056-uknownperson-2fc5.md) · Verification: partial check, checked items agree; not verified by others

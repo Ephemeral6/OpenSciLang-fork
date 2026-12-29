@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 01:35 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 01:35 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/05cbd77a54f444b8e747ceab0b726a0023956327/contributions/shallow-baba3ce72be9/bonomelli-2025-swe-debris-flow-calibration-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-58ff110f978e/original.json)，83 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](20261229-034748-uknownperson-024e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
 
 ## 参与
 
