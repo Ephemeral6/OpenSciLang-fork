@@ -51,7 +51,7 @@
 | [Expansion history · H(z)² = θ₀·x^x](https://arxiv.org/pdf/2211.11461v2#page=9) | [高红移发散与描述长度的单位依赖](legacy-0cc8f1ae4f1a.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Expansion history · H(z)² = θ₀·｜θ₁｜^(−x)](https://arxiv.org/pdf/2211.11461v2#page=9) | [指数模型的视界、能量条件与描述长度](legacy-8f158ebb18fd.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Expansion history · H(z)² = ｜θ₀｜^(x^θ₁)](https://arxiv.org/pdf/2211.11461v2#page=9) | [比较五个宇宙膨胀历史模型](legacy-fd79671a10be.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
-|  | [伸缩指数模型的运动学公式与单位](legacy-371691a0ded6.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
+|  | [伸缩指数模型的运动学公式与单位](legacy-371691a0ded6.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Expansion history · H(z)² = ｜θ₀｜^(｜θ₁｜^x)](https://arxiv.org/pdf/2211.11461v2#page=9) | [双指数模型的极限行为与单位变换](legacy-10c91ee38754.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [F027 · Can ring opening and fluorine uptake jointly stabilize the interphase?](https://arxiv.org/pdf/2611.40689v2#page=7) | [核对添加剂分类与脱氟结论](legacy-889e8db8b88b.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [F062 · Can a fluoromethyl carbonate promote LiF and carbonate in the SEI?](https://arxiv.org/pdf/2611.40689v2#page=7) | [比较十五种电解液添加剂的模型判断](legacy-b600f5120f99.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
@@ -246,6 +246,7 @@
 | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](20261229-054618-uknownperson-c42d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](20261229-054917-uknownperson-3476.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 | [smeft-1 的 EWPO 灵敏度、LEP_Brw_2013 拟合与树级 Γ_Z 复核一致](20261229-055229-uknownperson-01bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
+| [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](20261229-055242-uknownperson-6d63.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](20261229-055536-uknownperson-f285.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:55 |
 | [pysr-ratio 分界线跃变、对数底相变与 T_2 值域核验一致](20261229-055621-uknownperson-f51a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 

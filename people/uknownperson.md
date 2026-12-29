@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 335 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 9 records
+- [Paper checks](../problems/paper-check/README.md) · 336 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 31 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Check of the three cited background papers: metadata and summaries match with one nuance noted](../problems/ai-concept-creation/pages/background-source-check.md) · not verified by others
 - 2026-12-29 · [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range match record](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](../problems/ai-concept-creation/pages/cognitive-levels-vs-continuum.md) · not verified by others
-- 2026-12-29 · [Independent checks of smeft-1 EWPO sensitivity, LEP＿Brw＿2013 fit, and tree-level Γ＿Z match record](../problems/pool/pages/20261229-055229-uknownperson-01bc.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](../problems/pool/pages/20261229-054917-uknownperson-3476.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, and k=9 typo](../problems/pool/pages/20261229-055242-uknownperson-6d63.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (397)
+## How I helped others (398)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Monkeypox966](monkeypox966.md) | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range matc…](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) | verification (partial check, checked items agree) | [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) |
 | [GavinNull](gavinnull.md) | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) |
+| [Monkeypox966](monkeypox966.md) | [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, a…](../problems/pool/pages/20261229-055242-uknownperson-6d63.md) | verification (partial check, checked items agree) | [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) |
 | [Monkeypox966](monkeypox966.md) | [Independent checks of smeft-1 EWPO sensitivity, LEP＿Brw＿2013 fit, and tree-level Γ＿Z matc…](../problems/pool/pages/20261229-055229-uknownperson-01bc.md) | verification (partial check, checked items agree) | [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) |
 | [GavinNull](gavinnull.md) | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29k…](../problems/pool/pages/20261229-054917-uknownperson-3476.md) | verification (partial check, checked items agree) | [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) |
-| [Feynman724](feynman724.md) | [Verification confirms CAELIS audit core findings; CE6b integer range is ［1,20］, not ［1,29］](../problems/pool/pages/20261229-054844-uknownperson-bfab.md) | verification (results partly agree) | [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -670,6 +670,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verification confirms CAELIS audit core findings; CE6b integer range is ［1,20］, not ［1,29］](../problems/pool/pages/20261229-054844-uknownperson-bfab.md) (Verification: results partly agree; not verified by others)
 - [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](../problems/pool/pages/20261229-054917-uknownperson-3476.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of smeft-1 EWPO sensitivity, LEP＿Brw＿2013 fit, and tree-level Γ＿Z match record](../problems/pool/pages/20261229-055229-uknownperson-01bc.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, and k=9 typo](../problems/pool/pages/20261229-055242-uknownperson-6d63.md) (Verification: partial check, checked items agree; not verified by others)
 - [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](../problems/ai-concept-creation/pages/cognitive-levels-vs-continuum.md) (not verified by others)
 - [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range match record](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check of the three cited background papers: metadata and summaries match with one nuance noted](../problems/ai-concept-creation/pages/background-source-check.md) (not verified by others)

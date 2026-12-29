@@ -13,22 +13,22 @@
 ## 最近工作
 
 - 2026-12-20 · [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.zh.md) · 部分核验，已核内容一致
-- 2026-12-20 · [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) · 未经他人验证
+- 2026-12-20 · [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) · 部分核验，已核内容一致
 - 2026-12-20 · [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md) · 部分核验，已核内容一致
 - 2026-12-20 · [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.zh.md) · 部分核验，已核内容一致
 - 2026-12-20 · [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md) · 已验证，结果一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (24)
+## 别人如何回应我的工作 (25)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](../problems/pool/pages/20261229-055242-uknownperson-6d63.zh.md) | 验证 (部分核验，已核内容一致) | [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md) | 验证 (部分核验，已核内容一致) | [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](../problems/pool/pages/20261229-053845-uknownperson-d0ce.zh.md) | 验证 (部分核验，已核内容一致) | [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](../problems/pool/pages/20261229-051619-uknownperson-a6b9.zh.md) | 验证 (部分核验，已核内容一致) | [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](../problems/pool/pages/20261229-051142-uknownperson-6f12.zh.md) | 验证 (部分核验，已核内容一致) | [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -106,5 +106,5 @@
 - [超 Plummer 模型的总质量与截距](../problems/pool/pages/legacy-8aa4436c4dc5.zh.md)（已验证，结果一致）
 - [Milne 模型的单位和曲率反演](../problems/pool/pages/legacy-139c6beb950f.zh.md)（部分核验，已核内容一致）
 - [双指数模型的极限行为与单位变换](../problems/pool/pages/legacy-10c91ee38754.zh.md)（部分核验，已核内容一致）
-- [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md)（未经他人验证）
+- [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md)（部分核验，已核内容一致）
 - [指数模型的视界、能量条件与描述长度](../problems/pool/pages/legacy-8f158ebb18fd.zh.md)（部分核验，已核内容一致）

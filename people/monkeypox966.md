@@ -13,22 +13,22 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 ## Recent work
 
 - 2026-12-20 · [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) · partial check, checked items agree
-- 2026-12-20 · [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) · not verified by others
+- 2026-12-20 · [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) · partial check, checked items agree
 - 2026-12-20 · [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) · partial check, checked items agree
 - 2026-12-20 · [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) · partial check, checked items agree
 - 2026-12-20 · [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (24)
+## How others responded to my work (25)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range matc…](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) | verification (partial check, checked items agree) | [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) |
+| [UknownPerson](uknownperson.md) | [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, a…](../problems/pool/pages/20261229-055242-uknownperson-6d63.md) | verification (partial check, checked items agree) | [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of smeft-1 EWPO sensitivity, LEP＿Brw＿2013 fit, and tree-level Γ＿Z matc…](../problems/pool/pages/20261229-055229-uknownperson-01bc.md) | verification (partial check, checked items agree) | [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and u…](../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) | verification (partial check, checked items agree) | [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) |
 | [UknownPerson](uknownperson.md) | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; c…](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) | verification (partial check, checked items agree) | [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) |
-| [UknownPerson](uknownperson.md) | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score co…](../problems/pool/pages/20261229-051142-uknownperson-6f12.md) | verification (partial check, checked items agree) | [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) |
 
 ## How I helped others (0)
 
@@ -106,5 +106,5 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Total mass and intercept of the super-Plummer model](../problems/pool/pages/legacy-8aa4436c4dc5.md) (verified, results agree)
 - [Units and curvature inversion in the Milne model](../problems/pool/pages/legacy-139c6beb950f.md) (partial check, checked items agree)
 - [Limiting behaviour and unit conversion of the double-exponential model](../problems/pool/pages/legacy-10c91ee38754.md) (partial check, checked items agree)
-- [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) (not verified by others)
+- [Kinematic formulas and units of the stretched-exponential model](../problems/pool/pages/legacy-371691a0ded6.md) (partial check, checked items agree)
 - [Horizons, energy conditions and description length of the exponential model](../problems/pool/pages/legacy-8f158ebb18fd.md) (partial check, checked items agree)

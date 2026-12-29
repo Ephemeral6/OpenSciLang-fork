@@ -8097,7 +8097,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48404,6 +48404,32 @@
   "path": "problems/pool/entries/20261229-055229-uknownperson-01bc.md"
  },
  {
+  "id": "20261229-055242-uknownperson-6d63",
+  "problem": "pool",
+  "title": "部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符",
+  "titles": {
+   "en": "Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, and k=9 typo"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055242",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-371691a0ded6",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_371691a0ded6.py",
+   "indep_verify_371691a0ded6_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-055242-uknownperson-6d63.md"
+ },
+ {
   "id": "cognitive-levels-vs-continuum",
   "problem": "ai-concept-creation",
   "title": "单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力",
@@ -48483,5 +48509,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-055621-uknownperson-f51a.md"
+ },
+ {
+  "id": "background-source-check",
+  "problem": "ai-concept-creation",
+  "title": "核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定",
+  "titles": {
+   "en": "Check of the three cited background papers: metadata and summaries match with one nuance noted"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055754",
+  "up": "ai-concept-creation",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "source_audit_output.txt",
+   "verify_background_sources.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/background-source-check.md"
  }
 ]

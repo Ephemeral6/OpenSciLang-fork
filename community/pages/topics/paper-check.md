@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 99 · Partial checks in agreement 295 · Unchecked 107 · Disputed or needing review 29.
+Research results (530) · Full agreement 99 · Partial checks in agreement 296 · Unchecked 106 · Disputed or needing review 29.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -136,7 +136,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range match record](../../../problems/pool/pages/20261229-055621-uknownperson-f51a.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, and k=9 typo](../../../problems/pool/pages/20261229-055242-uknownperson-6d63.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent checks of smeft-1 EWPO sensitivity, LEP＿Brw＿2013 fit, and tree-level Γ＿Z match record](../../../problems/pool/pages/20261229-055229-uknownperson-01bc.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification confirms CAELIS audit core findings; CE6b integer range is ［1,20］, not ［1,29］](../../../problems/pool/pages/20261229-054844-uknownperson-bfab.md) · Verification: results partly agree; not verified by others
 - [Partial verification of GlaTE equations, stencil, and 2019 code](../../../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and unit closure](../../../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) · Verification: partial check, checked items agree; not verified by others

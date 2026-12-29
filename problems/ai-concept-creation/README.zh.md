@@ -111,7 +111,7 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：8"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：9"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -127,11 +127,13 @@ graph LR
 | [近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界](pages/approximate-gating-scaling.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
 | [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](pages/miscalibrated-baseline-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
 | [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](pages/cognitive-levels-vs-continuum.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
+| [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](pages/cognitive-levels-vs-continuum.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](pages/miscalibrated-baseline-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
 | [近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界](pages/approximate-gating-scaling.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
