@@ -585,3 +585,4 @@
 - [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md)（未经他人验证）
 - [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md)（未经他人验证）
 - [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md)（未经他人验证）
+- [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md)（待研究）

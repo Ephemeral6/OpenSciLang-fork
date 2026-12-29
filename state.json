@@ -60628,5 +60628,27 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/blind-measure-transfer.md"
+ },
+ {
+  "id": "mystery-incubator",
+  "problem": "mystery-incubator",
+  "title": "高热度公众悬案与科学谜题选题池（孵化区）",
+  "titles": {
+   "en": "High-Heat Public Mysteries and Scientific Puzzles (Incubator)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-151347",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  }
 ]

@@ -7,6 +7,25 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 0 records · updated 2026-12-29
+
+  This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · High-Heat Public Mysteries and Scientific Puzzles (Incubator)
+
+Latest topic record · 2026-12-29
+
+**Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
+
+No research results are available for comparison yet.
+
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/mystery-incubator/README.md)
+
+</details>
+
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 43 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
