@@ -1,0 +1,53 @@
+﻿Box: q=[0.52, 0.5897], d=[0.15, 0.1577], sig=[3.153578, 3.166800], eps=[0.648694, 0.882164]
+Loaded file counts: ice-baseline=37, tip4p-check=13, total=50
+[Pos ctrl] B:tip4p-n90 (tip4p): ours=-4396.596136723, water.energy=-4396.596136723, diff=1.182e-11 kJ/mol
+[Pos ctrl] B:tip4p-2005-n90-ice (tip4p-2005): ours=-4792.237284317, water.energy=-4792.237284317, diff=2.419e-10 kJ/mol
+[Pos ctrl] B:tip4p-ice-n123 (tip4p-ice): ours=-7284.716497264, water.energy=-7284.716497264, diff=1.928e-10 kJ/mol
+Frame counts per N: {90: (7, 3, 4), 123: (6, 3, 3), 150: (12, 6, 6), 175: (12, 6, 6), 200: (7, 3, 4), 293: (6, 3, 3)}
+
+=== [1] Three-model gaps G = min(ice) - min(no-ice) & 16-corner extrema (kJ/mol) ===
+N= 90: TIP4P=  +54.344  2005=  +64.020  Ice=  +72.310  corner min= +53.38650 at (q=0.52, d=0.15, s=3.1668, e=0.6487)
+N=123: TIP4P=  +21.255  2005=  +27.931  Ice=  +33.147  corner min= +11.54877 at (q=0.5897, d=0.15, s=3.1536, e=0.6487)
+N=150: TIP4P=  +16.702  2005=  +23.212  Ice=  +28.089  corner min= +10.24685 at (q=0.5897, d=0.15, s=3.1668, e=0.6487)
+N=175: TIP4P=  -42.500  2005=  -40.537  Ice=  -40.626  corner max= -12.59056 at (q=0.52, d=0.1577, s=3.1668, e=0.8822)
+N=200: TIP4P=  -51.645  2005=  -47.471  Ice=  -46.443  corner max=  -0.75434 at (q=0.52, d=0.1577, s=3.1668, e=0.8822)
+N=293: TIP4P= -280.895  2005= -290.725  Ice= -306.659  corner max=-144.34862 at (q=0.52, d=0.1577, s=3.1668, e=0.8822)
+
+=== [2] Intra-class swap & single-pair flips ===
+175 @ TIP4P(d,s,e), q=0.52: G=-42.500, ice=C:tip4p-n175-ice-from-tip4p-ice, no-ice=C:tip4p-n175-from-tip4p-ice
+175 @ TIP4P(d,s,e), q=0.5897: G=-77.265, ice=B:tip4p-n175-ice, no-ice=C:tip4p-n175-from-tip4p-ice
+150 TIP4P pair @ TIP4P(d,s,e), q=0.52: G=+5.808
+150 TIP4P pair @ TIP4P(d,s,e), q=0.5897: G=-1.489
+150 4-frame pool @ TIP4P(d,s,e), q=0.5897: G=+10.954
+175 C:tip4p-ice-n175-from-tip4p pair @ TIP4P/Ice(d,s,e), q=0.52: G=+0.932
+175 B:tip4p-n175 pair @ TIP4P/Ice(d,s,e), q=0.52: G=+4.618
+
+=== [3] Critical charge for N=200 at (d_max, sig_max, eps_max) ===
+Best pair: ice=B:tip4p-ice-n200-ice, no-ice=B:tip4p-ice-n200
+rep=-74.492779, disp=+233.466038, elec_coeff=-590.708590
+q* (direct sum) = 0.51877064686702 (vs 1930: 0.51877064686688, diff=1.393e-13)
+  q=0.51877065: G_200=-1.920155e-06
+  q=0.51877064: G_200=+4.208690e-06
+  q=0.518: G_200=+4.719667e-01
+  q=0.518 Ice(d,s,e): G_175=-11.8381
+  q=0.518 Ice(d,s,e): G_293=-139.9921
+
+=== [4] Relaxed 200-molecule endpoints.xyz (42 frames) ===
+endpoints.xyz frame count: 42
+  q=0.52000: n_ice=3, n_noi=4, spread=(1.28e-09, 1.38e-09), G_rel=-3.341655, G_fix=-0.754344
+  q=0.51800: n_ice=3, n_noi=4, spread=(3.78e-10, 1.13e-09), G_rel=-2.257721, G_fix=+0.471967
+  q=0.51380: n_ice=3, n_noi=4, spread=(1.00e-09, 1.74e-09), G_rel=-0.007491, G_fix=+3.031838
+  q=0.51379: n_ice=3, n_noi=4, spread=(8.02e-10, 1.25e-09), G_rel=-0.002175, G_fix=+3.037908
+  q=0.51378: n_ice=3, n_noi=4, spread=(9.97e-10, 1.31e-09), G_rel=+0.003141, G_fix=+3.043978
+  q=0.51300: n_ice=3, n_noi=4, spread=(4.97e-10, 2.10e-09), G_rel=+0.417153, G_fix=+3.517070
+Max |E_recomputed - E_header| across 42 endpoints: 4.274e-07 kJ/mol
+52-frame corner q* = 0.5138017084 (vs 1930: 0.5138017080)
+52-frame @ q=0.5138: G = +0.00091
+52-frame @ q=0.5200 Ice(d,s,e): G = -3.3397
+
+=== [5] Oxygen-skeleton expansion control (all 7 n=200 frames, centroid-centered, q=0.518, TIP4P/Ice d,s,e) ===
+  x1.003: G=+0.1094  rep=-71.863  disp=+229.307  elec=-157.335  cores=33/0 (B:tip4p-ice-n200-ice|B:tip4p-ice-n200)
+  x1.004: G=-0.0181  rep=-71.008  disp=+227.940  elec=-156.950  cores=33/0 (B:tip4p-ice-n200-ice|B:tip4p-ice-n200)
+  x1.025: G=-3.2899  rep=-55.390  disp=+201.317  elec=-149.217  cores=33/0 (B:tip4p-ice-n200-ice|B:tip4p-ice-n200)
+
+Elapsed: 6.76 s
