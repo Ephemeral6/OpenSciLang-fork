@@ -66,8 +66,10 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](pages/20261229-085228-uknownperson-f128.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](pages/20261229-085046-uknownperson-ae61.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](pages/20261229-084822-uknownperson-90de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
+| [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](pages/20261229-084754-uknownperson-d9d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](pages/20261229-084648-uknownperson-692c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](pages/20261229-084529-uknownperson-4fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
@@ -84,8 +86,6 @@
 | [复核降水饱和模型与原刊 PDF，48 项检验及图表系数一致](pages/20261229-083534-uknownperson-3da6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:35 |
 | [独立复核光学湍流 HTS 分辨率基线：原文、波纹与斜率反号一致（部分）](pages/20261229-083436-uknownperson-5ea4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
 | [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](pages/20261229-083250-uknownperson-f0cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:32 |
-| [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](pages/20261229-083117-uknownperson-d164.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
-| [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](pages/20261229-083103-uknownperson-5112.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 
 ## 参与
 

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (63)
+## How others responded to my work (65)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified Newton 1701 cooling scan and error bounds (69 checks and figures match)](../problems/pool/pages/20261229-084754-uknownperson-d9d1.md) | verification (partial check, checked items agree) | [Checking the original measurements behind Newton's law of cooling](../problems/pool/pages/legacy-cb82eb448265.md) |
 | [UknownPerson](uknownperson.md) | [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.93…](../problems/pool/pages/20261229-084529-uknownperson-4fea.md) | verification (partial check, checked items agree) | [At k = π/10 on 20 cells, reducing the Courant number from 0.5 to 0.25 increases phase lag…](../problems/pool/pages/legacy-ffbd2121f048.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Kepler 1619 scans, ring integral, and 5-body checks](../problems/pool/pages/20261229-083603-uknownperson-f655.md) | verification (partial check, checked items agree) | [Kepler's original table of 1619 and the centre-of-mass correction](../problems/pool/pages/legacy-b1836bb0a992.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification agrees: annual fluxes with daily constant 900 give 718.71 vs 2076.65](../problems/pool/pages/20261229-081852-uknownperson-c4ec.md) | verification (partial check, checked items agree) | [With constant weather, direct substitution of annual fluxes gives 718.71 mm of annual ref…](../problems/pool/pages/legacy-699c1130c17f.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation confirms Axioms 2023 Fig. 9 metrics, minority bounds, and formula defects](../problems/pool/pages/20261229-081353-uknownperson-78c7.md) | verification (partial check, checked items agree) | [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% an…](../problems/pool/pages/legacy-9e2e0258ddaf.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of radial diffusion schemes: 1st-order time, broken Jacobian, and negat…](../problems/pool/pages/20261229-081153-uknownperson-55fc.md) | verification (partial check, checked items agree) | [On an exact radial diffusion solution with zero spatial truncation error, both published …](../problems/pool/pages/legacy-7daae22bd7c0.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of Hall-type tensor counterexample: symbolic identity and det=65 witnes…](../problems/pool/pages/20261229-081022-uknownperson-2ab7.md) | verification (partial check, checked items agree) | [A Hall-type tensor with a nonzero skew part has positive dissipation and determinant 65. …](../problems/pool/pages/legacy-7c50ecf24786.md) |
 
 ## How I helped others (0)
 

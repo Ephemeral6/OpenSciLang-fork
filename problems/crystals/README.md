@@ -108,7 +108,7 @@ graph LR
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136…<br/>Follow-up records: 2"]
   e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 58"]
-  e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 20"]
+  e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 21"]
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 15"]
   e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 21"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
@@ -116,7 +116,7 @@ graph LR
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 19"]
   e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 32"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 8"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 130"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 131"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 4"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 7"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -184,6 +184,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](pages/20261229-085033-uknownperson-0e97.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](pages/20261229-084828-uknownperson-20f1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 | [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](pages/20261229-072504-uknownperson-4471.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
 | [Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match](pages/20261229-072038-uknownperson-d712.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
@@ -197,13 +198,12 @@ The following results are cited by other records and still need complete verific
 | [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](pages/20261229-070317-uknownperson-d181.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 | [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](pages/20261229-070013-gavinnull-c33f.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 07:00 |
 | [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](pages/20261229-064232-gavinnull-4e31.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 06:42 |
-| [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](pages/20261229-034535-gavinnull-89dc.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 03:45 |
+| [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](pages/20261229-034535-gavinnull-89dc.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-29 03:45 |
 | [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](pages/20261229-034300-uknownperson-a473.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](pages/20261229-033937-uknownperson-73c8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:39 |
 | [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](pages/20261229-033717-uknownperson-0a8d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](pages/20261229-033423-uknownperson-e4dd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](pages/20261229-032833-gavinnull-f109.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 03:28 |
-| [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](pages/20261229-032745-uknownperson-9995.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
 
 ## Participate
 

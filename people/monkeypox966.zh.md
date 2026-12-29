@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (63)
+## 别人如何回应我的工作 (65)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](../problems/pool/pages/20261229-084754-uknownperson-d9d1.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.zh.md) | 验证 (部分核验，已核内容一致) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：开普勒1619扫描页、圆环积分与五体数值相符](../problems/pool/pages/20261229-083603-uknownperson-f655.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒 1619 年原始表格与质心修正](../problems/pool/pages/legacy-b1836bb0a992.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分复核一致：年通量配日常数900确得718.71与2076.65](../problems/pool/pages/20261229-081852-uknownperson-c4ec.zh.md) | 验证 (部分核验，已核内容一致) | [气象条件恒定时，年通量直接代入日公式得参考蒸散量每年 718.71 毫米，按日计算后年化得 2076.65 毫米](../problems/pool/pages/legacy-699c1130c17f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算证实：Axioms 2023 图 9 指标、少数类界与公式缺陷成立](../problems/pool/pages/20261229-081353-uknownperson-78c7.zh.md) | 验证 (部分核验，已核内容一致) | [图 9 的 TSS 为 0.980434](../problems/pool/pages/legacy-9e2e0258ddaf.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核径向扩散格式：一阶时间阶、雅可比发散及脉冲负值均一致（部分）](../problems/pool/pages/20261229-081153-uknownperson-55fc.zh.md) | 验证 (部分核验，已核内容一致) | [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核霍尔型张量反例：符号恒等式与 det=65 见证一致（部分）](../problems/pool/pages/20261229-081022-uknownperson-2ab7.zh.md) | 验证 (部分核验，已核内容一致) | [一个含非零反对称部分的霍尔型张量保持正耗散，行列式为 65](../problems/pool/pages/legacy-7c50ecf24786.zh.md) |
 
 ## 我帮到了谁 (0)
 

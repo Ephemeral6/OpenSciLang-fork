@@ -63,6 +63,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](20261226-095119-gavinnull-ffa1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
+| [Verified Newton 1701 cooling scan and error bounds (69 checks and figures match)](20261229-084754-uknownperson-d9d1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 
 ## Participate
 

@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 438 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 50 条
-- [待验证题库](../problems/pool/README.zh.md) · 77 条
+- [论文复核](../problems/paper-check/README.zh.md) · 440 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 51 条
+- [待验证题库](../problems/pool/README.zh.md) · 78 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 30 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 21 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](../problems/crystals/pages/20261229-084828-uknownperson-20f1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (643)
+## 我帮到了谁 (650)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) | 验证 (部分核验，已核内容一致) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md) | 验证 (部分核验，已核内容一致) | [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](../problems/crystals/pages/20261229-084828-uknownperson-20f1.zh.md) | 验证 (部分核验，已核内容一致) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) | 验证 (部分核验，已核内容一致) | [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) | 验证 (部分核验，已核内容一致) | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) | 引用 | [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) | 引用 | [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于 HCP（已证明）](../problems/crystals/pages/20261227-014946-gavinnull-156d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -877,6 +877,7 @@
 - [部分核验 Weatherill (2024)：ESHM20 公式与逻辑树缺陷成立](../problems/pool/pages/20261229-081523-uknownperson-5bf9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核湍流尺度与表值：50 位精度复算 A–H 全部一致（部分）](../problems/pool/pages/20261229-081612-uknownperson-9b11.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）](../problems/pool/pages/20261229-081807-uknownperson-d809.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核一致：年通量配日常数900确得718.71与2076.65](../problems/pool/pages/20261229-081852-uknownperson-c4ec.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核串联分流边界：24 Ω/48 V 与 65,536 对算术一致（部分）](../problems/pool/pages/20261229-081936-uknownperson-b68b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](../problems/pool/pages/20261229-082042-uknownperson-02b4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -914,6 +915,9 @@
 - [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](../problems/pool/pages/20261229-084754-uknownperson-d9d1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](../problems/crystals/pages/20261229-084828-uknownperson-20f1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

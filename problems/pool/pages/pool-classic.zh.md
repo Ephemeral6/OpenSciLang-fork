@@ -308,6 +308,7 @@
 | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](20261229-084235-uknownperson-6a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](20261229-084621-uknownperson-4bbd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](20261229-084648-uknownperson-692c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
+| [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](20261229-084754-uknownperson-d9d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 
 ## 参与
 

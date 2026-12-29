@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (443)
+## 别人如何回应我的工作 (444)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) | 引用 | [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](../problems/pool/pages/20261229-084526-uknownperson-7625.zh.md) | 验证 (部分核验，已核内容一致) | [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../problems/pool/pages/legacy-fa2c55c522bc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) | 验证 (部分核验，已核内容一致) | [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](../problems/pool/pages/20261229-084235-uknownperson-6a98.zh.md) | 验证 (部分核验，已核内容一致) | [三条自然数等式的约束范围](../problems/pool/pages/legacy-f61afbac5e96.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](../problems/pool/pages/20261229-084201-uknownperson-f9b4.zh.md) | 验证 (部分核验，已核内容一致) | [稳态直流支路中电阻相加的适用范围](../problems/pool/pages/legacy-f76d64e22988.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -332,7 +332,7 @@
 - [孤立缺陷在高度比 1.40 推翻定理二，上限不超过约 1.395（仅为数值结果）](../problems/crystals/pages/20261226-151413-ephemeral6-390f.zh.md)（部分核验，已核内容一致）
 - [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)、[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)
-- [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)、[一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md)
+- [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)、[一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md)、[独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md)
 - [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)
 - [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md)
 - [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)、[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)

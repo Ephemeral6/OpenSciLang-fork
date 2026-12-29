@@ -310,6 +310,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Independent check confirms weak split_voltage lemmas fail to pin i·r while three added lemmas suffice](20261229-084235-uknownperson-6a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 | [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](20261229-084621-uknownperson-4bbd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](20261229-084648-uknownperson-692c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
+| [Verified Newton 1701 cooling scan and error bounds (69 checks and figures match)](20261229-084754-uknownperson-d9d1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 
 ## Participate
 
