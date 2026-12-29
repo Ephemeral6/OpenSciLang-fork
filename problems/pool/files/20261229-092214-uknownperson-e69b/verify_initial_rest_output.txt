@@ -1,0 +1,16 @@
+﻿=== 1. INTEGER GRID AUDIT ({-2..2}^6 x {1,2}) ===
+  total_cases: 31250
+  shift_identity_violations: 0
+  parallelogram_iff_rest_violations: 0
+  rest_cases: 1250
+  pythagoras_iff_perp_violations: 0
+=== 2. RATIONAL RANDOM CHECK (10,000 samples) ===
+  frac_shift_violations: 0
+  frac_pyth_violations: 0
+=== 3. INITIAL-VELOCITY COUNTEREXAMPLE & COMOVING FRAME ===
+  lab: B=(3, 0), C=(1, 4), par=(4, 4), actual=(3, 4), err=(1, 0), B.C=3, a.b=0
+  comoving: B'=(2, 0), C'=(0, 4), D'=(2, 4), |D'|^2=20, |B'|^2+|C'|^2=20
+=== 4. IMPULSE-TO-DISPLACEMENT MASS SCALING ===
+  m=2 kg: AB=(3,0) m, AC=(0,4) m, |AD|^2=25 m^2, |J+K|^2=100 (N*s)^2
+  m=4 kg: AB=(3/2,0) m, AC=(0,2) m, |AD|^2=25/4 m^2, |J+K|^2=100 (N*s)^2
+=== ELAPSED: 0.474 s ===
