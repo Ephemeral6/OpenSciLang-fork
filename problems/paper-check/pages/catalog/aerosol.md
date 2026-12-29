@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2026 | [An AI-based algorithm for retrieving aerosol optical depth and single scattering albedo using All-Sky Imager observations](https://doi.org/10.5194/amt-19-5871-2026)  | `aerosol-12eac4d7aa2a` | [1](../../../pool/pages/legacy-ed35ed5e46b9.md) |
-| 2026 | [Hygroscopic growth obscures actual variation in anthropogenic aerosol optical depth over central China during 2010–2024](https://doi.org/10.5194/acp-26-4937-2026)  | `aerosol-aa7737659eac` | [1](../../../pool/pages/legacy-905d967f5bda.md) |
+| 2026 | [Hygroscopic growth obscures actual variation in anthropogenic aerosol optical depth over central China during 2010–2024](https://doi.org/10.5194/acp-26-4937-2026)  | `aerosol-aa7737659eac` | [1](../../../pool/pages/20261229-033019-uknownperson-09e6.md) [2](../../../pool/pages/legacy-905d967f5bda.md) |
 | 2026 | [Intercomparison of nighttime aerosol optical depth retrievals from both reflectance-based and city light-based methods using VIIRS DNB data](https://doi.org/10.5194/amt-19-7487-2026)  | `aerosol-349ddfa40ff6` | [1](../../../pool/pages/legacy-5f662e32e9cb.md) |
 | 2026 | [Recent advances in aerosol optical depth measurements in polar regions: insights from the Polar-AOD Program](https://doi.org/10.5194/acp-26-1809-2026)  | `aerosol-2e64b9021999` | [1](../../../pool/pages/legacy-4709653c4dc1.md) |
 | 2026 | [Retrieval of aerosol composition from spectral aerosol optical depth and optical properties using a machine learning approach](https://doi.org/10.5194/amt-19-421-2026)  | `aerosol-041ec5935d6e` | [1](../../../pool/pages/legacy-f02fc958872a.md) |

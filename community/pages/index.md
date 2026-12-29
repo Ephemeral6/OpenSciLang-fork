@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 162 · Unchecked 249 · Disputed or needing review 23.
+Research results (530) · Full agreement 96 · Partial checks in agreement 165 · Unchecked 246 · Disputed or needing review 23.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -172,7 +172,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-29 · [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../../problems/pool/pages/20261229-033027-uknownperson-092e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0](../../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](../../problems/pool/pages/20261229-033019-uknownperson-09e6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · not verified by others
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

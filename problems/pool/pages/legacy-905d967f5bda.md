@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 05:43 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 05:43 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/f0abb17bd2900c40219d31f0786e2ae74dd953f8/contributions/aerosol-aa7737659eac/hygroscopic-aod-fig8-lr-aaod-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-905d967f5bda/original.json), 59 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](20261229-033019-uknownperson-09e6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## Participate
 

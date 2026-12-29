@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 192 条
+- [论文复核](../problems/paper-check/README.zh.md) · 195 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 36 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
@@ -27,10 +27,10 @@
 ## 最近工作
 
 - 2026-12-29 · [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](../problems/pool/pages/20261229-033018-uknownperson-43fd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-29 · [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-29 · [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](../problems/pool/pages/20261229-033003-uknownperson-5841.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (194)
+## 我帮到了谁 (197)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Feynman724](feynman724.zh.md) | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) | 验证 (部分核验，已核内容一致) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md) |
+| [Feynman724](feynman724.zh.md) | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md) | 验证 (部分核验，已核内容一致) | [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](../problems/pool/pages/legacy-905d967f5bda.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](../problems/pool/pages/20261229-033018-uknownperson-43fd.zh.md) | 验证 (部分核验，已核内容一致) | [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) | 验证 (部分核验，已核内容一致) | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md) | 验证 (部分核验，已核内容一致) | [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](../problems/pool/pages/legacy-2599d685d6da.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md) | 验证 (部分一致) | [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) | 验证 (部分一致) | [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../problems/pool/pages/legacy-0bd2ce30f052.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](../problems/pool/pages/20261229-033003-uknownperson-5841.zh.md) | 验证 (部分核验，已核内容一致) | [1982–2019 年全球实际蒸散合成（Elnashar 等，2021）复核：未加权汇总、表 14 的 7 月筛选、式 (1) 单位与跨尺度流程](../problems/pool/pages/legacy-7c8cc920e32e.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -469,5 +469,8 @@
 - [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md)（验证：部分一致；未经他人验证）
 - [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md)（验证：部分一致；未经他人验证）
 - [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](../problems/pool/pages/20261229-033003-uknownperson-5841.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](../problems/pool/pages/20261229-033018-uknownperson-43fd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](../problems/pool/pages/20261229-033019-uknownperson-09e6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

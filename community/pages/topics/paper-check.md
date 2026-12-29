@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 162 · Unchecked 249 · Disputed or needing review 23.
+Research results (530) · Full agreement 96 · Partial checks in agreement 165 · Unchecked 246 · Disputed or needing review 23.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -130,7 +130,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../../../problems/pool/pages/20261229-033027-uknownperson-092e.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](../../../problems/pool/pages/20261229-033019-uknownperson-09e6.md) · Verification: partial check, checked items agree; not verified by others
+- [Verification of Mwangi et al. evapotranspiration code hashes, equations, and Table 2 discrepancies](../../../problems/pool/pages/20261229-033018-uknownperson-43fd.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of Elnashar et al. (2021) ET audit: CE1–CE6 and controls hold](../../../problems/pool/pages/20261229-033003-uknownperson-5841.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singularity, and Sect. 5.2 Attribution Contradiction](../../../problems/pool/pages/20261229-032952-uknownperson-be36.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is 136.2 not 128.0](../../../problems/pool/pages/20261229-032941-uknownperson-86de.md) · Verification: results partly agree; not verified by others
-- [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](../../../problems/pool/pages/20261229-032937-uknownperson-f85a.md) · Verification: results partly agree; not verified by others
-- [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions match; Nowak 1994a unchecked](../../../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.md) · Verification: partial check, checked items agree; not verified by others

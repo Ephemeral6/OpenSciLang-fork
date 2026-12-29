@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 05:43 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 05:43 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/f0abb17bd2900c40219d31f0786e2ae74dd953f8/contributions/aerosol-aa7737659eac/hygroscopic-aod-fig8-lr-aaod-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-905d967f5bda/original.json)，59 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](20261229-033019-uknownperson-09e6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## 参与
 

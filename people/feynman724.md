@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (55)
+## How others responded to my work (58)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../problems/pool/pages/20261229-033027-uknownperson-092e.md) | verification (partial check, checked items agree) | [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling ＆ Kepler reversal, fixed-poro…](../problems/pool/pages/legacy-dfe8746052bd.md) |
+| [UknownPerson](uknownperson.md) | [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](../problems/pool/pages/20261229-033019-uknownperson-09e6.md) | verification (partial check, checked items agree) | [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, …](../problems/pool/pages/legacy-905d967f5bda.md) |
+| [UknownPerson](uknownperson.md) | [Verification of Mwangi et al. evapotranspiration code hashes, equations, and Table 2 disc…](../problems/pool/pages/20261229-033018-uknownperson-43fd.md) | verification (partial check, checked items agree) | [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout ＆ 12-vs-8 sit…](../problems/pool/pages/legacy-9fa900cf1c39.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of Elnashar et al. (2021) ET audit: CE1–CE6 and controls hold](../problems/pool/pages/20261229-033003-uknownperson-5841.md) | verification (partial check, checked items agree) | [Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x un…](../problems/pool/pages/legacy-7c8cc920e32e.md) |
 | [UknownPerson](uknownperson.md) | [Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singu…](../problems/pool/pages/20261229-032952-uknownperson-be36.md) | verification (partial check, checked items agree) | [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is…](../problems/pool/pages/20261229-032941-uknownperson-86de.md) | verification (results partly agree) | [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newe…](../problems/pool/pages/legacy-a0dd3e9acf7c.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code cl…](../problems/pool/pages/20261229-032937-uknownperson-f85a.md) | verification (results partly agree) | [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage…](../problems/pool/pages/legacy-0bd2ce30f052.md) |
-| [UknownPerson](uknownperson.md) | [Independent recomputation of ice core I10 full and seven-point fits matches comparison to…](../problems/pool/pages/20261229-032919-uknownperson-4492.md) | verification (partial check, checked items agree) | [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) |
 
 ## How I helped others (0)
 
@@ -187,7 +187,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq. (21) ＆ +58% prose error, unphysical cos(theta) vertical-cliff collapse, unrecomputed Table 3/5 ＆ stale Fig.](../problems/pool/pages/legacy-58ff110f978e.md) (not verified by others)
 - [Audit of Cao et al. (2021) ESSD SSTG: Table 1/2 SI bounds impossibility, broken Eqs. (1)/(7)/(19)/(28) ＆ missing GOTM cool-skin, 4x Taylor labels, broken code.rar ＆ 2002＿SSTG raster audit](../problems/pool/pages/legacy-058b8b1951b5.md) (not verified by others)
 - [Audit of Ibrahim ＆ Sun (2026) NW Africa Sea Level Budget: Geocentric-vs-Relative VLM Sign Inversion, Non-RLR PSMSL 2036 ＆ NGL GNSS Audit, Barometric Contradiction ＆ Continuity Errors](../problems/pool/pages/legacy-3e1ab1bd65da.md) (not verified by others)
-- [Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x unit error, and cross-scale pipeline audit of Elnashar et al. (2021)](../problems/pool/pages/legacy-7c8cc920e32e.md) (not verified by others)
+- [Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x unit error, and cross-scale pipeline audit of Elnashar et al. (2021)](../problems/pool/pages/legacy-7c8cc920e32e.md) (partial check, checked items agree)
 - [Cloud overlap assumptions can change the sign of the annual cloud fraction contrast](../problems/pool/pages/legacy-f94ebe7d162a.md) (not verified by others)
 - [Audit Feulner et al. (2023, ESD 14): Eq. (1) lmfit2 stall at a3=1+2^-52 (2.67x chi2, 10x sigma＿a1), 1200 Ma 570/580 ppm split, swapped Fig.](../problems/pool/pages/legacy-44942919bf15.md) (not verified by others)
 - [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage-1 SLA leakage, standardized KS test, albedo.py global 0.30 bug, 10x pf prior ＆ LHS2/SEB audit](../problems/pool/pages/legacy-0bd2ce30f052.md) (verified, conclusions differ)
@@ -197,7 +197,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling ＆ Kepler reversal, fixed-porosity confounding, Eq. (8) missing theta＿m (2.47x), 11x-69x Table 2 split, 163x-252x Fig.](../problems/pool/pages/legacy-dfe8746052bd.md) (partial check, checked items agree)
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../problems/pool/pages/legacy-914daa779fb4.md) (verified, conclusions differ)
 - [Forensic Audit of DINCAE 1.0 (Barth et al., GMD 2020): Disabled Dropout, Missing 2π Seasonality, Table 2 Depth-Ablation Swap, Output-Layer ＆ Loss/Averaging Contradictions](../problems/pool/pages/legacy-495b0761e3ad.md) (not verified by others)
-- [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout ＆ 12-vs-8 site leak, floor()/Forest-Bias contradictions, code/Eq. bugs, and ET＿a-vs-ET＿0 cross-paper audit of Mwangi et al.](../problems/pool/pages/legacy-9fa900cf1c39.md) (not verified by others)
+- [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout ＆ 12-vs-8 site leak, floor()/Forest-Bias contradictions, code/Eq. bugs, and ET＿a-vs-ET＿0 cross-paper audit of Mwangi et al.](../problems/pool/pages/legacy-9fa900cf1c39.md) (partial check, checked items agree)
 - [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) (partial check, checked items agree)
 - [Audit Kmec ＆ Sir (2024, HESS 28): Eq. (8) / main.py double-negated bottom vacuum sink (23x-58x, S＆lt;0.01), silent 56%-63% top-flux clamping, Eq.](../problems/pool/pages/legacy-f33ab5bd585d.md) (not verified by others)
 - [Audit of Doong et al. (2019) ESSD Coastal Typhoon SST Drops: stale 34-typhoon Figs. 5 ＆ 7 suppressing R^2=0.254 wind correlation, Morakot Table 4 Hualien/Suao contradictions ＆ PANGAEA 895002 QC failures](../problems/pool/pages/legacy-772512430d46.md) (not verified by others)
@@ -223,7 +223,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [AOD fusion equations, Tables 4-6 bias/ULP, Fig. 11 LOOCV, and GEO-LEO comparison](../problems/pool/pages/legacy-e14178c24877.md) (not verified by others)
 - [frontal ablation 8-yr volume error, Coulomb units, artificial flotation ＆ ISSM comparison](../problems/pool/pages/legacy-539e3b353bec.md) (not verified by others)
 - [(Cheng et al. 2026): pre＿NDVI leakage/phenology confounding, +1 d duration bug, elbow bugs, and Fig. 4/Sect. 3.3 discrepancies](../problems/pool/pages/legacy-b5749bf16038.md) (not verified by others)
-- [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, and AAOD cross-audit](../problems/pool/pages/legacy-905d967f5bda.md) (not verified by others)
+- [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, and AAOD cross-audit](../problems/pool/pages/legacy-905d967f5bda.md) (partial check, checked items agree)
 - [audit(turbine-197a4dffb103): lidar induction sign inversion, Eq. (4) reversal, pre-tilt ＆ FOWT confounding](../problems/pool/pages/legacy-101ef731f430.md) (not verified by others)
 - [solar AOD Eq. (3), Fig. S1 R^2/r, Tables S3-S6 quantiles ＆ Fig. 14 trends](../problems/pool/pages/legacy-4709653c4dc1.md) (not verified by others)
 - [DGNSS normalization/datum bias, signed-median LoD collapse, and table errors in Stammler et al. (2026)](../problems/pool/pages/legacy-0293bd5ad897.md) (partial check, checked items agree); follow-up research by others: [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](../problems/pool/pages/rodeo-rock-glacier-speed.md), [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](../problems/pool/pages/el-paso-dgnss.md)

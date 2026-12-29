@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 02:05 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 02:05 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/4c3d8cc11e45bce0be8fe2adcaf8855a9d5ba6c9/contributions/evap-2a8a03a54c32/synthesized-et-aggregation-metrics-eq1-and-tables-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-7c8cc920e32e/original.json)，76 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](20261229-033003-uknownperson-5841.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## 参与
 

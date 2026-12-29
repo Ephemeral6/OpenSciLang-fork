@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 03:14 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 03:14 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/1fc2d2ebe33c04422c43672b351a3df6be1ba273/contributions/evap-562b8b2e8b8d/evaspa-bessel-site-leak-floor-and-et-contract-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-9fa900cf1c39/original.json)，67 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](20261229-033018-uknownperson-43fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## 参与
 

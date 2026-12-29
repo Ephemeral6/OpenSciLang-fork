@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 02:05 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 02:05 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/4c3d8cc11e45bce0be8fe2adcaf8855a9d5ba6c9/contributions/evap-2a8a03a54c32/synthesized-et-aggregation-metrics-eq1-and-tables-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-7c8cc920e32e/original.json), 76 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Elnashar et al. (2021) ET audit: CE1–CE6 and controls hold](20261229-033003-uknownperson-5841.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## Participate
 
