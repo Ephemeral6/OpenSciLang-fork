@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "models": [
+      "M_guttman",
+      "M_rasch_1d",
+      "M_rasch_steep",
+      "M_poset_w2"
+    ],
+    "train_sizes_N": [
+      50,
+      100,
+      200,
+      400,
+      800
+    ],
+    "heldout_size_each": "equal to N (total 2N per seed)",
+    "n_seeds": 16,
+    "k_items": 8,
+    "elapsed_s": 26.36,
+    "numpy_version": "2.5.5"
+  },
+  "summary": {
+    "M_guttman|N=50": {
+      "mean_heldout_dLL_gutt_minus_rasch": 9.719,
+      "std_dLL": 4.592,
+      "frac_favors_guttman": 0.9375,
+      "mean_CR": 0.9597,
+      "mean_DD": 0.56,
+      "mean_min_H": 0.0033,
+      "mean_eps_hat": 0.0464,
+      "mean_a_hat": 2.672
+    },
+    "M_guttman|N=100": {
+      "mean_heldout_dLL_gutt_minus_rasch": 26.27,
+      "std_dLL": 9.818,
+      "frac_favors_guttman": 1.0,
+      "mean_CR": 0.9607,
+      "mean_DD": 0.25,
+      "mean_min_H": 0.0578,
+      "mean_eps_hat": 0.0493,
+      "mean_a_hat": 2.771
+    },
+    "M_guttman|N=200": {
+      "mean_heldout_dLL_gutt_minus_rasch": 40.031,
+      "std_dLL": 10.924,
+      "frac_favors_guttman": 1.0,
+      "mean_CR": 0.9617,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.3157,
+      "mean_eps_hat": 0.0502,
+      "mean_a_hat": 2.591
+    },
+    "M_guttman|N=400": {
+      "mean_heldout_dLL_gutt_minus_rasch": 88.146,
+      "std_dLL": 15.141,
+      "frac_favors_guttman": 1.0,
+      "mean_CR": 0.962,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.3344,
+      "mean_eps_hat": 0.0485,
+      "mean_a_hat": 2.654
+    },
+    "M_guttman|N=800": {
+      "mean_heldout_dLL_gutt_minus_rasch": 171.077,
+      "std_dLL": 23.603,
+      "frac_favors_guttman": 1.0,
+      "mean_CR": 0.9622,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.4211,
+      "mean_eps_hat": 0.0505,
+      "mean_a_hat": 2.564
+    },
+    "M_rasch_1d|N=50": {
+      "mean_heldout_dLL_gutt_minus_rasch": -5.768,
+      "std_dLL": 8.558,
+      "frac_favors_guttman": 0.0625,
+      "mean_CR": 0.9564,
+      "mean_DD": 0.94,
+      "mean_min_H": 0.1051,
+      "mean_eps_hat": 0.0557,
+      "mean_a_hat": 2.693
+    },
+    "M_rasch_1d|N=100": {
+      "mean_heldout_dLL_gutt_minus_rasch": -13.823,
+      "std_dLL": 6.482,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.959,
+      "mean_DD": 0.19,
+      "mean_min_H": 0.3051,
+      "mean_eps_hat": 0.0572,
+      "mean_a_hat": 2.607
+    },
+    "M_rasch_1d|N=200": {
+      "mean_heldout_dLL_gutt_minus_rasch": -26.347,
+      "std_dLL": 5.896,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.9575,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.3888,
+      "mean_eps_hat": 0.0565,
+      "mean_a_hat": 2.532
+    },
+    "M_rasch_1d|N=400": {
+      "mean_heldout_dLL_gutt_minus_rasch": -54.184,
+      "std_dLL": 10.358,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.9579,
+      "mean_DD": 0.06,
+      "mean_min_H": 0.4621,
+      "mean_eps_hat": 0.0581,
+      "mean_a_hat": 2.515
+    },
+    "M_rasch_1d|N=800": {
+      "mean_heldout_dLL_gutt_minus_rasch": -106.872,
+      "std_dLL": 13.467,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.9569,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.4866,
+      "mean_eps_hat": 0.0585,
+      "mean_a_hat": 2.495
+    },
+    "M_rasch_steep|N=50": {
+      "mean_heldout_dLL_gutt_minus_rasch": -4.232,
+      "std_dLL": 4.053,
+      "frac_favors_guttman": 0.1875,
+      "mean_CR": 0.9903,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.4748,
+      "mean_eps_hat": 0.0131,
+      "mean_a_hat": 5.639
+    },
+    "M_rasch_steep|N=100": {
+      "mean_heldout_dLL_gutt_minus_rasch": -6.748,
+      "std_dLL": 4.138,
+      "frac_favors_guttman": 0.0625,
+      "mean_CR": 0.9901,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.6258,
+      "mean_eps_hat": 0.0135,
+      "mean_a_hat": 5.266
+    },
+    "M_rasch_steep|N=200": {
+      "mean_heldout_dLL_gutt_minus_rasch": -14.366,
+      "std_dLL": 4.835,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.9903,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.7392,
+      "mean_eps_hat": 0.0123,
+      "mean_a_hat": 5.386
+    },
+    "M_rasch_steep|N=400": {
+      "mean_heldout_dLL_gutt_minus_rasch": -26.003,
+      "std_dLL": 7.267,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.9904,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.7908,
+      "mean_eps_hat": 0.0129,
+      "mean_a_hat": 5.065
+    },
+    "M_rasch_steep|N=800": {
+      "mean_heldout_dLL_gutt_minus_rasch": -54.776,
+      "std_dLL": 9.414,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.99,
+      "mean_DD": 0.0,
+      "mean_min_H": 0.8252,
+      "mean_eps_hat": 0.0132,
+      "mean_a_hat": 5.026
+    },
+    "M_poset_w2|N=50": {
+      "mean_heldout_dLL_gutt_minus_rasch": -8.645,
+      "std_dLL": 4.356,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.8552,
+      "mean_DD": 11.88,
+      "mean_min_H": -0.4936,
+      "mean_eps_hat": 0.2034,
+      "mean_a_hat": 0.977
+    },
+    "M_poset_w2|N=100": {
+      "mean_heldout_dLL_gutt_minus_rasch": -15.297,
+      "std_dLL": 5.188,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.8602,
+      "mean_DD": 11.38,
+      "mean_min_H": -0.3083,
+      "mean_eps_hat": 0.1975,
+      "mean_a_hat": 1.051
+    },
+    "M_poset_w2|N=200": {
+      "mean_heldout_dLL_gutt_minus_rasch": -31.873,
+      "std_dLL": 7.733,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.8584,
+      "mean_DD": 11.25,
+      "mean_min_H": -0.2424,
+      "mean_eps_hat": 0.1982,
+      "mean_a_hat": 1.094
+    },
+    "M_poset_w2|N=400": {
+      "mean_heldout_dLL_gutt_minus_rasch": -64.328,
+      "std_dLL": 10.459,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.8527,
+      "mean_DD": 11.62,
+      "mean_min_H": -0.1342,
+      "mean_eps_hat": 0.2056,
+      "mean_a_hat": 1.075
+    },
+    "M_poset_w2|N=800": {
+      "mean_heldout_dLL_gutt_minus_rasch": -126.196,
+      "std_dLL": 18.535,
+      "frac_favors_guttman": 0.0,
+      "mean_CR": 0.8518,
+      "mean_DD": 11.06,
+      "mean_min_H": -0.1051,
+      "mean_eps_hat": 0.2049,
+      "mean_a_hat": 1.084
+    }
+  }
+}
+LEVELS_VS_CONTINUUM_COHORT_DONE
