@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 17:13 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 17:13 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chemnav-ether/table3-variance-and-interaction-audit.json)。
 
@@ -45,6 +45,12 @@
   - [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-97973bd791cd/original.json)
   - [核对 ChemNav 的六条设计规则](legacy-97973bd791cd.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](20261229-061416-uknownperson-0276.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
 
 ## 参与
 

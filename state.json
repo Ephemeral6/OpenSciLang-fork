@@ -4974,7 +4974,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49039,5 +49039,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-061205-uknownperson-4708.md"
+ },
+ {
+  "id": "20261229-061416-uknownperson-0276",
+  "problem": "pool",
+  "title": "chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致",
+  "titles": {
+   "en": "Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061416",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-a33aa2415bb0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_a33aa2415bb0.py",
+   "indep_verify_a33aa2415bb0_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061416-uknownperson-0276.md"
  }
 ]

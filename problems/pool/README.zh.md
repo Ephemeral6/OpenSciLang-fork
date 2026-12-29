@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](pages/20261229-061416-uknownperson-0276.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
 | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](pages/20261229-061205-uknownperson-4708.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:12 |
 | [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](pages/20261229-061144-uknownperson-1484.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:11 |
 | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](pages/20261229-061008-uknownperson-1cb5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
@@ -85,7 +86,6 @@
 | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](pages/20261229-054917-uknownperson-3476.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 [1,20]](pages/20261229-054844-uknownperson-bfab.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:48 |
 | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](pages/20261229-054618-uknownperson-c42d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
-| [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:13 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:13 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chemnav-ether/table3-variance-and-interaction-audit.json).
 
@@ -47,6 +47,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking six design rules of ChemNav](legacy-97973bd791cd.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-97973bd791cd/original.json)
   - [Checking six design rules of ChemNav](legacy-97973bd791cd.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](20261229-061416-uknownperson-0276.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
 
 ## Participate
 

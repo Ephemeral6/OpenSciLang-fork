@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (34)
+## 别人如何回应我的工作 (35)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md) | 验证 (部分核验，已核内容一致) | [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md) | 验证 (部分核验，已核内容一致) | [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md) | 验证 (部分核验，已核内容一致) | [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](../problems/pool/pages/20261229-061008-uknownperson-1cb5.zh.md) | 验证 (部分核验，已核内容一致) | [按式 (5) 的字面极限所得时间幂次与式 (10) 不同](../problems/pool/pages/legacy-b26125aed053.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](../problems/pool/pages/20261229-060649-uknownperson-fac2.zh.md) | 验证 (部分核验，已核内容一致) | [按投稿者对式 (15) 的解读，各段内时间倒行](../problems/pool/pages/legacy-73c0abc84b98.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [bns-disk-eq-3 周期性、负值预测与划分泄漏核验一致](../problems/pool/pages/20261229-060617-uknownperson-39f8.zh.md) | 验证 (部分核验，已核内容一致) | [盘质量模型的周期性、负值与数据划分](../problems/pool/pages/legacy-27edd2d2ba7e.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -64,7 +64,7 @@
 - [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md)（未经他人验证）
 - [在空间截断误差为零的径向扩散精确解上，两种刊出格式的时间收敛阶均为一阶，中点 Crank–Nicolson 对照达到二阶](../problems/pool/pages/legacy-7daae22bd7c0.zh.md)（部分核验，已核内容一致）
 - [形式化断言何时因前提不成立而自动通过](../problems/pool/pages/legacy-de323f48b4aa.zh.md)（未经他人验证）
-- [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md)（未经他人验证）
+- [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md)（部分核验，已核内容一致）
 - [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md)（未经他人验证）
 - [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md)（未经他人验证）
 - [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](../problems/pool/pages/legacy-ddff65d831ad.zh.md)（未经他人验证）
