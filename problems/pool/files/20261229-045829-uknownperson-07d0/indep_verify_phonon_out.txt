@@ -1,0 +1,18 @@
+﻿Fig 4D (n=15): min=2.6024 GHz, max=31.244 GHz
+
+=== Width standing-wave model f_m = m*v/(2w) ===
+  w= 600 nm: f1=5.4750 GHz, floor=5475 MHz
+  w=1200 nm: f1=2.7375 GHz, floor=2737 MHz
+  w=1500 nm: f1=2.1900 GHz, floor=2190 MHz
+  w=2000 nm: f1=1.6425 GHz, floor=1642 MHz
+  m=1..6 covers [2.737, 32.850] GHz (m=5 max=27.375)
+  Fig 4D min vs f1(1500 nm): +18.83%
+  To hit 1 GHz at m=1: w=3285.0 nm (3.285 um), or v<=2400 m/s at w=1200 nm
+  OK domain negative controls and u64 bound (2e9 < 2^64)
+
+=== Gain and Silicon range comparisons ===
+  3218 / 1.34 = 2401.49 (rounded 2401)
+  2.3e4 / 1.34 = 17164.18 (~4.23 orders of magnitude)
+  Span ratio vs Shin (1-18 GHz): 1.6848
+  Upper-limit ratio vs Shin (18 GHz): 1.7358
+ALL CHECKS PASSED
