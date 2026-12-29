@@ -1,0 +1,32 @@
+﻿== 1. Nominal-composition reproduction of Table 1 tolerance factors ==
+x=0.0: t_printed=0.912, t_calc=0.911521, diff=-0.000479, within_0.0005=True
+x=0.1: t_printed=0.919, t_calc=0.919386, diff=+0.000386, within_0.0005=True
+x=0.2: t_printed=0.933, t_calc=0.932970, diff=-0.000030, within_0.0005=True
+x=0.3: t_printed=0.947, t_calc=0.946752, diff=-0.000248, within_0.0005=True
+x=0.4: t_printed=0.961, t_calc=0.960734, diff=-0.000266, within_0.0005=True
+x=0.5: t_printed=0.975, t_calc=0.974921, diff=-0.000079, within_0.0005=True
+alternative (MA=2.174, EA=2.74, K=1.58) fits all 6 rows: True
+
+== 2. Exact affine feasible intervals (inward-rounded 4 decimals) ==
+r_MA (from x=0):                 [2.169899, 2.174693] A (inward: [2.1699, 2.1746])
+r_K  (MA=2.17, EA=2.74):         [1.618238, 1.650866] A (inward: [1.6183, 1.6508])
+r_EA (MA=2.17, K=1.64):          [2.737280, 2.745357] A (inward: [2.7373, 2.7453])
+
+== 3. Negative controls: MA=2.16 A, six-coordinate K=1.38 A, out-of-domain x ==
+MA=2.16 A at x=0: t=0.909435 vs printed 0.912 (diff=-0.002565) -> REJECTED
+Exact Fourier-Motzkin test for K=1.38 A over continuous MA window: feasible=False, r_MA_interval=(2.177903345997806, 2.1746928785058732) -> REJECTED
+REJECTED out-of-domain x=-0.1
+REJECTED out-of-domain x=0.96
+  K interval at MA=2.169899, EA=2.74: None
+  K interval at MA=2.174693, EA=2.74: None
+
+== 4. Eta vs Jsc * Voc * FF / (100 mW/cm^2) consistency ==
+x=0.0: J*V*FF=9.3231%, range=[9.2879, 9.3585]%, eta_printed=9.33%, eta_ave=8.11%, compatible=True
+x=0.1: J*V*FF=8.6133%, range=[8.5763, 8.6504]%, eta_printed=8.63%, eta_ave=6.76%, compatible=True
+x=0.2: J*V*FF=11.2039%, range=[11.1603, 11.2476]%, eta_printed=11.22%, eta_ave=9.46%, compatible=True
+x=0.3: J*V*FF=12.8385%, range=[12.7913, 12.8858]%, eta_printed=12.88%, eta_ave=11.11%, compatible=True
+x=0.4: J*V*FF=7.4026%, range=[7.3679, 7.4374]%, eta_printed=7.38%, eta_ave=6.04%, compatible=True
+x=0.5: J*V*FF=4.7630%, range=[4.7379, 4.7883]%, eta_printed=4.77%, eta_ave=3.25%, compatible=True
+x=0.3 best vs avg: 12.88 / 11.11 = 1.1593 (+15.93%)
+t monotonically increases with x (0.912->0.975); eta peaks at x=0.3 (12.88%) and is lowest at x=0.5 (4.77%)
+ALL INDEPENDENT CHECKS PASSED
