@@ -1,0 +1,28 @@
+[A] Table 4 (BG 2020, p. 5192) exact half-ULP RMSE-SD-Bias identity audit
+  ok   Dornburg AF      ECEB/EC  n=1200 RMSE=68.8 pred=[68.70,68.81] (pop_viol=False)
+  VIOL Dornburg AF      EC-LC/EC n=1037 RMSE=  35 pred=[33.73,33.86] gap=+1.21 Bias= -11.2 |d|=[13.05,15.71] ratio=1.28x
+  ok   Dornburg MC      ECEB/EC  n=1152 RMSE=73.8 pred=[73.75,73.85] (pop_viol=False)
+  ok   Dornburg MC      EC-LC/EC n=1030 RMSE=34.3 pred=[34.25,34.35] (pop_viol=False)
+  VIOL Forst AF         ECEB/EC  n= 549 RMSE=58.9 pred=[56.95,57.95] gap=+1.45 Bias=   7.6 |d|=[12.77,16.99] ratio=1.96x
+  VIOL Forst AF         EC-LC/EC n= 197 RMSE=38.5 pred=[36.70,36.71] gap=+1.79 Bias=  -2.1 |d|=[11.62,11.98] ratio=5.62x
+  VIOL Forst MC         ECEB/EC  n= 612 RMSE=74.7 pred=[64.49,64.62] gap=+10.14 Bias=  18.5 |d|=[41.73,42.05] ratio=2.26x
+  VIOL Forst MC         EC-LC/EC n= 461 RMSE=37.9 pred=[34.81,34.92] gap=+3.03 Bias=   5.3 |d|=[15.54,16.00] ratio=2.98x
+  VIOL Mariensee AF     ECEB/EC  n=1503 RMSE=79.8 pred=[69.61,69.73] gap=+10.13 Bias=  23.8 |d|=[45.45,45.77] ratio=1.92x
+  VIOL Mariensee MC     ECEB/EC  n=1852 RMSE=61.1 pred=[60.47,60.49] gap=+0.62 Bias=   8.8 |d|=[12.10,12.64] ratio=1.41x
+  VIOL Mariensee MC     EC-LC/EC n=1520 RMSE=44.6 pred=[44.07,44.18] gap=+0.47 Bias=   4.6 |d|=[7.37,8.49] ratio=1.72x
+  ok   Reiffenhausen AF ECEB/EC  n=1395 RMSE=55.4 pred=[55.38,55.49] (pop_viol=False)
+  VIOL Reiffenhausen AF EC-LC/EC n= 279 RMSE=27.8 pred=[23.66,23.77] gap=+4.09 Bias=  -2.7 |d|=[14.59,14.93] ratio=5.47x
+  VIOL Wendhausen AF    ECEB/EC  n= 954 RMSE=67.9 pred=[67.59,67.70] gap=+0.26 Bias=   4.9 |d|=[6.74,8.51] ratio=1.56x
+  VIOL Wendhausen AF    EC-LC/EC n= 586 RMSE=33.5 pred=[32.76,32.87] gap=+0.68 Bias=  -3.1 |d|=[6.94,7.84] ratio=2.38x
+  VIOL Wendhausen MC    ECEB/EC  n= 792 RMSE=73.5 pred=[65.86,65.99] gap=+7.58 Bias=  24.1 |d|=[40.29,40.63] ratio=1.68x
+  VIOL Wendhausen MC    EC-LC/EC n= 604 RMSE=57.9 pred=[48.99,49.94] gap=+8.44 Bias= 15.53 |d|=[33.08,34.63] ratio=2.18x
+  SUMMARY: sample_SD_violations=13/17, pop_SD_violations=13/17
+  max_gap=+10.14 (Forst MC ECEB/EC), max_ratio=5.62x (Forst AF EC-LC/EC)
+
+[B] Section 3.5.4 vs Eq. (A15) aerodynamic resistance
+  stated params: h=1m r_ah=73.0514 s/m, h=5m r_ah=23.2444 s/m, decrease=68.18% (paper: 41.5, 10.3, 75.2%)
+
+[C] Eq. (A13) dimensional check at 20 C, 101325 Pa
+  e_sat=2338.34 Pa, s_A13=0.161875 (dimensionless), CC_de/dT=144.628 Pa/K (1.4463 hPa/K)
+
+ALL ASSERTIONS PASSED.
