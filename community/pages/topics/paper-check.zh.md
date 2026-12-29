@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) · 未下载外部格点 ETa 数据（ScienceDB/TPDC 为 JS 门户）、补充材料 PDF（图 S1–S6）、预印本 essd-2020-323.pdf 或 f03/f05 原始 PNG；未对 f03/f05/f07/f08 或 Huang 等（2023）g004.png 做像素级数字化，因此未独立复算 f05 的 25,986 格点均值（-4.03/…
+- **最近一次计入的核验** · [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧
+  - [2026-12-29 · 部分一致](../../../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) · 原记录称图 3（f03.png）中 PP18 CRO 绿色箱体跨度为“0.46–0.86（中位数 0.66）”且 LI19 DBF 浅蓝箱体跨度为“0.36–0.86（中位数 0.80）”。对官方 f03-web.png（y=19 对应 1.0，y=582 对应 0.0，高 563 px）的纯标准库像素测量与目视核对显示：（1）PP18 CRO 绿色箱体 …
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../../../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) · 验证：部分一致；未经他人验证
 - [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](../../../problems/pool/pages/20261229-090328-uknownperson-ccc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 HCC 论文 XML 表 1 与代数反例](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../../../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) · 验证：部分一致；未经他人验证
-- [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../../../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

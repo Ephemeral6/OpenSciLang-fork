@@ -61,6 +61,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification agrees: Newton's Corollary I builds the parallelogram from displacements AB, AC in the same time, with the diagonal AD as the combined displacement](20261228-050742-gavinnull-f77a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:07 |
+| [Holds: Newton Corollary I parallelogram displacement construction](20261229-091209-uknownperson-72e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 
 ## Participate
 

@@ -379,6 +379,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](20261229-090124-uknownperson-4b9a.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 | [Independent Check of HCC Paper XML Table 1 and Proofs](20261229-090313-uknownperson-f6ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](20261229-090530-uknownperson-6d27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
+| [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](20261229-091304-uknownperson-b807.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 
 ## Participate
 

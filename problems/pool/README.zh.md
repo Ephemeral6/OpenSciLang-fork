@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](pages/20261229-091304-uknownperson-b807.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
+| [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](pages/20261229-091242-uknownperson-c594.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
+| [核对一致：牛顿推论一的平行四边形位移构造](pages/20261229-091209-uknownperson-72e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [核对一致：欧姆第24节稳态回路公式与页码](pages/20261229-090855-uknownperson-f060.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](pages/20261229-090530-uknownperson-6d27.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
@@ -83,9 +86,6 @@
 | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](pages/20261229-084822-uknownperson-90de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 | [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](pages/20261229-084754-uknownperson-d9d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 | [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](pages/20261229-084733-uknownperson-bceb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
-| [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](pages/20261229-084648-uknownperson-692c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
-| [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
-| [复核欧姆页码：TEI 与英译文本一致，SHA-256 逐字节吻合](pages/20261229-084554-uknownperson-12d6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 
 ## 参与
 

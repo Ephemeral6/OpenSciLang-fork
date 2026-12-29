@@ -313,6 +313,8 @@
 | [独立复核弹簧串联柔度相加、文献与位宽计数（已核部分一致）](20261229-084902-uknownperson-9eac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
 | [核对一致：欧姆第24节稳态回路公式与页码](20261229-090855-uknownperson-f060.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](20261229-091016-uknownperson-d3a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [核对一致：牛顿推论一的平行四边形位移构造](20261229-091209-uknownperson-72e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
+| [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](20261229-091242-uknownperson-c594.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 
 ## 参与
 

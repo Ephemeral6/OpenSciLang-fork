@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (210)
+## 别人如何回应我的工作 (211)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) | 验证 (部分一致) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../problems/pool/pages/legacy-016450d9c51c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) | 验证 (部分核验，已核内容一致) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 HCC 论文 XML 表 1 与代数反例](../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) | 验证 (部分核验，已核内容一致) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) | 验证 (部分一致) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md) | 验证 (部分核验，已核内容一致) | [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../problems/pool/pages/legacy-d39ada33bbbb.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) | 验证 (部分核验，已核内容一致) | [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md) |
 
 ## 我帮到了谁 (0)
 

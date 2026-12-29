@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 82 条
+- [论文复核](../problems/paper-check/README.zh.md) · 451 条
+- [待验证题库](../problems/pool/README.zh.md) · 84 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
-- [论文复核](../problems/paper-check/README.zh.md) · 450 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 24 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 26 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 32 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-29 · [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核对一致：欧姆第24节稳态回路公式与页码](../problems/pool/pages/20261229-090855-uknownperson-f060.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) · 验证：部分一致；未经他人验证，依据待复查
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (676)
+## 我帮到了谁 (679)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md) | 验证 (部分一致) | [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../problems/pool/pages/legacy-016450d9c51c.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md) | 验证 (部分核验，已核内容一致) | [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md) | 验证 (部分核验，已核内容一致) | [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证 (部分核验，已核内容一致) | [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [核对一致：欧姆第24节稳态回路公式与页码](../problems/pool/pages/20261229-090855-uknownperson-f060.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 24 节讨论的稳态回路范围](../problems/pool/pages/legacy-1eb6c4e0628e.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md) | 验证 (部分核验，已核内容一致) | [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) | 验证 (部分核验，已核内容一致) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) | 验证 (部分一致) | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -944,3 +944,6 @@
 - [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核对一致：欧姆第24节稳态回路公式与页码](../problems/pool/pages/20261229-090855-uknownperson-f060.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md)（验证：部分一致；未经他人验证）

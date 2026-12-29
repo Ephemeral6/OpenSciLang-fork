@@ -56065,5 +56065,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-091016-uknownperson-d3a2.md"
+ },
+ {
+  "id": "20261229-091209-uknownperson-72e1",
+  "problem": "pool",
+  "title": "核对一致：牛顿推论一的平行四边形位移构造",
+  "titles": {
+   "en": "Holds: Newton Corollary I parallelogram displacement construction"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091209",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-4cf93f335fa9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_newton_cor1.py",
+   "verify_newton_cor1_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091209-uknownperson-72e1.md"
+ },
+ {
+  "id": "20261229-091242-uknownperson-c594",
+  "problem": "pool",
+  "title": "独立核对牛顿推论一维基文库原句与 ABDC 顶点序",
+  "titles": {
+   "en": "Live Wikisource and Exact Geometry Check of Newton's Corollary I"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091242",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-b84be24a69df",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b84be24a69df.out.txt",
+   "indep_verify_b84be24a69df.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091242-uknownperson-c594.md"
+ },
+ {
+  "id": "20261229-091304-uknownperson-b807",
+  "problem": "pool",
+  "title": "独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误",
+  "titles": {
+   "en": "Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091304",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-016450d9c51c",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_016450d9c51c.py",
+   "out_016450d9c51c.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091304-uknownperson-b807.md"
  }
 ]

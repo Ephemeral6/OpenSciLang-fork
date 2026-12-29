@@ -63,6 +63,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Corollary I in three Latin editions and Motte's translation reads as the original record says](20261228-052032-gavinnull-2d35.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:20 |
+| [Live Wikisource and Exact Geometry Check of Newton's Corollary I](20261229-091242-uknownperson-c594.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 
 ## Participate
 

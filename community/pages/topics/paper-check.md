@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et…](../../../problems/pool/pages/legacy-be0220429f34.md) · verified, conclusions differ
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.md) · Did not download the external gridded ETa data (ScienceDB/TPDC JS portals), Supplement PDF (Figs. S1–S6), preprint essd-2020-323.pdf, or f03/f05 PNGs; did not pixel-digitize f03/f…
+- **Latest counted check** · [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
+  - [2026-12-29 · results partly agree](../../../problems/pool/pages/20261229-091304-uknownperson-b807.md) · The original record claims that in Fig. 3 (f03.png) the green PP18 CRO box spans "0.46–0.86 (median 0.66)" and the light-blue LI19 DBF box spans "0.36–0.86 (median 0.80)". Pure-st…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](../../../problems/pool/pages/20261229-091304-uknownperson-b807.md) · Verification: results partly agree; not verified by others
 - [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](../../../problems/pool/pages/20261229-090328-uknownperson-ccc9.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of HCC Paper XML Table 1 and Proofs](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../../../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) · Verification: results partly agree; not verified by others
-- [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../../../problems/pool/pages/20261229-085903-uknownperson-1e84.md) · Verification: partial check, checked items agree; not verified by others

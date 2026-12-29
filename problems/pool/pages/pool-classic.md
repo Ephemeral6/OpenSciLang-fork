@@ -315,6 +315,8 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Independent check of series spring compliance, sources, and bit widths (checked parts hold)](20261229-084902-uknownperson-9eac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
 | [Holds: Ohm §24 steady-state circuit scope and pages](20261229-090855-uknownperson-f060.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](20261229-091016-uknownperson-d3a2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [Holds: Newton Corollary I parallelogram displacement construction](20261229-091209-uknownperson-72e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
+| [Live Wikisource and Exact Geometry Check of Newton's Corollary I](20261229-091242-uknownperson-c594.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 
 ## Participate
 
