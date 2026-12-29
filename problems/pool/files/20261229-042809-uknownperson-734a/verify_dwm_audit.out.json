@@ -1,0 +1,104 @@
+﻿{
+  "sources": {
+    "hashes": {
+      "wes-6-841-2021.xml": {
+        "bytes": 312750,
+        "sha256_prefix": "70090f2960755a8d"
+      },
+      "ConstrainTurbulenceBox_U_S.py": {
+        "bytes": 14898,
+        "sha256_prefix": "fb64700360bcabe2"
+      },
+      "MannTensor_lib.py": {
+        "bytes": 6820,
+        "sha256_prefix": "167708d548394a35"
+      },
+      "cs_seed1000_av_circ7p_vol30.py": {
+        "bytes": 87595,
+        "sha256_prefix": "eeb27ad22fb655bb"
+      },
+      "getLidarOutput.m": {
+        "bytes": 27364,
+        "sha256_prefix": "ac5d65e62b8afe8c"
+      }
+    },
+    "input_params_L82": "input.noise_U           = [20];  % magnitude of noise to be applied in U time series (see help of awgn function)",
+    "input_params_fetched": true,
+    "getLidarOutput_L242": "VFinalTotal_Time_U{ind_noise} = awgn(VFinalTotal_Time_U{ind_noise},noise_U);",
+    "ct_L126": "if ~('OutputFileName' in Input.keys()):",
+    "ct_L198": "Sarray[ik,iY,iZ] = np.real(ksum)",
+    "ct_L252_253": [
+      "SiiR = alphaepsilon*(10**(interp1d(np.log10(k1data),np.log10(Sii))(np.log10(ksim))))",
+      "SiiR[np.isnan(SiiR)]=0"
+    ],
+    "ct_L347_353": [
+      "xlocCij = np.abs(xloci-Clocx).astype(int)",
+      "ylocCij = np.abs(yloci-Clocy).astype(int)",
+      "zlocCij = np.abs(zloci-Clocz).astype(int)",
+      "",
+      "Corrij = np.zeros(shape=(Nconstraints))",
+      "for jC in range(0,Nconstraints):",
+      "Corrij[jC] = ROneside[xlocCij[jC],ylocCij[jC],zlocCij[jC]]"
+    ],
+    "mt_L142": "k30 = k3 + Beta*k1",
+    "mt_L147": "Ek0 = alphaepsilon*(L**(5/3))*(kL0**4)/((1 + kL0**2)**(17/6))",
+    "cs_L30_32": [
+      "Input['UseBoxCovariance']=0",
+      "Input['Gamma']=3.90",
+      "Input['L']=29.4000"
+    ],
+    "cs_L43": "Input['CrossSpectrumComponent1']=1",
+    "xml_markers": {
+      "k_def_unity": true,
+      "snr_minus_20": true,
+      "snr_snippet": " at a level that results in a signal-to-noise ratio of - 20 dB as in . We do not investigate the sensitivity of the noise level in",
+      "delta_r_gt_10pct": false,
+      "sect422_2_to_7pct": true,
+      "sect423_up_to_6pct": true,
+      "sect423_factor_1_2_2": true,
+      "conclusions_lt_2pct": true
+    }
+  },
+  "math": {
+    "eq4_axis_max": 1.761e-20,
+    "eq4_diag_45": 4.792341e-05,
+    "radial_shear_dimless": 0.386023,
+    "u_def_clash_outside_vs_center": [
+      0.14,
+      0.0952
+    ],
+    "eq5_6_free_stream_ms": 0.0,
+    "eq5_6_wake_32pct_ms": [
+      1.92,
+      4.08,
+      -52.94
+    ],
+    "snr_amp_factor": 100.0,
+    "snr_power_factor": 10000.0,
+    "lognorm_jensen": {
+      "E_ratio": 1.0408,
+      "SD": 0.3004,
+      "X_R": 0.3031
+    },
+    "half_ulp_min_under_092_pct": 7.5,
+    "half_ulp_min_wds_gs_vs_base_pct": 4.06,
+    "half_ulp_max_xr_factor_007_007": 1.1538,
+    "table1_grid_fs_Hz": 24.5,
+    "f_cutoff_Hz": 0.01676,
+    "t_cutoff_s": 59.67,
+    "mann_chi11_pz": {
+      "re": -0.001124,
+      "im": -0.03476,
+      "im_frac": 0.99948
+    },
+    "mann_chi11_mz_im": 0.03476,
+    "mann_chi11_neg_lobes_re": [
+      -0.034243,
+      -0.015895
+    ],
+    "python_tilde_bool": {
+      "tilde_True": -2,
+      "tilde_False": -1
+    }
+  }
+}
