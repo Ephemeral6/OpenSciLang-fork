@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification holds: neither review states a quantity with both a layer number and a normalization, and the source of 350 000 is confirmed](20261228-083719-gavinnull-0025.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:37 |
+| [Partial check: LIG and ref 49 hold; APL full text gave 403](20261229-093418-uknownperson-8c10.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## Participate
 

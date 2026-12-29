@@ -7,12 +7,12 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 467 records
+- [Paper checks](../problems/paper-check/README.md) · 470 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 24 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 95 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 33 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 14 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 24 records
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 23 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 26 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](../problems/pool/pages/20261229-093440-uknownperson-b867.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](../problems/pool/pages/20261229-093431-uknownperson-14df.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check: LIG and ref 49 hold; APL full text gave 403](../problems/pool/pages/20261229-093418-uknownperson-8c10.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; ［47］ and ［32］ Are Not](../problems/pool/pages/20261229-093259-uknownperson-7055.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](../problems/pool/pages/20261229-093229-uknownperson-96f9.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check: BCS integer bracket holds on all 458,745 inputs](../problems/pool/pages/20261229-093136-uknownperson-3a68.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies](../problems/pool/pages/20261229-093047-uknownperson-fdc9.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synthetic Examples Match](../problems/pool/pages/20261229-092959-uknownperson-1498.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [GavinNull](gavinnull.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
-## How I helped others (707)
+## How I helped others (710)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and und…](../problems/pool/pages/20261229-093440-uknownperson-b867.md) | verification (partial check, checked items agree) | [The empirical effective pressure fraction falls from 1/4 at 500 m of ice to 1/25 at 2800 …](../problems/pool/pages/legacy-e5676b67a67b.md) |
+| [Ephemeral6](ephemeral6.md) | [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](../problems/pool/pages/20261229-093431-uknownperson-14df.md) | verification (partial check, checked items agree) | [Observer-frame time delay and the absolute magnification ratio determine the lens mass mu…](../problems/pool/pages/legacy-23dd8e0ca17d.md) |
+| [Ephemeral6](ephemeral6.md) | [Partial check: LIG and ref 49 hold; APL full text gave 403](../problems/pool/pages/20261229-093418-uknownperson-8c10.md) | verification (partial check, checked items agree) | [Neither graphene review supplies comparable layer counts and normalization. The cited mob…](../problems/pool/pages/legacy-b42e1175eb23.md) |
 | [Ephemeral6](ephemeral6.md) | [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; ［47］ and ［32］ Ar…](../problems/pool/pages/20261229-093259-uknownperson-7055.md) | verification (partial check, checked items agree) | [The editorial lacks usable current–voltage data. Assuming 100 mW/cm², only two of four ef…](../problems/pool/pages/legacy-61ac00803816.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](../problems/pool/pages/20261229-093229-uknownperson-96f9.md) | verification (partial check, checked items agree) | [When BGK equilibrium uses current component densities and the specified target flux, coll…](../problems/pool/pages/legacy-d063c0b564b2.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check: BCS integer bracket holds on all 458,745 inputs](../problems/pool/pages/20261229-093136-uknownperson-3a68.md) | verification (partial check, checked items agree) | [The proposed weak-coupling BCS calculation bounds the temperature where the mean-field ga…](../problems/pool/pages/legacy-c21aa80b48ac.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies](../problems/pool/pages/20261229-093047-uknownperson-fdc9.md) | verification (partial check, checked items agree) | [In the DD2 simulations, excluding zero spin raises R² for a linear fit of fast ejecta mas…](../problems/pool/pages/legacy-8100ad84c01e.md) |
-| [Ephemeral6](ephemeral6.md) | [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synt…](../problems/pool/pages/20261229-092959-uknownperson-1498.md) | verification (partial check, checked items agree) | [The two-page perovskite editorial gives no quantitative measurements for an efficiency mo…](../problems/pool/pages/legacy-23af8240fa45.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -966,6 +966,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Motte Corollary I page number, law citations, and initial-velocity shift verified](../problems/pool/pages/20261229-092214-uknownperson-e69b.md) (Verification: results agree; not verified by others)
+- [In the World Color Survey, reweighting external regions to improve every regional mean worsens predictions for at least 10 languages](../problems/color-categories/pages/color-donor-frontier.md) (not verified by others)
 - [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../problems/pool/pages/20261229-092614-uknownperson-c204.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: recalibrating the isotropic K field at fixed Poisson's ratio shifts the critical SIF ratio](../problems/pool/pages/20261229-092756-uknownperson-cfd3.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Bubbly-Convection Nu Gain 2.783 and Eq. (10) Quadrant Loss](../problems/pool/pages/20261229-092810-uknownperson-5b46.md) (Verification: partial check, checked items agree; not verified by others)
@@ -976,3 +977,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: BCS integer bracket holds on all 458,745 inputs](../problems/pool/pages/20261229-093136-uknownperson-3a68.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](../problems/pool/pages/20261229-093229-uknownperson-96f9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; ［47］ and ［32］ Are Not](../problems/pool/pages/20261229-093259-uknownperson-7055.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check: LIG and ref 49 hold; APL full text gave 403](../problems/pool/pages/20261229-093418-uknownperson-8c10.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](../problems/pool/pages/20261229-093431-uknownperson-14df.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](../problems/pool/pages/20261229-093440-uknownperson-b867.md) (Verification: partial check, checked items agree; not verified by others)

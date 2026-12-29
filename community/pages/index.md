@@ -55,7 +55,7 @@ Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrati
 
 Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (19) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 18 · Disputed or needing review 0.
+Research results (20) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 19 · Disputed or needing review 0.
 
 Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; ［47］ and ［32］ Are Not](../../problems/pool/pages/20261229-093259-uknownperson-7055.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](../../problems/pool/pages/20261229-093229-uknownperson-96f9.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](../../problems/pool/pages/20261229-093440-uknownperson-b867.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](../../problems/pool/pages/20261229-093431-uknownperson-14df.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

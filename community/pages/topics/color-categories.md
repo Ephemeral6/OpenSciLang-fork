@@ -11,13 +11,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (19) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 18 · Disputed or needing review 0.
+Research results (20) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 19 · Disputed or needing review 0.
 
 - **Finding** · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
   - Chinese original · - 这里的“换词”指对两张色片给出了不同的记录代码。没有同人重复测量，无法分清稳定分类、偶然用词和记录误差。不能由此推断视觉辨别阈值或语言差异的成因。
   - [2026-12-27 · partial check, checked items agree](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Three transcription controls, RMSE values and several Brier scores remain unchecked.
-- **Recent finding** · [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](../../../problems/color-categories/pages/color-panel-noise.md) · not verified by others
-  - These responses cannot establish independent sampling. Similar charts, coordinated recording, completeness selection and common presentation order could change the interpretation.…
+- **Recent finding** · [In the World Color Survey, reweighting external regions to improve every regional mean worsens predictions for at least 10 languages](../../../problems/color-categories/pages/color-donor-frontier.md) · not verified by others
+  - If only the overall mean must decrease, some regions can be left unchanged and the sum of four lower bounds no longer applies. These results also do not cover per-language or per-…
 - **Open question** · [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
   - Given only the distribution of names for each chip, how small or large could the fraction of people switching terms be? First assume that the same people each answered once per ch…
 
@@ -31,8 +31,8 @@ Research results (19) · Full agreement 0 · Partial checks in agreement 1 · Un
 
 ## Recent records
 
+- [In the World Color Survey, reweighting external regions to improve every regional mean worsens predictions for at least 10 languages](../../../problems/color-categories/pages/color-donor-frontier.md) · not verified by others
 - [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](../../../problems/color-categories/pages/color-panel-noise.md) · not verified by others
 - [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](../../../problems/color-categories/pages/color-perimeter.md) · not verified by others
 - [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](../../../problems/color-categories/pages/color-unseen-wcs.md) · not verified by others
 - [With both colours and respondent IDs held out, the predictive gain for Himba from other languages changes sign with sector origin](../../../problems/color-categories/pages/color-unseen-pairs.md) · not verified by others
-- [Separating English samples improves the worst Himba pairing but leaves mean absolute error unchanged for 949 of 1137 colour pairs](../../../problems/color-categories/pages/color-split-english.md) · not verified by others

@@ -139,6 +139,7 @@ This record is written in Chinese. Original title: 天体物理
 | [Verification of 3 GeV sequential freeze-in: κ_II ≥ 1.01×10⁻¹²](20261229-085027-uknownperson-1896.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](20261229-092131-uknownperson-a8dc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:21 |
 | [Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies](20261229-093047-uknownperson-fdc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
+| [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](20261229-093431-uknownperson-14df.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## Participate
 

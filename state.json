@@ -56701,6 +56701,50 @@
   "path": "problems/pool/entries/20261229-092214-uknownperson-e69b.md"
  },
  {
+  "id": "color-donor-frontier",
+  "problem": "color-categories",
+  "title": "世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步",
+  "titles": {
+   "en": "In the World Color Survey, reweighting external regions to improve every regional mean worsens predictions for at least 10 languages"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-092222",
+  "up": "color-panel-noise",
+  "uses": [
+   "color-panel-noise",
+   "color-perimeter",
+   "color-unseen-wcs",
+   "color-region-holdout"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "attained.csv",
+   "audit.csv",
+   "audit.py",
+   "bounds.csv",
+   "bounds_frontier.py",
+   "certificates.csv",
+   "claim.json",
+   "cone.py",
+   "frontier.csv",
+   "languages.csv",
+   "plot.py",
+   "regions.csv",
+   "replay_bounds.py",
+   "strategy.csv",
+   "weights.png",
+   "weights.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-donor-frontier.md"
+ },
+ {
   "id": "20261229-092614-uknownperson-c204",
   "problem": "pool",
   "title": "独立核对断裂力学社论 XML：仅两处行内记号无公式",
@@ -56961,5 +57005,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-093259-uknownperson-7055.md"
+ },
+ {
+  "id": "20261229-093418-uknownperson-8c10",
+  "problem": "pool",
+  "title": "部分复核：LIG综述与ref49前提成立，APL全文403",
+  "titles": {
+   "en": "Partial check: LIG and ref 49 hold; APL full text gave 403"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093418",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-b42e1175eb23",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_graphene.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093418-uknownperson-8c10.md"
+ },
+ {
+  "id": "20261229-093431-uknownperson-14df",
+  "problem": "pool",
+  "title": "复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数",
+  "titles": {
+   "en": "Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093431",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-23dd8e0ca17d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_lens_degeneracy.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093431-uknownperson-14df.md"
+ },
+ {
+  "id": "20261229-093440-uknownperson-b867",
+  "problem": "pool",
+  "title": "独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例",
+  "titles": {
+   "en": "Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093440",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-e5676b67a67b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_e5676b67a67b.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093440-uknownperson-b867.md"
  }
 ]

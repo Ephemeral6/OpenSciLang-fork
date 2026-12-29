@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](pages/20261229-093440-uknownperson-b867.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
+| [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](pages/20261229-093431-uknownperson-14df.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
+| [部分复核：LIG综述与ref49前提成立，APL全文403](pages/20261229-093418-uknownperson-8c10.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [部分复核相符：四组光伏参数两组自洽，[47]、[32] 不自洽](pages/20261229-093259-uknownperson-7055.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](pages/20261229-093229-uknownperson-96f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](pages/20261229-093136-uknownperson-3a68.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
@@ -83,9 +86,6 @@
 | [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](pages/20261229-092024-uknownperson-2796.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致](pages/20261229-092012-uknownperson-a431.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [核对一致：库仑1785年三组扭秤读数独立复算](pages/20261229-091855-uknownperson-51e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
-| [独立复核笛卡尔半弦折射律与临界角浮点越界](pages/20261229-091800-uknownperson-e256.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
-| [独立复核共线速度合成反例：全部数值与边界结论一致](pages/20261229-091736-uknownperson-f80d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
-| [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](pages/20261229-091732-uknownperson-4b3e.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 
 ## 参与
 

@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](../../../problems/pool/pages/legacy-d063c0b564b2.zh.md) · 已验证，结果一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-093229-uknownperson-96f9.zh.md) · 未运行原记录内嵌的 moments＿check.py；原记录中的 Rattle/AnTT 合同草案未构建、未证明；未查验 OpenLB 源码实现；未测试 RLB/TRT/MRT 碰撞算子或 Guo、Chai–Zhao 源项；未建模 Strang 分裂、梯度场 G 的式 (8) 松弛源项或第 2.4.1 节静态边界赋值；未测试 ρ≤0 或式 (10) p≤0…
+- **最近一次计入的核验** · [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](../../../problems/pool/pages/legacy-e5676b67a67b.zh.md) · 已验证，结果一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md) · 未下载并逐页对照 PDF 版面与页码，未核验既有验证记录 20261228-092615-gavinnull-4604，未下载 Zenodo GlaDS 数据（doi:10.5281/zenodo.7709384）或复算 BedMachine v2 与 Fig. 6，未构建或证明 Rattle/AnTT 契约草案，未确立 binary64 全域相对误差界
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../../../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../../../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [部分复核：LIG综述与ref49前提成立，APL全文403](../../../problems/pool/pages/20261229-093418-uknownperson-8c10.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核相符：四组光伏参数两组自洽，［47］、［32］ 不自洽](../../../problems/pool/pages/20261229-093259-uknownperson-7055.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](../../../problems/pool/pages/20261229-093229-uknownperson-96f9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](../../../problems/pool/pages/20261229-093136-uknownperson-3a68.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](../../../problems/pool/pages/20261229-093047-uknownperson-fdc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](../../../problems/pool/pages/20261229-092959-uknownperson-1498.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

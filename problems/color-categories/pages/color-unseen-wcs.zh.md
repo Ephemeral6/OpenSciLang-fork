@@ -134,6 +134,7 @@ python -B plot.py out transfer.png
 ## 被引用
 
 - [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](color-panel-noise.zh.md)
+- [世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步](color-donor-frontier.zh.md)
 
 ## 参与
 

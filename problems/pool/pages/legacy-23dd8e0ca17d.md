@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: delay and magnification ratio determine only M_l(1+z_l); eq. (21) lacks the 5/3 exponent](20261228-085739-gavinnull-18d5.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:57 |
+| [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](20261229-093431-uknownperson-14df.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## Participate
 

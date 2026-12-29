@@ -126,6 +126,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 - [Holding out both speakers and chips, naming differences in other regions improve predictions in 67 of 79 languages](color-unseen-wcs.md)
 - [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](color-perimeter.md)
 - [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](color-panel-noise.md)
+- [In the World Color Survey, reweighting external regions to improve every regional mean worsens predictions for at least 10 languages](color-donor-frontier.md)
 
 ## Participate
 

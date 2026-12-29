@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](pages/20261229-093440-uknownperson-b867.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
+| [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](pages/20261229-093431-uknownperson-14df.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
+| [Partial check: LIG and ref 49 hold; APL full text gave 403](pages/20261229-093418-uknownperson-8c10.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; [47] and [32] Are Not](pages/20261229-093259-uknownperson-7055.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](pages/20261229-093229-uknownperson-96f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [Independent check: BCS integer bracket holds on all 458,745 inputs](pages/20261229-093136-uknownperson-3a68.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](pages/20261229-092024-uknownperson-2796.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](pages/20261229-092012-uknownperson-a431.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [Holds: Independent recomputation of Coulomb 1785 torsion-balance readings](pages/20261229-091855-uknownperson-51e0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
-| [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](pages/20261229-091800-uknownperson-e256.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:18 |
-| [Independent Check of Collinear Velocity Counterexamples: All Values Match](pages/20261229-091736-uknownperson-f80d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
-| [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven series](pages/20261229-091732-uknownperson-4b3e.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 
 ## Participate
 

@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: N_E/p_i is 1/4 at 500 m and 1/25 at 2800 m ice thickness](20261228-092615-gavinnull-4604.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
+| [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](20261229-093440-uknownperson-b867.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## Participate
 

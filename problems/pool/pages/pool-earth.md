@@ -382,6 +382,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](20261229-090530-uknownperson-6d27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
 | [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](20261229-091304-uknownperson-b807.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 | [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](20261229-092211-uknownperson-d7bb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
+| [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](20261229-093440-uknownperson-b867.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## Participate
 

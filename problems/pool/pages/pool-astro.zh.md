@@ -137,6 +137,7 @@
 | [复核暗物质 3 GeV 序列冻入：κ_II≥1.01×10⁻¹²](20261229-085027-uknownperson-1896.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [核对一致：改用式9半径后凌星时长为6.743h](20261229-092131-uknownperson-a8dc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:21 |
 | [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](20261229-093047-uknownperson-fdc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
+| [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](20261229-093431-uknownperson-14df.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## 参与
 

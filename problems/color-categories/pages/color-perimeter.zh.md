@@ -165,6 +165,10 @@ python -B plot.py out rings.png
 |---|---|---|---|---|
 | [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](color-panel-noise.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 09:05 |
 
+## 被引用
+
+- [世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步](color-donor-frontier.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
