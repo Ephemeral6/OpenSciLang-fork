@@ -1,0 +1,54 @@
+﻿=== 0. PASSING CONTROLS (IDEAL HOOKE) ===
+  200/500 F=10: c_ser=7/1000, k_ser=1000/7, x_ser=70.0 mm, k_par=700, x_par=100/7 mm, r*=5/7
+  120/360 F=9: c_ser=1/90, k_ser=90, x_ser=100.0 mm, k_par=480, x_par=75/4 mm, r*=3/4
+
+=== 1A. ECCENTRIC BAR STIFFNESS-CENTER DECOMPOSITION & SHORTFALL ===
+  (200,500): k_par=700, r*=5/7, k_eff(1/2)=4000/7 (571.4286), shortfall=9/49 (-18.3673%)
+  (120,360): k_par=480, r*=3/4, k_eff(1/2)=360 (360.0000), shortfall=1/4 (-25.0000%)
+  (100,900): k_par=1000, r*=9/10, k_eff(1/2)=360 (360.0000), shortfall=16/25 (-64.0000%)
+  (200,200): k_par=400, r*=1/2, k_eff(1/2)=400 (400.0000), shortfall=0 (-0.0000%)
+  Overhang r=3/2, F=10: F1=-5 N, F2=15 N
+
+=== 1B. EXACT 3-DOF FIXED-ANCHOR FINITE-ROTATION EQUILIBRIUM ===
+  Small-angle |sin theta|=1 threshold F_geom = 66.6667 N (200/3=66.6667)
+  F= 50.0 r=0.714: X1= 0.0000 mm, th=  0.0000 deg, y_ex= 71.4286, y_sa= 71.4286 (err=+0.0000%), |sin|_sa=0.0000, PD=True, |g|_inf=0.0e+00
+  F=  5.0 r=0.500: X1= 0.1456 mm, th= -4.3002 deg, y_ex=  8.7496, y_sa=  8.7500 (err=+0.0051%), |sin|_sa=0.0750, PD=True, |g|_inf=0.0e+00
+  F= 10.0 r=0.500: X1= 0.6001 mm, th= -8.6122 deg, y_ex= 17.4934, y_sa= 17.5000 (err=+0.0377%), |sin|_sa=0.1500, PD=True, |g|_inf=0.0e+00
+  F= 20.0 r=0.500: X1= 2.5048 mm, th=-17.2404 deg, y_ex= 34.9087, y_sa= 35.0000 (err=+0.2616%), |sin|_sa=0.3000, PD=True, |g|_inf=2.2e-10
+  F= 40.0 r=0.500: X1=10.0115 mm, th=-33.6390 deg, y_ex= 68.8953, y_sa= 70.0000 (err=+1.6034%), |sin|_sa=0.6000, PD=True, |g|_inf=0.0e+00
+  F= 70.0 r=0.500: X1=24.3840 mm, th=-51.6838 deg, y_ex=116.4740, y_sa=122.5000 (err=+5.1737%), |sin|_sa=1.0500, PD=True, |g|_inf=1.8e-09
+  F=100.0 r=0.500: X1=35.1063 mm, th=-61.7119 deg, y_ex=161.3090, y_sa=175.0000 (err=+8.4874%), |sin|_sa=1.5000, PD=True, |g|_inf=1.8e-09
+
+=== 2. UNILATERAL CONSTRAINTS & ELASTOPLASTIC YIELD ===
+  2A: Parallel lock force F_lock=14 N; at F=28 N ideal=40 mm vs lock=20 mm (+100%); F1=18, F2=10 (ratio 9/5)
+  2B: At x=+25 mm: F=11 N vs ideal=35/2 N (ratio=22/35, -37.1429%)
+  2B: At x=-50 mm: F=-31 N vs ideal=-35 N (ratio=31/35, -11.4286%)
+  2C Series bilinear @ F=10 N: x=160 mm (ratio 16/7=2.2857x)
+  2C Parallel x_max=38 mm -> F_max=113/5 N (22.6); unload @ F=0: x_res=40/7 mm, F1=8/7 N, F2=-8/7 N, E_res=4/875 J
+
+=== 3. 2-DOF FINITE-MASS HARMONIC RESPONSE ===
+  w1=15.31129 rad/s (2.43687 Hz), w_anti=59.16080 (9.41573 Hz), w2=65.31129 (10.39461 Hz)
+  w2 - w1 = 50.000000 rad/s, w1*w2 = 1000.000000
+  Threshold H/c_ser=1.01: w=1.53268 rad/s (0.24393 Hz)
+  Threshold H/c_ser=1.10: w=4.64209 rad/s (0.73881 Hz)
+  Threshold H/c_ser=2.00: w=10.86034 rad/s (1.72848 Hz)
+  3B Coupler m1=0.1, m2=0, s=4000: H/c_ser=-0.428571 (exact -3/7=-0.428571), F_s1/F_s2=-1
+
+=== 4. VON MISES TRUSS / V-SPRING ===
+  4A flat w=0.1: F_ex=0.49628 N vs naive 2kw=100 N (ratio=201.50x)
+  4A exact: F(3/4)=150 N, F(15/8)=16875/17 N (992.6471), ratio=225/34
+  4B shallow arch: cos0=13824/15625, L_crit=576/625, F_crit=2744/125 (21.952 N)
+  4B k_tan(0)=217.2422 (exact 424301192/1953125)
+  4B k_tan(y=0)=-130.2807 (exact -225125/1728)
+  4B snap-through: u_snap=1.015787 m vs linear=0.101049 m (10.052x)
+  4B three roots @ F=10 N: u1=0.053161, u2=0.386564, u3=0.973858 m
+
+=== 5. PURE ARITHMETIC KERNEL BOUND CHECKS ===
+  10*(20724*65535)^2 < 2^64? True; 20725? False
+  BEAM_L_MAX=16383 excludes 4,341 safe lengths (20.95%)
+  Admissible u8 compliance k in [1..65535]: 14 (0.02136%) -> [4, 5, 8, 10, 20, 25, 40, 50, 100, 125, 200, 250, 500, 1000]
+  (120, 360) admissible? False, False
+  Tight MAX_U16*BEAM_L_MAX^2 = 17,589,770,223,615 (Wait vs 1,152,745,591,604,609,025 = 1,152,745,591,604,609,025)
+  MAX_U16^2 * BEAM_L_MAX^2 = 1,152,745,591,604,609,025
+
+=== DONE ===
