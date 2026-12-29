@@ -1,0 +1,51 @@
+== 1. Full thermal f(e)=2e: Table 1 (8 rows), N0(0), log-concavity, median ==
+  N0(gamma=-0.5): num=1.150618882322, exact=1.150618882535, rel_err=1.85e-10
+  N0(gamma=-1.0): num=1.000000000000, exact=1.000000000000, rel_err=6.49e-14
+  N0(gamma=-1.5): num=0.959260931264, exact=0.959260931264, rel_err=5.79e-15
+  N0(gamma=-2.0): num=0.981747704247, exact=0.981747704247, rel_err=4.30e-15
+  Table 1:
+    gamma=-0.5, u>1.0: T0=0.086102, x*=0.049039, rise=2.937919e-03, x_ret=0.089206
+    gamma=-1.0, u>1.0: T0=0.066441, x*=0.029018, rise=1.604195e-04, x_ret=0.045799
+    gamma=-1.5, u>1.0: T0=0.049638, x*=0.016360, rise=4.615783e-06, x_ret=0.023652
+    gamma=-2.0, u>1.0: T0=0.036446, x*=0.008954, rise=6.839369e-08, x_ret=0.012206
+    gamma=-0.5, u>1.2: T0=0.013881, x*=0.006386, rise=1.458752e-04, x_ret=0.011408
+    gamma=-1.0, u>1.2: T0=0.008111, x*=0.002220, rise=9.804767e-07, x_ret=0.003473
+    gamma=-1.5, u>1.2: T0=0.004576, x*=0.000718, rise=1.915614e-09, x_ret=0.001034
+    gamma=-2.0, u>1.2: T0=0.002532, x*=0.000222, rise=1.064105e-12, x_ret=0.000303
+  a_max/a_min (gamma=-0.5): u>1 -> 40.78, u>1.2 -> 313.19
+  gamma=-1, u>1 at x=0.5: Td=0.045519 (4.5519% ref)
+  Strict log-concavity max d^2/dg^2 log f_d(g): d=1 -> -5.4263e+00, d=1.44 -> -1.8798e+01
+  gamma=-0.5 median: untruncated=0.561780, global max=0.5710744 (in [0.5710744, 0.5710745]: True)
+
+== 2. Truncated thermal e <= 0.999: upper-bound table, x>=0.5, floating-point controls ==
+  UB gamma=-0.5, u>1.0: rise <= 3.319719e-03
+  UB gamma=-0.5, u>1.2: rise <= 3.356073e-04
+  UB gamma=-1.0, u>1.0: rise <= 1.986545e-04
+  UB gamma=-1.0, u>1.2: rise <= 7.489297e-06
+  UB gamma=-1.5, u>1.0: rise <= 6.921075e-06
+  UB gamma=-1.5, u>1.2: rise <= 1.410667e-07
+  UB gamma=-2.0, u>1.0: rise <= 1.488553e-07
+  UB gamma=-2.0, u>1.2: rise <= 2.643201e-09
+  x>=0.5 gamma=-0.5, u>1.0: Q=0.084943, ratio <= 66.21%
+  x>=0.5 gamma=-0.5, u>1.2: Q=0.013486, ratio <= 4.28%
+  x>=0.5 gamma=-1.0, u>1.0: Q=0.065553, ratio <= 69.73%
+  x>=0.5 gamma=-1.0, u>1.2: Q=0.007884, ratio <= 5.22%
+  x>=0.5 gamma=-1.5, u>1.0: Q=0.048944, ratio <= 74.37%
+  x>=0.5 gamma=-1.5, u>1.2: Q=0.004443, ratio <= 6.42%
+  x>=0.5 gamma=-2.0, u>1.0: Q=0.035903, ratio <= 79.13%
+  x>=0.5 gamma=-2.0, u>1.2: Q=0.002455, ratio <= 7.83%
+  Direct angular gamma=-0.5, u>1.0, x=0.05: rise=0.30195% (T0=0.086058)
+  Direct angular gamma=-0.5, u>1.2, x=0.0075: rise=0.02322% (T0=0.013834)
+
+== 3. bounds.csv (all 96 rows) ==
+  eps ok: 96/96 (max outside=0.000e+00)
+  radial ok: 96/96 (max outside=0.000e+00)
+  max eps for x<=0.01 across all 16 models: 0.001168 (< 0.001169: True)
+  Circular gamma=-2: x=0.5 exact=0.057668885622, x=0.9=46.3121%
+  Full thermal gamma=-1, x=0.1: eps=0.008618, actual u>1 drop=0.000267
+
+== 4. Step counterexample & concave exponential tapering ==
+  Step counterexample: s=1 -> 0.0001371731, s=2 -> 0.0664413564, ratio=484.36 (in (484,485): True)
+  Exp tapering h(a)=exp(-a) (gamma=-0.5, d=1): max T(s)/T(0)=0.999948 at s=0.00010 (<= 1.002938: True)
+
+Elapsed: 8.63s
