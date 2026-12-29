@@ -1,0 +1,5 @@
+[CHECK 1] 65,536 grid: pos=65025, single_short=510, double_short=1; exact_int=531, non_int=64494, floor_zero=509; max_unred=65025/510, max_red=64770/509; series==par: 0, series_err=65535, trunc_err=64494, first_trunc=(1, 1)
+[CHECK 2] 3-branch associativity & explicit formula verified on 4096 triples [1..16]^3
+[CHECK 3] u16 overflow triples (positive r1,r2): 15243854; first=(2, 129, 255) -> 65790; max u32 num=16581375 < 2^24 < 2^32
+[CHECK 4] Benchmarks OK (3||6=2, 3A->6V, 1||255=255/256, 1||2||2=1/2, 100||250=500/7, c=7/500=14 mm/N, 200||500=1000/7); divisors(1000) in 1..255: 14 ([1, 2, 4, 5, 8, 10, 20, 25, 40, 50, 100, 125, 200, 250]), u8-admissible: 12
+ALL CHECKS PASSED
