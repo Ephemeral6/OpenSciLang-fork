@@ -35,6 +35,7 @@ These can be worked on separately:
 | [Independent check of d058: force-balance bound ＞ 0.738863 and 0.7675 witness (proved)](20261228-133943-uknownperson-cb4c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:39 |
 | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](20261228-134257-gavinnull-f18c.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 13:42 |
 | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](20261228-144232-gavinnull-25d8.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 14:42 |
+| [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](20261229-031312-gavinnull-3e90.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 03:13 |
 | [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](20261229-032745-uknownperson-9995.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
 | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](20261229-033937-uknownperson-73c8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:39 |
 

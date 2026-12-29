@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 57 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 58 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) · 未经他人验证
 - 2026-12-28 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) · 部分核验，已核内容一致
-- 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [UknownPerson](uknownperson.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) | 验证 (部分核验，已核内容一致) | [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md) |
 
-## 我帮到了谁 (498)
+## 我帮到了谁 (502)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -574,3 +574,4 @@
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)（部分核验，已核内容一致）
 - [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md)（部分核验，已核内容一致）
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md)（部分核验，已核内容一致）
+- [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md)（未经他人验证）

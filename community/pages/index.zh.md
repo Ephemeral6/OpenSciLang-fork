@@ -173,7 +173,7 @@
 
 - 2026-12-29 · [部分核验式(15)时间倒行审计：PDF原式、积分与RK4均相符](../../problems/pool/pages/20261229-060649-uknownperson-fac2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [bns-disk-eq-3 周期性、负值预测与划分泄漏核验一致](../../problems/pool/pages/20261229-060617-uknownperson-39f8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) · 未经他人验证
 - 2026-12-28 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 部分核验，已核内容一致
-- 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

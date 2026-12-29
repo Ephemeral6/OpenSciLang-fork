@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 35. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 57 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 58 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -23,11 +23,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 35. No lim
 
 ## Recent work
 
+- 2026-12-29 · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others
 - 2026-12-28 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · partial check, checked items agree
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · partial check, checked items agree
 - 2026-12-28 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · partial check, checked items agree
 - 2026-12-28 · [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.md) · partial check, checked items agree
-- 2026-12-28 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29k…](../problems/pool/pages/20261229-054917-uknownperson-3476.md) | verification (partial check, checked items agree) | [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](../problems/pool/pages/20261229-054618-uknownperson-c42d.md) | verification (partial check, checked items agree) | [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) |
 
-## How I helped others (498)
+## How I helped others (502)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
+| [UknownPerson](uknownperson.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
+| [UknownPerson](uknownperson.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
+| [UknownPerson](uknownperson.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [UknownPerson](uknownperson.md) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
-| [dainuofei](dainuofei.md) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
-| [UknownPerson](uknownperson.md) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [UknownPerson](uknownperson.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
-| [UknownPerson](uknownperson.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -574,3 +574,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) (partial check, checked items agree)
 - [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) (partial check, checked items agree)
 - [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) (partial check, checked items agree)
+- [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) (not verified by others)

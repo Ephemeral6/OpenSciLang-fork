@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 48,
+  "leaning": 49,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 28,
+  "leaning": 29,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -41011,7 +41011,7 @@
    "verify_two_end_out.txt",
    "witness_two_end_0.729.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-two-endpoint-limit.md"
  },
  {
@@ -41266,7 +41266,7 @@
    "verify_fb_d2h_out.txt",
    "witness_fb_d2h_0.784.json"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-force-balanced-limit.md"
  },
  {
@@ -43159,6 +43159,53 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/pipe-ring-coverage.md"
+ },
+ {
+  "id": "20261229-031312-gavinnull-3e90",
+  "problem": "crystals",
+  "title": "二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）",
+  "titles": {
+   "en": "2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-031312",
+  "up": "crystal-local",
+  "uses": [
+   "20261228-134257-gavinnull-f18c",
+   "20261227-031208-gavinnull-13c8",
+   "lj-r36-fft-check",
+   "20261228-014828-gavinnull-785e",
+   "lj-fixed-80",
+   "20261226-100203-gavinnull-5509",
+   "lj-weighted-centres",
+   "20261226-124457-gavinnull-fbb2"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 19,
+  "files": [
+   "cert2d.py",
+   "cert_D30.json",
+   "cert_D40.json",
+   "cert_D50.json",
+   "cert_D60.json",
+   "cert_D60_m1e-5.json",
+   "contacts2d.py",
+   "control2d.py",
+   "dual2d.py",
+   "fail_D60_eps.json",
+   "indep2d.py",
+   "lat2d.py",
+   "lpX.py",
+   "output.txt",
+   "search_log.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-031312-gavinnull-3e90.md"
  },
  {
   "id": "20261229-032740-uknownperson-b78d",

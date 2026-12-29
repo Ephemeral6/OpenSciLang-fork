@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../../../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others
 - Check the claim and its scope · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · partial check, checked items agree
 - Check the claim and its scope · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · partial check, checked items agree
 - Check the claim and its scope · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · partial check, checked items agree
