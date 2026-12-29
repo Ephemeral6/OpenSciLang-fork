@@ -1,0 +1,30 @@
+== 1. Anagram check (Hooke 1678, p. [1]) ==
+  cipher=ceiiinosssttuu (len=14), counts={'c': 1, 'e': 1, 'i': 3, 'n': 1, 'o': 1, 's': 3, 't': 2, 'u': 2}
+  phrase='Ut tensio sic vis' -> 'uttensiosicuis' (len=14), counts={'c': 1, 'e': 1, 'i': 3, 'n': 1, 'o': 1, 's': 3, 't': 2, 'u': 2}
+  exact_multiset_match=True
+
+== 2. Watch-spring wheel angular displacement (pp. [2]-[3]) ==
+  drachms 1..5 -> degrees=[10, 20, 30, 40, 50], ratios=[1.0, 2.0, 3.0, 4.0, 5.0]
+
+== 3. 20 ft steel wire linear example (p. [3] & OpenStax Table 12.1) ==
+  L=6.096000 m, d=0.500 mm, A=1.963495e-07 m^2, k=6441.9141 N/m
+    m=1 kg (F=9.8066 N): x=1.5223 mm, x/x1=1.00000000
+    m=2 kg (F=19.6133 N): x=3.0446 mm, x/x1=2.00000000
+    m=3 kg (F=29.4200 N): x=4.5670 mm, x/x1=3.00000000
+    m=4 kg (F=39.2266 N): x=6.0893 mm, x/x1=4.00000000
+  stress at 4 kg: 199.7794 MPa (< 250 MPa assumed proportional limit)
+
+== 4. Failure case A: baseline errors (physical linearity intact) ==
+  total length (110.0, 120.0 mm) ratio=1.090909090909
+  extension    (10.0, 20.0 mm) ratio=2.000000000000
+  unzeroed pan (15.0, 25.0 mm) ratio=1.666666666667
+  zeroed pan   (10.0, 20.0 mm) ratio=2.000000000000
+
+== 5. Failure case B: bilinear plasticity model (assumed sigma_p=250 MPa, E_t=E/100) ==
+  F_p=49.0874 N, x_p=7.6200 mm
+  F_load=73.6311 N: x_hooke=11.4300 mm, x_bilin=388.6200 mm, ratio=34.000000
+  permanent set (assuming elastic limit == proportional limit): 377.1900 mm
+
+== 6. Negative control: cross-check elastic strain & stress vs Hooke formula ==
+  4 kg ext via sigma/E*L: 6.089277 mm, diff=0.00e+00 mm
+  g=9.81 sensitivity: x4=6.0914 mm (diff=0.0021 mm)
