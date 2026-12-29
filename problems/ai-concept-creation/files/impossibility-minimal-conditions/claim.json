@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "statement": "当评测者的假阳性率为 alpha、假阴性率（漏检率）为 beta 且满足 alpha + beta < 1（灵敏度高于假阳性率），并已由二项分布上置信界求得可观测检出概率上界 q_up 时，真实自主突破概率上界由 min(1, max(0, (q_up - alpha) / (1 - alpha - beta))) 精确给出。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/entries/ai-concept-creation.md",
+    "version": "2026-12-29",
+    "locator": "判断标准 / 怎样判断能力上限？"
+  },
+  "assumptions": [
+    "各次试验独立同分布，单次真实突破概率为 p in [0, 1]",
+    "可观测检出率满足 q = p * (1 - beta) + (1 - p) * alpha，其中 alpha, beta 已知且 alpha + beta < 1",
+    "q_up 为由观测计数 (k, n) 与显著性水平 delta 独立算出的单侧置信上界（如 Clopper-Pearson 上界）"
+  ],
+  "falsifier": "若在满足独立同分布与已知 alpha, beta、alpha + beta < 1 的前提下，存在合法取值 (q_up, alpha, beta) 使可观测上界 q <= q_up 对应的最大可能真实概率 p 严格不等于 min(1, max(0, (q_up - alpha) / (1 - alpha - beta)))，则本公式被推翻。",
+  "limitations": [
+    "本公式假设 alpha、beta 为已知常数且各次试验相互独立；试验存在正相关（如 Beta-Binomial 或共同盲点冲击）或漏检率未知时须进一步放宽上界。",
+    "replay 仅校验有理数算例与变异检测，不自动证明 Clopper-Pearson 上界的覆盖率或独立性假设。"
+  ],
+  "method": {
+    "name": "含误判与漏检的突破概率上界反演",
+    "description": "将单侧可观测检出率上界 q_up 按线性混淆矩阵 q = alpha + p * (1 - alpha - beta) 反演并截断到 [0, 1]，仅在灵敏度 1 - beta 严格大于假阳性率 alpha 时有定义。",
+    "variables": {
+      "q_up": {
+        "type": "rational",
+        "unit": "1",
+        "description": "可观测检出概率的单侧上置信界"
+      },
+      "alpha": {
+        "type": "rational",
+        "unit": "1",
+        "description": "评测者假阳性率（将非突破误判为突破的概率）"
+      },
+      "beta": {
+        "type": "rational",
+        "unit": "1",
+        "description": "评测者假阴性率（漏检真实突破的概率）"
+      }
+    },
+    "domain": "0 <= q_up and q_up <= 1 and 0 <= alpha and alpha < 1 and 0 <= beta and beta < 1 and alpha + beta < 1",
+    "expression": "min(1, max(0, (q_up - alpha) / (1 - alpha - beta)))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "example_mixed_error",
+      "kind": "example",
+      "inputs": {
+        "q_up": "1/10",
+        "alpha": "1/50",
+        "beta": "1/2"
+      },
+      "expected": "1/6"
+    },
+    {
+      "name": "positive_high_blindness_clips_to_one",
+      "kind": "positive",
+      "inputs": {
+        "q_up": "1/5",
+        "alpha": "0",
+        "beta": "9/10"
+      },
+      "expected": "1"
+    },
+    {
+      "name": "negative_q_below_fpr_clips_to_zero",
+      "kind": "negative",
+      "inputs": {
+        "q_up": "1/100",
+        "alpha": "1/20",
+        "beta": "1/2"
+      },
+      "expected": "0"
+    },
+    {
+      "name": "boundary_no_error",
+      "kind": "boundary",
+      "inputs": {
+        "q_up": "1/10",
+        "alpha": "0",
+        "beta": "0"
+      },
+      "expected": "1/10"
+    },
+    {
+      "name": "invalid_unidentifiable_chance_evaluator",
+      "kind": "invalid",
+      "inputs": {
+        "q_up": "1/10",
+        "alpha": "1/5",
+        "beta": "4/5"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "ignore_missed_detection_rate",
+      "expression": "min(1, max(0, (q_up - alpha) / (1 - alpha)))"
+    },
+    {
+      "name": "ignore_false_positive_subtraction",
+      "expression": "min(1, max(0, q_up / (1 - alpha - beta)))"
+    },
+    {
+      "name": "wrong_sign_in_denominator",
+      "expression": "min(1, max(0, (q_up - alpha) / (1 + alpha - beta)))"
+    },
+    {
+      "name": "omit_upper_clip",
+      "expression": "max(0, (q_up - alpha) / (1 - alpha - beta))"
+    },
+    {
+      "name": "omit_lower_clip",
+      "expression": "min(1, (q_up - alpha) / (1 - alpha - beta))"
+    }
+  ],
+  "formal": {
+    "goal": "For all q_up in [0, 1] and alpha, beta in [0, 1) with alpha + beta < 1, sup { p in [0, 1] : alpha + p * (1 - alpha - beta) <= q_up } equals min(1, max(0, (q_up - alpha) / (1 - alpha - beta))) when the feasible set is nonempty, and 0 otherwise.",
+    "assumptions": [
+      "q(p) = p * (1 - beta) + (1 - p) * alpha is strictly increasing in p because 1 - alpha - beta > 0",
+      "Feasibility is truncated to the unit interval [0, 1]"
+    ]
+  }
+}
