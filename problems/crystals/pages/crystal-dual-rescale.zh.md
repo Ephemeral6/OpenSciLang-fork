@@ -99,6 +99,7 @@ Improved upper bound -8.878496067952
 | [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](20261227-151518-gavinnull-1f9c.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:15 |
 | [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](20261228-125643-uknownperson-82b6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:56 |
 | [静态审计 12 个 Lean 文件并复算两点法证书换算](20261229-070845-uknownperson-15e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
+| [复核一致：两点法上限 −8.941643688036 成立（区间算术已证明）](20261229-105312-uknownperson-2a19.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:53 |
 
 ## 被引用
 

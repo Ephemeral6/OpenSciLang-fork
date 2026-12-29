@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (439)
+## 别人如何回应我的工作 (440)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 引用 | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：Tam等2026五项核查与图A1c读数均一致](../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) | 验证 (部分核验，已核内容一致) | [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.zh.md) | 验证 (部分核验，已核内容一致) | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：两点法上限−8.878496与下界−9.144303均成立](../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) | 验证 (部分核验，已核内容一致) | [Meng 等（2021）复核的公式、图注、程序行与栅格统计均可重现，图 4c 另有疑点](../problems/pool/pages/20261226-085740-gavinnull-f988.zh.md) |
 
 ## 我帮到了谁 (540)
 
@@ -188,7 +188,7 @@
 - [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md)（验证：结果一致；未经他人验证）
 - [正文主要数字复现：11 条时多给题干多对 53 题；但从 3×1 起步时平分给选项更好](../problems/oracle-bones/pages/20261226-101558-gavinnull-b98b.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md)（验证：结果一致；部分核验，已核内容一致）
-- [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)、[独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md)
+- [数字全部能重现，另抽题目相差不超过 3.2 个百分点；每组一条用例时约 37%](../problems/oracle-bones/pages/20261226-102148-gavinnull-63e4.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)、[独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md)、[复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md)
 - [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md)（未计入状态：结果一致；已验证，结果一致）
 - [复现一致：2400 题答对 2070 题；固定字池去掉完全同文卜辞后约降 1.3 个百分点，标准误 0.7–0.9](../problems/oracle-bones/pages/20261226-102205-gavinnull-fa72.zh.md)（验证：结果一致；未经他人验证）
 - [“叀……用”重数 139/46/26/25 成立，137/44 来自拆开多字词](../problems/oracle-bones/pages/20261226-102501-gavinnull-fbca.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../problems/oracle-bones/pages/zhuan-yong-counts.zh.md)
@@ -224,7 +224,7 @@
 - [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)
-- [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md)、[独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md)
+- [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md)、[复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md)、[独立重写程序，“用法加著录层”的数字全部重现；改成在全部同频字中排序，提高仍在](../problems/oracle-bones/pages/20261227-020145-ephemeral6-24dc.zh.md)
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)、[编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](../problems/deep-mantle/pages/deep-mantle-kernel-crosscheck.zh.md)、[编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](../problems/deep-mantle/pages/deep-mantle-vbg-crossover.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)
 - [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md)（部分核验，已核内容一致）
 - [复核：九方向锐界成立（近角57.995°–62.030°，远角≥95.970°，已证明）](../problems/crystals/pages/20261226-135129-gavinnull-e861.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

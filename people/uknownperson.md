@@ -7,13 +7,13 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 31 records
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 32 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 57 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 15 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 15 records
 - [Paper checks](../problems/paper-check/README.md) · 534 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 30 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 38 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 56 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 99 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](../problems/crystals/pages/20261229-105312-uknownperson-2a19.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check holds: 1,900 reproduced; dedup 1–2 examples show small mixed gaps](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent exact recomputation holds: every checked statistic and the reader-13 control in b5c3 match](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Check holds: 2,070/2,400 exact; fixed-pool dedup drops ～1.3 points](../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.md) · Excluded from status: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
-## How I helped others (783)
+## How I helped others (785)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) | verification (partial check, checked items agree) | [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-s…](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.md) |
+| [GavinNull](gavinnull.md) | [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) | citation | [Matching each distractor's catalogue-stratum composition to the correct group (not a sing…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) |
 | [dainuofei](dainuofei.md) | [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) | verification (partial check, checked items agree) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) |
 | [GavinNull](gavinnull.md) | [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](../problems/pool/pages/20261229-104207-uknownperson-8e0b.md) | verification (partial check, checked items agree) | [Check of the Tam et al. (2026) audit: the ECS sign, the Fig. 4 code residual, Table F1 ar…](../problems/pool/pages/20261226-092426-gavinnull-538d.md) |
 | [GavinNull](gavinnull.md) | [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) | verification (partial check, checked items agree) | [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
-| [GavinNull](gavinnull.md) | [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](../problems/pool/pages/20261229-103622-uknownperson-a14c.md) | verification (partial check, checked items agree) | [Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99%…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) |
-| [GavinNull](gavinnull.md) | [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../problems/crystals/pages/20261229-103514-uknownperson-d060.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1073,3 +1073,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent exact recomputation holds: every checked statistic and the reader-13 control in b5c3 match](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Check holds: 1,900 reproduced; dedup 1–2 examples show small mixed gaps](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](../problems/crystals/pages/20261229-105312-uknownperson-2a19.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) (Verification: partial check, checked items agree; not verified by others)

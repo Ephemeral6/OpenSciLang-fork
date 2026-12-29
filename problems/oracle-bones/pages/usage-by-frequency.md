@@ -94,6 +94,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](usage-odds.md)
 - [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](20261228-134439-uknownperson-5c4a.md)
 - [Check holds: counts and baseline match; 6 fresh seeds give ~37% at 1 example](20261229-103918-uknownperson-836e.md)
+- [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](20261229-105406-uknownperson-a606.md)
 
 ## Participate
 

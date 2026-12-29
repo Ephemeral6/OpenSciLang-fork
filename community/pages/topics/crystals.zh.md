@@ -133,8 +133,8 @@
 
 ## 最近更新
 
+- [复核一致：两点法上限 −8.941643688036 成立（区间算术已证明）](../../../problems/crystals/pages/20261229-105312-uknownperson-2a19.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - [复核一致：两点法上限−8.878496与下界−9.144303均成立](../../../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
 - [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](../../../problems/crystals/pages/20261229-100218-uknownperson-1998.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [九方向锐界部分复核验证：例子与引理一致，十点排除未证](../../../problems/crystals/pages/20261229-100106-uknownperson-d012.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../../../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

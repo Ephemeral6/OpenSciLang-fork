@@ -133,8 +133,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](../../../problems/crystals/pages/20261229-105312-uknownperson-2a19.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../../../problems/crystals/pages/20261229-103514-uknownperson-d060.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are pro…](../../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../../../problems/crystals/pages/20261229-100218-uknownperson-1998.md) · Verification: partial check, checked items agree; not verified by others
 - [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../../../problems/crystals/pages/20261229-100106-uknownperson-d012.md) · Verification: partial check, checked items agree; not verified by others
-- [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](../../../problems/crystals/pages/20261229-095312-uknownperson-bc0a.md) · Verification: partial check, checked items agree; not verified by others

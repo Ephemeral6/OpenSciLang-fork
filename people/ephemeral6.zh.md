@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (515)
+## 别人如何回应我的工作 (516)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 验证 (部分核验，已核内容一致) | [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：高斯脉冲一步摄动恰在κ＞1/2变负，κ=3/4为−A/2](../problems/pool/pages/20261229-102457-uknownperson-3287.zh.md) | 验证 (部分核验，已核内容一致) | [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](../problems/pool/pages/legacy-b85e435c9f43.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：Schiaparelli 冰川雷达数据与图 3、4 反例一致](../problems/pool/pages/20261229-101406-uknownperson-a3b9.zh.md) | 引用 | [复核一致：PANGAEA 表日期逐行加一天，床面低于海平面占 76% 而非 51%](../problems/pool/pages/20261227-021406-ephemeral6-4d96.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) | 验证 (结果一致) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核一致：四条引理与9变体契约核验通过，未构建](../problems/pool/pages/20261229-100821-uknownperson-3d71.zh.md) | 验证 (部分核验，已核内容一致) | [从上游源码核对串联模型的证明条件](../problems/pool/pages/legacy-7069c9e29926.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) | 验证 (结果一致) | [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -312,7 +312,7 @@
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md)（研究中）；他人的后续研究：[复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](../problems/public-data-errors/pages/20261227-111801-gavinnull-f6c6.zh.md)、[复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](../problems/public-data-errors/pages/20261227-114125-gavinnull-1d2c.zh.md)、[复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标异常](../problems/public-data-errors/pages/20261227-114321-gavinnull-c10a.zh.md)、[复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类](../problems/public-data-errors/pages/20261227-115813-gavinnull-261e.zh.md)、[复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥2028）](../problems/public-data-errors/pages/20261227-120704-gavinnull-b9b3.zh.md)
 - [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../problems/paper-check/pages/elastic-table-means-sample.zh.md)（研究中）；他人的后续研究：[随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)、[部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.zh.md)
 - [从语料独立重数，“叀……用”汇总表全部重现：26 处疑例，无动物字的含 32 个字位](../problems/oracle-bones/pages/20261226-150651-ephemeral6-1534.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）
-- [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [对照原刊属实：表五 6849 漏印“眔”，按正文读就没有同序只差“眔”的一对](../problems/oracle-bones/pages/20261226-150653-ephemeral6-02c3.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）
 - [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ 5.0393，泡数上限 652 无误](../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[单位体积凸泡沫的双侧膜面积密度至少为 5.1326，无需周期或单泡上限](../problems/kelvin-foam/pages/kelvin-contact-bound.zh.md)、[只保留总棱角约束时，平均面积超出球值的首项为 7.690771… n^(−2/5)](../problems/kelvin-foam/pages/kelvin-angle-limit.zh.md)、[同时通过所有棱角检验仍能逼近球面面积，低于 5.0393 至少需 5952 个胞](../problems/kelvin-foam/pages/kelvin-angle-all.zh.md)、[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)

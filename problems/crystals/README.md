@@ -96,20 +96,20 @@ Papers keep their own licenses. Link to them and quote only what is needed.
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 142 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 143 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 141 follow-ups · 5 omitted"]
-  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 62 follow-ups · 2 omitted"]
-  e3["3 · What is the best lower bound that linear programming …<br/>in progress · 33 follow-ups · 2 omitted"]
+  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 142 follow-ups · 5 omitted"]
+  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 63 follow-ups · 2 omitted"]
+  e3["3 · What is the best lower bound that linear programming …<br/>in progress · 34 follow-ups · 2 omitted"]
   e4["4 · Can conditions on three atoms give a better lower bou…<br/>in progress · 19 follow-ups · 2 omitted"]
   e5["5 · How low can the energy of one atom and its surroundin…<br/>in progress · 24 follow-ups · 7 omitted"]
   e6["6 · Is there an arrangement with a lower energy than hexa…<br/>in progress · 15 follow-ups · 5 omitted"]
   e7["7 · For which periodic arrangements can the conjecture be…<br/>in progress · 24 follow-ups · 10 omitted"]
   e8["8 · Which results on this conjecture can be formally prov…<br/>in progress · 6 follow-ups · 5 omitted"]
   e9["9 · The two-point LP method is limited to between −9.1443…<br/>Result · 8 follow-ups · 3 omitted"]
-  e10["10 · The two-point ceiling drops to −8.878496 and both ori…<br/>Verification · 21 follow-ups · 5 omitted"]
+  e10["10 · The two-point ceiling drops to −8.878496 and both ori…<br/>Verification · 22 follow-ups · 6 omitted"]
   e11["11 · Energy per atom is at least −9.131675567 and the degr…<br/>Result · cites 9, 10 · 4 follow-ups · 3 omitted"]
   e12["12 · Explicit bound on far atoms （proved）； for spacing ＜= …<br/>Result · 9 follow-ups · 3 omitted"]
   e13["13 · A lower bound of −9.115582910 per atom from common-ne…<br/>Result · cites 11 · 11 follow-ups · 2 omitted"]
@@ -318,6 +318,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](pages/20261229-105312-uknownperson-2a19.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:53 |
 | [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](pages/20261229-103514-uknownperson-d060.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 | [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](pages/20261229-101456-gavinnull-4d1d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 10:14 |
 | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](pages/20261229-100218-uknownperson-1998.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:02 |
@@ -337,7 +338,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](pages/20261229-071318-uknownperson-b878.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:13 |
 | [Independent check: HCP 12.5% local bound core steps, constants, and sample match (partial)](pages/20261229-071113-uknownperson-6263.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:11 |
 | [Verification holds: finite-period inversions and all 15 ratio-scan rows match (numerical check)](pages/20261229-070953-uknownperson-e21a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
-| [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](pages/20261229-070845-uknownperson-15e7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
 
 ## Participate
 

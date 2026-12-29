@@ -18155,7 +18155,7 @@
    "output.txt",
    "recheck.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/oracle-bones/entries/20261226-102148-gavinnull-63e4.md"
  },
  {
@@ -20087,7 +20087,7 @@
    "output.json",
    "period.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/oracle-bones/entries/20261226-133417-gavinnull-443b.md"
  },
  {
@@ -21651,7 +21651,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "pool.py",
@@ -59855,5 +59855,61 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261229-104740-uknownperson-dcfb.md"
+ },
+ {
+  "id": "20261229-105312-uknownperson-2a19",
+  "problem": "crystals",
+  "title": "复核一致：两点法上限 −8.941643688036 成立（区间算术已证明）",
+  "titles": {
+   "en": "Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-105312",
+  "up": "crystal-dual-rescale",
+  "uses": [],
+  "about": "20261226-130252-gavinnull-1721",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_1721.py",
+   "verify_1721_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-105312-uknownperson-2a19.md"
+ },
+ {
+  "id": "20261229-105406-uknownperson-a606",
+  "problem": "oracle-bones",
+  "title": "复核一致：跨层76/439重现，独立配平降2.1点",
+  "titles": {
+   "en": "Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-105406",
+  "up": "20261226-102148-gavinnull-63e4",
+  "uses": [
+   "20261226-133417-gavinnull-443b",
+   "usage-by-frequency"
+  ],
+  "about": "20261226-150652-ephemeral6-eea5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "verify_eea5.py",
+   "verify_eea5_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-105406-uknownperson-a606.md"
  }
 ]
