@@ -1,0 +1,1336 @@
+{
+ "period": "D2",
+ "n": 12,
+ "stats": {
+  "X1": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9741,
+     "maximum": 853,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 5141,
+     "maximum": 534,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 5141,
+     "maximum": 534,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52476,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 3,
+     "errors": 0,
+     "calls": 43661,
+     "maximum": 4739,
+     "hits": [
+      10155,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 31739,
+     "maximum": 2713,
+     "hits": []
+    },
+    "excluded": [
+     10215
+    ],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10155,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10155,
+     10290,
+     10305
+    ]
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9812,
+     "maximum": 853,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 5141,
+     "maximum": 534,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 5141,
+     "maximum": 534,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52016,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 3,
+     "errors": 0,
+     "calls": 43661,
+     "maximum": 4739,
+     "hits": [
+      10155,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 31935,
+     "maximum": 2713,
+     "hits": []
+    },
+    "excluded": [
+     10215
+    ],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10155,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10155,
+     10290,
+     10305
+    ]
+   }
+  },
+  "X2": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 21793,
+     "maximum": 4399,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 5,
+     "errors": 0,
+     "calls": 30696,
+     "maximum": 4394,
+     "hits": [
+      10170,
+      10200,
+      10230,
+      10260,
+      10290
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2949,
+     "maximum": 663,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 35239,
+     "maximum": 4394,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52476,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 3,
+     "errors": 0,
+     "calls": 44481,
+     "maximum": 4739,
+     "hits": [
+      10170,
+      10260,
+      10290
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 44629,
+     "maximum": 4546,
+     "hits": []
+    },
+    "excluded": [
+     10245
+    ],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10170,
+     10200,
+     10230,
+     10260,
+     10290
+    ],
+    "free_after_early": [
+     10170,
+     10200,
+     10230,
+     10260,
+     10290
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     10170,
+     10200,
+     10230,
+     10260,
+     10290
+    ],
+    "generic_free": [],
+    "free_not_oracle": [
+     10200,
+     10230
+    ],
+    "oracle_not_free": []
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 28707,
+     "maximum": 4838,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 3,
+     "errors": 0,
+     "calls": 35921,
+     "maximum": 4394,
+     "hits": [
+      10170,
+      10200,
+      10290
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 35772,
+     "maximum": 4393,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 45884,
+     "maximum": 4098,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 3,
+     "errors": 0,
+     "calls": 44481,
+     "maximum": 4739,
+     "hits": [
+      10170,
+      10260,
+      10290
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 27445,
+     "maximum": 3544,
+     "hits": []
+    },
+    "excluded": [
+     10245
+    ],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10170,
+     10200,
+     10260,
+     10290
+    ],
+    "free_after_early": [
+     10170,
+     10200,
+     10290
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     10170,
+     10200,
+     10290
+    ],
+    "generic_free": [],
+    "free_not_oracle": [
+     10200
+    ],
+    "oracle_not_free": [
+     10260
+    ]
+   }
+  },
+  "X3": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9202,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 8487,
+     "maximum": 883,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 28916,
+     "maximum": 3018,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52476,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 5405,
+     "maximum": 640,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 8487,
+     "maximum": 883,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "excluded": [],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "free_after_early": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 10245,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 10917,
+     "maximum": 1504,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 28916,
+     "maximum": 3018,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 39226,
+     "maximum": 3641,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 5314,
+     "maximum": 640,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 10917,
+     "maximum": 1504,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "excluded": [],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "free_after_early": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   }
+  },
+  "X4": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9083,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4716,
+     "maximum": 507,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4716,
+     "maximum": 507,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52476,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 9,
+     "errors": 0,
+     "calls": 18339,
+     "maximum": 4739,
+     "hits": [
+      10140,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 23485,
+     "maximum": 3543,
+     "hits": []
+    },
+    "excluded": [
+     10155,
+     10260
+    ],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10140,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10275,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10140,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10275,
+     10290,
+     10305
+    ]
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9041,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4716,
+     "maximum": 507,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4716,
+     "maximum": 507,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52201,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 9,
+     "errors": 0,
+     "calls": 18339,
+     "maximum": 4739,
+     "hits": [
+      10140,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 25114,
+     "maximum": 3083,
+     "hits": []
+    },
+    "excluded": [
+     10155,
+     10260
+    ],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10140,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10275,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10140,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10275,
+     10290,
+     10305
+    ]
+   }
+  },
+  "X5": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7305,
+     "maximum": 853,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 47798,
+     "maximum": 4394,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 47798,
+     "maximum": 4394,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52476,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 4950,
+     "maximum": 549,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 11657,
+     "maximum": 1097,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ]
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 10236,
+     "maximum": 853,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 47798,
+     "maximum": 4394,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 47798,
+     "maximum": 4394,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 40771,
+     "maximum": 3642,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 12,
+     "errors": 0,
+     "calls": 4950,
+     "maximum": 549,
+     "hits": [
+      10140,
+      10155,
+      10170,
+      10185,
+      10200,
+      10215,
+      10230,
+      10245,
+      10260,
+      10275,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 10910,
+     "maximum": 910,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ]
+   }
+  },
+  "X6": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 10244,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 29204,
+     "maximum": 3876,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 29204,
+     "maximum": 3876,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 52199,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 4,
+     "errors": 0,
+     "calls": 39744,
+     "maximum": 4739,
+     "hits": [
+      10170,
+      10245,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 40605,
+     "maximum": 3915,
+     "hits": [
+      10290,
+      10305
+     ]
+    },
+    "excluded": [],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10170,
+     10245,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10170,
+     10245,
+     10290,
+     10305
+    ]
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 10244,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 29204,
+     "maximum": 3876,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2493,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 29204,
+     "maximum": 3876,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 42138,
+     "maximum": 4372,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 4,
+     "errors": 0,
+     "calls": 39744,
+     "maximum": 4739,
+     "hits": [
+      10170,
+      10245,
+      10290,
+      10305
+     ]
+    },
+    "own": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 41762,
+     "maximum": 3915,
+     "hits": [
+      10290,
+      10305
+     ]
+    },
+    "excluded": [],
+    "two_excluded": [
+     10140,
+     10155,
+     10170,
+     10185,
+     10200,
+     10215,
+     10230,
+     10245,
+     10260,
+     10275,
+     10290,
+     10305
+    ],
+    "example_count": 12,
+    "any_success": [
+     10170,
+     10245,
+     10290,
+     10305
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     10170,
+     10245,
+     10290,
+     10305
+    ]
+   }
+  }
+ },
+ "different": [],
+ "scores": 144,
+ "inputs": 984,
+ "max_new_errsum": 3.719248520273055e-08,
+ "max_abs_errsum": 5.5381875974092054e-08,
+ "max_old_gap_disagreement": 6.349803615438188e-16
+}
