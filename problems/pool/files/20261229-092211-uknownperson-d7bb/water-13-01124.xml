@@ -1,0 +1,1505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.2 20190208//EN" "JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.2" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">water</journal-id>
+      <journal-title-group>
+        <journal-title>Water</journal-title>
+        <abbrev-journal-title abbrev-type="publisher">Water</abbrev-journal-title>
+        <abbrev-journal-title abbrev-type="pubmed">Water</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2073-4441</issn>
+      <publisher>
+        <publisher-name>MDPI</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3390/w13081124</article-id>
+      <article-id pub-id-type="publisher-id">water-13-01124</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Fishing Industry Perspectives on Sea-Level Rise Risk and Adaptation</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Stoltz</surname>
+            <given-names>Amanda Daria</given-names>
+          </name>
+          <xref rid="af1-water-13-01124" ref-type="aff">1</xref>
+          <xref rid="c1-water-13-01124" ref-type="corresp">*</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Shivlani</surname>
+            <given-names>Manoj</given-names>
+          </name>
+          <xref rid="af2-water-13-01124" ref-type="aff">2</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Glazer</surname>
+            <given-names>Robert</given-names>
+          </name>
+          <xref rid="af3-water-13-01124" ref-type="aff">3</xref>
+        </contrib>
+      </contrib-group>
+      <contrib-group>
+        <contrib contrib-type="editor">
+          <name>
+            <surname>Reguero</surname>
+            <given-names>Borja G.</given-names>
+          </name>
+          <role>Academic Editor</role>
+        </contrib>
+        <contrib contrib-type="editor">
+          <name>
+            <surname>Griggs</surname>
+            <given-names>Gary B.</given-names>
+          </name>
+          <role>Academic Editor</role>
+        </contrib>
+      </contrib-group>
+      <aff id="af1-water-13-01124"><label>1</label>Department of Environmental Studies, University of California, Santa Cruz, CA 95064, USA</aff>
+      <aff id="af2-water-13-01124"><label>2</label>Division of Marine Ecosystems and Society, University of Miami, Coral Gables, FL 33146, USA; <email>m.shivlani1@umiami.edu</email></aff>
+      <aff id="af3-water-13-01124"><label>3</label>Florida Fish and Wildlife Conservation Commission/Fish and Wildlife Research Institute, Marathon, FL 33050, USA; <email>bob.glazer@myfwc.com</email></aff>
+      <author-notes>
+        <corresp id="c1-water-13-01124"><label>*</label>Correspondence: <email>astoltz@ucsc.edu</email>; Tel.: +1-301-356-3496</corresp>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>20</day>
+        <month>04</month>
+        <year>2021</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>04</month>
+        <year>2021</year>
+      </pub-date>
+      <volume>13</volume>
+      <issue>8</issue>
+      <elocation-id>1124</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>26</day>
+          <month>02</month>
+          <year>2021</year>
+        </date>
+        <date date-type="accepted">
+          <day>14</day>
+          <month>04</month>
+          <year>2021</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>&#xA9; 2021 by the authors.</copyright-statement>
+        <copyright-year>2021</copyright-year>
+        <license license-type="open-access">
+          <license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p>
+        </license>
+      </permissions>
+      <abstract>
+        <p>Sea-level rise, already occurring over Florida&#x2019;s coast, stands to generate a significant impact on the state&#x2019;s fishing industry and coastal communities, exposing vulnerable areas and populations to extreme events and disrupting established patterns of fishery and marine resource use. Using a semi-structured interview approach, this study evaluated fishing industry perspectives on sea-level rise risk and adaptation in three Florida coastal communities. The results showed that adaptation responses vary across industry sectors and communities and are strongly influenced by experience, community dynamics, and age. Generally, older fishers are less willing to relocate due to social factors, such as strong place attachment, compared to younger fishers, who are more likely to retreat and/or work from a less vulnerable location. These findings suggest that adaptation responses, while influenced by experience, are mediated by age, attachment to place, and worldviews, and that these factors need to be accounted for when crafting adaptation strategies across coastal communities.</p>
+      </abstract>
+      <kwd-group>
+        <kwd>coastal management</kwd>
+        <kwd>adaptation</kwd>
+        <kwd>sea-level rise</kwd>
+        <kwd>climate change migration</kwd>
+      </kwd-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="sec1-water-13-01124" sec-type="intro">
+      <title>1. Introduction</title>
+      <p>All along Florida&#x2019;s coasts, the disastrous effects of sea-level rise (SLR) are already taking place [<xref ref-type="bibr" rid="B1-water-13-01124">1</xref>,<xref ref-type="bibr" rid="B2-water-13-01124">2</xref>]. As the rate of SLR continues to increase, so will the severity of the consequences, such as shoreline erosion, saline intrusion into the water table, and the increased inundation and flooding of coastal areas [<xref ref-type="bibr" rid="B3-water-13-01124">3</xref>]. Studies have shown that even gradual SLR will cause a substantially higher frequency of previously rare storm-driven water heights and an increased intensity of coastal flooding events [<xref ref-type="bibr" rid="B4-water-13-01124">4</xref>,<xref ref-type="bibr" rid="B5-water-13-01124">5</xref>,<xref ref-type="bibr" rid="B6-water-13-01124">6</xref>,<xref ref-type="bibr" rid="B7-water-13-01124">7</xref>]. The frequency of nuisance flooding in Florida has already risen with the approximate four-and-a-half-inch rise in SLR over the last 50 years, which has decreased the efficiency of many storm-water systems [<xref ref-type="bibr" rid="B8-water-13-01124">8</xref>].</p>
+      <p>As coastal human populations continue to grow in Florida due to coastward migration and urbanization, more people are at risk of the hazards of SLR than ever before [<xref ref-type="bibr" rid="B9-water-13-01124">9</xref>]. Florida&#x2019;s population has grown to 21.5 million residents, an increase of 14.2 percent over the 2010 to 2019 period [<xref ref-type="bibr" rid="B10-water-13-01124">10</xref>]; an estimated 75 percent of Florida&#x2019;s population has in the recent few decades resided in coastal counties, which are most at risk from extreme events and SLR [<xref ref-type="bibr" rid="B11-water-13-01124">11</xref>]. Analysis finds that this trend will continue, and that population growth will continue to be concentrated in storm-surge risk zones [<xref ref-type="bibr" rid="B12-water-13-01124">12</xref>]. Socioeconomic drivers can have the power of mitigating SLR, in the case of sea wall construction, or exacerbating the issue, in the case of wetland destruction. Therefore, in developed areas, socioeconomic and shoreline dynamics are inextricably tied [<xref ref-type="bibr" rid="B13-water-13-01124">13</xref>].</p>
+      <p>To address this ongoing threat, the state has started, albeit in fits and starts, to take meaningful action. In 2017, the State of Florida Legislature approved $50 billion for beach renourishment to combat erosion, and in 2021, the Governor of Florida&#x2019;s budget proposed $1 billion to address sea-level rise impacts, as part of a newly created Resilient Florida Program that, among other actions, provides funding for local resiliency programs and requires SLR projection studies for state-funded coastal construction projects commencing from July 2021 onwards [<xref ref-type="bibr" rid="B14-water-13-01124">14</xref>]. Individual cities and municipalities in Florida are also funding efforts to defend the coastline from increased flooding.</p>
+      <p>Touted as the &#x201C;fishing capital of the world&#x201D;, Florida boasts an abundance and diversity of saltwater fisheries off its 1200 mile coastline [<xref ref-type="bibr" rid="B15-water-13-01124">15</xref>]. The fishing industry in coastal Florida, however, is uniquely vulnerable to the impacts of SLR because of its physical presence along often sinking coastlines and a high dependence on marine resources. Florida&#x2019;s coastal communities rely heavily on the fishing and/or tourism industry, and an estimated 27 percent of all recreational saltwater fishing in the US occurs in Florida [<xref ref-type="bibr" rid="B16-water-13-01124">16</xref>]. The total impact of the recreational saltwater sector is estimated at $9.2 billion, and it supports 88,501 jobs. Commercial fisheries, while not as lucrative as the recreation sector, are diverse and vary greatly from charters to commercial fishers to aquaculture operations [<xref ref-type="bibr" rid="B16-water-13-01124">16</xref>]. The State of Florida issued 12,000 saltwater commercial fishing commercial licenses and 1700 wholesale dealer licenses for the 2019/20 fiscal year, which accounted for 80 million pounds in harvest and $222 million in dockside value; Florida&#x2019;s commercial fishing industry generates an estimated $3.2 billion in income and supports 76,700 jobs [<xref ref-type="bibr" rid="B17-water-13-01124">17</xref>]. Charter fishing operations, which are an almost ubiquitous fixture in most Florida tourism coastal communities, generate an estimated $69.7 million and contribute $151.2 million to the state&#x2019;s economy annually [<xref ref-type="bibr" rid="B15-water-13-01124">15</xref>].</p>
+      <p>Another, often underappreciated value of Florida&#x2019;s fishing industry is the role it plays in maintaining diverse and vibrant working waterfronts. Recognized as waterfronts that provide access to the public to navigable waters and facilities in support of vessels and vessel-based activities, including commercial fishing facilities, dock, wharfs, and marinas, and boat hauling repair facilities, among other types (ex. Florida Statute 342.201), these areas play an essential role in sustaining fishing operations and attendant fishing communities. As waterfronts become less available due to a combination of gentrification, regulatory impacts, and climate-related scarcity, fishing communities stand to lose access to areas vital to fishing operations and information exchange (such as fish houses). The locations where fishers often meet to exchange information of fishery conditions and trends, prices, and rule changes engender and foster social capital and serve as nodes in wider social networks [<xref ref-type="bibr" rid="B18-water-13-01124">18</xref>] already subject to fragmentation [<xref ref-type="bibr" rid="B19-water-13-01124">19</xref>,<xref ref-type="bibr" rid="B20-water-13-01124">20</xref>,<xref ref-type="bibr" rid="B21-water-13-01124">21</xref>]. Florida&#x2019;s vulnerable fishing communities may further disintegrate as sea level rise raises the premium on access sites least affected by/or most resistant to climate change, namely sea level rise.</p>
+      <p>However, whether the aforementioned state-driven initiatives, and related private efforts, will prove effective in holding back the sea and mitigating SLR impacts in Florida (and elsewhere) remains unclear, as predictions vary greatly; some predict widespread human migration away from coasts [<xref ref-type="bibr" rid="B22-water-13-01124">22</xref>,<xref ref-type="bibr" rid="B23-water-13-01124">23</xref>], while others point to emerging and maturing technical ability that will enable the successful protection of coastal areas [<xref ref-type="bibr" rid="B24-water-13-01124">24</xref>,<xref ref-type="bibr" rid="B25-water-13-01124">25</xref>]; organizational networks, in particular, may play a role at the local level to prioritize policies and technology [<xref ref-type="bibr" rid="B26-water-13-01124">26</xref>]. There are also many important psychological aspects of adaptation, and an individual&#x2019;s perception of risk is paramount [<xref ref-type="bibr" rid="B27-water-13-01124">27</xref>]. While experience influences individuals&#x2019; concerns over climate change [<xref ref-type="bibr" rid="B28-water-13-01124">28</xref>], worldviews and values may shape risk preferences, especially as these relate to policy options; thus, decision-making is likely more complex than a form of rational utility maximization at the individual level [<xref ref-type="bibr" rid="B29-water-13-01124">29</xref>]. The goal of this study was to assess fishing industry perspectives of SLR risk and adaptation in the three Florida coastal communities, and the primary objective was to evaluate how community level factors, such as the types of fisheries, levels of resilience, and amount of SLR-related threat, influence views on adaptation.</p>
+    </sec>
+    <sec id="sec2-water-13-01124">
+      <title>2. Materials and Methods</title>
+      <sec id="sec2dot1-water-13-01124">
+        <title>2.1. Study Area</title>
+        <p>The three research areas chosen for this study include Cedar Key (Levy County), Conch Key (Monroe County), and Fort Myers Beach (Lee County). The sites were identified by the authors who have local expertise in each area. These three communities represent differences in fishing practices, size, and reliance on tourism and other economic activities. The differences between each community are described further below and inform the perspectives of the fishers interviewed for this study.</p>
+        <p>Cedar Key is an isolated and historic fishing community that has survived large-scale economic and natural changes. The island is located in Levy County along Florida&#x2019;s central Gulf coast [<xref ref-type="bibr" rid="B30-water-13-01124">30</xref>] (<xref ref-type="fig" rid="water-13-01124-f001">Figure 1</xref>). Historically, mullet fishing was the mainstay of the town and had been practiced in the area for generations. The passing of the 1995 Florida Net Ban essentially ended the mullet fishery in the area and out-of-work fishers were provided with federally funded jobs, retraining in shellfish farming [<xref ref-type="bibr" rid="B31-water-13-01124">31</xref>]. The fishers who stayed and participated in this research reported success in the aquaculture industry exceeding their previous income from traditional commercial fishing. Currently, clam aquaculture and tourism (including charter fishing) are Cedar Keys&#x2019; two main industries [<xref ref-type="bibr" rid="B30-water-13-01124">30</xref>,<xref ref-type="bibr" rid="B32-water-13-01124">32</xref>]. The success of the aquaculture industry in Cedar Keys is due to more than luck and perseverance. The island is surrounded by the Cedar Keys National Wildlife Refuge, which was established in 1929 and includes 800 acres of federally protected land [<xref ref-type="bibr" rid="B33-water-13-01124">33</xref>]. These protected areas have shielded Cedar Key from the environmental impacts of coastal development that would threaten the water quality needed to grow shellfish [<xref ref-type="bibr" rid="B31-water-13-01124">31</xref>].</p>
+        <p>Conch Key is a small, traditional fishing community that has not changed significantly in its infrastructure since its development in the mid-20th century. The five-acre island is located in the Middle Keys just east of the city of Marathon (<xref ref-type="fig" rid="water-13-01124-f002">Figure 2</xref>). Unlike the other two communities, Conch Key is already experiencing the effects of SLR with some areas of the island underwater at high tide. Conch Key is unique from the rest of the Florida Keys in that it is zoned as a special commercial fishing district and is one of the last communities of its kind [<xref ref-type="bibr" rid="B34-water-13-01124">34</xref>]. This zoning allows Conch Key&#x2019;s residents to fish commercially from the island, pile lobster and crab traps in their front yards, and keep their commercial fishing boats at their docks. Conch Key consists of a mix of retirees, commercial fishers, charter captains, and retail/hotel operators. In 2018, at the time of this study, there were approximately 10 commercial fishing families and three wholesale distributors on the island. The main fisheries in Conch Key include spiny lobster, stone crab, and finfish.</p>
+        <p>Fort Myers Beach represents a new type of community, where commercial fisheries are in transition. Unlike Cedar Key and Conch Key, Fort Myers Beach is home to a larger, heavily developed fishing community that is highly dependent on tourism. Located on Estero Island in Lee County, the island is a popular tourist destination filled with charter operations, hotels, restaurants, and retail (<xref ref-type="fig" rid="water-13-01124-f003">Figure 3</xref>). The growth of the Fort Myers Beach community has been a result of the combination of fishing and tourism industries [<xref ref-type="bibr" rid="B35-water-13-01124">35</xref>]. The shrimping industry boomed on the island after researchers from the University of Miami and shrimp fishers discovered the Tortugas pink shrimp fishery [<xref ref-type="bibr" rid="B36-water-13-01124">36</xref>]. Other fisheries present on the island include snapper, grouper, yellowtail, and cobia. The docks are host to vertical longline vessels, crabbers, and a substantial number of charter operations that span four marinas.</p>
+      </sec>
+      <sec id="sec2dot2-water-13-01124">
+        <title>2.2. Survey and Interview Instruments</title>
+        <p>The project team developed the survey questions for the interviews, with the assistance of fishery managers, fishery researchers, and fishing industry members unrelated to the study. The interview questions are available in the <xref ref-type="app" rid="app1-water-13-01124">Supplementary Materials</xref> and addressed the following topics: demographics, which consisted of questions on age, race, gender, and zip code; level and type of economic investment, including job dependence, tenure, work location flexibility; work activity, such as the amount of time invested, environments targeted, and the perceived threats to business sustainability; trends and changes, including experience with storm events, changes in the community or environment, future plans, and predictions; and perceptions of climate change and SLR.</p>
+        <p>When asked about their response to SLR, participants were shown maps of how a future scenario of SLR (one meter by 2100) would occur in their area over time on an iPad (<xref ref-type="fig" rid="water-13-01124-f004">Figure 4</xref>). These images were based on elevation and divided into five-year intervals using data that depicts the trajectory of a meter of SLR by 2100 from NOAA (located at <uri>https://coast.noaa.gov/slr</uri>, accessed on 20 November 2017). The map layers were presented to participants with the explanation that they depict a hypothetical situation in which the sea-level would rise one meter by 2100 with no preventative measures having taken place. It was also explained that the maps show a half inch of SLR per year, but that SLR is not linear and would instead be an uneven process and that storm events may exacerbate SLR impacts. Inundation levels were determined by the area of land underwater at mean higher high water. After engaging with the visual depictions of SLR in their community, participants were asked if they would stay in their community once SLR causes inundation in areas that they live and work.</p>
+      </sec>
+      <sec id="sec2dot3-water-13-01124">
+        <title>2.3. Data Collection</title>
+        <p>This research was part of a project developed between the Florida Fish and Wildlife Conservation Commission and Marine &amp; Coastal Research Corp., entitled: &#x201C;Projecting changes in three Florida coastal fishing communities resulting from sea level rise and the anticipated impacts to Species of Greatest Conservation Need&#x201D;. The data collection consisted of 44 semi-structured in-person interviews completed between December 2017 and February 2018. Each research trip was conducted after thorough background research on the fishing industry in each community, including the identification of fish houses and processing centers, marinas and boatyards, and other fishery infrastructure locations. Seafood wholesalers were selected through online research, as seafood wholesalers typically have a website or a page on Yelp or Facebook. The identification of commercial fishers in each region was completed by obtaining lists of active, dedicated commercial fishers from their respective fish houses, as well as spending time at docks and marinas in the morning and afternoon in order to find fishers whose contact information could not be provided by fish houses. Charter captains were identified through their contact information available online or from their marina&#x2019;s office. Fishing industry members without online presences were identified through snowball sampling. Interviews took place in the participant&#x2019;s location of choice (usually on the waterfront, fishing vessel, or office). Participants who agreed to the interview but were unable to meet in person were contacted for a phone interview.</p>
+        <p>A total of 44 participants were interviewed: 21 in Fort Myers Beach, 12 in Cedar Key, and 11 in Conch Key. These totals represent a census sample of the fishing industry, in that all fishery stakeholders had a physical presence in the community (i.e., an identifiable local business operation such as a fish house, charter fishing operation, commercial fishing vessel, etc.), self-identified as being a community member, and were either an owner or manager of a fishery business operation. Participants were assured that their names and/or the names of their business would not be used to identify them in the report.</p>
+      </sec>
+      <sec id="sec2dot4-water-13-01124">
+        <title>2.4. Data Analysis</title>
+        <p>The data obtained in this project were collected in person using Qualtrics, a survey program, on an iPad and analyzed using Microsoft Office Excel. The interviews were audio recorded with permission from the interviewees. The data were coded using inductive coding to develop the concepts and themes discussed in this paper. The adaptation responses to the SLR scenario were coded as &#x2018;retreat&#x2019;, &#x2018;stay and adapt&#x2019;, and &#x2018;stay without adapting&#x2019;. If respondents answered that they would leave their community or move inland, their answer was coded as &#x2018;retreat&#x2019;. By contrast, where respondents reported that they would stay in their community despite changes caused by the SLR scenario, they were then asked if they would spend money defending their business or home by way of armoring, defensive measures such as sea walls, or by accommodating, building up their property. If respondents chose to stay in their community and spend money armoring or accommodating for SLR, these responses were coded as &#x2018;stay and adapt&#x2019;. If respondents reported that they would stay in their community but did not agree to spend money on defense or accommodation, these responses were coded as &#x2018;stay without adapting&#x2019;. Individual&#x2019;s views on climate change were gleaned from a qualitative analysis of the transcripts. The interview questions used to assess an individual&#x2019;s views on climate change included, &#x201C;On a scale of one to ten how worried are you about sea-level rise?&#x201D;, &#x201C;Based on your experience fishing, have you seen any large environmental changes in the areas that you fish in over time?&#x201D;, and &#x201C;How would you rank climate change in terms of how it may affect your fishing operation (1 to 5, where 1 is high impact and 5 is no impact)?&#x201D;.</p>
+      </sec>
+    </sec>
+    <sec id="sec3-water-13-01124" sec-type="results">
+      <title>3. Results</title>
+      <sec id="sec3dot1-water-13-01124">
+        <title>3.1. Cedar Key</title>
+        <p>Cedar Key is highly vulnerable to SLR and storm events. The maps depicting the SLR scenario of one meter by 2100 show the only road in or out of the town inundated at high tide. The maps show that the main marina will be flooded by 2050, the bridges throughout the island will become compromised by 2080, and by 2100, many parts of the island will be uninhabitable.</p>
+        <p>The twelve Cedar Key fishery stakeholders who participated in this project included five shellfish aquaculturists, three seafood wholesalers, and four local charter captains. Three of the shellfish aquaculture operators also owned their own seafood markets from which they sold both their own products and products purchased from smaller operations. The age of the respondents ranged between 36 and 65 years old, and 84 percent of the respondents were over 44 years old. A total of eight percent of the respondents interviewed were female. A majority of the respondents in Cedar Key (67 percent) have been in the fishing industry for more than 20 years.</p>
+        <p>The interviews revealed that the community in Cedar Key is tightly knit and has withstood several significant regulatory restrictions, disasters, and environmental changes, including the transition from net fishing to aquaculture due to the 1994 Florida Net Ban [<xref ref-type="bibr" rid="B32-water-13-01124">32</xref>], the 2010 BP (British Petroleum) Deepwater Horizon oil spill, and Hurricane Hermine in 2016. Hurricane Hermine was a category 1 storm that caused substantial damage to local infrastructure. Respondents reported that the town came together to rebuild after the storm. Many of the residents of Cedar Key have lived there for multiple generations. There are many close familial ties within the commercial fishing and seafood wholesale community, and 75 percent of the commercial aquaculturists reported having family currently involved in the fishing industry. Furthermore, several respondents described a successful lobbying effort in which the locals fought to prevent the development of a golf course in the area for fear it would negatively impact the environment.</p>
+        <p>The fishing community is tightly connected through its participation in local organizations, and 88 percent of Cedar Key&#x2019;s commercial fishers and aquaculturists belong to organizations including the Cedar Key Oyster Association, Organized Fishermen of Florida, The Cedar Key Aquaculture Board, the National Aquaculture Association, and The Cedar Key Oyster Board. Only 25 percent of the commercial fishers and aquaculturists believed that their business is negatively impacted by competition.</p>
+        <p>When asked about climate change, only half of the respondents expressed the belief that climate change is occurring. The other half believe that any climatic changes are cyclical and not the result of anthropogenic activities. Their disbelief was due to the following factors: distrust in government, lack of physical evidence, and recent experience with cooler weather. However, denial of climate change did not prevent respondents from describing changes in their community from flooding on the roads to the increase of fish species, such as snook, which are typically found in warmer waters further south. This experience is supported by scientific studies that have shown that juvenile snook have been killed by episodes of cold weather near their northern limits [<xref ref-type="bibr" rid="B37-water-13-01124">37</xref>]. This suggests that as the Gulf waters warm, Cedar Key fishers may see increased warm-water species surviving in areas that the species could previously not inhabit.</p>
+        <p>Of the respondents who worry that climate change will or is affecting their businesses, one noted that the annual cold front has been arriving a month later than usual, affecting the bottom line of both oystering and clamming operations as shellfish typically thrive in cooler water. Another fisher spoke of his experience with recent hurricanes in the area and his fear that hurricane strength will increase over time. Others stated that they were concerned about SLR and had seen visible impacts including the main road regularly flooding with high tides. One oyster wholesaler was particularly concerned about the impacts of erosion and explained that he has seen entire islands disappear over time and subsequently experienced the loss of oyster banks.</p>
+        <p>When shown the maps of how SLR could affect their community, a minority (eight percent) of the respondents in Cedar Key said that they would move their business inland or &#x2018;retreat&#x2019; (<xref ref-type="fig" rid="water-13-01124-f005">Figure 5</xref>). Those who indicated that they would stay in Cedar Key were split between whether they would adapt to SLR (42 percent) or whether they would not adapt (50 percent) either because they do not believe SLR is going to impact them or because they do not believe they could prevent the impacts of SLR.</p>
+      </sec>
+      <sec id="sec3dot2-water-13-01124">
+        <title>3.2. Conch Key</title>
+        <p>Conch Key is approximately three feet above sea-level and several areas of the island experience flooding during high tides including the road which connects the original island with a manmade section of the island that was created using fill. According to respondents, Hurricanes Donna (1960) and Wilma (2005) both led to island-wide overwash, and Hurricane Irma (2017) caused significant damage to the island community including substantial losses of both crab and lobster traps. The maps, which show the SLR scenario of a one-meter rise by 2100, are bleak for the island. By 2040 under the scenario, the northernmost, manmade part of the island will be underwater; by 2045, there will be significant inundation on the main island, and by 2070, the majority of Conch Key will be underwater.</p>
+        <p>The respondents from Conch Key included seafood wholesalers who also fish commercially, commercial fishers, and a charter captain. There were 11 respondents interviewed, and they ranged in age from 31 to 66 years old; 55 percent of interviewees were over 51 years of age. Over a quarter (27 percent) of the interviewees have been working in the fishing industry for 10 years or less, 18 percent of the interviewees have been working in the fishing industry for 11 to 20 years, and 55 percent have been working in the fishing industry for over 20 years. A total of 18 percent of the interviewees were women.</p>
+        <p>The interviews revealed that there is a high level of trust and cooperation among the commercial fishers in Conch Key and most of the fishers sell primarily to one fish house located on the island. The repeated interactions have likely reduced transaction costs, promoting bonding social capital as identified in other, resource-dependent communities [<xref ref-type="bibr" rid="B38-water-13-01124">38</xref>,<xref ref-type="bibr" rid="B39-water-13-01124">39</xref>]. However, according to a respondent who works as a seafood wholesaler, Conch Key has changed from an all-fishing community to a tourist community in the last fifteen years. In recent years, several waterfront properties have been sold to people outside of the fishing industry, and the residents of Conch Key are concerned that outsiders buying properties on Conch Key for recreational purposes may contribute to a loss of working waterfront. The effects of gentrification that affect the Florida Keys [<xref ref-type="bibr" rid="B21-water-13-01124">21</xref>] are also felt in Conch Key, where business owners have had trouble finding employees that can afford housing. An interviewee who works as a lobsterman said that there has been a lot of development in Marathon, a large population center near Conch Key, which has contributed to a decrease in available workforce housing. He now struggles to find employees willing to assist with building lobster traps.</p>
+        <p>Fishery industry views on climate change in Conch Key were varied. Approximately half (45 percent) of the fishers in Conch Key stated that they believe that climate change is occurring and believe that it will have a large future impact on their lives. These fishers all mentioned that they have seen a rise in sea level in the past five years and that there has been a change in seasonal patterns including hotter summers.</p>
+        <p>While the remaining fishers interviewed said that they do not believe in climate change, they did acknowledge that there have been changes in the climate and sea level. These interviewees were uncomfortable with the term &#x2018;climate change&#x2019; and preferred to attribute any environmental changes to natural and cyclical processes. One respondent indicated that he thought climatic change could have positive impacts as well, and that warmer waters may bring more lobster north which would benefit the lobster fishery. Only one of the interviewees, in the older age group, said that he has not seen any changes in climate, his target fishery, or the sea-level.</p>
+        <p>However, despite that the majority of the respondents acknowledging climatic changes, only 27 percent of the respondents in Conch Key thought that SLR would have a large impact on the future of their business. These respondents reported that SLR is negatively impacting their businesses now through increased flooding and that they have already begun making decisions to protect themselves from future impacts including not purchasing property on the island or building sea walls and concrete docks. Only 18 percent of respondents in Conch Key believe that SLR will have no impact on their businesses and the rest believe it will have a minimal impact.</p>
+        <p>After being shown the images depicting the SLR scenario in their community, 27 percent of Conch Key interviewees indicated that they would retreat (<xref ref-type="fig" rid="water-13-01124-f006">Figure 6</xref>). One fisher in the &#x2018;retreat&#x2019; group already had plans to sell his property in the next five years before it becomes too difficult to sell due to SLR. Interestingly, one of the respondents who chose &#x201C;retreat&#x201D; as his response was a commercial fisherman who does not believe in climate change but who dislikes raised concrete docks which he believes have caused a decrease in the water quality of the canal next to his home that he used to swim in years ago when he was younger. He explained that if concrete docks become the norm, he will leave the island but stay in the Florida Keys.</p>
+        <p>Of the remaining respondents, 55 percent chose to &#x2018;stay and adapt&#x2019; and work to defend their community from the impacts of SLR and 18 percent chose to &#x2018;stay without adapting&#x2019;, indicating that they are either unable to adapt due to financial or technical considerations or believe that there is nothing to be done.</p>
+      </sec>
+      <sec id="sec3dot3-water-13-01124">
+        <title>3.3. Fort Myers Beach</title>
+        <p>Fort Myers Beach is less physically vulnerable to SLR than either Conch Key or Cedar Key, but in the maps depicting one meter of SLR by 2100, the beach will be underwater by 2035. By 2055, the surrounding marshes, the eastern tip of San Carlos Island (on which Fort Myers Beach is located), and the marinas will be compromised. Residential areas do not begin to flood until 2075, and by 2090, some areas of the island are completely underwater.</p>
+        <p>Twenty-one respondents were interviewed in Fort Myers Beach, including two shrimpers, 14 charter captains, two commercial fishers, two seafood wholesalers, and one charter captain who also fishes commercially on the side. Participants&#x2019; ages ranged between 18 and 70 years old; 76 percent of the interviewees were 41 years or older. Fishing experience among respondents ranged between 1 and 45 years and 33 percent have been in the fishing industry for over 20 years. Ten percent of the respondents were female.</p>
+        <p>The interviews revealed that the commercial fishing industry in Fort Myers Beach has waned over the last decade. Expensive costs associated with entering the commercial fishing industry, such as permits and licenses, have kept new entries to a minimum. Shrimping has also declined in the area, which respondents attributed to regulations, including one that prevents shrimpers from harvesting their bycatch. Another trend identified by participants included depleted fish stocks and increased pollution from water discharged from Lake Okeechobee. The commercial fishers interviewed reported competition with other fishers overfishing spots and competition from seafood wholesalers outside the community.</p>
+        <p>The for-hire fishing industry in Fort Myers Beach has grown steadily over the years, alongside the growth in tourism, and a majority of the captains reported that their business income had increased. While the main activity offered on these boats is fishing, 47 percent of the captains occasionally offer other activities including eco-tours, shelling, crabbing, weddings, funerals, and snorkeling.</p>
+        <p>While charter captains were knowledgeable about the other captains and services offered at their host marina, they had little to no knowledge of charter captains in the larger Fort Myers Beach area. Only 33 percent of the captains reported belonging to recreational fishing or conservation organizations and two of the captains interviewed shared a dislike of organized fishing groups and the belief that no group would be able to create positive change.</p>
+        <p>When asked about climate change, a majority of the commercial fishing respondents (86 percent) and 47 percent of the charter captains said that they do not believe that climate change exists. One charter captain was fervently against any discussion of climate change because he believed that Al Gore invented the concept as a fear mongering tactic for gaining clout, raising funds, and increasing regulation. Those who do believe in climate change identified warmer summers that have changed fish migrations and caused a decline in tourism as less northerners have come south to escape the cold. One charter captain noted, &#x201C;Climate change has affected fishing and made it a lot worse because the waters are getting warmer. We used to have a definitive summer and winter and we do not have that anymore&#x201D;. Overall, 57 percent of Fort Myers Beach respondents did not believe SLR is occurring and did not think they would be affected in the future.</p>
+        <p>When shown the SLR scenario of a one-meter SLR by 2100, 24 percent of respondents reported that they would retreat inland or move elsewhere, 43 percent said that they would stay without adapting, and 33 percent said that they would stay and do everything in their power to adapt and defend their coastal community from SLR (<xref ref-type="fig" rid="water-13-01124-f007">Figure 7</xref>). None of the commercial fishing respondents who said that they would not adapt to SLR believe in climate change or SLR. Several respondents explained that they think adaptations are another form of governmental regulation or an &#x201C;elaborate governmental fabrication&#x201D;. Two respondents explained that they would not need to adapt because either the area where they work will not be affected or they live on their fishing vessel. Of those who reported plans to adapt, one shrimper said, &#x201C;Every place on the waterfront has bulk headed and filled. I don&#x2019;t see anyone running for the hills right way&#x201D;.</p>
+        <p>The respondents in the retreat category included a commercial fisher who has property further inland and who plans to sell his Fort Myers Beach property before SLR makes it too difficult to sell. A charter captain in this category explained that he will stay as long as business is good but indicated that he will leave if Fort Myers Beach becomes too expensive. Interestingly, another charter captain said that he originally planned to stay in the area for the next 10 years but has been pushed to leave by the 2017 hurricane season, &#x201C;I never really put much into climate change but the strongest hurricane on record kind of made me think there&#x2019;s something more to it. As I said, it pushed me more towards getting out of here but there are so many conflicting reports on what to believe, you know, and I&#x2019;m sorry but I think Al Gore is a moron... But after seeing almost 200 mile-an-hour wind on a hurricane I mean, that&#x2019;s crazy. There might be something more to it than I originally thought&#x201D;.</p>
+      </sec>
+      <sec id="sec3dot4-water-13-01124">
+        <title>3.4. Intercommunity Analysis</title>
+        <p>Across the three communities featured in this study, 43 percent of the interviewees reported that they would &#x2018;stay and adapt&#x2019;, 34 percent reported that they would &#x2018;stay without adapting&#x2019;, and 23 percent said that they would &#x2018;retreat&#x2019; or move inland if SLR began affecting their lives negatively. Respondents in Conch Key and Fort Myers Beach were more likely to choose &#x2018;retreat&#x2019; as an option than respondents in Cedar Key (<xref ref-type="fig" rid="water-13-01124-f008">Figure 8</xref>). Conch Key respondents were more likely than the other two communities to choose to &#x2018;stay and adapt&#x2019; and Cedar Key respondents were the most likely to choose &#x2018;stay without adapting&#x2019; as a response.</p>
+        <p>Out of all of these factors, age was the most directly correlated with the adaptation response (<xref ref-type="fig" rid="water-13-01124-f009">Figure 9</xref>). The majority of interviewees over 60 years of age chose to &#x2018;stay without adapting&#x2019; and only eight percent chose to &#x2018;retreat&#x2019;. When shown the SLR scenario, respondents over 60 often remarked that they would not live to see the impacts of SLR, even when their community was already flooding during high tides.</p>
+        <p>The worldview of each respondent, i.e., whether they are a climate change believer or a climate change denier, also factored into their response to the SLR scenario. For the purpose of this study, climate change deniers are defined as those who did not acknowledge any changes in their environment over time and who were strongly against the idea of global climate change, favoring instead the idea that any environmental changes are due to cyclical and natural changes that cannot be influenced by anthropogenic factors. Climate change believers are defined in this study as those who were comfortable discussing changes in their environment such as recent changes in season length or more frequent tidal flooding that they either believe are caused by climate change or may be caused by climate change. Respondents who were climate change believers were twice as likely to choose to stay and adapt than climate change deniers (<xref ref-type="fig" rid="water-13-01124-f010">Figure 10</xref>). Climate change deniers were five times as likely to choose to stay without adapting.</p>
+        <p>Why individuals chose to &#x2018;stay without adapting&#x2019;, &#x2018;stay and adapt&#x2019;, or &#x2018;retreat&#x2019; was based on push factors that fell into multiple categories and were coded as such. The majority of the respondents (80 percent) who chose to retreat when presented with the SLR scenario did so for economic reasons: fear of their property losing value or fear of their business losing income. While economic factors were identified in the majority of the retreat responses, the remainder of the retreat responses were due to the fear of increased storm events or the dislike of adaptation methods.</p>
+        <p>The respondents who reported that they would stay in their communities but were opposed to taking adaptive measures fit into six main categories: the belief that climate change is a government fabrication, the idea that SLR will not affect them due to their location or age, the need to focus on the issues in the present rather than the future, the inability to adapt (usually due to financial constraints), the attitude that there is no way to prevent the impacts of SLR, and the view that adaptations to SLR (e.g., sea walls, beach re-nourishment, and concrete docks) are bad for the environment. Anti-adaptation sentiments were found across the three communities and will prove to be an obstacle as Florida works to protect its coastline.</p>
+        <p>Sense of place is another key factor that determines respondents&#x2019; reaction to the SLR scenario. Individuals who chose to stay and adapt did so for social reasons more so than economic. Interviewees who decided to &#x2018;stay and adapt&#x2019; fit into four main categories: the idea that their investment in their property was too high to not protect, the belief that they need to protect their community from SLR impacts, the hope that their family will continue living in the area, and the need to stay in the community that their family has lived in for generations. These individuals reported a need to take care of their community as a whole, an altruistic response also shown by their reaction to previous disasters such as hurricanes. This social infrastructure appeared strong in Conch Key and Cedar Key, where fishing industry members belonged to local groups and did not worry about competition. Another sign of high social capital included reports of community members participating in efforts to protect the environment. When high social capital is present, there is a greater desire to identify with the community and defend it against SLR. Strong community identity may explain why respondents in Cedar Key were less likely to choose &#x2018;retreat&#x2019; as an option even though the area is more vulnerable to SLR than Fort Myers Beach.</p>
+      </sec>
+    </sec>
+    <sec id="sec4-water-13-01124" sec-type="discussion">
+      <title>4. Discussion</title>
+      <p>The study found that, as described by Leiserowitz (2006), there exists a diversity of views in the threat posed by SLR, regardless of whether respondents believed that climate change is occurring or if climate change is mainly natural (i.e., cyclical) or anthropogenic (i.e., linear). Much of this is shaped by present circumstances, such as on Conch Key where rising sea level and storm-related overwash both demonstrate the chronic and episodic effects of climate change. In Fort Myers Beach, the diversity of views was in part shaped by past events, such as recent hurricanes, and it was also due to the majority of operations being charter fishing operations (due to the gentrification of much of the commercial waterfront over the past two decades) that rely on steady tourism for their income. Cedar Key is the most traditional of the three communities, and it&#x2014;more so than Conch Key or Fort Myers Beach&#x2014;has a community identity that has been shaped by the community&#x2019;s historical connection to its marine environment and resources. Fishing, in other words, has been a way of life for generations on Cedar Key, and even when events such as the Great Depression or the Florida Net Ban have presented challenges, the community has adapted to recover and thrive.</p>
+      <p>Studies conducted in the Gulf of Mexico region (ex., Hamilton et al., 2012) have determined that long-term economic dependency plays a pivotal role in shaping community identity and views on climate change and resource management. Residents from Gulf of Mexico states such as Louisiana, which are highly dependent on offshore oil and gas production, refineries, and other parts of the petrochemical industry, have been shown to be less willing to believe in climate change compared to residents from tourism-dependent Florida, who recently passed a constitutional amendment to prohibit offshore oil and gas drilling [<xref ref-type="bibr" rid="B40-water-13-01124">40</xref>]. Within Florida, however, resource-dependent industries, such as commercial fishing, are in part shaped by the level and type of access they enjoy, based on the state and federal fishery regulatory framework. Members of these industries are thus similar to residents of oil- and gas-dependent states, as their identities are at least in part shaped by their relationship with resource extraction.</p>
+      <p>In this study, individuals&#x2019; dependence on marine resources in some cases led to negative opinions of hard adaptation responses such as seawalls or raised concrete docks. This perspective was often based on fears of potential or realized damage to the marine environment. Whether individuals&#x2019; views of hard adaptation solutions were legitimate environmental concerns or politically charged is challenging to ascertain. This study shows that the environmental discourse on adaptation will need to evolve, ideally alongside more development in coastal protection technology, green infrastructure, and studies showing the cost-effectiveness of these solutions [<xref ref-type="bibr" rid="B41-water-13-01124">41</xref>]. More research is needed to examine the perspectives on different types of sea-level rise adaptation methods.</p>
+      <p>Many of the individuals in this study who were anti-adaptation were in the older generation. Across the three communities, age was a common denominator in the SLR response to stay in the area without adapting. Studies have shown that climate change belief certainty and climate change risk perception are negatively correlated with age [<xref ref-type="bibr" rid="B42-water-13-01124">42</xref>,<xref ref-type="bibr" rid="B43-water-13-01124">43</xref>,<xref ref-type="bibr" rid="B44-water-13-01124">44</xref>]. The finding of age as a driver could contribute to a demographic shift in at-risk coastal communities that could increase the population&#x2019;s vulnerability and lower their overall resilience.</p>
+      <p>Participant age, worldview, and community identity all factored into individuals&#x2019; response to the potential SLR scenario. These findings support coastal planning efforts by illustrating why coastal planning must be conducted in a way that is sensitive to place-based cultural norms and potential ideological or worldview issues such as climate change skepticism [<xref ref-type="bibr" rid="B45-water-13-01124">45</xref>]. Determining the factors behind how fishing industry members will react to sea-level rise provides managers with an important baseline for creating community-informed adaptation plans [<xref ref-type="bibr" rid="B46-water-13-01124">46</xref>,<xref ref-type="bibr" rid="B47-water-13-01124">47</xref>]. In other words, fostering consensus in these communities about the risks of sea-level rise may equally or more important than raising awareness.</p>
+    </sec>
+    <sec id="sec5-water-13-01124" sec-type="conclusions">
+      <title>5. Conclusions</title>
+      <p>The study findings demonstrate that factors influencing stakeholder views on SLR are complex and interrelated, and that communities that may appear superficially homogeneous, whether those are in Florida or the rest of the globe, are in fact diverse and thus may not respond to a &#x2018;one-size-fits-all&#x2019; adaptation approach. Resilience therefore can best be increased if the unique combination of factors influencing recovery and adaptation are identified, assessed, and included in an adaptation strategy or framework, whether these factors are measured in terms of socio-ecological indicators denoting resistance to ecological and anthropogenic stressors [<xref ref-type="bibr" rid="B48-water-13-01124">48</xref>] or instances (cases) of where communities have rebounded from extreme events or chronic climate shifts. While the study does not predict the future for fishing industries in coastal communities in Florida or in areas undergoing similar changes elsewhere in the world, the results do show that age, sense of place, and worldview all factor into stakeholders&#x2019; decisions to stay, adapt, or retreat when faced with rising seas and an uncertain future.</p>
+    </sec>
+  </body>
+  <back>
+    <app-group>
+      <app id="app1-water-13-01124">
+        <title>Supplementary Materials</title>
+        <p>The following are available online at <uri>https://www.mdpi.com/article/10.3390/w13081124/s1</uri>, Florida Fishing Communities &amp; SLR Survey. </p>
+        <supplementary-material xmlns:xlink="http://www.w3.org/1999/xlink" id="water-13-01124-s001" xlink:href="water-13-01124-s001.zip"/>
+      </app>
+    </app-group>
+    <notes>
+      <title>Author Contributions</title>
+      <p>Conceptualization, A.D.S., M.S. and R.G.; methodology, A.D.S., M.S. and R.G.; formal analysis, A.D.S.; investigation, A.D.S.; resources, M.S. and R.G.; data curation, A.D.S.; writing&#x2014;original draft preparation, A.D.S., M.S. and R.G.; writing&#x2014;review and editing, A.D.S., M.S. and R.G.; visualization, A.D.S. and M.S.; supervision, M.S. and R.G.; project administration A.D.S., M.S. and R.G.; funding acquisition, M.S. and R.G. All authors have read and agreed to the published version of the manuscript.</p>
+    </notes>
+    <notes>
+      <title>Funding</title>
+      <p>This research was funded by the Florida Fish and Wildlife Conservation Commission for a grant entitled: &#x201C;Projecting changes in three Florida coastal fishing communities resulting from sea level rise and the anticipated impacts to Species of Greatest Conservation Need&#x201D;.</p>
+    </notes>
+    <notes>
+      <title>Institutional Review Board Statement</title>
+      <p>The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Institutional Review Board of the University of Miami (protocol code 20170775, approved 24 October 2017).</p>
+    </notes>
+    <notes>
+      <title>Informed Consent Statement</title>
+      <p>Informed consent was obtained from all subjects involved in the study.</p>
+    </notes>
+    <notes>
+      <title>Data Availability Statement</title>
+      <p>Data available on request from the corresponding author. The data are not publicly available to protect the privacy of the subjects.</p>
+    </notes>
+    <ack>
+      <title>Acknowledgments</title>
+      <p>We would like to acknowledge Maria Estevanez for her mentorship, support, and the creation of the maps used in this paper. Thanks also go to Kenneth Broad for his guidance during this project, and to the University of Miami and the Florida Fish and Wildlife Conservation Commission for providing the needed resources. We thank Nicholas Castillo and Samantha Dowdell who both assisted with crafting the survey questions. Finally, we owe immense gratitude to the incredible fishers of the Florida coast who trusted us with their stories.</p>
+    </ack>
+    <notes notes-type="COI-statement">
+      <title>Conflicts of Interest</title>
+      <p>The authors declare no conflict of interest.</p>
+    </notes>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1-water-13-01124">
+        <label>1.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Sweet</surname>
+              <given-names>W.V.</given-names>
+            </name>
+            <name>
+              <surname>Park</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>From the extreme to the mean: Acceleration and tipping points of coastal inundation from sea level rise</article-title>
+          <source>Earth&#x2019;s Futur.</source>
+          <year>2014</year>
+          <volume>2</volume>
+          <fpage>579</fpage>
+          <lpage>600</lpage>
+          <pub-id pub-id-type="doi">10.1002/2014EF000272</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B2-water-13-01124">
+        <label>2.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>McAlpine</surname>
+              <given-names>S.A.</given-names>
+            </name>
+            <name>
+              <surname>Porter</surname>
+              <given-names>J.R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Estimating Recent Local Impacts of Sea-Level Rise on Current Real-Estate Losses: A Housing Market Case Study in Miami-Dade, Florida</article-title>
+          <source>Popul. Res. Policy Rev.</source>
+          <year>2018</year>
+          <volume>37</volume>
+          <fpage>871</fpage>
+          <lpage>895</lpage>
+          <pub-id pub-id-type="doi">10.1007/s11113-018-9473-5</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B3-water-13-01124">
+        <label>3.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Walton</surname>
+              <given-names>T.L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Projected sea level rise in Florida</article-title>
+          <source>Ocean Eng.</source>
+          <year>2007</year>
+          <volume>34</volume>
+          <fpage>1832</fpage>
+          <lpage>1840</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.oceaneng.2007.02.003</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B4-water-13-01124">
+        <label>4.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Knutson</surname>
+              <given-names>T.R.</given-names>
+            </name>
+            <name>
+              <surname>McBride</surname>
+              <given-names>J.L.</given-names>
+            </name>
+            <name>
+              <surname>Chan</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Emanuel</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Holland</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Landsea</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Held</surname>
+              <given-names>I.</given-names>
+            </name>
+            <name>
+              <surname>Kossin</surname>
+              <given-names>J.P.</given-names>
+            </name>
+            <name>
+              <surname>Srivastava</surname>
+              <given-names>A.K.</given-names>
+            </name>
+            <name>
+              <surname>Sugi</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>Tropical Cyclones and Climate Change</article-title>
+          <source>Nat. Geosci.</source>
+          <year>2010</year>
+          <volume>3</volume>
+          <fpage>157</fpage>
+          <lpage>163</lpage>
+          <pub-id pub-id-type="doi">10.1038/ngeo779</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B5-water-13-01124">
+        <label>5.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Nicholls</surname>
+              <given-names>R.J.</given-names>
+            </name>
+            <name>
+              <surname>Wong</surname>
+              <given-names>P.P.</given-names>
+            </name>
+            <name>
+              <surname>Burkett</surname>
+              <given-names>V.</given-names>
+            </name>
+            <name>
+              <surname>Codignotto</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Hay</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Woodroffe</surname>
+              <given-names>C.D.</given-names>
+            </name>
+            <name>
+              <surname>Abuodha</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Arblaster</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Brown</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Forbes</surname>
+              <given-names>D.</given-names>
+            </name>
+            <etal/>
+          </person-group>
+          <article-title>Coastal systems and low-lying areas</article-title>
+          <source>Climate Change 2007: Impacts, Adaptation and Vulnerability. Contribution of Working Group II to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change</source>
+          <publisher-name>Cambridge University Press</publisher-name>
+          <publisher-loc>Cambridge, UK</publisher-loc>
+          <year>2007</year>
+          <fpage>315</fpage>
+          <lpage>356</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B6-water-13-01124">
+        <label>6.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Tebaldi</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Strauss</surname>
+              <given-names>B.H.</given-names>
+            </name>
+            <name>
+              <surname>Zervas</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Modelling sea level rise impacts on storm surges along US coasts</article-title>
+          <source>Environ. Res. Lett.</source>
+          <year>2012</year>
+          <volume>7</volume>
+          <fpage>014032</fpage>
+          <pub-id pub-id-type="doi">10.1088/1748-9326/7/1/014032</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B7-water-13-01124">
+        <label>7.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Taherkhani</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Vitousek</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Barnard</surname>
+              <given-names>P.L.</given-names>
+            </name>
+            <name>
+              <surname>Frazer</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Anderson</surname>
+              <given-names>T.R.</given-names>
+            </name>
+            <name>
+              <surname>Fletcher</surname>
+              <given-names>C.H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Sea-level rise exponentially increases coastal flood frequency</article-title>
+          <source>Sci. Rep.</source>
+          <year>2020</year>
+          <volume>10</volume>
+          <fpage>1</fpage>
+          <lpage>17</lpage>
+          <pub-id pub-id-type="doi">10.1038/s41598-020-62188-4</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B8-water-13-01124">
+        <label>8.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ghanbari</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Arabi</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Obeysekera</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Chronic and Acute Coastal Flood Risks to Assets and Communities in Southeast Florida</article-title>
+          <source>J. Water Resour. Plan. Manag.</source>
+          <year>2020</year>
+          <volume>146</volume>
+          <fpage>04020049</fpage>
+          <pub-id pub-id-type="doi">10.1061/(ASCE)WR.1943-5452.0001245</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9-water-13-01124">
+        <label>9.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Nicholls</surname>
+              <given-names>R.J.</given-names>
+            </name>
+            <name>
+              <surname>Small</surname>
+              <given-names>C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Improved estimates of coastal population and exposure to hazards released</article-title>
+          <source>Eos</source>
+          <year>2002</year>
+          <volume>83</volume>
+          <fpage>301</fpage>
+          <pub-id pub-id-type="doi">10.1029/2002EO000216</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B10-water-13-01124">
+        <label>10.</label>
+        <element-citation publication-type="gov">
+          <article-title>U.S. Census Bureau QuickFacts: Florida</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.census.gov/quickfacts/fact/table/FL/POP060210" ext-link-type="uri">https://www.census.gov/quickfacts/fact/table/FL/POP060210</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-21">(accessed on 21 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B11-water-13-01124">
+        <label>11.</label>
+        <element-citation publication-type="gov">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wilson</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Fischetti</surname>
+              <given-names>T.</given-names>
+            </name>
+          </person-group>
+          <article-title>Coastline Population Trends in the United States 1960 to 2008</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.census.gov/library/publications/2010/demo/p25-1139.html" ext-link-type="uri">https://www.census.gov/library/publications/2010/demo/p25-1139.html</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-20">(accessed on 20 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B12-water-13-01124">
+        <label>12.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Frazier</surname>
+              <given-names>T.G.</given-names>
+            </name>
+            <name>
+              <surname>Wood</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Yarnal</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Bauer</surname>
+              <given-names>D.H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Influence of potential sea level rise on societal vulnerability to hurricane storm-surge hazards, Sarasota County, Florida</article-title>
+          <source>Appl. Geogr.</source>
+          <year>2010</year>
+          <volume>30</volume>
+          <fpage>490</fpage>
+          <lpage>505</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.apgeog.2010.05.005</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B13-water-13-01124">
+        <label>13.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lazarus</surname>
+              <given-names>E.D.</given-names>
+            </name>
+            <name>
+              <surname>Murray</surname>
+              <given-names>A.B.</given-names>
+            </name>
+          </person-group>
+          <article-title>An integrated hypothesis for regional patterns of shoreline change along the Northern North Carolina Outer Banks, USA</article-title>
+          <source>Mar. Geol.</source>
+          <year>2011</year>
+          <volume>281</volume>
+          <fpage>85</fpage>
+          <lpage>90</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.margeo.2011.02.002</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B14-water-13-01124">
+        <label>14.</label>
+        <element-citation publication-type="web">
+          <article-title>Governor Ron DeSantis Announces His &#x201C;Florida Leads&#x201D; Budget Proposal for FY 2021&#x2013;2022</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.flgov.com/2021/01/28/governor-ron-desantis-announces-his-florida-leads-budget-proposal-for-fy-2021-2022" ext-link-type="uri">https://www.flgov.com/2021/01/28/governor-ron-desantis-announces-his-florida-leads-budget-proposal-for-fy-2021-2022</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-15">(accessed on 15 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B15-water-13-01124">
+        <label>15.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Asadi</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>Evaluating the Economic Impact of Recreational Charter Fishing in Florida Using Hedonic Price and Economic Impact Analysis</article-title>
+          <source>FIU Electron. Theses Diss.</source>
+          <year>2016</year>
+          <pub-id pub-id-type="doi">10.25148/etd.FIDC000774</pub-id>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://digitalcommons.fiu.edu/cgi/viewcontent.cgi?article=3807&amp;context=etd" ext-link-type="uri">https://digitalcommons.fiu.edu/cgi/viewcontent.cgi?article=3807&amp;context=etd</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-20">(accessed on 20 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B16-water-13-01124">
+        <label>16.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hanson</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Sauls</surname>
+              <given-names>B.</given-names>
+            </name>
+          </person-group>
+          <article-title>Status of Recreational Saltwater Fishing in Florida: Characterization of License Sales, Participation, and Fishing Effort</article-title>
+          <source>The Angler in the Environment: Social, Economic, Biological, and Ethical Dimensions</source>
+          <person-group person-group-type="editor">
+            <name>
+              <surname>Beard</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Arlinghaus</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Sutton</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <publisher-name>American Fisheries Society</publisher-name>
+          <publisher-loc>Bethesda, MD, USA</publisher-loc>
+          <year>2011</year>
+          <isbn>978-1-934874-24-0</isbn>
+        </element-citation>
+      </ref>
+      <ref id="B17-water-13-01124">
+        <label>17.</label>
+        <element-citation publication-type="web">
+          <article-title>The Economic Impacts of Saltwater Fishing in Florida</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://myfwc.com/conservation/value/saltwater-fishing/" ext-link-type="uri">http://myfwc.com/conservation/value/saltwater-fishing/</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-21">(accessed on 21 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B18-water-13-01124">
+        <label>18.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ropicki</surname>
+              <given-names>A.J.</given-names>
+            </name>
+            <name>
+              <surname>Larkin</surname>
+              <given-names>S.L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Social Network Analysis of Price Dispersion in Fishing Quota Lease Markets</article-title>
+          <source>Mar. Resour. Econ.</source>
+          <year>2014</year>
+          <volume>29</volume>
+          <fpage>157</fpage>
+          <lpage>176</lpage>
+          <pub-id pub-id-type="doi">10.1086/676852</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B19-water-13-01124">
+        <label>19.</label>
+        <element-citation publication-type="web">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Yu</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Fishing-Dependent Communities on the Gulf Coast of Florida: Their Iden</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://scholarcommons.usf.edu/etd/1394/" ext-link-type="uri">https://scholarcommons.usf.edu/etd/1394/</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-21">(accessed on 21 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B20-water-13-01124">
+        <label>20.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Colburn</surname>
+              <given-names>L.L.</given-names>
+            </name>
+            <name>
+              <surname>Jepson</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Weng</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Seara</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Weiss</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Hare</surname>
+              <given-names>J.A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Indicators of climate change and social vulnerability in fishing dependent communities along the Eastern and Gulf Coasts of the United States</article-title>
+          <source>Mar. Policy</source>
+          <year>2016</year>
+          <volume>74</volume>
+          <fpage>323</fpage>
+          <lpage>333</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.marpol.2016.04.030</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B21-water-13-01124">
+        <label>21.</label>
+        <element-citation publication-type="thesis">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Shivlani</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>Impact of Non-Fishery Factors on the Performance of Commercial Fisheries: Case Study of the Florida Keys, 1950&#x2013;2007</article-title>
+          <source>Ph.D. Thesis</source>
+          <publisher-name>Florida International University</publisher-name>
+          <publisher-loc>Miami, FL, USA</publisher-loc>
+          <year>2014</year>
+        </element-citation>
+      </ref>
+      <ref id="B22-water-13-01124">
+        <label>22.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Nicholls</surname>
+              <given-names>R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Planning for the Impacts of Sea Level Rise</article-title>
+          <source>Oceanography</source>
+          <year>2011</year>
+          <volume>24</volume>
+          <fpage>144</fpage>
+          <lpage>157</lpage>
+          <pub-id pub-id-type="doi">10.5670/oceanog.2011.34</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B23-water-13-01124">
+        <label>23.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Bates</surname>
+              <given-names>D.C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Environmental Refugees? Classifying Human Migrations Caused by Environmental Change</article-title>
+          <source>Popul. Environ.</source>
+          <year>2002</year>
+          <volume>23</volume>
+          <fpage>465</fpage>
+          <lpage>477</lpage>
+          <pub-id pub-id-type="doi">10.1023/A:1015186001919</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B24-water-13-01124">
+        <label>24.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Anthoff</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Hahn</surname>
+              <given-names>R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Government failure and market failure: On the inefficiency of environmental and energy policy</article-title>
+          <source>Oxf. Rev. Econ. Policy</source>
+          <year>2010</year>
+          <volume>26</volume>
+          <fpage>197</fpage>
+          <lpage>224</lpage>
+          <pub-id pub-id-type="doi">10.1093/oxrep/grq004</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B25-water-13-01124">
+        <label>25.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hinkel</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Lincke</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Vafeidis</surname>
+              <given-names>A.T.</given-names>
+            </name>
+            <name>
+              <surname>Perrette</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Nicholls</surname>
+              <given-names>R.J.</given-names>
+            </name>
+            <name>
+              <surname>Tol</surname>
+              <given-names>R.S.J.</given-names>
+            </name>
+            <name>
+              <surname>Marzeion</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Fettweis</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Ionescu</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Levermann</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Coastal flood damage and adaptation costs under 21st century sea-level rise</article-title>
+          <source>Proc. Natl. Acad. Sci. USA</source>
+          <year>2014</year>
+          <volume>111</volume>
+          <fpage>3292</fpage>
+          <lpage>3297</lpage>
+          <pub-id pub-id-type="doi">10.1073/pnas.1222469111</pub-id>
+          <pub-id pub-id-type="pmid">24596428</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B26-water-13-01124">
+        <label>26.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Kauneckis</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Martin</surname>
+              <given-names>R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Patterns of Adaptation Response by Coastal Communities to Climate Risks</article-title>
+          <source>Coast. Manag.</source>
+          <year>2020</year>
+          <volume>48</volume>
+          <fpage>257</fpage>
+          <lpage>274</lpage>
+          <pub-id pub-id-type="doi">10.1080/08920753.2020.1773209</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B27-water-13-01124">
+        <label>27.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Grothmann</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Patt</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Adaptive capacity and human cognition: The process of individual adaptation to climate change</article-title>
+          <source>Glob. Environ. Chang.</source>
+          <year>2005</year>
+          <volume>15</volume>
+          <fpage>199</fpage>
+          <lpage>213</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.gloenvcha.2005.01.002</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B28-water-13-01124">
+        <label>28.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Seara</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Clay</surname>
+              <given-names>P.M.</given-names>
+            </name>
+            <name>
+              <surname>Colburn</surname>
+              <given-names>L.L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Perceived adaptive capacity and natural disasters: A fisheries case study</article-title>
+          <source>Glob. Environ. Chang.</source>
+          <year>2016</year>
+          <volume>38</volume>
+          <fpage>49</fpage>
+          <lpage>57</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.gloenvcha.2016.01.006</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B29-water-13-01124">
+        <label>29.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Leiserowitz</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Climate Change Risk Perception and Policy Preferences: The Role of Affect, Imagery, and Values</article-title>
+          <source>Clim. Chang.</source>
+          <year>2006</year>
+          <volume>77</volume>
+          <fpage>45</fpage>
+          <lpage>72</lpage>
+          <pub-id pub-id-type="doi">10.1007/s10584-006-9059-9</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B30-water-13-01124">
+        <label>30.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>McCarthy</surname>
+              <given-names>K.</given-names>
+            </name>
+          </person-group>
+          <source>Cedar Key, Florida: A History (Brief History)</source>
+          <publisher-name>The History Press</publisher-name>
+          <publisher-loc>Charleston, SC, USA</publisher-loc>
+          <year>2007</year>
+        </element-citation>
+      </ref>
+      <ref id="B31-water-13-01124">
+        <label>31.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Smith</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Jacob</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Jepson</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Israel</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>After the Florida Net Ban: The Impacts on Commercial Fishing Families</article-title>
+          <source>Soc. Nat. Resour.</source>
+          <year>2003</year>
+          <volume>16</volume>
+          <fpage>39</fpage>
+          <lpage>59</lpage>
+          <pub-id pub-id-type="doi">10.1080/08941920309174</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B32-water-13-01124">
+        <label>32.</label>
+        <element-citation publication-type="gov">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Colson</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Sturmer</surname>
+              <given-names>L.N.</given-names>
+            </name>
+          </person-group>
+          <article-title>One Shining Moment Known as Clamelot: The Cedar Key Story</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.sciencebase.gov/catalog/item/50541a37e4b097cd4fcfdcf5" ext-link-type="uri">https://www.sciencebase.gov/catalog/item/50541a37e4b097cd4fcfdcf5</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-25">(accessed on 25 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B33-water-13-01124">
+        <label>33.</label>
+        <element-citation publication-type="gov">
+          <person-group person-group-type="author">
+            <collab>U.S. Fish &amp; Wildlife Service (FWS)</collab>
+          </person-group>
+          <article-title>Home&#x2014;Cedar Keys&#x2014;U.S. Fish and Wildlife Service</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.fws.gov/refuge/cedar_keys/" ext-link-type="uri">https://www.fws.gov/refuge/cedar_keys/</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-25">(accessed on 25 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B34-water-13-01124">
+        <label>34.</label>
+        <element-citation publication-type="gov">
+          <article-title>Monroe County Land Development Code</article-title>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.monroecounty-fl.gov/DocumentCenter/View/11259/LDC-Final-Adopted-Version---with-ORD-030-2016-change" ext-link-type="uri">https://www.monroecounty-fl.gov/DocumentCenter/View/11259/LDC-Final-Adopted-Version---with-ORD-030-2016-change</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-20">(accessed on 20 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B35-water-13-01124">
+        <label>35.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Brown</surname>
+              <given-names>B.</given-names>
+            </name>
+          </person-group>
+          <source>A Short History of Fort Myers Beach: Estero and San Carlos Islands; Florida</source>
+          <publisher-name>Estero Island Publishers</publisher-name>
+          <publisher-loc>Fort Myers Beach, FL, USA</publisher-loc>
+          <year>1965</year>
+        </element-citation>
+      </ref>
+      <ref id="B36-water-13-01124">
+        <label>36.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Idyll</surname>
+              <given-names>C.P.</given-names>
+            </name>
+          </person-group>
+          <article-title>The Commercial Shrimp Industry of Florida</article-title>
+          <source>Commer. Fish. Rev.</source>
+          <year>1950</year>
+          <volume>12</volume>
+          <comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr1232.pdf" ext-link-type="uri">https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/mfr1232.pdf</ext-link></comment>
+          <date-in-citation content-type="access-date" iso-8601-date="2021-02-20">(accessed on 20 February 2021)</date-in-citation>
+        </element-citation>
+      </ref>
+      <ref id="B37-water-13-01124">
+        <label>37.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Shenker</surname>
+              <given-names>J.M.</given-names>
+            </name>
+            <name>
+              <surname>Hronszky</surname>
+              <given-names>I.</given-names>
+            </name>
+            <name>
+              <surname>Nelson</surname>
+              <given-names>G.L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Effects of Climate Change on Fishery Species in Florida</article-title>
+          <source>Proceedings of the AIP Conference Proceedings</source>
+          <conf-loc>Melbourne&#xFF0C;Florida</conf-loc>
+          <conf-date>29&#x2013;30 July 2009</conf-date>
+          <fpage>39</fpage>
+          <lpage>47</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B38-water-13-01124">
+        <label>38.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Grafton</surname>
+              <given-names>R.Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Social capital and fisheries governance</article-title>
+          <source>Ocean Coast. Manag.</source>
+          <year>2005</year>
+          <volume>48</volume>
+          <fpage>753</fpage>
+          <lpage>766</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.ocecoaman.2005.08.003</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B39-water-13-01124">
+        <label>39.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Pretty</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Social Capital and the Collective Management of Resources</article-title>
+          <source>Science</source>
+          <year>2003</year>
+          <volume>302</volume>
+          <fpage>1912</fpage>
+          <lpage>1914</lpage>
+          <pub-id pub-id-type="doi">10.1126/science.1090847</pub-id>
+          <pub-id pub-id-type="pmid">14671287</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B40-water-13-01124">
+        <label>40.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hamilton</surname>
+              <given-names>J.D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Oil Prices, Exhaustible Resources, and Economic Growth</article-title>
+          <source>Handbook on Energy and Climate Change</source>
+          <series>NBER Working Paper Series</series>
+          <publisher-name>Edward Elgar Publishing</publisher-name>
+          <publisher-loc>Cheltenham, UK</publisher-loc>
+          <year>2012</year>
+          <comment>No. w17759</comment>
+        </element-citation>
+      </ref>
+      <ref id="B41-water-13-01124">
+        <label>41.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Reguero</surname>
+              <given-names>B.G.</given-names>
+            </name>
+            <name>
+              <surname>Beck</surname>
+              <given-names>M.W.</given-names>
+            </name>
+            <name>
+              <surname>Bresch</surname>
+              <given-names>D.N.</given-names>
+            </name>
+            <name>
+              <surname>Calil</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Meliane</surname>
+              <given-names>I.</given-names>
+            </name>
+          </person-group>
+          <article-title>Comparing the cost effectiveness of nature-based and coastal adaptation: A case study from the Gulf Coast of the United States</article-title>
+          <source>PLoS ONE</source>
+          <year>2018</year>
+          <volume>13</volume>
+          <elocation-id>e0192132</elocation-id>
+          <pub-id pub-id-type="doi">10.1371/journal.pone.0192132</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B42-water-13-01124">
+        <label>42.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Rothermich</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Johnson</surname>
+              <given-names>E.K.</given-names>
+            </name>
+            <name>
+              <surname>Griffith</surname>
+              <given-names>R.M.</given-names>
+            </name>
+            <name>
+              <surname>Beingolea</surname>
+              <given-names>M.M.</given-names>
+            </name>
+          </person-group>
+          <article-title>The influence of personality traits on attitudes towards climate change&#x2014;An exploratory study</article-title>
+          <source>Pers. Individ. Differ.</source>
+          <year>2021</year>
+          <volume>168</volume>
+          <fpage>110304</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.paid.2020.110304</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B43-water-13-01124">
+        <label>43.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Cain</surname>
+              <given-names>B.E.</given-names>
+            </name>
+            <name>
+              <surname>Gerber</surname>
+              <given-names>E.R.</given-names>
+            </name>
+            <name>
+              <surname>Hui</surname>
+              <given-names>I.</given-names>
+            </name>
+          </person-group>
+          <article-title>Getting bipartisan support for sea level rise adaptation policies</article-title>
+          <source>Ocean Coast. Manag.</source>
+          <year>2020</year>
+          <volume>197</volume>
+          <fpage>105298</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.ocecoaman.2020.105298</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B44-water-13-01124">
+        <label>44.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Poortinga</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Spence</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Whitmarsh</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Capstick</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Pidgeon</surname>
+              <given-names>N.F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Uncertain climate: An investigation into public scepticism about anthropogenic climate change</article-title>
+          <source>Glob. Environ. Chang.</source>
+          <year>2011</year>
+          <volume>21</volume>
+          <fpage>1015</fpage>
+          <lpage>1024</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.gloenvcha.2011.03.001</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B45-water-13-01124">
+        <label>45.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Saleem Khan</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Sabuj Kumar</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Sudhir Chella</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Devdyuti</surname>
+              <given-names>B.</given-names>
+            </name>
+          </person-group>
+          <article-title>BASIEC: A Coastal Climate Service Framework for Community-Based Adaptation to Rising Sea-Levels</article-title>
+          <source>Handbook of Climate Services</source>
+          <comment>Climate Change Management</comment>
+          <person-group person-group-type="editor">
+            <name>
+              <surname>Leal Filho</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Jacob</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <publisher-name>Springer International Publishing</publisher-name>
+          <publisher-loc>Cham, Switzerland</publisher-loc>
+          <year>2020</year>
+          <fpage>11</fpage>
+          <lpage>31</lpage>
+          <isbn>978-3-030-36875-3</isbn>
+        </element-citation>
+      </ref>
+      <ref id="B46-water-13-01124">
+        <label>46.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Gray</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Gagnon</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>O&#x2019;Dwyer</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>O&#x2019;Mahony</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Muir</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Devoy</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Falaleeva</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Gault</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Are coastal managers detecting the problem? Assessing stakeholder perception of climate vulnerability using Fuzzy Cognitive Mapping</article-title>
+          <source>Ocean Coast. Manag.</source>
+          <year>2014</year>
+          <volume>94</volume>
+          <fpage>74</fpage>
+          <lpage>89</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.ocecoaman.2013.11.008</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B47-water-13-01124">
+        <label>47.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Stephens</surname>
+              <given-names>S.H.</given-names>
+            </name>
+            <name>
+              <surname>Delorme</surname>
+              <given-names>D.E.</given-names>
+            </name>
+            <name>
+              <surname>Hagen</surname>
+              <given-names>S.C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Coastal Stakeholders&#x2019; Perceptions of Sea Level Rise Adaptation Planning in the Northern Gulf of Mexico</article-title>
+          <source>Environ. Manag.</source>
+          <year>2020</year>
+          <volume>66</volume>
+          <fpage>407</fpage>
+          <lpage>418</lpage>
+          <pub-id pub-id-type="doi">10.1007/s00267-020-01315-3</pub-id>
+          <pub-id pub-id-type="pmid">32556388</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B48-water-13-01124">
+        <label>48.</label>
+        <element-citation publication-type="gov">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Karnauskas</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Schirripa</surname>
+              <given-names>M.J.</given-names>
+            </name>
+            <name>
+              <surname>Kelble</surname>
+              <given-names>C.R.</given-names>
+            </name>
+            <name>
+              <surname>Cook</surname>
+              <given-names>G.S.</given-names>
+            </name>
+            <name>
+              <surname>Craig</surname>
+              <given-names>J.K.</given-names>
+            </name>
+          </person-group>
+          <source>Ecosystem Status Report for the Gulf of Mexico</source>
+          <comment>NOAA Technical Memorandum NMFS-SEFSC-653</comment>
+          <publisher-name>U.S. Department of Commerce</publisher-name>
+          <publisher-loc>Miami, FL, USA</publisher-loc>
+          <year>2013</year>
+          <size units="pages">58p</size>
+        </element-citation>
+      </ref>
+    </ref-list>
+    <sec sec-type="display-objects">
+      <title>Figures</title>
+      <fig id="water-13-01124-f001" position="float">
+        <label>Figure 1</label>
+        <caption>
+          <p>A map of Cedar Key with the study area outlined.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g001.tif"/>
+      </fig>
+      <fig id="water-13-01124-f002" position="float">
+        <label>Figure 2</label>
+        <caption>
+          <p>A map of Conch Key with the study area outlined.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g002.tif"/>
+      </fig>
+      <fig id="water-13-01124-f003" position="float">
+        <label>Figure 3</label>
+        <caption>
+          <p>A map of Fort Myers Beach with the study area outlined.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g003.tif"/>
+      </fig>
+      <fig id="water-13-01124-f004" position="float">
+        <label>Figure 4</label>
+        <caption>
+          <p>Examples of maps showing contemporary sea levels and the scenario of one meter of sea-level rise by 2100 in Conch Key, Cedar Key, and Fort Myers Beach.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g004.tif"/>
+      </fig>
+      <fig id="water-13-01124-f005" position="float">
+        <label>Figure 5</label>
+        <caption>
+          <p>Cedar Key fishing industry responses to the scenario of one-meter SLR by 2100.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g005.tif"/>
+      </fig>
+      <fig id="water-13-01124-f006" position="float">
+        <label>Figure 6</label>
+        <caption>
+          <p>Conch Key fishing industry responses to the scenario of one-meter SLR by 2100.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g006.tif"/>
+      </fig>
+      <fig id="water-13-01124-f007" position="float">
+        <label>Figure 7</label>
+        <caption>
+          <p>Fort Myers Beach fishing industry responses to the scenario of one-meter SLR by 2100.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g007.tif"/>
+      </fig>
+      <fig id="water-13-01124-f008" position="float">
+        <label>Figure 8</label>
+        <caption>
+          <p>Fishing industry responses to the scenario of one-meter SLR by 2100 in Cedar Key, Conch Key and Fort Myers Beach.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g008.tif"/>
+      </fig>
+      <fig id="water-13-01124-f009" position="float">
+        <label>Figure 9</label>
+        <caption>
+          <p>Fishing industry responses to the scenario of one-meter SLR by 2100 in Cedar Key, Conch Key and Fort Myers Beach categorized by age.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g009.tif"/>
+      </fig>
+      <fig id="water-13-01124-f010" position="float">
+        <label>Figure 10</label>
+        <caption>
+          <p>SLR scenario responses categorized by belief or denial in climate change.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="water-13-01124-g010.tif"/>
+      </fig>
+    </sec>
+    <fn-group>
+      <fn>
+        <p><bold>Publisher&#x2019;s Note:</bold> MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p>
+      </fn>
+    </fn-group>
+  </back>
+</article>

@@ -1,0 +1,40 @@
+[1] Exact unit & scenario arithmetic (Fractions)
+  0.5 in/yr = 127/10 = 12.7 mm/yr (exact); 4.5 in/50 yr = 2.286 mm/yr (ratio=5.5556x)
+  1.0 m at 12.7 mm/yr = 78.74 yr -> implied linear base year = 2021.259843
+  1 m linear from 2000 -> 2100: 10.000 mm/yr (0.3937 in/yr)
+  1 m linear from 2017 -> 2100: 12.048 mm/yr (0.4743 in/yr)
+  1 m linear from 2018 -> 2100: 12.195 mm/yr (0.4801 in/yr)
+  1 m linear from 2021 -> 2100: 12.658 mm/yr (0.4984 in/yr)
+  Melet RCP2.6: 43 +/- 15 cm over 104.5 yr -> avg rate 4.115 mm/yr (vs 12.7 = 3.09x)
+  Melet RCP8.5: 84 +/- 30 cm over 104.5 yr -> avg rate 8.038 mm/yr (vs 12.7 = 1.58x)
+  Melet 430 mm rebased 1995.5->2017 at 3.0 mm/yr: 365.5 mm
+  Melet 430 mm rebased 1995.5->2017 at 4.0 mm/yr: 344.0 mm
+  Pooled community % from n=(12,11,21): [20.4, 41.0, 38.7] vs paper [23, 43, 34]
+
+[2] Stoltz et al. (2021) Water 13(8), 1124 XML
+  status=200, bytes=107908, sha16=b3a9495b0da95530
+  license: ['creativecommons.org/licenses/by/4.0/']
+  kw 'half inch': 1
+  kw 'mean higher high water': 1
+  kw 'four-and-a-half-inch': 1
+  kw 'sinking coastlines': 1
+  kw 'one meter by 2100': 3
+  kw '44': 7
+  kw 'datum': 0
+  kw 'NAVD': 0
+  kw 'vertical land': 0
+  kw 'subsidence': 0
+  kw 'Melet': 0
+  kw 'IPCC': 0
+  snippet: ing taken place. It was also explained that the maps show a half inch of SLR per year, but that SLR is not linear and would instead be an uneven process and that storm events may exacerbate
+
+[3] Melet et al. (2021) Front. Mar. Sci. 8, 703425 HTML
+  status=200, bytes=1692022, sha16=3625bfdda69a14c2
+  kw '1986-2005': 2
+  kw '43 ± 15 cm': 2
+  kw '84 ± 30 cm': 2
+  kw 'No Glacial Isostatic Adjustment': 3
+  kw 'subsidence': 16
+  kw 'vertical land motion': 6
+
+ALL CHECKS COMPLETED.
