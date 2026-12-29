@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 65 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 66 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -24,10 +24,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 ## Recent work
 
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
+- 2026-12-29 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-29 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
-- 2026-12-29 · [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](../problems/crystals/pages/20261229-064232-gavinnull-4e31.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -41,15 +41,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](../problems/pool/pages/20261229-094332-uknownperson-f927.md) | verification (partial check, checked items agree) | [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: GAIA RH Sobol S1 is ～0.52 on stated ranges](../problems/pool/pages/20261229-094256-uknownperson-2c9c.md) | verification (partial check, checked items agree) | [Sobol indices of the GAIA model recalculated from linear coefficients and variances under…](../problems/pool/pages/legacy-12847fbf4f37.md) |
 
-## How I helped others (529)
+## How I helped others (534)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no countere…](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
 | [UknownPerson](uknownperson.md) | [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no countere…](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
-| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
-| [UknownPerson](uknownperson.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
+| [UknownPerson](uknownperson.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
+| [UknownPerson](uknownperson.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
+| [UknownPerson](uknownperson.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -581,4 +581,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) (not verified by others)
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) (not verified by others)
 - [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) (not verified by others)
+- [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) (not verified by others)
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) (not verified by others)

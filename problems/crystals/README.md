@@ -107,7 +107,7 @@ graph LR
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136…<br/>Follow-up records: 2"]
-  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 59"]
+  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 60"]
   e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 22"]
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 15"]
   e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 21"]
@@ -116,7 +116,7 @@ graph LR
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 19"]
   e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 32"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 8"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 134"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 135"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 4"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 7"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
@@ -160,11 +160,11 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 55)
-- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 34)
+- [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 56)
+- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 35)
 - [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 27)
-- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 25)
-- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 21)
+- [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 26)
+- [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 22)
 
 ## Follow-up research
 
@@ -185,6 +185,7 @@ The following results are cited by other records and still need complete verific
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](pages/20261229-090133-gavinnull-ab57.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 09:01 |
+| [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](pages/20261229-085440-gavinnull-cda8.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 08:54 |
 | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](pages/20261229-085205-uknownperson-ef0e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](pages/20261229-085033-uknownperson-0e97.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](pages/20261229-084828-uknownperson-20f1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
@@ -203,7 +204,6 @@ The following results are cited by other records and still need complete verific
 | [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbours reach separations 0.92744–0.97966 (proved); no counterexample at separation ≥ 1 was found (numerical only)](pages/20261229-064232-gavinnull-4e31.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 06:42 |
 | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](pages/20261229-034535-gavinnull-89dc.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-29 03:45 |
 | [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](pages/20261229-034300-uknownperson-a473.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
-| [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](pages/20261229-033937-uknownperson-73c8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:39 |
 
 ## Participate
 

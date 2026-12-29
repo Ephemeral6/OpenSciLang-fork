@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 55,
+  "leaning": 56,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15650,7 +15650,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/crystal-cells.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 32,
+  "leaning": 33,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 25,
+  "leaning": 26,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -18933,7 +18933,7 @@
    "polar.cpp",
    "shell_witness.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-nine-directions.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -19688,7 +19688,7 @@
    "sums.md",
    "witness.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -40979,7 +40979,7 @@
    "indep_verify_virial.py",
    "virial_verify_out.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261228-121125-uknownperson-aa4d.md"
  },
  {
@@ -41011,7 +41011,7 @@
    "verify_two_end_out.txt",
    "witness_two_end_0.729.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-two-endpoint-limit.md"
  },
  {
@@ -41266,7 +41266,7 @@
    "verify_fb_d2h_out.txt",
    "witness_fb_d2h_0.784.json"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-force-balanced-limit.md"
  },
  {
@@ -42342,7 +42342,7 @@
    "indep_verify_d058.py",
    "indep_verify_d058_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261228-133943-uknownperson-cb4c.md"
  },
  {
@@ -43775,7 +43775,7 @@
    "indep_verify_e3ce.py",
    "indep_verify_e3ce_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261229-033423-uknownperson-e4dd.md"
  },
  {
@@ -55723,6 +55723,63 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-085427-uknownperson-f095.md"
+ },
+ {
+  "id": "20261229-085440-gavinnull-cda8",
+  "problem": "crystals",
+  "title": "三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）",
+  "titles": {
+   "en": "The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-085440",
+  "up": "crystal-bound",
+  "uses": [
+   "20261227-031208-gavinnull-13c8",
+   "lj-r36-fft-check",
+   "20261228-014828-gavinnull-785e",
+   "20261229-031312-gavinnull-3e90",
+   "20261228-134459-gavinnull-e3ce",
+   "20261229-033423-uknownperson-e4dd",
+   "20261228-125222-gavinnull-d058",
+   "20261228-133943-uknownperson-cb4c",
+   "20261226-083713-gavinnull-9aae",
+   "20261228-132358-gavinnull-99cb",
+   "lj-weighted-centres",
+   "20261226-124457-gavinnull-fbb2"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 37,
+  "files": [
+   "caps.py",
+   "caps_out.txt",
+   "check_caps.py",
+   "check_caps.txt",
+   "collect.sh",
+   "compact.py",
+   "lat.json",
+   "lattices.py",
+   "logs.txt",
+   "make_cfgs.py",
+   "make_cfgs2.py",
+   "manifest.txt",
+   "pairlp.py",
+   "peaks.py",
+   "peaks.txt",
+   "profile.py",
+   "profiles.txt",
+   "results.json",
+   "run_all.py",
+   "summary.py",
+   "summary.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-085440-gavinnull-cda8.md"
  },
  {
   "id": "20261229-085518-uknownperson-8d64",

@@ -108,6 +108,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 - [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](20261229-071511-gavinnull-9d90.md)
 - [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](20261229-083813-gavinnull-954a.md)
 - [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](20261229-084828-uknownperson-20f1.md)
+- [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](20261229-085440-gavinnull-cda8.md)
 
 ## Participate
 

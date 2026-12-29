@@ -44,6 +44,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 ### Pending reading, excluded from comparisons
 
 - Check the claim and its scope · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
+- Check the claim and its scope · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - Check the claim and its scope · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - Check the claim and its scope · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - Check the claim and its scope · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
@@ -131,7 +132,7 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 ## Recent records
 
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
+- [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../../../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](../../../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](../../../problems/crystals/pages/20261229-084828-uknownperson-20f1.md) · Verification: partial check, checked items agree; not verified by others
-- [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
