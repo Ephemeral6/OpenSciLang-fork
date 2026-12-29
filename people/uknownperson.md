@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 511 records
+- [Paper checks](../problems/paper-check/README.md) · 513 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 98 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../problems/pool/pages/20261229-102836-uknownperson-03b3.md) · Excluded from status: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](../problems/pool/pages/20261229-102540-uknownperson-3718.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: with Gaia DR3 errors the J0437−4715 declination offset drops to 1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](../problems/pool/pages/20261229-102305-uknownperson-558d.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: 39.48‰ follows exactly from printed coefficients, Table 2 fails to reproduce Eq. (13), and the minimum is unstable](../problems/pool/pages/20261229-102256-uknownperson-7a45.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values agree](../problems/pool/pages/20261229-101733-uknownperson-7258.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (757)
+## How I helped others (758)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power de…](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) | verification (partial check, checked items agree) | [BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate r…](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) |
 | [GavinNull](gavinnull.md) | [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values…](../problems/pool/pages/20261229-101733-uknownperson-7258.md) | verification (partial check, checked items agree) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) |
 | [GavinNull](gavinnull.md) | [Independent recomputation: corrected standard and alternative schemes are first order in …](../problems/pool/pages/20261229-101345-uknownperson-1739.md) | verification (partial check, checked items agree) | [Independent recomputation: the alternative scheme and the standard scheme with corrected …](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) |
 | [GavinNull](gavinnull.md) | [Independent check of CAMELE abstract RMSE contradiction, Eq. (27), and Table 4 bolding](../problems/pool/pages/20261229-101109-uknownperson-26d1.md) | verification (partial check, checked items agree) | [CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8…](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check: same-source current preserves Gauss residual; filtering drifts](../problems/pool/pages/20261229-101100-uknownperson-c996.md) | verification (results agree) | [On a periodic grid, using the same current preserves the Gauss residual across half steps…](../problems/pool/pages/legacy-5a0c37c5e919.md) |
-| [GavinNull](gavinnull.md) | [Independent check holds: lower bound 3.113 holds and the 1.8 point error bar spans the fu…](../problems/pool/pages/20261229-101030-uknownperson-ed81.md) | verification (results agree) | [Two-gap bound γλ ≥ 1323/425 ≈ 3.113 holds; the quoted 1.8 likely refers to a 34 K data po…](../problems/pool/pages/20261226-065549-gavinnull-2e1e.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1038,3 +1038,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](../problems/pool/pages/20261229-102305-uknownperson-558d.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Verified: with Gaia DR3 errors the J0437−4715 declination offset drops to 1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](../problems/pool/pages/20261229-102540-uknownperson-3718.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../problems/pool/pages/20261229-102836-uknownperson-03b3.md) (Excluded from status: partial check, checked items agree; not verified by others)

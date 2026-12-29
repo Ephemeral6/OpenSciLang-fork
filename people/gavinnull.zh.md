@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (428)
+## 别人如何回应我的工作 (429)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) | 验证 (部分核验，已核内容一致) | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md) | 验证 (部分核验，已核内容一致) | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](../problems/pool/pages/20261229-101345-uknownperson-1739.zh.md) | 验证 (部分核验，已核内容一致) | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 CAMELE 摘要 RMSE 矛盾、式 (27) 与表 4 加粗异常](../problems/pool/pages/20261229-101109-uknownperson-26d1.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](../problems/pool/pages/20261229-101030-uknownperson-ed81.zh.md) | 验证 (结果一致) | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) | 验证 (部分核验，已核内容一致) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) |
 
 ## 我帮到了谁 (534)
 
@@ -173,7 +173,7 @@
 - [复核成立：GlaThiDa 2085–2089 旧版测线总长按米填入千米字段，四个调查的坐标大致佐证](../problems/paper-check/pages/20261226-085904-gavinnull-0715.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md)（验证：结果一致；未经他人验证）
-- [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+- [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../problems/pool/pages/unteraar-ice-units.zh.md)、[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)

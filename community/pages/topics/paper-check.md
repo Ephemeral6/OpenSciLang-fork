@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../../../problems/pool/pages/20261229-102836-uknownperson-03b3.md) · Excluded from status: partial check, checked items agree; not verified by others
+- [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../../../problems/pool/pages/20261229-102804-uknownperson-be3f.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](../../../problems/pool/pages/20261229-102540-uknownperson-3718.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verified: with Gaia DR3 errors the J0437−4715 declination offset drops to 1.181σ](../../../problems/pool/pages/20261229-102506-uknownperson-0f06.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](../../../problems/pool/pages/20261229-102305-uknownperson-558d.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [Verified: 39.48‰ follows exactly from printed coefficients, Table 2 fails to reproduce Eq. (13), and the minimum is unstable](../../../problems/pool/pages/20261229-102256-uknownperson-7a45.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values agree](../../../problems/pool/pages/20261229-101733-uknownperson-7258.md) · Verification: partial check, checked items agree; not verified by others

@@ -17724,7 +17724,7 @@
   "uses": [],
   "about": "legacy-a79afc9cf9e2",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "trt_check.py",
@@ -58745,5 +58745,58 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-102540-uknownperson-3718.md"
+ },
+ {
+  "id": "20261229-102804-uknownperson-be3f",
+  "problem": "pool",
+  "title": "独立复核：七井与第70小时对照一致，BHE6不能区分功率口径",
+  "titles": {
+   "en": "Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-102804",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "20261226-091848-gavinnull-18ab",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_18ab.py",
+   "verify_18ab_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-102804-uknownperson-be3f.md"
+ },
+ {
+  "id": "20261229-102836-uknownperson-03b3",
+  "problem": "pool",
+  "title": "复核一致：HD 80606 b两种轨道投影质量与速度极值间隔",
+  "titles": {
+   "en": "Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-102836",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "20261226-084309-gavinnull-b245",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_b245.py",
+   "verify_b245_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-102836-uknownperson-03b3.md"
  }
 ]

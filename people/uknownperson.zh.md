@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 511 条
+- [论文复核](../problems/paper-check/README.zh.md) · 513 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 26 条
 - [待验证题库](../problems/pool/README.zh.md) · 98 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](../problems/pool/pages/20261229-102836-uknownperson-03b3.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](../problems/pool/pages/20261229-102305-uknownperson-558d.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](../problems/pool/pages/20261229-102256-uknownperson-7a45.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (757)
+## 我帮到了谁 (758)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) | 验证 (部分核验，已核内容一致) | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md) | 验证 (部分核验，已核内容一致) | [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](../problems/pool/pages/20261229-101345-uknownperson-1739.zh.md) | 验证 (部分核验，已核内容一致) | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核 CAMELE 摘要 RMSE 矛盾、式 (27) 与表 4 加粗异常](../problems/pool/pages/20261229-101109-uknownperson-26d1.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 复核成立：摘要 RMSE 误用 MAE，式 (27) 缺偏差项，图 8 有错](../problems/pool/pages/20261226-073840-gavinnull-e8bc.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) | 验证 (结果一致) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](../problems/pool/pages/20261229-101030-uknownperson-ed81.zh.md) | 验证 (结果一致) | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1038,3 +1038,5 @@
 - [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](../problems/pool/pages/20261229-102305-uknownperson-558d.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](../problems/pool/pages/20261229-102836-uknownperson-03b3.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）

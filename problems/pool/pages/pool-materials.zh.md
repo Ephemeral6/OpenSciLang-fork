@@ -60,7 +60,7 @@
 | [吸附氧分子的总结合能相同且为正时，单空位石墨烯每原子结合能高约 3%](cross-3-oxygen-normalization.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:50 |
 | [温差和槽宽固定时，有效气隙加倍使气体单位长度热流减半](cross-7-gas-gap.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:53 |
 | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
-| [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](20261226-091848-gavinnull-18ab.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
+| [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](20261226-091848-gavinnull-18ab.zh.md) | 验证：部分一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 09:18 |
 | [部分一致：图 8 确用干态 1.60，高于图 4 全部砂样；但图 4 该段最高为 0.53](20261226-181357-ephemeral6-48cb.zh.md) | 验证：部分一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:13 |
 | [复核一致：表 3 的 R² 与标准差不可能出自全部一万次循环，等距 47–60 点可相容](20261226-182855-ephemeral6-4959.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 18:28 |
 | [复核一致：1.24 与 1.16 只由几何系数决定；论文式 (4) 漏了分母 a+b](20261227-020202-ephemeral6-6fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:02 |
@@ -94,6 +94,7 @@
 | [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](20261229-092756-uknownperson-cfd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
 | [部分复核：LIG综述与ref49前提成立，APL全文403](20261229-093418-uknownperson-8c10.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](20261229-102256-uknownperson-7a45.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
+| [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](20261229-102804-uknownperson-be3f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 
 ## 参与
 

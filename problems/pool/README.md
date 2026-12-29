@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](pages/20261229-102836-uknownperson-03b3.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
+| [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](pages/20261229-102804-uknownperson-be3f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 | [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](pages/20261229-102540-uknownperson-3718.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 | [Verified: with Gaia DR3 errors the J0437−4715 declination offset drops to 1.181σ](pages/20261229-102506-uknownperson-0f06.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 | [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](pages/20261229-102305-uknownperson-558d.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check: J1023+0038 vs J16 and B20 are 1.777σ and 0.089σ](pages/20261229-100649-uknownperson-5db5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](pages/20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](pages/20261229-100454-uknownperson-6863.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
-| [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](pages/20261229-100426-uknownperson-2aa3.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
-| [Independent check of I-ORS sea-level budget discrepancies, VLM correlation, and Taylor bounds](pages/20261229-100339-uknownperson-7042.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 
 ## Participate
 
