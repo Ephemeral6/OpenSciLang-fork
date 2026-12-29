@@ -1,0 +1,24 @@
+N=20, dx=0.5 m, k=0.3141592654 m^-1, k*dx=0.1570796327, omega1*T=1.256637061436 rad
+Exact midpoint u(L/2, T) = 0.3090169944
+
+=== MAIN TABLE (T = 8e-4 s) ===
+     r      dt [s]    n        u_mid           E20         dphi_fd       dphi_acos       dphi_asin      step_lag
+ 1.000   1.000e-04    8   0.30901699  2.220446e-16 -2.22044605e-16 -2.22044605e-15  0.00000000e+00  0.000000e+00
+ 0.500   5.000e-05   16   0.30993873  9.217322e-04 -9.69319379e-04 -9.69319379e-04 -9.69319379e-04  6.058246e-05
+ 0.250   2.500e-05   32   0.31016852  1.151521e-03 -1.21101905e-03 -1.21101905e-03 -1.21101905e-03  3.784435e-05
+ 0.125   1.250e-05   64   0.31022592  1.208928e-03 -1.27140472e-03 -1.27140472e-03 -1.27140472e-03  1.986570e-05
+   ->0           -    -   0.31024505  1.228060e-03               -               - -1.29152979e-03             -
+
+=== PERCENTAGE CHANGES (r=0.25 vs r=0.5) ===
+Accumulated phase lag |dphi| (0.25 vs 0.5): +24.934988% (rounds to 2 dp: +24.93%)
+Accumulated phase lag |dphi| (->0 vs 0.5):  +33.240892% (rounds to 2 dp: +33.24%)
+Midpoint error E20 (0.25 vs 0.5):           +24.9301%
+Per-step phase lag (theta_an - theta_N):    -37.5325%
+Leading-order O((k*dx)^2) estimate: 0.25 vs 0.5 = +25.00%, ->0 vs 0.5 = +33.33%
+
+=== TIME INVARIANCE CHECK ===
+  T=4.0e-04 s: pct_worse = +24.934988%
+  T=8.0e-04 s: pct_worse = +24.934988%
+  T=4.0e-03 s: pct_worse = +24.934988%
+Frequency lag strictly decreasing on r in [0.01, 1.00] (step 0.01): True
+r=0.125 |n*theta_acos - n*theta_asin| = 1.563e-13 rad
