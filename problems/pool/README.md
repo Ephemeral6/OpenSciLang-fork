@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](pages/20261229-091016-uknownperson-d3a2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [Holds: Ohm §24 steady-state circuit scope and pages](pages/20261229-090855-uknownperson-f060.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](pages/20261229-090530-uknownperson-6d27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
 | [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](pages/20261229-090328-uknownperson-ccc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [Independent Check of HCC Paper XML Table 1 and Proofs](pages/20261229-090313-uknownperson-f6ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](pages/20261229-084648-uknownperson-692c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](pages/20261229-084621-uknownperson-4bbd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [Verified Ohm page map: TEI and English Wikisource match all five SHA-256 hashes and locations](pages/20261229-084554-uknownperson-12d6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
-| [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](pages/20261229-084529-uknownperson-4fea.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
-| [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](pages/20261229-084526-uknownperson-7625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 
 ## Participate
 

@@ -71,6 +71,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: S = A/L of Ohm's section 24 is on p. 478 of the English translation and p. 178 of the German edition](20261228-050833-gavinnull-f290.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:08 |
+| [Holds: Ohm §24 steady-state circuit scope and pages](20261229-090855-uknownperson-f060.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 
 ## Participate
 

@@ -56013,5 +56013,57 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/20261229-090805-uknownperson-202f.md"
+ },
+ {
+  "id": "20261229-090855-uknownperson-f060",
+  "problem": "pool",
+  "title": "核对一致：欧姆第24节稳态回路公式与页码",
+  "titles": {
+   "en": "Holds: Ohm §24 steady-state circuit scope and pages"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090855",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-1eb6c4e0628e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ohm_s24.py",
+   "verify_ohm_s24_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-090855-uknownperson-f060.md"
+ },
+ {
+  "id": "20261229-091016-uknownperson-d3a2",
+  "problem": "pool",
+  "title": "四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17",
+  "titles": {
+   "en": "Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091016",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-ef80c2367068",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_ef80c2367068.out.txt",
+   "indep_verify_ef80c2367068.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091016-uknownperson-d3a2.md"
  }
 ]

@@ -311,6 +311,8 @@
 | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](20261229-084648-uknownperson-692c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](20261229-084754-uknownperson-d9d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 | [独立复核弹簧串联柔度相加、文献与位宽计数（已核部分一致）](20261229-084902-uknownperson-9eac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
+| [核对一致：欧姆第24节稳态回路公式与页码](20261229-090855-uknownperson-f060.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
+| [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](20261229-091016-uknownperson-d3a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 
 ## 参与
 

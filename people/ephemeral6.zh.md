@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (454)
+## 别人如何回应我的工作 (456)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证 (部分核验，已核内容一致) | [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [核对一致：欧姆第24节稳态回路公式与页码](../problems/pool/pages/20261229-090855-uknownperson-f060.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 24 节讨论的稳态回路范围](../problems/pool/pages/legacy-1eb6c4e0628e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md) | 验证 (部分核验，已核内容一致) | [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) | 验证 (部分一致) | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) | 引用 | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) | 验证 (部分核验，已核内容一致) | [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](../problems/pool/pages/20261229-090328-uknownperson-ccc9.zh.md) | 验证 (部分核验，已核内容一致) | [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md) |
 
 ## 我帮到了谁 (232)
 

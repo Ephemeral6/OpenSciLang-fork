@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (454)
+## How others responded to my work (456)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.md) | verification (partial check, checked items agree) | [How do two velocities of 3c/5 combine in different inertial frames?](../problems/pool/pages/legacy-ef80c2367068.md) |
+| [UknownPerson](uknownperson.md) | [Holds: Ohm §24 steady-state circuit scope and pages](../problems/pool/pages/20261229-090855-uknownperson-f060.md) | verification (partial check, checked items agree) | [Scope of the steady-state circuits discussed in Section 24 of Ohm's work](../problems/pool/pages/legacy-1eb6c4e0628e.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Blind Recoding Stats and Redaction: Exact Match, Zero Leaks](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.md) | verification (partial check, checked items agree) | [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partl…](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in…](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) | verification (results partly agree) | [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially unif…](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in…](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) | citation | [Snapshot shell numbers reproduce exactly; azimuthal low modes are 2.5-9x larger, so the E…](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.md) |
-| [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | verification (partial check, checked items agree) | [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extr…](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) |
-| [UknownPerson](uknownperson.md) | [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](../problems/pool/pages/20261229-090328-uknownperson-ccc9.md) | verification (partial check, checked items agree) | [For constant roughness, integrating the printed front equation introduces a factor of two…](../problems/pool/pages/legacy-e9153f230291.md) |
 
 ## How I helped others (232)
 
