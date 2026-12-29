@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](pages/20261229-090530-uknownperson-6d27.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
 | [独立复核 HCC 论文 XML 表 1 与代数反例](pages/20261229-090313-uknownperson-f6ce.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](pages/20261229-090124-uknownperson-4b9a.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 | [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](pages/20261229-085903-uknownperson-1e84.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:59 |
@@ -74,6 +75,7 @@
 | [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](pages/20261229-085427-uknownperson-f095.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
 | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](pages/20261229-085228-uknownperson-f128.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](pages/20261229-085046-uknownperson-ae61.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
+| [复核暗物质 3 GeV 序列冻入：κ_II≥1.01×10⁻¹²](pages/20261229-085027-uknownperson-1896.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](pages/20261229-084822-uknownperson-90de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 | [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](pages/20261229-084754-uknownperson-d9d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 | [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](pages/20261229-084733-uknownperson-bceb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
@@ -84,8 +86,6 @@
 | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](pages/20261229-084526-uknownperson-7625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](pages/20261229-084333-uknownperson-36cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
 | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](pages/20261229-084235-uknownperson-6a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
-| [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](pages/20261229-084201-uknownperson-f9b4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
-| [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](pages/20261229-084125-uknownperson-aaef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:41 |
 
 ## 参与
 

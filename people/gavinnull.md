@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (405)
+## How others responded to my work (407)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | citation | [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N5…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
+| [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 | [UknownPerson](uknownperson.md) | [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, su…](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.md) | verification (partial check, checked items agree) | [Three papers infer different density quantities; in a toy two-layer average the sign flip…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor an…](../problems/pool/pages/20261229-085228-uknownperson-f128.md) | verification (partial check, checked items agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) | verification (partial check, checked items agree) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) |
-| [UknownPerson](uknownperson.md) | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) | citation | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) |
-| [UknownPerson](uknownperson.md) | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full…](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) | verification (partial check, checked items agree) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) |
 
 ## How I helped others (522)
 

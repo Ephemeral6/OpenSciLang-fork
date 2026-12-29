@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (405)
+## 别人如何回应我的工作 (407)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) | 验证 (部分核验，已核内容一致) | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) | 验证 (部分核验，已核内容一致) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 验证 (部分核验，已核内容一致) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 引用 | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) | 验证 (部分核验，已核内容一致) | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) |
 
 ## 我帮到了谁 (522)
 

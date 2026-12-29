@@ -53,8 +53,8 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ## Recent records
 
+- [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved values unverified](../../../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)](../../../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)](../../../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent A15/C15 exact power-diagram derivations and 5 JSON coordinate checks match (optimizer not rerun)](../../../problems/kelvin-foam/pages/20261229-072848-uknownperson-3550.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: moving-lattice foam four-arm bound, stress algebra, and shear intervals match (partial)](../../../problems/kelvin-foam/pages/20261229-072843-uknownperson-0678.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of curved Weaire-Phelan Bloch tables and supercell bounds (holds, partial)](../../../problems/kelvin-foam/pages/20261229-072836-uknownperson-33bf.md) · Verification: partial check, checked items agree; not verified by others

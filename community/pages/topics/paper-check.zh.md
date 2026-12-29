@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../../../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) · 已验证，结论有分歧
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) · 未下载或检视 Zenodo 大体积 NetCDF 与源代码压缩包（10359838、15341523、10354898、14917518、8308347），故未从归档数据直接复算 999 站 1993–2012 地心均值、表 1 原始 24 格、325/999 重复站、155 站逐小时选择偏差、Wyndham 一月骤降、Hiron Point 小数年速率与…
+- **最近一次计入的核验** · [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) · 未下载外部格点 ETa 数据（ScienceDB/TPDC 为 JS 门户）、补充材料 PDF（图 S1–S6）、预印本 essd-2020-323.pdf 或 f03/f05 原始 PNG；未对 f03/f05/f07/f08 或 Huang 等（2023）g004.png 做像素级数字化，因此未独立复算 f05 的 25,986 格点均值（-4.03/…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 HCC 论文 XML 表 1 与代数反例](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../../../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) · 验证：部分一致；未经他人验证
 - [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../../../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../../../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](../../../problems/pool/pages/20261229-085518-uknownperson-8d64.zh.md) · 验证：部分一致；未经他人验证

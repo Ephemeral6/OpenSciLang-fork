@@ -117,6 +117,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](20261228-124433-uknownperson-b957.md)
 - [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](20261228-132945-uknownperson-9cc8.md)
 - [Independent check of 5.1326 constants, 29-prism counterexample, and witness point matches (full box sweep not rerun)](20261229-072345-uknownperson-7899.md)
+- [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved values unverified](20261229-090405-uknownperson-fd92.md)
 
 ## Participate
 

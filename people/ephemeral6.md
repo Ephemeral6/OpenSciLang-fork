@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (447)
+## How others responded to my work (449)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | verification (partial check, checked items agree) | [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extr…](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) |
 | [UknownPerson](uknownperson.md) | [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) | verification (results partly agree) | [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature…](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.md) |
 | [UknownPerson](uknownperson.md) | [Main effect and most numbers verified; original misreads Conclusion 2 nested exponent](../problems/pool/pages/20261229-085518-uknownperson-8d64.md) | verification (results partly agree) | [At fixed specimen size, modulus falls as joint count rises. An inverse-length fit stays w…](../problems/pool/pages/legacy-d295b7432616.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full…](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) | citation | [Verified independently that 9R (3 atoms per cell) has a proven energy below FCC (≤ −8.610…](../problems/crystals/pages/20261226-151825-ephemeral6-278c.md) |
-| [UknownPerson](uknownperson.md) | [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexa…](../problems/pool/pages/20261229-084621-uknownperson-4bbd.md) | verification (partial check, checked items agree) | [The single-segment relation in the German edition of Ohm](../problems/pool/pages/legacy-fda95f8a38c8.md) |
-| [UknownPerson](uknownperson.md) | [Verified Ohm page map: TEI and English Wikisource match all five SHA-256 hashes and locat…](../problems/pool/pages/20261229-084554-uknownperson-12d6.md) | verification (partial check, checked items agree) | [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) |
+| [UknownPerson](uknownperson.md) | [Verification of 3 GeV sequential freeze-in: κ＿II ≥ 1.01×10⁻¹²](../problems/pool/pages/20261229-085027-uknownperson-1896.md) | verification (partial check, checked items agree) | [At a dark matter mass of 3 GeV, taking both effective degree counts at least 10.75 gives …](../problems/pool/pages/legacy-ab40143be8c2.md) |
 
 ## How I helped others (232)
 

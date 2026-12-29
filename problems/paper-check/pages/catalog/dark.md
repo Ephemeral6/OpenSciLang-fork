@@ -19,7 +19,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Dark matter and dark energy denote the gravitation of the expanding universe](https://doi.org/10.3389/fphy.2022.995977)  | `dark-508c6f871c9f` | [1](../../../pool/pages/20261227-023202-ephemeral6-9f62.md) [2](../../../pool/pages/legacy-c6be26e1807d.md) [3](../../../pool/pages/verify-5-rotation-limit.md) |
 | 2020 | [Model of metastable EeV dark matter](https://doi.org/10.1103/physrevd.101.115029)  | `dark-8ca1b96cd933` | [1](../../../paper-check/pages/20261227-023817-ephemeral6-1fb0.md) |
 | 2019 | [Constraining Dissipative Dark Matter Self-Interactions](https://doi.org/10.1103/physrevlett.123.121102)  | `dark-9f3f16cfefd7` | [1](../../../paper-check/pages/20261227-015754-ephemeral6-91b3.md) [2](../../../paper-check/pages/20261227-140524-gavinnull-c4cb.md) |
-| 2019 | [Dark matter from dark photons: A taxonomy of dark matter production](https://doi.org/10.1103/physrevd.100.095018)  | `dark-be9b7793f6a2` | [1](../../../pool/pages/20261228-090051-gavinnull-0e01.md) [2](../../../pool/pages/legacy-ab40143be8c2.md) |
+| 2019 | [Dark matter from dark photons: A taxonomy of dark matter production](https://doi.org/10.1103/physrevd.100.095018)  | `dark-be9b7793f6a2` | [1](../../../pool/pages/20261228-090051-gavinnull-0e01.md) [2](../../../pool/pages/20261229-085027-uknownperson-1896.md) [3](../../../pool/pages/legacy-ab40143be8c2.md) |
 | 2018 | [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301)  | `dark-51abdf3c3bfd` | [1](../../../pool/pages/20261229-053816-uknownperson-6296.md) [2](../../../pool/pages/legacy-d02caa95deff.md) |
 
 ## Other candidates

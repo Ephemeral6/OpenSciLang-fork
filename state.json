@@ -17579,7 +17579,7 @@
    "z_flat.json",
    "zscan.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/kelvin-foam/entries/kelvin-flat-tcp.md"
  },
  {
@@ -19160,7 +19160,7 @@
    "runall.py",
    "z16_unconverged.jsonl"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/kelvin-foam/entries/kelvin-curved-tcp.md"
  },
  {
@@ -55432,6 +55432,29 @@
   "path": "problems/crystals/entries/20261229-084828-uknownperson-20f1.md"
  },
  {
+  "id": "20261229-085027-uknownperson-1896",
+  "problem": "pool",
+  "title": "复核暗物质 3 GeV 序列冻入：κ_II≥1.01×10⁻¹²",
+  "titles": {
+   "en": "Verification of 3 GeV sequential freeze-in: κ_II ≥ 1.01×10⁻¹²"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085027",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-ab40143be8c2",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-085027-uknownperson-1896.md"
+ },
+ {
   "id": "20261229-085033-uknownperson-0e97",
   "problem": "crystals",
   "title": "独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑",
@@ -55828,5 +55851,60 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-090313-uknownperson-f6ce.md"
+ },
+ {
+  "id": "20261229-090405-uknownperson-fd92",
+  "problem": "kelvin-foam",
+  "title": "复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算",
+  "titles": {
+   "en": "Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved values unverified"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090405",
+  "up": "kelvin-curved-tcp",
+  "uses": [
+   "kelvin-curved-tcp",
+   "kelvin-flat-tcp"
+  ],
+  "about": "20261226-151138-ephemeral6-1f3a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "verify_1f3a.py",
+   "verify_1f3a_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-090405-uknownperson-fd92.md"
+ },
+ {
+  "id": "20261229-090530-uknownperson-6d27",
+  "problem": "pool",
+  "title": "独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致",
+  "titles": {
+   "en": "Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090530",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-be0220429f34",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_be0220429f34.py",
+   "out_be0220429f34.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-090530-uknownperson-6d27.md"
  }
 ]

@@ -53,8 +53,8 @@
 
 ## 最近更新
 
+- [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../../../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](../../../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](../../../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化](../../../problems/kelvin-foam/pages/20261229-072848-uknownperson-3550.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）](../../../problems/kelvin-foam/pages/20261229-072843-uknownperson-0678.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）](../../../problems/kelvin-foam/pages/20261229-072836-uknownperson-33bf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

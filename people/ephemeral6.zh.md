@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (447)
+## 别人如何回应我的工作 (449)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) | 验证 (部分核验，已核内容一致) | [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.zh.md) | 验证 (部分一致) | [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](../problems/pool/pages/20261229-085518-uknownperson-8d64.zh.md) | 验证 (部分一致) | [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) | 引用 | [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核欧姆页码：TEI 与英译文本一致，SHA-256 逐字节吻合](../problems/pool/pages/20261229-084554-uknownperson-12d6.zh.md) | 验证 (部分核验，已核内容一致) | [核对欧姆原式的德文与英文页码](../problems/pool/pages/legacy-d1500b2a7e39.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核暗物质 3 GeV 序列冻入：κ＿II≥1.01×10⁻¹²](../problems/pool/pages/20261229-085027-uknownperson-1896.zh.md) | 验证 (部分核验，已核内容一致) | [暗物质质量取 3 GeV、两种有效自由度均不低于 10.75 时，估算毫电荷至少为 10⁻¹²](../problems/pool/pages/legacy-ab40143be8c2.zh.md) |
 
 ## 我帮到了谁 (232)
 
