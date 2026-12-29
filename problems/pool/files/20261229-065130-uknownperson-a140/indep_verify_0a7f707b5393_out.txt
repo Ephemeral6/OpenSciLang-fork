@@ -1,0 +1,26 @@
+=== 1. CROSSREF METADATA ===
+  title=A Comprehensive Review of Thermal Energy Storage, container=Sustainability, vol=10, issue=1, page=191, published={'date-parts': [[2018, 1, 14]]}, update-to=None
+
+=== 2. LIVE EUROPE PMC / PMC XML SPOT CHECK ===
+  EPMC: hitCount=0
+  MDPI XML bytes=54883
+    kJ/(kg unit in XML      : found=False
+    Glauber c_ps=1950       : found=False
+    Glauber c_pl=3550       : found=False
+    Glauber dq=2.43e5       : found=False
+    100 kWh/m3 text         : found=False
+    Ice 333 kJ/kg           : found=False
+    Water 4190              : found=False
+
+=== 3. EXACT FRACTION CHECKS A-G ===
+  A (Glauber f=1, 24->44 C): Qs=298000 J = 745/9 kWh/t (solid=19500, latent=243000, liquid=35500)
+  B (f=1/2): literal(tf=44)=176500 J, consistent(tf=34)=141000 J, diff=35500 J
+  Efficiency denom check: 0.8*320000=256000 J vs 0.8*298000=238400 J
+  C (mixed kJ c_ps=1.95): Qs=557039/2 (278519.5) J, error=38961/2 (19480.5) J
+  D (ice Table 5): 851/10 = 85.1 kWh/m^3 (vs text 100 kWh/m^3)
+  E (water Table 2, 25 kWh/m^3): dT=9000/419 = 21.479714 K
+  F (S89): rho*L=234.05 MJ/m^3 (table 234), latent-only=41.9444 kWh/t
+  F (S44): rho*L=158.40 MJ/m^3 (table 158), latent-only=27.7778 kWh/t
+  F (S7): rho*L=255.00 MJ/m^3 (table 255), latent-only=41.6667 kWh/t
+  G (latent-only): Glauber=67.5 kWh/t, ice=92.5 kWh/t
+ALL CHECKS COMPLETED.
