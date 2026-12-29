@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 19:04 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 19:04 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/esr-expansion-ii-1/high-z-divergence-mdl-and-unit-invariance-audit.json).
 
@@ -51,6 +51,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Comparison of five models of cosmic expansion history](legacy-fd79671a10be.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fd79671a10be/original.json)
   - [Comparison of five models of cosmic expansion history](legacy-fd79671a10be.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](20261229-060201-uknownperson-de24.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 
 ## Participate
 

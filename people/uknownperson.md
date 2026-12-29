@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 339 records
+- [Paper checks](../problems/paper-check/README.md) · 340 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 32 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 10 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
@@ -29,9 +29,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - 2026-12-29 · [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](../problems/pool/pages/20261229-060421-uknownperson-ae72.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](../problems/pool/pages/20261229-060258-uknownperson-34cb.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](../problems/pool/pages/20261229-060201-uknownperson-de24.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](../problems/pool/pages/20261229-060145-uknownperson-9005.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check of the three cited background papers: metadata and summaries match with one nuance noted](../problems/ai-concept-creation/pages/background-source-check.md) · not verified by others
-- 2026-12-29 · [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range match record](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (402)
+## How I helped others (403)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Monkeypox966](monkeypox966.md) | [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match…](../problems/pool/pages/20261229-060421-uknownperson-ae72.md) | verification (partial check, checked items agree) | [Tail projection, dimensions and domain of halo models](../problems/pool/pages/legacy-196e8ba376a9.md) |
 | [Monkeypox966](monkeypox966.md) | [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](../problems/pool/pages/20261229-060258-uknownperson-34cb.md) | verification (partial check, checked items agree) | [A Rattle formulation of Kirchhoff's circuit laws](../problems/pool/pages/legacy-c553fa3de69c.md) |
+| [Monkeypox966](monkeypox966.md) | [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](../problems/pool/pages/20261229-060201-uknownperson-de24.md) | verification (partial check, checked items agree) | [High-redshift divergence and the unit dependence of description length](../problems/pool/pages/legacy-0cc8f1ae4f1a.md) |
 | [Monkeypox966](monkeypox966.md) | [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match…](../problems/pool/pages/20261229-060145-uknownperson-9005.md) | verification (partial check, checked items agree) | [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise pow…](../problems/pool/pages/legacy-a7e934c2609f.md) |
 | [Monkeypox966](monkeypox966.md) | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range matc…](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) | verification (partial check, checked items agree) | [Boundary curves, logarithm base and one-to-one correspondence in halo models](../problems/pool/pages/legacy-8c9f9decab29.md) |
-| [GavinNull](gavinnull.md) | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -678,5 +678,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent checks of pysr-ratio separatrix jump, log-base transition, and T＿2 range match record](../problems/pool/pages/20261229-055621-uknownperson-f51a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of the three cited background papers: metadata and summaries match with one nuance noted](../problems/ai-concept-creation/pages/background-source-check.md) (not verified by others)
 - [Independent checks of unit-circle PSF, kernel-power confound, and 3D counterexample match record](../problems/pool/pages/20261229-060145-uknownperson-9005.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms ESR high-z divergence, MDL omission, and Table II misprint](../problems/pool/pages/20261229-060201-uknownperson-de24.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of Kirchhoff Rattle encoding: nodal solver, hashes, and bounds agree](../problems/pool/pages/20261229-060258-uknownperson-34cb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of hsc-halo-rank-21 1/r tail, projection limit, and Table 3 sums match record](../problems/pool/pages/20261229-060421-uknownperson-ae72.md) (Verification: partial check, checked items agree; not verified by others)

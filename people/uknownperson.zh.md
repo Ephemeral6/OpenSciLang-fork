@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 339 条
+- [论文复核](../problems/paper-check/README.zh.md) · 340 条
 - [待验证题库](../problems/pool/README.zh.md) · 32 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 10 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
@@ -29,9 +29,9 @@
 
 - 2026-12-29 · [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](../problems/pool/pages/20261229-060201-uknownperson-de24.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](../problems/ai-concept-creation/pages/background-source-check.zh.md) · 未经他人验证
-- 2026-12-29 · [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (402)
+## 我帮到了谁 (403)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Monkeypox966](monkeypox966.zh.md) | [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md) | 验证 (部分核验，已核内容一致) | [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](../problems/pool/pages/20261229-060201-uknownperson-de24.zh.md) | 验证 (部分核验，已核内容一致) | [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md) | 验证 (部分核验，已核内容一致) | [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分核验毛霉目DNA片段审计：M94861.1、MAG与统计均相符](../problems/pool/pages/20261229-055536-uknownperson-f285.zh.md) | 验证 (部分核验，已核内容一致) | [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -678,5 +678,6 @@
 - [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](../problems/ai-concept-creation/pages/background-source-check.zh.md)（未经他人验证）
 - [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](../problems/pool/pages/20261229-060201-uknownperson-de24.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

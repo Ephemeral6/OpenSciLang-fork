@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-19 19:04 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-19 19:04 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/esr-expansion-ii-1/high-z-divergence-mdl-and-unit-invariance-audit.json)。
 
@@ -49,6 +49,12 @@
   - [比较五个宇宙膨胀历史模型](legacy-fd79671a10be.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-fd79671a10be/original.json)
   - [比较五个宇宙膨胀历史模型](legacy-fd79671a10be.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](20261229-060201-uknownperson-de24.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 
 ## 参与
 

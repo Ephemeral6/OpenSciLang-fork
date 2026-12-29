@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (28)
+## 别人如何回应我的工作 (29)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [hsc-halo-rank-21 的 1/r 尾部、投影极限与表 3 算术核验一致](../problems/pool/pages/20261229-060421-uknownperson-ae72.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型的尾部投影、量纲与定义域](../problems/pool/pages/legacy-196e8ba376a9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验基尔霍夫Rattle表述：节点求解、哈希与边界均相符](../problems/pool/pages/20261229-060258-uknownperson-34cb.zh.md) | 验证 (部分核验，已核内容一致) | [基尔霍夫电路定律的 Rattle 表述](../problems/pool/pages/legacy-c553fa3de69c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核证实：ESR 高红移发散、MDL 遗漏项与表 II 排印错误均成立](../problems/pool/pages/20261229-060201-uknownperson-de24.zh.md) | 验证 (部分核验，已核内容一致) | [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [单位圆极限环 PSF、核功率混杂与三维反例核验一致](../problems/pool/pages/20261229-060145-uknownperson-9005.zh.md) | 验证 (部分核验，已核内容一致) | [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [pysr-ratio 分界线跃变、对数底相变与 T＿2 值域核验一致](../problems/pool/pages/20261229-055621-uknownperson-f51a.zh.md) | 验证 (部分核验，已核内容一致) | [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](../problems/pool/pages/20261229-055242-uknownperson-6d63.zh.md) | 验证 (部分核验，已核内容一致) | [伸缩指数模型的运动学公式与单位](../problems/pool/pages/legacy-371691a0ded6.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -94,7 +94,7 @@
 - [单位圆极限环上，核 G₃ 在空间上均匀](../problems/pool/pages/legacy-a7e934c2609f.zh.md)（部分核验，已核内容一致）
 - [牛顿冷却定律的 Rattle 表述](../problems/pool/pages/legacy-acffad3fd08d.zh.md)（未经他人验证）
 - [胡克弹性定律的 Rattle 表述](../problems/pool/pages/legacy-a37a6dd73d2f.zh.md)（未经他人验证）
-- [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md)（未经他人验证）
+- [高红移发散与描述长度的单位依赖](../problems/pool/pages/legacy-0cc8f1ae4f1a.zh.md)（部分核验，已核内容一致）
 - [晕模型中的分界曲线、对数底与一一对应](../problems/pool/pages/legacy-8c9f9decab29.zh.md)（部分核验，已核内容一致）
 - [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md)（部分核验，已核内容一致）
 - [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.zh.md)（未经他人验证）
