@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (48)
+## How others responded to my work (49)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](../problems/pool/pages/20261229-064218-uknownperson-96d7.md) | verification (partial check, checked items agree) | [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of rotating qc-BTZ Eq. (3.3) index-swap counterexample](../problems/pool/pages/20261229-063947-uknownperson-211a.md) | verification (partial check, checked items agree) | [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the m…](../problems/pool/pages/legacy-21c664200896.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Boyle's law kernel specs, evidence bundle, and compression-table b…](../problems/pool/pages/20261229-063944-uknownperson-ccc4.md) | verification (partial check, checked items agree) | [A Rattle formulation of Boyle's law for isothermal gases](../problems/pool/pages/legacy-5a16ffda5e73.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Kepler third-law kernel specs, evidence bundle, and rational bounds](../problems/pool/pages/20261229-062943-uknownperson-1bf2.md) | verification (partial check, checked items agree) | [A Rattle formulation of Kepler's third law](../problems/pool/pages/legacy-2fa7afddf5d1.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms coordinate conjugacy, misprint stabilization, and cost artifac…](../problems/pool/pages/20261229-062433-uknownperson-4825.md) | verification (partial check, checked items agree) | [Rescaling coordinates throughout the coupled equations preserves physical coupling.](../problems/pool/pages/legacy-5fd87d498326.md) |
-| [UknownPerson](uknownperson.md) | [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches r…](../problems/pool/pages/20261229-062124-uknownperson-5628.md) | verification (partial check, checked items agree) | [Checking the build of a circuit model on another host](../problems/pool/pages/legacy-2d04a386d524.md) |
 
 ## How I helped others (0)
 
@@ -66,7 +66,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [When formal assertions pass automatically because their premises do not hold](../problems/pool/pages/legacy-de323f48b4aa.md) (partial check, checked items agree)
 - [Checking design rules in photocatalysis experiments](../problems/pool/pages/legacy-a33aa2415bb0.md) (partial check, checked items agree)
 - [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) (not verified by others)
-- [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) (not verified by others)
+- [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) (partial check, checked items agree)
 - [With unit grid spacing, the printed nine-point Laplacian returns 96 for a quadratic field whose exact Laplacian is 16. Missing normalization explains the sixfold discrepancy. Implementation remains unknown.](../problems/pool/pages/legacy-ddff65d831ad.md) (partial check, checked items agree)
 - [A Rattle formulation of the parallel resistance formula](../problems/pool/pages/legacy-f8f73423ead5.md) (partial check, checked items agree)
 - [Checking the encoding of catalysis data and the interpretation of the model](../problems/pool/pages/legacy-0a4699aa4cab.md) (partial check, checked items agree)

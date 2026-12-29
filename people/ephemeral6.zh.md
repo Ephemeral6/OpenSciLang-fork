@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (356)
+## 别人如何回应我的工作 (357)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) | 验证 (部分核验，已核内容一致) | [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证 (部分核验，已核内容一致) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证 (部分核验，已核内容一致) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) | 验证 (部分核验，已核内容一致) | [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证 (部分核验，已核内容一致) | [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md) | 验证 (部分核验，已核内容一致) | [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -262,7 +262,7 @@
 - [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md)（部分核验，已核内容一致）
 - [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md)（未经他人验证）
 - [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](../problems/pool/pages/legacy-69e698631b51.zh.md)（未经他人验证）
-- [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md)（未经他人验证）
+- [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md)（部分核验，已核内容一致）
 - [取 b = 0.2，变分计算得到单一方向的有限时间增长率 0.06574](../problems/pool/pages/legacy-49885d34faa8.zh.md)（未经他人验证）
 - [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](../problems/pool/pages/legacy-da7c4cdd94ab.zh.md)（未经他人验证）
 - [保持独立均匀相位，α 从 1/4 降至 1/100 时，空间序参量从 0.5 升至约 0.868](../problems/pool/pages/legacy-2c4eb5dd58f5.zh.md)（未经他人验证）

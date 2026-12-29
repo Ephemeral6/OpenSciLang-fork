@@ -17,7 +17,7 @@
 |---|---|---|---|
 | 2025 | [Temporal Entanglement from Holographic Entanglement Entropy](https://doi.org/10.1103/qlsv-gp22)  | `entropy-16ffb7d6d57f` | [1](../../../pool/pages/legacy-69e698631b51.zh.md) |
 | 2022 | [Volume-Law Entanglement Entropy of Typical Pure Quantum States](https://doi.org/10.1103/prxquantum.3.030201)  | `entropy-748a54a2a697` | [1](../../../pool/pages/20261229-052442-uknownperson-f625.zh.md) [2](../../../pool/pages/legacy-63ef7db8aa29.zh.md) |
-| 2020 | [Diffusive scaling of Rényi entanglement entropy](https://doi.org/10.1103/physrevresearch.2.033020)  | `entropy-55d87a571499` | [1](../../../pool/pages/legacy-292c5d306045.zh.md) |
+| 2020 | [Diffusive scaling of Rényi entanglement entropy](https://doi.org/10.1103/physrevresearch.2.033020)  | `entropy-55d87a571499` | [1](../../../pool/pages/20261229-064730-uknownperson-ed48.zh.md) [2](../../../pool/pages/legacy-292c5d306045.zh.md) |
 | 2019 | [On the Exact Variance of Tsallis Entanglement Entropy in a Random Pure State](https://doi.org/10.3390/e21050539)  | `entropy-c4dfda734be3` | [1](../../../pool/pages/20261227-015540-ephemeral6-921c.zh.md) [2](../../../pool/pages/legacy-4d9edfff83b4.zh.md) |
 
 ## 其他候选论文

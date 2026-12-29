@@ -66,8 +66,10 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](pages/20261229-064730-uknownperson-ed48.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
+| [复核SPARC第一名加速度模型表B1斜率与尖点似然](pages/20261229-064218-uknownperson-96d7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
 | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](pages/20261229-064140-uknownperson-99a8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [非对称碰撞振子能量损失差与阈值的部分独立核验](pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [复核确认 DSEE 初始氦式不含质量项及全部有理边界](pages/20261229-064034-uknownperson-6765.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
@@ -84,8 +86,6 @@
 | [短波云辐射效应单位误用、吸收项与公式核验一致](pages/20261229-062458-uknownperson-398b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](pages/20261229-062433-uknownperson-4825.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](pages/20261229-062124-uknownperson-5628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
-| [复核确认热电模型最优点可复现，但图 7 与图 8b 内阻差约十倍且温差口径不一致](pages/verify-transverse-dt-mi13020233.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
-| [部分复核：牛顿冷却 Rattle 内核哈希、规格与三分律预言机一致](pages/20261229-062105-uknownperson-131a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 
 ## 参与
 

@@ -4370,7 +4370,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5022,7 +5022,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49981,6 +49981,32 @@
   "path": "problems/pool/entries/20261229-064140-uknownperson-99a8.md"
  },
  {
+  "id": "20261229-064218-uknownperson-96d7",
+  "problem": "pool",
+  "title": "复核SPARC第一名加速度模型表B1斜率与尖点似然",
+  "titles": {
+   "en": "Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064218",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-b5a4c949b387",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_sparc_r1.py",
+   "verify_sparc_r1_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064218-uknownperson-96d7.md"
+ },
+ {
   "id": "20261229-064414-uknownperson-0cfb",
   "problem": "pool",
   "title": "独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致",
@@ -50031,5 +50057,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-064531-uknownperson-4e3c.md"
+ },
+ {
+  "id": "20261229-064730-uknownperson-ed48",
+  "problem": "pool",
+  "title": "扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验",
+  "titles": {
+   "en": "Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064730",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-292c5d306045",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_292c5d306045.py",
+   "indep_verify_292c5d306045_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064730-uknownperson-ed48.md"
  }
 ]

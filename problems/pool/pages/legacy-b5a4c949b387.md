@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:22 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:22 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sparc-rar-1/cusp-likelihood-and-table-b1-slope-audit.json).
 
@@ -47,6 +47,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Comparison of ten radial acceleration relations for SPARC](legacy-a02a5b0e425a.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a02a5b0e425a/original.json)
   - [Comparison of ten radial acceleration relations for SPARC](legacy-a02a5b0e425a.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](20261229-064218-uknownperson-96d7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
 
 ## Participate
 

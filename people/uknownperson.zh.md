@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 369 条
+- [论文复核](../problems/paper-check/README.zh.md) · 371 条
 - [待验证题库](../problems/pool/README.zh.md) · 43 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 14 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 16 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (445)
+## 我帮到了谁 (447)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) | 验证 (部分核验，已核内容一致) | [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证 (部分核验，已核内容一致) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证 (部分核验，已核内容一致) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) | 验证 (部分核验，已核内容一致) | [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) | 验证 (部分核验，已核内容一致) | [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证 (部分核验，已核内容一致) | [每周期左右各碰撞一次且 ρ 为正时，按转录碰撞律，仅当边界等势，右侧碰撞损失的两倍才等于一阶总碰撞损失](../problems/pool/pages/legacy-4423be796255.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md) | 验证 (部分核验，已核内容一致) | [在氦富集参数固定、Z = 0.001 时，一倍和两倍太阳质量模型的初始氦丰度均为 Y = 0.2485，所用关系式不含质量项](../problems/pool/pages/legacy-474d2525fc6c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -725,5 +725,7 @@
 - [复核确认 DSEE 初始氦式不含质量项及全部有理边界](../problems/pool/pages/20261229-064034-uknownperson-6765.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [非对称碰撞振子能量损失差与阈值的部分独立核验](../problems/pool/pages/20261229-064103-uknownperson-b4a9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

@@ -66,8 +66,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](pages/20261229-064730-uknownperson-ed48.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 | [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](pages/20261229-064531-uknownperson-4e3c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](pages/20261229-064414-uknownperson-0cfb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
+| [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](pages/20261229-064218-uknownperson-96d7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
 | [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](pages/20261229-064140-uknownperson-99a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [Partial Check of Impact Energy Loss Gap and Thresholds](pages/20261229-064103-uknownperson-b4a9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [Independent check confirms DSEE helium relation is mass-independent and verifies all rational bounds](pages/20261229-064034-uknownperson-6765.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent checks of SW cloud radiative effect units, absorption, and equations match record](pages/20261229-062458-uknownperson-398b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [Independent check confirms coordinate conjugacy, misprint stabilization, and cost artifacts](pages/20261229-062433-uknownperson-4825.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
 | [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches record](pages/20261229-062124-uknownperson-5628.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
-| [Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b differ by ~10x in resistance and use inconsistent ΔT definitions](pages/verify-transverse-dt-mi13020233.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
-| [Partial check: Newton cooling Rattle kernel hashes, specs, and oracle agree](pages/20261229-062105-uknownperson-131a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 
 ## Participate
 

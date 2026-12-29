@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (48)
+## 别人如何回应我的工作 (49)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) | 验证 (部分核验，已核内容一致) | [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核旋转 qc-BTZ 式 (3.3) 混合指标互换反例](../problems/pool/pages/20261229-063947-uknownperson-211a.zh.md) | 验证 (部分核验，已核内容一致) | [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](../problems/pool/pages/legacy-21c664200896.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验波义耳定律内核：规格、证据与压缩表界相符](../problems/pool/pages/20261229-063944-uknownperson-ccc4.zh.md) | 验证 (部分核验，已核内容一致) | [用 Rattle 表述波义耳等温气体定律](../problems/pool/pages/legacy-5a16ffda5e73.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验开普勒第三定律内核：规格、证据与有理界相符](../problems/pool/pages/20261229-062943-uknownperson-1bf2.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒第三定律的 Rattle 表述](../problems/pool/pages/legacy-2fa7afddf5d1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](../problems/pool/pages/20261229-062433-uknownperson-4825.zh.md) | 验证 (部分核验，已核内容一致) | [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md) | 验证 (部分核验，已核内容一致) | [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -66,7 +66,7 @@
 - [形式化断言何时因前提不成立而自动通过](../problems/pool/pages/legacy-de323f48b4aa.zh.md)（部分核验，已核内容一致）
 - [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md)（部分核验，已核内容一致）
 - [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md)（未经他人验证）
-- [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md)（未经他人验证）
+- [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md)（部分核验，已核内容一致）
 - [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](../problems/pool/pages/legacy-ddff65d831ad.zh.md)（部分核验，已核内容一致）
 - [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md)（部分核验，已核内容一致）
 - [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md)（部分核验，已核内容一致）
