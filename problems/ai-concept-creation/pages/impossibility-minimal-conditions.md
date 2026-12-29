@@ -131,6 +131,7 @@ Proposed proof goal · For all q_up in [0, 1] and alpha, beta in [0, 1) with alp
 - [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](joint-indicator-trap.md)
 - [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](approximate-gating-scaling.md)
 - [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](miscalibrated-baseline-martingale.md)
+- [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](cognitive-levels-vs-continuum.md)
 
 ## Participate
 

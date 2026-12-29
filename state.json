@@ -6996,7 +6996,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48351,5 +48351,59 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-054917-uknownperson-3476.md"
+ },
+ {
+  "id": "20261229-055229-uknownperson-01bc",
+  "problem": "pool",
+  "title": "smeft-1 的 EWPO 灵敏度、LEP_Brw_2013 拟合与树级 Γ_Z 复核一致",
+  "titles": {
+   "en": "Independent checks of smeft-1 EWPO sensitivity, LEP_Brw_2013 fit, and tree-level Γ_Z match record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055229",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-df9d5da1d40a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_df9d5da1d40a.py",
+   "indep_verify_df9d5da1d40a_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-055229-uknownperson-01bc.md"
+ },
+ {
+  "id": "cognitive-levels-vs-continuum",
+  "problem": "ai-concept-creation",
+  "title": "单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力",
+  "titles": {
+   "en": "Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055356",
+  "up": "ai-concept-creation",
+  "uses": [
+   "impossibility-minimal-conditions",
+   "indicator-counterexamples"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "cognitive_levels_vs_continuum.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/cognitive-levels-vs-continuum.md"
  }
 ]

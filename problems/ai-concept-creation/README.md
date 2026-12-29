@@ -111,7 +111,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 7"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 8"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -126,11 +126,13 @@ graph LR
 | [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](pages/approximate-gating-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
 | [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
+| [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 | [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
 | [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](pages/approximate-gating-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
 | [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |

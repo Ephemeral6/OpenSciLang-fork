@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 7 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 8 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,11 +20,11 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (7) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 7 · Disputed or needing review 0.
+Research results (8) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 8 · Disputed or needing review 0.
 
-- **Finding** · [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](../../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.md) · not verified by others
-  - Robustness holds only when the declared bound satisfies ＄＼varepsilon ＼ge ｜＼hat{b}＿i - b＿i^＊｜＄; violations beyond ＄＼varepsilon＄ can still break Ville's bound.
+- **Finding** · [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](../../problems/ai-concept-creation/pages/cognitive-levels-vs-continuum.md) · not verified by others
+  - The double-dissociation cutoff (P(1,0), P(0,1) ＞= 0.15) and population size (N=400) are heuristic choices; small real cohorts (e.g., a dozen model checkpoints) have lower statisti…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/cognitive-levels-vs-continuum.md)
 
 </details>

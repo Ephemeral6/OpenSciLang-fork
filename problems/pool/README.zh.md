@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [smeft-1 的 EWPO 灵敏度、LEP_Brw_2013 拟合与树级 Γ_Z 复核一致](pages/20261229-055229-uknownperson-01bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](pages/20261229-054917-uknownperson-3476.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](pages/20261229-054618-uknownperson-c42d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
@@ -85,7 +86,6 @@
 | [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](pages/20261229-053011-uknownperson-89e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](pages/20261229-052949-uknownperson-68d6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:29 |
 | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
-| [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](pages/20261229-052514-uknownperson-e24b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 
 ## 参与
 

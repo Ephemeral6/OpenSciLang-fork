@@ -120,6 +120,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](blind-evaluator-protocol.md)
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)
 - [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](joint-indicator-trap.md)
+- [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](cognitive-levels-vs-continuum.md)
 
 ## Participate
 

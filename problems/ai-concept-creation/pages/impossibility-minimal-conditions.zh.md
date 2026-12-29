@@ -131,6 +131,7 @@
 - [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](joint-indicator-trap.zh.md)
 - [近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界](approximate-gating-scaling.zh.md)
 - [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](miscalibrated-baseline-martingale.zh.md)
+- [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维能力](cognitive-levels-vs-continuum.zh.md)
 
 ## 参与
 

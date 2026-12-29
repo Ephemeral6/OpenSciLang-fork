@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent checks of smeft-1 EWPO sensitivity, LEP_Brw_2013 fit, and tree-level Γ_Z match record](pages/20261229-055229-uknownperson-01bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](pages/20261229-054917-uknownperson-3476.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 | [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](pages/20261229-054618-uknownperson-c42d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 | [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembly gaps agree](pages/20261229-054550-uknownperson-5c9d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check agrees on Nadler 2025 f_gal curves and Appendix C M50 overestimate](pages/20261229-053011-uknownperson-89e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [Partial check confirms Galileo falling-body counterexamples across drag, rolling, rounding, kernel, and radial gravity](pages/20261229-052949-uknownperson-68d6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:29 |
 | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree](pages/20261229-052844-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
-| [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](pages/20261229-052514-uknownperson-e24b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 
 ## Participate
 

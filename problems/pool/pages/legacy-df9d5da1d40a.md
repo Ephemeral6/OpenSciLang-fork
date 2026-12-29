@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-20 03:38 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-20 03:38 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/smeft-1/fisher-decoupling-retrieval-and-figure-audit.json).
 
@@ -47,6 +47,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Comparison of six SMEFT operators](legacy-45aab2132c31.md)
 - Same primary source · https://arxiv.org/pdf/2608.04100v2#page=20
   - [Comparison of six SMEFT operators](legacy-45aab2132c31.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of smeft-1 EWPO sensitivity, LEP_Brw_2013 fit, and tree-level Γ_Z match record](20261229-055229-uknownperson-01bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 
 ## Participate
 

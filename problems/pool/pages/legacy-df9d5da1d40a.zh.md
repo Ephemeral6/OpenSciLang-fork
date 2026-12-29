@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-20 03:38 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-20 03:38 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/smeft-1/fisher-decoupling-retrieval-and-figure-audit.json)。
 
@@ -45,6 +45,12 @@
   - [比较 SMEFT 的六个算符](legacy-45aab2132c31.zh.md)
 - 主文献相同 · https://arxiv.org/pdf/2608.04100v2#page=20
   - [比较 SMEFT 的六个算符](legacy-45aab2132c31.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [smeft-1 的 EWPO 灵敏度、LEP_Brw_2013 拟合与树级 Γ_Z 复核一致](20261229-055229-uknownperson-01bc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 
 ## 参与
 
