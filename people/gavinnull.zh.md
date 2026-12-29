@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (304)
+## 别人如何回应我的工作 (305)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md) | 验证 (部分核验，已核内容一致) | [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md) | 验证 (部分核验，已核内容一致) | [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md) | 验证 (部分核验，已核内容一致) | [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) | 验证 (部分核验，已核内容一致) | [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) | 验证 (部分核验，已核内容一致) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](../problems/ice/pages/20261229-033842-uknownperson-501f.zh.md) | 验证 (部分核验，已核内容一致) | [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -239,7 +239,7 @@
 - [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md)（部分核验，已核内容一致）
 - [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md)（部分核验，已核内容一致）
 - [复核 rong-pairs：按正文读 6849，表五只差“眔”的一对消失，也无只换“不／弗”的对](../problems/oracle-bones/pages/20261226-144514-gavinnull-50e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md)（未经他人验证）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)
+- [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md)（部分核验，已核内容一致）；他人的后续研究：[给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)、[给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)、[平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)、[部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md)
 - [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md)（未经他人验证，依据待复查）；他人的后续研究：[方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md)、[用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md)、[单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md)
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](../problems/crystals/pages/20261226-151302-gavinnull-b63b.zh.md)（部分核验，已核内容一致）
 - [独立复算一致：半长轴有上限时，热分布高速比例最多升 0.294% 后下降](../problems/wide-binaries/pages/20261226-151503-gavinnull-07a4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

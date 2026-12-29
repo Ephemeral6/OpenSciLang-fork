@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](pages/20261229-034252-uknownperson-c543.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
 | [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](pages/20261229-034056-uknownperson-2fc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
 | [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](pages/20261229-033813-uknownperson-d312.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy, and Talwar Eqs. (6)–(7) unitarity failures](pages/20261229-033809-uknownperson-67fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](pages/20261229-033154-uknownperson-21a1.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [Independent check confirms four internal contradictions and Fig. 4b-c inversion in HESS 2024](pages/20261229-033153-uknownperson-1c27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [Audit of India AOD Fusion Paper Confirmed: Equation Errors, Table 6 Bias, and Fig. 11 Mismatch Hold](pages/20261229-033137-uknownperson-1a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
-| [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](pages/20261229-033027-uknownperson-092e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## Participate
 

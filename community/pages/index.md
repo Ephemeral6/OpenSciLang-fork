@@ -65,7 +65,7 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (24) · Full agreement 3 · Partial checks in agreement 18 · Unchecked 3 · Disputed or needing review 0.
+Research results (24) · Full agreement 3 · Partial checks in agreement 19 · Unchecked 2 · Disputed or needing review 0.
 
 Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 181 · Unchecked 227 · Disputed or needing review 26.
+Research results (530) · Full agreement 96 · Partial checks in agreement 182 · Unchecked 226 · Disputed or needing review 26.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](../../problems/ice/pages/20261229-034128-uknownperson-9cb6.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](../../problems/ice/pages/20261229-034118-uknownperson-35f8.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](../../problems/pool/pages/20261229-034252-uknownperson-c543.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors and Consistent Shear Constants](../../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · partial check, checked items agree
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · partial check, checked items agree
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

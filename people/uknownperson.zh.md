@@ -7,8 +7,9 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 215 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 11 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 13 条
-- [论文复核](../problems/paper-check/README.zh.md) · 214 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 39 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
@@ -16,7 +17,6 @@
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 10 条
 - [待验证题库](../problems/pool/README.zh.md) · 3 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 5 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (229)
+## 我帮到了谁 (231)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md) | 验证 (部分核验，已核内容一致) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](../problems/pool/pages/legacy-99b828807539.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md) | 验证 (部分核验，已核内容一致) | [曲面韦尔–费伦泡沫在所有采样波矢上都无二阶省膜方向，最软的是长波剪切（数值）](../problems/kelvin-foam/pages/kelvin-bloch-k.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md) | 验证 (部分核验，已核内容一致) | [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md) | 验证 (部分核验，已核内容一致) | [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md) | 验证 (部分核验，已核内容一致) | [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](../problems/pool/pages/legacy-16d86ac46e95.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) | 验证 (部分核验，已核内容一致) | [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) | 验证 (部分核验，已核内容一致) | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -502,3 +502,5 @@
 - [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](../problems/pool/pages/20261229-034056-uknownperson-2fc5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 90 分子经典非谐 MC 原始块平均与热力学积分](../problems/ice/pages/20261229-034118-uknownperson-35f8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](../problems/ice/pages/20261229-034128-uknownperson-9cb6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](../problems/pool/pages/20261229-034252-uknownperson-c543.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

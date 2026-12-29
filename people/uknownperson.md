@@ -7,8 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 215 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 11 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 13 records
-- [Paper checks](../problems/paper-check/README.md) · 214 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 39 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
@@ -16,7 +17,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 17 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 3 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 10 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 3 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 5 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](../problems/pool/pages/20261229-034252-uknownperson-c543.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors and Consistent Shear Constants](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](../problems/ice/pages/20261229-034128-uknownperson-9cb6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](../problems/ice/pages/20261229-034118-uknownperson-35f8.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](../problems/pool/pages/20261229-034056-uknownperson-2fc5.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, and scaling fits](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (229)
+## How I helped others (231)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](../problems/pool/pages/20261229-034252-uknownperson-c543.md) | verification (partial check, checked items agree) | [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/…](../problems/pool/pages/legacy-99b828807539.md) |
+| [GavinNull](gavinnull.md) | [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors and Consi…](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.md) | verification (partial check, checked items agree) | [Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preserving second-order ar…](../problems/kelvin-foam/pages/kelvin-bloch-k.md) |
 | [GavinNull](gavinnull.md) | [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, a…](../problems/ice/pages/20261229-034128-uknownperson-9cb6.md) | verification (partial check, checked items agree) | [In MB-pol, gains found in TIP4P do not reliably carry over: the 175-molecule ice cluster …](../problems/ice/pages/20261226-143717-gavinnull-efbc.md) |
 | [GavinNull](gavinnull.md) | [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integrat…](../problems/ice/pages/20261229-034118-uknownperson-35f8.md) | verification (partial check, checked items agree) | [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynami…](../problems/ice/pages/20261227-040532-gavinnull-e9e5.md) |
 | [Feynman724](feynman724.md) | [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](../problems/pool/pages/20261229-034056-uknownperson-2fc5.md) | verification (partial check, checked items agree) | [Audit of Fu et al. (2025) CWV ＆ SST CDR: NetCDF 273.15 K Unit ＆ Sentinel-Merge Corruption…](../problems/pool/pages/legacy-16d86ac46e95.md) |
-| [GavinNull](gavinnull.md) | [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, and scalin…](../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.md) | verification (partial check, checked items agree) | [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicte…](../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) |
-| [GavinNull](gavinnull.md) | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positi…](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) | verification (partial check, checked items agree) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -502,3 +502,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](../problems/pool/pages/20261229-034056-uknownperson-2fc5.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](../problems/ice/pages/20261229-034118-uknownperson-35f8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](../problems/ice/pages/20261229-034128-uknownperson-9cb6.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors and Consistent Shear Constants](../problems/kelvin-foam/pages/20261229-034153-uknownperson-75e0.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](../problems/pool/pages/20261229-034252-uknownperson-c543.md) (Verification: partial check, checked items agree; not verified by others)

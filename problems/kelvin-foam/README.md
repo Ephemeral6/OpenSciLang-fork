@@ -72,34 +72,36 @@ graph LR
   e2["Second-order test in the full flat class: all 12 flat TCP foams of 39…<br/>Follow-up records: 4"]
   e3["Even all edge-angle tests together allow mean area to approach the sp…<br/>Follow-up records: 2"]
   e4["Under specified geometric bounds, the curved Weaire–Phelan foam has n…<br/>Follow-up records: 8"]
-  e5["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 17"]
-  e6["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 2"]
-  e7["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 12"]
-  e8["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 17"]
-  e9["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 2"]
-  e10["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 13"]
-  e11["What kind of foam uses the least material?<br/>Follow-up records: 58"]
-  e12["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 2"]
-  e13["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 9"]
-  e14["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 15"]
-  e15["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 21"]
-  e16["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
-  e15 --> e0
-  e10 --> e1
+  e5["Complex Bloch scan of the curved Weaire–Phelan foam: no volume-preser…<br/>Follow-up records: 1"]
+  e6["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 17"]
+  e7["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 2"]
+  e8["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 12"]
+  e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 18"]
+  e10["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 3"]
+  e11["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 13"]
+  e12["What kind of foam uses the least material?<br/>Follow-up records: 59"]
+  e13["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 2"]
+  e14["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 9"]
+  e15["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 16"]
+  e16["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 21"]
+  e17["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
+  e16 --> e0
+  e11 --> e1
   e1 --> e2
-  e13 --> e3
-  e14 --> e4
-  e11 --> e5
-  e10 --> e6
-  e5 --> e7
-  e11 --> e8
-  e14 --> e9
+  e14 --> e3
+  e15 --> e4
+  e10 --> e5
+  e12 --> e6
+  e11 --> e7
+  e6 --> e8
+  e12 --> e9
   e15 --> e10
-  e4 --> e12
-  e7 --> e13
+  e16 --> e11
+  e4 --> e13
   e8 --> e14
-  e11 --> e15
-  e4 --> e16
+  e9 --> e15
+  e12 --> e16
+  e4 --> e17
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -141,6 +143,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors and Consistent Shear Constants](pages/20261229-034153-uknownperson-75e0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and 1D profile inequalities for kelvin-bv-lattice (continuous proofs unchecked)](pages/20261228-133931-uknownperson-6b5d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:39 |
 | [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:29 |
 | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](pages/20261228-132442-uknownperson-3db7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:24 |
@@ -160,7 +163,6 @@ The following results are cited by other records and still need complete verific
 | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](pages/kelvin-bv-lattice.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
 | [Check holds: the proof that convex foams have membrane area density ≥ 5.1326 can be followed step by step, and the scalar part recomputes independently](pages/20261227-095203-gavinnull-3582.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:52 |
 | [Check of 3954: all 12 flat values reproduce and lie above σ; the reduced Hessians in the full flat class are positive definite (numerical)](pages/20261227-094539-gavinnull-d8d6.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 09:45 |
-| [Confirmed: the flat optima of Z, σ, C14 and C36 are not periodic power diagrams, but each is an equal-volume power diagram under a uniaxial map](pages/20261227-093827-gavinnull-e643.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:38 |
 
 ## Participate
 

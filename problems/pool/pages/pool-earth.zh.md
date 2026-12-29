@@ -30,7 +30,7 @@
 | [Above-aircraft cirrus cloud and aerosol optical depth from hyperspectral irradiances measured by a total-diffuse radiom…](https://doi.org/10.5194/amt-15-1373-2022) | [无云合成光谱在原拟合网格上可达到零残差，顶层气溶胶光学厚度中的 0.04 却归入了灰色云项](legacy-b1a7062bae09.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018) | [太阳天顶角 70° 时，式 (5) 的臭氧气团质量比瑞利气团质量小约 1.92%](legacy-4973ba32219e.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Agreement, opposition, and dataset influence in global evapotranspiration trends](https://doi.org/10.5194/essd-18-8989-2026) | [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](legacy-763f2650e6f1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Airborne observations of the surface cloud radiative effect during different seasons over sea ice and open ocean in the…](https://doi.org/10.5194/acp-23-7015-2023) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](legacy-99b828807539.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Airborne observations of the surface cloud radiative effect during different seasons over sea ice and open ocean in the…](https://doi.org/10.5194/acp-23-7015-2023) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](legacy-99b828807539.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [An AI-based algorithm for retrieving aerosol optical depth and single scattering albedo using All-Sky Imager observatio…](https://doi.org/10.5194/amt-19-5871-2026) | [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](legacy-ed35ed5e46b9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level r…](https://doi.org/10.5194/os-21-2085-2025) | [海平面收支、垂直地表运动与质量控制计数](legacy-77e96c1c5afc.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Assessing deficiencies in remotely sensed actual evapotranspiration (AET): introducing AET signatures](https://doi.org/10.5194/hess-30-4057-2026) | [遥感实际蒸散产品缺陷评估复核：图 6 的 NSE 标注、图 5b 图例颠倒与循环论证、不完整月份 KGE 偏差](legacy-d1bd74829857.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -286,6 +286,7 @@
 | [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](20261229-033748-uknownperson-f622.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](20261229-033813-uknownperson-d312.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](20261229-034056-uknownperson-2fc5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
+| [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](20261229-034252-uknownperson-c543.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
 
 ## 参与
 
