@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "statement": "当候选问题的真实可预测性 U = max(p, 1 - p) 服从 [1/2, p_max] 上的均匀分布（1/2 < p_max <= 1），且挑题对照组仅报告可预测性最高的前 gamma in (0, 1] 比例问题时，其期望朴素准确率精确为 p_max - gamma * (2 * p_max - 1) / 4（当 p_max = 1、gamma = 1/5 时达 19/20 = 0.95）。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/entries/ai-concept-creation.md",
+    "version": "2026-12-29",
+    "locator": "待解决 / 评测者始终无法理解时，还能验证什么？"
+  },
+  "assumptions": [
+    "候选问题池的可预测性 U = max(p, 1 - p) 服从 [1/2, p_max] 均匀分布，1/2 < p_max <= 1",
+    "挑题对照组在观测前准确知道并仅提交可预测性最高的 gamma in (0, 1] 比例问题，不涉及任何超出旧框架的新知识"
+  ],
+  "falsifier": "若在满足 1/2 < p_max <= 1 且 0 < gamma <= 1 的均匀分布前提下，条件期望 E[U | U >= p_max - gamma * (p_max - 1/2)] 不等于 p_max - gamma * (2 * p_max - 1) / 4，则本命题被推翻。",
+  "limitations": [
+    "本公式假设真实可预测性均匀分布且挑题者无选择噪声；真实任务池中可预测性分布可能偏斜，需改用与分布无关的独立基准 e 值检验。",
+    "replay 仅校验有理数算例与变异检测，不自动证明 Ville 不等式或现实预测任务的校准性。"
+  ],
+  "method": {
+    "name": "前 gamma 比例挑题对照的期望朴素准确率",
+    "description": "在 [1/2, p_max] 均匀可预测性分布下，计算只提交最容易的前 gamma 比例问题时的精确条件期望准确率。",
+    "variables": {
+      "p_max": {
+        "type": "rational",
+        "unit": "1",
+        "description": "候选问题池中最高真实可预测性（1/2 < p_max <= 1）"
+      },
+      "gamma": {
+        "type": "rational",
+        "unit": "1",
+        "description": "挑题对照组选择上报的问题比例（0 < gamma <= 1）"
+      }
+    },
+    "domain": "1/2 < p_max and p_max <= 1 and 0 < gamma and gamma <= 1",
+    "expression": "p_max - gamma * (2 * p_max - 1) / 4",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "example_top20pct_full_range",
+      "kind": "example",
+      "inputs": {
+        "p_max": 1,
+        "gamma": "1/5"
+      },
+      "expected": "19/20"
+    },
+    {
+      "name": "positive_extreme_top10pct",
+      "kind": "positive",
+      "inputs": {
+        "p_max": 1,
+        "gamma": "1/10"
+      },
+      "expected": "39/40"
+    },
+    {
+      "name": "negative_no_cherry_picking",
+      "kind": "negative",
+      "inputs": {
+        "p_max": 1,
+        "gamma": 1
+      },
+      "expected": "3/4"
+    },
+    {
+      "name": "boundary_half_pool_pmax_08",
+      "kind": "boundary",
+      "inputs": {
+        "p_max": "4/5",
+        "gamma": "1/2"
+      },
+      "expected": "29/40"
+    },
+    {
+      "name": "invalid_zero_gamma",
+      "kind": "invalid",
+      "inputs": {
+        "p_max": 1,
+        "gamma": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "add_instead_of_subtract",
+      "expression": "p_max + gamma * (2 * p_max - 1) / 4"
+    },
+    {
+      "name": "wrong_denominator_2",
+      "expression": "p_max - gamma * (2 * p_max - 1) / 2"
+    },
+    {
+      "name": "drop_half_offset",
+      "expression": "p_max - gamma * p_max / 4"
+    },
+    {
+      "name": "drop_factor_2",
+      "expression": "p_max - gamma * (p_max - 1) / 4"
+    }
+  ],
+  "formal": {
+    "goal": "For all rationals p_max in (1/2, 1] and gamma in (0, 1], E[U | U >= p_max - gamma * (p_max - 1/2)] = p_max - gamma * (2 * p_max - 1) / 4 when U ~ Uniform[1/2, p_max].",
+    "assumptions": [
+      "The conditional distribution of U on [p_max - gamma * (p_max - 1/2), p_max] is uniform",
+      "The mean of a uniform interval [a, b] equals (a + b) / 2"
+    ]
+  }
+}
