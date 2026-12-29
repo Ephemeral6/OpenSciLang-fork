@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "statement": "对未用测试作答者训练的预测，若观测均方误差为 a，测试目标二阶矩为 b，互斥作答者对的目标乘积均值为 c，则估计误差 a−b+c 在独立同分布假设下对总体目标风险无偏。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-perimeter.md",
+    "version": "color-perimeter",
+    "locator": "研究过程的两两内积与待解决的有限训练人数问题。本式是对测试目标二阶矩的校正。"
+  },
+  "assumptions": [
+    "作答者独立同分布且统计量是有界于 [−1,1] 的二元核的均值。",
+    "至少四名作答者可用于估计 c，预测训练与测试的作答者没有重叠。",
+    "所有项采用同样的窗口与目标权重。"
+  ],
+  "falsifier": "若满足抽样假设却可构造出 a−b+c 的期望与真实总体风险不同的例子，则无偏性不成立。",
+  "limitations": [
+    "复算只检验算式及已给用例，不能确认独立性或证明无偏性。单个样本的校正值可为负。"
+  ],
+  "method": {
+    "name": "扣除有限测试答卷造成的波动",
+    "description": "从观测均方误差减去测试目标二阶矩，补回互不重叠两对作答者的平均乘积。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "观测均方误差"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "测试目标二阶矩"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "互斥作答者对乘积均值"
+      }
+    },
+    "domain": "a >= 0 and b >= 0 and b <= 1 and c >= -1 and c <= 1",
+    "expression": "a-b+c",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "independent binary",
+      "kind": "positive",
+      "inputs": {
+        "a": "313/576",
+        "b": "1/2",
+        "c": "1/16"
+      },
+      "expected": "61/576"
+    },
+    {
+      "name": "balanced binary",
+      "kind": "example",
+      "inputs": {
+        "a": "265/576",
+        "b": "1/3",
+        "c": 0
+      },
+      "expected": "73/576"
+    },
+    {
+      "name": "negative finite estimate",
+      "kind": "negative",
+      "inputs": {
+        "a": "1/25",
+        "b": "1/25",
+        "c": "-3/5"
+      },
+      "expected": "-3/5"
+    },
+    {
+      "name": "zero variance",
+      "kind": "example",
+      "inputs": {
+        "a": "169/576",
+        "b": 1,
+        "c": 1
+      },
+      "expected": "169/576"
+    },
+    {
+      "name": "negative squared error",
+      "kind": "invalid",
+      "inputs": {
+        "a": -1,
+        "b": 0,
+        "c": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "未作校正",
+      "expression": "a"
+    },
+    {
+      "name": "漏掉总体信号",
+      "expression": "a-b"
+    },
+    {
+      "name": "把负估计截为零",
+      "expression": "max(0,a-b+c)"
+    }
+  ]
+}
