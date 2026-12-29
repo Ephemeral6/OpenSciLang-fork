@@ -1,0 +1,29 @@
+== T1. Steady state (P=500, L=10<=20, Coll=Rec=1) ==
+  SR=0: B_EoL=500, share=1
+  SR=3/100: B_EoL=500, share=1
+  SR=1/20: B_EoL=500, share=1
+  SR=1/10: B_EoL=500, share=1
+== T2 & T3. C_Li cancellation & closed form ==
+  5 C_Li values all equal 79/1050 (0.075238), matches closed form
+== T4. Declining production overshoot & Rec<1 counterexample ==
+  B_EoL=1000, P_T=100, Coll=1, SR=0.1 -> Rec=1: 101/11 (9.181818) | Rec=0.1: 101/110 (0.918182)
+== T5. Truncation N (L=25 > N=20) ==
+  B_EoL=0
+== T6. Negative controls (7 invalid inputs) ==
+  [reject] Coll=1.2: Coll outside [0,1]
+  [reject] Rec=-0.1: Rec outside [0,1]
+  [reject] P_T=0: P_T <= 0
+  [reject] C_Li=0: C_Li <= 0
+  [reject] SR=1.5: SR outside [0,1]
+  [reject] F non-monotone: invalid cohort CDF
+  [reject] N=0: N < 1
+== T7. Sec. 3.4 Weibull survival vs failure reading ==
+  S(8)=0.80: alpha=5.0794, beta=10.7482 yr | check S(8)=0.800000, S(10)=0.500000
+  S(8)=0.95: alpha=11.6682, beta=10.3191 yr | check S(8)=0.950000, S(10)=0.500000
+  failure reading monotone (0.80<=0.50, 0.95<=0.50): False, False
+== T8. Energies 2025, 18(3), 651 black-mass yield denominators ==
+  manual  : fine/50g=0.3931, fine/coarse_pct=0.4399, fine/T2_g=0.4407, T4/T2_g=0.4404
+  electric: fine/50g=0.5216, fine/coarse_pct=0.5378, fine/T2_g=0.5389, T4/T2_g=0.5388
+== T9. Integer per-mille draft (15,600 grid cases) & bit-width bound ==
+  cases=15600, agree=15600, bound_violations=0
+  max_num=max_den=8589934590000000 < 2^53=9007199254740992; witness num=1010000000 > den=110000000
