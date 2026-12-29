@@ -130,6 +130,7 @@ python -B -X utf8 plot.py out transport.png
 - [五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种](color-training-sizes.zh.md)
 - [在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%](color-one-split.zh.md)
 - [两项颜色预测同时改善的概率，共用测试组比共用训练组高 1.54 个百分点](color-shared-panels.zh.md)
+- [在 70 种语言中，换一名测试者比换一名训练者更常失去两项颜色预测的共同改善](color-panel-overlap.zh.md)
 
 ## 参与
 

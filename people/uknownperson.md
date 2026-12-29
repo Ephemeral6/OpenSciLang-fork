@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 27 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 28 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 44 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 61 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 100 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](../problems/color-categories/pages/color-panel-overlap.md) · not verified by others
 - 2026-12-29 · [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](../problems/color-categories/pages/color-shared-panels.md) · not verified by others
 - 2026-12-29 · [Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted](../problems/ai-concept-creation/pages/unknown-scale-verification.md) · not verified by others
 - 2026-12-29 · [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../problems/ai-concept-creation/pages/blind-measure-transfer.md) · not verified by others
 - 2026-12-29 · [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](../problems/ai-concept-creation/pages/blind-consequence-cost.md) · not verified by others
-- 2026-12-29 · [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](../problems/color-categories/pages/color-one-split.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1099,3 +1099,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../problems/ai-concept-creation/pages/blind-measure-transfer.md) (not verified by others)
 - [Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted](../problems/ai-concept-creation/pages/unknown-scale-verification.md) (not verified by others)
 - [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](../problems/color-categories/pages/color-shared-panels.md) (not verified by others)
+- [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](../problems/color-categories/pages/color-panel-overlap.md) (not verified by others)

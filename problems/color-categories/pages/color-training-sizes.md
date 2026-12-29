@@ -151,6 +151,7 @@ Results cited directly or indirectly still awaiting complete verification: 18.
 ## Cited by
 
 - [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](color-shared-panels.md)
+- [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](color-panel-overlap.md)
 
 ## Participate
 

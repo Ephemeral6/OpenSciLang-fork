@@ -60784,6 +60784,53 @@
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
+  "id": "color-panel-overlap",
+  "problem": "color-categories",
+  "title": "在 70 种语言中，换一名测试者比换一名训练者更常失去两项颜色预测的共同改善",
+  "titles": {
+   "en": "Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-155706",
+  "up": "color-shared-panels",
+  "uses": [
+   "color-shared-panels",
+   "color-one-split",
+   "color-training-sizes",
+   "color-unseen-wcs",
+   "color-perimeter",
+   "color-region-holdout"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 21,
+  "files": [
+   "claim.json",
+   "components.csv",
+   "controls.csv",
+   "counts.csv",
+   "direct.csv",
+   "overlap.png",
+   "paths.csv",
+   "plot.py",
+   "primary_moments.csv",
+   "sensitivity.csv",
+   "start2_moments.csv",
+   "statistics.csv",
+   "swap.csv",
+   "swap.py",
+   "sweep.py",
+   "transitions.py",
+   "validation.py"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-panel-overlap.md"
+ },
+ {
   "id": "untapped-high-heat-catalog-vol3",
   "problem": "mystery-incubator",
   "title": "扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项",
