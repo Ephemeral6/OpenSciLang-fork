@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 06:00 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 06:00 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbulence-0ec221f17af0/stratified-turbulence-equations-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 分层湍流模型方程的逐�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-077ecedbabeb/original.json), 53 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of stratified turbulence equation audit: four mathematical, dimensional, conservation, and sign defects match](20261229-045455-uknownperson-690d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:54 |
 
 ## Participate
 

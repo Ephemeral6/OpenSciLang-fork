@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-23 14:40 UTC
+**partial check, checked items agree** · Feynman724 · 12-23 14:40 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/snell-model/critical-quantization-and-dispersion.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Rereading Descartes' law of refraction in terms of half-chords](legacy-84e9de13c0df.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cd116c321af1/original.json)
   - [A Rattle formulation of the law of refraction](legacy-8ec4d7ef48ac.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial bounds](20261229-045641-uknownperson-ad51.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 
 ## Participate
 

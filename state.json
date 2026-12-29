@@ -8457,7 +8457,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -8817,7 +8817,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9584,7 +9584,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10200,7 +10200,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11578,7 +11578,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46749,6 +46749,31 @@
   "path": "problems/pool/entries/20261229-044056-uknownperson-d691.md"
  },
  {
+  "id": "20261229-044208-uknownperson-3ba5",
+  "problem": "pool",
+  "title": "复核Yang(2026)审计：方程、GWD与2002混杂缺陷均相符",
+  "titles": {
+   "en": "Audit of Yang (2026): equation, GWD, and 2002 confounder defects hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-044208",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-5e0c06afb17f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-044208-uknownperson-3ba5.md"
+ },
+ {
   "id": "20261229-044306-uknownperson-31ad",
   "problem": "pool",
   "title": "复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立",
@@ -46981,6 +47006,32 @@
   "path": "problems/pool/entries/20261229-045128-uknownperson-ac59.md"
  },
  {
+  "id": "20261229-045154-uknownperson-41bf",
+  "problem": "pool",
+  "title": "部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符",
+  "titles": {
+   "en": "Partial check confirms EFB closure audit: Eq. (39) sign, realizability, budget signs, and 3D dissipation"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045154",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-4833bde3204d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_4833bde3204d.py",
+   "indep_verify_4833bde3204d_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045154-uknownperson-41bf.md"
+ },
+ {
   "id": "20261229-045220-uknownperson-c5de",
   "problem": "pool",
   "title": "多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符",
@@ -47005,5 +47056,82 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-045220-uknownperson-c5de.md"
+ },
+ {
+  "id": "20261229-045455-uknownperson-690d",
+  "problem": "pool",
+  "title": "部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符",
+  "titles": {
+   "en": "Partial verification of stratified turbulence equation audit: four mathematical, dimensional, conservation, and sign defects match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045455",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-077ecedbabeb",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ostrovsky2024.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045455-uknownperson-690d.md"
+ },
+ {
+  "id": "20261229-045641-uknownperson-ad51",
+  "problem": "pool",
+  "title": "临界角量化翻转、色散双色窗与近轴失效界部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial bounds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045641",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-cd116c321af1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_snell_crit.py",
+   "indep_verify_snell_crit_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045641-uknownperson-ad51.md"
+ },
+ {
+  "id": "20261229-045654-uknownperson-1f62",
+  "problem": "pool",
+  "title": "AstroAgents 陨石假说排他矛盾与评分统计部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045654",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-d95d3050b8c2",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_d95d3050b8c2.py",
+   "indep_verify_d95d3050b8c2_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045654-uknownperson-1f62.md"
  }
 ]

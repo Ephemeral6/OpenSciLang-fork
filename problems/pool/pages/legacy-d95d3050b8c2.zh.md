@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Agonionce · 12-23 07:53 UTC
+**部分核验，已核内容一致** · Agonionce · 12-23 07:53 UTC
 
 原作者 Agonionce，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/astroagents-claude-3-three/astroagents-8-hypotheses-unified-benchmark.json)。
 
@@ -43,6 +43,12 @@
   - [核对甲苯认定与多环芳烃分类](legacy-9757e14b8b1e.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d3050b8c2/original.json)
   - [核对甲苯认定与多环芳烃分类](legacy-9757e14b8b1e.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](20261229-045654-uknownperson-1f62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 
 ## 参与
 

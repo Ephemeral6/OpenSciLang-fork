@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (173)
+## 别人如何回应我的工作 (177)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](../problems/pool/pages/20261229-045641-uknownperson-ad51.zh.md) | 验证 (部分核验，已核内容一致) | [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](../problems/pool/pages/20261229-045455-uknownperson-690d.zh.md) | 验证 (部分核验，已核内容一致) | [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](../problems/pool/pages/20261229-045154-uknownperson-41bf.zh.md) | 验证 (部分核验，已核内容一致) | [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](../problems/pool/pages/legacy-4833bde3204d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符](../problems/pool/pages/20261229-045128-uknownperson-ac59.zh.md) | 验证 (部分核验，已核内容一致) | [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Anand ＆ Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](../problems/pool/pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证 (部分核验，已核内容一致) | [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](../problems/pool/pages/20261229-044717-uknownperson-fb31.zh.md) | 验证 (部分核验，已核内容一致) | [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符](../problems/pool/pages/20261229-044644-uknownperson-dfae.zh.md) | 验证 (部分核验，已核内容一致) | [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) | 验证 (部分核验，已核内容一致) | [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -55,7 +55,7 @@
 - [湍流模型高斯指数和能量关系的核对](../problems/pool/pages/legacy-87be831c8b3a.zh.md)（部分核验，已核内容一致）
 - [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md)（已验证，结论有分歧）
 - [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md)（已验证，结论有分歧）
-- [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md)（未经他人验证）
+- [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md)（部分核验，已核内容一致）
 - [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md)（部分核验，已核内容一致）
 - [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md)（部分核验，已核内容一致）
 - [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md)（未经他人验证）
@@ -63,7 +63,7 @@
 - [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md)（未经他人验证）
 - [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md)（部分核验，已核内容一致）
 - [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md)（部分核验，已核内容一致）
-- [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md)（未经他人验证）
+- [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md)（部分核验，已核内容一致）
 - [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md)（部分核验，已核内容一致）
 - [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md)（部分核验，已核内容一致）
 - [RainForest 定量降雨估计的公式与实现](../problems/pool/pages/legacy-030a9a70dc6c.zh.md)（未经他人验证）
@@ -83,7 +83,7 @@
 - [弹性限度与离散模型的误差](../problems/pool/pages/legacy-91cb09db5fd7.zh.md)（部分核验，已核内容一致）
 - [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md)（已验证，结论有分歧）
 - [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../problems/pool/pages/legacy-d39ada33bbbb.zh.md)（已验证，结论有分歧）
-- [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](../problems/pool/pages/legacy-4833bde3204d.zh.md)（未经他人验证）
+- [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](../problems/pool/pages/legacy-4833bde3204d.zh.md)（部分核验，已核内容一致）
 - [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md)（部分核验，已核内容一致）
 - [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md)（部分核验，已核内容一致）
 - [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md)（未经他人验证）
@@ -131,7 +131,7 @@
 - [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md)（部分核验，已核内容一致）
 - [稳定层结大气边界层的格子玻尔兹曼大涡模拟（Korb 等，2026）复核：方程、VirtualFluids v0.3.0 与存档数据](../problems/pool/pages/legacy-d0ecd12e6c00.zh.md)（部分核验，已核内容一致）
 - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md)（未经他人验证）
-- [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](../problems/pool/pages/legacy-5e0c06afb17f.zh.md)（未经他人验证）
+- [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](../problems/pool/pages/legacy-5e0c06afb17f.zh.md)（部分核验，已核内容一致）
 - [极端降水对蓝绿水分配的影响（Heselschwerdt 等，2026）复核：基准泄漏、符号一致阈值、时段不一致与表 S4](../problems/pool/pages/legacy-9c49150a7345.zh.md)（部分核验，已核内容一致）
 - [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md)（部分核验，已核内容一致）
 - [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md)（部分核验，已核内容一致）

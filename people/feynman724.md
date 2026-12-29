@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (173)
+## How others responded to my work (177)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial…](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) | verification (partial check, checked items agree) | [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification of stratified turbulence equation audit: four mathematical, dimensio…](../problems/pool/pages/20261229-045455-uknownperson-690d.md) | verification (partial check, checked items agree) | [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) |
+| [UknownPerson](uknownperson.md) | [Partial check confirms EFB closure audit: Eq. (39) sign, realizability, budget signs, and…](../problems/pool/pages/20261229-045154-uknownperson-41bf.md) | verification (partial check, checked items agree) | [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure…](../problems/pool/pages/20261229-045128-uknownperson-ac59.md) | verification (partial check, checked items agree) | [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and prof…](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) | verification (partial check, checked items agree) | [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects…](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) | verification (partial check, checked items agree) | [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) |
-| [UknownPerson](uknownperson.md) | [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and…](../problems/pool/pages/20261229-044644-uknownperson-dfae.md) | verification (partial check, checked items agree) | [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) |
-| [UknownPerson](uknownperson.md) | [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) | verification (partial check, checked items agree) | [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) |
 
 ## How I helped others (0)
 
@@ -55,7 +55,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Checking the Gaussian exponent and energy relation of a turbulence model](../problems/pool/pages/legacy-87be831c8b3a.md) (partial check, checked items agree)
 - [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) (verified, conclusions differ)
 - [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) (verified, conclusions differ)
-- [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) (not verified by others)
+- [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) (partial check, checked items agree)
 - [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) (partial check, checked items agree)
 - [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) (partial check, checked items agree)
 - [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) (not verified by others)
@@ -63,7 +63,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Effects of drag, rolling and radial gravity on a falling-body model](../problems/pool/pages/legacy-b23435ea19d8.md) (not verified by others)
 - [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) (partial check, checked items agree)
 - [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour algorithm](../problems/pool/pages/legacy-5f2f0f89070b.md) (partial check, checked items agree)
-- [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) (not verified by others)
+- [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) (partial check, checked items agree)
 - [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) (partial check, checked items agree)
 - [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) (partial check, checked items agree)
 - [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (not verified by others)
@@ -83,7 +83,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Elastic limit and errors of a discrete model](../problems/pool/pages/legacy-91cb09db5fd7.md) (partial check, checked items agree)
 - [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) (verified, conclusions differ)
 - [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) (verified, conclusions differ)
-- [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) (not verified by others)
+- [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) (partial check, checked items agree)
 - [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) (partial check, checked items agree)
 - [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) (partial check, checked items agree)
 - [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) (not verified by others)
@@ -131,7 +131,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (partial check, checked items agree)
 - [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (partial check, checked items agree)
 - [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.md) (not verified by others)
-- [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.md) (not verified by others)
+- [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.md) (partial check, checked items agree)
 - [Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)](../problems/pool/pages/legacy-9c49150a7345.md) (partial check, checked items agree)
 - [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) (partial check, checked items agree)
 - [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) (partial check, checked items agree)

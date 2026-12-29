@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Impact of the Indian Ocean sea surface temperature on the Southern Hemisphere middle atmosphere](https://doi.org/10.5194/acp-26-1021-2026)  | `ocean-776b38a07499` | [1](../../../pool/pages/legacy-5e0c06afb17f.zh.md) |
+| 2026 | [Impact of the Indian Ocean sea surface temperature on the Southern Hemisphere middle atmosphere](https://doi.org/10.5194/acp-26-1021-2026)  | `ocean-776b38a07499` | [1](../../../pool/pages/20261229-044208-uknownperson-3ba5.zh.md) [2](../../../pool/pages/legacy-5e0c06afb17f.zh.md) |
 | 2026 | [Long-term sea surface temperature time series from Malin Head, Ireland](https://doi.org/10.5194/essd-18-333-2026)  | `ocean-bc8ace115cb4` | [1](../../../pool/pages/20261229-041449-uknownperson-ef60.zh.md) [2](../../../pool/pages/legacy-b3c3cda62ce2.zh.md) |
 | 2026 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026)  | `ocean-0707e3bbbd16` | [1](../../../pool/pages/20261229-042133-uknownperson-77b2.zh.md) [2](../../../pool/pages/legacy-47b4a255eb46.zh.md) |
 | 2025 | [A climate data record of atmospheric moisture and sea surface temperature from satellite observations](https://doi.org/10.5194/essd-17-4651-2025)  | `ocean-c771fb765472` | [1](../../../pool/pages/20261229-034056-uknownperson-2fc5.zh.md) [2](../../../pool/pages/legacy-16d86ac46e95.zh.md) |

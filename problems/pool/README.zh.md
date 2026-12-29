@@ -66,7 +66,11 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](pages/20261229-045654-uknownperson-1f62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
+| [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](pages/20261229-045641-uknownperson-ad51.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
+| [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](pages/20261229-045455-uknownperson-690d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:54 |
 | [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](pages/20261229-045220-uknownperson-c5de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:52 |
+| [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](pages/20261229-045154-uknownperson-41bf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 | [部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符](pages/20261229-045128-uknownperson-ac59.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 | [Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
@@ -76,16 +80,12 @@
 | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](pages/20261229-044510-uknownperson-b82f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
 | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](pages/20261229-044306-uknownperson-31ad.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
+| [复核Yang(2026)审计：方程、GWD与2002混杂缺陷均相符](pages/20261229-044208-uknownperson-3ba5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:42 |
 | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](pages/20261229-044056-uknownperson-d691.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:39 |
 | [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](pages/20261229-043823-uknownperson-592e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:38 |
 | [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](pages/20261229-043735-uknownperson-4fd2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
 | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](pages/20261229-043518-uknownperson-befc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
-| [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](pages/20261229-043440-uknownperson-c396.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
-| [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](pages/20261229-043421-uknownperson-49ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
-| [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](pages/20261229-043420-uknownperson-0bf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
-| [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](pages/20261229-043346-uknownperson-1c4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:33 |
-| [核实 Bedmap Himalayas 数据污染、dv/dt反向与杂波代码缺陷](pages/20261229-043251-uknownperson-1ba5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 
 ## 参与
 

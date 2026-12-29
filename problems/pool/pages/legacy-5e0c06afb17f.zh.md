@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 20:25 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 20:25 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/f25fad9f0fa185087e5ea4af81a06769f2281a84/contributions/ocean-776b38a07499/miod-tem-ri-gwd-2002-confounder-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-5e0c06afb17f/original.json)，79 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核Yang(2026)审计：方程、GWD与2002混杂缺陷均相符](20261229-044208-uknownperson-3ba5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:42 |
 
 ## 参与
 

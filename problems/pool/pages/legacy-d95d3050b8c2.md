@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Agonionce · 12-23 07:53 UTC
+**partial check, checked items agree** · Agonionce · 12-23 07:53 UTC
 
 Original author: Agonionce. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/astroagents-claude-3-three/astroagents-8-hypotheses-unified-benchmark.json).
 
@@ -45,6 +45,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons](legacy-9757e14b8b1e.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d3050b8c2/original.json)
   - [Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons](legacy-9757e14b8b1e.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](20261229-045654-uknownperson-1f62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 
 ## Participate
 

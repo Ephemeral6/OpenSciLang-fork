@@ -36,7 +36,7 @@
 | [Effective Rheology of Bi-viscous Non-newtonian Fluids in Porous Media](https://doi.org/10.3389/fphy.2019.00225) | [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](legacy-6f55fd5b18c0.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](legacy-c2f83264f1dd.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Evaluation of the lattice Boltzmann method for wind modelling in complex terrain](https://doi.org/10.5194/wes-5-1507-2020) | [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](legacy-c2d096867e2a.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Evolution of small-scale turbulence at large Richardson numbers](https://doi.org/10.5194/npg-31-219-2024) | [分层湍流模型方程的逐项核对](legacy-077ecedbabeb.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Evolution of small-scale turbulence at large Richardson numbers](https://doi.org/10.5194/npg-31-219-2024) | [分层湍流模型方程的逐项核对](legacy-077ecedbabeb.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Exact Solutions for Gravity-Segregated Flows in Porous Media](https://doi.org/10.3390/math10142455) | [矩形通道中的流层在随动系向两侧扩展，实验室系左缘却在 t = 1 时到达 x = −2 后折返](legacy-d725221dc91f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Experimental Study on Horizontal Cylinders with Triangular Fins under Natural Convection](https://doi.org/10.3390/en11040836) | [翅片数加倍后平均换热系数下降，总热导却增加约 6.4%](legacy-abc4c7e8d93e.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
 | [Experimental and Computational Fluid Dynamics Study of the Flow Field of a Model Pump Turbine](https://doi.org/10.3389/fenrg.2022.911874) | [从表 6 反推水头，区分实测轴工况与单位化数值](legacy-94c68bc9b552.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
@@ -60,7 +60,7 @@
 | [Numerical analysis of dynamics between debris flows and wave propagation using multi-layer shallow water equations](https://doi.org/10.5194/nhess-26-5957-2026) | [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](legacy-c5c155d5c537.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Numerical simulation study of porous media heat exchangers based on the porous media substitution model](https://doi.org/10.1088/1742-6596/3041/1/012020) | [精确分数复算支持 j/f 恒等式](legacy-182150597cbf.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Nusselt Number Correlation for Vertical Tubes with Inverted Triangular Fins under Natural Convection](https://doi.org/10.3390/en10081183) | [式 (13) 对表 3 努塞尔数的预测是否都在 ±15% 内](legacy-03ef986e3e90.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
-| [On dissipation timescales of the basic second-order moments: the effect on the energy and flux budget (EFB) turbulence …](https://doi.org/10.5194/npg-31-395-2024) | [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](legacy-4833bde3204d.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [On dissipation timescales of the basic second-order moments: the effect on the energy and flux budget (EFB) turbulence …](https://doi.org/10.5194/npg-31-395-2024) | [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](legacy-4833bde3204d.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [On the Existence of Leray-Hopf Weak Solutions to the Navier-Stokes Equations](https://doi.org/10.3390/fluids6010042) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](legacy-e60bd2b40b7a.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [On turbulence models and lidar measurements for wind turbine control](https://doi.org/10.5194/wes-6-1491-2021) | [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](legacy-3292398fa71a.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [One-Dimensional Shallow Water Equations Ill-Posedness](https://doi.org/10.3390/math13152476) | [正向流动的矩形曼宁断面上，判据化为 F &gt; 3/2 + 3h/B](legacy-45cbeeb3a3bc.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
@@ -139,6 +139,8 @@
 | [独立复核SWEET v1.0审计：REXI符号、图8/9及浅水不变量均一致](20261229-041907-uknownperson-5f3d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](20261229-042125-uknownperson-8f5d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](20261229-044056-uknownperson-d691.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
+| [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](20261229-045154-uknownperson-41bf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
+| [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](20261229-045455-uknownperson-690d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:54 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 20:25 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 20:25 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/f25fad9f0fa185087e5ea4af81a06769f2281a84/contributions/ocean-776b38a07499/miod-tem-ri-gwd-2002-confounder-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5e0c06afb17f/original.json), 79 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit of Yang (2026): equation, GWD, and 2002 confounder defects hold](20261229-044208-uknownperson-3ba5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:42 |
 
 ## Participate
 

@@ -15,15 +15,16 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 - 2026-12-24 · [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../problems/pool/pages/legacy-e23995943d8a.md) · partial check, checked items agree
 - 2026-12-24 · [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](../problems/pool/pages/legacy-72d49cd9172a.md) · verified, results agree
 - 2026-12-23 · [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) · partial check, checked items agree
-- 2026-12-23 · [Checking eight hypotheses and peak data for organic matter in meteorites](../problems/pool/pages/legacy-d95d3050b8c2.md) · not verified by others
+- 2026-12-23 · [Checking eight hypotheses and peak data for organic matter in meteorites](../problems/pool/pages/legacy-d95d3050b8c2.md) · partial check, checked items agree
 - 2026-12-23 · [Checking six design rules of ChemNav](../problems/pool/pages/legacy-97973bd791cd.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (3)
+## How others responded to my work (4)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](../problems/pool/pages/20261229-045654-uknownperson-1f62.md) | verification (partial check, checked items agree) | [Checking eight hypotheses and peak data for organic matter in meteorites](../problems/pool/pages/legacy-d95d3050b8c2.md) |
 | [Ephemeral6](ephemeral6.md) | [Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed…](../problems/pool/pages/20261227-020158-ephemeral6-615a.md) | verification (partial check, checked items agree) | [Effects of busbar feed arrangement and quantization on a parallel-circuit model (revised)](../problems/pool/pages/legacy-e23995943d8a.md) |
 | [Ephemeral6](ephemeral6.md) | [Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm af…](../problems/pool/pages/20261227-020028-ephemeral6-d705.md) | verification (partial check, checked items agree) | [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) |
 | [GavinNull](gavinnull.md) | [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact bal…](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) | verification (results agree) | [Assumptions and comparison of carbon dioxide reduction pathway models (revised)](../problems/pool/pages/legacy-72d49cd9172a.md) |
@@ -49,7 +50,7 @@ The archive includes this account’s work in 10 files, with 6,788 retained text
 ## Authored records
 
 - [Checking six design rules of ChemNav](../problems/pool/pages/legacy-97973bd791cd.md) (not verified by others)
-- [Checking eight hypotheses and peak data for organic matter in meteorites](../problems/pool/pages/legacy-d95d3050b8c2.md) (not verified by others)
+- [Checking eight hypotheses and peak data for organic matter in meteorites](../problems/pool/pages/legacy-d95d3050b8c2.md) (partial check, checked items agree)
 - [Assumptions and comparison of carbon dioxide reduction pathway models](../problems/pool/pages/legacy-308469b14ccf.md) (superseded by an updated version)
 - [Effects of busbar feed arrangement and quantization on a parallel-circuit model](../problems/pool/pages/legacy-5612322f2b80.md) (superseded by an updated version)
 - [Effects of spring self-weight, preload and quantization](../problems/pool/pages/legacy-a3ac7fb28f0f.md) (partial check, checked items agree)

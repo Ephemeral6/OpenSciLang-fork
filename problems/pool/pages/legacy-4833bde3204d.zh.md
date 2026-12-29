@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 15:46 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 15:46 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/80eba276d247f05d5c8e00542a42666a5b255411/contributions/turbulence-2b1e26a3e404/efb-closure-realizability-and-sign-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-4833bde3204d/original.json)，50 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](20261229-045154-uknownperson-41bf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 
 ## 参与
 

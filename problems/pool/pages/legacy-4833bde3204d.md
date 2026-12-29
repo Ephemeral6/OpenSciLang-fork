@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-24 15:46 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 15:46 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/80eba276d247f05d5c8e00542a42666a5b255411/contributions/turbulence-2b1e26a3e404/efb-closure-realizability-and-sign-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-4833bde3204d/original.json), 50 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms EFB closure audit: Eq. (39) sign, realizability, budget signs, and 3D dissipation](20261229-045154-uknownperson-41bf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 
 ## Participate
 
