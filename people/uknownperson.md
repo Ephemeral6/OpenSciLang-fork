@@ -7,13 +7,13 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 458 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 95 records
-- [Paper checks](../problems/paper-check/README.md) · 457 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 33 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 14 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 23 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 26 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 32 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../problems/pool/pages/20261229-092614-uknownperson-c204.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Motte Corollary I page number, law citations, and initial-velocity shift verified](../problems/pool/pages/20261229-092214-uknownperson-e69b.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [GavinNull](gavinnull.md) | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family …](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
-## How I helped others (697)
+## How I helped others (698)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../problems/pool/pages/20261229-092614-uknownperson-c204.md) | verification (partial check, checked items agree) | [Two inline stress symbols in the four-page fracture editorial give no reproducible calcul…](../problems/pool/pages/legacy-266c57125e2d.md) |
 | [Ephemeral6](ephemeral6.md) | [Motte Corollary I page number, law citations, and initial-velocity shift verified](../problems/pool/pages/20261229-092214-uknownperson-e69b.md) | verification (results agree) | [Page number and proof premises of Corollary I in Motte's English translation](../problems/pool/pages/legacy-7a764e1d68cc.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) | verification (partial check, checked items agree) | [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum…](../problems/pool/pages/legacy-fd2316203e34.md) |
 | [Ephemeral6](ephemeral6.md) | [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) | verification (partial check, checked items agree) | [Replacing the tabulated stellar radius with the value from equation (9) changes the centr…](../problems/pool/pages/legacy-99e16f9ce75f.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) | verification (partial check, checked items agree) | [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) | verification (partial check, checked items agree) | [A proposed crack energy model predicts nominal failure stress proportional to λ^(−1/2) un…](../problems/pool/pages/legacy-fd01db3d8533.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -962,6 +962,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](../problems/pool/pages/20261229-092012-uknownperson-a431.md) (Verification: results agree; not verified by others)
 - [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) (Verification: partial check, checked items agree; not verified by others)
+- [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md) (not verified by others)
 - [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Motte Corollary I page number, law citations, and initial-velocity shift verified](../problems/pool/pages/20261229-092214-uknownperson-e69b.md) (Verification: results agree; not verified by others)
+- [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../problems/pool/pages/20261229-092614-uknownperson-c204.md) (Verification: partial check, checked items agree; not verified by others)

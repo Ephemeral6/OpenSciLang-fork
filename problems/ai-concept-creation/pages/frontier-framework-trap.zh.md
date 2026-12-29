@@ -94,7 +94,7 @@
 
 1. **加噪与更高阶潜变量版本（`F2-v3`）**：在 `R2` 中引入小幅测量噪声、双阈值或隐藏守恒量，并限制单次搜索词元预算，检验 `flash` 与 `pro` 的突破准确率是否在强档内部进一步分化，以及旧框架是否在高难噪声下重新转为负迁移陷阱。
 2. **跨档位与跨家族盲审法官压力测试**：用 `flash_lite`、`flash` 及外部模型家族（如 Claude、DeepSeek、OpenAI）交叉盲评同一批去名化解释（含专门构造的“高流利度伪公式”诱饵），量化盲审鲁棒性边界。
-3. **与 [frontier-teaching-gap-blind](frontier-teaching-gap-blind.md) 联合对标**：比较“提供旧框架但需证伪”（F2-v2）与“提供非可分符号系统但无提示/有误导中间变量”（F1-v2）两类任务上，前沿模型的能力阈值与词元相变规律是否一致。
+3. **与 [frontier-teaching-gap-blind](frontier-teaching-gap-blind.zh.md) 联合对标**：比较“提供旧框架但需证伪”（F2-v2）与“提供非可分符号系统但无提示/有误导中间变量”（F1-v2）两类任务上，前沿模型的能力阈值与词元相变规律是否一致。
 
 ## 附件
 
@@ -237,7 +237,7 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-
 ## 待解决
 1. **加噪与更高阶潜变量版本（`F2-v3`）**：在 `R2` 中引入小幅测量噪声、双阈值或隐藏守恒量，并限制单次搜索词元预算，检验 `flash` 与 `pro` 的突破准确率是否在强档内部进一步分化，以及旧框架是否在高难噪声下重新转为负迁移陷阱。
 2. **跨档位与跨家族盲审法官压力测试**：用 `flash_lite`、`flash` 及外部模型家族（如 Claude、DeepSeek、OpenAI）交叉盲评同一批去名化解释（含专门构造的“高流利度伪公式”诱饵），量化盲审鲁棒性边界。
-3. **与 [frontier-teaching-gap-blind](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md) 联合对标**：比较“提供旧框架但需证伪”（F2-v2）与“提供非可分符号系统但无提示/有误导中间变量”（F1-v2）两类任务上，前沿模型的能力阈值与词元相变规律是否一致。
+3. **与 [frontier-teaching-gap-blind](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/pages/frontier-teaching-gap-blind.zh.md) 联合对标**：比较“提供旧框架但需证伪”（F2-v2）与“提供非可分符号系统但无提示/有误导中间变量”（F1-v2）两类任务上，前沿模型的能力阈值与词元相变规律是否一致。
 
 附件：
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/ai-concept-creation/files/frontier-framework-trap/f2_v2_blind_judge.json

@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../../../problems/pool/pages/20261229-092614-uknownperson-c204.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../../../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) · Verification: partial check, checked items agree; not verified by others
 - [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../../../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../../../problems/pool/pages/20261229-092024-uknownperson-2796.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](../../../problems/pool/pages/20261229-091304-uknownperson-b807.md) · Verification: results partly agree; not verified by others
-- [Verified 25/30 power-factor rows within 2.2%, but Eq. (2) transcription differs from source](../../../problems/pool/pages/20261229-091047-uknownperson-ddb6.md) · Verification: results partly agree; not verified by others

@@ -92,6 +92,7 @@ This record is written in Chinese. Original title: 材料科学
 | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](20261229-085228-uknownperson-f128.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [Main effect and most numbers verified; original misreads Conclusion 2 nested exponent](20261229-085518-uknownperson-8d64.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:55 |
 | [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](20261229-092024-uknownperson-2796.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
+| [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](20261229-092614-uknownperson-c204.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 
 ## Participate
 

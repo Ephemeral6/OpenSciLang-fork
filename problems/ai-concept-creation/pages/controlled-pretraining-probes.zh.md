@@ -124,6 +124,7 @@
 - [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](grokking-zero-gain-phase.zh.md)
 - [扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1.5pp](track-e-medium-invariant.zh.md)
 - [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](track-e-operator-transfer.zh.md)
+- [不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差](frontier-teaching-gap-blind.zh.md)
 
 ## 参与
 

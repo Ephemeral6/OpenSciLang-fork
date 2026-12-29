@@ -99,6 +99,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 4.
 
+## Cited by
+
+- [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](frontier-teaching-gap-blind.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

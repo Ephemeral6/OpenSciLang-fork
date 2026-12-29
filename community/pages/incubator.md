@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 32 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 33 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (30) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 30 · Disputed or needing review 0.
+Research results (31) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 31 · Disputed or needing review 0.
 
-- **Finding** · [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](../../problems/ai-concept-creation/pages/frontier-framework-trap.md) · not verified by others
-  - Cross-family replication not yet completed: The local claude CLI is routed to deepseek-v4.1-flash, and two smoke tests timed out with no response; thus all data here come from thr…
+- **Finding** · [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](../../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md) · not verified by others
+  - Statistical power on pro at N = 8: pro's T3 − T0 = +50.0 pp (4/8 timeouts) yields exact sign-flip p = 0.125, and T3 − C＿flawed = +62.5 pp (5/8 timeouts) yields p = 0.0625; scaling…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/frontier-framework-trap.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md)
 
 </details>
