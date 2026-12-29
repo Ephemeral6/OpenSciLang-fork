@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立均匀相位下空间序参量混杂效应与周期公式部分核验](pages/20261229-071402-uknownperson-54ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
 | [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](pages/20261229-065807-uknownperson-365c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:58 |
 | [复核电路契约削弱反例、15 种规格变体与上游规则](pages/20261229-065312-uknownperson-4912.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](pages/20261229-065251-uknownperson-43eb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
@@ -85,7 +86,6 @@
 | [复核SPARC第一名加速度模型表B1斜率与尖点似然](pages/20261229-064218-uknownperson-96d7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
 | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](pages/20261229-064140-uknownperson-99a8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [非对称碰撞振子能量损失差与阈值的部分独立核验](pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
-| [复核确认 DSEE 初始氦式不含质量项及全部有理边界](pages/20261229-064034-uknownperson-6765.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
 
 ## 参与
 

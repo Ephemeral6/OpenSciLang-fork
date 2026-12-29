@@ -7,17 +7,17 @@
 
 ## 参与的课题
 
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 22 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 14 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 19 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 21 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 46 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 47 条
+- [论文复核](../problems/paper-check/README.zh.md) · 379 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 12 条
 - [待验证题库](../problems/pool/README.zh.md) · 50 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 22 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 6 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 17 条
-- [论文复核](../problems/paper-check/README.zh.md) · 378 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](../problems/ai-concept-creation/pages/conflict-matched-slice-size.zh.md) · 未经他人验证
 - 2026-12-29 · [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 Lean 4 下界包源码与全部切点算术（一致，未编译）](../problems/crystals/pages/20261229-071729-uknownperson-6f41.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (482)
+## 我帮到了谁 (489)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) | 验证 (部分核验，已核内容一致) | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md) | 引用 | [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.zh.md) | 验证 (部分核验，已核内容一致) | [再算 12 种四面体密堆的平面等体积泡沫：都不低于 σ，排序与曲面相同（数值）](../problems/kelvin-foam/pages/20261226-173006-ephemeral6-3954.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) | 验证 (部分核验，已核内容一致) | [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md) | 引用 | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md) | 验证 (部分核验，已核内容一致) | [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md) | 验证 (部分核验，已核内容一致) | [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md) | 验证 (部分核验，已核内容一致) | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -760,8 +760,12 @@
 - [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](../problems/ai-concept-creation/pages/conflict-roc-recalibration.zh.md)（未经他人验证）
 - [独立复算 90 分子谐自由能差值表与附近极小值回归](../problems/ice/pages/20261229-071205-uknownperson-c036.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立均匀相位下空间序参量混杂效应与周期公式部分核验](../problems/pool/pages/20261229-071402-uknownperson-54ec.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](../problems/ice/pages/20261229-071419-uknownperson-9cdf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核150分子三势代表结构能量、冰核与子集计数](../problems/ice/pages/20261229-071556-uknownperson-b240.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Lean 4 下界包源码与全部切点算术（一致，未编译）](../problems/crystals/pages/20261229-071729-uknownperson-6f41.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](../problems/ice/pages/20261229-071751-uknownperson-9f53.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](../problems/ai-concept-creation/pages/conflict-matched-slice-size.zh.md)（未经他人验证）
+- [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](../problems/ice/pages/20261229-072024-uknownperson-0766.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

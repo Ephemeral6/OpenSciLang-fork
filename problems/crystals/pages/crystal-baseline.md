@@ -78,6 +78,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](lj-hcp-profile.md)
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)
 - [Recheck agrees - the -9.1773 certificate passes two further exact root counts and the hcp.json upper bound is reproduced (proved)](20261227-024127-ephemeral6-243f.md)
+- [Independent static and exact-arithmetic check of Lean 4 lower-bound package (holds, uncompiled)](20261229-071729-uknownperson-6f41.md)
 
 ## Participate
 

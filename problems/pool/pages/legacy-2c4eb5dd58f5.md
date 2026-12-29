@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:40 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:40 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bifurcation-d338bd9fc0a0/spatial-clustering-confound.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](legacy-a7e934c2609f.md)
 - Historical follow-up from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a7e934c2609f/original.json)
   - [On the unit-circle limit cycle, kernel G₃ is spatially uniform. Matching common-noise power makes its reduced phase prediction identical to G₁, isolating the effect of attenuation.](legacy-a7e934c2609f.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of spatial order-parameter confound and period formula](20261229-071402-uknownperson-54ec.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
 
 ## Participate
 

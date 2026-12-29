@@ -78,6 +78,7 @@ VALID: energy per atom >= -9.177267110 for any number of points
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](lj-hcp-profile.zh.md)
 - [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](lj-four.zh.md)
 - [复核一致：−9.1773 证书经另两种精确根计数仍成立（已证明）](20261227-024127-ephemeral6-243f.zh.md)
+- [独立复核 Lean 4 下界包源码与全部切点算术（一致，未编译）](20261229-071729-uknownperson-6f41.zh.md)
 
 ## 参与
 

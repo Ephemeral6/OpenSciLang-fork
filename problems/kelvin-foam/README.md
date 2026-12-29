@@ -78,12 +78,12 @@ graph LR
   e8["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 12"]
   e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 19"]
   e10["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 4"]
-  e11["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 14"]
-  e12["What kind of foam uses the least material?<br/>Follow-up records: 61"]
+  e11["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 15"]
+  e12["What kind of foam uses the least material?<br/>Follow-up records: 62"]
   e13["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 2"]
   e14["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 9"]
   e15["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 17"]
-  e16["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 22"]
+  e16["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 23"]
   e17["Under stated geometric bounds, the first positive eigenvalue of the 6…<br/>Follow-up records: 2"]
   e16 --> e0
   e11 --> e1
@@ -143,6 +143,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams](pages/20261229-071849-uknownperson-3d41.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](pages/20261229-034517-uknownperson-1845.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 | [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and external catalog match; relaxation unchecked](pages/20261229-034442-uknownperson-6b2d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors and Consistent Shear Constants](pages/20261229-034153-uknownperson-75e0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
@@ -162,7 +163,6 @@ The following results are cited by other records and still need complete verific
 | [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](pages/kelvin-angle-groups.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:10 |
 | [Partly agrees: flat values and extrapolation reproduce; for Kelvin m = 4 the same discretisation has a feasible configuration of lower area](pages/20261227-120149-gavinnull-343b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:01 |
 | [Check holds: the 12 TCP flat foams are indeed strict local minima in the full flat equal-volume class of fixed combinatorics (numerical)](pages/20261227-113129-gavinnull-1f55.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:31 |
-| [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](pages/kelvin-bv-lattice.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 10:56 |
 
 ## Participate
 

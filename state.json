@@ -4436,7 +4436,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17311,7 +17311,7 @@
   "files": [
    "ccd-check.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-082525-gavinnull-4894.md"
  },
  {
@@ -19092,7 +19092,7 @@
    "water-check-r2.txt",
    "water-check.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-115759-gavinnull-f546.md"
  },
  {
@@ -22738,7 +22738,7 @@
    "check80-output.txt",
    "check80.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-152216-ephemeral6-0125.md"
  },
  {
@@ -50992,6 +50992,32 @@
   "path": "problems/crystals/entries/20261229-071318-uknownperson-b878.md"
  },
  {
+  "id": "20261229-071402-uknownperson-54ec",
+  "problem": "pool",
+  "title": "独立均匀相位下空间序参量混杂效应与周期公式部分核验",
+  "titles": {
+   "en": "Partial verification of spatial order-parameter confound and period formula"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071402",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-2c4eb5dd58f5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-071402-uknownperson-54ec.md"
+ },
+ {
   "id": "20261229-071419-uknownperson-9cdf",
   "problem": "ice",
   "title": "独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索",
@@ -51074,6 +51100,37 @@
   "path": "problems/ice/entries/20261229-071556-uknownperson-b240.md"
  },
  {
+  "id": "20261229-071729-uknownperson-6f41",
+  "problem": "crystals",
+  "title": "独立复核 Lean 4 下界包源码与全部切点算术（一致，未编译）",
+  "titles": {
+   "en": "Independent static and exact-arithmetic check of Lean 4 lower-bound package (holds, uncompiled)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071729",
+  "up": "lj-fixed-80",
+  "uses": [
+   "20261226-142502-gavinnull-19fa",
+   "lj-fixed-80",
+   "crystal-baseline",
+   "20261226-152216-ephemeral6-0125"
+  ],
+  "about": "20261226-142502-gavinnull-19fa",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "verify_19fa.py",
+   "verify_19fa_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-071729-uknownperson-6f41.md"
+ },
+ {
   "id": "20261229-071751-uknownperson-9f53",
   "problem": "ice",
   "title": "独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核",
@@ -51131,5 +51188,61 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/conflict-matched-slice-size.md"
+ },
+ {
+  "id": "20261229-071849-uknownperson-3d41",
+  "problem": "kelvin-foam",
+  "title": "独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫",
+  "titles": {
+   "en": "Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071849",
+  "up": "kelvin-flat-tcp",
+  "uses": [],
+  "about": "20261226-173006-ephemeral6-3954",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_3954.py",
+   "indep_verify_3954_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-071849-uknownperson-3d41.md"
+ },
+ {
+  "id": "20261229-072024-uknownperson-0766",
+  "problem": "ice",
+  "title": "独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核",
+  "titles": {
+   "en": "Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-072024",
+  "up": "ice-core",
+  "uses": [
+   "ice-baseline",
+   "20261226-115759-gavinnull-f546",
+   "20261226-082525-gavinnull-4894"
+  ],
+  "about": "20261226-174410-ephemeral6-4ec5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "verify_4ec5.py",
+   "verify_4ec5_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-072024-uknownperson-0766.md"
  }
 ]

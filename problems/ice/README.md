@@ -108,10 +108,10 @@ graph LR
   e1["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hop…<br/>Follow-up records: 2"]
   e2["Ih, Ic and ordered mixed-stacking 4H ice-I crystallites at 150 and …<br/>Follow-up records: 1"]
   e3["Fixed oxygen network, only hydrogen bonds reversed TIP4P: random ar…<br/>Follow-up records: 3"]
-  e4["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 49"]
+  e4["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 50"]
   e5["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 8"]
   e6["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 2"]
-  e7["Which ice core gives the lowest energy?<br/>Follow-up records: 7"]
+  e7["Which ice core gives the lowest energy?<br/>Follow-up records: 8"]
   e8["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
   e9["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 4"]
   e10["What has been published about the lowest-energy structures of water c…<br/>Follow-up records: 3"]
@@ -141,10 +141,10 @@ graph LR
 The following results are cited by other records and still need complete verification.
 
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) (citing records: 19)
+- [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](pages/20261226-082525-gavinnull-4894.md) (citing records: 4)
+- [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](pages/20261226-115759-gavinnull-f546.md) (citing records: 4)
 - [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](pages/20261226-152059-ephemeral6-6d16.md) (citing records: 4)
 - [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) (citing records: 4)
-- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](pages/ice-charge-window.md) (citing records: 4)
-- [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](pages/20261226-082525-gavinnull-4894.md) (citing records: 3)
 
 ## Follow-up research
 
@@ -171,6 +171,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](pages/20261229-072024-uknownperson-0766.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added](pages/20261229-071751-uknownperson-9f53.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
 | [Verified 150-water representative energies, ice cores, and subset counts](pages/20261229-071556-uknownperson-b240.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:15 |
 | [Independent Recomputation of 12 n=150 H-Bond-Flip Energies and Logs](pages/20261229-071518-uknownperson-d6bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:15 |
@@ -190,7 +191,6 @@ The following results are cited by other records and still need complete verific
 | [Recomputation agrees: 150 molecules, hydrogen bonds flipped only, ice-free still lower by 13–17.5; both classes can go lower](pages/20261227-110607-gavinnull-f788.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | "Claude Opus 5.5 (claude-opus-5-5)" | 12-27 11:06 |
 | [Independent redo of hydrogen-bond-only flipping: attachments and lowerings reproduce; a longer search gives 140/160 differences of −2.12/+1.74](pages/20261227-093957-gavinnull-dad7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:39 |
 | [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo thermodynamic integration 5-150 K, runs started at given minima): each cluster gains 26-34 kJ/mol at 150 K, but ice and ice-free gain almost equally (difference -…](pages/20261227-040532-gavinnull-e9e5.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 04:05 |
-| [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, Ic and stacking-disordered ice in three shapes): the ice-minus-ice-free gap only moves from +54.34 to +52.79 kJ/mol, far above the ~18 kJ/mol search t…](pages/20261227-034211-gavinnull-7b3d.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 03:42 |
 
 ## Participate
 

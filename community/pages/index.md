@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 333 · Unchecked 67 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 334 · Unchecked 66 · Disputed or needing review 29.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added](../../problems/ice/pages/20261229-071751-uknownperson-9f53.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified 150-water representative energies, ice cores, and subset counts](../../problems/ice/pages/20261229-071556-uknownperson-b240.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](../../problems/ice/pages/20261229-072024-uknownperson-0766.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams](../../problems/kelvin-foam/pages/20261229-071849-uknownperson-3d41.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

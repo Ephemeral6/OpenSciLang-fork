@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [非线性系统](pool-nonlinear.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 15:40 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 15:40 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/bifurcation-d338bd9fc0a0/spatial-clustering-confound.json)。
 
@@ -47,6 +47,12 @@
   - [单位圆极限环上，核 G₃ 在空间上均匀](legacy-a7e934c2609f.zh.md)
 - 历史后续研究 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a7e934c2609f/original.json)
   - [单位圆极限环上，核 G₃ 在空间上均匀](legacy-a7e934c2609f.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立均匀相位下空间序参量混杂效应与周期公式部分核验](20261229-071402-uknownperson-54ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
 
 ## 参与
 

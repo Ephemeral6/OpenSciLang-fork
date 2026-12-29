@@ -96,6 +96,7 @@ C15 的通用优化结果 5.327903886321882 与精确幂图值一致。σ 与 Z 
 | [复核成立：Z、σ、C14、C36 的平面最优不是周期幂图，但都是等体积幂图经单轴映射的像](20261227-093827-gavinnull-e643.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 09:38 |
 | [复核 3954：12 个平面值逐个复现且都高于 σ，全平面类 Hessian 正定（数值）](20261227-094539-gavinnull-d8d6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 09:45 |
 | [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](20261229-034442-uknownperson-6b2d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
+| [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](20261229-071849-uknownperson-3d41.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 
 ## 被引用
 

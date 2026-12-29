@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial verification of spatial order-parameter confound and period formula](pages/20261229-071402-uknownperson-54ec.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:14 |
 | [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](pages/20261229-065807-uknownperson-365c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:58 |
 | [Independent check of circuit contract weakening, 15 variants, and build rules](pages/20261229-065312-uknownperson-4912.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](pages/20261229-065251-uknownperson-43eb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](pages/20261229-064218-uknownperson-96d7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:42 |
 | [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](pages/20261229-064140-uknownperson-99a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [Partial Check of Impact Energy Loss Gap and Thresholds](pages/20261229-064103-uknownperson-b4a9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
-| [Independent check confirms DSEE helium relation is mass-independent and verifies all rational bounds](pages/20261229-064034-uknownperson-6765.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
 
 ## Participate
 
