@@ -1,0 +1,28 @@
+[1] MDPI JATS XML check (Appl. Sci. 2020, 10, 8242)
+  bytes=117120, sha16=1378fbbf297ad716
+  license: ['creativecommons.org/licenses/by/4.0/']
+  kw '4.718': 2
+  kw '13.13': 1
+  kw '1.65': 3
+  kw 'arctg': 0
+  kw 'Table 1': 3
+  kw 'reversal': 12
+  Table 1 rows:
+    ['Dimensionless Time', '&#x3C8; m', '&#x3B4;', '&#x3B8; c']
+    ['500.0', '5.019 &#xD7; 10 &#x2212; 1', '1.037 &#xD7; 10 &#x2212; 1', '6.141']
+    ['521.8', '4.547 &#xD7; 10 &#x2212; 1', '5.404 &#xD7; 10 &#x2212; 2', '2.942']
+    ['530.0', '4.960 &#xD7; 10 &#x2212; 1', '6.910 &#xD7; 10 &#x2212; 3', '4.124']
+  Eq. (10) stripped: (10) &#x3C8; i * = &#x3C8; m + A &#xB7; s i n ( i &#x3C0; / 4 ) + B &#xB7; c o s ( i &#x3C0; / 4 ) ; &#x3B4; = A 2 + B 2 , &#x3B8; c = a r c t g A B
+
+[2] Exact rational Nu gain & half-ULP rounding bounds
+  Nu: 2359/500 -> 1313/100; exact gain=6565/2359 (2.782959); divmod=( 2782958, 4156 )
+  half-ULP interval: [2.781604, 2.784314]
+  (Nu-1) convective gain: 6065/1859 (3.262507)
+
+[3] 8-probe azimuthal least squares: atan(A/B) vs atan2(A, B) on Table 1 rows
+  t=500.0 (control, B>0)  : B=+0.10265, atan=-0.142 (mod2pi=6.141), atan2_mod2pi=6.141, delta=0.1037
+  t=521.8 (B<0)           : B=-0.05297, atan=-0.200 (mod2pi=6.084), atan2_mod2pi=2.942, delta=0.05404
+  t=530.0 (B<0)           : B=-0.00384, atan=+0.982 (mod2pi=0.982), atan2_mod2pi=4.124, delta=0.00691
+  Negative controls: uniform delta=4.57e-17, pure m=2 delta=6.28e-17
+
+ALL CHECKS PASSED.
