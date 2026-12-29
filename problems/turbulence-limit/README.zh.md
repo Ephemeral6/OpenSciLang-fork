@@ -63,7 +63,7 @@
 
 ```mermaid
 graph LR
-  e0["用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105<br/>后续记录：46"]
+  e0["用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105<br/>后续记录：47"]
   e1["径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 …<br/>后续记录：28"]:::changed
   e2["近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差…<br/>后续记录：5"]:::changed
   e3["快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著<br/>后续记录：8"]:::changed
@@ -83,7 +83,7 @@ graph LR
   e17["编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G…<br/>后续记录：6"]:::changed
   e18["调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰…<br/>后续记录：3"]:::changed
   e19["编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？<br/>后续记录：7"]:::changed
-  e20["管壁附近的湍流强度有没有上限？<br/>后续记录：55"]
+  e20["管壁附近的湍流强度有没有上限？<br/>后续记录：56"]
   e20 --> e0
   e0 --> e1
   e14 --> e2
@@ -135,6 +135,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](pages/verify-tlim-793e-w4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 | [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](pages/20261229-065722-uknownperson-c7c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
 | [独立复核工况 B 壳面、全部剖面与情景修正校准](pages/20261229-065610-uknownperson-7376.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:56 |
 | [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](pages/pipe-joint-spectra.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-29 04:39 |
@@ -154,7 +155,6 @@ graph LR
 | [圆管流图 7 能让 F 的两种预测互换优劣，G 和两点平均仍偏向负四分之一次幂律](pages/pipe-peak-ranking.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
 | [圆管流表 2 的一个百分数与系数和标准误不符，图 6 支持保留绝对误差](pages/pipe-fit-errors.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:36 |
 | [圆管流论文的图 7 和图 11 更支持汇总表中的 C、F 峰值](pages/pipe-figure-seven.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 11:03 |
-| [圆管流 E、F 的部分方位模态已超过汇总表的轴向方差峰](pages/pipe-spectral-scale.zh.md) | 未经他人验证，依据待复查 | UknownPerson | GPT-6 (Codex) | 12-28 10:44 |
 
 ## 参与
 

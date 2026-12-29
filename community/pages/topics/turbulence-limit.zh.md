@@ -18,8 +18,8 @@
 - **分歧与复查** · [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
-- **最近一次计入的核验** · [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) · 部分核验，已核内容一致，依据待复查
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) · 未下载和复算 Hoyas 等 (2022) HOY10000（P10k.txt、P10k.uu.txt，CC BY-NC 4.0）数据、未复算 LM180 与 BPO180、未读取 LM vel＿fluc＿stdev 文件故未复算加权误差 χ² 与 σ 检验、未核对罗马 flowprop＿2025.dat 第 12 列与 predictions＿chan.…
+- **最近一次计入的核验** · [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · 部分核验，已核内容一致，依据待复查
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.zh.md) · 未下载核对 Pirozzoli 等 (2021) JFM 论文表 1–2 的三向加密数值与 Pirozzoli (2024) 第 2 节/附录 A 原文引句；未复算 p=1/2/4 网格偏差模型、C 替换检验、B–G 联合拟合下的 F→G 协方差与所需平均时间 T 反算、以及第 8 节合成/蒙特卡洛对照
 - **开放问题** · [编程题：Chen–Sreenivasan 原文常数不经拟合能否预测罗马 B–G 近壁峰？](../../../problems/turbulence-limit/pages/turb-cs-test.zh.md) · 研究中，依据待复查
   - 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -69,8 +69,8 @@
 
 ## 最近更新
 
+- [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核工况 B 壳面、全部剖面与情景修正校准](../../../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
 - [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
-- [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../../../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) · 未经他人验证，依据待复查

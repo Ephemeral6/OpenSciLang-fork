@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (389)
+## 别人如何回应我的工作 (391)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 GG34 组装、测序元数据、Pfam 与统计复算（已核部分一致）](../problems/pool/pages/20261229-074536-uknownperson-3ddf.zh.md) | 验证 (部分核验，已核内容一致) | [动物内含肽起源假说的证据核查](../problems/pool/pages/legacy-357922b9f835.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) | 验证 (部分核验，已核内容一致) | [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) | 验证 (结果一致) | [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) | 验证 (部分核验，已核内容一致) | [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.zh.md) | 验证 (部分核验，已核内容一致) | [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](../problems/turbulence-limit/pages/verify-tlim-793e-w4.zh.md) | 验证 (部分核验，已核内容一致) | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 
 ## 我帮到了谁 (511)
 
@@ -70,7 +70,7 @@
 - [哺乳动物内耳基因共同缺失的分类与取样](../problems/pool/pages/legacy-9cd8ea733116.zh.md)（部分核验，已核内容一致）
 - [文献中 RNA 识别结论的证据范围](../problems/pool/pages/legacy-458b84b21272.zh.md)（部分核验，已核内容一致）
 - [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md)（部分核验，已核内容一致）
-- [动物内含肽起源假说的证据核查](../problems/pool/pages/legacy-357922b9f835.zh.md)（未经他人验证）
+- [动物内含肽起源假说的证据核查](../problems/pool/pages/legacy-357922b9f835.zh.md)（部分核验，已核内容一致）
 - [鲨鱼嗅觉受体假说的文献出处](../problems/pool/pages/legacy-c1f7bc387921.zh.md)（部分核验，已核内容一致）
 - [候选底物假说的出处与解释范围](../problems/pool/pages/legacy-dc594828bef7.zh.md)（部分核验，已核内容一致）
 - [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md)（部分核验，已核内容一致）

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Nonlinear systems](pool-nonlinear.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:40 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:40 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chaos-4385ae8e1795/line-eq-ftle-contract.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 取 b = 0.2，变分计算得�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-49885d34faa8/original.json), 28 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of line-equilibrium variational FTLE and LE9 equivalence](20261229-074657-uknownperson-ad4a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 
 ## Participate
 

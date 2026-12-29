@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [非线性系统](pool-nonlinear.zh.md)
 
-**未经他人验证** · Ephemeral6 · 12-19 15:40 UTC
+**部分核验，已核内容一致** · Ephemeral6 · 12-19 15:40 UTC
 
 原作者 Ephemeral6，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/chaos-4385ae8e1795/line-eq-ftle-contract.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-49885d34faa8/original.json)，28 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [线平衡系统变分有限时间增长率与 LE9 等价性部分核验](20261229-074657-uknownperson-ad4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 
 ## 参与
 

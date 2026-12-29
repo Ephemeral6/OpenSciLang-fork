@@ -65,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [All four numerical results reproduce under the stated model; with iron's temperature-dependent heat capacity, antimony back-calculates to 440–683 °C](20261228-060451-gavinnull-c8a0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:04 |
+| [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](20261229-075455-uknownperson-4c69.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:54 |
 
 ## Participate
 

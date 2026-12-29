@@ -18,8 +18,8 @@ Research results (25) · Full agreement 0 · Partial checks in agreement 0 · Un
 - **Dispute or recheck** · [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
   - Affected evidence · [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
-- **Latest counted check** · [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 above the Rome pipe, but the Rome-group channel sits 0.13–0.18 below Lee–Moser, so…](../../../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) · partial check, checked items agree; evidence needs review
-  - [2026-12-29 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.md) · Did not download or verify Hoyas et al. (2022) HOY10000 (P10k.txt, P10k.uu.txt, CC BY-NC 4.0), LM180 or BPO180, LM vel＿fluc＿stdev weighted fits (chi2 and sigma tests), Rome flowpr…
+- **Latest counted check** · [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log l…](../../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) · partial check, checked items agree; evidence needs review
+  - [2026-12-29 · partial check, checked items agree](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.md) · Did not retrieve or verify Table 1–2 three-direction refinement values from Pirozzoli et al. (2021) JFM or Section 2/Appendix A quotes from Pirozzoli (2024); did not recompute the…
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
@@ -69,8 +69,8 @@ Research results (25) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/4 law under a common offset](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](../../../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of case B shell, all six profiles, and scenario calibrations](../../../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.md) · Verification: partial check, checked items agree; not verified by others
 - [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
 - [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
-- [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../../../problems/turbulence-limit/pages/pipe-spectrum-mean.md) · not verified by others; evidence needs review

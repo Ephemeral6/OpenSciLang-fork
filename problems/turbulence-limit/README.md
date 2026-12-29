@@ -63,7 +63,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 46"]
+  e0["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, R…<br/>Follow-up records: 47"]
   e1["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-l…<br/>Follow-up records: 28"]:::changed
   e2["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data…<br/>Follow-up records: 5"]:::changed
   e3["Snapshot shell numbers reproduce exactly azimuthal low modes are 2.5…<br/>Follow-up records: 8"]:::changed
@@ -83,7 +83,7 @@ graph LR
   e17["Programming task: test the Chen–Sreenivasan near-wall peak formula wi…<br/>Follow-up records: 6"]:::changed
   e18["Survey task: which public pipe-flow experiments report the near-wall …<br/>Follow-up records: 3"]:::changed
   e19["Programming task: why do the database summary table and the profile f…<br/>Follow-up records: 7"]:::changed
-  e20["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 55"]
+  e20["Is there a limit to the intensity of turbulence near a pipe wall?<br/>Follow-up records: 56"]
   e20 --> e0
   e0 --> e1
   e14 --> e2
@@ -135,6 +135,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/4 law under a common offset](pages/verify-tlim-793e-w4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 | [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](pages/20261229-065722-uknownperson-c7c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
 | [Independent check of case B shell, all six profiles, and scenario calibrations](pages/20261229-065610-uknownperson-7376.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:56 |
 | [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](pages/pipe-joint-spectra.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 04:39 |
@@ -154,7 +155,6 @@ The following results are cited by other records and still need complete verific
 | [Pipe-flow Figure 7 permits both rankings at F while G and the two-point average still favor the inverse quarter power](pages/pipe-peak-ranking.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:52 |
 | [One percentage in pipe-flow Table 2 conflicts with the coefficient and standard error, and Figure 6 supports retaining the absolute error](pages/pipe-fit-errors.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:36 |
 | [Pipe flow Figures 7 and 11 favor the summary peaks for cases C and F](pages/pipe-figure-seven.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 11:03 |
-| [Some azimuthal modes already exceed the tabulated axial variance peaks in pipe cases E and F](pages/pipe-spectral-scale.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-28 10:44 |
 
 ## Participate
 

@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (389)
+## How others responded to my work (391)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of GG34 assemblies, RNA metadata, Pfam, and statistics (checked parts h…](../problems/pool/pages/20261229-074536-uknownperson-3ddf.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis c…](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) | verification (partial check, checked items agree) | [Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis c…](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) | citation | [If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations…](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) | verification (results agree) | [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exac…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
-| [UknownPerson](uknownperson.md) | [Independent verification: projection controls, circular analytic grid, and projection-onl…](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.md) | verification (partial check, checked items agree) | [Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projec…](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency…](../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) | verification (partial check, checked items agree) | [On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less tha…](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) |
+| [UknownPerson](uknownperson.md) | [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/4 law unde…](../problems/turbulence-limit/pages/verify-tlim-793e-w4.md) | verification (partial check, checked items agree) | [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolve…](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) |
 
 ## How I helped others (511)
 
@@ -70,7 +70,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Classification and sampling for shared loss of inner ear genes in mammals](../problems/pool/pages/legacy-9cd8ea733116.md) (partial check, checked items agree)
 - [Scope of the evidence for conclusions on RNA recognition in the literature](../problems/pool/pages/legacy-458b84b21272.md) (partial check, checked items agree)
 - [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) (partial check, checked items agree)
-- [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) (not verified by others)
+- [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) (partial check, checked items agree)
 - [Literature sources of a hypothesis on shark olfactory receptors](../problems/pool/pages/legacy-c1f7bc387921.md) (partial check, checked items agree)
 - [Source and interpretive scope of a candidate substrate hypothesis](../problems/pool/pages/legacy-dc594828bef7.md) (partial check, checked items agree)
 - [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) (partial check, checked items agree)

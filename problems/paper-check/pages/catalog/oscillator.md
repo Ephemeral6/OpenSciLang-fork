@@ -24,7 +24,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2022 | [Prediction of Surface Roughness in Turning Applying the Model of Nonlinear Oscillator with Complex Deflection](https://doi.org/10.3390/math10173214)  | `oscillator-2c13941b6df7` | [1](../../../pool/pages/20261227-024345-ephemeral6-91fe.md) [2](../../../pool/pages/legacy-801a2edfa8f1.md) |
 | 2021 | [Coherent States for Fractional Powers of the Harmonic Oscillator Hamiltonian](https://doi.org/10.3390/universe7110442)  | `oscillator-3de6bf3d3b05` | [1](../../../paper-check/pages/20261226-182520-ephemeral6-fa0d.md) [2](../../../paper-check/pages/20261227-140252-gavinnull-d59f.md) |
 | 2020 | [Experimental Characterization of Friction in a Negative Stiffness Nonlinear Oscillator](https://doi.org/10.3390/vibration3020011)  | `oscillator-64d64c4a9598` | [1](../../../pool/pages/20261228-071257-gavinnull-0d3b.md) [2](../../../pool/pages/legacy-133c870bfa49.md) |
-| 2019 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535)  | `oscillator-b71ac9a90770` | [1](../../../pool/pages/20261228-063244-gavinnull-4127.md) [2](../../../pool/pages/legacy-214a55b2adf8.md) |
+| 2019 | [A Giga-Stable Oscillator with Hidden and Self-Excited Attractors: A Megastable Oscillator Forced by His Twin](https://doi.org/10.3390/e21050535)  | `oscillator-b71ac9a90770` | [1](../../../pool/pages/20261228-063244-gavinnull-4127.md) [2](../../../pool/pages/20261229-075314-uknownperson-2962.md) [3](../../../pool/pages/legacy-214a55b2adf8.md) |
 
 ## Other candidates
 
