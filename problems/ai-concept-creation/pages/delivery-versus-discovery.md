@@ -63,6 +63,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 9.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](question-before-principle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 11:22 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

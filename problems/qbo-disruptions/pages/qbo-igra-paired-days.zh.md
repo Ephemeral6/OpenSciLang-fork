@@ -130,6 +130,10 @@ python plot.py out new-calendar.png
 
 直接和间接引用的结果中，有 1 条尚待完整验证。
 
+## 被引用
+
+- [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](../../ai-concept-creation/pages/question-before-principle.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

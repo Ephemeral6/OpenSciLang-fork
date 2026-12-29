@@ -164,6 +164,7 @@ Results cited directly or indirectly still awaiting complete verification: 8.
 
 - [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named Frontier Models](discovery-hard-principle-easy.md)
 - [Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharply Reduce Confounder Traps](named-models-noisy-paradigm.md)
+- [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](question-before-principle.md)
 
 ## Participate
 

@@ -164,6 +164,7 @@
 
 - [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](discovery-hard-principle-easy.zh.md)
 - [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](named-models-noisy-paradigm.zh.md)
+- [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](question-before-principle.zh.md)
 
 ## 参与
 

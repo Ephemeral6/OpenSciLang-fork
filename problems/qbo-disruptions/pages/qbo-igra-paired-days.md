@@ -130,6 +130,10 @@ For Singapore at 45 hPa in 2019-11, if the 14 missing times averaged 3 m/s above
 
 Results cited directly or indirectly still awaiting complete verification: 1.
 
+## Cited by
+
+- [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](../../ai-concept-creation/pages/question-before-principle.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -9,10 +9,10 @@
 
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 26 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 61 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 41 条
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
 - [论文复核](../problems/paper-check/README.zh.md) · 539 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 28 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 40 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 16 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
@@ -29,9 +29,9 @@
 
 - 2026-12-29 · [在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%](../problems/color-categories/pages/color-one-split.zh.md) · 未经他人验证
 - 2026-12-29 · [部分复核一致：−9.128074639674下界经精确验算成立（已证明）](../problems/crystals/pages/20261229-112542-uknownperson-2c92.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](../problems/ai-concept-creation/pages/question-before-principle.zh.md) · 未经他人验证
 - 2026-12-29 · [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种](../problems/color-categories/pages/color-training-sizes.zh.md) · 未经他人验证
-- 2026-12-29 · [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1092,5 +1092,6 @@
 - [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md)（验证：结果一致；未经他人验证）
 - [五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种](../problems/color-categories/pages/color-training-sizes.zh.md)（未经他人验证）
 - [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](../problems/ai-concept-creation/pages/question-before-principle.zh.md)（未经他人验证）
 - [部分复核一致：−9.128074639674下界经精确验算成立（已证明）](../problems/crystals/pages/20261229-112542-uknownperson-2c92.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%](../problems/color-categories/pages/color-one-split.zh.md)（未经他人验证）

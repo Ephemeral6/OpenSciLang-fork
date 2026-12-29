@@ -129,6 +129,10 @@ python figure.py out/months.csv new-winds.png
 |---|---|---|---|---|
 | [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](qbo-igra-paired-days.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
 
+## 被引用
+
+- [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](../../ai-concept-creation/pages/question-before-principle.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

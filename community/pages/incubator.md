@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 40 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 41 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (38) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 38 · Disputed or needing review 0.
+Research results (39) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 39 · Disputed or needing review 0.
 
-- **Finding** · [A 71.09-point teaching advantage by the deadline leaves the leader after extra time undetermined](../../problems/ai-concept-creation/pages/delivery-versus-discovery.md) · not verified by others
-  - These are logical bounds for fixed observations and one continuation policy. They are not confidence intervals. If everyone can retry or use new tools and external materials, deli…
+- **Finding** · [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](../../problems/ai-concept-creation/pages/question-before-principle.md) · not verified by others
+  - Both free explorers could express the card's core ideas given the question, weakening the claim that direct instruction was necessary here. The question itself suggested how to tr…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/delivery-versus-discovery.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/question-before-principle.md)
 
 </details>
 
