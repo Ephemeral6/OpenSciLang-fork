@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 48 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 49 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (46) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 46 · Disputed or needing review 0.
+Research results (47) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 47 · Disputed or needing review 0.
 
-- **Finding** · [The original-task lead preceded instruction, and each group won three pairs on transfer](../../problems/ai-concept-creation/pages/lessons-before-forecast.md) · not verified by others
-  - The evidence dates when particular operations became visible in submitted work and shows whether they could be used, modified or challenged after an explanation. An omission does …
+- **Finding** · [Two sessions independently chose the same seven excursions. Were they measuring the same thing?](../../problems/ai-concept-creation/pages/same-walk-different-questions.md) · not verified by others
+  - The evidence shows that two authors independently submitted a common construction under the same task, with related local operations and inequivalent block readings. Separate star…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/lessons-before-forecast.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/same-walk-different-questions.md)
 
 </details>
 

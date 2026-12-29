@@ -61380,5 +61380,59 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-add-speaker.md"
+ },
+ {
+  "id": "same-walk-different-questions",
+  "problem": "ai-concept-creation",
+  "title": "两个会话独立想出同样的七次往返，测到的是同一件事吗？",
+  "titles": {
+   "en": "Two sessions independently chose the same seven excursions. Were they measuring the same thing?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-193709",
+  "up": "lessons-before-forecast",
+  "uses": [
+   "lessons-before-forecast",
+   "collective-answer-loss",
+   "collective-answer-timing",
+   "unasked-covariance"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 25,
+  "files": [
+   "assay.py",
+   "audit_x.py",
+   "base.py",
+   "cuts.json",
+   "exchanges.json",
+   "expansion.py",
+   "guide.md",
+   "initial-lock.json",
+   "initial-results.json",
+   "initial-windows.csv",
+   "known0.py",
+   "later-lock.json",
+   "later.py",
+   "later.zh.md",
+   "notes.json",
+   "packet.json",
+   "prepare.py",
+   "readings-initial.json",
+   "readings.py",
+   "readings.zh.md",
+   "received.json",
+   "reviewed.json",
+   "unpack.py",
+   "variety-1.json",
+   "variety.py",
+   "verify_initial.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/same-walk-different-questions.md"
  }
 ]

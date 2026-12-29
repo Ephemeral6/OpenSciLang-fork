@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 49 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 29 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 5 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 48 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 63 条
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
 - [论文复核](../problems/paper-check/README.zh.md) · 539 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [两个会话独立想出同样的七次往返，测到的是同一件事吗？](../problems/ai-concept-creation/pages/same-walk-different-questions.zh.md) · 未经他人验证
 - 2026-12-29 · [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../problems/color-categories/pages/color-add-speaker.zh.md) · 未经他人验证
 - 2026-12-29 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
 - 2026-12-29 · [受教组在原题上的领先早于授课，换题后两组各赢三对](../problems/ai-concept-creation/pages/lessons-before-forecast.zh.md) · 未经他人验证
 - 2026-12-29 · [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](../problems/qbo-disruptions/pages/qbo-sampling-envelope.zh.md) · 未经他人验证
-- 2026-12-29 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](../problems/ai-concept-creation/pages/collective-answer-timing.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1111,3 +1111,4 @@
 - [受教组在原题上的领先早于授课，换题后两组各赢三对](../problems/ai-concept-creation/pages/lessons-before-forecast.zh.md)（未经他人验证）
 - [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md)（未经他人验证）
 - [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../problems/color-categories/pages/color-add-speaker.zh.md)（未经他人验证）
+- [两个会话独立想出同样的七次往返，测到的是同一件事吗？](../problems/ai-concept-creation/pages/same-walk-different-questions.zh.md)（未经他人验证）

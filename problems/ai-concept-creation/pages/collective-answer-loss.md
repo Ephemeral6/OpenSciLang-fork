@@ -113,6 +113,7 @@ Results cited directly or indirectly still awaiting complete verification: 21.
 ## Cited by
 
 - [The original-task lead preceded instruction, and each group won three pairs on transfer](lessons-before-forecast.md)
+- [Two sessions independently chose the same seven excursions. Were they measuring the same thing?](same-walk-different-questions.md)
 
 ## Participate
 
