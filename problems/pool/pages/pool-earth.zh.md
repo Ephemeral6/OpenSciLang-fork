@@ -190,7 +190,7 @@
 | [Visibility-derived aerosol optical depth over global land from 1959 to 2021](https://doi.org/10.5194/essd-16-3233-2024) | [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](legacy-95bb45e73b0b.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Volcanic stratospheric sulfur injections and aerosol optical depth during the Holocene (past 11 500 years) from a bipol…](https://doi.org/10.5194/essd-14-3167-2022) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](legacy-ba7383bcc6be.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Wind-Induced Seismic Noise and Stable Resonances Reveal Ice Shelf Thickness at Pine Island Glacier](https://doi.org/10.3390/jmse14010036) | [在指定容差内，松岛浮冰架的两个谱峰同时符合双自由端和双固定端](legacy-7df4941b1718.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
-| [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021) | [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](legacy-8b318ec4a01a.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [icepack: a new glacier flow modeling package in Python, version 1.0](https://doi.org/10.5194/gmd-14-4593-2021) | [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](legacy-8b318ec4a01a.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 
 ## 后续研究
 
@@ -309,6 +309,7 @@
 | [核对UTrack论文清单及公式脚本证实记录限定于三种组合与均匀蒸发对照](20261229-040327-uknownperson-50c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [核实 Fiddes (2024) 双模型SHAP、调参CV与符号矛盾](20261229-040332-uknownperson-6441.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [验证确认 Keshtgar 等（2024）dp[::-1] 质量权重反转、图 12 结论反转、式 (4)/式 (2) 偏差及图 9e/MYSTIC/O2-CO2 缺陷](20261229-040404-uknownperson-b7b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
+| [独立复核icepack v1.0审计：4×剪切、图4质量、LW与BFGS均一致](20261229-040520-uknownperson-6c88.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 | [验证确认 GPTCast（2025）消融混淆、CSV 泄漏、SAL/auto_pad 缺陷与 LINDA KL 衰减](20261229-040904-uknownperson-8e0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 
 ## 参与

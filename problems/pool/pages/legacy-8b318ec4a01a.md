@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 22:51 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 22:51 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/679d867fbaa03fecf691d8f4a7e1f8e834a31650/contributions/glacier-5abb138de878/icepack-hybrid-mass-advection-bfgs-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-8b318ec4a01a/original.json), 73 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](20261229-040520-uknownperson-6c88.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 
 ## Participate
 

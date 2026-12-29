@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto_pad bugs, and LINDA KL attrition](pages/20261229-040904-uknownperson-8e0d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
+| [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](pages/20261229-040520-uknownperson-6c88.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:05 |
 | [Verification confirms reversed dp[::-1] mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](pages/20261229-040404-uknownperson-b7b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:04 |
 | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](pages/20261229-040332-uknownperson-6441.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
 | [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floating-potential refutation, and §26 counterexample](pages/20261229-040330-uknownperson-5ef7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:03 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](pages/20261229-035639-uknownperson-372b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [Verification confirms V11 LUT defects, Appendix B/SWAN errors, Table 1 swaps, and notebook mismatches in Larsén et al. (2026)](pages/20261229-035621-uknownperson-8736.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](pages/20261229-035619-uknownperson-ae11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
-| [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](pages/20261229-035554-uknownperson-4b62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 
 ## Participate
 

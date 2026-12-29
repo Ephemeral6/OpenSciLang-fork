@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 219 · Unchecked 188 · Disputed or needing review 27.
+Research results (530) · Full agreement 96 · Partial checks in agreement 220 · Unchecked 187 · Disputed or needing review 27.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -134,7 +134,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs, and LINDA KL attrition](../../../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](../../../problems/pool/pages/20261229-040520-uknownperson-6c88.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](../../../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../../../problems/pool/pages/20261229-040332-uknownperson-6441.md) · Verification: partial check, checked items agree; not verified by others
 - [Checking the UTrack paper, manifest, and script confirms the record is bounded to three combinations and a uniform-evaporation control](../../../problems/pool/pages/20261229-040327-uknownperson-50c7.md) · Verification: partial check, checked items agree; not verified by others
-- [Verifying Gardner et al. (2023) GEMB: MO Bugs, SmbFAC /1000, and Eqs. 7–8 Confirmed](../../../problems/pool/pages/20261229-040320-uknownperson-765c.md) · Verification: partial check, checked items agree; not verified by others

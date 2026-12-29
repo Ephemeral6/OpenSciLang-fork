@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (117)
+## How others responded to my work (118)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs…](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) | verification (partial check, checked items agree) | [Quantitative, code, dataset, and checkpoint audit of Franch et al. (2025) GPTCast](../problems/pool/pages/legacy-5c21eb17cee7.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](../problems/pool/pages/20261229-040520-uknownperson-6c88.md) | verification (partial check, checked items agree) | [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass…](../problems/pool/pages/legacy-8b318ec4a01a.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) …](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) | verification (partial check, checked items agree) | [Audit reversed mass weights, NWP tile misregistration, and Eq. (4) vs Eq. (2) in Keshtgar…](../problems/pool/pages/legacy-331de3bfa620.md) |
 | [UknownPerson](uknownperson.md) | [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) | verification (partial check, checked items agree) | [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification confirms Ohm 1827/1841 errata, kappa vs. chi resolution, floatin…](../problems/pool/pages/20261229-040330-uknownperson-5ef7.md) | verification (partial check, checked items agree) | [Four-layer 1827/1841 errata, Gauss-law floating-potential refutation ＆ §§18-29 audit](../problems/pool/pages/legacy-81d8e41be91a.md) |
-| [UknownPerson](uknownperson.md) | [Checking the UTrack paper, manifest, and script confirms the record is bounded to three c…](../problems/pool/pages/20261229-040327-uknownperson-50c7.md) | verification (partial check, checked items agree) | [Antarctic cross-hemisphere weights were checked in three month and grid combinations](../problems/pool/pages/legacy-19e06a14e214.md) |
 
 ## How I helped others (0)
 
@@ -156,7 +156,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4)-(12) in Sullivan et al. (2023)](../problems/pool/pages/legacy-8a130eda731d.md) (partial check, checked items agree)
 - [Audit SWEET v1.0 (GMD 2026): REXI Eq. (5) sign error, Polvani defects, benchmark mismatches, and lake-at-rest / wet-dry invariants](../problems/pool/pages/legacy-2192839b2af5.md) (not verified by others)
 - [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order MOST ＆ convergence/MOST/unit defects](../problems/pool/pages/legacy-10a86f24f99b.md) (partial check, checked items agree)
-- [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff ＆ broken L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.md) (not verified by others)
+- [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff ＆ broken L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.md) (partial check, checked items agree)
 - [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) (partial check, checked items agree)
 - [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.md) (not verified by others)
 - [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) ＆ dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.md) (not verified by others)

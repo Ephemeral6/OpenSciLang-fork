@@ -12178,7 +12178,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45332,6 +45332,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-040404-uknownperson-b7b2.md"
+ },
+ {
+  "id": "20261229-040520-uknownperson-6c88",
+  "problem": "pool",
+  "title": "独立复核icepack v1.0审计：4×剪切、图4质量、LW与BFGS均一致",
+  "titles": {
+   "en": "Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040520",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-8b318ec4a01a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040520-uknownperson-6c88.md"
  },
  {
   "id": "20261229-040904-uknownperson-8e0d",
