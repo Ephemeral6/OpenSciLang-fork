@@ -110,6 +110,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 ## Cited by
 
 - [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](20261228-134257-gavinnull-f18c.md)
+- [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](20261229-032745-uknownperson-9995.md)
 
 ## Participate
 

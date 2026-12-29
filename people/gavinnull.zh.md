@@ -25,21 +25,21 @@
 
 - 2026-12-28 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 未经他人验证
 - 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 未经他人验证
-- 2026-12-28 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 未经他人验证
+- 2026-12-28 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) · 未经他人验证
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (289)
+## 别人如何回应我的工作 (292)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) | 验证 (部分核验，已核内容一致) | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 验证 (部分核验，已核内容一致) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 引用 | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) | 引用 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [用五个较低雷诺数工况的系数预测最高工况，方位和轴向的平方脉动误差都下降](../problems/turbulence-limit/pages/pipe-shell-g.zh.md) | 引用 | [27ed 的数字与三项主要结论重现，但“任何估计下 σ1 都大于 S2”在 G 上不成立](../problems/turbulence-limit/pages/20261227-151124-gavinnull-9410.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -528,7 +528,7 @@
 - [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](../problems/paper-check/pages/20261228-083343-gavinnull-8926.zh.md)（未经他人验证）
 - [复核相符：两篇综述都没有同时写明层数与归一化的量，350 000 的出处也已核实](../problems/pool/pages/20261228-083719-gavinnull-0025.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：原文中 PFM 写入区 −0.06% 与 +0.06%，相差 0.12 个百分点](../problems/pool/pages/20261228-083822-gavinnull-3a52.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)（未经他人验证）；他人的后续研究：[通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md)
+- [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md)（部分核验，已核内容一致）；他人的后续研究：[通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](../problems/paper-check/pages/20261228-132657-uknownperson-c7bf.zh.md)
 - [部分相符：25/30 行 PF 在 2.2% 内成立，附件式 (2) 抄录与原式不同](../problems/pool/pages/20261228-084240-gavinnull-1b3b.zh.md)（验证：部分一致；未经他人验证）
 - [复核一致：Table 1 列名写“电导率”，数值单位却是电阻率的 Ω·m](../problems/pool/pages/20261228-084326-gavinnull-77e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算相符：⟨N⟩=mΩ⟨x²⟩/ℏ 中误代 Hz 使声子数变为 1/(2π)](../problems/pool/pages/20261228-084356-gavinnull-8f77.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -569,8 +569,8 @@
 - [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.zh.md)（部分核验，已核内容一致）
 - [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](../problems/pool/pages/20261228-114755-gavinnull-4a08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md)（部分核验，已核内容一致）
-- [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)（部分核验，已核内容一致）
+- [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md)
 - [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md)（未经他人验证）
-- [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)（未经他人验证）
+- [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)（部分核验，已核内容一致）
 - [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md)（未经他人验证）
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md)（未经他人验证）

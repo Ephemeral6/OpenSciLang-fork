@@ -7,7 +7,7 @@
 
 ## Crystallization review
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 3D Lennard-Jones 12–6, counting each unordered pair once. Bounds must cover every finite set of distinct points. HCP reference ≈ −8.611070. This synthesis recomputes from indexed evidence. Each status applies to its own source.
 
@@ -45,7 +45,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 - Check the claim and its scope · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · not verified by others
 - Check the claim and its scope · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
-- Check the claim and its scope · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
+- Check the claim and its scope · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · partial check, checked items agree
 - Check the claim and its scope · [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reac…](../../../problems/crystals/pages/20261228-132358-gavinnull-99cb.md) · not verified by others
 - Check the claim and its scope · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](../../../problems/crystals/pages/20261228-125222-gavinnull-d058.md) · partial check, checked items agree
 - Check the claim and its scope · [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 unattained (numerical)](../../../problems/crystals/pages/lj-force-balanced-limit.md) · not verified by others
@@ -122,8 +122,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](../../../problems/crystals/pages/20261229-032745-uknownperson-9995.md) · Verification: partial check, checked items agree; not verified by others
 - [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · not verified by others
 - [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
-- [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · not verified by others
+- [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument fails for 12-6 (proved)](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) · partial check, checked items agree
 - [Partial verification holds: the rational 5-atom arrangement lies strictly below FCC by at least 6.12×10⁻⁴ (proved)](../../../problems/crystals/pages/20261228-134112-uknownperson-d978.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of d058: force-balance bound ＞ 0.738863 and 0.7675 witness (proved)](../../../problems/crystals/pages/20261228-133943-uknownperson-cb4c.md) · Verification: partial check, checked items agree; not verified by others

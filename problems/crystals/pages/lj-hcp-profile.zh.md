@@ -357,6 +357,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [加上维里转移仍不能让间距局部下限达到 HCP：任意乘子下至少低 1.8×10⁻⁴（已证明）](20261226-151302-gavinnull-b63b.zh.md)
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](20261228-134257-gavinnull-f18c.zh.md)
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](20261228-144232-gavinnull-25d8.zh.md)
+- [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](20261229-032745-uknownperson-9995.zh.md)
 
 ## 参与
 

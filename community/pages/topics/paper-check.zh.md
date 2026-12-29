@@ -11,7 +11,7 @@
 
 **研究目标**　依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 96 项，部分核验相符 157 项，尚待核验 256 项，有分歧或需复查 21 项。
+共 530 项研究结果。整项核验一致 96 项，部分核验相符 160 项，尚待核验 252 项，有分歧或需复查 22 项。
 
 - **研究结果** · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
   - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据上做的完整窗口计算，未必能在 2023-0…
@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../../../problems/pool/pages/legacy-98d0077434fc.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md) · 未下载或重算 NASA CDAWeb Wind MFI 3 秒磁场原始数据（17 个短时窗与 2 个 72 小时连续流）及 Wind SWE 轨道/速度数据；未核查 Richardson-Cane 列表、Jian（1995-2009）SIR 目录 PDF 或 colorednoise.py 源码哈希；未复算 fBm（H=0.20, 0.33, 0.70, …
+- **最近一次计入的核验** · [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../../../problems/pool/pages/legacy-0bd2ce30f052.zh.md) · 已验证，结论有分歧
+  - [2026-12-29 · 部分一致](../../../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) · 原记录 C5 第 4 条称“两份 MCMC 脚本（emulator＿firststage＿mcmc.py:27-32、emulator＿secondstage＿mcmc.py:26-31）均将 5 月归为 summer”，但核对 Zenodo 存档原文件发现，仅 emulator＿firststage＿mcmc.py:30 为 5: "summer"，em…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -90,6 +90,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../../../problems/pool/pages/legacy-be0220429f34.zh.md) · 已验证，结论有分歧
+- [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../../../problems/pool/pages/legacy-0bd2ce30f052.zh.md) · 已验证，结论有分歧
 - [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../../../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) · 已验证，结论有分歧
 - [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../../../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) · 已验证，结论有分歧
 - [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../../../problems/pool/pages/legacy-d39ada33bbbb.zh.md) · 已验证，结论有分歧
@@ -127,8 +128,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../../../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) · 验证：部分一致；未经他人验证
+- [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../../../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](../../../problems/pool/pages/20261229-032919-uknownperson-4492.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](../../../problems/pool/pages/20261229-032829-uknownperson-896a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](../../../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../../../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](../../../problems/pool/pages/20261228-135247-uknownperson-ffd3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核Thwaites耦合审计：四项定量反例均复现，附脚本行号勘误](../../../problems/pool/pages/20261228-134518-uknownperson-84a1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [核验 95bb45e7：ESSD 2024 公式、表1、训练集R与趋势矛盾相符](../../../problems/pool/pages/20261228-134455-uknownperson-04ac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 02:06 UTC
+**verified, conclusions differ** · Feynman724 · 12-25 02:06 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/1d982868581606937c952b5a6aaf45840348a0ae/contributions/glacier-7d759dd5fb62/cosipy-pymc-double-counting-albedo-bug-ks-and-seb-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-0bd2ce30f052/original.json), 62 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](20261229-032937-uknownperson-f85a.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 
 ## Participate
 

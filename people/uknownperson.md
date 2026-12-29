@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 185 records
+- [Paper checks](../problems/paper-check/README.md) · 189 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 36 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 17 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 35 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 3 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 10 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 3 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
-- 2026-12-29 · [Verification of solar wind permutation entropy nominal counts, index overlap, and selected source quotes](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-28 · [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../problems/turbulence-limit/pages/pipe-ring-coverage.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../problems/turbulence-limit/pages/pipe-ring-energy.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../problems/turbulence-limit/pages/pipe-wall-gradient.md) · not verified by others; evidence needs review
-- 2026-12-28 · [Wavelength changes reduce errors in six pipe cases but do not establish an advantage over simple amplitude scaling](../problems/turbulence-limit/pages/pipe-shell-response.md) · not verified by others; evidence needs review
+- 2026-12-29 · [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](../problems/pool/pages/20261229-032937-uknownperson-f85a.md) · Verification: results partly agree; not verified by others
+- 2026-12-29 · [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions match; Nowak 1994a unchecked](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent recomputation of ice core I10 full and seven-point fits matches comparison to Figure 11](../problems/pool/pages/20261229-032919-uknownperson-4492.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and STORM plume arithmetic error](../problems/pool/pages/20261229-032829-uknownperson-896a.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](../problems/crystals/pages/20261229-032745-uknownperson-9995.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (184)
+## How I helped others (190)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Feynman724](feynman724.md) | [Verification of solar wind permutation entropy nominal counts, index overlap, and selecte…](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) | verification (partial check, checked items agree) | [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) |
-| [GavinNull](gavinnull.md) | [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a …](../problems/turbulence-limit/pages/pipe-wall-gradient.md) | citation | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
-| [Ephemeral6](ephemeral6.md) | [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometime…](../problems/turbulence-limit/pages/pipe-shell-bands.md) | citation | [The azimuthal low-mode excess of the shell variance is a coherent imprint of axially unif…](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.md) |
-| [GavinNull](gavinnull.md) | [Axially varying velocity contributes to low azimuthal correlations in pipe flow, sometime…](../problems/turbulence-limit/pages/pipe-shell-bands.md) | citation | [Independent recomputation reproduces the main Gaussian-split numbers on B-F; the azimutha…](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.md) |
-| [Feynman724](feynman724.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
+| [Feynman724](feynman724.md) | [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code cl…](../problems/pool/pages/20261229-032937-uknownperson-f85a.md) | verification (results partly agree) | [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage…](../problems/pool/pages/legacy-0bd2ce30f052.md) |
+| [GavinNull](gavinnull.md) | [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions mat…](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.md) | verification (partial check, checked items agree) | ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](../problems/paper-check/pages/20261228-083943-gavinnull-a541.md) |
+| [Feynman724](feynman724.md) | [Independent recomputation of ice core I10 full and seven-point fits matches comparison to…](../problems/pool/pages/20261229-032919-uknownperson-4492.md) | verification (partial check, checked items agree) | [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) |
+| [Feynman724](feynman724.md) | [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and S…](../problems/pool/pages/20261229-032829-uknownperson-896a.md) | verification (partial check, checked items agree) | [Zong (2022) ULF wave-particle equations, Table 1, citation premises ＆ STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.md) |
+| [GavinNull](gavinnull.md) | [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](../problems/crystals/pages/20261229-032745-uknownperson-9995.md) | verification (partial check, checked items agree) | [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel's argument…](../problems/crystals/pages/20261228-134257-gavinnull-f18c.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -462,3 +462,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../problems/turbulence-limit/pages/pipe-ring-energy.md) (not verified by others; evidence needs review)
 - [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../problems/turbulence-limit/pages/pipe-ring-coverage.md) (not verified by others; evidence needs review)
 - [Verification of solar wind permutation entropy nominal counts, index overlap, and selected source quotes](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of f18c: Theil/FT/Goel barriers and 21-neighbor config match (proved)](../problems/crystals/pages/20261229-032745-uknownperson-9995.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and STORM plume arithmetic error](../problems/pool/pages/20261229-032829-uknownperson-896a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent recomputation of ice core I10 full and seven-point fits matches comparison to Figure 11](../problems/pool/pages/20261229-032919-uknownperson-4492.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions match; Nowak 1994a unchecked](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](../problems/pool/pages/20261229-032937-uknownperson-f85a.md) (Verification: results partly agree; not verified by others)

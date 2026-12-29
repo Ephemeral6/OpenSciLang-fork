@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**863 related records** including 101 in this topic and 762 from the verification pool.
+**867 related records** including 102 in this topic and 765 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -126,10 +126,10 @@ graph LR
   e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
   e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 2"]
   e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 2"]
-  e4["Paper checks<br/>Follow-up records: 101"]
+  e4["Paper checks<br/>Follow-up records: 102"]
   e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 1"]
   e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
-  e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 2"]
+  e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 3"]
   e4 --> e0
   e4 --> e1
   e4 --> e2
@@ -246,6 +246,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions match; Nowak 1994a unchecked](pages/20261229-032927-uknownperson-d0bb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all discrepancies reproduce](pages/20261228-133753-uknownperson-b705.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
 | [Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table](pages/20261228-133636-uknownperson-ecb1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 | [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](pages/20261228-133021-uknownperson-8556.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
@@ -253,7 +254,7 @@ The following results are cited by other records and still need complete verific
 | [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr per mature tree" is not found in the source](pages/20261228-132657-uknownperson-c7bf.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:26 |
 | [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meaning](pages/20261228-131645-uknownperson-e410.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
 | [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](pages/20261228-115012-gavinnull-a306.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 11:50 |
-| ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](pages/20261228-083943-gavinnull-a541.md) | not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
+| ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA sentence](pages/20261228-083943-gavinnull-a541.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
 | [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year window; 2020–21 national rates fit a 10-year fit](pages/20261228-083343-gavinnull-8926.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.38–30.19% in kelvins; the 30.07 correction holds](pages/20261228-030308-gavinnull-3188.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
 | [Verification agrees: Table A2's column swap and the ratio-threshold result reproduce independently; three minor locator/definition issues](pages/20261228-030253-gavinnull-309b.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
@@ -265,7 +266,6 @@ The following results are cited by other records and still need complete verific
 | [Verification agrees: "150 million people and $35 trillion in 20 cities" are 136-city totals; the top 20 hold about 113 million and $26.8 trillion](pages/20261227-142447-gavinnull-2a38.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [Check agrees: −150.00479i in Table 2 of the AdS black-hole paper does not match its source; both the source and recomputation give −150.0479i](pages/20261227-142328-gavinnull-0bf6.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [Check agrees: all 5 rows of the jerk-oscillator Table 1 reproduce; T_pred fits 2π/Ω, not Eq. (3.34)](pages/20261227-142019-gavinnull-935a.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
-| [Verification holds: Table 3 of the wind-power CNN paper agrees with Fig. 8 and the gray-value example "10" should read "1 0"](pages/20261227-141010-gavinnull-120d.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:10 |
 
 ## Participate
 

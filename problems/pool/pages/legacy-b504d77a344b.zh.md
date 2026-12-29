@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 04:38 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 04:38 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/8abb8e1c9dc937ca34bf762b6e476726bed7a429/contributions/glacier-858206f610e8/naled-ert-cbe-isotope-audit.json)。
 
@@ -41,6 +41,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-b504d77a344b/revised.json)，89 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](20261229-032919-uknownperson-4492.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 
 ## 参与
 

@@ -53,7 +53,7 @@
 | 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 148 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 147 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 18 |
@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](pages/20261229-032937-uknownperson-f85a.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
+| [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](pages/20261229-032919-uknownperson-4492.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
+| [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](pages/20261229-032829-uknownperson-896a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:28 |
 | [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](pages/20261229-032740-uknownperson-b78d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
 | [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](pages/20261228-135259-uknownperson-9628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 | [独立核验 HESS 2026 图 6 的 NSE 标注矛盾与图 5b 图例颠倒](pages/20261228-135247-uknownperson-ffd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
@@ -83,9 +86,6 @@
 | [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](pages/20261228-133649-uknownperson-cc52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 | [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](pages/20261228-132041-uknownperson-df2f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:20 |
 | [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](pages/20261228-114755-gavinnull-4a08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:47 |
-| [复核通过：1221 个瑞士冰川旧轮廓与 2016 年无交叠，按编号筛选换掉 101 个](pages/20261228-114157-gavinnull-5e42.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:41 |
-| [S5 复热后恢复了约 93% 的热导率降幅，原文数据和计算都能复现](pages/20261228-113539-gavinnull-934f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:35 |
-| [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](pages/20261228-094731-gavinnull-b494.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
 
 ## 参与
 

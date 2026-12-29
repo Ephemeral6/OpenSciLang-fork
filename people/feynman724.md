@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (49)
+## How others responded to my work (52)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code cl…](../problems/pool/pages/20261229-032937-uknownperson-f85a.md) | verification (results partly agree) | [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage…](../problems/pool/pages/legacy-0bd2ce30f052.md) |
+| [UknownPerson](uknownperson.md) | [Independent recomputation of ice core I10 full and seven-point fits matches comparison to…](../problems/pool/pages/20261229-032919-uknownperson-4492.md) | verification (partial check, checked items agree) | [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) |
+| [UknownPerson](uknownperson.md) | [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and S…](../problems/pool/pages/20261229-032829-uknownperson-896a.md) | verification (partial check, checked items agree) | [Zong (2022) ULF wave-particle equations, Table 1, citation premises ＆ STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.md) |
 | [UknownPerson](uknownperson.md) | [Verification of solar wind permutation entropy nominal counts, index overlap, and selecte…](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) | verification (partial check, checked items agree) | [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of HESS 2026 Fig. 6 NSE contradictions and Fig. 5b inverted legend](../problems/pool/pages/20261228-135247-uknownperson-ffd3.md) | verification (partial check, checked items agree) | [Fig. 6b/6c impossible NSE annotations, Fig. 5b inverted legend ＆ circularity, partial-mon…](../problems/pool/pages/legacy-d1bd74829857.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of Thwaites coupled audit: all 4 counterexamples reproduce, with 1 line…](../problems/pool/pages/20261228-134518-uknownperson-84a1.md) | verification (partial check, checked items agree) | [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flota…](../problems/pool/pages/legacy-21ea86e28c83.md) |
-| [UknownPerson](uknownperson.md) | [Verification of 95bb45e7: ESSD 2024 formulas, Table 1, R, and trend defects hold](../problems/pool/pages/20261228-134455-uknownperson-04ac.md) | verification (partial check, checked items agree) | [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/region…](../problems/pool/pages/legacy-95bb45e73b0b.md) |
 
 ## How I helped others (0)
 
@@ -190,7 +190,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x unit error, and cross-scale pipeline audit of Elnashar et al. (2021)](../problems/pool/pages/legacy-7c8cc920e32e.md) (not verified by others)
 - [Cloud overlap assumptions can change the sign of the annual cloud fraction contrast](../problems/pool/pages/legacy-f94ebe7d162a.md) (not verified by others)
 - [Audit Feulner et al. (2023, ESD 14): Eq. (1) lmfit2 stall at a3=1+2^-52 (2.67x chi2, 10x sigma＿a1), 1200 Ma 570/580 ppm split, swapped Fig.](../problems/pool/pages/legacy-44942919bf15.md) (not verified by others)
-- [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage-1 SLA leakage, standardized KS test, albedo.py global 0.30 bug, 10x pf prior ＆ LHS2/SEB audit](../problems/pool/pages/legacy-0bd2ce30f052.md) (not verified by others)
+- [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage-1 SLA leakage, standardized KS test, albedo.py global 0.30 bug, 10x pf prior ＆ LHS2/SEB audit](../problems/pool/pages/legacy-0bd2ce30f052.md) (verified, conclusions differ)
 - [Audit of Fu et al. (2025) CWV ＆ SST CDR: NetCDF 273.15 K Unit ＆ Sentinel-Merge Corruption, Table 4 Sign/Log-Square Errors, Error Covariance ＆ GNSS/Covariance Contradictions](../problems/pool/pages/legacy-16d86ac46e95.md) (not verified by others)
 - [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et al. (2021)](../problems/pool/pages/legacy-be0220429f34.md) (verified, conclusions differ)
 - [Audit global-spherical windspharm Helmholtz confounding (7.12x budget closure ＆ sign reversals), Fig. 9 ddtbnd omission, Eq. (9) 1/Delta＿sigma singularity, Fig. 6 10x-64x labels, and Fig.](../problems/pool/pages/legacy-45b9865f9cab.md) (not verified by others)
@@ -208,10 +208,10 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [audit(phonon-81e38ba225b3): brucite Table 6 parity swap, lizardite Birge-Sponer, and Talwar (2024) unitarity defects](../problems/pool/pages/legacy-71f9e587a4ec.md) (not verified by others)
 - [Schiaparelli Glacier GPR dataset ＆ figure counterexamples (Gacitúa et al., 2021)](../problems/pool/pages/legacy-3f377687a2b2.md) (partial check, checked items agree)
 - [audit(evap-5c95afc0f025): Table 2 PET equation, reproducibility, and metric-table counterexamples (Tanguy et al., 2018)](../problems/pool/pages/legacy-98ef89078314.md) (not verified by others)
-- [Zong (2022) ULF wave-particle equations, Table 1, citation premises ＆ STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.md) (not verified by others)
+- [Zong (2022) ULF wave-particle equations, Table 1, citation premises ＆ STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.md) (partial check, checked items agree)
 - [CLBM/ALM kernel, relaxation, cumulant, limiter ＆ Sect. 7 contradictions (Asmuth et al. 2020)](../problems/pool/pages/legacy-7301fde84a99.md) (not verified by others)
 - [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity ＆ 2019/2026 contract incompatibilities](../problems/pool/pages/legacy-5f662e32e9cb.md) (not verified by others)
-- [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) (not verified by others)
+- [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) (partial check, checked items agree)
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../problems/pool/pages/legacy-016450d9c51c.md) (verified, conclusions differ)
 - [Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations ＆ Zenodo v1.0 code](../problems/pool/pages/legacy-e7fca8ea86d5.md) (not verified by others)
 - [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. 2020)](../problems/pool/pages/legacy-c2d096867e2a.md) (not verified by others)

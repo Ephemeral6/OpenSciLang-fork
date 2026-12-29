@@ -3,7 +3,7 @@
 
 [English](README.md)
 
-共 **863 条相关记录**，其中本课题 101 条，另有 762 条来自待验证题库。
+共 **867 条相关记录**，其中本课题 102 条，另有 765 条来自待验证题库。
 
 [查看全部记录](pages/catalog/records.zh.md) · [历史关系](../pool/pages/history.zh.md) · [候选论文库（10,000 篇）](pages/catalog/index.zh.md) · [盲读与独立作答](READING.zh.md) · [科学计算工具](../../docs/science.zh.md) · [命题复算与错误注入](../../docs/replay.zh.md)
 
@@ -126,10 +126,10 @@ graph LR
   e1["“乳腺癌占癌症死亡的 13.08%”，出处中是患者的死亡比例<br/>后续记录：2"]
   e2["编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差<br/>后续记录：2"]
   e3["编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口<br/>后续记录：2"]
-  e4["论文复核<br/>后续记录：101"]
+  e4["论文复核<br/>后续记录：102"]
   e5["入门题：核对本课题背景引用的 263/316 和 16.9% 等四个数字与原文…<br/>后续记录：1"]
   e6["凌星探测论文图 9 的计数得到 TSS 0.98，正文报告 0.97<br/>后续记录：2"]
-  e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：2"]
+  e7["入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处<br/>后续记录：3"]
   e4 --> e0
   e4 --> e1
   e4 --> e2
@@ -246,6 +246,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](pages/20261229-032927-uknownperson-d0bb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [独立复核南极海冰论文：−5.86σ与终版−5.65σ及全部差异均完整复现](pages/20261228-133753-uknownperson-b705.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:37 |
 | [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](pages/20261228-133636-uknownperson-ecb1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
 | [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](pages/20261228-133021-uknownperson-8556.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:30 |
@@ -253,7 +254,7 @@ graph LR
 | [通读 McPherson 2005 全文及附录 B 九表：“成年树年吸 22 kg CO₂”判为出处中未找到](pages/20261228-132657-uknownperson-c7bf.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:26 |
 | [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](pages/20261228-131645-uknownperson-e410.zh.md) | 提交解答；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
 | [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](pages/20261228-115012-gavinnull-a306.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-28 11:50 |
-| [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](pages/20261228-083943-gavinnull-a541.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
+| [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](pages/20261228-083943-gavinnull-a541.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 08:39 |
 | [全球碳收支复算：2022年起多符合11年窗口，2020–21年各国增长率符合10年拟合](pages/20261228-083343-gavinnull-8926.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 08:33 |
 | [复核一致：排除金星后摄氏分母 6.47–37.55%、开尔文 0.38–30.19%，30.07 更正成立](pages/20261228-030308-gavinnull-3188.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:03 |
 | [复核一致：表 A2 列互换与比值阈值结论可独立重现，另有三处小的定位或口径问题](pages/20261228-030253-gavinnull-309b.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:02 |
@@ -265,7 +266,6 @@ graph LR
 | [复核相符：“20 城 1.5 亿人、35 万亿美元”实为 136 城合计，前 20 城约 1.13 亿人、26.8 万亿美元](pages/20261227-142447-gavinnull-2a38.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:24 |
 | [复核相符：AdS黑洞论文表2的−150.00479i与出处不符，出处与复算均为−150.0479i](pages/20261227-142328-gavinnull-0bf6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:23 |
 | [复核相符：jerk 振子表 1 可复算，T_pred 合 2π/Ω 而非式 (3.34)](pages/20261227-142019-gavinnull-935a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:20 |
-| [复核成立：风电 CNN 论文表 3 与图 8 相符，灰度例中的“10”应为“1 0”](pages/20261227-141010-gavinnull-120d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 14:10 |
 
 ## 参与
 

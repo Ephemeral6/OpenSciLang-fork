@@ -110,6 +110,7 @@ python -u lj_force_balance_d2h.py lj_fb_d2h
 ## 被引用
 
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](20261228-134257-gavinnull-f18c.zh.md)
+- [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](20261229-032745-uknownperson-9995.zh.md)
 
 ## 参与
 

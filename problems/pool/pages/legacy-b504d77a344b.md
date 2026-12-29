@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 04:38 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 04:38 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/8abb8e1c9dc937ca34bf762b6e476726bed7a429/contributions/glacier-858206f610e8/naled-ert-cbe-isotope-audit.json).
 
@@ -43,6 +43,12 @@ The import notes are in Chinese. Original title: 冰芯 I10 的七点拟合与�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [revised.json](../files/legacy-b504d77a344b/revised.json), 89 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent recomputation of ice core I10 full and seven-point fits matches comparison to Figure 11](20261229-032919-uknownperson-4492.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 
 ## Participate
 
