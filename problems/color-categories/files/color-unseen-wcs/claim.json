@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "statement": "在 m 人均回答两片的表内，D 是两端词次数差的平方和，s 是换词人数。跨两个不同作答者的平均内积的一半为 (D−2s)/(2m(m−1))。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-unseen-pairs.md",
+    "version": "color-unseen-pairs",
+    "locator": "研究过程中的无序编号对核。本记录将其改写为计数及同人换词数。"
+  },
+  "assumptions": [
+    "每个作答者在两片各有一次有效回答，两端使用同一套语言内词码。",
+    "计数差和换词人数取自同一张配对表。"
+  ],
+  "falsifier": "直接列出所有不同作答者的回答向量差，平均两两内积的一半，与计数公式不符。",
+  "limitations": [
+    "仅检查计数公式与必要的输入范围，不能判定计数组合是否都能由某个词表实现。"
+  ],
+  "method": {
+    "name": "扣除同一作答者的内积",
+    "description": "词次数差的平方和减去两倍换词人数，除以不同作答者有序对数的两倍。",
+    "variables": {
+      "m": {
+        "type": "integer",
+        "unit": "1",
+        "description": "作答人数"
+      },
+      "d": {
+        "type": "integer",
+        "unit": "1",
+        "description": "两端词次数之差的平方和"
+      },
+      "s": {
+        "type": "integer",
+        "unit": "1",
+        "description": "换词人数"
+      }
+    },
+    "domain": "m >= 2 and s >= 0 and s <= m and d >= 0 and d <= 2*s*s",
+    "expression": "(d-s*2)/(2*m*(m-1))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "separation",
+      "kind": "positive",
+      "inputs": {
+        "m": 5,
+        "d": 50,
+        "s": 5
+      },
+      "expected": 1
+    },
+    {
+      "name": "opposite",
+      "kind": "negative",
+      "inputs": {
+        "m": 2,
+        "d": 0,
+        "s": 2
+      },
+      "expected": -1
+    },
+    {
+      "name": "same",
+      "kind": "example",
+      "inputs": {
+        "m": 4,
+        "d": 0,
+        "s": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "two aligned",
+      "kind": "example",
+      "inputs": {
+        "m": 5,
+        "d": 8,
+        "s": 2
+      },
+      "expected": "1/10"
+    },
+    {
+      "name": "one change",
+      "kind": "example",
+      "inputs": {
+        "m": 5,
+        "d": 2,
+        "s": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "insufficient",
+      "kind": "invalid",
+      "inputs": {
+        "m": 1,
+        "d": 0,
+        "s": 0
+      }
+    },
+    {
+      "name": "impossible counts",
+      "kind": "invalid",
+      "inputs": {
+        "m": 5,
+        "d": 18,
+        "s": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "不扣除同一个人",
+      "expression": "d/(2*m*(m-1))"
+    },
+    {
+      "name": "重复抽样分母",
+      "expression": "(d-s*2)/(2*m*m)"
+    },
+    {
+      "name": "以换词率代替",
+      "expression": "s/m"
+    }
+  ]
+}
