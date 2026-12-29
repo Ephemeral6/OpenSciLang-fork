@@ -1,0 +1,27 @@
+== 1. Exact rational STFT case (g(t)=t, f=1, rect, omega=0, alpha=0) ==
+  tau=3, T=2: ghat=6, E=18, dE/dtau=12, Re[ghat* fhat]=12, edge=2
+  tau=1/2, T=5: ghat=5/2, E=25/8, dE/dtau=25/2, Re[ghat* fhat]=25/2, edge=5
+  tau=-2, T=3: ghat=-6, E=18, dE/dtau=-18, Re[ghat* fhat]=-18, edge=3
+
+== 2. Exact rational Eq. (6)/(25) vs printed Eq. (47) comparison ==
+  k=2, E=1, nu0=1/4: derived D0=-1/2, printed Eq.(47) D0=-1/4 (ratio=2)
+  k=2, E=1, nu1=1/16: derived D1=-1/2, printed Eq.(47) D1=1/4 (ratio=-2)
+
+== 3. Single-mode forced-damped STFT budget (Eqs. 22, 24 & endpoint flux) ==
+  tukey a=0 om=2.0: E=1.401692e+00, dE/dtau=-4.410714e-01, F=+9.606203e-01, D0=-7.008458e-01, D1=-7.008458e-01, p47_D1=+3.504229e-01
+    neg control (drop D1): resid=-7.008458e-01
+    neg control (literal Eq.47): resid=-1.401692e+00
+  max |Eq.22 resid| = 6.85e-12 m/s, max |Eq.24 resid| = 4.37e-12 m^2/s
+  max |rect a=0 endpoint flux resid| = 1.61e-12 m/s
+
+== 4. Rattle/AnTT monus & integer-bound check ==
+  (tau2=6, T=2): edge_rate4=48, 2*forcing_transfer2=48, equal=True
+  (tau2=1, T=3): edge_rate4=12, 2*forcing_transfer2=18, equal=False
+  (tau2=4, T=4): edge_rate4=128, 2*forcing_transfer2=128, equal=True
+  (tau2=10, T=3): edge_rate4=180, 2*forcing_transfer2=180, equal=True
+
+== 5. Pure-Python 2D periodic box Jacobian check (16x16 x 32) ==
+  max_t |sum_x psi*J| = 6.17e-12 (point scale ~ 1.53e+03)
+  max |N(k,om)| = 5.552e+07; sum_{k,om} N = +8.568e-08 (rel=1.54e-15)
+  max_k |sum_om N| = 9.540e+07; max_om |sum_k N| = 7.415e+07
+  ALL INDEPENDENT CHECKS PASSED
