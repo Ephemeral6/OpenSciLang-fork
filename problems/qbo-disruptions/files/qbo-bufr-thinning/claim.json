@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "statement": "按有效日等权估计月均风时，删去单时次日产生的改变量等于其天数占比乘两类日均值之差。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/qbo-disruptions/entries/qbo-igra-paired-days.md",
+    "version": "qbo-igra-paired-days",
+    "locator": "依据中同时保留两个时次的选日比较。本篇单独代入高分辨率报文。"
+  },
+  "assumptions": [
+    "每个双时次日先把两次观测平均，再给所有有效日等权。",
+    "两类日均非空。示例按输入精度算。"
+  ],
+  "falsifier": "若对同一批日均值直接计算的双时次日均值减全部日均值与按天数加权的差不等，则公式不成立。",
+  "limitations": [
+    "只检验均值恒等式，不读取探空资料。"
+  ],
+  "method": {
+    "name": "按两类天数计算筛选改变量",
+    "description": "单时次天数除以总天数，再乘双时次日与单时次日两均值之差。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "双时次日数"
+      },
+      "m": {
+        "type": "integer",
+        "unit": "1",
+        "description": "单时次日数"
+      },
+      "a": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "双时次日均值"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "单时次日均值"
+      }
+    },
+    "domain": "n > 0 and m > 0",
+    "expression": "(a-b)*m/(n+m)",
+    "output": {
+      "type": "rational",
+      "unit": "m/s"
+    }
+  },
+  "cases": [
+    {
+      "name": "higher paired days",
+      "kind": "positive",
+      "inputs": {
+        "n": 16,
+        "m": 14,
+        "a": "15137/25000",
+        "b": "-34919/12500"
+      },
+      "expected": "7931/5000"
+    },
+    {
+      "name": "lower paired days",
+      "kind": "negative",
+      "inputs": {
+        "n": 2,
+        "m": 1,
+        "a": "-3/2",
+        "b": "3/2"
+      },
+      "expected": -1
+    },
+    {
+      "name": "identical means",
+      "kind": "example",
+      "inputs": {
+        "n": 2,
+        "m": 3,
+        "a": "1/5",
+        "b": "1/5"
+      },
+      "expected": 0
+    },
+    {
+      "name": "no paired days",
+      "kind": "invalid",
+      "inputs": {
+        "n": 0,
+        "m": 1,
+        "a": 1,
+        "b": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "调转方向",
+      "expression": "m*(b-a)/(n+m)"
+    },
+    {
+      "name": "权重用错",
+      "expression": "n*(a-b)/(n+m)"
+    },
+    {
+      "name": "直接按发报次数",
+      "expression": "m*(a-b)/(2*n+m)"
+    }
+  ]
+}
