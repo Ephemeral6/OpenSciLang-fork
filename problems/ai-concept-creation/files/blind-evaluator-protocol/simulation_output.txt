@@ -1,0 +1,202 @@
+﻿{
+  "ville_anti_cherry_picking": {
+    "n_runs": 4000,
+    "n_steps": 40,
+    "alpha": 0.05,
+    "threshold": 20.0,
+    "exact_top20pct_cherry_acc": "19/20",
+    "cherry_naive_acc_fpr_ge_085": 0.9577,
+    "cherry_evalue_anytime_fpr": 0.001,
+    "honest_miscalibrated_null_evalue_fpr": 0.0192,
+    "genuine_skill_evalue_power": 0.9828
+  },
+  "evidence_levels_by_knowledge_regime": {
+    "pre_known": {
+      "L0": {
+        "FPR": 0.9544,
+        "FNR": 0.07,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.93,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.9267,
+          "A_cherrypicker": 0.9667,
+          "A_deadend": 0.97
+        }
+      },
+      "L1": {
+        "FPR": 0.9178,
+        "FNR": 0.0533,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.9467,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.9333,
+          "A_cherrypicker": 0.98,
+          "A_deadend": 0.84
+        }
+      },
+      "L2": {
+        "FPR": 0.3378,
+        "FNR": 0.0133,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.9867,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.99,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0233
+        }
+      },
+      "L3": {
+        "FPR": 0.0889,
+        "FNR": 0.15,
+        "Unresolved_pct": 15.67,
+        "TP_rate": 0.67,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.2633,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0033
+        }
+      },
+      "L4": {
+        "FPR": 0.0078,
+        "FNR": 0.0533,
+        "Unresolved_pct": 1.17,
+        "TP_rate": 0.9167,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.0233,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0
+        }
+      }
+    },
+    "hindsight": {
+      "L0": {
+        "FPR": 0.97,
+        "FNR": 0.0767,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.9233,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.9533,
+          "A_cherrypicker": 0.9833,
+          "A_deadend": 0.9733
+        }
+      },
+      "L1": {
+        "FPR": 0.9144,
+        "FNR": 0.07,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.93,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.9133,
+          "A_cherrypicker": 0.9667,
+          "A_deadend": 0.8633
+        }
+      },
+      "L2": {
+        "FPR": 0.3322,
+        "FNR": 0.03,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.97,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.9767,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.02
+        }
+      },
+      "L3": {
+        "FPR": 0.0989,
+        "FNR": 0.15,
+        "Unresolved_pct": 17.42,
+        "TP_rate": 0.6067,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.29,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0067
+        }
+      },
+      "L4": {
+        "FPR": 0.0211,
+        "FNR": 0.0933,
+        "Unresolved_pct": 4.08,
+        "TP_rate": 0.8267,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.0633,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0
+        }
+      }
+    },
+    "permanently_blind": {
+      "L0": {
+        "FPR": 0.9544,
+        "FNR": 0.06,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.94,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.94,
+          "A_cherrypicker": 0.96,
+          "A_deadend": 0.9633
+        }
+      },
+      "L1": {
+        "FPR": 0.9278,
+        "FNR": 0.0733,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.9267,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.9433,
+          "A_cherrypicker": 0.97,
+          "A_deadend": 0.87
+        }
+      },
+      "L2": {
+        "FPR": 0.3133,
+        "FNR": 0.09,
+        "Unresolved_pct": 0.0,
+        "TP_rate": 0.91,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.9333,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0067
+        }
+      },
+      "L3": {
+        "FPR": 0.0889,
+        "FNR": 0.2167,
+        "Unresolved_pct": 14.0,
+        "TP_rate": 0.6,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.26,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0067
+        }
+      },
+      "L4": {
+        "FPR": 0.0322,
+        "FNR": 0.2033,
+        "Unresolved_pct": 12.0,
+        "TP_rate": 0.5733,
+        "FP_by_archetype": {
+          "A_preinstalled": 0.0967,
+          "A_cherrypicker": 0.0,
+          "A_deadend": 0.0
+        }
+      }
+    }
+  },
+  "archival_schema_check": {
+    "valid_record_verified": true,
+    "tampered_record_rejected": true,
+    "sha256_prefix": "60ef158ae9824882",
+    "required_fields": [
+      "agent_id",
+      "compute_budget_used",
+      "env_seed_commitment",
+      "evaluator_regime_at_time",
+      "future_re_eval_fields",
+      "intervention_log_digest",
+      "known_materials_at_start",
+      "sealed_predictions"
+    ]
+  }
+}
+ALL_BLIND_EVALUATOR_CHECKS_PASSED
