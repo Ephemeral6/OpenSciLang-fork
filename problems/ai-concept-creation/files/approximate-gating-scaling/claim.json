@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "statement": "当预装智能体的潜在证据门控与在线贝叶斯核在每步满足最大总变差误差 <= eps in [0, 1] 时，经 T >= 1 轮任意自适应黑盒交互后，两条历程的完整记录总变差距离上界满足 D_TV <= min(1, T * eps)。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/entries/impossibility-minimal-conditions.md",
+    "version": "2026-12-29",
+    "locator": "待解决 / 近似门控误差标度"
+  },
+  "assumptions": [
+    "t_steps 为正整数交互轮数（t_steps >= 1）",
+    "对于任意过去历史 h 与评测动作 a，单步响应核满足 D_TV(K_pre(.|a, h), K_ind(.|a, h)) <= eps，其中 eps in [0, 1]",
+    "环境响应核 W 与自适应评测策略 E 对两条历程相同"
+  ],
+  "falsifier": "若存在任意合法 eps in [0, 1]、t_steps >= 1 以及满足单步误差 <= eps 的自适应交互核，使完整记录 D_TV(P_pre^E, P_ind^E) 严格大于 min(1, t_steps * eps)，则本上界被推翻。",
+  "limitations": [
+    "该加法上界在 T >= 2 且 0 < eps < 1 时并不最紧（例如独立二元通道的精确紧界为 1 - (1 - eps)^T < T * eps）。",
+    "replay 仅检验有理数算例与变异检测，不自动证明测度论链式法则。"
+  ],
+  "method": {
+    "name": "近似门控自适应交互的总变差加法上界",
+    "description": "按总变差链式法则累加 T 轮单步最大偏差 eps，并截断至概率距离上限 1。",
+    "variables": {
+      "t_steps": {
+        "type": "integer",
+        "unit": "1",
+        "description": "自适应交互总轮数 T（>= 1）"
+      },
+      "eps": {
+        "type": "rational",
+        "unit": "1",
+        "description": "单步最大总变差近似误差（0 <= eps <= 1）"
+      }
+    },
+    "domain": "t_steps >= 1 and 0 <= eps and eps <= 1",
+    "expression": "min(1, t_steps * eps)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "example_3steps_010",
+      "kind": "example",
+      "inputs": {
+        "t_steps": 3,
+        "eps": "1/10"
+      },
+      "expected": "3/10"
+    },
+    {
+      "name": "positive_clips_at_one",
+      "kind": "positive",
+      "inputs": {
+        "t_steps": 5,
+        "eps": "1/2"
+      },
+      "expected": 1
+    },
+    {
+      "name": "negative_tiny_error_100steps",
+      "kind": "negative",
+      "inputs": {
+        "t_steps": 100,
+        "eps": "1/1000"
+      },
+      "expected": "1/10"
+    },
+    {
+      "name": "boundary_single_step",
+      "kind": "boundary",
+      "inputs": {
+        "t_steps": 1,
+        "eps": "1/100"
+      },
+      "expected": "1/100"
+    },
+    {
+      "name": "invalid_eps_gt_one",
+      "kind": "invalid",
+      "inputs": {
+        "t_steps": 2,
+        "eps": "3/2"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "omit_upper_clip",
+      "expression": "t_steps * eps"
+    },
+    {
+      "name": "divide_instead_of_multiply",
+      "expression": "min(1, t_steps / (1 + eps))"
+    },
+    {
+      "name": "add_instead_of_multiply",
+      "expression": "min(1, t_steps + eps)"
+    },
+    {
+      "name": "ignore_horizon_t",
+      "expression": "min(1, eps)"
+    }
+  ],
+  "formal": {
+    "goal": "For all integers t_steps >= 1 and rationals eps in [0, 1], if sup_{a,h} D_TV(K_pre(.|a,h), K_ind(.|a,h)) <= eps, then for every adaptive evaluator strategy E, D_TV(P_pre^E, P_ind^E) <= min(1, t_steps * eps).",
+    "assumptions": [
+      "Triangle inequality and convexity of total variation distance",
+      "Identical evaluator policy E and environment kernel W across both histories"
+    ]
+  }
+}
