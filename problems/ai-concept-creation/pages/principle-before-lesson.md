@@ -104,7 +104,8 @@ Results cited directly or indirectly still awaiting complete verification: 20.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](collective-answer-loss.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
+| [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](collective-answer-loss.md) | superseded by an updated version | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
+| [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites (corrected maximum first-round time)](collective-answer-timing.md) | updated version; not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 17:36 |
 
 ## Participate
 

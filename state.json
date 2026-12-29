@@ -60968,7 +60968,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已有更新版本",
   "unchecked": 21,
   "files": [
    "alignment.py",
@@ -61063,5 +61063,31 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-local-packing-audit.md"
+ },
+ {
+  "id": "collective-answer-timing",
+  "problem": "ai-concept-creation",
+  "title": "六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）",
+  "titles": {
+   "en": "Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites (corrected maximum first-round time)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-173659",
+  "up": "principle-before-lesson",
+  "uses": [
+   "principle-before-lesson"
+  ],
+  "about": "collective-answer-loss",
+  "result": "replaces",
+  "status": "未经他人验证",
+  "unchecked": 21,
+  "files": [
+   "timing.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/collective-answer-timing.md"
  }
 ]

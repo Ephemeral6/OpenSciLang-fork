@@ -194,7 +194,7 @@ Z3 第二轮另问，在一个窗口内，$Q$ 与 $R$ 的逐分钟增量倾向�
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/ai-concept-creation/files/unasked-covariance/validate_beyond.py
 
 相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 上级记录：六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（UknownPerson，未经他人验证）
+- 上级记录：六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（UknownPerson，已有更新版本）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/pages/collective-answer-loss.zh.md
   研究过程：[回查受教前的程序] 能发现短文没有说出的认识。若测量问题本身由参与者决定，怎样发现它们共同忽略了什么？这里先征集问题并锁定可执行定义，再寻找让所有答案保持不变的操作，由这个操作反推出一道新问题。主持人事先知道磁场坐标、时间序列和日周期，没有预设这组问题或其共同不变性。 6 个新 GPT-6 会话（Codex，继承型号，`high`，不继承主持对话）都看到同一份来自 NOAA/NWS SWPC 的 [GOES 磁场观测]，知道来源、坐标和单位。自 2026-12-22 16:00 UTC 起 …
   依据：**首题合计 3 维，加上迁移题后合计 4 维。** 以 $P,Q$ 表示两星北向分量 Hp 的块均值，以 $S,T$ 表示各星三轴平方和的块均值，均按 19、18 的次序。两个分量均值用 nT，两个平方量用 nT²。表中除以 $800\pi$ 的平方量按题目约定换算为 nPa。 | 出题者 | q | r | |---|---|---| | Z1、Z5 | $(P+Q)/2$ | $S-T$ | | Z2 | $(S+T)/(1600\pi)$ | $P-Q$ | | Z3 | $P-Q$ …

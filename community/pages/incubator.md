@@ -22,12 +22,12 @@ Latest topic record · 2026-12-29
 
 Research results (45) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 45 · Disputed or needing review 0.
 
-- **Finding** · [An agent proposed a distinction that even the evaluator's added test missed](../../problems/ai-concept-creation/pages/unasked-covariance.md) · not verified by others
-  - Before seeing the proposal from Z3, I had neither assigned within-block covariance forecasting nor prepared these tests. This is a retrospectively selected, traceable case. It exh…
+- **Finding** · [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites (corrected maximum first-round time)](../../problems/ai-concept-creation/pages/collective-answer-timing.md) · not verified by others
+  - Reversal tests information loss. The other ordering need not represent a physically possible satellite trajectory. The paired bound need not apply to an arbitrary natural conditio…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/unasked-covariance.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/collective-answer-timing.md)
 
 </details>
 

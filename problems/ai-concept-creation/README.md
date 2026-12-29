@@ -111,7 +111,7 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 47 follow-ups"]
+  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 48 follow-ups"]
   e2["2 · Black-box interaction cannot separate independent bre…<br/>Result"]
   e3["3 · Six constructive counterexamples show that compressio…<br/>Result · cites 2 · 7 follow-ups"]
   e4["4 · Sealed forecasts with Ville martingales cut cherry-pi…<br/>Result · cites 2, 3 · 1 follow-ups"]
@@ -122,7 +122,7 @@ graph LR
   e9["9 · Baseline underestimation drives naive martingale fals…<br/>Result · cites 4, 2 · 1 follow-ups"]
   e10["10 · Guttman CR alone is fooled by partial orders； double …<br/>Result · cites 2, 3 · 2 follow-ups"]
   e11["11 · Check of the three cited background papers: metadata …<br/>Result"]
-  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 18 follow-ups"]
+  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 19 follow-ups"]
   e13["13 · Under matched tools and compute, full principle boost…<br/>Result · cites 3, 12, 4 · 2 follow-ups"]
   e14["14 · All 24 sessions improved on a second attempt, but too…<br/>Result · 3 follow-ups"]
   e15["15 · Hard-label conflict filtering fails to recover wide-n…<br/>Result · cites 8, 12, 3 · 4 follow-ups"]
@@ -135,7 +135,7 @@ graph LR
   e22["22 · Equal-parameter held-out log-likelihood separates dis…<br/>Result · cites 10, 2"]
   e23["23 · Unimodal 1PL mistakes a steep bimodal continuum for d…<br/>Result · cites 10, 2"]
   e24["24 · On the same retest, one calculator opportunity added …<br/>Result · cites 14 · 2 follow-ups"]
-  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 16 follow-ups"]
+  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 17 follow-ups"]
   e26["26 · Extending to 2,048 steps on a simpler novel rule stil…<br/>Result · cites 13, 12, 18 · 1 follow-ups"]
   e27["27 · Under fixed total query budgets, uniform wins 23/30 c…<br/>Result · cites 20, 19, 8"]
   e28["28 · Do 6 examples identify the order of two lookups? 48 o…<br/>Result · 3 follow-ups"]
@@ -144,21 +144,22 @@ graph LR
   e31["31 · Double dissociation across coverage: +x3 operator pri…<br/>Result · cites 26, 13, 12"]
   e32["32 · A single session accounted for 12 of the 13 extra cor…<br/>Result · cites 28, 25 · 2 follow-ups"]
   e33["33 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 25, 13, 4… · 1 follow-ups"]
-  e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 9 follow-ups"]
+  e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 10 follow-ups"]
   e35["35 · With 720 possible wirings, unaided sessions still ide…<br/>Result · cites 32 · 1 follow-ups"]
   e36["36 · Subagents chose correctly on 78/80 items before examp…<br/>Result · cites 30, 24, 14"]
-  e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12… · 8 follow-ups"]
+  e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12… · 9 follow-ups"]
   e38["38 · A low-setting teaching gap of at least 22.5 points in…<br/>Result · cites 35, 32"]
   e39["39 · Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind…<br/>Result · cites 37, 34, 12…"]
   e40["40 · Low-SNR Dual-Confounder Blind Test on Four Named Mode…<br/>Result · cites 33, 25, 37…"]
-  e41["41 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 37 · 7 follow-ups"]
-  e42["42 · Two sessions independently chose the same question. T…<br/>Result · cites 41, 37, 39… · 6 follow-ups"]
-  e43["43 · Checking the six largest disagreements gets most winn…<br/>Result · cites 42 · 5 follow-ups"]
-  e44["44 · Both sessions without the formula recovered it. Three…<br/>Result · cites 43, 42 · 3 follow-ups"]
+  e41["41 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 37 · 8 follow-ups"]
+  e42["42 · Two sessions independently chose the same question. T…<br/>Result · cites 41, 37, 39… · 7 follow-ups"]
+  e43["43 · Checking the six largest disagreements gets most winn…<br/>Result · cites 42 · 6 follow-ups"]
+  e44["44 · Both sessions without the formula recovered it. Three…<br/>Result · cites 43, 42 · 4 follow-ups"]
   e45["45 · Even with all outcomes checked, every forecast pair c…<br/>Result · cites 43, 42"]
-  e46["46 · A conventional participant used a cross-group regular…<br/>Result · cites 44, 45 · 2 follow-ups"]
+  e46["46 · A conventional participant used a cross-group regular…<br/>Result · cites 44, 45 · 3 follow-ups"]
   e47["47 · Twelve satellite questions from six sessions measured…<br/>Result · cites 46 · 1 follow-ups"]
   e48["48 · An agent proposed a distinction that even the evaluat…<br/>Result · cites 47"]
+  e49["49 · Twelve satellite questions from six sessions measured…<br/>Update · cites 46"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -206,6 +207,7 @@ graph LR
   e44 --> e46
   e46 --> e47
   e47 --> e48
+  e46 --> e49
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -261,6 +263,7 @@ graph LR
 | 46 · [A conventional participant used a cross-group regularity in its first attempt t…](pages/principle-before-lesson.md) · [Open problems](pages/principle-before-lesson.md#open-problems) | [44](pages/blind-measure-transfer.md) | [44](pages/blind-measure-transfer.md), [45](pages/unknown-scale-verification.md) | — |
 | 47 · [Twelve satellite questions from six sessions measured just four quantities, all…](pages/collective-answer-loss.md) · [Open problems](pages/collective-answer-loss.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md) | — |
 | 48 · [An agent proposed a distinction that even the evaluator's added test missed](pages/unasked-covariance.md) · [Open problems](pages/unasked-covariance.md#open-problems) | [47](pages/collective-answer-loss.md) | [47](pages/collective-answer-loss.md) | — |
+| 49 · [Twelve satellite questions from six sessions measured just four quantities, all…](pages/collective-answer-timing.md) · [Open problems](pages/collective-answer-timing.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md) | [47](pages/collective-answer-loss.md) |
 
 </details>
 
@@ -286,8 +289,9 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites (corrected maximum first-round time)](pages/collective-answer-timing.md) | updated version; not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 17:36 |
 | [An agent proposed a distinction that even the evaluator's added test missed](pages/unasked-covariance.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:59 |
-| [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](pages/collective-answer-loss.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
+| [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](pages/collective-answer-loss.md) | superseded by an updated version | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
 | [A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized](pages/principle-before-lesson.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:21 |
 | [Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted](pages/unknown-scale-verification.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 15:25 |
 | [Both sessions without the formula recovered it. Three sessions later proposed the same new question](pages/blind-measure-transfer.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
@@ -305,7 +309,6 @@ graph LR
 | [A single session accounted for 12 of the 13 extra correct predictions with direct wiring advice on a two-call test](pages/two-call-field-test.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:53 |
 | [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](pages/track-e-operator-transfer.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:39 |
 | [Showing how many pairs each candidate table separates raised subagents' selection scores by 32.60 percentage points](pages/bead-feedback-choice.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:29 |
-| [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](pages/e2-budget-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 
 ## Participate
 

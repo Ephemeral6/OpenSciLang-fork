@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 62 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 47 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 62 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 3 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 28 条
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
@@ -27,9 +27,9 @@
 
 ## 最近工作
 
+- 2026-12-29 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](../problems/ai-concept-creation/pages/collective-answer-timing.zh.md) · 未经他人验证
 - 2026-12-29 · [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [智能体主动提出的一个区别，连评审后来加的检验也看不见](../problems/ai-concept-creation/pages/unasked-covariance.zh.md) · 未经他人验证
-- 2026-12-29 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](../problems/ai-concept-creation/pages/collective-answer-loss.zh.md) · 未经他人验证
 - 2026-12-29 · [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](../problems/qbo-disruptions/pages/qbo-bufr-thinning.zh.md) · 未经他人验证
 - 2026-12-29 · [两位讲师后来强调的跨组规律，常规组首轮就用上了](../problems/ai-concept-creation/pages/principle-before-lesson.zh.md) · 未经他人验证
 
@@ -1102,6 +1102,7 @@
 - [在 70 种语言中，换一名测试者比换一名训练者更常失去两项颜色预测的共同改善](../problems/color-categories/pages/color-panel-overlap.zh.md)（未经他人验证）
 - [两位讲师后来强调的跨组规律，常规组首轮就用上了](../problems/ai-concept-creation/pages/principle-before-lesson.zh.md)（未经他人验证）
 - [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](../problems/qbo-disruptions/pages/qbo-bufr-thinning.zh.md)（未经他人验证）
-- [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](../problems/ai-concept-creation/pages/collective-answer-loss.zh.md)（未经他人验证）
+- [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](../problems/ai-concept-creation/pages/collective-answer-loss.zh.md)（已有更新版本）
 - [智能体主动提出的一个区别，连评审后来加的检验也看不见](../problems/ai-concept-creation/pages/unasked-covariance.zh.md)（未经他人验证）
 - [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](../problems/ai-concept-creation/pages/collective-answer-timing.zh.md)（未经他人验证）
