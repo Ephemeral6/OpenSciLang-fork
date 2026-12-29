@@ -1,0 +1,33 @@
+verify_d27c.py independent audit output (PYTHONHASHSEED=0, single-threaded)
+
+=== exam (40 old exams, 2400 questions) ===
+seeds 1-20: {'bag': 930, 'near': 1036, 'sum': 1073, 'bag_raw_noidf': 923, 'rand': 244}
+  pair (near,bag): {(True, True): 855, (False, True): 75, (True, False): 181, (False, False): 89} | ties=0 | dup=183 bag_ok=163 nondup_ok=767/1017
+  pool=252 distinct=250 near-bag=106 boot95=[72, 142] (5000 reps, rng seed 2026)
+seeds 21-40: {'bag': 970, 'near': 1034, 'sum': 1075, 'bag_raw_noidf': 919, 'rand': 236}
+  pair (near,bag): {(True, True): 882, (True, False): 152, (False, False): 78, (False, True): 88} | ties=0 | dup=192 bag_ok=170 nondup_ok=800/1008
+  pool=252 distinct=251 near-bag=64 boot95=[30, 98] (5000 reps, rng seed 2026)
+
+=== deduplicated reliability set 1 (600 questions/cell, paired boot 2000 reps) ===
+set1 dec-1  pool=184 bag=205 near=202 bag-near=+3 (+0.5pp) boot95=[-5.2pp, +6.3pp]
+set1 dec-2  pool=175 bag=261 near=268 bag-near=-7 (-1.2pp) boot95=[-6.7pp, +4.2pp]
+set1 dec-4  pool=147 bag=315 near=358 bag-near=-43 (-7.2pp) boot95=[-12.9pp, -1.4pp]
+set1 dec-8  pool= 98 bag=418 near=478 bag-near=-60 (-10.0pp) boot95=[-14.9pp, -5.0pp]
+set1 und-1  pool=112 bag=210 near=200 bag-near=+10 (+1.7pp) boot95=[-4.9pp, +7.9pp]
+set1 und-2  pool= 54 bag=371 near=361 bag-near=+10 (+1.7pp) boot95=[-5.0pp, +8.3pp]
+set1 und-4  pool= 19 bag=432 near=435 bag-near=-3 (-0.5pp) boot95=[-12.1pp, +10.8pp]
+set1 und-8  pool= 10 bag=428 near=522 bag-near=-94 (-15.7pp) boot95=[-29.8pp, -2.5pp]
+
+=== deduplicated reliability set 2 (600 questions/cell, paired boot 2000 reps) ===
+set2 dec-1  pool=184 bag=196 near=190 bag-near=+6 (+1.0pp) boot95=[-4.7pp, +6.6pp]
+set2 dec-2  pool=175 bag=265 near=290 bag-near=-25 (-4.2pp) boot95=[-9.6pp, +1.0pp]
+set2 dec-4  pool=147 bag=337 near=382 bag-near=-45 (-7.5pp) boot95=[-13.2pp, -1.8pp]
+set2 dec-8  pool= 98 bag=433 near=472 bag-near=-39 (-6.5pp) boot95=[-10.8pp, -2.2pp]
+set2 und-1  pool=112 bag=235 near=200 bag-near=+35 (+5.8pp) boot95=[+0.0pp, +11.4pp]
+set2 und-2  pool= 54 bag=367 near=358 bag-near=+9 (+1.5pp) boot95=[-5.5pp, +9.2pp]
+set2 und-4  pool= 19 bag=446 near=437 bag-near=+9 (+1.5pp) boot95=[-10.2pp, +12.0pp]
+set2 und-8  pool= 10 bag=441 near=516 bag-near=-75 (-12.5pp) boot95=[-28.0pp, +0.7pp]
+
+=== notes ===
+- git diff --stat 5df4677 HEAD -- corpus.json exam.py usage.py: corpus.json unchanged; exam.py and usage.py only changed bilingual docstrings/CLI strings and UTF-8 stream setup.
+- set1 dec-2 bag=261 (matches usage-by-frequency results.json whole=261; d27c reported 260 at PYTHONHASHSEED=0 and 261 at PYTHONHASHSEED=1 due to floating-point summation order over sets).
