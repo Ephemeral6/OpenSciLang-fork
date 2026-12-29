@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 19:59 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:59 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/bea053e2b7e15c0e2babb3823e93b80d6edc73ed/contributions/voltage-model/circuit-to-element-counterexamples.json).
 
@@ -71,6 +71,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking German and English page numbers for Ohm's original formula](legacy-d1500b2a7e39.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-674c80b24a8c/original.json)
   - [The single-segment relation in the German edition of Ohm](legacy-fda95f8a38c8.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit of Ohm S=A/L to V=IR counterexamples: erratum, PDEs, and census hold](20261229-051219-uknownperson-e67e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:12 |
 
 ## Participate
 

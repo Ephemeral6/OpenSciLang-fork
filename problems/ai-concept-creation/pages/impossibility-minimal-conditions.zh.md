@@ -126,6 +126,7 @@
 ## 被引用
 
 - [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](indicator-counterexamples.zh.md)
+- [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](blind-evaluator-protocol.zh.md)
 
 ## 参与
 

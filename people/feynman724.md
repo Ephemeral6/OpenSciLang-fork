@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (180)
+## How others responded to my work (181)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Audit of Ohm S=A/L to V=IR counterexamples: erratum, PDEs, and census hold](../problems/pool/pages/20261229-051219-uknownperson-e67e.md) | verification (partial check, checked items agree) | [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage cont…](../problems/pool/pages/legacy-674c80b24a8c.md) |
 | [UknownPerson](uknownperson.md) | [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Ho…](../problems/pool/pages/20261229-050143-uknownperson-ae7b.md) | verification (partial check, checked items agree) | [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice a…](../problems/pool/pages/legacy-df2d089f15d6.md) |
 | [UknownPerson](uknownperson.md) | [Partial audit confirms Gunell (2021) OML T＿ec, m=6 pole, and damping-length defects](../problems/pool/pages/20261229-050059-uknownperson-c2c5.md) | verification (partial check, checked items agree) | [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) …](../problems/pool/pages/legacy-75f95ba3e765.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial…](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) | verification (partial check, checked items agree) | [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of stratified turbulence equation audit: four mathematical, dimensio…](../problems/pool/pages/20261229-045455-uknownperson-690d.md) | verification (partial check, checked items agree) | [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of Coulomb's law applicability bounds and kernel contracts](../problems/pool/pages/20261229-045310-uknownperson-c43b.md) | verification (partial check, checked items agree) | [Limits of applicability of Coulomb's law under several conditions](../problems/pool/pages/legacy-9e8d3602bf9c.md) |
 
 ## How I helped others (0)
 
@@ -130,7 +130,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (partial check, checked items agree)
 - [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (partial check, checked items agree)
 - [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (partial check, checked items agree)
-- [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.md) (not verified by others)
+- [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.md) (partial check, checked items agree)
 - [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.md) (partial check, checked items agree)
 - [Audit benchmark leakage, sign-agreement threshold, period mismatch, and Table S4 in Heselschwerdt et al. (2026)](../problems/pool/pages/legacy-9c49150a7345.md) (partial check, checked items agree)
 - [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) (partial check, checked items agree)

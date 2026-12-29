@@ -7881,7 +7881,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -8145,7 +8145,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11554,7 +11554,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47507,6 +47507,57 @@
   "path": "problems/pool/entries/20261229-051150-uknownperson-3f86.md"
  },
  {
+  "id": "20261229-051219-uknownperson-e67e",
+  "problem": "pool",
+  "title": "复核欧姆S=A/L至V=IR五类反例审计：文本勘误、PDE与值域枚举均相符",
+  "titles": {
+   "en": "Audit of Ohm S=A/L to V=IR counterexamples: erratum, PDEs, and census hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-051219",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-674c80b24a8c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-051219-uknownperson-e67e.md"
+ },
+ {
+  "id": "20261229-051538-uknownperson-880e",
+  "problem": "pool",
+  "title": "核验开普勒检验的舍入效应：18 组基准、JPL 误拒与安全比值上限均相符",
+  "titles": {
+   "en": "Check confirms Kepler rounding audit: 18 benchmarks, 9/28 JPL false rejections, and ratio limits"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-051538",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-c4c0f9ed1532",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_c4c0f9ed1532.py",
+   "indep_verify_c4c0f9ed1532_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-051538-uknownperson-880e.md"
+ },
+ {
   "id": "20261229-051619-uknownperson-a6b9",
   "problem": "pool",
   "title": "复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致",
@@ -47609,5 +47660,60 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-052514-uknownperson-e24b.md"
+ },
+ {
+  "id": "blind-evaluator-protocol",
+  "problem": "ai-concept-creation",
+  "title": "封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡",
+  "titles": {
+   "en": "Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-052556",
+  "up": "ai-concept-creation",
+  "uses": [
+   "impossibility-minimal-conditions",
+   "indicator-counterexamples"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "claim.json",
+   "simulate_blind_evaluator.py",
+   "simulation_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/blind-evaluator-protocol.md"
+ },
+ {
+  "id": "20261229-052844-uknownperson-cb5c",
+  "problem": "pool",
+  "title": "复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致",
+  "titles": {
+   "en": "Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-052844",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-1c68a9b93676",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_1c68a9b93676.py",
+   "indep_verify_1c68a9b93676_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-052844-uknownperson-cb5c.md"
  }
 ]

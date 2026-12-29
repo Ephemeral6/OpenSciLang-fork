@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-22 06:06 UTC
+**partial check, checked items agree** · GavinNull · 12-22 06:06 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/kepler-model/rounding-can-decide-the-verdict.json).
 
@@ -53,6 +53,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Kepler's original table of 1619 and the centre-of-mass correction](legacy-b1836bb0a992.md)
 - Historical citation from · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-7ad0c37f4ba7/original.json)
   - [Multi-regime astrophysical & kernel/kepler(+_io) counterexample audit](legacy-7ad0c37f4ba7.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check confirms Kepler rounding audit: 18 benchmarks, 9/28 JPL false rejections, and ratio limits](20261229-051538-uknownperson-880e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:15 |
 
 ## Participate
 

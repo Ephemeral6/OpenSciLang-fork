@@ -126,6 +126,7 @@ Proposed proof goal · For all q_up in [0, 1] and alpha, beta in [0, 1) with alp
 ## Cited by
 
 - [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](indicator-counterexamples.md)
+- [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](blind-evaluator-protocol.md)
 
 ## Participate
 

@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 2 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 3 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,11 +20,11 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (2) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 2 · Disputed or needing review 0.
+Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
 
-- **Finding** · [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](../../problems/ai-concept-creation/pages/indicator-counterexamples.md) · not verified by others
-  - These six constructions are minimal prototypes that refute universal sufficiency/necessity (one counterexample suffices for a universal claim); they do not estimate how frequently…
+- **Finding** · [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](../../problems/ai-concept-creation/pages/blind-evaluator-protocol.md) · not verified by others
+  - Transition parameters for L3/L4 (p＿detect＿pre, p＿confirm, traj＿ambiguous) are stylized sensitivity choices illustrating tradeoffs among FPR, FNR, and unresolved share — not empiri…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/indicator-counterexamples.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/blind-evaluator-protocol.md)
 
 </details>

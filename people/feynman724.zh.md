@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (180)
+## 别人如何回应我的工作 (181)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核欧姆S=A/L至V=IR五类反例审计：文本勘误、PDE与值域枚举均相符](../problems/pool/pages/20261229-051219-uknownperson-e67e.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](../problems/pool/pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证 (部分核验，已核内容一致) | [浅冰近似的差分格式、伴随计算和单位核对](../problems/pool/pages/legacy-df2d089f15d6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核确认 Gunell（2021）双群体电子温度、极点阶数与阻尼长度反例](../problems/pool/pages/20261229-050059-uknownperson-c2c5.zh.md) | 验证 (部分核验，已核内容一致) | [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](../problems/pool/pages/20261229-045641-uknownperson-ad51.zh.md) | 验证 (部分核验，已核内容一致) | [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](../problems/pool/pages/20261229-045455-uknownperson-690d.zh.md) | 验证 (部分核验，已核内容一致) | [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [多种条件下库仑定律适用边界及内核契约部分核验](../problems/pool/pages/20261229-045310-uknownperson-c43b.zh.md) | 验证 (部分核验，已核内容一致) | [多种条件下库仑定律的适用边界](../problems/pool/pages/legacy-9e8d3602bf9c.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -130,7 +130,7 @@
 - [作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围](../problems/pool/pages/legacy-8d39a9a736ca.zh.md)（部分核验，已核内容一致）
 - [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md)（部分核验，已核内容一致）
 - [稳定层结大气边界层的格子玻尔兹曼大涡模拟（Korb 等，2026）复核：方程、VirtualFluids v0.3.0 与存档数据](../problems/pool/pages/legacy-d0ecd12e6c00.zh.md)（部分核验，已核内容一致）
-- [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md)（未经他人验证）
+- [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md)（部分核验，已核内容一致）
 - [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](../problems/pool/pages/legacy-5e0c06afb17f.zh.md)（部分核验，已核内容一致）
 - [极端降水对蓝绿水分配的影响（Heselschwerdt 等，2026）复核：基准泄漏、符号一致阈值、时段不一致与表 S4](../problems/pool/pages/legacy-9c49150a7345.zh.md)（部分核验，已核内容一致）
 - [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md)（部分核验，已核内容一致）
