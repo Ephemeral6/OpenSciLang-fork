@@ -11674,7 +11674,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11770,7 +11770,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45383,6 +45383,32 @@
   "path": "problems/pool/entries/20261229-040520-uknownperson-6c88.md"
  },
  {
+  "id": "20261229-040853-uknownperson-b042",
+  "problem": "pool",
+  "title": "复算证实：van der Laan 等 (2026) 的 6 项定量与代码矛盾均成立",
+  "titles": {
+   "en": "Recomputation confirms 6 quantitative and code-vs-paper defects in van der Laan et al. (2026)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040853",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-d3c717982296",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "stdout.txt",
+   "verify_legacy_d3c717982296.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040853-uknownperson-b042.md"
+ },
+ {
   "id": "20261229-040904-uknownperson-1aef",
   "problem": "pool",
   "title": "Verification confirms Barry et al. (2023) AMT table/unit contradictions, Eq. (A12) integral flaw, PVRAD derivative bug, and broken LM update",
@@ -45482,6 +45508,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-041251-uknownperson-1ebe.md"
+ },
+ {
+  "id": "20261229-041312-uknownperson-8cc2",
+  "problem": "pool",
+  "title": "部分核验 series 形式化审计：归档回执、位宽溢出、负对照缺口与突变矩阵成立",
+  "titles": {
+   "en": "Partial independent verification of the `series` formal audit: archived receipts, bit-width and k-chain overflows, negative-control gap, and mutation matrix hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041312",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-665a0d156ad9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_series_audit.out.json",
+   "verify_series_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041312-uknownperson-8cc2.md"
  },
  {
   "id": "ai-concept-creation",

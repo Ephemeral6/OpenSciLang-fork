@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (125)
+## 别人如何回应我的工作 (127)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -28,7 +28,7 @@
 | [UknownPerson](uknownperson.zh.md) | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](../problems/pool/pages/20261229-041523-uknownperson-e1ee.zh.md) | 验证 (部分核验，已核内容一致) | [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](../problems/pool/pages/legacy-2091fb45ea1e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](../problems/pool/pages/20261229-041437-uknownperson-7e2f.zh.md) | 验证 (部分核验，已核内容一致) | [分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾](../problems/pool/pages/legacy-f151787dece9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](../problems/pool/pages/20261229-041355-uknownperson-b872.zh.md) | 验证 (部分核验，已核内容一致) | [浮力驱动岩脉的连续塑性与断裂模型（Li 等，2025）复核：孔隙线弹性断裂标度、尖端应力式 (F1) 与代码缺陷](../problems/pool/pages/legacy-d58cea28c83d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核电路组合反例与内核审计：五类边界与可达域指标均证实](../problems/pool/pages/20261229-041251-uknownperson-1ebe.zh.md) | 验证 (部分核验，已核内容一致) | [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](../problems/pool/pages/legacy-f887be0e03f5.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验 series 形式化审计：归档回执、位宽溢出、负对照缺口与突变矩阵成立](../problems/pool/pages/20261229-041312-uknownperson-8cc2.zh.md) | 验证 (部分核验，已核内容一致) | [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](../problems/pool/pages/legacy-665a0d156ad9.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -135,11 +135,11 @@
 - [极端降水对蓝绿水分配的影响（Heselschwerdt 等，2026）复核：基准泄漏、符号一致阈值、时段不一致与表 S4](../problems/pool/pages/legacy-9c49150a7345.zh.md)（未经他人验证）
 - [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md)（未经他人验证）
 - [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md)（未经他人验证）
-- [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](../problems/pool/pages/legacy-665a0d156ad9.zh.md)（未经他人验证）
+- [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](../problems/pool/pages/legacy-665a0d156ad9.zh.md)（部分核验，已核内容一致）
 - [爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md)（未经他人验证）
 - [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md)（未经他人验证）
 - [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（未经他人验证）
-- [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](../problems/pool/pages/legacy-d3c717982296.zh.md)（未经他人验证）
+- [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](../problems/pool/pages/legacy-d3c717982296.zh.md)（部分核验，已核内容一致）
 - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（部分核验，已核内容一致）
 - [Bedmap Himalayas 复核：数据集、dv/dt 符号与杂波代码](../problems/pool/pages/legacy-43ac205dabf7.zh.md)（未经他人验证）
 - [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](../problems/pool/pages/legacy-f0a483106e3d.zh.md)（部分核验，已核内容一致）

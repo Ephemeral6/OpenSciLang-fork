@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 20:26 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 20:26 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/668734dcaec0250bafd446784a801fc657d92797/contributions/series-proof/obligations-mutation-bitwidth-audit.json)。
 
@@ -87,6 +87,12 @@
   - [稳态直流支路中电阻相加的适用范围](legacy-f76d64e22988.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-665a0d156ad9/original.json)
   - [何时允许零欧姆元件进入串联规则](legacy-fdf70b6d7759.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 series 形式化审计：归档回执、位宽溢出、负对照缺口与突变矩阵成立](20261229-041312-uknownperson-8cc2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 
 ## 参与
 

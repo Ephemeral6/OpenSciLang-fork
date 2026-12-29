@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 20:26 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 20:26 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/668734dcaec0250bafd446784a801fc657d92797/contributions/series-proof/obligations-mutation-bitwidth-audit.json).
 
@@ -89,6 +89,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Scope of applicability of adding resistances in a steady-state DC branch](legacy-f76d64e22988.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-665a0d156ad9/original.json)
   - [When may zero-ohm elements enter the series rule?](legacy-fdf70b6d7759.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial independent verification of the 'series' formal audit: archived receipts, bit-width and k-chain overflows, negative-control gap, and mutation matrix hold](20261229-041312-uknownperson-8cc2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:13 |
 
 ## Participate
 
