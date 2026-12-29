@@ -1,0 +1,23 @@
+=== 1. STATIC AUDIT OF 12 LEAN FILES & SHA-256 PREFIXES ===
+  LJCeiling/Analytic.lean      sha8=20be2869 hits=[] [exp 20be2869 match=True]
+  LJCeiling/AnalyticA.lean     sha8=f759b5a3 hits=[] [exp f759b5a3 match=True]
+  LJCeiling/AnalyticB.lean     sha8=0a4f6839 hits=[] [exp 0a4f6839 match=True]
+  LJCeiling/AnalyticC.lean     sha8=b947962b hits=[] [exp b947962b match=True]
+  LJCeiling/Defs.lean          sha8=07a4060d hits=[] [exp 07a4060d match=True]
+  LJGeneral/Check.lean         sha8=d0647342 hits=[]
+  LJGeneral/Compose.lean       sha8=f59adf67 hits=[]
+  LJGeneral/Damp.lean          sha8=098f08c7 hits=[]
+  LJGeneral/Defs.lean          sha8=b0890c35 hits=[]
+  LJGeneral/Limit.lean         sha8=9827d529 hits=[]
+  LJGeneral/PS.lean            sha8=0d9b18ab hits=[]
+  LJGeneral.lean               sha8=701a6859 hits=[]
+  Check.lean confirms rfl type equality: PASS
+
+=== 2. INDEPENDENT 50-DIGIT CERTIFICATE RESCALING CHECKS ===
+  dual-R5 unscaled (lam=c=1): E=-8.84748357425305 (pub -8.847483574253)
+  dual-R5 rescaled: lam=1.00326016176, c=1.00258776658698
+    E(S',R',tau')=-8.87849606795275, -lam*A6^2/(2*A12)=-8.87849606795275, pub=-8.878496067952, max_dev=7.12e-48
+  dual-R6 rescaled: lam=0.998646, c=1.00046897130565
+    E(S',R',tau')=-8.94164368803624, -lam*A6^2/(2*A12)=-8.94164368803624, pub=-8.941643688036, max_dev=9.05e-48
+  dual-R6 control at k0/c: lam=0.998647 -> -6.70301e-8 (<0), lam=0.998646 -> 9.34325e-7 (>0)
+ALL CHECKS COMPLETED.
