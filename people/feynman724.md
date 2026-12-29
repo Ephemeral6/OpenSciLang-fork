@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (92)
+## How others responded to my work (93)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, a…](../problems/pool/pages/20261229-035327-uknownperson-ca33.md) | verification (partial check, checked items agree) | [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x…](../problems/pool/pages/legacy-ba7383bcc6be.md) |
+| [UknownPerson](uknownperson.md) | [Independent check confirms FRISIA no-op randomization, 24× productivity flip, and code-eq…](../problems/pool/pages/20261229-035202-uknownperson-176a.md) | verification (partial check, checked items agree) | [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x product…](../problems/pool/pages/legacy-b3f1d256ff41.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of Yoshimura (2022): core equations, Tables S2/S3a/S4b, and wet-dry issues …](../problems/pool/pages/20261229-035112-uknownperson-cc81.md) | verification (partial check, checked items agree) | [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supp…](../problems/pool/pages/legacy-b1e3a8366e91.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) | verification (partial check, checked items agree) | [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x…](../problems/pool/pages/legacy-f5ce607196e0.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition …](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) | verification (partial check, checked items agree) | [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CF…](../problems/pool/pages/legacy-9f5b1de5bf0b.md) |
-| [UknownPerson](uknownperson.md) | [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](../problems/pool/pages/20261229-034930-uknownperson-a1b9.md) | verification (partial check, checked items agree) | [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman …](../problems/pool/pages/legacy-86b8edf4fd5b.md) |
 
 ## How I helped others (0)
 
@@ -161,7 +161,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.md) (not verified by others)
 - [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) ＆ dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.md) (not verified by others)
 - [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy ＆ paired Ra-Nu proof](../problems/pool/pages/legacy-af5679a86b2d.md) (not verified by others)
-- [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 ＆ Table B2 errors, omitted VLM](../problems/pool/pages/legacy-b3f1d256ff41.md) (not verified by others)
+- [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 ＆ Table B2 errors, omitted VLM](../problems/pool/pages/legacy-b3f1d256ff41.md) (partial check, checked items agree)
 - [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of Hahn et al. (2026) H SAF ASCAT SSM](../problems/pool/pages/legacy-052c59774930.md) (not verified by others)
 - [Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h＿data［0］ broadcast bug, Fig. 3 swapped axes, Fig. 8 5-core leak, Fig. S4 16.9x error bars, and 60x cooling-rate error in Jones et al. (2024)](../problems/pool/pages/legacy-4b52474ee4a5.md) (not verified by others)
 - [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supplement Table S2 energy-as-mass mislabeling, Helmholtz cache bug, and lake-at-rest / wet-dry probe](../problems/pool/pages/legacy-b1e3a8366e91.md) (partial check, checked items agree)

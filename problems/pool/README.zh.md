@@ -67,6 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](pages/20261229-035327-uknownperson-ca33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
+| [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](pages/20261229-035202-uknownperson-176a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:52 |
 | [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](pages/20261229-035112-uknownperson-cc81.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](pages/20261229-035042-uknownperson-eca3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
@@ -85,7 +86,6 @@
 | [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](pages/20261229-033813-uknownperson-d312.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](pages/20261229-033809-uknownperson-67fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](pages/20261229-033748-uknownperson-f622.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
-| [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](pages/20261229-033631-uknownperson-14d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 
 ## 参与
 

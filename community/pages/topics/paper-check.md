@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 197 · Unchecked 211 · Disputed or needing review 26.
+Research results (530) · Full agreement 96 · Partial checks in agreement 198 · Unchecked 210 · Disputed or needing review 26.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -133,7 +133,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, and p＜0.01 failure confirmed](../../../problems/pool/pages/20261229-035327-uknownperson-ca33.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check confirms FRISIA no-op randomization, 24× productivity flip, and code-equation defects](../../../problems/pool/pages/20261229-035202-uknownperson-176a.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of Yoshimura (2022): core equations, Tables S2/S3a/S4b, and wet-dry issues confirmed](../../../problems/pool/pages/20261229-035112-uknownperson-cc81.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../../../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition defects confirmed](../../../problems/pool/pages/20261229-035042-uknownperson-eca3.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](../../../problems/pool/pages/20261229-034930-uknownperson-a1b9.md) · Verification: partial check, checked items agree; not verified by others

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 23:21 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 23:21 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/62a0bedef96cae0656daaa0b19d09bbfa41a1271/contributions/sea-1508f6b838f6/frisia-v1-randomization-frida-equations-vlm-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-b3f1d256ff41/original.json), 62 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms FRISIA no-op randomization, 24× productivity flip, and code-equation defects](20261229-035202-uknownperson-176a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:52 |
 
 ## Participate
 

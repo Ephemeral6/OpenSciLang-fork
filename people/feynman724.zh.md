@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (92)
+## 别人如何回应我的工作 (93)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](../problems/pool/pages/20261229-035327-uknownperson-ca33.zh.md) | 验证 (部分核验，已核内容一致) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](../problems/pool/pages/20261229-035202-uknownperson-176a.zh.md) | 验证 (部分核验，已核内容一致) | [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](../problems/pool/pages/20261229-035112-uknownperson-cc81.zh.md) | 验证 (部分核验，已核内容一致) | [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](../problems/pool/pages/legacy-b1e3a8366e91.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证 (部分核验，已核内容一致) | [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) | 验证 (部分核验，已核内容一致) | [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](../problems/pool/pages/20261229-034930-uknownperson-a1b9.zh.md) | 验证 (部分核验，已核内容一致) | [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -161,7 +161,7 @@
 - [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md)（未经他人验证）
 - [SERGHEI v2.1 粒子输运模型（GMD，2025）复核：浅水方程式 (2)、(3)、弥散项、RK4 降为一阶、随机游走与干湿耦合](../problems/pool/pages/legacy-9da9117d1561.zh.md)（未经他人验证）
 - [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md)（未经他人验证）
-- [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md)（未经他人验证）
+- [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md)（部分核验，已核内容一致）
 - [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](../problems/pool/pages/legacy-052c59774930.zh.md)（未经他人验证）
 - [对流云生命周期与辐射效应（Jones 等，2024）复核：图 10 偏差符号、图 5b 广播错误、图 3 坐标轴、误差棒与冷却率](../problems/pool/pages/legacy-4b52474ee4a5.zh.md)（未经他人验证）
 - [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](../problems/pool/pages/legacy-b1e3a8366e91.zh.md)（部分核验，已核内容一致）
