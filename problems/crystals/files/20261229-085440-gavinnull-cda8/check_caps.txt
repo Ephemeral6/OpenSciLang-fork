@@ -1,0 +1,12 @@
+== python check_caps.py out/hc3_d0.738863.json cfg/caps3_d0.738863.json
+windows checked: 1351
+max (mass - cap) = -10.8390 at window [0.738863, 0.978863], cap 24, mass 13.1610
+all caps satisfied
+== python check_caps.py out/hc3_d0.85.json cfg/caps3_d0.85.json
+windows checked: 1192
+max (mass - cap) = -3.8390 at window [0.850000, 0.978000], cap 17, mass 13.1610
+all caps satisfied
+== python check_caps.py out/hc3_d0.97.json cfg/caps3_d0.97.json
+windows checked: 957
+max (mass - cap) = 1.1610 at window [0.970000, 0.990000], cap 12, mass 13.1610
+some cap violated
