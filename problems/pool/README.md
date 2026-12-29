@@ -66,8 +66,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](pages/20261229-080047-uknownperson-d692.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
 | [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](pages/20261229-075742-uknownperson-ac00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
 | [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](pages/20261229-075721-uknownperson-fe08.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
+| [Verification of Gupta 2020 two-gap bound: γλ ≥ 1323/425 holds](pages/20261229-075645-uknownperson-14f2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](pages/20261229-075607-uknownperson-ae00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](pages/20261229-075455-uknownperson-4c69.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:54 |
 | [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](pages/20261229-075314-uknownperson-2962.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:53 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of GG34 assemblies, RNA metadata, Pfam, and statistics (checked parts hold)](pages/20261229-074536-uknownperson-3ddf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:45 |
 | [Recomputation confirms Axioms 2024 six-solution classification and errata](pages/20261229-073020-uknownperson-786a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [Partial verification of Lyapunov exponent scaling for positive-scaled fields](pages/20261229-072924-uknownperson-eaf3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
-| [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](pages/20261229-072023-uknownperson-dcf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
-| [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, and endpoints agree](pages/20261229-072004-uknownperson-69cc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 
 ## Participate
 

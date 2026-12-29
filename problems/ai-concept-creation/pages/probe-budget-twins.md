@@ -131,6 +131,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Internal Fourier reorganization leads generalization jump by 400–3,200 steps across a flat-score plateau](grokking-zero-gain-phase.md)
 - [After threshold recalibration, uniform evaluation dominates; symmetric filtering helps only when underfitted](conflict-roc-recalibration.md)
 - [Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real](conflict-matched-slice-size.md)
+- [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](conflict-query-budget-pareto.md)
 
 ## Participate
 

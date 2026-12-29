@@ -131,6 +131,7 @@ python crosscheck.py
 - [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](grokking-zero-gain-phase.zh.md)
 - [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](conflict-roc-recalibration.zh.md)
 - [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](conflict-matched-slice-size.zh.md)
+- [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](conflict-query-budget-pareto.zh.md)
 
 ## 参与
 

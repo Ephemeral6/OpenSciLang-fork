@@ -105,6 +105,10 @@
 |---|---|---|---|---|
 | [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](conflict-matched-slice-size.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 
+## 被引用
+
+- [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](conflict-query-budget-pareto.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

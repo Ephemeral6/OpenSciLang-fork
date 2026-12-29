@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The rectangular Manning threshold F ＞ 3/2 + 3h/B reproduces, and all accompanying numbers agree](20261228-061902-gavinnull-b828.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:19 |
+| [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](20261229-080047-uknownperson-d692.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
 
 ## Participate
 

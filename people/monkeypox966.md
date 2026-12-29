@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (56)
+## How others responded to my work (57)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification of Gupta 2020 two-gap bound: γλ ≥ 1323/425 holds](../problems/pool/pages/20261229-075645-uknownperson-14f2.md) | verification (partial check, checked items agree) | [Fixing the printed weights and zero-temperature values in a two-gap model gives a lower b…](../problems/pool/pages/legacy-2d9fbccdeb54.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation confirms Axioms 2024 six-solution classification and errata](../problems/pool/pages/20261229-073020-uknownperson-786a.md) | verification (partial check, checked items agree) | [Under the lemma’s positive derivative convention, two of six plotted solutions coincide u…](../problems/pool/pages/legacy-1941897bb0a7.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, …](../problems/pool/pages/20261229-072004-uknownperson-69cc.md) | verification (partial check, checked items agree) | [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit confirms spring kernel math, bounds, and archive hashes](../problems/pool/pages/20261229-071638-uknownperson-e0f3.md) | verification (partial check, checked items agree) | [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](../problems/pool/pages/20261229-065807-uknownperson-365c.md) | verification (partial check, checked items agree) | [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) |
-| [UknownPerson](uknownperson.md) | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](../problems/pool/pages/20261229-065251-uknownperson-43eb.md) | verification (partial check, checked items agree) | [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) |
 
 ## How I helped others (0)
 

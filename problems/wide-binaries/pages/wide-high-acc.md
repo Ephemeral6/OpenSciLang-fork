@@ -246,6 +246,7 @@ Results cited directly or indirectly still awaiting complete verification: 12.
 - [The El-Badry et al. eDR3 catalog itself applies a 3-sigma parallax cut with no depth allowance; per-pair eta shows the induced Newtonian tail bias is ＜ 0.03% for the wide-high-acc bins but reaches +5-10% at 20-50 kau within 100 pc](20261227-041144-gavinnull-432f.md)
 - [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but requires a condition on semimajor axes](wide-all-e-tail.md)
 - [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the three-bin verdicts and the mixture lower bound](20261228-014136-gavinnull-0eaa.md)
+- [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](20261229-080031-uknownperson-d85f.md)
 
 ## Participate
 

@@ -72,8 +72,8 @@ graph LR
   e6["Reprojecting onto the observed sky misses the input separation by ove…<br/>Follow-up records: 9"]
   e7["Two lists of 36 wide binaries share only 32 pairs and differ by two t…<br/>Follow-up records: 7"]
   e8["Entry task: at what projected separation does the Newtonian accelerat…<br/>Follow-up records: 2"]
-  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 73"]
-  e10["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 16"]
+  e9["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 74"]
+  e10["Data task: in the high-acceleration separation bins of the El-Badry c…<br/>Follow-up records: 17"]
   e11["Entry task: do the three papers cited in the topic background really …<br/>Follow-up records: 1"]
   e12["A semimajor-axis cutoff makes the fast fraction rise and then fall in…<br/>Follow-up records: 1"]
   e13["For 4762 fixed pairs the number without a negative-energy solution ri…<br/>Follow-up records: 5"]
@@ -82,8 +82,8 @@ graph LR
   e16["Positive acute inclinations for the first HARPS pair account for 96.7…<br/>Follow-up records: 4"]
   e17["A binary fit retains starting effects after 400000 sweeps and one ext…<br/>Follow-up records: 3"]
   e18["Within inclination sectors, the archive for pair 17 matches an angula…<br/>Follow-up records: 1"]
-  e19["More fast Gaia eDR3 pairs than predicted by projection alone in all t…<br/>Follow-up records: 13"]
-  e20["With separate distances and bounded errors 35 of 4762 Gaia pairs admi…<br/>Follow-up records: 10"]
+  e19["More fast Gaia eDR3 pairs than predicted by projection alone in all t…<br/>Follow-up records: 14"]
+  e20["With separate distances and bounded errors 35 of 4762 Gaia pairs admi…<br/>Follow-up records: 11"]
   e21["Programming task: how large is the perspective effect relative to the…<br/>Follow-up records: 13"]
   e22["Do two Proxima histograms allow a true anomaly interval as wide as 25…<br/>Follow-up records: 1"]
   e23["With bounded errors Gaia radial velocity differences rule out binding…<br/>Follow-up records: 3"]
@@ -119,11 +119,11 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)](pages/20261226-152231-ephemeral6-9934.md) (citing records: 16)
-- [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced](pages/20261226-152232-ephemeral6-205d.md) (citing records: 16)
-- [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](pages/20261226-153043-ephemeral6-e412.md) (citing records: 16)
-- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](pages/20261226-162953-ephemeral6-ce24.md) (citing records: 16)
-- [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](pages/20261226-174321-ephemeral6-b4e4.md) (citing records: 16)
+- [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)](pages/20261226-152231-ephemeral6-9934.md) (citing records: 17)
+- [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced](pages/20261226-152232-ephemeral6-205d.md) (citing records: 17)
+- [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](pages/20261226-153043-ephemeral6-e412.md) (citing records: 17)
+- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](pages/20261226-162953-ephemeral6-ce24.md) (citing records: 17)
+- [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](pages/20261226-174321-ephemeral6-b4e4.md) (citing records: 17)
 
 ## Follow-up research
 
@@ -154,6 +154,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](pages/20261229-080031-uknownperson-d85f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
 | [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and 30 critical scales](pages/20261229-075145-uknownperson-934a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:51 |
 | [Independent check confirms the wide-binary cutoff theorem tables, 96-row bound table, and step counterexample](pages/20261229-074820-uknownperson-ca70.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 | [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](pages/20261229-074428-uknownperson-b0c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
@@ -173,7 +174,6 @@ The following results are cited by other records and still need complete verific
 | [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](pages/wide-proxima-vector.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 10:03 |
 | [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](pages/wide-proxima-phase.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 09:44 |
 | [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide binaries](pages/wide-semimajor-36.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 09:12 |
-| [Rewriting starting angles by full turns spans about 0.19 in the median gravity parameter for pair 17](pages/wide-harps-turns.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-28 08:13 |
 
 ## Participate
 

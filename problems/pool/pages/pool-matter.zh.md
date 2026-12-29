@@ -78,6 +78,7 @@
 | [独立复核 Zhou 2016 光子晶体缩放：原文、Ref.39 与计算一致](20261229-063723-uknownperson-b532.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:37 |
 | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](20261229-064730-uknownperson-ed48.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 | [全息圆柱单区间纠缠熵标度与符号差的部分核验](20261229-064928-uknownperson-327f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
+| [复核 Gupta 2020 两能隙下界：γλ≥1323/425 成立](20261229-075645-uknownperson-14f2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 
 ## 参与
 

@@ -94,6 +94,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 8.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](conflict-query-budget-pareto.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:58 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (139)
+## 别人如何回应我的工作 (142)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 验证 (部分核验，已核内容一致) | [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 rong-pairs：原刊表五 6849 漏“眔”，按正文读无单差对](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.zh.md) | 验证 (部分核验，已核内容一致) | [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) | 验证 (部分核验，已核内容一致) | [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核宽双星截断定理全表、96 行界表与阶跃反例](../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.zh.md) | 验证 (部分核验，已核内容一致) | [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) | 验证 (部分核验，已核内容一致) | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) | 验证 (部分核验，已核内容一致) | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) |
 
 ## 我帮到了谁 (161)
 

@@ -66,8 +66,10 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](pages/20261229-080047-uknownperson-d692.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
 | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](pages/20261229-075742-uknownperson-ac00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
 | [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](pages/20261229-075721-uknownperson-fe08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
+| [复核 Gupta 2020 两能隙下界：γλ≥1323/425 成立](pages/20261229-075645-uknownperson-14f2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](pages/20261229-075607-uknownperson-ae00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
 | [复核：三点冷却判别、辐射倍增与锑反推均相符](pages/20261229-075455-uknownperson-4c69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:54 |
 | [独立复核 twin-period-scaling：DOP853 复算一致（部分）](pages/20261229-075314-uknownperson-2962.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:53 |
@@ -84,8 +86,6 @@
 | [独立复核 GG34 组装、测序元数据、Pfam 与统计复算（已核部分一致）](pages/20261229-074536-uknownperson-3ddf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:45 |
 | [复算证实：Axioms 2024 六组解分类与全部勘误均成立](pages/20261229-073020-uknownperson-786a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](pages/20261229-072924-uknownperson-eaf3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
-| [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
-| [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](pages/20261229-072004-uknownperson-69cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 
 ## 参与
 

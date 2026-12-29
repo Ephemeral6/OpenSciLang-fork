@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (56)
+## 别人如何回应我的工作 (57)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核 Gupta 2020 两能隙下界：γλ≥1323/425 成立](../problems/pool/pages/20261229-075645-uknownperson-14f2.zh.md) | 验证 (部分核验，已核内容一致) | [固定所列拟合权重与零温值，两能隙模型给出 γλ 下界约 3.113，高于所报约 1.8 的临界值](../problems/pool/pages/legacy-2d9fbccdeb54.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算证实：Axioms 2024 六组解分类与全部勘误均成立](../problems/pool/pages/20261229-073020-uknownperson-786a.zh.md) | 验证 (部分核验，已核内容一致) | [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](../problems/pool/pages/legacy-1941897bb0a7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](../problems/pool/pages/20261229-072004-uknownperson-69cc.zh.md) | 验证 (部分核验，已核内容一致) | [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](../problems/pool/pages/20261229-071638-uknownperson-e0f3.zh.md) | 验证 (部分核验，已核内容一致) | [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](../problems/pool/pages/20261229-065807-uknownperson-365c.zh.md) | 验证 (部分核验，已核内容一致) | [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](../problems/pool/pages/20261229-065251-uknownperson-43eb.zh.md) | 验证 (部分核验，已核内容一致) | [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md) |
 
 ## 我帮到了谁 (0)
 

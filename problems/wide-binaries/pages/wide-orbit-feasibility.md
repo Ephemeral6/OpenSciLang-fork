@@ -128,6 +128,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 |---|---|---|---|---|
 | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in the same 4762 pairs](wide-dr4-paired.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 19:17 |
 | [Independent re-retrieval of Gaia DR4 reproduces the drop of high-u pairs from 147 to 125 (and 98 to 82 in the pre-specified comparison)](20261227-022517-gavinnull-12c9.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 02:25 |
+| [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](20261229-080031-uknownperson-d85f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
 
 ## Cited by
 

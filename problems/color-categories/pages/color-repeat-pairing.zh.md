@@ -121,6 +121,10 @@ python -B plot.py out pairing.png
 | [固定法语样本每个编号与色样的词频，即使全部回答都能重排，配对差最多缩小 30.60%](color-repeat-margins.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 06:56 |
 | [法语重复命名中，同一编号内重配最多消去 50.82% 的邻色换词差额，这个过半结果不稳](color-repeat-neighbors.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 07:20 |
 
+## 被引用
+
+- [拆开英语样本改善辛巴语最差组合，1137 对中 949 对平均绝对误差不变](color-split-english.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

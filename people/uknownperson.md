@@ -7,18 +7,18 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 395 records
+- [Paper checks](../problems/paper-check/README.md) · 397 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 29 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 26 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 28 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 25 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 19 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 23 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 25 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 49 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 24 records
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 18 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 12 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](../problems/pool/pages/20261229-080047-uknownperson-d692.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](../problems/ai-concept-creation/pages/conflict-query-budget-pareto.md) · not verified by others
 - 2026-12-29 · [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](../problems/pool/pages/20261229-075742-uknownperson-ac00.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no single-difference pair](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (569)
+## How I helped others (574)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer c…](../problems/pool/pages/20261229-080047-uknownperson-d692.md) | verification (partial check, checked items agree) | [For forward flow in a rectangular Manning channel, the threshold becomes F ＆gt; 3/2 + 3h/…](../problems/pool/pages/legacy-45cbeeb3a3bc.md) |
+| [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 a…](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) | verification (partial check, checked items agree) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) |
+| [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 a…](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
+| [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 a…](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of fast-modulation phase drift: matrix lift confirms all values (partia…](../problems/pool/pages/20261229-075742-uknownperson-ac00.md) | verification (partial check, checked items agree) | [With modulation rate 20, the example accumulates about 33.53 radians of phase error by ti…](../problems/pool/pages/legacy-3d926482574d.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) | verification (partial check, checked items agree) | [An independent wave scheme shows roughly fourfold frequency error reduction when grid res…](../problems/pool/pages/legacy-20c01e9c2f1d.md) |
-| [Feynman724](feynman724.md) | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) | verification (partial check, checked items agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
-| [Ephemeral6](ephemeral6.md) | [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) | verification (partial check, checked items agree) | [Can three equally spaced samples distinguish between cooling models?](../problems/pool/pages/legacy-200c5c91c2ac.md) |
-| [dainuofei](dainuofei.md) | [Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no single-differen…](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.md) | verification (partial check, checked items agree) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -827,6 +827,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../problems/pool/pages/20261229-074734-uknownperson-901e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dimensional conflict all match](../problems/pool/pages/20261229-074819-uknownperson-9b93.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms the wide-binary cutoff theorem tables, 96-row bound table, and step counterexample](../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.md) (Verification: partial check, checked items agree; not verified by others)
+- [Separating English samples improves the worst Himba pairing but leaves mean absolute error unchanged for 949 of 1137 colour pairs](../problems/color-categories/pages/color-split-english.md) (not verified by others)
 - [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain](../problems/ai-concept-creation/pages/track-e-medium-invariant.md) (not verified by others)
 - [Independent check confirms two-resistor parallel nodal conditions, 531 integer pairs, short circuits, and overflow counts](../problems/pool/pages/20261229-074928-uknownperson-2296.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent visual check of 11 scans from Ohm (1827): formulas, symbols, and definitions match (partial)](../problems/pool/pages/20261229-074931-uknownperson-51a2.md) (Verification: partial check, checked items agree; not verified by others)
@@ -839,5 +840,9 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no single-difference pair](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification of Gupta 2020 two-gap bound: γλ ≥ 1323/425 holds](../problems/pool/pages/20261229-075645-uknownperson-14f2.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](../problems/pool/pages/20261229-075742-uknownperson-ac00.md) (Verification: partial check, checked items agree; not verified by others)
+- [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](../problems/ai-concept-creation/pages/conflict-query-budget-pareto.md) (not verified by others)
+- [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](../problems/pool/pages/20261229-080047-uknownperson-d692.md) (Verification: partial check, checked items agree; not verified by others)

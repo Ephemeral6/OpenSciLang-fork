@@ -79,6 +79,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - Endpoint bound for a residual linear term · [With name counts fixed by ID and colour, rearranging all French responses can narrow the pairing gap by at most 30.60%](pages/color-repeat-margins.md)
 - Share removable by pairing within fixed IDs · [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](pages/color-repeat-neighbors.md)
 - Compare disagreement under two pairings at a fixed colour · [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](pages/color-repeat-pairing.md)
+- Mean absolute error of two symmetric predictions · [Separating English samples improves the worst Himba pairing but leaves mean absolute error unchanged for 949 of 1137 colour pairs](pages/color-split-english.md)
 - Estimating name changes from paired frequency counts · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](pages/color-switch-counts.md)
 
 ## Progress
@@ -87,29 +88,31 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 4"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 19"]
-  e2["Averaging two randomly chosen languages beats a linear visual model f…<br/>Follow-up records: 1"]
-  e3["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
-  e4["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
-  e5["The mean distance at three edges chosen using Chinese and Korean exce…<br/>Follow-up records: 3"]
-  e6["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 1"]
-  e7["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
-  e8["Another region’s naming boundaries reduce prediction error by 15.6%, …<br/>Follow-up records: 2"]
-  e9["At the same colour, keeping responses paired by ID reduces name chang…<br/>Follow-up records: 2"]
-  e10["Do group color boundaries match individual ones?<br/>Follow-up records: 11"]
-  e11["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 8"]
+  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 5"]
+  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 20"]
+  e2["Averaging two randomly chosen languages beats a linear visual model f…<br/>Follow-up records: 2"]
+  e3["Drawing two languages from different regions lowers average error for…<br/>Follow-up records: 1"]
+  e4["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
+  e5["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
+  e6["The mean distance at three edges chosen using Chinese and Korean exce…<br/>Follow-up records: 4"]
+  e7["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 1"]
+  e8["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
+  e9["Another region’s naming boundaries reduce prediction error by 15.6%, …<br/>Follow-up records: 3"]
+  e10["At the same colour, keeping responses paired by ID reduces name chang…<br/>Follow-up records: 2"]
+  e11["Do group color boundaries match individual ones?<br/>Follow-up records: 11"]
+  e12["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 8"]
   e1 --> e0
-  e8 --> e2
-  e11 --> e3
-  e3 --> e4
-  e0 --> e5
-  e1 --> e6
-  e4 --> e7
+  e9 --> e2
+  e2 --> e3
+  e12 --> e4
+  e4 --> e5
+  e0 --> e6
+  e1 --> e7
   e5 --> e8
-  e11 --> e9
-  e1 --> e10
-  e10 --> e11
+  e6 --> e9
+  e12 --> e10
+  e1 --> e11
+  e11 --> e12
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -140,6 +143,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Separating English samples improves the worst Himba pairing but leaves mean absolute error unchanged for 949 of 1137 colour pairs](pages/color-split-english.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 07:48 |
 | [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](pages/color-repeat-neighbors.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 07:20 |
 | [With name counts fixed by ID and colour, rearranging all French responses can narrow the pairing gap by at most 30.60%](pages/color-repeat-margins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:56 |
 | [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](pages/color-repeat-pairing.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |

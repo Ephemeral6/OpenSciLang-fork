@@ -20,7 +20,7 @@
 | 2023 | [Prediction of Superconductivity in Clathrate Er Hydrides under High Pressure](https://doi.org/10.3390/cryst13050792)  | `superconductivity-54fc242bc299` | [1](../../../pool/pages/cross-0-er-hydrides.zh.md) [2](../../../pool/pages/legacy-03d239f44abd.zh.md) |
 | 2022 | [Pressure-Tuning Superconductivity in Noncentrosymmetric Topological Materials ZrRuAs](https://doi.org/10.3390/ma15217694)  | `superconductivity-875fc9f561ab` | [1](../../../pool/pages/cross-0-zrruas.zh.md) [2](../../../pool/pages/legacy-1b62db3376a6.zh.md) |
 | 2022 | [The effect of strain and pressure on the electron-phonon coupling and superconductivity in MgB2—Benchmark of theoretical methodologies and outlook for nanostructure design](https://doi.org/10.1063/5.0078765)  | `superconductivity-3b73ec818211` | [1](../../../paper-check/pages/20261227-023048-ephemeral6-b1e5.zh.md) [2](../../../paper-check/pages/20261227-025542-gavinnull-3c1f.zh.md) |
-| 2020 | [Self-Consistent Two-Gap Approach in Studying Multi-Band Superconductivity of NdFeAsO0.65F0.35](https://doi.org/10.3389/fphy.2020.00002)  | `superconductivity-9338d8f4ea26` | [1](../../../pool/pages/20261226-065549-gavinnull-2e1e.zh.md) [2](../../../pool/pages/legacy-2d9fbccdeb54.zh.md) |
+| 2020 | [Self-Consistent Two-Gap Approach in Studying Multi-Band Superconductivity of NdFeAsO0.65F0.35](https://doi.org/10.3389/fphy.2020.00002)  | `superconductivity-9338d8f4ea26` | [1](../../../pool/pages/20261226-065549-gavinnull-2e1e.zh.md) [2](../../../pool/pages/20261229-075645-uknownperson-14f2.zh.md) [3](../../../pool/pages/legacy-2d9fbccdeb54.zh.md) |
 
 ## 其他候选论文
 

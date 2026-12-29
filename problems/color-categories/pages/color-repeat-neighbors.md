@@ -130,6 +130,10 @@ If independent response draws within IDs give switch rate R, optimal within-ID p
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Cited by
+
+- [Separating English samples improves the worst Himba pairing but leaves mean absolute error unchanged for 949 of 1137 colour pairs](color-split-english.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
