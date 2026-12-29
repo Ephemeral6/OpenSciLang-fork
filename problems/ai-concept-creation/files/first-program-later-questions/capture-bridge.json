@@ -1,0 +1,40 @@
+{
+ "sources": {
+  "primary": {
+   "source_digest": "a3e138018222ee26d6dc6676e8ce934e206238aab851ee7bf364c5f55511762e",
+   "revisions": null,
+   "changed_membership": null,
+   "first": "2026-12-29T15:45:00Z",
+   "last": "2026-12-29T19:59:00Z",
+   "n": 255,
+   "missing": 0,
+   "digest": "8e1c2db4bb67a5b5945ccd6e1b9310a0dc8bb379635ead15658044587fc84d84"
+  },
+  "secondary": {
+   "source_digest": "05283f725a084c75ffd1bf2d147ae89ab1aec362b41ddeabd554a13021277bdc",
+   "revisions": null,
+   "changed_membership": null,
+   "first": "2026-12-29T15:45:00Z",
+   "last": "2026-12-29T19:59:00Z",
+   "n": 255,
+   "missing": 0,
+   "digest": "47325823746d5eac73977f21f9516d8d8f88074db867b60de21e012f69bb9a2d"
+  }
+ },
+ "eligible": [
+  10140,
+  10155,
+  10170,
+  10185,
+  10200,
+  10215,
+  10230,
+  10245,
+  10260,
+  10275,
+  10290,
+  10305
+ ],
+ "start": 10140,
+ "end": 10320
+}

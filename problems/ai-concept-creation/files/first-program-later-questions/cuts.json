@@ -1,0 +1,32 @@
+{
+ "X1": {
+  "before": "    return _project(x, f, y, observe, measure, scale)",
+  "stop": "    return x.copy()",
+  "sha256": "4635602e24e2ecb9630f8c77ba747434357f725795c69a21402ca58ce31063cb"
+ },
+ "X2": {
+  "before": "    first = None",
+  "stop": "    return b.copy()",
+  "sha256": "b3b567a5fe26e7a62ca2d206cc92c33b49b08392e607cf17e20992ca51168e86"
+ },
+ "X3": {
+  "before": "    for target, limit, damped in ((-.104, 16, False), (.104, 12, False), (-.101, 24, True)):",
+  "stop": "    return b.copy()",
+  "sha256": "d2f7f9bc7908338a9f4cb7608ac2780874179176edea93ad5022fd610ff02c9c"
+ },
+ "X4": {
+  "before": "    return _solve(b, observe, measure, scale, base, y0)",
+  "stop": "    return b.copy()",
+  "sha256": "b61592ca908a6daf695b14c6bf0376883926dc8e2bee6482aa6566b3f826b5dc"
+ },
+ "X5": {
+  "before": "    first = linearize(origin, zero, True)",
+  "stop": "    return base.copy()",
+  "sha256": "b5dc6440fa9b10ab9bc7d1d0167f1bd674544b36fb11c569fe79503b30cfc3c4"
+ },
+ "X6": {
+  "before": "    first = _jac(b, observe, base)",
+  "stop": "    return b.copy()",
+  "sha256": "78e609b85c229fc74c19a2aeebd635afa5e99db0a367ac000440e4861199a843"
+ }
+}

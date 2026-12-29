@@ -1,0 +1,722 @@
+[
+ {
+  "ym": "202512",
+  "day": 20,
+  "date": "20251220",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251220_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251220_v2-0-4.nc",
+  "size": 1212162,
+  "modified": "2026-10-28T19:20:07.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 20,
+  "date": "20251220",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251220_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251220_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:16.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 21,
+  "date": "20251221",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251221_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251221_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:20:06.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 21,
+  "date": "20251221",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251221_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251221_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:15.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 22,
+  "date": "20251222",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251222_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251222_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:20:00.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 22,
+  "date": "20251222",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251222_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251222_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:10.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 23,
+  "date": "20251223",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251223_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251223_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:20:02.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 23,
+  "date": "20251223",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251223_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251223_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:10.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 24,
+  "date": "20251224",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251224_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251224_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:20:00.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 24,
+  "date": "20251224",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251224_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251224_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:10.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 25,
+  "date": "20251225",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251225_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251225_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:19:54.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 25,
+  "date": "20251225",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251225_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251225_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:09.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 26,
+  "date": "20251226",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251226_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251226_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:19:57.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 26,
+  "date": "20251226",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251226_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251226_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:02.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 27,
+  "date": "20251227",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251227_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251227_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:19:54.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 27,
+  "date": "20251227",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251227_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251227_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:02.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 28,
+  "date": "20251228",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20251228_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g19_d20251228_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:19:52.000Z"
+ },
+ {
+  "ym": "202512",
+  "day": 28,
+  "date": "20251228",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20251228_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2025/12/dn_magn-l2-avg1m_g18_d20251228_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:37:03.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 20,
+  "date": "20260320",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260320_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260320_v2-0-4.nc",
+  "size": 1206018,
+  "modified": "2026-10-28T19:17:09.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 20,
+  "date": "20260320",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260320_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260320_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:34:17.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 21,
+  "date": "20260321",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260321_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260321_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:17:05.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 21,
+  "date": "20260321",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260321_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260321_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:34:16.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 22,
+  "date": "20260322",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260322_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260322_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:17:01.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 22,
+  "date": "20260322",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260322_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260322_v2-0-4.nc",
+  "size": 1210210,
+  "modified": "2026-10-28T19:34:08.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 23,
+  "date": "20260323",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260323_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260323_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:17:02.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 23,
+  "date": "20260323",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260323_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260323_v2-0-4.nc",
+  "size": 1206018,
+  "modified": "2026-10-28T19:34:09.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 24,
+  "date": "20260324",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260324_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260324_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:16:56.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 24,
+  "date": "20260324",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260324_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260324_v2-0-4.nc",
+  "size": 1209950,
+  "modified": "2026-10-28T19:34:09.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 25,
+  "date": "20260325",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260325_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260325_v2-0-4.nc",
+  "size": 1209950,
+  "modified": "2026-10-28T19:16:56.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 25,
+  "date": "20260325",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260325_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260325_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:34:09.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 26,
+  "date": "20260326",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260326_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260326_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:16:59.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 26,
+  "date": "20260326",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260326_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260326_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:34:01.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 27,
+  "date": "20260327",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260327_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260327_v2-0-4.nc",
+  "size": 1209950,
+  "modified": "2026-10-28T19:16:51.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 27,
+  "date": "20260327",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260327_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260327_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:34:02.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 28,
+  "date": "20260328",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260328_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g19_d20260328_v2-0-4.nc",
+  "size": 1209950,
+  "modified": "2026-10-28T19:16:51.000Z"
+ },
+ {
+  "ym": "202603",
+  "day": 28,
+  "date": "20260328",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260328_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/03/dn_magn-l2-avg1m_g18_d20260328_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:34:02.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 20,
+  "date": "20260620",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260620_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260620_v2-0-4.nc",
+  "size": 1209944,
+  "modified": "2026-10-28T19:14:02.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 20,
+  "date": "20260620",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260620_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260620_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:31:13.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 21,
+  "date": "20260621",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260621_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260621_v2-0-4.nc",
+  "size": 1209944,
+  "modified": "2026-10-28T19:14:00.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 21,
+  "date": "20260621",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260621_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260621_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:31:07.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 22,
+  "date": "20260622",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260622_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260622_v2-0-4.nc",
+  "size": 1209944,
+  "modified": "2026-10-28T19:14:01.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 22,
+  "date": "20260622",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260622_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260622_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:31:10.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 23,
+  "date": "20260623",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260623_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260623_v2-0-4.nc",
+  "size": 1209944,
+  "modified": "2026-10-28T19:13:56.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 23,
+  "date": "20260623",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260623_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260623_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:31:04.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 24,
+  "date": "20260624",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260624_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260624_v2-0-4.nc",
+  "size": 1209954,
+  "modified": "2026-10-28T19:13:56.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 24,
+  "date": "20260624",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260624_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260624_v2-0-4.nc",
+  "size": 1207906,
+  "modified": "2026-10-28T19:31:05.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 25,
+  "date": "20260625",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260625_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260625_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:13:51.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 25,
+  "date": "20260625",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260625_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260625_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:31:04.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 26,
+  "date": "20260626",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260626_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260626_v2-0-4.nc",
+  "size": 1209944,
+  "modified": "2026-10-28T19:13:50.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 26,
+  "date": "20260626",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260626_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260626_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:30:57.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 27,
+  "date": "20260627",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260627_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260627_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:13:50.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 27,
+  "date": "20260627",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260627_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260627_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:31:00.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 28,
+  "date": "20260628",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260628_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g19_d20260628_v2-0-4.nc",
+  "size": 1209944,
+  "modified": "2026-10-28T19:13:45.000Z"
+ },
+ {
+  "ym": "202606",
+  "day": 28,
+  "date": "20260628",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260628_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/06/dn_magn-l2-avg1m_g18_d20260628_v2-0-4.nc",
+  "size": 1209944,
+  "modified": "2026-10-28T19:30:57.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 20,
+  "date": "20260920",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260920_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260920_v2-0-4.nc",
+  "size": 1209986,
+  "modified": "2026-10-28T19:11:00.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 20,
+  "date": "20260920",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260920_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260920_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:28:07.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 21,
+  "date": "20260921",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260921_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260921_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:10:54.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 21,
+  "date": "20260921",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260921_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260921_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:28:04.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 22,
+  "date": "20260922",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260922_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260922_v2-0-4.nc",
+  "size": 1201762,
+  "modified": "2026-10-28T19:10:57.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 22,
+  "date": "20260922",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260922_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260922_v2-0-4.nc",
+  "size": 1203970,
+  "modified": "2026-10-28T19:28:04.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 23,
+  "date": "20260923",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260923_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260923_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:10:54.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 23,
+  "date": "20260923",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260923_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260923_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:28:03.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 24,
+  "date": "20260924",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260924_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260924_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:10:49.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 24,
+  "date": "20260924",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260924_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260924_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:27:59.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 25,
+  "date": "20260925",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260925_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260925_v2-0-4.nc",
+  "size": 1209954,
+  "modified": "2026-10-28T19:10:45.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 25,
+  "date": "20260925",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260925_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260925_v2-0-4.nc",
+  "size": 1209954,
+  "modified": "2026-10-28T19:27:57.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 26,
+  "date": "20260926",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260926_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260926_v2-0-4.nc",
+  "size": 1210066,
+  "modified": "2026-10-28T19:10:50.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 26,
+  "date": "20260926",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260926_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260926_v2-0-4.nc",
+  "size": 1209954,
+  "modified": "2026-10-28T19:27:57.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 27,
+  "date": "20260927",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260927_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260927_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:10:44.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 27,
+  "date": "20260927",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260927_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260927_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:27:50.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 28,
+  "date": "20260928",
+  "s": "19",
+  "name": "dn_magn-l2-avg1m_g19_d20260928_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-19/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g19_d20260928_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:10:44.000Z"
+ },
+ {
+  "ym": "202609",
+  "day": 28,
+  "date": "20260928",
+  "s": "18",
+  "name": "dn_magn-l2-avg1m_g18_d20260928_v2-0-4.nc",
+  "url": "https://archive.data.noaa.gov/satellite-spaceweather/GOES-R/GOES-18/MAG/magn-l2-avg1m/2026/09/dn_magn-l2-avg1m_g18_d20260928_v2-0-4.nc",
+  "size": 1210114,
+  "modified": "2026-10-28T19:27:52.000Z"
+ }
+]
