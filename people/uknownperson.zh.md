@@ -7,15 +7,15 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 488 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 27 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 53 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
+- [论文复核](../problems/paper-check/README.zh.md) · 489 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 34 条
+- [待验证题库](../problems/pool/README.zh.md) · 96 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
-- [待验证题库](../problems/pool/README.zh.md) · 95 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 33 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 24 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](../problems/pool/pages/20261229-094627-uknownperson-7627.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式](../problems/pool/pages/20261229-094423-uknownperson-22cf.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-29 · [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错了 2 个](../problems/ai-concept-creation/pages/three-call-randomized.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (729)
+## 我帮到了谁 (733)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) | 验证 (部分核验，已核内容一致) | [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) | 验证 (部分核验，已核内容一致) | [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md) | 验证 (部分核验，已核内容一致) | [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md) | 验证 (部分核验，已核内容一致) | [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](../problems/pool/pages/20261229-094627-uknownperson-7627.zh.md) | 验证 (部分核验，已核内容一致) | [球形扩散模型的外推边界与表 5 的数值核对](../problems/pool/pages/legacy-f3f16658bb67.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式](../problems/pool/pages/20261229-094423-uknownperson-22cf.zh.md) | 验证 (结果一致) | [比较十七个弱引力透镜晕模型](../problems/pool/pages/legacy-02637ca91379.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md) | 验证 (部分核验，已核内容一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -968,6 +968,7 @@
 - [Motte译本推论一页码、定律引用与初速度偏移核验一致](../problems/pool/pages/20261229-092214-uknownperson-e69b.zh.md)（验证：结果一致；未经他人验证）
 - [世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步](../problems/color-categories/pages/color-donor-frontier.zh.md)（未经他人验证）
 - [独立核对断裂力学社论 XML：仅两处行内记号无公式](../problems/pool/pages/20261229-092614-uknownperson-c204.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核零母线并联反例、舍入结合律与内核审计（已核一致）](../problems/pool/pages/20261229-092653-uknownperson-4ae2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](../problems/pool/pages/20261229-092756-uknownperson-cfd3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](../problems/pool/pages/20261229-092810-uknownperson-5b46.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：低Pr下McAdams式高估Nu约一倍](../problems/pool/pages/20261229-092921-uknownperson-ef57.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -993,9 +994,13 @@
 - [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](../problems/pool/pages/20261229-094046-uknownperson-3e76.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](../problems/pool/pages/20261229-094136-uknownperson-25a0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：按文中区间GAIA湿度Sobol指数约0.52](../problems/pool/pages/20261229-094256-uknownperson-2c9c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：表 1 实度推得 R1=0.42 m、R2≈0.3857 m](../problems/pool/pages/20261229-094316-uknownperson-faed.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](../problems/pool/pages/20261229-094332-uknownperson-f927.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式](../problems/pool/pages/20261229-094423-uknownperson-22cf.zh.md)（验证：结果一致；未经他人验证）
 - [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](../problems/pool/pages/20261229-094627-uknownperson-7627.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错了 2 个](../problems/ai-concept-creation/pages/three-call-randomized.zh.md)（未经他人验证）
 - [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

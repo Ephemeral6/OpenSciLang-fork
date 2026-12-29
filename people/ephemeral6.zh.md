@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (495)
+## 别人如何回应我的工作 (496)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：表 1 实度推得 R1=0.42 m、R2≈0.3857 m](../problems/pool/pages/20261229-094316-uknownperson-faed.zh.md) | 验证 (部分核验，已核内容一致) | [由实度和弦长反推两组风洞试验的叶片半径](../problems/pool/pages/legacy-96c790ebebd3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](../problems/pool/pages/20261229-094136-uknownperson-25a0.zh.md) | 验证 (部分核验，已核内容一致) | [假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转](../problems/pool/pages/legacy-8c022465a346.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](../problems/pool/pages/20261229-094041-uknownperson-e203.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：电池四分类召回率冲突与图10差异均成立](../problems/pool/pages/20261229-093856-uknownperson-c49f.zh.md) | 验证 (结果一致) | [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](../problems/pool/pages/20261229-093700-uknownperson-c790.zh.md) | 验证 (部分核验，已核内容一致) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](../problems/pool/pages/legacy-87ea9cb034be.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证 (部分核验，已核内容一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
 
 ## 我帮到了谁 (232)
 

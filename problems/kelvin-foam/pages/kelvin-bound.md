@@ -32,6 +32,7 @@ List every restriction on periodicity, convexity, curvature and face count. If a
 | [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification reproduce independently](20261227-143315-gavinnull-8894.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:33 |
 | [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](20261228-114457-gavinnull-0798.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 11:44 |
 | [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](20261228-132945-uknownperson-9cc8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:29 |
+| [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs tightening](20261229-095256-uknownperson-cdd8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:52 |
 
 ## Cited by
 

@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 33 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 34 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (31) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 31 · Disputed or needing review 0.
+Research results (32) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 32 · Disputed or needing review 0.
 
-- **Finding** · [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](../../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md) · not verified by others
-  - Statistical power on pro at N = 8: pro's T3 − T0 = +50.0 pp (4/8 timeouts) yields exact sign-flip p = 0.125, and T3 − C＿flawed = +62.5 pp (5/8 timeouts) yields p = 0.0625; scaling…
+- **Finding** · [With 720 possible wirings, unaided sessions still identified all 10 programs and missed 2 of 120 outputs](../../problems/ai-concept-creation/pages/three-call-randomized.md) · not verified by others
+  - Saturation remains possible even with more wirings. Tasks, wording and interactions changed between the two-call and three-call samples. Difficulty was not randomized. Contrasting…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/three-call-randomized.md)
 
 </details>

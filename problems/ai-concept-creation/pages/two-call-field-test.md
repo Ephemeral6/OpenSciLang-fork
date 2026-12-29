@@ -81,6 +81,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [With 720 possible wirings, unaided sessions still identified all 10 programs and missed 2 of 120 outputs](three-call-randomized.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 09:47 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

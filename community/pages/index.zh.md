@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-29 · [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
 - 2026-12-29 · [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

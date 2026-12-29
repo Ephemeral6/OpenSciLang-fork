@@ -82,6 +82,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agrees: 1±10j tank gives 50.5 Ω, NTC pair hogs 93.77%, floor fails 67,648 triples; one digest wording slip](20261227-023019-ephemeral6-67a7.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:30 |
+| [Verified: zero-busbar parallel counterexamples, rounding non-associativity, and kernel audit hold](20261229-092653-uknownperson-4ae2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 
 ## Participate
 

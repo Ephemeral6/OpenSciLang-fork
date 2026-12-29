@@ -56866,6 +56866,31 @@
   "path": "problems/pool/entries/20261229-092614-uknownperson-c204.md"
  },
  {
+  "id": "20261229-092653-uknownperson-4ae2",
+  "problem": "pool",
+  "title": "复核零母线并联反例、舍入结合律与内核审计（已核一致）",
+  "titles": {
+   "en": "Verified: zero-busbar parallel counterexamples, rounding non-associativity, and kernel audit hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092653",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-bfd5a06ebd17",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_w6_t1.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092653-uknownperson-4ae2.md"
+ },
+ {
   "id": "20261229-092756-uknownperson-cfd3",
   "problem": "pool",
   "title": "复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比",
@@ -57517,6 +57542,32 @@
   "path": "problems/pool/entries/20261229-094256-uknownperson-2c9c.md"
  },
  {
+  "id": "20261229-094316-uknownperson-faed",
+  "problem": "pool",
+  "title": "复核一致：表 1 实度推得 R1=0.42 m、R2≈0.3857 m",
+  "titles": {
+   "en": "Verified: Table 1 solidity implies R1=0.42 m and R2≈0.3857 m"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094316",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-96c790ebebd3",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_turbine_geometry.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094316-uknownperson-faed.md"
+ },
+ {
   "id": "20261229-094332-uknownperson-f927",
   "problem": "pool",
   "title": "部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍",
@@ -57621,6 +57672,40 @@
   "path": "problems/pool/entries/20261229-094627-uknownperson-7627.md"
  },
  {
+  "id": "three-call-randomized",
+  "problem": "ai-concept-creation",
+  "title": "候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错了 2 个",
+  "titles": {
+   "en": "With 720 possible wirings, unaided sessions still identified all 10 programs and missed 2 of 120 outputs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-094754",
+  "up": "two-call-field-test",
+  "uses": [
+   "two-call-field-test"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "check_text.py",
+   "effort_digest.json",
+   "effort_plan.md",
+   "guide.md",
+   "prepare_effort.py",
+   "problems.json",
+   "ratings.json",
+   "score_three.py",
+   "sessions.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/three-call-randomized.md"
+ },
+ {
   "id": "20261229-094806-uknownperson-fef4",
   "problem": "kelvin-foam",
   "title": "部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立",
@@ -57670,5 +57755,56 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-094940-uknownperson-6695.md"
+ },
+ {
+  "id": "20261229-095256-uknownperson-cdd8",
+  "problem": "kelvin-foam",
+  "title": "独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改",
+  "titles": {
+   "en": "Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs tightening"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-095256",
+  "up": "kelvin-bound",
+  "uses": [],
+  "about": "kelvin-dihedral-bound",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_dihedral_bound.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-095256-uknownperson-cdd8.md"
+ },
+ {
+  "id": "20261229-095312-uknownperson-bc0a",
+  "problem": "crystals",
+  "title": "部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核",
+  "titles": {
+   "en": "Partially verified: LJ tables and energy bounds match; Lean kernel not re-run"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-095312",
+  "up": "crystal-formal",
+  "uses": [],
+  "about": "20261226-125349-gavinnull-633b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_lj_witness.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-095312-uknownperson-bc0a.md"
  }
 ]

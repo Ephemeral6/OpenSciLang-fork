@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: Table 1 gives R1=0.42 m, R2=27/70 m; NACA 0021 perimeter ≈94.4 mm](20261228-094326-gavinnull-79e8.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:43 |
+| [Verified: Table 1 solidity implies R1=0.42 m and R2≈0.3857 m](20261229-094316-uknownperson-faed.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
 
 ## Participate
 

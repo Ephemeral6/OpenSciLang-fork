@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (417)
+## How others responded to my work (419)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.md) | verification (partial check, checked items agree) | [Lean kernel check: an explicit configuration with spacing 0.981 has central half-sum belo…](../problems/crystals/pages/20261226-125349-gavinnull-633b.md) |
+| [UknownPerson](uknownperson.md) | [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs t…](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.md) | verification (partial check, checked items agree) | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) |
 | [UknownPerson](uknownperson.md) | [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](../problems/pool/pages/20261229-094627-uknownperson-7627.md) | verification (partial check, checked items agree) | [Checking the extrapolation limits and Table 5 values of a spherical diffusion model](../problems/pool/pages/legacy-f3f16658bb67.md) |
 | [UknownPerson](uknownperson.md) | [Independent verification: unit-binding, poles, and duplicates in 17 halo models](../problems/pool/pages/20261229-094423-uknownperson-22cf.md) | verification (results agree) | [Comparison of seventeen weak-lensing halo models](../problems/pool/pages/legacy-02637ca91379.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation](../problems/pool/pages/20261229-094418-uknownperson-6245.md) | verification (partial check, checked items agree) | [Absolute sea level rate as the sum of GNSS vertical velocity and tide gauge relative rate](../problems/pool/pages/legacy-024bb96b94fa.md) |
-| [UknownPerson](uknownperson.md) | [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](../problems/pool/pages/20261229-094332-uknownperson-f927.md) | verification (partial check, checked items agree) | [Were all luminosities of PSR J1947−1120 converted with a distance of 5.4 kpc?](../problems/pool/pages/legacy-c2b674968557.md) |
-| [UknownPerson](uknownperson.md) | [Independent check: GAIA RH Sobol S1 is ～0.52 on stated ranges](../problems/pool/pages/20261229-094256-uknownperson-2c9c.md) | verification (partial check, checked items agree) | [Sobol indices of the GAIA model recalculated from linear coefficients and variances under…](../problems/pool/pages/legacy-12847fbf4f37.md) |
 
 ## How I helped others (534)
 

@@ -131,8 +131,8 @@
 
 ## 最近更新
 
+- [部分复核一致：LJ 三构型表与能量界精确复现，未重跑 Lean 内核](../../../problems/crystals/pages/20261229-095312-uknownperson-bc0a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
 - [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../../../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) · 未经他人验证
 - [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../../../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../../../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](../../../problems/crystals/pages/20261229-084828-uknownperson-20f1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
