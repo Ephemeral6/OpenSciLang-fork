@@ -8313,7 +8313,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47453,6 +47453,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-051142-uknownperson-6f12.md"
+ },
+ {
+  "id": "20261229-051150-uknownperson-3f86",
+  "problem": "pool",
+  "title": "四维混沌系统失稳增长率、Hurwitz 破缺与原文矛盾部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on 4D chaotic system escape rate, Hurwitz failure, and contradictions"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-051150",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-201c741d93f3",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_chaos.py",
+   "indep_verify_chaos_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-051150-uknownperson-3f86.md"
  },
  {
   "id": "20261229-051619-uknownperson-a6b9",

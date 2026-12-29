@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (324)
+## 别人如何回应我的工作 (325)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](../problems/pool/pages/20261229-052142-uknownperson-2585.zh.md) | 验证 (部分核验，已核内容一致) | [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) | 验证 (部分核验，已核内容一致) | [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [四维混沌系统失稳增长率、Hurwitz 破缺与原文矛盾部分核验相符](../problems/pool/pages/20261229-051150-uknownperson-3f86.zh.md) | 验证 (部分核验，已核内容一致) | [四维混沌系统的李雅普诺夫指数与方程是否相容](../problems/pool/pages/legacy-201c741d93f3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](../problems/pool/pages/20261229-050756-uknownperson-2eb6.zh.md) | 验证 (结果一致) | [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](../problems/pool/pages/20261229-050004-uknownperson-aec9.zh.md) | 验证 (部分核验，已核内容一致) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](../problems/pool/pages/20261229-045829-uknownperson-07d0.zh.md) | 验证 (部分核验，已核内容一致) | [铌酸锂环形波导的声子频率上限是 31 GHz 还是 2.6 GHz](../problems/pool/pages/legacy-bb1da2abc10f.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -97,7 +97,7 @@
 - [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md)（已验证，结果一致）
 - [两种阈值与两个红移下星系占据比例曲线的比较](../problems/pool/pages/legacy-2c31f20ddfca.zh.md)（未经他人验证）
 - [用名义组分复算钙钛矿表 1 的容忍因子](../problems/pool/pages/legacy-88d9f52b14fc.zh.md)（已验证，结果一致）
-- [四维混沌系统的李雅普诺夫指数与方程是否相容](../problems/pool/pages/legacy-201c741d93f3.zh.md)（未经他人验证）
+- [四维混沌系统的李雅普诺夫指数与方程是否相容](../problems/pool/pages/legacy-201c741d93f3.zh.md)（部分核验，已核内容一致）
 - [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md)（已验证，结果一致）
 - [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md)（未经他人验证）
 - [轴子暗物质排除区间对两种晕模型的依赖](../problems/pool/pages/legacy-d02caa95deff.zh.md)（未经他人验证）
