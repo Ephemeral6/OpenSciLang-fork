@@ -40,6 +40,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](20261227-024949-ephemeral6-dfd7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:49 |
+| [复核一致：Vernagtferner 五项缺陷与 SIA 复算](20261229-080405-uknownperson-e9ec.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 
 ## 参与
 

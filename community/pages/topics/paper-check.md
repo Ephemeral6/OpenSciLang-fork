@@ -137,6 +137,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Verifying seismic moment 1e-15 floor unit dependence and distance bins](../../../problems/pool/pages/20261229-080429-uknownperson-48a5.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious edges match (partial)](../../../problems/pool/pages/20261229-080407-uknownperson-02af.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified: Vernagtferner five defects and SIA checks](../../../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](../../../problems/pool/pages/20261229-080231-uknownperson-06fc.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](../../../problems/pool/pages/20261229-080127-uknownperson-4a84.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](../../../problems/pool/pages/20261229-080047-uknownperson-d692.md) · Verification: partial check, checked items agree; not verified by others

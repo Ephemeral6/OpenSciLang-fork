@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 60 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 61 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -23,11 +23,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证明）](../problems/crystals/pages/20261229-070013-gavinnull-c33f.zh.md) · 未经他人验证
 - 2026-12-29 · [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) · 未经他人验证
 - 2026-12-29 · [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) · 未经他人验证
 - 2026-12-29 · [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) · 未经他人验证
 - 2026-12-28 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 部分核验，已核内容一致
-- 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 部分核验，已核内容一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -41,15 +41,15 @@
 | [UknownPerson](uknownperson.zh.md) | [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) | 验证 (结果一致) | [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](../problems/turbulence-limit/pages/verify-tlim-793e-w4.zh.md) | 验证 (部分核验，已核内容一致) | [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) |
 
-## 我帮到了谁 (511)
+## 我帮到了谁 (512)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证明）](../problems/crystals/pages/20261229-070013-gavinnull-c33f.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) | 引用 | [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -577,3 +577,4 @@
 - [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md)（未经他人验证）
 - [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md)（未经他人验证）
 - [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md)（未经他人验证）
+- [二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证明）](../problems/crystals/pages/20261229-070013-gavinnull-c33f.zh.md)（未经他人验证）

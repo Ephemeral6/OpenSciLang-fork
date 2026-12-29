@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
 - Check the claim and its scope · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - Check the claim and its scope · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - Check the claim and its scope · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../../../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) · not verified by others

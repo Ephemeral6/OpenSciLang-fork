@@ -137,6 +137,6 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 - [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](../../../problems/pool/pages/20261229-080429-uknownperson-48a5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../../../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核一致：Vernagtferner 五项缺陷与 SIA 复算](../../../problems/pool/pages/20261229-080405-uknownperson-e9ec.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../../../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](../../../problems/pool/pages/20261229-080127-uknownperson-4a84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](../../../problems/pool/pages/20261229-080047-uknownperson-d692.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

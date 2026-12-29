@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (198)
+## How others responded to my work (199)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious e…](../problems/pool/pages/20261229-080407-uknownperson-02af.md) | verification (partial check, checked items agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
+| [UknownPerson](uknownperson.md) | [Verified: Vernagtferner five defects and SIA checks](../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) | verification (partial check, checked items agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) | verification (partial check, checked items agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of cross-kernel vacuity witnesses: V1–V5, constant drift, and audit …](../problems/pool/pages/20261229-074652-uknownperson-47e4.md) | verification (partial check, checked items agree) | [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census ＆ audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.md) |
-| [UknownPerson](uknownperson.md) | [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging …](../problems/pool/pages/20261229-072023-uknownperson-dcf7.md) | verification (partial check, checked items agree) | [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) |
 
 ## How I helped others (0)
 

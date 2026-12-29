@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 50,
+  "leaning": 51,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 30,
+  "leaning": 31,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 28,
+  "leaning": 29,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18874,7 +18874,7 @@
    "search.cpp",
    "support.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/lj-four.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -19851,7 +19851,7 @@
    "windows.py",
    "windows.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-stacking-threshold.md"
  },
  {
@@ -20120,7 +20120,7 @@
    "reference.py",
    "waves.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -41011,7 +41011,7 @@
    "verify_two_end_out.txt",
    "witness_two_end_0.729.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-two-endpoint-limit.md"
  },
  {
@@ -41266,7 +41266,7 @@
    "verify_fb_d2h_out.txt",
    "witness_fb_d2h_0.784.json"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/lj-force-balanced-limit.md"
  },
  {
@@ -50738,6 +50738,47 @@
   "path": "problems/ai-collaboration/entries/20261229-070009-uknownperson-78a7.md"
  },
  {
+  "id": "20261229-070013-gavinnull-c33f",
+  "problem": "crystals",
+  "title": "二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证明）",
+  "titles": {
+   "en": "2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular lattice (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-070013",
+  "up": "crystal-local",
+  "uses": [
+   "20261229-031312-gavinnull-3e90",
+   "20261228-144232-gavinnull-25d8",
+   "20261229-032833-gavinnull-f109"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 30,
+  "files": [
+   "cert_local2d.py",
+   "common2d.py",
+   "control_local2d.py",
+   "fam_0.18.json",
+   "fam_0.19.json",
+   "fam_0.20.json",
+   "ivs.json",
+   "ivs_neg.json",
+   "lpconc.py",
+   "mkneg.py",
+   "output.txt",
+   "run_all.sh",
+   "search2d.py",
+   "shrink2d.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-070013-gavinnull-c33f.md"
+ },
+ {
   "id": "20261229-070317-uknownperson-d181",
   "problem": "crystals",
   "title": "独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计",
@@ -53421,6 +53462,32 @@
   "files": [],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261229-080336-uknownperson-0011.md"
+ },
+ {
+  "id": "20261229-080405-uknownperson-e9ec",
+  "problem": "pool",
+  "title": "复核一致：Vernagtferner 五项缺陷与 SIA 复算",
+  "titles": {
+   "en": "Verified: Vernagtferner five defects and SIA checks"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-080405",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-42b158233fbc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_dobler2026.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080405-uknownperson-e9ec.md"
  },
  {
   "id": "20261229-080407-uknownperson-02af",

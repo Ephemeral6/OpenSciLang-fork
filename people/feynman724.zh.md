@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (198)
+## 别人如何回应我的工作 (199)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) | 验证 (部分核验，已核内容一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：Vernagtferner 五项缺陷与 SIA 复算](../problems/pool/pages/20261229-080405-uknownperson-e9ec.zh.md) | 验证 (部分核验，已核内容一致) | [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) | 验证 (部分核验，已核内容一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验跨内核空洞反例：V1–V5、常量漂移与审计盲区成立](../problems/pool/pages/20261229-074652-uknownperson-47e4.zh.md) | 验证 (部分核验，已核内容一致) | [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](../problems/pool/pages/legacy-ad6e39a778ff.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](../problems/pool/pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证 (部分核验，已核内容一致) | [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md) |
 
 ## 我帮到了谁 (0)
 

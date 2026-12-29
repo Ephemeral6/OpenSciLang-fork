@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 401 records
+- [Paper checks](../problems/paper-check/README.md) · 402 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 31 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 59 records
@@ -29,31 +29,31 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - 2026-12-29 · [Verifying seismic moment 1e-15 floor unit dependence and distance bins](../problems/pool/pages/20261229-080429-uknownperson-48a5.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious edges match (partial)](../problems/pool/pages/20261229-080407-uknownperson-02af.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified: Vernagtferner five defects and SIA checks](../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](../problems/pool/pages/20261229-080231-uknownperson-06fc.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (286)
+## How others responded to my work (287)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of it…](../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 | [GavinNull](gavinnull.md) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
 | [GavinNull](gavinnull.md) | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not direc…](../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (585)
+## How I helped others (586)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Verifying seismic moment 1e-15 floor unit dependence and distance bins](../problems/pool/pages/20261229-080429-uknownperson-48a5.md) | verification (partial check, checked items agree) | [In a synthetic power law, a fixed cutoff removes high-order displacement moments measured…](../problems/pool/pages/legacy-4c1f0f4b1fb7.md) |
 | [Feynman724](feynman724.md) | [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious e…](../problems/pool/pages/20261229-080407-uknownperson-02af.md) | verification (partial check, checked items agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
+| [Feynman724](feynman724.md) | [Verified: Vernagtferner five defects and SIA checks](../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
 | [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | verification (partial check, checked items agree) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) |
 | [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
-| [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -851,5 +851,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](../problems/pool/pages/20261229-080231-uknownperson-06fc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: Vernagtferner five defects and SIA checks](../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious edges match (partial)](../problems/pool/pages/20261229-080407-uknownperson-02af.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying seismic moment 1e-15 floor unit dependence and distance bins](../problems/pool/pages/20261229-080429-uknownperson-48a5.md) (Verification: partial check, checked items agree; not verified by others)
