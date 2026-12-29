@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 35 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 36 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (33) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 33 · Disputed or needing review 0.
+Research results (34) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 34 · Disputed or needing review 0.
 
-- **Finding** · [Subagents chose correctly on 78/80 items before examples, and a rule-blind short-word method got 124/127 on held-out items](../../problems/ai-concept-creation/pages/bead-tied-witness.md) · not verified by others
-  - Selecting triples for at least 0.03 extra coverage may favor differences readily visible on short words. Recognizing a correct option is far from constructing a new table. I have …
+- **Finding** · [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](../../problems/ai-concept-creation/pages/named-models-teaching-gap.md) · not verified by others
+  - Low world count (N = 4) limits conservative power: World-blocked exact two-sided sign-flip tests have p＿min = 0.125 (even though T3 − T0, T1 − T0, and T3 − C＿flawed＿hint are stric…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/bead-tied-witness.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/named-models-teaching-gap.md)
 
 </details>

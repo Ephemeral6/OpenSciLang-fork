@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 36 条
 - [论文复核](../problems/paper-check/README.zh.md) · 513 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 26 条
 - [待验证题库](../problems/pool/README.zh.md) · 98 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 35 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](../problems/ai-concept-creation/pages/named-models-teaching-gap.zh.md) · 未经他人验证
 - 2026-12-29 · [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](../problems/pool/pages/20261229-102836-uknownperson-03b3.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](../problems/pool/pages/20261229-102305-uknownperson-558d.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1040,3 +1040,4 @@
 - [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](../problems/pool/pages/20261229-102836-uknownperson-03b3.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](../problems/ai-concept-creation/pages/named-models-teaching-gap.zh.md)（未经他人验证）

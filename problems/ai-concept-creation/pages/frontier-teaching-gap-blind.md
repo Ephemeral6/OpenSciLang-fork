@@ -130,6 +130,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](named-models-teaching-gap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:29 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

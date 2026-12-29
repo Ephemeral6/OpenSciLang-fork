@@ -125,6 +125,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain](track-e-medium-invariant.md)
 - [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](track-e-operator-transfer.md)
 - [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](frontier-teaching-gap-blind.md)
+- [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](named-models-teaching-gap.md)
 
 ## Participate
 

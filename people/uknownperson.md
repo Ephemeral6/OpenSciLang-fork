@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 36 records
 - [Paper checks](../problems/paper-check/README.md) · 513 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 98 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 35 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 29 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 27 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](../problems/ai-concept-creation/pages/named-models-teaching-gap.md) · not verified by others
 - 2026-12-29 · [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../problems/pool/pages/20261229-102836-uknownperson-03b3.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](../problems/pool/pages/20261229-102540-uknownperson-3718.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: with Gaia DR3 errors the J0437−4715 declination offset drops to 1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](../problems/pool/pages/20261229-102305-uknownperson-558d.md) · Excluded from status: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1040,3 +1040,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](../problems/pool/pages/20261229-102540-uknownperson-3718.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../problems/pool/pages/20261229-102836-uknownperson-03b3.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](../problems/ai-concept-creation/pages/named-models-teaching-gap.md) (not verified by others)

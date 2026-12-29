@@ -102,6 +102,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 ## Cited by
 
 - [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on frontier models](frontier-teaching-gap-blind.md)
+- [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](named-models-teaching-gap.md)
 
 ## Participate
 

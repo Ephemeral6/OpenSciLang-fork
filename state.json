@@ -58798,5 +58798,40 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-102836-uknownperson-03b3.md"
+ },
+ {
+  "id": "named-models-teaching-gap",
+  "problem": "ai-concept-creation",
+  "title": "四款实名模型不可分符号盲测：提示与思考强度带来显著落差",
+  "titles": {
+   "en": "Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-102923",
+  "up": "frontier-teaching-gap-blind",
+  "uses": [
+   "frontier-teaching-gap-blind",
+   "frontier-llm-blind-replication",
+   "controlled-pretraining-probes",
+   "multiclass-evalue-martingale"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "frontier_stats.py",
+   "g4a_analysis.json",
+   "g4a_p11_gen.py",
+   "g4a_p11_manifest_5w.json",
+   "g4a_p11_results.jsonl",
+   "n1_named_results.jsonl",
+   "named_eval_helper.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/named-models-teaching-gap.md"
  }
 ]
