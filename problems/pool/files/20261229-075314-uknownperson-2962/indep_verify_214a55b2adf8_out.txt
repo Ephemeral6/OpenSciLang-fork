@@ -1,0 +1,35 @@
+=== 1. ORIGIN EIGENVALUES & J1 ZEROS ===
+  k=0.33: 1-4k^2=0.5644, eigs=(0.8756, 0.1244) (unstable node: both > 0 real)
+  k=0.50 boundary: 1-4k^2=0; k>0.5 => complex conjugate (unstable focus)
+  J1 zeros (scipy): [3.8317, 7.0156, 10.1735, 13.3237, 16.4706, 19.6159, 22.7601]
+
+=== 2. FREE SYSTEM (1), k=0.33, IC ((2n-1)pi, 0), DOP853 ===
+  n=1: T_mean=24.008611 [24.008611, 24.008611], amp=4.0124 (J1_1=3.8317), T*k/(2pi)=1.2610
+  n=2: T_mean=19.776618 [19.776618, 19.776618], amp=10.2429 (J1_3=10.1735), T*k/(2pi)=1.0387
+  n=3: T_mean=19.329773 [19.329773, 19.329773], amp=16.5120 (J1_5=16.4706), T*k/(2pi)=1.0152
+  n=4: T_mean=19.194351 [19.194351, 19.194351], amp=22.7889 (J1_7=22.7601), T*k/(2pi)=1.0081
+
+=== 3. WEAK-NONLINEARITY LIMIT (n=1, varying k) ===
+  k=0.33: T=24.008611, 2pi/k=19.039955, ratio=1.26096, amp=4.0124
+  k=   1: T=6.466141, 2pi/k=6.283185, ratio=1.02912, amp=3.8542
+  k=   3: T=2.101133, 2pi/k=2.094395, ratio=1.00322, amp=3.8342
+  k=  10: T=0.628500, 2pi/k=0.628319, ratio=1.00029, amp=3.8302
+
+=== 4. TWIN DRIVE SCALING T_z(w) * w == T_1 ===
+  omega= 0.5: T_z=48.017223, T_z*w=24.008611, |T_z*w-T_1|=7.11e-15
+  omega=   1: T_z=24.008611, T_z*w=24.008611, |T_z*w-T_1|=3.55e-15
+  omega=   2: T_z=12.004306, T_z*w=24.008611, |T_z*w-T_1|=2.52e-13
+  omega=2.77: T_z=8.667369, T_z*w=24.008611, |T_z*w-T_1|=3.55e-15
+  24.00861 / 2.77 = 8.667368 (prose ~8.66737)
+
+=== 5. COUPLED SMALL-DRIVE WINDOW (omega=2.77, t in [600, 1800]) ===
+  A=   0: T_mean=24.0086 [24.0086, 24.0086], xmax=4.012, rel=-0.00000, T_mean/T_z=2.7700
+  A=0.01: T_mean=24.0338 [23.6595, 24.3675], xmax=4.096, rel=+0.00105, T_mean/T_z=2.7729
+  A=0.03: T_mean=24.2703 [23.1774, 25.0873], xmax=4.261, rel=+0.01090, T_mean/T_z=2.8002
+  A=0.05: T_mean=24.8838 [22.4125, 25.7347], xmax=4.456, rel=+0.03645, T_mean/T_z=2.8710
+  A= 0.1: T_mean=26.0021 [26.0021, 26.0021], xmax=4.928, rel=+0.08303, T_mean/T_z=3.0000
+
+=== 6. INTEGER twin_period INTERFACE CONTROLS ===
+  4 positive + 5 negative integer interface cases: ALL PASSED
+
+ALL INDEPENDENT CHECKS PASSED.
