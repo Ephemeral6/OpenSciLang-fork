@@ -1,0 +1,46 @@
+﻿== 1. Rigorous bound on e and BCS prefactor 2*exp(gamma)/pi ==
+e in [2.718281801146, 2.718281828704] (exact rationals) => 2.718 < e < 2.719 verified
+2*exp(gamma)/pi = 1.1338659173110976, vs 1.13: rel_diff = 0.0034211657620334 (0.3421%)
+
+== 2. Worked positive examples ==
+Theta_D=400, n=4 (lambda=1/4): Tc=8278.6688 mK, bracket=[8269, 8283] mK, width=14 mK, inside=True
+Theta_D=400, n=5 (lambda=1/5): Tc=3045.5520 mK, bracket=[3041, 3048] mK, width=7 mK, inside=True
+Theta_D=250, n=6 (lambda=1/6): Tc=700.2475 mK, bracket=[699, 701] mK, width=2 mK, inside=True
+Theta_D=1, n=10 (lambda=1/10): Tc=0.0513 mK, bracket=[0, 1] mK, width=1 mK, inside=True
+Theta_D=65535, n=10 (lambda=1/10): Tc=3362.0714 mK, bracket=[3353, 3366] mK, width=13 mK, inside=True
+
+== 3. Exact u128 bounds and exhaustive algebraic check ==
+max_raw_num  = 74054550000000000000000000000000000000 (126 bits)
+max_ceil_num = 74076553639649915620159638104983962623 (126 bits)
+max_den_2719 = 22084729073321598987852503946340801 (115 bits)
+exhaustive grid checked: 458745 inputs, P1/P2/P3/P4 all passed, max_width=1997 mK
+negative control (wrong base 2718 in floor): lo_bad=8282 > Tc=8278.6688 (caught)
+
+== 4. Domain & Tc-criterion positive/negative controls ==
+ACCEPTED (1, 4, thermodynamic)
+ACCEPTED (400, 4, thermodynamic)
+ACCEPTED (65535, 10, thermodynamic)
+REJECTED tag=resistive_onset: incompatible_criterion
+REJECTED tag=resistive_midpoint: incompatible_criterion
+REJECTED tag=zero_resistance: incompatible_criterion
+REJECTED (True, 4): must be non-bool int
+REJECTED (400, False): must be non-bool int
+REJECTED (400.0, 4): must be non-bool int
+REJECTED (400, 4.5): must be non-bool int
+REJECTED (0, 4): out of domain theta_K=1..65535, n=4..10
+REJECTED (65536, 4): out of domain theta_K=1..65535, n=4..10
+REJECTED (400, 0): out of domain theta_K=1..65535, n=4..10
+REJECTED (400, 1): out of domain theta_K=1..65535, n=4..10
+REJECTED (400, 2): out of domain theta_K=1..65535, n=4..10
+REJECTED (400, 3): out of domain theta_K=1..65535, n=4..10
+REJECTED (400, 11): out of domain theta_K=1..65535, n=4..10
+
+== 5. Two-band constant-coupling lambda_max check ==
+V12=0.23: lambda_max=0.2400, exp(-1/lambda_max)=1.5504e-02, in_weak_domain=True
+V12=0.43: lambda_max=0.4400, exp(-1/lambda_max)=1.0303e-01, in_weak_domain=False
+V12=0.63: lambda_max=0.6400, exp(-1/lambda_max)=2.0961e-01, in_weak_domain=False
+V12=0.83: lambda_max=0.8400, exp(-1/lambda_max)=3.0408e-01, in_weak_domain=False
+V12=1.03: lambda_max=1.0400, exp(-1/lambda_max)=3.8230e-01, in_weak_domain=False
+V12=0.5: lambda_max=0.5100, exp(-1/lambda_max)=1.4075e-01, in_weak_domain=False
+elapsed=0.26s
+ALL INDEPENDENT CHECKS PASSED
