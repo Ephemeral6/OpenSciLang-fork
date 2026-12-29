@@ -1,0 +1,31 @@
+Independent verification summary for legacy-5e0c06afb17f (Yang et al., 2026, ACP 26, 1021-1039)
+Source integrity: Crossref updated-by=None, update-to=None.
+
+XML equation/text checks:
+  Eq. (1): no intercept term.
+  Eq. (5): v* = [v] - (1/rho0) d/dz([v'theta']/(d theta_bar/dz)) [rho0 omitted inside d/dz].
+    1/rho0 = 81.63x (10 hPa), 816.33x (1 hPa); cont err ratio = 26.21x (10 hPa), 271.11x (1 hPa).
+  Eq. (8): M_z = -w*' d chi/dz = -w*' (1/H) d chi/d ln p [missing minus sign from dz = -H d ln p].
+  Eq. (9): omits p0 = 1000 hPa normalization.
+  Eq. (10): (2*Omega*cos phi)/a - d/dphi[1/(a cos phi) d(u cos phi)/dphi] - d/dz[f0^2/(rho0 N^2) du/dz] [3 incompatible SI dims].
+  Eq. (11): RI = q_bar_phi/(a u) - s^2/(a^2 cos^2 phi) - f^2/(4 N^2 H^2).
+  Eq. (13): spurious Delta before w*'.
+  Fig. 9 caption M225: K m^-2 kg^-1 s^-1 vs f09.png colorbar K m^2 kg^-1 s^-1.
+  Conclusion: "leading EOF mode" vs earlier EOF2 (13.4%, EOF1=21.3%).
+  HALOE-SABER span: 1991-2020 vs 1991-2022.
+  Supplement S1: "strengthened stratospheric westerlies"; Fig. S1 single combined panel (2002 & 2005), no colorbar units.
+
+Zenodo 17014999 .mat checks:
+  impact_factors_for_multi_linear_regression.mat (552 mos, 1978.0-2023.917, EESC absent):
+    F107 mean=121.157, QBO10 mean=-8.176, QBO30 mean=-6.172
+    nino34: [24.580, 29.420], mean=27.025, seasonal amp=1.323 C (Jan 26.503, May 27.826)
+    2002 JJA = 28.063 C: z=+1.252 (1980-2020), +1.299 (1980-2022), +1.320 (1979-2022)
+    Controls (1980-2020): 1982=+0.903, 1991=+1.070, 2020=-0.547
+  SDWACCM6_BUTGWSPEC_zm_JJA.mat:
+    float32 max |Xa - (X - mean)| = 0.0
+    pos-MIOD 20-50S near 0.1 hPa: +0.220 (0.198 hPa), +0.464 (0.128 hPa), +0.881 (0.080 hPa) m/s/d
+    pos-MIOD peak (20-50S, 40-100 km): +1.980 m/s/d at 0.0179 hPa (~76.5 km), 36.3S
+  SDWACCM6_Uzm_JJA.mat:
+    float32 max |Xa - (X - mean)| = 0.0
+    pos-MIOD at 0.0108 hPa (~80.0 km), 29.7S: +3.51 m/s
+    U_pos5 at 38.2S (45-66 km): clim=[67.55, 85.70], tot=[48.26, 68.84] m/s
