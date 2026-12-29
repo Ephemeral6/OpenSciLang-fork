@@ -1,0 +1,86 @@
+=== 1. PRIMARY SOURCE CHECKSUMS & CROSSREF CORRIGENDA ===
+  han2021_xml.xml: 154844 B, SHA-256=cba1bb0d314848df9fff00f3544808b1363f8f8f68b60d935c2fdd8c73675814
+  huang2023_htm.html: 426700 B, SHA-256=a623c989e547f1586a912f26e21a0ab32bd2b83ebc70bef6127c5e049764484e
+  Crossref Han2021: DOI=10.5194/essd-13-3513-2021, update-to=None, updated-by=None
+  Crossref Huang2023: DOI=10.3390/atmos14091360, update-to=None, updated-by=None
+
+=== 2. HAN ET AL. (2021) ESSD XML EQUATIONS & PROSE ===
+  Ch1.E1: 1Rn=H+LE+G0.
+  Ch1.E2: 2Rn=1-α×SWD+LWD-ε×σ×Ts4,
+    raw(Ch1.E2): <disp-formula id="Ch1.E2" content-type="numbered"><label>2</label><mml:math id="M49" display="block"><mml:mrow><mml:msub><mml:mi>R</mml:mi><mml:mi mathvariant="normal">n</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mfenced open="(" close=")"><mml:mrow><mml:mn mathvariant="normal">1</mml:mn><mml:mo>-</mml:mo><mml:mi mathvariant="italic">α</mml:mi></mml:mrow></mml:mfenced><mml:mo>×</mml:mo><mml:mtext>SWD</mml:mtext><mml:mo>+</mml:mo><mml:mtext>LWD</mml:mtext><mml:mo>-</mml:mo><mml:mi mathvariant="ita
+  Ch1.E3: 3G0=Rn×(rc×fc+rs×(1-fc)),
+  Ch1.E4: 4U=u*κln⁡z-d0z0meff-ψmz-d0L+ψm(z0meffL)
+  Ch1.E5: 5θ0-θa=Hκu*ρCp[ln⁡z-d0z0heff-ψhz-d0L+ψh(z0heffL)]
+  Ch1.E6: 6L=ρCpu*3θvκgH.
+    raw(Ch1.E6): <mml:mlabeledtr id="Ch1.E6"><mml:mtd><mml:mtext>6</mml:mtext></mml:mtd><mml:mtd><mml:mrow><mml:mstyle class="stylechange" displaystyle="true"/><mml:mi>L</mml:mi><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:mfrac style="display"><mml:mrow><mml:mi mathvariant="italic">ρ</mml:mi><mml:msub><mml:mi>C</mml:mi><mml:mi>p</mml:mi></mml:msub><mml:msubsup><mml:mi>u</mml:mi><mml:mo>*</mml:mo><mml:mn mathvariant="normal">3</mml:mn></mml:msubsup><mml:msub><mml:mi mathvariant="italic">θ</mml:mi><mml:
+  Ch1.E7: 7ln⁡2h2z0meff=κ20.5Dλ+κ2ln⁡2(h/2z0m),
+  Ch1.E8: 8ln⁡h2z0heff+1=ln⁡(h2z0h+1)ln⁡(h/2z0m+1)ln⁡(h/z0meff+1),
+    raw(Ch1.E8): <mml:mlabeledtr id="Ch1.E8"><mml:mtd><mml:mtext>8</mml:mtext></mml:mtd><mml:mtd><mml:mrow><mml:mstyle class="stylechange" displaystyle="true"/><mml:mi>ln⁡</mml:mi><mml:mfenced open="(" close=")"><mml:mrow><mml:mi>h</mml:mi><mml:mfenced open="/" close=""><mml:mrow><mml:mn mathvariant="normal">2</mml:mn><mml:msubsup><mml:mi>z</mml:mi><mml:mrow><mml:mn mathvariant="normal">0</mml:mn><mml:mspace width="0.125em" linebreak="nobreak"/><mml:mrow class="unit"><mml:mi mathvariant="normal">h</mml:mi></mml:
+  Ch1.E9: 9Λ=LERn-G0.
+    raw(Ch1.E9): <disp-formula id="Ch1.E9" content-type="numbered"><label>9</label><mml:math id="M96" display="block"><mml:mrow><mml:mi mathvariant="normal">Λ</mml:mi><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:mfrac style="display"><mml:mrow><mml:mi>L</mml:mi><mml:mi>E</mml:mi></mml:mrow><mml:mrow><mml:msub><mml:mi>R</mml:mi><mml:mrow><mml:mi mathvariant="normal">n</mml:mi><mml:mo>-</mml:mo><mml:msub><mml:mi>G</mml:mi><mml:mn mathvariant="normal">0</mml:mn></mml:msub></mml:mrow></mml:msub></mml:mrow>
+  Ch1.E10: 10Yt=Y0+bt+εt.
+  [Abstract 496±23 & 1238.3]: FOUND: 496 ± 23 mm. Thus, the total evapotranspiration from the terrestrial surface of the TP was 1238.3 ± 57.6
+  [Sect 3.2 seasons 140/256/84/34]: FOUND: 140 ± 10 , 256 ± 12 , 84 ± 5 , and 34 ± 4
+  [Sect 5 515±22 & 1287.5]: FOUND: 515 ± 22 mm, resulting in approximately 1287.5 ± 55.0
+  [Sect 3.3 75.7%]: FOUND: 75.7 %
+  [Sect 3.3 -1.45/-5.52/+2.62]: NOT FOUND
+  [Sect 3.3 spring/summer slopes]: NOT FOUND
+  [Sect 3.1 NADORS MB quote]: FOUND: except at the NADORS station, which means the SEBS model slightly underestimated ET a values on the TP
+  [Abstract R>0.9]: FOUND: exceeding 0.9
+  [Fig 6 caption]: FOUND: Figure 6 Spatial distributions of seasonal ET a linear trends on the TP from 2001 to 2018: (a) annual, (b) spring, (c) summer, (d) autumn, (e) winter.
+  [Sect 2.3 t-test df=n-2]: FOUND: n - 2 degree
+  [Sect 3.3 permafrost/glacier]: FOUND: permafrost
+  [Fig 6 context]: Figure 6 Spatial distributions of seasonal ET a linear trends on the TP from 2001 to 2018: (a) annual, (b) spring, (c) summer, (d) autumn, (e) winter. The stippling indicates the trends that pass the t test ( p &lt; 0.05 ). Due to the contrast in the trends in
+  [Table 1]:  Table 1 Input datasets used in this study. Note that DEM stands for digital elevation model, MOD11C3 is the short name of the MODIS/Terra land surface temperature and emissivity monthly L3 global products, MOD09CMG is the short name of the MODIS/Terra surface reflectance daily L3 global products, MOD13C2 is the short name of the MODIS/Terra vegetation indices' monthly L3 global products, ASTER GDEM stands for the Advanced Spaceborne Thermal Emission and Reflection Radiometer (ASTER) global DEM 
+  [NADORS ctx]: ion. The MB values are all negative except at the NADORS station, which means the SEBS model slightly underestimated ET a values on the TP. Figure
+
+=== 3. [CE1] ALGEBRAIC STUDENT'S t TEST (n=18, df=16, S_xx=484.5) ===
+  S_xx = 969/2 = 484.5, df = 16
+  |t|_crit (2-tail, alpha=0.05, df=16) = 2.11991, R2_crit = 0.21928
+  Entire TP (SD=23, Abstract/3.2): R2=0.1133, |t|=1.4296, p=0.1721, p<0.05=False
+  Entire TP (SD=23, pop): R2=0.1070, |t|=1.3845, p=0.1852, p<0.05=False
+  Entire TP (SD=22, Sect. 5): R2=0.1238, |t|=1.5036, p=0.1522, p<0.05=False
+  Entire TP (SD=22, pop): R2=0.1169, |t|=1.4555, p=0.1649, p<0.05=False
+  Entire TP half-ULP best (b=1.455, SD=21.5): R2=0.1305, |t|=1.5498, p=0.1407, p<0.05=False
+  Spring (b=-0.82, SD=10): R2=0.1916, |t|=1.9476, p=0.0692, p<0.05=False
+  Summer (b=-0.79, SD=12): R2=0.1235, |t|=1.5016, p=0.1527, p<0.05=False
+  Summer half-ULP best (b=0.795, SD=11.5): R2=0.1362, |t|=1.5883, p=0.1318, p<0.05=False
+  Autumn (b=+0.10, SD=5): R2=0.0114, |t|=0.4295, p=0.6733, p<0.05=False
+  Winter (b=+0.06, SD=4): R2=0.0064, |t|=0.3213, p=0.7521, p<0.05=False
+  Max SD for b=-1.45 to reach p<0.05: sample=16.53 mm, pop=16.06 mm
+
+=== 4. [CE2] PARTITION WEIGHT ARITHMETIC ===
+  Fig 7a printed 50/50 check: (-5.52 + 2.62)/2 = -1.4500 (vs printed -1.45)
+  Fig 7a seasonal slope sum: -0.82 - 0.79 + 0.10 + 0.06 = -1.4500 (vs -1.45)
+  Reweighted (-5.52, +2.62) at 46.0/54.0 (Fig. 8): -1.1244 mm yr^-2
+  Reweighted (-5.52, +2.62) at 40.9/59.1 (Fig. 3/5): -0.7093 mm yr^-2
+  Reweighted (-5.52, +2.62) at 40.87/59.13: -0.7068 mm yr^-2
+  Fig 8a Rn (W m^-2/yr): pub=-0.17, 0.46/0.54=-0.17200, 0.50/0.50=-0.18000
+  Fig 8b Precip (mm/yr): pub=0.024, 0.46/0.54=0.02438, 0.50/0.50=0.02250
+  Fig 8c Temp (C/yr): pub=0.003, 0.46/0.54=0.00298, 0.50/0.50=0.00150
+  [Fig8 XML]: e slope of the straight line. Figure 8 Domain-averaged anomalies of annual R n (a) , precipitation (b) , and temperature (c) over the entire TP, the western TP (long &lt; 90 ∘ E), and the eastern TP (long &gt; 90 ∘ E), respectively. The dashed straight lines indicate linear trends during 20
+  [Fig8 XML]: –121, 10.1016/j.jhydrol.2004.10.024 , 2005. 37 Yang, K., Wu, H., Qin, J., Lin, C., Tang, W., an
+  [Fig8 XML]: i.org/10.1016/j.jhydrol.2004.10.024 , 2005. 37 Yang, K., Wu, H., Qin, J., Lin, C., Tang, W., an
+
+=== 5. [CE3] MASS CONSERVATION & 75.7% SHARE ===
+  Seasonal sum: 140+256+84+34 = 514 mm (range [512, 516] under ±0.5/season)
+  Abstract/3.2 (496) vs 514: +18 mm; vs Sect.5 (515): +19 mm
+  Water volume checks: 515*2.5=1287.5, 22*2.5=55.0; 495.32*2.5=1238.3, 23.04*2.5=57.6
+  396/496 = 79.84% (half-ULP interval [79.56%, 80.12%], vs printed 75.7%)
+  396/514 = 77.04% (half-ULP interval [76.55%, 77.54%], vs printed 75.7%)
+  396/515 = 76.89% (half-ULP interval [76.62%, 77.16%], vs printed 75.7%)
+  Implied denominator 396/0.757 = 523.12 mm
+
+=== 6. [CE4] SEBS EQUATIONS NUMERICAL CHECKS ===
+  Eq.(2): rn_bug=116.85, rn_phys=96.85, bias=+20.00 W m^-2 (+21.16 mm/30d at lam=2.45 MJ/kg)
+  Eq.(6): L_bug=+20.50 m (vs physical L=-20.50 m for convective H=+120 W m^-2)
+  Eq.(8) flat terrain (z0m_eff=z0m): z0h_eff=0.01157 m vs true 0.00500 m (+131.50%)
+
+=== 7. HUANG ET AL. (2023) ATMOSPHERE HTML CHECKS ===
+  [Area 2.5 million square meters]: FOUND: 2.5 million square meters
+  [Period 1981-2020]: FOUND: 1981–2020
+  [ERA5]: FOUND: ERA5
+  [mm-m / mm of depth]: FOUND: mm of depth
+  [Box 25-45N, 70-120E]: NOT FOUND
+
+ALL INDEPENDENT CHECKS COMPLETE
