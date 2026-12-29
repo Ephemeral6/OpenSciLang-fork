@@ -1,0 +1,57 @@
+run_utc=2026-12-29T09:59:18Z
+wals_tag=v2020.6
+source_base=https://raw.githubusercontent.com/cldf-datasets/wals/v2020.6/cldf
+loaded languages=3573 values=76475 codes=1143
+
+--- Code definitions (from codes.csv) ---
+  83A: 1=OV; 2=VO; 3=No dominant order
+  85A: 1=Postpositions; 2=Prepositions; 3=Inpositions; 4=No dominant order; 5=No adpositions
+  87A: 1=Adjective-Noun; 2=Noun-Adjective; 3=No dominant order; 4=Only internally-headed relative clauses
+  90A: 1=Noun-Relative clause; 2=Relative clause-Noun; 3=Internally headed; 4=Correlative; 5=Adjoined; 6=Doubly headed; 7=Mixed
+  95A: 1=OV and Postpositions; 2=OV and Prepositions; 3=VO and Postpositions; 4=VO and Prepositions; 5=Other
+  96A: 1=OV and RelN; 2=OV and NRel; 3=VO and RelN; 4=VO and NRel; 5=Other
+  97A: 1=OV and AdjN; 2=OV and NAdj; 3=VO and AdjN; 4=VO and NAdj; 5=Other
+  81A: 1=SOV; 2=SVO; 3=VSO; 4=VOS; 5=OVS; 6=OSV; 7=No dominant order
+
+--- Derived feature consistency checks ---
+  95A (83A+85A): {'comp_present_derived_missing': 26, 'exact_match': 1094, 'orphan_definite_1_to_4': 4, 'orphan_other_5': 44}
+  96A (83A+90A): {'exact_match': 806, 'orphan_definite_1_to_4': 1, 'orphan_other_5': 72}
+  97A (83A+87A): {'comp_present_derived_missing': 3, 'exact_match': 1290, 'orphan_definite_1_to_4': 3, 'orphan_other_5': 23}
+
+component_present_derived_missing_pairs=29, distinct_langs=28
+
+--- Orphan definite (1-4) derived values & same-genus candidates ---
+total_orphan_records=8, distinct_languages=5
+  bia (Bila, genus=Bantu): 95A=4, source='', 83A=None, 85A=None
+    same-genus matching & missing 95A: ['brq(Bera)']
+    same-genus matching (all): ['bas(Basaá)', 'bbl(Babole)', 'bdu(Budu)', 'blu(Bena-Lulua)', 'bnk(Bankon)', 'bob(Bobangi)', 'bol(Bolia)', 'brq(Bera)', 'bsh(Bushoong)', 'cic(Chichewa)', 'dok(Bwele)', 'ewo(Ewondo)', 'heh(Hehe)', 'hem(Hemba)', 'hya(Haya)', 'ifm(Ifumu)', 'ila(Ila)', 'kga(Kinga)', 'kgr(Kagulu)', 'kik(Kikuyu)', 'kil(Kiluba)', 'kin(Kinyarwanda)', 'kon(Kongo)', 'kte(Kete)', 'kwn(Kwangali)', 'kwy(Iwoyo)', 'lbu(Lunda)', 'ldo(Londo)', 'leb(Lebeo)', 'lgi(Langi)', 'luv(Luvale)', 'mbe(Mbere)', 'mgo(Mongo)', 'mua(Makua)', 'ndo(Ndonga)', 'ndu(Ndumu)', 'ngo(Ngoni)', 'nko(Nkore-Kiga)', 'nse(Nsenga)', 'png(Pangwa)', 'pog(Pogoro)', 'pre(Pare)', 'rga(Ronga)', 'rny(Runyankore)', 'ses(Sesotho)', 'sgl(Sengele)', 'shn(Shona)', 'swa(Swahili)', 'tal(Talinga)', 'tbw(Tabwa)', 'tet(Tetela)', 'xho(Xhosa)', 'zul(Zulu)']
+  bia (Bila, genus=Bantu): 97A=4, source='', 83A=None, 87A=None
+    same-genus matching & missing 97A: ['brq(Bera)', 'nng(Nyanga)']
+    same-genus matching (all): ['bas(Basaá)', 'bbl(Babole)', 'bdu(Budu)', 'bku(Bakueri)', 'blu(Bena-Lulua)', 'bnk(Bankon)', 'brq(Bera)', 'bsh(Bushoong)', 'bub(Bubi)', 'cga(Chaga)', 'cic(Chichewa)', 'dma(Duma)', 'dua(Duala)', 'ewo(Ewondo)', 'heh(Hehe)', 'hem(Hemba)', 'hnd(Hunde)', 'hol(Holoholo)', 'hya(Haya)', 'ifm(Ifumu)', 'ila(Ila)', 'kba(Kamba)', 'kga(Kinga)', 'kgr(Kagulu)', 'kik(Kikuyu)', 'kin(Kinyarwanda)', 'kon(Kongo)', 'kte(Kete)', 'kwn(Kwangali)', 'kwy(Iwoyo)', 'lbu(Lunda)', 'ldo(Londo)', 'leb(Lebeo)', 'lgi(Langi)', 'lin(Lingala)', 'luc(Lucazi)', 'luv(Luvale)', 'mbe(Mbere)', 'mbl(Mbole)', 'mdw(Mbosi)', 'mgo(Mongo)', 'mkd(Makonde)', 'mkz(Makaa)', 'mpo(Mpongwe)', 'mtb(Matuumbi)', 'mua(Makua)', 'mwe(Mwera)', 'ndb(Ndebele)', 'ndo(Ndonga)', 'ndu(Ndumu)', 'ngo(Ngoni)', 'nko(Nkore-Kiga)', 'nng(Nyanga)', 'nse(Nsenga)', 'nto(Ntomba)', 'nym(Nyamwezi)', 'png(Pangwa)', 'pre(Pare)', 'rga(Ronga)', 'rny(Runyankore)', 'rru(Runyoro-Rutooro)', 'ses(Sesotho)', 'sgu(Sangu)', 'shm(Shambala)', 'shn(Shona)', 'sku(Suku)', 'swa(Swahili)', 'tbw(Tabwa)', 'toz(Tonga (in Zambia))', 'ven(Venda)', 'xho(Xhosa)', 'yao(Yao (in Malawi))', 'zul(Zulu)']
+  cea (Cree (Swampy), genus=Algonquian): 95A=3, source='', 83A=2, 85A=None
+    same-genus matching & missing 95A: []
+    same-genus matching (all): []
+  fni (Fulfulde (Nigerian), genus=Peul-Serer): 95A=4, source='', 83A=None, 85A=None
+    same-genus matching & missing 95A: []
+    same-genus matching (all): ['fua(Fulfulde (Adamawa))']
+  fni (Fulfulde (Nigerian), genus=Peul-Serer): 96A=4, source='', 83A=None, 90A=None
+    same-genus matching & missing 96A: []
+    same-genus matching (all): ['fua(Fulfulde (Adamawa))']
+  fni (Fulfulde (Nigerian), genus=Peul-Serer): 97A=4, source='', 83A=None, 87A=None
+    same-genus matching & missing 97A: []
+    same-genus matching (all): ['fua(Fulfulde (Adamawa))']
+  gbk (Gbaya (Northwest), genus=Gbaya-Manza-Ngbaka): 97A=3, source='', 83A=None, 87A=None
+    same-genus matching & missing 97A: ['gbs(Gbaya (Southwest))']
+    same-genus matching (all): ['gbb(Gbeya Bossangoa)', 'gbs(Gbaya (Southwest))', 'mdo(Mbodomo)']
+  ngb (Ngbaka (Minagende), genus=Gbaya-Manza-Ngbaka): 95A=4, source='', 83A=None, 85A=2
+    same-genus matching & missing 95A: []
+    same-genus matching (all): ['gbb(Gbeya Bossangoa)', 'mdo(Mbodomo)']
+
+--- Control: 81A vs 83A ---
+  matches=1180, hard_contradictions=1: [('yuk', 'Yukulta', '2', '1')]
+
+--- GitHub issues (cldf-datasets/wals) ---
+  #20 [closed] title='Split Gbaya Kara' comments=0 updated=2022-11-30T13:25:25Z
+  #34 [open] title='Fula corrections' comments=1 updated=2026-09-28T07:29:09Z
+  #39 [closed] title='Split language Bira' comments=1 updated=2022-11-30T13:26:33Z
+  latest_tags=['v2020.6', 'v2020.5', 'v2020.4', 'v2020.3', 'v2020.2']
