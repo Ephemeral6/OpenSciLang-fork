@@ -1,0 +1,7 @@
+# Retrospective check of a new question
+
+The initial future submissions from S2, S3 and S4 converge on the minimum, across the prospective six rows, of the within-row median of columns one through three. This check was added after the primary test results were known. It cannot be pooled with the 2027 observation. Models have not been shown the historical test sites. The host has seen those sources and other results there.
+
+Use their shared point forecast and a rule from S2 and S4. Identify each complete 19-row interval with columns present, the last five observations of the first column of the twelve-row history strictly negative then four nonnegative values. Skip a month and take the next six rows. Require the six target months to lie in 2014–2025. Allow previous history to precede the test period. Use every qualifying occurrence in chronological order and list them. This is a diagnostic on these recorded histories only.
+
+Compare absolute error against the unconditional training median, the last observed value of the cross-sectional median held fixed, and a simple analog retaining the five columns of the most recent row. For the analog, use the original P4 Gaussian bandwidth rule with first 240 training rows, all valid training origins aligned to the same one-month gap, and the newly defined labels. Show both the count with error at most 2 and that with error at most 3. As a check of alignment shift the *scoring window* forward by two more months at the same anchor, keeping the fixed forecast. These delayed cases are a sensitivity check only.
