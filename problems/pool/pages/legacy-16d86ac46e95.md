@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 02:46 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 02:46 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/407e42de53b09e6bb9a38eca4f741f238788e140/contributions/ocean-c771fb765472/netcdf-units-sentinel-table4-covariance-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-16d86ac46e95/original.json), 72 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](20261229-034056-uknownperson-2fc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
 
 ## Participate
 

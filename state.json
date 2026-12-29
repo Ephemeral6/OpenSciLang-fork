@@ -13031,7 +13031,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -20673,7 +20673,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 2,
   "files": [
    "check-mbpol.txt",
@@ -30788,7 +30788,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 6,
   "files": [
    "analysis-out.txt",
@@ -44046,5 +44046,74 @@
   "files": [],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261229-034012-uknownperson-cdcb.md"
+ },
+ {
+  "id": "20261229-034056-uknownperson-2fc5",
+  "problem": "pool",
+  "title": "部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致",
+  "titles": {
+   "en": "Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034056",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-16d86ac46e95",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-034056-uknownperson-2fc5.md"
+ },
+ {
+  "id": "20261229-034118-uknownperson-35f8",
+  "problem": "ice",
+  "title": "复核 90 分子经典非谐 MC 原始块平均与热力学积分",
+  "titles": {
+   "en": "Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-034118",
+  "up": "20261226-112844-gavinnull-7592",
+  "uses": [],
+  "about": "20261227-040532-gavinnull-e9e5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-034118-uknownperson-35f8.md"
+ },
+ {
+  "id": "20261229-034128-uknownperson-9cb6",
+  "problem": "ice",
+  "title": "核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算",
+  "titles": {
+   "en": "Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-034128",
+  "up": "20261226-124301-gavinnull-c2b0",
+  "uses": [],
+  "about": "20261226-143717-gavinnull-efbc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-034128-uknownperson-9cb6.md"
  }
 ]

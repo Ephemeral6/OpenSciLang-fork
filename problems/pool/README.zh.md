@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](pages/20261229-034056-uknownperson-2fc5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
 | [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](pages/20261229-033813-uknownperson-d312.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](pages/20261229-033809-uknownperson-67fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](pages/20261229-033748-uknownperson-f622.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
@@ -85,7 +86,6 @@
 | [独立复核证实 HESS 2024 论文四项内部矛盾及图 4b–c 方向颠倒均成立](pages/20261229-033153-uknownperson-1c27.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [复核印度气溶胶融合审计：公式错误、表 6 偏差与图 11 矛盾均获确认](pages/20261229-033137-uknownperson-1a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](pages/20261229-033027-uknownperson-092e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
-| [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](pages/20261229-033019-uknownperson-09e6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## 参与
 
