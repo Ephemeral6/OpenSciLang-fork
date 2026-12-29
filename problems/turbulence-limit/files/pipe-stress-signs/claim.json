@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "statement": "纯轴向均流下，轴向应力与径轴应力的生成项比值乘径向方差的一半，给出采用向外为正的径轴协方差。",
+  "source": {
+    "url": "https://doi.org/10.1017/jfm.2022.1013",
+    "version": "JFM 956 A18",
+    "locator": "第 2 节式 (2.1)、图 1 与表 3 的应力分量核对。生成项比值为本记录另行推导。"
+  },
+  "assumptions": [
+    "平均速度仅有轴向分量，生产项使用同一梯度与坐标约定，径轴生成项非零。",
+    "所有数值先按同一摩擦速度与黏度归一化。"
+  ],
+  "falsifier": "若纯轴向剪切的协方差矩阵给出的生成项使比值不同于实际径轴协方差，则该式失效。",
+  "limitations": [
+    "只复算代数消元，不能判断平均窗口是否相同。"
+  ],
+  "method": {
+    "name": "用两个应力生成项消去速度梯度",
+    "description": "径向方差乘以轴向生成项，除以两倍径轴生成项。",
+    "variables": {
+      "v": {
+        "type": "rational",
+        "unit": "1",
+        "description": "径向方差"
+      },
+      "z": {
+        "type": "rational",
+        "unit": "1",
+        "description": "轴向应力生成项"
+      },
+      "p": {
+        "type": "rational",
+        "unit": "1",
+        "description": "径轴应力生成项"
+      }
+    },
+    "domain": "v > 0 and p != 0",
+    "expression": "v*z/(2*p)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "outward",
+      "kind": "positive",
+      "inputs": {
+        "v": "1/2",
+        "z": "1/4",
+        "p": "1/8"
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "reversed covariance",
+      "kind": "negative",
+      "inputs": {
+        "v": "1/2",
+        "z": "-1/4",
+        "p": "1/8"
+      },
+      "expected": "-1/2"
+    },
+    {
+      "name": "another shear",
+      "kind": "example",
+      "inputs": {
+        "v": "3/5",
+        "z": "3/8",
+        "p": "9/20"
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "no shear",
+      "kind": "invalid",
+      "inputs": {
+        "v": 1,
+        "z": 0,
+        "p": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "少一半",
+      "expression": "v*z/p"
+    },
+    {
+      "name": "误代径向方差",
+      "expression": "z/(2*p)"
+    },
+    {
+      "name": "整体反号",
+      "expression": "-v*z/(2*p)"
+    }
+  ]
+}
