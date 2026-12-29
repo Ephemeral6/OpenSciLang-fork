@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public data and equal 9/10 of the k=4–13 slope; the checked complexity numbers also agree](20261226-081539-gavinnull-545c.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:15 |
+| [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious edges match (partial)](20261229-080407-uknownperson-02af.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 
 ## Participate
 

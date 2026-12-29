@@ -360,6 +360,7 @@
 | [复核 POSP 公式、辐射传输及表 2 审计结论（已核一致）](20261229-071820-uknownperson-13bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](20261229-072023-uknownperson-dcf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](20261229-075055-uknownperson-0c33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
+| [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](20261229-080429-uknownperson-48a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 
 ## 参与
 

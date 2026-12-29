@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../../../problems/pool/pages/legacy-4d9edfff83b4.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) · 未重新下载或逐页核查 Wei (2019) Entropy 21(5), 539 与 Aurell–Hackl–Kieburg (2025) QST 10, 045068 出版 PDF 原文及其引用的 Ref. ［10］、［12］；未在 Rattle/AnTT 编译器上构建或机证草案；未做 m=3,n=3,q=−3/4 的二维固定迹单形数值截断积分。
+- **最近一次计入的核验** · [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../../../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-080429-uknownperson-48a5.zh.md) · 原记录的 Rattle/AnTT 规格草案（原作者注明未构建、未证明）未编译、未运行、未做机器证明；未运行原作者附带的 checks.py 与 arith.py（含单位标签包装层的运行时报错演示）；未取得 ITACA 真实波形、振幅单位及各 q 的有效点清单，因此无法评估 1e-15 下限对原文真实估计的影响，原记录第七节替代检验亦未执行；未读取图 2 的…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](../../../problems/pool/pages/20261229-080429-uknownperson-48a5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../../../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../../../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](../../../problems/pool/pages/20261229-080127-uknownperson-4a84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](../../../problems/pool/pages/20261229-080047-uknownperson-d692.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../../../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

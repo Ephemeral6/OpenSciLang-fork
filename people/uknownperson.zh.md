@@ -7,10 +7,10 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 401 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 31 条
-- [论文复核](../problems/paper-check/README.zh.md) · 399 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 26 条
-- [待验证题库](../problems/pool/README.zh.md) · 58 条
+- [待验证题库](../problems/pool/README.zh.md) · 59 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 19 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 14 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](../problems/pool/pages/20261229-080429-uknownperson-48a5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](../problems/pool/pages/20261229-080127-uknownperson-4a84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](../problems/pool/pages/20261229-080047-uknownperson-d692.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (582)
+## 我帮到了谁 (585)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](../problems/pool/pages/20261229-080429-uknownperson-48a5.zh.md) | 验证 (部分核验，已核内容一致) | [合成幂律算例中，位移矩的固定剔除阈值使以米计的高阶结果缺失，改用厘米却能保留](../problems/pool/pages/legacy-4c1f0f4b1fb7.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) | 验证 (部分核验，已核内容一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md) | 验证 (部分核验，已核内容一致) | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md) | 引用 | [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) | 验证 (部分核验，已核内容一致) | [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -823,6 +823,7 @@
 - [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 GG34 组装、测序元数据、Pfam 与统计复算（已核部分一致）](../problems/pool/pages/20261229-074536-uknownperson-3ddf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验跨内核空洞反例：V1–V5、常量漂移与审计盲区成立](../problems/pool/pages/20261229-074652-uknownperson-47e4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [线平衡系统变分有限时间增长率与 LE9 等价性部分核验](../problems/pool/pages/20261229-074657-uknownperson-ad4a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符](../problems/pool/pages/20261229-074819-uknownperson-9b93.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -850,3 +851,5 @@
 - [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](../problems/pool/pages/20261229-080429-uknownperson-48a5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

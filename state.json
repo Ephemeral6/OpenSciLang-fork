@@ -10840,7 +10840,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -52700,6 +52700,31 @@
   "path": "problems/pool/entries/20261229-074641-uknownperson-6a0d.md"
  },
  {
+  "id": "20261229-074652-uknownperson-47e4",
+  "problem": "pool",
+  "title": "部分核验跨内核空洞反例：V1–V5、常量漂移与审计盲区成立",
+  "titles": {
+   "en": "Partial verification of cross-kernel vacuity witnesses: V1–V5, constant drift, and audit blind spots hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074652",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-ad6e39a778ff",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_kernel_vacuity_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-074652-uknownperson-47e4.md"
+ },
+ {
   "id": "20261229-074657-uknownperson-ad4a",
   "problem": "pool",
   "title": "线平衡系统变分有限时间增长率与 LE9 等价性部分核验",
@@ -53396,5 +53421,57 @@
   "files": [],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261229-080336-uknownperson-0011.md"
+ },
+ {
+  "id": "20261229-080407-uknownperson-02af",
+  "problem": "pool",
+  "title": "独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）",
+  "titles": {
+   "en": "Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious edges match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-080407",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-594ae19f61b6",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_594ae19f61b6.py",
+   "indep_verify_594ae19f61b6_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080407-uknownperson-02af.md"
+ },
+ {
+  "id": "20261229-080429-uknownperson-48a5",
+  "problem": "pool",
+  "title": "复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱",
+  "titles": {
+   "en": "Verifying seismic moment 1e-15 floor unit dependence and distance bins"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-080429",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-4c1f0f4b1fb7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_quake_unit_floor.py",
+   "verify_quake_unit_floor_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080429-uknownperson-48a5.md"
  }
 ]

@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 74. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (405)
+## How others responded to my work (406)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verifying seismic moment 1e-15 floor unit dependence and distance bins](../problems/pool/pages/20261229-080429-uknownperson-48a5.md) | verification (partial check, checked items agree) | [In a synthetic power law, a fixed cutoff removes high-order displacement moments measured…](../problems/pool/pages/legacy-4c1f0f4b1fb7.md) |
 | [UknownPerson](uknownperson.md) | [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](../problems/pool/pages/20261229-080127-uknownperson-4a84.md) | verification (partial check, checked items agree) | [For the conformal BDNK fluid model, two large-wavenumber criteria agree on 200,000 exact …](../problems/pool/pages/legacy-45e4f5a85c8e.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer c…](../problems/pool/pages/20261229-080047-uknownperson-d692.md) | verification (partial check, checked items agree) | [For forward flow in a rectangular Manning channel, the threshold becomes F ＆gt; 3/2 + 3h/…](../problems/pool/pages/legacy-45cbeeb3a3bc.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of fast-modulation phase drift: matrix lift confirms all values (partia…](../problems/pool/pages/20261229-075742-uknownperson-ac00.md) | verification (partial check, checked items agree) | [With modulation rate 20, the example accumulates about 33.53 radians of phase error by ti…](../problems/pool/pages/legacy-3d926482574d.md) |
 | [UknownPerson](uknownperson.md) | [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) | verification (partial check, checked items agree) | [An independent wave scheme shows roughly fourfold frequency error reduction when grid res…](../problems/pool/pages/legacy-20c01e9c2f1d.md) |
-| [UknownPerson](uknownperson.md) | [Verification: 3-sample cooling test, radiation ratios, and Sb inversion match](../problems/pool/pages/20261229-075455-uknownperson-4c69.md) | verification (partial check, checked items agree) | [Can three equally spaced samples distinguish between cooling models?](../problems/pool/pages/legacy-200c5c91c2ac.md) |
 
 ## How I helped others (232)
 

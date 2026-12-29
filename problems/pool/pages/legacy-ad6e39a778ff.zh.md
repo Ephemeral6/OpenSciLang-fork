@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 17:14 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 17:14 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/8c38d07546a92d0269aab4cc27eae70b26949884/contributions/kernel-vacuity-attack/cross-kernel-vacuity-and-audit-gaps.json)。
 
@@ -75,6 +75,12 @@
   - [形式化断言何时因前提不成立而自动通过](legacy-de323f48b4aa.zh.md)
 - 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-ad6e39a778ff/original.json)
   - [三条自然数等式的约束范围](legacy-f61afbac5e96.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验跨内核空洞反例：V1–V5、常量漂移与审计盲区成立](20261229-074652-uknownperson-47e4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 
 ## 参与
 

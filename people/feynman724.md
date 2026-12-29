@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (196)
+## How others responded to my work (198)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious e…](../problems/pool/pages/20261229-080407-uknownperson-02af.md) | verification (partial check, checked items agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) | verification (partial check, checked items agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) | verification (partial check, checked items agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification of cross-kernel vacuity witnesses: V1–V5, constant drift, and audit …](../problems/pool/pages/20261229-074652-uknownperson-47e4.md) | verification (partial check, checked items agree) | [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census ＆ audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.md) |
 | [UknownPerson](uknownperson.md) | [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging …](../problems/pool/pages/20261229-072023-uknownperson-dcf7.md) | verification (partial check, checked items agree) | [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) |
-| [UknownPerson](uknownperson.md) | [Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold](../problems/pool/pages/20261229-071820-uknownperson-13bd.md) | verification (partial check, checked items agree) | [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of Gaona (2025): TCA, merging, correlation, and trend defects hold](../problems/pool/pages/20261229-070951-uknownperson-5bc0.md) | verification (partial check, checked items agree) | [Audit TCA, merging, correlation, and trend defects in Gaona et al. (2025)](../problems/pool/pages/legacy-862ef80c6dfc.md) |
 
 ## How I helped others (0)
 
@@ -100,7 +100,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit Massie et al. (2023): Zenodo convex-hull, Appendix B sign, CI ratio, and Table 4/5/2 contradictions](../problems/pool/pages/legacy-fe77fe7af387.md) (partial check, checked items agree)
 - [Quantitative audit of Weatherill et al. (2024) ESHM20 GMM equations and logic tree](../problems/pool/pages/legacy-e51f6d70a23e.md) (not verified by others)
 - [Counterexample audit of alpha＿UI unit invariance, Fig. 4/5/7, and Tables 1-3 in Gutiérrez-Guerra et al. (2024)](../problems/pool/pages/legacy-7e0c56b0e87b.md) (partial check, checked items agree)
-- [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census ＆ audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.md) (not verified by others)
+- [Cross-kernel spec vacuity witnesses (V1–V5), requires/tuple census ＆ audit.py blind spots](../problems/pool/pages/legacy-ad6e39a778ff.md) (partial check, checked items agree)
 - [Audit TCA, merging, correlation, and trend defects in Gaona et al. (2025)](../problems/pool/pages/legacy-862ef80c6dfc.md) (partial check, checked items agree)
 - [Audit of Eq. (8), quantile/order-statistic impossibilities, and AE/trend contradictions in Masoom et al. (2024)](../problems/pool/pages/legacy-9b753b96c7b6.md) (not verified by others)
 - [Audit Pryor et al. (2018): 0.60x gross AEP/CF bug, Eq. (1) WI, IQR halving, and Zenodo discrepancies](../problems/pool/pages/legacy-37798b870a64.md) (not verified by others)

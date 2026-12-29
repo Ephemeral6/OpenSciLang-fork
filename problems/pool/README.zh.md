@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](pages/20261229-080429-uknownperson-48a5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
+| [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](pages/20261229-080407-uknownperson-02af.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:04 |
 | [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](pages/20261229-080231-uknownperson-06fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 | [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](pages/20261229-080127-uknownperson-4a84.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:01 |
 | [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](pages/20261229-080047-uknownperson-d692.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
@@ -84,8 +86,6 @@
 | [独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符](pages/20261229-074819-uknownperson-9b93.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 | [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](pages/20261229-074734-uknownperson-901e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
 | [线平衡系统变分有限时间增长率与 LE9 等价性部分核验](pages/20261229-074657-uknownperson-ad4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
-| [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
-| [独立复核 GG34 组装、测序元数据、Pfam 与统计复算（已核部分一致）](pages/20261229-074536-uknownperson-3ddf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:45 |
 
 ## 参与
 

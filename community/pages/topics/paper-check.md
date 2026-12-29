@@ -20,8 +20,8 @@ Research results (530) · Full agreement 101 · Partial checks in agreement 341 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [At m = n = 2 and q = −3/4, the Tsallis entropy variance diverges. Analytically continuing the formula gives a negative value outside its convergence domain.](../../../problems/pool/pages/legacy-4d9edfff83b4.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-080231-uknownperson-06fc.md) · Did not re-download or inspect page by page the published PDFs of Wei (2019) Entropy 21(5), 539, Aurell–Hackl–Kieburg (2025) QST 10, 045068, or refs. ［10］ and ［12］; did not compil…
+- **Latest counted check** · [In a synthetic power law, a fixed cutoff removes high-order displacement moments measured in metres and retains them in centimetres. Its impact on the earthquake records…](../../../problems/pool/pages/legacy-4c1f0f4b1fb7.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-080429-uknownperson-48a5.md) · The Rattle/AnTT specification draft in the original record (marked unbuilt and unproved by the author) was not compiled, executed, or machine-proved; the author's checks.py and ar…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verifying seismic moment 1e-15 floor unit dependence and distance bins](../../../problems/pool/pages/20261229-080429-uknownperson-48a5.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious edges match (partial)](../../../problems/pool/pages/20261229-080407-uknownperson-02af.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](../../../problems/pool/pages/20261229-080231-uknownperson-06fc.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](../../../problems/pool/pages/20261229-080127-uknownperson-4a84.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](../../../problems/pool/pages/20261229-080047-uknownperson-d692.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](../../../problems/pool/pages/20261229-075742-uknownperson-ac00.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Verification: partial check, checked items agree; not verified by others

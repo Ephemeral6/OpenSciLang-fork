@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (196)
+## 别人如何回应我的工作 (198)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) | 验证 (部分核验，已核内容一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) | 验证 (部分核验，已核内容一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验跨内核空洞反例：V1–V5、常量漂移与审计盲区成立](../problems/pool/pages/20261229-074652-uknownperson-47e4.zh.md) | 验证 (部分核验，已核内容一致) | [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](../problems/pool/pages/legacy-ad6e39a778ff.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](../problems/pool/pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证 (部分核验，已核内容一致) | [极端降水的时空质量控制（El Hachem 等，2022）复核：Box-Cox 偏度、1/N 假象与克里金检验](../problems/pool/pages/legacy-4bd4c4e135e1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 POSP 公式、辐射传输及表 2 审计结论（已核一致）](../problems/pool/pages/20261229-071820-uknownperson-13bd.zh.md) | 验证 (部分核验，已核内容一致) | [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 Gaona (2025)：TCA、合并、相关性与趋势缺陷成立](../problems/pool/pages/20261229-070951-uknownperson-5bc0.zh.md) | 验证 (部分核验，已核内容一致) | [土壤水分产品与业务干旱监测（Gaona 等，2025）复核：三重组合分析、合并、相关性与趋势](../problems/pool/pages/legacy-862ef80c6dfc.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -100,7 +100,7 @@
 - [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（部分核验，已核内容一致）
 - [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md)（未经他人验证）
 - [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α＿UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md)（部分核验，已核内容一致）
-- [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](../problems/pool/pages/legacy-ad6e39a778ff.zh.md)（未经他人验证）
+- [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](../problems/pool/pages/legacy-ad6e39a778ff.zh.md)（部分核验，已核内容一致）
 - [土壤水分产品与业务干旱监测（Gaona 等，2025）复核：三重组合分析、合并、相关性与趋势](../problems/pool/pages/legacy-862ef80c6dfc.zh.md)（部分核验，已核内容一致）
 - [NO2 对气溶胶光学厚度的影响（Masoom 等，2024）复核：式 (8)、不可能成立的分位数与 AE、趋势矛盾](../problems/pool/pages/legacy-9b753b96c7b6.zh.md)（未经他人验证）
 - [风气候与风机年发电量的年际变率（Pryor 等，2018）复核：总发电量的 0.60 倍错误、式 (1)、四分位距减半与存档差异](../problems/pool/pages/legacy-37798b870a64.zh.md)（未经他人验证）

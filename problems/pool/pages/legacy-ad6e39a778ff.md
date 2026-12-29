@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 17:14 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 17:14 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/8c38d07546a92d0269aab4cc27eae70b26949884/contributions/kernel-vacuity-attack/cross-kernel-vacuity-and-audit-gaps.json).
 
@@ -77,6 +77,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [When formal assertions pass automatically because their premises do not hold](legacy-de323f48b4aa.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-ad6e39a778ff/original.json)
   - [Scope of constraint of three equations over natural numbers](legacy-f61afbac5e96.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of cross-kernel vacuity witnesses: V1–V5, constant drift, and audit blind spots hold](20261229-074652-uknownperson-47e4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 
 ## Participate
 
