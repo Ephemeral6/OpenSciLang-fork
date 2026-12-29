@@ -1,0 +1,23 @@
+== 1. Integer overflow bounds ==
+  u16_max^2 = 4,294,836,225 < 2^32 (4,294,967,296)
+  rad_factor(u16_max, u16_max) = 1,125,848,368,021,500 < 2^64 (18,446,744,073,709,551,616)
+  u16 overflow witness (300, 300): 90,000 > 65,535
+
+== 2. Physical & historical witnesses ==
+  (4,2,1) geometric, not linear; (4,2,0) linear, excluded from strict pos; (5,3,1) linear => sub-geometric
+  Error B ambient shift: (100,60,40)@Ta=20 and (373,333,313)@293 geometric; raw (100,60,40): 60^2=3600 != 4000
+  1000 C iron slab (990,472,324): q01=236/495 (0.476768) < q12=81/118 (0.686441), d0_geom=55696/81 (687.60 K) < 990 K
+  rad_factor(1273, 283) = 2,646,161,608, small-excess 4*283^3 = 90,660,748, ratio = 29.1875x (> 29x)
+
+== 3. Exhaustive [0..20]^3 cube (9,261 triples) ==
+  Total triples: 9,261
+  StrictDecreasingPos: 1,140 (= 11 geo + 358 rad + 771 sub)
+  Linear triples: 100 (90 strictly positive, all in sub-geometric by AM-GM)
+
+== 4. Mutant mismatch counts ==
+  conflate_linear_with_geometric: 101 (claimed 101)
+  allow_zero_temp: 190 (claimed 190)
+  flip_radiative_ineq: 1129 (claimed 1129)
+  drop_strict_decreasing: 31 (claimed 31)
+  forget_ambient_subtraction (ta=1..5, d0=1..12): 33 (claimed 33)
+  ALL INDEPENDENT ORACLE CHECKS PASSED
