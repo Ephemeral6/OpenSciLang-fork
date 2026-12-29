@@ -1,0 +1,134 @@
+{
+  "polynomial_identities": {
+    "parallelogram_vertex_shift_x": true,
+    "parallelogram_vertex_shift_y": true,
+    "resultant_norm_sq_expand": true,
+    "diff_norm_sq_expand": true,
+    "parallelogram_law": true,
+    "lagrange_identity": true,
+    "initial_drift_gap": true
+  },
+  "exhaustive_and_witnesses": {
+    "grid_count_m6_to_6": 28561,
+    "pythagoras_iff_failures": 0,
+    "cauchy_schwarz_failures": 0,
+    "strict_noncollinear_cs_failures": 0,
+    "drift_trials": 500,
+    "drift_failures": 0,
+    "negative_control_t_zero_breaks_iff": true,
+    "witness_3_4_5": {
+      "res_sq": 25,
+      "scalar_sum_sq": 49,
+      "strict_lt": true
+    },
+    "witness_oblique": {
+      "res_sq": 29,
+      "sum_of_sq": 17,
+      "neq": true
+    },
+    "witness_opposing": {
+      "res_sq": 0,
+      "scalar_sum_sq": 36,
+      "strict_lt": true
+    }
+  },
+  "i16_ranges_and_mutants": {
+    "resultant_component_range": [
+      -65536,
+      65534
+    ],
+    "resultant_component_fits_i32": true,
+    "norm_sq_range": [
+      0,
+      2147483648
+    ],
+    "norm_sq_overflows_i32_by": 1,
+    "dot_range": [
+      -2147418112,
+      2147483648
+    ],
+    "dot_overflows_i32_by": 1,
+    "cross_range": [
+      -2147450880,
+      2147450880
+    ],
+    "cross_fits_i32": true,
+    "resultant_norm_sq_max": 8589934592,
+    "resultant_norm_sq_fits_i64": true,
+    "mutants": {
+      "drop_y_component": {
+        "input": [
+          0,
+          1
+        ],
+        "spec": 1,
+        "mutant": 0
+      },
+      "drop_cross_term": {
+        "input": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "spec": 4,
+        "mutant": 2
+      },
+      "wrong_dot_sign": {
+        "input": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "spec": 4,
+        "mutant": 0
+      },
+      "scalar_sum_conflation": {
+        "input": [
+          3,
+          0,
+          0,
+          4
+        ],
+        "spec": 25,
+        "mutant": 49
+      },
+      "i32_overflow_narrow": {
+        "input": [
+          -32768,
+          -32768
+        ],
+        "spec": 2147483648,
+        "i32_max": 2147483647,
+        "exceeds_i32_by": 1
+      }
+    }
+  },
+  "evidence_bundle_audit": {
+    "sha256sums_ok": 14,
+    "sha256sums_bad": [],
+    "receipt_input_matches": {
+      "BUILD.bazel": true,
+      "proofs/Lib.antt": true,
+      "specs/Lib.antt": true,
+      "src/lib.rt": true
+    },
+    "axiom_or_postulate_hits": {
+      "specs/Lib.antt": 0,
+      "proofs/Lib.antt": 0
+    },
+    "spec_has_preexpanded_2_dot": false,
+    "missing_theorems": [],
+    "report_status": "review_required",
+    "positive_exit_code": 0,
+    "mutant_exit_codes": {
+      "drop_y_component": 1,
+      "drop_cross_term": 1,
+      "wrong_dot_sign": 1,
+      "scalar_sum_conflation": 1,
+      "i32_overflow_narrow": 1
+    },
+    "compiler_sha256": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0"
+  }
+}
