@@ -1,0 +1,23 @@
+﻿=== 1. PRIMARY SOURCE (arXiv:2611.35205v1 mnras_template.tex) ===
+mnras_template.tex: 79100 bytes, sha256=427e4a9c6a429151c44d9b5f9df6575fdfb62ea90a87e4d25008fea956fb14b1
+Table 2 row 2 & Table 3 Form 1 tokens verified in mnras_template.tex.
+
+=== 2. SYMPY 2F1 REDUCTION & POLYTROPE IDENTITIES ===
+2F1(nu+1, 0; nu+5/2; psi) = 1
+n=3.802585, k=6.340237, xi_vir=99.8997, rho0=38.2269, sig0=0.456313
+xi_1=12.262871, r_trunc=52.4150 kpc (0.1228 R_vir, 1.9341 r_s)
+Mhat_tot=0.288661 (15.28% of 1.8890), -xi1*theta'(xi1)=0.14925
+Positive control n=1: xi_1=3.1415926536 vs pi=3.1415926536 (err=1.84e-13)
+
+=== 3. ERROR DECOMPOSITION ON [0.031, 0.996] (400-PT GRID) ===
+Fixed C=0.391 (203.6x C_ratio): MSLE=2.6352 (Table 2: 2.658)
+Free C_opt=1.97970e-02 (19.75x lower): MSLE=0.9567 (5.63x cut; intercept=63.7%)
+Variance sum: var(cusp)=0.935174 + var(exp)=0.000226 + 2cov=0.021290 = 0.956690
+Free-C truncation: r_trunc=232.9405 kpc (0.5455 R_vir), Mhat_tot=1.282852 (67.91%)
+
+=== 4. LOG-BASE SENSITIVITY & SCORE CHECK ===
+  base10: nu=2.302585 n=3.802585 xi_1=12.2629 r_trunc=52.42 kpc (0.1228 R_vir)
+  base_e: nu=1.000000 n=2.500000 xi_1=5.3553 r_trunc=16.18 kpc (0.0379 R_vir)
+  base2: nu=0.693147 n=2.193147 xi_1=4.6950 r_trunc=12.67 kpc (0.0297 R_vir)
+Table 2 Score=0.029 -> exp(0.029)=1.0294x | 2.658/0.170=15.64x
+ALL CHECKS PASSED.
