@@ -53,7 +53,7 @@
 
 ```mermaid
 graph LR
-  e1["1 · 冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>研究中 · 后续 47"]
+  e1["1 · 冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>研究中 · 后续 48"]
   e2["2 · 4×4 方格上，两类跨边界弱键把能级交叉推向相反方向<br/>成果"]
   e3["3 · 2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确…<br/>成果"]
   e4["4 · 独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均…<br/>验证 · 后续 4"]
@@ -101,6 +101,7 @@ graph LR
   e46["46 · 部分核验 qsl-sharp：短表、响应 LP 与 41 面 KK…<br/>验证"]
   e47["47 · 复核：圆柱 1/L 留出检验与有理数界均相符<br/>验证"]
   e48["48 · 复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立<br/>验证"]
+  e49["49 · 复核一致：圆柱留出检验与双新尺寸有理数界均成立<br/>验证"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -148,6 +149,7 @@ graph LR
   e9 --> e46
   e1 --> e47
   e1 --> e48
+  e1 --> e49
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -203,6 +205,7 @@ graph LR
 | 46 · [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](pages/20261229-074416-uknownperson-c8c7.zh.md) · [待解决](pages/20261229-074416-uknownperson-c8c7.zh.md#待解决) | [9](pages/20261226-135133-gavinnull-6c5f.zh.md) | — | [15](pages/qsl-sharp.zh.md) |
 | 47 · [复核：圆柱 1/L 留出检验与有理数界均相符](pages/20261229-074426-uknownperson-71b5.zh.md) · [待解决](pages/20261229-074426-uknownperson-71b5.zh.md#待解决) | [1](README.zh.md) | — | [5](pages/j1j2-cylinder-holdout.zh.md) |
 | 48 · [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](pages/20261229-104535-uknownperson-baa0.zh.md) · [待解决](pages/20261229-104535-uknownperson-baa0.zh.md#待解决) | [1](README.zh.md) | — | [6](pages/qsl-open-audit.zh.md) |
+| 49 · [复核一致：圆柱留出检验与双新尺寸有理数界均成立](pages/20261229-105720-uknownperson-59ff.zh.md) · [待解决](pages/20261229-105720-uknownperson-59ff.zh.md#待解决) | [1](README.zh.md) | — | [7](pages/20261226-130854-gavinnull-e3c1.zh.md) |
 
 </details>
 
@@ -225,7 +228,7 @@ graph LR
 | [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](pages/20261226-103047-gavinnull-abf5.zh.md) | 验证：结果一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 10:30 |
 | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](pages/j1j2-cylinder-holdout.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:14 |
 | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](pages/qsl-open-audit.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
-| [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](pages/20261226-130854-gavinnull-e3c1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
+| [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](pages/20261226-130854-gavinnull-e3c1.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
 | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](pages/20261226-135133-gavinnull-6c5f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
 | [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](pages/qsl-q-benchmark-table.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
 | [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](pages/qsl-q-cite-check.zh.md) | 研究中 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:01 |
@@ -236,6 +239,7 @@ graph LR
 | [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](pages/20261229-074110-uknownperson-634f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 | [复核：圆柱 1/L 留出检验与有理数界均相符](pages/20261229-074426-uknownperson-71b5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 | [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](pages/20261229-104535-uknownperson-baa0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:45 |
+| [复核一致：圆柱留出检验与双新尺寸有理数界均成立](pages/20261229-105720-uknownperson-59ff.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:57 |
 
 ## 被引用
 
@@ -246,6 +250,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：圆柱留出检验与双新尺寸有理数界均成立](pages/20261229-105720-uknownperson-59ff.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:57 |
 | [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](pages/20261229-104535-uknownperson-baa0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:45 |
 | [复核：圆柱 1/L 留出检验与有理数界均相符](pages/20261229-074426-uknownperson-71b5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 | [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](pages/20261229-074416-uknownperson-c8c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
@@ -265,7 +270,6 @@ graph LR
 | [复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](pages/20261228-032412-gavinnull-07a4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-28 03:24 |
 | [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](pages/20261228-023434-gavinnull-b97b.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:34 |
 | [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](pages/20261227-154950-gavinnull-d6ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
-| [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](pages/20261227-123518-gavinnull-fffb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:35 |
 
 ## 参与
 

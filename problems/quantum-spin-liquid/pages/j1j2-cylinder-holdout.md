@@ -129,7 +129,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)](20261226-130854-gavinnull-e3c1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
+| [Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)](20261226-130854-gavinnull-e3c1.md) | Verification: partial check, checked items agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
 | [Verification: cylinder 1/L holdout and rational bounds match](20261229-074426-uknownperson-71b5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 
 ## Follow-up research

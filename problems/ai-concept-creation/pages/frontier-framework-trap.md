@@ -115,6 +115,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharply Reduce Confounder Traps](named-models-noisy-paradigm.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:50 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

@@ -111,7 +111,7 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e1["1 · 如何测量智能体自主突破认知框架的能力？<br/>研究中 · 后续 38"]
+  e1["1 · 如何测量智能体自主突破认知框架的能力？<br/>研究中 · 后续 39"]
   e2["2 · 黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上限律与三…<br/>成果"]
   e3["3 · 六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充…<br/>成果 · 引用 2 · 后续 7"]
   e4["4 · 封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据…<br/>成果 · 引用 2, 3 · 后续 1"]
@@ -122,7 +122,7 @@ graph LR
   e9["9 · 基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值…<br/>成果 · 引用 4, 2 · 后续 1"]
   e10["10 · 单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H …<br/>成果 · 引用 2, 3 · 后续 2"]
   e11["11 · 核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关…<br/>成果"]
-  e12["12 · 25 个受控 Transformer 复现 +45.7pp 教学落…<br/>成果 · 引用 2, 3, 4 · 后续 9"]
+  e12["12 · 25 个受控 Transformer 复现 +45.7pp 教学落…<br/>成果 · 引用 2, 3, 4 · 后续 10"]
   e13["13 · 同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶…<br/>成果 · 引用 3, 12, 4 · 后续 2"]
   e14["14 · 24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>成果 · 后续 3"]
   e15["15 · 硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>成果 · 引用 8, 12, 3 · 后续 4"]
@@ -135,7 +135,7 @@ graph LR
   e22["22 · 等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与…<br/>成果 · 引用 10, 2"]
   e23["23 · 单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压…<br/>成果 · 引用 10, 2"]
   e24["24 · 在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百…<br/>成果 · 引用 14 · 后续 2"]
-  e25["25 · 如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>研究中 · 引用 12, 13, 4… · 后续 7"]
+  e25["25 · 如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>研究中 · 引用 12, 13, 4… · 后续 8"]
   e26["26 · 扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新…<br/>成果 · 引用 13, 12, 18 · 后续 1"]
   e27["27 · 固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预…<br/>成果 · 引用 20, 19, 8"]
   e28["28 · 6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48…<br/>成果 · 后续 3"]
@@ -143,13 +143,14 @@ graph LR
   e30["30 · 给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60…<br/>成果 · 引用 24, 14 · 后续 1"]
   e31["31 · 覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp<br/>成果 · 引用 26, 13, 12"]
   e32["32 · 两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距…<br/>成果 · 引用 28, 25 · 后续 2"]
-  e33["33 · 三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元<br/>成果 · 引用 25, 13, 4…"]
+  e33["33 · 三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元<br/>成果 · 引用 25, 13, 4… · 后续 1"]
   e34["34 · 不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差<br/>成果 · 引用 25, 12, 21 · 后续 1"]
   e35["35 · 候选接法增至 720 种后，自主组仍找对全部 10 条接法，120…<br/>成果 · 引用 32 · 后续 1"]
   e36["36 · 子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 1…<br/>成果 · 引用 30, 24, 14"]
   e37["37 · 四款实名模型不可分符号盲测：提示与思考强度带来显著落差<br/>成果 · 引用 34, 25, 12…"]
   e38["38 · 3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 2…<br/>成果 · 引用 35, 32"]
   e39["39 · 发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应<br/>成果 · 引用 37, 34, 12…"]
+  e40["40 · 四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱<br/>成果 · 引用 33, 25, 37…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -188,6 +189,7 @@ graph LR
   e34 --> e37
   e35 --> e38
   e1 --> e39
+  e33 --> e40
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -234,6 +236,7 @@ graph LR
 | 37 · [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](pages/named-models-teaching-gap.zh.md) · [待解决](pages/named-models-teaching-gap.zh.md#待解决) | [34](pages/frontier-teaching-gap-blind.zh.md) | [34](pages/frontier-teaching-gap-blind.zh.md), [25](pages/frontier-llm-blind-replication.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [21](pages/multiclass-evalue-martingale.zh.md) | — |
 | 38 · [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](pages/effort-missing-bounds.zh.md) · [待解决](pages/effort-missing-bounds.zh.md#待解决) | [35](pages/three-call-randomized.zh.md) | [35](pages/three-call-randomized.zh.md), [32](pages/two-call-field-test.zh.md) | — |
 | 39 · [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](pages/discovery-hard-principle-easy.zh.md) · [待解决](pages/discovery-hard-principle-easy.zh.md#待解决) | [1](README.zh.md) | [37](pages/named-models-teaching-gap.zh.md), [34](pages/frontier-teaching-gap-blind.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [21](pages/multiclass-evalue-martingale.zh.md) | — |
+| 40 · [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](pages/named-models-noisy-paradigm.zh.md) · [待解决](pages/named-models-noisy-paradigm.zh.md#待解决) | [33](pages/frontier-framework-trap.zh.md) | [33](pages/frontier-framework-trap.zh.md), [25](pages/frontier-llm-blind-replication.zh.md), [37](pages/named-models-teaching-gap.zh.md), [12](pages/controlled-pretraining-probes.zh.md) | — |
 
 </details>
 
@@ -259,6 +262,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](pages/named-models-noisy-paradigm.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:50 |
 | [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](pages/discovery-hard-principle-easy.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 | [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](pages/effort-missing-bounds.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 10:32 |
 | [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](pages/named-models-teaching-gap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:29 |
@@ -278,7 +282,6 @@ graph LR
 | [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](pages/levels-bimodal-stress-test.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
 | [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](pages/levels-vs-continuum-power.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](pages/multiclass-evalue-martingale.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
-| [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](pages/conflict-matched-slice-size.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 
 ## 参与
 

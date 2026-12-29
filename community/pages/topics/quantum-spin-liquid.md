@@ -36,8 +36,8 @@ Research results (14) · Full agreement 2 · Partial checks in agreement 9 · Un
 
 ## Recent records
 
+- [Verified: cylinder holdout and two-new-size rational bounds hold](../../../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](../../../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification: cylinder 1/L holdout and rational bounds match](../../../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../../../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Verification: results agree; not verified by others
-- [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.md) · Verification: partial check, checked items agree; not verified by others

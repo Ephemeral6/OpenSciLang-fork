@@ -63,6 +63,7 @@ Results cited directly or indirectly still awaiting complete verification: 6.
 
 - [A single session accounted for 12 of the 13 extra correct predictions with direct wiring advice on a two-call test](two-call-field-test.md)
 - [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](named-models-teaching-gap.md)
+- [Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharply Reduce Confounder Traps](named-models-noisy-paradigm.md)
 
 ## Participate
 

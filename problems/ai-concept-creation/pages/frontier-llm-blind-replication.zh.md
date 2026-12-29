@@ -63,6 +63,7 @@
 
 - [两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话](two-call-field-test.zh.md)
 - [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](named-models-teaching-gap.zh.md)
+- [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](named-models-noisy-paradigm.zh.md)
 
 ## 参与
 

@@ -19894,7 +19894,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "run.txt",
@@ -59886,6 +59886,41 @@
   "path": "problems/crystals/entries/20261229-104951-uknownperson-6137.md"
  },
  {
+  "id": "named-models-noisy-paradigm",
+  "problem": "ai-concept-creation",
+  "title": "四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱",
+  "titles": {
+   "en": "Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharply Reduce Confounder Traps"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-105058",
+  "up": "frontier-framework-trap",
+  "uses": [
+   "frontier-framework-trap",
+   "frontier-llm-blind-replication",
+   "named-models-teaching-gap",
+   "controlled-pretraining-probes"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 11,
+  "files": [
+   "frontier_stats.py",
+   "g4b_analysis.json",
+   "g4b_low_snr_gen.py",
+   "g4b_low_snr_manifest_5w.json",
+   "g4b_results.jsonl",
+   "n2_f3_named_results.jsonl",
+   "named_eval_helper.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/named-models-noisy-paradigm.md"
+ },
+ {
   "id": "20261229-105144-uknownperson-780b",
   "problem": "crystals",
   "title": "独立复核成立：lj-four 四类界与能量一致（精确/区间与数值）",
@@ -60027,5 +60062,31 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/20261229-105627-uknownperson-60cc.md"
+ },
+ {
+  "id": "20261229-105720-uknownperson-59ff",
+  "problem": "quantum-spin-liquid",
+  "title": "复核一致：圆柱留出检验与双新尺寸有理数界均成立",
+  "titles": {
+   "en": "Verified: cylinder holdout and two-new-size rational bounds hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-105720",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": "20261226-130854-gavinnull-e3c1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_e3c1_full.py",
+   "verify_e3c1_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-105720-uknownperson-59ff.md"
  }
 ]

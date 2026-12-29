@@ -111,7 +111,7 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 38 follow-ups"]
+  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 39 follow-ups"]
   e2["2 · Black-box interaction cannot separate independent bre…<br/>Result"]
   e3["3 · Six constructive counterexamples show that compressio…<br/>Result · cites 2 · 7 follow-ups"]
   e4["4 · Sealed forecasts with Ville martingales cut cherry-pi…<br/>Result · cites 2, 3 · 1 follow-ups"]
@@ -122,7 +122,7 @@ graph LR
   e9["9 · Baseline underestimation drives naive martingale fals…<br/>Result · cites 4, 2 · 1 follow-ups"]
   e10["10 · Guttman CR alone is fooled by partial orders； double …<br/>Result · cites 2, 3 · 2 follow-ups"]
   e11["11 · Check of the three cited background papers: metadata …<br/>Result"]
-  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 9 follow-ups"]
+  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 10 follow-ups"]
   e13["13 · Under matched tools and compute, full principle boost…<br/>Result · cites 3, 12, 4 · 2 follow-ups"]
   e14["14 · All 24 sessions improved on a second attempt, but too…<br/>Result · 3 follow-ups"]
   e15["15 · Hard-label conflict filtering fails to recover wide-n…<br/>Result · cites 8, 12, 3 · 4 follow-ups"]
@@ -135,7 +135,7 @@ graph LR
   e22["22 · Equal-parameter held-out log-likelihood separates dis…<br/>Result · cites 10, 2"]
   e23["23 · Unimodal 1PL mistakes a steep bimodal continuum for d…<br/>Result · cites 10, 2"]
   e24["24 · On the same retest, one calculator opportunity added …<br/>Result · cites 14 · 2 follow-ups"]
-  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 7 follow-ups"]
+  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 8 follow-ups"]
   e26["26 · Extending to 2,048 steps on a simpler novel rule stil…<br/>Result · cites 13, 12, 18 · 1 follow-ups"]
   e27["27 · Under fixed total query budgets, uniform wins 23/30 c…<br/>Result · cites 20, 19, 8"]
   e28["28 · Do 6 examples identify the order of two lookups? 48 o…<br/>Result · 3 follow-ups"]
@@ -143,13 +143,14 @@ graph LR
   e30["30 · Showing how many pairs each candidate table separates…<br/>Result · cites 24, 14 · 1 follow-ups"]
   e31["31 · Double dissociation across coverage: +x3 operator pri…<br/>Result · cites 26, 13, 12"]
   e32["32 · A single session accounted for 12 of the 13 extra cor…<br/>Result · cites 28, 25 · 2 follow-ups"]
-  e33["33 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 25, 13, 4…"]
+  e33["33 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 25, 13, 4… · 1 follow-ups"]
   e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 1 follow-ups"]
   e35["35 · With 720 possible wirings, unaided sessions still ide…<br/>Result · cites 32 · 1 follow-ups"]
   e36["36 · Subagents chose correctly on 78/80 items before examp…<br/>Result · cites 30, 24, 14"]
   e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12…"]
   e38["38 · A low-setting teaching gap of at least 22.5 points in…<br/>Result · cites 35, 32"]
   e39["39 · Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind…<br/>Result · cites 37, 34, 12…"]
+  e40["40 · Low-SNR Dual-Confounder Blind Test on Four Named Mode…<br/>Result · cites 33, 25, 37…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -188,6 +189,7 @@ graph LR
   e34 --> e37
   e35 --> e38
   e1 --> e39
+  e33 --> e40
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -234,6 +236,7 @@ graph LR
 | 37 · [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and…](pages/named-models-teaching-gap.md) · [Open problems](pages/named-models-teaching-gap.md#open-problems) | [34](pages/frontier-teaching-gap-blind.md) | [34](pages/frontier-teaching-gap-blind.md), [25](pages/frontier-llm-blind-replication.md), [12](pages/controlled-pretraining-probes.md), [21](pages/multiclass-evalue-martingale.md) | — |
 | 38 · [A low-setting teaching gap of at least 22.5 points in the sample, but no comple…](pages/effort-missing-bounds.md) · [Open problems](pages/effort-missing-bounds.md#open-problems) | [35](pages/three-call-randomized.md) | [35](pages/three-call-randomized.md), [32](pages/two-call-field-test.md) | — |
 | 39 · [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named …](pages/discovery-hard-principle-easy.md) · [Open problems](pages/discovery-hard-principle-easy.md#open-problems) | [1](README.md) | [37](pages/named-models-teaching-gap.md), [34](pages/frontier-teaching-gap-blind.md), [12](pages/controlled-pretraining-probes.md), [21](pages/multiclass-evalue-martingale.md) | — |
+| 40 · [Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharpl…](pages/named-models-noisy-paradigm.md) · [Open problems](pages/named-models-noisy-paradigm.md#open-problems) | [33](pages/frontier-framework-trap.md) | [33](pages/frontier-framework-trap.md), [25](pages/frontier-llm-blind-replication.md), [37](pages/named-models-teaching-gap.md), [12](pages/controlled-pretraining-probes.md) | — |
 
 </details>
 
@@ -259,6 +262,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharply Reduce Confounder Traps](pages/named-models-noisy-paradigm.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:50 |
 | [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named Frontier Models](pages/discovery-hard-principle-easy.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 | [A low-setting teaching gap of at least 22.5 points in the sample, but no completion of 3 missing replies can meet the planned test](pages/effort-missing-bounds.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:32 |
 | [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](pages/named-models-teaching-gap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:29 |
@@ -278,7 +282,6 @@ graph LR
 | [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%](pages/levels-bimodal-stress-test.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
 | [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](pages/levels-vs-continuum-power.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](pages/multiclass-evalue-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
-| [Matched-size control isolates slice value: narrow-net loss is inherent, wide-net low-budget gains are real](pages/conflict-matched-slice-size.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 
 ## Participate
 
