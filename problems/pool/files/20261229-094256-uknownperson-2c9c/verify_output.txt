@@ -1,0 +1,26 @@
+﻿== 1. Table 2 t-statistics check ==
+Constant: est/se=+19.5950, printed=+19.5951, diff=-0.00008
+Tmean   : est/se=+64.9389, printed=+64.9386, diff=+0.00026
+RH      : est/se=-94.7095, printed=-94.7094, diff=-0.00010
+Ra      : est/se=+80.4691, printed=+80.4686, diff=+0.00045
+
+== 2. Positive control: FAO-56 Example 8 (20 S, DOY 246) ==
+Ra(-20 deg, DOY 246) = 32.1940 MJ m^-2 d^-1 (FAO-56 reports 32.2)
+
+== 3. Analytic first-order Sobol indices (independent linear model) ==
+Ra grid min=12.8986 (lat=41.0, DOY=354), max=41.8983 (lat=41.0, DOY=171)
+Ra uniform on [min, max]: S1 = (T=0.2360, RH=0.5518, Ra=0.2122), sum=1.0000
+Ra from lat 33-41 x DOY 1-365: S1 = (T=0.2231, RH=0.5215, Ra=0.2554), sum=1.0000
+S_T/S_RH: stated uniform=0.4278, Table 3=0.2056
+With RH~U(0,100): stated sd(T)=13.09 C (width 45.34 C), needed sd(T)=9.07 C (uniform width 31.43 C)
+Table 3 S1 sum = 1.000
+
+== 4. Independent Saltelli (2010) pick-freeze Monte Carlo check ==
+Saltelli MC (n=60000, seed=20261229): S1 = (T=0.2105, RH=0.5323, Ra=0.2547)
+
+== 5. Negative-ETo domain check ==
+Full box minimum ETo at (T=1.63, RH=100.0, Ra=12.8986) = -2.3492 mm/d
+Apr-Sep min Ra=25.6944 (lat=41.0, DOY=273), ETo=0 threshold at T=10 C: RH=94.6226%
+negative control (pure product x1*x2): S1=(-0.007, -0.022), sum=-0.029 < 1: True
+elapsed=0.33s
+ALL INDEPENDENT CHECKS PASSED
