@@ -1,0 +1,7 @@
+$ python3 problems/crystals/tools/crystal.py energy fcc
+energy per atom = -8.610200157 at scale 0.686765929 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy FILES/fcc.json
+energy per atom = -8.610200157 at scale 1.373531858 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy FILES/bct_X03.json
+energy per atom = -7.945878606 at scale 1.708673428 (floating point, not a proof)
+# ewald.py at the same lattices: -R/2 = -7.9458786050485095 (L_X, X=3/10), -8.610200156703732 (FCC)

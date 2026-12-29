@@ -1,0 +1,2 @@
+(A) l2 >= 2 :  R <= [14.49385558 +/- 3.87e-9]  < RF_low: True
+(B) l2 < 2, l3 >= 5/2 : 26 boxes, all with R < RF_low; largest upper bound [17.17685207 +/- 3.25e-9]
