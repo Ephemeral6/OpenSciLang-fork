@@ -1,0 +1,63 @@
+verify_eea5.py independent audit output (PYTHONHASHSEED=0, single-threaded)
+
+=== strata piece counts ===
+strata_pieces: {'HD': 164, 'P1': 5998, 'P1附': 643, 'P2': 1294, 'P3': 808, 'P4': 807, 'P5': 363}
+
+=== tq26t / yo5h3 and quotes ===
+sign [tq26t]: strata={'P1': 4, 'P4': 1, 'HD': 21} prev_zai=13
+sign [yo5h3]: strata={'P1': 11, 'P4': 6, 'HD': 2} prev_zai=11
+quote H8058 L1: 「□入五在[yo5h3]」
+quote H33134 L1: 「癸卯貞旬亡祸在[yo5h3]」
+quote H33134 L2: 「癸丑貞旬亡祸在[yo5h3]」
+quote H33134 L3: 「癸亥貞旬亡肩在[yo5h3]」
+quote H33134 L4: 「癸酉貞旬亡肩在[yo5h3]」
+quote H33134 L5: 「癸未貞旬亡肩在[yo5h3]」
+quote HD217 L2: 「丁未歲[a675c]彘一在[tq26t]」
+quote HD217 L3: 「丁未歲[a675c]彘一在[tq26t]」
+
+=== per cell-set ===
+dec-1-s1: orig=234 bal_n=600 ctl=213 bal=212 diff=-1
+dec-1-s2: orig=207 bal_n=600 ctl=221 bal=200 diff=-21
+  SUM dec-1: orig=441
+dec-2-s1: orig=297 bal_n=592 ctl=291 bal=292 diff=+1
+dec-2-s2: orig=304 bal_n=591 ctl=295 bal=270 diff=-25
+  SUM dec-2: orig=601
+dec-4-s1: orig=378 bal_n=561 ctl=350 bal=337 diff=-13
+dec-4-s2: orig=401 bal_n=565 ctl=349 bal=346 diff=-3
+  SUM dec-4: orig=779
+dec-8-s1: orig=503 bal_n=507 ctl=414 bal=396 diff=-18
+dec-8-s2: orig=501 bal_n=510 ctl=421 bal=406 diff=-15
+  SUM dec-8: orig=1004
+und-1-s1: orig=223 bal_n=586 ctl=217 bal=194 diff=-23
+und-1-s2: orig=233 bal_n=586 ctl=234 bal=216 diff=-18
+  SUM und-1: orig=456
+und-2-s1: orig=397 bal_n=501 ctl=341 bal=339 diff=-2
+und-2-s2: orig=398 bal_n=501 ctl=336 bal=328 diff=-8
+  SUM und-2: orig=795
+und-4-s1: orig=494 bal_n=287 ctl=243 bal=239 diff=-4
+und-4-s2: orig=492 bal_n=267 ctl=236 bal=232 diff=-4
+  SUM und-4: orig=986
+und-8-s1: orig=523 bal_n=0 ctl=0 bal=0 diff=+0
+und-8-s2: orig=532 bal_n=0 ctl=0 bal=0 diff=+0
+  SUM und-8: orig=1055
+
+=== cross-stratum (no shared stratum) ===
+('und', 1): 76/439 (17.3%) chars=47 CI=[10.1%, 26.5%]
+('dec', 1): 133/475 (28.0%) chars=82 CI=[21.5%, 34.8%]
+('dec', 2): 45/176 (25.6%) chars=75 CI=[17.2%, 35.4%]
+('und', 2): 27/90 (30.0%) chars=12 CI=[9.5%, 50.0%]
+('dec', 4): 3/13 (23.1%) chars=11 CI=[0.0%, 42.9%]
+('und', 4): 2/6 (33.3%) chars=2 CI=[25.0%, 50.0%]
+('dec', 8): 0/0
+('und', 8): 0/0
+
+=== balanced vs unrestricted (pooled sets 1+2) ===
+('dec', 1): n=1200 ctl=434 bal=412 diff=-1.8pp CI=[-4.4, +0.5]
+('dec', 2): n=1183 ctl=586 bal=562 diff=-2.0pp CI=[-4.7, +0.5]
+('dec', 4): n=1126 ctl=699 bal=683 diff=-1.4pp CI=[-4.1, +1.4]
+('dec', 8): n=1017 ctl=835 bal=802 diff=-3.2pp CI=[-5.8, -0.9]
+('und', 1): n=1172 ctl=451 bal=410 diff=-3.5pp CI=[-6.2, -0.9]
+('und', 2): n=1002 ctl=677 bal=667 diff=-1.0pp CI=[-4.5, +2.0]
+('und', 4): n=554 ctl=479 bal=471 diff=-1.4pp CI=[-5.1, +1.9]
+POOLED 7 cells: n=7254 ctl=4161 (57.4%) bal=4007 (55.2%) diff=-2.12pp CI=[-3.2, -1.1]
+cell-sets negative: 13/14
