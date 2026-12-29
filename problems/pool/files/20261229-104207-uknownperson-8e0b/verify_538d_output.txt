@@ -1,0 +1,39 @@
+=== CE1: Eq. (1) ECS sign ===
+  stable feedback -1.8: printed F2x/lam_eq = -2.06 K; -F2x/lam_eq = +2.06 K
+  stable feedback -1.2: printed F2x/lam_eq = -3.08 K; -F2x/lam_eq = +3.08 K
+
+=== CE2: Eq. (4) and Fig. 4 variance decomposition ===
+  2*Cov(A1, A2) = 1.5000, Var(A) - Var(A1) - Var(A2) = 1.5000
+  Caption residual a-(b+c) = 2.0000; code var_diff = 0.0000
+  Difference = 2.0000 vs +2*Cov(A,B) = 2.0000
+  NaN counterexample: Var(tot)=1.0, Var(A)=4.0, Var(B)=2.0, Var(A+B)=4.0; cap=-5.0, code=-3.0, diff=-2.0, 2Cov_common=0.0
+
+=== CE3: Table F1 arithmetic and subset enumeration ===
+  7-row mean (rounding +-0.005):
+    AMIP: -0.4929 [-0.4979, -0.4879] vs printed -0.51 (sd0=0.2275 vs 0.24) compatible=False
+    Hist: -0.0229 [-0.0279, -0.0179] vs printed -0.02 (sd0=0.1357 vs 0.14) compatible=True
+    Fast: +0.1514 [+0.1464, +0.1564] vs printed +0.15 (sd0=0.0866 vs 0.09) compatible=True
+    Slow: +0.3729 [+0.3679, +0.3779] vs printed +0.39 (sd0=0.1002 vs 0.10) compatible=False
+  Compatible subsets (tol=0.01, ddof=0): 3
+    k=6, dropped=['mavg*mod'], mean=[-0.517, -0.028, 0.155, 0.387], sd=[0.237, 0.146, 0.093, 0.102]
+    k=6, dropped=['mod*mavg'], mean=[-0.518, -0.025, 0.155, 0.388], sd=[0.236, 0.146, 0.093, 0.1]
+    k=6, dropped=['mod*mod'], mean=[-0.513, -0.02, 0.155, 0.387], sd=[0.24, 0.146, 0.093, 0.102]
+  Compatible subsets (tol=0.01, ddof=1): 0
+  Row 2 vs Row 3 Hist: -0.01 vs +0.01 (min diff after rounding >= 0.01)
+
+=== CE4: Direct pixel-centroid measurement of Fig. 1 and Fig. A1 red diamonds ===
+  acp-26-4289-2026-f01.png: 2067x2395, detected 3 panels
+    Fig 1a (model)     | Total=[-0.37, -0.03, +0.13, +0.29] | EIS=[-0.71, -0.46, -0.17, -0.01] | PE(S-A, S-H, S-F)=(0.70, 0.45, 0.16) [n=28]
+    Fig 1b (CERES)     | Total=[-0.60, -0.07, +0.13, +0.38] | EIS=[-0.79, -0.44, -0.15, +0.06] | PE(S-A, S-H, S-F)=(0.85, 0.50, 0.22) [n=28]
+    Fig 1c (mod*avg)   | Total=[-0.34, -0.01, +0.13, +0.28] | EIS=[-0.70, -0.41, -0.17, -0.01] | PE(S-A, S-H, S-F)=(0.69, 0.40, 0.16) [n=28]
+  acp-26-4289-2026-f05.png: 2067x2146, detected 4 panels
+    Fig A1a (MODIS)    | Total=[-0.95, -0.27, +0.01, +0.35] | EIS=[-1.10, -0.68, -0.28, +0.03] | PE(S-A, S-H, S-F)=(1.12, 0.70, 0.31) [n=28]
+    Fig A1b (ISCCP)    | Total=[-0.61, -0.01, +0.19, +0.44] | EIS=[-0.93, -0.54, -0.20, +0.05] | PE(S-A, S-H, S-F)=(0.98, 0.59, 0.25) [n=28]
+    Fig A1c (PATMOS-x) | Total=[-0.23, +0.23, +0.33, +0.57] | EIS=[-0.67, -0.41, -0.17, +0.02] | PE(S-A, S-H, S-F)=(0.69, 0.42, 0.18) [n=28]
+    Fig A1d (avg)      | Total=[-0.35, +0.00, +0.12, +0.28] | EIS=[-0.71, -0.42, -0.17, -0.02] | PE(S-A, S-H, S-F)=(0.69, 0.41, 0.16) [n=28]
+
+=== CE5: Code facts & toy 60-month smoothing bias ===
+  Removed months in 20-year (240-mo) centered 60-mo rolling mean: 59/240 = 24.58%
+  proportional CCF = 0.5*Tg     : trend-ratio raw=0.5000, smth=0.5000, bias=+0.00%
+  linear CCF = 0.1*t            : trend-ratio raw=0.6766, smth=0.8055, bias=+19.04%
+  nonlinear CCF = 1-exp(-t/12)  : trend-ratio raw=0.2634, smth=0.3067, bias=+16.42%
