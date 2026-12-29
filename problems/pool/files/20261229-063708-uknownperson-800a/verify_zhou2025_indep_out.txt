@@ -1,0 +1,36 @@
+== 1. Table 1 initial composition closure & initial vs surface [M/H] ==
+  Init sum=1, Surf(1D-3D) sum=1
+  Y0 + 0.97*Z_init = 131081/500000 (0.262162), X_closed = 361619/500000 (0.723238)
+  Back-solved dY/dZ = 71/73 (0.972603) vs paper 0.97
+  Ref col Z_s/X_s = 0.018155 (printed 0.0181)
+  (Z/X)_init(tab)=0.020188 [M/H]=+0.047416
+  (Z/X)_surf(tab)=0.018158 [M/H]=+0.001379 (printed 0.01815)
+  Delta [M/H] (tab init - surf)    = 0.046037 dex
+  Delta [M/H] (closed init - surf) = 0.046015 dex
+== 2. Stefan-Boltzmann luminosity audit (Tables 3 & 4) ==
+  4*pi*R_sun^2*sigma*5772^4 = 3.82799e+33 erg/s (IAU 2015 nominal: 3.828e33)
+  10**1.2 = 15.848932 (paper: approximately 15.8); 0.01% of 10000 K = 1.0 K
+  KIC 9970396 best    : calc=30.827 tab=30.83 diff= -0.01% | [30.810,30.844] vs [30.825,30.835] overlap=True
+  KIC 9970396 median  : calc=32.140 tab=31.89 diff= +0.79% | [32.123,32.158] vs [31.885,31.895] overlap=False
+  KIC 9970396 obs     : calc=31.525 tab=30.53 diff= +3.26% | [28.823,34.431] vs [28.680,32.380] overlap=True
+  KIC 10001167 best   : calc=69.566 tab=69.20 diff= +0.53% | [69.483,69.650] vs [69.150,69.250] overlap=False
+  KIC 10001167 median : calc=67.304 tab=66.50 diff= +1.21% | [67.222,67.385] vs [66.450,66.550] overlap=False
+  KIC 10001167 obs    : calc=69.989 tab=71.70 diff= -2.39% | [64.360,76.022] vs [67.900,75.500] overlap=True
+  [Diag] Implied Teff_sun for KIC9970 best=5771.86 K, KIC1000 best=5779.62 K
+  [Diag] If Teff_sun=5779.62 K, KIC9970 best L=30.665 vs tab 30.83 (-0.54%)
+  [Diag] At Teff_sun=5772 K, L=69.2 requires Teff=4611.91 K (at R=13.03) or R=12.9956 R_sun (at Teff=4618)
+== 3. AI Phe Table 2 ==
+  primary  : log g=3.5980 regime=blend L/L_sun=5.032
+  secondary: log g=4.0031 regime=linear L/L_sun=4.264
+  age diff: /4.69 = 0.8529%, /4.73 = 0.8457%
+  Teff ratio: model 5047/6177 = 0.81706 (paper 0.817), obs 5094/6199 = 0.82175 (paper 0.821+/-0.004)
+  Delta[Fe/H]: model=0.12, obs=0.04
+== 4. KIC 10001167 & KIC 9970396 mass/seismic checks ==
+  KIC1000 log g: obs=2.1785 (cubic), mod=2.2073 (cubic), diff=+0.0288 dex
+  nu_max ratio: (M_m/M_o)*sqrt(T_o/T_m)=1.0693 vs table 20.4/19.9=1.0251
+  Delta_nu ratio: sqrt(M_m/M_o)=1.0337 vs text 2.767/2.734=1.0121
+  KIC9970 mass offset: (1.229-1.178)/0.015 = 3.40 sigma
+== 5. Exact algebraic bounds & Rattle u64 overflow safety checks ==
+  Z_max = 376/985 (0.381726); ppm max=381700 OK, 381800 exceeds
+  3.16 pass / 3.17 reject verified; max u64 LHS=9999980000010000000 < 2^64-1=18446744073709551615
+  helium_closure(14600 ppm) -> X=723238, Y=262162; candidate(1267,700000,218) -> cubic
