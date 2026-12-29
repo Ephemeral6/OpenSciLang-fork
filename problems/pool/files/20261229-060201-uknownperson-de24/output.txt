@@ -1,0 +1,69 @@
+== 1. Exact IAU constants and primary-source parameters ==
+  1 Mpc / (1 km/s) = 977.79222168 Gyr
+  1 Mpc / (1 km/s) = 3.08567758e+19 s
+  ESR Table II Rank 1: theta_0=5345.02, H0=73.109644 km/s/Mpc
+  LCDM Table II Rank 37: theta_0=3591.09, theta_1=1773.63, H0=73.244249, Omega_m0=0.330610, Omega_L0=0.669390
+
+== 2. Exact Eq. (5) -> Eq. (6) MDL derivation audit (p. 6) ==
+  Stationarity check at I=7.5, Delta*=sqrt(12/I): L'(Delta*)=2.00e-50, L''(Delta*)=1.250000 > 0
+  p=1: Eq.(6) printed=-0.549306 | exact=-0.049306 | omitted=+0.500000 nats
+  p=2: Eq.(6) printed=-1.098612 | exact=-0.098612 | omitted=+1.000000 nats
+  p=3: Eq.(6) printed=-1.647918 | exact=-0.147918 | omitted=+1.500000 nats
+  II-1 (th0*x^x)           p=1: printed=718.22 (dL=+0.00) | +p/2=718.72 (dL=+0.00)
+  II-2 (|th0|^(x^th1))     p=2: printed=719.01 (dL=+0.79) | +p/2=720.01 (dL=+1.29)
+  II-3 (th0*|th1|^(-x))    p=2: printed=719.05 (dL=+0.83) | +p/2=720.05 (dL=+1.33)
+  II-4 (th0*x^(x^th1))     p=2: printed=719.13 (dL=+0.91) | +p/2=720.13 (dL=+1.41)
+  II-5 (|th0|^(|th1|^x))   p=2: printed=720.02 (dL=+1.80) | +p/2=721.02 (dL=+2.30)
+  II-37 (LCDM)             p=2: printed=723.13 (dL=+4.91) | +p/2=724.13 (dL=+5.41)
+  II-96 (LFluid)           p=3: printed=725.10 (dL=+6.88) | +p/2=726.60 (dL=+7.88)
+
+== 3. Full 14-row Table I & II arithmetic and k*ln(n) audit (p. 9) ==
+  I-1   OK: k=5, n=3, k*ln(n)=5.4931 (printed 5.49, diff=+0.0031), sum=16.38 (printed 16.39, diff=-0.01)
+  I-2   OK: k=5, n=3, k*ln(n)=5.4931 (printed 5.49, diff=+0.0031), sum=18.70 (printed 18.70, diff=+0.00)
+  I-3   OK: k=5, n=4, k*ln(n)=6.9315 (printed 6.93, diff=+0.0015), sum=20.08 (printed 20.08, diff=+0.00)
+  I-4   OK: k=5, n=4, k*ln(n)=6.9315 (printed 6.93, diff=+0.0015), sum=20.36 (printed 20.36, diff=+0.00)
+  I-5   OK: k=7, n=4, k*ln(n)=9.7041 (printed 9.70, diff=+0.0041), sum=20.59 (printed 20.60, diff=-0.01)
+  I-39  OK: k=9, n=4, k*ln(n)=12.4766 (printed 12.48, diff=-0.0034), sum=23.52 (printed 23.51, diff=+0.01)
+  I-84  OK: k=7, n=5, k*ln(n)=11.2661 (printed 11.27, diff=-0.0039), sum=25.06 (printed 25.06, diff=+0.00)
+  II-1  OK: k=5, n=4, k*ln(n)=6.9315 (printed 6.93, diff=+0.0015), sum=718.22 (printed 718.22, diff=-0.00)
+  II-2  MISMATCH: printed k=9, Function=5.49; min for k=9,n>=2 is 9*ln(2)=6.238325 > 5.49; 5*ln(3)=5.493061 (matches I-2 k=5, n=3)
+  II-3  OK: k=5, n=4, k*ln(n)=6.9315 (printed 6.93, diff=+0.0015), sum=719.05 (printed 719.05, diff=+0.00)
+  II-4  OK: k=7, n=4, k*ln(n)=9.7041 (printed 9.70, diff=+0.0041), sum=719.13 (printed 719.13, diff=+0.00)
+  II-5  OK: k=5, n=3, k*ln(n)=5.4931 (printed 5.49, diff=+0.0031), sum=720.01 (printed 720.02, diff=-0.01)
+  II-37 OK: k=9, n=4, k*ln(n)=12.4766 (printed 12.48, diff=-0.0034), sum=723.14 (printed 723.13, diff=+0.01)
+  II-96 OK: k=7, n=5, k*ln(n)=11.2661 (printed 11.27, diff=-0.0039), sum=725.10 (printed 725.10, diff=+0.00)
+  13/14 rows max |k*ln(n) - printed| = 0.0041; 14/14 rows max |sum - Total| = 0.01
+
+== 4. Exact Taylor expansion (Eq. 17) and kinematic / energy-condition checks ==
+  Exact x^x Taylor coeffs c0..c5 = ['1', '1', '1', '1/2', '1/3', '1/12']
+  z^3 overshoot vs Table II LCDM (Omega_m0=0.330610): +51.24%
+  Finite-difference controls passed for q(x), j(x), and flat-LCDM j(z=1)=1.0000000000
+  q=0: z=0.454733 (Table II LCDM: 0.593912)
+  w_eff=1/3 (radiation): z=1.223407
+  w_eff=+1 (DEC saturation): z=1.9040252 (< Pantheon+ z_max=2.261)
+  Future min H^2 at x=1/e=0.367879 (a=e, z=-0.632121), H_min/H0=0.831986, w_eff(1/(2e))=-1.042499 < -1
+
+  Redshift table (ESR Table II Rank 1 vs Table II LCDM):
+    z=0.500: H_ESR=   99.09 vs LCDM= 97.86 ( 1.013x) | w=-0.297 | j= +1.86 | dmu=-0.0041 mag
+    z=1.000: H_ESR=  146.22 vs LCDM=133.34 ( 1.097x) | w=+0.129 | j= +4.35 | dmu=-0.0414 mag
+    z=1.500: H_ESR=  229.83 vs LCDM=176.93 ( 1.299x) | w=+0.597 | j= +8.93 | dmu=-0.1128 mag
+    z=2.000: H_ESR=  379.89 vs LCDM=226.89 ( 1.674x) | w=+1.099 | j=+16.02 | dmu=-0.2075 mag
+    z=2.261: H_ESR=  502.33 vs LCDM=255.14 ( 1.969x) | w=+1.372 | j=+20.83 | dmu=-0.2619 mag
+    z=2.330: H_ESR=  541.81 vs LCDM=262.84 ( 2.061x) | w=+1.445 | j=+22.24 | dmu=-0.2765 mag
+    z=5.000: H_ESR=   15791.68 vs LCDM= 621.85 (    25.39x) | w=+4.584 | j=+127.54
+    z=10.000: H_ESR=39051204.66 vs LCDM=1537.63 ( 25397.08x) | w=+11.459 | j=+667.64
+    CMB z=1089: log10(H_ESR/H_LCDM)=1651.08 (H^2 ratio 10^3302.16)
+
+== 5. Cosmic age t0 and comoving horizon chi (with analytic tail bound) ==
+  Age quadrature diff (float n=8000 vs Decimal n=4000): 4.81e-11
+  H0*t0: ESR=0.71679759 (tail<8.34e-20) | TabII_LCDM=0.93806487 | Planck18=0.95098549
+  t0:    ESR=9.5867 Gyr (at H0=67.4: 10.3988 Gyr) | TabII_LCDM=12.5229 Gyr (diff=-2.9362 Gyr, -23.45%) | Planck18=13.7962 Gyr
+  chi:   ESR(z->inf)=5067.21 Mpc (tail_factor<2.08e-18) | TabII_LCDM(z=1089)=12572.29 Mpc (ratio=40.30%)
+
+== 6. Template closure under output rescaling (H -> H/100, y -> y/10000) ==
+  Table II Rank 2 scaled /10000: y(1)=0.528011, y(3.261)=3.145352 (crosses 1)
+  Table II Rank 5 scaled /10000: y(1)=0.546236, y(3.261)=10.618843 (crosses 1)
+  Table II LCDM scaled /10000:   y(1)=0.536472, y(3.261)=6.5097
+  In Gyr^-2: LCDM H0^2=5.611176e-03, y_LCDM(3.261)=6.808736e-02 (both < 1)
+  In s^-2:   LCDM H0^2=5.634378e-36, y_LCDM(3.261)=6.836889e-35 (both < 1)
+  ALL INDEPENDENT CHECKS PASSED
