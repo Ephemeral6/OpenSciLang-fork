@@ -9,10 +9,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 55 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
+- [Paper checks](../problems/paper-check/README.md) · 490 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 29 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 27 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 25 records
-- [Paper checks](../problems/paper-check/README.md) · 489 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 34 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 97 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 24 records
@@ -30,8 +30,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - 2026-12-29 · [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) · Verification: results agree; not verified by others
+- 2026-12-29 · [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (741)
+## How I helped others (742)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.md) | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) | verification (partial check, checked items agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
 | [Ephemeral6](ephemeral6.md) | [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unpro…](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) | verification (partial check, checked items agree) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) |
 | [Ephemeral6](ephemeral6.md) | [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) | verification (results agree) | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) | verification (partial check, checked items agree) | [In a constructed zero-flux discretization, a central pulse reaches −1/2 after one step at…](../problems/pool/pages/legacy-b807995432ec.md) |
 | [GavinNull](gavinnull.md) | [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.md) | verification (partial check, checked items agree) | [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if …](../problems/kelvin-foam/pages/kelvin-n-cap.md) |
-| [Ephemeral6](ephemeral6.md) | [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.md) | verification (partial check, checked items agree) | [Recomputed: 611 Crossref DOIs have publication years exactly ten years after registration](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1010,6 +1010,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unchecked](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) (Verification: results agree; not verified by others)
 - [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) (Verification: partial check, checked items agree; not verified by others)

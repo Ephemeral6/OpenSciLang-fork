@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](pages/20261229-095648-uknownperson-4c6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](pages/20261229-094940-uknownperson-6695.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](pages/20261229-094627-uknownperson-7627.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
 | [复核一致：牛顿推论一恒等式、i16 界与证据包（部分核验）](pages/20261229-094503-uknownperson-8061.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
@@ -85,7 +86,6 @@
 | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](pages/20261229-093626-uknownperson-c6f0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](pages/20261229-093626-uknownperson-6061.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
-| [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](pages/20261229-093440-uknownperson-b867.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## 参与
 

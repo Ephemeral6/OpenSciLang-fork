@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../../../problems/pool/pages/legacy-406113f254d9.md) · verified, results agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-094940-uknownperson-6695.md) · Zenodo archive code.zip (23 entries, 3,879,257 bytes) does not contain 1d＿synthetic＿experiment/losses＿1d.py cited by the original record, and the GitHub repository was not checked…
+- **Latest counted check** · [In a constructed zero-flux discretization, a central pulse reaches −1/2 after one step at DΔt/Δv² = 3/4. Mass and energy identities both hold exactly despite the negativ…](../../../problems/pool/pages/legacy-b807995432ec.md) · verified, results agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) · The Rattle/AnTT contract drafts in the original record were not built or compiled; did not read pp.4-9 (Eqs 10-11 and Bogoliubov timescale details) or Sections 3-5 of the 53-page …
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../../../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](../../../problems/pool/pages/20261229-094940-uknownperson-6695.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](../../../problems/pool/pages/20261229-094627-uknownperson-7627.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: unit-binding, poles, and duplicates in 17 halo models](../../../problems/pool/pages/20261229-094423-uknownperson-22cf.md) · Verification: results agree; not verified by others
 - [Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation](../../../problems/pool/pages/20261229-094418-uknownperson-6245.md) · Verification: partial check, checked items agree; not verified by others
-- [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](../../../problems/pool/pages/20261229-094332-uknownperson-f927.md) · Verification: partial check, checked items agree; not verified by others

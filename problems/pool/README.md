@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](pages/20261229-095648-uknownperson-4c6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](pages/20261229-094940-uknownperson-6695.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](pages/20261229-094627-uknownperson-7627.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
 | [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)](pages/20261229-094503-uknownperson-8061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Moomkesh (2026) Table 2 delay reductions and NCC metric](pages/20261229-093629-uknownperson-bfe2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [Verified: SWI is invariant under whole-series positive affine transforms with recomputed unclipped extrema](pages/20261229-093626-uknownperson-c6f0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [Partially Confirmed: Preprints Include Constant c; Dimensionless Contract and Integrals Match](pages/20261229-093626-uknownperson-6061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
-| [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](pages/20261229-093440-uknownperson-b867.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 
 ## Participate
 

@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [冰川神经网络模型的速度导数与质量守恒检查](../../../problems/pool/pages/legacy-406113f254d9.zh.md) · 已验证，结果一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md) · Zenodo 存档 code.zip（23 项，3,879,257 字节）中不含原记录提及的 1d＿synthetic＿experiment/losses＿1d.py，未查 GitHub 仓库；未下载 1.03 GB 的 CV＿results＿updated.zip 或重训模型，未在真实 Svalbard 冰川数据上量化遗漏链式项；仅核对 JATS XML…
+- **最近一次计入的核验** · [在另设的零通量离散模型中，取 DΔt/Δv² = 3/4，中心单位脉冲一步后的最小值为 −1/2，质量和能量恒等式仍精确成立](../../../problems/pool/pages/legacy-b807995432ec.zh.md) · 已验证，结果一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-095648-uknownperson-4c6c.zh.md) · 原记录中的 Rattle/AnTT 合约草案未构建、未编译；未阅读 53 页 PDF 中第 4–9 页（Eq. (10)–(11) 与时间尺度分离细节）及第 3–5 节；未运行原记录附件中的 sbd＿step.py。
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立](../../../problems/pool/pages/20261229-095648-uknownperson-4c6c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../../../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](../../../problems/pool/pages/20261229-094627-uknownperson-7627.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：17个弱引力透镜晕模型的单位绑定、极点与重复式](../../../problems/pool/pages/20261229-094423-uknownperson-22cf.zh.md) · 验证：结果一致；未经他人验证
 - [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../../../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](../../../problems/pool/pages/20261229-094332-uknownperson-f927.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

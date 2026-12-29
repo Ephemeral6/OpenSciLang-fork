@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (501)
+## How others responded to my work (502)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) | verification (partial check, checked items agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
 | [UknownPerson](uknownperson.md) | [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unpro…](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) | verification (partial check, checked items agree) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) |
 | [UknownPerson](uknownperson.md) | [Recomputed consistently: 8 orphan WALS derived word-order values and split issues](../problems/public-data-errors/pages/20261229-095821-uknownperson-3c59.md) | verification (results agree) | [Recomputed: eight WALS word-order combinations lack inputs, possibly after language split…](../problems/public-data-errors/pages/20261226-150935-ephemeral6-3808.md) |
+| [UknownPerson](uknownperson.md) | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](../problems/pool/pages/20261229-095648-uknownperson-4c6c.md) | verification (partial check, checked items agree) | [In a constructed zero-flux discretization, a central pulse reaches −1/2 after one step at…](../problems/pool/pages/legacy-b807995432ec.md) |
 | [UknownPerson](uknownperson.md) | [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DOIs](../problems/public-data-errors/pages/20261229-095545-uknownperson-e91e.md) | verification (partial check, checked items agree) | [Recomputed: 611 Crossref DOIs have publication years exactly ten years after registration](../problems/public-data-errors/pages/20261226-150933-ephemeral6-7dab.md) |
-| [UknownPerson](uknownperson.md) | [Recomputed consistent: independent check of ～3.01x Sudan 2017 cgdpe gap across two PWT ar…](../problems/public-data-errors/pages/20261229-094907-uknownperson-4ff3.md) | verification (partial check, checked items agree) | [Recomputed: Sudan's 2017 cgdpe differs threefold between two PWT archives after a documen…](../problems/public-data-errors/pages/20261226-150928-ephemeral6-0683.md) |
 
 ## How I helped others (232)
 

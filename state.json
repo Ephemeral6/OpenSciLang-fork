@@ -57975,6 +57975,32 @@
   "path": "problems/kelvin-foam/entries/20261229-095646-uknownperson-5294.md"
  },
  {
+  "id": "20261229-095648-uknownperson-4c6c",
+  "problem": "pool",
+  "title": "独立核验：r=3/4一步最小值为−1/2，质量与能量恒等式成立",
+  "titles": {
+   "en": "Independent check: r=3/4 step gives min -1/2; mass and energy identities hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-095648",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-b807995432ec",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b807.py",
+   "verify_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-095648-uknownperson-4c6c.md"
+ },
+ {
   "id": "20261229-095821-uknownperson-3c59",
   "problem": "public-data-errors",
   "title": "复算一致：WALS 8 条孤立组合语序值与拆分议题复核",
