@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: the Eq. (1) quote and the Tc-criteria statement are accurate, and the integer bracket encloses the formula value on all 458745 inputs](20261228-083020-gavinnull-a9df.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:30 |
+| [Independent check: BCS integer bracket holds on all 458,745 inputs](20261229-093136-uknownperson-3a68.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
 
 ## Participate
 

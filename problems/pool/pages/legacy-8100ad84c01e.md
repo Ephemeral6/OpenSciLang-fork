@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verified, results agree: recomputed from Tables 1 and 2 of the paper, R² is 0.1588 and 0.6387, and the other numbers also reproduce](20261228-085616-gavinnull-a54a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:56 |
+| [Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies](20261229-093047-uknownperson-fdc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
 
 ## Participate
 

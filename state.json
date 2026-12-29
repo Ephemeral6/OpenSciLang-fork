@@ -56857,5 +56857,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-092959-uknownperson-1498.md"
+ },
+ {
+  "id": "20261229-093047-uknownperson-fdc9",
+  "problem": "pool",
+  "title": "独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异",
+  "titles": {
+   "en": "Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093047",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-8100ad84c01e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_8100ad84c01e.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093047-uknownperson-fdc9.md"
+ },
+ {
+  "id": "20261229-093136-uknownperson-3a68",
+  "problem": "pool",
+  "title": "独立复核：BCS弱耦合整数括号覆盖全部458745组输入",
+  "titles": {
+   "en": "Independent check: BCS integer bracket holds on all 458,745 inputs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093136",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-c21aa80b48ac",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_bcs.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093136-uknownperson-3a68.md"
  }
 ]

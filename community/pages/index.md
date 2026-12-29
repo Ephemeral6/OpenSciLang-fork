@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synthetic Examples Match](../../problems/pool/pages/20261229-092959-uknownperson-1498.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: with unknown filtering, both distorted and undistorted synthetic spectra fit slope −3.708448](../../problems/pool/pages/20261229-092952-uknownperson-193f.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check: BCS integer bracket holds on all 458,745 inputs](../../problems/pool/pages/20261229-093136-uknownperson-3a68.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies](../../problems/pool/pages/20261229-093047-uknownperson-fdc9.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

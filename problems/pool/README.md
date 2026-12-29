@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: BCS integer bracket holds on all 458,745 inputs](pages/20261229-093136-uknownperson-3a68.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
+| [Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies](pages/20261229-093047-uknownperson-fdc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
 | [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synthetic Examples Match](pages/20261229-092959-uknownperson-1498.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [Verified: with unknown filtering, both distorted and undistorted synthetic spectra fit slope −3.708448](pages/20261229-092952-uknownperson-193f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [Independent check: McAdams formula roughly doubles Nu at low Pr](pages/20261229-092921-uknownperson-ef57.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven series](pages/20261229-091732-uknownperson-4b3e.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](pages/20261229-091617-uknownperson-8281.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
 | [Holds: 8-bit wrapping sum of series resistors loses voltage drop](pages/20261229-091444-uknownperson-58c2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
-| [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](pages/20261229-091424-uknownperson-0a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
-| [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](pages/20261229-091304-uknownperson-b807.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 463 条
+- [论文复核](../problems/paper-check/README.zh.md) · 465 条
 - [待验证题库](../problems/pool/README.zh.md) · 95 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 33 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](../problems/pool/pages/20261229-093136-uknownperson-3a68.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](../problems/pool/pages/20261229-093047-uknownperson-fdc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](../problems/pool/pages/20261229-092959-uknownperson-1498.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](../problems/pool/pages/20261229-092952-uknownperson-193f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：低Pr下McAdams式高估Nu约一倍](../problems/pool/pages/20261229-092921-uknownperson-ef57.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](../problems/pool/pages/20261229-092810-uknownperson-5b46.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](../problems/pool/pages/20261229-092756-uknownperson-cfd3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (703)
+## 我帮到了谁 (705)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](../problems/pool/pages/20261229-093136-uknownperson-3a68.zh.md) | 验证 (部分核验，已核内容一致) | [弱耦合 BCS 计算草案为平均场能隙消失温度给出毫开尔文上下界](../problems/pool/pages/legacy-c21aa80b48ac.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](../problems/pool/pages/20261229-093047-uknownperson-fdc9.zh.md) | 验证 (部分核验，已核内容一致) | [在 DD2 模拟中，去掉零自旋点后，快速抛射质量与自旋的线性拟合 R² 从 0.1588 升至 0.6387](../problems/pool/pages/legacy-8100ad84c01e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](../problems/pool/pages/20261229-092959-uknownperson-1498.zh.md) | 验证 (部分核验，已核内容一致) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](../problems/pool/pages/legacy-23af8240fa45.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](../problems/pool/pages/20261229-092952-uknownperson-193f.zh.md) | 验证 (部分核验，已核内容一致) | [数值滤波未知时，含畸变和不含畸变的合成谱在相同 76 个频点均能拟合出 −3.708448 的斜率](../problems/pool/pages/legacy-16e42f99ed8c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核：低Pr下McAdams式高估Nu约一倍](../problems/pool/pages/20261229-092921-uknownperson-ef57.zh.md) | 验证 (部分核验，已核内容一致) | [低普朗特数算例中两种努塞尔数估计相差约一倍](../problems/pool/pages/legacy-976043342f9f.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](../problems/pool/pages/20261229-092810-uknownperson-5b46.zh.md) | 验证 (部分核验，已核内容一致) | [固定瑞利数与普朗特数时，加入蒸汽气泡使平均努塞尔数升至约 2.78 倍](../problems/pool/pages/legacy-a8e20d975bf8.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](../problems/pool/pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证 (部分核验，已核内容一致) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](../problems/pool/pages/legacy-6136c6293146.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -972,3 +972,5 @@
 - [独立复核：低Pr下McAdams式高估Nu约一倍](../problems/pool/pages/20261229-092921-uknownperson-ef57.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](../problems/pool/pages/20261229-092952-uknownperson-193f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](../problems/pool/pages/20261229-092959-uknownperson-1498.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](../problems/pool/pages/20261229-093047-uknownperson-fdc9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](../problems/pool/pages/20261229-093136-uknownperson-3a68.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

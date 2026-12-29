@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](pages/20261229-093136-uknownperson-3a68.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
+| [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](pages/20261229-093047-uknownperson-fdc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
 | [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](pages/20261229-092959-uknownperson-1498.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](pages/20261229-092952-uknownperson-193f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [独立复核：低Pr下McAdams式高估Nu约一倍](pages/20261229-092921-uknownperson-ef57.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
@@ -84,8 +86,6 @@
 | [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](pages/20261229-091732-uknownperson-4b3e.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [独立复算零欧姆串联边界与分流误差：1658 万组全符](pages/20261229-091617-uknownperson-8281.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
 | [核对一致：串联电阻八位回绕求和丢失压降](pages/20261229-091444-uknownperson-58c2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
-| [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
-| [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](pages/20261229-091304-uknownperson-b807.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 
 ## 参与
 
