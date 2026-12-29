@@ -1,0 +1,35 @@
+Two-char units: C has 36, E has 40
+  unit 沚𪭑: C_pieces=1, E_pieces=5, in_C=False, in_E=True
+  unit 沚戓: C_pieces=0, E_pieces=5, in_C=False, in_E=True
+  unit 師般: C_pieces=13, E_pieces=13, in_C=True, in_E=True
+  unit 望乘: C_pieces=6, E_pieces=10, in_C=True, in_E=True
+  unit 多臣: C_pieces=6, E_pieces=6, in_C=True, in_E=True
+  unit 占曰: C_pieces=2, E_pieces=2, in_C=True, in_E=True
+  units containing [2lep3] in E: []
+
+=== Configurations A-E ===
+A (orig)      : n=334, 2lep3=32/66 (#1, 48.5%) | 沚=1/39 (#75) | 雀=#6 | 畢=#4 | 戉=#14 | mean=0.025, med=0.000, null97.5=4.5%, nullmax=7.6%
+B (+比)        : n=334, 2lep3=32/66 (#1, 48.5%) | 沚=12/39 (#6) | 雀=#8 | 畢=#5 | 戉=#16 | mean=0.027, med=0.000, null97.5=4.5%, nullmax=7.6%
+C (+units)    : n=334, 2lep3=32/66 (#1, 48.5%) | 沚=1/39 (#84) | 雀=#10 | 畢=#5 | 戉=#17 | mean=0.029, med=0.000, null97.5=4.5%, nullmax=7.6%
+D (+亡害/不昷)    : n=334, 2lep3=34/66 (#1, 51.5%) | 沚=1/39 (#77) | 雀=#6 | 畢=#4 | 戉=#14 | mean=0.026, med=0.000, null97.5=4.5%, nullmax=7.6%
+E (all)       : n=334, 2lep3=34/66 (#1, 51.5%) | 沚=12/39 (#8) | 雀=#10 | 畢=#7 | 戉=#21 | mean=0.034, med=0.002, null97.5=4.5%, nullmax=7.6%
+
+Selected char counts (A -> B / C / D / E):
+  般: A=10/60, B=10/60, C=25/60, D=10/60, E=25/60
+  乘: A=4/26, B=4/26, C=9/26, D=4/26, E=13/26
+  臣: A=0/30, B=0/30, C=6/30, D=0/30, E=6/30
+  卒: A=0/67, B=0/67, C=0/67, D=7/67, E=7/67
+  貞: A=36/4977, B=36/4977, C=36/4977, D=40/4977, E=40/4977
+
+Error injection E (mask +-3 around [2lep3]): 0/71 tokens
+Error injection E (mask 𪭑/戓 after 沚): 沚=12/39 pieces
+
+Quoted Inscriptions Check:
+  H3948 : 「貞勿令沚𪭑歸」 | 「貞令沚𪭑歸六夕」
+  H6419 : 「貞王比沚𪭑伐土方□」
+  H33074: 「己丑卜貞𫪮以沚戓伐[cdalw]受佑」
+  H33106: 「□□貞王比沚戓伐□」 | 「□□□比沚戓伐□」
+  H619  : 「貞叀多臣乎比沚𪭑」
+  H4015 : 「貞[2lep3]亡害」
+  H17082: 「辰卜賓□[2lep3]不昷」
+  H32048: 「癸亥卜令[2lep3][1r30x]比沚戈曾[emizd]祸土石奠名任」
