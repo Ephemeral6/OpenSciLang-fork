@@ -1,0 +1,43 @@
+=== MPS_SU2_crossing_L1.pdf (p=1) ===
+  tick resid: x=2.03e-10, y=3.33e-10, max_bar_mid=3.31e-10, max_x_err=6.04e-11
+=== MPS_SU2_crossing_L2.pdf (p=2) ===
+  tick resid: x=3.92e-11, y=2.22e-16, max_bar_mid=3.00e-10, max_x_err=9.64e-12
+  2b - 2a diffs (Q, T):
+    L= 6: dQ=+0.0000000 (dbar=-0.0000000), dT=+0.0000000 (dbar=-0.0000000)
+    L= 8: dQ=+0.0000000 (dbar=-0.0000000), dT=+0.0000000 (dbar=+0.0000000)
+    L=10: dQ=+0.0000000 (dbar=-0.0000000), dT=+0.0000000 (dbar=-0.0000000)
+    L=12: dQ=+0.0000000 (dbar=+0.0000000), dT=+0.0000000 (dbar=-0.0000000)
+    L=14: dQ=+0.0005100 (dbar=-0.0003000), dT=+0.0000000 (dbar=+0.0000000)
+
+=== Holdout table (7 splits, Fig. 2a) ===
+  S1 [6, 8, 10]->[12, 14]: p=1: w=+6.982 s/o=3.437/4.284 (f=4.284) B=-12.845 | p=2: w=+52.675 s/o=15.525/11.253 (f=11.253) B=+69.762
+  S2 [6, 8, 12]->[10, 14]: p=1: w=-5.012 s/o=2.201/2.201 (f=2.439) B=+1.212 | p=2: w=+41.112 s/o=14.456/5.877 (f=5.877) B=+80.907
+  S3 [6, 8, 10, 12]->[14]: p=1: w=-1.123 s/o=2.888/2.888 (f=2.814) B=-8.907 | p=2: w=+44.527 s/o=14.794/8.871 (f=8.871) B=+67.807
+  S4 [6, 10, 12]->[8, 14]: p=1: w=-1.146 s/o=2.013/2.013 (f=1.961) B=-8.520 | p=2: w=+43.528 s/o=12.062/6.424 (f=6.424) B=+74.267
+  S5 [8, 10, 12]->[6, 14]: p=1: w=-6.578 s/o=2.198/2.198 (f=2.610) B=-1.079 | p=2: w=+35.641 s/o=25.404/11.609 (f=11.609) B=+91.892
+  S6 [6, 8, 14]->[10, 12]: p=1: w=-2.796 s/o=2.313/2.313 (f=2.325) B=-2.012 | p=2: w=+38.554 s/o=13.889/4.772 (f=4.772) B=+86.041
+  S7 [8, 10, 14]->[6, 12]: p=1: w=-3.955 s/o=3.066/3.066 (f=3.219) B=+0.797 | p=2: w=+33.749 s/o=26.518/14.825 (f=14.825) B=+94.557
+  Full-size p=1: a_Q=0.53633, a_T=0.53386
+
+=== LP checks (HiGHS): min tolerance, e=0.003 w_max, f thresholds, single new size ===
+  min e (p=1): free=0.00249129, single=0.00249129
+  min e (p=2): free=0.00668477, single=0.01574808
+  e=0.003 max w: p=1 0.006931, drop L=6 0.012856, p=2 None
+  f threshold (w=0.010, e=0.003): 2(a)=0.0436188, 2(b)=0.0779573
+  f threshold (2(a), w=0.010): e=0.002 -> 0.324773, e=0.005 -> 0.000000
+  single new size f=0.05: first L=20 (D1-U0=0.00210)
+  single new size f=0.10: first L=28 (D1-U0=0.00220)
+  single new size f=0.21: first L=36 (D1-U0=0.00208)
+
+=== Exact SymPy derivation: two-new-size bound & equality constructions ===
+  N=32: (A,B,C)=(9/65, -8/5, 32/13), eta*=271/528000 (0.00051326)
+  [N=32, Gamma=0] k_h=0 (==Gamma? True), all exact root checks PASS, min L>6 rem=0.000539
+    at eta=1/2000: margin=7/65000 (0.00010769), Gamma*=112/73125 (0.00153162)
+  [N=32, eta=1/2000, Gamma=Gamma*] k_h=112/73125 (==Gamma? True), all exact root checks PASS, min L>6 rem=0.000438
+  N=30: (A,B,C)=(3/20, -64/35, 75/28), eta*=287/631000 (0.00045483)
+  [N=30, Gamma=0] k_h=0 (==Gamma? True), all exact root checks PASS, min L>6 rem=0.000545
+  Negative controls:
+    0.99*eta*: k_h=0.00059296 != Gamma=0.00000000 (violates d''' <= 6*Gamma)
+    0.99*Gamma*: k_h=0.00153162 != Gamma=0.00151631 (violates d''' <= 6*Gamma)
+  1650/7825 = 66/313 (0.210863)
+  328/1565  = 328/1565 (0.209585)
