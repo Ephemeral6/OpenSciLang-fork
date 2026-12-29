@@ -1,0 +1,31 @@
+﻿1. Exact spectral positivity p(k) > 0 on [0, inf)
+  [0,1]: True (leaves=1, depth=0); [1,inf): True (leaves=33, depth=13)
+
+2. Exact bound value & slack
+  h(0)/2        = 9.0603170085131
+  5*sum(lambda) = 0.0552659012182
+  total         = 9.1155829097313
+  total <= 9.115582910 (exact): True
+  rel slack on p: 2.966e-11
+  scale_p (1+1e-7) total = 9.1155838157630 <= target? False
+
+3. Closed-form h(v) vs mpmath numerical quadrature (60 dps)
+  v=0.3: closed=3.800432655184464, quad=3.800432655184464, |diff|=1.25e-32
+  v=0.4875: closed=-0.962075543524256, quad=-0.962075543524256, |diff|=1.10e-34
+  v=0.7: closed=-0.293919707673717, quad=-0.293919707673717, |diff|=5.48e-27
+
+4. Exact spatial condition K(y) >= 0 on all pieces of r > 0
+  shells=36, breakpoints=180, pieces=181
+  All breakpoints satisfy G(bp) >= min(G_left, G_right)
+  space condition all r>0: True (leaves=211, max_depth=8)
+
+5. Exact rational counterexamples (negative controls)
+  shrink_w   at r=31167/32000: G=0.0110421, K(y)=-4.582e+02 (<0? True)
+  no_shells  at r=98011/100000: G=0.0000000, K(y)=-5.400e+05 (<0? True)
+  drop_one   at r=19063999/20000000: G=-0.0097183, K(y)=-4.762e+03 (<0? True)
+
+6. Legendre, azimuth, and 36 shell inequalities (mpmath.iv)
+  Legendre & azimuth lemmas OK (near az in (64.759, 77.072) deg, far az > 113.034 deg)
+  All 36 shell rows satisfy all inequalities incl. 2(1-cos72)=1.381966 < 1.382
+
+Elapsed: 4.28s
