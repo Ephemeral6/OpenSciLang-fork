@@ -132,6 +132,7 @@ python figure.py out/months.csv new-winds.png
 ## 被引用
 
 - [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](../../ai-concept-creation/pages/question-before-principle.zh.md)
+- [只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘](../../ai-concept-creation/pages/blind-consequence-cost.zh.md)
 
 ## 参与
 

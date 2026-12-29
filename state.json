@@ -60541,5 +60541,41 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-one-split.md"
+ },
+ {
+  "id": "blind-consequence-cost",
+  "problem": "ai-concept-creation",
+  "title": "只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘",
+  "titles": {
+   "en": "Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-124916",
+  "up": "question-before-principle",
+  "uses": [
+   "question-before-principle",
+   "qbo-singapore-layer-lead",
+   "qbo-igra-paired-days"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 17,
+  "files": [
+   "bound.py",
+   "controls.py",
+   "coupled.py",
+   "design.zh.md",
+   "enclose.py",
+   "finite.json",
+   "interval.json",
+   "new_lock.json",
+   "perturb.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/blind-consequence-cost.md"
  }
 ]

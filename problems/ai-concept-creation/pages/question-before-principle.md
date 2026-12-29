@@ -111,6 +111,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 16.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](blind-consequence-cost.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 12:49 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

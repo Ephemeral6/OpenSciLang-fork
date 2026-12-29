@@ -133,6 +133,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 ## Cited by
 
 - [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](../../ai-concept-creation/pages/question-before-principle.md)
+- [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](../../ai-concept-creation/pages/blind-consequence-cost.md)
 
 ## Participate
 
