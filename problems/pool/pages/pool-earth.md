@@ -374,6 +374,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r_ah mismatch (partial)](20261229-084822-uknownperson-90de.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 | [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](20261229-085046-uknownperson-ae61.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](20261229-085427-uknownperson-f095.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
+| [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](20261229-085607-uknownperson-c817.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
 
 ## Participate
 

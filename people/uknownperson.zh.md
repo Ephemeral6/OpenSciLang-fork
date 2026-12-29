@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 442 条
+- [论文复核](../problems/paper-check/README.zh.md) · 443 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
 - [待验证题库](../problems/pool/README.zh.md) · 79 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 30 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (656)
+## 我帮到了谁 (657)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) | 验证 (部分核验，已核内容一致) | [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md) | 验证 (部分核验，已核内容一致) | [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) | 验证 (部分核验，已核内容一致) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 验证 (部分核验，已核内容一致) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 引用 | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -925,3 +925,4 @@
 - [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

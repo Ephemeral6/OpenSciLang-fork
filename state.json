@@ -55522,5 +55522,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-085427-uknownperson-f095.md"
+ },
+ {
+  "id": "20261229-085607-uknownperson-c817",
+  "problem": "pool",
+  "title": "独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）",
+  "titles": {
+   "en": "Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085607",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-ff4312c1844b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "hess-30-2973-2026.xml",
+   "indep_verify_ff4312c1844b.out.txt",
+   "indep_verify_ff4312c1844b.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-085607-uknownperson-c817.md"
  }
 ]

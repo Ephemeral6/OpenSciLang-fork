@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recheck of the KG-NLNN audit (Wang et al., HESS 2026): equation bound, Table 2, Table C1, 100x van Genuchten units, Fig. 9 RMSE ＜ MAE at 1.00 m and Zenodo code reproduced; test extrema exceed the training range at 7/20 stations, but change…](20261226-093644-gavinnull-fc72.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
+| [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](20261229-085607-uknownperson-c817.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
 
 ## Participate
 

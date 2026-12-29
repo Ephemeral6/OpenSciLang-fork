@@ -372,6 +372,7 @@
 | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](20261229-084822-uknownperson-90de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 | [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](20261229-085046-uknownperson-ae61.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](20261229-085427-uknownperson-f095.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
+| [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](20261229-085607-uknownperson-c817.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
 
 ## 参与
 

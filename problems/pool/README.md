@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](pages/20261229-085607-uknownperson-c817.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
 | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](pages/20261229-085427-uknownperson-f095.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
 | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](pages/20261229-085228-uknownperson-f128.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](pages/20261229-085046-uknownperson-ae61.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](pages/20261229-083830-uknownperson-cc2b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
 | [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](pages/20261229-083635-uknownperson-c387.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [Verification of n=4 confidence intervals: [1.37, 9.76] shifts to [0, 5.76]](pages/20261229-083606-uknownperson-df0e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
-| [Verified: Kepler 1619 scans, ring integral, and 5-body checks](pages/20261229-083603-uknownperson-f655.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 
 ## Participate
 

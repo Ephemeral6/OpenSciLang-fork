@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](pages/20261229-085607-uknownperson-c817.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
 | [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](pages/20261229-085427-uknownperson-f095.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
 | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](pages/20261229-085228-uknownperson-f128.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](pages/20261229-085046-uknownperson-ae61.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
@@ -85,7 +86,6 @@
 | [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](pages/20261229-083830-uknownperson-cc2b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
 | [独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）](pages/20261229-083635-uknownperson-c387.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [复核 n=4 置信区间：[1.37,9.76] 变 [0,5.76]](pages/20261229-083606-uknownperson-df0e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
-| [复核一致：开普勒1619扫描页、圆环积分与五体数值相符](pages/20261229-083603-uknownperson-f655.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 
 ## 参与
 

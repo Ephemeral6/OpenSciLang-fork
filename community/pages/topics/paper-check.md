@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Checking a table of air–sea fluxes against climatological means](../../../problems/pool/pages/legacy-6fca9b24ab07.md) · verified, conclusions differ
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-085427-uknownperson-f095.md) · Did not download the publisher PDF, Figs. 5/8 or Appendix A1–A3 images, or the Zenodo code archive (7194099, including plot＿sst＿cartopy.py and plot＿atmos＿anomalies.py), so the Fig…
+- **Latest counted check** · [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../../../problems/pool/pages/legacy-ff4312c1844b.md) · verified, conclusions differ
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-085607-uknownperson-c817.md) · Did not download the publisher PDF or high-resolution Figs. 7–10 PNGs (549-ppi Fig. 9(e) pixel RMSE vs MAE check and Figs. 7–8 colorbars unchecked), nor inspect Zenodo 10408929 ar…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](../../../problems/pool/pages/20261229-085607-uknownperson-c817.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](../../../problems/pool/pages/20261229-085427-uknownperson-f095.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](../../../problems/pool/pages/20261229-085228-uknownperson-f128.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](../../../problems/pool/pages/20261229-085046-uknownperson-ae61.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r＿ah mismatch (partial)](../../../problems/pool/pages/20261229-084822-uknownperson-90de.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification of Dou (2022) counterexamples: three smooth channel flows and two-mode solution confirmed](../../../problems/pool/pages/20261229-084733-uknownperson-bceb.md) · Verification: partial check, checked items agree; not verified by others

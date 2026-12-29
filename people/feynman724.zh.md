@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (205)
+## 别人如何回应我的工作 (206)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) | 验证 (部分核验，已核内容一致) | [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md) | 验证 (部分核验，已核内容一致) | [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md) | 验证 (部分核验，已核内容一致) | [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](../problems/pool/pages/20261229-082042-uknownperson-02b4.zh.md) | 验证 (部分核验，已核内容一致) | [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 Weatherill (2024)：ESHM20 公式与逻辑树缺陷成立](../problems/pool/pages/20261229-081523-uknownperson-5bf9.zh.md) | 验证 (部分核验，已核内容一致) | [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md) |
 
 ## 我帮到了谁 (0)
 

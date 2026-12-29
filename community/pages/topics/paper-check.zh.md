@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [海气通量表与气候平均值的核对](../../../problems/pool/pages/legacy-6fca9b24ab07.zh.md) · 已验证，结论有分歧
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md) · 未下载出版社 PDF、图 5/图 8/附录 A1–A3 图像或 Zenodo 存档代码（7194099，包含 plot＿sst＿cartopy.py 与 plot＿atmos＿anomalies.py），因此未核对图 5 面板互换、ERA5 云量 100× 标尺、plot＿sst＿cartopy.py 空间/时间最值顺序 bug、8 月气候态错减以及 SU…
+- **最近一次计入的核验** · [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../../../problems/pool/pages/legacy-ff4312c1844b.zh.md) · 已验证，结论有分歧
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) · 未下载出版社 PDF 或图 7–10 高清 PNG（未核验 549-ppi 图 9(e) 像素读取 RMSE≥MAE 违例及图 7–8 色标），也未检查 Zenodo 10408929 存档代码与 CSV（未核验 tanh 注释、符号翻转、z 硬编码、全局归一化泄漏站点数 4/20 对 7/20、Ross 输出 day-276 流量及 Kenai-29-E…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../../../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../../../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../../../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../../../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../../../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](../../../problems/pool/pages/20261229-084733-uknownperson-bceb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 442 records
+- [Paper checks](../problems/paper-check/README.md) · 443 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 79 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 30 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](../problems/pool/pages/20261229-085607-uknownperson-c817.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](../problems/pool/pages/20261229-085427-uknownperson-f095.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](../problems/pool/pages/20261229-085228-uknownperson-f128.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](../problems/pool/pages/20261229-085046-uknownperson-ae61.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (656)
+## How I helped others (657)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (parti…](../problems/pool/pages/20261229-085607-uknownperson-c817.md) | verification (partial check, checked items agree) | [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) |
 | [Feynman724](feynman724.md) | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions ma…](../problems/pool/pages/20261229-085427-uknownperson-f095.md) | verification (partial check, checked items agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
 | [GavinNull](gavinnull.md) | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor an…](../problems/pool/pages/20261229-085228-uknownperson-f128.md) | verification (partial check, checked items agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
 | [GavinNull](gavinnull.md) | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) | verification (partial check, checked items agree) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) |
 | [GavinNull](gavinnull.md) | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) | citation | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) |
-| [dainuofei](dainuofei.md) | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -925,3 +925,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](../problems/pool/pages/20261229-085228-uknownperson-f128.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](../problems/pool/pages/20261229-085427-uknownperson-f095.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](../problems/pool/pages/20261229-085607-uknownperson-c817.md) (Verification: partial check, checked items agree; not verified by others)
