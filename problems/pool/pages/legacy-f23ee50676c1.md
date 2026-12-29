@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: D2Q9 collision and interface reconstruction exactly conserve the zeroth and first moments; the interface side assignment changes the second moments](20261228-075616-gavinnull-e9b4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:56 |
+| [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](20261229-084005-uknownperson-f22a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
 
 ## Participate
 

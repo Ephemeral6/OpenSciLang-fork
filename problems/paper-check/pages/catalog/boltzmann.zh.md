@@ -23,7 +23,7 @@
 | 2021 | [A Novel Approach of Unit Conversion in the Lattice Boltzmann Method](https://doi.org/10.3390/app11146386)  | `boltzmann-911ac9857ce3` | [1](../../../pool/pages/20261229-050004-uknownperson-aec9.zh.md) [2](../../../pool/pages/legacy-8f6e425f3615.zh.md) |
 | 2020 | [Actuator line simulations of wind turbine wakes using the lattice Boltzmann method](https://doi.org/10.5194/wes-5-623-2020)  | `boltzmann-e65a1ddd74a7` | [1](../../../pool/pages/20261229-033438-uknownperson-e8cd.zh.md) [2](../../../pool/pages/legacy-7301fde84a99.zh.md) |
 | 2020 | [Evaluation of the lattice Boltzmann method for wind modelling in complex terrain](https://doi.org/10.5194/wes-5-1507-2020)  | `boltzmann-d7e7b887a3e4` | [1](../../../pool/pages/20261229-034700-uknownperson-e3f3.zh.md) [2](../../../pool/pages/legacy-c2d096867e2a.zh.md) |
-| 2015 | [From Lattice Boltzmann Method to Lattice Boltzmann Flux Solver](https://doi.org/10.3390/e17117713)  | `boltzmann-8a467280f4f6` | [1](../../../pool/pages/20261228-075616-gavinnull-e9b4.zh.md) [2](../../../pool/pages/legacy-f23ee50676c1.zh.md) |
+| 2015 | [From Lattice Boltzmann Method to Lattice Boltzmann Flux Solver](https://doi.org/10.3390/e17117713)  | `boltzmann-8a467280f4f6` | [1](../../../pool/pages/20261228-075616-gavinnull-e9b4.zh.md) [2](../../../pool/pages/20261229-084005-uknownperson-f22a.zh.md) [3](../../../pool/pages/legacy-f23ee50676c1.zh.md) |
 
 ## 其他候选论文
 

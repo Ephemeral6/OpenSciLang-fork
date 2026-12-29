@@ -66,7 +66,10 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](pages/20261229-084005-uknownperson-f22a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
+| [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](pages/20261229-083830-uknownperson-cc2b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
 | [独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）](pages/20261229-083635-uknownperson-c387.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
+| [复核降水饱和模型与原刊 PDF，48 项检验及图表系数一致](pages/20261229-083534-uknownperson-3da6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:35 |
 | [独立复核光学湍流 HTS 分辨率基线：原文、波纹与斜率反号一致（部分）](pages/20261229-083436-uknownperson-5ea4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
 | [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](pages/20261229-083250-uknownperson-f0cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:32 |
 | [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](pages/20261229-083117-uknownperson-d164.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
@@ -83,9 +86,6 @@
 | [复核弹簧自重、预载与量化结论，119 项检验及引文一致](pages/20261229-082154-uknownperson-9e6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](pages/20261229-082105-uknownperson-7944.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](pages/20261229-082042-uknownperson-02b4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:20 |
-| [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](pages/20261229-081938-uknownperson-e4fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:19 |
-| [独立复核串联分流边界：24 Ω/48 V 与 65,536 对算术一致（部分）](pages/20261229-081936-uknownperson-b68b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:19 |
-| [独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）](pages/20261229-081807-uknownperson-d809.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:18 |
 
 ## 参与
 

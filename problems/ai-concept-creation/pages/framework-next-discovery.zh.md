@@ -98,6 +98,7 @@
 
 - [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](frontier-llm-blind-replication.zh.md)
 - [8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点](e2-budget-scaling.zh.md)
+- [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](track-e-operator-transfer.zh.md)
 
 ## 参与
 

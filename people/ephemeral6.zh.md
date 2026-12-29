@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (434)
+## 别人如何回应我的工作 (437)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](../problems/pool/pages/20261229-084005-uknownperson-f22a.zh.md) | 验证 (部分核验，已核内容一致) | [D2Q9 碰撞和界面重构算例均保持零阶与一阶矩](../problems/pool/pages/legacy-f23ee50676c1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](../problems/pool/pages/20261229-083830-uknownperson-cc2b.zh.md) | 验证 (部分核验，已核内容一致) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）](../problems/pool/pages/20261229-083635-uknownperson-c387.zh.md) | 验证 (部分核验，已核内容一致) | [周期剪切流算例取 n = 4 时，印刷的隐式欧拉能量式首步残差为 −40/1681](../problems/pool/pages/legacy-e60bd2b40b7a.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核降水饱和模型与原刊 PDF，48 项检验及图表系数一致](../problems/pool/pages/20261229-083534-uknownperson-3da6.zh.md) | 验证 (部分核验，已核内容一致) | [五天累计同为 30 mm 的合成算例中，降水由三天均摊改为一天集中时，饱和响应下的 γ 从 3/40 降至 3/80，线性响应下则不变](../problems/pool/pages/legacy-c979727c2344.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核光学湍流 HTS 分辨率基线：原文、波纹与斜率反号一致（部分）](../problems/pool/pages/20261229-083436-uknownperson-5ea4.zh.md) | 验证 (部分核验，已核内容一致) | [光学湍流模型预设 5/3 次幂，无法按原文改变拟合区间比较指数](../problems/pool/pages/legacy-e3c8b6d8c140.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](../problems/pool/pages/20261229-083250-uknownperson-f0cd.zh.md) | 验证 (部分核验，已核内容一致) | [电压模型的两类物理前提失效](../problems/pool/pages/legacy-bf91c0143051.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](../problems/pool/pages/20261229-083103-uknownperson-5112.zh.md) | 验证 (部分核验，已核内容一致) | [复算波义耳 1662 年压缩表的 25 行乘积](../problems/pool/pages/legacy-b3a7665a5b4c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](../problems/pool/pages/20261229-082917-uknownperson-145e.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆原文中的局部规律与符号方向](../problems/pool/pages/legacy-a643f79eb26a.zh.md) |
 
 ## 我帮到了谁 (232)
 

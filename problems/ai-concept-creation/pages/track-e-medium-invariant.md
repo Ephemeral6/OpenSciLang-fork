@@ -86,6 +86,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](track-e-operator-transfer.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:39 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

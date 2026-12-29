@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 425 records
+- [Paper checks](../problems/paper-check/README.md) · 428 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 30 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 73 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 29 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 20 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 32 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](../problems/ai-concept-creation/pages/track-e-operator-transfer.md) · not verified by others
+- 2026-12-29 · [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../problems/pool/pages/20261229-083635-uknownperson-c387.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](../problems/pool/pages/20261229-083250-uknownperson-f0cd.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../problems/pool/pages/20261229-083117-uknownperson-d164.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](../problems/pool/pages/20261229-083103-uknownperson-5112.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verified synthetic saturation rainfall model and published PDF (48 checks and figure coefficients match)](../problems/pool/pages/20261229-083534-uknownperson-3da6.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (625)
+## How I helped others (628)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator,…](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) | verification (partial check, checked items agree) | [The D2Q9 collision and interface examples preserve zeroth and first moments. In equation …](../problems/pool/pages/legacy-f23ee50676c1.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (pa…](../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) | verification (partial check, checked items agree) | [In a free, lossless isotropic plate, scaling both bulk wave speeds and thickness together…](../problems/pool/pages/legacy-f205647a7c32.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (…](../problems/pool/pages/20261229-083635-uknownperson-c387.md) | verification (partial check, checked items agree) | [In a periodic shear example, the printed implicit Euler energy balance leaves a residual …](../problems/pool/pages/legacy-e60bd2b40b7a.md) |
+| [Ephemeral6](ephemeral6.md) | [Verified synthetic saturation rainfall model and published PDF (48 checks and figure coef…](../problems/pool/pages/20261229-083534-uknownperson-3da6.md) | verification (partial check, checked items agree) | [Shortening a 30 mm rainfall event from three days to one halves γ in a synthetic saturati…](../problems/pool/pages/legacy-c979727c2344.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reve…](../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) | verification (partial check, checked items agree) | [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending …](../problems/pool/pages/legacy-e3c8b6d8c140.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](../problems/pool/pages/20261229-083250-uknownperson-f0cd.md) | verification (partial check, checked items agree) | [Failure of two kinds of physical premise in the voltage model](../problems/pool/pages/legacy-bf91c0143051.md) |
-| [GavinNull](gavinnull.md) | [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../problems/pool/pages/20261229-083117-uknownperson-d164.md) | verification (partial check, checked items agree) | [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](../problems/pool/pages/20261229-083103-uknownperson-5112.md) | verification (partial check, checked items agree) | [Recalculating the 25 products in Boyle's compression table of 1662](../problems/pool/pages/legacy-b3a7665a5b4c.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -896,4 +896,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../problems/pool/pages/20261229-083117-uknownperson-d164.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](../problems/pool/pages/20261229-083250-uknownperson-f0cd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified synthetic saturation rainfall model and published PDF (48 checks and figure coefficients match)](../problems/pool/pages/20261229-083534-uknownperson-3da6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../problems/pool/pages/20261229-083635-uknownperson-c387.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) (Verification: partial check, checked items agree; not verified by others)
+- [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](../problems/ai-concept-creation/pages/track-e-operator-transfer.md) (not verified by others)
+- [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) (Verification: partial check, checked items agree; not verified by others)

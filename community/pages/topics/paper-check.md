@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 342 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [In a periodic shear example, the printed implicit Euler energy balance leaves a residual of −40/1681 at the first step for n = 4. Doubling the viscous coefficient restor…](../../../problems/pool/pages/legacy-e60bd2b40b7a.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-083635-uknownperson-c387.md) · Did not download or visually inspect pages 16–18 of the publisher PDF (checked HTML/MathML only) or search for separate errata; did not test nonlinear implicit Euler steps or boun…
+- **Latest counted check** · [The D2Q9 collision and interface examples preserve zeroth and first moments. In equation (5), diagonal D2Q4 velocities give 2uT, while axial velocities recover uT.](../../../problems/pool/pages/legacy-f23ee50676c1.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-084005-uknownperson-f22a.md) · Did not execute the author's attached script (including the unit-guard exception tests in G); did not inspect Figure 1 of the source paper to independently confirm D2Q9 indexing; …
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](../../../problems/pool/pages/20261229-084005-uknownperson-f22a.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](../../../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../../../problems/pool/pages/20261229-083635-uknownperson-c387.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified synthetic saturation rainfall model and published PDF (48 checks and figure coefficients match)](../../../problems/pool/pages/20261229-083534-uknownperson-3da6.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](../../../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../../../problems/pool/pages/20261229-083117-uknownperson-d164.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](../../../problems/pool/pages/20261229-082549-uknownperson-8d01.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of bifacial PV 30% citation and energy example (checked parts hold)](../../../problems/pool/pages/20261229-082521-uknownperson-3229.md) · Verification: partial check, checked items agree; not verified by others
