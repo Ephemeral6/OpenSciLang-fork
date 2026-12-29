@@ -1,0 +1,85 @@
+{
+  "source_note": "Compact live-fetched primary API summary (no local paths).",
+  "M94861.1": {
+    "length_bp": 1283,
+    "gc_count": 220,
+    "topology": "linear",
+    "xmn1_note": true,
+    "aaaattga_plus_1b": [
+      1145,
+      1152
+    ],
+    "aaaattga_minus": [],
+    "spacer_15nt": "ATTAATATATATTAT",
+    "arun_1b": [
+      1168,
+      1172
+    ],
+    "wrap_orf_start_1b": 1183,
+    "wrap_orf_codons_incl_stop": 72,
+    "pssp15_cds_1b": [
+      645,
+      929
+    ],
+    "pssp15_alt_start_1b": 669
+  },
+  "ncbi_assemblies": [
+    {
+      "accession": "GCA_025094155.1",
+      "organism": "Lichtheimia hyalospora FSU 10163",
+      "total_len": "33282407",
+      "contigs": 2294,
+      "scaffolds": 2222,
+      "contig_n50": 106117,
+      "gc_percent": 39.5,
+      "genome_coverage": "140.1",
+      "isolate": null
+    },
+    {
+      "accession": "GCF_000149305.1",
+      "organism": "Rhizopus delemar RA 99-880",
+      "total_len": "46087117",
+      "contigs": 389,
+      "scaffolds": 81,
+      "contig_n50": 303659,
+      "gc_percent": 35.5,
+      "genome_coverage": "14",
+      "isolate": null
+    },
+    {
+      "accession": "GCA_054123175.1",
+      "organism": "Mucor lanceolatus",
+      "total_len": "36226551",
+      "contigs": 5338,
+      "scaffolds": 4826,
+      "contig_n50": 8274,
+      "gc_percent": 35.5,
+      "genome_coverage": "7",
+      "isolate": "AOP5_B1_surf_bin_24"
+    },
+    {
+      "accession": "GCA_027405735.1",
+      "organism": "Mucor racemosus",
+      "total_len": "53248052",
+      "contigs": 55,
+      "scaffolds": 55,
+      "contig_n50": 2431780,
+      "gc_percent": 32.5,
+      "genome_coverage": "26",
+      "isolate": null
+    }
+  ],
+  "ena_projects": {
+    "PRJEB76713_total": 90,
+    "PRJEB76713_rm": 24,
+    "PRJEB76713_fr_illumina": 21,
+    "PRJEB49942_total": 75,
+    "PRJEB11511_total": 43
+  },
+  "ena_runs_count": 21,
+  "sra_xml_mua_present": {
+    "SRX18395008": false,
+    "SRX34819063": false,
+    "SRX34819257": false
+  }
+}
