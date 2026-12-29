@@ -24,22 +24,22 @@
 ## 最近工作
 
 - 2026-12-28 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 未经他人验证
-- 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 未经他人验证
+- 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) · 未经他人验证
 - 2026-12-28 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (294)
+## 别人如何回应我的工作 (296)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) | 验证 (部分核验，已核内容一致) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) | 验证 (部分核验，已核内容一致) | [星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) | 验证 (部分核验，已核内容一致) | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) | 验证 (部分核验，已核内容一致) | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 验证 (部分核验，已核内容一致) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 引用 | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -288,7 +288,7 @@
 - [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](../problems/quantum-spin-liquid/pages/20261227-030042-gavinnull-86cf.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Kerr-AdS 论文视界数值与 0.105 结论成立，v1 印作 0.32/0.10](../problems/paper-check/pages/20261227-030328-gavinnull-4179.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算与 df00 主表一致：“沚”靠“比”上升，2lep3 在 20 片以上门槛都第一](../problems/oracle-bones/pages/20261227-030603-gavinnull-9478.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md)（已验证，结果一致）；他人的后续研究：[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
+- [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md)（已验证，结果一致）；他人的后续研究：[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)、[硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md)
 - [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md)（已验证，结果一致）
 - [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)（部分核验，已核内容一致，依据待复查）
 - [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md)（部分核验，已核内容一致）
@@ -572,5 +572,5 @@
 - [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md)
 - [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md)（未经他人验证）
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md)（部分核验，已核内容一致）
-- [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md)（未经他人验证）
+- [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md)（部分核验，已核内容一致）
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md)（未经他人验证）

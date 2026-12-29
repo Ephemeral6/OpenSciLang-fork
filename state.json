@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17976,7 +17976,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -19812,7 +19812,7 @@
    "output.txt",
    "verify_r6.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  },
  {
@@ -30340,7 +30340,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261227-031208-gavinnull-13c8.md"
  },
  {
@@ -42727,7 +42727,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 15,
   "files": [
    "hardcore.py",
@@ -43558,5 +43558,36 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-033259-uknownperson-8a2c.md"
+ },
+ {
+  "id": "20261229-033423-uknownperson-e4dd",
+  "problem": "crystals",
+  "title": "硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）",
+  "titles": {
+   "en": "Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-033423",
+  "up": "crystal-bound",
+  "uses": [
+   "20261227-031208-gavinnull-13c8",
+   "lj-fixed-80",
+   "lj-neighbor-shell",
+   "lj-weighted-centres"
+  ],
+  "about": "20261228-134459-gavinnull-e3ce",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "indep_verify_e3ce.py",
+   "indep_verify_e3ce_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-033423-uknownperson-e4dd.md"
  }
 ]

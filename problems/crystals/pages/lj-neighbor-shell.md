@@ -209,6 +209,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bounds](lj-lean-weighted.md)
 - [Survey of literature methods for the lower bound: over ten families compared, three obstructions proved, and a distance bound d ≤ 1 plus the two-point method cannot reach HCP](20261228-132358-gavinnull-99cb.md)
 - [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point method is still ≤ −9.124146 (proved)](20261228-134459-gavinnull-e3ce.md)
+- [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md)
 
 ## Participate
 

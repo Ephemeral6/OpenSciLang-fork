@@ -171,9 +171,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-29 · [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 DINCAE 1.0 源码、TF 默认参数、表 2 至表 3 与季节编码](../../problems/pool/pages/20261229-033259-uknownperson-8a2c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](../../problems/wide-binaries/pages/20261229-033258-uknownperson-8442.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-28 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 未经他人验证
-- 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 未经他人验证
+- 2026-12-28 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 部分核验，已核内容一致
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 未经他人验证

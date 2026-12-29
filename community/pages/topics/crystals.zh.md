@@ -44,7 +44,7 @@
 ### 待审读，未计入比较
 
 - 请核对结论和适用范围 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 未经他人验证
-- 请核对结论和适用范围 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 未经他人验证
+- 请核对结论和适用范围 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 部分核验，已核内容一致
 - 请核对结论和适用范围 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 部分核验，已核内容一致
 - 请核对结论和适用范围 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../../../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../../../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) · 部分核验，已核内容一致
@@ -122,8 +122,8 @@
 
 ## 最近更新
 
+- [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../../../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../../../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../../../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) · 未经他人验证
-- [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 未经他人验证
+- [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) · 部分核验，已核内容一致
 - [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../../../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) · 部分核验，已核内容一致
-- [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](../../../problems/crystals/pages/20261228-134112-uknownperson-d978.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
