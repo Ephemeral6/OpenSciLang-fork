@@ -1,0 +1,47 @@
+edge controls 96 duplicate and antipode OK
+cert-R36.json 2601a52bde32ddd938658b87d876efef6bd7eb57312ea5e13ab1a0dc8370a89c
+pts-a0784.npz 59f6ae38cdfd6d7a033d8f903a4684cedf38429859874e2d8a4efbe7d08f8cbc
+shell mass 13.384632740253627 first atom mass 1.8189826166870044e-12
+ramp slots, points 1664 314604
+tail slots, points, stop 506 375315 4611/100
+first slot cap 2138 0.7840139558197188 54485047295029469060217808017884425360383704567139505/69494996728805821595216795176025856985491724338549888 (Fraction(909, 20), Fraction(4547, 100)) 905
+slot count deficits at .785 44
+max slot width 1/50 min origin distance bound 1948915860623387/2000000000000000
+exterior splice feasible through 157/200
+ceil(energy * 1e15) -9124145925245804
+ceil(energy * 1e15) -9124146198961065
+two upper estimates of tail density (approx) 1.6058007582745693 1.605800756439675
+W, a, slots, demand, deficits on common slots, first ten 10.0 0.784 2171 689933 0 []
+FCC lower and target upper (units 1e-6) 2934720 1742406
+W, a, slots, demand, deficits on common slots, first ten 10.0 0.738863 2171 688116 0 []
+FCC lower and target upper (units 1e-6) 3506091 1733914
+W, a, slots, demand, deficits on common slots, first ten 10.0 0.785 2171 689977 44 [1672, 1683, 1694, 1708, 1728, 1806, 1809, 1828, 1841, 1854]
+W, a, slots, demand, deficits on common slots, first ten 5.0 0.784 1921 496616 251 [1670, 1671, 1672, 1673, 1674, 1675, 1676, 1677, 1678, 1679]
+W, a, slots, demand, deficits on common slots, first ten 4.0 0.738863 1871 461912 0 []
+W, a, slots, demand, deficits on common slots, first ten 4.0 0.7389 1871 461914 2 [1828, 1870]
+W, a, slots, demand, deficits on common slots, first ten 3.0 0.738863 1821 431686 151 [1670, 1671, 1672, 1673, 1674, 1675, 1676, 1677, 1678, 1679]
+W, a, slots, demand, deficits on common slots, first ten 10.01 0.785 2171 689944 11 [1891, 1990, 2022, 2047, 2100, 2114, 2138, 2143, 2148, 2153]
+W=10.01 exact mass cap 0.7847979697755385
+original failed slots target counts 10 22
+ramp block, mass, peak density (approx), end 1.58 1.62 24.776432661900404 25.892870223703625 1.6
+ramp block, mass, peak density (approx), end 1.90 1.94 23.78760972309385 20.36178388308683 1.92
+ramp block, mass, peak density (approx), end 2.32 2.38 45.68396785993266 32.339108156670804 2.38
+ramp block, mass, peak density (approx), end 1 5 820.3560818100952 32.339108156670804 2.38
+ramp block, mass, peak density (approx), end 5 35.9 310058.2988235433 2.8967222353107305 6.92
+ramp block, mass, peak density (approx), end 35.92 35.94 1716.081103326532 5.289121015003002 35.94
+ramp block, mass, peak density (approx), end 35.94 35.96 72.34799076454831 0.22273517839768228 35.96
+ramp block, mass, peak density (approx), end 35.96 35.98 9.230322622672785 0.028385472933419108 35.98
+ramp block, mass, peak density (approx), end 35.98 36 800.4578622415062 2.458866275989626 36.0
+mean over radius 36 (approx) 1.6055907842801342
+max |X| and |Y| 16768626 16772350
+points, pairs, cells 689933 238003427278 530820
+same or adjacent, midpoint < .884, equal 10254259 1443935 0
+minimizer lower/interior/upper 12963 15151 1415821
+midpoint < .838863 826624
+duplicate 1 at 0: near, failures 1443933 1
+strict failures for .785 20965
+closest (i,j,slots,branch), multiplicity (580707, 595658, 2047, 2065, 2) 1
+minimum squared 283288674693301784032816522357/460868644788374241693279252500
+floor(minimum * 1e15) 784017985133100
+minimum above original count cap True
+VALID
