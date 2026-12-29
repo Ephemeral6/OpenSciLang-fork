@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 71 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 72 records
 - [Paper checks](../problems/paper-check/README.md) · 419 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 28 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](../problems/pool/pages/20261229-083103-uknownperson-5112.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transcriptions match)](../problems/pool/pages/20261229-082917-uknownperson-145e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of composed circuit contract: digests, lines, and arithmetic match (partial)](../problems/pool/pages/20261229-082910-uknownperson-bf8a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: Kirchhoff 1845 text and mesh-current check agree](../problems/pool/pages/20261229-082744-uknownperson-3480.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](../problems/pool/pages/20261229-082549-uknownperson-8d01.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified self-heating resistance failures and rounding errors (52 checks and textbook citations match)](../problems/pool/pages/20261229-082517-uknownperson-4449.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (616)
+## How I helped others (617)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](../problems/pool/pages/20261229-083103-uknownperson-5112.md) | verification (partial check, checked items agree) | [Recalculating the 25 products in Boyle's compression table of 1662](../problems/pool/pages/legacy-b3a7665a5b4c.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transc…](../problems/pool/pages/20261229-082917-uknownperson-145e.md) | verification (partial check, checked items agree) | [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of composed circuit contract: digests, lines, and arithmetic match (par…](../problems/pool/pages/20261229-082910-uknownperson-bf8a.md) | verification (partial check, checked items agree) | [Do contracts still cover all premises after circuits are composed?](../problems/pool/pages/legacy-b2df096e9c48.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified: Kirchhoff 1845 text and mesh-current check agree](../problems/pool/pages/20261229-082744-uknownperson-3480.md) | verification (partial check, checked items agree) | [Circuit laws in Kirchhoff's original text of 1845](../problems/pool/pages/legacy-af77ff534802.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (p…](../problems/pool/pages/20261229-082549-uknownperson-8d01.md) | verification (partial check, checked items agree) | [Daily means times duration conflict with totals in 22 of 137 irrigation records after all…](../problems/pool/pages/legacy-bac4b15aad4d.md) |
-| [Ephemeral6](ephemeral6.md) | [Verified self-heating resistance failures and rounding errors (52 checks and textbook cit…](../problems/pool/pages/20261229-082517-uknownperson-4449.md) | verification (partial check, checked items agree) | [Limits of the constant-resistance assumption under self-heating](../problems/pool/pages/legacy-a50e6de5a43f.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -887,3 +887,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: Kirchhoff 1845 text and mesh-current check agree](../problems/pool/pages/20261229-082744-uknownperson-3480.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of composed circuit contract: digests, lines, and arithmetic match (partial)](../problems/pool/pages/20261229-082910-uknownperson-bf8a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transcriptions match)](../problems/pool/pages/20261229-082917-uknownperson-145e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](../problems/pool/pages/20261229-083103-uknownperson-5112.md) (Verification: partial check, checked items agree; not verified by others)

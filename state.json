@@ -54512,5 +54512,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-082917-uknownperson-145e.md"
+ },
+ {
+  "id": "20261229-083103-uknownperson-5112",
+  "problem": "pool",
+  "title": "独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）",
+  "titles": {
+   "en": "Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-083103",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-b3a7665a5b4c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_b3a7665a5b4c.out.txt",
+   "indep_verify_b3a7665a5b4c.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-083103-uknownperson-5112.md"
  }
 ]

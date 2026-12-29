@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](pages/20261229-083103-uknownperson-5112.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transcriptions match)](pages/20261229-082917-uknownperson-145e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [Independent check of composed circuit contract: digests, lines, and arithmetic match (partial)](pages/20261229-082910-uknownperson-bf8a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [Verified: Kirchhoff 1845 text and mesh-current check agree](pages/20261229-082744-uknownperson-3480.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of radial diffusion schemes: 1st-order time, broken Jacobian, and negative pulses match (partial)](pages/20261229-081153-uknownperson-55fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:11 |
 | [Independent check of four voltage-drop boundary inputs and vacuity: counts and counterexamples match](pages/20261229-081029-uknownperson-fc6b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 | [Independent check of Hall-type tensor counterexample: symbolic identity and det=65 witness match (partial)](pages/20261229-081022-uknownperson-2ab7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
-| [Verified: fixed-LF volume ratio is 2.8095](pages/20261229-080952-uknownperson-0d1a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
 
 ## Participate
 

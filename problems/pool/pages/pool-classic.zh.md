@@ -300,6 +300,7 @@
 | [复核一致：基尔霍夫1845原文与网孔法复算完全相符](20261229-082744-uknownperson-3480.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
 | [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](20261229-082910-uknownperson-bf8a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](20261229-082917-uknownperson-145e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
+| [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](20261229-083103-uknownperson-5112.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 
 ## 参与
 

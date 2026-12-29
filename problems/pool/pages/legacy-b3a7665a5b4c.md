@@ -57,6 +57,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The A×D deviation range of Boyle's 1662 condensation table, its 5 inconsistent rows and the signs of the rarefaction residuals all reproduce](20261228-055807-gavinnull-cddb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:58 |
+| [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](20261229-083103-uknownperson-5112.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 
 ## Participate
 

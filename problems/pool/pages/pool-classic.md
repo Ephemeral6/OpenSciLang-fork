@@ -302,6 +302,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Verified: Kirchhoff 1845 text and mesh-current check agree](20261229-082744-uknownperson-3480.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
 | [Independent check of composed circuit contract: digests, lines, and arithmetic match (partial)](20261229-082910-uknownperson-bf8a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transcriptions match)](20261229-082917-uknownperson-145e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
+| [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](20261229-083103-uknownperson-5112.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 
 ## Participate
 
