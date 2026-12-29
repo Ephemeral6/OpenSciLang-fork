@@ -9,7 +9,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - [Records awaiting independent verification](../problems/pool/README.md) · 11 records
 - [Paper checks](../problems/paper-check/README.md) · 282 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 19 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
@@ -44,7 +44,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (318)
+## How I helped others (320)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -569,6 +569,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](../problems/pool/pages/20261229-041529-uknownperson-7765.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](../problems/pool/pages/20261229-041530-uknownperson-792e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithmetic bounds in Hooke spring audit](../problems/pool/pages/20261229-041826-uknownperson-5756.md) (Verification: partial check, checked items agree; not verified by others)
+- [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../problems/turbulence-limit/pages/pipe-y998-fields.md) (not verified by others; evidence needs review)
 - [Audit of Proglacial Lake ISSM Paper: C2–C6 Hold, but C1 Velocity-Bug Claim Is False](../problems/pool/pages/20261229-041852-uknownperson-fe7e.md) (Verification: results partly agree; not verified by others)
 - [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirmed](../problems/pool/pages/20261229-041858-uknownperson-1613.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of SWEET v1.0 audit: REXI sign, Figs. 8/9, and shallow-water invariants match](../problems/pool/pages/20261229-041907-uknownperson-5f3d.md) (Verification: partial check, checked items agree; not verified by others)

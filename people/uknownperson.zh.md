@@ -9,7 +9,7 @@
 
 - [待验证题库](../problems/pool/README.zh.md) · 11 条
 - [论文复核](../problems/paper-check/README.zh.md) · 282 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
@@ -44,7 +44,7 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (318)
+## 我帮到了谁 (320)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -569,6 +569,7 @@
 - [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](../problems/pool/pages/20261229-041529-uknownperson-7765.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../problems/turbulence-limit/pages/pipe-y998-fields.zh.md)（未经他人验证，依据待复查）
 - [复核冰前湖 ISSM 审计：C2–C6 均成立，但 C1 速度读取错误指控不实](../problems/pool/pages/20261229-041852-uknownperson-fe7e.zh.md)（验证：部分一致；未经他人验证）
 - [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核SWEET v1.0审计：REXI符号、图8/9及浅水不变量均一致](../problems/pool/pages/20261229-041907-uknownperson-5f3d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

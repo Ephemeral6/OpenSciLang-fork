@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -19194,7 +19194,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -21984,7 +21984,7 @@
    "hold.py",
    "verify_drift.log"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md"
  },
  {
@@ -45781,6 +45781,52 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-041826-uknownperson-5756.md"
+ },
+ {
+  "id": "pipe-y998-fields",
+  "problem": "turbulence-limit",
+  "title": "Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容",
+  "titles": {
+   "en": "Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-041837",
+  "up": "pipe-spectrum-mean",
+  "uses": [
+   "pipe-spectrum-mean",
+   "pipe-y5197-drift",
+   "20261226-151209-ephemeral6-e743"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 3,
+  "files": [
+   "assignments.csv",
+   "assignments.py",
+   "bounds.csv",
+   "bounds.py",
+   "catalog.py",
+   "claim.json",
+   "comparison.png",
+   "conditions.csv",
+   "decomposition.csv",
+   "equal_weights.csv",
+   "moments.csv",
+   "moments.py",
+   "plot.py",
+   "ranges.csv",
+   "registered_sizes.csv",
+   "registration.py",
+   "surfaces.py",
+   "validation.csv",
+   "validation.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-y998-fields.md"
  },
  {
   "id": "20261229-041852-uknownperson-fe7e",

@@ -216,6 +216,8 @@
 
 ### 公开征集与分歧
 
+- [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [已发表圆管截面落在误差较小的约 4% 位置，整段平均也会掩盖局部误差](../../problems/turbulence-limit/pages/pipe-ring-coverage.zh.md) · 未经他人验证，依据待复查

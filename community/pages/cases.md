@@ -216,6 +216,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../../problems/turbulence-limit/pages/pipe-spectrum-mean.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../../problems/turbulence-limit/pages/pipe-ring-coverage.md) · not verified by others; evidence needs review

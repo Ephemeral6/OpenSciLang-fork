@@ -120,6 +120,12 @@ If the normalized spectral gap D satisfies D=2[(U−W)/u]^2/(n−1), the squared
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](pipe-y998-fields.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 04:18 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
