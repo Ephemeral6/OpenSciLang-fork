@@ -1,0 +1,37 @@
+Reb,recipe,sign_r,sign_t,status,lower,upper
+5300,as_is,-1,-1,bracketed,0.367452,0.367453
+5300,as_is,-1,1,bracketed,0.367463,0.367464
+5300,as_is,1,-1,bracketed,0.985465,0.985466
+5300,as_is,1,1,bracketed,0.98789,0.987891
+5300,swap,-1,-1,bracketed,0.367429,0.36743
+5300,swap,-1,1,bracketed,0.367371,0.367372
+5300,swap,1,-1,bracketed,0.979172,0.979173
+5300,swap,1,1,bracketed,0.980098,0.980099
+5300,drop,-1,-1,bracketed,0.367454,0.367455
+5300,drop,-1,1,bracketed,0.367463,0.367464
+5300,drop,1,-1,bracketed,0.985481,0.985482
+5300,drop,1,1,bracketed,0.987997,0.987998
+19000,as_is,-1,-1,bracketed,0.400167,0.400168
+19000,as_is,-1,1,bracketed,0.400166,0.400167
+19000,as_is,1,-1,bracketed,0.990956,0.990957
+19000,as_is,1,1,bracketed,0.997223,0.997224
+19000,swap,-1,-1,bracketed,0.400167,0.400168
+19000,swap,-1,1,bracketed,0.400163,0.400164
+19000,swap,1,-1,bracketed,0.99094,0.990941
+19000,swap,1,1,bracketed,0.997096,0.997097
+19000,drop,-1,-1,bracketed,0.400166,0.400167
+19000,drop,-1,1,bracketed,0.400167,0.400168
+19000,drop,1,-1,bracketed,0.990949,0.99095
+19000,drop,1,1,bracketed,0.997137,0.997138
+37700,as_is,-1,-1,nonpositive target,,
+37700,as_is,-1,1,nonpositive target,,
+37700,as_is,1,-1,nonpositive target,,
+37700,as_is,1,1,nonpositive target,,
+37700,swap,-1,-1,bracketed,0.489699,0.4897
+37700,swap,-1,1,bracketed,0.495791,0.495792
+37700,swap,1,-1,bracketed,0.291437,0.291438
+37700,swap,1,1,bracketed,0.292448,0.292449
+37700,drop,-1,-1,bracketed,0.982486,0.982487
+37700,drop,-1,1,bracketed,0.984243,0.984244
+37700,drop,1,-1,bracketed,0.411126,0.411127
+37700,drop,1,1,bracketed,0.411129,0.41113

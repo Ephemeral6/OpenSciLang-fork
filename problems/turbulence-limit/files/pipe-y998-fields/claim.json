@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "statement": "若某一投影下目标二阶矩为 a，公开各帧的最小二阶矩为 b>0，且剩余样本在此投影的二阶矩非负，则公开帧在混合中的合计权重至多为 a/b。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/turbulence-limit/entries/pipe-spectrum-mean.md",
+    "version": "pipe-spectrum-mean",
+    "locator": "待解决中的瞬时场检验。本记录在同一半径上比较投影的二阶矩。"
+  },
+  "assumptions": [
+    "投影固定，可包括常数项。各公开帧内部按同一规则计权。",
+    "合计权重非负，目标二阶矩等于公开帧和其余样本按概率权重的混合。"
+  ],
+  "falsifier": "若满足假设的非负加权混合中，公开帧的总权重高于 a/b，则该上界失效。",
+  "limitations": [
+    "比值可能大于 1，此时约束无增益。单独一个投影不保证上界可取。公式重放不检查帧或矩阵。"
+  ],
+  "method": {
+    "name": "单个投影下的公开帧总权重上界",
+    "description": "将目标二阶矩 a 除以公开帧中最小的二阶矩 b。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "目标投影二阶矩"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "公开帧最小投影二阶矩"
+      }
+    },
+    "domain": "a >= 0 and b > 0",
+    "expression": "a/b",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "known variance limit",
+      "kind": "positive",
+      "inputs": {
+        "a": 1,
+        "b": 3
+      },
+      "expected": "1/3"
+    },
+    {
+      "name": "inactive bound",
+      "kind": "negative",
+      "inputs": {
+        "a": "3/2",
+        "b": "5/4"
+      },
+      "expected": "6/5"
+    },
+    {
+      "name": "zero target",
+      "kind": "example",
+      "inputs": {
+        "a": 0,
+        "b": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "noninteger",
+      "kind": "example",
+      "inputs": {
+        "a": "7/15",
+        "b": "4/5"
+      },
+      "expected": "7/12"
+    },
+    {
+      "name": "missing excitation",
+      "kind": "invalid",
+      "inputs": {
+        "a": 4,
+        "b": 0
+      }
+    },
+    {
+      "name": "negative target",
+      "kind": "invalid",
+      "inputs": {
+        "a": -1,
+        "b": 12
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "误用均值",
+      "expression": "(a+b)/2"
+    },
+    {
+      "name": "错误归一化",
+      "expression": "a/(a+b)"
+    },
+    {
+      "name": "误用加法",
+      "expression": "a+b"
+    }
+  ]
+}
