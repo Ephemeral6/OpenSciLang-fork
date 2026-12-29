@@ -94,7 +94,7 @@
 | [How does cloud-radiative heating over the North Atlantic change with grid spacing, convective parameterization, and mic…](https://doi.org/10.5194/gmd-16-3535-2023) | [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](legacy-8a130eda731d.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [How does the lifetime of detrained cirrus impact the high-cloud radiative effect in the tropics?](https://doi.org/10.5194/acp-25-5617-2025) | [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](legacy-f4e7a97cc242.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Hygroscopic growth obscures actual variation in anthropogenic aerosol optical depth over central China during 2010–2024](https://doi.org/10.5194/acp-26-4937-2026) | [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](legacy-905d967f5bda.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Ice crystal complexity leads to weaker ice cloud radiative heating in idealized single-column simulations](https://doi.org/10.5194/acp-25-8943-2025) | [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](legacy-6a171ad4578e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Ice crystal complexity leads to weaker ice cloud radiative heating in idealized single-column simulations](https://doi.org/10.5194/acp-25-8943-2025) | [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](legacy-6a171ad4578e.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Ice speed of a Greenlandic tidewater glacier modulated by tide, melt, and rain](https://doi.org/10.5194/tc-19-525-2025) | [Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小](legacy-931117952019.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Identification of soil-cooling rains in southern France from soil temperature and soil moisture observations](https://doi.org/10.5194/acp-19-5005-2019) | [把 5 厘米深处测得的增湿量均匀套用到表层 10 厘米，两个案例的 12 分钟储水增量均比整场降水多 3.5 毫米](legacy-9442deddb987.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Impact of the Indian Ocean sea surface temperature on the Southern Hemisphere middle atmosphere](https://doi.org/10.5194/acp-26-1021-2026) | [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](legacy-5e0c06afb17f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -120,7 +120,7 @@
 | [Long-term variations in actual evapotranspiration over the Tibetan Plateau](https://doi.org/10.5194/essd-13-3513-2021) | [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](legacy-be0220429f34.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Meteorological drivers of the low-cloud radiative feedback pattern effect and its uncertainty](https://doi.org/10.5194/acp-26-4289-2026) | [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](legacy-d39ada33bbbb.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Modelling seismic ground motion and its uncertainty in different tectonic contexts: challenges and application to the 2…](https://doi.org/10.5194/nhess-24-1795-2024) | [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](legacy-e51f6d70a23e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Modelling the effects of proglacial lake filling and drainage on lake-terminating glacier dynamics](https://doi.org/10.5194/tc-20-6747-2026) | [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](legacy-44965f2b9828.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Modelling the effects of proglacial lake filling and drainage on lake-terminating glacier dynamics](https://doi.org/10.5194/tc-20-6747-2026) | [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](legacy-44965f2b9828.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Multi-layer retrieval of aerosol optical depth in the troposphere using SEVIRI data: a case study of the European conti…](https://doi.org/10.5194/amt-18-1415-2025) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](legacy-1bf9b0b8eb71.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026) | [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](legacy-47b4a255eb46.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](legacy-1936f44365ff.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -317,10 +317,12 @@
 | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](20261229-041523-uknownperson-e1ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](20261229-041529-uknownperson-7765.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
 | [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](20261229-041530-uknownperson-792e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:15 |
+| [复核冰前湖 ISSM 审计：C2–C6 均成立，但 C1 速度读取错误指控不实](20261229-041852-uknownperson-fe7e.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 | [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](20261229-041858-uknownperson-1613.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](20261229-041919-uknownperson-7ecc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](20261229-042132-uknownperson-6483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 | [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](20261229-042133-uknownperson-77b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
+| [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](20261229-042234-uknownperson-03f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](20261229-042237-uknownperson-64d8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](20261229-042258-uknownperson-fb1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 

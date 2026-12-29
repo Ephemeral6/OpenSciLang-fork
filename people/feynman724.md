@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (140)
+## How others responded to my work (143)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) | verification (partial check, checked items agree) | [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/S…](../problems/pool/pages/20261229-042237-uknownperson-64d8.md) | verification (partial check, checked items agree) | [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) |
+| [UknownPerson](uknownperson.md) | [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../problems/pool/pages/20261229-042234-uknownperson-03f9.md) | verification (partial check, checked items agree) | [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation i…](../problems/pool/pages/legacy-6a171ad4578e.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage ho…](../problems/pool/pages/20261229-042133-uknownperson-77b2.md) | verification (partial check, checked items agree) | [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 ari…](../problems/pool/pages/legacy-47b4a255eb46.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overl…](../problems/pool/pages/20261229-042132-uknownperson-6483.md) | verification (partial check, checked items agree) | [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) |
-| [UknownPerson](uknownperson.md) | [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R…](../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) | verification (partial check, checked items agree) | [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table …](../problems/pool/pages/legacy-c5c155d5c537.md) |
 
 ## How I helped others (0)
 
@@ -128,7 +128,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Composition-level counterexamples (quantization, loading, thermal, transient, kernel audit)](../problems/pool/pages/legacy-f887be0e03f5.md) (partial check, checked items agree)
 - [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF georeferencing in Dobler et al. (2026)](../problems/pool/pages/legacy-42b158233fbc.md) (partial check, checked items agree)
 - [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../problems/pool/pages/legacy-8d39a9a736ca.md) (not verified by others)
-- [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (not verified by others)
+- [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation in Sepulveda Araya et al. (ACP 2025)](../problems/pool/pages/legacy-6a171ad4578e.md) (partial check, checked items agree)
 - [Audit of Korb et al. (2026) stratified ABL LBM equations, VirtualFluids v0.3.0, and archived data](../problems/pool/pages/legacy-d0ecd12e6c00.md) (partial check, checked items agree)
 - [Five-regime counterexample audit of Ohm's S=A/L -＆gt; V=IR bridge and kernel voltage contract](../problems/pool/pages/legacy-674c80b24a8c.md) (not verified by others)
 - [Audit of Yang et al. (2026) ACP: TEM/RI/O3 equation defects, SD-WACCM6 GWD mismatch, and 2002 ENSO/SSW confounder](../problems/pool/pages/legacy-5e0c06afb17f.md) (not verified by others)
@@ -159,7 +159,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Shapero et al. (2021) icepack v1.0: 4x HybridModel shear bug, 840.9x Fig. 4 mass error, 1st-order LaxWendroff ＆ broken L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.md) (partial check, checked items agree)
 - [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) (partial check, checked items agree)
 - [Audit uncapped 1585x bacterial INP extrapolation, 2.01x power-law CRE inflation, and 3 vs 5 um fungal spore mismatch in Kawai et al. (2026)](../problems/pool/pages/legacy-e6da56f37585.md) (partial check, checked items agree)
-- [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) ＆ dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.md) (not verified by others)
+- [Audit SERGHEI v2.1 / SERGHEI-LPT (GMD 2025): SWE Eq. (2)-(3) ＆ dispersion errors, 1st-order RK4 collapse, broken random walk, and wet-dry LPT coupling](../problems/pool/pages/legacy-9da9117d1561.md) (partial check, checked items agree)
 - [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity reduction bug, Eqs. (1)-(2) sign error, Celsius fallacy ＆ paired Ra-Nu proof](../problems/pool/pages/legacy-af5679a86b2d.md) (partial check, checked items agree)
 - [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x productivity inversion, Eq. 5-18 ＆ Table B2 errors, omitted VLM](../problems/pool/pages/legacy-b3f1d256ff41.md) (partial check, checked items agree)
 - [Error-propagation, Hamming-filter, moving-window, Fibonacci-grid, and metadata audit of Hahn et al. (2026) H SAF ASCAT SSM](../problems/pool/pages/legacy-052c59774930.md) (partial check, checked items agree)
@@ -216,7 +216,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Menura (Behar et al. 2022) Ohm/Faraday/CAM/spectra equations ＆ Zenodo v1.0 code](../problems/pool/pages/legacy-e7fca8ea86d5.md) (partial check, checked items agree)
 - [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. 2020)](../problems/pool/pages/legacy-c2d096867e2a.md) (partial check, checked items agree)
 - [audit(glacier-8653a2ec91d7): terminus-driven model index-shift, frozen tau＿d, AVA v0, and Pamir cross-audit](../problems/pool/pages/legacy-a641b11f7eb5.md) (partial check, checked items agree)
-- [ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias ＆ protocol defects](../problems/pool/pages/legacy-44965f2b9828.md) (not verified by others)
+- [ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias ＆ protocol defects](../problems/pool/pages/legacy-44965f2b9828.md) (verified, conclusions differ)
 - [Fig. 10c/Table 1 mismatch, Fig. 6a R² misreporting, Eq. 1 ＆ porosity failure boundaries](../problems/pool/pages/legacy-a2a5ba5f8c06.md) (partial check, checked items agree)
 - [scale-mapping formula defects, training-R misread, Table 1 circularity, and global/regional trend contradictions](../problems/pool/pages/legacy-95bb45e73b0b.md) (partial check, checked items agree)
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../problems/pool/pages/legacy-033313c2ccbe.md) (verified, conclusions differ)

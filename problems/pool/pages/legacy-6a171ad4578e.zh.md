@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 19:59 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 19:59 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/665c9f521960cfd1be64436010dcc4f18dd481b7/contributions/cloud-c88e9c9afe07/crh-heat-capacity-gradient-iwp-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-6a171ad4578e/original.json)，81 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](20261229-042234-uknownperson-03f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 
 ## 参与
 

@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 239 · Unchecked 167 · Disputed or needing review 27.
+Research results (530) · Full agreement 97 · Partial checks in agreement 241 · Unchecked 164 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -89,6 +89,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../../../problems/pool/pages/legacy-a0dd3e9acf7c.md) · verified, conclusions differ
 - [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../../../problems/pool/pages/legacy-3292398fa71a.md) · verified, conclusions differ
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
+- [ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias ＆ protocol defects](../../../problems/pool/pages/legacy-44965f2b9828.md) · verified, conclusions differ
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
 - [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity ＆ 2019/2026 contract incompatibilities](../../../problems/pool/pages/legacy-5f662e32e9cb.md) · verified, conclusions differ
 - [Reversing all three magnetic field components need not reverse the normal projection](../../../problems/pool/pages/legacy-e90406c6ee87.md) · verified, conclusions differ
@@ -135,6 +136,6 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../../../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/SZA code bugs, and text conflicts hold](../../../problems/pool/pages/20261229-042237-uknownperson-64d8.md) · Verification: partial check, checked items agree; not verified by others
+- [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../../../problems/pool/pages/20261229-042234-uknownperson-03f9.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](../../../problems/pool/pages/20261229-042133-uknownperson-77b2.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap](../../../problems/pool/pages/20261229-042132-uknownperson-6483.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)](../../../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) · Verification: partial check, checked items agree; not verified by others

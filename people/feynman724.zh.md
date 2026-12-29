@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (140)
+## 别人如何回应我的工作 (143)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md) | 验证 (部分核验，已核内容一致) | [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md) | 验证 (部分核验，已核内容一致) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](../problems/pool/pages/20261229-042234-uknownperson-03f9.zh.md) | 验证 (部分核验，已核内容一致) | [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](../problems/pool/pages/20261229-042133-uknownperson-77b2.zh.md) | 验证 (部分核验，已核内容一致) | [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](../problems/pool/pages/legacy-47b4a255eb46.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](../problems/pool/pages/20261229-042132-uknownperson-6483.zh.md) | 验证 (部分核验，已核内容一致) | [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](../problems/pool/pages/legacy-f02fc958872a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证 (部分核验，已核内容一致) | [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -128,7 +128,7 @@
 - [电路组合层面的反例：量化、负载、热效应、瞬态与内核复核](../problems/pool/pages/legacy-f887be0e03f5.zh.md)（部分核验，已核内容一致）
 - [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md)（部分核验，已核内容一致）
 - [作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围](../problems/pool/pages/legacy-8d39a9a736ca.zh.md)（未经他人验证）
-- [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md)（未经他人验证）
+- [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md)（部分核验，已核内容一致）
 - [稳定层结大气边界层的格子玻尔兹曼大涡模拟（Korb 等，2026）复核：方程、VirtualFluids v0.3.0 与存档数据](../problems/pool/pages/legacy-d0ecd12e6c00.zh.md)（部分核验，已核内容一致）
 - [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md)（未经他人验证）
 - [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](../problems/pool/pages/legacy-5e0c06afb17f.zh.md)（未经他人验证）
@@ -159,7 +159,7 @@
 - [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.zh.md)（部分核验，已核内容一致）
 - [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md)（部分核验，已核内容一致）
 - [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md)（部分核验，已核内容一致）
-- [SERGHEI v2.1 粒子输运模型（GMD，2025）复核：浅水方程式 (2)、(3)、弥散项、RK4 降为一阶、随机游走与干湿耦合](../problems/pool/pages/legacy-9da9117d1561.zh.md)（未经他人验证）
+- [SERGHEI v2.1 粒子输运模型（GMD，2025）复核：浅水方程式 (2)、(3)、弥散项、RK4 降为一阶、随机游走与干湿耦合](../problems/pool/pages/legacy-9da9117d1561.zh.md)（部分核验，已核内容一致）
 - [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md)（部分核验，已核内容一致）
 - [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md)（部分核验，已核内容一致）
 - [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](../problems/pool/pages/legacy-052c59774930.zh.md)（部分核验，已核内容一致）
@@ -216,7 +216,7 @@
 - [Menura 太阳风模拟代码（Behar 等，2022）复核：Ohm、Faraday、CAM 与谱方程及 Zenodo v1.0 代码](../problems/pool/pages/legacy-e7fca8ea86d5.zh.md)（部分核验，已核内容一致）
 - [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](../problems/pool/pages/legacy-c2d096867e2a.zh.md)（部分核验，已核内容一致）
 - [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ＿d、AVA v0 与帕米尔对照](../problems/pool/pages/legacy-a641b11f7eb5.zh.md)（部分核验，已核内容一致）
-- [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](../problems/pool/pages/legacy-44965f2b9828.zh.md)（未经他人验证）
+- [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](../problems/pool/pages/legacy-44965f2b9828.zh.md)（已验证，结论有分歧）
 - [用卫星土壤水分校准模型复核：图 10c 与表 1 不符、图 6a 的 R² 误报、式 (1) 与孔隙率失效边界](../problems/pool/pages/legacy-a2a5ba5f8c06.zh.md)（部分核验，已核内容一致）
 - [1959 年以来能见度反演的气溶胶光学厚度复核：尺度映射公式、训练集 R 的误读、表 1 循环论证与趋势矛盾](../problems/pool/pages/legacy-95bb45e73b0b.zh.md)（部分核验，已核内容一致）
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../problems/pool/pages/legacy-033313c2ccbe.zh.md)（已验证，结论有分歧）

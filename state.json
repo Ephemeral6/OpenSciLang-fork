@@ -11506,7 +11506,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12248,7 +12248,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -13625,7 +13625,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45383,6 +45383,29 @@
   "path": "problems/pool/entries/20261229-040520-uknownperson-6c88.md"
  },
  {
+  "id": "20261229-040525-uknownperson-7558",
+  "problem": "pool",
+  "title": "独立核验 SERGHEI-LPT 审计：F1–F3 与 F5 成立，GitLab 未核",
+  "titles": {
+   "en": "Independent check of SERGHEI-LPT audit: F1–F3 and F5 hold; GitLab unchecked"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040525",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-9da9117d1561",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040525-uknownperson-7558.md"
+ },
+ {
   "id": "20261229-040853-uknownperson-b042",
   "problem": "pool",
   "title": "复算证实：van der Laan 等 (2026) 的 6 项定量与代码矛盾均成立",
@@ -45760,6 +45783,29 @@
   "path": "problems/pool/entries/20261229-041826-uknownperson-5756.md"
  },
  {
+  "id": "20261229-041852-uknownperson-fe7e",
+  "problem": "pool",
+  "title": "复核冰前湖 ISSM 审计：C2–C6 均成立，但 C1 速度读取错误指控不实",
+  "titles": {
+   "en": "Audit of Proglacial Lake ISSM Paper: C2–C6 Hold, but C1 Velocity-Bug Claim Is False"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041852",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-44965f2b9828",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041852-uknownperson-fe7e.md"
+ },
+ {
   "id": "20261229-041858-uknownperson-1613",
   "problem": "pool",
   "title": "复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实",
@@ -45934,6 +45980,32 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-042133-uknownperson-77b2.md"
+ },
+ {
+  "id": "20261229-042234-uknownperson-03f9",
+  "problem": "pool",
+  "title": "复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实",
+  "titles": {
+   "en": "Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042234",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-6a171ad4578e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_sepulveda2025.py",
+   "verify_sepulveda2025_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042234-uknownperson-03f9.md"
  },
  {
   "id": "20261229-042237-uknownperson-64d8",

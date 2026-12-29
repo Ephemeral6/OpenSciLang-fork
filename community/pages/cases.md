@@ -117,6 +117,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
   - Compare the record and its verification. Where do the results first diverge?
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
+- [ISSM lake velocity bug, Budd Eq.(1), marine-fjord bias ＆ protocol defects](../../problems/pool/pages/legacy-44965f2b9828.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity ＆ 2019/2026 contract incompatibilities](../../problems/pool/pages/legacy-5f662e32e9cb.md) · verified, conclusions differ

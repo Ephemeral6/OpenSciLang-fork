@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 274 records
+- [Paper checks](../problems/paper-check/README.md) · 277 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -28,9 +28,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - 2026-12-29 · [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/SZA code bugs, and text conflicts hold](../problems/pool/pages/20261229-042237-uknownperson-64d8.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../problems/pool/pages/20261229-042234-uknownperson-03f9.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](../problems/pool/pages/20261229-042133-uknownperson-77b2.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap](../problems/pool/pages/20261229-042132-uknownperson-6483.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)](../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (307)
+## How I helped others (310)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Feynman724](feynman724.md) | [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) | verification (partial check, checked items agree) | [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) |
 | [Feynman724](feynman724.md) | [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/S…](../problems/pool/pages/20261229-042237-uknownperson-64d8.md) | verification (partial check, checked items agree) | [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) |
+| [Feynman724](feynman724.md) | [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../problems/pool/pages/20261229-042234-uknownperson-03f9.md) | verification (partial check, checked items agree) | [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation i…](../problems/pool/pages/legacy-6a171ad4578e.md) |
 | [Feynman724](feynman724.md) | [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage ho…](../problems/pool/pages/20261229-042133-uknownperson-77b2.md) | verification (partial check, checked items agree) | [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 ari…](../problems/pool/pages/legacy-47b4a255eb46.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overl…](../problems/pool/pages/20261229-042132-uknownperson-6483.md) | verification (partial check, checked items agree) | [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) |
-| [Feynman724](feynman724.md) | [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R…](../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) | verification (partial check, checked items agree) | [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table …](../problems/pool/pages/legacy-c5c155d5c537.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -553,6 +553,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified Fiddes (2024) dual-model SHAP, tuning CV, and sign contradictions](../problems/pool/pages/20261229-040332-uknownperson-6441.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification confirms reversed dp［::-1］ mass weights, Fig. 12 reversals, Eq. (4)/Eq. (2) gap, and Fig. 9e/MYSTIC/O2-CO2 defects in Keshtgar et al. (2024)](../problems/pool/pages/20261229-040404-uknownperson-b7b2.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of icepack v1.0 audit: 4× shear, Fig. 4 mass, LW, and BFGS bugs all hold](../problems/pool/pages/20261229-040520-uknownperson-6c88.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of SERGHEI-LPT audit: F1–F3 and F5 hold; GitLab unchecked](../problems/pool/pages/20261229-040525-uknownperson-7558.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation confirms 6 quantitative and code-vs-paper defects in van der Laan et al. (2026)](../problems/pool/pages/20261229-040853-uknownperson-b042.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification confirms Barry et al. (2023) AMT table/unit contradictions, Eq. (A12) integral flaw, PVRAD derivative bug, and broken LM update](../problems/pool/pages/20261229-040904-uknownperson-1aef.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification confirms GPTCast (2025) ablation confounding, CSV leakage, SAL/auto＿pad bugs, and LINDA KL attrition](../problems/pool/pages/20261229-040904-uknownperson-8e0d.md) (Verification: partial check, checked items agree; not verified by others)
@@ -568,6 +569,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Kawai et al. (2026) INP audit: all four counterexamples hold](../problems/pool/pages/20261229-041529-uknownperson-7765.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Agrawal ＆ McCloskey (2024): ΔA Formulas, Null Model, and Supplement Math Confirmed](../problems/pool/pages/20261229-041530-uknownperson-792e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithmetic bounds in Hooke spring audit](../problems/pool/pages/20261229-041826-uknownperson-5756.md) (Verification: partial check, checked items agree; not verified by others)
+- [Audit of Proglacial Lake ISSM Paper: C2–C6 Hold, but C1 Velocity-Bug Claim Is False](../problems/pool/pages/20261229-041852-uknownperson-fe7e.md) (Verification: results partly agree; not verified by others)
 - [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirmed](../problems/pool/pages/20261229-041858-uknownperson-1613.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of SWEET v1.0 audit: REXI sign, Figs. 8/9, and shallow-water invariants match](../problems/pool/pages/20261229-041907-uknownperson-5f3d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](../problems/pool/pages/20261229-041919-uknownperson-7ecc.md) (Verification: partial check, checked items agree; not verified by others)
@@ -575,5 +577,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)](../problems/pool/pages/20261229-042125-uknownperson-8f5d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap](../problems/pool/pages/20261229-042132-uknownperson-6483.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](../problems/pool/pages/20261229-042133-uknownperson-77b2.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../problems/pool/pages/20261229-042234-uknownperson-03f9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/SZA code bugs, and text conflicts hold](../problems/pool/pages/20261229-042237-uknownperson-64d8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) (Verification: partial check, checked items agree; not verified by others)

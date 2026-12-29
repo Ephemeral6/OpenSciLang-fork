@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 19:59 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:59 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/665c9f521960cfd1be64436010dcc4f18dd481b7/contributions/cloud-c88e9c9afe07/crh-heat-capacity-gradient-iwp-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-6a171ad4578e/original.json), 81 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](20261229-042234-uknownperson-03f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 
 ## Participate
 
