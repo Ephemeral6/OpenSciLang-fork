@@ -1,0 +1,61 @@
+PDF bytes: 5328882, SHA-256: 425706856c25d573f7323a88f8296045e21cb3dd617435d8a964ed2813e5cb3a
+Fig. 5 RGB bytes: 4523445, SHA-256: 7308bd34c9a9e6d734d15dc80c504e900e1505628acc907f1d14d73251af50da
+=== 1. Independent Fig. 5 Digitization ===
+Panel a: 8.1571 px/pp (1 px = 0.123 pp), max tick resid = 0.238 px
+  5a 4:1 pH 6.8: cx=183, y_top=424.62 -> 6.02%
+  5a 4:1 pH 7.5: cx=208, y_top=342.70 -> 16.07%
+  5a 3:1 pH 6.8: cx=309, y_top=392.16 -> 10.00%
+  5a 3:1 pH 7.5: cx=334, y_top=228.49 -> 30.07%
+  5a 2:1 pH 6.8: cx=435, y_top=351.31 -> 15.01%
+  5a 2:1 pH 7.5: cx=460, y_top=244.72 -> 28.08%
+  5a 1:1 pH 6.8: cx=561, y_top=228.69 -> 30.04%
+  5a 1:1 pH 7.5: cx=586, y_top=212.27 -> 32.06%
+
+Panel b: 3.3964 px/pp (1 px = 0.294 pp), max tick resid = 0.286 px
+  5b 4:1 pH 6.8: F=77.86%, M=3.23%, A=5.78%, sum=86.86%, unplotted=13.14%
+  5b 4:1 pH 7.5: F=9.84%, M=7.11%, A=15.79%, sum=32.74%, unplotted=67.26%
+  5b 3:1 pH 6.8: F=59.88%, M=4.13%, A=9.87%, sum=73.88%, unplotted=26.12%
+  5b 3:1 pH 7.5: F=0.00%, M=4.89%, A=29.90%, sum=34.79%, unplotted=65.21%
+  5b 2:1 pH 6.8: F=19.83%, M=10.07%, A=14.90%, sum=44.81%, unplotted=55.19%
+  5b 2:1 pH 7.5: F=0.00%, M=9.89%, A=27.88%, sum=37.78%, unplotted=62.22%
+  5b 1:1 pH 6.8: F=17.80%, M=8.24%, A=29.73%, sum=55.76%, unplotted=44.24%
+  5b 1:1 pH 7.5: F=0.00%, M=6.01%, A=31.76%, sum=37.78%, unplotted=62.22%
+
+Panel c: 10.2000 px/pp (1 px = 0.098 pp), max tick resid = 0.000 px
+  5c HCO3 4:1: cx=196, y_top=956.51 -> 5.98%
+  5c HCO3 1:1: cx=224, y_top=691.29 -> 31.98%
+  5c PO4  4:1: cx=364, y_top=966.59 -> 4.99%
+  5c PO4  1:1: cx=392, y_top=813.66 -> 19.98%
+  5c Cl   4:1: cx=533, y_top=925.71 -> 9.00%
+  5c Cl   1:1: cx=560, y_top=895.30 -> 11.98%
+
+Internal discrepancy (Cu:Fe 1:1, HCO3-, pH 6.8): 5a=30.04% vs 5c=31.98% (diff=+1.94 pp)
+
+=== 2. Exact Fraction Models M1-M4 (22 targets) ===
+  Worked example 5b 3:1 pH 7.5: Ac=299/8000, EtOH=1/400, molar Ac/EtOH=299/20, FE Ac/EtOH=299/30, M4 J=1000/299
+All 22 targets passed exact C, e-, FE=1, Ac/EtOH=(2/3)r_Ac/r_EtOH, M1==M2, and M4 9/10 scaling!
+  Min M1 HER FE: 0.0377 (5a 4:1 pH6.8)
+  Min M3 CO+CH4 FE: 0.0278 (5a 4:1 pH6.8)
+
+=== 3. Exact pH Thresholds t* = x(6.8)/x(7.5) & Model Comparisons ===
+  5a 4:1: x6.8=3/50, x7.5=161/1000, t* = 60/161 (0.3727)
+  5a 3:1: x6.8=1/10, x7.5=301/1000, t* = 100/301 (0.3322)
+  5a 2:1: x6.8=3/20, x7.5=281/1000, t* = 150/281 (0.5338)
+  5a 1:1: x6.8=3/10, x7.5=321/1000, t* = 100/107 (0.9346)
+  5b 4:1: x6.8=29/500, x7.5=79/500, t* = 29/79 (0.3671)
+  5b 3:1: x6.8=99/1000, x7.5=299/1000, t* = 99/299 (0.3311)
+  5b 2:1: x6.8=149/1000, x7.5=279/1000, t* = 149/279 (0.5341)
+  5b 1:1: x6.8=297/1000, x7.5=159/500, t* = 99/106 (0.9340)
+M3 (p_formate, HER, 1-q all fall): 8/8
+M4 (abs HER & formate currents fall): 8/8
+
+=== 4. Replicate-Averaging Analysis ===
+  Synthetic 1:1: mean j_Ac pH6.8=1501/5000, pH7.5(neg)=4309/15000, pH7.5(pos)=5309/15000
+    pH7.5 arith mean FE=1603/5000 (0.3206), charge-weighted FE=4309/15000 (0.2873) < 0.3002
+    synthetic pH7.5 pop CV_J=0.4082, sd_x=0.0816
+  Illustrative 5a threshold intervals (CV_J=0.10, sd_x=0.02):
+    4:1: [0.356, 0.390] (width=0.034)
+    3:1: [0.323, 0.341] (width=0.018)
+    2:1: [0.523, 0.545] (width=0.022)
+    1:1: [0.923, 0.947] (width=0.024)
+  4:1-like counterexample: mean J ratio=3/5, mean j_Ac pH6.8=0.080, pH7.5(neg)=0.076, pH7.5(pos)=0.116
