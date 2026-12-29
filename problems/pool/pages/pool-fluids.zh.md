@@ -34,7 +34,7 @@
 | [Eddy-driven effects on solute transport in porous media](https://doi.org/10.5194/hess-30-2557-2026) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ_m 与表 2](legacy-dfe8746052bd.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Effect of Heat Source Placement on Natural Convection from Cylindrical Surfaces](https://doi.org/10.3390/en13174334) | [固定瑞利数和边界条件，仅调整水平圆柱与左壁的距离](legacy-98675ba2e1b4.zh.md) | 反例 | 部分核验，已核内容一致 | UknownPerson |
 | [Effective Rheology of Bi-viscous Non-newtonian Fluids in Porous Media](https://doi.org/10.3389/fphy.2019.00225) | [局部阈值直方图相同的双黏性流动网络，跨支路重新分配阈值可改变中间压差下的总流量，同一支路内换序则无影响](legacy-6f55fd5b18c0.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
-| [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](legacy-c2f83264f1dd.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Effects of Velocity and Permeability on Tracer Dispersion in Porous Media](https://doi.org/10.3390/app11104411) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](legacy-c2f83264f1dd.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Evaluation of the lattice Boltzmann method for wind modelling in complex terrain](https://doi.org/10.5194/wes-5-1507-2020) | [复杂地形风场的格子玻尔兹曼模拟（Schubiger 等，2020）复核：式 (4) 质量损失、表 2 与表 3 矛盾及代码错误](legacy-c2d096867e2a.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Evolution of small-scale turbulence at large Richardson numbers](https://doi.org/10.5194/npg-31-219-2024) | [分层湍流模型方程的逐项核对](legacy-077ecedbabeb.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Exact Solutions for Gravity-Segregated Flows in Porous Media](https://doi.org/10.3390/math10142455) | [矩形通道中的流层在随动系向两侧扩展，实验室系左缘却在 t = 1 时到达 x = −2 后折返](legacy-d725221dc91f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
@@ -138,6 +138,7 @@
 | [复核 Korb 等 (2026)：F16、iMEM、高斯山、VirtualFluids 与表 D1 矛盾获证实](20261229-041427-uknownperson-55c6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:14 |
 | [独立复核SWEET v1.0审计：REXI符号、图8/9及浅水不变量均一致](20261229-041907-uknownperson-5f3d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](20261229-042125-uknownperson-8f5d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
+| [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](20261229-044056-uknownperson-d691.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 
 ## 参与
 

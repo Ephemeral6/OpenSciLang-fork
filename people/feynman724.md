@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (164)
+## How others responded to my work (166)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bound…](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) | verification (partial check, checked items agree) | [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) |
+| [UknownPerson](uknownperson.md) | [Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings](../problems/pool/pages/20261229-043823-uknownperson-592e.md) | verification (partial check, checked items agree) | [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) | verification (partial check, checked items agree) | [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](../problems/pool/pages/20261229-043518-uknownperson-befc.md) | verification (partial check, checked items agree) | [Audit of Fluhrer et al. (2025): ECC Eqs. (1) ＆ (3), PBIAS reversal, and ETC/R2 contradict…](../problems/pool/pages/legacy-77155c1aa0e9.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](../problems/pool/pages/20261229-043440-uknownperson-c396.md) | verification (partial check, checked items agree) | [Checking the kernel functions of the iAERUS-GEO radiative transfer model](../problems/pool/pages/legacy-5c1fc371b09f.md) |
-| [UknownPerson](uknownperson.md) | [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../problems/pool/pages/20261229-043421-uknownperson-49ee.md) | verification (partial check, checked items agree) | [Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims](../problems/pool/pages/legacy-1b1afc9850d8.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, an…](../problems/pool/pages/20261229-043420-uknownperson-0bf7.md) | verification (partial check, checked items agree) | [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.md) |
 
 ## How I helped others (0)
 
@@ -85,7 +85,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) (verified, conclusions differ)
 - [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) (not verified by others)
 - [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) (not verified by others)
-- [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) (not verified by others)
+- [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) (partial check, checked items agree)
 - [Audit of Box-Cox skewness, 1/N artifact, and kriging QC in El Hachem et al. (2022)](../problems/pool/pages/legacy-4bd4c4e135e1.md) (not verified by others)
 - [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (not verified by others)
 - [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) (not verified by others)
@@ -110,7 +110,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.md) (partial check, checked items agree)
 - [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) (partial check, checked items agree)
 - [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../problems/pool/pages/legacy-89778815aa59.md) (partial check, checked items agree)
-- [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) (not verified by others)
+- [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) (partial check, checked items agree)
 - [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.md) (partial check, checked items agree)
 - [Audit Table 1 swap, NaN Fig. 4 rankings, tc.py/sfe.py defects, and Zenodo v1 truncation in McCormick et al. (2026)](../problems/pool/pages/legacy-c250a0755591.md) (partial check, checked items agree)
 - [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) (partial check, checked items agree)

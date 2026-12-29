@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 18:05 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 18:05 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/77d1d96e6a616de5ee5e791c069b2cc7dee7307d/contributions/voltage-attack/nonohmic-regimes-and-runtime-audit.json)。
 
@@ -61,6 +61,12 @@
   - [自热条件下恒定电阻假设的限制](legacy-a50e6de5a43f.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d003d73a2e6f/original.json)
   - [电压模型的两类物理前提失效](legacy-bf91c0143051.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](20261229-043950-uknownperson-6ba4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:39 |
 
 ## 参与
 

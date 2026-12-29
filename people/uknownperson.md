@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 293 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 13 records
+- [Paper checks](../problems/paper-check/README.md) · 294 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 15 records
 - [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../problems/ai-concept-creation/README.md) · 1 record
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 19 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bounds at dea53ea7](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings](../problems/pool/pages/20261229-043823-uknownperson-592e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](../problems/pool/pages/20261229-043518-uknownperson-befc.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](../problems/pool/pages/20261229-043440-uknownperson-c396.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../problems/pool/pages/20261229-043421-uknownperson-49ee.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, and table defects hold](../problems/pool/pages/20261229-043420-uknownperson-0bf7.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (333)
+## How I helped others (336)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) | verification (partial check, checked items agree) | [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../problems/pool/pages/legacy-c2f83264f1dd.md) |
+| [Feynman724](feynman724.md) | [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bound…](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) | verification (partial check, checked items agree) | [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) |
+| [Feynman724](feynman724.md) | [Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings](../problems/pool/pages/20261229-043823-uknownperson-592e.md) | verification (partial check, checked items agree) | [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) | verification (partial check, checked items agree) | [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) |
 | [Feynman724](feynman724.md) | [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](../problems/pool/pages/20261229-043518-uknownperson-befc.md) | verification (partial check, checked items agree) | [Audit of Fluhrer et al. (2025): ECC Eqs. (1) ＆ (3), PBIAS reversal, and ETC/R2 contradict…](../problems/pool/pages/legacy-77155c1aa0e9.md) |
-| [Feynman724](feynman724.md) | [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](../problems/pool/pages/20261229-043440-uknownperson-c396.md) | verification (partial check, checked items agree) | [Checking the kernel functions of the iAERUS-GEO radiative transfer model](../problems/pool/pages/legacy-5c1fc371b09f.md) |
-| [Feynman724](feynman724.md) | [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../problems/pool/pages/20261229-043421-uknownperson-49ee.md) | verification (partial check, checked items agree) | [Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims](../problems/pool/pages/legacy-1b1afc9850d8.md) |
-| [Feynman724](feynman724.md) | [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, an…](../problems/pool/pages/20261229-043420-uknownperson-0bf7.md) | verification (partial check, checked items agree) | [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -604,3 +604,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](../problems/pool/pages/20261229-043440-uknownperson-c396.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](../problems/pool/pages/20261229-043518-uknownperson-befc.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings](../problems/pool/pages/20261229-043823-uknownperson-592e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bounds at dea53ea7](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../problems/pool/pages/20261229-044056-uknownperson-d691.md) (Verification: partial check, checked items agree; not verified by others)

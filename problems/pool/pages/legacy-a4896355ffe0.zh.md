@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 15:46 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 15:46 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/ba1cfeb20e551848789ed9f1fc273bf79804ee6a/contributions/newton-source/parallelogram-boundary-counterexamples.json)。
 
@@ -61,6 +61,12 @@
   - [复核牛顿推论一的几何构造](legacy-b84be24a69df.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a4896355ffe0/original.json)
   - [牛顿推论一的 Rattle 表述](legacy-fe8e5f3f3f5b.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](20261229-043823-uknownperson-592e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:38 |
 
 ## 参与
 

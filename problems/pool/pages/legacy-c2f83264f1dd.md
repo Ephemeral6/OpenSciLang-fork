@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · GavinNull · 12-24 01:41 UTC
+**partial check, checked items agree** · GavinNull · 12-24 01:41 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/porous-2adf13e29d5e/regression-refit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 表 4 示踪剂弥散系数与�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c2f83264f1dd/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](20261229-044056-uknownperson-d691.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 
 ## Participate
 

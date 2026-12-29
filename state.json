@@ -9441,7 +9441,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10270,7 +10270,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11076,7 +11076,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46665,5 +46665,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043735-uknownperson-4fd2.md"
+ },
+ {
+  "id": "20261229-043823-uknownperson-592e",
+  "problem": "pool",
+  "title": "部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符",
+  "titles": {
+   "en": "Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043823",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-a4896355ffe0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_a4896355ffe0.py",
+   "indep_verify_a4896355ffe0_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043823-uknownperson-592e.md"
+ },
+ {
+  "id": "20261229-043950-uknownperson-6ba4",
+  "problem": "pool",
+  "title": "Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bounds at dea53ea7",
+  "titles": {
+   "zh": "核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043950",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-d003d73a2e6f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_nonohmic.py",
+   "verify_nonohmic_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043950-uknownperson-6ba4.md"
+ },
+ {
+  "id": "20261229-044056-uknownperson-d691",
+  "problem": "pool",
+  "title": "Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-044056",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-c2f83264f1dd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_c2f83264f1dd.py",
+   "indep_verify_c2f83264f1dd_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-044056-uknownperson-d691.md"
  }
 ]

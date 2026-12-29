@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 257 · Unchecked 148 · Disputed or needing review 28.
+Research results (530) · Full agreement 97 · Partial checks in agreement 258 · Unchecked 147 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 97 · Partial checks in agreement 257 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../../../problems/pool/pages/legacy-b4c689839523.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) · Did not download the Zenodo ZIP archive or the De Bilt 2018 / Graz 7,986-day CSV datasets, so annual totals and all 15 Fig. 5 panel numbers were not recomputed; did not check jens…
+- **Latest counted check** · [Regression of tracer dispersion coefficients in Table 4 on permeability and velocity](../../../problems/pool/pages/legacy-c2f83264f1dd.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-044056-uknownperson-d691.md) · MDPI XML/PDF returned a JS-cookie anti-bot challenge page (respected and not bypassed) and Europe PMC returned 0 hits, so the primary PDF/HTML transcription of all 10 rows of Tabl…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../../../problems/pool/pages/20261229-044056-uknownperson-d691.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](../../../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](../../../problems/pool/pages/20261229-043518-uknownperson-befc.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](../../../problems/pool/pages/20261229-043440-uknownperson-c396.md) · Verification: partial check, checked items agree; not verified by others
 - [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../../../problems/pool/pages/20261229-043421-uknownperson-49ee.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, and table defects hold](../../../problems/pool/pages/20261229-043420-uknownperson-0bf7.md) · Verification: partial check, checked items agree; not verified by others

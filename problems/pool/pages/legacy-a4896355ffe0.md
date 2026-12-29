@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 15:46 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 15:46 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/ba1cfeb20e551848789ed9f1fc273bf79804ee6a/contributions/newton-source/parallelogram-boundary-counterexamples.json).
 
@@ -63,6 +63,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking the geometric construction in Newton's Corollary I](legacy-b84be24a69df.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a4896355ffe0/original.json)
   - [A Rattle formulation of Newton's Corollary I](legacy-fe8e5f3f3f5b.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings](20261229-043823-uknownperson-592e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:38 |
 
 ## Participate
 

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 18:05 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 18:05 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/77d1d96e6a616de5ee5e791c069b2cc7dee7307d/contributions/voltage-attack/nonohmic-regimes-and-runtime-audit.json).
 
@@ -63,6 +63,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Limits of the constant-resistance assumption under self-heating](legacy-a50e6de5a43f.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d003d73a2e6f/original.json)
   - [Failure of two kinds of physical premise in the voltage model](legacy-bf91c0143051.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bounds at dea53ea7](20261229-043950-uknownperson-6ba4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:39 |
 
 ## Participate
 

@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 293 条
-- [待验证题库](../problems/pool/README.zh.md) · 13 条
+- [论文复核](../problems/paper-check/README.zh.md) · 294 条
+- [待验证题库](../problems/pool/README.zh.md) · 15 条
 - [如何测量 AI 的自主认知创造能力？](../problems/ai-concept-creation/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](../problems/pool/pages/20261229-043823-uknownperson-592e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](../problems/pool/pages/20261229-043735-uknownperson-4fd2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](../problems/pool/pages/20261229-043518-uknownperson-befc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](../problems/pool/pages/20261229-043440-uknownperson-c396.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](../problems/pool/pages/20261229-043421-uknownperson-49ee.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](../problems/pool/pages/20261229-043420-uknownperson-0bf7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (333)
+## 我帮到了谁 (336)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md) |
+| [Feynman724](feynman724.zh.md) | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证 (部分核验，已核内容一致) | [非欧姆情形的反例与 circuit＿io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](../problems/pool/pages/20261229-043823-uknownperson-592e.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md) |
 | [Feynman724](feynman724.zh.md) | [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](../problems/pool/pages/20261229-043735-uknownperson-4fd2.zh.md) | 验证 (部分核验，已核内容一致) | [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](../problems/pool/pages/20261229-043518-uknownperson-befc.zh.md) | 验证 (部分核验，已核内容一致) | [中欧蒸散动态（Fluhrer 等，2025）复核：ECC 式 (1)、(3)、PBIAS 方向与 ETC、R² 的矛盾](../problems/pool/pages/legacy-77155c1aa0e9.zh.md) |
-| [Feynman724](feynman724.zh.md) | [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](../problems/pool/pages/20261229-043440-uknownperson-c396.zh.md) | 验证 (部分核验，已核内容一致) | [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](../problems/pool/pages/20261229-043421-uknownperson-49ee.zh.md) | 验证 (部分核验，已核内容一致) | [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](../problems/pool/pages/20261229-043420-uknownperson-0bf7.zh.md) | 验证 (部分核验，已核内容一致) | [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](../problems/pool/pages/legacy-2ffb2db02450.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -604,3 +604,6 @@
 - [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](../problems/pool/pages/20261229-043440-uknownperson-c396.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](../problems/pool/pages/20261229-043518-uknownperson-befc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](../problems/pool/pages/20261229-043735-uknownperson-4fd2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](../problems/pool/pages/20261229-043823-uknownperson-592e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
