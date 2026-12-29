@@ -1,0 +1,12 @@
+xc_0.json  AB u=(0.1000, 0.2500) h=(0.7500, 0.9000, 0.8500): certified lower bound -6.228846930  lay.py -6.228802915
+xc_1.json  BA u=(0.3333, 0.3333) h=(0.8165, 0.8165, 0.8165): certified lower bound -6.506101565  lay.py -6.506056022
+xc_2.json  BC u=(-0.2000, 0.4000) h=(0.7000, 1.1000, 0.9500): certified lower bound -4.620031203  lay.py -4.619973060
+xc_3.json  AA u=(0.3000, 0.0500) h=(1.0000, 0.8000, 1.2000): certified lower bound -5.965127856  lay.py -5.964997190
+crystal.py energy xc_0.json:
+energy per atom = -6.228803313 at scale 1.030055746 (floating point, not a proof)
+crystal.py energy xc_1.json:
+energy per atom = -6.506056479 at scale 1.026824823 (floating point, not a proof)
+crystal.py energy xc_2.json:
+energy per atom = -4.619973296 at scale 1.071031638 (floating point, not a proof)
+crystal.py energy xc_3.json:
+energy per atom = -5.964997430 at scale 0.993179490 (floating point, not a proof)

@@ -1,0 +1,38 @@
+1. point bounds (lower bound <= float model value)
+  9R: lb = -8.610843670  float = -8.610778871  diff = 6.48e-05
+  9R': lb = -8.610843670  float = -8.610778871  diff = 6.48e-05
+  FCC: lb = -8.610262610  float = -8.610199503  diff = 6.31e-05
+2. random boxes
+  AB box 0: lb = -7.560739  min sampled = -7.108676  gap = 4.52e-01
+  AB box 1: lb = -5.352899  min sampled = -4.170447  gap = 1.18e+00
+  AB box 2: lb = -6.950272  min sampled = -6.512981  gap = 4.37e-01
+  AB box 3: lb = -7.410019  min sampled = -7.340645  gap = 6.94e-02
+  AB box 4: lb = -7.545347  min sampled = -7.394923  gap = 1.50e-01
+  AB box 5: lb = -6.967702  min sampled = -6.627373  gap = 3.40e-01
+  BA box 0: lb = -7.402518  min sampled = -7.373219  gap = 2.93e-02
+  BA box 1: lb = -7.745394  min sampled = -7.679125  gap = 6.63e-02
+  BA box 2: lb = -7.617449  min sampled = -7.580279  gap = 3.72e-02
+  BA box 3: lb = -7.677204  min sampled = -7.131885  gap = 5.45e-01
+  BA box 4: lb = -7.741858  min sampled = -7.389808  gap = 3.52e-01
+  BA box 5: lb = -6.220479  min sampled = -5.823250  gap = 3.97e-01
+  BC box 0: lb = -5.032410  min sampled = -4.921424  gap = 1.11e-01
+  BC box 1: lb = -6.951150  min sampled = -6.942385  gap = 8.76e-03
+  BC box 2: lb = -7.907734  min sampled = -7.640553  gap = 2.67e-01
+  BC box 3: lb = -7.219209  min sampled = -7.213026  gap = 6.18e-03
+  BC box 4: lb = -10.876885  min sampled = -5.810535  gap = 5.07e+00
+  BC box 5: lb = -7.932771  min sampled = -7.742380  gap = 1.90e-01
+  AA box 0: lb = -4.836742  min sampled = -4.370959  gap = 4.66e-01
+  AA box 1: lb = -7.633484  min sampled = -5.478335  gap = 2.16e+00
+  AA box 2: lb = -6.926564  min sampled = -6.148552  gap = 7.78e-01
+  AA box 3: lb = -6.790804  min sampled = -4.753065  gap = 2.04e+00
+  AA box 4: lb = -7.940276  min sampled = -5.610553  gap = 2.33e+00
+  AA box 5: lb = -5.791147  min sampled = -5.265027  gap = 5.26e-01
+  BB box 0: lb = -5.192469  min sampled = -3.979341  gap = 1.21e+00
+  BB box 1: lb = -6.042057  min sampled = -5.039884  gap = 1.00e+00
+  BB box 2: lb = -6.282272  min sampled = -6.152385  gap = 1.30e-01
+  BB box 3: lb = -4.346679  min sampled = -4.204096  gap = 1.43e-01
+  BB box 4: lb = -5.476476  min sampled = -5.283797  gap = 1.93e-01
+  BB box 5: lb = -7.371286  min sampled = -7.034352  gap = 3.37e-01
+  30 boxes, smallest gap (sampled min - bound) = 6.18e-03  (must be > 0)
+3. negative control: box of half-width 1e-4 around 9R; target above E(9R)
+  lb = -8.610844363; certifies -8.6107 ? False (must be False); certifies T1 ? True

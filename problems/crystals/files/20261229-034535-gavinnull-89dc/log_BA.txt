@@ -1,0 +1,22 @@
+BA {'level': 0, 'n': 288, 'T2': 0, 'T1res': 0, 'FAIL': 0, 'split': 288, 't': 0.7}
+BA {'level': 1, 'n': 1152, 'T2': 0, 'T1res': 0, 'FAIL': 0, 'split': 1152, 't': 2.8}
+BA {'level': 2, 'n': 4262, 'T2': 72, 'T1res': 0, 'FAIL': 0, 'split': 4190, 't': 11.8}
+BA {'level': 3, 'n': 14890, 'T2': 434, 'T1res': 0, 'FAIL': 0, 'split': 14456, 't': 44.6}
+BA {'level': 4, 'n': 40239, 'T2': 3203, 'T1res': 0, 'FAIL': 0, 'split': 37036, 't': 140.5}
+BA {'level': 5, 'n': 93444, 'T2': 10802, 'T1res': 0, 'FAIL': 0, 'split': 82642, 't': 378.9}
+BA {'level': 6, 'n': 162618, 'T2': 42937, 'T1res': 0, 'FAIL': 0, 'split': 119681, 't': 796.7}
+BA {'level': 7, 'n': 228321, 'T2': 87122, 'T1res': 0, 'FAIL': 0, 'split': 141199, 't': 1404.7}
+BA {'level': 8, 'n': 268213, 'T2': 143162, 'T1res': 0, 'FAIL': 0, 'split': 125051, 't': 2145.1}
+BA {'level': 9, 'n': 241201, 'T2': 175468, 'T1res': 0, 'FAIL': 0, 'split': 65733, 't': 2838.8}
+BA {'level': 10, 'n': 128140, 'T2': 113350, 'T1res': 0, 'FAIL': 0, 'split': 14790, 't': 3207.4}
+BA {'level': 11, 'n': 28435, 'T2': 26580, 'T1res': 0, 'FAIL': 0, 'split': 1855, 't': 3297.4}
+BA {'level': 12, 'n': 3368, 'T2': 2381, 'T1res': 0, 'FAIL': 0, 'split': 987, 't': 3313.5}
+BA {'level': 13, 'n': 1881, 'T2': 1304, 'T1res': 0, 'FAIL': 0, 'split': 577, 't': 3323.9}
+BA {'level': 14, 'n': 955, 'T2': 533, 'T1res': 0, 'FAIL': 0, 'split': 422, 't': 3331.5}
+BA {'level': 15, 'n': 687, 'T2': 346, 'T1res': 0, 'FAIL': 0, 'split': 341, 't': 3337.6}
+BA {'level': 16, 'n': 668, 'T2': 426, 'T1res': 0, 'FAIL': 0, 'split': 242, 't': 3343.0}
+BA {'level': 17, 'n': 476, 'T2': 332, 'T1res': 0, 'FAIL': 0, 'split': 144, 't': 3347.3}
+BA {'level': 18, 'n': 229, 'T2': 145, 'T1res': 0, 'FAIL': 0, 'split': 84, 't': 3349.4}
+BA {'level': 19, 'n': 157, 'T2': 118, 'T1res': 0, 'FAIL': 0, 'split': 39, 't': 3351.4}
+BA {'level': 20, 'n': 78, 'T2': 78, 'T1res': 0, 'FAIL': 0, 'split': 0, 't': 3352.6}
+done BA complete 1219702 3352.6

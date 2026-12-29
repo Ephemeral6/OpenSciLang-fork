@@ -1,0 +1,6 @@
+AA {'level': 0, 'n': 288, 'T2': 0, 'T1res': 0, 'FAIL': 0, 'split': 288, 't': 1.1}
+AA {'level': 1, 'n': 1152, 'T2': 0, 'T1res': 0, 'FAIL': 0, 'split': 1152, 't': 4.6}
+AA {'level': 2, 'n': 4426, 'T2': 57, 'T1res': 0, 'FAIL': 0, 'split': 4369, 't': 18.2}
+AA {'level': 3, 'n': 15908, 'T2': 364, 'T1res': 0, 'FAIL': 0, 'split': 15544, 't': 75.7}
+AA {'level': 4, 'n': 42489, 'T2': 3698, 'T1res': 0, 'FAIL': 0, 'split': 38791, 't': 236.3}
+AA {'level': 5, 'n': 106365, 'T2': 12923, 'T1res': 0, 'FAIL': 0, 'split': 93442, 't': 654.7}

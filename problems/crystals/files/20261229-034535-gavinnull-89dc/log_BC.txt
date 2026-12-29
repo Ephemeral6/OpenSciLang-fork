@@ -1,0 +1,22 @@
+BC {'level': 0, 'n': 288, 'T2': 0, 'T1res': 0, 'FAIL': 0, 'split': 288, 't': 0.6}
+BC {'level': 1, 'n': 1152, 'T2': 0, 'T1res': 0, 'FAIL': 0, 'split': 1152, 't': 2.5}
+BC {'level': 2, 'n': 4262, 'T2': 72, 'T1res': 0, 'FAIL': 0, 'split': 4190, 't': 11.4}
+BC {'level': 3, 'n': 14890, 'T2': 434, 'T1res': 0, 'FAIL': 0, 'split': 14456, 't': 44.9}
+BC {'level': 4, 'n': 40241, 'T2': 3203, 'T1res': 0, 'FAIL': 0, 'split': 37038, 't': 141.2}
+BC {'level': 5, 'n': 93446, 'T2': 10801, 'T1res': 0, 'FAIL': 0, 'split': 82645, 't': 382.5}
+BC {'level': 6, 'n': 162625, 'T2': 42945, 'T1res': 0, 'FAIL': 0, 'split': 119680, 't': 807.5}
+BC {'level': 7, 'n': 228327, 'T2': 87131, 'T1res': 0, 'FAIL': 0, 'split': 141196, 't': 1420.4}
+BC {'level': 8, 'n': 268213, 'T2': 143118, 'T1res': 0, 'FAIL': 0, 'split': 125095, 't': 2162.7}
+BC {'level': 9, 'n': 241296, 'T2': 175507, 'T1res': 0, 'FAIL': 0, 'split': 65789, 't': 2851.6}
+BC {'level': 10, 'n': 128245, 'T2': 113393, 'T1res': 0, 'FAIL': 0, 'split': 14852, 't': 3224.5}
+BC {'level': 11, 'n': 28548, 'T2': 26630, 'T1res': 0, 'FAIL': 0, 'split': 1918, 't': 3315.6}
+BC {'level': 12, 'n': 3485, 'T2': 2441, 'T1res': 5, 'FAIL': 0, 'split': 1039, 't': 3332.8}
+BC {'level': 13, 'n': 1961, 'T2': 1304, 'T1res': 11, 'FAIL': 0, 'split': 646, 't': 3343.9}
+BC {'level': 14, 'n': 1063, 'T2': 528, 'T1res': 42, 'FAIL': 0, 'split': 493, 't': 3352.1}
+BC {'level': 15, 'n': 839, 'T2': 397, 'T1res': 26, 'FAIL': 0, 'split': 416, 't': 3359.5}
+BC {'level': 16, 'n': 807, 'T2': 446, 'T1res': 44, 'FAIL': 0, 'split': 317, 't': 3366.4}
+BC {'level': 17, 'n': 585, 'T2': 311, 'T1res': 41, 'FAIL': 0, 'split': 233, 't': 3371.6}
+BC {'level': 18, 'n': 424, 'T2': 121, 'T1res': 86, 'FAIL': 0, 'split': 217, 't': 3375.6}
+BC {'level': 19, 'n': 371, 'T2': 63, 'T1res': 160, 'FAIL': 0, 'split': 148, 't': 3379.5}
+BC {'level': 20, 'n': 288, 'T2': 93, 'T1res': 195, 'FAIL': 0, 'split': 0, 't': 3382.5}
+done BC complete 1221356 3382.5

@@ -1,0 +1,14 @@
+1. fourier_corr: NumPy result / mpmath value of the same formula (without the 1e-9 factor)
+  z=  2.0  f6=1.035e-04 rel.err +1.6e-16   f12=2.374e-05 rel.err -3.2e-16
+  z=  2.5  f6=2.481e-06 rel.err -3.7e-16   f12=2.465e-07 rel.err +2.8e-16
+  z=  3.0  f6=6.653e-08 rel.err +1.3e-15   f12=3.422e-09 rel.err +2.0e-15
+  z=  4.0  f6=5.894e-11 rel.err +2.1e-15   f12=1.113e-12 rel.err -7.9e-16
+  z=  6.0  f6=7.263e-17 rel.err +5.9e-15   f12=3.535e-19 rel.err -8.5e-16
+  z=  8.0  f6=1.218e-22 rel.err +6.4e-17   f12=2.332e-25 rel.err -1.2e-15
+  z= 10.0  f6=2.411e-28 rel.err +1.5e-15   f12=2.268e-31 rel.err +1.8e-15
+  largest relative deviation 5.9e-15 (margin 1e-9)
+2. Poisson part of eps at the 9R point (AB, u=(1/3,1/3), h=0.8164965809), P=16 setup
+  far layers 720 (|z|<10.0: 60);  Poisson part per atom: eps6 7.210e-06, eps12 7.707e-07
+  bound shift for a 1e-6 relative error of this part (lam >= 0.9158): 1.3e-11
+3. fractional powers and exp (margins 1e-13)
+  x**(1/6) and math.exp: largest relative deviation over 2000 samples 2.1e-16
