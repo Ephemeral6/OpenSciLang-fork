@@ -8,7 +8,7 @@
 ## 参与的课题
 
 - [论文复核](../problems/paper-check/README.zh.md) · 447 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 31 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 32 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 13 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
@@ -925,6 +925,7 @@
 - [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话](../problems/ai-concept-creation/pages/two-call-field-test.zh.md)（未经他人验证）
 - [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](../problems/pool/pages/20261229-085518-uknownperson-8d64.zh.md)（验证：部分一致；未经他人验证）
 - [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

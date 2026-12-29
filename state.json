@@ -55547,6 +55547,44 @@
   "path": "problems/pool/entries/20261229-085228-uknownperson-f128.md"
  },
  {
+  "id": "two-call-field-test",
+  "problem": "ai-concept-creation",
+  "title": "两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话",
+  "titles": {
+   "en": "A single session accounted for 12 of the 13 extra correct predictions with direct wiring advice on a two-call test"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-085340",
+  "up": "two-call-calibration",
+  "uses": [
+   "two-call-calibration",
+   "frontier-llm-blind-replication"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "count_text.py",
+   "development.json",
+   "guide.md",
+   "next.json",
+   "next.md",
+   "ratings.json",
+   "recheck.py",
+   "score_trial.py",
+   "sealed.json",
+   "sessions.json",
+   "three.py",
+   "validate_three.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/two-call-field-test.md"
+ },
+ {
   "id": "20261229-085427-uknownperson-f095",
   "problem": "pool",
   "title": "独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）",

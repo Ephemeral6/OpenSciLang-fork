@@ -58,6 +58,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [independent.py](../files/two-call-calibration/independent.py), 3 KB
 - [make_tasks.py](../files/two-call-calibration/make_tasks.py), 10 KB
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [A single session accounted for 12 of the 13 extra correct predictions with direct wiring advice on a two-call test](two-call-field-test.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:53 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

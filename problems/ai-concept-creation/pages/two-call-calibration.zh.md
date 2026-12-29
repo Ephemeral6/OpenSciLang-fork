@@ -58,6 +58,12 @@
 - [independent.py](../files/two-call-calibration/independent.py)，3 KB
 - [make_tasks.py](../files/two-call-calibration/make_tasks.py)，10 KB
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话](two-call-field-test.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 08:53 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -111,16 +111,16 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 31"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 32"]
   e1["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 2"]
   e2["On the same retest, one calculator opportunity added 56.69 percentage…<br/>Follow-up records: 1"]
   e3["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
   e4["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
   e5["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
   e6["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
-  e7["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 4"]
+  e7["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 5"]
   e8["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 2"]
-  e9["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 2"]
+  e9["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 3"]
   e10["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
   e11["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
   e12["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 7"]
@@ -128,6 +128,7 @@ graph LR
   e14["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 5"]
   e15["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 3"]
   e16["Extending to 2,048 steps on a simpler novel rule still boosts fluency…<br/>Follow-up records: 1"]
+  e17["Do 6 examples identify the order of two lookups? 48 of 16,384 random …<br/>Follow-up records: 1"]
   e0 --> e1
   e1 --> e2
   e0 --> e3
@@ -144,6 +145,7 @@ graph LR
   e12 --> e14
   e10 --> e15
   e8 --> e16
+  e9 --> e17
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -169,6 +171,7 @@ graph LR
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](pages/frontier-framework-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
+| [A single session accounted for 12 of the 13 extra correct predictions with direct wiring advice on a two-call test](pages/two-call-field-test.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:53 |
 | [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](pages/track-e-operator-transfer.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:39 |
 | [Showing how many pairs each candidate table separates raised subagents' selection scores by 32.60 percentage points](pages/bead-feedback-choice.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:29 |
 | [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](pages/e2-budget-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
@@ -187,7 +190,6 @@ graph LR
 | [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](pages/symmetric-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:48 |
 | [Hard-label conflict filtering fails to recover wide-net provenance; one-sided filtering spikes false positives](pages/hard-label-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
 | [All 24 sessions improved on a second attempt, but too little room remained to test the planned lesson advantage](pages/bead-lesson-pilot.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
-| [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 
 ## Participate
 

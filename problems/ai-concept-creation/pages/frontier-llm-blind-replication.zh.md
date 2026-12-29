@@ -58,6 +58,10 @@
 | [6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48 道仍有歧义](two-call-calibration.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 08:08 |
 | [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](frontier-framework-trap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 
+## 被引用
+
+- [两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话](two-call-field-test.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
