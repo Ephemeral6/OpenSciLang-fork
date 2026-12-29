@@ -1,0 +1,32 @@
+=== 1. Four-arm flat-cone inequality (G3) & 15 polarizations ===
+All 15 polarizations exact: LHS=16(d+k), RHS=4(3d+2k); ratio in [4/3, 2] (sharp=2)
+Negative control (no longitudinal gauge): LHS=9, RHS=0 (unit-scaled: 3, 0)
+
+=== 2. Structured claim.json direct-coordinate verification & mutations ===
+All 11 valid cases verified directly by coordinates; 3 invalid cases rejected by domain.
+  Mutation killed: '交换两类系数' by ['skew-lower', 'diag-tight', 'mixed-higher']
+  Mutation killed: '错把轴向量平方当成矩阵范数平方' by ['mixed-under', 'skew-heavy']
+  Mutation killed: '计算法向时未单位化' by ['skew-tight', 'diag-tight', 'mixed-tight']
+Killed 3/3 mutations.
+
+=== 3. Cell stress / cofactor-determinant second variation & rigid rotation control ===
+Frame 0: 36/36 polarizations match exp(tA); pure rotation raw=4 -> balanced=0 (exp=0)
+Frame 1: 36/36 polarizations match exp(tA); pure rotation raw=4 -> balanced=0 (exp=0)
+
+=== 4. Exact Fraction shear-cost intervals (bounds.md §§1–4) ===
+Trial scales (floor 8 dp): 1.00538013 0.99663450 0.97226005 0.99383578
+[off]
+  eta      = [0.331853, 0.586838]  affine = [0.798730, 0.863945]
+  red (%)  = [26.5286, 61.5886]
+  single C = [0.292492, 0.517234]  2C = [0.584984, 1.034468]  H = [1.169968, 2.068935]
+[diagonal]
+  eta      = [0.355532, 0.645203]  affine = [0.704082, 0.801905]
+  red (%)  = [8.3626, 55.6640]
+  single C = [0.313362, 0.568676]  2C = [0.626725, 1.137352]  H = [1.253450, 2.274704]
+[Voigt]
+  eta      = [0.368919, 0.605966]  affine = [0.800000, 0.800000]
+  red (%)  = [24.2542, 53.8851]
+  single C = [0.325161, 0.534093]  2C = [0.650322, 1.068186]  H = [1.300645, 2.136372]
+Ref 2*Voigt: Jeong=0.868364800, GavinNull=0.868289956 (both in [0.650322, 1.068186])
+
+ALL INDEPENDENT CHECKS PASSED in 0.051s
