@@ -1,0 +1,12 @@
+[1] Cyclic vertex ordering: ABDC (Latin) vs ABCD (Motte 1729)
+  ABDC vertices: A=(Fraction(0, 1), Fraction(0, 1)), B=(Fraction(3, 1), Fraction(0, 1)), D=(Fraction(5, 1), Fraction(2, 1)), C=(Fraction(2, 1), Fraction(2, 1)) -> opposite sides parallel & equal, diagonals AD and BC (PASS)
+  ABCD cyclic order puts A and D adjacent (side AD, NOT diagonal) and pairs AC with BD as diagonals (CONTRADICTS prose)
+
+[2] Orthogonal and oblique witnesses from original.json
+  Orthogonal: b=(3, 0), c=(0, 4) -> D-A=(3, 4), |AD|^2=25 == |b|^2+|c|^2=25 m^2 (PASS)
+  Oblique:    b=(3, 0), c=(2, 2) -> D-A=(5, 2), |AD|^2=29 vs |b|^2+|c|^2=17 m^2 (2*b.c = +12 m^2) (PASS)
+
+[3] General parallelogram law identity |b+c|^2 + |b-c|^2 = 2(|b|^2 + |c|^2)
+  Verified 6561 integer 2D vector pairs: ALL satisfy parallelogram law exactly (PASS)
+
+ALL CHECKS PASSED.
