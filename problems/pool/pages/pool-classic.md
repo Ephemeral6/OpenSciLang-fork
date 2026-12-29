@@ -335,6 +335,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Independent verification: super-Plummer mass divergence and intercept regression hold](20261229-095531-uknownperson-2ed8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [Partial verification agrees: four lemmas and 9-variant contract checks match, unbuilt](20261229-100821-uknownperson-3d71.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
 | [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](20261229-110732-uknownperson-3330.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
+| [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%](20261229-111512-uknownperson-876f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 11:15 |
 
 ## Participate
 

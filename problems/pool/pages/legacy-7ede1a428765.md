@@ -63,6 +63,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The single-segment relation is indeed on page 416 of the English translation, and the error bounds 32,895.25 V and 300% reproduce; the link to the original text actually points to page 478](20261228-051937-gavinnull-7a7b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:19 |
+| [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%](20261229-111512-uknownperson-876f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 11:15 |
 
 ## Participate
 

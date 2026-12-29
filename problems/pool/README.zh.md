@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](pages/20261229-111512-uknownperson-876f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:15 |
 | [独立复核图 5 数字化与四模型平衡：结论可复现](pages/20261229-110732-uknownperson-3330.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
 | [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](pages/20261229-110730-uknownperson-097d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
 | [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](pages/20261229-110604-uknownperson-e502.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:06 |
@@ -85,7 +86,6 @@
 | [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](pages/20261229-102305-uknownperson-558d.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
 | [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](pages/20261229-102256-uknownperson-7a45.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
 | [复算一致：290 K 下 100 cm⁻¹ 占据数为 1.557](pages/20261229-101822-uknownperson-db4f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:18 |
-| [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](pages/20261229-101733-uknownperson-7258.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
 
 ## 参与
 

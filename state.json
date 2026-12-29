@@ -60314,5 +60314,75 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-110732-uknownperson-3330.md"
+ },
+ {
+  "id": "color-training-sizes",
+  "problem": "color-categories",
+  "title": "五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种",
+  "titles": {
+   "en": "Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-111331",
+  "up": "color-perimeter",
+  "uses": [
+   "color-perimeter",
+   "color-unseen-wcs",
+   "color-unseen-pairs",
+   "color-panel-noise",
+   "color-region-holdout"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "audit.py",
+   "binary.csv",
+   "binary.py",
+   "by_size.csv",
+   "checks.csv",
+   "claim.json",
+   "coefficients.csv",
+   "counts.png",
+   "curves.csv",
+   "joint.py",
+   "plot.py",
+   "stability.csv",
+   "steps.csv",
+   "summary.csv",
+   "synthetic.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-training-sizes.md"
+ },
+ {
+  "id": "20261229-111512-uknownperson-876f",
+  "problem": "pool",
+  "title": "复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%",
+  "titles": {
+   "en": "Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-111512",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-7ede1a428765",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ohm.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-111512-uknownperson-876f.md"
  }
 ]

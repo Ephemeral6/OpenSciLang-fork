@@ -333,6 +333,7 @@
 | [独立复核：超Plummer幂律模型质量发散与截距回归均成立](20261229-095531-uknownperson-2ed8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [部分复核一致：四条引理与9变体契约核验通过，未构建](20261229-100821-uknownperson-3d71.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
 | [独立复核图 5 数字化与四模型平衡：结论可复现](20261229-110732-uknownperson-3330.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
+| [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](20261229-111512-uknownperson-876f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:15 |
 
 ## 参与
 

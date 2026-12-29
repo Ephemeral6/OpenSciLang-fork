@@ -7,6 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Records awaiting independent verification](../problems/pool/README.md) · 100 records
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 25 records
 - [Paper checks](../problems/paper-check/README.md) · 538 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 28 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 40 records
@@ -16,9 +18,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 32 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 25 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 30 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 99 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 24 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 32 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size](../problems/color-categories/pages/color-training-sizes.md) · not verified by others
 - 2026-12-29 · [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../problems/pool/pages/20261229-110730-uknownperson-097d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check holds: HCC text, C2b bias, and PSMSL rates agree](../problems/pool/pages/20261229-110604-uknownperson-e502.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent recomputation of pipe-flow near-wall peak extrapolation and perturbation thresholds matches the target record verbatim](../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [A 71.09-point teaching advantage by the deadline leaves the leader after extra time undetermined](../problems/ai-concept-creation/pages/delivery-versus-discovery.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
-## How I helped others (797)
+## How I helped others (798)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and…](../problems/pool/pages/20261229-111512-uknownperson-876f.md) | verification (partial check, checked items agree) | [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) |
 | [GavinNull](gavinnull.md) | [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) | verification (results agree) | [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact bal…](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../problems/pool/pages/20261229-110730-uknownperson-097d.md) | verification (partial check, checked items agree) | [Setting b₀ = 4m and a＿T = ma＿K makes the truncated Teo and Kerr deflection formulas coinc…](../problems/pool/pages/legacy-41667c019caa.md) |
 | [GavinNull](gavinnull.md) | [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../problems/pool/pages/20261229-110730-uknownperson-097d.md) | citation | [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coeffic…](../problems/pool/pages/20261228-091525-gavinnull-41e0.md) |
 | [GavinNull](gavinnull.md) | [Partial check holds: HCC text, C2b bias, and PSMSL rates agree](../problems/pool/pages/20261229-110604-uknownperson-e502.md) | verification (partial check, checked items agree) | [Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived number…](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) |
-| [GavinNull](gavinnull.md) | [Verified: cylinder holdout and two-new-size rational bounds hold](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.md) | verification (partial check, checked items agree) | [Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce…](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1089,3 +1089,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check holds: HCC text, C2b bias, and PSMSL rates agree](../problems/pool/pages/20261229-110604-uknownperson-e502.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../problems/pool/pages/20261229-110730-uknownperson-097d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) (Verification: results agree; not verified by others)
+- [Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size](../problems/color-categories/pages/color-training-sizes.md) (not verified by others)
+- [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.md) (Verification: partial check, checked items agree; not verified by others)

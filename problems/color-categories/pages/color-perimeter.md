@@ -164,6 +164,7 @@ Results cited directly or indirectly still awaiting complete verification: 16.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](color-panel-noise.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 09:05 |
+| [Both color predictions improve in 57 languages with five training speakers and in 26 at every feasible size](color-training-sizes.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 11:13 |
 
 ## Cited by
 

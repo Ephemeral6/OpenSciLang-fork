@@ -164,6 +164,7 @@ python -B plot.py out rings.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](color-panel-noise.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 09:05 |
+| [五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种](color-training-sizes.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 11:13 |
 
 ## 被引用
 

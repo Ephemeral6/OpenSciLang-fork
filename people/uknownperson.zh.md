@@ -7,6 +7,8 @@
 
 ## 参与的课题
 
+- [待验证题库](../problems/pool/README.zh.md) · 100 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 25 条
 - [论文复核](../problems/paper-check/README.zh.md) · 538 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 28 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 40 条
@@ -16,9 +18,7 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
-- [待验证题库](../problems/pool/README.zh.md) · 99 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种](../problems/color-categories/pages/color-training-sizes.zh.md) · 未经他人验证
 - 2026-12-29 · [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](../problems/pool/pages/20261229-110604-uknownperson-e502.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立重算圆管近壁峰外推与扰动门槛：所核数值与原记录逐位一致](../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先](../problems/ai-concept-creation/pages/delivery-versus-discovery.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (797)
+## 我帮到了谁 (798)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) | 验证 (结果一致) | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) | 验证 (部分核验，已核内容一致) | [取 b₀ = 4m、a＿T = ma＿K 时，Teo 与 Kerr 的弱偏折截断式重合](../problems/pool/pages/legacy-41667c019caa.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) | 引用 | [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](../problems/pool/pages/20261228-091525-gavinnull-41e0.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](../problems/pool/pages/20261229-110604-uknownperson-e502.zh.md) | 验证 (部分核验，已核内容一致) | [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：圆柱留出检验与双新尺寸有理数界均成立](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.zh.md) | 验证 (部分核验，已核内容一致) | [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1089,3 +1089,5 @@
 - [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](../problems/pool/pages/20261229-110604-uknownperson-e502.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md)（验证：结果一致；未经他人验证）
+- [五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种](../problems/color-categories/pages/color-training-sizes.zh.md)（未经他人验证）
+- [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

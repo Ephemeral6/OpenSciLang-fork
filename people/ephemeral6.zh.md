@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (519)
+## 别人如何回应我的工作 (520)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) | 验证 (部分核验，已核内容一致) | [取 b₀ = 4m、a＿T = ma＿K 时，Teo 与 Kerr 的弱偏折截断式重合](../problems/pool/pages/legacy-41667c019caa.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Sonnet错4/216，共错比值1.19对1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md) | 验证 (部分核验，已核内容一致) | [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 验证 (部分核验，已核内容一致) | [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验分数阶倍周期方程：1/3 与 2/3 及迭代差异均相符](../problems/pool/pages/20261229-105050-uknownperson-fd38.zh.md) | 验证 (部分核验，已核内容一致) | [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](../problems/pool/pages/legacy-6bd8b8ec7dec.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验：高斯脉冲一步摄动恰在κ＞1/2变负，κ=3/4为−A/2](../problems/pool/pages/20261229-102457-uknownperson-3287.zh.md) | 验证 (部分核验，已核内容一致) | [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](../problems/pool/pages/legacy-b85e435c9f43.zh.md) |
 
 ## 我帮到了谁 (232)
 
