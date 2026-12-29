@@ -1,0 +1,58 @@
+Loaded sample.tsv: 33555 rows, 447169 events (F=285715, U=154919, S=6535)
+
+== 1. Old 10 bins, 512 mergers, k=8 counterexample ==
+  F_bin=[35229, 57922, 90720, 43595, 26088, 9700, 8331, 7301, 6452, 377] (min=377)
+  U_bin=[93083, 37555, 13106, 4526, 2694, 1002, 840, 882, 1161, 70]
+  S_bin=[6, 7, 20, 42, 100, 159, 392, 1342, 4225, 242]
+  Old 10-bin fixed weight: eq_S=7596.236243, R=1.723933%
+  512 mergers vs mergers.csv: down=508, up=4, up_with_bound<100k=0, sign_mismatch=0, max_ratio_err=4.996e-16
+  counterexample.csv (k=8): bins=2340, min_F=8, totals(Q_m,Q_s,F_m,F_s)=(440634, 8305, 285715, 6535)
+  counterexample.csv score: eq_S=8328.427788, R=1.890101%, old_bounds_kept=9/9, old_bins_exact_match=10/10
+
+== 2. Laplace kernel smoothing (8 QF bandwidths, 33550 occupied cells) ==
+  h=0.01 dex: R=1.727146% (ref 1.727147%, |diff|=7.46e-09), change=-0.15764 pp, ref_in_our_bound=True
+  h=0.02 dex: R=1.726675% (ref 1.726675%, |diff|=3.21e-09), change=-0.15811 pp, ref_in_our_bound=True
+  h=0.05 dex: R=1.724155% (ref 1.724155%, |diff|=6.12e-10), change=-0.16063 pp, ref_in_our_bound=True
+  h=0.10 dex: R=1.717099% (ref 1.717099%, |diff|=3.45e-10), change=-0.16769 pp, ref_in_our_bound=True
+  h=0.20 dex: R=1.701619% (ref 1.701619%, |diff|=1.73e-10), change=-0.18317 pp, ref_in_our_bound=True
+  h=0.50 dex: R=1.781934% (ref 1.781934%, |diff|=1.46e-11), change=-0.10285 pp, ref_in_our_bound=True
+  h=1.00 dex: R=2.003741% (ref 2.003740%, |diff|=1.02e-10), change=+0.11896 pp, ref_in_our_bound=True
+  h=2.00 dex: R=2.175462% (ref 2.175462%, |diff|=8.31e-11), change=+0.29068 pp, ref_in_our_bound=True
+  Max |R_ours - R_smooth_csv| = 7.465e-09, all ref [low,high] enclosed = True
+
+== 3. Crossover [0.7000, 0.7008] dex & ALL 55 bands in bands.csv ==
+  h=0.7000: E_center=1769.1635, enclosed=[1768.7845, 1769.5427] (<1769.89: True)
+  h=0.7008: E_center=1770.8512, enclosed=[1770.4722, 1771.2303] (>1770.06: True)
+  dE/dt on [1/0.7008, 1/0.7000]: min=-1035.51, max=-1034.22 (< -500: True)
+  bands.csv (55 bands): passed_directly=39/55, failed=16
+  (Direct unsplit: min_lower=759.879, max_upper=2013.401)
+    unsealed band 1 [1/10, 1497/5680] lower: our_bound=759.879, ref=2000.893
+    unsealed band 2 [1497/5680, 1213/2840] lower: our_bound=1341.640, ref=2036.757
+    unsealed band 3 [1213/2840, 671/1136] lower: our_bound=1558.305, ref=1989.258
+    unsealed band 4 [671/1136, 1071/1420] lower: our_bound=1608.374, ref=1894.361
+    unsealed band 5 [1071/1420, 5213/5680] lower: our_bound=1576.422, ref=1776.000
+    unsealed band 8 [3071/2840, 13213/11360] lower: our_bound=1744.408, ref=1819.276
+    unsealed band 15 [61213/45440, 31071/22720] lower: our_bound=1765.351, ref=1779.925
+    unsealed band 18 [63071/45440, 127071/90880] lower: our_bound=1767.393, ref=1774.247
+  Wide tail t in (0, 0.1] (anchor x0=2.5006): crude global E >= 2726.46 (>1770: True)
+
+== 4. Narrow-kernel counterexample (local.csv, 0 < h <= 5e-6 dex) ==
+  target S: 131531.18708110050647519528865814208984375 au
+  du=0.0000180 dex, dfl=0.0001550 dex, dfr=0.0001967 dex, gap_left=0.0001369 dex
+  Certified mpmath.iv lower bound for ALL 0 < h <= 5e-6 dex: E >= 5.045e+05 (log10=5.70, >1770: True)
+  sample.tsv (offset +1.0 dex) F cells in [41188, 41192]: {41188: 3, 41192: 2}; S cells: {41190: 1, 41191: 3, 41192: 1}
+
+== 5. maxima.csv & one_cut.csv summary ==
+  k=  1: [11005.944958, 11005.944965] (2.497752%), gap=1.48e-09 pp, >=8305
+  k=  4: [8830.899798, 8830.899804] (2.004135%), gap=1.48e-09 pp, >=8305
+  k=  8: [8328.427788, 8328.427794] (1.890101%), gap=1.48e-09 pp, >=8305
+  k=  9: [8264.162009, 8264.162015] (1.875516%), gap=1.48e-09 pp, <8305
+  k= 16: [8018.311124, 8018.311131] (1.819721%), gap=1.48e-09 pp, <8305
+  k= 64: [7731.086942, 7731.086948] (1.754537%), gap=1.48e-09 pp, <8305
+  k=377: [7638.709628, 7638.709634] (1.733572%), gap=1.48e-09 pp, <8305
+  one_cut k=9 SAFE: [131442, 131443] (1024.509, 1024.523] au, max_ticks/1e9=8304.998170
+  one_cut k=9 SAFE: [131446, 410577] (1024.573, 24552.295] au, max_ticks/1e9=8304.993855
+  one_cut k=9: feasible=447021, always_lower=279134; k=8 always_lower=0
+  sample.tsv cell (offset +1.0 dex): p131442=20105 (1024.47..1024.71 au), p131446=20105 (1024.47..1024.71 au), p410577=33900 (24547.09..24552.74 au)
+
+Elapsed: 13.60s
