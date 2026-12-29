@@ -1,0 +1,6 @@
+group,rows,ids,chips,id_cells,min_ids,max_ids,at_least10,eligible_colours,used_colours,used_ids,used_rows
+American English,9522,526,600,9073,3,28,562,339,339,526,5599
+British English,9372,544,600,8958,3,28,559,339,339,543,5515
+French,11729,92,600,8654,5,26,545,339,339,92,6895
+Greek,7342,426,600,7002,2,27,431,339,339,425,4727
+Himba,32087,55,600,32087,49,55,600,339,339,55,18140

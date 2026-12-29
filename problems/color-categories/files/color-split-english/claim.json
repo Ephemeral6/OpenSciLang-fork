@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "statement": "对两个各占一半且关于均值对称的预测，若目标到均值的距离是 u，预测间距的一半是 h，则平均绝对误差等于 u 和 h 中较大者。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-donor-mix.md",
+    "version": "color-donor-mix",
+    "locator": "固定入选概率的供体配对比较。本记录考察四个来源的互补二分法。"
+  },
+  "assumptions": [
+    "每对色样上两个预测出现概率相同。",
+    "u 和 h 都是非负的无量纲距离。"
+  ],
+  "falsifier": "构造等权对称的两个预测，使其平均绝对误差不同于 max(u,h)。",
+  "limitations": [
+    "只用于一组互补预测的均值，不给出单一来源组合的最坏误差。"
+  ],
+  "method": {
+    "name": "对称二点预测的平均绝对误差",
+    "description": "计算两项绝对距离的平均值，分别在目标位于两预测之间和之外核对较大值公式。",
+    "variables": {
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "目标距均值"
+      },
+      "h": {
+        "type": "rational",
+        "unit": "1",
+        "description": "半间距"
+      }
+    },
+    "domain": "u >= 0 and h >= 0",
+    "expression": "(u+h+abs(u-h))/2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "between",
+      "kind": "positive",
+      "inputs": {
+        "u": "1/7",
+        "h": "1/3"
+      },
+      "expected": "1/3"
+    },
+    {
+      "name": "outside",
+      "kind": "example",
+      "inputs": {
+        "u": "4/9",
+        "h": "2/7"
+      },
+      "expected": "4/9"
+    },
+    {
+      "name": "coincident",
+      "kind": "negative",
+      "inputs": {
+        "u": 0,
+        "h": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "boundary",
+      "kind": "example",
+      "inputs": {
+        "u": "1/5",
+        "h": "1/5"
+      },
+      "expected": "1/5"
+    },
+    {
+      "name": "negative spread",
+      "kind": "invalid",
+      "inputs": {
+        "u": 0,
+        "h": -1
+      }
+    },
+    {
+      "name": "negative distance",
+      "kind": "invalid",
+      "inputs": {
+        "u": -1,
+        "h": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "只取目标距离",
+      "expression": "u"
+    },
+    {
+      "name": "只取半间距",
+      "expression": "h"
+    },
+    {
+      "name": "取较小距离",
+      "expression": "(u+h-abs(u-h))/2"
+    }
+  ]
+}
