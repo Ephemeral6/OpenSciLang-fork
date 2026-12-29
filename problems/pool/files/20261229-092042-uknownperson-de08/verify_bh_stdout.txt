@@ -1,0 +1,37 @@
+=== 1. Publisher open XML check (mdpi-res.com Axioms 14(6), 440) ===
+  HTTP 200, len=189500
+  contains c=1 sentence: True
+  Eq (13): (13) F ( U , V ) = 4 κ 2 1 − 2 G M R ( ζ ) exp − R ( ζ ) 2 G M , κ ≡ 1 4 G M .
+  Eq (78): (78) | z tot | ≈ | a ( τ obs ) | | a ( τ emit ) | 4 G 2 M 2 + ξ 2 ξ 1 / 2 1 | β | − 1 .
+  Eq (79): (79) α r = 0 , α i = 2 G M ξ 4 G 2 M 2 + ξ 2 , | α | = α r 2 + α i 2 = ξ 4 G 2 M 2 + ξ 2 .
+  Eq (80): (80) z ≈ 1 | α | − 1 = 4 G 2 M 2 + ξ 2 ξ 2 − 1 .
+  Eq (82): (82) z ≈ 4 G 2 M 2 + ξ 2 ξ 1 / 2 − 1 .
+
+=== 2. Independent Algebraic & Numerical Checks ===
+  [A] zeta=(3+0.5j): |dR - 1/sqrt(f)| = 5.161e-11
+  [A] zeta=(0.4+0.7j): |dR - 1/sqrt(f)| = 1.165e-11
+  [A] zeta=(-2+1.5j): |dR - 1/sqrt(f)| = 1.548e-10
+  [A] zeta=(10+0.01j): |dR - 1/sqrt(f)| = 2.104e-10
+  [A] max_err=2.104e-10, R(2GM)=0j, R(1e-12 i)=(-5.790105469193584e-17+1.5707963267948966j)
+  [B] x=0.1: alpha_r=0.009901 (exact 1/101, paper: 0), alpha_i=0.099010 (exact 10/101), |alpha|=0.099504 (x/sqrt(1+x^2)=0.099504)
+  [B] x=1.0: alpha_r=0.500000 (exact 1/2, paper: 0), alpha_i=0.500000 (exact 1/2), |alpha|=0.707107 (x/sqrt(1+x^2)=0.707107)
+  [C] x=1: direct=0.189207, quartic=0.189207, |W-1|=0.465667, eq80_s2=0.414214, eq82_lit=0.414214
+  [C] x=0.1: direct=2.17015, quartic=2.17015, |W-1|=2.51969, eq80_s2=9.04988, eq82_lit=2.17805
+  [C] x=0.01: direct=9.00025, quartic=9.00025, |W-1|=9.31622, eq80_s2=99.005, eq82_lit=9.0005
+  [C] x=0.0001: direct=99, quartic=99, |W-1|=99.2954, eq80_s2=9999, eq82_lit=99
+  [C-neg] real alpha (R_r=2 r_s, xi=0): |W-1|=0.414213562373, |W|-1=0.414213562373, diff=0.000e+00
+  [D] unit=m: quartic=30.6228, eq80_s2=999, eq82_lit=5433.38
+  [D] unit=km: quartic=30.6228, eq80_s2=999, eq82_lit=170.85
+  [D] unit=cm: quartic=30.6228, eq80_s2=999, eq82_lit=54342.8
+  [E] M=1: GM/c^2=1476.63 m, r_s=2953.25 m, pi*GM/c^3=1.54739e-05 s, kappa=1.52164e+13 m/s^2, kappa/c=50756.4 1/s
+  [E] M=10: GM/c^2=14766.3 m, r_s=29532.5 m, pi*GM/c^3=0.000154739 s, kappa=1.52164e+12 m/s^2, kappa/c=5075.64 1/s
+  [E] M=4.297e+06: GM/c^2=6.34506e+09 m, r_s=1.26901e+10 m, pi*GM/c^3=66.4913 s, kappa=3.54116e+06 m/s^2, kappa/c=0.011812 1/s
+  [F] xi=2953, r_s=2953: (1+z)^4=2 (~2), z=0.189207
+  [F] xi=1, r_s=2953: (1+z)^4=8720210 (~8.72021e+06), z=53.3415
+  [F] xi=2953, r_s=0: (1+z)^4=1 (~1), z=0
+  [F] xi=29533, r_s=29533: (1+z)^4=2 (~2), z=0.189207
+  [F] u16 max num=8589672450 (>u32:True, <u64:True)
+  [F] u32 max num=36893488130239234050 (>u64:True)
+  [G] r/2GM=1.5: F_def=0.595014, F_std=0.595014, F_eq13=1.19003
+  [G] r/2GM=1: F_def=1.47151, F_std=1.47151, F_eq13=5.88606e-06
+  [G] r/2GM=3: F_def=0.0663828, F_std=0.0663828, F_eq13=0.531062
