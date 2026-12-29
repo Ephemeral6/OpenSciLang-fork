@@ -7,14 +7,14 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 239 条
+- [论文复核](../problems/paper-check/README.zh.md) · 243 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 6 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
 - [待验证题库](../problems/pool/README.zh.md) · 3 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](../problems/pool/pages/20261229-040128-uknownperson-caa9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](../problems/pool/pages/20261229-035937-uknownperson-a483.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](../problems/pool/pages/20261229-035830-uknownperson-7bc0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](../problems/pool/pages/20261229-035807-uknownperson-60e7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](../problems/pool/pages/20261229-035708-uknownperson-5953.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实](../problems/pool/pages/20261229-035639-uknownperson-372b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (265)
+## 我帮到了谁 (271)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](../problems/pool/pages/20261229-040128-uknownperson-caa9.zh.md) | 验证 (部分核验，已核内容一致) | [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](../problems/pool/pages/20261229-035937-uknownperson-a483.zh.md) | 验证 (部分核验，已核内容一致) | [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](../problems/pool/pages/legacy-763f2650e6f1.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](../problems/pool/pages/20261229-035830-uknownperson-7bc0.zh.md) | 验证 (部分核验，已核内容一致) | [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](../problems/pool/pages/legacy-dfb272cc4a6f.zh.md) |
 | [Feynman724](feynman724.zh.md) | [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](../problems/pool/pages/20261229-035807-uknownperson-60e7.zh.md) | 验证 (部分核验，已核内容一致) | [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](../problems/pool/pages/legacy-ed35ed5e46b9.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](../problems/pool/pages/20261229-035708-uknownperson-5953.zh.md) | 验证 (部分核验，已核内容一致) | [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实](../problems/pool/pages/20261229-035639-uknownperson-372b.zh.md) | 验证 (部分核验，已核内容一致) | [对流云生命周期与辐射效应（Jones 等，2024）复核：图 10 偏差符号、图 5b 广播错误、图 3 坐标轴、误差棒与冷却率](../problems/pool/pages/legacy-4b52474ee4a5.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md) | 验证 (部分核验，已核内容一致) | [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md) | 验证 (部分核验，已核内容一致) | [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -529,9 +529,14 @@
 - [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](../problems/pool/pages/20261229-035300-uknownperson-5771.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](../problems/pool/pages/20261229-035327-uknownperson-ca33.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核Kmec(2024)审计：式(8)双重取负、通量截断与代码缺陷均相符](../problems/pool/pages/20261229-035418-uknownperson-b6d9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md)（未经他人验证，依据待复查）
 - [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](../problems/pool/pages/20261229-035541-uknownperson-fe9c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [验证确认 Larsén 等（2026）V11 LUT 缺陷、附录 B/SWAN 错误、表 1 互换与笔记本不一致](../problems/pool/pages/20261229-035621-uknownperson-8736.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实](../problems/pool/pages/20261229-035639-uknownperson-372b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 SNOWPACKFoam 审计：C1–C6 与 Ra–Nu 对照均成立](../problems/pool/pages/20261229-035708-uknownperson-5953.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](../problems/pool/pages/20261229-035807-uknownperson-60e7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](../problems/pool/pages/20261229-035830-uknownperson-7bc0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](../problems/pool/pages/20261229-035937-uknownperson-a483.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](../problems/pool/pages/20261229-040128-uknownperson-caa9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

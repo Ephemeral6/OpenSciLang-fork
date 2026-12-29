@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [流体力学](pool-fluids.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 00:15 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 00:15 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/1918e10f7a9163a8aa161ade12fa0bdbe7be2a77/contributions/shallow-ef8c73317dd1/zhou-2020-tmcore-cgrid-square-conservation-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-e5f48e0d6e03/original.json)，86 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致](20261229-040128-uknownperson-caa9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-25 00:15 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 00:15 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/1918e10f7a9163a8aa161ade12fa0bdbe7be2a77/contributions/shallow-ef8c73317dd1/zhou-2020-tmcore-cgrid-square-conservation-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e5f48e0d6e03/original.json), 86 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](20261229-040128-uknownperson-caa9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 
 ## Participate
 

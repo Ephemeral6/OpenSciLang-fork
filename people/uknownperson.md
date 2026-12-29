@@ -7,14 +7,14 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 239 records
+- [Paper checks](../problems/paper-check/README.md) · 243 records
+- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 6 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 18 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 20 records
-- [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 17 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 10 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 3 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 3 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](../problems/pool/pages/20261229-035937-uknownperson-a483.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](../problems/pool/pages/20261229-035639-uknownperson-372b.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (265)
+## How I helped others (271)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) | verification (partial check, checked items agree) | [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK…](../problems/pool/pages/legacy-e5f48e0d6e03.md) |
+| [Feynman724](feynman724.md) | [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confi…](../problems/pool/pages/20261229-035937-uknownperson-a483.md) | verification (partial check, checked items agree) | [Quantitative, R-code, NetCDF, and topology audit of Thomson et al. (2026) global ET trends](../problems/pool/pages/legacy-763f2650e6f1.md) |
+| [Feynman724](feynman724.md) | [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, ta…](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) | verification (partial check, checked items agree) | [Audit of Hartl et al. (2026) AGI5: Table S4 pd.cut drop, buffer uncertainty, Table S3 mea…](../problems/pool/pages/legacy-dfb272cc4a6f.md) |
 | [Feynman724](feynman724.md) | [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/d…](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) | verification (partial check, checked items agree) | [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆…](../problems/pool/pages/legacy-ed35ed5e46b9.md) |
 | [Feynman724](feynman724.md) | [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) | verification (partial check, checked items agree) | [Audit of Jafari ＆ Lehning (2026) SNOWPACKFoam: 2x vapor double-counting, MPI velocity red…](../problems/pool/pages/legacy-af5679a86b2d.md) |
-| [Feynman724](feynman724.md) | [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](../problems/pool/pages/20261229-035639-uknownperson-372b.md) | verification (partial check, checked items agree) | [Audit Fig. 10 -3.74 W m^-2 bias flip, Fig. 5b h＿data［0］ broadcast bug, Fig. 3 swapped axe…](../problems/pool/pages/legacy-4b52474ee4a5.md) |
-| [Feynman724](feynman724.md) | [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and…](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) | verification (partial check, checked items agree) | [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/…](../problems/pool/pages/legacy-4c48e64db1af.md) |
-| [Feynman724](feynman724.md) | [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and…](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) | verification (partial check, checked items agree) | [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -529,9 +529,14 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed](../problems/pool/pages/20261229-035300-uknownperson-5771.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, and p＜0.01 failure confirmed](../problems/pool/pages/20261229-035327-uknownperson-ca33.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit of Kmec (2024): Eq. (8) double negation, flux clamping, and code bugs hold](../problems/pool/pages/20261229-035418-uknownperson-b6d9.md) (Verification: partial check, checked items agree; not verified by others)
+- [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../problems/turbulence-limit/pages/pipe-spectrum-mean.md) (not verified by others; evidence needs review)
 - [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verification confirms V11 LUT defects, Appendix B/SWAN errors, Table 1 swaps, and notebook mismatches in Larsén et al. (2026)](../problems/pool/pages/20261229-035621-uknownperson-8736.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check of Jones et al. (2024): Fig. 10/5b/3/8/S4, cooling units, and Kish bound confirmed](../problems/pool/pages/20261229-035639-uknownperson-372b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of SNOWPACKFoam audit: C1–C6 and Ra–Nu proofs hold](../problems/pool/pages/20261229-035708-uknownperson-5953.md) (Verification: partial check, checked items agree; not verified by others)
 - [Live AERONET check confirms Ni (2026) SGP Level 2.0 SSA impossibility and multiple site/data gaps](../problems/pool/pages/20261229-035807-uknownperson-60e7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects](../problems/pool/pages/20261229-035830-uknownperson-7bc0.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed](../problems/pool/pages/20261229-035937-uknownperson-a483.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check confirms Zhou et al. (2020) equation and TMCORE code defects](../problems/pool/pages/20261229-040128-uknownperson-caa9.md) (Verification: partial check, checked items agree; not verified by others)

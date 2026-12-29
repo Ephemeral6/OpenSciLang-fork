@@ -11938,7 +11938,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12010,7 +12010,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12082,7 +12082,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12604,7 +12604,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 25,
+  "leaning": 26,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -19194,7 +19194,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -21984,7 +21984,7 @@
    "hold.py",
    "verify_drift.log"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md"
  },
  {
@@ -44780,6 +44780,42 @@
   "path": "problems/pool/entries/20261229-035418-uknownperson-b6d9.md"
  },
  {
+  "id": "pipe-spectrum-mean",
+  "problem": "turbulence-limit",
+  "title": "圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032",
+  "titles": {
+   "en": "Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-035431",
+  "up": "pipe-y5197-drift",
+  "uses": [
+   "pipe-y5197-drift",
+   "20261226-151209-ephemeral6-e743"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 2,
+  "files": [
+   "checks.csv",
+   "claim.json",
+   "fetch_y.py",
+   "gap.png",
+   "normalization.csv",
+   "peaks.csv",
+   "plot.py",
+   "profiles.csv",
+   "sources.csv",
+   "spectrum.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-spectrum-mean.md"
+ },
+ {
   "id": "20261229-035541-uknownperson-fe9c",
   "problem": "pool",
   "title": "部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致",
@@ -44852,6 +44888,32 @@
   "path": "problems/pool/entries/20261229-035619-uknownperson-ae11.md"
  },
  {
+  "id": "20261229-035621-uknownperson-8736",
+  "problem": "pool",
+  "title": "Verification confirms V11 LUT defects, Appendix B/SWAN errors, Table 1 swaps, and notebook mismatches in Larsén et al. (2026)",
+  "titles": {
+   "zh": "验证确认 Larsén 等（2026）V11 LUT 缺陷、附录 B/SWAN 错误、表 1 互换与笔记本不一致"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035621",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-6d012860f77a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_larsen2026.py",
+   "verify_larsen2026_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035621-uknownperson-8736.md"
+ },
+ {
   "id": "20261229-035639-uknownperson-372b",
   "problem": "pool",
   "title": "复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实",
@@ -44922,5 +44984,80 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-035807-uknownperson-60e7.md"
+ },
+ {
+  "id": "20261229-035830-uknownperson-7bc0",
+  "problem": "pool",
+  "title": "Independent verification confirms Hartl et al. (2026) AGI5 code, binning, uncertainty, table, and PANGAEA join defects",
+  "titles": {
+   "zh": "独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035830",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-dfb272cc4a6f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_agi5.py",
+   "verify_agi5_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035830-uknownperson-7bc0.md"
+ },
+ {
+  "id": "20261229-035937-uknownperson-a483",
+  "problem": "pool",
+  "title": "复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实",
+  "titles": {
+   "en": "Verifying Thomson et al. (2026): Pipeline Bugs, ETMonitor Deficit, and Prose Errors Confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035937",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-763f2650e6f1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit_t2.py",
+   "audit_t2_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035937-uknownperson-a483.md"
+ },
+ {
+  "id": "20261229-040128-uknownperson-caa9",
+  "problem": "pool",
+  "title": "部分核验 Zhou 等（2020）公式缺陷与 TMCORE 源码错误一致",
+  "titles": {
+   "en": "Partial check confirms Zhou et al. (2020) equation and TMCORE code defects"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-040128",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-e5f48e0d6e03",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-040128-uknownperson-caa9.md"
  }
 ]

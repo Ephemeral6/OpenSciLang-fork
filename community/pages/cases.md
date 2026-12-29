@@ -212,6 +212,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../../problems/turbulence-limit/pages/pipe-spectrum-mean.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../../problems/turbulence-limit/pages/pipe-ring-coverage.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../../problems/turbulence-limit/pages/pipe-ring-energy.md) · not verified by others; evidence needs review

@@ -29,7 +29,7 @@
 | [A novel classifier-guided ensemble framework for global terrestrial evapotranspiration estimates](https://doi.org/10.5194/hess-30-3283-2026) | [分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾](legacy-f151787dece9.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Above-aircraft cirrus cloud and aerosol optical depth from hyperspectral irradiances measured by a total-diffuse radiom…](https://doi.org/10.5194/amt-15-1373-2022) | [无云合成光谱在原拟合网格上可达到零残差，顶层气溶胶光学厚度中的 0.04 却归入了灰色云项](legacy-b1a7062bae09.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [Aerosol optical depth in the European Brewer Network](https://doi.org/10.5194/acp-18-3885-2018) | [太阳天顶角 70° 时，式 (5) 的臭氧气团质量比瑞利气团质量小约 1.92%](legacy-4973ba32219e.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
-| [Agreement, opposition, and dataset influence in global evapotranspiration trends](https://doi.org/10.5194/essd-18-8989-2026) | [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](legacy-763f2650e6f1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Agreement, opposition, and dataset influence in global evapotranspiration trends](https://doi.org/10.5194/essd-18-8989-2026) | [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](legacy-763f2650e6f1.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Airborne observations of the surface cloud radiative effect during different seasons over sea ice and open ocean in the…](https://doi.org/10.5194/acp-23-7015-2023) | [弥散冰区航空云辐射效应观测复核：未说明的航次剔除、表 1 分母与删失偏差、双峰中位数反转与液态水含量单位](legacy-99b828807539.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [An AI-based algorithm for retrieving aerosol optical depth and single scattering albedo using All-Sky Imager observatio…](https://doi.org/10.5194/amt-19-5871-2026) | [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](legacy-ed35ed5e46b9.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Application of quality-controlled sea level height observation at the central East China Sea: Assessment of sea level r…](https://doi.org/10.5194/os-21-2085-2025) | [海平面收支、垂直地表运动与质量控制计数](legacy-77e96c1c5afc.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
@@ -131,7 +131,7 @@
 | [Numerical modeling of ice detachment tipping processes: insights from the Sedongpu Glacier, southeastern Tibetan Plateau](https://doi.org/10.5194/tc-19-4487-2025) | [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](legacy-1b1afc9850d8.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Observational Needs of Sea Surface Temperature](https://doi.org/10.3389/fmars.2019.00420) | [综述用前一夜的基础温度定义白天海温异常](legacy-f7559f30ae6a.zh.md) | 未得到结论 | 部分核验，已核内容一致 | Ephemeral6 |
 | [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Eva…](https://doi.org/10.3390/hydrology10030064) | [用混合、UNESCO 和 UNEP 三套阈值重分同一组干燥指数，表 5 的 18 个标签分别有 5、4、7 个不符](legacy-e1295cec073b.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
-| [On thin glacial ice: New Austrian Glacier Inventory shows accelerating glacier shrinkage and 31 % area loss within two …](https://doi.org/10.5194/tc-20-5157-2026) | [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](legacy-dfb272cc4a6f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [On thin glacial ice: New Austrian Glacier Inventory shows accelerating glacier shrinkage and 31 % area loss within two …](https://doi.org/10.5194/tc-20-5157-2026) | [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](legacy-dfb272cc4a6f.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Physics-aware machine learning for glacier ice thickness estimation: a case study for Svalbard](https://doi.org/10.5194/tc-19-645-2025) | [冰川神经网络模型的速度导数与质量守恒检查](legacy-406113f254d9.zh.md) | 反例 | 已验证，结果一致 | Feynman724 |
 | [Probabilistic downscaling of EURO-CORDEX precipitation data for the assessment of future areal precipitation extremes f…](https://doi.org/10.5194/hess-29-1335-2025) | [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](legacy-2ffb2db02450.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [PyEt v1.3.1: a Python package for the estimation of potential evapotranspiration](https://doi.org/10.5194/gmd-17-7083-2024) | [PyEt 蒸散公式与代码及评价指标的对照](legacy-b4c689839523.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -300,6 +300,8 @@
 | [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](20261229-035554-uknownperson-4b62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 | [复核 Jones 等 (2024)：图 10/5b/3/8/S4、冷却率单位与 Kish 界均获证实](20261229-035639-uknownperson-372b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 | [实时AERONET核验证实Ni（2026）SGP二级SSA不可能及多项站点与数据缺口](20261229-035807-uknownperson-60e7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
+| [独立核验确认 Hartl et al. (2026) AGI5 的代码、分箱、不确定性、表格及 PANGAEA 连接缺陷均成立](20261229-035830-uknownperson-7bc0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:58 |
+| [复核 Thomson 等（2026）：大小写漏洞、R 管线缺陷、ETMonitor 缺损及文本矛盾均获证实](20261229-035937-uknownperson-a483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:59 |
 
 ## 参与
 

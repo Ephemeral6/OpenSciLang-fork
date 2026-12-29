@@ -16,7 +16,7 @@
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
 | 2026 | [Dual-lidar profilers for measuring atmospheric turbulence](https://doi.org/10.5194/wes-11-825-2026)  | `turbulence-db4580bc861b` | [1](../../../pool/pages/legacy-b62a93dbab74.zh.md) |
-| 2026 | [Modelling global offshore turbulence intensity including large-scale turbulence, stability and sea state](https://doi.org/10.5194/wes-11-1853-2026)  | `turbulence-1ce6238ecc22` | [1](../../../pool/pages/legacy-6d012860f77a.zh.md) |
+| 2026 | [Modelling global offshore turbulence intensity including large-scale turbulence, stability and sea state](https://doi.org/10.5194/wes-11-1853-2026)  | `turbulence-1ce6238ecc22` | [1](../../../pool/pages/20261229-035621-uknownperson-8736.zh.md) [2](../../../pool/pages/legacy-6d012860f77a.zh.md) |
 | 2026 | [Turbulence distortion matters in predicting inflow turbulence noise of future wind turbines](https://doi.org/10.5194/wes-11-299-2026)  | `turbulence-82b68942bfee` | [1](../../../pool/pages/20261228-080436-gavinnull-73dd.zh.md) [2](../../../pool/pages/legacy-16e42f99ed8c.zh.md) |
 | 2024 | [Evolution of small-scale turbulence at large Richardson numbers](https://doi.org/10.5194/npg-31-219-2024)  | `turbulence-0ec221f17af0` | [1](../../../pool/pages/legacy-077ecedbabeb.zh.md) |
 | 2024 | [Impact of swell waves on atmospheric surface turbulence: wave–turbulence decomposition methods](https://doi.org/10.5194/wes-9-1631-2024)  | `turbulence-6e18154c1dec` | [1](../../../pool/pages/20261228-092704-gavinnull-aaae.zh.md) [2](../../../pool/pages/legacy-2b8a423b382e.zh.md) |
