@@ -1,0 +1,40 @@
+=== 1. Key XML passages & figure labels ===
+[Lv_226]: nsfer coefficients, respectively; L v = 2.26 MJ kg - 1 is the latent heat of evaporation; U 10 is the wind speed at 10 m; Δ T is the ocean–atmosphere interface temperature difference ( K 
+[delta_q_gkg]: interface specific humidity difference (g kg - 1 ). The specific humidity at the ocean surface is given by 5 q s = 0.98 q ∗ ( SST ) , where q ∗ (SST) is the saturating humidity at the 
+[COARE30]: NOT FOUND
+[unchanged_SST]:  estimation of “climatological fluxes”, assuming an unchanged SST. Integration of the ocean bulk model driven by these climatological fluxes provides a reference SST evolution that would happen if atmosphe
+[125_CTL]: 6.7 W m - 2 during heatwaves, while the mean value over the summer is 125 W m - 2 . This pattern is repeatedly observed throughout the summer, highlighting the significant contribution of atmospheric forcing. The 
+[mean_anom_52_47_125]: b). Over the summer months of 2022, the mean anomaly was 52 W m - 2 in EC, 47 W m - 2 in BB, and 125 W m - 2 in NWM. The net heat flux anomaly reached its highest value during heatwave periods, with 
+[156_158]: pecifically, the mean net heat flux was 156.7 W m - 2 during heatwaves, while the mean value over the summer is 125 W m - 2 . This pattern is repeatedly observed throughout the summer, 
+[sec5_39]: with a seasonal SST anomaly of 2.6 ∘ C, reaching 3.9 ∘ C during the heatwave that occurred in August and exceeding the climatological maximum for 22 summer days. It should be noted that the cl
+[sec5_15]: over the climatological maximum, with a mean summer anomaly of 1.5 ∘ C. The response of the BB area is lower in magnitude, even if the mean SST anomaly is 1.2 ∘ C and reaches a peak of 2.4 ∘ C, with only 4 
+[sec5_12]: area is lower in magnitude, even if the mean SST anomaly is 1.2 ∘ C and reaches a peak of 2.4 ∘ C, with only 4 d above the climatological maximum. This study demonstrates that the summer of 2022 was one 
+[33d]: ber of days spent under heatwaves, with 33 d split across three distinct events. The associated synoptic conditions resulted in anomalies in most of the variables influencing air–sea heat fl
+[fig5_cap]: ns during the August 2022 heatwave; (a) surface solar radiation anomaly, (b) 10 m wind speed anomaly and (c) mean total cloud cover anomaly over France. Anomalies are compared to the same period in the 1991–2020 climatol
+[fig5b_43]: NOT FOUND
+[spearman_06]:  anomaly of SSTs in the NWM area with a Spearman coefficient of 0.6. In return, the absence of wind could not explain the variability found in the Gulf of Lions. Thus, this pattern can be related to the cold
+[neg_corr_442]: is is consistent with Fig. that shows a negative correlation between wind speed and SST. Conversely, wind speed was the main contributor (reaching a contribution of 63 % on 18 August) to the drop in the net air–sea flux 
+[pearson_090]: . c, Pearson correlation coefficient of 0.90). The mean total cloud cover anomaly over France reaches - 17 %, while the North of France and specifically Brittany have undergone the max
+[clim_1982]: nd 2.6 ∘ C above the long-term average (1982–2011), and the studied areas experienced between 4 and 22 d where the basin-averaged SSTs exceeded the maximum recorded basin-averaged SSTs from
+[clim_1991]: contrast to the SST products, we used a 1991–2020 time period reference, in accordance with the World Meteorological Organization (WMO) standards. Both hourly and monthly ERA5 data were use
+[temp_std]:  heatwave. The mean SSTs by basin (with temporal standard deviation in parentheses) over this period were 18.5 ∘ C (0.5 ∘ C), 21.5 ∘ C (0.5 ∘ C), and 27.6 ∘ C (0.4 ∘ C) for the EC, the BB, and the NWM basins
+[EC_22_aug]: aily climatological records, reaching a maximum anomaly of 2.2 ∘ C in August and 19 d over the climatological maximum, with a mean summer anomaly of 1.5 ∘ C. The response of the BB area is lower in magn
+
+=== 2. Check all figure filenames & captions for A3 ===
+  os-19-629-2023-f10.png : rticles/19/629/2023/os-19-629-2023-f10.png"/> Figure A3 Decomposition of the net air–sea heat budget over the NWM area during the summer of 2022 for all sensiti
+
+=== 3. Table 1 & Table 2 arithmetic ===
+TABLE: Table 1 Nighttime SST analysis over the 1 June–31 August 2022 period. Mean values hereafter refer to spatially averaged data. Maximum represents the highest daily spatially averaged value over the 2022 meteorological summer. SD: standard deviation. SST Anomaly Sub-regions Mean Max. SD Mean Max. SD Variation coeff. ( ∘ C) ( ∘ C) ( ∘ C) ( ∘ C) ( ∘ C) ( ∘ C) EC 17.6 18.7 1.6 1.4 2.2 0.5 0.36 BB 20.3 21.8 1.1 1.3 2.4 0.6 0.46 NWM 26.1 28.3 1.9 2.6 4.3 0.8 0.31
+TABLE: Table 2 Nighttime average SST analysis over the 31 July–13 August 2022 period. Mean values hereafter refer to spatially averaged data. Maximum represents the highest daily spatially averaged value over the time period. Weekly variation corresponds to the difference between the mean anomaly calculated during the August 2022 heatwave and the one calculated during the week before. Sub-regions Mean ( σ ) Mean SST Max. anomaly Max. SST Weekly variation SST( ∘ C) anomaly( ∘ C) ( ∘ C) ( ∘ C) SST anomal
+T=17.6 C: Lv(COARE)=2.4593 MJ/kg, (2.26 - Lv)/Lv = -8.10%
+T=28.3 C: Lv(COARE)=2.4339 MJ/kg, (2.26 - Lv)/Lv = -7.15%
+Literal unit factor (MJ->J * g/kg->kg/kg) = 1e6 * 1e3 = 1e9; (2.26/2.45*...):
+  2.26e6 / 2.4536e6 = 0.9211; literal (rho_w=1025 vs rho_a=1.296): 790.90 -> *1000 = 7.909e+05
+EC max SST: Table 2 (19.2) - Table 1 (18.7) = 0.5 min possible after +-0.05 rounding = 0.4
+BB max SST: Table 2 (22.2) - Table 1 (21.8) = 0.4 min possible after +-0.05 rounding = 0.3
+EC weekly change: nom=87.5%, rounding interval=[72.2%, 107.1%] (excludes 70%!)
+BB weekly change: 0.2 / (1.2 - 0.2) = 20.0%
+NWM weekly change: 0.4 / (3.1 - 0.4) = 14.8%
+15-19 Jun (5) + 11-25 Jul (15) + 31 Jul-13 Aug (14) = 34 days
+15-19 Jun (5) + 12-25 Jul (14) + 31 Jul-13 Aug (14) = 33 days
+96.1 W m^-2 * 92 d / (1025*3985*12.5) = 14.96 C
