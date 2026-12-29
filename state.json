@@ -61777,5 +61777,52 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/curvature-without-response.md"
+ },
+ {
+  "id": "five-new-directions",
+  "problem": "ai-concept-creation",
+  "title": "不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别",
+  "titles": {
+   "en": "Finding five new distinctions in two predictors by one session without naming a principle for the detector"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-215909",
+  "up": "curvature-without-response",
+  "uses": [
+   "curvature-without-response"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 22,
+  "files": [
+   "assemble.py",
+   "data.py",
+   "directions.py",
+   "exchanges.json",
+   "experiment.py",
+   "guide.md",
+   "history.py",
+   "inputs.json",
+   "later.py",
+   "lens-lock.json",
+   "notes.json",
+   "panels.json",
+   "plan.zh.md",
+   "probe-L21-other.json",
+   "probe-L21.json",
+   "probe.py",
+   "programs.txt",
+   "reconstruct.json",
+   "reconstruct.py",
+   "reviewed.json",
+   "times.json",
+   "unpack.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/five-new-directions.md"
  }
 ]

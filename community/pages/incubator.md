@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 53 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 54 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (51) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 51 · Disputed or needing review 0.
+Research results (52) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 52 · Disputed or needing review 0.
 
-- **Finding** · [An unprompted program continues along the tangent beyond a boundary, yet the cross-group curvature test gives zero](../../problems/ai-concept-creation/pages/curvature-without-response.md) · not verified by others
-  - There are distinct observations of an operation in a program, responsiveness to a designated form of evidence, selection for delivery and improved real predictions. There is no B …
+- **Finding** · [Finding five new distinctions in two predictors by one session without naming a principle for the detector](../../problems/ai-concept-creation/pages/five-new-directions.md) · not verified by others
+  - A counterexample is direct copying. Returning all 344 readings unchanged would distinguish every input without understanding any law. Counts of new directions cannot rank cognitiv…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/curvature-without-response.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/five-new-directions.md)
 
 </details>
 
