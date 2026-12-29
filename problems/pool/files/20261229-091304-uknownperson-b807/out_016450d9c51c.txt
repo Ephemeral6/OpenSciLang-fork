@@ -1,0 +1,103 @@
+=== 1. PRIMARY SOURCE CHECKSUMS & CROSSREF CORRIGENDA ===
+  cochran_xml.xml: 547184 B, SHA-256=9e44df6ba8b463db731364fa0a4a37a99301edd774bc7b63b267a7b08bdc326f
+  moorhead_htm.html: 514509 B, SHA-256=0db23f14027c0619dc34c968c6a150b8351ae80780dd1119a752fdfd4fcba93c
+  f03.png: 47212 B, SHA-256=1586118f827ca646710154e730d1303d34192cb0452b5a1383ae4628f94480ba
+  Crossref Cochran2026: DOI=10.5194/bg-23-5313-2026, update-to=None, updated-by=None
+  Crossref Moorhead2019: DOI=10.3390/agronomy9020099, update-to=None, updated-by=None
+
+=== 2. [CE1] TABLE 2 & TEA18 ENF IMPOSSIBILITY ===
+  Table 2 caption: Mean and standard deviation of transpiration to evapotranspiration ratios ( T / ET) calculated in published studies using EC-based ET partitioning methods (only methods with total N R &gt; 5 are shown). Quantitative results of annual and growing season means reported in Tables A1-A6 were used for calculating the average (Avg) and standard deviation (STD). For croplands (CRO), if two or more crops were reported on in the same study, they were each represented as an individual record. Studies reporting on several biomes without distinction were represented in Misc. Global studies featuring more than 50 sites across 4 continents were not included in the calculations as individual T / ET estimates were not reported for each N R . The plant functional types (PFT) of the ecosystems were identified with GRA: grassland, DBF: deciduous broadleaf forest, ENF: evergreen needleleaf forest, EBF: evergreen broadleaf forest, MF: mixed forest, SAV: savanna, WSA: woody savanna, OSH: shrubland, BSV: bare sparse vegetation, WET: wetland. N R : number of records identified, uWUE: underlying water use efficiency. Method abbreviations: ZH16: Zhou et al. (2016), LI19: Li et al. (2019), PP18: Perez-Priego et al. (2018), TEA18: Nelson et al. (2018), SK10: Scanlon and Kustas (2010), SB17: Scott and Biederman (2017).
+  Table 2 rows count: 13
+  T2: ['Method type', 'Method', 'T / ET', 'GRA', 'EBF', 'CRO', 'ENF', 'MF', 'WET', 'DBF', 'SAV', 'OSH', 'WSA', 'BSV', 'Misc.']
+  T2: ['uWUE', 'ZH16', 'N R', '16', '1', '28', '8', '3', '1', '8', '2', '4', '2', '1', '4']
+  T2: ['Avg. (SD)', '0.52 (0.12)', '0.52', '0.51 (0.11)', '0.48 (0.05)', '0.49 (0.10)', '0.49', '0.49 (0.04)', '0.48 (0.13)', '0.42 (0.16)', '0.42 (0.04)', '0.37', '0.49 (0.08)']
+  T2: ['Stomatal', 'LI19', 'N R', '2', '1', '3', '1', '0', '1', '2', '0', '0', '1', '0', '2']
+  T2: ['conductance', 'Avg. (SD)', '0.67 (0.16)', '0.54', '0.55 (0.10)', '0.75', '–', '0.56', '0.58 (0.31)', '–', '–', '0.61', '–', '0.70 (0.05)']
+  T2: ['PP18', 'N R', '0', '0', '2', '1', '0', '2', '0', '0', '0', '1', '0', '1']
+  T2: ['Avg. (STD)', '–', '–', '0.66 (0.28)', '0.55', '–', '0.29 (0.08)', '–', '–', '–', '0.60', '–', '0.45']
+  T2: ['Machine', 'TEA18', 'N R', '4', '1', '11', '3', '1', '0', '6', '3', '2', '2', '0', '3']
+  T2: ['learning', 'Avg. (SD)', '0.64 (0.12)', '0.78', '0.70 (0.14)', '0.68 (0.60)', '0.51', '–', '0.71 (0.06)', '0.69 (0.08)', '0.47 (0.18)', '0.69 (0.03)', '–', '0.67 (0.09)']
+  T2: ['High', 'SK10', 'N R', '3', '0', '18', '1', '0', '1', '3', '0', '0', '0', '0', '1']
+  T2: ['frequency', 'Avg. (SD)', '0.56 (0.20)', '–', '0.67 (0.09)', '0.53', '–', '0.46', '0.73 (0.17)', '–', '–', '–', '–', '0.52']
+  T2: ['Linear', 'SB17', 'N R', '2', '0', '2', '0', '0', '0', '1', '2', '2', '0', '0', '0']
+  T2: ['regression', 'Avg. (SD)', '0.59 (0.11)', '–', '0.67 (0.04)', '–', '–', '–', '0.40', '0.68 (0.09)', '0.47 (0.04)', '–', '–', '–']
+  Table A4 ENF [0.62, 0.69, 0.74]: mean=0.6833, sample_sd=0.0603, pop_sd=0.0492
+  [0,1]^3 max sample SD at m=0.68: 0.554256; max over [0.675,0.685]: 0.562917 < 0.595
+  Bhatia-Davis pop-SD ceiling at m=0.675: 0.468375
+
+=== 3. [CE2] TABLE A3 PP18 CRO & TABLE A2 LI19 DBF & FIGURE 3 PIXEL READOUT ===
+  A3: ['Hu and Lei (2021)', 'CRO (wheat)', 'Weishan, North China Plain', 'GS mean', '0.46', 'Lower T / ET values and different 14-day trends than the two-stage theory of bare soil evaporation, lower estimates than SB17, SK10, LI19, ZH16, and TEA18']
+  A3: ['Liu et al. (2022a)', 'CRO (maize)', 'HRB, Daman', 'GS mean', 'Lowest T / ET values compared to estimates made with ZH16, TEA18, isotope-based, LAI-based, and remote sensing trapezoid based methods']
+  A2: ['Li et al. (2019)', 'ENFCROGRADBFEBFWSA', 'CA-Qfo, SF1, SF2, DE-Obe, FI-Hyy, FR-LBr, IT-Ren, Sro, NL-Loo, US-NR1DE-Geb, Kli, FR-Gri, US-ARM, Ne1, Ne2, Ne3AT-Neu, DE-Gri, US-AR1, AR2, SRG, Var, WkgIT-Col, DE-Hai, ZM-MonBR-Sa3US-SRM, Ton', 'Annual mean', '0.75 0.62 0.56 0.80 0.54 0.61']
+  A2: ['Scott et al. (2021)', 'DBFGRA', 'US-CMW US-Wkg', 'Annual mean', '0.36 0.78', 'Lowest DBF values in the spring/fall compared to ZH16, TEA18, and SB17']
+  A2: ['Nie et al. (2021)', 'DBFEBFENFMFMisc.', '11 sites3 sites19 sites3 sitesAll (36) forest sites', 'Annual mean', '0.73']
+  A2: ['Wang et al. (2026)', 'Misc.', '368 global EC sites', 'Annual mean', '0.61', 'Greater values than ZH16, lower values than TEA18']
+  A2: ['Restrepo-Coupe et al. (2023)', 'DBF', 'Tapajos national forest, Brazil', 'From daily T and E totals', '0.86', 'Seasonal trends correlated with incoming shortwave radiation and LAI. Drought decreased T / ET while a wet La Niña period increased estimates']
+  A4: ['Nelson et al. (2018)', 'DBF', 'FR-Hes', 'GS mean', '0.77', 'T / ET estimates agree well with values from the sap flow method. When applied in 2 ENF sites (DE-Tha and FI-Hyy), TEA18 estimates fall within the range of T values predicted from 3 ecosystem models']
+  A4: ['Nelson et al. (2020)', 'DBFGRAENFMisc.', '251 FLUXNET sites', 'Annual mean Peak seasonal', '0.70 0.67 0.62 0.77 0.83', 'Higher T / ET estimates than with ZH16 and PP18']
+  A4: ['Li et al. (2024e)', 'ENF', 'CA-Ca3', 'Annual mean', '0.69', 'Similar T / ET trends and values to EE22 method, consistently higher than ZH16 estimates']
+  A4: ['Liu et al. (2022a)', 'CRO (maize)', 'HRB, Daman', 'GS mean', '&gt; 0.85', 'Higher T / ET values than estimates made with ZH16, PP18, isotope-based, LAI-based, and remote sensing trapezoid based methods']
+  A4: ['Wang et al. (2022)', 'CRO (rubber) DBF', 'Northern rubber: Chachoengsao Province, THSouthern rubber: Nakhon Si Thammarat Province, THRatchaburi Province, TH', 'Annual mean', '0.78 0.72']
+  A4: ['Xue et al. (2023)', 'CROEBFENFDBFGRAMFOSHSAVWSAMisc.', '10 sites6 sites13 sites9 sites11 sites1 site2 sites2 sites3 sitesAll (57 sites)', 'Annual mean', '0.33 0.78 0.74 0.70 0.75 0.51 0.34 0.76 0.67 0.61', 'Across all ecosystems, T / ET from TEA18 and TSEB-SM were higher than when estimated from ZH16 and TSEB']
+  A4: ['Liu et al. (2025)', 'OSH', 'Yanchi Research Station, Beijing, China', 'Annual mean', '0.59', 'TEA18 estimates compared well with sap flow measurements. EE22 estimates were ∼ 20 % lower than TEA18']
+  A4: ['Wang et al. (2026)', 'Misc.', '368 global EC sites', 'Annual mean', '0.63', 'Higher estimates than compared to ZH16, LI19, and sap flow measurements']
+  PP18 CRO n=2, x1=0.46, avg in [0.655,0.665], SD in [0.275,0.285] => x2 in [0.8500, 0.8631]
+    cand x2=0.85: mean=0.6550, sample_sd=0.2758
+    cand x2=0.86: mean=0.6600, sample_sd=0.2828
+  LI19 DBF {0.80, 0.36}: mean=0.5800, sd=0.3111
+  LI19 DBF {0.80, 0.36, 0.86}: mean=0.6733, sd=0.2730
+  f03.png decoded: 1482x656, bpp=3
+  Plot frame: x=[66, 1465], y=[19 (1.0), 582 (0.0)] (height=563 px)
+  Vertical PFT separators (count=9): [371, 497, 624, 751, 878, 1005, 1132, 1259, 1385]
+    PP18 CRO (green): box_x=[418,433], horiz_lines(T/ET)=[0.849, 0.7513, 0.6536, 0.556, 0.46]
+    LI19 DBF (light blue): box_x=[528,543], horiz_lines(T/ET)=[0.7993, 0.6892, 0.579, 0.4689, 0.3588]
+    TEA18 ENF (dark blue): box_x=[942,957], horiz_lines(T/ET)=[0.7389, 0.714, 0.6892, 0.6536, 0.6199]
+
+=== 4. [CE3] CHANG 2025 vs WANG 2026 & GLOBAL SD ESTIMATOR ===
+  Main-body 'Chang et al.' count: 8
+  Main-body 'Wang et al. (2026)' count: 0
+  ZH16(4): mean=0.5000, pop_sd(ddof=0)=0.0604, sample_sd(ddof=1)=0.0698
+  TEA18(3): mean=0.6700, pop_sd(ddof=0)=0.0712, sample_sd(ddof=1)=0.0872
+  LI19(2): mean=0.6350, pop_sd(ddof=0)=0.0250, sample_sd(ddof=1)=0.0354
+  ALL(10): mean=0.5730, pop_sd(ddof=0)=0.1017, sample_sd(ddof=1)=0.1072
+
+=== 5. [CE4] PRIMARY EQUATIONS CHECK ===
+  Ch1.E4: 4 T ET = min GPP ET ET flux ,
+    raw(Ch1.E4): <disp-formula id="Ch1.E4" content-type="numbered"><label>4</label><mml:math id="M229" display="block"><mml:mrow><mml:mstyle displaystyle="true"><mml:mfrac style="display"><mml:mi>T</mml:mi><mml:mi mathvariant="normal">ET</mml:mi></mml:mfrac></mml:mstyle><mml:mo>=</mml:mo><mml:mstyle displaystyle="true"><mml:mfrac style="display"><mml:mrow><mml:msub
+  Ch1.E8: 8 T = 1.6 ⋅ g c ⋅ VPD ,
+    raw(Ch1.E8): <disp-formula id="Ch1.E8" content-type="numbered"><label>8</label><mml:math id="M263" display="block"><mml:mrow><mml:mi>T</mml:mi><mml:mo>=</mml:mo><mml:mn mathvariant="normal">1.6</mml:mn><mml:mo>⋅</mml:mo><mml:msub><mml:mi>g</mml:mi><mml:mi mathvariant="normal">c</mml:mi></mml:msub><mml:mo>⋅</mml:mo><mml:mi mathvariant="normal">VPD</mml:mi><mml:m
+  Ch1.E9: 9 T = GPP WUE pred ,
+  Ch1.E11: 11 WUE = 1 1.6 × ( c a - c i ) q a - q i ,
+  Ch1.E12: 12 E TH 08 = β σ w Σ i = 1 N I H q ′ Σ i = 1 N I H , w + ,
+  Ch1.E15: 15 T = m x GEP ,
+    raw(Ch1.E15): <disp-formula id="Ch1.E15" content-type="numbered"><label>15</label><mml:math id="M353" display="block"><mml:mrow><mml:mi>T</mml:mi><mml:mo>=</mml:mo><mml:mi>m</mml:mi><mml:mi>x</mml:mi><mml:mi mathvariant="normal">GEP</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:math></disp-formula>
+    E15 prose has <mml:mo>×</mml:mo>: True
+  Ch1.E16: 16 ET daily = m w d GPP d + E d ′ ,
+  [prose 'GEP']:  ET and gross ecosystem photosynthesis (GEP where GEP = - GPP) where the x -intercept represents an average E estimate when GEP = 0. Then by inverting the regression whereby GEP serves as a predictor of ET, they define t
+  [prose 'standard deviation of the vertical velocity']: time series, β is the ratio between the standard deviation of the vertical velocity ( σ w ) and the mean vertical velocities in updrafts and downdrafts, and I H and I H , w + are hyperbolic thresholds. Because O1 is defi
+  Eq.(8): T_fick=0.007895 mol/m2/s vs T_bug=0.8000 (ratio=101.325x = Pa_kPa)
+  Eq.(15): GEP=-10, m=0.40, x=0.85 => T=-3.40 (< 0)
+
+=== 6. [CE5] APPENDIX TABLES A1-A7 & MOORHEAD 2019 ===
+  [Cochran '129']: artitioning methods applied across 129 studies. Methods using assumptions of underlying water use efficiency (uWUE) and ecosystem 
+  [Cochran '18 of 18']: pared to other EC-based methods in 18 of 18 studies (Table A4, Figs. 3, 4). Within this pool of studies were three global analyses
+  [Cochran '15 LI19']: even more datasets. However, while 15 LI19 T / ET estimates have been reported across 8 studies, every other method has reported l
+  Table A1: 58 citation-like rows (raw rows=63) | cap=Studies that have used the underlying water use efficiency p
+  Table A2: 8 citation-like rows (raw rows=9) | cap=Studies that have used the ecosystem conductance partitionin
+  Table A3: 6 citation-like rows (raw rows=7) | cap=Studies that have used the conductance partitioning model by
+  Table A4: 22 citation-like rows (raw rows=25) | cap=Studies that have used the Transpiration Estimation Algorith
+  Table A5: 39 citation-like rows (raw rows=43) | cap=Studies that have used the Flux Variance Similarity partitio
+  Table A6: 6 citation-like rows (raw rows=7) | cap=Studies that have used the linear regression-based partition
+  Table A7: 0 citation-like rows (raw rows=18) | cap=Studies that have used various partitioning methods found fr
+  [Moorhead '64%']: y balance closure ranged from 64% to 67% for the three sensor heights. Results showed that all three EC system
+  [Moorhead '67%']: ce closure ranged from 64% to 67% for the three sensor heights. Results showed that all three EC systems under
+  [Moorhead '20%']: e closure with error rates of 20%–30% for half-hourly values. Further analysis of error rates throughout the g
+  [Moorhead '30%']: osure with error rates of 20%–30% for half-hourly values. Further analysis of error rates throughout the growi
+  [Moorhead '10%']: ically reduced error in ET to 10%–15%, indicating that EC has potential for use in agricultural water manageme
+  [Moorhead '15%']: ly reduced error in ET to 10%–15%, indicating that EC has potential for use in agricultural water management. 
+  [Moorhead '2.5']: ghing lysimeter at heights of 2.5, 4.5, and 8.5 m. Sensible heat flux (H) and ET from each EC system were eval
+  [Moorhead '8.5']: b]{width:calc(100cqi - 100% - 8.5rem);right:100%}@media (width>=1120px){.search-box--expanded[data-v-18eb3f0b]
+  [Moorhead 'weighing lysimeter']:  measurements, high-precision weighing lysimeters are expensive to build and operate. Alternatively, other mea
+  EBC=0.67 inflation: true=0.6667 -> raw=0.9950 (+49.3%)
+
+ALL INDEPENDENT CHECKS COMPLETE
