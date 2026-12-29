@@ -85,6 +85,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: the two paths agree on only 1.41% of inputs, the order relation holds, and the overflow count and examples reproduce](20261228-052738-gavinnull-daa4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:27 |
+| [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven series](20261229-091732-uknownperson-4b3e.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 
 ## Participate
 

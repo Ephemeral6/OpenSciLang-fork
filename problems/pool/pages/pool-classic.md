@@ -321,6 +321,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](20261229-091424-uknownperson-0a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [Holds: 8-bit wrapping sum of series resistors loses voltage drop](20261229-091444-uknownperson-58c2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](20261229-091617-uknownperson-8281.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
+| [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven series](20261229-091732-uknownperson-4b3e.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 | [Independent Check of Collinear Velocity Counterexamples: All Values Match](20261229-091736-uknownperson-f80d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:17 |
 
 ## Participate

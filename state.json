@@ -56317,6 +56317,32 @@
   "path": "problems/pool/entries/20261229-091617-uknownperson-8281.md"
  },
  {
+  "id": "20261229-091732-uknownperson-4b3e",
+  "problem": "pool",
+  "title": "电压驱动串联组合的全域计数、接口错配与两道例题核验一致",
+  "titles": {
+   "en": "Full-domain counts, type mismatches, and textbook examples verified for voltage-driven series"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091732",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-30c240d976fb",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_circuit_v.py",
+   "verify_circuit_v_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091732-uknownperson-4b3e.md"
+ },
+ {
   "id": "20261229-091736-uknownperson-f80d",
   "problem": "pool",
   "title": "独立复核共线速度合成反例：全部数值与边界结论一致",
