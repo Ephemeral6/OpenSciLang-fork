@@ -1,0 +1,45 @@
+=== 1. PROMPT HASH & EXACT ANSWER KEY ===
+  prompt_sha256 match: True (cfaf96b56f499c338facd613d90821409b5dd69008884b0a0be620d4942471fa)
+  recomputed key == protocol keyB: True
+  comparator controls (+, -, =): PASS
+
+=== 2. INDIVIDUAL ERRORS ===
+  GPT: 86/384, range=[1, 14], mean correct=18.62
+  Sonnet: 4/216, range=[0, 1], mean correct=23.56
+  Sonnet error details:
+    S1: Q[16] (key=['N'])
+    S2: Q[14] (key=['N'])
+    S3: Q[24] (key=['N'])
+    S5: Q[19] (key=['N'])
+    Q04: |diff|=8.28e-13, GPT=10/16, Sonnet=0/9
+    Q14: |diff|=1.05e-10, GPT=4/16, Sonnet=1/9
+    Q16: |diff|=2.49e-13, GPT=3/16, Sonnet=1/9
+    Q19: |diff|=1.03e-10, GPT=3/16, Sonnet=1/9
+    Q24: |diff|=9.50e-11, GPT=7/16, Sonnet=1/9
+    other 19: GPT=59/304, Sonnet=0/171
+
+=== 3. PAIRWISE CO-ERRORS ===
+  GPT-GPT       : pairs=120, shared=164/2880, exp_unif=138.71, ratio=1.18
+  GPT-Sonnet    : pairs=144, shared=17/3456, exp_unif=14.33, ratio=1.19
+  Sonnet-Sonnet : pairs= 36, shared=0/864, exp_unif=0.25, ratio=0.00
+  GPT-Sonnet exp under GPT-prop placement: 19.26
+  Likelihood ratio (GPT-prop / uniform) on 4 Sonnet errors: 1.53
+
+=== 4. CORRELATION, Q4 & MAJORITY VOTE ===
+  Pearson r=0.142, two-sided perm p (50000 perms)=0.529
+  Q4 (0/9 err): same-rate=1.47e-04, unif=0.843, GPT-prop=0.610
+  k=3 majority vote avg correct:
+    3G+0S (   560 combos): 20.76
+    2G+1S (  1080 combos): 22.46
+    1G+2S (   576 combos): 23.76
+    0G+3S (    84 combos): 24.00
+  k=5 majority vote avg correct:
+    5G+0S (  4368 combos): 21.75
+    4G+1S ( 16380 combos): 22.67
+    3G+2S ( 20160 combos): 23.44
+    2G+3S ( 10080 combos): 23.91
+    1G+4S (  2016 combos): 24.00
+    0G+5S (   126 combos): 24.00
+  k=3 single G->S swaps worse: 510/15120
+  Equal-accuracy 1-err 3rd reader: GPT=21.852, Sonnet=21.871, diff=+0.019
+ALL CHECKS COMPLETED.
