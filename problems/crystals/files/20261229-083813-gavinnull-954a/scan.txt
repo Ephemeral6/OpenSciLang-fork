@@ -1,0 +1,85 @@
+# Floating-point LP values (wcopt.py / colgen.py, HiGHS dual simplex). cost = h(0)/2 + 5 sum(lambda); lower bound = -cost.
+# pad = margin on each normalised row (0 = plain LP relaxation on the refined grids); err = largest violation of the padded rows on the fine check grids.
+
+## A. pure two-point (no layers), pad 0
+z_80_2: RESULT d 80 s 2.0 cost 9.1316755069 err 2.50e-10 active 0
+z_128_2: RESULT d 128 s 2.0 cost 9.1316698887 err 4.43e-10 active 0
+z_128_3: RESULT d 128 s 3.0 cost 9.1316697062 err 2.91e-10 active 0
+z_192_2: RESULT d 192 s 2.0 cost 9.1316696905 err 2.87e-10 active 0
+z_256_2.5: RESULT d 256 s 2.5 cost 9.1316696537 err 2.43e-10 active 0
+z2_130_2.5: RESULT d 130 s 2.5 cost 9.1316696354 err 2.82e-10 active 0
+   (z2_ = weight exp(-k) k^2 q(k); others exp(-k) k^4 p(k))
+
+## B. pure two-point, pad 2e-9
+t_80_none: RESULT d 80 s 2.0 cost 9.1316794060 err 2.49e-10 active 0
+n_128_2: RESULT d 128 s 2.0 cost 9.1316798289 err 4.34e-10 active 0
+n_128_2.5: RESULT d 128 s 2.5 cost 9.1316802231 err 2.62e-10 active 0
+n_128_3: RESULT d 128 s 3.0 cost 9.1316811458 err 2.89e-10 active 0
+n_192_2: RESULT d 192 s 2.0 cost 9.1316909594 err 2.87e-10 active 0
+n_192_2.5: RESULT d 192 s 2.5 cost 9.1316917418 err 2.54e-10 active 0
+n_192_3: RESULT d 192 s 3.0 cost 9.1316929403 err 2.92e-10 active 0
+n2_82_2: RESULT d 82 s 2.0 cost 9.1316883575 err 2.48e-10 active 0
+n2_82_2.5: RESULT d 82 s 2.5 cost 9.1316946109 err 4.03e-10 active 0
+n2_130_2: RESULT d 130 s 2.0 cost 9.1316933359 err 3.33e-10 active 0
+n2_130_2.5: RESULT d 130 s 2.5 cost 9.1317045813 err 2.82e-10 active 0
+
+## C. the nine layers of solution96.json, H re-optimised, pad 2e-9
+t_96_nine: RESULT d 96 s 2.0 cost 9.1094697624 err 2.16e-10 active 9
+w_128_2: RESULT d 128 s 2.0 cost 9.1094726284 err 2.58e-10 active 9
+w_128_2.5: RESULT d 128 s 2.5 cost 9.1094730308 err 2.87e-10 active 9
+w_128_3: RESULT d 128 s 3.0 cost 9.1094738524 err 2.79e-10 active 9
+w_192_2: RESULT d 192 s 2.0 cost 9.1094836825 err 2.71e-10 active 9
+w_192_2.5: RESULT d 192 s 2.5 cost 9.1094844535 err 4.34e-10 active 9
+w_192_3: RESULT d 192 s 3.0 cost 9.1094857048 err 2.78e-10 active 9
+w2_82_2: RESULT d 82 s 2.0 cost 9.1094810817 err 2.95e-10 active 9
+w2_82_2.5: RESULT d 82 s 2.5 cost 9.1094872463 err 2.96e-10 active 9
+w2_130_2: RESULT d 130 s 2.0 cost 9.1094860020 err 2.80e-10 active 9
+w2_130_2.5: RESULT d 130 s 2.5 cost 9.1094972707 err 2.73e-10 active 9
+
+## D. layer search, d=96 unless stated, pad 2e-9
+fixed std pool (wcopt.pool(), d 96 s 2.0 layers 2448): RESULT d 96 s 2.0 cost 9.1094567260 err 2.29e-10 active 6
+cg_96_2: candidates (before exact filter) 83868 | RESULT d 96 s 2.0 cost 9.1094275063 err 3.63e-10 active 8
+cg_96_25: candidates (before exact filter) 83868 | RESULT d 96 s 2.5 cost 9.1094276819 err 2.75e-10 active 11
+cg_80_2: candidates (before exact filter) 83868 | RESULT d 80 s 2.0 cost 9.1094298377 err 3.54e-10 active 11
+cg_96_2f: candidates (before exact filter) 392328 | RESULT d 96 s 2.0 cost 9.1094380459 err 2.26e-10 active 7
+cg2_96_2: candidates (before exact filter) 83868 | RESULT d 96 s 2.0 cost 9.1094274756 err 2.12e-10 active 12
+cg2_96_2f: candidates (before exact filter) 1070575 | RESULT d 96 s 2.0 cost 9.1094156289 err 2.86e-10 active 22
+cg2_96_25f: candidates (before exact filter) 1070575 | RESULT d 96 s 2.5 cost 9.1094157856 err 2.95e-10 active 20
+cg2_110_225f: candidates (before exact filter) 1070575 | RESULT d 110 s 2.25 cost 9.1094165407 err 2.62e-10 active 23
+cl_96_2: candidates (before exact filter) 1120879 | RESULT d 96 s 2.0 cost 9.1093987937 err 3.19e-10 active 19
+cl2_96_2: candidates (before exact filter) 1115806 | RESULT d 96 s 2.0 cost 9.1093983212 err 3.77e-10 active 22
+cl_96_25: candidates (before exact filter) 1113662 | RESULT d 96 s 2.5 cost 9.1094027123 err 2.56e-10 active 12
+ch_a_1: candidates (before exact filter) 1111452 | RESULT d 96 s 2.0 cost 9.1093978916 err 2.57e-10 active 35
+ch_b_1: candidates (before exact filter) 1110263 | RESULT d 96 s 2.0 cost 9.1093986830 err 2.88e-10 active 19
+ch_c_1: candidates (before exact filter) 1098630 | RESULT d 96 s 2.5 cost 9.1093980348 err 2.77e-10 active 36
+
+## E. the 22-layer pool of cl2_96_2.json, pad 0
+y_96_2: RESULT d 96 s 2.0 cost 9.1093928649 err 2.56e-10 active 22
+y_160_25: RESULT d 160 s 2.5 cost 9.1093910474 err 2.69e-10 active 21
+y_224_3: RESULT d 224 s 3.0 cost 9.1093910116 err 2.76e-10 active 20
+y2_130_25: RESULT d 130 s 2.5 cost 9.1093909849 err 2.74e-10 active 22
+
+## F. union pool (125 layers), final candidates and exact check (wcheck.py)
+f_96_2_1e-9: RESULT d 96 s 2.0 cost 9.1093950585 err 2.50e-10 active 46
+f_96_2_5e-10: RESULT d 96 s 2.0 cost 9.1093936939 err 2.50e-10 active 45
+f_96_2_2.5e-10: RESULT d 96 s 2.0 cost 9.1093930222 err 2.58e-10 active 45
+f_128_25_1e-9: RESULT d 128 s 2.5 cost 9.1093958167 err 2.76e-10 active 46
+f_128_25_5e-10: RESULT d 128 s 2.5 cost 9.1093931847 err 2.90e-10 active 43
+f_128_25_2.5e-10: RESULT d 128 s 2.5 cost 9.1093918622 err 2.76e-10 active 45
+f_160_25_1e-9: RESULT d 160 s 2.5 cost 9.1093984388 err 2.67e-10 active 42
+f_160_25_5e-10: RESULT d 160 s 2.5 cost 9.1093944885 err 2.70e-10 active 42
+f_160_25_2.5e-10: RESULT d 160 s 2.5 cost 9.1093924891 err 2.68e-10 active 44
+f_128_25_1e-9.json : E/N >= -9.109395816734
+f_128_25_2.5e-10.json : ValueError: negative or inconclusive at 16121/263
+f_128_25_5e-10.json : E/N >= -9.109393184677
+f_160_25_1e-9.json : E/N >= -9.109398438763
+f_160_25_2.5e-10.json : ValueError: negative or inconclusive at 134574272431073/103125000000000
+f_160_25_5e-10.json : E/N >= -9.109394488492
+f_96_2_1e-9.json : E/N >= -9.109395058513
+f_96_2_2.5e-10.json : ValueError: negative or inconclusive at 16107/277
+f_96_2_5e-10.json : E/N >= -9.109393693940
+## G. tighter solver tolerance 6e-11 (HiGHS returned a solution each time, but the outer refinement loop ended with check-grid err ~1e-7 > 3*tol; all rejected by the exact check)
+g_96_2_3e-10: RESULT d 96 s 2.0 cost 9.1093874994 err 8.80e-08 active 31
+g_96_2_4e-10: RESULT d 96 s 2.0 cost 9.1093824763 err 8.84e-08 active 31
+g_128_25_3e-10: RESULT d 128 s 2.5 cost 9.1093855529 err 1.01e-07 active 22
+g_128_25_4e-10: RESULT d 128 s 2.5 cost 9.1093814368 err 8.59e-08 active 28

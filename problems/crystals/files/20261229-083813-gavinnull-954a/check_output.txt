@@ -1,0 +1,52 @@
+$ python3 wcheck.py lj-weighted-centres/check.py wc128.json
+geometry: angles, Legendre <15, lens counts and six colours passed
+polynomial and auxiliary-band controls passed
+square: sum of reciprocal denominators only, 4 without midrange, 2 with it
+degree, scale, layers, distance pieces: 128 5/2 43 261
+Bernstein leaves (spectrum, space): 53 307 depths: 16 10
+h(0)/2 <= 9.042939373208 price <= 0.066453811470
+exact cost: 5128132469010143/562949953421312
+E/N >= -9.109393184677
+(11.45 s)
+
+$ python3 wc_verify.py wc128.json   (fbb2, unchanged)
+positivity self-test passed (4 negative / 2 positive polynomials)
+control: none  degree 128  scale 5/2  layers 43
+spectrum p(k)>0 on [0,inf): True
+pieces: 261  leaves 878  max depth 21
+space condition h(r/s) <= V(r)+sum lam g(r) for all r>0: True
+h(0) = 10181444597877471/562949953421312
+sum lambda = 14964068028563/1125899906842624
+exact lower bound -h(0)/2-5*sum(lambda) = -5128132469010143/562949953421312 ~ -9.10939318467666
+certificate valid: True
+(10.82 s)
+
+$ python3 wc_geometry.py wc128.json   (fbb2, unchanged)
+checks: 240  failed: 0
+ALL PASSED
+
+negative controls (fbb2 wc_verify.py):
+-- lam999
+space condition: FAILS near y = 5861241/39062500  r ~ 0.77472
+exact lower bound -h(0)/2-5*sum(lambda) = -2051238023536028637/225179981368524800 ~ -9.109326730865192
+certificate valid: False
+-- noaux
+space condition: FAILS near y = 798090981129/4882812500000  r ~ 0.8085766084551771
+exact lower bound -h(0)/2-5*sum(lambda) = -5128132469010143/562949953421312 ~ -9.10939318467666
+certificate valid: False
+-- drop_big
+space condition: FAILS near y = 22953681/156250000  r ~ 0.76656
+exact lower bound -h(0)/2-5*sum(lambda) = -10248158119214841/1125899906842624 ~ -9.102192883161244
+certificate valid: False
+-- nomid
+space condition: FAILS near y = 5184/15625  r ~ 1.1520000000000001
+exact lower bound -h(0)/2-5*sum(lambda) = -5128132469010143/562949953421312 ~ -9.10939318467666
+certificate valid: False
+-- p_up
+space condition h(r/s) <= V(r)+sum lam g(r) for all r>0: True
+exact lower bound -h(0)/2-5*sum(lambda) = -10256275119464883877471/1125899906842624000000 ~ -9.109402227616034
+certificate valid: True
+
+baseline control: the same wrapper on solution96.json
+exact cost: 2564087783816745/281474976710656
+E/N >= -9.109469743212
