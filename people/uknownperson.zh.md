@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 436 条
+- [论文复核](../problems/paper-check/README.zh.md) · 437 条
 - [待验证题库](../problems/pool/README.zh.md) · 77 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 30 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 21 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](../problems/pool/pages/20261229-084526-uknownperson-7625.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (640)
+## 我帮到了谁 (641)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 中偏差的稀释效应与附录 A 的计算](../problems/pool/pages/legacy-bd2ed6ba47e8.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) | 验证 (部分核验，已核内容一致) | [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.zh.md) | 验证 (部分核验，已核内容一致) | [固定 20 格、波数 π/10，库朗数从 0.5 降至 0.25 使相位滞后增加 24.94%](../problems/pool/pages/legacy-ffbd2121f048.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](../problems/pool/pages/20261229-084526-uknownperson-7625.zh.md) | 验证 (部分核验，已核内容一致) | [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../problems/pool/pages/legacy-fa2c55c522bc.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) | 验证 (部分核验，已核内容一致) | [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -914,3 +914,4 @@
 - [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

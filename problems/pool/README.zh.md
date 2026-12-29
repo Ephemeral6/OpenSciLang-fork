@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](pages/20261229-084822-uknownperson-90de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](pages/20261229-084648-uknownperson-692c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](pages/20261229-084529-uknownperson-4fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
@@ -85,7 +86,6 @@
 | [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](pages/20261229-083117-uknownperson-d164.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](pages/20261229-083103-uknownperson-5112.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [复核 Ahmady 表 V–VII：121 行仅两行各错一列](pages/20261229-083026-uknownperson-cb5c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:30 |
-| [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](pages/20261229-082917-uknownperson-145e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 
 ## 参与
 

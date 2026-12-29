@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Comparison of five models of cosmic expansion history](../../../problems/pool/pages/legacy-fd79671a10be.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-084648-uknownperson-692c.md) · Did not visually render page 9 of the PDF to inspect every printed cell in Tables I–II (values follow the original transcription and pass complexity/sum checks); did not refit the…
+- **Latest counted check** · [Dilution of bias in Table 4 and the calculation in Appendix A](../../../problems/pool/pages/legacy-bd2ed6ba47e8.md) · verified, conclusions differ
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-084822-uknownperson-90de.md) · The Zenodo raw CSV record (4038399) API returned HTTP 403 and was not bypassed, so the missing-value bias-dilution root cause (NA row counts and 14/17 matches) was not checked aga…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r＿ah mismatch (partial)](../../../problems/pool/pages/20261229-084822-uknownperson-90de.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](../../../problems/pool/pages/20261229-084648-uknownperson-692c.md) · Verification: partial check, checked items agree; not verified by others
 - [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](../../../problems/pool/pages/20261229-084529-uknownperson-4fea.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../../../problems/pool/pages/20261229-084526-uknownperson-7625.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](../../../problems/pool/pages/20261229-084333-uknownperson-36cd.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../../../problems/pool/pages/20261229-084125-uknownperson-aaef.md) · Verification: partial check, checked items agree; not verified by others

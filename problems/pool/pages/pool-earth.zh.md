@@ -368,6 +368,7 @@
 | [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](20261229-082042-uknownperson-02b4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:20 |
 | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](20261229-082549-uknownperson-8d01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [复核降水饱和模型与原刊 PDF，48 项检验及图表系数一致](20261229-083534-uknownperson-3da6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:35 |
+| [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](20261229-084822-uknownperson-90de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 
 ## 参与
 

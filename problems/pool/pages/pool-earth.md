@@ -370,6 +370,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Verifying Meng 2021 soil moisture equations, code lines, and three rasters](20261229-082042-uknownperson-02b4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:20 |
 | [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](20261229-082549-uknownperson-8d01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [Verified synthetic saturation rainfall model and published PDF (48 checks and figure coefficients match)](20261229-083534-uknownperson-3da6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:35 |
+| [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r_ah mismatch (partial)](20261229-084822-uknownperson-90de.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 
 ## Participate
 

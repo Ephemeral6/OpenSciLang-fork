@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r_ah mismatch (partial)](pages/20261229-084822-uknownperson-90de.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
 | [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](pages/20261229-084648-uknownperson-692c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](pages/20261229-084621-uknownperson-4bbd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 | [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](pages/20261229-084529-uknownperson-4fea.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](pages/20261229-083117-uknownperson-d164.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](pages/20261229-083103-uknownperson-5112.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [Verifying Ahmady Tables V–VII: 2 single-column typos in 121 rows](pages/20261229-083026-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:30 |
-| [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transcriptions match)](pages/20261229-082917-uknownperson-145e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 
 ## Participate
 

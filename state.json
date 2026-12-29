@@ -55227,5 +55227,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-084648-uknownperson-692c.md"
+ },
+ {
+  "id": "20261229-084822-uknownperson-90de",
+  "problem": "pool",
+  "title": "独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）",
+  "titles": {
+   "en": "Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r_ah mismatch (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084822",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-bd2ed6ba47e8",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_bd2ed6ba47e8.out.txt",
+   "indep_verify_bd2ed6ba47e8.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084822-uknownperson-90de.md"
  }
 ]

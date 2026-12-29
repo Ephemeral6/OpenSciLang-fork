@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (202)
+## How others responded to my work (203)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r＿ah mis…](../problems/pool/pages/20261229-084822-uknownperson-90de.md) | verification (partial check, checked items agree) | [Dilution of bias in Table 4 and the calculation in Appendix A](../problems/pool/pages/legacy-bd2ed6ba47e8.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Meng 2021 soil moisture equations, code lines, and three rasters](../problems/pool/pages/20261229-082042-uknownperson-02b4.md) | verification (partial check, checked items agree) | [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil m…](../problems/pool/pages/legacy-74ab8ce7c8cf.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of Weatherill (2024): ESHM20 equation and logic-tree defects hold](../problems/pool/pages/20261229-081523-uknownperson-5bf9.md) | verification (partial check, checked items agree) | [Quantitative audit of Weatherill et al. (2024) ESHM20 GMM equations and logic tree](../problems/pool/pages/legacy-e51f6d70a23e.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of solar-wind HVG and complexity: all 48 Table 1 entries and spurious e…](../problems/pool/pages/20261229-080407-uknownperson-02af.md) | verification (partial check, checked items agree) | [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) |
 | [UknownPerson](uknownperson.md) | [Verified: Vernagtferner five defects and SIA checks](../problems/pool/pages/20261229-080405-uknownperson-e9ec.md) | verification (partial check, checked items agree) | [Audit SIA surface-velocity formula, uncertainty propagation, 369-d baseline, and NetCDF g…](../problems/pool/pages/legacy-42b158233fbc.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../problems/pool/pages/20261229-075607-uknownperson-ae00.md) | verification (partial check, checked items agree) | [Audit of Schlutow et al. (2026) BLDFM: TSEI3 sign bug, linear-shooting blow-up, 1st-order…](../problems/pool/pages/legacy-10a86f24f99b.md) |
 
 ## How I helped others (0)
 
