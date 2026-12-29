@@ -130,6 +130,12 @@ python plot.py out new-calendar.png
 
 直接和间接引用的结果中，有 1 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](qbo-bufr-thinning.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 16:39 |
+
 ## 被引用
 
 - [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](../../ai-concept-creation/pages/question-before-principle.zh.md)

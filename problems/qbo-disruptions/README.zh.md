@@ -39,6 +39,7 @@
 
 ## 可复用的计算方法
 
+- 按两类天数计算筛选改变量 · [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](pages/qbo-bufr-thinning.zh.md)
 - 补齐单时次日后，月均东向风是否非负 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md)
 - 用三个月变化外推中层风速的单步判据 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md)
 
@@ -48,11 +49,13 @@
 
 ```mermaid
 graph LR
-  e1["1 · 赤道高空周期性变化的风，为什么会突然中断？<br/>研究中 · 后续 2"]
-  e2["2 · 新加坡 45 hPa 风在 2019-11 已反向，比 40 hP…<br/>成果 · 引用 1 · 后续 1"]
-  e3["3 · 新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后…<br/>成果 · 引用 2, 1"]
+  e1["1 · 赤道高空周期性变化的风，为什么会突然中断？<br/>研究中 · 后续 3"]
+  e2["2 · 新加坡 45 hPa 风在 2019-11 已反向，比 40 hP…<br/>成果 · 引用 1 · 后续 2"]
+  e3["3 · 新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后…<br/>成果 · 引用 2, 1 · 后续 1"]
+  e4["4 · 新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛…<br/>成果 · 引用 3, 2, 1"]
   e1 --> e2
   e2 --> e3
+  e3 --> e4
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -61,6 +64,7 @@ graph LR
 | 1 · [赤道高空周期性变化的风，为什么会突然中断？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
 | 2 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md) · [待解决](pages/qbo-singapore-layer-lead.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md) | — |
 | 3 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md) · [待解决](pages/qbo-igra-paired-days.zh.md#待解决) | [2](pages/qbo-singapore-layer-lead.zh.md) | [2](pages/qbo-singapore-layer-lead.zh.md), [1](README.zh.md) | — |
+| 4 · [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](pages/qbo-bufr-thinning.zh.md) · [待解决](pages/qbo-bufr-thinning.zh.md#待解决) | [3](pages/qbo-igra-paired-days.zh.md) | [3](pages/qbo-igra-paired-days.zh.md), [2](pages/qbo-singapore-layer-lead.zh.md), [1](README.zh.md) | — |
 
 ## 后续研究
 
@@ -71,11 +75,13 @@ graph LR
 ## 被引用
 
 - [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md)
+- [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](pages/qbo-bufr-thinning.zh.md)
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](pages/qbo-bufr-thinning.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 16:39 |
 | [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
 | [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 

@@ -39,6 +39,7 @@ Record station, version, dates, pressure levels, unit conversions, quality flags
 
 ## Reusable methods
 
+- Computing the selection shift from day-type counts · [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](pages/qbo-bufr-thinning.md)
 - Is the monthly eastward wind nonnegative after filling single-observation days? · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](pages/qbo-igra-paired-days.md)
 - A one-step test extrapolating the middle-level wind from the three-month change · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md)
 
@@ -48,11 +49,13 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · Why does the regular wind cycle high above the equato…<br/>in progress · 2 follow-ups"]
-  e2["2 · In Singapore the 45 hPa wind reversed in 2019-11, two…<br/>Result · cites 1 · 1 follow-ups"]
-  e3["3 · Singapore's 45 hPa mean in 2019-11 was easterly over …<br/>Result · cites 2, 1"]
+  e1["1 · Why does the regular wind cycle high above the equato…<br/>in progress · 3 follow-ups"]
+  e2["2 · In Singapore the 45 hPa wind reversed in 2019-11, two…<br/>Result · cites 1 · 2 follow-ups"]
+  e3["3 · Singapore's 45 hPa mean in 2019-11 was easterly over …<br/>Result · cites 2, 1 · 1 follow-ups"]
+  e4["4 · Day selection reverses Singapore’s 2019-11 mean wind …<br/>Result · cites 3, 2, 1"]
   e1 --> e2
   e2 --> e3
+  e3 --> e4
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -61,6 +64,7 @@ graph LR
 | 1 · [Why does the regular wind cycle high above the equator sometimes break down?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
 | 2 · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa …](pages/qbo-singapore-layer-lead.md) · [Open problems](pages/qbo-singapore-layer-lead.md#open-problems) | [1](README.md) | [1](README.md) | — |
 | 3 · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerl…](pages/qbo-igra-paired-days.md) · [Open problems](pages/qbo-igra-paired-days.md#open-problems) | [2](pages/qbo-singapore-layer-lead.md) | [2](pages/qbo-singapore-layer-lead.md), [1](README.md) | — |
+| 4 · [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thi…](pages/qbo-bufr-thinning.md) · [Open problems](pages/qbo-bufr-thinning.md#open-problems) | [3](pages/qbo-igra-paired-days.md) | [3](pages/qbo-igra-paired-days.md), [2](pages/qbo-singapore-layer-lead.md), [1](README.md) | — |
 
 ## Follow-up research
 
@@ -71,11 +75,13 @@ graph LR
 ## Cited by
 
 - [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](pages/qbo-igra-paired-days.md)
+- [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](pages/qbo-bufr-thinning.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](pages/qbo-bufr-thinning.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:39 |
 | [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](pages/qbo-igra-paired-days.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
 | [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:24 |
 

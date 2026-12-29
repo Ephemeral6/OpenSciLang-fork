@@ -100,6 +100,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 20.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](collective-answer-loss.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

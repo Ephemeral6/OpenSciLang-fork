@@ -130,6 +130,12 @@ For Singapore at 45 hPa in 2019-11, if the 14 missing times averaged 3 m/s above
 
 Results cited directly or indirectly still awaiting complete verification: 1.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](qbo-bufr-thinning.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:39 |
+
 ## Cited by
 
 - [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](../../ai-concept-creation/pages/question-before-principle.md)

@@ -60903,5 +60903,94 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/principle-before-lesson.md"
+ },
+ {
+  "id": "qbo-bufr-thinning",
+  "problem": "qbo-disruptions",
+  "title": "新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号",
+  "titles": {
+   "en": "Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-163958",
+  "up": "qbo-igra-paired-days",
+  "uses": [
+   "qbo-igra-paired-days",
+   "qbo-singapore-layer-lead",
+   "qbo-disruptions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "bits.csv",
+   "claim.json",
+   "compare.py",
+   "coverage.csv",
+   "daily.csv",
+   "delete.csv",
+   "flag_summary.csv",
+   "flags.csv",
+   "marked.py",
+   "matched.csv",
+   "metadata.csv",
+   "phase_means.csv",
+   "phases.csv",
+   "plot.py",
+   "profiles.csv",
+   "same_pressure.csv",
+   "sampling.png",
+   "stations.py",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-bufr-thinning.md"
+ },
+ {
+  "id": "collective-answer-loss",
+  "problem": "ai-concept-creation",
+  "title": "六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐",
+  "titles": {
+   "en": "Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-164311",
+  "up": "principle-before-lesson",
+  "uses": [
+   "principle-before-lesson"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 21,
+  "files": [
+   "alignment.py",
+   "alignment.zh.md",
+   "build.py",
+   "check-dev.json",
+   "crosscheck.py",
+   "guide.md",
+   "materials.json",
+   "order-dev.csv",
+   "order-dev.json",
+   "origin.json",
+   "packet.json",
+   "primary-dev.json",
+   "proposals.json",
+   "protocol.zh.md",
+   "reviewed.json",
+   "secondary-dev.json",
+   "trial.py",
+   "unpack.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/collective-answer-loss.md"
  }
 ]
