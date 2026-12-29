@@ -1,0 +1,40 @@
+=== [A & H] Exact Fraction frequency/period cases ===
+  w0=    1 eps=    0 R=1/2 -> Omega=      1  signed T/T0=1
+  w0=    1 eps= 1/10 R=1/2 -> Omega=  17/16  signed T/T0=16/17
+  w0=    1 eps= 1/10 R=  0 -> Omega=  21/20  signed T/T0=20/21
+  w0=    1 eps= 1/10 R=  1 -> Omega=  11/10  signed T/T0=10/11
+  w0=    1 eps=1/100 R=1/2 -> Omega=161/160  signed T/T0=160/161
+  w0=-1/16 eps= 1/10 R=1/2 -> Omega=      0  signed T/T0=None
+  w0=    0 eps= 1/10 R=1/2 -> Omega=   1/16  signed T/T0=0
+  w0=   -1 eps= 1/10 R=1/2 -> Omega= -15/16  signed T/T0=16/15
+  w0=-1/10 eps=    1 R=1/2 -> Omega=  21/40  signed T/T0=-4/21
+
+=== [B] SymPy exact proof: eq.(13)/(15)/(16) & literal middle-term mismatch ===
+  OA(G=iH) - final eq.(16) = 0
+  At Z=1/2, eps=1/10: literal_mid=3/1600 vs final=I/32
+  Random check (500 pts): max|eq13-eq15|=5.55e-16  max|lit_mid-final|=1.6040
+
+=== [C] Exact divergence formula (cos global vs symmetric sin diffusive) ===
+  global cos exact div = -3.47e-17 | sym diffusive sin div = -0.274923 | in-phase div = -0.544749 (< 0)
+
+=== [D] Independent DOP853 in co-rotating complex frame u_j = exp(i(x_j - w0*t)), N=200 ===
+  eps=0   : |Z| in [0.5000000000, 0.5000000000]  Omega_num=1.000000000000  Omega_OA=1.000000000000  T/T0=1.000000000000
+  eps=0.01: |Z| in [0.5000000000, 0.5000000000]  Omega_num=1.006250000000  Omega_OA=1.006250000000  T/T0=0.993788819876
+  eps=0.1 : |Z| in [0.5000000000, 0.5000000000]  Omega_num=1.062500000000  Omega_OA=1.062500000000  T/T0=0.941176470588
+
+=== [E] Cauchy frequencies (gamma=0.05) 100x20 grid DOP853 (lightweight <5s) ===
+  t= 2: |Z|=0.463782  R0*exp(-gamma t)=0.452420  diff=+0.011362
+  t= 4: |Z|=0.416618  R0*exp(-gamma t)=0.409367  diff=+0.007251
+  t= 6: |Z|=0.384746  R0*exp(-gamma t)=0.370410  diff=+0.014336
+  t= 8: |Z|=0.337564  R0*exp(-gamma t)=0.335161  diff=+0.002403
+  t=10: |Z|=0.311150  R0*exp(-gamma t)=0.303266  diff=+0.007884
+
+=== [F] Two-oscillator Kuramoto-Daido (F=sin+0.7cos) DOP853 ===
+  psi(50)-psi(0) = 15.00000000000003  expected = 15.0  err = 2.66e-14
+
+=== [G] Integer bit-width bounds (exact) ===
+  old i32/u16: hi=36892362238922850300 (>i64:True), lo=-36892362256102195200 (<i64:True)
+  new i16/u8 : [-8522956800, 8522696700] (within +-2^33: True), max_den=33162750 (<2^32:True)
+  new cross-products: max|w0n*den|=1086676992000, max|d*num|=2173353984000 (<i64:True)
+
+Elapsed: 0.29 s
