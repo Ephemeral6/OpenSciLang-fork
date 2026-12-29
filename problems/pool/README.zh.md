@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核图 5 数字化与四模型平衡：结论可复现](pages/20261229-110732-uknownperson-3330.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
 | [部分核验分数阶倍周期方程：1/3 与 2/3 及迭代差异均相符](pages/20261229-105050-uknownperson-fd38.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:50 |
 | [独立复核：Tam等2026五项核查与图A1c读数均一致](pages/20261229-104207-uknownperson-8e0b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:42 |
 | [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](pages/20261229-103622-uknownperson-a14c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
@@ -85,7 +86,6 @@
 | [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](pages/20261229-101733-uknownperson-7258.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
 | [独立复核：Schiaparelli 冰川雷达数据与图 3、4 反例一致](pages/20261229-101406-uknownperson-a3b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:14 |
 | [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](pages/20261229-101345-uknownperson-1739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
-| [复算一致：Uchiyama 表 4 剔除五条差值下界确为 0.32867](pages/20261229-101223-uknownperson-28b4.zh.md) | 未计入状态：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
 
 ## 参与
 

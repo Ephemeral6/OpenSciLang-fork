@@ -16428,7 +16428,7 @@
   "uses": [],
   "about": "legacy-72d49cd9172a",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "check_models.py",
@@ -60208,5 +60208,31 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261229-110004-uknownperson-13d8.md"
+ },
+ {
+  "id": "20261229-110732-uknownperson-3330",
+  "problem": "pool",
+  "title": "独立复核图 5 数字化与四模型平衡：结论可复现",
+  "titles": {
+   "en": "Independent check of Fig. 5 readings and four-model balances reproduces conclusions"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-110732",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "20261226-062104-gavinnull-7dc4",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_t2_co2rr.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-110732-uknownperson-3330.md"
  }
 ]

@@ -56,7 +56,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce](20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
+| [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce](20261226-062104-gavinnull-7dc4.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 
 ## Participate
 

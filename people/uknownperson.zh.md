@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 536 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 28 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 40 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 16 条
@@ -14,7 +15,6 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 59 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
-- [论文复核](../problems/paper-check/README.zh.md) · 535 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
 - [待验证题库](../problems/pool/README.zh.md) · 99 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立重算圆管近壁峰外推与扰动门槛：所核数值与原记录逐位一致](../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先](../problems/ai-concept-creation/pages/delivery-versus-discovery.zh.md) · 未经他人验证
 - 2026-12-29 · [复核一致：圆柱留出检验与双新尺寸有理数界均成立](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：Sonnet错4/216，共错比值1.19对1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (793)
+## 我帮到了谁 (794)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) | 验证 (结果一致) | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：圆柱留出检验与双新尺寸有理数界均成立](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.zh.md) | 验证 (部分核验，已核内容一致) | [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：Sonnet错4/216，共错比值1.19对1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md) | 验证 (部分核验，已核内容一致) | [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：Sonnet错4/216，共错比值1.19对1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md) | 引用 | [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 验证 (部分核验，已核内容一致) | [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 引用 | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1085,3 +1085,4 @@
 - [复核一致：圆柱留出检验与双新尺寸有理数界均成立](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先](../problems/ai-concept-creation/pages/delivery-versus-discovery.zh.md)（未经他人验证）
 - [独立重算圆管近壁峰外推与扰动门槛：所核数值与原记录逐位一致](../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md)（验证：结果一致；未经他人验证）

@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../../problems/pool/pages/20261229-110732-uknownperson-3330.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent recomputation of pipe-flow near-wall peak extrapolation and perturbation thresholds matches the target record verbatim](../../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: cylinder holdout and two-new-size rational bounds hold](../../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are pro…](../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

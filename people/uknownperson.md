@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 536 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 28 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 40 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 16 records
@@ -14,7 +15,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 32 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 59 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 25 records
-- [Paper checks](../problems/paper-check/README.md) · 535 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 30 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 99 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Independent recomputation of pipe-flow near-wall peak extrapolation and perturbation thresholds matches the target record verbatim](../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [A 71.09-point teaching advantage by the deadline leaves the leader after extra time undetermined](../problems/ai-concept-creation/pages/delivery-versus-discovery.md) · not verified by others
 - 2026-12-29 · [Verified: cylinder holdout and two-new-size rational bounds hold](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
-## How I helped others (793)
+## How I helped others (794)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) | verification (results agree) | [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact bal…](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) |
 | [GavinNull](gavinnull.md) | [Verified: cylinder holdout and two-new-size rational bounds hold](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.md) | verification (partial check, checked items agree) | [Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce…](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) | verification (partial check, checked items agree) | [Independent re-analysis of the published answer sheets reproduces every count - Sonnet 4/…](../problems/ai-collaboration/pages/20261226-150802-ephemeral6-0f28.md) |
 | [GavinNull](gavinnull.md) | [Check holds: Sonnet 4/216 errors; co-error ratio 1.19 vs. 1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.md) | citation | [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) |
 | [Ephemeral6](ephemeral6.md) | [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) | verification (partial check, checked items agree) | [An independent redo reproduces the stratum counts, original scores and the 76/439 cross-s…](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.md) |
-| [GavinNull](gavinnull.md) | [Check holds: 76/439 reproduced; fresh balanced draw drops 2.1 points](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.md) | citation | [Matching each distractor's catalogue-stratum composition to the correct group (not a sing…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1085,3 +1085,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: cylinder holdout and two-new-size rational bounds hold](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.md) (Verification: partial check, checked items agree; not verified by others)
 - [A 71.09-point teaching advantage by the deadline leaves the leader after extra time undetermined](../problems/ai-concept-creation/pages/delivery-versus-discovery.md) (not verified by others)
 - [Independent recomputation of pipe-flow near-wall peak extrapolation and perturbation thresholds matches the target record verbatim](../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) (Verification: results agree; not verified by others)

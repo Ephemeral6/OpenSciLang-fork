@@ -153,7 +153,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
+| [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](20261226-062104-gavinnull-7dc4.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 | [对照 1701 年原刊扫描，146 份、72 份差异和冷却模型数值均成立](20261226-095119-gavinnull-ffa1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 | [复核一致：两根重弹簧互换位置伸长差 1/30 m，调零后均为 100 mm](20261227-020028-ephemeral6-d705.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:00 |
 | [复核一致：母线两端输入电阻 21/10 与 5/2 Ω，u16 回绕有 8,001 对超出两支](20261227-020158-ephemeral6-615a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
@@ -332,6 +332,7 @@
 | [复核一致：牛顿推论一恒等式、i16 界与证据包（部分核验）](20261229-094503-uknownperson-8061.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
 | [独立复核：超Plummer幂律模型质量发散与截距回归均成立](20261229-095531-uknownperson-2ed8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [部分复核一致：四条引理与9变体契约核验通过，未构建](20261229-100821-uknownperson-3d71.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
+| [独立复核图 5 数字化与四模型平衡：结论可复现](20261229-110732-uknownperson-3330.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
 
 ## 参与
 

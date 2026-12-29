@@ -155,7 +155,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce](20261226-062104-gavinnull-7dc4.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
+| [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact balances and the replicate-averaging caveat reproduce](20261226-062104-gavinnull-7dc4.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:21 |
 | [Newton's 1701 scale of heat, rechecked against the scan: 146 parts, the 72-part tin value and the rechecked model numbers hold](20261226-095119-gavinnull-ffa1.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:51 |
 | [Agrees: swapping two 6 N springs changes total stretch by 1/30 m, yet both read 100 mm after taring](20261227-020028-ephemeral6-d705.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:00 |
 | [Agrees: busbar inputs 21/10 and 5/2 Ω with 3/2 Ω transfer; 8,001 u16-wrapped pairs exceed both branches](20261227-020158-ephemeral6-615a.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:01 |
@@ -334,6 +334,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)](20261229-094503-uknownperson-8061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
 | [Independent verification: super-Plummer mass divergence and intercept regression hold](20261229-095531-uknownperson-2ed8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [Partial verification agrees: four lemmas and 9-variant contract checks match, unbuilt](20261229-100821-uknownperson-3d71.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
+| [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](20261229-110732-uknownperson-3330.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
 
 ## Participate
 
