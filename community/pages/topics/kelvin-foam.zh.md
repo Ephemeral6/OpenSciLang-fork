@@ -51,8 +51,8 @@
 
 ## 最近更新
 
+- [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](../../../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](../../../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](../../../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../../../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../../../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](../../../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

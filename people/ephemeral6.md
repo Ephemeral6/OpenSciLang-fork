@@ -497,3 +497,6 @@ The archive includes this account’s work in 908 files, with 203,642 retained t
 - [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 gives 0.10570, printed 0.105 (truncated, rounding gives 0.106)](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.md) (verified, results agree)
 - [Recheck agrees - CM citations, Table 2 rRMSE and all synthetic CM numbers reproduce; paper wording of CM sign is ambiguous](../problems/pool/pages/20261227-024734-ephemeral6-ab86.md) (Verification: results agree; not verified by others)
 - [Independent check agrees - Eq. (2) uses the depth-averaged 2A/(n+2), A is the 1994 3rd-edition value cited with a 4th-edition DOI, Table 3 annual speeds divide a 369-day displacement by 1.0 yr, '0.31 cm' and '±0.23' conflict with D3's 0.31…](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Which quantum-advantage claims can an ordinary computer reproduce?](../problems/quantum-advantage-claims/README.md) (open)
+- [Which large computational records have actually been checked by somebody else?](../problems/computation-records/README.md) (open)
+- [How well did archived forecasts actually do?](../problems/forecast-backtests/README.md) (open)

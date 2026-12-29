@@ -51,8 +51,8 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ## Recent records
 
+- [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../../../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](../../../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs tightening](../../../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](../../../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.md) · Verification: partial check, checked items agree; not verified by others
 - [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved values unverified](../../../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)](../../../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.md) · Verification: partial check, checked items agree; not verified by others

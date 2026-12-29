@@ -497,3 +497,6 @@
 - [Kerr-AdS 论文视界位置可复算，r＿m=90 时 0.1057 写作 0.105](../problems/paper-check/pages/20261227-024616-ephemeral6-539c.zh.md)（已验证，结果一致）
 - [复核一致：条件融合草案的引文、表 2 数值和合成算例都可复现，原文对误差符号的措辞有歧义](../problems/pool/pages/20261227-024734-ephemeral6-ab86.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：Vernagtferner 年速度把 369 天当一年，速度图 x、y 互换](../problems/pool/pages/20261227-024949-ephemeral6-dfd7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [哪些量子优势宣称可以被普通计算机复现？](../problems/quantum-advantage-claims/README.zh.md)（待研究）
+- [哪些大型计算纪录真正被第二个人核验过？](../problems/computation-records/README.zh.md)（待研究）
+- [已封存的预报，事后究竟做得怎么样？](../problems/forecast-backtests/README.zh.md)（待研究）

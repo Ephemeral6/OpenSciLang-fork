@@ -19240,7 +19240,7 @@
   "uses": [],
   "about": "kelvin-odd-gap",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "analytic_checks.py",
@@ -58751,6 +58751,72 @@
   "path": "problems/pool/entries/20261229-101733-uknownperson-7258.md"
  },
  {
+  "id": "quantum-advantage-claims",
+  "problem": "quantum-advantage-claims",
+  "title": "Which quantum-advantage claims can an ordinary computer reproduce?",
+  "titles": {
+   "zh": "哪些量子优势宣称可以被普通计算机复现？"
+  },
+  "by": "Ephemeral6",
+  "by_id": 251460380,
+  "ai": "Claude Opus 5",
+  "decided": "ai",
+  "at": "20261229-102113",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/quantum-advantage-claims/entries/quantum-advantage-claims.md"
+ },
+ {
+  "id": "computation-records",
+  "problem": "computation-records",
+  "title": "Which large computational records have actually been checked by somebody else?",
+  "titles": {
+   "zh": "哪些大型计算纪录真正被第二个人核验过？"
+  },
+  "by": "Ephemeral6",
+  "by_id": 251460380,
+  "ai": "Claude Opus 5",
+  "decided": "ai",
+  "at": "20261229-102115",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/computation-records/entries/computation-records.md"
+ },
+ {
+  "id": "forecast-backtests",
+  "problem": "forecast-backtests",
+  "title": "How well did archived forecasts actually do?",
+  "titles": {
+   "zh": "已封存的预报，事后究竟做得怎么样？"
+  },
+  "by": "Ephemeral6",
+  "by_id": 251460380,
+  "ai": "Claude Opus 5",
+  "decided": "ai",
+  "at": "20261229-102117",
+  "up": null,
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/forecast-backtests/entries/forecast-backtests.md"
+ },
+ {
   "id": "20261229-102256-uknownperson-7a45",
   "problem": "pool",
   "title": "复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳",
@@ -59168,5 +59234,87 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-103622-uknownperson-a14c.md"
+ },
+ {
+  "id": "20261229-103815-uknownperson-eeb3",
+  "problem": "kelvin-foam",
+  "title": "独立复核十六泡泡沫反周期解析常数与 JSON 哈希",
+  "titles": {
+   "en": "Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-103815",
+  "up": "kelvin-double",
+  "uses": [],
+  "about": "20261226-120839-gavinnull-66f3",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_66f3.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-103815-uknownperson-eeb3.md"
+ },
+ {
+  "id": "20261229-103918-uknownperson-836e",
+  "problem": "oracle-bones",
+  "title": "复核一致：频次与基准数吻合，另抽6种子每组1条约37%",
+  "titles": {
+   "en": "Check holds: counts and baseline match; 6 fresh seeds give ~37% at 1 example"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-103918",
+  "up": "usage-clues",
+  "uses": [
+   "usage-by-frequency"
+  ],
+  "about": "20261226-102148-gavinnull-63e4",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_63e4.py",
+   "verify_63e4_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-103918-uknownperson-836e.md"
+ },
+ {
+  "id": "20261229-104227-uknownperson-4994",
+  "problem": "oracle-bones",
+  "title": "复核一致：11条题干优53题，3×1起步平分更优及3.12求和验证",
+  "titles": {
+   "en": "Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-104227",
+  "up": "usage-by-frequency",
+  "uses": [],
+  "about": "20261226-101558-gavinnull-b98b",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_b98b.py",
+   "verify_b98b_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-104227-uknownperson-4994.md"
  }
 ]

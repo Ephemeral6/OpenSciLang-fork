@@ -76,10 +76,10 @@ graph LR
   e6["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 21"]
   e7["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 3"]
   e8["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 15"]
-  e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 25"]
+  e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 26"]
   e10["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 4"]
   e11["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 18"]
-  e12["What kind of foam uses the least material?<br/>Follow-up records: 77"]
+  e12["What kind of foam uses the least material?<br/>Follow-up records: 78"]
   e13["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 2"]
   e14["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 11"]
   e15["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 22"]
@@ -144,6 +144,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](pages/20261229-103815-uknownperson-eeb3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:38 |
 | [Partially verified: independent intervals certify Theorem B (N ≤ 652) & C](pages/20261229-095646-uknownperson-5294.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs tightening](pages/20261229-095256-uknownperson-cdd8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:52 |
 | [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](pages/20261229-094806-uknownperson-fef4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:48 |
@@ -163,7 +164,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](pages/20261229-034517-uknownperson-1845.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 | [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order logs, and external catalog match; relaxation unchecked](pages/20261229-034442-uknownperson-6b2d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors and Consistent Shear Constants](pages/20261229-034153-uknownperson-75e0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
-| [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and 1D profile inequalities for kelvin-bv-lattice (continuous proofs unchecked)](pages/20261228-133931-uknownperson-6b5d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:39 |
 
 ## Participate
 

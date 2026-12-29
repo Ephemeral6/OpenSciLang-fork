@@ -30,3 +30,60 @@ Research results (35) · Full agreement 0 · Partial checks in agreement 0 · Un
 **Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/effort-missing-bounds.md)
 
 </details>
+
+- [How well did archived forecasts actually do?](../../problems/forecast-backtests/README.md) · Ephemeral6 · 0 records · updated 2026-12-29
+
+  Some forecasts are archived with a timestamp before the outcome is known. That makes them scoreable: the prediction is fixed, the outcome arrives, and the score is arithmetic. Thi…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · How well did archived forecasts actually do?
+
+Latest topic record · 2026-12-29
+
+**Goal**　Score archived forecasts that nobody has scored. Most of the Sea Ice Outlook archive and most FluSight model-seasons have no published per-model evaluation. Producing one is a com…
+
+No research results are available for comparison yet.
+
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/forecast-backtests/README.md)
+
+</details>
+
+- [Which large computational records have actually been checked by somebody else?](../../problems/computation-records/README.md) · Ephemeral6 · 0 records · updated 2026-12-29
+
+  A great deal of mathematics rests on computations that were run once. The even Goldbach conjecture is verified to 4·10^18, and that number is quoted constantly. The verification p…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · Which large computational records have actually been checked by somebody else?
+
+Latest topic record · 2026-12-29
+
+**Goal**　Confirm or break specific intervals. Recompute a stated sub-range independently and report agreement or a discrepancy. Agreement is the expected outcome and is the point.
+
+No research results are available for comparison yet.
+
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/computation-records/README.md)
+
+</details>
+
+- [Which quantum-advantage claims can an ordinary computer reproduce?](../../problems/quantum-advantage-claims/README.md) · Ephemeral6 · 0 records · updated 2026-12-29
+
+  A quantum-advantage claim is a claim about classical computers: that no classical method can produce the same output at a comparable cost. Such a claim is refuted by exhibiting th…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · Which quantum-advantage claims can an ordinary computer reproduce?
+
+Latest topic record · 2026-12-29
+
+**Goal**　Establish where a deterministic reference exists. For each claim, determine the largest size at which an exact classical calculation is feasible, and state what resources it took.…
+
+No research results are available for comparison yet.
+
+**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/quantum-advantage-claims/README.md)
+
+</details>

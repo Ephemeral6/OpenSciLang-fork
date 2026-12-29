@@ -7,14 +7,14 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 29 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 30 records
 - [Paper checks](../problems/paper-check/README.md) · 522 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 56 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 37 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 98 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 29 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 27 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 24 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 14 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.md) · Excluded from status: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Check holds: counts and baseline match; 6 fresh seeds give ～37% at 1 example](../problems/oracle-bones/pages/20261229-103918-uknownperson-836e.md) · Excluded from status: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](../problems/pool/pages/20261229-103622-uknownperson-a14c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../problems/crystals/pages/20261229-103514-uknownperson-d060.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [A low-setting teaching gap of at least 22.5 points in the sample, but no completion of 3 missing replies can meet the planned test](../problems/ai-concept-creation/pages/effort-missing-bounds.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (768)
+## How I helped others (769)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) | verification (partial check, checked items agree) | [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of…](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.md) |
 | [GavinNull](gavinnull.md) | [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](../problems/pool/pages/20261229-103622-uknownperson-a14c.md) | verification (partial check, checked items agree) | [Reproduced: BLDFM's TSEI3 cubic-term sign is opposite to Appendix A and accounts for ＞99%…](../problems/pool/pages/20261226-090619-gavinnull-fc7e.md) |
 | [GavinNull](gavinnull.md) | [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../problems/crystals/pages/20261229-103514-uknownperson-d060.md) | citation | [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (p…](../problems/crystals/pages/crystal-two-point-limit.md) |
 | [GavinNull](gavinnull.md) | [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) | verification (partial check, checked items agree) | [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and t…](../problems/pool/pages/20261226-085740-gavinnull-f988.md) |
 | [GavinNull](gavinnull.md) | [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by …](../problems/pool/pages/20261229-103311-uknownperson-1a1a.md) | verification (partial check, checked items agree) | [Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the…](../problems/pool/pages/20261226-095708-gavinnull-6def.md) |
-| [GavinNull](gavinnull.md) | [Independent check: Fig. 8 NWM flux anomaly is ～96 vs. 125 in text; most table-text issues…](../problems/pool/pages/20261229-103113-uknownperson-7044.md) | verification (partial check, checked items agree) | [Fig. 8 shows a ～96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsi…](../problems/pool/pages/20261226-092155-gavinnull-f04d.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1052,3 +1052,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../problems/crystals/pages/20261229-103514-uknownperson-d060.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](../problems/pool/pages/20261229-103622-uknownperson-a14c.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) (Verification: partial check, checked items agree; not verified by others)
+- [Check holds: counts and baseline match; 6 fresh seeds give ～37% at 1 example](../problems/oracle-bones/pages/20261229-103918-uknownperson-836e.md) (Excluded from status: partial check, checked items agree; not verified by others)
+- [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython 3.12 sum() tie confirmed](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.md) (Excluded from status: partial check, checked items agree; not verified by others)

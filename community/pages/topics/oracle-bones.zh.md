@@ -90,8 +90,8 @@
 
 ## 最近更新
 
+- [复核一致：11条题干优53题，3×1起步平分更优及3.12求和验证](../../../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- [复核一致：频次与基准数吻合，另抽6种子每组1条约37%](../../../problems/oracle-bones/pages/20261229-103918-uknownperson-836e.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - [独立复核：甲骨语料与字框分类全部重现，外部文献未核](../../../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 rong-pairs：原刊表五 6849 漏“眔”，按正文读无单差对](../../../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 2999：著录层组合得分、网格与演示完全吻合（部分）](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：A–E全部排名与两项错误注入逐格重现](../../../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../../../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
