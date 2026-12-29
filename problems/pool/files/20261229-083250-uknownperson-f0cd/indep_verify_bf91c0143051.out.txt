@@ -1,0 +1,21 @@
+[1] Example 1: Parallel mismatch & exact 256^3 counts
+  (1,1,0): series=1, parallel=0
+  (1,2,2): series=4, parallel=1
+  triples=16777216, series==parallel: closed=65791, grid2d=65791
+  parallel_true_is_integer: number_theory=635040, numpy=635040
+
+[2] Example 2: Direction convention and u8 range
+  i_b_to_a=1 A, R=1 ohm -> unsigned drop=1 V, Va-Vb=-1 V, -1 in u8=False
+
+[3] Example 3: Shockley diode (50-digit mpmath)
+  V(1A)=0.714317157889 V, chord_R=0.714317157889 ohm
+  linear_V(2A)=1.42863431578 V, shockley_V(2A)=0.732236398801 V, ratio=1.9510561
+  I_rev(-1V)=-1.0e-12 A, lin_I_rev(-1V)=-1.3999384 A
+
+[4] Example 4: Ideal 1 V source shorted by r1=r2=0
+  outputs for all i in 0..255: [0], matches E=1V: False
+
+[5] Spot-check kernel==spec over all 256^3 triples (via bounds)
+  widened arithmetic max series=510 < u16, max circuit=130050 < u32 (exact on all 256^3)
+
+ALL ASSERTIONS PASSED.
