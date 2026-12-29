@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (332)
+## 别人如何回应我的工作 (334)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md) | 验证 (部分核验，已核内容一致) | [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](../problems/pool/pages/20261229-053011-uknownperson-89e1.zh.md) | 验证 (部分核验，已核内容一致) | [两种阈值与两个红移下星系占据比例曲线的比较](../problems/pool/pages/legacy-2c31f20ddfca.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证 (部分核验，已核内容一致) | [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md) | 验证 (部分核验，已核内容一致) | [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -79,7 +79,7 @@
 - [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md)（未经他人验证）
 - [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md)（未经他人验证）
 - [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（未经他人验证）
-- [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md)（未经他人验证）
+- [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md)（部分核验，已核内容一致）
 - [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md)（未经他人验证）
 - [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md)（部分核验，已核内容一致）
 - [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md)（部分核验，已核内容一致）
@@ -327,7 +327,7 @@
 - [复核相符：三个 T 值可复算，分数阶误差到 T 时仍不为零](../problems/paper-check/pages/20261227-122802-gavinnull-540e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分一致：式 (2) 漏因子 2、G＿r 可复算成立，Isasa 对照的舍入解释不成立](../problems/paper-check/pages/20261227-123013-gavinnull-20d0.zh.md)（验证：部分一致；未经他人验证）
 - [复核相符：式 (18) 的 R＿E 内平均 κ 为 2/(1+q)，模拟透镜临界线半径差 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md)
 - [复核相符：标量时期论文基准点②五个数可复算，T＿RD 比式 (9) 低 3.6%、合数值解](../problems/paper-check/pages/20261227-124236-gavinnull-367e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：式(14)得 D = 1.057 m，图10 首点约 6.6%，低于表1 的 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相符：出处 1.55 °C 是单模式 2086–2094 年值，七模式均值为 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

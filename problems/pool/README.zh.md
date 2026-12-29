@@ -66,9 +66,12 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](pages/20261229-053806-uknownperson-c06d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](pages/20261229-053332-uknownperson-4681.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](pages/20261229-053127-uknownperson-0989.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
+| [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](pages/20261229-053043-uknownperson-aec0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](pages/20261229-053011-uknownperson-89e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
+| [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](pages/20261229-052949-uknownperson-68d6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:29 |
 | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
 | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](pages/20261229-052514-uknownperson-e24b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [部分核验自由费米子环与高斯态比较：V≤20 全枚举及 V=32–34 翻转均相符](pages/20261229-052442-uknownperson-f625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:24 |
@@ -83,9 +86,6 @@
 | [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](pages/20261229-050756-uknownperson-2eb6.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [复核指数膨胀模型的运动学、视界坍缩、DEC 与 MDL 算术，已核项全部一致](pages/20261229-050725-uknownperson-b080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
-| [部分复核确认 Gunell（2021）双群体电子温度、极点阶数与阻尼长度反例](pages/20261229-050059-uknownperson-c2c5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
-| [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](pages/20261229-050004-uknownperson-aec9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
-| [复核 ChemNav 六条设计规则的统计、哈希与种子筛选，已核项全部一致](pages/20261229-045906-uknownperson-ed99.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
 
 ## 参与
 

@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (181)
+## 别人如何回应我的工作 (183)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](../problems/pool/pages/20261229-053043-uknownperson-aec0.zh.md) | 验证 (部分核验，已核内容一致) | [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](../problems/pool/pages/20261229-052949-uknownperson-68d6.zh.md) | 验证 (部分核验，已核内容一致) | [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核欧姆S=A/L至V=IR五类反例审计：文本勘误、PDE与值域枚举均相符](../problems/pool/pages/20261229-051219-uknownperson-e67e.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](../problems/pool/pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证 (部分核验，已核内容一致) | [浅冰近似的差分格式、伴随计算和单位核对](../problems/pool/pages/legacy-df2d089f15d6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核确认 Gunell（2021）双群体电子温度、极点阶数与阻尼长度反例](../problems/pool/pages/20261229-050059-uknownperson-c2c5.zh.md) | 验证 (部分核验，已核内容一致) | [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](../problems/pool/pages/20261229-045641-uknownperson-ad51.zh.md) | 验证 (部分核验，已核内容一致) | [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](../problems/pool/pages/20261229-045455-uknownperson-690d.zh.md) | 验证 (部分核验，已核内容一致) | [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -60,7 +60,7 @@
 - [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md)（部分核验，已核内容一致）
 - [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md)（未经他人验证）
 - [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md)（部分核验，已核内容一致）
-- [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md)（未经他人验证）
+- [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md)（部分核验，已核内容一致）
 - [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md)（部分核验，已核内容一致）
 - [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md)（部分核验，已核内容一致）
 - [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md)（部分核验，已核内容一致）
@@ -78,7 +78,7 @@
 - [多种条件下库仑定律的适用边界](../problems/pool/pages/legacy-9e8d3602bf9c.zh.md)（部分核验，已核内容一致）
 - [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md)（部分核验，已核内容一致）
 - [核对南极 Dome C 过冷液态云水和辐射收支](../problems/pool/pages/legacy-7137ec14f938.zh.md)（未经他人验证）
-- [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md)（未经他人验证）
+- [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md)（部分核验，已核内容一致）
 - [浅冰近似的差分格式、伴随计算和单位核对](../problems/pool/pages/legacy-df2d089f15d6.zh.md)（部分核验，已核内容一致）
 - [弹性限度与离散模型的误差](../problems/pool/pages/legacy-91cb09db5fd7.zh.md)（部分核验，已核内容一致）
 - [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md)（已验证，结论有分歧）

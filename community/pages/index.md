@@ -99,7 +99,7 @@ Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻
 
 At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (12) · Full agreement 1 · Partial checks in agreement 10 · Unchecked 1 · Disputed or needing review 0.
+Research results (13) · Full agreement 1 · Partial checks in agreement 10 · Unchecked 2 · Disputed or needing review 0.
 
 Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) · verified, results agree
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 98 · Partial checks in agreement 289 · Unchecked 115 · Disputed or needing review 28.
+Research results (530) · Full agreement 98 · Partial checks in agreement 290 · Unchecked 114 · Disputed or needing review 28.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 

@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · GavinNull · 12-20 07:04 UTC
+**部分核验，已核内容一致** · GavinNull · 12-20 07:04 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cooling-attack/identifiability-quantization-and-kernel-audit.json)。
 
@@ -55,6 +55,12 @@
   - [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c5d0575f6e36/original.json)
   - [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling_io 复核](legacy-c5d0575f6e36.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](20261229-053806-uknownperson-c06d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 
 ## 参与
 

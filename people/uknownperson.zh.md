@@ -7,14 +7,14 @@
 
 ## 参与的课题
 
+- [待验证题库](../problems/pool/README.zh.md) · 22 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 5 条
-- [论文复核](../problems/paper-check/README.zh.md) · 327 条
-- [待验证题库](../problems/pool/README.zh.md) · 20 条
+- [论文复核](../problems/paper-check/README.zh.md) · 328 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 6 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](../problems/ai-concept-creation/pages/joint-indicator-trap.zh.md) · 未经他人验证
 - 2026-12-29 · [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](../problems/ai-concept-creation/pages/benchmark-v01-harness.zh.md) · 未经他人验证
-- 2026-12-29 · [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](../problems/pool/pages/20261229-053011-uknownperson-89e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (375)
+## 我帮到了谁 (381)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md) | 验证 (部分核验，已核内容一致) | [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](../problems/pool/pages/20261229-053043-uknownperson-aec0.zh.md) | 验证 (部分核验，已核内容一致) | [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](../problems/pool/pages/20261229-053011-uknownperson-89e1.zh.md) | 验证 (部分核验，已核内容一致) | [两种阈值与两个红移下星系占据比例曲线的比较](../problems/pool/pages/legacy-2c31f20ddfca.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证 (部分核验，已核内容一致) | [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md) | 验证 (部分核验，已核内容一致) | [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -644,9 +644,13 @@
 - [部分核验自由费米子环与高斯态比较：V≤20 全枚举及 V=32–34 翻转均相符](../problems/pool/pages/20261229-052442-uknownperson-f625.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](../problems/ai-concept-creation/pages/blind-evaluator-protocol.zh.md)（未经他人验证）
+- [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](../problems/quantum-spin-liquid/pages/lswt-half-expansion.zh.md)（未经他人验证）
 - [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](../problems/pool/pages/20261229-052949-uknownperson-68d6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](../problems/pool/pages/20261229-053011-uknownperson-89e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](../problems/pool/pages/20261229-053043-uknownperson-aec0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](../problems/ai-concept-creation/pages/benchmark-v01-harness.zh.md)（未经他人验证）
 - [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](../problems/ai-concept-creation/pages/joint-indicator-trap.zh.md)（未经他人验证）
+- [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

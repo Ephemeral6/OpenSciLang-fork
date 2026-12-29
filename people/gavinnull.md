@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 34. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (332)
+## How others responded to my work (334)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check of cooling law and kernel audit: counterexamples, quantization, 1701 enumer…](../problems/pool/pages/20261229-053806-uknownperson-c06d.md) | verification (partial check, checked items agree) | [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) |
 | [UknownPerson](uknownperson.md) | [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enu…](../problems/pool/pages/20261229-053332-uknownperson-4681.md) | verification (partial check, checked items agree) | [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) |
 | [UknownPerson](uknownperson.md) | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked it…](../problems/pool/pages/20261229-053127-uknownperson-0989.md) | verification (partial check, checked items agree) | [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Nadler 2025 f＿gal curves and Appendix C M50 overestimate](../problems/pool/pages/20261229-053011-uknownperson-89e1.md) | verification (partial check, checked items agree) | [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) |
 | [UknownPerson](uknownperson.md) | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; chec…](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) | verification (partial check, checked items agree) | [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) |
-| [UknownPerson](uknownperson.md) | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checke…](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) | verification (partial check, checked items agree) | [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) |
 
 ## How I helped others (498)
 
@@ -79,7 +79,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Checking the evidence for the origin of mammalian heavy-chain antibodies](../problems/pool/pages/legacy-22d5f49e9a0f.md) (not verified by others)
 - [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) (not verified by others)
 - [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) (not verified by others)
-- [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) (not verified by others)
+- [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) (partial check, checked items agree)
 - [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) (not verified by others)
 - [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) (partial check, checked items agree)
 - [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) (partial check, checked items agree)
@@ -327,7 +327,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Verification agrees: the three T values reproduce, and the fractional error is still not zero at T](../problems/paper-check/pages/20261227-122802-gavinnull-540e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partly agrees: Eq. (2) drops a factor 2 and G＿r reproduces, but the rounding explanation for the Isasa control fails](../problems/paper-check/pages/20261227-123013-gavinnull-20d0.md) (Verification: results partly agree; not verified by others)
 - [Check agrees: mean κ of Eq. (18) inside R＿E is 2/(1+q); mock critical-curve radii differ from R＿E by 0.7%–1.6%](../problems/paper-check/pages/20261227-123112-gavinnull-35f5.md) (Verification: partial check, checked items agree; not verified by others)
-- [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) (Verification: partial check, checked items agree; not verified by others); follow-up research by others: [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](../problems/quantum-spin-liquid/pages/lswt-half-expansion.md)
 - [Verification agrees: the five numbers for benchmark ② of the scalar-era paper can be recomputed; T＿RD is 3.6% below Eq. (9) and matches the numerical solution](../problems/paper-check/pages/20261227-124236-gavinnull-367e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check agrees: Eq. (14) gives D = 1.057 m; the first point of Figure 10 is about 6.6%, below Table 1's 6.8%](../problems/paper-check/pages/20261227-130048-gavinnull-8bc4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Check agrees: the source's 1.55 °C is a single-model 2086–2094 value; the seven-model mean is also 1.50](../problems/paper-check/pages/20261227-130050-gavinnull-3e4b.md) (Verification: partial check, checked items agree; not verified by others)

@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-23 15:17 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-23 15:17 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/galileo-attack/drag-rolling-quantization-and-radial-gravity.json)。
 
@@ -47,6 +47,12 @@
   - [伽利略奇数律成立所需的三个前提](legacy-18313c622f38.zh.md)
 - 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-b23435ea19d8/original.json)
   - [伽利略运动学关系的 Rattle 表述](legacy-9e21a34b312b.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](20261229-052949-uknownperson-68d6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:29 |
 
 ## 参与
 
