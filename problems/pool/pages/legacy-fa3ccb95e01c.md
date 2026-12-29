@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 22:51 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 22:51 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/7355b42148ea6942194e72b9eeff55602ffdd460/contributions/evap-21890994b9a8/visea-radiation-code-and-table-audit.json).
 
@@ -43,6 +43,12 @@ Rn 共 149 站、269226 条，Rd 共 148 站、365348 条。剔除无 Rd 的 DK-
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [revised.json](../files/legacy-fa3ccb95e01c/revised.json), 60 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](20261229-035554-uknownperson-4b62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 
 ## Participate
 

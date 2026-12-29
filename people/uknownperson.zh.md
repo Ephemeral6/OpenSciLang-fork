@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 231 条
+- [论文复核](../problems/paper-check/README.zh.md) · 235 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](../problems/pool/pages/20261229-035541-uknownperson-fe9c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](../problems/pool/pages/20261229-035327-uknownperson-ca33.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](../problems/pool/pages/20261229-035202-uknownperson-176a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](../problems/pool/pages/20261229-035112-uknownperson-cc81.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](../problems/pool/pages/20261229-035300-uknownperson-5771.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (257)
+## 我帮到了谁 (261)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md) | 验证 (部分核验，已核内容一致) | [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md) | 验证 (部分核验，已核内容一致) | [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](../problems/pool/pages/20261229-035541-uknownperson-fe9c.zh.md) | 验证 (部分核验，已核内容一致) | [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](../problems/pool/pages/20261229-035327-uknownperson-ca33.zh.md) | 验证 (部分核验，已核内容一致) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](../problems/pool/pages/20261229-035202-uknownperson-176a.zh.md) | 验证 (部分核验，已核内容一致) | [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](../problems/pool/pages/20261229-035112-uknownperson-cc81.zh.md) | 验证 (部分核验，已核内容一致) | [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](../problems/pool/pages/legacy-b1e3a8366e91.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证 (部分核验，已核内容一致) | [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) | 验证 (部分核验，已核内容一致) | [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](../problems/pool/pages/20261229-035300-uknownperson-5771.zh.md) | 验证 (部分核验，已核内容一致) | [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -526,4 +526,8 @@
 - [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](../problems/pool/pages/20261229-035112-uknownperson-cc81.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](../problems/pool/pages/20261229-035202-uknownperson-176a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](../problems/pool/pages/20261229-035300-uknownperson-5771.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](../problems/pool/pages/20261229-035327-uknownperson-ca33.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](../problems/pool/pages/20261229-035541-uknownperson-fe9c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

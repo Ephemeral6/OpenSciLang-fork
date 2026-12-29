@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 23:22 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 23:22 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/d74dbf6d50ed8526e54b27ccfb155370a57d4064/contributions/exoplanet-273b80c6426e/socrates-photolysis-qy-aliasing-stellar-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-4c48e64db1af/original.json)，66 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](20261229-035619-uknownperson-ae11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 
 ## 参与
 

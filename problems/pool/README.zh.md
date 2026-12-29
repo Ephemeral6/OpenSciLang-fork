@@ -66,7 +66,11 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](pages/20261229-035619-uknownperson-ae11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
+| [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](pages/20261229-035554-uknownperson-4b62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
+| [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](pages/20261229-035541-uknownperson-fe9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 | [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](pages/20261229-035327-uknownperson-ca33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
+| [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](pages/20261229-035300-uknownperson-5771.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 | [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](pages/20261229-035202-uknownperson-176a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:52 |
 | [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](pages/20261229-035112-uknownperson-cc81.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
@@ -82,10 +86,6 @@
 | [独立核验 Cao 等（2021）SSTG 审计：C1–C4 成立，栅格项未核](pages/20261229-034419-uknownperson-70bd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [独立核验 Becker(2023)：MOSAiC-ACA 航次剔除与核心结论一致](pages/20261229-034252-uknownperson-c543.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
 | [独立复核SWAT+蒸散论文五项缺陷：表2相关反演、Knoben基准与表1面积均一致](pages/20261229-034112-uknownperson-34d3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
-| [部分核验 Fu 等（2025）表 4、误差协方差及图表矛盾一致](pages/20261229-034056-uknownperson-2fc5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
-| [核实 Cheng (2026) 图1/4/5、3.3节与补充材料矛盾](pages/20261229-033813-uknownperson-d312.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
-| [独立复核证实水镁石表6宇称互换、利蛇纹石回归偏差及Talwar式(6)-(7)不守恒](pages/20261229-033809-uknownperson-67fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
-| [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](pages/20261229-033748-uknownperson-f622.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 
 ## 参与
 

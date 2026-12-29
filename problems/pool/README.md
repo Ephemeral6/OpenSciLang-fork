@@ -66,7 +66,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](pages/20261229-035619-uknownperson-ae11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
+| [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](pages/20261229-035554-uknownperson-4b62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
+| [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](pages/20261229-035541-uknownperson-fe9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 | [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, and p＜0.01 failure confirmed](pages/20261229-035327-uknownperson-ca33.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
+| [Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed](pages/20261229-035300-uknownperson-5771.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 | [Independent check confirms FRISIA no-op randomization, 24× productivity flip, and code-equation defects](pages/20261229-035202-uknownperson-176a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:52 |
 | [Partial check of Yoshimura (2022): core equations, Tables S2/S3a/S4b, and wet-dry issues confirmed](pages/20261229-035112-uknownperson-cc81.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](pages/20261229-035105-uknownperson-cfe4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
@@ -82,10 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Cao et al. (2021) SSTG audit: C1–C4 hold; rasters unchecked](pages/20261229-034419-uknownperson-70bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
 | [Independent check of Becker (2023): MOSAiC-ACA exclusions and core findings hold](pages/20261229-034252-uknownperson-c543.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:42 |
 | [Independent check of SWAT+ ET audit: Table 2 inversion, Knoben benchmark, and Table 1 area all hold](pages/20261229-034112-uknownperson-34d3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
-| [Partial check confirms Fu et al. (2025) Table 4, covariance, and figure errors](pages/20261229-034056-uknownperson-2fc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:40 |
-| [Verified Cheng (2026) Fig. 1/4/5, Sect. 3.3, and Supplement contradictions](pages/20261229-033813-uknownperson-d312.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
-| [Independent check confirms brucite Table 6 parity swap, lizardite regression discrepancy, and Talwar Eqs. (6)–(7) unitarity failures](pages/20261229-033809-uknownperson-67fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
-| [Independent check of Pei (2023) cloud normalization and Tables 1-2: verified claims hold](pages/20261229-033748-uknownperson-f622.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 
 ## Participate
 

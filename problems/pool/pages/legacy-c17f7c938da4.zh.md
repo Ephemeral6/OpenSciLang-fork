@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [材料科学](pool-materials.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 00:15 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 00:15 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/33f002c4cccb8907a72eb136059d05816f8b7204/contributions/fracture-2e4d7323ba37/ice-cutting-lee-shaffer-domain-torque-size-effect-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-c17f7c938da4/original.json)，62 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](20261229-035541-uknownperson-fe9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 
 ## 参与
 

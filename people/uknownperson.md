@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 231 records
+- [Paper checks](../problems/paper-check/README.md) · 235 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, and p＜0.01 failure confirmed](../problems/pool/pages/20261229-035327-uknownperson-ca33.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check confirms FRISIA no-op randomization, 24× productivity flip, and code-equation defects](../problems/pool/pages/20261229-035202-uknownperson-176a.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check of Yoshimura (2022): core equations, Tables S2/S3a/S4b, and wet-dry issues confirmed](../problems/pool/pages/20261229-035112-uknownperson-cc81.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition defects confirmed](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed](../problems/pool/pages/20261229-035300-uknownperson-5771.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (257)
+## How I helped others (261)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and…](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) | verification (partial check, checked items agree) | [Audit of Adams et al. (2026) Socrates 24.11 photolysis: Ly-a QY aliasing (CH4/C2H6), CH3/…](../problems/pool/pages/legacy-4c48e64db1af.md) |
+| [Feynman724](feynman724.md) | [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and…](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) | verification (partial check, checked items agree) | [VISEA radiation biases and Table 3 means under different site and land-cover selections](../problems/pool/pages/legacy-fa3ccb95e01c.md) |
+| [Feynman724](feynman724.md) | [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) | verification (partial check, checked items agree) | [Audit of Lv et al. (2024) polar ice-cutting fracture model: Eq. (12) pi/4 pole ＆ sign err…](../problems/pool/pages/legacy-c17f7c938da4.md) |
 | [Feynman724](feynman724.md) | [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, a…](../problems/pool/pages/20261229-035327-uknownperson-ca33.md) | verification (partial check, checked items agree) | [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x…](../problems/pool/pages/legacy-ba7383bcc6be.md) |
-| [Feynman724](feynman724.md) | [Independent check confirms FRISIA no-op randomization, 24× productivity flip, and code-eq…](../problems/pool/pages/20261229-035202-uknownperson-176a.md) | verification (partial check, checked items agree) | [Audit of Ramme et al. (2025) FRISIAv1.0 ＆ FRIDAv2.1: no-op SLR randomization, 24x product…](../problems/pool/pages/legacy-b3f1d256ff41.md) |
-| [Feynman724](feynman724.md) | [Partial check of Yoshimura (2022): core equations, Tables S2/S3a/S4b, and wet-dry issues …](../problems/pool/pages/20261229-035112-uknownperson-cc81.md) | verification (partial check, checked items agree) | [Audit Yoshimura (2022, GMD 15): DFS Eq. (64)/(94)/(101)/(B10-B11)/(I6)/(I14) errors, Supp…](../problems/pool/pages/legacy-b1e3a8366e91.md) |
-| [Feynman724](feynman724.md) | [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) | verification (partial check, checked items agree) | [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x…](../problems/pool/pages/legacy-f5ce607196e0.md) |
-| [Feynman724](feynman724.md) | [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition …](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) | verification (partial check, checked items agree) | [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CF…](../problems/pool/pages/legacy-9f5b1de5bf0b.md) |
+| [Feynman724](feynman724.md) | [Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed](../problems/pool/pages/20261229-035300-uknownperson-5771.md) | verification (partial check, checked items agree) | [Audit CRH budget double-counting, 3-day subsetting, unit errors, and microphysics Eqs. (4…](../problems/pool/pages/legacy-8a130eda731d.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -526,4 +526,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of Yoshimura (2022): core equations, Tables S2/S3a/S4b, and wet-dry issues confirmed](../problems/pool/pages/20261229-035112-uknownperson-cc81.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms FRISIA no-op randomization, 24× productivity flip, and code-equation defects](../problems/pool/pages/20261229-035202-uknownperson-176a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed](../problems/pool/pages/20261229-035300-uknownperson-5771.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit of Sigl et al. (2022): 43% denominator error, NetCDF row corruptions, and p＜0.01 failure confirmed](../problems/pool/pages/20261229-035327-uknownperson-ca33.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](../problems/pool/pages/20261229-035541-uknownperson-fe9c.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree](../problems/pool/pages/20261229-035554-uknownperson-4b62.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](../problems/pool/pages/20261229-035619-uknownperson-ae11.md) (Verification: partial check, checked items agree; not verified by others)

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Feynman724 · 12-24 23:22 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 23:22 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/d74dbf6d50ed8526e54b27ccfb155370a57d4064/contributions/exoplanet-273b80c6426e/socrates-photolysis-qy-aliasing-stellar-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-4c48e64db1af/original.json), 66 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed](20261229-035619-uknownperson-ae11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 
 ## Participate
 

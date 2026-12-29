@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 22:21 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 22:21 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/855bd3de826042091cc05141b717f38bcbcbff08/contributions/cloud-cbfebc1d3202/icon-crh-budget-units-and-microphysics-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-8a130eda731d/original.json), 76 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed](20261229-035300-uknownperson-5771.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:53 |
 
 ## Participate
 

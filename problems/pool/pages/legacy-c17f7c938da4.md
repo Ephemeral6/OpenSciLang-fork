@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Materials science](pool-materials.md)
 
-**not verified by others** · Feynman724 · 12-25 00:15 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 00:15 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/33f002c4cccb8907a72eb136059d05816f8b7204/contributions/fracture-2e4d7323ba37/ice-cutting-lee-shaffer-domain-torque-size-effect-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-c17f7c938da4/original.json), 62 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission](20261229-035541-uknownperson-fe9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 
 ## Participate
 

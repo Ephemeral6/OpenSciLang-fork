@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 22:51 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 22:51 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/7355b42148ea6942194e72b9eeff55602ffdd460/contributions/evap-21890994b9a8/visea-radiation-code-and-table-audit.json)。
 
@@ -41,6 +41,12 @@ Rn 共 149 站、269226 条，Rd 共 148 站、365348 条。剔除无 Rd 的 DK-
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-fa3ccb95e01c/revised.json)，60 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](20261229-035554-uknownperson-4b62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:55 |
 
 ## 参与
 

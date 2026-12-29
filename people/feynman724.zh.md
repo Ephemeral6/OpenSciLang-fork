@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (93)
+## 别人如何回应我的工作 (97)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](../problems/pool/pages/20261229-035619-uknownperson-ae11.zh.md) | 验证 (部分核验，已核内容一致) | [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致](../problems/pool/pages/20261229-035554-uknownperson-4b62.zh.md) | 验证 (部分核验，已核内容一致) | [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致](../problems/pool/pages/20261229-035541-uknownperson-fe9c.zh.md) | 验证 (部分核验，已核内容一致) | [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立](../problems/pool/pages/20261229-035327-uknownperson-ca33.zh.md) | 验证 (部分核验，已核内容一致) | [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核实FRISIA随机化失效、24倍生产率反转及多处公式代码矛盾](../problems/pool/pages/20261229-035202-uknownperson-176a.zh.md) | 验证 (部分核验，已核内容一致) | [FRISIA v1.0 与 FRIDA v2.1 海平面影响模型（Ramme 等，2025）复核：随机化未生效、生产率颠倒、公式与表 B2 错误](../problems/pool/pages/legacy-b3f1d256ff41.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 Yoshimura (2022)：核心公式、表 S2/S3a/S4b 与干湿问题获证实](../problems/pool/pages/20261229-035112-uknownperson-cc81.zh.md) | 验证 (部分核验，已核内容一致) | [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](../problems/pool/pages/legacy-b1e3a8366e91.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证 (部分核验，已核内容一致) | [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) | 验证 (部分核验，已核内容一致) | [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实](../problems/pool/pages/20261229-035300-uknownperson-5771.zh.md) | 验证 (部分核验，已核内容一致) | [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -153,11 +153,11 @@
 - [并联电路的零母线反例、舍入与 IEEE-754 不满足结合律及内核复核](../problems/pool/pages/legacy-bfd5a06ebd17.zh.md)（部分核验，已核内容一致）
 - [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](../problems/pool/pages/legacy-e2017c44dce9.zh.md)（未经他人验证）
 - [全球蒸散趋势（Thomson 等，2026）复核：数值、R 代码、NetCDF 与拓扑](../problems/pool/pages/legacy-763f2650e6f1.zh.md)（未经他人验证）
-- [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md)（未经他人验证）
+- [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](../problems/pool/pages/legacy-8a130eda731d.zh.md)（部分核验，已核内容一致）
 - [SWEET v1.0 浅水方程测试环境（GMD，2026）复核：REXI 式 (5) 符号、Polvani 算例、基准差异与静水和干湿不变量](../problems/pool/pages/legacy-2192839b2af5.zh.md)（未经他人验证）
 - [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md)（部分核验，已核内容一致）
 - [icepack v1.0（Shapero 等，2021）复核：HybridModel 剪切相差 4 倍、图 4 质量误差、一阶 LaxWendroff 与 L-BFGS](../problems/pool/pages/legacy-8b318ec4a01a.zh.md)（未经他人验证）
-- [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md)（未经他人验证）
+- [VISEA 辐射偏差的站点覆盖与表 3 类别均值核查](../problems/pool/pages/legacy-fa3ccb95e01c.zh.md)（部分核验，已核内容一致）
 - [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md)（未经他人验证）
 - [SERGHEI v2.1 粒子输运模型（GMD，2025）复核：浅水方程式 (2)、(3)、弥散项、RK4 降为一阶、随机游走与干湿耦合](../problems/pool/pages/legacy-9da9117d1561.zh.md)（未经他人验证）
 - [冻原积雪自然对流模型 SNOWPACKFoam（Jafari 与 Lehning，2026）复核：水汽重复计入、MPI 归约、式 (1)、(2) 符号与摄氏温度误用](../problems/pool/pages/legacy-af5679a86b2d.zh.md)（未经他人验证）
@@ -165,7 +165,7 @@
 - [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](../problems/pool/pages/legacy-052c59774930.zh.md)（未经他人验证）
 - [对流云生命周期与辐射效应（Jones 等，2024）复核：图 10 偏差符号、图 5b 广播错误、图 3 坐标轴、误差棒与冷却率](../problems/pool/pages/legacy-4b52474ee4a5.zh.md)（未经他人验证）
 - [球面双傅里叶级数方法（Yoshimura，2022）复核：多处公式错误、表 S2 误标、Helmholtz 缓存与静水、干湿检验](../problems/pool/pages/legacy-b1e3a8366e91.zh.md)（部分核验，已核内容一致）
-- [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md)（未经他人验证）
+- [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](../problems/pool/pages/legacy-4c48e64db1af.zh.md)（部分核验，已核内容一致）
 - [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md)（已验证，结论有分歧）
 - [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md)（部分核验，已核内容一致）
 - [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md)（部分核验，已核内容一致）
@@ -175,7 +175,7 @@
 - [Thornthwaite 潜在蒸散全球校正（Aschonitis 等，2022）复核：公式、加权估计、干旱指数、GeoTIFF 与验证泄漏](../problems/pool/pages/legacy-e356d06b5487.zh.md)（未经他人验证）
 - [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md)（部分核验，已核内容一致）
 - [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md)（未经他人验证）
-- [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md)（未经他人验证）
+- [极地冰切削断裂模型（Lv 等，2024）复核：式 (12) 极点与符号、式 (13) 缺少 N=3、图 12 与图 13 互换及尺寸效应](../problems/pool/pages/legacy-c17f7c938da4.zh.md)（部分核验，已核内容一致）
 - [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md)（部分核验，已核内容一致）
 - [南极跨半球权重的检查只覆盖三种月份与分辨率组合](../problems/pool/pages/legacy-19e06a14e214.zh.md)（未经他人验证）
 - [AI 反演气溶胶光学厚度与单次散射反照率复核：AERONET 数据说明、站点误标、675 nm 矛盾与样本内验证](../problems/pool/pages/legacy-ed35ed5e46b9.zh.md)（未经他人验证）

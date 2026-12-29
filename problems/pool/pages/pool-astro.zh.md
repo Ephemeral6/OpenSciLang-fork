@@ -18,7 +18,7 @@
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
 | [A Massive and Eccentric Binary Millisecond Pulsar in the Globular Cluster M10](https://doi.org/10.3847/1538-4357/aea6af) | [M10A 和 M92B 的最低伴星质量是否同为 0.20 个太阳质量](legacy-59448e00469e.zh.md) | 提案 | 部分核验，已核内容一致 | UknownPerson |
-| [Benchmarking photolysis rates with Socrates (24.11): species for Earth and exoplanets](https://doi.org/10.5194/gmd-19-5305-2026) | [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](legacy-4c48e64db1af.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Benchmarking photolysis rates with Socrates (24.11): species for Earth and exoplanets](https://doi.org/10.5194/gmd-19-5305-2026) | [Socrates 24.11 光解速率（Adams 等，2026）复核：Ly-α 量子产率、CH3/OCS 截断、图 13 通量与 Zenodo 存档](legacy-4c48e64db1af.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Chemistry does general relativity: reaction-diffusion waves can model gravitational lensing](https://doi.org/10.3389/fphy.2023.1315966) | [网格步长为 1 时，二次场的拉普拉斯算子真值为 16，印刷的九点格式算得 96](legacy-ddff65d831ad.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Complex Riemannian Spacetime: Removal of Black Hole Singularities and Black Hole Paradoxes](https://doi.org/10.3390/axioms14060440) | [当 Rᵣ = rₛ 且 ξ 为正，由 α 的模定义的实标量满足 (1 + z)⁴ = 1 + (rₛ/ξ)²，通常与复总红移的模不同](legacy-66dbe6f7ce80.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Coupling 1D stellar evolution with 3D-hydrodynamical simulations on-the-fly – III: stellar evolution at different metal…](https://doi.org/10.1093/mnras/staf937) | [用斯特藩–玻尔兹曼定律复算两个恒星模型的光度，偏差分别为 −0.01% 和 +0.53%，后者超出简单舍入范围](legacy-d58170daa3b5.zh.md) | 提案 | 未经他人验证 | Ephemeral6 |
@@ -115,6 +115,7 @@
 | [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](20261229-032829-uknownperson-896a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:28 |
 | [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](20261229-032941-uknownperson-86de.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [独立核实表 S1 第 8 行 1967-10-15 在目录中为零次而 1966-10-15 恰为 22 次](20261229-034700-uknownperson-5839.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:47 |
+| [独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致](20261229-035619-uknownperson-ae11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:56 |
 
 ## 参与
 

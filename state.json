@@ -12106,7 +12106,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12200,7 +12200,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -12392,7 +12392,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12628,7 +12628,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -44703,6 +44703,32 @@
   "path": "problems/pool/entries/20261229-035202-uknownperson-176a.md"
  },
  {
+  "id": "20261229-035300-uknownperson-5771",
+  "problem": "pool",
+  "title": "复核 Sullivan 等（2023）：收支重复计入、3 天抽样、单位及微物理式缺陷均证实",
+  "titles": {
+   "en": "Verifying Sullivan et al. (2023): Budget, Subsetting, Unit, and Equation Defects Confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035300",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-8a130eda731d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit_t1.py",
+   "audit_t1_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035300-uknownperson-5771.md"
+ },
+ {
   "id": "20261229-035327-uknownperson-ca33",
   "problem": "pool",
   "title": "独立核验Sigl(2022)：43%分母误用、NetCDF行级异常与p值失实均成立",
@@ -44727,5 +44753,77 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-035327-uknownperson-ca33.md"
+ },
+ {
+  "id": "20261229-035541-uknownperson-fe9c",
+  "problem": "pool",
+  "title": "部分核验 Lv 等（2024）式 (12) 极点与式 (13) 漏乘三刃一致",
+  "titles": {
+   "en": "Partial check confirms Lv et al. (2024) Eq. (12) pole and Eq. (13) 3× omission"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035541",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-c17f7c938da4",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035541-uknownperson-fe9c.md"
+ },
+ {
+  "id": "20261229-035554-uknownperson-4b62",
+  "problem": "pool",
+  "title": "独立复核VISEA辐射偏差与表3核查：XML表3零差异，站点与敏感性计算一致",
+  "titles": {
+   "en": "Independent check of VISEA radiation/Table 3 audit: zero XML Table 3 mismatches, site and sensitivity math agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035554",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-fa3ccb95e01c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035554-uknownperson-4b62.md"
+ },
+ {
+  "id": "20261229-035619-uknownperson-ae11",
+  "problem": "pool",
+  "title": "独立核验Adams(2026)：原文多处缺陷、图13通量4倍误标与公式复算一致",
+  "titles": {
+   "en": "Independent audit of Adams et al. (2026): prose/table defects, Fig. 13 4× flux error, and algebraic checks confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035619",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-4c48e64db1af",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_4c48.py",
+   "verify_4c48_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035619-uknownperson-ae11.md"
  }
 ]

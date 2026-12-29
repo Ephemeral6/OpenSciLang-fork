@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Benchmarking photolysis rates with Socrates (24.11): species for Earth and exoplanets](https://doi.org/10.5194/gmd-19-5305-2026)  | `exoplanet-273b80c6426e` | [1](../../../pool/pages/legacy-4c48e64db1af.md) |
+| 2026 | [Benchmarking photolysis rates with Socrates (24.11): species for Earth and exoplanets](https://doi.org/10.5194/gmd-19-5305-2026)  | `exoplanet-273b80c6426e` | [1](../../../pool/pages/20261229-035619-uknownperson-ae11.md) [2](../../../pool/pages/legacy-4c48e64db1af.md) |
 | 2026 | [Multimessenger Exoplanets: Combining Infrared Excess and Astrometry with Gravitational-wave Detections of Double White Dwarf Exoplanets](https://doi.org/10.3847/1538-4357/aea07d)  | `exoplanet-172563598668` | [1](../../../pool/pages/20261228-091359-gavinnull-9132.md) [2](../../../pool/pages/legacy-c4569d21f24b.md) |
 | 2024 | [Analysis of Habitability and Stellar Habitable Zones from Observed Exoplanets](https://doi.org/10.3390/galaxies12060086)  | `exoplanet-9e1ae763050c` | [1](../../../paper-check/pages/20261226-102204-gavinnull-5730.md) [2](../../../paper-check/pages/20261227-021243-ephemeral6-7d16.md) [3](../../../paper-check/pages/20261228-030308-gavinnull-3188.md) [4](../../../paper-check/pages/planet-temperature-percent.md) [5](../../../paper-check/pages/verify-0-planet-temperature.md) |
 | 2024 | [Looking for timing variations in the transits of 16 exoplanets](https://doi.org/10.1093/mnras/stae854)  | `exoplanet-cb391d2f3a6e` | [1](../../../pool/pages/legacy-a7cd8d38fa0e.md) |
