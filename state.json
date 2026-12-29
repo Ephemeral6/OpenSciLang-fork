@@ -54456,6 +54456,32 @@
   "path": "problems/pool/entries/20261229-082517-uknownperson-4449.md"
  },
  {
+  "id": "20261229-082521-uknownperson-3229",
+  "problem": "pool",
+  "title": "独立复核双面光伏 30% 引文与能量积分复算（已核部分一致）",
+  "titles": {
+   "en": "Independent check of bifacial PV 30% citation and energy example (checked parts hold)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-082521",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-65c586723242",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_pv.py",
+   "verify_pv_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082521-uknownperson-3229.md"
+ },
+ {
   "id": "20261229-082549-uknownperson-8d01",
   "problem": "pool",
   "title": "独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）",
