@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](pages/20261229-051142-uknownperson-6f12.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [复核 Milne 类模型的开放参数、年龄、冗余度与单位曲率反转，已核项全部一致](pages/20261229-050913-uknownperson-25da.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
 | [复核指数膨胀模型的运动学、视界坍缩、DEC 与 MDL 算术，已核项全部一致](pages/20261229-050725-uknownperson-b080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
@@ -85,7 +86,6 @@
 | [部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符](pages/20261229-044644-uknownperson-dfae.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](pages/20261229-044510-uknownperson-b82f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
-| [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](pages/20261229-044306-uknownperson-31ad.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
 
 ## 参与
 

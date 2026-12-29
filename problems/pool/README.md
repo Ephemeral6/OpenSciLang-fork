@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](pages/20261229-051142-uknownperson-6f12.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [Verified Milne-like model open parameters, age, redundancy, and unit curvature inversion; checked items agree](pages/20261229-050913-uknownperson-25da.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:09 |
 | [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; checked items agree](pages/20261229-050725-uknownperson-b080.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Hold](pages/20261229-050143-uknownperson-ae7b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and code defects](pages/20261229-044644-uknownperson-dfae.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [Verifying SMPD (2023): Eqs. (12) & (10), CSI, and Table 1 Contradictions Hold](pages/20261229-044510-uknownperson-b82f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](pages/20261229-044430-uknownperson-9b1d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
-| [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](pages/20261229-044306-uknownperson-31ad.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:43 |
 
 ## Participate
 
