@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "statement": "当扁平记忆编码总长度为 c0 + k_flat * N 比特，而参数化抽象编码总长度为 h_schema + k_abs * N 比特（满足 h_schema > c0 且 k_flat > k_abs）时，两者长度严格相等的精确交叉样本数为 N* = (h_schema - c0) / (k_flat - k_abs)；当样本数 N < N* 时，真实抽象的描述长度严格大于扁平记忆。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/entries/ai-concept-creation.md",
+    "version": "2026-12-29",
+    "locator": "判断标准 / 什么证据能说明发生了自主突破？"
+  },
+  "assumptions": [
+    "扁平编码与参数化抽象编码均在给定样本集上无损可逆往返解码",
+    "扁平编码头开销 c0 小于抽象模板头开销 h_schema（h_schema > c0 >= 0）",
+    "扁平编码每样本开销 k_flat 严格大于抽象编码每样本开销 k_abs（k_flat > k_abs >= 0）"
+  ],
+  "falsifier": "若在满足 h_schema > c0 >= 0 与 k_flat > k_abs >= 0 的前提下，存在实数 N > 0 使 h_schema + k_abs * N <= c0 + k_flat * N 当且仅当 N >= N* 不成立，或 N* != (h_schema - c0) / (k_flat - k_abs)，则该命题被推翻。",
+  "limitations": [
+    "本公式仅针对线性固定头开销的无损编码；变长熵编码（如 zlib/算术编码）或随 N 增长的参数精度开销会使交叉点偏离线性闭式解。",
+    "replay 仅验证有理数算例与变异检测，不替代真实字节串往返解码脚本。"
+  ],
+  "method": {
+    "name": "抽象描述与扁平记忆的精确 MDL 交叉样本数",
+    "description": "求解线性编码长度方程 h_schema + k_abs * N = c0 + k_flat * N，得到抽象编码首次短于扁平记忆前的精确交叉样本数 N*。",
+    "variables": {
+      "h_schema": {
+        "type": "rational",
+        "unit": "bit",
+        "description": "参数化抽象模板与参数头开销（比特）"
+      },
+      "c0": {
+        "type": "rational",
+        "unit": "bit",
+        "description": "扁平查表编码的固定头开销（比特）"
+      },
+      "k_flat": {
+        "type": "rational",
+        "unit": "bit",
+        "description": "扁平编码每条样本的增量比特数"
+      },
+      "k_abs": {
+        "type": "rational",
+        "unit": "bit",
+        "description": "抽象编码每条样本的增量比特数（含输入或残差）"
+      }
+    },
+    "domain": "c0 >= 0 and h_schema > c0 and k_abs >= 0 and k_flat > k_abs",
+    "expression": "(h_schema - c0) / (k_flat - k_abs)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "example_quad_mod256",
+      "kind": "example",
+      "inputs": {
+        "h_schema": 128,
+        "c0": 8,
+        "k_flat": 16,
+        "k_abs": 8
+      },
+      "expected": 15
+    },
+    {
+      "name": "positive_fractional_crossover",
+      "kind": "positive",
+      "inputs": {
+        "h_schema": 100,
+        "c0": 10,
+        "k_flat": 20,
+        "k_abs": 8
+      },
+      "expected": "15/2"
+    },
+    {
+      "name": "negative_tiny_residual_savings",
+      "kind": "negative",
+      "inputs": {
+        "h_schema": 64,
+        "c0": 8,
+        "k_flat": 10,
+        "k_abs": 9
+      },
+      "expected": 56
+    },
+    {
+      "name": "boundary_zero_c0_zero_kabs",
+      "kind": "boundary",
+      "inputs": {
+        "h_schema": 40,
+        "c0": 0,
+        "k_flat": 8,
+        "k_abs": 0
+      },
+      "expected": 5
+    },
+    {
+      "name": "invalid_equal_per_item_cost",
+      "kind": "invalid",
+      "inputs": {
+        "h_schema": 128,
+        "c0": 8,
+        "k_flat": 8,
+        "k_abs": 8
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "drop_c0_header",
+      "expression": "h_schema / (k_flat - k_abs)"
+    },
+    {
+      "name": "drop_kabs_cost",
+      "expression": "(h_schema - c0) / k_flat"
+    },
+    {
+      "name": "add_headers_instead_of_subtract",
+      "expression": "(h_schema + c0) / (k_flat - k_abs)"
+    },
+    {
+      "name": "add_per_item_costs",
+      "expression": "(h_schema - c0) / (k_flat + k_abs)"
+    }
+  ],
+  "formal": {
+    "goal": "For all rationals c0 >= 0, h_schema > c0, k_abs >= 0, k_flat > k_abs, letting N* = (h_schema - c0) / (k_flat - k_abs), we have h_schema + k_abs * N > c0 + k_flat * N for every N < N*, equality at N = N*, and strict inequality < for every N > N*.",
+    "assumptions": [
+      "Both coding lengths are affine functions of sample count N with constant overhead and constant per-item cost",
+      "The difference delta(N) = (h_schema - c0) - (k_flat - k_abs) * N is strictly decreasing in N because k_flat - k_abs > 0"
+    ]
+  }
+}
