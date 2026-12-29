@@ -1,0 +1,54 @@
+﻿=== 1. PRIMARY SOURCE (arXiv:2211.11461v2 main.tex) ===
+e-print tarball: 2088205 bytes, sha256=41a8d6616673d0699c8c181b23a1f2596576ab8d9bbca61d8a87c6d323009006
+main.tex: 92032 bytes, sha256=b24693dc0ab3454d3aae4160bc083c87b17274c48167d1433e0309f8b6a11e92
+Table I/II printed-value check lines:
+   3 & $\theta_{0} \left|{\theta_{1}}\right|^{- x}$ & 5 & 1414.43 & 0.31 & -  & 7.57 & 6.93 & 5.58 & 20.08 \\
+   39 & $\theta_{0} + \theta_{1} x^{3}$ & 9 & 3164.02 & 1481.71 & -  & 7.28 & 12.48 & 3.76 & 23.51 \\
+   1 & $\theta_{0} x^{x}$ & 5 & 5345.02 & - & -  & 706.18 & 6.93 & 5.11 & 718.22 \\
+   3 & $\theta_{0} \left|{\theta_{1}}\right|^{- x}$ & 5 & 1694.95 & 0.32 & -  & 701.79 & 6.93 & 10.33 & 719.05 \\
+   37 & $\theta_{0} + \theta_{1} x^{3}$ & 9 & 3591.09 & 1773.63 & -  & 701.85 & 12.48 & 8.81 & 723.13 \\
+Eq. (5)-(6) MDL lines (15):
+   Parameters are included in the operator set, but unlike the other operators we must also specify their values, which requires further inform
+   &  \quad + \sum_i^p \log(|\hat{\theta}_i|/\Delta_i), \nonumber
+   The only degrees of freedom here are the $\Delta_i$. In keeping with the MDL principle, we choose these by minimising the right hand side of
+   where $d_i$ is a uniform random variable in [$-\Delta_i/2, \Delta_i/2$] and $\mathbf{\mathsf{I}}$ is the Fisher information matrix.
+   L(\mathbf{\Delta}) = \frac{1}{2} \sum_{ij} \langle \mathsf{I}_{ij} d_i d_j \rangle - \sum_i \log(\Delta_i),
+   where the 2\textsuperscript{nd} term on the right hand side comes from the denominator of the final term in \cref{eq:length} (the only part 
+   L(\Delta_i) = \frac{1}{24} \mathsf{I}_{ii} \Delta_i^2 - \log(\Delta_i),
+   which is minimised for $ \Delta_i = \left({12}/{\mathsf{I}_{ii}}\right)^{1/2}$.
+
+=== 2. SYMBOLIC KINEMATICS & FISHER CROSS-TERM (SYMPY) ===
+q(x) = alpha*x/2 - 1
+w_eff(x) = alpha*x/3 - 1
+j(x) = alpha**2*x**2/2 - alpha*x + 1 = 0 + 1/2 + (alpha*x-1)^2/2
+(dH/dA)*(dH/dalpha) = z*exp(alpha*z)/4
+
+=== 3. NUMERICAL CHECKS (MPMATH QUAD + EXPINT) ===
+
+Table I  (CC, 32 pts):
+  alpha=1.171183, H0=67.548, H_fut=37.609 | LCDM H0=68.160, H_fut=56.250
+  q0=-0.4144 (LCDM -0.5216), w0=-0.6096 (LCDM -0.6811), j0=+0.5147, j(2.261)=+4.47
+  z_q0=0.7077 (LCDM 0.6224), z_rad=2.4154, z_DEC=4.1230
+  H0*t0=0.840223, t0=12.1627 Gyr (LCDM 13.5947, diff=-1.4320)
+  chi(inf)=7579.07 Mpc (LCDM 14179.67, ratio=0.5345x)
+  z=2.261: H=253.88 vs 233.55 (1.0870x), dmu=-0.0111 mag
+  z=10: H=23593.99 vs 1405.46 (16.7874x) | z=1089: 10^+272.64x
+  MDL: 5*ln(4)=6.9315, sum=20.08 (printed 20.08), +p/2=21.08
+
+Table II (SN, 1590 pts):
+  alpha=1.139434, H0=72.779, H_fut=41.170 | LCDM H0=73.244, H_fut=59.926
+  q0=-0.4303 (LCDM -0.5041), w0=-0.6202 (LCDM -0.6694), j0=+0.5097, j(2.261)=+4.19
+  z_q0=0.7553 (LCDM 0.5939), z_rad=2.5105, z_DEC=4.2658
+  H0*t0=0.854257, t0=11.4771 Gyr (LCDM 12.5229, diff=-1.0458)
+  chi(inf)=7230.33 Mpc (LCDM 13003.52, ratio=0.5560x)
+  z=2.261: H=263.90 vs 255.14 (1.0343x), dmu=+0.0354 mag
+  z=10: H=21689.70 vs 1537.63 (14.1060x) | z=1089: 10^+265.13x
+  MDL: 5*ln(4)=6.9315, sum=719.05 (printed 719.05), +p/2=720.05
+
+Scale covariance (s=10,100), NEC positivity, and alpha diff:
+  alpha_I=1.171183, alpha_II=1.139434, rel_diff=2.71%
+  Table II Residuals diff vs LCDM: 701.79 - 701.85 = -0.06
+  Table II Residuals diff vs Rank 1: 701.79 - 706.18 = -4.39
+  Table II Parameter diff vs LCDM: 10.33 - 8.81 = 1.52
+  Table II Parameter diff vs Rank 1: 10.33 - 5.11 = 5.22
+ALL CHECKS PASSED.
