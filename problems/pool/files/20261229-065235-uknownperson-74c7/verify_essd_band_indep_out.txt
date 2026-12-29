@@ -1,0 +1,46 @@
+== A. Eq.(1)/(2) usable_band on 371 exact grid points ==
+  grid=371 all satisfy LUF == (5/4)*fhp and LUF < UF=3226/125 (25.808) Hz
+  M=3.5: fhp=3/20 (0.15) Hz | LUF=3/16 (0.1875) Hz | UF=3226/125 (25.808) Hz
+  M=4  : fhp=3/20 (0.15) Hz | LUF=3/16 (0.1875) Hz | UF=3226/125 (25.808) Hz
+  M=4.5: fhp=1/8 (0.125) Hz | LUF=5/32 (0.15625) Hz | UF=3226/125 (25.808) Hz
+  M=5.5: fhp=3/40 (0.075) Hz | LUF=3/32 (0.09375) Hz | UF=3226/125 (25.808) Hz
+  M=6  : fhp=1/20 (0.05) Hz | LUF=1/16 (0.0625) Hz | UF=3226/125 (25.808) Hz
+  M=7.2: fhp=1/20 (0.05) Hz | LUF=1/16 (0.0625) Hz | UF=3226/125 (25.808) Hz
+  continuity at M=4 and M=6 verified; non-increasing=True
+  [reject] ML label: ValueError (require homogenised_M and Hz)
+  [reject] mb label: ValueError (require homogenised_M and Hz)
+  [reject] rad/s unit: ValueError (require homogenised_M and Hz)
+  [reject] M=3.4: ValueError (M outside [3.5, 7.2])
+  [reject] M=8.0: ValueError (M outside [3.5, 7.2])
+  [reject] float 5.5: TypeError (require exact Fraction)
+== B. Eq.(5) sigma vs transcribed Table 1 ==
+  ASK14 PGA   : calc=1.3137 tab=1.31 |diff|=0.0037
+  Arteta23 PGA: calc=1.2081 tab=1.21 |diff|=0.0019
+  BA19 EAS5Hz : calc=1.3193 tab=1.32 |diff|=0.0007
+== C. Brune M0 unit mixup (Delta_sigma = 5 MPa, beta = 3500 m/s) ==
+  fc=0.5 Hz: r=2607.0 m, M0=2.0249e+17 N m, M(dyn cm)=5.504, M(N m wrong)=0.838
+  fc=1.0 Hz: r=1303.5 m, M0=2.5311e+16 N m, M(dyn cm)=4.902, M(N m wrong)=0.236
+  fc=2.0 Hz: r=651.7 m, M0=3.1638e+15 N m, M(dyn cm)=4.300, M(N m wrong)=-0.367
+  fc=5.0 Hz: r=260.7 m, M0=2.0249e+14 N m, M(dyn cm)=3.504, M(N m wrong)=-1.162
+  exact offset (2/3)*7 = 4.6667
+== D. Acceleration unit conversion in ln space ==
+  ln(980.665) = 6.8882
+== E. Point-source Rhyp/Repi examples ==
+  Z= 5.0 km Repi=  5.0 km Rhyp=  7.071 km ln(Rhyp/Repi)=0.3466
+  Z= 5.0 km Repi=300.0 km Rhyp=300.042 km ln(Rhyp/Repi)=0.0001
+  Z=20.0 km Repi=  5.0 km Rhyp= 20.616 km ln(Rhyp/Repi)=1.4166
+  Z=49.0 km Repi=  5.0 km Rhyp= 49.254 km ln(Rhyp/Repi)=2.2876
+  Z=49.0 km Repi=300.0 km Rhyp=303.975 km ln(Rhyp/Repi)=0.0132
+== F. Eq.(3) EAS quadratic mean vs geometric mean ==
+  H1=1.0 H2=1.0: RMS=1.0000, geomean=1.0000
+  H1=1.0 H2=4.0: RMS=2.9155, geomean=2.0000
+  H1=2.0 H2=0.5: RMS=1.4577, geomean=1.0000
+== G. Literal M=5.5 RJB threshold predicate comparison ==
+  M=5.4: ESSD(M>5.5)=False, ApplSci_S2(Mw>=5.5)=False, ApplSci_S4(Mw>5.5)=False
+  M=5.5: ESSD(M>5.5)=False, ApplSci_S2(Mw>=5.5)=True, ApplSci_S4(Mw>5.5)=False
+  M=5.6: ESSD(M>5.5)=True, ApplSci_S2(Mw>=5.5)=True, ApplSci_S4(Mw>5.5)=True
+== H. Exact piecewise coefficients: Eq.(2) == (5/4)*Eq.(1) ==
+  M<4 const         : (5/4)*(3/20) = 3/16 == 3/16
+  4<=M<=6 slope     : (5/4)*(-1/20) = -1/16 == -1/16
+  4<=M<=6 intercept : (5/4)*(7/20) = 7/16 == 7/16
+  M>6 const         : (5/4)*(1/20) = 1/16 == 1/16
