@@ -1,0 +1,33 @@
+[1] Analytic dimensionless Rayleigh-Lamb (implicit diff) vs SCM (N=16)
+  f=110 kHz: A0 rl=1853.523 scm=1853.524 | S0 rl=5407.946 scm=5407.946 | y rl=2.917658 scm=2.917657
+  f=155 kHz: A0 rl=2108.841 scm=2108.839 | S0 rl=5404.946 scm=5404.946 | y rl=2.562994 scm=2.562996
+  f=200 kHz: A0 rl=2300.923 scm=2300.923 | S0 rl=5400.906 scm=5400.906 | y rl=2.347277 scm=2.347278
+  y_ref (110..200 kHz): [2.9177, 2.8202, 2.7351, 2.6602, 2.5936, 2.534, 2.4804, 2.4318, 2.3877, 2.3473]
+  endpoints: y(110k)=2.91765810, y(200k)=2.34727743
+
+[2] Exact scale invariance y(f; s*cL, s*cT, s*h) == y(f; cL, cT, h)
+  s=0.95: max|dy|=1.457e-08
+  s=1.01: max|dy|=6.000e-09
+  s=1.05: max|dy|=8.607e-09
+  Table 1 vs ref: max|dy|=0.00153080
+  ratios cL/cT: ref=2.04839, tab1=2.05589; h/cT(ns): ref=322.581, tab1=323.513
+  on-ridge s=1.00929: max|dy|=1.371e-08
+
+[3] Jacobian SVD & Euler homogeneous degree-0 check
+  singular values: ['3.043e+00', '3.530e-02', '2.338e-06']
+  max|J @ theta| = 1.111e-05
+  null/null[0]=[1.0, 0.4882, 0.1575] vs theta/theta[0]=[1.0, 0.4882, 0.1575]
+
+[4] Independent TRF fits (seed=42, different starts from original)
+  fit 0: cL=6435.4 cT=3141.7 h=1.0134 mm cost=5.6e-17 cL/cT=2.04839 h/cT=322.581 ns
+  fit 1: cL=6393.8 cT=3121.4 h=1.0069 mm cost=3.0e-17 cL/cT=2.04839 h/cT=322.581 ns
+  fit 2: cL=6191.8 cT=3022.8 h=0.9751 mm cost=4.5e-17 cL/cT=2.04839 h/cT=322.581 ns
+  fit 3: cL=6367.1 cT=3108.3 h=1.0027 mm cost=3.2e-17 cL/cT=2.04839 h/cT=322.581 ns
+  fit 4: cL=6330.1 cT=3090.3 h=0.9969 mm cost=7.2e-17 cL/cT=2.04839 h/cT=322.581 ns
+
+[5] Table 1 & Table 2 scale-invariant cL/h rounding sensitivity
+  Table 1 cL/h: 6354.89 vs ref 6350.00 -> +0.077% (h in [1.005,1.015]: [-0.416%, +0.575%])
+  Table 2 cL/h: 7088.79 vs ref 6718.75 -> +5.51% (h in [0.965,0.975]: [+4.97%, +6.05%])
+  Table 2 cL/cT=2.1821, h/cT=307.83 ns
+
+ALL CHECKS COMPLETED.
