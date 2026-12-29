@@ -1,0 +1,52 @@
+﻿== [CE1] Fig. 10 opposite-sign bias correction & Fig. 11/12 control ==
+  bias closure: sw(101/50)+lw(-3/20)=187/100 == net(187/100)
+  Fig. 10 SW+LW-Net residual = -3.74 W m^-2; night SW = -2.02 W m^-2
+  fig10.pdf direct vector check (17/17 in 10a, 89/89 in 10b): resid_pt/dy_night = 1.851561 vs exact 3.74/2.02 = 1.851485
+  Control (Figs. 11-12): SW(-135.0)+LW(+134.0)=-1.0 vs Net(-0.94), diff=-0.06
+
+== [CE2] Fig. 5b h_data[0]/(h_data[0]-1) broadcasting mechanics ==
+  h_data[0,j]=0 broadcast (66x49): factor=-0.0 (0.0 -> wipes all 66 lon)
+  h_data[0,j]=2 broadcast (66x49): factor=2.0 (2.0 -> doubles circstd across 66 lon)
+  h_data[0,j]=1 broadcast (66x49): factor=inf/nan (div-by-zero -> inf/nan cross-hatch)
+  equatorial belt 13S-9N (22 rows x 66 lon) = 1452 cells
+
+== [CE3] Fig. 3 Cell 27 stats control & inverted-axis fit check ==
+  Net All : sqrt(-5.05^2+9.05^2)=10.36 vs printed 10.36 (diff=0.004)
+  Net DCC : sqrt(-1.87^2+9.45^2)=9.63 vs printed 9.63 (diff=0.003)
+  SW All  : sqrt(-4.81^2+8.48^2)=9.75 vs printed 9.75 (diff=0.001)
+  SW DCC  : sqrt(-2.02^2+8.64^2)=8.87 vs printed 8.87 (diff=0.003)
+  LW All  : sqrt(-0.24^2+3.68^2)=3.69 vs printed 3.69 (diff=0.002)
+  LW DCC  : sqrt(0.15^2+5.29^2)=5.29 vs printed 5.29 (diff=0.002)
+  Net All fit y(x=-50)=-59.46 < -50 (obs=SEVIRI < truths=CERES, labels swapped)
+
+== [CE4] Fig. 8 '6-9' core-bin contamination deconvolution ==
+  bin 1   N=28139: Fig8-Fig6b = +0.1446 h (+8.7 min)
+  bin 2   N= 4098: Fig8-Fig6b = +0.1652 h (+9.9 min)
+  bin 3   N= 1208: Fig8-Fig6b = +0.1643 h (+9.9 min)
+  bin 4   N=  596: Fig8-Fig6b = +0.1800 h (+10.8 min)
+  bin 5   N=  354: Fig8-Fig6b = +0.1589 h (+9.5 min)
+  bin 6-9 N=  553: Fig8-Fig6b = -0.4560 h (-27.4 min)
+  bin 10+ N=  333: Fig8-Fig6b = +0.1652 h (+9.9 min)
+  contamination=39.03% (354/907); true 6-9 mean=9.3002 h; lag=+0.1686 h (+10.1 min); bias=-0.6246 h (-6.72%)
+
+== [CE5] Supplement Fig. S4 unmultiplied relative SE ==
+  sum(p_k)=1.0000000
+  bin 1  : p=0.214014 eb=0.014491 true_eb=0.003101 inflation=4.67x lower=+0.199523
+  bin 2  : p=0.120666 eb=0.026346 true_eb=0.003179 inflation=8.29x lower=+0.094320
+  bin 3  : p=0.071507 eb=0.039554 true_eb=0.002828 inflation=13.98x lower=+0.031953
+  bin 4  : p=0.061895 eb=0.052116 true_eb=0.003226 inflation=16.16x lower=+0.009779
+  bin 5  : p=0.059280 eb=0.083082 true_eb=0.004925 inflation=16.87x lower=-0.023802
+  bin 6-9: p=0.140599 eb=0.053895 true_eb=0.007578 inflation=7.11x lower=+0.086704
+  bin 10+: p=0.332039 eb=0.080955 true_eb=0.026880 inflation=3.01x lower=+0.251084
+
+== [CE6] 60x cooling-rate unit error & calc_combined_std bug ==
+  0.5 K/s over 900 s = 450.0 K (vs 0.5 K/min = 7.5 K, 60x)
+  0.25 K/s over 900 s = 225.0 K (vs 0.25 K/min = 3.75 K, 60x)
+  calc_combined_std(sigma=50): buggy=7.0711 vs true=50.0000 (7.07x underestimate)
+
+== [CE7] Fig. 6c-d shares, Cauchy-Schwarz Kish N_eff & Fig. 7 error prop ==
+  counts=[28139, 4098, 1208, 596, 354, 553, 333] sum=35281; isolated=28139/35281=79.757% (< 80%)
+  cov%=[15.262, 9.598, 6.151, 5.314, 4.433, 12.3, 46.943] sum=1.00000; isolated=15.262%; 10+=46.943% (< 50%)
+  Cauchy-Schwarz Kish N_eff <= 1417.2 (4.02% of N, 24.89x smaller, SE>=4.99x)
+  Fig. 7 CTT-weighted err: buggy=4.6745 vs uniform=5.0990 (-8.32%)
+DONE.
