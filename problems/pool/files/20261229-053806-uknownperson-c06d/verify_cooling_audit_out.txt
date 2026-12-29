@@ -1,0 +1,33 @@
+[1] Ambient confounding & RK4 iron slab
+    positive_shifts=220, negative_shifts=29, min_dual=(5, 3, 2)@s=1
+    inv_cube(20)=(358, 74, 284), inv_cube(100)=(53578, 4100, 49478)
+    rescale (6, 3, 2): s*=3/2, r*=1/3 -> (12, 6, 4)@3
+    rescale (990, 472, 324): s*=1324/5, r*=2/7 -> (4950, 2360, 1620)@1324
+    RK4 dt=0.01 vs 0.001 max_diff=6.82e-12 K; sigma=5.67e-8 vs CODATA max_diff=1.19e-02 K
+    unrounded_y=(990.0000, 472.2328, 324.3674, 243.6163) K
+    s_unrnd=265.259444 K, y3_fake=282.139667 K, fake_err_at_600s=+38.523352 K
+    rounded_y=(990, 472, 324, 244), drops_of_rounded=(518, 148, 80), rounded_exact_drops=(518, 148, 81)
+    newtonian_shifted_drop_control_ratio_diff=4.44e-16
+[2] Density, rounding, Newton 1701 (13 entries), and stagnation
+    density[0..20]=11/1140 (0.9649%), density[0..100]=105/161700 (0.0649%)
+    r=2/3 from 100: floor=(100, 66, 44)->Rad, round=(100, 67, 44)->Sub
+    e^-1 from 9: (9.000, 3.311, 1.218)->(9, 3, 1) (Geo, 1/3 != e^-1)
+    2^-1/4 from 36: (36.000, 30.272, 25.456)->(36, 30, 25) (Geo, 5/6 != 2^-1/4)
+    Newton 1701: all=(6, 13, 13)(32), whole=(6, 0, 0)(6), frac=(0, 13, 13)(26), q=(0, 4, 3)(7), h=(0, 4, 5)(9), q+h=(0, 8, 8)(16)
+    Newton whole triples: [(192, 96, 48), (136, 68, 34), (96, 48, 24), (68, 34, 17), (48, 24, 12), (192, 48, 12)]
+    99/100 from 100: floor=0@100 (exact=36.603234), ceil=99, half_up=50, half_even=50
+    tie(1/2): half_even=0, half_up=1
+[3] Four zero-radiation (eps = 0) counterexamples
+    3A natural convection: (1296, 81, 16) -> RadiativeSuperLinear
+    3B finite reservoir:   (8, 6, 5) -> RadiativeSuperLinear (above Ta=4 -> Geo)
+    3C Bi=2.0 lambda_1=1.076874, surf=(7466, 5287, 4441)->Rad, cent=(10000, 9777, 9003)->Sub
+       late ratios=(0.7929990, 0.7930003) -> asymp=0.7930004289
+       two-mode: rad=(10, 3, 1), sub=(9, 7, 5)
+    3D latent plateau: [(1.0, (64, 16, 16), 'Rejected'), (2.0, (64, 16, 8), 'RadiativeSuperLinear'), (2.25, (64, 16, 4), 'Geometric'), (2.5, (64, 16, 2), 'SubGeometric')]
+[4] Theta-method and kernel/cooling arithmetic
+    CN(6)=EE(3/2)=-1/2, seq=[16, -8, 4, -2, 1], even=(16, 4, 1)->Geo
+    EE(1/2)=IE(1)=1/2, seq=(16, 8, 4), 2-step err: EE=-32.04%, IE=+84.73%
+    40000+30000=70000>u16_max(65535); rad_factor(1600,283)=4971287587>u32_max(4294967295)
+    rad_factor(0,0)=0, (283,283)=90660748, (283,1273)==(1273,283)==2646161608
+    shift 40000+27315=67315>u16_max(65535); rad_factor(1273,283)/(4*283^3)=29.1875x
+    ALL CHECKS PASSED
