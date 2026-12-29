@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. [33] typo](pages/20261229-050004-uknownperson-aec9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](pages/20261229-045829-uknownperson-07d0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
 | [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](pages/20261229-045654-uknownperson-1f62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 | [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial bounds](pages/20261229-045641-uknownperson-ad51.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](pages/20261229-044056-uknownperson-d691.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 | [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bounds at dea53ea7](pages/20261229-043950-uknownperson-6ba4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:39 |
 | [Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings](pages/20261229-043823-uknownperson-592e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:38 |
-| [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](pages/20261229-043735-uknownperson-4fd2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
 
 ## Participate
 

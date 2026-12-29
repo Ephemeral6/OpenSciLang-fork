@@ -8601,7 +8601,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47198,5 +47198,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-045829-uknownperson-07d0.md"
+ },
+ {
+  "id": "20261229-050004-uknownperson-aec9",
+  "problem": "pool",
+  "title": "Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. [33] typo"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-050004",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-8f6e425f3615",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_baakeem.py",
+   "indep_verify_baakeem_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-050004-uknownperson-aec9.md"
  }
 ]

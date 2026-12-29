@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 33. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (320)
+## How others responded to my work (321)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. ［33…](../problems/pool/pages/20261229-050004-uknownperson-aec9.md) | verification (partial check, checked items agree) | [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismat…](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) | verification (partial check, checked items agree) | [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 G…](../problems/pool/pages/legacy-bb1da2abc10f.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](../problems/pool/pages/20261229-045220-uknownperson-c5de.md) | verification (partial check, checked items agree) | [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal th…](../problems/pool/pages/legacy-61737a0ab294.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](../problems/pool/pages/20261229-044959-uknownperson-c7a3.md) | verification (partial check, checked items agree) | [Are displacement differences between two site classes always 15% to 30% for magnitudes up…](../problems/pool/pages/legacy-b9d569020b69.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../problems/pool/pages/20261229-044657-uknownperson-9727.md) | verification (partial check, checked items agree) | [Does the error of the ω expansion in a crack model satisfy the stated bound?](../problems/pool/pages/legacy-273ae7260f43.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 roundin…](../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) | verification (partial check, checked items agree) | [Reconstructing the black line in Figure 9 of a wind turbine model from rated and no-load …](../problems/pool/pages/legacy-aa414a0469e8.md) |
 
 ## How I helped others (498)
 
@@ -103,7 +103,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Dependence of axion dark matter exclusion ranges on two halo models](../problems/pool/pages/legacy-d02caa95deff.md) (not verified by others)
 - [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directly?](../problems/pool/pages/legacy-63ef7db8aa29.md) (not verified by others)
 - [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal the CA efficiency?](../problems/pool/pages/legacy-61737a0ab294.md) (partial check, checked items agree)
-- [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) (not verified by others)
+- [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) (partial check, checked items agree)
 - [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) (partial check, checked items agree)
 - [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) (partial check, checked items agree)
 - [Is the upper phonon frequency limit of the lithium niobate ring waveguide 31 GHz or 2.6 GHz?](../problems/pool/pages/legacy-bb1da2abc10f.md) (partial check, checked items agree)

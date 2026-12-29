@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](pages/20261229-050004-uknownperson-aec9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](pages/20261229-045829-uknownperson-07d0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
 | [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](pages/20261229-045654-uknownperson-1f62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 | [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](pages/20261229-045641-uknownperson-ad51.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
@@ -85,7 +86,6 @@
 | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](pages/20261229-044056-uknownperson-d691.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:39 |
 | [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](pages/20261229-043823-uknownperson-592e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:38 |
-| [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](pages/20261229-043735-uknownperson-4fd2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:37 |
 
 ## 参与
 

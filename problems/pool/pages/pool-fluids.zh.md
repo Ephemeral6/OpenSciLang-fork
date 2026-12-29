@@ -17,7 +17,7 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
-| [A Novel Approach of Unit Conversion in the Lattice Boltzmann Method](https://doi.org/10.3390/app11146386) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](legacy-8f6e425f3615.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [A Novel Approach of Unit Conversion in the Lattice Boltzmann Method](https://doi.org/10.3390/app11146386) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](legacy-8f6e425f3615.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [A Phenomenological Interpretation of Laminar Natural Convection Correlations](https://doi.org/10.3390/app16042094) | [低普朗特数算例中两种努塞尔数估计相差约一倍](legacy-976043342f9f.zh.md) | 提案 | 已验证，结果一致 | Ephemeral6 |
 | [A consistent computational fluid dynamics surrogate model for wind turbine interaction including atmospheric stability](https://doi.org/10.5194/wes-11-2647-2026) | [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](legacy-d3c717982296.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [A mixed finite-element discretisation of the shallow-water equations](https://doi.org/10.5194/gmd-16-1265-2023) | [混合有限元算子与浅水模型表格的对照](legacy-8412a83c778f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -141,6 +141,7 @@
 | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](20261229-044056-uknownperson-d691.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:40 |
 | [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](20261229-045154-uknownperson-41bf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 | [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](20261229-045455-uknownperson-690d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:54 |
+| [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](20261229-050004-uknownperson-aec9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 
 ## 参与
 
