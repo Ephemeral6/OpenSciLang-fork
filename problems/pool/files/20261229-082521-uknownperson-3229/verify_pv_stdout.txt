@@ -1,0 +1,36 @@
+=== 1. Public Literature Verification (OpenAlex / Crossref / Europe PMC) ===
+  [120] OpenAlex W4401517163: doi=https://doi.org/10.1049/tje2.12421 | year=2024 | title='A systematic literature review of the bifacial photovoltaic module and its applications'
+    exact quote present (Under optimum conditions, bifacial ...): True
+    exact quote present (Increasing ground reflectance (albe...): True
+  [120] Crossref licenses: [('http://creativecommons.org/licenses/by-nc-nd/4.0/', 'vor')]
+  Review 2026 Crossref: vol=19(10), page=2441, title='Advanced Photovoltaic Technologies and Intelligent Integration in'
+  Review 2026 EuropePMC: NOT INDEXED
+  Review 2026 OpenAlex: id=https://openalex.org/W7161625135 | oa_status=gold | abs_len=1579
+  [124] Kopecek & Libal 2021 Crossref: vol=14(8), page=2076, title='Bifacial Photovoltaics 2021: Status, Opportunities and Challenges'
+  [124] Kopecek & Libal 2021 EuropePMC: NOT INDEXED
+  [124] Kopecek & Libal 2021 OpenAlex: id=https://openalex.org/W3149601247 | oa_status=gold | abs_len=1853
+    [124] OA abs quote (gains in annual energy yield of up to 30...): True
+    [124] OA abs quote (energy yield increases of more than 40% ...): True
+  Review 2026 mdpi-res XML: HTTP 200, len=358107
+    found (under standard conditions): True
+    found (efficiency levels up to 30% greater): True
+    found (can exceed 30% with tracking): True
+    found (Adjusting to Demand): True
+    found (Higher initial investment for panels): True
+    found (Standard energy output based on rated pe): True
+    <math count: 0
+  [124] mdpi-res XML: HTTP 200, len=93464
+    [124] §2.3 >0.5 m found: True
+    [124] §2.3 fresh snow found: True
+
+=== 2. Independent Exact Fraction Verification (Bifacial Example) ===
+  hourly G_f>0 count=11, min BG_P=1/25 (0.040000), max BG_P=16/25 (0.640000)
+  unweighted mean BG_P=316/1375 (0.229818)
+  t=6.5 h: G_f=250/3, G_r=425/3, BG_P=34/25 (1.360000)
+  exact H_f=6000, H_r=1200, BG_E=4/25 (0.160000), E_bi=2784 Wh, E_mo=2400 Wh, check E_bi/E_mo-1=4/25
+  dt=1 h: E_rect=2832 Wh, E_trap=2832 Wh, BG_E_trap=9/50 (0.180000)
+  dt=1/2 h: E_rect=2808 Wh, E_trap=2808 Wh, BG_E_trap=17/100 (0.170000)
+  dt=1/4 h: E_rect=2796 Wh, E_trap=2796 Wh, BG_E_trap=33/200 (0.165000)
+  15-min sum without *dt=11184 (ratio=4x)
+  noon P=416 W; eta_f_only=26/125 (rel 1/25); eta_tot=104/525 (rel -1/105); eta_2faces=13/125
+  required G_r/G_f for BG_P=30% at phi=4/5: 3/8 (0.375000)
