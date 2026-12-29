@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 16:39 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 16:39 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/adf60826eaaab00fb8f19a107081fd1128abefdf/contributions/glacier-c1ee43101df4/sedongpu-rheology-yield-iken-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-1b1afc9850d8/original.json)，44 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](20261229-043421-uknownperson-49ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 
 ## 参与
 

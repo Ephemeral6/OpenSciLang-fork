@@ -10696,7 +10696,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46438,5 +46438,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043346-uknownperson-1c4a.md"
+ },
+ {
+  "id": "20261229-043421-uknownperson-49ee",
+  "problem": "pool",
+  "title": "复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾",
+  "titles": {
+   "en": "Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043421",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-1b1afc9850d8",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_tc2025_sedongpu.out.txt",
+   "verify_tc2025_sedongpu.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043421-uknownperson-49ee.md"
  }
 ]

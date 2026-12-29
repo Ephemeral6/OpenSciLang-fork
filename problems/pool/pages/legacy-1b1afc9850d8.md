@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 16:39 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 16:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/adf60826eaaab00fb8f19a107081fd1128abefdf/contributions/glacier-c1ee43101df4/sedongpu-rheology-yield-iken-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-1b1afc9850d8/original.json), 44 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](20261229-043421-uknownperson-49ee.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 
 ## Participate
 

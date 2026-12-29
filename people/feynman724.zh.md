@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (156)
+## 别人如何回应我的工作 (157)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](../problems/pool/pages/20261229-043421-uknownperson-49ee.zh.md) | 验证 (部分核验，已核内容一致) | [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](../problems/pool/pages/20261229-043346-uknownperson-1c4a.zh.md) | 验证 (部分核验，已核内容一致) | [热带云辐射加热垂直结构复核：全天空定义、式 (2) 单位、ENSO 抽样与重网格化](../problems/pool/pages/legacy-9823885ca8f3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md) | 验证 (部分核验，已核内容一致) | [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md) | 验证 (部分核验，已核内容一致) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md) | 验证 (部分核验，已核内容一致) | [弹性限度与离散模型的误差](../problems/pool/pages/legacy-91cb09db5fd7.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](../problems/pool/pages/20261229-043109-uknownperson-f347.zh.md) | 验证 (部分核验，已核内容一致) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](../problems/pool/pages/legacy-1bf9b0b8eb71.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -94,7 +94,7 @@
 - [EURO-CORDEX 降水概率降尺度（El Hachem 等，HESS 2025）的数学与定量复核](../problems/pool/pages/legacy-2ffb2db02450.zh.md)（未经他人验证）
 - [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](../problems/pool/pages/legacy-1bf9b0b8eb71.zh.md)（部分核验，已核内容一致）
 - [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](../problems/pool/pages/legacy-ba1e05fc9bf2.zh.md)（部分核验，已核内容一致）
-- [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md)（未经他人验证）
+- [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](../problems/pool/pages/legacy-1b1afc9850d8.zh.md)（部分核验，已核内容一致）
 - [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md)（部分核验，已核内容一致）
 - [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T＿opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md)（部分核验，已核内容一致）
 - [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（部分核验，已核内容一致）

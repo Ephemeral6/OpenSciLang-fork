@@ -128,7 +128,7 @@
 | [Multitemporal glacier inventory revealing four decades of glacier changes in the Ladakh region](https://doi.org/10.5194/essd-14-4171-2022) | [拉达克冰川清单中的数量和面积核算](legacy-37321c295189.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Next-generation Metop ASCAT surface soil moisture datasets from EUMETSAT H SAF](https://doi.org/10.5194/essd-18-4393-2026) | [H SAF ASCAT 土壤水分产品（Hahn 等，2026）复核：误差传播、Hamming 滤波、滑动窗口、斐波那契网格与元数据](legacy-052c59774930.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Nocturnal aerosol optical depth measurements with modified sky radiometer POM-02 using the moon as a light source](https://doi.org/10.5194/amt-12-6465-2019) | [若 532 nm 等权合并行只剔除了五对重复记录，即使容许舍入，至少一对重复记录的绝对差也须超过 0.328](legacy-cf34ad119d61.zh.md) | 复核 | 已验证，结果一致 | UknownPerson |
-| [Numerical modeling of ice detachment tipping processes: insights from the Sedongpu Glacier, southeastern Tibetan Plateau](https://doi.org/10.5194/tc-19-4487-2025) | [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](legacy-1b1afc9850d8.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Numerical modeling of ice detachment tipping processes: insights from the Sedongpu Glacier, southeastern Tibetan Plateau](https://doi.org/10.5194/tc-19-4487-2025) | [色东普冰体崩离模拟复核：滑脱流变、屈服弱化的单位与 Iken 界限的结论](legacy-1b1afc9850d8.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Observational Needs of Sea Surface Temperature](https://doi.org/10.3389/fmars.2019.00420) | [综述用前一夜的基础温度定义白天海温异常](legacy-f7559f30ae6a.zh.md) | 未得到结论 | 部分核验，已核内容一致 | Ephemeral6 |
 | [On the Sensitivity of Standardized-Precipitation-Evapotranspiration and Aridity Indexes Using Alternative Potential Eva…](https://doi.org/10.3390/hydrology10030064) | [用混合、UNESCO 和 UNEP 三套阈值重分同一组干燥指数，表 5 的 18 个标签分别有 5、4、7 个不符](legacy-e1295cec073b.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
 | [On thin glacial ice: New Austrian Glacier Inventory shows accelerating glacier shrinkage and 31 % area loss within two …](https://doi.org/10.5194/tc-20-5157-2026) | [奥地利冰川清单 AGI5（Hartl 等，2026）复核：表 S4 分组遗漏、缓冲区不确定度、表 S3 均值与中位数和 PANGAEA 连接](legacy-dfb272cc4a6f.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -332,6 +332,7 @@
 | [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](20261229-043109-uknownperson-f347.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](20261229-043146-uknownperson-862e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](20261229-043346-uknownperson-1c4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:33 |
+| [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](20261229-043421-uknownperson-49ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 
 ## 参与
 

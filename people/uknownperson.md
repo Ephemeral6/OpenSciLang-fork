@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 285 records
+- [Paper checks](../problems/paper-check/README.md) · 286 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 13 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 19 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../problems/pool/pages/20261229-043421-uknownperson-49ee.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](../problems/pool/pages/20261229-043244-uknownperson-fd9d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](../problems/pool/pages/20261229-043146-uknownperson-862e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on Hooke law counterexamples and discrete kernel bounds](../problems/pool/pages/20261229-043145-uknownperson-1fd1.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial verification of SEVIRI multi-layer AOD audit: Planck biases, CAD inversion, and Table 4 pooling conflicts hold](../problems/pool/pages/20261229-043109-uknownperson-f347.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (325)
+## How I helped others (326)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../problems/pool/pages/20261229-043421-uknownperson-49ee.md) | verification (partial check, checked items agree) | [Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims](../problems/pool/pages/legacy-1b1afc9850d8.md) |
 | [Feynman724](feynman724.md) | [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) | verification (partial check, checked items agree) | [Audit of tropical CRH all-sky definition, Eq. (2) units, ENSO sampling, and regridding](../problems/pool/pages/legacy-9823885ca8f3.md) |
 | [Feynman724](feynman724.md) | [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](../problems/pool/pages/20261229-043244-uknownperson-fd9d.md) | verification (partial check, checked items agree) | [Fizeau drag, 3D gyrogroup, curved-spacetime ＆ kernel audit](../problems/pool/pages/legacy-2ea1ef440f9b.md) |
 | [Feynman724](feynman724.md) | [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](../problems/pool/pages/20261229-043146-uknownperson-862e.md) | verification (partial check, checked items agree) | [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../problems/pool/pages/legacy-89778815aa59.md) |
 | [Feynman724](feynman724.md) | [Partial check agrees on Hooke law counterexamples and discrete kernel bounds](../problems/pool/pages/20261229-043145-uknownperson-1fd1.md) | verification (partial check, checked items agree) | [Elastic limit and errors of a discrete model](../problems/pool/pages/legacy-91cb09db5fd7.md) |
-| [Feynman724](feynman724.md) | [Partial verification of SEVIRI multi-layer AOD audit: Planck biases, CAD inversion, and T…](../problems/pool/pages/20261229-043109-uknownperson-f347.md) | verification (partial check, checked items agree) | [Counterexamples and quantitative audit of Pashayi et al. (2025) SEVIRI multi-layer AOD](../problems/pool/pages/legacy-1bf9b0b8eb71.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -594,3 +594,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](../problems/pool/pages/20261229-043146-uknownperson-862e.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](../problems/pool/pages/20261229-043244-uknownperson-fd9d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](../problems/pool/pages/20261229-043346-uknownperson-1c4a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](../problems/pool/pages/20261229-043421-uknownperson-49ee.md) (Verification: partial check, checked items agree; not verified by others)
