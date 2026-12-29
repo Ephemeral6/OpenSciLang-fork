@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "statement": "若每行约束固定为 Ax=b，整数变量各有上下界，取任意价格向量 y，则目标 c·x 不超过 y·b 加各变量在其区间内的剩余系数最大贡献之和。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-repeat-pairing.md",
+    "version": "color-repeat-pairing",
+    "locator": "待解决中的固定词频问题。本记录按两种边际建立整数约束。"
+  },
+  "assumptions": [
+    "每个变量在区间 [l,u] 内。",
+    "其余变量的贡献和 y·b 已包含在常数 z 中，单变量剩余系数为 r。"
+  ],
+  "falsifier": "若满足约束的一个取值的贡献大于端点中较大的贡献，则上界无效。",
+  "limitations": [
+    "只重放单个变量的界。完整证书还需重建所有等式、变量上界和整数可行解。"
+  ],
+  "method": {
+    "name": "剩余线性项的端点上界",
+    "description": "对区间两端的贡献 rl 和 ru 取较大值并加常数 z。",
+    "variables": {
+      "r": {
+        "type": "rational",
+        "unit": "1",
+        "description": "剩余系数"
+      },
+      "l": {
+        "type": "rational",
+        "unit": "1",
+        "description": "变量下界"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "变量上界"
+      },
+      "z": {
+        "type": "rational",
+        "unit": "1",
+        "description": "其余项"
+      }
+    },
+    "domain": "l >= 0 and u >= l",
+    "expression": "z+max(r*l,r*u)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "upper endpoint",
+      "kind": "positive",
+      "inputs": {
+        "r": 2,
+        "l": 1,
+        "u": 3,
+        "z": 5
+      },
+      "expected": 11
+    },
+    {
+      "name": "lower endpoint",
+      "kind": "negative",
+      "inputs": {
+        "r": -2,
+        "l": 1,
+        "u": 3,
+        "z": 5
+      },
+      "expected": 3
+    },
+    {
+      "name": "negative offset",
+      "kind": "example",
+      "inputs": {
+        "r": "1/2",
+        "l": 1,
+        "u": 5,
+        "z": -1
+      },
+      "expected": "3/2"
+    },
+    {
+      "name": "singleton",
+      "kind": "example",
+      "inputs": {
+        "r": -1,
+        "l": 2,
+        "u": 2,
+        "z": 4
+      },
+      "expected": 2
+    },
+    {
+      "name": "reversed bounds",
+      "kind": "invalid",
+      "inputs": {
+        "r": 1,
+        "l": 4,
+        "u": 0,
+        "z": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "恒取上界",
+      "expression": "z+r*u"
+    },
+    {
+      "name": "恒取下界",
+      "expression": "z+r*l"
+    },
+    {
+      "name": "缺少常数",
+      "expression": "max(r*l,r*u)"
+    }
+  ]
+}
