@@ -1,0 +1,7 @@
+[PASS 0] 18/18 median split: median=0.426277 (max_LO=0.396053, min_HI=0.456501)
+[CHECK 1] LOO_30_Rule 2 [[2,0],[2,4]]: acc=6/8=75.0%, Fisher p1=3/14 (0.2143), p2=3/7 (0.4286); post-hoc 3/7 p=1/35 (0.0286)
+[CHECK 2] pKa: HI mean=4.100 vs LO mean=3.925; MWU U=7, p=6/7 (0.8571); pKa<=4.0: 2/5=40.0% HI (Fisher p=1)
+[CHECK 3] SHAP witness: balanced mean|phi|=0.3000 -> |mean|=0.0000; weak biased mean|phi|=0.0389 -> |mean|=0.0167 (PASS control OK)
+[CHECK 4] McNemar 2-sided: +2/36=1/2 (0.5000), +3/36=1/4 (0.2500); Fe>=0.46: 29/36 (0.8056) in-sample, 27/36 (0.7500) LOO; Fe>=0.54: 12/13 HI (Fisher p=0.000297)
+[CHECK 5] LOO_3_Rule 1 (n=2): p1=17/70 (0.2429), p2=17/35 (0.4857); LOO_10_Rule 2 (n=1): p1=1/2, p2=1; LOO_29_Rule 9 acc=5/12 (0.4167)
+ALL CHECKS PASSED
