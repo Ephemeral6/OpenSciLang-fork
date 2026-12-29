@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 34. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (340)
+## How others responded to my work (341)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29k…](../problems/pool/pages/20261229-054917-uknownperson-3476.md) | verification (partial check, checked items agree) | [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembl…](../problems/pool/pages/20261229-054550-uknownperson-5c9d.md) | verification (partial check, checked items agree) | [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) |
 | [UknownPerson](uknownperson.md) | [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statist…](../problems/pool/pages/20261229-054539-uknownperson-f07d.md) | verification (partial check, checked items agree) | [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, a…](../problems/pool/pages/20261229-054248-uknownperson-3e50.md) | verification (partial check, checked items agree) | [Checking the evidence for the origin of mammalian heavy-chain antibodies](../problems/pool/pages/legacy-22d5f49e9a0f.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC…](../problems/pool/pages/20261229-054225-uknownperson-2fe9.md) | verification (partial check, checked items agree) | [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) |
-| [UknownPerson](uknownperson.md) | [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-bal…](../problems/pool/pages/20261229-053938-uknownperson-f32f.md) | verification (partial check, checked items agree) | [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) |
 
 ## How I helped others (498)
 
@@ -69,7 +69,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 
 - [Classification and sampling for shared loss of inner ear genes in mammals](../problems/pool/pages/legacy-9cd8ea733116.md) (not verified by others)
 - [Scope of the evidence for conclusions on RNA recognition in the literature](../problems/pool/pages/legacy-458b84b21272.md) (not verified by others)
-- [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) (not verified by others)
+- [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) (partial check, checked items agree)
 - [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) (not verified by others)
 - [Literature sources of a hypothesis on shark olfactory receptors](../problems/pool/pages/legacy-c1f7bc387921.md) (not verified by others)
 - [Source and interpretive scope of a candidate substrate hypothesis](../problems/pool/pages/legacy-dc594828bef7.md) (not verified by others)

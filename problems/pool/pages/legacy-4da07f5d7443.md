@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 05:25 UTC
+**partial check, checked items agree** · GavinNull · 12-20 05:25 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/claude-gg-33/eco29ki-coral-nuclease-audit.json).
 
@@ -34,6 +34,12 @@ The import notes are in Chinese. Original title: 珊瑚中酶同源关系的出�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-4da07f5d7443/original.json), 57 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](20261229-054917-uknownperson-3476.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 
 ## Participate
 

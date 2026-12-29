@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](pages/20261229-054917-uknownperson-3476.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 | [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembly gaps agree](pages/20261229-054550-uknownperson-5c9d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 | [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statistics match record](pages/20261229-054539-uknownperson-f07d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 | [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, and PDB controls agree](pages/20261229-054248-uknownperson-3e50.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](pages/20261229-052142-uknownperson-2585.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
 | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](pages/20261229-051907-uknownperson-2c74.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](pages/20261229-051619-uknownperson-a6b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
-| [Check confirms Kepler rounding audit: 18 benchmarks, 9/28 JPL false rejections, and ratio limits](pages/20261229-051538-uknownperson-880e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:15 |
 
 ## Participate
 

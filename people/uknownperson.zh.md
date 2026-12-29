@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [待验证题库](../problems/pool/README.zh.md) · 28 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 7 条
-- [待验证题库](../problems/pool/README.zh.md) · 27 条
 - [论文复核](../problems/paper-check/README.zh.md) · 330 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.zh.md) · 未经他人验证
 - 2026-12-29 · [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (388)
+## 我帮到了谁 (389)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证 (部分核验，已核内容一致) | [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) | 验证 (部分核验，已核内容一致) | [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md) | 验证 (部分核验，已核内容一致) | [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证 (部分核验，已核内容一致) | [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](../problems/pool/pages/20261229-053938-uknownperson-f32f.zh.md) | 验证 (部分核验，已核内容一致) | [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -663,3 +663,4 @@
 - [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.zh.md)（未经他人验证）
+- [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
