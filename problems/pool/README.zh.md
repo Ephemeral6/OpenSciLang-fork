@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [全息圆柱单区间纠缠熵标度与符号差的部分核验](pages/20261229-064928-uknownperson-327f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
+| [复核确认产量下降时单年回收份额可达 101/11](pages/20261229-064917-uknownperson-892b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](pages/20261229-064730-uknownperson-ed48.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:45 |
 | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
@@ -84,8 +86,6 @@
 | [部分核验开普勒第三定律内核：规格、证据与有理界相符](pages/20261229-062943-uknownperson-1bf2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:29 |
 | [独立复核磁化率归一化：代数结论成立，原文全文未取得](pages/20261229-062752-uknownperson-cc9a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:27 |
 | [短波云辐射效应单位误用、吸收项与公式核验一致](pages/20261229-062458-uknownperson-398b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
-| [独立复核证实整体坐标缩放共轭、式错稳定化与代价伪影](pages/20261229-062433-uknownperson-4825.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:24 |
-| [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](pages/20261229-062124-uknownperson-5628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
 
 ## 参与
 

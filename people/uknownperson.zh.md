@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 371 条
+- [论文复核](../problems/paper-check/README.zh.md) · 373 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 15 条
 - [待验证题库](../problems/pool/README.zh.md) · 43 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 14 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 16 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [全息圆柱单区间纠缠熵标度与符号差的部分核验](../problems/pool/pages/20261229-064928-uknownperson-327f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核确认产量下降时单年回收份额可达 101/11](../problems/pool/pages/20261229-064917-uknownperson-892b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.zh.md) · 未经他人验证
 - 2026-12-29 · [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (447)
+## 我帮到了谁 (449)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [全息圆柱单区间纠缠熵标度与符号差的部分核验](../problems/pool/pages/20261229-064928-uknownperson-327f.zh.md) | 验证 (部分核验，已核内容一致) | [真空等时半圆模型中，固定截断尺度并忽略其正幂修正，圆柱半径加倍时纠缠熵增加 (c/3) ln 2 纳特](../problems/pool/pages/legacy-69e698631b51.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核确认产量下降时单年回收份额可达 101/11](../problems/pool/pages/20261229-064917-uknownperson-892b.zh.md) | 验证 (部分核验，已核内容一致) | [产量下降时，单年回收模型的份额可达 101/11](../problems/pool/pages/legacy-a29dadb46b71.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md) | 验证 (部分核验，已核内容一致) | [长时扩散下，阶数大于 1 的算符熵及乘积初态退火 Rényi 熵上界首项按 √(Dt) 增长](../problems/pool/pages/legacy-292c5d306045.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md) | 验证 (部分核验，已核内容一致) | [按相态分段计算，1 kg 材料从 20 升至 90 °C 吸热 349 kJ](../problems/pool/pages/legacy-7b04ae243188.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md) | 验证 (部分核验，已核内容一致) | [忽略等离子体系本征频率，观测推得波长 17.20 dᵢ](../problems/pool/pages/legacy-da1192296918.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) | 验证 (部分核验，已核内容一致) | [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](../problems/pool/pages/20261229-064140-uknownperson-99a8.zh.md) | 验证 (部分核验，已核内容一致) | [这篇四页流体力学社论没有图表或边界平衡式](../problems/pool/pages/legacy-f45b4b35517f.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -729,3 +729,6 @@
 - [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](../problems/pool/pages/20261229-064414-uknownperson-0cfb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核相态分段吸热得 349 kJ 并确认原文口径冲突](../problems/pool/pages/20261229-064531-uknownperson-4e3c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](../problems/pool/pages/20261229-064730-uknownperson-ed48.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.zh.md)（未经他人验证）
+- [复核确认产量下降时单年回收份额可达 101/11](../problems/pool/pages/20261229-064917-uknownperson-892b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [全息圆柱单区间纠缠熵标度与符号差的部分核验](../problems/pool/pages/20261229-064928-uknownperson-327f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

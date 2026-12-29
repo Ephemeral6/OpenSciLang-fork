@@ -4148,7 +4148,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4348,7 +4348,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -50083,5 +50083,85 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-064730-uknownperson-ed48.md"
+ },
+ {
+  "id": "symmetric-conflict-provenance",
+  "problem": "ai-concept-creation",
+  "title": "对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和",
+  "titles": {
+   "en": "Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064848",
+  "up": "hard-label-conflict-provenance",
+  "uses": [
+   "hard-label-conflict-provenance",
+   "probe-budget-twins"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "conflict_hard_label_symmetric.py",
+   "verification_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/symmetric-conflict-provenance.md"
+ },
+ {
+  "id": "20261229-064917-uknownperson-892b",
+  "problem": "pool",
+  "title": "复核确认产量下降时单年回收份额可达 101/11",
+  "titles": {
+   "en": "Independent check confirms the single-year recycling share can reach 101/11 when production falls"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064917",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-a29dadb46b71",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_recycling_share_indep.py",
+   "verify_recycling_share_indep_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064917-uknownperson-892b.md"
+ },
+ {
+  "id": "20261229-064928-uknownperson-327f",
+  "problem": "pool",
+  "title": "全息圆柱单区间纠缠熵标度与符号差的部分核验",
+  "titles": {
+   "en": "Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-064928",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-69e698631b51",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_69e698631b51.py",
+   "indep_verify_69e698631b51_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-064928-uknownperson-327f.md"
  }
 ]

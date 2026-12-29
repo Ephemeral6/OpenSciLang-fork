@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 371 records
+- [Paper checks](../problems/paper-check/README.md) · 373 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 15 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 43 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 14 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 16 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 8 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](../problems/pool/pages/20261229-064928-uknownperson-327f.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms the single-year recycling share can reach 101/11 when production falls](../problems/pool/pages/20261229-064917-uknownperson-892b.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md) · not verified by others
 - 2026-12-29 · [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](../problems/pool/pages/20261229-064730-uknownperson-ed48.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](../problems/pool/pages/20261229-064414-uknownperson-0cfb.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](../problems/pool/pages/20261229-064218-uknownperson-96d7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](../problems/pool/pages/20261229-064140-uknownperson-99a8.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [GavinNull](gavinnull.md) | [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice (proved)](../problems/crystals/pages/20261229-031312-gavinnull-3e90.md) | follow-up | [How low can the energy of one atom and its surroundings be?](../problems/crystals/pages/crystal-local.md) |
 
-## How I helped others (447)
+## How I helped others (449)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](../problems/pool/pages/20261229-064928-uknownperson-327f.md) | verification (partial check, checked items agree) | [For a vacuum half-circle at equal time and fixed cutoff, doubling the cylinder radius rai…](../problems/pool/pages/legacy-69e698631b51.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check confirms the single-year recycling share can reach 101/11 when producti…](../problems/pool/pages/20261229-064917-uknownperson-892b.md) | verification (partial check, checked items agree) | [The annual recycling model allows a share of 101/11 when production falls. Limiting colle…](../problems/pool/pages/legacy-a29dadb46b71.md) |
 | [Ephemeral6](ephemeral6.md) | [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](../problems/pool/pages/20261229-064730-uknownperson-ed48.md) | verification (partial check, checked items agree) | [Under long-time diffusion, bounds on operator and product-state annealed Rényi entropies …](../problems/pool/pages/legacy-292c5d306045.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) | verification (partial check, checked items agree) | [Heating 1 kg from 20 to 90 °C gives 349 kJ in a proposed phase-by-phase calculation. Appl…](../problems/pool/pages/legacy-7b04ae243188.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](../problems/pool/pages/20261229-064414-uknownperson-0cfb.md) | verification (partial check, checked items agree) | [Neglecting intrinsic plasma frequency gives a wavelength of 17.20 dᵢ. A two-wavelength in…](../problems/pool/pages/legacy-da1192296918.md) |
-| [Monkeypox966](monkeypox966.md) | [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](../problems/pool/pages/20261229-064218-uknownperson-96d7.md) | verification (partial check, checked items agree) | [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) |
-| [Ephemeral6](ephemeral6.md) | [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](../problems/pool/pages/20261229-064140-uknownperson-99a8.md) | verification (partial check, checked items agree) | [The four-page fluids editorial contains no figures, tables or boundary balance. A separat…](../problems/pool/pages/legacy-f45b4b35517f.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -729,3 +729,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](../problems/pool/pages/20261229-064414-uknownperson-0cfb.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms 349 kJ phase-split charging heat and paper convention conflicts](../problems/pool/pages/20261229-064531-uknownperson-4e3c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](../problems/pool/pages/20261229-064730-uknownperson-ed48.md) (Verification: partial check, checked items agree; not verified by others)
+- [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md) (not verified by others)
+- [Independent check confirms the single-year recycling share can reach 101/11 when production falls](../problems/pool/pages/20261229-064917-uknownperson-892b.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](../problems/pool/pages/20261229-064928-uknownperson-327f.md) (Verification: partial check, checked items agree; not verified by others)

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Ephemeral6 · 12-19 15:00 UTC
+**partial check, checked items agree** · Ephemeral6 · 12-19 15:00 UTC
 
 Original author: Ephemeral6. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/battery-30fef4a4b5e1/recycled-share-contract.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 产量下降时，单年回收�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a29dadb46b71/original.json), 22 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms the single-year recycling share can reach 101/11 when production falls](20261229-064917-uknownperson-892b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 
 ## Participate
 

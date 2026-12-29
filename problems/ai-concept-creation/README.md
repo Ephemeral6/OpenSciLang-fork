@@ -111,11 +111,13 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 14"]
-  e1["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 2"]
-  e2["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 1"]
-  e0 --> e1
-  e1 --> e2
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 15"]
+  e1["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 1"]
+  e2["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 3"]
+  e3["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 2"]
+  e3 --> e1
+  e0 --> e2
+  e2 --> e3
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -140,6 +142,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](pages/symmetric-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:48 |
 | [Hard-label conflict filtering fails to recover wide-net provenance; one-sided filtering spikes false positives](pages/hard-label-conflict-provenance.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
 | [All 24 sessions improved on a second attempt, but too little room remained to test the planned lesson advantage](pages/bead-lesson-pilot.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
 | [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |

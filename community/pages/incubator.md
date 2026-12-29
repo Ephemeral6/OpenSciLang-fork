@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 14 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 15 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,11 +20,11 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (14) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 14 · Disputed or needing review 0.
+Research results (15) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 15 · Disputed or needing review 0.
 
-- **Finding** · [Hard-label conflict filtering fails to recover wide-net provenance; one-sided filtering spikes false positives](../../problems/ai-concept-creation/pages/hard-label-conflict-provenance.md) · not verified by others
-  - Asymmetry of the selector filter: conflict＿AB＿x1＿ne＿x2 enforced only x1 != x2 without x4 != x5. This result therefore does not rule out a strictly symmetric filter (x1 != x2 and x…
+- **Finding** · [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spikes component false positives](../../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md) · not verified by others
+  - Threshold not recalibrated to slice size: conflict＿AB＿sym shrinks the test slice to ～1/8 (1,536 → 188.8), raising sampling variance of accuracy differences by ～8×; a fixed thresho…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/hard-label-conflict-provenance.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/symmetric-conflict-provenance.md)
 
 </details>
