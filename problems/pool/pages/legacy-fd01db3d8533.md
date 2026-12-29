@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: in the corrected periodic-crack energy model, at fixed geometric ratio and fixed K_Ic the failure stress scales as λ^(−1/2)](20261228-061740-gavinnull-bc8a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:17 |
+| [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](20261229-092024-uknownperson-2796.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 
 ## Participate
 

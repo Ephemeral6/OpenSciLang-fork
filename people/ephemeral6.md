@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (467)
+## How others responded to my work (471)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) | verification (partial check, checked items agree) | [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) |
+| [UknownPerson](uknownperson.md) | [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) | verification (partial check, checked items agree) | [A proposed crack energy model predicts nominal failure stress proportional to λ^(−1/2) un…](../problems/pool/pages/legacy-fd01db3d8533.md) |
+| [UknownPerson](uknownperson.md) | [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](../problems/pool/pages/20261229-092012-uknownperson-a431.md) | verification (results agree) | [Comparison of the original text and translation of Newton's parallelogram of forces](../problems/pool/pages/legacy-7371c281723c.md) |
 | [UknownPerson](uknownperson.md) | [Holds: Independent recomputation of Coulomb 1785 torsion-balance readings](../problems/pool/pages/20261229-091855-uknownperson-51e0.md) | verification (partial check, checked items agree) | [Recalculating Coulomb's three torsion balance readings of 1785](../problems/pool/pages/legacy-aa901273198d.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](../problems/pool/pages/20261229-091800-uknownperson-e256.md) | verification (partial check, checked items agree) | [Rereading Descartes' law of refraction in terms of half-chords](../problems/pool/pages/legacy-84e9de13c0df.md) |
-| [UknownPerson](uknownperson.md) | [Independent Check of Collinear Velocity Counterexamples: All Values Match](../problems/pool/pages/20261229-091736-uknownperson-f80d.md) | verification (partial check, checked items agree) | [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) |
-| [UknownPerson](uknownperson.md) | [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven se…](../problems/pool/pages/20261229-091732-uknownperson-4b3e.md) | verification (results agree) | [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) |
-| [UknownPerson](uknownperson.md) | [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](../problems/pool/pages/20261229-091617-uknownperson-8281.md) | verification (partial check, checked items agree) | [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) |
 
 ## How I helped others (232)
 

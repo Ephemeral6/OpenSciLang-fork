@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 92 条
-- [论文复核](../problems/paper-check/README.zh.md) · 452 条
+- [待验证题库](../problems/pool/README.zh.md) · 94 条
+- [论文复核](../problems/paper-check/README.zh.md) · 454 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 24 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 23 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](../problems/pool/pages/20261229-092033-uknownperson-9ec4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](../problems/pool/pages/20261229-092024-uknownperson-2796.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致](../problems/pool/pages/20261229-092012-uknownperson-a431.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [核对一致：库仑1785年三组扭秤读数独立复算](../problems/pool/pages/20261229-091855-uknownperson-51e0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](../problems/pool/pages/20261229-091732-uknownperson-4b3e.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-29 · [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (689)
+## 我帮到了谁 (693)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](../problems/pool/pages/20261229-092033-uknownperson-9ec4.zh.md) | 验证 (部分核验，已核内容一致) | [用乘法表示共线速度合成](../problems/pool/pages/legacy-53fa449cd8ce.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](../problems/pool/pages/20261229-092024-uknownperson-2796.zh.md) | 验证 (部分核验，已核内容一致) | [拟议裂纹能量模型中，几何相似且材料阈值固定时，名义破坏应力随尺度 λ 按 λ^(−1/2) 变化](../problems/pool/pages/legacy-fd01db3d8533.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致](../problems/pool/pages/20261229-092012-uknownperson-a431.zh.md) | 验证 (结果一致) | [牛顿力的平行四边形原文与译文比较](../problems/pool/pages/legacy-7371c281723c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [核对一致：库仑1785年三组扭秤读数独立复算](../problems/pool/pages/20261229-091855-uknownperson-51e0.zh.md) | 验证 (部分核验，已核内容一致) | [库仑 1785 年三组扭秤读数的复算](../problems/pool/pages/legacy-aa901273198d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md) | 验证 (部分核验，已核内容一致) | [用半弦重读笛卡尔的折射定律](../problems/pool/pages/legacy-84e9de13c0df.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md) | 验证 (部分核验，已核内容一致) | [扩展共线速度合成的数值检验](../problems/pool/pages/legacy-277711e6b5e0.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](../problems/pool/pages/20261229-091732-uknownperson-4b3e.zh.md) | 验证 (结果一致) | [电压驱动的两种电路模型如何接入串联计算](../problems/pool/pages/legacy-30c240d976fb.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md) | 验证 (部分核验，已核内容一致) | [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -947,6 +947,7 @@
 - [核对一致：欧姆第24节稳态回路公式与页码](../problems/pool/pages/20261229-090855-uknownperson-f060.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [静态复核 series 义务：Rattle 引文与 u8×u8 算术相符，未跑编译](../problems/pool/pages/20261229-090946-uknownperson-0d04.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核确认25/30行功率因子达标，但原记录式(2)抄录与原式不符](../problems/pool/pages/20261229-091047-uknownperson-ddb6.zh.md)（验证：部分一致；未经他人验证）
 - [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md)（验证：部分一致；未经他人验证）
@@ -957,3 +958,6 @@
 - [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核笛卡尔半弦折射律与临界角浮点越界](../problems/pool/pages/20261229-091800-uknownperson-e256.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核对一致：库仑1785年三组扭秤读数独立复算](../problems/pool/pages/20261229-091855-uknownperson-51e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致](../problems/pool/pages/20261229-092012-uknownperson-a431.zh.md)（验证：结果一致；未经他人验证）
+- [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](../problems/pool/pages/20261229-092024-uknownperson-2796.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](../problems/pool/pages/20261229-092033-uknownperson-9ec4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

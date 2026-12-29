@@ -56161,6 +56161,32 @@
   "path": "problems/pool/entries/20261229-091016-uknownperson-d3a2.md"
  },
  {
+  "id": "20261229-091047-uknownperson-ddb6",
+  "problem": "pool",
+  "title": "复核确认25/30行功率因子达标，但原记录式(2)抄录与原式不符",
+  "titles": {
+   "en": "Verified 25/30 power-factor rows within 2.2%, but Eq. (2) transcription differs from source"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-091047",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-4d351d70de39",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_4d35.py",
+   "verify_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091047-uknownperson-ddb6.md"
+ },
+ {
   "id": "20261229-091209-uknownperson-72e1",
   "problem": "pool",
   "title": "核对一致：牛顿推论一的平行四边形位移构造",
@@ -56419,5 +56445,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-091855-uknownperson-51e0.md"
+ },
+ {
+  "id": "20261229-092012-uknownperson-a431",
+  "problem": "pool",
+  "title": "1687拉丁版与Motte译本推论一五处差异及全部力学例核验一致",
+  "titles": {
+   "en": "Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092012",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-7371c281723c",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_newton_cor1.py",
+   "verify_newton_cor1_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092012-uknownperson-a431.md"
+ },
+ {
+  "id": "20261229-092024-uknownperson-2796",
+  "problem": "pool",
+  "title": "独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律",
+  "titles": {
+   "en": "Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092024",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-fd01db3d8533",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_fd01db3d8533.out.txt",
+   "indep_verify_fd01db3d8533.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092024-uknownperson-2796.md"
+ },
+ {
+  "id": "20261229-092033-uknownperson-9ec4",
+  "problem": "pool",
+  "title": "独立复核速度合成乘法表示与接近速率：全部数值与转录一致",
+  "titles": {
+   "en": "Independent Check of Velocity Multiplication & Closing Rate: All Match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092033",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-53fa449cd8ce",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_53fa449cd8ce.py",
+   "out_53fa449cd8ce.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092033-uknownperson-9ec4.md"
  }
 ]

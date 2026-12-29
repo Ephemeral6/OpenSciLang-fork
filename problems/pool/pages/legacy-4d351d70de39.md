@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Partly agrees: 25/30 rows with PF within 2.2% holds; the attachment's transcription of Eq. (2) differs from the original](20261228-084240-gavinnull-1b3b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:42 |
+| [Verified 25/30 power-factor rows within 2.2%, but Eq. (2) transcription differs from source](20261229-091047-uknownperson-ddb6.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 
 ## Participate
 

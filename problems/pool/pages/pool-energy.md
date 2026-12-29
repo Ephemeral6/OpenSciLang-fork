@@ -110,6 +110,7 @@ This record is written in Chinese. Original title: 能源科学
 | [Partial Check of Latent-Heat Eq. (12) Units and Phase-State Premises](20261229-065130-uknownperson-a140.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
 | [Verifying Coatings Table 1 conductivity unit mismatch and comparison table](20261229-081442-uknownperson-ed8e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:14 |
 | [Independent check of bifacial PV 30% citation and energy example (checked parts hold)](20261229-082521-uknownperson-3229.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
+| [Verified 25/30 power-factor rows within 2.2%, but Eq. (2) transcription differs from source](20261229-091047-uknownperson-ddb6.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 
 ## Participate
 

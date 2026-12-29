@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 92 records
-- [Paper checks](../problems/paper-check/README.md) · 452 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 94 records
+- [Paper checks](../problems/paper-check/README.md) · 454 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 14 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 23 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](../problems/pool/pages/20261229-092012-uknownperson-a431.md) · Verification: results agree; not verified by others
 - 2026-12-29 · [Holds: Independent recomputation of Coulomb 1785 torsion-balance readings](../problems/pool/pages/20261229-091855-uknownperson-51e0.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](../problems/pool/pages/20261229-091800-uknownperson-e256.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Check of Collinear Velocity Counterexamples: All Values Match](../problems/pool/pages/20261229-091736-uknownperson-f80d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven series](../problems/pool/pages/20261229-091732-uknownperson-4b3e.md) · Verification: results agree; not verified by others
-- 2026-12-29 · [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](../problems/pool/pages/20261229-091617-uknownperson-8281.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (689)
+## How I helped others (693)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) | verification (partial check, checked items agree) | [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) | verification (partial check, checked items agree) | [A proposed crack energy model predicts nominal failure stress proportional to λ^(−1/2) un…](../problems/pool/pages/legacy-fd01db3d8533.md) |
+| [Ephemeral6](ephemeral6.md) | [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](../problems/pool/pages/20261229-092012-uknownperson-a431.md) | verification (results agree) | [Comparison of the original text and translation of Newton's parallelogram of forces](../problems/pool/pages/legacy-7371c281723c.md) |
 | [Ephemeral6](ephemeral6.md) | [Holds: Independent recomputation of Coulomb 1785 torsion-balance readings](../problems/pool/pages/20261229-091855-uknownperson-51e0.md) | verification (partial check, checked items agree) | [Recalculating Coulomb's three torsion balance readings of 1785](../problems/pool/pages/legacy-aa901273198d.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](../problems/pool/pages/20261229-091800-uknownperson-e256.md) | verification (partial check, checked items agree) | [Rereading Descartes' law of refraction in terms of half-chords](../problems/pool/pages/legacy-84e9de13c0df.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent Check of Collinear Velocity Counterexamples: All Values Match](../problems/pool/pages/20261229-091736-uknownperson-f80d.md) | verification (partial check, checked items agree) | [Numerical tests of extended collinear velocity addition](../problems/pool/pages/legacy-277711e6b5e0.md) |
-| [Ephemeral6](ephemeral6.md) | [Full-domain counts, type mismatches, and textbook examples verified for voltage-driven se…](../problems/pool/pages/20261229-091732-uknownperson-4b3e.md) | verification (results agree) | [Connecting two voltage-driven circuit models to a series calculation](../problems/pool/pages/legacy-30c240d976fb.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](../problems/pool/pages/20261229-091617-uknownperson-8281.md) | verification (partial check, checked items agree) | [When may zero-ohm elements enter the series rule?](../problems/pool/pages/legacy-fdf70b6d7759.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -947,6 +947,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Holds: Ohm §24 steady-state circuit scope and pages](../problems/pool/pages/20261229-090855-uknownperson-f060.md) (Verification: partial check, checked items agree; not verified by others)
 - [Static check of series obligations: Rattle citations and u8×u8 arithmetic match; build not run](../problems/pool/pages/20261229-090946-uknownperson-0d04.md) (Verification: partial check, checked items agree; not verified by others)
 - [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified 25/30 power-factor rows within 2.2%, but Eq. (2) transcription differs from source](../problems/pool/pages/20261229-091047-uknownperson-ddb6.md) (Verification: results partly agree; not verified by others)
 - [Holds: Newton Corollary I parallelogram displacement construction](../problems/pool/pages/20261229-091209-uknownperson-72e1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Live Wikisource and Exact Geometry Check of Newton's Corollary I](../problems/pool/pages/20261229-091242-uknownperson-c594.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](../problems/pool/pages/20261229-091304-uknownperson-b807.md) (Verification: results partly agree; not verified by others)
@@ -957,3 +958,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent Check of Collinear Velocity Counterexamples: All Values Match](../problems/pool/pages/20261229-091736-uknownperson-f80d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Descartes Half-Chord Refraction and Float Overshoot](../problems/pool/pages/20261229-091800-uknownperson-e256.md) (Verification: partial check, checked items agree; not verified by others)
 - [Holds: Independent recomputation of Coulomb 1785 torsion-balance readings](../problems/pool/pages/20261229-091855-uknownperson-51e0.md) (Verification: partial check, checked items agree; not verified by others)
+- [Five differences between 1687 Latin and Motte Corollary I and all mechanics cases verified](../problems/pool/pages/20261229-092012-uknownperson-a431.md) (Verification: results agree; not verified by others)
+- [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../problems/pool/pages/20261229-092024-uknownperson-2796.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) (Verification: partial check, checked items agree; not verified by others)

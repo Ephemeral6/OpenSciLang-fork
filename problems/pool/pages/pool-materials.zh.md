@@ -89,6 +89,7 @@
 | [复核Ghai五相热导率：13项表值均在0.52%内且两处排印有误](20261229-082317-uknownperson-661d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:23 |
 | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](20261229-085228-uknownperson-f128.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](20261229-085518-uknownperson-8d64.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:55 |
+| [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](20261229-092024-uknownperson-2796.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 
 ## 参与
 
