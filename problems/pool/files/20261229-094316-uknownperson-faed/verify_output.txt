@@ -1,0 +1,52 @@
+=== 1. Table 1 solidity & radius algebra (exact Fraction) ===
+sigma1/sigma2 = 10/7 = 1.428571428571
+c1/c2         = 14/9 = 1.555555555556
+same radius exact? False
+sigma=Nc/R: R1=21/50 m (0.420000), R2=27/70 m (0.385714), R2/R1=0.918367
+sigma=Nc/D: R1=21/100 m (0.210000), R2=27/140 m (0.192857), R2/R1=0.918367
+Rounding check R=7/18 m (0.388889): sigma1=27/50=0.54000, sigma2=243/700=0.34714
+Common R interval for [0.45,0.55) & [0.345,0.355): [0.381818, 0.391304] m (nonempty=True)
+
+=== 2. NACA 0021 perimeter (p. 49: 94 mm + 6 mm overlap) ===
+Positive control (t=0, c=45 mm): perimeter=90.000000 mm (exact 90.0), te_gap=-0.000000
+open_TE   c=45.0 mm: surface=94.378 mm, te_gap=0.198 mm, sum=94.576 mm
+open_TE   c=70.0 mm: surface=146.810 mm, te_gap=0.309 mm, sum=147.119 mm
+closed_TE c=45.0 mm: surface=94.416 mm, te_gap=-0.000 mm, sum=94.416 mm
+closed_TE c=70.0 mm: surface=146.869 mm, te_gap=-0.000 mm, sum=146.869 mm
+ratio 94/perimeter(45, closed) = 0.9956; diff = 0.44%
+scaled 94*70/45 = 146.222 mm; +6 mm overlap = 152.222 mm
+
+=== 3. Figure 14 visual points (approx +/-0.2 m/s, +/-8 rpm) & TSR ===
+type1 monotone=True
+  v=10.40 m/s, rpm=117: lambda(Nc/sigma)=0.495, lambda(Nc/2sigma)=0.247
+  v=12.35 m/s, rpm=240: lambda(Nc/sigma)=0.855, lambda(Nc/2sigma)=0.427
+  v=14.10 m/s, rpm=265: lambda(Nc/sigma)=0.827, lambda(Nc/2sigma)=0.413
+  v=15.20 m/s, rpm=282: lambda(Nc/sigma)=0.816, lambda(Nc/2sigma)=0.408
+type2 monotone=True
+  v=10.40 m/s, rpm= 42: lambda(Nc/sigma)=0.163, lambda(Nc/2sigma)=0.082
+  v=12.35 m/s, rpm=135: lambda(Nc/sigma)=0.442, lambda(Nc/2sigma)=0.221
+  v=14.10 m/s, rpm=192: lambda(Nc/sigma)=0.550, lambda(Nc/2sigma)=0.275
+  v=15.20 m/s, rpm=228: lambda(Nc/sigma)=0.606, lambda(Nc/2sigma)=0.303
+type1 > type2 at all 4 points: True
+
+=== 4. Unit bridge (Jin & Mann 2026, p. 6) ===
+0.28 Hz = 16.8 rpm
+0.44 Hz = 26.4 rpm
+
+=== 5. Contract boundary checks ===
+radius_cmp type1 exact      (3, 70000, 500, 420000) -> 1
+radius_cmp type2 385714 um  (3, 45000, 350, 385714) -> 2
+radius_cmp type2 385715 um  (3, 45000, 350, 385715) -> 0
+radius_cmp neg sigma=0      (3, 70000, 0, 420000) -> None
+radius_cmp neg n=0          (0, 70000, 500, 420000) -> None
+tunnel_ok  ok 12.0 m/s    (120, 200, False, False) -> True
+tunnel_ok  edge 10.4 m/s  (104, 1, False, False) -> True
+tunnel_ok  edge 15.2 m/s  (152, 1, False, False) -> True
+tunnel_ok  neg 10.3 m/s   (103, 1, False, False) -> False
+tunnel_ok  neg 15.3 m/s   (153, 1, False, False) -> False
+tunnel_ok  neg 17.0 m/s   (170, 200, False, False) -> False
+tunnel_ok  neg window     (120, 200, True, False) -> False
+tunnel_ok  neg power      (120, 200, False, True) -> False
+tunnel_ok  neg rpm=0      (120, 0, False, False) -> False
+
+ALL CHECKS PASSED
