@@ -17108,7 +17108,7 @@
    "synth.log",
    "tlim_peaks.py"
   ],
-  "leaning": 27,
+  "leaning": 28,
   "path": "problems/turbulence-limit/entries/20261226-075019-gavinnull-36cb.md"
  },
  {
@@ -17421,7 +17421,7 @@
    "tlim_errors.log",
    "tlim_errors.py"
   ],
-  "leaning": 25,
+  "leaning": 26,
   "path": "problems/turbulence-limit/entries/20261226-084215-gavinnull-793e.md"
  },
  {
@@ -19194,7 +19194,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -21984,7 +21984,7 @@
    "hold.py",
    "verify_drift.log"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/turbulence-limit/entries/20261226-151209-ephemeral6-e743.md"
  },
  {
@@ -46695,6 +46695,45 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043823-uknownperson-592e.md"
+ },
+ {
+  "id": "pipe-joint-spectra",
+  "problem": "turbulence-limit",
+  "title": "五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间",
+  "titles": {
+   "en": "Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-043928",
+  "up": "pipe-spectrum-mean",
+  "uses": [
+   "pipe-spectrum-mean",
+   "pipe-y5197-drift",
+   "pipe-y998-fields"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证，依据待复查",
+  "unchecked": 4,
+  "files": [
+   "certificates.csv",
+   "certify.py",
+   "claim.json",
+   "coupling.py",
+   "expand.py",
+   "expanded.csv",
+   "intervals.csv",
+   "joint.png",
+   "peaks.csv",
+   "peaks.py",
+   "plot.py",
+   "series.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/pipe-joint-spectra.md"
  },
  {
   "id": "20261229-043950-uknownperson-6ba4",

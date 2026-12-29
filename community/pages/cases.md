@@ -216,6 +216,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ### Open calls and disagreements
 
+- [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
+  - Recheck the affected evidence. Does the conclusion still hold?
 - [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
 - [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../../problems/turbulence-limit/pages/pipe-spectrum-mean.md) · not verified by others; evidence needs review

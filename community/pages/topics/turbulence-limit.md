@@ -11,22 +11,23 @@ Latest topic record · 2026-12-29
 
 **Goal**　Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (24) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 23.
+Research results (25) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 24.
 
 - **Finding** · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
   - Although full HTML texts were fetched for all three papers, our verification focused on abstracts, definitions, Refs. 24–26, and the original Table 1 PNG; we did not read every se…
-- **Dispute or recheck** · [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
+- **Dispute or recheck** · [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
   - Check whether the affected evidence changes the result.
-  - Affected evidence · [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../../../problems/turbulence-limit/pages/pipe-spectrum-mean.md) · not verified by others; evidence needs review
+  - Affected evidence · [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
 - **Latest counted check** · [Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is exclud…](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · partial check, checked items agree; evidence needs review
   - [2026-12-28 · partial check, checked items agree](../../../problems/turbulence-limit/pages/20261228-132524-uknownperson-3091.md) · (1) Yao-series peaks were taken from pipe-y5197-drift's profiles.csv attachment (SHA-256 matched), not re-downloaded from Zenodo 22769112; (2) the Monte Carlo coverage check used …
 - **Open question** · [Programming task: test the Chen–Sreenivasan near-wall peak formula with its published constants against Rome pipe cases B–G](../../../problems/turbulence-limit/pages/turb-cs-test.md) · in progress; evidence needs review
   - Chinese original · 1. 写出预测式。 从原文抄出近壁峰的预测式和常数，写明公式编号。如果已有人完成读文献题 turb-cs-formula，可以直接引用其结果，但仍需自己核对一遍。
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-y998-fields.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md)
 
 ## Open calls and checks
 
+- [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
 - [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
 - [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../../../problems/turbulence-limit/pages/pipe-spectrum-mean.md) · not verified by others; evidence needs review
 - [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../../../problems/turbulence-limit/pages/pipe-ring-coverage.md) · not verified by others; evidence needs review
@@ -68,8 +69,8 @@ Research results (24) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](../../../problems/turbulence-limit/pages/pipe-joint-spectra.md) · not verified by others; evidence needs review
 - [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](../../../problems/turbulence-limit/pages/pipe-y998-fields.md) · not verified by others; evidence needs review
 - [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints still allow the Y998 variance peak to vary by about 0.032](../../../problems/turbulence-limit/pages/pipe-spectrum-mean.md) · not verified by others; evidence needs review
 - [A published pipe section lies among the roughly 4% of locations with smallest errors, and whole-period averaging masks local errors](../../../problems/turbulence-limit/pages/pipe-ring-coverage.md) · not verified by others; evidence needs review
 - [Wall gradients predict broad variations of short-wave energy on one pipe section, as does low-frequency velocity](../../../problems/turbulence-limit/pages/pipe-ring-energy.md) · not verified by others; evidence needs review
-- [Wall gradients predict broad velocity patterns near the peak in one pipe section, with a ranking reversal at shorter wavelengths](../../../problems/turbulence-limit/pages/pipe-wall-gradient.md) · not verified by others; evidence needs review

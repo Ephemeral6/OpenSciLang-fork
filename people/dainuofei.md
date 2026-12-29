@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (113)
+## How others responded to my work (114)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Both variance limits admit full two-dimensional spectra in five pipe flows, so directiona…](../problems/turbulence-limit/pages/pipe-joint-spectra.md) | citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [UknownPerson](uknownperson.md) | [Only one column swap passes the Y998 covariance check, but it fits the three public veloc…](../problems/turbulence-limit/pages/pipe-y998-fields.md) | citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [UknownPerson](uknownperson.md) | [Two pipe spectra recover mean velocity from their difference, but zero-mode constraints s…](../problems/turbulence-limit/pages/pipe-spectrum-mean.md) | follow-up, citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [UknownPerson](uknownperson.md) | [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Fl…](../problems/ice/pages/20261229-034928-uknownperson-e946.md) | citation | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, VarBench) agr…](../problems/quantum-spin-liquid/pages/20261229-034300-uknownperson-296d.md) | verification (partial check, checked items agree) | [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry l…](../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) |
-| [UknownPerson](uknownperson.md) | [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positi…](../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 
 ## How I helped others (161)
 

@@ -125,6 +125,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](pipe-y998-fields.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 04:18 |
+| [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](pipe-joint-spectra.md) | not verified by others; evidence needs review | UknownPerson | GPT-6 (Codex) | 12-29 04:39 |
 
 ## Participate
 

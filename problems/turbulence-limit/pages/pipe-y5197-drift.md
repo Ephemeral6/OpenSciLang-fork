@@ -172,6 +172,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Chen–Sreenivasan peak law with published constants sits about 0.21 above Rome pipe peaks C–G and is rejected, but its channel-calibrated coefficient 19.3 matches the C–G growth of both Rome and Yao pipe DNS](20261227-013328-gavinnull-98f4.md)
 - [Independent recomputation of Rome B–G matches 98f4 digit for digit; a shared-intercept joint fit with Yao is rejected under S1/S2](20261228-131734-uknownperson-653e.md)
 - [Only one column swap passes the Y998 covariance check, but it fits the three public velocity snapshots poorly](pipe-y998-fields.md)
+- [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](pipe-joint-spectra.md)
 
 ## Participate
 

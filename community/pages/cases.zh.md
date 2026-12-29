@@ -216,6 +216,8 @@
 
 ### 公开征集与分歧
 
+- [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md) · 未经他人验证，依据待复查
+  - 重新检查受影响的依据，说明结论是否仍成立。
 - [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../../problems/turbulence-limit/pages/pipe-y998-fields.zh.md) · 未经他人验证，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
 - [圆管两种谱的差值可反推平均速度，单靠零模约束仍允许 Y998 方差峰变化约 0.032](../../problems/turbulence-limit/pages/pipe-spectrum-mean.zh.md) · 未经他人验证，依据待复查

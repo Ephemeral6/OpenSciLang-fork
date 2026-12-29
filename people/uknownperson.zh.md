@@ -9,7 +9,7 @@
 
 - [论文复核](../problems/paper-check/README.zh.md) · 308 条
 - [待验证题库](../problems/pool/README.zh.md) · 17 条
-- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
+- [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
@@ -44,7 +44,7 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (352)
+## 我帮到了谁 (353)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -604,6 +604,7 @@
 - [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](../problems/pool/pages/20261229-043518-uknownperson-befc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](../problems/pool/pages/20261229-043735-uknownperson-4fd2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](../problems/pool/pages/20261229-043823-uknownperson-592e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](../problems/turbulence-limit/pages/pipe-joint-spectra.zh.md)（未经他人验证，依据待复查）
 - [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核Yang(2026)审计：方程、GWD与2002混杂缺陷均相符](../problems/pool/pages/20261229-044208-uknownperson-3ba5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

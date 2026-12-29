@@ -109,7 +109,7 @@ Finding · [Two kinds of weak wraparound bonds shift the lowest singlet–triple
 
 Restrict the comparison to fully developed incompressible flow in smooth circular pipes. Use a common definition of the inner peak to determine which growth laws the data distingu…
 
-Research results (24) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 23.
+Research results (25) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 24.
 
 Finding · [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · not verified by others
 

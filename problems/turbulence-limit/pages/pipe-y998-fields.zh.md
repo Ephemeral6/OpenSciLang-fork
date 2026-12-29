@@ -146,6 +146,10 @@ python -B plot.py out comparison.png
 
 直接和间接引用的结果中，有 3 条尚待完整验证。
 
+## 被引用
+
+- [五组圆管流的方差上下限各有一份完整二维谱，要求两种方向相容不缩小区间](pipe-joint-spectra.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

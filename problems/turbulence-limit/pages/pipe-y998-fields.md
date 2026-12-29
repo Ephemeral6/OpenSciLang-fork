@@ -146,6 +146,10 @@ If the target second moment along a fixed projection is a, the smallest such mom
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Cited by
+
+- [Both variance limits admit full two-dimensional spectra in five pipe flows, so directional compatibility leaves the interval intact](pipe-joint-spectra.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
