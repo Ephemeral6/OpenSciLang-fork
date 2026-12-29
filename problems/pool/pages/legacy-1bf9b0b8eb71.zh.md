@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 16:38 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 16:38 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/58be17298a00fa12c5ba137e44a058f780284cee/contributions/aerosol-43a37f15378d/seviri-multilayer-aod-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-1bf9b0b8eb71/original.json)，64 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](20261229-043109-uknownperson-f347.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 
 ## 参与
 

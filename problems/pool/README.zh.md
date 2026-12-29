@@ -66,6 +66,10 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](pages/20261229-043244-uknownperson-fd9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
+| [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](pages/20261229-043146-uknownperson-862e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
+| [胡克定律多机制物理反例与离散核边界部分核验相符](pages/20261229-043145-uknownperson-1fd1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
+| [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](pages/20261229-043109-uknownperson-f347.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](pages/20261229-042925-uknownperson-7a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](pages/20261229-042809-uknownperson-734a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
 | [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](pages/20261229-042740-uknownperson-8341.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
@@ -82,10 +86,6 @@
 | [复核Heselschwerdt(2026)审计：泄漏、阈值、时段与表S4均相符](pages/20261229-042051-uknownperson-8ba1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:20 |
 | [部分核验 AMOC 鞍结分岔审计：Airy 系数误差、定义域缺陷与两处 E-CCM 代码错误均成立](pages/20261229-041925-uknownperson-a293.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](pages/20261229-041919-uknownperson-7ecc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
-| [独立复核SWEET v1.0审计：REXI符号、图8/9及浅水不变量均一致](pages/20261229-041907-uknownperson-5f3d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
-| [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](pages/20261229-041858-uknownperson-1613.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
-| [复核冰前湖 ISSM 审计：C2–C6 均成立，但 C1 速度读取错误指控不实](pages/20261229-041852-uknownperson-fe7e.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
-| [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](pages/20261229-041826-uknownperson-5756.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 
 ## 参与
 

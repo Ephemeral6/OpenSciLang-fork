@@ -66,6 +66,10 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](pages/20261229-043244-uknownperson-fd9d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
+| [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](pages/20261229-043146-uknownperson-862e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
+| [Partial check agrees on Hooke law counterexamples and discrete kernel bounds](pages/20261229-043145-uknownperson-1fd1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
+| [Partial verification of SEVIRI multi-layer AOD audit: Planck biases, CAD inversion, and Table 4 pooling conflicts hold](pages/20261229-043109-uknownperson-f347.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretization](pages/20261229-042925-uknownperson-7a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 | [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](pages/20261229-042809-uknownperson-734a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
 | [Partial check of zero-shunt series breakdown: four physical regimes and kernel defects hold](pages/20261229-042740-uknownperson-8341.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
@@ -82,10 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Audit of Heselschwerdt (2026): leakage, threshold, period, and Table S4 hold](pages/20261229-042051-uknownperson-8ba1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:20 |
 | [Partial verification of AMOC saddle-node audit: Airy coefficient error, domain defect, and two E-CCM code bugs hold](pages/20261229-041925-uknownperson-a293.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
 | [Audit confirms contrail LUT structure, Eq. (1), and SW paired-zero counterexample](pages/20261229-041919-uknownperson-7ecc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
-| [Independent check of SWEET v1.0 audit: REXI sign, Figs. 8/9, and shallow-water invariants match](pages/20261229-041907-uknownperson-5f3d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:19 |
-| [Verifying Price et al. (2026): Eval Bugs, 24× Emissions, and Mean/Median Reversal Confirmed](pages/20261229-041858-uknownperson-1613.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
-| [Audit of Proglacial Lake ISSM Paper: C2–C6 Hold, but C1 Velocity-Bug Claim Is False](pages/20261229-041852-uknownperson-fe7e.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
-| [Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithmetic bounds in Hooke spring audit](pages/20261229-041826-uknownperson-5756.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 
 ## Participate
 

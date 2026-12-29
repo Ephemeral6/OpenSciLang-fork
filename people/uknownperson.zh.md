@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 11 条
-- [论文复核](../problems/paper-check/README.zh.md) · 282 条
+- [待验证题库](../problems/pool/README.zh.md) · 13 条
+- [论文复核](../problems/paper-check/README.zh.md) · 284 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](../problems/pool/pages/20261229-043109-uknownperson-f347.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](../problems/pool/pages/20261229-042809-uknownperson-734a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](../problems/pool/pages/20261229-042740-uknownperson-8341.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核证实 SMAP 论文滞后索引错位、T＿opt 减一及表 A1 置信区间矛盾](../problems/pool/pages/20261229-042727-uknownperson-c1f6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](../problems/pool/pages/20261229-042617-uknownperson-f6f7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (320)
+## 我帮到了谁 (324)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md) | 验证 (部分核验，已核内容一致) | [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md) |
+| [Feynman724](feynman724.zh.md) | [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md) | 验证 (部分核验，已核内容一致) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md) |
+| [Feynman724](feynman724.zh.md) | [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md) | 验证 (部分核验，已核内容一致) | [弹性限度与离散模型的误差](../problems/pool/pages/legacy-91cb09db5fd7.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](../problems/pool/pages/20261229-043109-uknownperson-f347.zh.md) | 验证 (部分核验，已核内容一致) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](../problems/pool/pages/legacy-1bf9b0b8eb71.zh.md) |
 | [Feynman724](feynman724.zh.md) | [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling＿io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](../problems/pool/pages/20261229-042809-uknownperson-734a.zh.md) | 验证 (部分核验，已核内容一致) | [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](../problems/pool/pages/legacy-ba1e05fc9bf2.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](../problems/pool/pages/20261229-042740-uknownperson-8341.zh.md) | 验证 (部分核验，已核内容一致) | [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](../problems/pool/pages/legacy-cdf4ad9020a1.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核证实 SMAP 论文滞后索引错位、T＿opt 减一及表 A1 置信区间矛盾](../problems/pool/pages/20261229-042727-uknownperson-c1f6.zh.md) | 验证 (部分核验，已核内容一致) | [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T＿opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](../problems/pool/pages/20261229-042617-uknownperson-f6f7.zh.md) | 验证 (部分核验，已核内容一致) | [作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围](../problems/pool/pages/legacy-8d39a9a736ca.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -589,3 +589,7 @@
 - [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](../problems/pool/pages/20261229-042740-uknownperson-8341.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](../problems/pool/pages/20261229-042809-uknownperson-734a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](../problems/pool/pages/20261229-043109-uknownperson-f347.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

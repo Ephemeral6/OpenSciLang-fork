@@ -77,7 +77,7 @@
 | [GAIA: A New Formula for Reference Evapotranspiration](https://doi.org/10.3390/atmos15121465) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](legacy-12847fbf4f37.zh.md) | 反例 | 已验证，结果一致 | GavinNull |
 | [GPTCast: a weather language model for precipitation nowcasting](https://doi.org/10.5194/gmd-18-5351-2025) | [GPTCast 降水临近预报（Franch 等，2025）复核：数值、代码、数据集与模型检查点](legacy-5c21eb17cee7.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Geostatistical Integration of Coarse Resolution Satellite Precipitation Products and Rain Gauge Data to Map Precipitati…](https://doi.org/10.3390/rs9030255) | [卫星与雨量站降水融合草案要求对齐积算时段和空间范围，保留卫星差量的正负号，接受零雨量并拒绝负降水估计](legacy-826faadb87e1.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
-| [GlaUnTI: a hybrid physics–machine learning model enables transferable glacier surface mass balance estimation](https://doi.org/10.5194/tc-20-6045-2026) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](legacy-89778815aa59.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [GlaUnTI: a hybrid physics–machine learning model enables transferable glacier surface mass balance estimation](https://doi.org/10.5194/tc-20-6045-2026) | [GlaUnTI 验证损失、检查点选择与降水不确定性核查](legacy-89778815aa59.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematic…](https://doi.org/10.5194/tc-20-2257-2026) | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](legacy-0293bd5ad897.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Glacier Energy and Mass Balance (GEMB): a model of firn processes for cryosphere research](https://doi.org/10.5194/gmd-16-2277-2023) | [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](legacy-e2017c44dce9.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Glacier and rock glacier changes since the 1950s in the La Laguna catchment, Chile](https://doi.org/10.5194/tc-16-647-2022) | [冰川表 4 中面积和密度的复算](legacy-16e5fa11fd36.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -121,7 +121,7 @@
 | [Meteorological drivers of the low-cloud radiative feedback pattern effect and its uncertainty](https://doi.org/10.5194/acp-26-4289-2026) | [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](legacy-d39ada33bbbb.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Modelling seismic ground motion and its uncertainty in different tectonic contexts: challenges and application to the 2…](https://doi.org/10.5194/nhess-24-1795-2024) | [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](legacy-e51f6d70a23e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Modelling the effects of proglacial lake filling and drainage on lake-terminating glacier dynamics](https://doi.org/10.5194/tc-20-6747-2026) | [冰前湖对冰动力影响的模拟复核：ISSM 湖泊速度错误、Budd 式 (1)、海洋峡湾偏差与实验方案](legacy-44965f2b9828.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
-| [Multi-layer retrieval of aerosol optical depth in the troposphere using SEVIRI data: a case study of the European conti…](https://doi.org/10.5194/amt-18-1415-2025) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](legacy-1bf9b0b8eb71.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Multi-layer retrieval of aerosol optical depth in the troposphere using SEVIRI data: a case study of the European conti…](https://doi.org/10.5194/amt-18-1415-2025) | [SEVIRI 多层气溶胶光学厚度反演（Pashayi 等，2025）的反例与定量复核](legacy-1bf9b0b8eb71.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Multi-satellite U-Net for high-resolution sea surface temperature reconstruction](https://doi.org/10.5194/os-22-4033-2026) | [多卫星 U-Net 海表温度重建（Zhao 等，2026）复核：损失函数单位、球面梯度、陆地填充值、表 3 与表 4 及数据泄漏](legacy-47b4a255eb46.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Multi-spatial scale assessment and multi-dataset fusion of global terrestrial evapotranspiration datasets](https://doi.org/10.5194/essd-17-6445-2025) | [全球陆地蒸散多数据集融合（Wu 等，2025）复核：Zenodo 数据、补充材料中的 TCH/BTCH 推导与表 2、表 3](legacy-1936f44365ff.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Multiscale soil moisture estimates using static and roving cosmic-ray soil moisture sensors](https://doi.org/10.5194/hess-21-6049-2017) | [将平均标定系数乘以平均静态参考计数，得到移动仪器参考计数率约每分钟 450 次](legacy-dfc65d888467.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
@@ -329,6 +329,8 @@
 | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](20261229-042258-uknownperson-fb1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](20261229-042617-uknownperson-f6f7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 | [复核证实 SMAP 论文滞后索引错位、T_opt 减一及表 A1 置信区间矛盾](20261229-042727-uknownperson-c1f6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
+| [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](20261229-043109-uknownperson-f347.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
+| [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](20261229-043146-uknownperson-862e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 
 ## 参与
 

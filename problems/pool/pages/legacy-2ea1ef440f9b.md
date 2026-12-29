@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 16:39 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 16:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/f85cd8351444186903674df930cdbca87197da4b/contributions/velocity-attack/fizeau-gyrogroup-curved-spacetime-and-kernel-audit.json).
 
@@ -61,6 +61,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Ten worked examples of velocity addition for Einstein's Section 5](legacy-b375f2f67f3f.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-2ea1ef440f9b/original.json)
   - [How do two velocities of 3c/5 combine in different inertial frames?](legacy-ef80c2367068.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Audit confirms Fizeau, 3D gyrogroup, GR, and fixed-point counterexamples](20261229-043244-uknownperson-fd9d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 
 ## Participate
 

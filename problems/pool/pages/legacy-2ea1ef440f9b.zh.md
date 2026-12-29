@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 16:39 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 16:39 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/f85cd8351444186903674df930cdbca87197da4b/contributions/velocity-attack/fizeau-gyrogroup-curved-spacetime-and-kernel-audit.json)。
 
@@ -59,6 +59,12 @@
   - [爱因斯坦第 5 节的十个速度合成算例](legacy-b375f2f67f3f.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-2ea1ef440f9b/original.json)
   - [两个同为 3c/5 的速度在不同惯性系中如何合成](legacy-ef80c2367068.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](20261229-043244-uknownperson-fd9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:32 |
 
 ## 参与
 
