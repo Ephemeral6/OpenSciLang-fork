@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (187)
+## How others responded to my work (188)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Stati…](../problems/pool/pages/20261229-055729-uknownperson-dff5.md) | verification (partial check, checked items agree) | [Checking supercooled liquid cloud water and the radiation budget at Dome C, Antarctica](../problems/pool/pages/legacy-7137ec14f938.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms CAELIS audit core findings; CE6b integer range is ［1,20］, not ［1,29］](../problems/pool/pages/20261229-054844-uknownperson-bfab.md) | verification (results partly agree) | [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of GlaTE equations, stencil, and 2019 code](../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) | verification (partial check, checked items agree) | [Checking the GlaTE equations and their discretization](../problems/pool/pages/legacy-a4345350f1ed.md) |
+| [UknownPerson](uknownperson.md) | [Recomputation confirms EURO-SUPREME variance, Fig. 7 averaging, and UK ARF defects](../problems/pool/pages/20261229-053722-uknownperson-8809.md) | verification (partial check, checked items agree) | [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-count…](../problems/pool/pages/legacy-1d31852d6324.md) |
 | [UknownPerson](uknownperson.md) | [Audit of Mixed FE Shallow-Water Paper Verified: Table 1 Bound, Transpose, Coriolis, and C…](../problems/pool/pages/20261229-053043-uknownperson-aec0.md) | verification (partial check, checked items agree) | [Comparing mixed finite-element operators with tables for the shallow-water model](../problems/pool/pages/legacy-8412a83c778f.md) |
-| [UknownPerson](uknownperson.md) | [Partial check confirms Galileo falling-body counterexamples across drag, rolling, roundin…](../problems/pool/pages/20261229-052949-uknownperson-68d6.md) | verification (partial check, checked items agree) | [Effects of drag, rolling and radial gravity on a falling-body model](../problems/pool/pages/legacy-b23435ea19d8.md) |
 
 ## How I helped others (0)
 
@@ -137,7 +137,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit AMOC saddle-node Airy scaling, reduced-model branch domain, and E-CCM figure bugs](../problems/pool/pages/legacy-8c016782657e.md) (partial check, checked items agree)
 - [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](../problems/pool/pages/legacy-665a0d156ad9.md) (partial check, checked items agree)
 - [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in Daves et al. (ESSD 2026)](../problems/pool/pages/legacy-b3c3cda62ce2.md) (partial check, checked items agree)
-- [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-counting](../problems/pool/pages/legacy-1d31852d6324.md) (not verified by others)
+- [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-counting](../problems/pool/pages/legacy-1d31852d6324.md) (partial check, checked items agree)
 - [Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects](../problems/pool/pages/legacy-f4e7a97cc242.md) (partial check, checked items agree)
 - [Quantitative ＆ code-vs-paper audit of van der Laan et al. (2026, WES 11, 2647-2668)](../problems/pool/pages/legacy-d3c717982296.md) (partial check, checked items agree)
 - [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](../problems/pool/pages/legacy-6ba1cbf3d059.md) (partial check, checked items agree)

@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (187)
+## 别人如何回应我的工作 (188)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](../problems/pool/pages/20261229-055729-uknownperson-dff5.zh.md) | 验证 (部分核验，已核内容一致) | [核对南极 Dome C 过冷液态云水和辐射收支](../problems/pool/pages/legacy-7137ec14f938.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 ［1,20］](../problems/pool/pages/20261229-054844-uknownperson-bfab.zh.md) | 验证 (部分一致) | [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [GlaTE 方程、离散算子与 2019 代码部分核验](../problems/pool/pages/20261229-054034-uknownperson-7b8b.zh.md) | 验证 (部分核验，已核内容一致) | [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复算证实：EURO-SUPREME 方差分解、图 7 平均顺序与英国 ARF 双计缺陷成立](../problems/pool/pages/20261229-053722-uknownperson-8809.zh.md) | 验证 (部分核验，已核内容一致) | [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](../problems/pool/pages/20261229-053043-uknownperson-aec0.zh.md) | 验证 (部分核验，已核内容一致) | [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](../problems/pool/pages/20261229-052949-uknownperson-68d6.zh.md) | 验证 (部分核验，已核内容一致) | [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -137,7 +137,7 @@
 - [AMOC 崩溃的鞍结分岔复核：Airy 标度、简化模型分支的定义域与 E-CCM 图件错误](../problems/pool/pages/legacy-8c016782657e.zh.md)（部分核验，已核内容一致）
 - [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](../problems/pool/pages/legacy-665a0d156ad9.zh.md)（部分核验，已核内容一致）
 - [爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md)（部分核验，已核内容一致）
-- [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md)（未经他人验证）
+- [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md)（部分核验，已核内容一致）
 - [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（部分核验，已核内容一致）
 - [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](../problems/pool/pages/legacy-d3c717982296.zh.md)（部分核验，已核内容一致）
 - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（部分核验，已核内容一致）

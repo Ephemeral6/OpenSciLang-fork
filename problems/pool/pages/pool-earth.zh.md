@@ -59,7 +59,7 @@
 | [Differentiating between crop and soil effects on soil moisture dynamics](https://doi.org/10.5194/hess-28-2401-2024) | [表 2 的植被指数列是否互换](legacy-0e6fbf93707a.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Directional amplification and ground motion polarization in Casamicciola area (Ischia volcanic island) after the 21 Aug…](https://doi.org/10.3389/feart.2022.999222) | [伊斯基亚岛 ESI21 站三条低频主轴的两两最大夹角为 37°，各轴与等权平均轴的最大夹角约为 25.55°](legacy-18a28fa03094.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [ENSO Influence on Rainy Season Precipitation over the Yangtze River Basin](https://doi.org/10.3390/w9070469) | [14 个暖事件年中两片海区的温度距平差随季节改变](legacy-de0b707e0ac0.zh.md) | 反例 | 未经他人验证 | UknownPerson |
-| [EURO-SUPREME: sub-daily precipitation extremes in the EURO-CORDEX ensemble](https://doi.org/10.5194/essd-17-6747-2025) | [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](legacy-1d31852d6324.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [EURO-SUPREME: sub-daily precipitation extremes in the EURO-CORDEX ensemble](https://doi.org/10.5194/essd-17-6747-2025) | [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](legacy-1d31852d6324.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Effect of Biomimetic Surface Geometry, Soil Texture, and Soil Moisture Content on the Drag Force of Soil-Touching Parts](https://doi.org/10.3390/app11198927) | [圆盘名义覆盖率由 45% 增至 60% 时，低穹顶高径比组的平均阻力增加 2/5 牛顿](legacy-145fd3efeb5e.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Effects of Sea Level Rise on Tidal Dynamics in Macrotidal Hangzhou Bay](https://doi.org/10.3390/jmse10070964) | [同样是区域平均海平面升高 0.33 米，非均匀情景比均匀情景经 S4 断面流入杭州湾的功率少 15.5 MW，合计五个断面的净输入却多 17.0 MW](legacy-0234fa1bd666.zh.md) | 反例 | 部分核验，已核内容一致 | UknownPerson |
 | [Effects of Strong Ground Motion with Identical Response Spectra and Different Duration on Pile Support Mechanism and Se…](https://doi.org/10.3390/app112311152) | [时间窗和指标定义固定时，整条加速度记录等比例缩放无法解释两种地震时长的变化](legacy-1678f8c240b7.zh.md) | 反例 | 未经他人验证 | UknownPerson |
@@ -347,6 +347,7 @@
 | [部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符](20261229-044644-uknownperson-dfae.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](20261229-044959-uknownperson-c7a3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
+| [复算证实：EURO-SUPREME 方差分解、图 7 平均顺序与英国 ARF 双计缺陷成立](20261229-053722-uknownperson-8809.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:37 |
 | [GlaTE 方程、离散算子与 2019 代码部分核验](20261229-054034-uknownperson-7b8b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:40 |
 | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 [1,20]](20261229-054844-uknownperson-bfab.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:48 |
 | [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](20261229-055729-uknownperson-dff5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |

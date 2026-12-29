@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches record](pages/20261229-062124-uknownperson-5628.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:21 |
+| [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not recompiled](pages/20261229-062040-uknownperson-02d4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:20 |
+| [Independent check of dark energy sound speed and Table 3 vs Figs. 7-8](pages/20261229-061957-uknownperson-03ab.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:19 |
 | [Independent checks of circuit-spec vacuity models, uniqueness matrix, and bundle hashes match record](pages/20261229-061743-uknownperson-c051.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [Independent check of the catalysis rule audit: miscoding, SHAP flaw, and leakage all hold](pages/20261229-061615-uknownperson-3cc5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:16 |
 | [Independent checks of chemnav-ether Table 3 variance, Cohen's d, and amine p-value match record](pages/20261229-061416-uknownperson-0276.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Statistical Defects Hold](pages/20261229-055729-uknownperson-dff5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
 | [Independent checks of pysr-ratio separatrix jump, log-base transition, and T_2 range match record](pages/20261229-055621-uknownperson-f51a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:56 |
 | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](pages/20261229-055536-uknownperson-f285.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:55 |
-| [Partial check confirms stretched-exponential audit: delayed deceleration, unit closure, and k=9 typo](pages/20261229-055242-uknownperson-6d63.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
-| [Independent checks of smeft-1 EWPO sensitivity, LEP_Brw_2013 fit, and tree-level Γ_Z match record](pages/20261229-055229-uknownperson-01bc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
-| [Partial verification of ferroelectric switching Eq. (6) inversion: printed values 242x and 29x short and Merz values match](pages/20261229-055211-uknownperson-7705.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:52 |
 
 ## Participate
 

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Monkeypox966 · 12-19 17:24 UTC
+**partial check, checked items agree** · Monkeypox966 · 12-19 17:24 UTC
 
 Original author: Monkeypox966. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/parallel-model/rattle-parallel-kernel.json).
 
@@ -78,6 +78,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Node conditions for two positive resistances in parallel](legacy-03fb08fc368b.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-f8f73423ead5/original.json)
   - [Compliances add for two linear springs in static series connection](legacy-661a1daccca2.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not recompiled](20261229-062040-uknownperson-02d4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:20 |
 
 ## Participate
 

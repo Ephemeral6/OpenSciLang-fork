@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 36 条
-- [论文复核](../problems/paper-check/README.zh.md) · 348 条
+- [待验证题库](../problems/pool/README.zh.md) · 38 条
+- [论文复核](../problems/paper-check/README.zh.md) · 350 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 11 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](../problems/pool/pages/20261229-061743-uknownperson-c051.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (417)
+## 我帮到了谁 (421)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.zh.md) | [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md) | 验证 (部分核验，已核内容一致) | [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md) | 验证 (部分核验，已核内容一致) | [并联电阻公式的 Rattle 表述](../problems/pool/pages/legacy-f8f73423ead5.zh.md) |
+| [Monkeypox966](monkeypox966.zh.md) | [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md) | 验证 (部分核验，已核内容一致) | [暗能量声速与表 3 数值核对](../problems/pool/pages/legacy-dd3b6e4ec39f.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](../problems/pool/pages/20261229-061743-uknownperson-c051.zh.md) | 验证 (部分核验，已核内容一致) | [形式化断言何时因前提不成立而自动通过](../problems/pool/pages/legacy-de323f48b4aa.zh.md) |
 | [Monkeypox966](monkeypox966.zh.md) | [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md) | 验证 (部分核验，已核内容一致) | [核对催化数据的编码与模型解释](../problems/pool/pages/legacy-0a4699aa4cab.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md) | 验证 (部分核验，已核内容一致) | [复核光催化实验中的设计规则](../problems/pool/pages/legacy-a33aa2415bb0.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](../problems/pool/pages/20261229-061205-uknownperson-4708.zh.md) | 验证 (部分核验，已核内容一致) | [睡眠电流与磁共振相位假说中的混杂因素](../problems/pool/pages/legacy-ed4f799e1370.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](../problems/pool/pages/20261229-061144-uknownperson-1484.zh.md) | 验证 (部分核验，已核内容一致) | [库仑扭秤反平方关系的 Rattle 表述](../problems/pool/pages/legacy-6bdb1ee8edbb.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -655,6 +655,7 @@
 - [复核确认五处晶格常数列表与位置顺序相反，倒序配对时有效折射率一致](../problems/pool/pages/verify-lattice-order-polym12040802.zh.md)（验证：结果一致；未经他人验证）
 - [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](../problems/ai-concept-creation/pages/joint-indicator-trap.zh.md)（未经他人验证）
+- [复算证实：EURO-SUPREME 方差分解、图 7 平均顺序与英国 ARF 双计缺陷成立](../problems/pool/pages/20261229-053722-uknownperson-8809.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](../problems/pool/pages/20261229-053816-uknownperson-6296.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](../problems/pool/pages/20261229-053845-uknownperson-d0ce.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -695,3 +696,6 @@
 - [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](../problems/pool/pages/20261229-061416-uknownperson-0276.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](../problems/pool/pages/20261229-061615-uknownperson-3cc5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](../problems/pool/pages/20261229-061743-uknownperson-c051.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核暗能量声速反例及表 3 与图 7–8 的矛盾](../problems/pool/pages/20261229-061957-uknownperson-03ab.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编](../problems/pool/pages/20261229-062040-uknownperson-02d4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [跨主机 Rattle 自举证据包 26 项哈希与回执核验一致](../problems/pool/pages/20261229-062124-uknownperson-5628.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

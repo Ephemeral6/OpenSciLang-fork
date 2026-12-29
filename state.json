@@ -4814,7 +4814,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -4904,7 +4904,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -5068,7 +5068,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -11722,7 +11722,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48097,6 +48097,32 @@
   "path": "problems/ai-concept-creation/entries/joint-indicator-trap.md"
  },
  {
+  "id": "20261229-053722-uknownperson-8809",
+  "problem": "pool",
+  "title": "复算证实：EURO-SUPREME 方差分解、图 7 平均顺序与英国 ARF 双计缺陷成立",
+  "titles": {
+   "en": "Recomputation confirms EURO-SUPREME variance, Fig. 7 averaging, and UK ARF defects"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-053722",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-1d31852d6324",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "stdout.txt",
+   "verify_legacy_1d31852d6324.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-053722-uknownperson-8809.md"
+ },
+ {
   "id": "20261229-053806-uknownperson-c06d",
   "problem": "pool",
   "title": "部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符",
@@ -49166,5 +49192,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-061743-uknownperson-c051.md"
+ },
+ {
+  "id": "20261229-061957-uknownperson-03ab",
+  "problem": "pool",
+  "title": "独立复核暗能量声速反例及表 3 与图 7–8 的矛盾",
+  "titles": {
+   "en": "Independent check of dark energy sound speed and Table 3 vs Figs. 7-8"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-061957",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-dd3b6e4ec39f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_cosmogen5.py",
+   "verify_cosmogen5_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-061957-uknownperson-03ab.md"
+ },
+ {
+  "id": "20261229-062040-uknownperson-02d4",
+  "problem": "pool",
+  "title": "独立复核并联电阻 Rattle 提案：全网格与源码一致，未重编",
+  "titles": {
+   "en": "Independent check of the parallel-resistor Rattle proposal: grid and sources hold; not recompiled"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-062040",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-f8f73423ead5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_parallel_oracle.py",
+   "verify_parallel_oracle_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-062040-uknownperson-02d4.md"
+ },
+ {
+  "id": "20261229-062124-uknownperson-5628",
+  "problem": "pool",
+  "title": "跨主机 Rattle 自举证据包 26 项哈希与回执核验一致",
+  "titles": {
+   "en": "Read-only check of 26 hashes and receipts in cross-host Rattle bootstrap bundle matches record"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-062124",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-2d04a386d524",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_2d04a386d524.py",
+   "indep_verify_2d04a386d524_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-062124-uknownperson-5628.md"
  }
 ]
