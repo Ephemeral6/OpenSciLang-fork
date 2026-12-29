@@ -1,0 +1,50 @@
+﻿=== 1. Four Reference JSONs (own Ewald vs crystal.py) ===
+hcp : own=-8.611070459371280 (lam=1.000000000) | energy per atom = -8.611070459 at scale 1.000000000 (floating point, not a proof)
+hhcc: own=-8.610634923684342 (lam=1.000000000) | energy per atom = -8.610634924 at scale 1.000000000 (floating point, not a proof)
+dhcp: own=-8.610634616520795 (lam=1.000000000) | energy per atom = -8.610634617 at scale 1.000000000 (floating point, not a proof)
+fcc : own=-8.610200156703831 (lam=1.000000000) | energy per atom = -8.610200157 at scale 1.000000000 (floating point, not a proof)
+E_DHCP - E_hhcc = 3.071635479301e-07 (author ~3.071635727e-7)
+crystal.py upper hcp.json (r=40): energy per atom <= -8.610969458 (rigorous)
+
+=== 2. Negative Controls (hard cutoffs r=6 and r=10) ===
+r=6:  HCP=-8.58102804, FCC=-8.58106991, FCC<HCP=True
+r=10: hhcc=-8.60416363, DHCP=-8.60421254, DHCP<hhcc=True
+
+=== 3. Full Audit of runs.csv (12,000 rows) ===
+total rows=12000, id range=[0,11999]
+even counts: {'FCC': 3604, 'HCP': 2396}
+odd  counts: {'hhcc': 1718, 'FCC': 2521, 'HCP': 873, 'DHCP': 888}
+min E in runs.csv: -8.611070459371398 (id=2677)
+  rep id 2677: csv=-8.611070459371398, own_Ewald=-8.611070459371280, diff=1.17e-13
+  rep id 4949: csv=-8.610634923684380, own_Ewald=-8.610634923684342, diff=3.73e-14
+  rep id 6951: csv=-8.610634616520777, own_Ewald=-8.610634616520795, diff=1.78e-14
+  rep id    3: csv=-8.610200156703797, own_Ewald=-8.610200156703831, diff=3.38e-14
+max |own_Ewald - csv_E| over 20 checked rows = 2.11e-13
+
+HNF sublattice counts:
+  HCP  (p=2, d=2): 7
+  hhcc (p=4, d=1): 1
+  DHCP (p=4, d=1): 1
+  FCC  (p=1, d=4): 35
+
+=== 4. Exact Rational Arithmetic Proof Checks (Sections 2, 4, 6, 8) ===
+Sec 2 infinite-path factor = 1.753336; *0.11 = 0.192867 (<0.20); *0.12 = 0.210400 (<0.22)
+Sec 4 tail(R=12, th=0.20) = 0.24738910 (claim ~0.24738910 < 0.25)
+Sec 4 tail(R=12, th=0.22) = 0.26849946 (claim ~0.26849946 < 0.27)
+Sec 4 tail(R=6,  th=0.20) = 2.51201601 (claim ~2.512)
+Sec 6 four_types(5%): 0.94^6*U6/L12=0.959956<1 (True), U12/L6=1.377484<h^6=1.394601 (True), lo_edge=True, hi_edge=True
+Sec 6 HCP(5.5%): 0.94^6*U6/L12=0.997241<1 (True), U12/L6=1.425285<h^6=1.426567 (True), lo_edge=True, hi_edge=True
+Sec 8 file bound = 5.063856e-14 (< 6e-14: True)
+
+=== 5. Independent Finite Quadratic Form Q-f*G (Sections 2-4, float64) ===
+HCP  (11%,  7 sublattices, bonds=22252, max_rho=0.1557): min lam_min(G^-1 Q) = 2.434557 vs f=2.40 (pass=True)
+hhcc (11%,  1 sublattices, bonds=44498, max_rho=0.1557): min lam_min(G^-1 Q) = 1.264228 vs f=1.25 (pass=True)
+DHCP (11%,  1 sublattices, bonds=44464, max_rho=0.1557): min lam_min(G^-1 Q) = 1.250937 vs f=1.24 (pass=True)
+FCC  (11%, 35 sublattices, bonds=11056, max_rho=0.1557): min lam_min(G^-1 Q) = 0.738165 vs f=0.73 (pass=True)
+HCP  (12%,  7 sublattices, max_rho=0.1698): min lam_min = 0.427313 vs f=0.42 (pass=True)
+neg dir HCP  12.5%: w^T Q w = -1.509287 (author -1.509287, diff=-3.60e-07, max_rho=0.1769)
+neg dir DHCP 12.0%: w^T Q w = -1.093648 (author -1.093648, diff=+3.55e-07, max_rho=0.1698)
+neg dir FCC  12.0%: w^T Q w = -0.715494 (author -0.715494, diff=-4.49e-07, max_rho=0.1698)
+neg dir hhcc 12.0%: w^T Q w = -0.698281 (author -0.698281, diff=-1.80e-07, max_rho=0.1698)
+
+Completed in 83.60s (single-threaded).
