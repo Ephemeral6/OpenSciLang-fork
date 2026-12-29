@@ -1,0 +1,52 @@
+=== 1. CROSSREF METADATA ===
+  title=Diffusive scaling of Rényi entanglement entropy, container=Physical Review Research, vol=2, page=None, published={'date-parts': [[2020, 7, 6]]}, update-to=None
+
+=== 2. EXACT FRACTION SSEP (L=6,8,10, T=40) ===
+  L=6 vs L=8 first diff t=1; A6(t)==A8(t+1) for t<7
+  L=6 vs L=10 (same parity) identical for t<7
+  t= 0: A6=1  A8=1
+  t= 1: A6=1/2  A8=1
+  t= 2: A6=1/2  A8=1/2
+  t= 3: A6=5/16  A8=1/2
+  t= 4: A6=5/16  A8=5/16
+  t= 5: A6=105/512  A8=5/16
+  t= 6: A6=105/512  A8=105/512
+  t= 8: A6=1161/8192  A8=9161/65536
+  t=10: A6=13541/131072  A8=206857/2097152
+  t=20: A6=5869387345/137438953472  A8=1947208920069/70368744177664
+  t=40: A6=4804019936131946643801/151115727451828646838272  A8=819183558040152560830679965/79228162514264337593543950336
+  A6(40)-2^-5 = 5.403372278926441e-04
+  A8(40)-2^-7 = 2.527050130203584e-03
+  L=8 monotone nonincreasing: True
+  float64 vs Fraction L=8 max|diff| = 1.735e-18
+
+=== 3. FLOAT64 SSEP (L=12,16, T=400; L=20 skipped to respect low CPU/RAM) ===
+  L=12 vs L=16 identical for t<14
+  L=12: plateau=4.882812e-04, A(400)=4.882859e-04, -lnA(400)=7.6246 vs (L-1)ln2=7.6246
+    [ 4, 16]: slope=0.7368, -lnA(16)=3.2303, -lnA/sqrt(t)=0.8076
+    [16, 64]: slope=0.5205, -lnA(64)=6.6473, -lnA/sqrt(t)=0.8309
+    [32,128]: slope=0.3010, -lnA(128)=7.5089, -lnA/sqrt(t)=0.6637
+    [64,256]: slope=0.0988, -lnA(256)=7.6232, -lnA/sqrt(t)=0.4765
+  L=16: plateau=3.051758e-05, A(400)=3.068875e-05, -lnA(400)=10.3916 vs (L-1)ln2=10.3972
+    [ 4, 16]: slope=0.7371, -lnA(16)=3.2314, -lnA/sqrt(t)=0.8078
+    [16, 64]: slope=0.5883, -lnA(64)=7.3044, -lnA/sqrt(t)=0.9131
+    [32,128]: slope=0.4510, -lnA(128)=9.3980, -lnA/sqrt(t)=0.8307
+    [64,256]: slope=0.2484, -lnA(256)=10.3068, -lnA/sqrt(t)=0.6442
+
+=== 4. ANALYTIC SINGLE-REALIZATION COUNTEREXAMPLE (L=8) & INEQUALITIES ===
+  |A| = 0.003906240065900, sin(1/256) = 0.003906240065900, < 1/128 = 0.007812500000000
+  -ln|A| = 5.545180 > 7*ln2 = 4.852030 (tensor-prod match=True, zero op entanglement)
+  Elementary check 2n/(n-1)*(L-1)*ln2 >= L*ln2 for all n>1, L>=2: PASS
+
+=== 5. COMPOSE DOMAIN/UNITS & RATTLE FIXED-POINT BOUNDS ===
+  compose(t=64, D=0.25, n=2): 16.000000 nats, 23.083121 bits
+  rejected {'units_D': 'm^2/s'} -> unit mismatch: t[step] D[m^2/s]
+  rejected {'units_t': 's'} -> unit mismatch: t[s] D[1/step]
+  rejected {'n': 1} -> Renyi index must satisfy n > 1
+  rejected {'n': inf} -> Renyi index must satisfy n > 1
+  rejected {'log_base': 1} -> invalid log base
+  rejected {'log_base': nan} -> invalid log base
+  45427/65536 = 0.693161010742 > ln(2) = 0.693147180560 [PASS]
+  z_max < 2^80: PASS; x_max*2*u16_max < 2^57: PASS
+ELAPSED: 11.21s
+ALL CHECKS COMPLETED.
