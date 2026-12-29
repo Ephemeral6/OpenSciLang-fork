@@ -1,0 +1,22 @@
+== 1. K-correction ==
+  K(0,1)=-0.000000, K(9,1)=-2.500000, K(0.268,1)=-0.257798
+  K(1,2)=-1.505150, -5*log10(2)=-1.505150
+== 2. Schechter LF (phi*=9.7e-3, M*=-20.5, alpha=-1.05) ==
+  Phi(M*)=0.0032866460229701317, exact=0.0032866460229701317
+  n(M<-21, -40..-21)=8.224545572896586e-04, (-30..-21)=8.224545572896579e-04 Mpc^-3
+  alpha=0: quad=1.988205937275720e-03, exact=1.988205937275720e-03
+== 3. Knee & EBL Tail ==
+  knee=21, bright=23/5, faint=23/5
+  EBL tail (s=0.2, m0=28): closed=5.454492081861298e-06, quad=5.454492081861301e-06
+== 4. Flat-spectrum m_lim=28 Limits & Interior Counterexample ==
+  z=0.5: D_C=1954.2865 Mpc, DM=42.33540, K_flat=-0.44023, M_lim=-13.89517
+  z=1.0: D_C=3406.3168 Mpc, DM=44.16658, K_flat=-0.75257, M_lim=-15.41400
+  z=2.0: D_C=5319.9685 Mpc, DM=46.01515, K_flat=-1.19280, M_lim=-16.82235
+  m_th(flat)=-16.82235; ce(1.5)=-18.75548; true_min(z=1.50696)=-18.76015
+== 5. Comoving Volume (flat LCDM, closed-form vs quad) ==
+  D_C(1)=3406.316800 Mpc, D_C(2)=5319.968521 Mpc
+  V(0,1]/deg2: closed=4.013180e+06, quad=4.013180e+06
+  V(1,2]/deg2: closed=1.127517e+07, quad=1.127517e+07
+  ratio=2.809536 (quad=2.809536)
+  N(M<-21)/deg2: (0,1]=3300.66, (1,2]=9273.32
+  dVc/dz/dOmega peak z=2.416920
