@@ -172,7 +172,7 @@
 ## 最近的研究记录
 
 - 2026-12-29 · [静态审计 12 个 Lean 文件并复算两点法证书换算](../../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) · 未经他人验证
 - 2026-12-29 · [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

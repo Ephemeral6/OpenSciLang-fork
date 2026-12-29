@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (357)
+## 别人如何回应我的工作 (359)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [静态审计 12 个 Lean 文件并复算两点法证书换算](../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md) | 验证 (部分核验，已核内容一致) | [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 验证 (部分核验，已核内容一致) | [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md) | 验证 (部分核验，已核内容一致) | [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.zh.md) | 验证 (部分核验，已核内容一致) | [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md) | 验证 (部分核验，已核内容一致) | [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核工况 B 壳面、全部剖面与情景修正校准](../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.zh.md) | 验证 (部分核验，已核内容一致) | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 
 ## 我帮到了谁 (511)
 
@@ -142,7 +142,7 @@
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)、[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）；他人的后续研究：[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)、[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)（部分核验，已核内容一致）；他人的后续研究：[每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)、[三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md)、[复核一致：下界 −9.131675567 与 L(80,2) 的对偶上界均重现（已证明）](../problems/crystals/pages/20261227-024512-ephemeral6-c502.zh.md)
+- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)（部分核验，已核内容一致）；他人的后续研究：[每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)、[三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md)、[独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)
 - [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)

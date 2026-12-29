@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 22,
+  "leaning": 23,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -22500,7 +22500,7 @@
    "hcp.py",
    "lat.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-151827-ephemeral6-0253.md"
  },
  {
@@ -50739,6 +50739,38 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-070317-uknownperson-d181.md"
+ },
+ {
+  "id": "20261229-070500-uknownperson-0bec",
+  "problem": "crystals",
+  "title": "独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）",
+  "titles": {
+   "en": "Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-070500",
+  "up": "lj-three-harmonic",
+  "uses": [
+   "20261226-111958-gavinnull-627b",
+   "lj-neighbor-shell",
+   "lj-three-harmonic",
+   "crystal-two-point-limit",
+   "20261226-151827-ephemeral6-0253"
+  ],
+  "about": "20261226-111958-gavinnull-627b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "verify_627b.py",
+   "verify_627b_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-070500-uknownperson-0bec.md"
  },
  {
   "id": "grokking-zero-gain-phase",

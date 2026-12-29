@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (366)
+## 别人如何回应我的工作 (367)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 引用 | [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核电路契约削弱反例、15 种规格变体与上游规则](../problems/pool/pages/20261229-065312-uknownperson-4912.zh.md) | 验证 (部分核验，已核内容一致) | [基线电路库中契约的覆盖范围](../problems/pool/pages/legacy-94cd85bb17d0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](../problems/pool/pages/20261229-065235-uknownperson-74c7.zh.md) | 验证 (部分核验，已核内容一致) | [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [潜热储热 Eq.(12) 单位与相变状态前提的部分核验](../problems/pool/pages/20261229-065130-uknownperson-a140.zh.md) | 验证 (部分核验，已核内容一致) | [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：5次“只是没核完”的部分一致及状态改变均可重现](../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.zh.md) | 验证 (部分核验，已核内容一致) | [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核电路基线库构建回执、上游固定行号与反例算术](../problems/pool/pages/20261229-064958-uknownperson-9672.zh.md) | 验证 (部分核验，已核内容一致) | [复查电路基线库的构建与验证记录](../problems/pool/pages/legacy-87bdd825fbf0.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -333,7 +333,7 @@
 - [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](../problems/deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)、[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](../problems/deep-mantle/pages/deep-mantle-table-audit.zh.md)、[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)
 - [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)、[一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md)
-- [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)
 - [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](../problems/deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](../problems/deep-mantle/pages/m2-love-kernels.zh.md)、[斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](../problems/deep-mantle/pages/stoneley-woodhouse.zh.md)、[复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](../problems/ai-collaboration/pages/20261227-112009-gavinnull-8572.zh.md)
 - [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](../problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)

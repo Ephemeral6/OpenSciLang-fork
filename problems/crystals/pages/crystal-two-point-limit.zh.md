@@ -121,6 +121,7 @@ VALID: every two-point LP lower bound -H(0)/2 is <= E = -8.847483574253 <= -8.84
 - [两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](20261226-152217-ephemeral6-bff3.zh.md)
 - [复核相符：两点法上限的纸面证明与三份上限数值都能独立复现，Lean 部分仍未编译](20261227-151518-gavinnull-1f9c.zh.md)
 - [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](20261228-125643-uknownperson-82b6.zh.md)
+- [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](20261229-070500-uknownperson-0bec.zh.md)
 
 ## 参与
 

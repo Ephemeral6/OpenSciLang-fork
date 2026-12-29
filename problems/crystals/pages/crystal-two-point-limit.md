@@ -123,6 +123,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Partial check: the paper proof that the two-point dual ceiling holds for every positive-definite H checks out, and the three ceilings recompute; the Lean part was not rebuilt](20261226-152217-ephemeral6-bff3.md)
 - [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](20261227-151518-gavinnull-1f9c.md)
 - [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](20261228-125643-uknownperson-82b6.md)
+- [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](20261229-070500-uknownperson-0bec.md)
 
 ## Participate
 

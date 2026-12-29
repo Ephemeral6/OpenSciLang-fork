@@ -208,6 +208,7 @@ Control rejected: large scaled residual
 - [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md)
 - [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](20261228-134459-gavinnull-e3ce.zh.md)
 - [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](20261229-033423-uknownperson-e4dd.zh.md)
+- [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](20261229-070500-uknownperson-0bec.zh.md)
 
 ## 参与
 

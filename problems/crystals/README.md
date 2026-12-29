@@ -107,23 +107,23 @@ graph LR
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136…<br/>Follow-up records: 2"]
-  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 54"]
+  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 55"]
   e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 19"]
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 12"]
   e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 21"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 5"]
   e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 20"]
-  e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 17"]
+  e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 18"]
   e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 31"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 7"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 119"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 120"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 3"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 6"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 2"]
   e22["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 10"]
   e23["A sharp nine-direction bound in three dimensions for angles in 57.99…<br/>Follow-up records: 2"]
   e24["The sharp gap threshold for alternating triangular stacks at ideal ho…<br/>Follow-up records: 2"]
-  e25["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 3"]
+  e25["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 4"]
   e26["Two-endpoint energy argument capped at ＜= 0.729 proved search at 0…<br/>Follow-up records: 1"]
   e27["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 4"]
   e14 --> e0
@@ -162,7 +162,7 @@ The following results are cited by other records and still need complete verific
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 50)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 30)
-- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 22)
+- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 23)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 20)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 16)
 
@@ -185,6 +185,7 @@ The following results are cited by other records and still need complete verific
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](pages/20261229-070845-uknownperson-15e7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
+| [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](pages/20261229-070500-uknownperson-0bec.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:05 |
 | [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](pages/20261229-070317-uknownperson-d181.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 | [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (proved, with a floating-point assumption)](pages/20261229-034535-gavinnull-89dc.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 03:45 |
 | [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](pages/20261229-034300-uknownperson-a473.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
@@ -203,7 +204,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check of 1657: interpolation, envelope proof, and static audit agree (proved, Lean not rebuilt)](pages/20261228-131355-uknownperson-0873.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:13 |
 | [Independent check of dc6d: all FCC and HCP box sums and interval bounds agree (proved, Lean not rebuilt)](pages/20261228-130200-uknownperson-225a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:02 |
 | [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](pages/20261228-125643-uknownperson-82b6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:56 |
-| [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is capped at 0.7675 (both proved)](pages/20261228-125222-gavinnull-d058.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 12:52 |
 
 ## Participate
 
