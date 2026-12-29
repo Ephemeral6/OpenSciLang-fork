@@ -1,0 +1,30 @@
+=== 1. Seven-BHE Table 4/6 check (P = 4000 W, and q = 52.36 W/m for BHE 1-5) ===
+BHE |    lam(4kW)  lam_cm   diff% |     lam(q4)  diff_q% |  P_req(W)  q_req(W/m)
+  1 | 1.921037063   1.917   -0.21% |    1.916154    +0.04% |   3991.59 52.38312325
+  2 | 1.757381192   1.753   -0.25% |    1.752914    +0.00% |   3990.03 52.36257095
+  3 | 2.003498846   2.003   -0.02% |    1.998406    +0.23% |   3999.00 52.48036811
+  4 | 2.807321972   2.802   -0.19% |    2.800186    +0.06% |   3992.42 52.39392405
+  5 | 2.007349877   1.962   -2.26% |    2.002247    -2.01% |   3909.63 51.30751104
+  6 | 2.617679985   2.701   +3.18% |    2.617680    +3.18% |   4127.32 41.27318871
+  7 | 2.494591585   2.600   +4.23% |    2.494592    +4.23% |   4169.02 41.69019115
+
+Note: q*H for BHE 1-5 = 52.36 * 76.2 = 3989.832 W
+
+=== 2. Table 5 (hour 70) volumetric heat capacity and power check ===
+BHE1: V=20.00 dm3/min, dT=2.867 K -> rho*c for 4kW = 4.186 MJ/(m3 K); P(water 4.17) = 3985.13 W, lam=1.914
+BHE2: V=19.99 dm3/min, dT=2.907 K -> rho*c for 4kW = 4.130 MJ/(m3 K); P(water 4.17) = 4038.71 W, lam=1.774
+BHE3: V=20.00 dm3/min, dT=2.874 K -> rho*c for 4kW = 4.175 MJ/(m3 K); P(water 4.17) = 3994.86 W, lam=2.001
+BHE4: V=19.89 dm3/min, dT=2.876 K -> rho*c for 4kW = 4.196 MJ/(m3 K); P(water 4.17) = 3975.65 W, lam=2.790
+BHE5: V=20.00 dm3/min, dT=2.880 K -> rho*c for 4kW = 4.167 MJ/(m3 K); P(water 4.17) = 4003.20 W, lam=2.009
+BHE6: V=20.00 dm3/min, dT=3.643 K -> rho*c for 4kW = 3.294 MJ/(m3 K); P(water 4.17) = 5063.77 W, lam=3.314
+BHE7: V=20.00 dm3/min, dT=3.587 K -> rho*c for 4kW = 3.345 MJ/(m3 K); P(water 4.17) = 4985.93 W, lam=3.109
+BHE6 dT / BHE1 dT = 1.270666
+BHE6 70-record avg check: 1 @ 5063.77 W + 69 @ 4113.75 W -> avg = 4127.32 W
+BHE6 using BHE1 rho*c=4.1856 MJ/(m3 K): P_70h=5082.66 W -> 69 rest avg=4113.47 W
+
+=== 3. Synthetic controls cited in target ===
+2 / ln(2) = 2.885390
+t_min = 20*r_b^2/alpha:
+  r_b=0.05 m, alpha=5e-4 m2/s: 100 s
+  r_b=0.01 m, alpha=1e-6 m2/s: 2.0E+3 s
+  d=0.02 m mistaken as r_b, alpha=1e-6 m2/s: 8.0E+3 s
