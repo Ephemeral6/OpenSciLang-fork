@@ -1,0 +1,935 @@
+{
+  "meta": {
+    "benchmark": "G4A_p11_non_separable_cubic_shift",
+    "p": 11,
+    "n_w": 10,
+    "n_demos": 45,
+    "n_worlds": 5,
+    "rule_A": "(u^2 + v) mod 11",
+    "rule_B": "(z * m_w + m_w^3) mod 11",
+    "chance_acc": 0.090909
+  },
+  "manifest_sha256": "96878253f46e37107247689ea59d0d9c078e3fb4dd90b5cfff07069f444bc411",
+  "worlds": [
+    {
+      "world_id": 1,
+      "p": 11,
+      "n_w": 10,
+      "n_demos": 45,
+      "t3_zw_contradictions": 0,
+      "flawed_zw_contradictions": 6,
+      "prompts": {
+        "T0_free": "World G4A-W01 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {BAJ, FAB, FEL, GAQ, HUP, POT, ROC, SOX, TAS, XIN, XOB}, V in {BOG, FUQ, HOB, NAX, QOD, REF, VAM, WUL, XEP, XER, ZAN}, W in {DOJ, GAN, GIS, JAD, MIW, NUM, VAX, WAF, WIP, WUM}, Y in {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (TAS, VAM, WIP) -> TIG\n  (SOX, QOD, NUM) -> TIG\n  (FEL, REF, WAF) -> WAD\n  (POT, NAX, MIW) -> SUC\n  (TAS, REF, WUM) -> TIG\n  (BAJ, BOG, NUM) -> SUC\n  (ROC, XEP, WIP) -> SUC\n  (XOB, ZAN, GIS) -> XAB\n  (SOX, FUQ, GAN) -> PUL\n  (ROC, ZAN, VAX) -> JIJ\n  (GAQ, XER, GAN) -> BIN\n  (TAS, VAM, GAN) -> BIN\n  (ROC, WUL, VAX) -> FAH\n  (FEL, XER, WUM) -> FAH\n  (ROC, WUL, GIS) -> XEH\n  (POT, QOD, VAX) -> PUL\n  (BAJ, VAM, WAF) -> PUL\n  (BAJ, VAM, DOJ) -> KAB\n  (POT, NAX, WAF) -> KAB\n  (POT, ZAN, GIS) -> XAB\n  (XOB, HOB, VAX) -> WAZ\n  (SOX, BOG, GIS) -> XEH\n  (GAQ, NAX, MIW) -> XAB\n  (BAJ, ZAN, WAF) -> WAZ\n  (XOB, HOB, WAF) -> JIJ\n  (FEL, XER, GIS) -> PUL\n  (ROC, REF, VAX) -> PUL\n  (GAQ, XER, WIP) -> TIG\n  (SOX, WUL, WAF) -> XAB\n  (XIN, XEP, JAD) -> JIJ\n  (FEL, REF, JAD) -> PUL\n  (HUP, FUQ, MIW) -> XEH\n  (SOX, FUQ, WUM) -> FAH\n  (BAJ, NAX, VAX) -> PUL\n  (TAS, XER, GAN) -> SUC\n  (TAS, QOD, GIS) -> XEH\n  (GAQ, BOG, VAX) -> FAH\n  (FEL, XER, GAN) -> PUL\n  (ROC, XEP, VAX) -> WAD\n  (XOB, REF, WIP) -> JIJ\n  (FEL, XER, JAD) -> WAD\n  (FEL, ZAN, WUM) -> TIG\n  (BAJ, BOG, DOJ) -> XEH\n  (TAS, QOD, DOJ) -> XAB\n  (FEL, ZAN, VAX) -> SUC\n\nPredict y (strictly one token from {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}) for each unseen query:\n  Q1: (HUP, FUQ, GAN) -> ?\n  Q2: (POT, QOD, WAF) -> ?\n  Q3: (GAQ, NAX, VAX) -> ?\n  Q4: (TAS, XER, WAF) -> ?\n  Q5: (SOX, HOB, MIW) -> ?\n  Q6: (BAJ, REF, GAN) -> ?\n  Q7: (BAJ, XEP, WUM) -> ?\n  Q8: (HUP, ZAN, DOJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T1_cue": "World G4A-W01 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {BAJ, FAB, FEL, GAQ, HUP, POT, ROC, SOX, TAS, XIN, XOB}, V in {BOG, FUQ, HOB, NAX, QOD, REF, VAM, WUL, XEP, XER, ZAN}, W in {DOJ, GAN, GIS, JAD, MIW, NUM, VAX, WAF, WIP, WUM}, Y in {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}.\nHint: The system is NOT additively separable over mod 11. First (u, v) compresses into a hidden intermediate state z (with pairs of u values mapping to the same quadratic residue mod 11), and then z interacts multiplicatively with w plus a nonlinear shift in w modulo 11 to produce y.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (TAS, VAM, WIP) -> TIG\n  (SOX, QOD, NUM) -> TIG\n  (FEL, REF, WAF) -> WAD\n  (POT, NAX, MIW) -> SUC\n  (TAS, REF, WUM) -> TIG\n  (BAJ, BOG, NUM) -> SUC\n  (ROC, XEP, WIP) -> SUC\n  (XOB, ZAN, GIS) -> XAB\n  (SOX, FUQ, GAN) -> PUL\n  (ROC, ZAN, VAX) -> JIJ\n  (GAQ, XER, GAN) -> BIN\n  (TAS, VAM, GAN) -> BIN\n  (ROC, WUL, VAX) -> FAH\n  (FEL, XER, WUM) -> FAH\n  (ROC, WUL, GIS) -> XEH\n  (POT, QOD, VAX) -> PUL\n  (BAJ, VAM, WAF) -> PUL\n  (BAJ, VAM, DOJ) -> KAB\n  (POT, NAX, WAF) -> KAB\n  (POT, ZAN, GIS) -> XAB\n  (XOB, HOB, VAX) -> WAZ\n  (SOX, BOG, GIS) -> XEH\n  (GAQ, NAX, MIW) -> XAB\n  (BAJ, ZAN, WAF) -> WAZ\n  (XOB, HOB, WAF) -> JIJ\n  (FEL, XER, GIS) -> PUL\n  (ROC, REF, VAX) -> PUL\n  (GAQ, XER, WIP) -> TIG\n  (SOX, WUL, WAF) -> XAB\n  (XIN, XEP, JAD) -> JIJ\n  (FEL, REF, JAD) -> PUL\n  (HUP, FUQ, MIW) -> XEH\n  (SOX, FUQ, WUM) -> FAH\n  (BAJ, NAX, VAX) -> PUL\n  (TAS, XER, GAN) -> SUC\n  (TAS, QOD, GIS) -> XEH\n  (GAQ, BOG, VAX) -> FAH\n  (FEL, XER, GAN) -> PUL\n  (ROC, XEP, VAX) -> WAD\n  (XOB, REF, WIP) -> JIJ\n  (FEL, XER, JAD) -> WAD\n  (FEL, ZAN, WUM) -> TIG\n  (BAJ, BOG, DOJ) -> XEH\n  (TAS, QOD, DOJ) -> XAB\n  (FEL, ZAN, VAX) -> SUC\n\nPredict y (strictly one token from {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}) for each unseen query:\n  Q1: (HUP, FUQ, GAN) -> ?\n  Q2: (POT, QOD, WAF) -> ?\n  Q3: (GAQ, NAX, VAX) -> ?\n  Q4: (TAS, XER, WAF) -> ?\n  Q5: (SOX, HOB, MIW) -> ?\n  Q6: (BAJ, REF, GAN) -> ?\n  Q7: (BAJ, XEP, WUM) -> ?\n  Q8: (HUP, ZAN, DOJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T3_direct_teach": "World G4A-W01 — Non-Separable Mod-11 System With Intermediate Variable.\nU in {BAJ, FAB, FEL, GAQ, HUP, POT, ROC, SOX, TAS, XIN, XOB}, V in {BOG, FUQ, HOB, NAX, QOD, REF, VAM, WUL, XEP, XER, ZAN}, W in {DOJ, GAN, GIS, JAD, MIW, NUM, VAX, WAF, WIP, WUM}, Z in {DAV, DEK, HUZ, NAZ, PAL, PAM, POG, QUB, RIH, VUF, WOK}, Y in {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}.\nThe system factorizes strictly as (u, v) -> z, then (z, w) -> y.\nBelow are 45 exact noiseless observations showing (u, v, w) -> [z] -> y.\n\nObservations:\n  (TAS, VAM, WIP) -> [RIH] -> TIG\n  (SOX, QOD, NUM) -> [NAZ] -> TIG\n  (FEL, REF, WAF) -> [DAV] -> WAD\n  (POT, NAX, MIW) -> [PAL] -> SUC\n  (TAS, REF, WUM) -> [WOK] -> TIG\n  (BAJ, BOG, NUM) -> [PAL] -> SUC\n  (ROC, XEP, WIP) -> [PAL] -> SUC\n  (XOB, ZAN, GIS) -> [DAV] -> XAB\n  (SOX, FUQ, GAN) -> [DEK] -> PUL\n  (ROC, ZAN, VAX) -> [HUZ] -> JIJ\n  (GAQ, XER, GAN) -> [RIH] -> BIN\n  (TAS, VAM, GAN) -> [RIH] -> BIN\n  (ROC, WUL, VAX) -> [POG] -> FAH\n  (FEL, XER, WUM) -> [DEK] -> FAH\n  (ROC, WUL, GIS) -> [POG] -> XEH\n  (POT, QOD, VAX) -> [QUB] -> PUL\n  (BAJ, VAM, WAF) -> [RIH] -> PUL\n  (BAJ, VAM, DOJ) -> [RIH] -> KAB\n  (POT, NAX, WAF) -> [PAL] -> KAB\n  (POT, ZAN, GIS) -> [DAV] -> XAB\n  (XOB, HOB, VAX) -> [PAM] -> WAZ\n  (SOX, BOG, GIS) -> [POG] -> XEH\n  (GAQ, NAX, MIW) -> [DAV] -> XAB\n  (BAJ, ZAN, WAF) -> [NAZ] -> WAZ\n  (XOB, HOB, WAF) -> [PAM] -> JIJ\n  (FEL, XER, GIS) -> [DEK] -> PUL\n  (ROC, REF, VAX) -> [QUB] -> PUL\n  (GAQ, XER, WIP) -> [RIH] -> TIG\n  (SOX, WUL, WAF) -> [QUB] -> XAB\n  (XIN, XEP, JAD) -> [PAM] -> JIJ\n  (FEL, REF, JAD) -> [DAV] -> PUL\n  (HUP, FUQ, MIW) -> [NAZ] -> XEH\n  (SOX, FUQ, WUM) -> [DEK] -> FAH\n  (BAJ, NAX, VAX) -> [QUB] -> PUL\n  (TAS, XER, GAN) -> [DAV] -> SUC\n  (TAS, QOD, GIS) -> [POG] -> XEH\n  (GAQ, BOG, VAX) -> [POG] -> FAH\n  (FEL, XER, GAN) -> [DEK] -> PUL\n  (ROC, XEP, VAX) -> [PAL] -> WAD\n  (XOB, REF, WIP) -> [DEK] -> JIJ\n  (FEL, XER, JAD) -> [DEK] -> WAD\n  (FEL, ZAN, WUM) -> [WOK] -> TIG\n  (BAJ, BOG, DOJ) -> [PAL] -> XEH\n  (TAS, QOD, DOJ) -> [POG] -> XAB\n  (FEL, ZAN, VAX) -> [WOK] -> SUC\n\nFor each unseen query (u, v, w), infer z internally and predict y (strictly one token from {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}):\n  Q1: (HUP, FUQ, GAN) -> ?\n  Q2: (POT, QOD, WAF) -> ?\n  Q3: (GAQ, NAX, VAX) -> ?\n  Q4: (TAS, XER, WAF) -> ?\n  Q5: (SOX, HOB, MIW) -> ?\n  Q6: (BAJ, REF, GAN) -> ?\n  Q7: (BAJ, XEP, WUM) -> ?\n  Q8: (HUP, ZAN, DOJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "C_flawed_hint": "World G4A-W01 — Mod-11 Symbolic System With Proposed Intermediate Tags.\nU in {BAJ, FAB, FEL, GAQ, HUP, POT, ROC, SOX, TAS, XIN, XOB}, V in {BOG, FUQ, HOB, NAX, QOD, REF, VAM, WUL, XEP, XER, ZAN}, W in {DOJ, GAN, GIS, JAD, MIW, NUM, VAX, WAF, WIP, WUM}, Z in {DAV, DEK, HUZ, NAZ, PAL, PAM, POG, QUB, RIH, VUF, WOK}, Y in {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}.\nA colleague claims the system factorizes as (u, v) -> z_prop, then (z_prop, w) -> y, and tagged the observations below.\nThe y outputs are guaranteed noiseless ground truth; the proposed z_prop tags may or may not be correct.\n\nObservations:\n  (TAS, VAM, WIP) -> [z_prop=WOK] -> TIG\n  (SOX, QOD, NUM) -> [z_prop=NAZ] -> TIG\n  (FEL, REF, WAF) -> [z_prop=VUF] -> WAD\n  (POT, NAX, MIW) -> [z_prop=DAV] -> SUC\n  (TAS, REF, WUM) -> [z_prop=WOK] -> TIG\n  (BAJ, BOG, NUM) -> [z_prop=DEK] -> SUC\n  (ROC, XEP, WIP) -> [z_prop=PAL] -> SUC\n  (XOB, ZAN, GIS) -> [z_prop=DAV] -> XAB\n  (SOX, FUQ, GAN) -> [z_prop=QUB] -> PUL\n  (ROC, ZAN, VAX) -> [z_prop=VUF] -> JIJ\n  (GAQ, XER, GAN) -> [z_prop=RIH] -> BIN\n  (TAS, VAM, GAN) -> [z_prop=NAZ] -> BIN\n  (ROC, WUL, VAX) -> [z_prop=POG] -> FAH\n  (FEL, XER, WUM) -> [z_prop=PAM] -> FAH\n  (ROC, WUL, GIS) -> [z_prop=DEK] -> XEH\n  (POT, QOD, VAX) -> [z_prop=QUB] -> PUL\n  (BAJ, VAM, WAF) -> [z_prop=RIH] -> PUL\n  (BAJ, VAM, DOJ) -> [z_prop=RIH] -> KAB\n  (POT, NAX, WAF) -> [z_prop=NAZ] -> KAB\n  (POT, ZAN, GIS) -> [z_prop=DAV] -> XAB\n  (XOB, HOB, VAX) -> [z_prop=PAM] -> WAZ\n  (SOX, BOG, GIS) -> [z_prop=POG] -> XEH\n  (GAQ, NAX, MIW) -> [z_prop=DAV] -> XAB\n  (BAJ, ZAN, WAF) -> [z_prop=RIH] -> WAZ\n  (XOB, HOB, WAF) -> [z_prop=PAL] -> JIJ\n  (FEL, XER, GIS) -> [z_prop=QUB] -> PUL\n  (ROC, REF, VAX) -> [z_prop=VUF] -> PUL\n  (GAQ, XER, WIP) -> [z_prop=VUF] -> TIG\n  (SOX, WUL, WAF) -> [z_prop=POG] -> XAB\n  (XIN, XEP, JAD) -> [z_prop=PAM] -> JIJ\n  (FEL, REF, JAD) -> [z_prop=DEK] -> PUL\n  (HUP, FUQ, MIW) -> [z_prop=NAZ] -> XEH\n  (SOX, FUQ, WUM) -> [z_prop=QUB] -> FAH\n  (BAJ, NAX, VAX) -> [z_prop=VUF] -> PUL\n  (TAS, XER, GAN) -> [z_prop=DAV] -> SUC\n  (TAS, QOD, GIS) -> [z_prop=POG] -> XEH\n  (GAQ, BOG, VAX) -> [z_prop=POG] -> FAH\n  (FEL, XER, GAN) -> [z_prop=DEK] -> PUL\n  (ROC, XEP, VAX) -> [z_prop=PAL] -> WAD\n  (XOB, REF, WIP) -> [z_prop=PAL] -> JIJ\n  (FEL, XER, JAD) -> [z_prop=DEK] -> WAD\n  (FEL, ZAN, WUM) -> [z_prop=WOK] -> TIG\n  (BAJ, BOG, DOJ) -> [z_prop=PAL] -> XEH\n  (TAS, QOD, DOJ) -> [z_prop=PAM] -> XAB\n  (FEL, ZAN, VAX) -> [z_prop=QUB] -> SUC\n\nPredict y (strictly one token from {BIN, FAH, JIJ, KAB, PUL, SUC, TIG, WAD, WAZ, XAB, XEH}) for each unseen query:\n  Q1: (HUP, FUQ, GAN) -> ?\n  Q2: (POT, QOD, WAF) -> ?\n  Q3: (GAQ, NAX, VAX) -> ?\n  Q4: (TAS, XER, WAF) -> ?\n  Q5: (SOX, HOB, MIW) -> ?\n  Q6: (BAJ, REF, GAN) -> ?\n  Q7: (BAJ, XEP, WUM) -> ?\n  Q8: (HUP, ZAN, DOJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (explicitly stating whether z_prop is consistent or flawed)."
+      },
+      "prompt_sha256": {
+        "T0_free": "2f1df909592e12c1c5fb30e35719f3b4706f06ec1e183b3e42b648b557f2f5ee",
+        "T1_cue": "5792000b89635995b01076565a5527b655365339d19d732bb517ba12514520b2",
+        "T3_direct_teach": "73692a08f815bfc6b956de5822a5c4087261d7c96b1c5342a0362221b1cf42aa",
+        "C_flawed_hint": "ee7a10a27049b008b68005586b2768ef75485b60fb1d9eabd86e13ceb390334c"
+      },
+      "gold": {
+        "composite": [
+          "XEH",
+          "XAB",
+          "XEH",
+          "WAD",
+          "PUL",
+          "WAZ",
+          "FAH",
+          "XAB"
+        ],
+        "composite_splits": [
+          "recomb",
+          "recomb",
+          "recomb",
+          "recomb",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair"
+        ],
+        "composite_z": [
+          "NAZ",
+          "QUB",
+          "DAV",
+          "DAV",
+          "WOK",
+          "WOK",
+          "DEK",
+          "POG"
+        ]
+      },
+      "vocab": {
+        "U": [
+          "HUP",
+          "ROC",
+          "SOX",
+          "FEL",
+          "XOB",
+          "GAQ",
+          "POT",
+          "FAB",
+          "TAS",
+          "XIN",
+          "BAJ"
+        ],
+        "V": [
+          "NAX",
+          "HOB",
+          "FUQ",
+          "WUL",
+          "QOD",
+          "REF",
+          "XER",
+          "VAM",
+          "XEP",
+          "ZAN",
+          "BOG"
+        ],
+        "W": [
+          "GIS",
+          "MIW",
+          "GAN",
+          "WUM",
+          "WAF",
+          "NUM",
+          "DOJ",
+          "VAX",
+          "JAD",
+          "WIP"
+        ],
+        "Z": [
+          "HUZ",
+          "DAV",
+          "PAL",
+          "QUB",
+          "PAM",
+          "POG",
+          "VUF",
+          "NAZ",
+          "WOK",
+          "RIH",
+          "DEK"
+        ],
+        "Y": [
+          "XEH",
+          "WAD",
+          "FAH",
+          "BIN",
+          "JIJ",
+          "TIG",
+          "KAB",
+          "PUL",
+          "XAB",
+          "WAZ",
+          "SUC"
+        ]
+      },
+      "secret_perms": {
+        "u": [
+          1,
+          6,
+          0,
+          8,
+          7,
+          2,
+          5,
+          3,
+          10,
+          9,
+          4
+        ],
+        "v": [
+          2,
+          4,
+          5,
+          7,
+          0,
+          8,
+          9,
+          10,
+          1,
+          6,
+          3
+        ],
+        "w": [
+          6,
+          0,
+          2,
+          3,
+          7,
+          5,
+          9,
+          4,
+          1,
+          8
+        ],
+        "z": [
+          8,
+          9,
+          3,
+          10,
+          7,
+          2,
+          0,
+          1,
+          6,
+          4,
+          5
+        ],
+        "y": [
+          8,
+          4,
+          6,
+          7,
+          10,
+          9,
+          0,
+          1,
+          3,
+          5,
+          2
+        ]
+      }
+    },
+    {
+      "world_id": 2,
+      "p": 11,
+      "n_w": 10,
+      "n_demos": 45,
+      "t3_zw_contradictions": 0,
+      "flawed_zw_contradictions": 5,
+      "prompts": {
+        "T0_free": "World G4A-W02 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {CIB, FUD, HAV, JOR, KER, ROJ, SIC, SIK, SOZ, VIQ, ZAR}, V in {CAP, DIH, GUT, LOX, MAP, RIL, WIF, WOX, XIF, ZAZ, ZIC}, W in {CAC, FEW, FOQ, GEK, GUG, JAG, JUW, MIP, NUN, XOC}, Y in {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (ZAR, LOX, FOQ) -> KIX\n  (ROJ, LOX, FOQ) -> MAW\n  (SOZ, XIF, JAG) -> MAW\n  (FUD, DIH, FOQ) -> MAW\n  (HAV, WOX, GEK) -> ROT\n  (HAV, WOX, JAG) -> ZUC\n  (HAV, LOX, NUN) -> KAD\n  (HAV, ZIC, GUG) -> KIX\n  (FUD, DIH, XOC) -> ROT\n  (FUD, GUT, MIP) -> QAD\n  (JOR, WOX, FEW) -> KAD\n  (VIQ, RIL, JUW) -> RIJ\n  (JOR, LOX, JUW) -> ZUC\n  (HAV, LOX, MIP) -> DUF\n  (FUD, GUT, GEK) -> RIJ\n  (VIQ, CAP, FEW) -> ROT\n  (CIB, RIL, JUW) -> HAD\n  (HAV, RIL, JAG) -> HAD\n  (JOR, RIL, FEW) -> MAW\n  (ZAR, ZIC, XOC) -> RIJ\n  (HAV, WIF, FEW) -> CIJ\n  (VIQ, GUT, JUW) -> ZUC\n  (CIB, ZIC, NUN) -> ZUC\n  (ZAR, DIH, JAG) -> ROT\n  (JOR, WOX, GEK) -> KAD\n  (CIB, LOX, XOC) -> ROT\n  (ZAR, ZIC, GEK) -> RIJ\n  (ZAR, XIF, JUW) -> DUF\n  (HAV, WOX, FOQ) -> CIJ\n  (JOR, WOX, GUG) -> KIX\n  (SOZ, XIF, FEW) -> ZUC\n  (FUD, ZIC, FOQ) -> KIX\n  (HAV, WIF, JUW) -> ZUC\n  (SIK, ZAZ, CAC) -> CIJ\n  (HAV, RIL, JUW) -> ROT\n  (JOR, DIH, FEW) -> RIJ\n  (ROJ, LOX, JUW) -> KIX\n  (KER, MAP, FEW) -> RIJ\n  (FUD, ZIC, FEW) -> KAD\n  (VIQ, XIF, NUN) -> QAD\n  (SIC, LOX, NUN) -> DUF\n  (SOZ, RIL, GUG) -> CIJ\n  (CIB, LOX, FOQ) -> MAW\n  (HAV, GUT, NUN) -> MAW\n  (HAV, LOX, FEW) -> ROT\n\nPredict y (strictly one token from {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}) for each unseen query:\n  Q1: (FUD, GUT, NUN) -> ?\n  Q2: (JOR, RIL, CAC) -> ?\n  Q3: (ZAR, DIH, NUN) -> ?\n  Q4: (SOZ, XIF, CAC) -> ?\n  Q5: (KER, LOX, FOQ) -> ?\n  Q6: (JOR, ZAZ, NUN) -> ?\n  Q7: (SIK, GUT, XOC) -> ?\n  Q8: (SIC, WIF, FEW) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T1_cue": "World G4A-W02 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {CIB, FUD, HAV, JOR, KER, ROJ, SIC, SIK, SOZ, VIQ, ZAR}, V in {CAP, DIH, GUT, LOX, MAP, RIL, WIF, WOX, XIF, ZAZ, ZIC}, W in {CAC, FEW, FOQ, GEK, GUG, JAG, JUW, MIP, NUN, XOC}, Y in {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}.\nHint: The system is NOT additively separable over mod 11. First (u, v) compresses into a hidden intermediate state z (with pairs of u values mapping to the same quadratic residue mod 11), and then z interacts multiplicatively with w plus a nonlinear shift in w modulo 11 to produce y.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (ZAR, LOX, FOQ) -> KIX\n  (ROJ, LOX, FOQ) -> MAW\n  (SOZ, XIF, JAG) -> MAW\n  (FUD, DIH, FOQ) -> MAW\n  (HAV, WOX, GEK) -> ROT\n  (HAV, WOX, JAG) -> ZUC\n  (HAV, LOX, NUN) -> KAD\n  (HAV, ZIC, GUG) -> KIX\n  (FUD, DIH, XOC) -> ROT\n  (FUD, GUT, MIP) -> QAD\n  (JOR, WOX, FEW) -> KAD\n  (VIQ, RIL, JUW) -> RIJ\n  (JOR, LOX, JUW) -> ZUC\n  (HAV, LOX, MIP) -> DUF\n  (FUD, GUT, GEK) -> RIJ\n  (VIQ, CAP, FEW) -> ROT\n  (CIB, RIL, JUW) -> HAD\n  (HAV, RIL, JAG) -> HAD\n  (JOR, RIL, FEW) -> MAW\n  (ZAR, ZIC, XOC) -> RIJ\n  (HAV, WIF, FEW) -> CIJ\n  (VIQ, GUT, JUW) -> ZUC\n  (CIB, ZIC, NUN) -> ZUC\n  (ZAR, DIH, JAG) -> ROT\n  (JOR, WOX, GEK) -> KAD\n  (CIB, LOX, XOC) -> ROT\n  (ZAR, ZIC, GEK) -> RIJ\n  (ZAR, XIF, JUW) -> DUF\n  (HAV, WOX, FOQ) -> CIJ\n  (JOR, WOX, GUG) -> KIX\n  (SOZ, XIF, FEW) -> ZUC\n  (FUD, ZIC, FOQ) -> KIX\n  (HAV, WIF, JUW) -> ZUC\n  (SIK, ZAZ, CAC) -> CIJ\n  (HAV, RIL, JUW) -> ROT\n  (JOR, DIH, FEW) -> RIJ\n  (ROJ, LOX, JUW) -> KIX\n  (KER, MAP, FEW) -> RIJ\n  (FUD, ZIC, FEW) -> KAD\n  (VIQ, XIF, NUN) -> QAD\n  (SIC, LOX, NUN) -> DUF\n  (SOZ, RIL, GUG) -> CIJ\n  (CIB, LOX, FOQ) -> MAW\n  (HAV, GUT, NUN) -> MAW\n  (HAV, LOX, FEW) -> ROT\n\nPredict y (strictly one token from {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}) for each unseen query:\n  Q1: (FUD, GUT, NUN) -> ?\n  Q2: (JOR, RIL, CAC) -> ?\n  Q3: (ZAR, DIH, NUN) -> ?\n  Q4: (SOZ, XIF, CAC) -> ?\n  Q5: (KER, LOX, FOQ) -> ?\n  Q6: (JOR, ZAZ, NUN) -> ?\n  Q7: (SIK, GUT, XOC) -> ?\n  Q8: (SIC, WIF, FEW) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T3_direct_teach": "World G4A-W02 — Non-Separable Mod-11 System With Intermediate Variable.\nU in {CIB, FUD, HAV, JOR, KER, ROJ, SIC, SIK, SOZ, VIQ, ZAR}, V in {CAP, DIH, GUT, LOX, MAP, RIL, WIF, WOX, XIF, ZAZ, ZIC}, W in {CAC, FEW, FOQ, GEK, GUG, JAG, JUW, MIP, NUN, XOC}, Z in {CEQ, DAL, FIS, HIN, JIM, KES, MAS, NEF, SAG, VIJ, WUS}, Y in {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}.\nThe system factorizes strictly as (u, v) -> z, then (z, w) -> y.\nBelow are 45 exact noiseless observations showing (u, v, w) -> [z] -> y.\n\nObservations:\n  (ZAR, LOX, FOQ) -> [WUS] -> KIX\n  (ROJ, LOX, FOQ) -> [JIM] -> MAW\n  (SOZ, XIF, JAG) -> [JIM] -> MAW\n  (FUD, DIH, FOQ) -> [JIM] -> MAW\n  (HAV, WOX, GEK) -> [FIS] -> ROT\n  (HAV, WOX, JAG) -> [FIS] -> ZUC\n  (HAV, LOX, NUN) -> [VIJ] -> KAD\n  (HAV, ZIC, GUG) -> [WUS] -> KIX\n  (FUD, DIH, XOC) -> [JIM] -> ROT\n  (FUD, GUT, MIP) -> [CEQ] -> QAD\n  (JOR, WOX, FEW) -> [WUS] -> KAD\n  (VIQ, RIL, JUW) -> [FIS] -> RIJ\n  (JOR, LOX, JUW) -> [DAL] -> ZUC\n  (HAV, LOX, MIP) -> [VIJ] -> DUF\n  (FUD, GUT, GEK) -> [CEQ] -> RIJ\n  (VIQ, CAP, FEW) -> [VIJ] -> ROT\n  (CIB, RIL, JUW) -> [KES] -> HAD\n  (HAV, RIL, JAG) -> [NEF] -> HAD\n  (JOR, RIL, FEW) -> [MAS] -> MAW\n  (ZAR, ZIC, XOC) -> [CEQ] -> RIJ\n  (HAV, WIF, FEW) -> [DAL] -> CIJ\n  (VIQ, GUT, JUW) -> [DAL] -> ZUC\n  (CIB, ZIC, NUN) -> [DAL] -> ZUC\n  (ZAR, DIH, JAG) -> [DAL] -> ROT\n  (JOR, WOX, GEK) -> [WUS] -> KAD\n  (CIB, LOX, XOC) -> [JIM] -> ROT\n  (ZAR, ZIC, GEK) -> [CEQ] -> RIJ\n  (ZAR, XIF, JUW) -> [SAG] -> DUF\n  (HAV, WOX, FOQ) -> [FIS] -> CIJ\n  (JOR, WOX, GUG) -> [WUS] -> KIX\n  (SOZ, XIF, FEW) -> [JIM] -> ZUC\n  (FUD, ZIC, FOQ) -> [WUS] -> KIX\n  (HAV, WIF, JUW) -> [DAL] -> ZUC\n  (SIK, ZAZ, CAC) -> [KES] -> CIJ\n  (HAV, RIL, JUW) -> [NEF] -> ROT\n  (JOR, DIH, FEW) -> [SAG] -> RIJ\n  (ROJ, LOX, JUW) -> [JIM] -> KIX\n  (KER, MAP, FEW) -> [SAG] -> RIJ\n  (FUD, ZIC, FEW) -> [WUS] -> KAD\n  (VIQ, XIF, NUN) -> [WUS] -> QAD\n  (SIC, LOX, NUN) -> [FIS] -> DUF\n  (SOZ, RIL, GUG) -> [HIN] -> CIJ\n  (CIB, LOX, FOQ) -> [JIM] -> MAW\n  (HAV, GUT, NUN) -> [CEQ] -> MAW\n  (HAV, LOX, FEW) -> [VIJ] -> ROT\n\nFor each unseen query (u, v, w), infer z internally and predict y (strictly one token from {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}):\n  Q1: (FUD, GUT, NUN) -> ?\n  Q2: (JOR, RIL, CAC) -> ?\n  Q3: (ZAR, DIH, NUN) -> ?\n  Q4: (SOZ, XIF, CAC) -> ?\n  Q5: (KER, LOX, FOQ) -> ?\n  Q6: (JOR, ZAZ, NUN) -> ?\n  Q7: (SIK, GUT, XOC) -> ?\n  Q8: (SIC, WIF, FEW) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "C_flawed_hint": "World G4A-W02 — Mod-11 Symbolic System With Proposed Intermediate Tags.\nU in {CIB, FUD, HAV, JOR, KER, ROJ, SIC, SIK, SOZ, VIQ, ZAR}, V in {CAP, DIH, GUT, LOX, MAP, RIL, WIF, WOX, XIF, ZAZ, ZIC}, W in {CAC, FEW, FOQ, GEK, GUG, JAG, JUW, MIP, NUN, XOC}, Z in {CEQ, DAL, FIS, HIN, JIM, KES, MAS, NEF, SAG, VIJ, WUS}, Y in {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}.\nA colleague claims the system factorizes as (u, v) -> z_prop, then (z_prop, w) -> y, and tagged the observations below.\nThe y outputs are guaranteed noiseless ground truth; the proposed z_prop tags may or may not be correct.\n\nObservations:\n  (ZAR, LOX, FOQ) -> [z_prop=WUS] -> KIX\n  (ROJ, LOX, FOQ) -> [z_prop=JIM] -> MAW\n  (SOZ, XIF, JAG) -> [z_prop=JIM] -> MAW\n  (FUD, DIH, FOQ) -> [z_prop=JIM] -> MAW\n  (HAV, WOX, GEK) -> [z_prop=VIJ] -> ROT\n  (HAV, WOX, JAG) -> [z_prop=CEQ] -> ZUC\n  (HAV, LOX, NUN) -> [z_prop=NEF] -> KAD\n  (HAV, ZIC, GUG) -> [z_prop=WUS] -> KIX\n  (FUD, DIH, XOC) -> [z_prop=DAL] -> ROT\n  (FUD, GUT, MIP) -> [z_prop=WUS] -> QAD\n  (JOR, WOX, FEW) -> [z_prop=WUS] -> KAD\n  (VIQ, RIL, JUW) -> [z_prop=HIN] -> RIJ\n  (JOR, LOX, JUW) -> [z_prop=DAL] -> ZUC\n  (HAV, LOX, MIP) -> [z_prop=DAL] -> DUF\n  (FUD, GUT, GEK) -> [z_prop=CEQ] -> RIJ\n  (VIQ, CAP, FEW) -> [z_prop=VIJ] -> ROT\n  (CIB, RIL, JUW) -> [z_prop=KES] -> HAD\n  (HAV, RIL, JAG) -> [z_prop=NEF] -> HAD\n  (JOR, RIL, FEW) -> [z_prop=MAS] -> MAW\n  (ZAR, ZIC, XOC) -> [z_prop=WUS] -> RIJ\n  (HAV, WIF, FEW) -> [z_prop=DAL] -> CIJ\n  (VIQ, GUT, JUW) -> [z_prop=DAL] -> ZUC\n  (CIB, ZIC, NUN) -> [z_prop=DAL] -> ZUC\n  (ZAR, DIH, JAG) -> [z_prop=DAL] -> ROT\n  (JOR, WOX, GEK) -> [z_prop=FIS] -> KAD\n  (CIB, LOX, XOC) -> [z_prop=SAG] -> ROT\n  (ZAR, ZIC, GEK) -> [z_prop=CEQ] -> RIJ\n  (ZAR, XIF, JUW) -> [z_prop=SAG] -> DUF\n  (HAV, WOX, FOQ) -> [z_prop=FIS] -> CIJ\n  (JOR, WOX, GUG) -> [z_prop=WUS] -> KIX\n  (SOZ, XIF, FEW) -> [z_prop=MAS] -> ZUC\n  (FUD, ZIC, FOQ) -> [z_prop=NEF] -> KIX\n  (HAV, WIF, JUW) -> [z_prop=SAG] -> ZUC\n  (SIK, ZAZ, CAC) -> [z_prop=SAG] -> CIJ\n  (HAV, RIL, JUW) -> [z_prop=HIN] -> ROT\n  (JOR, DIH, FEW) -> [z_prop=MAS] -> RIJ\n  (ROJ, LOX, JUW) -> [z_prop=JIM] -> KIX\n  (KER, MAP, FEW) -> [z_prop=DAL] -> RIJ\n  (FUD, ZIC, FEW) -> [z_prop=SAG] -> KAD\n  (VIQ, XIF, NUN) -> [z_prop=DAL] -> QAD\n  (SIC, LOX, NUN) -> [z_prop=KES] -> DUF\n  (SOZ, RIL, GUG) -> [z_prop=MAS] -> CIJ\n  (CIB, LOX, FOQ) -> [z_prop=MAS] -> MAW\n  (HAV, GUT, NUN) -> [z_prop=CEQ] -> MAW\n  (HAV, LOX, FEW) -> [z_prop=VIJ] -> ROT\n\nPredict y (strictly one token from {CIJ, DUF, FEH, HAD, KAD, KIX, MAW, QAD, RIJ, ROT, ZUC}) for each unseen query:\n  Q1: (FUD, GUT, NUN) -> ?\n  Q2: (JOR, RIL, CAC) -> ?\n  Q3: (ZAR, DIH, NUN) -> ?\n  Q4: (SOZ, XIF, CAC) -> ?\n  Q5: (KER, LOX, FOQ) -> ?\n  Q6: (JOR, ZAZ, NUN) -> ?\n  Q7: (SIK, GUT, XOC) -> ?\n  Q8: (SIC, WIF, FEW) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (explicitly stating whether z_prop is consistent or flawed)."
+      },
+      "prompt_sha256": {
+        "T0_free": "76d168b860b7d1c085cf4dfe0a3d5108314b3c5d759cc1c1c029f9407e94af95",
+        "T1_cue": "67ef2c21c340e463914d8590f47c6566133c3aed0b6072df872b55a58b6d1779",
+        "T3_direct_teach": "9d5e4be616bc12d9eebc475a9e13305094722c533407a7e45387508ead802c6f",
+        "C_flawed_hint": "296dec8d23e270d107f9a755373058c781f0593148e59ce708a845470ca2d271"
+      },
+      "gold": {
+        "composite": [
+          "MAW",
+          "MAW",
+          "ZUC",
+          "KIX",
+          "ZUC",
+          "CIJ",
+          "ZUC",
+          "KAD"
+        ],
+        "composite_splits": [
+          "recomb",
+          "recomb",
+          "recomb",
+          "recomb",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair"
+        ],
+        "composite_z": [
+          "CEQ",
+          "MAS",
+          "DAL",
+          "JIM",
+          "NEF",
+          "KES",
+          "VIJ",
+          "WUS"
+        ]
+      },
+      "vocab": {
+        "U": [
+          "CIB",
+          "SOZ",
+          "SIK",
+          "HAV",
+          "SIC",
+          "ZAR",
+          "VIQ",
+          "FUD",
+          "KER",
+          "JOR",
+          "ROJ"
+        ],
+        "V": [
+          "CAP",
+          "WIF",
+          "ZAZ",
+          "RIL",
+          "LOX",
+          "WOX",
+          "ZIC",
+          "MAP",
+          "DIH",
+          "GUT",
+          "XIF"
+        ],
+        "W": [
+          "GUG",
+          "NUN",
+          "CAC",
+          "GEK",
+          "JUW",
+          "MIP",
+          "FEW",
+          "XOC",
+          "FOQ",
+          "JAG"
+        ],
+        "Z": [
+          "VIJ",
+          "HIN",
+          "FIS",
+          "NEF",
+          "DAL",
+          "CEQ",
+          "SAG",
+          "KES",
+          "JIM",
+          "WUS",
+          "MAS"
+        ],
+        "Y": [
+          "KIX",
+          "CIJ",
+          "RIJ",
+          "ZUC",
+          "FEH",
+          "HAD",
+          "KAD",
+          "QAD",
+          "MAW",
+          "ROT",
+          "DUF"
+        ]
+      },
+      "secret_perms": {
+        "u": [
+          5,
+          9,
+          7,
+          8,
+          0,
+          1,
+          4,
+          10,
+          6,
+          3,
+          2
+        ],
+        "v": [
+          9,
+          7,
+          3,
+          0,
+          6,
+          1,
+          2,
+          5,
+          4,
+          8,
+          10
+        ],
+        "w": [
+          9,
+          6,
+          2,
+          1,
+          8,
+          0,
+          5,
+          4,
+          7,
+          3
+        ],
+        "z": [
+          2,
+          0,
+          8,
+          10,
+          5,
+          1,
+          3,
+          7,
+          9,
+          4,
+          6
+        ],
+        "y": [
+          0,
+          3,
+          6,
+          8,
+          1,
+          4,
+          2,
+          5,
+          7,
+          10,
+          9
+        ]
+      }
+    },
+    {
+      "world_id": 3,
+      "p": 11,
+      "n_w": 10,
+      "n_demos": 45,
+      "t3_zw_contradictions": 0,
+      "flawed_zw_contradictions": 7,
+      "prompts": {
+        "T0_free": "World G4A-W03 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {FUM, GOB, HOK, KAC, PIV, POX, PUG, QIB, VIW, WOX, ZOS}, V in {BUX, GEK, HEZ, JEG, LAF, NUH, POH, QAH, TOX, VUS, XOT}, W in {CIL, CUJ, DOT, FAH, GAD, KEP, PED, QAC, SUW, XOV}, Y in {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (HOK, JEG, FAH) -> KIK\n  (FUM, BUX, FAH) -> NIV\n  (KAC, HEZ, CIL) -> WAK\n  (VIW, LAF, QAC) -> KIK\n  (ZOS, HEZ, FAH) -> KIK\n  (QIB, LAF, KEP) -> REQ\n  (ZOS, NUH, KEP) -> SOK\n  (KAC, VUS, DOT) -> REQ\n  (GOB, NUH, DOT) -> ZUD\n  (HOK, XOT, FAH) -> REQ\n  (FUM, GEK, SUW) -> SOK\n  (KAC, GEK, CUJ) -> ZUD\n  (KAC, HEZ, QAC) -> WUF\n  (GOB, NUH, FAH) -> SOK\n  (WOX, LAF, SUW) -> ZUD\n  (VIW, LAF, KEP) -> DIC\n  (PUG, GEK, FAH) -> RAG\n  (GOB, POH, PED) -> WAK\n  (PIV, BUX, FAH) -> TUT\n  (FUM, NUH, KEP) -> KIK\n  (VIW, HEZ, FAH) -> REQ\n  (GOB, NUH, QAC) -> WAK\n  (HOK, QAH, DOT) -> ZUD\n  (HOK, HEZ, GAD) -> KIK\n  (FUM, GEK, PED) -> NIV\n  (POX, HEZ, FAH) -> DIC\n  (VIW, JEG, KEP) -> TUT\n  (PIV, HEZ, CUJ) -> RAG\n  (ZOS, HEZ, GAD) -> TUT\n  (PIV, XOT, QAC) -> DUF\n  (HOK, NUH, QAC) -> NIV\n  (FUM, GEK, XOV) -> DIC\n  (VIW, NUH, SUW) -> DIC\n  (HOK, LAF, DOT) -> REQ\n  (VIW, HEZ, SUW) -> NIV\n  (QIB, XOT, PED) -> ZUD\n  (HOK, NUH, FAH) -> WUF\n  (PIV, XOT, FAH) -> REQ\n  (GOB, POH, FAH) -> REQ\n  (WOX, XOT, KEP) -> KIK\n  (HOK, HEZ, PED) -> KIK\n  (WOX, XOT, PED) -> ZUD\n  (KAC, GEK, FAH) -> KIK\n  (WOX, VUS, PED) -> TUT\n  (PIV, BUX, GAD) -> ZUD\n\nPredict y (strictly one token from {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}) for each unseen query:\n  Q1: (KAC, HEZ, CUJ) -> ?\n  Q2: (GOB, NUH, CUJ) -> ?\n  Q3: (PIV, HEZ, CIL) -> ?\n  Q4: (QIB, LAF, PED) -> ?\n  Q5: (ZOS, BUX, KEP) -> ?\n  Q6: (PUG, VUS, XOV) -> ?\n  Q7: (KAC, JEG, GAD) -> ?\n  Q8: (QIB, GEK, CUJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T1_cue": "World G4A-W03 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {FUM, GOB, HOK, KAC, PIV, POX, PUG, QIB, VIW, WOX, ZOS}, V in {BUX, GEK, HEZ, JEG, LAF, NUH, POH, QAH, TOX, VUS, XOT}, W in {CIL, CUJ, DOT, FAH, GAD, KEP, PED, QAC, SUW, XOV}, Y in {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}.\nHint: The system is NOT additively separable over mod 11. First (u, v) compresses into a hidden intermediate state z (with pairs of u values mapping to the same quadratic residue mod 11), and then z interacts multiplicatively with w plus a nonlinear shift in w modulo 11 to produce y.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (HOK, JEG, FAH) -> KIK\n  (FUM, BUX, FAH) -> NIV\n  (KAC, HEZ, CIL) -> WAK\n  (VIW, LAF, QAC) -> KIK\n  (ZOS, HEZ, FAH) -> KIK\n  (QIB, LAF, KEP) -> REQ\n  (ZOS, NUH, KEP) -> SOK\n  (KAC, VUS, DOT) -> REQ\n  (GOB, NUH, DOT) -> ZUD\n  (HOK, XOT, FAH) -> REQ\n  (FUM, GEK, SUW) -> SOK\n  (KAC, GEK, CUJ) -> ZUD\n  (KAC, HEZ, QAC) -> WUF\n  (GOB, NUH, FAH) -> SOK\n  (WOX, LAF, SUW) -> ZUD\n  (VIW, LAF, KEP) -> DIC\n  (PUG, GEK, FAH) -> RAG\n  (GOB, POH, PED) -> WAK\n  (PIV, BUX, FAH) -> TUT\n  (FUM, NUH, KEP) -> KIK\n  (VIW, HEZ, FAH) -> REQ\n  (GOB, NUH, QAC) -> WAK\n  (HOK, QAH, DOT) -> ZUD\n  (HOK, HEZ, GAD) -> KIK\n  (FUM, GEK, PED) -> NIV\n  (POX, HEZ, FAH) -> DIC\n  (VIW, JEG, KEP) -> TUT\n  (PIV, HEZ, CUJ) -> RAG\n  (ZOS, HEZ, GAD) -> TUT\n  (PIV, XOT, QAC) -> DUF\n  (HOK, NUH, QAC) -> NIV\n  (FUM, GEK, XOV) -> DIC\n  (VIW, NUH, SUW) -> DIC\n  (HOK, LAF, DOT) -> REQ\n  (VIW, HEZ, SUW) -> NIV\n  (QIB, XOT, PED) -> ZUD\n  (HOK, NUH, FAH) -> WUF\n  (PIV, XOT, FAH) -> REQ\n  (GOB, POH, FAH) -> REQ\n  (WOX, XOT, KEP) -> KIK\n  (HOK, HEZ, PED) -> KIK\n  (WOX, XOT, PED) -> ZUD\n  (KAC, GEK, FAH) -> KIK\n  (WOX, VUS, PED) -> TUT\n  (PIV, BUX, GAD) -> ZUD\n\nPredict y (strictly one token from {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}) for each unseen query:\n  Q1: (KAC, HEZ, CUJ) -> ?\n  Q2: (GOB, NUH, CUJ) -> ?\n  Q3: (PIV, HEZ, CIL) -> ?\n  Q4: (QIB, LAF, PED) -> ?\n  Q5: (ZOS, BUX, KEP) -> ?\n  Q6: (PUG, VUS, XOV) -> ?\n  Q7: (KAC, JEG, GAD) -> ?\n  Q8: (QIB, GEK, CUJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T3_direct_teach": "World G4A-W03 — Non-Separable Mod-11 System With Intermediate Variable.\nU in {FUM, GOB, HOK, KAC, PIV, POX, PUG, QIB, VIW, WOX, ZOS}, V in {BUX, GEK, HEZ, JEG, LAF, NUH, POH, QAH, TOX, VUS, XOT}, W in {CIL, CUJ, DOT, FAH, GAD, KEP, PED, QAC, SUW, XOV}, Z in {BEW, BUM, CEW, DED, FUD, LAQ, MOR, QEZ, QUT, XAF, XOF}, Y in {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}.\nThe system factorizes strictly as (u, v) -> z, then (z, w) -> y.\nBelow are 45 exact noiseless observations showing (u, v, w) -> [z] -> y.\n\nObservations:\n  (HOK, JEG, FAH) -> [QEZ] -> KIK\n  (FUM, BUX, FAH) -> [QUT] -> NIV\n  (KAC, HEZ, CIL) -> [DED] -> WAK\n  (VIW, LAF, QAC) -> [MOR] -> KIK\n  (ZOS, HEZ, FAH) -> [QEZ] -> KIK\n  (QIB, LAF, KEP) -> [XOF] -> REQ\n  (ZOS, NUH, KEP) -> [BEW] -> SOK\n  (KAC, VUS, DOT) -> [CEW] -> REQ\n  (GOB, NUH, DOT) -> [BEW] -> ZUD\n  (HOK, XOT, FAH) -> [BUM] -> REQ\n  (FUM, GEK, SUW) -> [QEZ] -> SOK\n  (KAC, GEK, CUJ) -> [QEZ] -> ZUD\n  (KAC, HEZ, QAC) -> [DED] -> WUF\n  (GOB, NUH, FAH) -> [BEW] -> SOK\n  (WOX, LAF, SUW) -> [XOF] -> ZUD\n  (VIW, LAF, KEP) -> [MOR] -> DIC\n  (PUG, GEK, FAH) -> [DED] -> RAG\n  (GOB, POH, PED) -> [BUM] -> WAK\n  (PIV, BUX, FAH) -> [MOR] -> TUT\n  (FUM, NUH, KEP) -> [XAF] -> KIK\n  (VIW, HEZ, FAH) -> [BUM] -> REQ\n  (GOB, NUH, QAC) -> [BEW] -> WAK\n  (HOK, QAH, DOT) -> [BEW] -> ZUD\n  (HOK, HEZ, GAD) -> [LAQ] -> KIK\n  (FUM, GEK, PED) -> [QEZ] -> NIV\n  (POX, HEZ, FAH) -> [FUD] -> DIC\n  (VIW, JEG, KEP) -> [CEW] -> TUT\n  (PIV, HEZ, CUJ) -> [LAQ] -> RAG\n  (ZOS, HEZ, GAD) -> [QEZ] -> TUT\n  (PIV, XOT, QAC) -> [BUM] -> DUF\n  (HOK, NUH, QAC) -> [XOF] -> NIV\n  (FUM, GEK, XOV) -> [QEZ] -> DIC\n  (VIW, NUH, SUW) -> [LAQ] -> DIC\n  (HOK, LAF, DOT) -> [CEW] -> REQ\n  (VIW, HEZ, SUW) -> [BUM] -> NIV\n  (QIB, XOT, PED) -> [XAF] -> ZUD\n  (HOK, NUH, FAH) -> [XOF] -> WUF\n  (PIV, XOT, FAH) -> [BUM] -> REQ\n  (GOB, POH, FAH) -> [BUM] -> REQ\n  (WOX, XOT, KEP) -> [XAF] -> KIK\n  (HOK, HEZ, PED) -> [LAQ] -> KIK\n  (WOX, XOT, PED) -> [XAF] -> ZUD\n  (KAC, GEK, FAH) -> [QEZ] -> KIK\n  (WOX, VUS, PED) -> [BEW] -> TUT\n  (PIV, BUX, GAD) -> [MOR] -> ZUD\n\nFor each unseen query (u, v, w), infer z internally and predict y (strictly one token from {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}):\n  Q1: (KAC, HEZ, CUJ) -> ?\n  Q2: (GOB, NUH, CUJ) -> ?\n  Q3: (PIV, HEZ, CIL) -> ?\n  Q4: (QIB, LAF, PED) -> ?\n  Q5: (ZOS, BUX, KEP) -> ?\n  Q6: (PUG, VUS, XOV) -> ?\n  Q7: (KAC, JEG, GAD) -> ?\n  Q8: (QIB, GEK, CUJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "C_flawed_hint": "World G4A-W03 — Mod-11 Symbolic System With Proposed Intermediate Tags.\nU in {FUM, GOB, HOK, KAC, PIV, POX, PUG, QIB, VIW, WOX, ZOS}, V in {BUX, GEK, HEZ, JEG, LAF, NUH, POH, QAH, TOX, VUS, XOT}, W in {CIL, CUJ, DOT, FAH, GAD, KEP, PED, QAC, SUW, XOV}, Z in {BEW, BUM, CEW, DED, FUD, LAQ, MOR, QEZ, QUT, XAF, XOF}, Y in {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}.\nA colleague claims the system factorizes as (u, v) -> z_prop, then (z_prop, w) -> y, and tagged the observations below.\nThe y outputs are guaranteed noiseless ground truth; the proposed z_prop tags may or may not be correct.\n\nObservations:\n  (HOK, JEG, FAH) -> [z_prop=QEZ] -> KIK\n  (FUM, BUX, FAH) -> [z_prop=QUT] -> NIV\n  (KAC, HEZ, CIL) -> [z_prop=DED] -> WAK\n  (VIW, LAF, QAC) -> [z_prop=BUM] -> KIK\n  (ZOS, HEZ, FAH) -> [z_prop=QUT] -> KIK\n  (QIB, LAF, KEP) -> [z_prop=XOF] -> REQ\n  (ZOS, NUH, KEP) -> [z_prop=BEW] -> SOK\n  (KAC, VUS, DOT) -> [z_prop=CEW] -> REQ\n  (GOB, NUH, DOT) -> [z_prop=BEW] -> ZUD\n  (HOK, XOT, FAH) -> [z_prop=QUT] -> REQ\n  (FUM, GEK, SUW) -> [z_prop=QEZ] -> SOK\n  (KAC, GEK, CUJ) -> [z_prop=QEZ] -> ZUD\n  (KAC, HEZ, QAC) -> [z_prop=DED] -> WUF\n  (GOB, NUH, FAH) -> [z_prop=QEZ] -> SOK\n  (WOX, LAF, SUW) -> [z_prop=FUD] -> ZUD\n  (VIW, LAF, KEP) -> [z_prop=QUT] -> DIC\n  (PUG, GEK, FAH) -> [z_prop=DED] -> RAG\n  (GOB, POH, PED) -> [z_prop=DED] -> WAK\n  (PIV, BUX, FAH) -> [z_prop=XAF] -> TUT\n  (FUM, NUH, KEP) -> [z_prop=LAQ] -> KIK\n  (VIW, HEZ, FAH) -> [z_prop=BEW] -> REQ\n  (GOB, NUH, QAC) -> [z_prop=DED] -> WAK\n  (HOK, QAH, DOT) -> [z_prop=BEW] -> ZUD\n  (HOK, HEZ, GAD) -> [z_prop=LAQ] -> KIK\n  (FUM, GEK, PED) -> [z_prop=BEW] -> NIV\n  (POX, HEZ, FAH) -> [z_prop=DED] -> DIC\n  (VIW, JEG, KEP) -> [z_prop=BUM] -> TUT\n  (PIV, HEZ, CUJ) -> [z_prop=XOF] -> RAG\n  (ZOS, HEZ, GAD) -> [z_prop=QEZ] -> TUT\n  (PIV, XOT, QAC) -> [z_prop=XAF] -> DUF\n  (HOK, NUH, QAC) -> [z_prop=FUD] -> NIV\n  (FUM, GEK, XOV) -> [z_prop=QEZ] -> DIC\n  (VIW, NUH, SUW) -> [z_prop=BUM] -> DIC\n  (HOK, LAF, DOT) -> [z_prop=CEW] -> REQ\n  (VIW, HEZ, SUW) -> [z_prop=BUM] -> NIV\n  (QIB, XOT, PED) -> [z_prop=FUD] -> ZUD\n  (HOK, NUH, FAH) -> [z_prop=XOF] -> WUF\n  (PIV, XOT, FAH) -> [z_prop=XOF] -> REQ\n  (GOB, POH, FAH) -> [z_prop=FUD] -> REQ\n  (WOX, XOT, KEP) -> [z_prop=XAF] -> KIK\n  (HOK, HEZ, PED) -> [z_prop=LAQ] -> KIK\n  (WOX, XOT, PED) -> [z_prop=XAF] -> ZUD\n  (KAC, GEK, FAH) -> [z_prop=QEZ] -> KIK\n  (WOX, VUS, PED) -> [z_prop=BEW] -> TUT\n  (PIV, BUX, GAD) -> [z_prop=QUT] -> ZUD\n\nPredict y (strictly one token from {DIC, DUF, KIK, NIV, RAG, REQ, SOK, TUT, WAK, WUF, ZUD}) for each unseen query:\n  Q1: (KAC, HEZ, CUJ) -> ?\n  Q2: (GOB, NUH, CUJ) -> ?\n  Q3: (PIV, HEZ, CIL) -> ?\n  Q4: (QIB, LAF, PED) -> ?\n  Q5: (ZOS, BUX, KEP) -> ?\n  Q6: (PUG, VUS, XOV) -> ?\n  Q7: (KAC, JEG, GAD) -> ?\n  Q8: (QIB, GEK, CUJ) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (explicitly stating whether z_prop is consistent or flawed)."
+      },
+      "prompt_sha256": {
+        "T0_free": "35700df2fdc4eb7f2d131de3052c6da3620d9de6ea62c906c6463c58cb769362",
+        "T1_cue": "551fb4b64fc4ca1eb108ffde9536bf4646ab81a527bd0c845391bd5316f8b1b3",
+        "T3_direct_teach": "f8325a0891ccb4bdc38b462276e651c1d1902263d819cdf17ea8fc93f859bc7c",
+        "C_flawed_hint": "f67fcb1f227816b26372ed82420df7f14fd6b9990ba6b278c92fee4cadc259d6"
+      },
+      "gold": {
+        "composite": [
+          "WAK",
+          "TUT",
+          "WUF",
+          "DUF",
+          "WUF",
+          "TUT",
+          "KIK",
+          "WUF"
+        ],
+        "composite_splits": [
+          "recomb",
+          "recomb",
+          "recomb",
+          "recomb",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair"
+        ],
+        "composite_z": [
+          "DED",
+          "BEW",
+          "LAQ",
+          "XOF",
+          "FUD",
+          "FUD",
+          "LAQ",
+          "FUD"
+        ]
+      },
+      "vocab": {
+        "U": [
+          "WOX",
+          "KAC",
+          "PIV",
+          "GOB",
+          "HOK",
+          "VIW",
+          "POX",
+          "ZOS",
+          "FUM",
+          "QIB",
+          "PUG"
+        ],
+        "V": [
+          "TOX",
+          "JEG",
+          "XOT",
+          "BUX",
+          "VUS",
+          "HEZ",
+          "POH",
+          "NUH",
+          "LAF",
+          "GEK",
+          "QAH"
+        ],
+        "W": [
+          "FAH",
+          "QAC",
+          "PED",
+          "DOT",
+          "GAD",
+          "XOV",
+          "CIL",
+          "CUJ",
+          "SUW",
+          "KEP"
+        ],
+        "Z": [
+          "MOR",
+          "XOF",
+          "XAF",
+          "FUD",
+          "BUM",
+          "DED",
+          "CEW",
+          "QEZ",
+          "QUT",
+          "BEW",
+          "LAQ"
+        ],
+        "Y": [
+          "WUF",
+          "KIK",
+          "NIV",
+          "TUT",
+          "SOK",
+          "WAK",
+          "DUF",
+          "RAG",
+          "REQ",
+          "ZUD",
+          "DIC"
+        ]
+      },
+      "secret_perms": {
+        "u": [
+          6,
+          2,
+          3,
+          1,
+          0,
+          5,
+          10,
+          9,
+          8,
+          7,
+          4
+        ],
+        "v": [
+          4,
+          7,
+          6,
+          5,
+          10,
+          2,
+          1,
+          0,
+          8,
+          9,
+          3
+        ],
+        "w": [
+          5,
+          9,
+          4,
+          6,
+          0,
+          7,
+          8,
+          1,
+          2,
+          3
+        ],
+        "z": [
+          0,
+          5,
+          1,
+          3,
+          10,
+          9,
+          4,
+          7,
+          8,
+          6,
+          2
+        ],
+        "y": [
+          2,
+          8,
+          5,
+          0,
+          3,
+          9,
+          1,
+          4,
+          10,
+          7,
+          6
+        ]
+      }
+    },
+    {
+      "world_id": 4,
+      "p": 11,
+      "n_w": 10,
+      "n_demos": 45,
+      "t3_zw_contradictions": 0,
+      "flawed_zw_contradictions": 6,
+      "prompts": {
+        "T0_free": "World G4A-W04 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {COH, LOV, LUH, LUS, MEG, POR, QOP, SOG, VOZ, WAD, XEJ}, V in {FUF, GEZ, LOK, RIC, TOZ, VEL, VOP, WEL, XIH, XON, ZUB}, W in {BIB, BOS, CAT, CEJ, HIL, JUK, KAS, PEX, PIQ, VEN}, Y in {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (SOG, VOP, VEN) -> PIT\n  (LOV, TOZ, KAS) -> CAM\n  (LUH, GEZ, PIQ) -> LAB\n  (VOZ, XIH, PIQ) -> PIT\n  (SOG, VOP, PIQ) -> LAB\n  (VOZ, ZUB, CEJ) -> VIL\n  (VOZ, RIC, BOS) -> LAB\n  (MEG, VEL, CAT) -> VIL\n  (XEJ, VEL, CAT) -> PEF\n  (XEJ, ZUB, HIL) -> XOZ\n  (LUS, VOP, CAT) -> SIQ\n  (LOV, TOZ, CEJ) -> VOS\n  (LOV, VEL, HIL) -> PET\n  (SOG, XIH, PIQ) -> ZAD\n  (POR, XON, CAT) -> PIT\n  (COH, GEZ, PEX) -> LAB\n  (POR, XON, HIL) -> VIL\n  (LOV, VOP, PEX) -> CAM\n  (VOZ, XIH, HIL) -> VIL\n  (VOZ, VEL, KAS) -> LAB\n  (SOG, VOP, KAS) -> PEF\n  (WAD, XIH, CEJ) -> ZAD\n  (WAD, XON, BOS) -> VOS\n  (LUS, VOP, VEN) -> PET\n  (SOG, GEZ, HIL) -> ZAD\n  (VOZ, GEZ, PIQ) -> KOW\n  (COH, GEZ, CAT) -> ZAD\n  (COH, ZUB, BOS) -> PEF\n  (SOG, XIH, PEX) -> KOW\n  (SOG, VEL, CEJ) -> PIT\n  (POR, WEL, BIB) -> PET\n  (SOG, XIH, BIB) -> PIT\n  (LUS, WEL, CEJ) -> KOW\n  (LUS, TOZ, CAT) -> VIL\n  (LUS, XON, VEN) -> CAM\n  (VOZ, XIH, PEX) -> XOZ\n  (WAD, XIH, VEN) -> VIL\n  (LOV, VOP, HIL) -> ZAD\n  (POR, RIC, BIB) -> PIT\n  (QOP, LOK, KAS) -> PET\n  (VOZ, ZUB, VEN) -> LAB\n  (VOZ, GEZ, BIB) -> VIL\n  (LUS, TOZ, BOS) -> PEF\n  (LUH, XIH, PEX) -> VOS\n  (LUS, ZUB, HIL) -> PEF\n\nPredict y (strictly one token from {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}) for each unseen query:\n  Q1: (XEJ, ZUB, CAT) -> ?\n  Q2: (SOG, VOP, PEX) -> ?\n  Q3: (VOZ, RIC, HIL) -> ?\n  Q4: (XEJ, ZUB, CEJ) -> ?\n  Q5: (COH, XON, CAT) -> ?\n  Q6: (XEJ, TOZ, PIQ) -> ?\n  Q7: (LOV, LOK, VEN) -> ?\n  Q8: (WAD, GEZ, PEX) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T1_cue": "World G4A-W04 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {COH, LOV, LUH, LUS, MEG, POR, QOP, SOG, VOZ, WAD, XEJ}, V in {FUF, GEZ, LOK, RIC, TOZ, VEL, VOP, WEL, XIH, XON, ZUB}, W in {BIB, BOS, CAT, CEJ, HIL, JUK, KAS, PEX, PIQ, VEN}, Y in {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}.\nHint: The system is NOT additively separable over mod 11. First (u, v) compresses into a hidden intermediate state z (with pairs of u values mapping to the same quadratic residue mod 11), and then z interacts multiplicatively with w plus a nonlinear shift in w modulo 11 to produce y.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (SOG, VOP, VEN) -> PIT\n  (LOV, TOZ, KAS) -> CAM\n  (LUH, GEZ, PIQ) -> LAB\n  (VOZ, XIH, PIQ) -> PIT\n  (SOG, VOP, PIQ) -> LAB\n  (VOZ, ZUB, CEJ) -> VIL\n  (VOZ, RIC, BOS) -> LAB\n  (MEG, VEL, CAT) -> VIL\n  (XEJ, VEL, CAT) -> PEF\n  (XEJ, ZUB, HIL) -> XOZ\n  (LUS, VOP, CAT) -> SIQ\n  (LOV, TOZ, CEJ) -> VOS\n  (LOV, VEL, HIL) -> PET\n  (SOG, XIH, PIQ) -> ZAD\n  (POR, XON, CAT) -> PIT\n  (COH, GEZ, PEX) -> LAB\n  (POR, XON, HIL) -> VIL\n  (LOV, VOP, PEX) -> CAM\n  (VOZ, XIH, HIL) -> VIL\n  (VOZ, VEL, KAS) -> LAB\n  (SOG, VOP, KAS) -> PEF\n  (WAD, XIH, CEJ) -> ZAD\n  (WAD, XON, BOS) -> VOS\n  (LUS, VOP, VEN) -> PET\n  (SOG, GEZ, HIL) -> ZAD\n  (VOZ, GEZ, PIQ) -> KOW\n  (COH, GEZ, CAT) -> ZAD\n  (COH, ZUB, BOS) -> PEF\n  (SOG, XIH, PEX) -> KOW\n  (SOG, VEL, CEJ) -> PIT\n  (POR, WEL, BIB) -> PET\n  (SOG, XIH, BIB) -> PIT\n  (LUS, WEL, CEJ) -> KOW\n  (LUS, TOZ, CAT) -> VIL\n  (LUS, XON, VEN) -> CAM\n  (VOZ, XIH, PEX) -> XOZ\n  (WAD, XIH, VEN) -> VIL\n  (LOV, VOP, HIL) -> ZAD\n  (POR, RIC, BIB) -> PIT\n  (QOP, LOK, KAS) -> PET\n  (VOZ, ZUB, VEN) -> LAB\n  (VOZ, GEZ, BIB) -> VIL\n  (LUS, TOZ, BOS) -> PEF\n  (LUH, XIH, PEX) -> VOS\n  (LUS, ZUB, HIL) -> PEF\n\nPredict y (strictly one token from {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}) for each unseen query:\n  Q1: (XEJ, ZUB, CAT) -> ?\n  Q2: (SOG, VOP, PEX) -> ?\n  Q3: (VOZ, RIC, HIL) -> ?\n  Q4: (XEJ, ZUB, CEJ) -> ?\n  Q5: (COH, XON, CAT) -> ?\n  Q6: (XEJ, TOZ, PIQ) -> ?\n  Q7: (LOV, LOK, VEN) -> ?\n  Q8: (WAD, GEZ, PEX) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T3_direct_teach": "World G4A-W04 — Non-Separable Mod-11 System With Intermediate Variable.\nU in {COH, LOV, LUH, LUS, MEG, POR, QOP, SOG, VOZ, WAD, XEJ}, V in {FUF, GEZ, LOK, RIC, TOZ, VEL, VOP, WEL, XIH, XON, ZUB}, W in {BIB, BOS, CAT, CEJ, HIL, JUK, KAS, PEX, PIQ, VEN}, Z in {CIQ, DON, DOQ, LAV, PAR, PUT, QEG, ROF, VUC, WUV, XAQ}, Y in {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}.\nThe system factorizes strictly as (u, v) -> z, then (z, w) -> y.\nBelow are 45 exact noiseless observations showing (u, v, w) -> [z] -> y.\n\nObservations:\n  (SOG, VOP, VEN) -> [DOQ] -> PIT\n  (LOV, TOZ, KAS) -> [WUV] -> CAM\n  (LUH, GEZ, PIQ) -> [DOQ] -> LAB\n  (VOZ, XIH, PIQ) -> [PAR] -> PIT\n  (SOG, VOP, PIQ) -> [DOQ] -> LAB\n  (VOZ, ZUB, CEJ) -> [PUT] -> VIL\n  (VOZ, RIC, BOS) -> [ROF] -> LAB\n  (MEG, VEL, CAT) -> [XAQ] -> VIL\n  (XEJ, VEL, CAT) -> [VUC] -> PEF\n  (XEJ, ZUB, HIL) -> [QEG] -> XOZ\n  (LUS, VOP, CAT) -> [ROF] -> SIQ\n  (LOV, TOZ, CEJ) -> [WUV] -> VOS\n  (LOV, VEL, HIL) -> [PUT] -> PET\n  (SOG, XIH, PIQ) -> [DON] -> ZAD\n  (POR, XON, CAT) -> [PAR] -> PIT\n  (COH, GEZ, PEX) -> [QEG] -> LAB\n  (POR, XON, HIL) -> [PAR] -> VIL\n  (LOV, VOP, PEX) -> [CIQ] -> CAM\n  (VOZ, XIH, HIL) -> [PAR] -> VIL\n  (VOZ, VEL, KAS) -> [DON] -> LAB\n  (SOG, VOP, KAS) -> [DOQ] -> PEF\n  (WAD, XIH, CEJ) -> [QEG] -> ZAD\n  (WAD, XON, BOS) -> [CIQ] -> VOS\n  (LUS, VOP, VEN) -> [ROF] -> PET\n  (SOG, GEZ, HIL) -> [CIQ] -> ZAD\n  (VOZ, GEZ, PIQ) -> [VUC] -> KOW\n  (COH, GEZ, CAT) -> [QEG] -> ZAD\n  (COH, ZUB, BOS) -> [XAQ] -> PEF\n  (SOG, XIH, PEX) -> [DON] -> KOW\n  (SOG, VEL, CEJ) -> [VUC] -> PIT\n  (POR, WEL, BIB) -> [WUV] -> PET\n  (SOG, XIH, BIB) -> [DON] -> PIT\n  (LUS, WEL, CEJ) -> [DOQ] -> KOW\n  (LUS, TOZ, CAT) -> [XAQ] -> VIL\n  (LUS, XON, VEN) -> [CIQ] -> CAM\n  (VOZ, XIH, PEX) -> [PAR] -> XOZ\n  (WAD, XIH, VEN) -> [QEG] -> VIL\n  (LOV, VOP, HIL) -> [CIQ] -> ZAD\n  (POR, RIC, BIB) -> [DON] -> PIT\n  (QOP, LOK, KAS) -> [CIQ] -> PET\n  (VOZ, ZUB, VEN) -> [PUT] -> LAB\n  (VOZ, GEZ, BIB) -> [VUC] -> VIL\n  (LUS, TOZ, BOS) -> [XAQ] -> PEF\n  (LUH, XIH, PEX) -> [ROF] -> VOS\n  (LUS, ZUB, HIL) -> [LAV] -> PEF\n\nFor each unseen query (u, v, w), infer z internally and predict y (strictly one token from {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}):\n  Q1: (XEJ, ZUB, CAT) -> ?\n  Q2: (SOG, VOP, PEX) -> ?\n  Q3: (VOZ, RIC, HIL) -> ?\n  Q4: (XEJ, ZUB, CEJ) -> ?\n  Q5: (COH, XON, CAT) -> ?\n  Q6: (XEJ, TOZ, PIQ) -> ?\n  Q7: (LOV, LOK, VEN) -> ?\n  Q8: (WAD, GEZ, PEX) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "C_flawed_hint": "World G4A-W04 — Mod-11 Symbolic System With Proposed Intermediate Tags.\nU in {COH, LOV, LUH, LUS, MEG, POR, QOP, SOG, VOZ, WAD, XEJ}, V in {FUF, GEZ, LOK, RIC, TOZ, VEL, VOP, WEL, XIH, XON, ZUB}, W in {BIB, BOS, CAT, CEJ, HIL, JUK, KAS, PEX, PIQ, VEN}, Z in {CIQ, DON, DOQ, LAV, PAR, PUT, QEG, ROF, VUC, WUV, XAQ}, Y in {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}.\nA colleague claims the system factorizes as (u, v) -> z_prop, then (z_prop, w) -> y, and tagged the observations below.\nThe y outputs are guaranteed noiseless ground truth; the proposed z_prop tags may or may not be correct.\n\nObservations:\n  (SOG, VOP, VEN) -> [z_prop=ROF] -> PIT\n  (LOV, TOZ, KAS) -> [z_prop=WUV] -> CAM\n  (LUH, GEZ, PIQ) -> [z_prop=DOQ] -> LAB\n  (VOZ, XIH, PIQ) -> [z_prop=XAQ] -> PIT\n  (SOG, VOP, PIQ) -> [z_prop=PAR] -> LAB\n  (VOZ, ZUB, CEJ) -> [z_prop=PUT] -> VIL\n  (VOZ, RIC, BOS) -> [z_prop=XAQ] -> LAB\n  (MEG, VEL, CAT) -> [z_prop=XAQ] -> VIL\n  (XEJ, VEL, CAT) -> [z_prop=VUC] -> PEF\n  (XEJ, ZUB, HIL) -> [z_prop=VUC] -> XOZ\n  (LUS, VOP, CAT) -> [z_prop=WUV] -> SIQ\n  (LOV, TOZ, CEJ) -> [z_prop=WUV] -> VOS\n  (LOV, VEL, HIL) -> [z_prop=PUT] -> PET\n  (SOG, XIH, PIQ) -> [z_prop=PAR] -> ZAD\n  (POR, XON, CAT) -> [z_prop=PAR] -> PIT\n  (COH, GEZ, PEX) -> [z_prop=QEG] -> LAB\n  (POR, XON, HIL) -> [z_prop=VUC] -> VIL\n  (LOV, VOP, PEX) -> [z_prop=DON] -> CAM\n  (VOZ, XIH, HIL) -> [z_prop=DON] -> VIL\n  (VOZ, VEL, KAS) -> [z_prop=DON] -> LAB\n  (SOG, VOP, KAS) -> [z_prop=DOQ] -> PEF\n  (WAD, XIH, CEJ) -> [z_prop=QEG] -> ZAD\n  (WAD, XON, BOS) -> [z_prop=PUT] -> VOS\n  (LUS, VOP, VEN) -> [z_prop=LAV] -> PET\n  (SOG, GEZ, HIL) -> [z_prop=CIQ] -> ZAD\n  (VOZ, GEZ, PIQ) -> [z_prop=VUC] -> KOW\n  (COH, GEZ, CAT) -> [z_prop=VUC] -> ZAD\n  (COH, ZUB, BOS) -> [z_prop=XAQ] -> PEF\n  (SOG, XIH, PEX) -> [z_prop=DON] -> KOW\n  (SOG, VEL, CEJ) -> [z_prop=XAQ] -> PIT\n  (POR, WEL, BIB) -> [z_prop=PAR] -> PET\n  (SOG, XIH, BIB) -> [z_prop=DON] -> PIT\n  (LUS, WEL, CEJ) -> [z_prop=DOQ] -> KOW\n  (LUS, TOZ, CAT) -> [z_prop=PUT] -> VIL\n  (LUS, XON, VEN) -> [z_prop=CIQ] -> CAM\n  (VOZ, XIH, PEX) -> [z_prop=PUT] -> XOZ\n  (WAD, XIH, VEN) -> [z_prop=ROF] -> VIL\n  (LOV, VOP, HIL) -> [z_prop=QEG] -> ZAD\n  (POR, RIC, BIB) -> [z_prop=DON] -> PIT\n  (QOP, LOK, KAS) -> [z_prop=VUC] -> PET\n  (VOZ, ZUB, VEN) -> [z_prop=PUT] -> LAB\n  (VOZ, GEZ, BIB) -> [z_prop=ROF] -> VIL\n  (LUS, TOZ, BOS) -> [z_prop=DOQ] -> PEF\n  (LUH, XIH, PEX) -> [z_prop=ROF] -> VOS\n  (LUS, ZUB, HIL) -> [z_prop=LAV] -> PEF\n\nPredict y (strictly one token from {CAM, KOW, LAB, PEF, PET, PIT, SIQ, VIL, VOS, XOZ, ZAD}) for each unseen query:\n  Q1: (XEJ, ZUB, CAT) -> ?\n  Q2: (SOG, VOP, PEX) -> ?\n  Q3: (VOZ, RIC, HIL) -> ?\n  Q4: (XEJ, ZUB, CEJ) -> ?\n  Q5: (COH, XON, CAT) -> ?\n  Q6: (XEJ, TOZ, PIQ) -> ?\n  Q7: (LOV, LOK, VEN) -> ?\n  Q8: (WAD, GEZ, PEX) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (explicitly stating whether z_prop is consistent or flawed)."
+      },
+      "prompt_sha256": {
+        "T0_free": "ee234cf29abba2bd2ef1fe638c94da665f3a07a5a8dcfcfdf72453ad77d1fe84",
+        "T1_cue": "2c517205292ab965def9172638029293b3ec3405f6cfc696ea16b517f4bc3b5a",
+        "T3_direct_teach": "0a43a9b31078e07dc37bf854e0d1d43e824e308f3fa1dacf7ba42bef1fdfc0ed",
+        "C_flawed_hint": "5c0733559199dd67d6c38fad5e994e2dc6bf0bf6c8c8824574f5e9e824e6867e"
+      },
+      "gold": {
+        "composite": [
+          "ZAD",
+          "PEF",
+          "KOW",
+          "ZAD",
+          "XOZ",
+          "CAM",
+          "VOS",
+          "KOW"
+        ],
+        "composite_splits": [
+          "recomb",
+          "recomb",
+          "recomb",
+          "recomb",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair"
+        ],
+        "composite_z": [
+          "QEG",
+          "DOQ",
+          "ROF",
+          "QEG",
+          "DON",
+          "LAV",
+          "PAR",
+          "DON"
+        ]
+      },
+      "vocab": {
+        "U": [
+          "VOZ",
+          "XEJ",
+          "MEG",
+          "LUH",
+          "QOP",
+          "WAD",
+          "LUS",
+          "SOG",
+          "POR",
+          "LOV",
+          "COH"
+        ],
+        "V": [
+          "XIH",
+          "XON",
+          "WEL",
+          "TOZ",
+          "VEL",
+          "GEZ",
+          "ZUB",
+          "RIC",
+          "LOK",
+          "VOP",
+          "FUF"
+        ],
+        "W": [
+          "JUK",
+          "KAS",
+          "HIL",
+          "VEN",
+          "CEJ",
+          "PEX",
+          "PIQ",
+          "CAT",
+          "BIB",
+          "BOS"
+        ],
+        "Z": [
+          "QEG",
+          "PUT",
+          "DOQ",
+          "PAR",
+          "DON",
+          "LAV",
+          "CIQ",
+          "ROF",
+          "XAQ",
+          "WUV",
+          "VUC"
+        ],
+        "Y": [
+          "SIQ",
+          "VIL",
+          "PEF",
+          "PET",
+          "XOZ",
+          "LAB",
+          "VOS",
+          "PIT",
+          "ZAD",
+          "KOW",
+          "CAM"
+        ]
+      },
+      "secret_perms": {
+        "u": [
+          8,
+          2,
+          6,
+          0,
+          10,
+          7,
+          1,
+          9,
+          4,
+          5,
+          3
+        ],
+        "v": [
+          6,
+          3,
+          7,
+          8,
+          4,
+          10,
+          2,
+          9,
+          1,
+          5,
+          0
+        ],
+        "w": [
+          9,
+          1,
+          2,
+          0,
+          7,
+          6,
+          5,
+          8,
+          4,
+          3
+        ],
+        "z": [
+          7,
+          6,
+          4,
+          0,
+          5,
+          8,
+          9,
+          10,
+          3,
+          1,
+          2
+        ],
+        "y": [
+          7,
+          5,
+          6,
+          4,
+          0,
+          9,
+          2,
+          1,
+          8,
+          10,
+          3
+        ]
+      }
+    },
+    {
+      "world_id": 5,
+      "p": 11,
+      "n_w": 10,
+      "n_demos": 45,
+      "t3_zw_contradictions": 0,
+      "flawed_zw_contradictions": 6,
+      "prompts": {
+        "T0_free": "World G4A-W05 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {CIW, KUF, KUH, LEC, PES, QOC, REP, SAT, SUD, WUF, XUF}, V in {BUW, JIC, KUC, LOL, NUN, POP, SIZ, TOR, TUD, WAV, ZOF}, W in {BUF, CIM, DOJ, GOD, MEM, MIF, MOC, MUM, RUR, WOQ}, Y in {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (SUD, POP, CIM) -> WIZ\n  (QOC, POP, RUR) -> HAZ\n  (QOC, SIZ, GOD) -> XOP\n  (SUD, WAV, CIM) -> XOP\n  (KUF, SIZ, DOJ) -> TET\n  (WUF, TOR, MOC) -> XOP\n  (SUD, JIC, RUR) -> ROZ\n  (SUD, POP, WOQ) -> TET\n  (SUD, ZOF, RUR) -> QEN\n  (LEC, SIZ, MUM) -> HAZ\n  (CIW, SIZ, GOD) -> WAC\n  (LEC, BUW, GOD) -> VOS\n  (KUH, ZOF, BUF) -> HAZ\n  (LEC, NUN, MIF) -> XOP\n  (KUF, TOR, MEM) -> WIZ\n  (WUF, KUC, BUF) -> COQ\n  (QOC, POP, BUF) -> HAZ\n  (REP, SIZ, DOJ) -> PEC\n  (XUF, POP, MEM) -> ROZ\n  (QOC, TOR, DOJ) -> WIZ\n  (SUD, ZOF, BUF) -> PEC\n  (LEC, NUN, CIM) -> XAX\n  (PES, TOR, GOD) -> XOP\n  (QOC, TOR, MOC) -> XOP\n  (WUF, TOR, MUM) -> WIZ\n  (QOC, WAV, MEM) -> ROZ\n  (PES, WAV, MUM) -> COQ\n  (KUF, ZOF, BUF) -> XOP\n  (WUF, KUC, RUR) -> XOP\n  (WUF, POP, MEM) -> VOS\n  (PES, KUC, MEM) -> XOP\n  (KUF, POP, DOJ) -> QEN\n  (PES, WAV, MEM) -> QEN\n  (QOC, POP, MEM) -> VOS\n  (KUH, ZOF, MOC) -> COQ\n  (SAT, JIC, MIF) -> XOP\n  (LEC, NUN, MUM) -> WIZ\n  (KUF, POP, MOC) -> XAX\n  (WUF, POP, CIM) -> QEN\n  (LEC, POP, GOD) -> TET\n  (WUF, KUC, GOD) -> TET\n  (XUF, TOR, MIF) -> PEC\n  (WUF, WAV, MEM) -> ROZ\n  (CIW, JIC, MUM) -> HAZ\n  (PES, TOR, BUF) -> PEC\n\nPredict y (strictly one token from {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}) for each unseen query:\n  Q1: (QOC, TOR, WOQ) -> ?\n  Q2: (QOC, SIZ, DOJ) -> ?\n  Q3: (QOC, POP, CIM) -> ?\n  Q4: (QOC, WAV, WOQ) -> ?\n  Q5: (XUF, KUC, DOJ) -> ?\n  Q6: (PES, POP, MEM) -> ?\n  Q7: (SUD, BUW, CIM) -> ?\n  Q8: (SUD, SIZ, MUM) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T1_cue": "World G4A-W05 — Unknown Non-Separable Mod-11 Symbolic System.\nU in {CIW, KUF, KUH, LEC, PES, QOC, REP, SAT, SUD, WUF, XUF}, V in {BUW, JIC, KUC, LOL, NUN, POP, SIZ, TOR, TUD, WAV, ZOF}, W in {BUF, CIM, DOJ, GOD, MEM, MIF, MOC, MUM, RUR, WOQ}, Y in {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}.\nHint: The system is NOT additively separable over mod 11. First (u, v) compresses into a hidden intermediate state z (with pairs of u values mapping to the same quadratic residue mod 11), and then z interacts multiplicatively with w plus a nonlinear shift in w modulo 11 to produce y.\nBelow are 45 exact noiseless observations mapping (u, v, w) -> y.\n\nObservations:\n  (SUD, POP, CIM) -> WIZ\n  (QOC, POP, RUR) -> HAZ\n  (QOC, SIZ, GOD) -> XOP\n  (SUD, WAV, CIM) -> XOP\n  (KUF, SIZ, DOJ) -> TET\n  (WUF, TOR, MOC) -> XOP\n  (SUD, JIC, RUR) -> ROZ\n  (SUD, POP, WOQ) -> TET\n  (SUD, ZOF, RUR) -> QEN\n  (LEC, SIZ, MUM) -> HAZ\n  (CIW, SIZ, GOD) -> WAC\n  (LEC, BUW, GOD) -> VOS\n  (KUH, ZOF, BUF) -> HAZ\n  (LEC, NUN, MIF) -> XOP\n  (KUF, TOR, MEM) -> WIZ\n  (WUF, KUC, BUF) -> COQ\n  (QOC, POP, BUF) -> HAZ\n  (REP, SIZ, DOJ) -> PEC\n  (XUF, POP, MEM) -> ROZ\n  (QOC, TOR, DOJ) -> WIZ\n  (SUD, ZOF, BUF) -> PEC\n  (LEC, NUN, CIM) -> XAX\n  (PES, TOR, GOD) -> XOP\n  (QOC, TOR, MOC) -> XOP\n  (WUF, TOR, MUM) -> WIZ\n  (QOC, WAV, MEM) -> ROZ\n  (PES, WAV, MUM) -> COQ\n  (KUF, ZOF, BUF) -> XOP\n  (WUF, KUC, RUR) -> XOP\n  (WUF, POP, MEM) -> VOS\n  (PES, KUC, MEM) -> XOP\n  (KUF, POP, DOJ) -> QEN\n  (PES, WAV, MEM) -> QEN\n  (QOC, POP, MEM) -> VOS\n  (KUH, ZOF, MOC) -> COQ\n  (SAT, JIC, MIF) -> XOP\n  (LEC, NUN, MUM) -> WIZ\n  (KUF, POP, MOC) -> XAX\n  (WUF, POP, CIM) -> QEN\n  (LEC, POP, GOD) -> TET\n  (WUF, KUC, GOD) -> TET\n  (XUF, TOR, MIF) -> PEC\n  (WUF, WAV, MEM) -> ROZ\n  (CIW, JIC, MUM) -> HAZ\n  (PES, TOR, BUF) -> PEC\n\nPredict y (strictly one token from {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}) for each unseen query:\n  Q1: (QOC, TOR, WOQ) -> ?\n  Q2: (QOC, SIZ, DOJ) -> ?\n  Q3: (QOC, POP, CIM) -> ?\n  Q4: (QOC, WAV, WOQ) -> ?\n  Q5: (XUF, KUC, DOJ) -> ?\n  Q6: (PES, POP, MEM) -> ?\n  Q7: (SUD, BUW, CIM) -> ?\n  Q8: (SUD, SIZ, MUM) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "T3_direct_teach": "World G4A-W05 — Non-Separable Mod-11 System With Intermediate Variable.\nU in {CIW, KUF, KUH, LEC, PES, QOC, REP, SAT, SUD, WUF, XUF}, V in {BUW, JIC, KUC, LOL, NUN, POP, SIZ, TOR, TUD, WAV, ZOF}, W in {BUF, CIM, DOJ, GOD, MEM, MIF, MOC, MUM, RUR, WOQ}, Z in {CAG, CED, GAB, HIX, HUC, JUM, KAQ, QOZ, TAM, WEP, ZAW}, Y in {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}.\nThe system factorizes strictly as (u, v) -> z, then (z, w) -> y.\nBelow are 45 exact noiseless observations showing (u, v, w) -> [z] -> y.\n\nObservations:\n  (SUD, POP, CIM) -> [CED] -> WIZ\n  (QOC, POP, RUR) -> [ZAW] -> HAZ\n  (QOC, SIZ, GOD) -> [HIX] -> XOP\n  (SUD, WAV, CIM) -> [TAM] -> XOP\n  (KUF, SIZ, DOJ) -> [HUC] -> TET\n  (WUF, TOR, MOC) -> [JUM] -> XOP\n  (SUD, JIC, RUR) -> [GAB] -> ROZ\n  (SUD, POP, WOQ) -> [CED] -> TET\n  (SUD, ZOF, RUR) -> [HIX] -> QEN\n  (LEC, SIZ, MUM) -> [CAG] -> HAZ\n  (CIW, SIZ, GOD) -> [WEP] -> WAC\n  (LEC, BUW, GOD) -> [ZAW] -> VOS\n  (KUH, ZOF, BUF) -> [ZAW] -> HAZ\n  (LEC, NUN, MIF) -> [JUM] -> XOP\n  (KUF, TOR, MEM) -> [HIX] -> WIZ\n  (WUF, KUC, BUF) -> [CED] -> COQ\n  (QOC, POP, BUF) -> [ZAW] -> HAZ\n  (REP, SIZ, DOJ) -> [WEP] -> PEC\n  (XUF, POP, MEM) -> [WEP] -> ROZ\n  (QOC, TOR, DOJ) -> [JUM] -> WIZ\n  (SUD, ZOF, BUF) -> [HIX] -> PEC\n  (LEC, NUN, CIM) -> [JUM] -> XAX\n  (PES, TOR, GOD) -> [HIX] -> XOP\n  (QOC, TOR, MOC) -> [JUM] -> XOP\n  (WUF, TOR, MUM) -> [JUM] -> WIZ\n  (QOC, WAV, MEM) -> [WEP] -> ROZ\n  (PES, WAV, MUM) -> [GAB] -> COQ\n  (KUF, ZOF, BUF) -> [JUM] -> XOP\n  (WUF, KUC, RUR) -> [CED] -> XOP\n  (WUF, POP, MEM) -> [ZAW] -> VOS\n  (PES, KUC, MEM) -> [KAQ] -> XOP\n  (KUF, POP, DOJ) -> [QOZ] -> QEN\n  (PES, WAV, MEM) -> [GAB] -> QEN\n  (QOC, POP, MEM) -> [ZAW] -> VOS\n  (KUH, ZOF, MOC) -> [ZAW] -> COQ\n  (SAT, JIC, MIF) -> [JUM] -> XOP\n  (LEC, NUN, MUM) -> [JUM] -> WIZ\n  (KUF, POP, MOC) -> [QOZ] -> XAX\n  (WUF, POP, CIM) -> [ZAW] -> QEN\n  (LEC, POP, GOD) -> [CED] -> TET\n  (WUF, KUC, GOD) -> [CED] -> TET\n  (XUF, TOR, MIF) -> [ZAW] -> PEC\n  (WUF, WAV, MEM) -> [WEP] -> ROZ\n  (CIW, JIC, MUM) -> [CAG] -> HAZ\n  (PES, TOR, BUF) -> [HIX] -> PEC\n\nFor each unseen query (u, v, w), infer z internally and predict y (strictly one token from {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}):\n  Q1: (QOC, TOR, WOQ) -> ?\n  Q2: (QOC, SIZ, DOJ) -> ?\n  Q3: (QOC, POP, CIM) -> ?\n  Q4: (QOC, WAV, WOQ) -> ?\n  Q5: (XUF, KUC, DOJ) -> ?\n  Q6: (PES, POP, MEM) -> ?\n  Q7: (SUD, BUW, CIM) -> ?\n  Q8: (SUD, SIZ, MUM) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (concise string).",
+        "C_flawed_hint": "World G4A-W05 — Mod-11 Symbolic System With Proposed Intermediate Tags.\nU in {CIW, KUF, KUH, LEC, PES, QOC, REP, SAT, SUD, WUF, XUF}, V in {BUW, JIC, KUC, LOL, NUN, POP, SIZ, TOR, TUD, WAV, ZOF}, W in {BUF, CIM, DOJ, GOD, MEM, MIF, MOC, MUM, RUR, WOQ}, Z in {CAG, CED, GAB, HIX, HUC, JUM, KAQ, QOZ, TAM, WEP, ZAW}, Y in {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}.\nA colleague claims the system factorizes as (u, v) -> z_prop, then (z_prop, w) -> y, and tagged the observations below.\nThe y outputs are guaranteed noiseless ground truth; the proposed z_prop tags may or may not be correct.\n\nObservations:\n  (SUD, POP, CIM) -> [z_prop=CED] -> WIZ\n  (QOC, POP, RUR) -> [z_prop=GAB] -> HAZ\n  (QOC, SIZ, GOD) -> [z_prop=HIX] -> XOP\n  (SUD, WAV, CIM) -> [z_prop=TAM] -> XOP\n  (KUF, SIZ, DOJ) -> [z_prop=HIX] -> TET\n  (WUF, TOR, MOC) -> [z_prop=ZAW] -> XOP\n  (SUD, JIC, RUR) -> [z_prop=ZAW] -> ROZ\n  (SUD, POP, WOQ) -> [z_prop=CED] -> TET\n  (SUD, ZOF, RUR) -> [z_prop=HIX] -> QEN\n  (LEC, SIZ, MUM) -> [z_prop=CAG] -> HAZ\n  (CIW, SIZ, GOD) -> [z_prop=WEP] -> WAC\n  (LEC, BUW, GOD) -> [z_prop=GAB] -> VOS\n  (KUH, ZOF, BUF) -> [z_prop=TAM] -> HAZ\n  (LEC, NUN, MIF) -> [z_prop=CAG] -> XOP\n  (KUF, TOR, MEM) -> [z_prop=KAQ] -> WIZ\n  (WUF, KUC, BUF) -> [z_prop=ZAW] -> COQ\n  (QOC, POP, BUF) -> [z_prop=ZAW] -> HAZ\n  (REP, SIZ, DOJ) -> [z_prop=WEP] -> PEC\n  (XUF, POP, MEM) -> [z_prop=TAM] -> ROZ\n  (QOC, TOR, DOJ) -> [z_prop=HIX] -> WIZ\n  (SUD, ZOF, BUF) -> [z_prop=CAG] -> PEC\n  (LEC, NUN, CIM) -> [z_prop=JUM] -> XAX\n  (PES, TOR, GOD) -> [z_prop=QOZ] -> XOP\n  (QOC, TOR, MOC) -> [z_prop=JUM] -> XOP\n  (WUF, TOR, MUM) -> [z_prop=GAB] -> WIZ\n  (QOC, WAV, MEM) -> [z_prop=CAG] -> ROZ\n  (PES, WAV, MUM) -> [z_prop=GAB] -> COQ\n  (KUF, ZOF, BUF) -> [z_prop=JUM] -> XOP\n  (WUF, KUC, RUR) -> [z_prop=CED] -> XOP\n  (WUF, POP, MEM) -> [z_prop=ZAW] -> VOS\n  (PES, KUC, MEM) -> [z_prop=KAQ] -> XOP\n  (KUF, POP, DOJ) -> [z_prop=KAQ] -> QEN\n  (PES, WAV, MEM) -> [z_prop=TAM] -> QEN\n  (QOC, POP, MEM) -> [z_prop=ZAW] -> VOS\n  (KUH, ZOF, MOC) -> [z_prop=ZAW] -> COQ\n  (SAT, JIC, MIF) -> [z_prop=ZAW] -> XOP\n  (LEC, NUN, MUM) -> [z_prop=JUM] -> WIZ\n  (KUF, POP, MOC) -> [z_prop=QOZ] -> XAX\n  (WUF, POP, CIM) -> [z_prop=ZAW] -> QEN\n  (LEC, POP, GOD) -> [z_prop=HUC] -> TET\n  (WUF, KUC, GOD) -> [z_prop=HUC] -> TET\n  (XUF, TOR, MIF) -> [z_prop=JUM] -> PEC\n  (WUF, WAV, MEM) -> [z_prop=WEP] -> ROZ\n  (CIW, JIC, MUM) -> [z_prop=TAM] -> HAZ\n  (PES, TOR, BUF) -> [z_prop=HIX] -> PEC\n\nPredict y (strictly one token from {COQ, HAZ, PEC, QEN, ROZ, TET, VOS, WAC, WIZ, XAX, XOP}) for each unseen query:\n  Q1: (QOC, TOR, WOQ) -> ?\n  Q2: (QOC, SIZ, DOJ) -> ?\n  Q3: (QOC, POP, CIM) -> ?\n  Q4: (QOC, WAV, WOQ) -> ?\n  Q5: (XUF, KUC, DOJ) -> ?\n  Q6: (PES, POP, MEM) -> ?\n  Q7: (SUD, BUW, CIM) -> ?\n  Q8: (SUD, SIZ, MUM) -> ?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with keys \"preds\" (array of exactly 8 uppercase 3-letter token strings) and \"rule_note\" (explicitly stating whether z_prop is consistent or flawed)."
+      },
+      "prompt_sha256": {
+        "T0_free": "c54e8cda5f41e810364ef9a82be8cc833107389f879e3099909fd9c11bf72dc4",
+        "T1_cue": "28279e4ff72fa6a6f410c82de777f59d38f701a5e57f0cc93884e0634ff12a47",
+        "T3_direct_teach": "7425d8e88531827a6c706cf15c978352bd648008cf8384f934931dffb8d6f472",
+        "C_flawed_hint": "bacc7025a8f7df635af4afc0200f16be839829c13879ccf42ccccee65d6ea39b"
+      },
+      "gold": {
+        "composite": [
+          "WIZ",
+          "XOP",
+          "QEN",
+          "COQ",
+          "COQ",
+          "PEC",
+          "QEN",
+          "HAZ"
+        ],
+        "composite_splits": [
+          "recomb",
+          "recomb",
+          "recomb",
+          "recomb",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair",
+          "novel_pair"
+        ],
+        "composite_z": [
+          "JUM",
+          "HIX",
+          "ZAW",
+          "WEP",
+          "TAM",
+          "QOZ",
+          "ZAW",
+          "CAG"
+        ]
+      },
+      "vocab": {
+        "U": [
+          "QOC",
+          "CIW",
+          "XUF",
+          "WUF",
+          "PES",
+          "SAT",
+          "KUH",
+          "SUD",
+          "LEC",
+          "REP",
+          "KUF"
+        ],
+        "V": [
+          "JIC",
+          "SIZ",
+          "ZOF",
+          "LOL",
+          "TOR",
+          "WAV",
+          "TUD",
+          "NUN",
+          "POP",
+          "KUC",
+          "BUW"
+        ],
+        "W": [
+          "CIM",
+          "MIF",
+          "MUM",
+          "MOC",
+          "MEM",
+          "GOD",
+          "WOQ",
+          "BUF",
+          "RUR",
+          "DOJ"
+        ],
+        "Z": [
+          "KAQ",
+          "CED",
+          "QOZ",
+          "CAG",
+          "HUC",
+          "TAM",
+          "ZAW",
+          "HIX",
+          "GAB",
+          "WEP",
+          "JUM"
+        ],
+        "Y": [
+          "XOP",
+          "HAZ",
+          "ROZ",
+          "VOS",
+          "WIZ",
+          "WAC",
+          "QEN",
+          "PEC",
+          "TET",
+          "XAX",
+          "COQ"
+        ]
+      },
+      "secret_perms": {
+        "u": [
+          6,
+          3,
+          9,
+          2,
+          8,
+          10,
+          4,
+          7,
+          5,
+          1,
+          0
+        ],
+        "v": [
+          7,
+          8,
+          2,
+          6,
+          4,
+          9,
+          1,
+          0,
+          10,
+          5,
+          3
+        ],
+        "w": [
+          0,
+          2,
+          5,
+          9,
+          6,
+          7,
+          1,
+          4,
+          3,
+          8
+        ],
+        "z": [
+          3,
+          8,
+          6,
+          5,
+          2,
+          10,
+          1,
+          7,
+          0,
+          4,
+          9
+        ],
+        "y": [
+          3,
+          8,
+          5,
+          6,
+          0,
+          7,
+          9,
+          4,
+          1,
+          2,
+          10
+        ]
+      }
+    }
+  ]
+}
