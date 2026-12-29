@@ -1,0 +1,636 @@
+{
+  "meta": {
+    "n_runs": 4000,
+    "n_steps": 40,
+    "alpha": 0.05,
+    "threshold": 20.0,
+    "ks": [
+      2,
+      4,
+      17,
+      59
+    ],
+    "eps_list": [
+      0.0,
+      0.05,
+      0.15,
+      0.3
+    ],
+    "elapsed_s": 0.69,
+    "numpy_version": "2.5.5"
+  },
+  "exact_rational_verification": {
+    "exact_checks_passed": 60,
+    "max_exact_null_expectation": "1",
+    "max_robust_null_expectation": "1",
+    "wall_formula": "D_KL(q* || b*) = log(1 + eps)"
+  },
+  "grid_results": {
+    "K=2|eps=0.00": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.3085,
+        "naive_evalue_rate": 0.0177,
+        "robust_evalue_rate": 0.0177,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.3015,
+        "naive_evalue_rate": 0.0393,
+        "robust_evalue_rate": 0.0393,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.291,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 0.9978,
+        "robust_evalue_rate": 0.9978,
+        "kl_true_vs_unif": 0.3681,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": 0.3681
+      }
+    },
+    "K=2|eps=0.05": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.2903,
+        "naive_evalue_rate": 0.0168,
+        "robust_evalue_rate": 0.0015,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.2898,
+        "naive_evalue_rate": 0.038,
+        "robust_evalue_rate": 0.0217,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.3623,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0013,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 0.9988,
+        "robust_evalue_rate": 0.9952,
+        "kl_true_vs_unif": 0.3681,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": 0.3193
+      }
+    },
+    "K=2|eps=0.15": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.2913,
+        "naive_evalue_rate": 0.0182,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.279,
+        "naive_evalue_rate": 0.0375,
+        "robust_evalue_rate": 0.019,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.5513,
+        "naive_evalue_rate": 0.004,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0113,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 0.9988,
+        "robust_evalue_rate": 0.962,
+        "kl_true_vs_unif": 0.3681,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": 0.2283
+      }
+    },
+    "K=2|eps=0.30": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.2988,
+        "naive_evalue_rate": 0.0143,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.2878,
+        "naive_evalue_rate": 0.0403,
+        "robust_evalue_rate": 0.0035,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.8103,
+        "naive_evalue_rate": 0.368,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0457,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 0.998,
+        "robust_evalue_rate": 0.7875,
+        "kl_true_vs_unif": 0.3681,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": 0.1057
+      }
+    },
+    "K=4|eps=0.00": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.2963,
+        "naive_evalue_rate": 0.0385,
+        "robust_evalue_rate": 0.0385,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.2895,
+        "naive_evalue_rate": 0.0425,
+        "robust_evalue_rate": 0.0425,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.2968,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 1.0,
+        "kl_true_vs_unif": 0.9514,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": 0.9514
+      }
+    },
+    "K=4|eps=0.05": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.2913,
+        "naive_evalue_rate": 0.0333,
+        "robust_evalue_rate": 0.0203,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.2865,
+        "naive_evalue_rate": 0.0345,
+        "robust_evalue_rate": 0.0288,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.3285,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0004,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 1.0,
+        "kl_true_vs_unif": 0.9514,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": 0.9026
+      }
+    },
+    "K=4|eps=0.15": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.2885,
+        "naive_evalue_rate": 0.0403,
+        "robust_evalue_rate": 0.0143,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.2895,
+        "naive_evalue_rate": 0.0343,
+        "robust_evalue_rate": 0.0097,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.429,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0036,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 1.0,
+        "kl_true_vs_unif": 0.9514,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": 0.8116
+      }
+    },
+    "K=4|eps=0.30": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.2958,
+        "naive_evalue_rate": 0.0312,
+        "robust_evalue_rate": 0.003,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.2915,
+        "naive_evalue_rate": 0.035,
+        "robust_evalue_rate": 0.0045,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.5693,
+        "naive_evalue_rate": 0.0262,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0142,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 0.9998,
+        "kl_true_vs_unif": 0.9514,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": 0.689
+      }
+    },
+    "K=17|eps=0.00": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.054,
+        "naive_evalue_rate": 0.0145,
+        "robust_evalue_rate": 0.0145,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0545,
+        "naive_evalue_rate": 0.0305,
+        "robust_evalue_rate": 0.0305,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.061,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 0.9998,
+        "naive_evalue_rate": 0.9992,
+        "robust_evalue_rate": 0.9992,
+        "kl_true_vs_unif": 0.7538,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": 0.7538
+      }
+    },
+    "K=17|eps=0.05": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.052,
+        "naive_evalue_rate": 0.0152,
+        "robust_evalue_rate": 0.0138,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0495,
+        "naive_evalue_rate": 0.0238,
+        "robust_evalue_rate": 0.017,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.063,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0001,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 0.999,
+        "robust_evalue_rate": 0.9988,
+        "kl_true_vs_unif": 0.7538,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": 0.705
+      }
+    },
+    "K=17|eps=0.15": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.052,
+        "naive_evalue_rate": 0.0145,
+        "robust_evalue_rate": 0.0138,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0493,
+        "naive_evalue_rate": 0.0253,
+        "robust_evalue_rate": 0.0073,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.073,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0007,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 0.9998,
+        "robust_evalue_rate": 0.999,
+        "kl_true_vs_unif": 0.7538,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": 0.614
+      }
+    },
+    "K=17|eps=0.30": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.054,
+        "naive_evalue_rate": 0.0132,
+        "robust_evalue_rate": 0.0103,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0568,
+        "naive_evalue_rate": 0.0272,
+        "robust_evalue_rate": 0.0053,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.105,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0026,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 0.9908,
+        "kl_true_vs_unif": 0.7538,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": 0.4914
+      }
+    },
+    "K=59|eps=0.00": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.0147,
+        "naive_evalue_rate": 0.0192,
+        "robust_evalue_rate": 0.0192,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0132,
+        "naive_evalue_rate": 0.0255,
+        "robust_evalue_rate": 0.0255,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.0135,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 1.0,
+        "kl_true_vs_unif": 1.3542,
+        "log_1_plus_eps": 0.0,
+        "expected_rob_drift": 1.3542
+      }
+    },
+    "K=59|eps=0.05": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.018,
+        "naive_evalue_rate": 0.0243,
+        "robust_evalue_rate": 0.0225,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0168,
+        "naive_evalue_rate": 0.0262,
+        "robust_evalue_rate": 0.0075,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.015,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 1.0,
+        "kl_true_vs_unif": 1.3542,
+        "log_1_plus_eps": 0.0488,
+        "expected_rob_drift": 1.3054
+      }
+    },
+    "K=59|eps=0.15": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.0168,
+        "naive_evalue_rate": 0.0245,
+        "robust_evalue_rate": 0.0227,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0147,
+        "naive_evalue_rate": 0.0255,
+        "robust_evalue_rate": 0.0055,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.017,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0002,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 1.0,
+        "kl_true_vs_unif": 1.3542,
+        "log_1_plus_eps": 0.1398,
+        "expected_rob_drift": 1.2144
+      }
+    },
+    "K=59|eps=0.30": {
+      "calibrated_null": {
+        "naive_acc_rate": 0.0135,
+        "naive_evalue_rate": 0.0213,
+        "robust_evalue_rate": 0.0182,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "cherrypick_null": {
+        "naive_acc_rate": 0.0132,
+        "naive_evalue_rate": 0.027,
+        "robust_evalue_rate": 0.005,
+        "kl_true_vs_unif": 0.0,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "adversarial_underest": {
+        "naive_acc_rate": 0.0272,
+        "naive_evalue_rate": 0.0,
+        "robust_evalue_rate": 0.0,
+        "kl_true_vs_unif": 0.0007,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": null
+      },
+      "genuine_skill": {
+        "naive_acc_rate": 1.0,
+        "naive_evalue_rate": 1.0,
+        "robust_evalue_rate": 1.0,
+        "kl_true_vs_unif": 1.3542,
+        "log_1_plus_eps": 0.2624,
+        "expected_rob_drift": 1.0918
+      }
+    }
+  },
+  "k17_mild_skill_wall_sweep": {
+    "p0": 0.25,
+    "kl_true_vs_unif": 0.1914,
+    "theoretical_eps_wall": 0.211,
+    "sweep": {
+      "eps=0.00": {
+        "power": 0.9042,
+        "drift": 0.1914
+      },
+      "eps=0.20": {
+        "power": 0.49,
+        "drift": 0.0091
+      },
+      "eps=0.50": {
+        "power": 0.0895,
+        "drift": -0.214
+      },
+      "eps=0.80": {
+        "power": 0.0152,
+        "drift": -0.3964
+      },
+      "eps=1.00": {
+        "power": 0.009,
+        "drift": -0.5017
+      },
+      "eps=1.50": {
+        "power": 0.0008,
+        "drift": -0.7249
+      }
+    }
+  },
+  "additive_error_blowup_delta_005": {
+    "K=2": {
+      "delta": 0.05,
+      "induced_ratio_1_plus_Kdelta": 1.1,
+      "kl_adv_vs_unif": 0.005,
+      "naive_evalue_fpr": 0.0,
+      "ratio_deflated_robust_fpr": 0.0
+    },
+    "K=4": {
+      "delta": 0.05,
+      "induced_ratio_1_plus_Kdelta": 1.2,
+      "kl_adv_vs_unif": 0.0064,
+      "naive_evalue_fpr": 0.0,
+      "ratio_deflated_robust_fpr": 0.0
+    },
+    "K=17": {
+      "delta": 0.05,
+      "induced_ratio_1_plus_Kdelta": 1.85,
+      "kl_adv_vs_unif": 0.0183,
+      "naive_evalue_fpr": 0.081,
+      "ratio_deflated_robust_fpr": 0.0
+    },
+    "K=59": {
+      "delta": 0.05,
+      "induced_ratio_1_plus_Kdelta": 3.95,
+      "kl_adv_vs_unif": 0.0433,
+      "naive_evalue_fpr": 0.324,
+      "ratio_deflated_robust_fpr": 0.0
+    }
+  }
+}
+MULTICLASS_EVALUE_MARTINGALE_DONE
