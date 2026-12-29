@@ -1,0 +1,18 @@
+{
+ "utc": "2026-12-29T20:03:57.385780+00:00",
+ "note": "After X round two, before X assignment. Only 2025-12-01 metadata pilot and public directory listings. No test-day files obtained yet.",
+ "sha256": {
+  "seasons.zh.md": "b032b617e896c255a1ecc7660cc927a83eebcc7f3efa8a76e0a0912c17b41428",
+  "schedule.json": "12d167813be882f47e44150dbd390c0599f704707a67359c862237b7726d4c01",
+  "instruments.py": "fe0f4fb4691793b7d99826235215bbd6a04bf198573fd29fff83883f9f3bf1b6",
+  "instruments.json": "57f53420938b641f39105be656dfa6436e904a0135aafc7a641a7b6c4a367dec",
+  "supply.py": "be803445bd7a7ffa1a34de7925a06eead58149f334faf86a714c4fa1add936a4",
+  "direction.py": "e845cf58ed4376c93bc766d380d2e7c2f722050d7f1b45447b077a480e9d6635",
+  "expectations.py": "b5a0ec595833514c98f4ef3911a9efccc4512cffbaa3900756c09c86a897d91f",
+  "anchor.py": "4c241ac6cda2347b284d2e64e674b2d53825d42aeaccfc5d0a962d185aa3b3f6",
+  "frozen.json": "a844ab7adb3bac6a6726803efb9f8a75af8fa16e40f8843b9d06b579da12bfde",
+  "check-notes.json": "48511eb11b20298907b1044167026f076bc345b7fed141819c0d9d614e1ca85d",
+  "scores-initial.csv": "9b4a351fc9141fea67e9b5ef2072168ec0827602a3d180c9fc0f04a286a0b950",
+  "metrics-original.csv": "ff6992373143f1ddcc804ffafc97c386327f5a0962db7e7bde01d0f206ebdb19"
+ }
+}

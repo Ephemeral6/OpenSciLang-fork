@@ -1,0 +1,16 @@
+{
+ "utc": "2026-12-29T20:32:05.434799+00:00",
+ "note": "Fourth programs received. D2 and U2 not yet collected.",
+ "sha256": {
+  "post.py": "ab7fc4dd12cc9baf2ef2e83d9270eec6739c008504aca5804767fc9f603328f0",
+  "post.zh.md": "46d55b390d435fe3328b8ba1930b444463a7bd2a8eca227cc1ab6bafb9d37955"
+ },
+ "parent": {
+  "X1_m4.py": "3171040ff037b13ebd64f8b97d47bb373f57d9ce2747e91ffc1054f9a378b6c9",
+  "X2_m4.py": "42f858dcfb106e97560cf152acc6d093037ebd74f2b8ecacd5908e6aee7fa4c8",
+  "X3_m4.py": "9866e91caaa6ed04edb0622418d3852cc7ebdc7113280fe3334416c6d724e055",
+  "X4_m4.py": "9de5f2c692b3de00147ac85bb4d26beba8ba0f9139bec81a15943ef132290729",
+  "X5_m4.py": "cf7f8fd1f3a7beca0438cac7b1b180064db7c22d0c91b5124797ca8798df2760",
+  "X6_m4.py": "6ab74ac893120fd1c0bab2e49ab3d317a4ab52f55d767158499d73433db77f16"
+ }
+}

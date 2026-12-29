@@ -1,0 +1,31 @@
+{
+ "kind": "bridge",
+ "begin": "2026-12-29 20:32:18 UTC",
+ "end": "2026-12-29 20:32:28 UTC",
+ "urls": [
+  [
+   "https://services.swpc.noaa.gov/json/goes/primary/magnetometers-1-day.json",
+   "primary-bridge-source.json"
+  ],
+  [
+   "https://services.swpc.noaa.gov/json/goes/secondary/magnetometers-1-day.json",
+   "secondary-bridge-source.json"
+  ]
+ ],
+ "files": {
+  "primary": {
+   "digest": "a3e138018222ee26d6dc6676e8ce934e206238aab851ee7bf364c5f55511762e",
+   "rows": 1438,
+   "first": "2026-12-28T20:32:00Z",
+   "last": "2026-12-29T20:29:00Z",
+   "unique": 1438
+  },
+  "secondary": {
+   "digest": "05283f725a084c75ffd1bf2d147ae89ab1aec362b41ddeabd554a13021277bdc",
+   "rows": 1438,
+   "first": "2026-12-28T20:33:00Z",
+   "last": "2026-12-29T20:30:00Z",
+   "unique": 1438
+  }
+ }
+}
