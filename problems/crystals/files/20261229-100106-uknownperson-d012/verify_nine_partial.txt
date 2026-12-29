@@ -1,0 +1,52 @@
+=== 1. Window conversions ===
+arccos(B=0.530)  = 57.9945451722 deg
+arccos(A=0.469)  = 62.0305960668 deg
+arccos(C=-0.104) = 95.9695553502 deg
+cos(58) = 0.529919264233, cos(62) = 0.469471562786, cos(96) = -0.104528463268
+
+=== 2. Nine-point integer example ===
+pairs=36 near=13 far=23 out_of_window=0
+near_angle_range=[58.077474, 58.797650] deg, min_far_angle=96.427723 deg
+
+=== 3. Ten-point counterexamples ===
+A10: near/far=21/24, min_near=57.21262741, max_near=62.92026293, min_far=111.26126625, viol_[58,62]U[96,180]=20
+B10: near/far=21/24, min_near=60.05241038, max_near=62.97549176, min_far=108.34143134, viol_[58,62]U[96,180]=11
+C10: near/far=19/26, min_near=57.87870032, max_near=61.99995132, min_far=96.00004876, viol_[58,62]U[96,180]=13
+D10: near/far=19/26, min_near=58.00004950, max_near=62.53619751, min_far=96.00004379, viol_[58,62]U[96,180]=7
+E10: near/far=19/26, min_near=58.00004245, max_near=61.99995400, min_far=95.24666577, viol_[58,62]U[96,180]=1
+Icosahedron: n=12, Z[phi] dots={(0, 1): 30, (0, -1): 30, (-2, -1): 6}, beta=63.4349488 deg
+
+=== 4. Cubic lemma (Section 2) ===
+F(B) = 1114407/4000 = 278.60175000 (< 279: True)
+F(1) = 891
+10*F(1) + 20*279 = 14490 < 100*(16+425/3) = 47300/3 (~15766.6667): True
+Algebraic sign on [-1, C]: 10*C + 1 = -1/25 < 0, (5t+4)^2 >= 0 => F(t) <= 0 everywhere on [-1, C]
+
+=== 5. Azimuth-difference bounds (Section 1) ===
+tu-v <= B^2-A = -1881/10000 < 0 (guarantees monotonicity in u, v)
+near z in [66.580137, 74.836345] deg subset (66.5, 75)
+far  z >= 114.539083 deg > 114.5
+
+=== 6. Section 3 small lemmas ===
+2*(1+C) = 224/125 (1.792000) < 4*A = 469/250 (1.876000): True
+
+=== 7. Section 4 two-endpoint estimate ===
+1 - 4B^2/(1+A) = 0.23512594 > 0.235: True
+1 - 4A^2/(1+B) = 0.42493856 < 0.425: True
+s0^2 = 0.717409 < 1-B^2 = 0.719100: True
+sin(47) = 0.73135370 < 0.732: True
+cos(47) = 0.68199836 > 0.6819: True
+Z(0.235) = 0.16366131 <= 0.164: True
+Z(0.425) = 0.54643574 <= 0.547: True
+Z0_cap^2 = 0.026896 <= P0 = 0.027000: True
+Z1_cap^2 = 0.299209 <= P1 = 0.300000: True
+slope(Q) = -119/95 (claimed -119/95: True)
+lead coeff of (1-a^2-T^2) = -1.391548 < 0 (concave)
+lead coeff of (1-a^2-P-Q^2) = -2.569086 < 0 (concave)
+1-a^2-P-Q^2 endpoints: at 0.235 -> 0.00001100, at 0.425 -> 0.00097500 (both > 0)
+bracket max 2*0.425^2 - 1 + 0.300 = -0.338750 < 0
+lead coeff of E(t) = 2*(B - s0*119/95) = -1.06195789 < 0 (concave, min at endpoints)
+E(0.235) = -642383/6250000 = -0.1027812800 (> C=-0.104: True)
+E(0.425) = 77653/2000000 = 0.0388265000 (> C=-0.104: True)
+
+all independent checks passed
