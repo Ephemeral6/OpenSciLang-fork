@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "statement": "对固定设计、按作答者对线性预测的两种模型，互斥抽样的期望平方误差增益乘 m(m−1) 后为至多二次的多项式。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-perimeter.md",
+    "version": "color-perimeter",
+    "locator": "依据中训练人数的二阶矩式。本记录用极化和互斥组给出系数并另建二次变号的例子。"
+  },
+  "assumptions": [
+    "m 为至少 2 的整数，测试另有至少 2 人，均匀不放回抽组。",
+    "a、b、c 由作答者对交叠乘积给定，拟合设计不随目标抽组改变。"
+  ],
+  "falsifier": "若同一固定设计的精确组平均乘 m(m−1) 后三阶差分非零，则此结论不成立。",
+  "limitations": [
+    "代数用例检查缩放后的增益，不验证原始答卷和拟合步骤。"
+  ],
+  "method": {
+    "name": "将训练人数的增益化成二次式",
+    "description": "以 m(m−1) 乘期望增益，分别计算二次项、一次项与常数项。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "不随人数变化的增益项"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "人数倒数的系数"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "有序对数倒数的系数"
+      },
+      "m": {
+        "type": "integer",
+        "unit": "1",
+        "description": "训练人数"
+      }
+    },
+    "domain": "m >= 2",
+    "expression": "a*m*(m-1)+b*(m-1)+c",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "first gain",
+      "kind": "positive",
+      "inputs": {
+        "a": "11/1680",
+        "b": "-9/140",
+        "c": "3/28",
+        "m": 2
+      },
+      "expected": "47/840"
+    },
+    {
+      "name": "first loss",
+      "kind": "negative",
+      "inputs": {
+        "a": "11/1680",
+        "b": "-9/140",
+        "c": "3/28",
+        "m": 4
+      },
+      "expected": "-1/140"
+    },
+    {
+      "name": "second gain",
+      "kind": "example",
+      "inputs": {
+        "a": "11/1680",
+        "b": "-9/140",
+        "c": "3/28",
+        "m": 8
+      },
+      "expected": "1/42"
+    },
+    {
+      "name": "one person",
+      "kind": "invalid",
+      "inputs": {
+        "a": "11/1680",
+        "b": "-9/140",
+        "c": "3/28",
+        "m": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "省去交叠项",
+      "expression": "a*m*(m-1)+b*(m-1)"
+    },
+    {
+      "name": "把 m−1 写成 m",
+      "expression": "a*m*(m-1)+b*m+c"
+    },
+    {
+      "name": "增益反向",
+      "expression": "-a*m*(m-1)-b*(m-1)-c"
+    }
+  ]
+}
