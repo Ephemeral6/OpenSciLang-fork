@@ -1,0 +1,52 @@
+﻿=== 0. FILE SHA-256 ===
+  GPTCast-1.0.0.tar.gz: 3682162 bytes sha256=5e84ba45ea36e986c1e39acae475afb5e8d66f14f76dbefab7fead5798c04682
+  gmd-18-5351-2025.xml: 164837 bytes sha256=1be5c53f3893a52ff7a7fa0df876b48509bfb53ec4d855b46b6473de8f784fbd
+  miarad_test.csv: 812446 bytes sha256=7f7257e441ef9b5d6f53ef86da568411aa1742c8bca35479620f7dd9f19464ad
+  miarad_training.csv: 4455802 bytes sha256=86f846274c4a9c6a3bff82a28613fcea955f847298490f8190654ef1c14e3109
+
+=== 1. VQGAN CONFIGS, CODEBOOK ENTRIES vs PARAMS, AND LOSS WEIGHTS ===
+  vaeganvq.yaml: n_embed=1024? True embed_dim=4? True
+  vaeganvq_mae.yaml: ['embed_dim: 4', 'pixel_loss: l1']
+  vaeganvq_mwae.yaml: ['embed_dim: 8', 'pixel_loss: mwae', 'pixelloss_weight: 10.0', 'perceptual_weight: 0.1']
+  AdversarialVQLoss defaults (discriminator.py): pixelloss_weight=1.0, pixel_loss=l1, perceptual_weight=1.0
+  Codebook check: n_embed=1,024 entries in BOTH; embedding params = 1024x4=4,096 (MAE) vs 1024x8=8,192 (MWAE)
+  Pixel/LPIPS weight ratio: 1.0/1.0 = 1.0 (MAE) vs 10.0/0.1 = 100.0 (MWAE) -> 100x shift
+
+=== 2. COMPRESSION RATIO, GPTCAST TRANSFORMER PARAMS & auto_pad ===
+  Sect. 2.1 linear ratio: (192*192*601)/(12*12*1024) = 150.2500x
+  Bit-length ratio: (192*192*log2(601))/(12*12*10) = 236.3193x
+  gptcast_8 (B=512): pos_emb=524,288, transformer=304,932,864 (bias=True in qkv/proj/fc1/fc2)
+  gptcast_16 (B=2048): pos_emb=2,097,152, transformer=306,505,728 (bias=True in qkv/proj/fc1/fc2)
+  Delta pos_emb (2048-512)*1024 = 1,572,864
+  vaegan.py L241: pad = (ps - input.shape[-2] % ps, ps - input.shape[-1] % ps)
+  256x256 with auto_pad=True, ps=16 -> 272x272, tokens 289 vs 256 (+12.9%)
+
+=== 3. DATASET CSV AUDIT (miarad_training.csv & miarad_test.csv) ===
+  TRAIN: seq=688, steps=157,393, <36 steps=47 (min=25), leap=355 {'2016-02-29': 288, '2020-02-29': 67}
+  TEST:  seq=45, steps=21,871, <36 steps=1 (min=32), leap=0 {}
+  Train/Test overlapping dates: 16, min timestamp gap=10.0 min
+  6-yr frames: no-leap=630,720 (disc 71.58%), with-leap=631,296 (disc 71.60%)
+  MiaradN synthetic zeros: 4,816 (3.06% of train steps)
+  miarad_datamodule.py frame-level random_split([0.95, 0.05]): True
+  Valid 8-step windows=152,577; expected overlap >=1 frame=100.000000%, target t+7=99.5253%
+
+=== 4. SAL COMPRESSION & SAVED NOTEBOOKS (FTS COUNT, LINDA KL & ATTRITION) ===
+  SAL 40->50 dBZ: A_dBZ=0.2222, A_R=1.2333, compression=5.55x
+  SAL 45->55 dBZ: A_dBZ=0.2000, A_R=1.2333, compression=6.17x
+  SAL 50->55 dBZ: A_dBZ=0.0952, A_R=0.6900, compression=7.25x
+  SAL computed on 0-60 dBZ before Z-R conversion: True
+  LINDA lt=  15: n_pixels=11,282,226, D_KL(U||Q)=0.042544 (round3=0.043)
+  LINDA lt=  30: n_pixels=9,952,236, D_KL(U||Q)=0.045136 (round3=0.045)
+  LINDA lt=  60: n_pixels=7,159,692, D_KL(U||Q)=0.032169 (round3=0.032)
+  LINDA lt=  90: n_pixels=4,447,761, D_KL(U||Q)=0.021322 (round3=0.021)
+  LINDA lt= 120: n_pixels=2,191,118, D_KL(U||Q)=0.015147 (round3=0.015)
+  LINDA attrition 15m/120m = 5.149x
+  LINDA pooled Overall D_KL(U||Q) = 0.035747 (round3=0.036)
+  LINDA equal-weighted distribution D_KL(U||Q_eq) = 0.029785 (round3=0.030)
+  LINDA arithmetic mean KL across 5 lead times = 0.031264 (round3=0.031)
+  verification_rank_hist_plot.ipynb +1 rank tick shift lines: 3
+  XML mentions 'does not affect the number of parameters': True
+  XML mentions 'lower ranks': True
+  XML mentions '200 forecasts': True
+
+=== DONE ===
