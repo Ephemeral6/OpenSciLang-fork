@@ -174,6 +174,7 @@ python -B plot.py out origins.png
 - [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](color-perimeter.zh.md)
 - [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](color-panel-noise.zh.md)
 - [五人训练时有 57 种语言的两项颜色预测都改善，换遍可行人数后仍都改善的有 26 种](color-training-sizes.zh.md)
+- [在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%](color-one-split.zh.md)
 
 ## 参与
 

@@ -60442,5 +60442,48 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-112542-uknownperson-2c92.md"
+ },
+ {
+  "id": "color-one-split",
+  "problem": "color-categories",
+  "title": "在 79 种语言中，抽五人训练另五人测试，两项颜色预测同时改善的概率平均为 60.56%",
+  "titles": {
+   "en": "Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-112827",
+  "up": "color-training-sizes",
+  "uses": [
+   "color-training-sizes",
+   "color-perimeter",
+   "color-unseen-wcs",
+   "color-unseen-pairs",
+   "color-panel-noise",
+   "color-region-holdout"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 19,
+  "files": [
+   "audit.csv",
+   "census.csv",
+   "census.py",
+   "claim.json",
+   "findings.csv",
+   "paired.png",
+   "paired.py",
+   "plot.py",
+   "review.py",
+   "splits.csv",
+   "summary.csv",
+   "summary.py",
+   "thresholds.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-one-split.md"
  }
 ]

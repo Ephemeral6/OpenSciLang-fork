@@ -142,6 +142,12 @@ With fixed designs and linear prediction on speaker pairs, the expected squared 
 
 Results cited directly or indirectly still awaiting complete verification: 18.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](color-one-split.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 11:28 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
