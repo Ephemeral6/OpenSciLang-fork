@@ -1,0 +1,29 @@
+Parsed 7 oasis tables from hess-30-2973-2026.xml
+
+[1] Table 1 texture sums & Monahans-6-ENE sign flip
+  Monahans-6-ENE: lat=31.62, printed_lon=102.81, sign-flip dist=12483.8 km
+  sites=20, non-100 texture sums=0
+
+[2] Eqs. (7) & (13) tanh + 1/N weight-ratio upper bounds
+  N=6:  exp(2/6)  = 1.3956
+  N=11: exp(2/11) = 1.1994
+
+[3] Table 2 depth-flattening CVs & 0.20 m comparison
+  Table 2 depths: [0.05, 0.1, 0.2, 0.5, 1.0]
+  KG-NLNN  pop CV (1d, 3d, 7d): [0.54, 0.4, 0.62]%
+  SA-NLNN  pop CV (1d, 3d, 7d): [1.32, 1.37, 1.45]%
+  LSTM_T   pop CV (1d, 3d, 7d): [37.01, 33.83, 30.51]%
+  LSTM_I   pop CV (1d, 3d, 7d): [41.41, 39.45, 37.58]%
+  0.20 m values: {'KG-NLNN': [0.397, 0.607, 0.9], 'SA-NLNN': [0.431, 0.648, 0.947], 'LSTM_T': [0.356, 0.558, 0.844], 'LSTM_I': [0.357, 0.547, 0.787]}
+
+[4] Tables A1 & A2 van Genuchten 100x unit error & mean Ks
+  FC storage above theta_r at h=-330 cm: alpha=0.036 -> 0.08738, alpha=3.6 -> 0.00668, collapse=92.36%
+  50% drainage suction at alpha=3.6 cm^-1: -0.866 cm
+  Table A2 Ks count=100, mean=0.2447 cm/d
+
+[5] Table C1 (80 synthetic cells) winner counts
+  models parsed in Table C1: ['KG-NLNN SA PG', 'SA-NLNN', 'LSTM_T', 'LSTM_I']
+  total cells=80, winners={'KG-NLNN SA PG': 11, 'SA-NLNN': 4, 'LSTM_T': 26, 'LSTM_I': 39}
+  3d/7d/15d cells=60, winners={'KG-NLNN SA PG': 11, 'SA-NLNN': 4, 'LSTM_T': 6, 'LSTM_I': 39}
+
+ALL CHECKS COMPLETED.
