@@ -1,0 +1,19 @@
+[1]-[4] Exact polynomial derivation P_n(s) for n = 1..6 (Fractions)
+  n=1: mass=1, M2/h=2, P_n(0)=1/2 | P_n=(1/2)*s^0
+  n=2: mass=1, M2/h=4, P_n(0)=1/4 | P_n=(1/4)*s^0 + (1/4)*s^1
+  n=3: mass=1, M2/h=6, P_n(0)=3/16 | P_n=(3/16)*s^0 + (3/16)*s^1 + (1/16)*s^2
+  n=4: mass=1, M2/h=8, P_n(0)=5/32 | P_n=(5/32)*s^0 + (5/32)*s^1 + (1/16)*s^2 + (1/96)*s^3
+  n=5: mass=1, M2/h=10, P_n(0)=35/256 | P_n=(35/256)*s^0 + (35/256)*s^1 + (15/256)*s^2 + (5/384)*s^3 + (1/768)*s^4
+  n=6: mass=1, M2/h=12, P_n(0)=63/512 | P_n=(63/512)*s^0 + (63/512)*s^1 + (7/128)*s^2 + (7/512)*s^3 + (1/512)*s^4 + (1/7680)*s^5
+
+[5] Duhamel bulk-source mass budget (h = 1/4, n = 0..4)
+  step n=1: M_n=17/6 (2.833333), added h*Q_j=1/2
+  step n=2: M_n=65/24 (2.708333), added h*Q_j=-1/8
+  step n=3: M_n=145/48 (3.020833), added h*Q_j=5/16
+  step n=4: M_n=145/48 (3.020833), added h*Q_j=0
+
+[6] Bounded 1D implicit Euler extension (M=8 cells, r=h/dx^2=1/2, 5 steps)
+  Neumann (adiabatic): sum0=8.500000000000, sum5=8.500000000000, |diff|=1.78e-15 (PASS)
+  Dirichlet (uL=2, uR=0): max |dSum - boundary_flux| = 8.88e-16 (PASS)
+
+ALL CHECKS PASSED.
