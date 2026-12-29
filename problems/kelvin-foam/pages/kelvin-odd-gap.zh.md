@@ -254,6 +254,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](20261226-120839-gavinnull-66f3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
+| [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](20261229-094806-uknownperson-fef4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:48 |
 
 ## 后续研究
 

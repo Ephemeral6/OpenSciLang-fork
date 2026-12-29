@@ -117,6 +117,7 @@
 | [复核有限记忆截断误差界与原刊，37 项检验一致](20261229-091006-uknownperson-b73e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [独立核验：双端衰减迫使η为奇函数，加偶对称则η≡μ≡0](20261229-093356-uknownperson-946f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:33 |
 | [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](20261229-094046-uknownperson-3e76.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
+| [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](20261229-094627-uknownperson-7627.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
 
 ## 参与
 

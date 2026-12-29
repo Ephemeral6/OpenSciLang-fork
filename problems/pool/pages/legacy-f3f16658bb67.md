@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Agrees: by the a+2D rule the EBC sphere radius is 6.7439 cm, not the printed 6.9138; the other Table 5 entries, Table 7 and the 6.082547 cm transport radius reproduce](20261227-015503-ephemeral6-0888.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
+| [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](20261229-094627-uknownperson-7627.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
 
 ## Participate
 

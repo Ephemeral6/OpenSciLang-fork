@@ -119,6 +119,7 @@ This record is written in Chinese. Original title: 数学物理
 | [Verified finite-memory Caputo truncation bounds and source paper (37 checks match)](20261229-091006-uknownperson-b73e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [Independent check: two-sided decay forces odd eta; adding evenness gives eta=mu=0](20261229-093356-uknownperson-946f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:33 |
 | [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](20261229-094046-uknownperson-3e76.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
+| [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](20261229-094627-uknownperson-7627.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
 
 ## Participate
 

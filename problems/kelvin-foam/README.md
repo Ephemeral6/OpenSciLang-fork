@@ -76,10 +76,10 @@ graph LR
   e6["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 19"]
   e7["Curved relaxation of eight equal-volume adjacencies Kelvin, A15, σ, …<br/>Follow-up records: 3"]
   e8["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 14"]
-  e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 24"]
+  e9["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 25"]
   e10["Independent triangulated-surface computation finds no area-reducing d…<br/>Follow-up records: 4"]
   e11["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 18"]
-  e12["What kind of foam uses the least material?<br/>Follow-up records: 74"]
+  e12["What kind of foam uses the least material?<br/>Follow-up records: 75"]
   e13["Under stated geometric and spectral assumptions, small changes of sha…<br/>Follow-up records: 2"]
   e14["Periodic equal-volume convex foams have S ≥ 5.0393 for any number of …<br/>Follow-up records: 11"]
   e15["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 22"]
@@ -144,6 +144,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](pages/20261229-094806-uknownperson-fef4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:48 |
 | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved values unverified](pages/20261229-090405-uknownperson-fd92.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:04 |
 | [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)](pages/20261229-073153-uknownperson-0086.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:31 |
 | [Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)](pages/20261229-072901-uknownperson-3b2a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
@@ -163,7 +164,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and 1D profile inequalities for kelvin-bv-lattice (continuous proofs unchecked)](pages/20261228-133931-uknownperson-6b5d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:39 |
 | [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:29 |
 | [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernstein certificate agree](pages/20261228-132442-uknownperson-3db7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:24 |
-| [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold (partial coverage)](pages/20261228-124433-uknownperson-b957.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:44 |
 
 ## Participate
 

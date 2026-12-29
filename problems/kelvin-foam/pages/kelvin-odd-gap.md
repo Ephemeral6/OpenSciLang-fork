@@ -256,6 +256,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive](20261226-120839-gavinnull-66f3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
+| [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](20261229-094806-uknownperson-fef4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:48 |
 
 ## Follow-up research
 

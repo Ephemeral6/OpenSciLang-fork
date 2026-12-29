@@ -57538,6 +57538,58 @@
   "path": "problems/pool/entries/20261229-094423-uknownperson-22cf.md"
  },
  {
+  "id": "20261229-094627-uknownperson-7627",
+  "problem": "pool",
+  "title": "部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）",
+  "titles": {
+   "en": "Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-094627",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-f3f16658bb67",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_f3f16658bb67.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094627-uknownperson-7627.md"
+ },
+ {
+  "id": "20261229-094806-uknownperson-fef4",
+  "problem": "kelvin-foam",
+  "title": "部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立",
+  "titles": {
+   "en": "Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094806",
+  "up": "kelvin-double",
+  "uses": [],
+  "about": "kelvin-odd-gap",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_odd_gap_bounds.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261229-094806-uknownperson-fef4.md"
+ },
+ {
   "id": "20261229-094940-uknownperson-6695",
   "problem": "pool",
   "title": "独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本",
