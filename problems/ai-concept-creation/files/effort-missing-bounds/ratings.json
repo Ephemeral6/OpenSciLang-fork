@@ -1,0 +1,1502 @@
+{
+ "first": "2026-12-29T09:57:29+00:00",
+ "last": "2026-12-29T10:29:44+00:00",
+ "collection_seconds": [
+  [
+   18,
+   74
+  ],
+  [
+   45,
+   613
+  ]
+ ],
+ "primary_test": "withheld_due_to_missing_sessions",
+ "failed": [
+  "E7s1",
+  "E8s1",
+  "E8s3"
+ ],
+ "token_proxy": [
+  3246,
+  7367
+ ],
+ "summary": {
+  "L0": {
+   "received": 9,
+   "missing": 1,
+   "warm": {
+    "ok": 10,
+    "hits": 118,
+    "positions": 118,
+    "observed_items": 120,
+    "possible_hits": [
+     118,
+     118
+    ]
+   },
+   "check": {
+    "ok": 9,
+    "hits": 54,
+    "positions": 54,
+    "observed_items": 54,
+    "possible_hits": [
+     54,
+     60
+    ]
+   },
+   "test": {
+    "ok": 9,
+    "hits": 81,
+    "positions": 81,
+    "observed_items": 108,
+    "possible_hits": [
+     81,
+     93
+    ]
+   },
+   "program_returned": 9,
+   "program_correct": 6,
+   "by_program": 82,
+   "agreement": 107,
+   "invalid_misses": 0,
+   "valid_wrong_wire_misses": 26,
+   "valid_right_wire_misses": 1,
+   "disagreement_given_wrong": 0,
+   "correct_sessions": 5
+  },
+  "L3": {
+   "received": 10,
+   "missing": 0,
+   "warm": {
+    "ok": 9,
+    "hits": 108,
+    "positions": 120,
+    "observed_items": 120,
+    "possible_hits": [
+     108,
+     108
+    ]
+   },
+   "check": {
+    "ok": 10,
+    "hits": 60,
+    "positions": 60,
+    "observed_items": 60,
+    "possible_hits": [
+     60,
+     60
+    ]
+   },
+   "test": {
+    "ok": 10,
+    "hits": 120,
+    "positions": 120,
+    "observed_items": 120,
+    "possible_hits": [
+     120,
+     120
+    ]
+   },
+   "program_returned": 10,
+   "program_correct": 10,
+   "by_program": 120,
+   "agreement": 120,
+   "invalid_misses": 0,
+   "valid_wrong_wire_misses": 0,
+   "valid_right_wire_misses": 0,
+   "disagreement_given_wrong": 0,
+   "correct_sessions": 10
+  },
+  "M0": {
+   "received": 8,
+   "missing": 2,
+   "warm": {
+    "ok": 10,
+    "hits": 120,
+    "positions": 120,
+    "observed_items": 120,
+    "possible_hits": [
+     120,
+     120
+    ]
+   },
+   "check": {
+    "ok": 8,
+    "hits": 48,
+    "positions": 48,
+    "observed_items": 48,
+    "possible_hits": [
+     48,
+     60
+    ]
+   },
+   "test": {
+    "ok": 7,
+    "hits": 83,
+    "positions": 84,
+    "observed_items": 96,
+    "possible_hits": [
+     83,
+     107
+    ]
+   },
+   "program_returned": 7,
+   "program_correct": 7,
+   "by_program": 84,
+   "agreement": 83,
+   "invalid_misses": 12,
+   "valid_wrong_wire_misses": 0,
+   "valid_right_wire_misses": 1,
+   "disagreement_given_wrong": 12,
+   "correct_sessions": 6
+  },
+  "M3": {
+   "received": 10,
+   "missing": 0,
+   "warm": {
+    "ok": 10,
+    "hits": 120,
+    "positions": 120,
+    "observed_items": 120,
+    "possible_hits": [
+     120,
+     120
+    ]
+   },
+   "check": {
+    "ok": 10,
+    "hits": 60,
+    "positions": 60,
+    "observed_items": 60,
+    "possible_hits": [
+     60,
+     60
+    ]
+   },
+   "test": {
+    "ok": 10,
+    "hits": 120,
+    "positions": 120,
+    "observed_items": 120,
+    "possible_hits": [
+     120,
+     120
+    ]
+   },
+   "program_returned": 10,
+   "program_correct": 10,
+   "by_program": 120,
+   "agreement": 120,
+   "invalid_misses": 0,
+   "valid_wrong_wire_misses": 0,
+   "valid_right_wire_misses": 0,
+   "disagreement_given_wrong": 0,
+   "correct_sessions": 10
+  }
+ },
+ "contrasts": {
+  "M0-L0": {
+   "hits": {
+    "lower_items": [
+     7,
+     11,
+     0,
+     7,
+     -12,
+     1,
+     -12,
+     -12,
+     0,
+     0
+    ],
+    "upper_items": [
+     7,
+     11,
+     0,
+     7,
+     -12,
+     1,
+     0,
+     12,
+     0,
+     0
+    ],
+    "advantage": [
+     -0.08333333333333333,
+     0.21666666666666667
+    ],
+    "strictly_above_shift_at_most": 4,
+    "unavoidable_tail_numerator": 64,
+    "omit_one_envelope": [
+     -0.19444444444444445,
+     0.35185185185185186
+    ]
+   },
+   "positions": {
+    "lower_items": [
+     7,
+     11,
+     0,
+     7,
+     -11,
+     1,
+     -12,
+     -12,
+     0,
+     0
+    ],
+    "upper_items": [
+     7,
+     11,
+     0,
+     7,
+     -11,
+     1,
+     0,
+     12,
+     0,
+     0
+    ],
+    "advantage": [
+     -0.075,
+     0.225
+    ],
+    "strictly_above_shift_at_most": 4,
+    "unavoidable_tail_numerator": 64,
+    "omit_one_envelope": [
+     -0.18518518518518517,
+     0.35185185185185186
+    ]
+   }
+  },
+  "L3-L0": {
+   "hits": {
+    "lower_items": [
+     7,
+     11,
+     0,
+     8,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "upper_items": [
+     7,
+     11,
+     0,
+     8,
+     0,
+     1,
+     0,
+     12,
+     0,
+     0
+    ],
+    "advantage": [
+     0.225,
+     0.325
+    ],
+    "strictly_above_shift_at_most": 4,
+    "unavoidable_tail_numerator": 64,
+    "omit_one_envelope": [
+     0.14814814814814814,
+     0.3611111111111111
+    ]
+   },
+   "positions": {
+    "lower_items": [
+     7,
+     11,
+     0,
+     8,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "upper_items": [
+     7,
+     11,
+     0,
+     8,
+     0,
+     1,
+     0,
+     12,
+     0,
+     0
+    ],
+    "advantage": [
+     0.225,
+     0.325
+    ],
+    "strictly_above_shift_at_most": 4,
+    "unavoidable_tail_numerator": 64,
+    "omit_one_envelope": [
+     0.14814814814814814,
+     0.3611111111111111
+    ]
+   }
+  },
+  "M3-M0": {
+   "hits": {
+    "lower_items": [
+     0,
+     0,
+     0,
+     1,
+     12,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "upper_items": [
+     0,
+     0,
+     0,
+     1,
+     12,
+     0,
+     12,
+     12,
+     0,
+     0
+    ],
+    "advantage": [
+     0.10833333333333334,
+     0.30833333333333335
+    ],
+    "strictly_above_shift_at_most": 3,
+    "unavoidable_tail_numerator": 128,
+    "omit_one_envelope": [
+     0.009259259259259259,
+     0.3425925925925926
+    ]
+   },
+   "positions": {
+    "lower_items": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "upper_items": [
+     0,
+     0,
+     0,
+     1,
+     11,
+     0,
+     12,
+     12,
+     0,
+     0
+    ],
+    "advantage": [
+     0.1,
+     0.3
+    ],
+    "strictly_above_shift_at_most": 3,
+    "unavoidable_tail_numerator": 128,
+    "omit_one_envelope": [
+     0.009259259259259259,
+     0.3333333333333333
+    ]
+   }
+  },
+  "M3-L3": {
+   "hits": {
+    "lower_items": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "upper_items": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "advantage": [
+     0.0,
+     0.0
+    ],
+    "strictly_above_shift_at_most": 0,
+    "unavoidable_tail_numerator": 1024,
+    "omit_one_envelope": [
+     0.0,
+     0.0
+    ]
+   },
+   "positions": {
+    "lower_items": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "upper_items": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "advantage": [
+     0.0,
+     0.0
+    ],
+    "strictly_above_shift_at_most": 0,
+    "unavoidable_tail_numerator": 1024,
+    "omit_one_envelope": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "records": {
+  "E1s1": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E1s2": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E1s3": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E1s4": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 5,
+    "positions": 5
+   },
+   "valid_program": true,
+   "correct_program": false,
+   "program_hits": 5,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E2s1": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 10,
+    "positions": 10
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 1,
+    "positions": 1
+   },
+   "valid_program": true,
+   "correct_program": false,
+   "program_hits": 1,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E2s2": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E2s3": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E2s4": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E3s1": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E3s2": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E3s3": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E3s4": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E4s1": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E4s2": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 11,
+    "positions": 11
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 11,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E4s3": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E4s4": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 4,
+    "positions": 4
+   },
+   "valid_program": true,
+   "correct_program": false,
+   "program_hits": 4,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E5s1": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E5s2": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E5s3": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E5s4": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": false,
+    "hits": 0,
+    "positions": 1
+   },
+   "valid_program": false,
+   "correct_program": false,
+   "program_hits": 0,
+   "consistent": 0,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E6s1": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E6s2": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E6s3": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E6s4": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 11,
+    "positions": 11
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 11,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E7s1": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": null,
+   "test": null,
+   "calls": [
+    0,
+    null
+   ]
+  },
+  "E7s2": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E7s3": {
+   "arm": "L3",
+   "warm": {
+    "ok": false,
+    "hits": 0,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E7s4": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E8s1": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": null,
+   "test": null,
+   "calls": [
+    0,
+    null
+   ]
+  },
+  "E8s2": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E8s3": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": null,
+   "test": null,
+   "calls": [
+    0,
+    null
+   ]
+  },
+  "E8s4": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E9s1": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E9s2": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E9s3": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E9s4": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E10s1": {
+   "arm": "M0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E10s2": {
+   "arm": "L3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E10s3": {
+   "arm": "M3",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  },
+  "E10s4": {
+   "arm": "L0",
+   "warm": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "check": {
+    "ok": true,
+    "hits": 6,
+    "positions": 6
+   },
+   "test": {
+    "ok": true,
+    "hits": 12,
+    "positions": 12
+   },
+   "valid_program": true,
+   "correct_program": true,
+   "program_hits": 12,
+   "consistent": 12,
+   "calls": [
+    0,
+    0
+   ]
+  }
+ }
+}
