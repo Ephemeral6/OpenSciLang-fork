@@ -120,6 +120,12 @@ Attachments are provided by participants and are not checked for security. Read 
 - [summary.py](../files/bead-lesson-pilot/summary.py), 6 KB
 - [teacher-four.jsonl](../files/bead-lesson-pilot/teacher-four.jsonl), 8 KB
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [On the same retest, one calculator opportunity added 56.69 percentage points to the improvement on a bead task](bead-random-retake.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 07:34 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

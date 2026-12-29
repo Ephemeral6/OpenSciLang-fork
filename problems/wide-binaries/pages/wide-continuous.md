@@ -138,6 +138,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](20261226-142551-gavinnull-a8ee.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| [Independent check confirms the wide-binary smoothing crossover, narrow-kernel counterexample, and 512 bin mergers](20261229-074201-uknownperson-5eb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:42 |
 
 ## Cited by
 

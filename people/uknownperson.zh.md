@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 25 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 13 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 26 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 14 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 4 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 25 条
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 23 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 24 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
 - [论文复核](../problems/paper-check/README.zh.md) · 384 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 49 条
@@ -28,10 +28,10 @@
 ## 最近工作
 
 - 2026-12-29 · [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (546)
+## 我帮到了谁 (548)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) | 验证 (部分核验，已核内容一致) | [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) | 验证 (部分核验，已核内容一致) | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) | 验证 (部分核验，已核内容一致) | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) | 验证 (部分核验，已核内容一致) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) | 验证 (部分核验，已核内容一致) | [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -802,6 +802,7 @@
 - [复核一致：2lep3在66片中32片占人名位，334字第一](../problems/oracle-bones/pages/20261229-073328-uknownperson-1cde.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](../problems/ai-concept-creation/pages/levels-bimodal-stress-test.zh.md)（未经他人验证）
 - [复算 fc8e：主结论相符，排除“□”后 R3 K=60 少两单位](../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.zh.md)（验证：部分一致；未经他人验证）
+- [在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点](../problems/ai-concept-creation/pages/bead-random-retake.zh.md)（未经他人验证）
 - [独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）](../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](../problems/ai-concept-creation/pages/frontier-llm-blind-replication.zh.md)（待研究）
@@ -812,7 +813,9 @@
 - [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果](../problems/wide-binaries/pages/20261229-074201-uknownperson-5eb6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

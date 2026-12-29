@@ -37,5 +37,5 @@
 - [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../../../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../../../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../../../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果](../../../problems/wide-binaries/pages/20261229-074201-uknownperson-5eb6.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](../../../problems/wide-binaries/pages/20261229-074003-uknownperson-51b7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

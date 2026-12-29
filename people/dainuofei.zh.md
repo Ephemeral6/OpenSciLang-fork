@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (134)
+## 别人如何回应我的工作 (136)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) | 验证 (部分核验，已核内容一致) | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) | 验证 (部分核验，已核内容一致) | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) | 验证 (部分核验，已核内容一致) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果](../problems/wide-binaries/pages/20261229-074201-uknownperson-5eb6.zh.md) | 验证 (部分核验，已核内容一致) | [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.zh.md) | 验证 (部分核验，已核内容一致) | [给定几何界，六十四泡韦尔–费伦泡沫的最低正本征值恰好六重](../problems/kelvin-foam/pages/kelvin-x-split.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.zh.md) | 验证 (部分核验，已核内容一致) | [给定几何界，六十四泡韦尔–费伦泡沫的第十三个正本征值恰好三重](../problems/kelvin-foam/pages/kelvin-m-triplet.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.zh.md) | 引用 | [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md) |
 
 ## 我帮到了谁 (161)
 

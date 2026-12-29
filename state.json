@@ -52150,6 +52150,43 @@
   "path": "problems/oracle-bones/entries/20261229-073357-uknownperson-327c.md"
  },
  {
+  "id": "bead-random-retake",
+  "problem": "ai-concept-creation",
+  "title": "在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点",
+  "titles": {
+   "en": "On the same retest, one calculator opportunity added 56.69 percentage points to the improvement on a bead task"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-073434",
+  "up": "bead-lesson-pilot",
+  "uses": [
+   "bead-lesson-pilot"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "allocation.py",
+   "analyze.py",
+   "confirm.py",
+   "guide.md",
+   "plan.md",
+   "ratings.json",
+   "screen.jsonl",
+   "screen.py",
+   "selection.json",
+   "sensitivity.py",
+   "sessions.json",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/bead-random-retake.md"
+ },
+ {
   "id": "20261229-073454-uknownperson-0dfa",
   "problem": "oracle-bones",
   "title": "独立复核：跨层 76/439 全重现，独立配平降 1.7 点（部分核验）",
@@ -52410,6 +52447,32 @@
   "path": "problems/wide-binaries/entries/20261229-074149-uknownperson-e3e1.md"
  },
  {
+  "id": "20261229-074201-uknownperson-5eb6",
+  "problem": "wide-binaries",
+  "title": "独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果",
+  "titles": {
+   "en": "Independent check confirms the wide-binary smoothing crossover, narrow-kernel counterexample, and 512 bin mergers"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074201",
+  "up": "20261226-124416-gavinnull-0434",
+  "uses": [],
+  "about": "wide-continuous",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_wide_continuous.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-074201-uknownperson-5eb6.md"
+ },
+ {
   "id": "20261229-074219-uknownperson-8697",
   "problem": "wide-binaries",
   "title": "独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感",
@@ -52482,6 +52545,32 @@
   "files": [],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261229-074416-uknownperson-c8c7.md"
+ },
+ {
+  "id": "20261229-074426-uknownperson-71b5",
+  "problem": "quantum-spin-liquid",
+  "title": "复核：圆柱 1/L 留出检验与有理数界均相符",
+  "titles": {
+   "en": "Verification: cylinder 1/L holdout and rational bounds match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074426",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": "j1j2-cylinder-holdout",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_holdout.out",
+   "verify_holdout.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261229-074426-uknownperson-71b5.md"
  },
  {
   "id": "20261229-074428-uknownperson-b0c7",

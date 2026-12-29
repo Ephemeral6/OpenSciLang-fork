@@ -111,29 +111,31 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 23"]
-  e1["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
-  e2["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
-  e3["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 1"]
-  e4["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 1"]
-  e5["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 0"]
-  e6["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 3"]
-  e7["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
-  e8["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 6"]
-  e9["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
-  e10["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 4"]
-  e11["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 2"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 24"]
+  e1["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 1"]
+  e2["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
+  e3["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
+  e4["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 1"]
+  e5["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 1"]
+  e6["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 0"]
+  e7["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 3"]
+  e8["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
+  e9["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 6"]
+  e10["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
+  e11["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 4"]
+  e12["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 2"]
   e0 --> e1
   e0 --> e2
-  e11 --> e3
-  e0 --> e4
-  e4 --> e5
-  e10 --> e6
-  e1 --> e7
-  e0 --> e8
+  e0 --> e3
+  e12 --> e4
+  e0 --> e5
+  e5 --> e6
+  e11 --> e7
+  e2 --> e8
   e0 --> e9
-  e8 --> e10
-  e6 --> e11
+  e0 --> e10
+  e9 --> e11
+  e7 --> e12
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -159,6 +161,7 @@ graph LR
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](pages/frontier-llm-blind-replication.md) | open | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
+| [On the same retest, one calculator opportunity added 56.69 percentage points to the improvement on a bead task](pages/bead-random-retake.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 07:34 |
 | [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%](pages/levels-bimodal-stress-test.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:33 |
 | [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](pages/levels-vs-continuum-power.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](pages/multiclass-evalue-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
@@ -177,7 +180,6 @@ graph LR
 | [Giving a probe more answers can make prior training harder to identify from accuracy](pages/probe-budget-twins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 05:42 |
 | [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](pages/approximate-gating-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
 | [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
-| [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 
 ## Participate
 

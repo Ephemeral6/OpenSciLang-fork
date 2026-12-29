@@ -18,8 +18,8 @@
   - [2026-12-29 · 结果一致](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) · 独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致
 - **新报告的结果** · [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](../../../problems/quantum-spin-liquid/pages/lswt-figure15.zh.md) · 未经他人验证
   - 作者的原始绘图点、网格、插值和裁剪方法都未知。折点是矢量图中的几何位置，未必就是采样点。小数位用于复查计算。图示归一化的比较只限所查版本，无法据此断言错误发生在哪个制作环节。这是无限系统线性自旋波和图形表达的比较，不把有限格外推当作自旋波结果，也不判定物相。
-- **最近一次计入的核验** · [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../../../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) · 双精度浮点无法独立复核 1e-34 边界余量、3e-30 上下界区间宽度及高精度整数残差证书（cert.py、line.py、refine.py、solve.py）；未独立重做非线性的全局轨道排除、s=-1 严格上界、局部坐标与严格单调性唯一性证明（k＿Sigma＜1、lead、slack）；未用高精度整数复算未缩放取整精确超差计数（23、22、21）；未…
+- **最近一次计入的核验** · [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) · 未用 pypdf/Poppler 直接读取整篇 qq.pdf 或核对其绘图流与源包逐字节一致性，也未提取图 2(c) 或补图 5 虚线起点；未独立重跑 Fourier–Motzkin 网格搜索（2b 的 0.07797、all4 的 0.20136、e=0.002 的 0.32478、中心扰动包络 ［6b］）及单个新尺寸 L=16–100 的顶点枚举区间（…
 - **部分核验** · [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) · 部分核验，已核内容一致
   - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-034012-uknownperson-cdcb.zh.md) · 未重跑 32 自旋 Lanczos 精确对角化程序 ed48.c（受本地算力与内存限制）；未重跑 4×4 与 4×6 对照脚本 ctrl.sh 及负对照 DUPBOND=1；未独立从 arXiv:2309.13630v3 PDF 重新读取 Qian–Qin 的 L=6–14 交叉点数值（沿用原记录给出的 Q＿L 与 T＿L）；未做 50 位高精度围道积分簇…
 - **开放问题** · [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](../../../problems/quantum-spin-liquid/pages/qsl-q-torus-4x4.zh.md) · 研究中
@@ -36,8 +36,8 @@
 
 ## 最近更新
 
+- [复核：圆柱 1/L 留出检验与有理数界均相符](../../../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../../../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) · 验证：结果一致；未经他人验证
 - [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](../../../problems/quantum-spin-liquid/pages/20261229-073805-uknownperson-746e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核：16/18/20 点环面交叉与留出失效均相符](../../../problems/quantum-spin-liquid/pages/20261229-073655-uknownperson-8816.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核：共线零点 0.5127051 与 Néel 发散系数相符](../../../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 23 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 24 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (21) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 21 · Disputed or needing review 0.
+Research results (22) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 22 · Disputed or needing review 0.
 
-- **Finding** · [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the time; bimodal baseline cuts FP to 0%](../../problems/ai-concept-creation/pages/levels-bimodal-stress-test.md) · not verified by others
-  - Fixed component SD (0.6) in bimodal baseline: Real multimodal continua may have 3+ clusters or unequal variances, calling for free-variance M-component mixture IRT selected by cro…
+- **Finding** · [On the same retest, one calculator opportunity added 56.69 percentage points to the improvement on a bead task](../../problems/ai-concept-creation/pages/bead-random-retake.md) · not verified by others
+  - Randomization changed the prompt and available tool. One calculation can contain a long search. I could not independently audit solver scripts, hardware use, actual reasoning time…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · open
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/levels-bimodal-stress-test.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/bead-random-retake.md)
 
 </details>

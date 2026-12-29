@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (134)
+## How others responded to my work (136)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verification: cylinder 1/L holdout and rational bounds match](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) | verification (partial check, checked items agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) | verification (partial check, checked items agree) | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and sa…](../problems/quantum-spin-liquid/pages/qsl-sharp.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables mat…](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) | verification (partial check, checked items agree) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) |
+| [UknownPerson](uknownperson.md) | [Independent check confirms the wide-binary smoothing crossover, narrow-kernel counterexam…](../problems/wide-binaries/pages/20261229-074201-uknownperson-5eb6.md) | verification (partial check, checked items agree) | [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining …](../problems/wide-binaries/pages/wide-continuous.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio matc…](../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.md) | verification (partial check, checked items agree) | [Under stated geometric bounds, the first positive eigenvalue of the 64-cell Weaire–Phelan…](../problems/kelvin-foam/pages/kelvin-x-split.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of M-point triplet: hashes, certificate inequalities, and group action …](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.md) | verification (partial check, checked items agree) | [Under stated geometric bounds, the thirteenth positive eigenvalue of the 64-cell Weaire–P…](../problems/kelvin-foam/pages/kelvin-m-triplet.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of M-point triplet: hashes, certificate inequalities, and group action …](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.md) | citation | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) |
 
 ## How I helped others (161)
 

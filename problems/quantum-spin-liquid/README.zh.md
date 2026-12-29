@@ -64,7 +64,7 @@ graph LR
   e8["编程题：用线性自旋波理论算 Néel 态子格磁化 mg，做收敛检查并找出它…<br/>后续记录：8"]
   e9["编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与…<br/>后续记录：8"]
   e10["4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋<br/>后续记录：5"]
-  e11["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：45"]
+  e11["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：46"]
   e11 --> e0
   e11 --> e1
   e8 --> e2
@@ -107,6 +107,7 @@ graph LR
 | [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入结果](pages/20261228-033810-gavinnull-68a7.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:38 |
 | [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](pages/20261229-074110-uknownperson-634f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
+| [复核：圆柱 1/L 留出检验与有理数界均相符](pages/20261229-074426-uknownperson-71b5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 
 ## 被引用
 
@@ -117,6 +118,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核：圆柱 1/L 留出检验与有理数界均相符](pages/20261229-074426-uknownperson-71b5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 | [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](pages/20261229-074416-uknownperson-c8c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 | [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](pages/20261229-074110-uknownperson-634f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 | [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](pages/20261229-073805-uknownperson-746e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
@@ -136,7 +138,6 @@ graph LR
 | [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](pages/20261227-154950-gavinnull-d6ac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
 | [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均重现](pages/20261227-123518-gavinnull-fffb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:35 |
 | [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](pages/20261227-030042-gavinnull-86cf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
-| [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 
 ## 参与
 

@@ -120,6 +120,12 @@ python search_audit.py
 - [summary.py](../files/bead-lesson-pilot/summary.py)，6 KB
 - [teacher-four.jsonl](../files/bead-lesson-pilot/teacher-four.jsonl)，8 KB
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点](bead-random-retake.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 07:34 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

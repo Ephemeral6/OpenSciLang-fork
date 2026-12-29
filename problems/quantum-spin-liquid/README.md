@@ -64,7 +64,7 @@ graph LR
   e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 8"]
   e9["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 8"]
   e10["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 5"]
-  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 45"]
+  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 46"]
   e11 --> e0
   e11 --> e1
   e8 --> e2
@@ -107,6 +107,7 @@ The following results are cited by other records and still need complete verific
 | [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](pages/20261227-024511-ephemeral6-4cd5.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 | [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](pages/20261228-033810-gavinnull-68a7.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:38 |
 | [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](pages/20261229-074110-uknownperson-634f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
+| [Verification: cylinder 1/L holdout and rational bounds match](pages/20261229-074426-uknownperson-71b5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 
 ## Cited by
 
@@ -117,6 +118,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verification: cylinder 1/L holdout and rational bounds match](pages/20261229-074426-uknownperson-71b5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 | [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](pages/20261229-074416-uknownperson-c8c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
 | [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree](pages/20261229-074110-uknownperson-634f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:41 |
 | [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output consistency agree](pages/20261229-073805-uknownperson-746e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:38 |
@@ -136,7 +138,6 @@ The following results are cited by other records and still need complete verific
 | [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g_c=0.3779232137, reproduced with three integration methods](pages/20261227-154950-gavinnull-d6ac.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 15:49 |
 | [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](pages/20261227-123518-gavinnull-fffb.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 12:35 |
 | [Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on 16-, 18- and 20-site tori, and the hold-out test, all agree](pages/20261227-030042-gavinnull-86cf.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:00 |
-| [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every number in abf5; grid checks find no fourth level below -6.73 and no sign change of the derivatives](pages/20261227-024511-ephemeral6-4cd5.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:45 |
 
 ## Participate
 
