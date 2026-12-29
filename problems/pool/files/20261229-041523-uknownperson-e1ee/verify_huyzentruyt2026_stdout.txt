@@ -1,0 +1,70 @@
+﻿=== 0. FILE SHA-256 ===
+  bg-23-851-2026-supplement.pdf: 796013 bytes sha256=892576d98c9e7093861064096d807649d743ed58cff98a8e01b81459e8d8bbff
+  bg-23-851-2026.xml: 147185 bytes sha256=66fe32dedb6bc6bfe271432c8690609395f9e111050234697fefb37ad5582e8b
+  data.xlsx: 45750 bytes sha256=49575e409caba1bd85d2c12bc1ce9d9e8d483fe1d7a889876604202ab1c680da
+
+=== 1. SHEET 'Sediment': n=329 samples ===
+  Sites=8, Cores=24, slices/core=[9, 16]
+  Eq.(2) (OC*BD/100)/OCD: min=1.7580x, max=7.1827x, failures=329/329
+  Eq.(3) max |OCAR - OCD*SAR*1000| = 0.000e+00
+  Published OC: [30.77%, 73.40%], >44.44%=203/329, >58%=55/329
+  Implied OC=100*OCD/BD: [5.75%, 35.29%], >44.44%=0/329
+
+  Per-site stats (core means where relevant):
+    Intermediately degraded  | Basin Schoenoplectus | n=41 | BD=0.1353 | OC=55.90% | OCD=0.02880 (SE=0.00088) | SAR=2.5600 | OCAR=73.72 | Eq2=2.743x
+    Intermediately degraded  | Basin Spartina       | n=39 | BD=0.1408 | OC=50.66% | OCD=0.02779 (SE=0.00049) | SAR=3.1100 | OCAR=86.44 | Eq2=2.640x
+    Intermediately degraded  | Levee                | n=45 | BD=0.3411 | OC=44.23% | OCD=0.03879 (SE=0.00110) | SAR=13.9100 | OCAR=539.62 | Eq2=3.901x
+    Least degraded           | Basin Schoenoplectus | n=40 | BD=0.1305 | OC=42.56% | OCD=0.02547 (SE=0.00130) | SAR=3.8140 | OCAR=97.16 | Eq2=2.263x
+    Least degraded           | Basin Spartina       | n=46 | BD=0.1398 | OC=47.66% | OCD=0.02379 (SE=0.00107) | SAR=4.0037 | OCAR=95.25 | Eq2=2.985x
+    Least degraded           | Levee                | n=43 | BD=0.4649 | OC=37.60% | OCD=0.03886 (SE=0.00081) | SAR=11.6440 | OCAR=452.44 | Eq2=4.589x
+    Most degraded            | Basin Schoenoplectus | n=33 | BD=0.1130 | OC=62.55% | OCD=0.02970 (SE=0.00240) | SAR=5.1200 | OCAR=152.07 | Eq2=2.407x
+    Most degraded            | Levee                | n=42 | BD=0.2186 | OC=44.71% | OCD=0.03683 (SE=0.00131) | SAR=14.1500 | OCAR=521.09 | Eq2=2.675x
+
+  Morris (2016) levee BD RMSE (n=130): published OC=0.2471 vs implied OC=0.0512 g cm^-3
+
+=== 2. SHEET 'Accretion rates' (n=1/site) ===
+  Least degraded           | Basin Schoenoplectus | SAR=3.8140 mm/y | SD=0.8233 (21.6%)
+  Least degraded           | Basin Spartina       | SAR=4.0037 mm/y | SD=0.4149 (10.4%)
+  Least degraded           | Levee                | SAR=11.6440 mm/y | SD=1.8868 (16.2%)
+  Intermediately degraded  | Basin Schoenoplectus | SAR=2.5634 mm/y | SD=0.3218 (12.6%)
+  Intermediately degraded  | Basin Spartina       | SAR=3.1117 mm/y | SD=0.3760 (12.1%)
+  Intermediately degraded  | Levee                | SAR=13.9120 mm/y | SD=4.7750 (34.3%)
+  Most degraded            | Basin Schoenoplectus | SAR=5.1216 mm/y | SD=0.5766 (11.3%)
+  Most degraded            | Levee                | SAR=14.1510 mm/y | SD=1.7430 (12.3%)
+  Levee SARs: [11.644, 13.912, 14.151], mean=13.236 vs printed 10.88 (-17.8%)
+  Overall Levee mean OCAR=504.39, Basin mean OCAR=100.93, ratio=5.00x
+    Within-zone Least degraded          : Levee/Basin Schoenoplectus = 4.66x
+    Within-zone Least degraded          : Levee/Basin Spartina = 4.75x
+    Within-zone Intermediately degraded : Levee/Basin Schoenoplectus = 7.32x
+    Within-zone Intermediately degraded : Levee/Basin Spartina = 6.24x
+    Within-zone Most degraded           : Levee/Basin Schoenoplectus = 3.43x
+
+=== 3. SINGLE-CORE SAR + 3-CORE OCD ERROR PROPAGATION ===
+  Interm-Least Levee                : diff=+87.3, SE=200.0, z=0.44, p=0.6627
+  Most-Least Levee                  : diff=+68.7, SE=99.6, z=0.69, p=0.4906
+  Most-Least Basin Schoenoplectus   : diff=+55.0, SE=30.1, z=1.82, p=0.0683
+
+=== 4. SUPPLEMENT FIGS. S3A-S3C INVERTED REGRESSION & DECAY CONSTANT CHECK ===
+  ln(2)/22.26 = 0.031139 yr^-1 vs printed 0.031010 yr^-1
+  Most d Levee               : b=-45.4430, R2=0.9166 | Zen=14.1510 | 22.26=14.1504 | prnt=14.0919 | S_std=15.4386 (+9.1%)
+  Most d Basin Schoenoplectus: b=-16.4470, R2=0.9518 | Zen= 5.1216 | 22.26= 5.1214 | prnt= 5.1002 | S_std= 5.3810 (+5.1%)
+  Interm Levee               : b=-44.6770, R2=0.6294 | Zen=13.9120 | 22.26=13.9118 | prnt=13.8543 | S_std=22.1036 (+58.9%)
+  Interm Basin Schoenoplectus: b= -8.2318, R2=0.9270 | Zen= 2.5634 | 22.26= 2.5633 | prnt= 2.5527 | S_std= 2.7653 (+7.9%)
+  Interm Basin Spartina      : b= -9.9925, R2=0.9319 | Zen= 3.1117 | 22.26= 3.1115 | prnt= 3.0987 | S_std= 3.3391 (+7.3%)
+  Least  Levee               : b=-37.3910, R2=0.9049 | Zen=11.6440 | 22.26=11.6431 | prnt=11.5949 | S_std=12.8677 (+10.5%)
+  Least  Basin Schoenoplectus: b=-12.2480, R2=0.8773 | Zen= 3.8140 | 22.26= 3.8139 | prnt= 3.7981 | S_std= 4.3474 (+14.0%)
+  Least  Basin Spartina      : b=-12.8570, R2=0.9491 | Zen= 4.0037 | 22.26= 4.0035 | prnt= 3.9870 | S_std= 4.2184 (+5.4%)
+
+=== 5. LOC-TYPE MEAN BD ===
+  Levee                 : n=130, mean BD=0.3425 g cm^-3
+  Basin Schoenoplectus  : n=114, mean BD=0.1272 g cm^-3
+  Basin Spartina        : n= 85, mean BD=0.1403 g cm^-3
+
+=== 6. BG 2026 XML CHECKS ===
+  XML[four times faster]: ... OCAR, accumulating organic carbon four times faster on average than in adjacent marsh basins. Even though their area is limited (in this case a ...
+  XML[10.88]: ...( p &lt; 0.05) between the levees (10.88 mm yr −1 ; Fig. 2B) and the basins with Schoenoplectus (3.83 mm yr −1 ) and basins with Spartina (3.56 m...
+  XML[0.03101]: ... is the decay constant for 210 Pb (0.03101 yr −1 ) and m is the slope of the previously mentioned regression. 2.3.3 Suspended sediment Water samp...
+  XML[4.06 mm]: ...al relative sea level rise rate of 4.06 mm yr −1 (measured between 1943 and 2024; NOAA station Cambridge, MD, 8571892, https://tidesandcurrents.n...
+  XML[up to four]: ...ersus basins. We show that OCAR is up to four times higher on marsh levees than in adjacent basins. The data suggest that this is caused by spati...
+  XML[OCD]: ... 3 ) , the organic carbon density (OCD; g cm −3 ) is calculated (Eq. 2) 2 OCD = ( OC ⋅ BD ) / 100 , The organic carbon accumulation rate (OCAR; g...
+  XML[OCAR]: ...organic carbon accumulation rates (OCAR) in a microtidal system (Blackwater marshes, Maryland, USA): (1) across a gradient of marsh zones with in...
