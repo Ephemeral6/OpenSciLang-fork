@@ -1,0 +1,30 @@
+﻿=== 1. PRIMARY SOURCE (arXiv:2611.35205v1 mnras_template.tex) ===
+mnras_template.tex: 79100 bytes, sha256=427e4a9c6a429151c44d9b5f9df6575fdfb62ea90a87e4d25008fea956fb14b1
+   As discussed in the previous section, we will construct distribution functions using bound particles classified with Hubble flow, on the int
+   C &= (2.134\pm0.092)\times 10^{-3}\\
+   As a comparison for the values provided in Table~\ref{tab:generalised}, if we simply transform the numerical global median of the curves, in
+   \nu &= 2.276\pm0.033\\
+   3 & $0.874\pm0.022$ & $3.34$  \\
+
+=== 2. POISSON ODE CONTROLS & OUTER CONTINUATION ===
+Control e0=0 C=0.001920: trunc=True R=62.49 Mpc M_vir=1.8890 M_tot=2.9382 (1.56x)
+Control e0=0 C=0.002134: trunc=True R=59.28 Mpc (scaled=59.28)
+cutoff (T2): g_in=0.8905 g_vir=3.2949 M_vir=1.8117 g_peak=3.5736 g_reb=1.0445 (116.3 Mpc)
+   rhat=1e8: p=1.67397e-03 g=2.0647 M=15477.7 (8543x) P=-10.9296 idx_bound=21.13
+Form 3 (T3): g_in=0.8739 g_vir=3.3372 M_vir=1.7928 g_peak=3.6182 g_reb=0.9990 (106.3 Mpc)
+   rhat=1e8: p=1.98729e-03 g=2.0533 M=17776.7 (9915x) P=-14.9565 idx_bound=21.74
+rhat=1e10: cutoff M=805419 (g=2.1189) | Form 3 M=941126 (g=2.1125)
+
+=== 3. WINDOW CONTROL & BRACKETS ===
+  nu=ln10: e0=0.00305 trunc=True (31335 Mpc) | e0=0.00306 trunc=False
+  nu=2.276: e0=0.00591 trunc=True (31560 Mpc) | e0=0.00592 trunc=False
+  window e0=0.003056008: p(1e9)=1.437e-09 D(1e9)=-1.359e-09 zero_rhat=2.057e+09
+
+=== 4. ASYMPTOTICS, EDGE SUPPRESSION, SCORE & LOG BASE ===
+  cutoff: weak I_rho/Lap=0.9313 sig2/asym=0.9310 | cusp(1-Psi=1e-10) sig2=2.6302e-08 exp(-e0/0.031)=0.3924 (-0.406 dex)
+  Form 3: weak I_rho/Lap=0.9439 sig2/asym=0.9432 | cusp(1-Psi=1e-10) sig2=3.9866e-08 exp(-e0/0.031)=0.3161 (-0.500 dex)
+  Score exp(4*0.219)=2.40x | Av MSLE 0.0214/0.0170=1.26x | excess=(0.0214-0.0153)/(0.0170-0.0153)=3.59x
+  base10: mu=2.302585 > 3/2 CUSP (g_in=0.8905)
+  base_e: mu=1.000000 < 3/2 CORE (I_rho~1.277780)
+  base2: mu=0.693147 < 3/2 CORE (I_rho~0.744945)
+ALL CHECKS PASSED.
