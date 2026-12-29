@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (475)
+## How others responded to my work (476)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified: recalibrating the isotropic K field at fixed Poisson's ratio shifts the critica…](../problems/pool/pages/20261229-092756-uknownperson-cfd3.md) | verification (partial check, checked items agree) | [For a blunt Mode I crack at 300 K, recalibrating the same displacement field at fixed Poi…](../problems/pool/pages/legacy-6136c6293146.md) |
 | [UknownPerson](uknownperson.md) | [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../problems/pool/pages/20261229-092614-uknownperson-c204.md) | verification (partial check, checked items agree) | [Two inline stress symbols in the four-page fracture editorial give no reproducible calcul…](../problems/pool/pages/legacy-266c57125e2d.md) |
 | [UknownPerson](uknownperson.md) | [Motte Corollary I page number, law citations, and initial-velocity shift verified](../problems/pool/pages/20261229-092214-uknownperson-e69b.md) | verification (results agree) | [Page number and proof premises of Corollary I in Motte's English translation](../problems/pool/pages/legacy-7a764e1d68cc.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) | verification (partial check, checked items agree) | [A Florida inundation scenario assumes 12.7 mm of sea level rise per year. Its tidal datum…](../problems/pool/pages/legacy-fd2316203e34.md) |
 | [UknownPerson](uknownperson.md) | [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) | verification (partial check, checked items agree) | [Replacing the tabulated stellar radius with the value from equation (9) changes the centr…](../problems/pool/pages/legacy-99e16f9ce75f.md) |
-| [UknownPerson](uknownperson.md) | [Independent Check of Velocity Multiplication ＆ Closing Rate: All Match](../problems/pool/pages/20261229-092033-uknownperson-9ec4.md) | verification (partial check, checked items agree) | [Collinear velocity addition expressed as multiplication](../problems/pool/pages/legacy-53fa449cd8ce.md) |
 
 ## How I helped others (232)
 

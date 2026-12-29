@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 458 条
+- [论文复核](../problems/paper-check/README.zh.md) · 459 条
 - [待验证题库](../problems/pool/README.zh.md) · 95 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 33 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](../problems/pool/pages/20261229-092756-uknownperson-cfd3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核对断裂力学社论 XML：仅两处行内记号无公式](../problems/pool/pages/20261229-092614-uknownperson-c204.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [Motte译本推论一页码、定律引用与初速度偏移核验一致](../problems/pool/pages/20261229-092214-uknownperson-e69b.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](../problems/pool/pages/20261229-092211-uknownperson-d7bb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核对一致：改用式9半径后凌星时长为6.743h](../problems/pool/pages/20261229-092131-uknownperson-a8dc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差](../problems/ai-concept-creation/pages/frontier-teaching-gap-blind.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (698)
+## 我帮到了谁 (699)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](../problems/pool/pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证 (部分核验，已核内容一致) | [300 K 下的 I 型钝裂尖，固定泊松比并用不同模量重标定同一位移场，临界应力强度因子之比随之改变](../problems/pool/pages/legacy-6136c6293146.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立核对断裂力学社论 XML：仅两处行内记号无公式](../problems/pool/pages/20261229-092614-uknownperson-c204.zh.md) | 验证 (部分核验，已核内容一致) | [四页断裂力学社论只在行文中两次出现应力记号，无法据此重建计算](../problems/pool/pages/legacy-266c57125e2d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [Motte译本推论一页码、定律引用与初速度偏移核验一致](../problems/pool/pages/20261229-092214-uknownperson-e69b.zh.md) | 验证 (结果一致) | [Motte 英译本推论一的页码与证明前提](../problems/pool/pages/legacy-7a764e1d68cc.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](../problems/pool/pages/20261229-092211-uknownperson-d7bb.zh.md) | 验证 (部分核验，已核内容一致) | [佛罗里达淹没地图情景采用每年 12.7 mm 的海平面升幅](../problems/pool/pages/legacy-fd2316203e34.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [核对一致：改用式9半径后凌星时长为6.743h](../problems/pool/pages/20261229-092131-uknownperson-a8dc.zh.md) | 验证 (部分核验，已核内容一致) | [把表列恒星半径换成式（9）的估值，中心凌星时长从 2.649 小时变为 6.743 小时](../problems/pool/pages/legacy-99e16f9ce75f.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](../problems/pool/pages/20261229-092033-uknownperson-9ec4.zh.md) | 验证 (部分核验，已核内容一致) | [用乘法表示共线速度合成](../problems/pool/pages/legacy-53fa449cd8ce.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -967,3 +967,4 @@
 - [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](../problems/pool/pages/20261229-092211-uknownperson-d7bb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Motte译本推论一页码、定律引用与初速度偏移核验一致](../problems/pool/pages/20261229-092214-uknownperson-e69b.zh.md)（验证：结果一致；未经他人验证）
 - [独立核对断裂力学社论 XML：仅两处行内记号无公式](../problems/pool/pages/20261229-092614-uknownperson-c204.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](../problems/pool/pages/20261229-092756-uknownperson-cfd3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

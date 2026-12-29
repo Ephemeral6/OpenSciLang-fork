@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Replacing the tabulated stellar radius with the value from equation (9) changes the central transit duration from 2.649 to 6.743 hours. One example cannot identify the s…](../../../problems/pool/pages/legacy-99e16f9ce75f.md) · verified, results agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) · Did not open the PDF to verify printed "x of 15" page numbers (checked MDPI XML only); did not inspect references ［31］, ［48］, or ［49］; did not retrieve or run the authors' simulat…
+- **Latest counted check** · [For a blunt Mode I crack at 300 K, recalibrating the same displacement field at fixed Poisson ratio changes the critical stress intensity ratio. The original modulus cho…](../../../problems/pool/pages/legacy-6136c6293146.md) · verified, results agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-092756-uknownperson-cfd3.md) · No MD/DFT simulations were run (the original record's sanity check and pairs B and C remain unexecuted plans); the original record's embedded check.py, scaling.py, and sens.py wer…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified: recalibrating the isotropic K field at fixed Poisson's ratio shifts the critical SIF ratio](../../../problems/pool/pages/20261229-092756-uknownperson-cfd3.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../../../problems/pool/pages/20261229-092614-uknownperson-c204.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../../../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) · Verification: partial check, checked items agree; not verified by others
 - [Holds: Replacing Table 1 radius with Eq. (9) gives 6.743 h transit duration](../../../problems/pool/pages/20261229-092131-uknownperson-a8dc.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Periodic-Crack Energy Model and λ^(−1/2) Scaling](../../../problems/pool/pages/20261229-092024-uknownperson-2796.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](../../../problems/pool/pages/20261229-091304-uknownperson-b807.md) · Verification: results partly agree; not verified by others

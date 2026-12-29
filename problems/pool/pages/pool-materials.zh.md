@@ -91,6 +91,7 @@
 | [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](20261229-085518-uknownperson-8d64.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:55 |
 | [独立复核周期裂纹能量模型与 λ^(−1/2) 尺度律](20261229-092024-uknownperson-2796.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 | [独立核对断裂力学社论 XML：仅两处行内记号无公式](20261229-092614-uknownperson-c204.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
+| [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](20261229-092756-uknownperson-cfd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
 
 ## 参与
 

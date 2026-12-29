@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
 | [独立核对断裂力学社论 XML：仅两处行内记号无公式](pages/20261229-092614-uknownperson-c204.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 | [Motte译本推论一页码、定律引用与初速度偏移核验一致](pages/20261229-092214-uknownperson-e69b.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 | [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](pages/20261229-092211-uknownperson-d7bb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
@@ -85,7 +86,6 @@
 | [核对一致：牛顿推论一的平行四边形位移构造](pages/20261229-091209-uknownperson-72e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [复核确认25/30行功率因子达标，但原记录式(2)抄录与原式不符](pages/20261229-091047-uknownperson-ddb6.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
-| [复核有限记忆截断误差界与原刊，37 项检验一致](pages/20261229-091006-uknownperson-b73e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 
 ## 参与
 

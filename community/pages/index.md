@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Verified: recalibrating the isotropic K field at fixed Poisson's ratio shifts the critical SIF ratio](../../problems/pool/pages/20261229-092756-uknownperson-cfd3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../../problems/pool/pages/20261229-092614-uknownperson-c204.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
