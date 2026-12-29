@@ -1,0 +1,7 @@
+﻿[CTRL] Fisher [[3,0],[0,3]] = 0.1000 (exact 0.1000)
+[COHORT] assigned=106/126 (84.13%), A+B=100/126 (79.37%), A+B/assigned=100/106 (94.34%)
+[MARKERS] 1/666=0.15%, fourth_census=2/547 (0.37%), 2/734 (0.27%); toy binom log10(p): p=0.329->-112.9, p=0.05->-13.3
+[GERMLINE] A vs B = 50/3721 (1.3437%), A vs A = 0/12221 (0%), denom_ratio=60.90%, Fisher log10(p)=-42.38
+[PRIMARY] Efremova Tv=4775/5931 (80.51%), C>A=2759/5931 (46.52%); Schrors fusions=2/37 (5.41%); STR=4/18 (22.22%); PRJNA1378553=2/35 (5.71%)
+[RESPONSE] 59/63=93.65%, wider A=73.79%, illustrative Fisher p=0.001633, cure_ratio=16/6=2.67x; TCR OR=1140/7 (162.86), log10(p)=-11.92
+ALL INDEPENDENT CHECKS PASSED
