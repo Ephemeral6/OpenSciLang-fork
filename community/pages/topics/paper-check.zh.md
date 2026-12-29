@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [另设显式三点波动格式可得 CFL 必要条件](../../../problems/pool/pages/legacy-20c01e9c2f1d.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) · 仅核对出版商 XML MathML，未单独查看 PDF 排版原页；未核对引理 1 原始出处 Chen ＆ Liu；未编译或证明 AnTT/Rattle 契约草稿；未完成 O5/O6 的样本连续性与 Gronwall 证明。
+- **最近一次计入的核验** · [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../../../problems/pool/pages/legacy-3d926482574d.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) · 未逐页重核 Fiore（2025）J. Phys. A 期刊版（doi:10.1088/1751-8121/adaab5）与 Lelas ＆ Poljak（2026）Eur. J. Phys. 期刊版原文；未构造或证明 Rattle/AnTT 契约草案；未给出快调制渐近残差 η²/(4α²) 的严格分析证明。
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../../../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../../../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 twin-period-scaling：DOP853 复算一致（部分）](../../../problems/pool/pages/20261229-075314-uknownperson-2962.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../../../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核：式 (24) 积分为 2 且非负，式 (29) 两行有误](../../../problems/pool/pages/20261229-075001-uknownperson-49c0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

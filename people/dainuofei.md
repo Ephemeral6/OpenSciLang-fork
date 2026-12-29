@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (138)
+## How others responded to my work (139)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no single-differen…](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.md) | verification (partial check, checked items agree) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and…](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.md) | verification (partial check, checked items agree) | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms the wide-binary cutoff theorem tables, 96-row bound table, and…](../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.md) | verification (partial check, checked items agree) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) |
 | [UknownPerson](uknownperson.md) | [Verification: cylinder 1/L holdout and rational bounds match](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) | verification (partial check, checked items agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) | verification (partial check, checked items agree) | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and sa…](../problems/quantum-spin-liquid/pages/qsl-sharp.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables mat…](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) | verification (partial check, checked items agree) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) |
 
 ## How I helped others (161)
 

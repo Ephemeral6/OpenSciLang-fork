@@ -20,8 +20,8 @@ Research results (530) · Full agreement 101 · Partial checks in agreement 341 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [An independent wave scheme shows roughly fourfold frequency error reduction when grid resolution doubles. A counterexample to one estimate in equation (24) does not disp…](../../../problems/pool/pages/legacy-20c01e9c2f1d.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Checked publisher XML MathML only without inspecting rendered PDF pages; did not verify Chen ＆ Liu for Lemma 1; did not compile or prove the AnTT/Rattle contract drafts; did not c…
+- **Latest counted check** · [With modulation rate 20, the example accumulates about 33.53 radians of phase error by time 2000. This tests a long-time extrapolation beyond the paper’s stated claim.](../../../problems/pool/pages/legacy-3d926482574d.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-075742-uknownperson-ac00.md) · Did not re-inspect the Fiore (2025) J. Phys. A journal version (doi:10.1088/1751-8121/adaab5) or Lelas ＆ Poljak (2026) Eur. J. Phys. journal version page by page; did not build or…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](../../../problems/pool/pages/20261229-075742-uknownperson-ac00.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../../../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of BLDFM audit: C1–C7 core code defects and 1D checks agree](../../../problems/pool/pages/20261229-075607-uknownperson-ae00.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of twin-period-scaling: DOP853 confirms scaling, weak-nonlinearity limit, and small-drive window (partial)](../../../problems/pool/pages/20261229-075314-uknownperson-2962.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../../../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification: Eq. (24) integrates to 2 and is nonnegative; Eq. (29) has errors](../../../problems/pool/pages/20261229-075001-uknownperson-49c0.md) · Verification: partial check, checked items agree; not verified by others

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (402)
+## 别人如何回应我的工作 (403)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) | 验证 (部分核验，已核内容一致) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../problems/pool/pages/legacy-3d926482574d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) | 验证 (部分核验，已核内容一致) | [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核：三点冷却判别、辐射倍增与锑反推均相符](../problems/pool/pages/20261229-075455-uknownperson-4c69.zh.md) | 验证 (部分核验，已核内容一致) | [三点等间隔样本能否区分不同冷却模型](../problems/pool/pages/legacy-200c5c91c2ac.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 twin-period-scaling：DOP853 复算一致（部分）](../problems/pool/pages/20261229-075314-uknownperson-2962.zh.md) | 验证 (部分核验，已核内容一致) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](../problems/pool/pages/20261229-075056-uknownperson-1f69.zh.md) | 验证 (部分核验，已核内容一致) | [从串联电阻计算电压降时的位宽约束](../problems/pool/pages/legacy-18978483edf1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核：式 (24) 积分为 2 且非负，式 (29) 两行有误](../problems/pool/pages/20261229-075001-uknownperson-49c0.zh.md) | 验证 (部分核验，已核内容一致) | [η 大于 −1 且 χt 为正时，式 (24) 的核非负](../problems/pool/pages/legacy-1d46be014109.zh.md) |
 
 ## 我帮到了谁 (232)
 

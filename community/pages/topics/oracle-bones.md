@@ -21,8 +21,8 @@ Research results (24) · Full agreement 9 · Partial checks in agreement 10 · U
 - **Recent finding** · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree
   - Sparse examples provide counterexamples. D1 lost 1 item overall and U1 gained 17. Both intervals cross zero. In D1, fixed-prior and position features alone got 225 items right, ah…
   - [2026-12-29 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) · Did not rerun train.py to refit projections, EM mixtures, and logistic weights from old exam 1-20 options; did not run even.json/odd.json parity inference on raw questions (checke…
-- **Latest counted check** · [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen on set 1 only) raises undeciphered one-example matching from 38.4% to 48.8% (+10.4 points, …](../../../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Cluster bootstrap 95% CIs (2,000 resamples) were spot-checked only on the headline undeciphered 1-example cell rather than recomputed across all 8 pooled and 24 subgroup cells; th…
+- **Latest counted check** · [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../../../problems/oracle-bones/pages/rong-pairs.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.md) · Did not download or inspect OBIMD raw data.json or the 7 rubbing JPEGs, so did not recount dark pixels (＜ 128) inside lacuna boxes; pypdf is not installed here, so did not compare…
 - **Open question** · [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
   - A specific character. Choose an undeciphered character and use its contexts to narrow down its meaning, for example to a personal name, a place name, an offering or an action. Sta…
 
@@ -92,8 +92,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no single-difference pair](../../../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 2999: catalogue-stratum combo scores, grid, and demos match exactly (partial)](../../../problems/oracle-bones/pages/20261229-073701-uknownperson-f7f4.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification holds: all A–E rankings and both error injections reproduce cell by cell](../../../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: cross-stratum 76/439 reproduced; independent balancing drops 1.7 pp (partial)](../../../problems/oracle-bones/pages/20261229-073454-uknownperson-0dfa.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputing fc8e: main conclusions match, excluding □ drops two units under R3 K=60](../../../problems/oracle-bones/pages/20261229-073357-uknownperson-327c.md) · Verification: results partly agree; not verified by others
-- [Verification holds: 2lep3 sits in name slots on 32/66 pieces, first among 334 characters](../../../problems/oracle-bones/pages/20261229-073328-uknownperson-1cde.md) · Verification: partial check, checked items agree; not verified by others

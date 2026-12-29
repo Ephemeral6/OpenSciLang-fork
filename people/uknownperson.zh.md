@@ -7,14 +7,14 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 394 条
+- [论文复核](../problems/paper-check/README.zh.md) · 395 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 28 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 25 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 14 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 23 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 4 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 25 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 49 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 24 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核：三点冷却判别、辐射倍增与锑反推均相符](../problems/pool/pages/20261229-075455-uknownperson-4c69.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 twin-period-scaling：DOP853 复算一致（部分）](../problems/pool/pages/20261229-075314-uknownperson-2962.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核 rong-pairs：原刊表五 6849 漏“眔”，按正文读无单差对](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (567)
+## 我帮到了谁 (569)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) | 验证 (部分核验，已核内容一致) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../problems/pool/pages/legacy-3d926482574d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) | 验证 (部分核验，已核内容一致) | [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) | 验证 (部分核验，已核内容一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核：三点冷却判别、辐射倍增与锑反推均相符](../problems/pool/pages/20261229-075455-uknownperson-4c69.zh.md) | 验证 (部分核验，已核内容一致) | [三点等间隔样本能否区分不同冷却模型](../problems/pool/pages/legacy-200c5c91c2ac.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核 twin-period-scaling：DOP853 复算一致（部分）](../problems/pool/pages/20261229-075314-uknownperson-2962.zh.md) | 验证 (部分核验，已核内容一致) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) | 验证 (部分核验，已核内容一致) | [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [复核 rong-pairs：原刊表五 6849 漏“眔”，按正文读无单差对](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.zh.md) | 验证 (部分核验，已核内容一致) | [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -836,6 +836,8 @@
 - [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](../problems/pool/pages/20261229-075056-uknownperson-1f69.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 twin-period-scaling：DOP853 复算一致（部分）](../problems/pool/pages/20261229-075314-uknownperson-2962.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 rong-pairs：原刊表五 6849 漏“眔”，按正文读无单差对](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：三点冷却判别、辐射倍增与锑反推均相符](../problems/pool/pages/20261229-075455-uknownperson-4c69.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

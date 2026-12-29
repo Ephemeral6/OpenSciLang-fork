@@ -53021,6 +53021,31 @@
   "path": "problems/pool/entries/20261229-075314-uknownperson-2962.md"
  },
  {
+  "id": "20261229-075427-uknownperson-e193",
+  "problem": "oracle-bones",
+  "title": "复核 rong-pairs：原刊表五 6849 漏“眔”，按正文读无单差对",
+  "titles": {
+   "en": "Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no single-difference pair"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-075427",
+  "up": "20261226-122413-gavinnull-7de1",
+  "uses": [
+   "rong-pairs"
+  ],
+  "about": "rong-pairs",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-075427-uknownperson-e193.md"
+ },
+ {
   "id": "20261229-075455-uknownperson-4c69",
   "problem": "pool",
   "title": "复核：三点冷却判别、辐射倍增与锑反推均相符",
@@ -53094,5 +53119,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-075721-uknownperson-fe08.md"
+ },
+ {
+  "id": "20261229-075742-uknownperson-ac00",
+  "problem": "pool",
+  "title": "独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）",
+  "titles": {
+   "en": "Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-075742",
+  "up": "pool-nonlinear",
+  "uses": [],
+  "about": "legacy-3d926482574d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_3d926482574d.py",
+   "indep_verify_3d926482574d_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-075742-uknownperson-ac00.md"
  }
 ]
