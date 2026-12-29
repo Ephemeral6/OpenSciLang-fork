@@ -7,11 +7,12 @@
 
 ## 参与的课题
 
+- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [论文复核](../problems/paper-check/README.zh.md) · 443 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 52 条
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 22 条
 - [待验证题库](../problems/pool/README.zh.md) · 79 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 30 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 21 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
@@ -19,7 +20,6 @@
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 23 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 24 条
-- [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 12 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](../problems/pool/pages/20261229-085046-uknownperson-ae61.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (657)
+## 我帮到了谁 (658)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) | 验证 (部分核验，已核内容一致) | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) | 验证 (部分核验，已核内容一致) | [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md) | 验证 (部分核验，已核内容一致) | [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) | 验证 (部分核验，已核内容一致) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 验证 (部分核验，已核内容一致) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 引用 | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](../problems/crystals/pages/20261228-144232-gavinnull-25d8.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -917,6 +917,7 @@
 - [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](../problems/pool/pages/20261229-084733-uknownperson-bceb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](../problems/color-categories/pages/color-perimeter.zh.md)（未经他人验证）
 - [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](../problems/pool/pages/20261229-084754-uknownperson-d9d1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](../problems/pool/pages/20261229-084822-uknownperson-90de.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](../problems/crystals/pages/20261229-084828-uknownperson-20f1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -926,3 +927,4 @@
 - [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

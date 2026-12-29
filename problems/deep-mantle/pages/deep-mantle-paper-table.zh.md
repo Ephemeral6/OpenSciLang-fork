@@ -112,6 +112,7 @@
 |---|---|---|---|---|
 | [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](20261226-151758-ephemeral6-767b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 | 12-26 15:17 |
 | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](deep-mantle-table-audit.zh.md) | 验证：部分一致；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
+| [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](20261229-085748-uknownperson-fc07.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:57 |
 
 ## 后续研究
 

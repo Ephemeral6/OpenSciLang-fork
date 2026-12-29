@@ -125,6 +125,12 @@ With m people answering both chips, let D be the sum of squared term count diffe
 
 Results cited directly or indirectly still awaiting complete verification: 15.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](color-perimeter.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:47 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

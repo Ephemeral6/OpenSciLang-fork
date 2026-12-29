@@ -55329,6 +55329,55 @@
   "path": "problems/pool/entries/20261229-084754-uknownperson-d9d1.md"
  },
  {
+  "id": "color-perimeter",
+  "problem": "color-categories",
+  "title": "消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行",
+  "titles": {
+   "en": "After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-084754",
+  "up": "color-unseen-wcs",
+  "uses": [
+   "color-unseen-wcs",
+   "color-unseen-pairs",
+   "color-region-holdout",
+   "color-four-chip-cycle"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 16,
+  "files": [
+   "audit.py",
+   "bands.csv",
+   "checks.csv",
+   "claim.json",
+   "deletions.csv",
+   "direct.csv",
+   "extra.csv",
+   "frame.py",
+   "interior.csv",
+   "languages.csv",
+   "literal.csv",
+   "middle.py",
+   "plot.py",
+   "regions.csv",
+   "rings.png",
+   "rings.py",
+   "rotations.csv",
+   "study.py",
+   "training.csv",
+   "variants.csv",
+   "windows.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-perimeter.md"
+ },
+ {
   "id": "20261229-084822-uknownperson-90de",
   "problem": "pool",
   "title": "独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）",
@@ -55549,5 +55598,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-085607-uknownperson-c817.md"
+ },
+ {
+  "id": "20261229-085748-uknownperson-fc07",
+  "problem": "deep-mantle",
+  "title": "复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核",
+  "titles": {
+   "en": "Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, supplements unchecked"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085748",
+  "up": "deep-mantle",
+  "uses": [],
+  "about": "deep-mantle-paper-table",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_mantle_table.py",
+   "verify_mantle_table_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261229-085748-uknownperson-fc07.md"
  }
 ]

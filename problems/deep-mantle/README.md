@@ -48,7 +48,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Independent recomputation holds: under SP12RTS, raising the layer top…<br/>Follow-up records: 4"]
   e1["In nine Stoneley modes, the predicted signal of a 1% denser basal lay…<br/>Follow-up records: 2"]:::changed
-  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 35"]
+  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 36"]
   e3["Programming task: with an independent formulation Woodhouse/Dahlen-T…<br/>Follow-up records: 3"]:::changed
   e4["Starter reading: which figure or table in Lau et al. 2017 supports '~…<br/>Follow-up records: 1"]:::changed
   e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 30"]
@@ -89,6 +89,7 @@ The following results are cited by other records and still need complete verific
 | [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional excess, and regional net anomalies can have opposite signs](pages/deep-mantle-table-audit.md) | Verification: results partly agree; partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [Confirmed: the arithmetic and quotes reproduce (one Lau quote is abbreviated); most Richards entries also match](pages/20261227-132154-gavinnull-87a7.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:21 |
 | [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and the toy cases and opposite TX2011 regional signs reproduce](pages/20261227-161010-gavinnull-4bf4.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 16:10 |
+| [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, supplements unchecked](pages/20261229-085748-uknownperson-fc07.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:57 |
 
 ## Cited by
 
@@ -99,6 +100,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, supplements unchecked](pages/20261229-085748-uknownperson-fc07.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:57 |
 | [Independent check: full self-gravitating Stoneley kernels confirm 5–11% bottom 100 km weight](pages/20261229-071703-uknownperson-08fb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
 | [Verified: Liquid-core equilibrium, both solid stresses, and all six tidal schemes reproduce](pages/20261229-070936-uknownperson-becf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 | [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reproduce](pages/20261229-065722-uknownperson-54cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
@@ -118,7 +120,6 @@ The following results are cited by other records and still need complete verific
 | [Agrees: direct angular quadrature of a 3-D energy integrand gives the same degree-2 density weights for all nine Stoneley modes (w(100) within 0.03%)](pages/20261227-022448-ephemeral6-7346.md) | Verification: partial check, checked items agree; partial check, checked items agree | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
 | [Crossover confirmed with independent velocity kernels: Q changes sign at alpha = 0.247 with TI PREM, but at 0.256 with isotropic PREM](pages/20261227-015429-ephemeral6-b2ec.md) | proposed answer; verified, conclusions differ; evidence needs review | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 | [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matched within the per-coefficient errors by a VS change of a few tenths of a percent or a thin VP layer plus sub-km CMB topography](pages/20261227-013009-gavinnull-9748.md) | partial check, checked items agree; evidence needs review | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
-| [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of the bottom 391 km in nine Stoneley modes at fixed wave speeds](pages/stoneley-woodhouse.md) | proposed answer; partial check, checked items agree; evidence needs review | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
 
 ## Participate
 

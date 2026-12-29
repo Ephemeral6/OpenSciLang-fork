@@ -165,6 +165,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Near a best example, its chooser uses the word 1.12 percentage points more often than peers](color-focus-neighbors.md)
 - [Another region’s naming boundaries reduce prediction error by 15.6%, with nearly the same accuracy from its mean alone](color-region-holdout.md)
 - [Within-ID rematching can remove 50.82% of the French neighbouring-colour switching gap, but the halfway result is fragile](color-repeat-neighbors.md)
+- [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](color-perimeter.md)
 
 ## Participate
 

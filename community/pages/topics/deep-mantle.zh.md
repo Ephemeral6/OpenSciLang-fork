@@ -19,8 +19,8 @@
 - **分歧与复查** · [Lau 提交稿底层中位增密 0.67%，未见“～350 km 约 1%”原文](../../../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.zh.md) · 未经他人验证，依据待复查
   - 需确认受影响的依据是否改变结论。
   - 受影响的依据 · [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧
-- **最近一次计入的核验** · [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/deep-mantle/pages/20261229-071703-uknownperson-08fb.zh.md) · 未直接复查 KDR13 全文 PDF 与 Koelemeijer 等 2017 第 9 个模态；未以第三方已发表简正模态程序（如 MINEOS）或 Woodhouse 1980 / Dahlen ＆ Tromp 1998 原文公式逐项对照 2 阶非局部静力引力项（本次仅从变分原理独立重推并通过 s=0 极限与 4 个角向恒等式校验）；未在自写脚本中重算 H…
+- **最近一次计入的核验** · [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../../../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) · 已验证，结论有分歧
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) · 未下载并逐字核对四篇论文的全文 XML/PDF 与补充材料（包括 Koelemeijer 补充表 3–4 与补充图 6、Richards Table S3–S4 与 Fig. S10，故未能独立判定 Table S3 究竟有 12 组还是正文所写的 13 组）；未从 Lau 2017 全文核对“底部约 350 km 重约 1%”对应哪张图表；未开展真实斯通…
 - **开放问题** · [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · 研究中，依据待复查
   - 在 PREM 上解二阶潮汐形变的径向方程（含自引力；可先取弹性、不含频散，若加入 M2 周期 12.42 h 的滞弹性改正请注明），求 ＄h＿2＄、＄k＿2＄，并与文献中 PREM 的已知值对照（须注明所引文献和数值）。
 
@@ -49,8 +49,8 @@
 
 ## 最近更新
 
+- [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../../../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：8 个斯通利模态底层 100 km 权重为 5%–11%](../../../problems/deep-mantle/pages/20261229-071703-uknownperson-08fb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现](../../../problems/deep-mantle/pages/20261229-070936-uknownperson-becf.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](../../../problems/deep-mantle/pages/20261229-065722-uknownperson-54cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [Lau 提交稿底层中位增密 0.67%，未见“～350 km 约 1%”原文](../../../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.zh.md) · 提交解答；未经他人验证，依据待复查
-- [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2 写作 13/15](../../../problems/deep-mantle/pages/20261228-132153-uknownperson-1904.zh.md) · 提交解答；未经他人验证，依据待复查

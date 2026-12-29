@@ -169,6 +169,10 @@ python -B plot.py out origins.png
 |---|---|---|---|---|
 | [同时留出作答者和色片后，其他地区的命名差异仍让 79 种语言中的 67 种预测改善](color-unseen-wcs.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 08:31 |
 
+## 被引用
+
+- [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](color-perimeter.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

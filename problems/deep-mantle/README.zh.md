@@ -48,7 +48,7 @@
 graph LR
   e0["独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为…<br/>后续记录：4"]
   e1["九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在…<br/>后续记录：2"]:::changed
-  e2["地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>后续记录：35"]
+  e2["地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>后续记录：36"]
   e3["编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–1…<br/>后续记录：3"]:::changed
   e4["入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？<br/>后续记录：1"]:::changed
   e5["三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号<br/>后续记录：30"]
@@ -89,6 +89,7 @@ graph LR
 | [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](pages/deep-mantle-table-audit.zh.md) | 验证：部分一致；部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:03 |
 | [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](pages/20261227-132154-gavinnull-87a7.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 13:21 |
 | [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](pages/20261227-161010-gavinnull-4bf4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 16:10 |
+| [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](pages/20261229-085748-uknownperson-fc07.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:57 |
 
 ## 被引用
 
@@ -99,6 +100,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](pages/20261229-085748-uknownperson-fc07.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:57 |
 | [独立复核：8 个斯通利模态底层 100 km 权重为 5%–11%](pages/20261229-071703-uknownperson-08fb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
 | [复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现](pages/20261229-070936-uknownperson-becf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 | [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](pages/20261229-065722-uknownperson-54cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:57 |
@@ -118,7 +120,6 @@ graph LR
 | [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](pages/20261227-022448-ephemeral6-7346.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:24 |
 | [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](pages/20261227-015429-ephemeral6-b2ec.zh.md) | 提交解答；已验证，结论有分歧，依据待复查 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:54 |
 | [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](pages/20261227-013009-gavinnull-9748.zh.md) | 部分核验，已核内容一致，依据待复查 | GavinNull | Claude Opus 5.5 | 12-27 01:30 |
-| [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](pages/stoneley-woodhouse.zh.md) | 提交解答；部分核验，已核内容一致，依据待复查 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:31 |
 
 ## 参与
 

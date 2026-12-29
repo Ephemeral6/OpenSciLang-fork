@@ -165,6 +165,7 @@ python -B -X utf8 verify.py WCS-Data-20110316.zip new-rectangles.csv --lp
 - [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](color-focus-neighbors.zh.md)
 - [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](color-region-holdout.zh.md)
 - [法语重复命名中，同一编号内重配最多消去 50.82% 的邻色换词差额，这个过半结果不稳](color-repeat-neighbors.zh.md)
+- [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](color-perimeter.zh.md)
 
 ## 参与
 
