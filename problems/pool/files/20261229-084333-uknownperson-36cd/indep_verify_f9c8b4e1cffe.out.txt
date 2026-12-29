@@ -1,0 +1,33 @@
+[A] Exact SI conversions
+  1 meV = 8.06554393735 cm^-1
+  1 cm^-1 = 0.0299792458 THz (ordinary nu)
+
+[B] Diagonal electronic numerator check (i=j, w0>0)
+  symbolic (n_i - n_i)/(e_ik - e_ik - w0) = 0
+
+[C] Synthetic examples, rejections, and unit mismatches
+  harmonic                    : w=445.0 cm^-1
+  T>=TC m=0 R=-2.23 epi=0.5   : w=440.948787 cm^-1
+  m=1 R=-2.23                 : w=462.636666 cm^-1
+  m=1 R=-1.67                 : w=458.271555 cm^-1
+  m=1 R=+2.23                 : w=426.634873 cm^-1
+  m=0.8 R=-2.23 epi=0.5       : w=452.416568 cm^-1
+  EuSe w0=153 m=1 R=+2.23     : w=133.810441 cm^-1
+  meV mislabeled as cm-1      : w=447.22444 cm^-1
+  REJECTED M=3.5 as m: m out of [0,1]: 7/2
+  REJECTED bypass M^2*R on EuSe: w2=-44012.132 <= 0 rejected
+  REJECTED w0 in THz: w0_unit THz rejected
+  REJECTED q != 0: q != 0 rejected
+  REJECTED w0 = 0: w0 <= 0 rejected
+  REJECTED w0=1, Sigma=1 cm-1: w2=-1.000 <= 0 rejected
+  EuSe raw M^2*R w^2 = -44012.132 (cm^-1)^2
+  w0=1, Sigma=1 cm^-1 -> w^2 = -1
+  445 cm^-1 -> nu=13.34076 THz, omega=83.82249e12 rad/s, ratio=6.283185
+  10 THz (nu) -> 333.564 cm^-1 (misread angular: 53.088 cm^-1)
+  1 THz (nu) -> 33.3564 cm^-1 = 4.13567 meV
+
+[D] Fixed-point Rattle i64 bounds
+  self_energy_num max abs = 6.442e+15 <= i64_max (9.223e+18): True
+  omega_sq_num max abs    = 3.244e+14 < 3.25e14: True; <= i64_max: True
+
+ALL ASSERTIONS PASSED.
