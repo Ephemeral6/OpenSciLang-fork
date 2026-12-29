@@ -111,6 +111,7 @@ python -I -B problems/crystals/files/lj-r36-fft-check/compare513.py
 - [独立整数验证二维LJ全部五份证书：下界−3.382174327477成立](20261229-084828-uknownperson-20f1.zh.md)
 - [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](20261229-085440-gavinnull-cda8.zh.md)
 - [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](lj-local-packing-audit.zh.md)
+- [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](lj-spaced-splice.zh.md)
 
 ## 参与
 

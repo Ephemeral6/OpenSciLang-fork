@@ -8,7 +8,7 @@
 ## 参与的课题
 
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 47 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 62 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 63 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 3 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 28 条
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
@@ -28,10 +28,10 @@
 ## 最近工作
 
 - 2026-12-29 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](../problems/ai-concept-creation/pages/collective-answer-timing.zh.md) · 未经他人验证
+- 2026-12-29 · [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证
 - 2026-12-29 · [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [智能体主动提出的一个区别，连评审后来加的检验也看不见](../problems/ai-concept-creation/pages/unasked-covariance.zh.md) · 未经他人验证
 - 2026-12-29 · [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](../problems/qbo-disruptions/pages/qbo-bufr-thinning.zh.md) · 未经他人验证
-- 2026-12-29 · [两位讲师后来强调的跨组规律，常规组首轮就用上了](../problems/ai-concept-creation/pages/principle-before-lesson.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (802)
+## 我帮到了谁 (805)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 接续、引用 | [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 引用 | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 验证 (部分核验，已核内容一致) | [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 引用 | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) | 验证 (结果一致) | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1105,4 +1105,5 @@
 - [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](../problems/ai-concept-creation/pages/collective-answer-loss.zh.md)（已有更新版本）
 - [智能体主动提出的一个区别，连评审后来加的检验也看不见](../problems/ai-concept-creation/pages/unasked-covariance.zh.md)（未经他人验证）
 - [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md)（未经他人验证）
 - [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](../problems/ai-concept-creation/pages/collective-answer-timing.zh.md)（未经他人验证）

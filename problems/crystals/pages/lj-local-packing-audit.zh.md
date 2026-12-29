@@ -97,6 +97,10 @@ python3 tools/hub.py replay lj-local-packing-audit --strict --auto-mutate
 
 直接和间接引用的结果中，有 16 条尚待完整验证。
 
+## 被引用
+
+- [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](lj-spaced-splice.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

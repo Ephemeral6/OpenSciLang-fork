@@ -97,6 +97,10 @@ For two positive radial intervals, fix the larger lower endpoint and clamp its p
 
 Results cited directly or indirectly still awaiting complete verification: 16.
 
+## Cited by
+
+- [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard core 0.86 (proved)](lj-spaced-splice.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
