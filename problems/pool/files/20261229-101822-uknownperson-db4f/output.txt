@@ -1,0 +1,33 @@
+=== Primary test case: T = 290.0 K, sigma = 100.0 cm^-1 ===
+c2 = hc/kB = 1.4387768775 cm*K
+Path A (hbar*Omega/kBT)  = 0.496129957760
+Path B (c2*sigma/T)      = 0.496129957760  rel_diff=0.000e+00
+Path C (Hartree a.u.)    = 0.496129957760  rel_diff=1.354e-14
+  correct: hbar*2pi*c*sigma  x=0.49612995776  n=1.55677646  n+1=2.55677646  n/(n+1)=0.60888251  exp(-x)=0.60888251
+  drop 2pi: hbar*c*sigma     x=0.07896153519  n=12.17097354  n+1=13.17097354  n/(n+1)=0.92407547  exp(-x)=0.92407547
+  extra 2pi: h*2pi*c*sigma   x=3.11727646105  n=0.04632893  n+1=1.04632893  n/(n+1)=0.04427760  exp(-x)=0.04427760
+  Stokes factor ratio (drop 2pi / correct) = 5.151398
+  High-T series (1/x - 1/2 + x/12) = 1.55694508, diff = +1.686e-04, next term -x^3/720 = -1.696e-04
+
+=== Fig. 1c approximate peak (visual reference): T = 290.0 K, sigma = 45.0 cm^-1 ===
+c2 = hc/kB = 1.4387768775 cm*K
+Path A (hbar*Omega/kBT)  = 0.223258480992
+Path B (c2*sigma/T)      = 0.223258480992  rel_diff=1.243e-16
+Path C (Hartree a.u.)    = 0.223258480992  rel_diff=1.368e-14
+  correct: hbar*2pi*c*sigma  x=0.22325848099  n=3.99770259  n+1=4.99770259  n/(n+1)=0.79990806  exp(-x)=0.79990806
+  drop 2pi: hbar*c*sigma     x=0.03553269084  n=27.64605898  n+1=28.64605898  n/(n+1)=0.96509118  exp(-x)=0.96509118
+  extra 2pi: h*2pi*c*sigma   x=1.40277440747  n=0.32610826  n+1=1.32610826  n/(n+1)=0.24591375  exp(-x)=0.24591375
+  Stokes factor ratio (drop 2pi / correct) = 5.731845
+  High-T series (1/x - 1/2 + x/12) = 3.99771803, diff = +1.544e-05, next term -x^3/720 = -1.546e-05
+
+=== Fig. 1c approximate peak (visual reference): T = 290.0 K, sigma = 85.0 cm^-1 ===
+c2 = hc/kB = 1.4387768775 cm*K
+Path A (hbar*Omega/kBT)  = 0.421710464096
+Path B (c2*sigma/T)      = 0.421710464096  rel_diff=1.316e-16
+Path C (Hartree a.u.)    = 0.421710464096  rel_diff=1.356e-14
+  correct: hbar*2pi*c*sigma  x=0.42171046410  n=1.90633402  n+1=2.90633402  n/(n+1)=0.65592393  exp(-x)=0.65592393
+  drop 2pi: hbar*c*sigma     x=0.06711730491  n=14.40487986  n+1=15.40487986  n/(n+1)=0.93508550  exp(-x)=0.93508550
+  extra 2pi: h*2pi*c*sigma   x=2.64968499189  n=0.07604805  n+1=1.07604805  n/(n+1)=0.07067347  exp(-x)=0.07067347
+  Stokes factor ratio (drop 2pi / correct) = 5.300451
+  High-T series (1/x - 1/2 + x/12) = 1.90643774, diff = +1.037e-04, next term -x^3/720 = -1.042e-04
+
