@@ -1,0 +1,29 @@
+=== 1. Eq.(24) normalization, positivity, and eta=0 limit ===
+  eta=  0.0 t= 0.5 mass=2.0 min_grid=2.056e-18
+  eta=  0.0 t= 1.0 mass=2.0 min_grid=9.0565e-10
+  eta=  0.0 t= 2.0 mass=2.0 min_grid=1.5984e-5
+  eta=  0.5 t= 0.5 mass=2.0 min_grid=9.1211e-30
+  eta=  0.5 t= 1.0 mass=2.0 min_grid=2.1366e-15
+  eta=  0.5 t= 2.0 mass=2.0 min_grid=2.7692e-8
+  eta= -0.5 t= 0.5 mass=2.0 min_grid=8.5005e-14
+  eta= -0.5 t= 1.0 mass=2.0 min_grid=1.4885e-7
+  eta= -0.5 t= 2.0 mass=2.0 min_grid=0.00016414
+  Identity I_{-nu}(z)-I_nu(z) = (2/pi)sin(nu*pi)K_nu(z) > 0 verified to 1e-35 for eta in {-1/2, 0, 1/2, 3}
+  Analytic paired term-by-term mass sum == 2.0 verified to 1e-35
+  eta=0 (x=0.3, x'=1, t=1): G24=0.499141856072305, 1/sqrt(pi*t)*exp=0.499141856072305, std_heat=0.249570928036152
+  PDE residual (eta=1/2, t=1, x=-0.7): 0.0
+  PDE residual (eta=1/2, t=1, x=0.4): 0.0
+  PDE residual (eta=1/2, t=1, x=1.3): 0.0
+  PDE residual (eta=1/2, t=1, x=2.1): 0.0
+
+=== 2. Eq.(28) -> (29) inverse Laplace (mu_bar=3/2, eta=1/2, chi2=chimu=1, t=1) ===
+  gamma=1.0 |k|=1.0: exact=0.135335283237 talbot=0.135335283237 corr=0.135335283237 line1_80=1.0 line2=-0.100939757028 E_g(a-b)=1.0
+  gamma=1.0 |k|=2.0: exact=6.39854880527e-5 talbot=6.39854880527e-5 corr=6.39854880527e-5 line1_80=5.24279235983 line2=-0.0393217995654 E_g(a-b)=5.24279235983
+  gamma=0.5 |k|=1.0: exact=0.255395676311 talbot=0.255395676311 corr=0.255395676311 line1_80=1.0 line2=0.0705272260581 E_g(a-b)=1.0
+  gamma=0.5 |k|=2.0: exact=0.0581154048481 talbot=0.0581154048481 corr=0.0581154048481 line1_80=-1.16039133113e+39 line2=-0.0066510181396 E_g(a-b)=30.8367212904
+  gamma=1, a=b=1 rearranged line2 sum = -0.100939757028
+
+=== 3. Explicit flux-form Euler probe (h=0.01, dt=0.4*h^2, 7-cell pulse) ===
+  eta=0.0: max_ratio=0.8 min_after=0.0 mass_0=1.0 mass_1=1.0
+  eta=0.5: max_ratio=11.3137 min_after=-16.25843 mass_0=1.0 mass_1=1.0
+  Analytic eta=1/2 pulse-edge value = -16.258428
