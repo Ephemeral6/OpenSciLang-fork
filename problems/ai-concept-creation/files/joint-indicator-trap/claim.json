@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "statement": "对于包含 n 条记录、每条原始定长 raw_bits 比特且仅含 k_unique 个去重表面元组的数据集，用 id_bits 比特宏索引替换原始元组（忽略 1 字节字典计数头）的精确无损压缩节省比例为 1 - (k_unique * raw_bits + n * id_bits) / (n * raw_bits)；在 n = 256, k_unique = 17, raw_bits = 32, id_bits = 8 时精确等于 175/256（约 68.36%），即使底层关系不变量完全未被习得。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ai-concept-creation/entries/indicator-counterexamples.md",
+    "version": "2026-12-29",
+    "locator": "待解决 / 三指标联合假阳性"
+  },
+  "assumptions": [
+    "n >= 1, k_unique >= 1, k_unique <= n, raw_bits >= 1, id_bits >= 1",
+    "所有去重表面元组均可在 id_bits 比特索引空间内无损编号（k_unique <= 2^id_bits）",
+    "原始编码与宏字典编码在训练集上均实现无损往返解码"
+  ],
+  "falsifier": "若存在合法取值 (n, k_unique, raw_bits, id_bits) 使 (原始总比特数 - 宏字典总比特数) / 原始总比特数 不等于 1 - (k_unique * raw_bits + n * id_bits) / (n * raw_bits)，则该命题被推翻。",
+  "limitations": [
+    "本公式未计入字典条目数 k_unique 本身的固定长度头（实际字节串多 1 字节即 8 比特，使 n=256 时节省率从 68.36% 微调为 68.26%）。",
+    "replay 仅校验有理数算例与变异检测，不替代真实字节串往返解码与分布外不变性检验。"
+  ],
+  "method": {
+    "name": "表面宏字典无损压缩节省率",
+    "description": "计算仅靠去重表面元组替换（不含任何关系不变量）所能达到的精确比特节省比例。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "训练样本总条数"
+      },
+      "k_unique": {
+        "type": "integer",
+        "unit": "1",
+        "description": "样本中不同表面元组的数量"
+      },
+      "raw_bits": {
+        "type": "integer",
+        "unit": "bit",
+        "description": "每条样本原始定长编码比特数"
+      },
+      "id_bits": {
+        "type": "integer",
+        "unit": "bit",
+        "description": "每个宏索引占用的比特数"
+      }
+    },
+    "domain": "n >= 1 and k_unique >= 1 and k_unique <= n and raw_bits >= 1 and id_bits >= 1 and id_bits < raw_bits",
+    "expression": "1 - (k_unique * raw_bits + n * id_bits) / (n * raw_bits)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "example_joint_trap_256",
+      "kind": "example",
+      "inputs": {
+        "n": 256,
+        "k_unique": 17,
+        "raw_bits": 32,
+        "id_bits": 8
+      },
+      "expected": "175/256"
+    },
+    {
+      "name": "positive_high_repetition",
+      "kind": "positive",
+      "inputs": {
+        "n": 100,
+        "k_unique": 5,
+        "raw_bits": 32,
+        "id_bits": 8
+      },
+      "expected": "7/10"
+    },
+    {
+      "name": "negative_all_unique_expands",
+      "kind": "negative",
+      "inputs": {
+        "n": 10,
+        "k_unique": 10,
+        "raw_bits": 32,
+        "id_bits": 8
+      },
+      "expected": "-1/4"
+    },
+    {
+      "name": "boundary_single_macro_two_rows",
+      "kind": "boundary",
+      "inputs": {
+        "n": 2,
+        "k_unique": 1,
+        "raw_bits": 16,
+        "id_bits": 8
+      },
+      "expected": "0"
+    },
+    {
+      "name": "invalid_k_exceeds_n",
+      "kind": "invalid",
+      "inputs": {
+        "n": 5,
+        "k_unique": 6,
+        "raw_bits": 32,
+        "id_bits": 8
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "omit_codebook_cost",
+      "expression": "1 - (n * id_bits) / (n * raw_bits)"
+    },
+    {
+      "name": "omit_index_cost",
+      "expression": "1 - (k_unique * raw_bits) / (n * raw_bits)"
+    },
+    {
+      "name": "return_ratio_instead_of_savings",
+      "expression": "(k_unique * raw_bits + n * id_bits) / (n * raw_bits)"
+    },
+    {
+      "name": "swap_n_and_k",
+      "expression": "1 - (n * raw_bits + k_unique * id_bits) / (n * raw_bits)"
+    }
+  ],
+  "formal": {
+    "goal": "For all positive integers n >= k_unique >= 1 and raw_bits > id_bits >= 1, (n * raw_bits - (k_unique * raw_bits + n * id_bits)) / (n * raw_bits) = 1 - (k_unique * raw_bits + n * id_bits) / (n * raw_bits).",
+    "assumptions": [
+      "The dictionary stores k_unique entries of raw_bits bits each",
+      "The payload stores n indices of id_bits bits each"
+    ]
+  }
+}
