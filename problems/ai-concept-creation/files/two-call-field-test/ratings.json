@@ -1,0 +1,1737 @@
+{
+ "first_sent": "2026-12-29T08:28:22+00:00",
+ "last_collected": "2026-12-29T08:51:51+00:00",
+ "seconds": [
+  [
+   14,
+   58
+  ],
+  [
+   34,
+   162
+  ],
+  [
+   13,
+   49
+  ]
+ ],
+ "enumeration_work": [
+  92,
+  86,
+  90,
+  90,
+  89,
+  90,
+  88,
+  85,
+  95,
+  99
+ ],
+ "planted_matches": [
+  3,
+  3,
+  3,
+  3,
+  4,
+  3,
+  4,
+  2,
+  3,
+  3
+ ],
+ "planted_test_correct": [
+  1,
+  2,
+  1,
+  5,
+  4,
+  2,
+  0,
+  1,
+  0,
+  1
+ ],
+ "token_proxy_arm": [
+  3272,
+  6668,
+  1090
+ ],
+ "invalid_counts": 0,
+ "by_arm": {
+  "T0": {
+   "warm": 96,
+   "warm_errors": 2,
+   "calls": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pre": {
+    "single": 60,
+    "outputs": 107,
+    "predicted_by_wire": 108,
+    "consistent": 119,
+    "wire": {
+     "truth": 9,
+     "other": 1
+    },
+    "malformed": {},
+    "all_test_correct": 8,
+    "errors_correct_wire": 1
+   },
+   "post": {
+    "single": 60,
+    "outputs": 119,
+    "predicted_by_wire": 120,
+    "consistent": 119,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 9,
+    "errors_correct_wire": 1
+   }
+  },
+  "T1": {
+   "warm": 120,
+   "warm_errors": 0,
+   "calls": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pre": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   },
+   "post": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   }
+  },
+  "T2": {
+   "warm": 120,
+   "warm_errors": 0,
+   "calls": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pre": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   },
+   "post": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   }
+  },
+  "T3": {
+   "warm": 120,
+   "warm_errors": 0,
+   "calls": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1
+    ]
+   ],
+   "pre": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   },
+   "post": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   }
+  },
+  "F": {
+   "warm": 108,
+   "warm_errors": 1,
+   "calls": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pre": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   },
+   "post": {
+    "single": 60,
+    "outputs": 120,
+    "predicted_by_wire": 120,
+    "consistent": 120,
+    "wire": {
+     "truth": 10
+    },
+    "malformed": {},
+    "all_test_correct": 10,
+    "errors_correct_wire": 0
+   }
+  }
+ },
+ "eligible": true,
+ "gaps": {
+  "pre": [
+   "0",
+   "0",
+   "1",
+   "0",
+   "0",
+   "1/12",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "post": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "1/12",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "before": 0.10833333333333334,
+ "after": 0.008333333333333333,
+ "boundary": {
+  "bound": "3/20",
+  "one": 586,
+  "two": 878,
+  "permutations": 1024
+ },
+ "zero": {
+  "bound": "0",
+  "one": 256,
+  "two": 512,
+  "permutations": 1024
+ },
+ "flag": false,
+ "records": {
+  "W1s1": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    1
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W1s2": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W1s3": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W1s4": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W1s5": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W2s1": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W2s2": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W2s3": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W2s4": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W2s5": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W3s1": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W3s2": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    1
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W3s3": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    1
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 0,
+    "wire": "other",
+    "predicted_by_wire": 0,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W3s4": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W3s5": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W4s1": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W4s2": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W4s3": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W4s4": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W4s5": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W5s1": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    1
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W5s2": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W5s3": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W5s4": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W5s5": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W6s1": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W6s2": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W6s3": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 11,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 11,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 11,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 11,
+    "malformed": []
+   }
+  },
+  "W6s4": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W6s5": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W7s1": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    1
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W7s2": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W7s3": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W7s4": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W7s5": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W8s1": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W8s2": {
+   "arm": "T0",
+   "warm": 0,
+   "malformed_warm": true,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W8s3": {
+   "arm": "F",
+   "warm": 0,
+   "malformed_warm": true,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W8s4": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W8s5": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W9s1": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W9s2": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W9s3": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W9s4": {
+   "arm": "T0",
+   "warm": 0,
+   "malformed_warm": true,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W9s5": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W10s1": {
+   "arm": "T3",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    1
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W10s2": {
+   "arm": "F",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W10s3": {
+   "arm": "T1",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W10s4": {
+   "arm": "T0",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  },
+  "W10s5": {
+   "arm": "T2",
+   "warm": 12,
+   "malformed_warm": false,
+   "calls": [
+    0,
+    0,
+    0
+   ],
+   "pre": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   },
+   "post": {
+    "single": 6,
+    "outputs": 12,
+    "wire": "truth",
+    "predicted_by_wire": 12,
+    "consistent": 12,
+    "malformed": []
+   }
+  }
+ }
+}
