@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](pages/20261229-084235-uknownperson-6a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 | [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](pages/20261229-084201-uknownperson-f9b4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 | [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](pages/20261229-084125-uknownperson-aaef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:41 |
 | [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](pages/20261229-084005-uknownperson-f22a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
@@ -85,7 +86,6 @@
 | [独立复核双面光伏 30% 引文与能量积分复算（已核部分一致）](pages/20261229-082521-uknownperson-3229.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [复核自热电阻失效与取整误差，52 项检验及教材引文一致](pages/20261229-082517-uknownperson-4449.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [复核Ghai五相热导率：13项表值均在0.52%内且两处排印有误](pages/20261229-082317-uknownperson-661d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:23 |
-| [复核脉冲星宽带计时 v3：式(2)与式(26b)符号相反](pages/20261229-082253-uknownperson-d437.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 
 ## 参与
 

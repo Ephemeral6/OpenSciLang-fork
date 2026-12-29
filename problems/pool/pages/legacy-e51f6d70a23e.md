@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 17:13 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 17:13 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/8e94eeda91ee8d836fc745a8eb14adb3d809b045/contributions/quake-c954d45eb440/eshm20-faba-site-combinatorics-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-e51f6d70a23e/original.json), 67 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of Weatherill (2024): ESHM20 equation and logic-tree defects hold](20261229-081523-uknownperson-5bf9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:15 |
 
 ## Participate
 

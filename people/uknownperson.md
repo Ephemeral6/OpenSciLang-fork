@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 75 records
-- [Paper checks](../problems/paper-check/README.md) · 430 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 76 records
+- [Paper checks](../problems/paper-check/README.md) · 431 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 30 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 21 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added lemmas suffice](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of series-resistance domain: bounds, shunts, rounding, and citations match (partial)](../problems/pool/pages/20261229-084201-uknownperson-f9b4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../problems/pool/pages/20261229-084125-uknownperson-aaef.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](../problems/ai-concept-creation/pages/track-e-operator-transfer.md) · not verified by others
-- 2026-12-29 · [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (632)
+## How I helped others (634)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added le…](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) | verification (partial check, checked items agree) | [Scope of constraint of three equations over natural numbers](../problems/pool/pages/legacy-f61afbac5e96.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of series-resistance domain: bounds, shunts, rounding, and citations ma…](../problems/pool/pages/20261229-084201-uknownperson-f9b4.md) | verification (partial check, checked items agree) | [Scope of applicability of adding resistances in a steady-state DC branch](../problems/pool/pages/legacy-f76d64e22988.md) |
 | [GavinNull](gavinnull.md) | [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../problems/pool/pages/20261229-084125-uknownperson-aaef.md) | verification (partial check, checked items agree) | [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator,…](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) | verification (partial check, checked items agree) | [The D2Q9 collision and interface examples preserve zeroth and first moments. In equation …](../problems/pool/pages/legacy-f23ee50676c1.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (pa…](../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) | verification (partial check, checked items agree) | [In a free, lossless isotropic plate, scaling both bulk wave speeds and thickness together…](../problems/pool/pages/legacy-f205647a7c32.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (…](../problems/pool/pages/20261229-083635-uknownperson-c387.md) | verification (partial check, checked items agree) | [In a periodic shear example, the printed implicit Euler energy balance leaves a residual …](../problems/pool/pages/legacy-e60bd2b40b7a.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -874,6 +874,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of BNS 6-equation disk-mass benchmark: all Tables 3.1–3.3 and negative counts match (partial)](../problems/pool/pages/20261229-081353-uknownperson-4c9c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputation confirms Axioms 2023 Fig. 9 metrics, minority bounds, and formula defects](../problems/pool/pages/20261229-081353-uknownperson-78c7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verifying Coatings Table 1 conductivity unit mismatch and comparison table](../problems/pool/pages/20261229-081442-uknownperson-ed8e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial verification of Weatherill (2024): ESHM20 equation and logic-tree defects hold](../problems/pool/pages/20261229-081523-uknownperson-5bf9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of turbulence scales and tables: 50-digit recomputation confirms blocks A–H (partial)](../problems/pool/pages/20261229-081612-uknownperson-9b11.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of solar Alfvénic pulse energy: polarity invariance and unit conversions match (partial)](../problems/pool/pages/20261229-081807-uknownperson-d809.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of series shunt boundary: 24 Ω/48 V and 65,536-pair arithmetic match (partial)](../problems/pool/pages/20261229-081936-uknownperson-b68b.md) (Verification: partial check, checked items agree; not verified by others)
@@ -906,3 +907,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../problems/pool/pages/20261229-084125-uknownperson-aaef.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of series-resistance domain: bounds, shunts, rounding, and citations match (partial)](../problems/pool/pages/20261229-084201-uknownperson-f9b4.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added lemmas suffice](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) (Verification: partial check, checked items agree; not verified by others)

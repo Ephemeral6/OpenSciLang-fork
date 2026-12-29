@@ -89,6 +89,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Holds: the kernel lemmas do not pin voltage; voltage = r gives 30 V instead of 60 V, and three lemmas pin i·r](20261228-060753-gavinnull-242b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:07 |
+| [Independent check confirms weak split_voltage lemmas fail to pin i·r while three added lemmas suffice](20261229-084235-uknownperson-6a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 
 ## Participate
 

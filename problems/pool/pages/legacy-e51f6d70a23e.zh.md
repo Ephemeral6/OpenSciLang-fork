@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 17:13 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 17:13 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/8e94eeda91ee8d836fc745a8eb14adb3d809b045/contributions/quake-c954d45eb440/eshm20-faba-site-combinatorics-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-e51f6d70a23e/original.json)，67 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验 Weatherill (2024)：ESHM20 公式与逻辑树缺陷成立](20261229-081523-uknownperson-5bf9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:15 |
 
 ## 参与
 

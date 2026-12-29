@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (201)
+## 别人如何回应我的工作 (202)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](../problems/pool/pages/20261229-082042-uknownperson-02b4.zh.md) | 验证 (部分核验，已核内容一致) | [中国土壤湿度降尺度公式、栅格与验证统计核查](../problems/pool/pages/legacy-74ab8ce7c8cf.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验 Weatherill (2024)：ESHM20 公式与逻辑树缺陷成立](../problems/pool/pages/20261229-081523-uknownperson-5bf9.zh.md) | 验证 (部分核验，已核内容一致) | [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md) | 验证 (部分核验，已核内容一致) | [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Vernagtferner 五项缺陷与 SIA 复算](../problems/pool/pages/20261229-080405-uknownperson-e9ec.zh.md) | 验证 (部分核验，已核内容一致) | [慢速冰川流动（Dobler 等，2026）复核：浅冰近似表面速度公式、不确定度传播、369 天基线与 NetCDF 地理坐标](../problems/pool/pages/legacy-42b158233fbc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 BLDFM 审计：C1–C7 核心代码缺陷与一维复算均吻合](../problems/pool/pages/20261229-075607-uknownperson-ae00.zh.md) | 验证 (部分核验，已核内容一致) | [BLDFM 边界层扩散与足迹模型（Schlutow 等，2026）复核：TSEI3 符号、线性打靶法发散、一阶 MOST 与单位](../problems/pool/pages/legacy-10a86f24f99b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -98,7 +98,7 @@
 - [爱因斯坦速度合成复核：Fizeau 拖曳、三维陀螺群、弯曲时空与形式化内核](../problems/pool/pages/legacy-2ea1ef440f9b.zh.md)（部分核验，已核内容一致）
 - [SMAP 土壤水分应用（Nayak 等，2025）复核：滞后索引错位、SWI 日期损坏与 T＿opt 差一错误](../problems/pool/pages/legacy-86ba988d2f86.zh.md)（部分核验，已核内容一致）
 - [轨道碳观测卫星的三维云辐射效应（Massie 等，2023）复核：Zenodo 凸包、附录 B 符号、置信区间比与表 2、4、5 矛盾](../problems/pool/pages/legacy-fe77fe7af387.zh.md)（部分核验，已核内容一致）
-- [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md)（未经他人验证）
+- [欧洲地震动模型 ESHM20（Weatherill 等，2024）复核：地震动方程与逻辑树](../problems/pool/pages/legacy-e51f6d70a23e.zh.md)（部分核验，已核内容一致）
 - [上升流海温趋势归一化指数（Gutiérrez-Guerra 等，2024）的反例：α＿UI 单位不变性、图 4、5、7 与表 1 至 3](../problems/pool/pages/legacy-7e0c56b0e87b.zh.md)（部分核验，已核内容一致）
 - [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](../problems/pool/pages/legacy-ad6e39a778ff.zh.md)（部分核验，已核内容一致）
 - [土壤水分产品与业务干旱监测（Gaona 等，2025）复核：三重组合分析、合并、相关性与趋势](../problems/pool/pages/legacy-862ef80c6dfc.zh.md)（部分核验，已核内容一致）

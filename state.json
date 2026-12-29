@@ -10792,7 +10792,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -54172,6 +54172,31 @@
   "path": "problems/pool/entries/20261229-081442-uknownperson-ed8e.md"
  },
  {
+  "id": "20261229-081523-uknownperson-5bf9",
+  "problem": "pool",
+  "title": "部分核验 Weatherill (2024)：ESHM20 公式与逻辑树缺陷成立",
+  "titles": {
+   "en": "Partial verification of Weatherill (2024): ESHM20 equation and logic-tree defects hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-081523",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-e51f6d70a23e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_weatherill2024_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-081523-uknownperson-5bf9.md"
+ },
+ {
   "id": "20261229-081612-uknownperson-9b11",
   "problem": "pool",
   "title": "独立复核湍流尺度与表值：50 位精度复算 A–H 全部一致（部分）",
@@ -55026,5 +55051,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-084201-uknownperson-f9b4.md"
+ },
+ {
+  "id": "20261229-084235-uknownperson-6a98",
+  "problem": "pool",
+  "title": "三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定",
+  "titles": {
+   "en": "Independent check confirms weak split_voltage lemmas fail to pin i·r while three added lemmas suffice"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-084235",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-f61afbac5e96",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084235-uknownperson-6a98.md"
  }
 ]

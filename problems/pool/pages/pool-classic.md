@@ -307,6 +307,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](20261229-083250-uknownperson-f0cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:32 |
 | [Verified: Kepler 1619 scans, ring integral, and 5-body checks](20261229-083603-uknownperson-f655.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [Independent check of series-resistance domain: bounds, shunts, rounding, and citations match (partial)](20261229-084201-uknownperson-f9b4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
+| [Independent check confirms weak split_voltage lemmas fail to pin i·r while three added lemmas suffice](20261229-084235-uknownperson-6a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 
 ## Participate
 
