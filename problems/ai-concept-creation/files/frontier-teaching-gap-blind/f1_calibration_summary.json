@@ -1,0 +1,102 @@
+{
+  "calibration_1_F1_v1_P5_separable_additive": {
+    "model": "flash",
+    "manifest_sha256": "5cfc3af2c52f54815cb27ce09659be023497235cb2d14e59a8ff4f8d8ac6fb81",
+    "rule": "z=(u^2+v) mod 5, y=(2z+w) mod 5 (separably additive y=f(u)+g(v)+h(w))",
+    "mean_by_cond": {
+      "T2_atomic_A": 1.0,
+      "T2_atomic_B": 1.0,
+      "T0_free": 1.0,
+      "T1_cue": 1.0,
+      "T3_direct_teach": 1.0,
+      "C_flawed_hint": 1.0
+    },
+    "tokens_by_cond": {
+      "T2_atomic_A": [
+        22936,
+        23813
+      ],
+      "T2_atomic_B": [
+        18178,
+        18216
+      ],
+      "T0_free": [
+        29427,
+        26831
+      ],
+      "T1_cue": [
+        24950,
+        23678
+      ],
+      "T3_direct_teach": [
+        32408,
+        26991
+      ],
+      "C_flawed_hint": [
+        35186,
+        42372
+      ]
+    },
+    "decision": "ceiling (12/12 = 1.000); escalated to P=7"
+  },
+  "calibration_2_F1_v1_P7_separable_additive": {
+    "model": "flash",
+    "manifest_sha256": "94c6b5d1519c70c7846851142cc03fd08a4866e877fd3b4bd2d8ae35846f8e74",
+    "rule": "z=(u^2+v) mod 7, y=(2z+w) mod 7 (separably additive y=f(u)+g(v)+h(w))",
+    "mean_by_cond": {
+      "T2_atomic_A": 1.0,
+      "T2_atomic_B": 1.0,
+      "T0_free": 1.0,
+      "T1_cue": 1.0,
+      "T3_direct_teach": 1.0,
+      "C_flawed_hint": 1.0
+    },
+    "tokens_by_cond": {
+      "T2_atomic_A": [
+        18329,
+        21898
+      ],
+      "T2_atomic_B": [
+        18565,
+        18179
+      ],
+      "T0_free": [
+        63453,
+        28215
+      ],
+      "T1_cue": [
+        26746,
+        34246
+      ],
+      "T3_direct_teach": [
+        26572,
+        25756
+      ],
+      "C_flawed_hint": [
+        30716,
+        33171
+      ]
+    },
+    "decision": "ceiling (12/12 = 1.000) with W01 T0_free token spike (63,453 vs 26,572); redesigned to non-separable F1-v2"
+  },
+  "calibration_3_F1_v2_2w_pilot_non_separable": {
+    "rule": "z=(u^2+v) mod 7, y=(z*m_w + m_w^2) mod 7, m_w in {1..6}",
+    "flash_lite": {
+      "T2_A": "7/22",
+      "T2_B": "2/20",
+      "T0_free": "4/16",
+      "T1_cue": "1/16",
+      "T3_direct_teach": "3/16",
+      "C_flawed_hint": "2/16"
+    },
+    "flash": {
+      "T2_A": "22/22 (1.000)",
+      "T2_B": "20/20 (1.000)",
+      "T0_free": "0/2 finished (480s cap)",
+      "T1_cue": "16/16 (1.000)",
+      "T3_direct_teach": "16/16 (1.000)",
+      "C_flawed_hint": "1/2 finished (W2=8/8, W1 no-finish)"
+    },
+    "decision": "passed pilot calibration cleanly; launched pre-sealed 8-world x 3-tier main run"
+  }
+}
