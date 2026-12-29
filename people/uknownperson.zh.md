@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 298 条
-- [待验证题库](../problems/pool/README.zh.md) · 15 条
+- [论文复核](../problems/paper-check/README.zh.md) · 299 条
+- [待验证题库](../problems/pool/README.zh.md) · 16 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [Anand ＆ Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](../problems/pool/pages/20261229-044726-uknownperson-cf6e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](../problems/pool/pages/20261229-044717-uknownperson-fb31.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (340)
+## 我帮到了谁 (342)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [Anand ＆ Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](../problems/pool/pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证 (部分核验，已核内容一致) | [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](../problems/pool/pages/20261229-044717-uknownperson-fb31.zh.md) | 验证 (部分核验，已核内容一致) | [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md) | 验证 (部分核验，已核内容一致) | [裂纹模型中 ω 展开式的误差能否满足给定上界](../problems/pool/pages/legacy-273ae7260f43.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) | 验证 (部分核验，已核内容一致) | [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证 (部分核验，已核内容一致) | [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) | 验证 (部分核验，已核内容一致) | [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [Yang et al. (2021) 表 3–4 回归复算与混淆分析部分核验相符](../problems/pool/pages/20261229-044056-uknownperson-d691.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -609,3 +609,5 @@
 - [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](../problems/pool/pages/20261229-044430-uknownperson-9b1d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](../problems/pool/pages/20261229-044657-uknownperson-9727.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](../problems/pool/pages/20261229-044717-uknownperson-fb31.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [Anand ＆ Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](../problems/pool/pages/20261229-044726-uknownperson-cf6e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

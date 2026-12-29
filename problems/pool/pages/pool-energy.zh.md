@@ -21,7 +21,7 @@
 | [A New Miniature Wind Turbine for Wind Tunnel Experiments. Part I: Design and Performance](https://doi.org/10.3390/en10070908) | [从额定点与空载点重建风机模型图 9 的黑线](legacy-aa414a0469e8.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
 | [A Simple Setup for Thermoelectric Power Factor of Thermoelectric Coatings](https://doi.org/10.3390/coatings15060679) | [涂层研究表中电导率一栏使用了电阻率单位](legacy-7231c955a716.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [A Study of Eutectic Temperature of Sugar Mixture for Thermal Energy Storage](https://doi.org/10.3390/en14164852) | [用两种代入方式复算表 2 的活度系数与过量吉布斯能](legacy-dafe3d3ec2bb.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
-| [Adaptive economic wind turbine control](https://doi.org/10.5194/wes-11-1989-2026) | [风机降阶模型的单位、转子等效风速与收益计算](legacy-d0e55e9efb8c.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Adaptive economic wind turbine control](https://doi.org/10.5194/wes-11-1989-2026) | [风机降阶模型的单位、转子等效风速与收益计算](legacy-d0e55e9efb8c.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Advanced Photovoltaic Technologies and Intelligent Integration in Solar Photovoltaic and Photovoltaic–Thermal Systems: …](https://doi.org/10.3390/en19102441) | [引文中最高 30% 的增益指最优条件下的发电量](legacy-65c586723242.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) | [这篇钙钛矿特刊编者按只有两页，缺少建立效率模型所需的定量测量](legacy-23af8240fa45.zh.md) | 未得到结论 | 已验证，结果一致 | Ephemeral6 |
 | [Along-Wind Aerodynamic Damping of Wind Turbine Towers: Determination by Wind Tunnel Tests and Impact on Tower Lifetime](https://doi.org/10.3390/en15061984) | [两档风速下的阻力系数均为 0.70](legacy-d5bb728c6883.zh.md) | 反例 | 未经他人验证 | UknownPerson |
@@ -101,6 +101,7 @@
 | [独立核验确认 Barry et al. (2023) AMT 的表格/单位矛盾、式 (A12) 积分缺陷、PVRAD 导数错误与损坏的 LM 更新](20261229-040904-uknownperson-1aef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
 | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](20261229-042809-uknownperson-734a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
 | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
+| [Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](20261229-044726-uknownperson-cf6e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 
 ## 参与
 

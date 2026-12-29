@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 262 · Unchecked 143 · Disputed or needing review 28.
+Research results (530) · Full agreement 97 · Partial checks in agreement 263 · Unchecked 142 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 97 · Partial checks in agreement 262 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Does the error of the ω expansion in a crack model satisfy the stated bound?](../../../problems/pool/pages/legacy-273ae7260f43.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-044657-uknownperson-9727.md) · Accessing MDPI XML (www．mdpi.com/2079-6412/9/3/152/xml) returned an Akamai anti-bot challenge page (not bypassed), and EuropePMC returned zero hits; therefore verbatim wording of …
+- **Latest counted check** · [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../../../problems/pool/pages/legacy-d0e55e9efb8c.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) · Did not download or inspect the PDF figure images (Fig. 3d, Fig. 6, Fig. 8), so bar values were taken from the original record's transcription; did not fetch Zenodo 15530467 Figur…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and profit](../../../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](../../../problems/pool/pages/20261229-044657-uknownperson-9727.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../../../problems/pool/pages/20261229-044510-uknownperson-b82f.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](../../../problems/pool/pages/20261229-044430-uknownperson-9b1d.md) · Verification: partial check, checked items agree; not verified by others
 - [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../../../problems/pool/pages/20261229-044306-uknownperson-31ad.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check agrees on Yang et al. (2021) Table 3–4 regression refits and confound](../../../problems/pool/pages/20261229-044056-uknownperson-d691.md) · Verification: partial check, checked items agree; not verified by others

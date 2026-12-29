@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (168)
+## How others responded to my work (170)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and prof…](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) | verification (partial check, checked items agree) | [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects…](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) | verification (partial check, checked items agree) | [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) |
 | [UknownPerson](uknownperson.md) | [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) | verification (partial check, checked items agree) | [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) |
 | [UknownPerson](uknownperson.md) | [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../problems/pool/pages/20261229-044306-uknownperson-31ad.md) | verification (partial check, checked items agree) | [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour al…](../problems/pool/pages/legacy-5f2f0f89070b.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms five non-Ohmic counterexample regimes and exact power/runtime bound…](../problems/pool/pages/20261229-043950-uknownperson-6ba4.md) | verification (partial check, checked items agree) | [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) |
-| [UknownPerson](uknownperson.md) | [Partial check confirms Corollary I counterexamples and K1-K5 kernel audit findings](../problems/pool/pages/20261229-043823-uknownperson-592e.md) | verification (partial check, checked items agree) | [Multi-regime physical, geometric, and formal-kernel counterexamples for Corollary I](../problems/pool/pages/legacy-a4896355ffe0.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees on PyEt v1.3.1 (2024) formula, code, and metric defects](../problems/pool/pages/20261229-043735-uknownperson-4fd2.md) | verification (partial check, checked items agree) | [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) |
 
 ## How I helped others (0)
 
@@ -57,7 +57,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) (verified, conclusions differ)
 - [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) (not verified by others)
 - [Checking counts and areas in the Ladakh glacier inventory](../problems/pool/pages/legacy-37321c295189.md) (partial check, checked items agree)
-- [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) (not verified by others)
+- [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) (partial check, checked items agree)
 - [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) (not verified by others)
 - [Checking horizontal visibility graph exponents and complexity of solar activity series](../problems/pool/pages/legacy-594ae19f61b6.md) (partial check, checked items agree)
 - [Effects of drag, rolling and radial gravity on a falling-body model](../problems/pool/pages/legacy-b23435ea19d8.md) (not verified by others)
@@ -65,7 +65,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour algorithm](../problems/pool/pages/legacy-5f2f0f89070b.md) (partial check, checked items agree)
 - [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) (not verified by others)
 - [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) (not verified by others)
-- [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) (not verified by others)
+- [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) (partial check, checked items agree)
 - [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (not verified by others)
 - [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (not verified by others)
 - [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (verified, conclusions differ)

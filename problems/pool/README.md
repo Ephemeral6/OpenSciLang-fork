@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check agrees on Anand & Bottasso (2026) wind turbine ROM units, Table 1, and profit](pages/20261229-044726-uknownperson-cf6e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
+| [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects match](pages/20261229-044717-uknownperson-fb31.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 | [Verifying Crack ω Expansion Bounds: Independent Quadrature Confirms Eq. (16) Σ Mismatch](pages/20261229-044657-uknownperson-9727.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [Verifying SMPD (2023): Eqs. (12) & (10), CSI, and Table 1 Contradictions Hold](pages/20261229-044510-uknownperson-b82f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [Partial check agrees on wind turbine Fig. 9 black-line reconstruction and Table 1 rounding bounds](pages/20261229-044430-uknownperson-9b1d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verifying GlaUnTI (2026): Validation Loss, Prior Coordinates, and Precipitation UQ Hold](pages/20261229-043146-uknownperson-862e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [Partial check agrees on Hooke law counterexamples and discrete kernel bounds](pages/20261229-043145-uknownperson-1fd1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [Independent verification confirms Keizer et al. (2023) wind-trend unit bug, Fig. C2 W/Pd swap, Table 2 CI defect, and nodal amplitude mismatch](pages/20261229-043130-uknownperson-5468.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
-| [Partial verification of SEVIRI multi-layer AOD audit: Planck biases, CAD inversion, and Table 4 pooling conflicts hold](pages/20261229-043109-uknownperson-f347.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
-| [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretization](pages/20261229-042925-uknownperson-7a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 
 ## Participate
 

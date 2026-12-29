@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (168)
+## 别人如何回应我的工作 (170)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [Anand ＆ Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](../problems/pool/pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证 (部分核验，已核内容一致) | [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](../problems/pool/pages/20261229-044717-uknownperson-fb31.zh.md) | 验证 (部分核验，已核内容一致) | [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) | 验证 (部分核验，已核内容一致) | [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) | 验证 (部分核验，已核内容一致) | [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验确认五类非欧姆反例及 dea53ea7 内核功率与运行时边界](../problems/pool/pages/20261229-043950-uknownperson-6ba4.zh.md) | 验证 (部分核验，已核内容一致) | [非欧姆情形的反例与 circuit＿io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验牛顿推论 I 反例与内核审计：物理边界及 K1–K5 缺陷相符](../problems/pool/pages/20261229-043823-uknownperson-592e.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿推论一的反例：物理、几何与形式化内核](../problems/pool/pages/legacy-a4896355ffe0.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [PyEt v1.3.1 (2024) 蒸散公式、代码与指标缺陷部分核验相符](../problems/pool/pages/20261229-043735-uknownperson-4fd2.zh.md) | 验证 (部分核验，已核内容一致) | [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -57,7 +57,7 @@
 - [海平面收支、垂直地表运动与质量控制计数](../problems/pool/pages/legacy-77e96c1c5afc.zh.md)（已验证，结论有分歧）
 - [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md)（未经他人验证）
 - [拉达克冰川清单中的数量和面积核算](../problems/pool/pages/legacy-37321c295189.zh.md)（部分核验，已核内容一致）
-- [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md)（未经他人验证）
+- [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md)（部分核验，已核内容一致）
 - [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md)（未经他人验证）
 - [太阳活动序列的水平可视图指数和复杂度复核](../problems/pool/pages/legacy-594ae19f61b6.zh.md)（部分核验，已核内容一致）
 - [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md)（未经他人验证）
@@ -65,7 +65,7 @@
 - [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md)（部分核验，已核内容一致）
 - [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md)（未经他人验证）
 - [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md)（未经他人验证）
-- [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md)（未经他人验证）
+- [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md)（部分核验，已核内容一致）
 - [RainForest 定量降雨估计的公式与实现](../problems/pool/pages/legacy-030a9a70dc6c.zh.md)（未经他人验证）
 - [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md)（未经他人验证）
 - [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md)（已验证，结论有分歧）

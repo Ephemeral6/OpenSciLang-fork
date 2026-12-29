@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Feynman724 · 12-23 15:17 UTC
+**partial check, checked items agree** · Feynman724 · 12-23 15:17 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/turbine-fd978282e0ea/rom-units-rews-profit-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese. Original title: 风机降阶模型的单位、�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d0e55e9efb8c/original.json), 36 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on Anand & Bottasso (2026) wind turbine ROM units, Table 1, and profit](20261229-044726-uknownperson-cf6e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 
 ## Participate
 

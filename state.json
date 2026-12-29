@@ -9033,7 +9033,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9632,7 +9632,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46825,5 +46825,56 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-044657-uknownperson-9727.md"
+ },
+ {
+  "id": "20261229-044717-uknownperson-fb31",
+  "problem": "pool",
+  "title": "部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符",
+  "titles": {
+   "en": "Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-044717",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-bdaf1ce6967d",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_maxwell_kirchhoff.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-044717-uknownperson-fb31.md"
+ },
+ {
+  "id": "20261229-044726-uknownperson-cf6e",
+  "problem": "pool",
+  "title": "Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on Anand & Bottasso (2026) wind turbine ROM units, Table 1, and profit"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-044726",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-d0e55e9efb8c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_d0e55e9efb8c.py",
+   "indep_verify_d0e55e9efb8c_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-044726-uknownperson-cf6e.md"
  }
 ]

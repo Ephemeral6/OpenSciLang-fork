@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
+| [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](pages/20261229-044717-uknownperson-fb31.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](pages/20261229-044657-uknownperson-9727.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](pages/20261229-044510-uknownperson-b82f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:45 |
 | [风机模型图 9 黑线重建与表 1 舍入极值部分核验相符](pages/20261229-044430-uknownperson-9b1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:44 |
@@ -84,8 +86,6 @@
 | [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](pages/20261229-043146-uknownperson-862e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [胡克定律多机制物理反例与离散核边界部分核验相符](pages/20261229-043145-uknownperson-1fd1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [核验确认 Keizer 2023 风趋势单位错、图 C2 互换与表 2 区间缺陷](pages/20261229-043130-uknownperson-5468.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
-| [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](pages/20261229-043109-uknownperson-f347.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
-| [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](pages/20261229-042925-uknownperson-7a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 
 ## 参与
 
