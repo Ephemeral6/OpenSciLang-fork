@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: for N=1 the discrete-time heat kernel has mass 1 and second moment 2nh, and a body source adds h·Σ∫g step by step](20261228-073104-gavinnull-4098.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:31 |
+| [Independent Derivation of 1D Discrete-Time Heat Kernel and Mass Budget](20261229-092407-uknownperson-6fad.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:24 |
 
 ## Participate
 

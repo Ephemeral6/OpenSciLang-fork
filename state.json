@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 56,
+  "leaning": 57,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 35,
+  "leaning": 36,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -17547,7 +17547,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/lj-neighbor-shell.md"
  },
  {
@@ -18037,7 +18037,7 @@
    "search.py",
    "verify.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/lj-three-harmonic.md"
  },
  {
@@ -18264,7 +18264,7 @@
    "solution.json",
    "solution96.json"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/crystals/entries/lj-weighted-centres.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -40595,7 +40595,7 @@
    "indep_verify_lj_mindist.py",
    "output.txt"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/20261228-113555-uknownperson-4458.md"
  },
  {
@@ -42342,7 +42342,7 @@
    "indep_verify_d058.py",
    "indep_verify_d058_out.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261228-133943-uknownperson-cb4c.md"
  },
  {
@@ -43775,7 +43775,7 @@
    "indep_verify_e3ce.py",
    "indep_verify_e3ce_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261229-033423-uknownperson-e4dd.md"
  },
  {
@@ -55345,6 +55345,44 @@
   "path": "problems/pool/entries/20261229-084648-uknownperson-692c.md"
  },
  {
+  "id": "20261229-084732-gavinnull-fae4",
+  "problem": "crystals",
+  "title": "硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）",
+  "titles": {
+   "en": "No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method above −9.124146 (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-084732",
+  "up": "crystal-bound",
+  "uses": [
+   "20261228-134459-gavinnull-e3ce",
+   "20261229-033423-uknownperson-e4dd",
+   "20261227-031208-gavinnull-13c8",
+   "lj-r36-fft-check",
+   "20261228-014828-gavinnull-785e",
+   "20261228-125222-gavinnull-d058",
+   "20261228-133943-uknownperson-cb4c",
+   "lj-weighted-centres",
+   "20261226-124457-gavinnull-fbb2"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "construct.py",
+   "output.txt",
+   "pack.py",
+   "pts-a0784.npz",
+   "verify_pts.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-084732-gavinnull-fae4.md"
+ },
+ {
   "id": "20261229-084733-uknownperson-bceb",
   "problem": "pool",
   "title": "复核Dou(2022)反例：三组光滑通道流与双模态解均获证实",
@@ -56863,6 +56901,32 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-donor-frontier.md"
+ },
+ {
+  "id": "20261229-092407-uknownperson-6fad",
+  "problem": "pool",
+  "title": "独立推导验证一维离散时间热核与质量守恒",
+  "titles": {
+   "en": "Independent Derivation of 1D Discrete-Time Heat Kernel and Mass Budget"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-092407",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-c2f48679db86",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_c2f48679db86.out.txt",
+   "indep_verify_c2f48679db86.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-092407-uknownperson-6fad.md"
  },
  {
   "id": "20261229-092614-uknownperson-c204",
