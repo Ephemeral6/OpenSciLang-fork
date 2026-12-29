@@ -38,6 +38,7 @@ Check the method on both examples above. Document pair selection, matched sample
 - [Keeping each person's total usage of each term fixed still allows 80.10% of excess changes to be removed](color-personal-totals.md)
 - [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](color-one-step.md)
 - [At the same colour, keeping responses paired by ID reduces name changes by 7.53–29.65 percentage points compared with pairing across IDs](color-repeat-pairing.md)
+- [With name counts fixed by ID and colour, rearranging all French responses can narrow the pairing gap by at most 30.60%](color-repeat-margins.md)
 
 ## Participate
 

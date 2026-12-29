@@ -125,8 +125,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../../../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../../../problems/crystals/pages/20261229-070317-uknownperson-d181.md) · Verification: partial check, checked items agree; not verified by others
 - [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - [Random cells and 269 close-packed stackings table check confirms none below HCP (numerical only)](../../../problems/crystals/pages/20261229-034300-uknownperson-a473.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent partial check of 25d8 geometry, tail bound, optical block, and sampled positivity (numerical only)](../../../problems/crystals/pages/20261229-033937-uknownperson-73c8.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)](../../../problems/crystals/pages/20261229-033717-uknownperson-0a8d.md) · Verification: partial check, checked items agree; not verified by others

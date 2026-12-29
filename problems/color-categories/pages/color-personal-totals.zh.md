@@ -106,6 +106,10 @@ python -B -X utf8 support.py WCS-Data-20110316.zip support.csv
 |---|---|---|---|---|
 | [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](color-one-step.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 11:05 |
 
+## 被引用
+
+- [固定法语样本每个编号与色样的词频，即使全部回答都能重排，配对差最多缩小 30.60%](color-repeat-margins.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

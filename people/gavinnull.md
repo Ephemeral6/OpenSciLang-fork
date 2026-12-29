@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 37. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (356)
+## How others responded to my work (357)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) | verification (partial check, checked items agree) | [Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked…](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../problems/crystals/pages/20261229-070317-uknownperson-d181.md) | verification (partial check, checked items agree) | [Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R…](../problems/crystals/pages/20261226-111737-gavinnull-0022.md) |
 | [UknownPerson](uknownperson.md) | [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) | verification (partial check, checked items agree) | [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) |
 | [UknownPerson](uknownperson.md) | [Partial Check of Public DNS Channel and Pipe Near-Wall Peaks](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.md) | verification (partial check, checked items agree) | [Same peak rule on three channel DNS series: Lee–Moser and Hoyas channels sit 0.12–0.21 ab…](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of case B shell, all six profiles, and scenario calibrations](../problems/turbulence-limit/pages/20261229-065610-uknownperson-7376.md) | verification (partial check, checked items agree) | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
-| [UknownPerson](uknownperson.md) | [Independent audit confirms inner-ear co-loss stats, hill-climbing, and bounds](../problems/pool/pages/20261229-065200-uknownperson-dde5.md) | verification (partial check, checked items agree) | [Classification and sampling for shared loss of inner ear genes in mammals](../problems/pool/pages/legacy-9cd8ea733116.md) |
 
 ## How I helped others (511)
 

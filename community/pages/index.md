@@ -55,7 +55,7 @@ Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrati
 
 Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (12) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 11 · Disputed or needing review 0.
+Research results (13) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 12 · Disputed or needing review 0.
 
 Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](../../problems/crystals/pages/20261229-070845-uknownperson-15e7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](../../problems/crystals/pages/20261229-070317-uknownperson-d181.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

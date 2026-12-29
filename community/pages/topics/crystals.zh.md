@@ -125,8 +125,8 @@
 
 ## 最近更新
 
+- [静态审计 12 个 Lean 文件并复算两点法证书换算](../../../problems/crystals/pages/20261229-070845-uknownperson-15e7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](../../../problems/crystals/pages/20261229-070317-uknownperson-d181.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](../../../problems/crystals/pages/20261229-034535-gavinnull-89dc.zh.md) · 未经他人验证
 - [随机晶胞与269种密排堆叠表复核均不低于HCP（仅为数值结果）](../../../problems/crystals/pages/20261229-034300-uknownperson-a473.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核25d8几何、解析尾界、光学块与抽样正定性（仅为数值结果）](../../../problems/crystals/pages/20261229-033937-uknownperson-73c8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核99cb三条障碍、627b与R36有理上限（已证明）](../../../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

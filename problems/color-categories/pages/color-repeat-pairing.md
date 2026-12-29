@@ -114,6 +114,12 @@ For one colour with two responses per ID for n IDs, let K be the number of unord
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [With name counts fixed by ID and colour, rearranging all French responses can narrow the pairing gap by at most 30.60%](color-repeat-margins.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 06:56 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
