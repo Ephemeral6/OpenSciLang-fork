@@ -1,0 +1,55 @@
+[1] Raw Case B end-to-end FFT recomputation
+  sha256=492d7047bd12bea2f3e4c18fba7b6ab83adc1f81e5e780a41bbc14f615fc79ab
+  hdr=(769, 1, 768, 1), shape=(nz=768, nt=768), dup_diff=0.000e+00
+  Ubar=7.72665952, var=6.24745619, Parseval_rel_err=0.000e+00
+  G0_conv=3.0515244873e-02, G0_dir=3.0515244873e-02, rel_diff=0.000e+00
+  sqrt(G0)=0.174686
+  raw sig_z(m1-4)=0.103650, sig_th(n1-4)=0.165827
+  y+=8.7791, Ubar-Uprof=-0.04314, v_prof=6.15589, d=var-v_prof=+0.09157
+  Compare raw vs reduced/B.npz: G0_rel=1.137e-16, var_rel=0.000e+00, sha_match=True
+  low-mode block max rel diff: M=1.643e-15, G=3.652e-16
+
+[2] Independent recomputation across B-F (reduced/*.npz)
+  5-case rms(Ubar-Uprof)=0.03657 (6-case incl. G from 33ca=0.0346)
+
+  Case B: n_modes_beta=76 (log says 72!) | beta=1.3751 (imag=-0.0657), corr=0.5723
+    R_z(mr)=0.438 (p=0.202), R_th(mr)=1.039 (p=0.807) | aniso=2.56 vs G=1.123 | R_mix=0.981
+    theta 3-term: tot=1.010 = coh 0.651 + res 0.380 + cross -0.020 (coh+cross share=62.4%)
+    z     3-term: tot=0.443 = coh 0.083 + res 0.242 + cross +0.119 (coh+cross share=45.5%)
+    sqrt(G0)=0.1747, Neff=46.4, se_33ca=0.134, se_pair=0.190 (ratio=1.414214 vs sqrt2=1.414214), d=+0.09157, z(G0)=+0.52
+
+  Case C: n_modes_beta=76 (log says 72!) | beta=1.4118 (imag=-0.0254), corr=0.6856
+    R_z(mr)=0.911 (p=0.989), R_th(mr)=3.228 (p=0.00225) | aniso=5.02 vs G=1.155 | R_mix=1.317
+    theta 3-term: tot=3.125 = coh 2.711 + res 0.513 + cross -0.100 (coh+cross share=83.6%)
+    z     3-term: tot=0.720 = coh 0.102 + res 0.595 + cross +0.023 (coh+cross share=17.3%)
+    sqrt(G0)=0.1192, Neff=27.7, se_33ca=0.174, se_pair=0.245 (ratio=1.414214 vs sqrt2=1.414214), d=+0.02857, z(G0)=+0.24
+
+  Case D: n_modes_beta=76 (log says 72!) | beta=1.4245 (imag=+0.1140), corr=0.7717
+    R_z(mr)=0.834 (p=0.855), R_th(mr)=5.304 (p=2.25e-06) | aniso=8.88 vs G=1.495 | R_mix=1.423
+    theta 3-term: tot=4.213 = coh 5.003 + res 0.394 + cross -1.183 (coh+cross share=90.6%)
+    z     3-term: tot=0.709 = coh 0.147 + res 0.305 + cross +0.258 (coh+cross share=57.0%)
+    sqrt(G0)=0.1877, Neff=3.5, se_33ca=0.485, se_pair=0.686 (ratio=1.414214 vs sqrt2=1.414214), d=+0.12301, z(G0)=+0.66
+
+  Case E: n_modes_beta=76 (log says 72!) | beta=1.2513 (imag=-0.0544), corr=0.7389
+    R_z(mr)=0.671 (p=0.564), R_th(mr)=2.119 (p=0.0612) | aniso=4.72 vs G=1.363 | R_mix=1.444
+    theta 3-term: tot=1.906 = coh 1.048 + res 0.569 + cross +0.289 (coh+cross share=70.2%)
+    z     3-term: tot=0.550 = coh 0.056 + res 0.479 + cross +0.014 (coh+cross share=12.8%)
+    sqrt(G0)=0.0887, Neff=19.7, se_33ca=0.206, se_pair=0.291 (ratio=1.414214 vs sqrt2=1.414214), d=-0.18336, z(G0)=-2.07
+
+  Case F: n_modes_beta=76 (log says 72!) | beta=1.1733 (imag=-0.0744), corr=0.7125
+    R_z(mr)=1.458 (p=0.334), R_th(mr)=2.330 (p=0.0338) | aniso=2.49 vs G=1.609 | R_mix=1.353
+    theta 3-term: tot=2.215 = coh 2.691 + res 1.224 + cross -1.700 (coh+cross share=44.7%)
+    z     3-term: tot=1.431 = coh 0.178 + res 0.801 + cross +0.452 (coh+cross share=44.0%)
+    sqrt(G0)=0.0791, Neff=24.9, se_33ca=0.183, se_pair=0.259 (ratio=1.414214 vs sqrt2=1.414214), d=+0.00358, z(G0)=+0.05
+
+[3] Pooled statistics & chi2 comparison
+  pooled R_z (ratio-of-means avg)=0.771: 33ca p=0.298 vs sum(M/G) p=0.568
+  pooled R_th (ratio-of-means avg)=2.494: 33ca p=1.04e-06 vs sum(M/G) p=1.83e-08
+  pooled R_mixed=1.304: sum(M/G) chi2_640 p=6.32e-07
+  chi2_5 (z-modes    ): sum_z2=14.01, p_upper=0.0155, E_z=-3.30
+  chi2_5 (theta-modes): sum_z2=2.88, p_upper=0.7180, E_z=-1.52
+  chi2_5 (G0         ): sum_z2=5.03, p_upper=0.4117, E_z=-2.07
+  chi2_5 (G0+lin     ): sum_z2=4.16, p_upper=0.5269, E_z=-1.86
+  Linear extrap check: corr(d, beta*dU)=-0.337, sign_agree=2/5, rms(d)=0.1077 -> rms(d-beta*dU)=0.1319
+
+ALL CHECKS COMPLETED.
