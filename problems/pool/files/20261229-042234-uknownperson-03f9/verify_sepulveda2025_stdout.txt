@@ -1,0 +1,25 @@
+﻿== [F1] Dry-air specific heat capacity cp=1080 bias ==
+  author/IFS = 0.929655 (-7.03%)  IFS/author = 1.075668x (+7.57%)
+  textbook range: [-7.09%, -6.94%]
+
+== [F2] Staggered-grid np.gradient vs conservative np.diff (Test 1 col 0, Fu 201 K) ==
+  max |recomputed_grad - archived_T1_C0| = 4.41e-13 K/d
+  layer 15 (top):  auth=-3.092  fv_1080=-5.944  fv_IFS=-6.393 (-51.6%)
+  layer 16 (2nd):  auth=-2.604  fv_1080=+1.093  fv_IFS=+1.176 (SIGN FLIP)
+  layer 21 (bot):  auth=+35.363  fv_1080=+43.062  fv_IFS=+46.320 (-23.7%)
+  layer 22 (clr):  auth=+21.752  fv_1080=+0.442  fv_IFS=+0.475 (45.8x phantom)
+
+== [F3] Off-by-one [1:] shift in cloud-averaged LW CRH_bar (Test 1 col 21, 236 K) ==
+  Fu LW CRH_bar: [1:]=+2.110 vs exact=+1.402 (+50.5%) vs [:-1]=+0.263 (swing 8.04x)
+  Fu LW cloud flux budget: [1:]=+18.869 W/m^2 vs exact=+11.654 W/m^2 (+61.9%)
+  Baran16 - Fu LW CRH_bar: [1:]=-0.069 vs exact=+0.046 (ORDER FLIP)
+
+== [F4] Confounded IWP ratios from archived 1-ecrad_inputs.zip ==
+  Test 2a: 46.048/31.373 = 1.468x (+53.49% vs +4.58%)
+  Test 2b: 44.538/31.373 = 1.420x (+48.46% vs +4.58%)
+
+== [F5] Tripleclouds FSD=1 Gamma split & VMR/MMR factors ==
+  Gamma PDF (FSD=1): s_thin=0.1944 s_thick=1.8056 contrast=9.29x
+  CO2 MMR/VMR = 1.519x  O2 MMR/VMR = 1.105x
+  Keshtgar et al. (2024) cv=718: cp_IFS/cv=1.399x  cp_1080/cv=1.504x
+DONE.
