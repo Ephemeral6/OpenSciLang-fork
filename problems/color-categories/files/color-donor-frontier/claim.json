@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "statement": "相对原预测，新预测的改变量与原残差的平均内积为 s，改变量的均方为 q，则原均方误差减去新均方误差恰为 2s−q。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-panel-noise.md",
+    "version": "color-panel-noise",
+    "locator": "待解决提出重加权问题。本文把预测误差差值写成共同二次项和逐语言线性项。"
+  },
+  "assumptions": [
+    "预测窗口、目标和权重前后一致。",
+    "残差方向为实际目标减原预测。所有量均无单位。"
+  ],
+  "falsifier": "找到相同数据和权重的预测例子，使直接相减的误差改善不同于 2s−q。",
+  "limitations": [
+    "只复算误差恒等式。一组用例来自全卡 AF 最少退步时的均值最优解。算式本身不证明最优性。"
+  ],
+  "method": {
+    "name": "均方误差改善的线性项与代价",
+    "description": "从两倍的改变量与原残差的平均内积减去改变量的均方。",
+    "variables": {
+      "s": {
+        "type": "rational",
+        "unit": "1",
+        "description": "预测改变量与残差的平均内积"
+      },
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "预测改变量的均方"
+      }
+    },
+    "domain": "q >= 0",
+    "expression": "s+s-q",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "perfect update",
+      "kind": "positive",
+      "inputs": {
+        "s": "1/4",
+        "q": "1/4"
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "against residual",
+      "kind": "negative",
+      "inputs": {
+        "s": "-1/8",
+        "q": "1/16"
+      },
+      "expected": "-5/16"
+    },
+    {
+      "name": "overshoot tie",
+      "kind": "boundary",
+      "inputs": {
+        "s": "1/8",
+        "q": "1/4"
+      },
+      "expected": 0
+    },
+    {
+      "name": "AF exact optimum at minimum losses",
+      "kind": "example",
+      "inputs": {
+        "s": "86189898325227515496643832898538820470676792835409547790002646455758301043233132401/118907997407815962383364811348579453647623706622155411088232226906131004049539072000000000",
+        "q": "7613301794347136395218659208628747422327023847188929333009567357442730381190821601/59453998703907981191682405674289726823811853311077705544116113453065502024769536000000000"
+      },
+      "expected": "88367742387404834796924396862247045713393802280949863311958028675568567995999/66862346720544288339723803052507565029028175113672633315470213060127645102080000000"
+    },
+    {
+      "name": "negative cost",
+      "kind": "invalid",
+      "inputs": {
+        "s": 0,
+        "q": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "遗漏系数",
+      "expression": "s-q"
+    },
+    {
+      "name": "错误代价符号",
+      "expression": "2*s+q"
+    },
+    {
+      "name": "只算投影",
+      "expression": "2*s"
+    }
+  ]
+}
