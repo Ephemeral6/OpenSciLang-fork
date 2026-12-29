@@ -60155,6 +60155,33 @@
   "path": "problems/quantum-spin-liquid/entries/20261229-105720-uknownperson-59ff.md"
  },
  {
+  "id": "20261229-105757-uknownperson-525b",
+  "problem": "crystals",
+  "title": "部分复核：−9.115582910证书与引理成立，穷举未重跑",
+  "titles": {
+   "en": "Partial check: -9.115582910 certificate and lemmas hold; search not rerun"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-105757",
+  "up": "crystal-three-point",
+  "uses": [],
+  "about": "20261226-112017-gavinnull-d223",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_d223.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-105757-uknownperson-525b.md"
+ },
+ {
   "id": "delivery-versus-discovery",
   "problem": "ai-concept-creation",
   "title": "限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先",

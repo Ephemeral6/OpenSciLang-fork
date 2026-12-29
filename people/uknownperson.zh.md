@@ -10,10 +10,10 @@
 - [论文复核](../problems/paper-check/README.zh.md) · 538 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 28 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 40 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 60 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 16 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 59 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
 - [待验证题库](../problems/pool/README.zh.md) · 99 条
@@ -1083,6 +1083,7 @@
 - [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：Sonnet错4/216，共错比值1.19对1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：圆柱留出检验与双新尺寸有理数界均成立](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核：−9.115582910证书与引理成立，穷举未重跑](../problems/crystals/pages/20261229-105757-uknownperson-525b.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先](../problems/ai-concept-creation/pages/delivery-versus-discovery.zh.md)（未经他人验证）
 - [独立重算圆管近壁峰外推与扰动门槛：所核数值与原记录逐位一致](../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](../problems/pool/pages/20261229-110604-uknownperson-e502.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

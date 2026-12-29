@@ -133,8 +133,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Partial check: -9.115582910 certificate and lemmas hold; search not rerun](../../../problems/crystals/pages/20261229-105757-uknownperson-525b.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](../../../problems/crystals/pages/20261229-105312-uknownperson-2a19.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Independent check holds: lj-four bounds and energies match (exact/interval and numerical)](../../../problems/crystals/pages/20261229-105144-uknownperson-780b.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial Check: Nine-Direction Sharp-Bound Verification Holds (All Checked Items Agree; 6/366 Graphs Sampled)](../../../problems/crystals/pages/20261229-104951-uknownperson-6137.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](../../../problems/crystals/pages/20261229-103514-uknownperson-d060.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are pro…](../../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others

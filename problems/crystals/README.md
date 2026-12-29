@@ -96,14 +96,14 @@ Papers keep their own licenses. Link to them and quote only what is needed.
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 145 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 146 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 144 follow-ups · 5 omitted"]
-  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 64 follow-ups · 2 omitted"]
+  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 145 follow-ups · 5 omitted"]
+  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 65 follow-ups · 2 omitted"]
   e3["3 · What is the best lower bound that linear programming …<br/>in progress · 34 follow-ups · 2 omitted"]
-  e4["4 · Can conditions on three atoms give a better lower bou…<br/>in progress · 20 follow-ups · 2 omitted"]
+  e4["4 · Can conditions on three atoms give a better lower bou…<br/>in progress · 21 follow-ups · 3 omitted"]
   e5["5 · How low can the energy of one atom and its surroundin…<br/>in progress · 24 follow-ups · 7 omitted"]
   e6["6 · Is there an arrangement with a lower energy than hexa…<br/>in progress · 16 follow-ups · 6 omitted"]
   e7["7 · For which periodic arrangements can the conjecture be…<br/>in progress · 24 follow-ups · 10 omitted"]
@@ -318,6 +318,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check: -9.115582910 certificate and lemmas hold; search not rerun](pages/20261229-105757-uknownperson-525b.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:57 |
 | [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](pages/20261229-105312-uknownperson-2a19.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:53 |
 | [Independent check holds: lj-four bounds and energies match (exact/interval and numerical)](pages/20261229-105144-uknownperson-780b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:51 |
 | [Partial Check: Nine-Direction Sharp-Bound Verification Holds (All Checked Items Agree; 6/366 Graphs Sampled)](pages/20261229-104951-uknownperson-6137.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:49 |
@@ -337,7 +338,6 @@ The following results are cited by other records and still need complete verific
 | [Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match](pages/20261229-072038-uknownperson-d712.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [Independent static and exact-arithmetic check of Lean 4 lower-bound package (holds, uncompiled)](pages/20261229-071729-uknownperson-6f41.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
 | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](pages/20261229-071511-gavinnull-9d90.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 07:15 |
-| [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](pages/20261229-071318-uknownperson-b878.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:13 |
 
 ## Participate
 
