@@ -1,0 +1,32 @@
+﻿=== [CE1] Abstract RMSE vs ubRMSE algebraic check ===
+0.1 deg: RMSE^2-ubRMSE^2 = -0.7839, worst-case rounding = -0.7638 (still < 0!)
+0.25 deg: RMSE^2-ubRMSE^2 = -0.5487, worst-case rounding = -0.5310 (still < 0!)
+
+=== [CE3] KGE variants (Gupta 2009, Kling 2012, printed Eq. 27) ===
+sim = obs + 1000 (mu_o=2, sd_o=1): Gupta=-499.000000, Kling=-499.000996, Eq27=0.001996
+sim = 2 * obs (mu_o=2, sd_o=1): Gupta=-0.414214, Kling=0.000000, Eq27=0.000000
+mean predictor (r=0, sd_s=0): Gupta=-0.414214, Kling=-0.414214, Eq27=-0.732051
+Exact benchmarks: 1-sqrt(2)=-0.414214, 1-sqrt(3)=-0.732051
+
+=== [CE2] Eq. (13) exact rational counterexamples ===
+eij=0: printed=(1, -1/4) vs true=(4, 1); special=(1); indep-k=(4, 1)
+eij=1/4: printed=(9/8, -1/8) vs true=(4, 1); special=(1/2); indep-k=(4, 1)
+
+=== [CE4] Eq. (19)-(22) negative weight counterexample ===
+det(2x2)=64/25 (2.56 > 0), w=['-5/129', '70/129', '64/129'] (negative w1!)
+
+=== [CE5] Table 4 MAE/RMSE anomaly & station-mean counterexample ===
+Table 5 total sites = 212
+  CAMELE(0.1) : MAE/RMSE = 0.7711
+  SA(0.1)     : MAE/RMSE = 0.7810
+  ERA5L       : MAE/RMSE = 0.7810
+  FluxCom     : MAE/RMSE = 0.5981
+  PMLv2       : MAE/RMSE = 1.0000
+  CAMELE(0.25): MAE/RMSE = 0.7282
+  SA(0.25)    : MAE/RMSE = 0.8247
+  REA         : MAE/RMSE = 0.7843
+  GLDAS21     : MAE/RMSE = 0.7545
+  GLEAMv3.7a  : MAE/RMSE = 0.7670
+Swapped MAE/RMSE: FluxCom=0.7850, PMLv2=0.7619
+Table 3 MAE/RMSE: FluxCom=0.6699, PMLv2=0.6604
+211*0.84 + 1*(0,2): mean MAE=0.8408, mean RMSE=0.8427 (both round to 0.84!)
