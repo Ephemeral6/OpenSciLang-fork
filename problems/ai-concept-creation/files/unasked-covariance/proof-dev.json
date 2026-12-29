@@ -1,0 +1,34 @@
+{
+ "max_diff": 4.6351811278100286e-15,
+ "effects": 176,
+ "summary": {
+  "train": {
+   "total": 465,
+   "usable": 458,
+   "agree": 368,
+   "correct": 297,
+   "activity": 339,
+   "persistence": 345,
+   "reconstruct": 457
+  },
+  "v1": {
+   "total": 47,
+   "usable": 47,
+   "agree": 39,
+   "correct": 34,
+   "activity": 35,
+   "persistence": 41,
+   "reconstruct": 47
+  },
+  "v2": {
+   "total": 41,
+   "usable": 39,
+   "agree": 34,
+   "correct": 29,
+   "activity": 32,
+   "persistence": 31,
+   "reconstruct": 41
+  }
+ },
+ "exact_tests": 4
+}
