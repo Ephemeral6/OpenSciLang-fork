@@ -383,6 +383,8 @@
 | [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](20261229-093440-uknownperson-b867.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](20261229-093626-uknownperson-c6f0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](20261229-094041-uknownperson-e203.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
+| [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](20261229-094136-uknownperson-25a0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
+| [独立复核：按文中区间GAIA湿度Sobol指数约0.52](20261229-094256-uknownperson-2c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
 
 ## 参与
 

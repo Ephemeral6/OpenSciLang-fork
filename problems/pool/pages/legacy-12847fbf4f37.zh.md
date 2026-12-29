@@ -42,6 +42,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](20261227-015052-ephemeral6-0d8c.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:50 |
+| [独立复核：按文中区间GAIA湿度Sobol指数约0.52](20261229-094256-uknownperson-2c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
 
 ## 参与
 

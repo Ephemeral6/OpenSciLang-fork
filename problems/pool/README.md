@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check: GAIA RH Sobol S1 is ~0.52 on stated ranges](pages/20261229-094256-uknownperson-2c9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
+| [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](pages/20261229-094136-uknownperson-25a0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
 | [Partially Confirmed: (A1) Odd-Harmonic Period Is 51.83 and Fails After t=21.22](pages/20261229-094046-uknownperson-3e76.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](pages/20261229-094041-uknownperson-e203.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [Independent check of Jin & Li (2023) sink/source reversal and missing 1:3 resonance](pages/20261229-094021-uknownperson-1cbe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](pages/20261229-093229-uknownperson-96f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [Independent check: BCS integer bracket holds on all 458,745 inputs](pages/20261229-093136-uknownperson-3a68.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
 | [Independent check of DD2 BHNS spin vs. fast ejecta linear fit and table-text discrepancies](pages/20261229-093047-uknownperson-fdc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
-| [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synthetic Examples Match](pages/20261229-092959-uknownperson-1498.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
-| [Verified: with unknown filtering, both distorted and undistorted synthetic spectra fit slope −3.708448](pages/20261229-092952-uknownperson-193f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 
 ## Participate
 

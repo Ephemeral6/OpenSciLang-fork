@@ -385,6 +385,8 @@ This record is written in Chinese. Original title: 地球与气候
 | [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](20261229-093440-uknownperson-b867.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [Verified: SWI is invariant under whole-series positive affine transforms with recomputed unclipped extrema](20261229-093626-uknownperson-c6f0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [Verified: AOD paper omits wavelength and split unit, and 42.167% matches the validation MAE drop](20261229-094041-uknownperson-e203.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
+| [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](20261229-094136-uknownperson-25a0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
+| [Independent check: GAIA RH Sobol S1 is ~0.52 on stated ranges](20261229-094256-uknownperson-2c9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
 
 ## Participate
 

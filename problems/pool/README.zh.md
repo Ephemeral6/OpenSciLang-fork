@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：按文中区间GAIA湿度Sobol指数约0.52](pages/20261229-094256-uknownperson-2c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
+| [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](pages/20261229-094136-uknownperson-25a0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
 | [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](pages/20261229-094046-uknownperson-3e76.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](pages/20261229-094041-uknownperson-e203.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
 | [独立复核 Jin 与 Li (2023) 汇/源判定颠倒与 1:3 共振遗漏](pages/20261229-094021-uknownperson-1cbe.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:40 |
@@ -84,8 +86,6 @@
 | [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](pages/20261229-093229-uknownperson-96f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](pages/20261229-093136-uknownperson-3a68.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
 | [独立复核 DD2 黑洞-中子星自旋与快速抛射物线性拟合及表文数值差异](pages/20261229-093047-uknownperson-fdc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:30 |
-| [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](pages/20261229-092959-uknownperson-1498.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
-| [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](pages/20261229-092952-uknownperson-193f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 
 ## 参与
 
