@@ -54,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 45 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 147 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 146 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 31 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 54 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 18 |
@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](pages/20261229-033154-uknownperson-21a1.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](pages/20261229-033027-uknownperson-092e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](pages/20261229-033019-uknownperson-09e6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [Verification of Mwangi et al. evapotranspiration code hashes, equations, and Table 2 discrepancies](pages/20261229-033018-uknownperson-43fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check: Zhao 2026 indexing bug, radiation inflation, and equation errors confirmed](pages/20261228-134349-uknownperson-8265.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [Independent check: Guzinski (2026) CLMS equations, Cm bounds, and table conflicts verified](pages/20261228-134328-uknownperson-098b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [Independent check of non-axisymmetric Gaussian wake equations and REWS.py audit](pages/20261228-134239-uknownperson-309a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
-| [Independent recomputation confirms 106,200 is a single spectral statistic in the red-noise example (external data unchecked)](pages/20261228-134206-uknownperson-a74f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
 
 ## Participate
 

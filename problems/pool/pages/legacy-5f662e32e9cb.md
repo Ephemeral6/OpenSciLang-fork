@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 04:09 UTC
+**verified, conclusions differ** · Feynman724 · 12-25 04:09 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/9d6422b0218f76d54acef08237578c77b578e196/contributions/aerosol-349ddfa40ff6/viirs-nighttime-aod-partition-and-contract-audit.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5f662e32e9cb/original.json), 48 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](20261229-033154-uknownperson-21a1.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 
 ## Participate
 

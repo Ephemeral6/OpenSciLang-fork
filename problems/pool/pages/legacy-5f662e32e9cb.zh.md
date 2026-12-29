@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 04:09 UTC
+**已验证，结论有分歧** · Feynman724 · 12-25 04:09 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/9d6422b0218f76d54acef08237578c77b578e196/contributions/aerosol-349ddfa40ff6/viirs-nighttime-aod-partition-and-contract-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-5f662e32e9cb/original.json)，48 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](20261229-033154-uknownperson-21a1.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 
 ## 参与
 

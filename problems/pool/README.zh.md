@@ -53,7 +53,7 @@
 | 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 147 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 146 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 45 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 18 |
@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转](pages/20261229-033154-uknownperson-21a1.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:31 |
 | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](pages/20261229-033027-uknownperson-092e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](pages/20261229-033019-uknownperson-09e6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](pages/20261229-033018-uknownperson-43fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
@@ -85,7 +86,6 @@
 | [独立核验：Zhao 2026 索引错误、辐射放大与公式误差均证实](pages/20261228-134349-uknownperson-8265.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [独立核验：Guzinski(2026) CLMS 方程、Cm 界限与表格矛盾核实](pages/20261228-134328-uknownperson-098b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:43 |
 | [独立复核非轴对称高斯尾流积分方程与 REWS.py 的反例审计](pages/20261228-134239-uknownperson-309a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
-| [独立复算红噪声算例确认 10.62 万为单次谱统计量（外部数据未核）](pages/20261228-134206-uknownperson-a74f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:42 |
 
 ## 参与
 

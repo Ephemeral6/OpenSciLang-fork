@@ -13483,7 +13483,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -43443,5 +43443,28 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-033027-uknownperson-092e.md"
+ },
+ {
+  "id": "20261229-033154-uknownperson-21a1",
+  "problem": "pool",
+  "title": "VIIRS夜间AOD核验：核心数值相符，但亏盈月RMSE排序未反转",
+  "titles": {
+   "en": "VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033154",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-5f662e32e9cb",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033154-uknownperson-21a1.md"
  }
 ]

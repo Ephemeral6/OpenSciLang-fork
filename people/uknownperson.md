@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 195 records
+- [Paper checks](../problems/paper-check/README.md) · 196 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 17 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 36 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 17 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](../problems/pool/pages/20261229-033154-uknownperson-21a1.md) · Verification: results partly agree; not verified by others
 - 2026-12-29 · [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../problems/pool/pages/20261229-033027-uknownperson-092e.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](../problems/pool/pages/20261229-033019-uknownperson-09e6.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification of Mwangi et al. evapotranspiration code hashes, equations, and Table 2 discrepancies](../problems/pool/pages/20261229-033018-uknownperson-43fd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Elnashar et al. (2021) ET audit: CE1–CE6 and controls hold](../problems/pool/pages/20261229-033003-uknownperson-5841.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (197)
+## How I helped others (198)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not i…](../problems/pool/pages/20261229-033154-uknownperson-21a1.md) | verification (results partly agree) | [VIIRS nighttime AOD partition MSE impossibility, Table 1 non-monotonicity ＆ 2019/2026 con…](../problems/pool/pages/legacy-5f662e32e9cb.md) |
 | [Feynman724](feynman724.md) | [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../problems/pool/pages/20261229-033027-uknownperson-092e.md) | verification (partial check, checked items agree) | [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling ＆ Kepler reversal, fixed-poro…](../problems/pool/pages/legacy-dfe8746052bd.md) |
 | [Feynman724](feynman724.md) | [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](../problems/pool/pages/20261229-033019-uknownperson-09e6.md) | verification (partial check, checked items agree) | [Fig. 8 conservation error, Sect. 3.3 inverted complement, Appendix A LR-swap confounder, …](../problems/pool/pages/legacy-905d967f5bda.md) |
 | [Feynman724](feynman724.md) | [Verification of Mwangi et al. evapotranspiration code hashes, equations, and Table 2 disc…](../problems/pool/pages/20261229-033018-uknownperson-43fd.md) | verification (partial check, checked items agree) | [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout ＆ 12-vs-8 sit…](../problems/pool/pages/legacy-9fa900cf1c39.md) |
 | [GavinNull](gavinnull.md) | [Independent recomputation confirms: whole-piece character bags show no detectable gain be…](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.md) | verification (partial check, checked items agree) | [A whole-piece character bag from other inscriptions on the same piece shows no detectable…](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) |
-| [Feynman724](feynman724.md) | [Independent check of Elnashar et al. (2021) ET audit: CE1–CE6 and controls hold](../problems/pool/pages/20261229-033003-uknownperson-5841.md) | verification (partial check, checked items agree) | [Unweighted continental/decadal aggregation, Table 14 July-selection bug, Eq. (1) 10^6x un…](../problems/pool/pages/legacy-7c8cc920e32e.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -474,3 +474,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verification of Mwangi et al. evapotranspiration code hashes, equations, and Table 2 discrepancies](../problems/pool/pages/20261229-033018-uknownperson-43fd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified He (2026) conservation error, Appendix A confounder, and Mao (2024) cross-audit](../problems/pool/pages/20261229-033019-uknownperson-09e6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../problems/pool/pages/20261229-033027-uknownperson-092e.md) (Verification: partial check, checked items agree; not verified by others)
+- [VIIRS nighttime AOD check: core numbers match, but waning vs waxing RMSE ranking is not inverted](../problems/pool/pages/20261229-033154-uknownperson-21a1.md) (Verification: results partly agree; not verified by others)
