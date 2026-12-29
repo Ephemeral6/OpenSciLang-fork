@@ -1,0 +1,51 @@
+=== [A] Exact Gauss-cgs special case: Bz=+-300 G, u=1e5 cm/s, A=1e15 cm^2, tau=120 s ===
+  phi_z(+300) = 300000000000000000 Mx  phi_z(-300) = -300000000000000000 Mx
+  c*E_perp(+300) = 30000000  c*E_perp(-300) = -30000000
+  4*pi*rho = 9/1000000  rho = 7.16197e-7 g/cm^3
+  V_A = 100000 cm/s  8*pi*F = 9000000000  8*pi*E = 1080000000000000000000000000 (sign-flip invariant: True)
+
+=== [B] Unit conversions (50-digit mpmath) ===
+  E_perp = 0.001000692286 statV/cm = 0.3 V/cm
+  E_A = 4.29718e+25 erg  F = 3.58099e+8 erg/cm^2/s = 358099.0 W/m^2
+  d = sqrt(A/pi) = 178.41 km
+
+=== [C] Continuous scale table & 5 kW/m^2 flux comparison ===
+  E_perp=0.1 V/cm phi=1.0e+17 Mx tau= 40 s -> E=1.592e+24 erg
+  E_perp=0.1 V/cm phi=1.0e+17 Mx tau=180 s -> E=7.162e+24 erg
+  E_perp=0.1 V/cm phi=5.0e+17 Mx tau= 40 s -> E=7.958e+24 erg
+  E_perp=0.1 V/cm phi=5.0e+17 Mx tau=180 s -> E=3.581e+25 erg
+  E_perp=1.0 V/cm phi=1.0e+17 Mx tau= 40 s -> E=1.592e+25 erg
+  E_perp=1.0 V/cm phi=1.0e+17 Mx tau=180 s -> E=7.162e+25 erg
+  E_perp=1.0 V/cm phi=5.0e+17 Mx tau= 40 s -> E=7.958e+25 erg
+  E_perp=1.0 V/cm phi=5.0e+17 Mx tau=180 s -> E=3.581e+26 erg
+  F=5 kW/m^2 at E_perp=0.1 V/cm -> Bz=12.566 G
+  F=5 kW/m^2 at E_perp=1.0 V/cm -> Bz=1.2566 G
+  E_perp=0.1 V/cm Bz=100 G -> u=1.0 km/s
+  E_perp=0.1 V/cm Bz=300 G -> u=0.33333 km/s
+  E_perp=0.1 V/cm Bz=500 G -> u=0.2 km/s
+  E_perp=1.0 V/cm Bz=100 G -> u=10.0 km/s
+  E_perp=1.0 V/cm Bz=300 G -> u=3.3333 km/s
+  E_perp=1.0 V/cm Bz=500 G -> u=2.0 km/s
+  F(u=1 km/s, Bz=100,300,500 G) [W/m^2] = ['39789.0', '3.581e+5', '9.9472e+5']
+
+=== [D] Nyquist sampling boundary ===
+  dt=40 s -> f_s=0.025 Hz, f_N=0.0125 Hz, P_N=2*dt=80 s
+  period 130 s > 80 s: True
+  period 400 s > 80 s: True
+  period 40 s > 80 s: False
+
+=== [E] Viewing angle from (604"E, 125"S) ===
+  R_sun=944.0" r=616.8" theta=40.798 deg cos=0.75702 (cos39/cos)^2=1.0539
+  R_sun=945.4" r=616.8" theta=40.724 deg cos=0.75786 (cos39/cos)^2=1.0516
+  R_sun=947.0" r=616.8" theta=40.641 deg cos=0.7588 (cos39/cos)^2=1.0489
+
+=== [F] Rejected inputs & discrete cadence guard ===
+  rejected Bz=0
+  rejected u=0
+  rejected A=0
+  rejected tau=20
+  rejected tau=180(off-grid)
+  rejected dt=0
+  rejected dt=20
+
+Elapsed: 0.00 s
