@@ -1,0 +1,20 @@
+k=0 random  optima=  213 best=0.9274462020 hits=  24 active=44 deg=(12,12) common=0 minAy=1.2815
+        top basins: [(0.924568, 58), (0.919772, 37), (0.918993, 28), (0.927446, 24), (0.920747, 13)]
+k=0 hopping optima=15567 best=0.9274462020 hits=13159 active=44 deg=(12,12) common=0 minAy=1.2815
+        top basins: [(0.927446, 13159), (0.924874, 2), (0.924737, 4)]
+k=1 random  optima= 8437 best=0.9421614058 hits=  57 active=41 deg=(12,12) common=1 minAy=1.2129
+        top basins: [(0.942002, 2041), (0.934269, 1691), (0.934605, 702), (0.936592, 465), (0.940778, 462)]
+k=1 hopping optima=12101 best=0.9421614058 hits= 196 active=41 deg=(12,12) common=1 minAy=1.2205
+        top basins: [(0.942161, 196), (0.942141, 74), (0.942114, 5)]
+k=2 random  optima=  237 best=0.9658708662 hits= 127 active=40 deg=(12,12) common=2 minAy=1.2673
+        top basins: [(0.965871, 127), (0.956446, 26), (0.941165, 16), (0.957946, 13), (0.960241, 8)]
+k=2 hopping optima=24305 best=0.9658708662 hits=23443 active=40 deg=(12,12) common=2 minAy=1.2673
+        top basins: [(0.965871, 23443), (0.964481, 10), (0.963472, 1)]
+k=3 random  optima=  726 best=0.9796620537 hits= 107 active=36 deg=(12,12) common=3 minAy=1.3629
+        top basins: [(0.978609, 392), (0.979662, 107), (0.970961, 52), (0.978651, 22), (0.966327, 17)]
+k=3 hopping optima=33335 best=0.9796620537 hits=25468 active=36 deg=(12,12) common=3 minAy=1.3629
+        top basins: [(0.979662, 25468), (0.979069, 2), (0.978925, 1)]
+k=4 random  optima=  314 best=1.0012059105 hits=  20 active=31 deg=(12,12) common=4 minAy=1.4146
+        top basins: [(0.992888, 42), (0.991514, 42), (1.0, 35), (0.991521, 35), (0.992643, 33)]
+k=5 random  optima=  578 best=1.0180739209 hits= 569 active=10 deg=(12,12) common=5 minAy=1.7132
+        top basins: [(1.018074, 569), (0.941742, 6), (1.000731, 2), (0.999984, 1)]
