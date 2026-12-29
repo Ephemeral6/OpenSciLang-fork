@@ -1,0 +1,30 @@
+[1] Editorial Rougier & Hunter (Appl. Sci. 2021, 11, 7371) JATS XML
+  bytes=28612, sha16=e9c995dd19fdd599
+  license: ['creativecommons.org/licenses/by/4.0/']
+  <disp-formula> count: 0
+  <inline-formula> count: 2
+  <table-wrap> count: 0
+  <fig> count: 0
+  page-count / fpage-lpage: None-None
+  inline-formula texts: ['&#x3C3; 1 &#x2212; &#x3C3; 3', '&#x3C3; 2']
+  body kw 'formula': 2
+  body kw 'criterion': 1
+  body kw 'Brazilian': 5
+  body kw 'disc': 10
+
+[2] Ref [11] Li et al. (Appl. Sci. 2020, 10, 5513) JATS XML
+  bytes=149135, sha16=d2cff5e3d3cadab9
+  license: ['creativecommons.org/licenses/by/4.0/']
+  <disp-formula> count: 6
+  kw '50 mm': 3
+  kw '25 mm': 1
+  kw 'Brazilian': 72
+  kw 'disc': 78
+  kw '2P': 0
+
+[3] Brazilian disc formula verification (sigma_t = 2P / (pi * D * t))
+  P=1250 N, D=50 mm, t=25 mm -> sigma_t=0.636620 MPa (exact 2/pi = 0.636620)
+  double D & t (100, 50 mm)  -> sigma_t=0.159155 MPa (ratio=0.2500)
+  double t only (50, 50 mm)  -> sigma_t=0.318310 MPa (ratio=0.5000)
+
+ALL CHECKS COMPLETED.

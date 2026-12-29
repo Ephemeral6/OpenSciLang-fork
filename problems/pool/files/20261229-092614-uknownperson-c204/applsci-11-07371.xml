@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.2 20190208//EN" "JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="editorial" dtd-version="1.2" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">applsci</journal-id>
+      <journal-title-group>
+        <journal-title>Applied Sciences</journal-title>
+        <abbrev-journal-title abbrev-type="publisher">Appl. Sci.</abbrev-journal-title>
+        <abbrev-journal-title abbrev-type="pubmed">Applied Sciences</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2076-3417</issn>
+      <publisher>
+        <publisher-name>MDPI</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3390/app11167371</article-id>
+      <article-id pub-id-type="publisher-id">applsci-11-07371</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Editorial</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Fracture Mechanics&#x2014;Theory, Modeling and Applications</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-4624-2844</contrib-id>
+          <name>
+            <surname>Rougier</surname>
+            <given-names>Esteban</given-names>
+          </name>
+          <xref rid="af1-applsci-11-07371" ref-type="aff">1</xref>
+          <xref rid="c1-applsci-11-07371" ref-type="corresp">*</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-0443-4020</contrib-id>
+          <name>
+            <surname>Hunter</surname>
+            <given-names>Abigail</given-names>
+          </name>
+          <xref rid="af2-applsci-11-07371" ref-type="aff">2</xref>
+          <xref rid="c1-applsci-11-07371" ref-type="corresp">*</xref>
+        </contrib>
+      </contrib-group>
+      <aff id="af1-applsci-11-07371"><label>1</label>Los Alamos National Laboratory, Earth and Environmental Sciences Division, Los Alamos, NM 87545, USA</aff>
+      <aff id="af2-applsci-11-07371"><label>2</label>Los Alamos National Laboratory, X Computational Physics Division, Los Alamos, NM 87545, USA</aff>
+      <author-notes>
+        <corresp id="c1-applsci-11-07371"><label>*</label>Correspondence: <email>erougier@lanl.gov</email> (E.R.); <email>ahunter@lanl.gov</email> (A.H.)</corresp>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>11</day>
+        <month>08</month>
+        <year>2021</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>08</month>
+        <year>2021</year>
+      </pub-date>
+      <volume>11</volume>
+      <issue>16</issue>
+      <elocation-id>7371</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>03</day>
+          <month>08</month>
+          <year>2021</year>
+        </date>
+        <date date-type="accepted">
+          <day>10</day>
+          <month>08</month>
+          <year>2021</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>&#xA9; 2021 by the authors.</copyright-statement>
+        <copyright-year>2021</copyright-year>
+        <license license-type="open-access">
+          <license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p>
+        </license>
+      </permissions>
+    </article-meta>
+  </front>
+  <body>
+    <sec sec-type="intro" id="sec1-applsci-11-07371">
+      <title>1. Introduction</title>
+      <p>The field of fracture mechanics was developed during the throes of World War II, and since then, it has been a very active area of research. This is a very energetic and vibrant field because fracture processes are relevant for a vast range of engineering applications spanning different temporal and length scales. Depending on the application, material fracture and fragmentation may be either a desirable feature (for example, for the purpose of hydraulic fracturing operations), or something that is to be avoided at all costs (for example, in key components of mechanical systems). In some other instances, fractures are already present and must be accommodated through novel design (for example, in the case of earthquake ruptures occurring in the Earth&#x2019;s crust). Because of this wide spectra of motivation, there is a continuous need for the fracture mechanics research community to gain more insight on how fractures are created, evolve, and interact with themselves and with material microstructures. In addition, there are still many remaining questions about how fracture propagation, growth, and interaction impact overall material behavior, and how to develop accurate models to predict this behavior.</p>
+      <p>The objectives of this Special Issue focus on gathering the latest advances on the theoretical, numerical, and application-based fronts for the study of fracture initiation, propagation, arrest, interaction, and fragmentation in engineering materials in general, including but not limited to ceramics, geo-materials, granular materials, and metals.</p>
+    </sec>
+    <sec id="sec2-applsci-11-07371">
+      <title>2. Review of Issue Contents</title>
+      <p>As mentioned, this Special Issue covers theoretical, numerical, and experimental research on different aspects related to fracture mechanics. This is covered in 11 original papers that reported novel advancements in the study of damage evolution and fracture behavior in a wide range of materials and applications. While many of these efforts bridge different methods, here, we introduce them in broad categories of theoretical, numerical, and experimental research.</p>
+      <sec id="sec2dot1-applsci-11-07371">
+        <title>2.1. Theoretical Research</title>
+        <p>In [<xref ref-type="bibr" rid="B1-applsci-11-07371">1</xref>], Margolin took a close look at a statistical crack model (SCM) and extended it by incorporating a model for crack interactions, namely coalescence. In addition, Margolin created an array code that represents a single computational cell with a statistical distribution of cracks that can be used as a numerical laboratory to study SCMs and test the validity of key assumptions within these damage models. Using this approach key conclusions could be drawn about the prediction of failure as a function of damage, specifically that failure occurs at much lower levels of damage that typically predicted.</p>
+      </sec>
+      <sec id="sec2dot2-applsci-11-07371">
+        <title>2.2. Numerical Research</title>
+        <p>Caldwell et al. [<xref ref-type="bibr" rid="B2-applsci-11-07371">2</xref>] presented a benchmarking study for impact cratering applications between a finite&#x2013;discrete element method and a hydrodynamics approach, the latter of which is the more traditional approach for modeling impact cratering events. Both 2D and 3D simulation results were presented, and the 3D results included cases in which the impact angle was oblique. While differences between the codes exist, namely, in how damage is nucleated and evolved within the different meshing strategies, both codes showed good comparison against both analytical solutions and previously published numerical results.</p>
+        <p>In [<xref ref-type="bibr" rid="B3-applsci-11-07371">3</xref>], Chen et al. proposed the modified void nucleation and growth model (MNAG model) in which the original void nucleation and growth model (NAG model) was extended by added a term to account for the void coalescence. The MNAG model was parameterized with molecular dynamics (MD) shock data of single crystal and nanocrystalline Ta. Results from the MNAG model were compared both to the MD results, and to the results from several other well-known damage models. While the other damage models could successfully capture some aspects of damage evolution, only the MNAG model successfully captured all stages of void evolution, including nucleation, growth and coalescence. This new model could provide improved fidelity in damage modeling within large length scale codes, such as hydrodynamic codes.</p>
+        <p>Godinez and Rougier [<xref ref-type="bibr" rid="B4-applsci-11-07371">4</xref>] presented an assimilation method, based on the ensemble Kalman filter, that was used for the calibration of a subset of interfacial strength parameters used in the combined finite&#x2013;discrete element method to simulate the dynamic behavior of a granite sample when tested at high rates of strain via a split Hopkinson pressure bar experiment. Interfacial strength properties are key for the simulation of fracture and fragmentation processes, but in some cases, they are not very easy to obtain experimentally. This paper introduces a novel way to calibrate these properties based on experimental data.</p>
+        <p>Lei et al. [<xref ref-type="bibr" rid="B5-applsci-11-07371">5</xref>] developed a generalized traction&#x2013;separation formulation that can be used in cohesive zone models commonly used in numerical codes based on main stream numerical methods, such as the combined finite&#x2013;discrete element method and the finite element method. The authors presented the details of the new formulation, along with a series of testing and benchmark examples featuring fracture and fragmentation processes in glass under dynamic loading.</p>
+        <p>Min et al. [<xref ref-type="bibr" rid="B6-applsci-11-07371">6</xref>] numerically studied fracture processes of rough concrete rock joints under direct shear loading conditions, using an implementation of the 3D combined finite&#x2013;discrete element method that had been parallelized for GPGPU (general-purpose graphic-processing-unit) architecture. The authors first presented the results of a material property calibration exercise that was used as a basis for the rest of the analysis. For the direct shear simulations, they identified two main mechanisms for shear resistance for this type of joints: asperity sliding and asperity degradation.</p>
+        <p>Seon et al. [<xref ref-type="bibr" rid="B7-applsci-11-07371">7</xref>] presented a combined numerical and experimental study on the design and testing of honeycomb structures that can be inserted into bollards. This work showed that in-plane honeycomb inserts within bollards can improve shock absorption, and thus decrease damage to vehicles and their occupants.</p>
+        <p>Shishlyannikov and Zvonarev [<xref ref-type="bibr" rid="B8-applsci-11-07371">8</xref>] presented a theoretical and experimental study of cross-cutting patterns on potash ore. In their work, they characterized the main failure mechanisms for this type of operation and compared them to the results obtained using the staggered-cutting technique. The analysis also reported on savings on the potash ore mass cutting, decrease in the average load of the cutter, and other production related benefits for the cases where cross-cutting techniques are employed.</p>
+      </sec>
+      <sec id="sec2dot3-applsci-11-07371">
+        <title>2.3. Experimental Research</title>
+        <p>Hagengruber et al. [<xref ref-type="bibr" rid="B9-applsci-11-07371">9</xref>] conducted a series of experiments to analyze the sandstone failure mechanisms under a confined Brazilian test setting. More precisely, the authors concentrated on the material behavior on the confined tension region defined in the maximum and minimum principal stress space, i.e., <inline-formula><mml:math id="mm1" display="block"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mn>3</mml:mn></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula>. The study was also complemented by a numerical modeling effort, which showed very good agreement with the experiments. The authors determined that the strength values recorded by this method are also dependent on the intermediate stress, <inline-formula><mml:math id="mm2" display="block"><mml:semantics><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:semantics></mml:math></inline-formula>, which is well represented by the Mogi&#x2013;Coulomb strength criterion.</p>
+        <p>Islam et al. [<xref ref-type="bibr" rid="B10-applsci-11-07371">10</xref>] studied the stresses on the gears of a pepper transplanter picking device in order to determine the best combination of material type and dimensions with the aim of predicting their fatigue life. For this, they used a combination of numerical analysis via the finite element methods and tests specified by the American Gear Manufacturers Association. They concluded that high- and middle-carbon steel materials are suitable for this application.</p>
+        <p>Li et al. [<xref ref-type="bibr" rid="B11-applsci-11-07371">11</xref>] reported results from Brazilian disc tests completed on five different types of rock and employing three different loading configurations. These experiments were combined with digital image correlation (DIC) in order to capture the strain and displacement fields during loading. This study investigated the validity of the Brazilian disc test and found that the fracture behavior is dependent upon both the loading conditions used and the properties of the material being tested.</p>
+      </sec>
+    </sec>
+    <sec sec-type="conclusions" id="sec3-applsci-11-07371">
+      <title>3. Conclusions</title>
+      <p>This Special Issue compiles new and innovative research, addressing important open questions within the fracture and damage community. The described studies span a wide range of applications, methods, loading conditions and materials, illustrating how broad the issue of accurately accounting for damage and fracture evolution really is. While there are still many open research questions, this Special Issue provides a detailed look at several of these issues and correspondingly advances the field.</p>
+    </sec>
+  </body>
+  <back>
+    <notes>
+      <title>Author Contributions</title>
+      <p>Conceptualization, E.R. and A.H.; writing&#x2014;original draft preparation, E.R. and A.H.; writing&#x2014;review and editing, E.R. and A.H. Both authors have read and agreed to the published version of the manuscript.</p>
+    </notes>
+    <notes>
+      <title>Funding</title>
+      <p>This research received no external funding.</p>
+    </notes>
+    <ack>
+      <title>Acknowledgments</title>
+      <p>A.H. gratefully acknowledges support from the Advanced Simulation and Computing (ASC)&#x2014;Integrated Codes (IC) program through the Lagrangian Applications Project (LAP) at Los Alamos National Laboratory (LANL). E.R. acknowledges support by the Laboratory Directed Research and Development program of Los Alamos National Laboratory under project number 20210436ER. Los Alamos National Laboratory, an affirmative action/equal opportunity employer, is operated by Triad National Security, LLC, for the National Nuclear Security Administration of the Department of Energy under contract 89233218NCA000001. This document has been approved for unlimited public release under LA-UR-21-27423.</p>
+    </ack>
+    <notes notes-type="COI-statement">
+      <title>Conflicts of Interest</title>
+      <p>The authors declare no conflict of interest.</p>
+    </notes>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1-applsci-11-07371">
+        <label>1.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Margolin</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Damage and Failure in a Statistical Crack Model</article-title>
+          <source>Appl. Sci.</source>
+          <year>2020</year>
+          <volume>10</volume>
+          <elocation-id>8700</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app10238700</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B2-applsci-11-07371">
+        <label>2.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Caldwell</surname>
+              <given-names>W.K.</given-names>
+            </name>
+            <name>
+              <surname>Euser</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Plesko</surname>
+              <given-names>C.S.</given-names>
+            </name>
+            <name>
+              <surname>Larmat</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Lei</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Knight</surname>
+              <given-names>E.E.</given-names>
+            </name>
+            <name>
+              <surname>Rougier</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Hunter</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Benchmarking Numerical Methods for Impact and Cratering Applications</article-title>
+          <source>Appl. Sci.</source>
+          <year>2021</year>
+          <volume>11</volume>
+          <elocation-id>2504</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app11062504</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B3-applsci-11-07371">
+        <label>3.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chen</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Luscher</surname>
+              <given-names>D.J.</given-names>
+            </name>
+            <name>
+              <surname>Fensin</surname>
+              <given-names>S.J.</given-names>
+            </name>
+          </person-group>
+          <article-title>The Modified Void Nucleation and Growth Model (MNAG) for Damage Evolution in BCC Ta</article-title>
+          <source>Appl. Sci.</source>
+          <year>2021</year>
+          <volume>11</volume>
+          <elocation-id>3378</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app11083378</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B4-applsci-11-07371">
+        <label>4.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Godinez</surname>
+              <given-names>H.C.</given-names>
+            </name>
+            <name>
+              <surname>Rougier</surname>
+              <given-names>E.</given-names>
+            </name>
+          </person-group>
+          <article-title>Assimilation of Dynamic Combined Finite Discrete Element Methods Using the Ensemble Kalman Filter</article-title>
+          <source>Appl. Sci.</source>
+          <year>2021</year>
+          <volume>11</volume>
+          <elocation-id>2898</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app11072898</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B5-applsci-11-07371">
+        <label>5.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lei</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Rougier</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Knight</surname>
+              <given-names>E.E.</given-names>
+            </name>
+            <name>
+              <surname>Zang</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Munjiza</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Impact Fracture and Fragmentation of Glass via the 3D Combined Finite-Discrete Element Method</article-title>
+          <source>Appl. Sci.</source>
+          <year>2021</year>
+          <volume>11</volume>
+          <elocation-id>2484</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app11062484</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B6-applsci-11-07371">
+        <label>6.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Min</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Fukuda</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Oh</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Kim</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Ko</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Chung</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Cho</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Three-Dimensional Combined Finite-Discrete Element Modeling of Shear Fracture Process in Direct Shearing of Rough Concrete&#x2013;Rock Joints</article-title>
+          <source>Appl. Sci.</source>
+          <year>2020</year>
+          <volume>10</volume>
+          <elocation-id>8033</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app10228033</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B7-applsci-11-07371">
+        <label>7.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Seon</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Kim</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Bae</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Yi</surname>
+              <given-names>W.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Study on Shock Absorption Characteristics of Honeycomb-Inserted Bollards</article-title>
+          <source>Appl. Sci.</source>
+          <year>2020</year>
+          <volume>10</volume>
+          <elocation-id>3014</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app10093014</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B8-applsci-11-07371">
+        <label>8.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Shishlyannikov</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Zvonarev</surname>
+              <given-names>I.</given-names>
+            </name>
+          </person-group>
+          <article-title>Investigation of the Destruction Process of Potash Ore with a Single Cutter Using Promising Cross Cutting Pattern</article-title>
+          <source>Appl. Sci.</source>
+          <year>2021</year>
+          <volume>11</volume>
+          <elocation-id>464</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app11010464</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9-applsci-11-07371">
+        <label>9.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hagengruber</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Reda Taha</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Rougier</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Knight</surname>
+              <given-names>E.E.</given-names>
+            </name>
+            <name>
+              <surname>Stormont</surname>
+              <given-names>J.C.</given-names>
+            </name>
+          </person-group>
+          <article-title>Failure in Confined Brazilian Tests on Sandstone</article-title>
+          <source>Appl. Sci.</source>
+          <year>2021</year>
+          <volume>11</volume>
+          <elocation-id>2285</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app11052285</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B10-applsci-11-07371">
+        <label>10.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Islam</surname>
+              <given-names>M.N.</given-names>
+            </name>
+            <name>
+              <surname>Iqbal</surname>
+              <given-names>M.Z.</given-names>
+            </name>
+            <name>
+              <surname>Chowdhury</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Ali</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Shafik</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Kabir</surname>
+              <given-names>M.S.N.</given-names>
+            </name>
+            <name>
+              <surname>Lee</surname>
+              <given-names>D.H.</given-names>
+            </name>
+            <name>
+              <surname>Chung</surname>
+              <given-names>S.O.</given-names>
+            </name>
+          </person-group>
+          <article-title>Stress and Fatigue Analysis of Picking Device Gears for a 2.6 kW Automatic Pepper Transplanter</article-title>
+          <source>Appl. Sci.</source>
+          <year>2021</year>
+          <volume>11</volume>
+          <elocation-id>2241</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app11052241</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B11-applsci-11-07371">
+        <label>11.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Li</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Han</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Zhu</surname>
+              <given-names>Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Evaluation on Rock Tensile Failure of the Brazilian Discs under Different Loading Configurations by Digital Image Correlation</article-title>
+          <source>Appl. Sci.</source>
+          <year>2020</year>
+          <volume>10</volume>
+          <elocation-id>5513</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app10165513</pub-id>
+        </element-citation>
+      </ref>
+    </ref-list>
+    <fn-group>
+      <fn>
+        <p><bold>Publisher&#x2019;s Note:</bold> MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p>
+      </fn>
+    </fn-group>
+  </back>
+</article>
