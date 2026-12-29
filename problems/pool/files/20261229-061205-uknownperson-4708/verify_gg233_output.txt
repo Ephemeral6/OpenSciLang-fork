@@ -1,0 +1,16 @@
+[PASS 0] Student-t CDF matches exact df=1,2 (<1e-13) and normal limit
+[CHECK 1a] ds005127 cohort: 15/16 = 93.75%; v4 table sum = 52.4 h (dev=25.2, hold=14.1, add=13.1)
+[CHECK 1b] f=0.5 Hz (>0.1667 Hz): sinc=0.99947 (loss=0.053%), lag=3.24 deg, cycles/1.50s=0.75, cycles/1.56s=0.78
+[CHECK 1b] f=2.5 Hz (>0.1667 Hz): sinc=0.98673 (loss=1.327%), lag=16.20 deg, cycles/1.50s=3.75, cycles/1.56s=3.90
+[CHECK 1c] Interleaved lags: odd->even=1.50 s (TR/2), even->odd=1.56 s
+[CHECK 2a] gamma_p*TE = 9.6308 urad/pT (v4 appendix: +9.63 urad/pT); 20 pT = 0.01104 deg
+[CHECK 2b] 1 nT: dphi_z=9.6308e-03 rad (0.552 deg), dphi_perp=1.6051e-12 rad, ratio=1.6667e-10; 100 nT ratio=1.6667e-08
+[CHECK 2c] v3-quoted unsensed 0.20+-0.06: z=3.3333 (min=3.000), p_norm=0.000858 (max=0.00270), p_t14=0.00492 (max=0.00955); ratio=0.1399 (lo=0.1359, 8.39e+08x / lo 8.15e+08x 1 nT Larmor)
+[CHECK 2d] v3-quoted sensed 1.43+-0.12 vs 1.0: z=3.5833 (min=3.4000), p_norm=0.000339, p_t14=0.00300 (max=0.00431)
+[CHECK 3a] v3 Fig.1b-c convexity gap = 0.040 (0.635 - 0.595); implied 10-adult reanalysis = 0.565 [0.555, 0.575]; pre-correction 7+3 mean = 0.536
+[CHECK 3b] live v4 frontal: 0.67 (10), 0.55 (5) -> eq-wt=0.630 vs 0.65 (convex OK); final 7+3 (0.64, 0.71) eq-wt=0.661 vs 0.67; detailed: 1.29 (10), 1.59 (5) -> eq-wt=1.390 vs 1.37 (convex OK)
+[CHECK 4a] WM control: drop from 0.48 = 79.2% (from 0.67 = 85.1%), residual 0.10+-0.11 -> z=0.909, p_norm=0.363
+[CHECK 4b] Deep breath (+0.42): rho=0 SE=0.1769 z=2.374 p_norm=0.0176 p_t14=0.0324; rho=+0.5 SE=0.1253 z=3.352 p_t14=0.00475; rho=-1 SE=0.25 z=1.68 p_norm=0.0930; f_DB=5/42 (11.90%, [9.52%, 14.29%])
+[CHECK 4c] 170/570 = 29.82%; waking 93/119 exact 2-sided binomial p=4.938e-10; v3-quoted lateralized CI [-0.16, 0.55] spans 0 and < 0.59, 1.0
+[CHECK 5] Single-echo TE=36 ms non-identifiable; TE=(15,30,45) ms constant-field ratio = 1:2:3
+ALL CHECKS PASSED
