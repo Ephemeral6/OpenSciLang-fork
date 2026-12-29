@@ -1,0 +1,27 @@
+== 1. Spec strength across 9 variants on all 65536 (u8, u8) pairs ==
+  spec eq            : 1 pass -> ['correct']
+  spec le510         : 9 pass -> ['correct', 'wrap_u8', 'sat_u8', 'max', 'or', 'xor', 'two_max', 'const_510', 'drop_r2']
+  spec max_le_le510  : 6 pass -> ['correct', 'sat_u8', 'max', 'or', 'two_max', 'const_510']
+  spec le510_and_sym : 8 pass -> ['correct', 'wrap_u8', 'sat_u8', 'max', 'or', 'xor', 'two_max', 'const_510']
+
+== 2. Per-variant mismatch counts, first witness, and (255, 255) value ==
+  impl correct   : wrong=    0, first=None, f(255,255)=510
+  impl wrap_u8   : wrong=32640, first=(1, 255), f(255,255)=254
+  impl sat_u8    : wrong=32640, first=(1, 255), f(255,255)=255
+  impl max       : wrong=65025, first=(1, 1), f(255,255)=255
+  impl or        : wrong=58975, first=(1, 1), f(255,255)=255
+  impl xor       : wrong=58975, first=(1, 1), f(255,255)=0
+  impl two_max   : wrong=65280, first=(0, 1), f(255,255)=510
+  impl const_510 : wrong=65535, first=(0, 0), f(255,255)=510
+  impl drop_r2   : wrong=65280, first=(0, 1), f(255,255)=255
+
+== 3. Single-point boundary check (255, 255) == 510 ==
+  passing (255,255)==510: ['correct', 'two_max', 'const_510']
+
+== 4. Integer width margins & 256^3 split_voltage / mutant check ==
+  u16_margin=65025, product_bound=255*65535=16711425 (24 bits, ratio=257.0078)
+  circuit_max=255*510=130050 (17 bits)
+  split_voltage (distributivity over N, sampled 5*65536 triples): ok=True
+  mutant i*(r1+r1) mismatch count (i!=0 and r1!=r2) = 255*256*255 = 16646400, first=(1, 0, 1)
+  mutant at (255,0,255): got 0 vs correct 65025
+ALL CHECKS PASSED.
