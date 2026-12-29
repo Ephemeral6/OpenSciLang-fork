@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](pages/20261229-102305-uknownperson-558d.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
+| [Verified: 39.48‰ follows exactly from printed coefficients, Table 2 fails to reproduce Eq. (13), and the minimum is unstable](pages/20261229-102256-uknownperson-7a45.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
+| [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values agree](pages/20261229-101733-uknownperson-7258.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:17 |
 | [Independent recomputation: corrected standard and alternative schemes are first order in time, CN second order](pages/20261229-101345-uknownperson-1739.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
 | [Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)](pages/20261229-101223-uknownperson-28b4.md) | Excluded from status: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
 | [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](pages/20261229-101149-uknownperson-83c2.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
@@ -75,6 +78,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](pages/20261229-100940-uknownperson-f8ac.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
 | [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](pages/20261229-100742-uknownperson-47b7.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [Independent audit: Makar 2021 halved exponents and sqrt regression both hold](pages/20261229-100659-uknownperson-b072.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
+| [Independent check: J1023+0038 vs J16 and B20 are 1.777σ and 0.089σ](pages/20261229-100649-uknownperson-5db5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
 | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](pages/20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 | [Independent audit: Table 4 dilution confirmed; claimed 1000x error is a unit conversion](pages/20261229-100454-uknownperson-6863.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](pages/20261229-100426-uknownperson-2aa3.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
@@ -82,10 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check: r=3/4 step gives min -1/2; mass and energy identities hold](pages/20261229-095648-uknownperson-4c6c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [Independent verification: super-Plummer mass divergence and intercept regression hold](pages/20261229-095531-uknownperson-2ed8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 | [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](pages/20261229-094940-uknownperson-6695.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
-| [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](pages/20261229-094627-uknownperson-7627.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:46 |
-| [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)](pages/20261229-094503-uknownperson-8061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
-| [Independent verification: unit-binding, poles, and duplicates in 17 halo models](pages/20261229-094423-uknownperson-22cf.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
-| [Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation](pages/20261229-094418-uknownperson-6245.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 
 ## Participate
 

@@ -95,6 +95,7 @@ This record is written in Chinese. Original title: 材料科学
 | [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](20261229-092614-uknownperson-c204.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 | [Verified: recalibrating the isotropic K field at fixed Poisson's ratio shifts the critical SIF ratio](20261229-092756-uknownperson-cfd3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
 | [Partial check: LIG and ref 49 hold; APL full text gave 403](20261229-093418-uknownperson-8c10.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
+| [Verified: 39.48‰ follows exactly from printed coefficients, Table 2 fails to reproduce Eq. (13), and the minimum is unstable](20261229-102256-uknownperson-7a45.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:22 |
 
 ## Participate
 

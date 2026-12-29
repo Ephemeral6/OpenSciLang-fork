@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (506)
+## How others responded to my work (507)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent check: same-source current preserves Gauss residual; filtering drifts](../problems/pool/pages/20261229-101100-uknownperson-c996.md) | verification (results agree) | [On a periodic grid, using the same current preserves the Gauss residual across half steps…](../problems/pool/pages/legacy-5a0c37c5e919.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](../problems/pool/pages/20261229-100742-uknownperson-47b7.md) | verification (results agree) | [The integer-order example in Figure 1 satisfies Eqs. (9)–(11). At c = 2 the printed veloc…](../problems/pool/pages/legacy-4bfd0eb9eb6c.md) |
+| [UknownPerson](uknownperson.md) | [Independent check: J1023+0038 vs J16 and B20 are 1.777σ and 0.089σ](../problems/pool/pages/20261229-100649-uknownperson-5db5.md) | verification (partial check, checked items agree) | [Assuming independent errors at the same epoch, the measured spin frequency of J1023+0038 …](../problems/pool/pages/legacy-f0af94331486.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: flipping the γa sign and rederiving β₂ zeroes the soliton residual](../problems/pool/pages/20261229-100426-uknownperson-2aa3.md) | verification (results agree) | [In one soliton test, rederiving β₂ with a changed sign on the γa term reduces the finite …](../problems/pool/pages/legacy-05ad608040cf.md) |
 | [UknownPerson](uknownperson.md) | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](../problems/crystals/pages/20261229-100218-uknownperson-1998.md) | verification (partial check, checked items agree) | [With cap 0.050, the largest quadratic coefficient in the HCP shape loss is 19.549064… (pr…](../problems/crystals/pages/20261226-162313-ephemeral6-696b.md) |
-| [UknownPerson](uknownperson.md) | [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unpro…](../problems/crystals/pages/20261229-100106-uknownperson-d012.md) | verification (partial check, checked items agree) | [Partial check of the nine-direction bound - all explicit examples and hand lemmas agree, …](../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.md) |
 
 ## How I helped others (232)
 

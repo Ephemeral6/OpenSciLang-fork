@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified: M10A and M92B print 0.20 Msun under different assumptions and all arithmetic matches](../../../problems/pool/pages/20261229-102305-uknownperson-558d.md) · Excluded from status: partial check, checked items agree; not verified by others
+- [Verified: 39.48‰ follows exactly from printed coefficients, Table 2 fails to reproduce Eq. (13), and the minimum is unstable](../../../problems/pool/pages/20261229-102256-uknownperson-7a45.md) · Excluded from status: partial check, checked items agree; not verified by others
+- [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values agree](../../../problems/pool/pages/20261229-101733-uknownperson-7258.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation: corrected standard and alternative schemes are first order in time, CN second order](../../../problems/pool/pages/20261229-101345-uknownperson-1739.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)](../../../problems/pool/pages/20261229-101223-uknownperson-28b4.md) · Excluded from status: results agree; not verified by others
-- [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](../../../problems/pool/pages/20261229-101149-uknownperson-83c2.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [Independent check of CAMELE abstract RMSE contradiction, Eq. (27), and Table 4 bolding](../../../problems/pool/pages/20261229-101109-uknownperson-26d1.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check: same-source current preserves Gauss residual; filtering drifts](../../../problems/pool/pages/20261229-101100-uknownperson-c996.md) · Verification: results agree; not verified by others
