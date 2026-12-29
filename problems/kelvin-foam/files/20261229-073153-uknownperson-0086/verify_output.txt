@@ -1,0 +1,21 @@
+=== 1. A15 64-chamber torus, faces, and exchange symmetry R ===
+Neighbor dist^2 (half-units) from Type I:  [(5, 12), (12, 8), (13, 12), (16, 3)]
+Neighbor dist^2 (half-units) from Type II: [(4, 2), (5, 4), (6, 8), (13, 4)]
+Whole faces by (d^2, types): [((4, ('II', 'II')), 48), ((5, ('I', 'II')), 192), ((6, ('II', 'II')), 192)], total=432 (expected 432)
+Symmetry check: rx, ry, rz, R preserve A15 & chamber types; R^2 = T(2,2,2);
+  R rx R^-1 = T(2,0,0) rx, R ry R^-1 = T(0,0,2) rz, R rz R^-1 = T(0,2,0) ry -> on X(100): (sx,sy,sz)->(-sx,sz,sy) PASS
+All 32 representative (phase, reflection) pressure-rank blocks match torus.txt; weighted total rank on 64 chambers = 63 (expected 63)
+
+=== 2. All 16 translation subgroups of (Z/2Z)^3 & X-count histogram ===
+(#phases, q) histogram: [((1, 0), 1), ((2, 0), 4), ((2, 1), 3), ((4, 0), 1), ((4, 1), 3), ((4, 2), 3), ((8, 3), 1)]
+Subgroups retaining >= 1 X block: 10/16 (expected 10/16)
+
+=== 3. fields.json SHA-256, knot table structure & moment/gap arithmetic ===
+fields.json SHA-256 = 77a0d39dac7bacc75f266d97e55eae8ffe05f1985d56d50948393d082ae590f1 (MATCH)
+  Sector ++-: 18 representative charts, knot lengths={441: 18}, zero charts=3, max |val|/2^26=0.368548
+  Sector +-+: 18 representative charts, knot lengths={441: 18}, zero charts=3, max |val|/2^26=0.352407
+1D first-moment reversal check: fwd=-93/4400, rev=93/4400, sum=0
+Lambda_7 / Lambda_1 lower bound = 1.10144970 (> 1.1014)
+Multiplicity deduction: Cluster 1 = 3*(A, --+) = 6; Cluster 2 = 3*(B, -+-) = 6; Lambda_13 >= 1.734 > 1.315077 PASS
+
+ALL INDEPENDENT CHECKS PASSED in 0.044s
