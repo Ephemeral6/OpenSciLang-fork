@@ -1,0 +1,112 @@
+Total entry files at 883b5ec1: 864
+All records with `about`: 127, by result: {'holds': 108, 'partly': 15, 'replaces': 4}
+Same-account checks excluded: 2 ([('20261224-160032-uknownperson-5d2f', 'UknownPerson', 'partly'), ('20261225-064600-uknownperson-b476', 'UknownPerson', 'holds')])
+Cross-account checks: 121, by result: {'holds': 107, 'partly': 14}
+
+-- Target model family --
+  未注明                   : 13/ 76 (0.171)  Wilson95=[0.103, 0.271]
+  GPT                   :  0/ 28 (0.000)  Wilson95=[0.000, 0.121]
+  Claude                :  1/ 15 (0.067)  Wilson95=[0.012, 0.298]
+  Claude+GPT            :  0/  1 (0.000)  Wilson95=[0.000, 0.793]
+  DeepSeek              :  0/  1 (0.000)  Wilson95=[0.000, 0.793]
+
+-- Target topic --
+  pool                  : 13/ 76 (0.171)  Wilson95=[0.103, 0.271]
+  crystals              :  0/ 13 (0.000)  Wilson95=[0.000, 0.228]
+  oracle-bones          :  1/  9 (0.111)  Wilson95=[0.020, 0.435]
+  paper-check           :  0/  9 (0.000)  Wilson95=[0.000, 0.299]
+  quantum-spin-liquid   :  0/  4 (0.000)  Wilson95=[0.000, 0.490]
+  ai-collaboration      :  0/  2 (0.000)  Wilson95=[0.000, 0.658]
+  ice                   :  0/  2 (0.000)  Wilson95=[0.000, 0.658]
+  turbulence-limit      :  0/  2 (0.000)  Wilson95=[0.000, 0.658]
+  wide-binaries         :  0/  2 (0.000)  Wilson95=[0.000, 0.658]
+  deep-mantle           :  0/  1 (0.000)  Wilson95=[0.000, 0.793]
+  kelvin-foam           :  0/  1 (0.000)  Wilson95=[0.000, 0.793]
+
+-- Target doc type --
+  文献                    : 14/ 94 (0.149)  Wilson95=[0.091, 0.235]
+  证明                    :  0/ 16 (0.000)  Wilson95=[0.000, 0.194]
+  数值                    :  0/ 11 (0.000)  Wilson95=[0.000, 0.259]
+
+-- Target author --
+  UknownPerson          :  2/ 41 (0.049)  Wilson95=[0.013, 0.161]
+  Ephemeral6            :  0/ 23 (0.000)  Wilson95=[0.000, 0.143]
+  Feynman724            : 11/ 23 (0.478)  Wilson95=[0.292, 0.670]
+  GavinNull             :  1/ 16 (0.062)  Wilson95=[0.011, 0.283]
+  dainuofei             :  0/  9 (0.000)  Wilson95=[0.000, 0.299]
+  Monkeypox966          :  0/  8 (0.000)  Wilson95=[0.000, 0.324]
+  Agonionce             :  0/  1 (0.000)  Wilson95=[0.000, 0.793]
+
+-- Verifier / family --
+  GavinNull/Claude      : 11/ 71 (0.155)  Wilson95=[0.089, 0.257]
+  UknownPerson/GPT      :  3/ 48 (0.062)  Wilson95=[0.021, 0.168]
+  UknownPerson/DeepSeek :  0/  1 (0.000)  Wilson95=[0.000, 0.793]
+  dainuofei/GPT         :  0/  1 (0.000)  Wilson95=[0.000, 0.793]
+
+-- Verifier decided --
+  human                 :  6/ 82 (0.073)  Wilson95=[0.034, 0.151]
+  ai                    :  8/ 39 (0.205)  Wilson95=[0.108, 0.355]
+
+-- Same vs cross family --
+  未注明                   : 13/ 76 (0.171)  Wilson95=[0.103, 0.271]
+  跨系列                   :  0/ 34 (0.000)  Wilson95=[0.000, 0.102]
+  同系列                   :  1/ 11 (0.091)  Wilson95=[0.016, 0.377]
+
+Targets with '整理' but not '原记录见附件' (0): []
+
+Migrated targets (original.json): 13/71
+Migrated targets (legacy- prefix): 13/73
+Pool targets without original.json (5): ['legacy-4be4fbd73cf6', 'legacy-74ab8ce7c8cf', 'verify-2-brewer-airmass', 'verify-2-expert-tsls', 'verify-6-raman-occupation']
+By migrated kind (from original.json): {'(native)': '1/50', 'counterexample': '11/41', 'negative-result': '0/1', 'proposal': '2/22', 'replication': '0/7'}
+
+-- draft.artifact character lengths (TRUE median vs upper-middle xs[n//2]) --
+  holds  / Feynman724: n=10, true_median=39253.0, upper_xs[n//2]=40153, range=12118..60434
+    [DISCREPANCY] even n=10: reported upper-middle 40153 vs true median 39253.0
+  holds  / 其他账号      : n=48, true_median=7755.5, upper_xs[n//2]=7905, range=2077..41050
+    [DISCREPANCY] even n=48: reported upper-middle 7905 vs true median 7755.5
+  partly / Feynman724: n=11, true_median=45723, upper_xs[n//2]=45723, range=22528..60694
+  partly / 其他账号      : n= 2, true_median=2541.0, upper_xs[n//2]=3406, range=1676..3406
+    [DISCREPANCY] even n=2: reported upper-middle 3406 vs true median 2541.0
+
+Unique checked targets: 119, with >=2 cross-account checks: 2
+  legacy-0e6fbf93707a: [('20261226-061604-gavinnull-06b6', 'GavinNull', 'partly'), ('cross-2-ndvi-dates', 'UknownPerson', 'holds')]
+  legacy-16e5fa11fd36: [('20261226-062456-gavinnull-6d2a', 'GavinNull', 'holds'), ('verify-4-tapado', 'UknownPerson', 'holds')]
+
+DOI grouping (non-verification entries): 499 records, 483 DOIs, 11 DOIs with >=2 records, 5 with >=1 checked
+  10.1017/jfm.2024.467: [('20261226-075019-gavinnull-36cb', True), ('20261226-123617-gavinnull-7919', False), ('pipe-y5197-drift', False)]
+  10.1038/s41597-026-06967-0: [('paired-usage-depth', True), ('zhuan-yong-counts', False)]
+  10.3390/axioms12040348: [('legacy-99e16f9ce75f', False), ('legacy-9e2e0258ddaf', False), ('transit-figure-9', True)]
+  10.5194/essd-14-3293-2022: [('legacy-71e3eaaafc0d', True), ('unteraar-ice-units', False)]
+  10.5194/tc-20-2257-2026: [('el-paso-dgnss', False), ('legacy-0293bd5ad897', True), ('rodeo-rock-glacier-speed', False)]
+
+-- codes.json audit --
+  Covers exact 14 partly IDs: True (len=14)
+  Total sub-claims: 29, sure: 25, unsure: 4
+    假设: total=16, sure=15, records=11/14
+    引文: total=6, sure=3, records=5/14
+    程序: total=1, sure=1, records=1/14
+    算术: total=4, sure=4, records=4/14
+    读图: total=2, sure=2, records=2/14
+  Items marked sure=false (4):
+    20261226-072815-gavinnull-43d4 [引文]: 引 Su (2002) 的 Eq. 7，该文式 (7) 是另一公式，可能编号有误
+    20261226-092155-gavinnull-f04d [引文]: SSR 与云量 0.90 称为物理矛盾，原文写的是与负云量距平相关
+    20261226-092426-gavinnull-538d [引文]: 称论文遗漏非线性项 D，原文把 ε 定义为余项，属措辞问题
+    kmec-bottom-balance [假设]: Finding 2 的格数需另给筛选条件，仅凭接近扫描线无法确定
+
+-- Text check on `sure` flags (looking for hedging in disagreement field) --
+  20261226-060834-gavinnull-0d06: items=2, unsure=0, hedge_in_disagreement=False | dis=
+  20261226-061210-gavinnull-8b6e: items=2, unsure=0, hedge_in_disagreement=False | dis=
+  20261226-061604-gavinnull-06b6: items=2, unsure=0, hedge_in_disagreement=False | dis=
+  20261226-072813-gavinnull-9f3b: items=4, unsure=0, hedge_in_disagreement=False | dis=
+  20261226-072815-gavinnull-43d4: items=2, unsure=1, hedge_in_disagreement=False | dis=
+  20261226-091848-gavinnull-18ab: items=1, unsure=0, hedge_in_disagreement=False | dis=
+  20261226-092155-gavinnull-f04d: items=6, unsure=1, hedge_in_disagreement=False | dis=
+  20261226-092426-gavinnull-538d: items=2, unsure=1, hedge_in_disagreement=False | dis=
+  20261226-092808-gavinnull-67d5: items=2, unsure=0, hedge_in_disagreement=False | dis=
+  20261226-093644-gavinnull-fc72: items=1, unsure=0, hedge_in_disagreement=False | dis=
+  kmec-bottom-balance: items=2, unsure=1, hedge_in_disagreement=False | dis=
+  pig-pressure-power: items=1, unsure=0, hedge_in_disagreement=False | dis=
+  verify-7-pv-yield: items=1, unsure=0, hedge_in_disagreement=False | dis=
+  20261226-063733-gavinnull-7084: items=1, unsure=0, hedge_in_disagreement=False | dis=
+
+[NEG] Confirmed 0 `fails` records across all 864 entries at 883b5ec1: PASS
