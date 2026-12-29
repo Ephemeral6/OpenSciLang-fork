@@ -1,0 +1,17 @@
+V_exp = 173.089841 A^3, c/a = 1.6300, V_rel = 179 A^3
+== 1. Inverse Volume Windows (Decimal, half-ULP both sides) ==
+  Fe2Hf            K1: printed=-0.54 at_173=-0.5279 at_Vexp=-0.5276 at_179=-0.5102 V_win=[166.10, 172.20] stated=173.09 FAIL
+  Fe2Hf            Ms: printed=+0.72 at_173=+0.7226 at_Vexp=+0.7222 at_179=+0.6984 V_win=[172.37, 174.91] stated=173.09 OK
+  alloy_unrelaxed  K1: printed=+0.82 at_173=+0.8150 at_Vexp=+0.8146 at_179=+0.7877 V_win=[169.93, 173.98] stated=173.09 OK
+  alloy_unrelaxed  Ms: printed=+0.55 at_173=+0.5618 at_Vexp=+0.5615 at_179=+0.5430 V_win=[175.04, 178.42] stated=173.09 FAIL
+  alloy_relaxed    K1: printed=+1.27 at_173=+1.2688 at_Vexp=+1.2681 at_179=+1.2262 V_win=[171.53, 174.15] stated=179.00 FAIL
+  alloy_relaxed    Ms: printed=+0.57 at_173=+0.5859 at_Vexp=+0.5856 at_179=+0.5663 V_win=[176.21, 179.49] stated=179.00 OK
+== 2. Anisotropy Field Checks (Relaxed Alloy) ==
+  same volume:        mu0*H_A=4.3309 T, H_A=3.4464 MA/m
+  mixed (V_exp,179):  mu0*H_A=4.4787 T, H_A=3.5641 MA/m
+  mixed (173,179):    mu0*H_A=4.4811 T, H_A=3.5659 MA/m
+  mixed 1.3745 meV:   mu0*H_A=4.4934 T, H_A=3.5758 MA/m
+  4.5 T / mu0:        3.5810 MA/m
+== 3. Negative Control (Sign Mismatch Rejected) & Comparison Ratio ==
+  sign_mismatch_rejected=True
+  Yamazaki Ku=0.0093 MJ/m^3, K1(179)/Ku=131.85x, 1.27/Ku=136.56x
