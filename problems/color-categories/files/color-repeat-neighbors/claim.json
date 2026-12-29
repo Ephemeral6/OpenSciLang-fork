@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "statement": "若跨色样同编号独立取样得到换词率 R，同编号内最佳配对为 F，汇总最低换词率为 D，且 R>D，则只在编号内部重配能消去的差额比例为 (R−F)/(R−D)。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-switch-counts.md",
+    "version": "color-switch-counts",
+    "locator": "待解决中的同色重测与换词差额。该式是本记录对两级配对的定义。"
+  },
+  "assumptions": [
+    "三级数量沿用同一色样对和同一权重，0≤D≤F≤R≤1。",
+    "逐对最佳配对若需同时实现，应另给出联合构造。"
+  ],
+  "falsifier": "若 R>F 而重新配对后消去的比例与分式不等，则计算失效。",
+  "limitations": [
+    "量化重配能力，不是对记忆或噪声的因果估计。"
+  ],
+  "method": {
+    "name": "固定编号内可消去的差额份额",
+    "description": "用 R 减去 F 得到可消量，再除以从 R 到 D 的初始差额。",
+    "variables": {
+      "r": {
+        "type": "rational",
+        "unit": "1",
+        "description": "独立取样率 R"
+      },
+      "f": {
+        "type": "rational",
+        "unit": "1",
+        "description": "同编号下界 F"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "汇总下界 D"
+      }
+    },
+    "domain": "r > d and d >= 0 and f >= d and r >= f and r <= 1",
+    "expression": "(r-f)/(r-d)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "all removable",
+      "kind": "positive",
+      "inputs": {
+        "r": "1/2",
+        "f": 0,
+        "d": 0
+      },
+      "expected": 1
+    },
+    {
+      "name": "none removable",
+      "kind": "negative",
+      "inputs": {
+        "r": 1,
+        "f": 1,
+        "d": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "one third",
+      "kind": "example",
+      "inputs": {
+        "r": "7/8",
+        "f": "5/8",
+        "d": "1/8"
+      },
+      "expected": "1/3"
+    },
+    {
+      "name": "main contrast",
+      "kind": "example",
+      "inputs": {
+        "r": "286001/554400",
+        "f": "5273/11088",
+        "d": "12101/27720"
+      },
+      "expected": "31/61"
+    },
+    {
+      "name": "no gap",
+      "kind": "invalid",
+      "inputs": {
+        "r": "1/2",
+        "f": "1/2",
+        "d": "1/2"
+      }
+    },
+    {
+      "name": "unattainable",
+      "kind": "invalid",
+      "inputs": {
+        "r": 1,
+        "f": 0,
+        "d": "1/4"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "剩余份额",
+      "expression": "(f-d)/(r-d)"
+    },
+    {
+      "name": "除以原换词率",
+      "expression": "(r-f)/r"
+    },
+    {
+      "name": "忽略归一化",
+      "expression": "r-f"
+    }
+  ]
+}
