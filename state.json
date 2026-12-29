@@ -61824,5 +61824,59 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/five-new-directions.md"
+ },
+ {
+  "id": "direction-with-missing-bands",
+  "problem": "ai-concept-creation",
+  "title": "三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输",
+  "titles": {
+   "en": "A direction proposed independently by three sessions wins in all 13 complete groups but must lose on the later 8 taken together"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-223528",
+  "up": "principle-before-lesson",
+  "uses": [
+   "principle-before-lesson",
+   "curvature-without-response",
+   "five-new-directions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 23,
+  "files": [
+   "audit_band.py",
+   "band_change.py",
+   "boundary-inputs.json",
+   "boundary.json",
+   "boundary.py",
+   "data.py",
+   "direction-plan.json",
+   "direction-plan.zh.md",
+   "directions-dev.json",
+   "edge-plan.json",
+   "edge-plan.zh.md",
+   "edge_bounds.py",
+   "edge_inventory.py",
+   "exchanges.json",
+   "experiment.py",
+   "guide.md",
+   "independent-bands.json",
+   "inputs.json",
+   "panels.json",
+   "partial-bands.json",
+   "receipts.json",
+   "receipts.py",
+   "reports.json",
+   "review-materials.json",
+   "review-plan-lock.json",
+   "review-plan.zh.md",
+   "sensitivity.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/direction-with-missing-bands.md"
  }
 ]

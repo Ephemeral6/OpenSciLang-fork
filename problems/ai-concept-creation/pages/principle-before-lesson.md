@@ -107,6 +107,7 @@ Results cited directly or indirectly still awaiting complete verification: 20.
 | [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](collective-answer-loss.md) | superseded by an updated version | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
 | [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites (corrected maximum first-round time)](collective-answer-timing.md) | updated version; not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 17:36 |
 | [An unprompted program continues along the tangent beyond a boundary, yet the cross-group curvature test gives zero](curvature-without-response.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 21:41 |
+| [A direction proposed independently by three sessions wins in all 13 complete groups but must lose on the later 8 taken together](direction-with-missing-bands.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 22:35 |
 
 ## Participate
 

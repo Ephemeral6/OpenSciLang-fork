@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 54 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 55 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (52) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 52 · Disputed or needing review 0.
+Research results (53) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 53 · Disputed or needing review 0.
 
-- **Finding** · [Finding five new distinctions in two predictors by one session without naming a principle for the detector](../../problems/ai-concept-creation/pages/five-new-directions.md) · not verified by others
-  - A counterexample is direct copying. Returning all 344 readings unchanged would distinguish every input without understanding any law. Counts of new directions cannot rank cognitiv…
+- **Finding** · [A direction proposed independently by three sessions wins in all 13 complete groups but must lose on the later 8 taken together](../../problems/ai-concept-creation/pages/direction-with-missing-bands.md) · not verified by others
+  - These are discrete bands. A one-band shift does not represent an exact fixed physical displacement. A directed rate pattern does not identify motion of a sound source. Changing th…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/five-new-directions.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/direction-with-missing-bands.md)
 
 </details>
 

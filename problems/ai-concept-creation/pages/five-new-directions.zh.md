@@ -104,6 +104,10 @@ $$\hat m_i=\bar m+(v_i-\bar v)s+\tfrac12(v_i^2-\overline{v^2})a.$$
 
 直接和间接引用的结果中，有 22 条尚待完整验证。
 
+## 被引用
+
+- [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](direction-with-missing-bands.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
