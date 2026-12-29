@@ -1,0 +1,37 @@
+﻿=== 1. Independent exact integer VCA verification of all 5 certificates ===
+  [VALID] cert_D30.json        D=30 s=  2 | (A) True  [ 19 cells, d=10] ok (tail bound M=2^7) | (B) True  [21 cells, d=10] | E/N >= -3.386858646475
+  [VALID] cert_D40.json        D=40 s=  2 | (A) True  [ 16 cells, d=10] ok (tail bound M=2^7) | (B) True  [20 cells, d= 9] | E/N >= -3.383592695386
+  [VALID] cert_D50.json        D=50 s=7/4 | (A) True  [ 57 cells, d=12] ok (tail bound M=2^8) | (B) True  [19 cells, d=10] | E/N >= -3.382380533591
+  [VALID] cert_D60_m1e-5.json  D=60 s=3/2 | (A) True  [ 65 cells, d=12] ok (tail bound M=2^8) | (B) True  [18 cells, d=10] | E/N >= -3.382244937644
+  [VALID] cert_D60.json        D=60 s=3/2 | (A) True  [ 67 cells, d=12] ok (tail bound M=2^8) | (B) True  [24 cells, d=11] | E/N >= -3.382174327477
+  [CHECK] cert_D60 H(0) via Laguerre orthogonality == polynomial sum: 6.764348654953154
+  [CHECK] cert_D60 repair cost sum (m+1)*rho_m = 1.07097393e-05
+  [CHECK] cert_D60 bound floor_12 = -3.382174327477
+
+=== 2. 2D Lattice Energies (mpmath 50 dps) & DLF/BDP checks ===
+  triangular: E = -3.382123478611066  a_opt = 0.9901936362874  Z6 = 6.37588155283  Z12 = 6.00981392797
+  square    : E = -2.670442785950854  a_opt = 0.9774890418528  Z6 = 4.6589136156  Z12 = 4.06402192772
+  honeycomb : E = -1.816153977555531  a_opt = 0.9844348392111  Z6 = 3.30601265702  Z12 = 3.00902892141
+  DLF triangular: E_el/N = 0.0111306838094, E_nbond/N = -0.39325416242, |E_nbond/E_tri| = 11.627%
+  BDP condition (B): V(sqrt(2)) = -15/64 (-0.234375), eps' >= 49/64 (0.765625)
+  2D gap (E_tri - cert_D60): abs = 5.08489e-5, rel = 1.50346e-5 (0.0015035%)
+  Square vs triangular energy diff: 21.042%
+  3D cited gap check (lj-r36-fft-check vs HCP): 5.9583%
+
+=== 3. Positive Control: Bessel quadrature vs exact H(x) ===
+  cert_D30 r=0.0: closed=6.7737172929, quad=6.7737172929, diff=1.78e-15
+  cert_D30 r=0.1: closed=5.6592330571, quad=5.6592330571, diff=8.88e-16
+  cert_D30 r=0.5: closed=-1.0028923402, quad=-1.0028923402, diff=2.22e-16
+  cert_D30 r=1.3: closed=-0.0065456084, quad=-0.0065456084, diff=1.47e-17
+  cert_D60 r=0.0: closed=6.7643486550, quad=6.7643486550, diff=0.00e+00
+  cert_D60 r=0.1: closed=6.1126952303, quad=6.1126952303, diff=0.00e+00
+  cert_D60 r=0.5: closed=-0.1091387695, quad=-0.1091387695, diff=1.67e-16
+  cert_D60 r=1.3: closed=-0.0360826846, quad=-0.0360826846, diff=1.39e-17
+
+=== 4. Negative Controls (all must be REJECTED) ===
+  [INVALID] fail_D60_eps.json    D=60 s=7/4 | (A) False [  0 cells, d= 0] leading coeff <= 0 (negative as k->inf) | (B) True  [14 cells, d= 6] | E/N >= -261.209142217585
+    fail_D60_eps sign at k=1865.3: 1, k=1865.3084250324: -1, k=1865.4: -1
+  [REJECTED] cert_D60 a0+=1e-4: (A)=True, (B)=False (Qs(0)=-9.800e-05)
+  [REJECTED] cert_D60 rho=[]:   (A)=False (q(0)=-6.285e-10), (B)=True
+
+ALL EXACT CHECKS AND CONTROLS PASSED.
