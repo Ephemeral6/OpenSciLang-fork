@@ -1,0 +1,120 @@
+# Output of run_all.sh. Remote Linux server, Intel Xeon Gold 6530, Python 3.12.3, python-flint 0.9.0, NumPy 2.5.5, cvxpy 1.10.0.
+# Final run after the review (all box-acceptance quantities in Arb) with SKIP_SDP=1 (P=python, NPROC=14):
+$ P=python NPROC=14 SKIP_SDP=1 bash run_all.sh
+== reference energies
+a = [0.99019363628736 +/- 5.82e-15]  a* = [0.99019363628735518712396 +/- 8.18e-24]
+reference-spacing ball of the family contains a*: True
+E(R_a) = [-3.382123478611 +/- 1.49e-13]
+E_tri  = [-3.382123478611066301976 +/- 4.81e-22]
+E(R_a) - E_tri = [+/- 8.20e-14]  (>= 0 by definition of E_tri)
+== certificate fam_0.18.json, c'=1/4
+orbit rep=[1, 0] N=1 M=['3787729289879/500000000000', '-190789912867/250000000000', '0']: admissible=True boxes=2304 depth=11 smallest box lower bound=1.053e-04 (0.3s)
+orbit rep=[2, -1] N=3 M=['-38471707473/40000000000', '15064737041/250000000000', '0']: admissible=True boxes=2754 depth=9 smallest box lower bound=6.632e-07 (0.4s)
+orbit rep=[2, 0] N=4 M=['-300587572397/1000000000000', '1007579093/50000000000', '0']: admissible=True boxes=3108 depth=9 smallest box lower bound=2.675e-07 (0.4s)
+orbit rep=[3, -1] N=7 M=['-5714874253/200000000000', '1141347637/500000000000', '0']: admissible=True boxes=5202 depth=9 smallest box lower bound=5.854e-08 (0.7s)
+ALL FREE ORBITS ADMISSIBLE: True
+analytic minorants for 901 shells with Rfree=2.7 < |X| <= 60.0 (first shell N=9): all valid = True []
+tail: 13056 bonds with RF=8.0 < |X| <= 60: sum mbar L^2 = [0.027109913952749622212 +/- 6.29e-22]; beyond Rcut <= [1.08274079327726e-5 +/- 5.07e-20]
+tau <= [0.0045201235601137324772101 +/- 2.68e-26]
+Bloch: c'=1/4, 373968 boxes cover t in [0, 4pi/(3a)], theta in [0, 2pi]; min centre lambda 0.13662, max depth 3: PASS (33s)
+== certificate fam_0.19.json, c'=1/10
+orbit rep=[1, 0] N=1 M=['7074988685539/1000000000000', '-771706390009/1000000000000', '0']: admissible=True boxes=2252 depth=11 smallest box lower bound=9.946e-06 (0.3s)
+orbit rep=[2, -1] N=3 M=['-39977317373/40000000000', '29708777201/500000000000', '0']: admissible=True boxes=2534 depth=9 smallest box lower bound=1.416e-06 (0.3s)
+orbit rep=[2, 0] N=4 M=['-155847277243/500000000000', '4979938239/250000000000', '0']: admissible=True boxes=2840 depth=9 smallest box lower bound=8.363e-07 (0.4s)
+orbit rep=[3, -1] N=7 M=['-293355607/10000000000', '113241817/50000000000', '0']: admissible=True boxes=4646 depth=9 smallest box lower bound=9.020e-08 (0.7s)
+ALL FREE ORBITS ADMISSIBLE: True
+analytic minorants for 901 shells with Rfree=2.7 < |X| <= 60.0 (first shell N=9): all valid = True []
+tail: 13056 bonds with RF=8.0 < |X| <= 60: sum mbar L^2 = [0.027383341781377159722 +/- 6.77e-22]; beyond Rcut <= [1.08670000052325e-5 +/- 7.95e-20]
+tau <= [0.0045657014635637320501870 +/- 2.88e-26]
+Bloch: c'=1/10, 476784 boxes cover t in [0, 4pi/(3a)], theta in [0, 2pi]; min centre lambda 0.10248, max depth 3: PASS (43s)
+== certificate fam_0.20.json, c'=1/25
+orbit rep=[1, 0] N=1 M=['6654541275231/1000000000000', '-373636839161/500000000000', '0']: admissible=True boxes=5354 depth=17 smallest box lower bound=1.336e-06 (0.8s)
+orbit rep=[2, -1] N=3 M=['-103386306117/100000000000', '63488748777/1000000000000', '0']: admissible=True boxes=9350 depth=15 smallest box lower bound=8.125e-08 (1.4s)
+orbit rep=[2, 0] N=4 M=['-321878843151/1000000000000', '10614635869/500000000000', '0']: admissible=True boxes=10652 depth=15 smallest box lower bound=4.090e-08 (1.6s)
+orbit rep=[3, -1] N=7 M=['-29984033019/1000000000000', '598129341/250000000000', '0']: admissible=True boxes=16656 depth=15 smallest box lower bound=3.164e-10 (1.9s)
+orbit rep=[3, 0] N=9 M=['-20222963/1953125000', '444505019/500000000000', '0']: admissible=True boxes=19574 depth=15 smallest box lower bound=1.019e-09 (2.3s)
+orbit rep=[4, -2] N=12 M=['-3090870689/1000000000000', '284864799/1000000000000', '0']: admissible=True boxes=21954 depth=13 smallest box lower bound=9.589e-11 (2.5s)
+ALL FREE ORBITS ADMISSIBLE: True
+analytic minorants for 899 shells with Rfree=3.5 < |X| <= 60.0 (first shell N=13): all valid = True []
+tail: 12930 bonds with RF=10.0 < |X| <= 60: sum mbar L^2 = [0.011482181431030774769 +/- 1.46e-22]; beyond Rcut <= [1.09067482942966e-5 +/- 6.40e-20]
+tau <= [0.0019155146965541785721860 +/- 2.34e-26]
+Bloch: c'=1/25, 897660 boxes cover t in [0, 4pi/(3a)], theta in [0, 2pi]; min centre lambda 0.04843, max depth 4: PASS (113s)
+== negative controls (each must fail)
+orbit rep=[1, 0] N=1 M=['6664541275231/1000000000000', '-373636839161/500000000000', '0']: admissible=False boxes=0 depth=40 failing box (s0,s1,th0,th1)=(0.3960774427113106, 0.3960774545153386, 6.283184932678841, 6.28318530718587) (0.0s)
+orbit rep=[1, 0] N=1 M=['6654541275231/1000000000000', '-373636839161/500000000000', '0']: admissible=False boxes=0 depth=40 failing box (s0,s1,th0,th1)=(0.4158813148468762, 0.41588132724110555, 6.283184932678841, 6.28318530718587) (0.0s)
+orbit rep=[2, -1] N=3 M=['-103386306117/100000000000', '63488748777/1000000000000', '0']: admissible=False boxes=1042 depth=40 failing box (s0,s1,th0,th1)=(0.4158813148468762, 0.41588132724110555, 4.829741506718998, 4.829741881226026) (0.1s)
+orbit rep=[2, 0] N=4 M=['-321878843151/1000000000000', '10614635869/500000000000', '0']: admissible=False boxes=1759 depth=40 failing box (s0,s1,th0,th1)=(0.4158813148468762, 0.41588132724110555, 4.829575225598437, 4.829575600105466) (0.2s)
+orbit rep=[3, -1] N=7 M=['-29984033019/1000000000000', '598129341/250000000000', '0']: admissible=False boxes=3817 depth=40 failing box (s0,s1,th0,th1)=(0.4158813148468762, 0.41588132724110555, 4.840110108304312, 4.84011048281134) (0.4s)
+orbit rep=[3, 0] N=9 M=['-20222963/1953125000', '444505019/500000000000', '0']: admissible=False boxes=8187 depth=40 failing box (s0,s1,th0,th1)=(0.4158813148468762, 0.41588132724110555, 4.840193623371622, 4.84019399787865) (1.0s)
+orbit rep=[4, -2] N=12 M=['-3090870689/1000000000000', '284864799/1000000000000', '0']: admissible=False boxes=17461 depth=40 failing box (s0,s1,th0,th1)=(0.4158813148468762, 0.41588132724110555, 3.3585546867727, 3.358555061279728) (2.0s)
+ALL FREE ORBITS ADMISSIBLE: False
+c'=1/10, t=0.01, theta=56 deg: lambda_min((D - c' g I)/t^2) = [-0.039786519658 +/- 6.08e-13]; negative: True
+c'=1/25, t=0.01, theta=56 deg: lambda_min((D - c' g I)/t^2) = [0.048456448946 +/- 1.64e-13]; negative: False
+== float controls (not proof)
+phi formula vs direct evaluation: max relative deviation 2.08e-11
+random M=3             E-E_R= 3.639581e+00  G=9.030822e-02  ratio= 40.3018
+random M=3             E-E_R= 7.245178e+00  G=8.629413e-02  ratio= 83.9591
+random M=3             E-E_R= 8.510662e+00  G=1.378010e-01  ratio= 61.7605
+random M=3             E-E_R= 7.452552e+00  G=1.099763e-01  ratio= 67.7650
+random M=3             E-E_R= 1.104284e+01  G=1.109135e-01  ratio= 99.5626
+random M=3             E-E_R= 5.095322e+00  G=1.236884e-01  ratio= 41.1948
+alternating M=3        E-E_R= 1.590852e+02  G=2.788931e-01  ratio= 570.4164
+random M=4             E-E_R= 9.837132e+00  G=1.290483e-01  ratio= 76.2283
+random M=4             E-E_R= 1.416228e+01  G=1.543619e-01  ratio= 91.7472
+random M=4             E-E_R= 1.018281e+01  G=1.251133e-01  ratio= 81.3887
+random M=4             E-E_R= 1.412518e+01  G=1.030757e-01  ratio= 137.0370
+random M=4             E-E_R= 5.660091e+00  G=1.079875e-01  ratio= 52.4143
+random M=4             E-E_R= 1.621465e+01  G=1.404522e-01  ratio= 115.4460
+alternating M=4        E-E_R= 2.378540e+02  G=3.137547e-01  ratio= 758.0889
+random M=6             E-E_R= 5.464035e+00  G=9.646917e-02  ratio= 56.6402
+random M=6             E-E_R= 7.773811e+00  G=1.031241e-01  ratio= 75.3830
+random M=6             E-E_R= 8.590118e+00  G=9.896044e-02  ratio= 86.8036
+random M=6             E-E_R= 1.454062e+01  G=1.447337e-01  ratio= 100.4647
+random M=6             E-E_R= 8.189331e+00  G=1.195466e-01  ratio= 68.5033
+random M=6             E-E_R= 1.269491e+01  G=1.227029e-01  ratio= 103.4605
+alternating M=6        E-E_R= 2.378540e+02  G=3.137547e-01  ratio= 758.0889
+shear M=8              E-E_R= 2.347665e-01  G=2.297416e-02  ratio= 10.2187
+longitudinal M=8       E-E_R= 1.006605e+00  G=2.297416e-02  ratio= 43.8147
+rotation-like M=8      E-E_R= 1.513689e+00  G=4.594831e-02  ratio= 32.9433
+shear M=12             E-E_R= 1.082235e-01  G=1.050879e-02  ratio= 10.2984
+longitudinal M=12      E-E_R= 3.840002e-01  G=1.050879e-02  ratio= 36.5409
+rotation-like M=12     E-E_R= 5.411739e-01  G=2.101758e-02  ratio= 25.7486
+min (E-E_R)/G over 27 configurations: 10.2187  (theorem: >= 0.038)
+== LP certificate cert_D60 of 3e90: re-check, closed-form control, interval bounds, negative controls
+H(0) = [6.764348654953154104676161 +/- 2.66e-25]; -H(0)/2 = [-3.382174327476577052338080 +/- 3.68e-25]
+g = E_tri + H(0)/2 <= 5.084886551076e-05 (rounded up)
+(A) q(0)>0, no real root of q in [0, B], Cauchy root bound B = 6.44e+89: True
+(B) Q = x^3 Qs, Qs(0)>0, no real root of Qs in [0,1]: True
+H(1/2): closed form [-0.109138769506888 +/- 5.45e-17], quadrature -0.109138769506888
+H(1): closed form [-0.199272795843734 +/- 3.09e-16], quadrature -0.199272795843734
+H(2): closed form [-0.00274221806566248 +/- 4.24e-18], quadrature -0.00274221806566248
+V - G >= 3/5 on [0, 9/10]: no root=True, positive at 9/20=True  ->  PROVED
+V - G >= 3/40 on [0, 19/20]: no root=True, positive at 19/40=True  ->  PROVED
+V - G >= 31/1000 on [103/100, 3/2]: no root=True, positive at 253/200=True  ->  PROVED
+V - G >= 13/2500 on [3/2, 8/5]: no root=True, positive at 31/20=True  ->  PROVED
+V - G >= 9/100000 on [7/4, 193/100]: no root=True, positive at 46/25=True  ->  PROVED
+V - G >= 13/2500 on [103/100, 8/5]: no root=True, positive at 263/200=True  ->  PROVED
+V - G >= 7/25000 on [89/50, 47/25]: no root=True, positive at 183/100=True  ->  PROVED
+V - G >= 1/2000 on [107/50, 23/10]: no root=True, positive at 111/50=True  ->  PROVED
+V - G >= 19/250 on [0, 19/20]: no root=False, positive at 19/40=True  ->  FAILED
+V - G >= 27/5000 on [3/2, 8/5]: no root=False, positive at 31/20=True  ->  FAILED
+V - G >= 4/125 on [103/100, 3/2]: no root=False, positive at 253/200=True  ->  FAILED
+V - G >= 29/100000 on [89/50, 47/25]: no root=False, positive at 183/100=True  ->  FAILED
+V - G >= 27/50000 on [107/50, 23/10]: no root=False, positive at 111/50=True  ->  FAILED
+
+# SDP section of the same script, from an earlier run with the same search2d.py (OMP_NUM_THREADS=2):
+== SDP search table (float, sampled; not proof)
+delta=0.16 Rfree=2.7 RF=8.0 status=optimal c'=0.817738 tau=0.004431 c'-tau=0.813307
+delta=0.16 Rfree=3.5 RF=8.0 status=optimal c'=0.830528 tau=0.004431 c'-tau=0.826098
+delta=0.17 Rfree=2.7 RF=8.0 status=optimal c'=0.610285 tau=0.004475 c'-tau=0.605810
+delta=0.17 Rfree=3.5 RF=8.0 status=optimal c'=0.624270 tau=0.004475 c'-tau=0.619795
+delta=0.18 Rfree=2.7 RF=8.0 status=optimal c'=0.417672 tau=0.004520 c'-tau=0.413152
+delta=0.18 Rfree=3.5 RF=8.0 status=optimal c'=0.432915 tau=0.004520 c'-tau=0.428395
+delta=0.19 Rfree=2.7 RF=8.0 status=optimal c'=0.234434 tau=0.004566 c'-tau=0.229869
+delta=0.19 Rfree=3.5 RF=8.0 status=optimal c'=0.251001 tau=0.004566 c'-tau=0.246436
+delta=0.2 Rfree=2.7 RF=8.0 status=optimal c'=0.061749 tau=0.004612 c'-tau=0.057137
+delta=0.2 Rfree=3.5 RF=8.0 status=optimal c'=0.079711 tau=0.004612 c'-tau=0.075099
+delta=0.21 Rfree=2.7 RF=8.0 status=optimal c'=-0.101400 tau=0.004659 c'-tau=-0.106059
+delta=0.21 Rfree=3.5 RF=8.0 status=optimal c'=-0.081969 tau=0.004659 c'-tau=-0.086627
+delta=0.22 Rfree=2.7 RF=8.0 status=optimal c'=-0.257058 tau=0.004706 c'-tau=-0.261764
+delta=0.22 Rfree=3.5 RF=8.0 status=optimal c'=-0.236078 tau=0.004706 c'-tau=-0.240784
