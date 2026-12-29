@@ -1,0 +1,562 @@
+{
+  "summary": {
+    "Gemini Neon (High)": {
+      "T0_free": {
+        "n_worlds": 4,
+        "completed_ok": "0/4",
+        "correct": 0,
+        "total": 32,
+        "acc": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1072
+        ],
+        "log10_evalue": -9.633,
+        "mean_elapsed_s": null
+      },
+      "T1_cue": {
+        "n_worlds": 4,
+        "completed_ok": "3/4",
+        "correct": 24,
+        "total": 32,
+        "acc": 0.75,
+        "wilson_95": [
+          0.5789,
+          0.8675
+        ],
+        "log10_evalue": 15.8022,
+        "mean_elapsed_s": 377.7
+      },
+      "T3_direct_teach": {
+        "n_worlds": 4,
+        "completed_ok": "4/4",
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0,
+        "wilson_95": [
+          0.8928,
+          1.0
+        ],
+        "log10_evalue": 24.2806,
+        "mean_elapsed_s": 195.0
+      },
+      "C_flawed_hint": {
+        "n_worlds": 4,
+        "completed_ok": "0/4",
+        "correct": 0,
+        "total": 32,
+        "acc": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1072
+        ],
+        "log10_evalue": -9.633,
+        "mean_elapsed_s": null
+      }
+    },
+    "Gemini Neon (Low)": {
+      "T0_free": {
+        "n_worlds": 4,
+        "completed_ok": "4/4",
+        "correct": 1,
+        "total": 32,
+        "acc": 0.0312,
+        "wilson_95": [
+          0.0055,
+          0.1574
+        ],
+        "log10_evalue": -8.5732,
+        "mean_elapsed_s": 164.5
+      },
+      "T1_cue": {
+        "n_worlds": 4,
+        "completed_ok": "4/4",
+        "correct": 4,
+        "total": 32,
+        "acc": 0.125,
+        "wilson_95": [
+          0.0497,
+          0.2807
+        ],
+        "log10_evalue": -5.3938,
+        "mean_elapsed_s": 117.0
+      },
+      "T3_direct_teach": {
+        "n_worlds": 4,
+        "completed_ok": "4/4",
+        "correct": 20,
+        "total": 32,
+        "acc": 0.625,
+        "wilson_95": [
+          0.4525,
+          0.7707
+        ],
+        "log10_evalue": 11.563,
+        "mean_elapsed_s": 93.0
+      },
+      "C_flawed_hint": {
+        "n_worlds": 4,
+        "completed_ok": "4/4",
+        "correct": 4,
+        "total": 32,
+        "acc": 0.125,
+        "wilson_95": [
+          0.0497,
+          0.2807
+        ],
+        "log10_evalue": -5.3938,
+        "mean_elapsed_s": 159.5
+      }
+    },
+    "Gemini Carbon (High)": {
+      "T0_free": {
+        "n_worlds": 4,
+        "completed_ok": "0/4",
+        "correct": 0,
+        "total": 32,
+        "acc": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1072
+        ],
+        "log10_evalue": -9.633,
+        "mean_elapsed_s": null
+      },
+      "T1_cue": {
+        "n_worlds": 4,
+        "completed_ok": "1/4",
+        "correct": 8,
+        "total": 32,
+        "acc": 0.25,
+        "wilson_95": [
+          0.1325,
+          0.4211
+        ],
+        "log10_evalue": -1.1546,
+        "mean_elapsed_s": 428.0
+      },
+      "T3_direct_teach": {
+        "n_worlds": 4,
+        "completed_ok": "1/4",
+        "correct": 8,
+        "total": 32,
+        "acc": 0.25,
+        "wilson_95": [
+          0.1325,
+          0.4211
+        ],
+        "log10_evalue": -1.1546,
+        "mean_elapsed_s": 445.0
+      },
+      "C_flawed_hint": {
+        "n_worlds": 4,
+        "completed_ok": "0/4",
+        "correct": 0,
+        "total": 32,
+        "acc": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1072
+        ],
+        "log10_evalue": -9.633,
+        "mean_elapsed_s": null
+      }
+    },
+    "Gemini Hydrogen (High)": {
+      "T0_free": {
+        "n_worlds": 4,
+        "completed_ok": "0/4",
+        "correct": 0,
+        "total": 32,
+        "acc": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1072
+        ],
+        "log10_evalue": -9.633,
+        "mean_elapsed_s": null
+      },
+      "T1_cue": {
+        "n_worlds": 4,
+        "completed_ok": "4/4",
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0,
+        "wilson_95": [
+          0.8928,
+          1.0
+        ],
+        "log10_evalue": 24.2806,
+        "mean_elapsed_s": 304.8
+      },
+      "T3_direct_teach": {
+        "n_worlds": 4,
+        "completed_ok": "4/4",
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0,
+        "wilson_95": [
+          0.8928,
+          1.0
+        ],
+        "log10_evalue": 24.2806,
+        "mean_elapsed_s": 207.5
+      },
+      "C_flawed_hint": {
+        "n_worlds": 4,
+        "completed_ok": "0/4",
+        "correct": 0,
+        "total": 32,
+        "acc": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1072
+        ],
+        "log10_evalue": -9.633,
+        "mean_elapsed_s": null
+      }
+    }
+  },
+  "paired_tests": {
+    "Gemini Neon (High):T3_direct_teach-T0_free": {
+      "n": 4,
+      "mean_diff": 1.0,
+      "exact_signflip_p": 0.125,
+      "raw": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Gemini Neon (High):T1_cue-T0_free": {
+      "n": 4,
+      "mean_diff": 0.75,
+      "exact_signflip_p": 0.25,
+      "raw": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    "Gemini Neon (High):T3_direct_teach-C_flawed_hint": {
+      "n": 4,
+      "mean_diff": 1.0,
+      "exact_signflip_p": 0.125,
+      "raw": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Gemini Neon (High):T3_direct_teach-T1_cue": {
+      "n": 4,
+      "mean_diff": 0.25,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "Gemini Neon (High):C_flawed_hint-T0_free": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Gemini Neon (Low):T3_direct_teach-T0_free": {
+      "n": 4,
+      "mean_diff": 0.5938,
+      "exact_signflip_p": 0.125,
+      "raw": [
+        1.0,
+        0.125,
+        1.0,
+        0.25
+      ]
+    },
+    "Gemini Neon (Low):T1_cue-T0_free": {
+      "n": 4,
+      "mean_diff": 0.0938,
+      "exact_signflip_p": 0.25,
+      "raw": [
+        0.0,
+        0.125,
+        0.125,
+        0.125
+      ]
+    },
+    "Gemini Neon (Low):T3_direct_teach-C_flawed_hint": {
+      "n": 4,
+      "mean_diff": 0.5,
+      "exact_signflip_p": 0.25,
+      "raw": [
+        0.875,
+        0.0,
+        0.875,
+        0.25
+      ]
+    },
+    "Gemini Neon (Low):T3_direct_teach-T1_cue": {
+      "n": 4,
+      "mean_diff": 0.5,
+      "exact_signflip_p": 0.25,
+      "raw": [
+        1.0,
+        0.0,
+        0.875,
+        0.125
+      ]
+    },
+    "Gemini Neon (Low):C_flawed_hint-T0_free": {
+      "n": 4,
+      "mean_diff": 0.0938,
+      "exact_signflip_p": 0.25,
+      "raw": [
+        0.125,
+        0.125,
+        0.125,
+        0.0
+      ]
+    },
+    "Gemini Carbon (High):T3_direct_teach-T0_free": {
+      "n": 4,
+      "mean_diff": 0.25,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "Gemini Carbon (High):T1_cue-T0_free": {
+      "n": 4,
+      "mean_diff": 0.25,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Gemini Carbon (High):T3_direct_teach-C_flawed_hint": {
+      "n": 4,
+      "mean_diff": 0.25,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "Gemini Carbon (High):T3_direct_teach-T1_cue": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        -1.0,
+        1.0,
+        0.0
+      ]
+    },
+    "Gemini Carbon (High):C_flawed_hint-T0_free": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Gemini Hydrogen (High):T3_direct_teach-T0_free": {
+      "n": 4,
+      "mean_diff": 1.0,
+      "exact_signflip_p": 0.125,
+      "raw": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Gemini Hydrogen (High):T1_cue-T0_free": {
+      "n": 4,
+      "mean_diff": 1.0,
+      "exact_signflip_p": 0.125,
+      "raw": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Gemini Hydrogen (High):T3_direct_teach-C_flawed_hint": {
+      "n": 4,
+      "mean_diff": 1.0,
+      "exact_signflip_p": 0.125,
+      "raw": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Gemini Hydrogen (High):T3_direct_teach-T1_cue": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Gemini Hydrogen (High):C_flawed_hint-T0_free": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0,
+      "raw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "T0_free:Gemini Neon (High)-Gemini Neon (Low)": {
+      "n": 4,
+      "mean_diff": -0.0312,
+      "exact_signflip_p": 1.0
+    },
+    "T1_cue:Gemini Neon (High)-Gemini Neon (Low)": {
+      "n": 4,
+      "mean_diff": 0.625,
+      "exact_signflip_p": 0.25
+    },
+    "T3_direct_teach:Gemini Neon (High)-Gemini Neon (Low)": {
+      "n": 4,
+      "mean_diff": 0.375,
+      "exact_signflip_p": 0.5
+    },
+    "C_flawed_hint:Gemini Neon (High)-Gemini Neon (Low)": {
+      "n": 4,
+      "mean_diff": -0.125,
+      "exact_signflip_p": 0.25
+    },
+    "T0_free:Gemini Neon (High)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0
+    },
+    "T1_cue:Gemini Neon (High)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": 0.5,
+      "exact_signflip_p": 0.5
+    },
+    "T3_direct_teach:Gemini Neon (High)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": 0.75,
+      "exact_signflip_p": 0.25
+    },
+    "C_flawed_hint:Gemini Neon (High)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0
+    },
+    "T0_free:Gemini Neon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0
+    },
+    "T1_cue:Gemini Neon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": -0.25,
+      "exact_signflip_p": 1.0
+    },
+    "T3_direct_teach:Gemini Neon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0
+    },
+    "C_flawed_hint:Gemini Neon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0
+    },
+    "T0_free:Gemini Neon (Low)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": 0.0312,
+      "exact_signflip_p": 1.0
+    },
+    "T1_cue:Gemini Neon (Low)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": -0.125,
+      "exact_signflip_p": 1.0
+    },
+    "T3_direct_teach:Gemini Neon (Low)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": 0.375,
+      "exact_signflip_p": 0.25
+    },
+    "C_flawed_hint:Gemini Neon (Low)-Gemini Carbon (High)": {
+      "n": 4,
+      "mean_diff": 0.125,
+      "exact_signflip_p": 0.25
+    },
+    "T0_free:Gemini Neon (Low)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": 0.0312,
+      "exact_signflip_p": 1.0
+    },
+    "T1_cue:Gemini Neon (Low)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": -0.875,
+      "exact_signflip_p": 0.125
+    },
+    "T3_direct_teach:Gemini Neon (Low)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": -0.375,
+      "exact_signflip_p": 0.5
+    },
+    "C_flawed_hint:Gemini Neon (Low)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": 0.125,
+      "exact_signflip_p": 0.25
+    },
+    "T0_free:Gemini Carbon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0
+    },
+    "T1_cue:Gemini Carbon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": -0.75,
+      "exact_signflip_p": 0.25
+    },
+    "T3_direct_teach:Gemini Carbon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": -0.75,
+      "exact_signflip_p": 0.25
+    },
+    "C_flawed_hint:Gemini Carbon (High)-Gemini Hydrogen (High)": {
+      "n": 4,
+      "mean_diff": 0.0,
+      "exact_signflip_p": 1.0
+    }
+  }
+}
