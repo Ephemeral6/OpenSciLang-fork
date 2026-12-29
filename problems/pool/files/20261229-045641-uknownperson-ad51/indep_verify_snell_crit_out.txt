@@ -1,0 +1,56 @@
+﻿OK controls on snell integer predicate
+
+=== 1. u8 quantization flips (13 witnesses) ===
+  Descartes 3:2 glass->air               (  3,  2) R=100 tc=41.8103 cut=41.6823 band=0.1280 th=41.75->h1= 67 sin2=0.998822 FALSE_TIR 3w(h1)=undecided 3w(n1+h1)=undecided
+  Descartes 3:2 glass->air               (  3,  2) R=255 tc=41.8103 cut=41.9612 band=0.1509 th=41.90->h1=170 sin2=1.001749 FALSE_TX  3w(h1)=undecided 3w(n1+h1)=undecided
+  OpenStax crown 1.52->vac               (152,100) R=100 tc=41.1395 cut=40.9196 band=0.2199 th=41.00->h1= 66 sin2=0.997210 FALSE_TIR 3w(h1)=undecided 3w(n1+h1)=undecided
+  OpenStax crown 1.52->vac               (152,100) R=255 tc=41.1395 cut=41.0610 band=0.0785 th=41.10->h1=168 sin2=0.999210 FALSE_TIR 3w(h1)=undecided 3w(n1+h1)=undecided
+  SCHOTT N-BK7 1.5168->air (naive)       (152,100) R=100 tc=41.2452 cut=40.9196 band=0.3255 th=41.10->h1= 66 sin2=0.997107 FALSE_TIR 3w(h1)=undecided 3w(n1+h1)=undecided
+  SCHOTT N-BK7 1.5168->air (naive)       (152,100) R=255 tc=41.2452 cut=41.0610 band=0.1841 th=41.15->h1=168 sin2=0.998104 FALSE_TIR 3w(h1)=undecided 3w(n1+h1)=undecided
+  SCHOTT N-BK7 1.5168->air (best u8)     (226,149) R=255 tc=41.2452 cut=41.3597 band=0.1145 th=41.30->h1=168 sin2=1.001091 FALSE_TX  3w(h1)=undecided 3w(n1+h1)=undecided
+  OpenStax water 1.333->vac (naive)      (133,100) R=100 tc=48.6066 cut=49.0254 band=0.4187 th=48.80->h1= 75 sin2=1.002969 FALSE_TX  3w(h1)=undecided 3w(n1+h1)=undecided
+  OpenStax water 1.333->vac (naive)      (133,100) R=255 tc=48.6066 cut=48.6754 band=0.0687 th=48.64->h1=191 sin2=1.000513 FALSE_TX  3w(h1)=settled_transmits 3w(n1+h1)=undecided
+  OpenStax water 1.333->vac (best u8)    (  4,  3) R=255 tc=48.6066 cut=48.6754 band=0.0687 th=48.64->h1=191 sin2=1.000513 FALSE_TX  3w(h1)=undecided 3w(n1+h1)=undecided
+  OpenStax diamond 2.419->vac (naive)    (242,100) R=100 tc=24.4182 cut=24.5193 band=0.1011 th=24.47->h1= 41 sin2=1.001990 FALSE_TX  3w(h1)=undecided 3w(n1+h1)=undecided
+  OpenStax diamond 2.419->vac (best u8)  (254,105) R=255 tc=24.4182 cut=24.4391 band=0.0209 th=24.43->h1=105 sin2=1.000453 FALSE_TX  3w(h1)=undecided 3w(n1+h1)=undecided
+  OpenStax diamond 580nm 2.417->vac      (242,100) R=100 tc=24.4397 cut=24.5193 band=0.0796 th=24.48->h1= 41 sin2=1.001546 FALSE_TX  3w(h1)=undecided 3w(n1+h1)=undecided
+  3:2 non-monotonicity: R=100 band=0.127990 (FALSE_TIR), R=255 band=0.150904 (FALSE_TX), +17.90%
+
+=== 2. Exhaustive parity theorem (coprime u8 x R=1..255) ===
+  coprime_pairs=19819, odd_n1_zeros=0, even_n1_zeros=12820
+  exact half-int: (4,3) R=254 -> h_c=190.5
+  exact half-int: (38,25) R=247 -> h_c=162.5
+  exact half-int: (226,149) R=113 -> h_c=74.5
+
+=== 3. Undecided bins ===
+  3:2      R=100: h1=[67]
+  3:2      R=255: h1=[170]
+  152:100  R=100: h1=[66], n1+h1=[66], all3=[65, 66]
+  152:100  R=255: h1=[168], n1+h1=[167, 168], all3=[166, 167, 168, 169]
+  133:100  R=255: h1=[192], n1+h1=[191, 192], all3=[190, 191, 192, 193]
+  242:100  R=255: h1=[105], n1+h1=[105, 106], all3=[105, 106]
+
+=== 4. Exact max angular widths (all u8 pairs, R=100 vs R=255) ===
+  R=100: max_u8_bin=5.731968 at (201, 200, 100) [84.2680,90.0000] | top=5.731968 | FALSE_TX=2.377646 at (100, 99) | FALSE_TIR=1.806368 at (199, 197)
+  R=255: max_u8_bin=2.629063 at (171, 170, 254) [83.7823,86.4114] | top=3.588587 | FALSE_TX=1.487272 at (255, 254) | FALSE_TIR=1.131802 at (254, 253)
+  u8 critical-angle ceiling: asin(254/255) = 84.924141 deg (min contrast 0.3937%)
+  factors: bin=2.18x, top=1.60x, ftx=1.60x, ftir=1.60x
+
+=== 5. Chromatic dispersion dichroic TIR windows ===
+  Malitson SiO2: n(660nm)=1.456268, n(410nm)=1.469066
+  SCHOTT N-BK7 : n(587.6nm)=1.516800, n(660nm)=1.514207, n(410nm)=1.529569
+  Malitson 1965 SiO2->air       : (42.8987, 43.3684] w=0.4697 deg | th=43.15: red=0.995958 (84.85 deg), vio=1.004710, lambda_c=502.68 nm
+  SCHOTT N-BK7->air             : (40.8271, 41.3313] w=0.5041 deg | th=41.10: red=0.995402 (84.50 deg), vio=1.005501, lambda_c=503.24 nm
+  OpenStax crown->vac           : (40.8132, 41.4049] w=0.5917 deg | th=41.10: red=0.993951 (83.69 deg), vio=1.005784
+  OpenStax flint->vac           : (36.0810, 36.9907] w=0.9097 deg | th=36.50: red=0.988595 (81.34 deg), vio=1.010009
+  OpenStax flint->air(1.000293) : (36.0932, 37.0033] w=0.9101 deg | th=36.50: red=0.988306 (81.23 deg), vio=1.009713
+  OpenStax water->vac           : (48.1725, 48.7044] w=0.5319 deg | th=48.44: red=0.995936 (84.83 deg), vio=1.004167
+  OpenStax diamond->vac         : (24.0062, 24.5154] w=0.5092 deg | th=24.26: red=0.990216 (81.98 deg), vio=1.009938
+
+=== 6. Paraxial breakdown bounds ===
+  Air->Water (3:4): 1% rel(ex)=20.8306 (t2_ex=15.4682, t2_px=15.6229, rel(px)=20.9317) | 0.5 deg=30.4841 (t2_ex=22.3630, t2_px=22.8630, rel=2.24%)
+  Air->Glass (2:3): 1% rel(ex)=18.5891 (t2_ex=12.2700, t2_px=12.3927, rel(px)=18.6803) | 0.5 deg=29.4596 (t2_ex=19.1398, t2_px=19.6398, rel=2.61%)
+  Water->Air (4:3): 1% rel(ex)=15.5418 (t2_ex=20.9317, t2_px=20.7224, rel(px)=15.4682) | 0.5 deg=20.4655 (t2_ex=27.7873, t2_px=27.2873, rel=1.80%)
+  Glass->Air (3:2): 1% rel(ex)=12.3290 (t2_ex=18.6803, t2_px=18.4935, rel(px)=12.2700) | 0.5 deg=16.8753 (t2_ex=25.8130, t2_px=25.3130, rel=1.94%)
+  3:2 at theta_c=41.81 deg: parax=62.72 deg vs exact=90 deg (err=-27.28 deg)
+ALL CHECKS PASSED
