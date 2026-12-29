@@ -1,0 +1,64 @@
+=== 1. HASH AUDIT (kelvin-m-triplet, #393, pinned Project Kelvin JSONs) ===
+  kelvin-m-triplet SHA256SUMS: 27 files checked, mismatches=[]
+  #393 12.jsonl.gz: sha256_match=True, bytes=2165432
+    rows=12767, sample0=["0", "6004799503160661/49575624698094419968", {"12": [11906527875, 11906583690]
+  #393 24.jsonl.gz: sha256_match=True, bytes=2861992
+    rows=17267, sample0=["0", "1/4503599627370496", {}, 0]
+  #393 48.jsonl.gz: sha256_match=True, bytes=3327237
+    rows=17327, sample0=["0", "1/4503599627370496", {}, 0]
+  #393 moments.json: sha256_match=True, bytes=24616
+  upstream research_v2/goal_b/goal_b_coercivity_cert.json: sha256_match=True, bytes=1817706
+  upstream research_v2/cert/c1_bulk_cert.json: sha256_match=True, bytes=12658
+  upstream research_v2/cert/c1_curves_cert.json: sha256_match=True, bytes=994575
+  upstream structures/certificates/s20v2_a15_rect48_y3reg_surrogate.json: sha256_match=True, bytes=404272
+  c1_bulk S_cell in Jeong v2 Prop 2.3 [5.2883376287, 5.2883403575]: True
+  c1_curves[12]: length=['0.5866180877731951007903731552494411814156', '0.5866180877731951007903731555054819976461'], status=[PROVED]
+  c1_curves[24]: length=['0.4157760079696320626721365886769528840545', '0.4157760079696320626721365940906035192162'], status=[PROVED]
+  c1_curves[48]: length=['0.4833740422245432513111025221113773402706', '0.4833740422245432513111025247660634122835'], status=[PROVED]
+  c1_curves[8]: length=['0.3185435043559638431292659869175354470457', '0.3185435043559638431292659869175354470458'], status=[PROVED]
+  surrogate jet_qd4_hex[5] exact rational sum ~ 0.1662020058926097 (bits=214/217)
+  goal_b: dim=145120, cells=1200, a_min=12589721295912107886386804296110856980299805236700281075701749461143552902820391/37624165423919800256014081720447813626471202840395942583933138370560000000000000, k=2551095917283/10000000000000000, P=24, c0=22504312145028272534/5703537889582548065625
+
+=== 2. CERTIFICATE.JSON INTERNAL CONSISTENCY & INEQUALITY AUDIT ===
+  scale_bits=84, subdivisions=[8, 32]
+  count234: threshold_nano=[2340380015, 2340380016], sum_net=8 (exp 8), nets={'+++': 1, '++-': 1, '+-+': 1, '+--': 1, '-++': 1, '-+-': 1, '--+': 1, '---': 1}
+  count2099: threshold_nano=[2099672013, 2099672014], sum_net=4 (exp 4), nets={'+++': 0, '++-': 1, '+-+': 1, '+--': 1, '-++': 0, '-+-': 0, '--+': 0, '---': 1}
+  count2295: threshold_nano=[2295409600, 2295409601], sum_net=5 (exp 5), nets={'+++': 0, '++-': 1, '+-+': 1, '+--': 1, '-++': 1, '-+-': 0, '--+': 0, '---': 1}
+  count3786: threshold_nano=[3786792945, 3786792946], sum_net=8 (exp 8), nets={'+++': 1, '++-': 1, '+-+': 1, '+--': 1, '-++': 1, '-+-': 1, '--+': 1, '---': 1}
+  lower +++: order=787, aux=neg=27, cont_nano=[2454812717, 2454812718]
+  lower ++-: order=745, aux=neg=25, cont_nano=[2093622308, 2093622309]
+  lower +-+: order=393, aux=neg=13, cont_nano=[1961010802, 1961010803]
+  lower +--: order=393, aux=neg=13, cont_nano=[2155432539, 2155432540]
+  lower -+-: order=373, aux=neg=13, cont_nano=[2410590646, 2410590647]
+  strong lower ++-: order=745, aux=neg=25, cont_nano=[2100601158, 2100601159]
+  strong lower +-+: order=393, aux=neg=13, cont_nano=[1973973947, 1973973948]
+  strong lower +--: order=393, aux=neg=13, cont_nano=[2180852890, 2180852891]
+  strong lower -++: order=807, aux=neg=27, cont_nano=[2295409600, 2295409601]
+  ALL claimed strict separations PASSED; rank-25 overlap (-++ upper - -+- lower) = 0.041155 (text says ~0.042)
+  negative control (+0.025 perturbation to strong upper +-+ caught): True
+  log run.txt: missing=[]
+  log finer.txt: missing=[]
+  log controls.txt: missing=[]
+  log forms.txt: missing=[]
+  sum of M-sector CR coords = 145120 (matches #393/66f3 antiperiodic dim 145120: True)
+  sum of independent pressure constraints = 8 (matches 8 in 66f3: True)
+
+=== 3. INDEPENDENT M-SECTOR SYMMETRY GROUP CHECK ===
+  R^2 translation = (2, 2, 2), phase on M(pi,pi,0) = 1
+  R r_a R^-1 = (axis, M-phase, shift): {'x': ('y', -1, (0, 2, 0)), 'y': ('x', -1, (2, 0, 0)), 'z': ('z', 1, (0, 0, 2))}
+  sector map under R: {'+++': '--+', '++-': '---', '+-+': '+-+', '+--': '+--', '-++': '-++', '-+-': '-+-', '--+': '+++', '---': '++-'}
+  fixed sectors (4): ['+-+', '+--', '-++', '-+-']
+  swapped pairs (2): [('+++', '--+'), ('++-', '---')]
+  negative control (swap without (1,1,1) shift): {'x': ('y', 1), 'y': ('x', 1), 'z': ('z', 1)} (different signs!)
+  3 equivalent M points [(1, 1, 0), (1, 0, 1), (0, 1, 1)]: (1,2,1) x 3 = (3, 6, 3)
+
+=== 4. FIELDS.JSON STRUCTURE & INTEGER CHECK ===
+  fields.json SHA-256 = 15ecc68f5bed313eccc907d1531742a939973c3ab61d4add2b980593c0b0f875 (matches README 15ecc68f...: True)
+  sector +-+: patches=14 (exp 14), max|int|=46274816 (~0.6895), nonzero=6088/6174
+  sector ++-: patches=16 (exp 16), max|int|=30031803 (~0.4475), nonzero=6866/7056
+  sector +--: patches=16 (exp 16), max|int|=72573934 (~1.0814), nonzero=6888/7056
+  sector -++: patches=14 (exp 14), max|int|=42550492 (~0.6341), nonzero=6132/6174
+  sector -+-: patches=16 (exp 16), max|int|=49099610 (~0.7316), nonzero=6844/7056
+  sector +++: patches=14 (exp 14), max|int|=21163965 (~0.3154), nonzero=6111/6174
+
+ALL INDEPENDENT CHECKS PASSED.
