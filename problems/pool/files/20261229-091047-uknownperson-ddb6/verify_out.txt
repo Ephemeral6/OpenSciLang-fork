@@ -1,0 +1,40 @@
+Environment: Python 3.12.3
+
+=== 1. UNIT CONVERSION ===
+k_PF = ((1e-6 V/K)^2 * (100 S/m)) / (1e-6 W/m/K^2) = 1/10000 (= 0.0001)
+
+=== 2. TABLE 1 EXACT RATIONAL AUDIT (73 data rows) ===
+Total=73, Missing=42, Anomalous=1, Parseable=30
+Passed |PF_rep/PF_calc - 1| <= 11/500 (0.022): 25 / 30
+Failed (> 0.022): [1, 2, 32, 39, 61]
+  Row  1: S=285, sig=12.5, PF_rep=280, PF_calc=101.5312, ratio=8960/3249 (2.757772), err=1.757772, T=RT
+  Row  2: S=285, sig=43.7, PF_rep=82, PF_calc=354.9533, ratio=328000/1419813 (0.231016), err=0.768984, T=RT
+  Row 32: S=-140, sig=600, PF_rep=1247, PF_calc=1176.0000, ratio=1247/1176 (1.060374), err=0.060374, T=RT
+  Row 39: S=-90, sig=512.8, PF_rep=500, PF_calc=415.3680, ratio=62500/51921 (1.203752), err=0.203752, T=RT
+  Row 61: S=150, sig=100, PF_rep=230, PF_calc=225.0000, ratio=46/45 (1.022222), err=0.022222, T=RT
+  Anomalous Row 57: S=--58, sig=670, PF_rep=225, ZT=0.056, T=300
+    Repaired |S|=58: PF_calc=225.3880, ratio=56250/56347 (0.998279), err=0.001721, pass=True
+    Adjusted count: 26 / 31
+
+=== 3. ABAD 2015 TEXT vs TABLE 1 ===
+  no SLS (text): rho=229 uOhm*m -> sigma=43.668 S/cm, PF(S=285)=354.69 uW/(m K^2)
+  with SLS (text): rho=798 uOhm*m -> sigma=12.531 S/cm, PF(S=285)=101.79 uW/(m K^2)
+  implied |S| (text no SLS PF=280, sig=43.7) = 253.13 uV/K
+  implied |S| (text with SLS PF=82, sig=12.5) = 256.12 uV/K
+  implied |S| (table r1 PF=280, sig=12.5) = 473.29 uV/K
+  implied |S| (table r2 PF=82, sig=43.7) = 136.98 uV/K
+
+=== 4. CHEN 2010 & ZT SPOT CHECKS ===
+  Chen2010 S=-65, T=300, ZT=0.45 -> sigma=2662.7 S/cm
+  Chen2010 S=-70, T=300, ZT=0.45 -> sigma=2295.9 S/cm
+  Chen2010 S=-75, T=350, ZT=0.9 -> sigma=3428.6 S/cm
+  Kulsi2016: PF_calc=127.69 | PF_rep=130 | ZT(S,sig,T=300)=0.0833 | ZT(PFrep,T=300)=0.0848 | ZT(S,sig,T=293)=0.0813 | ZT(PFrep,T=293)=0.0828 | ZT_rep=0.08
+  Jiang2014: PF_calc=10.30 | ZT(S,sig,T=300)=0.0182 | ZT(S,sig,T=293)=0.0178 | ZT_rep=0.017
+  Li2015: PF_calc=981.55 | ZT(S,sig,T=330)=1.1568 | ZT_rep=1.14
+
+=== 5. EQ. (2) EFFICIENCY COMPARISON (TH=350 K, TC=300 K) ===
+  ZT(300K)=0.45   : std(TC/TH)=0.01415  printed(TH/TC)=0.01230
+  ZT(350K)=0.9    : std(TC/TH)=0.02418  printed(TH/TC)=0.02124
+  mean ZT=0.675   : std(TC/TH)=0.01954  printed(TH/TC)=0.01708
+  Carnot (TH-TC)/TH = 0.14286
+  ZT=1e9: std(TC/TH)=0.142849, printed(TH/TC)=0.142847
