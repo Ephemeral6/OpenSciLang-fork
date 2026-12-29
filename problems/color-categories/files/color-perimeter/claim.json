@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "statement": "相邻四个小方格内，两纵边之和减去两横边之和分别为 a、b、c、d，按先行后列排列。大方格外圈 8 条边的交替和除以 8 等于 (a−b−c+d)/8。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-unseen-wcs.md",
+    "version": "color-unseen-wcs",
+    "locator": "纵向和横向预测增益不同。外圈比较为本记录推导。"
+  },
+  "assumptions": [
+    "相邻方格共用同一条边的同一数值。",
+    "从左上角向右顺时针，首边为负，边值限制在 [−1,1]。"
+  ],
+  "falsifier": "找到共边取值一致的方格，使直接按外圈交替相加的均值与四个小方格的组合不符。",
+  "limitations": [
+    "仅计算局部外圈恒等式，不检验整个圆柱色卡的表示定理或经验预测结果。"
+  ],
+  "method": {
+    "name": "由四格还原八边交替均值",
+    "description": "把左上和右下的小方格得分相加，减去右上和左下，再除以 8。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "1",
+        "description": "左上小方格的纵和减横和"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "右上小方格的纵和减横和"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "左下小方格的纵和减横和"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "右下小方格的纵和减横和"
+      }
+    },
+    "domain": "abs(a)<=4 and abs(b)<=4 and abs(c)<=4 and abs(d)<=4",
+    "expression": "(a-b-c+d)/8",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "outer left vertical",
+      "kind": "positive",
+      "inputs": {
+        "a": 1,
+        "b": 0,
+        "c": 0,
+        "d": 0
+      },
+      "expected": "1/8"
+    },
+    {
+      "name": "upper horizontal",
+      "kind": "negative",
+      "inputs": {
+        "a": -1,
+        "b": 0,
+        "c": 0,
+        "d": 0
+      },
+      "expected": "-1/8"
+    },
+    {
+      "name": "shared central vertical",
+      "kind": "example",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 0,
+        "d": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "alternating perimeter",
+      "kind": "example",
+      "inputs": {
+        "a": 2,
+        "b": -2,
+        "c": -2,
+        "d": 2
+      },
+      "expected": 1
+    },
+    {
+      "name": "cancellation",
+      "kind": "example",
+      "inputs": {
+        "a": 0,
+        "b": 1,
+        "c": 1,
+        "d": 2
+      },
+      "expected": 0
+    },
+    {
+      "name": "lower right",
+      "kind": "example",
+      "inputs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": "1/3"
+      },
+      "expected": "1/24"
+    },
+    {
+      "name": "outside",
+      "kind": "invalid",
+      "inputs": {
+        "a": 5,
+        "b": 1,
+        "c": 0,
+        "d": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "横向取差后相加",
+      "expression": "(a-b+c-d)/8"
+    },
+    {
+      "name": "平均分母少一半",
+      "expression": "(a-b-c+d)/4"
+    },
+    {
+      "name": "倒转符号",
+      "expression": "(b+c-a-d)/8"
+    }
+  ]
+}
