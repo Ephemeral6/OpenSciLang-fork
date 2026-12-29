@@ -1,0 +1,35 @@
+=== 1. MDPI XML verification (Axioms 2023, 12, 348) ===
+XML sha256_16=75017f93e71601b5 len=149399
+  Eq.(8): (8) P 2 &#x223C; 4 &#xB7; &#x3C0; G &#xB7; M &#x2605; &#xB7; a 3 ( a s s u m i n g M &#x2605; &gt; &gt; M p )
+  Eq.(9): (9) R &#x2605; [ R &#x2299; ] &#x2248; M &#x2605; [ M &#x2299; ] 0.8
+  Eq.(11): (11) H p ( q ) = 1 N &#x2211; i = 1 N y i &#xB7; l o g ( p ( y i ) ) + ( 1 + y i ) &#xB7; l o g ( 1 &#x2212; p ( y i ) )
+  Table 1: axioms-12-00348-t001_Table 1 Table 1 Main parameters used to simulate one of the light curves of the training dataset. We used this simulated planetary system to check our simulations. P(Days) t 0 (Days) R p [ R &#x2605; ] a [ R &#x2605; ] i[deg] mag R &#x2605; [ R &#x2299; ] M &#x2605; [ M &#x2299; ] 9.12 6.38 0.03 27.09 90.00 14.86 1.00 3.21
+  Sec. 2.3 'similar to 0' inclination sentence present: True
+  Sec. 3 metrics (99.02%, 0.03, 0.97, 0.99, 99.5%, 74 s vs 75,000 s): True
+
+=== 2. Table 1 Kepler/transit recomputation (Set A: record SI; Set B: IAU 2015 GM_sun) ===
+  Table 1 reported a/R* = 27.09 | Eq.(9) R* for M*=3.21 = 2.542167 R_sun
+  [SetA_SI]
+    4pi^2, R*=1.00: a/R*=27.098198 | T14=2.648852 h (5.30 cadences) | Rp=3.27 R_earth
+    4pi^2, R*=Eq.9: a/R*=10.659489 | T14=6.742721 h (13.49 cadences) | Rp=0.0763 R_sun (8.32 R_earth)
+    lit 4pi: R*=1.00 -> a/R*=39.687800 | R*=Eq.9 -> a/R*=15.611801
+  [SetB_IAU2015]
+    4pi^2, R*=1.00: a/R*=27.097924 | T14=2.648878 h (5.30 cadences) | Rp=3.27 R_earth
+    4pi^2, R*=Eq.9: a/R*=10.659381 | T14=6.742789 h (13.49 cadences) | Rp=0.0763 R_sun (8.32 R_earth)
+    lit 4pi: R*=1.00 -> a/R*=39.687400 | R*=Eq.9 -> a/R*=15.611644
+
+=== 3. Baseline, mass sensitivity, support, boundary & inclination controls ===
+  Baseline M*=1.0, P=9.12 d, rp=0.03: a/R*=18.3698, T14=3.9086 h (7.82 cadences)
+  +10% M* sensitivity via Eq.(9): Rp=+7.923%, a/R*=-4.350%
+  Support check rp=0.08 at M*=0.74: [0.01, 0.05] -> in_support=False
+  Support check rp=0.08 at M*=0.76: [0.01, 0.1] -> in_support=True
+  Boundary M*=0.1, P=1.0: a/R*=12.325, T14=0.627 h, detached=True
+  Boundary M*=0.1, P=37.5: a/R*=138.080, T14=2.096 h, detached=True
+  Boundary M*=1.0, P=1.0: a/R*=4.208, T14=1.852 h, detached=True
+  Boundary M*=1.0, P=37.5: a/R*=47.148, T14=6.137 h, detached=True
+  Boundary M*=3.21, P=1.0: a/R*=2.442, T14=3.257 h, detached=True
+  Boundary M*=3.21, P=37.5: a/R*=27.359, T14=10.578 h, detached=True
+  Negative control (i=0.01 deg): No transit: b=27.0982 >= 1+rp=1.0300
+  Grazing center b=1 for a/R*=27.098 occurs at i=87.89 deg (just below 90 deg)
+
+ALL_CHECKS_PASSED
