@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (42)
+## How others responded to my work (43)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -99,7 +99,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Checking the hypothesis of Fisher information and parameter decoupling](../problems/pool/pages/legacy-df9d5da1d40a.md) (partial check, checked items agree)
 - [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) (not verified by others)
 - [Checking the identification of toluene and the classification of polycyclic aromatic hydrocarbons](../problems/pool/pages/legacy-9757e14b8b1e.md) (not verified by others)
-- [Checking reaction pathways and experimental coverage](../problems/pool/pages/legacy-f94a0f9eb8ed.md) (not verified by others)
+- [Checking reaction pathways and experimental coverage](../problems/pool/pages/legacy-f94a0f9eb8ed.md) (partial check, checked items agree)
 - [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) (not verified by others)
 - [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) (partial check, checked items agree)
 - [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) (partial check, checked items agree)

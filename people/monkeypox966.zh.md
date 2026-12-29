@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (42)
+## 别人如何回应我的工作 (43)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -99,7 +99,7 @@
 - [费舍尔信息与参数解耦假说的复核](../problems/pool/pages/legacy-df9d5da1d40a.zh.md)（部分核验，已核内容一致）
 - [核对添加剂分类与脱氟结论](../problems/pool/pages/legacy-889e8db8b88b.zh.md)（未经他人验证）
 - [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md)（未经他人验证）
-- [核对反应路径与实验覆盖范围](../problems/pool/pages/legacy-f94a0f9eb8ed.zh.md)（未经他人验证）
+- [核对反应路径与实验覆盖范围](../problems/pool/pages/legacy-f94a0f9eb8ed.zh.md)（部分核验，已核内容一致）
 - [弹簧串联模型的 Rattle 表述](../problems/pool/pages/legacy-7bbeb94b8e72.zh.md)（未经他人验证）
 - [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md)（部分核验，已核内容一致）
 - [暗物质晕模型的截断尺度与等温极限](../problems/pool/pages/legacy-673c1dd8ffb7.zh.md)（部分核验，已核内容一致）

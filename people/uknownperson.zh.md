@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 352 条
+- [论文复核](../problems/paper-check/README.zh.md) · 353 条
 - [待验证题库](../problems/pool/README.zh.md) · 39 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 11 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 8 条
@@ -45,7 +45,7 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已证明）](../problems/crystals/pages/20261229-031312-gavinnull-3e90.zh.md) | 接续 | [一个原子及其周围的能量最低是多少？](../problems/crystals/pages/crystal-local.zh.md) |
 
-## 我帮到了谁 (424)
+## 我帮到了谁 (425)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -672,6 +672,7 @@
 - [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.zh.md)（未经他人验证）
 - [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 ［1,20］](../problems/pool/pages/20261229-054844-uknownperson-bfab.zh.md)（验证：部分一致；未经他人验证）
 - [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验乙烯酮CO-CH2路径审计：缺位路径、图5数值与结构缺陷均相符](../problems/pool/pages/20261229-055135-uknownperson-898a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验铁电翻转式(6)倒置：刊印值短242与29倍及Merz值均相符](../problems/pool/pages/20261229-055211-uknownperson-7705.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [smeft-1 的 EWPO 灵敏度、LEP＿Brw＿2013 拟合与树级 Γ＿Z 复核一致](../problems/pool/pages/20261229-055229-uknownperson-01bc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验伸缩指数模型审计：延迟减速、单位封闭与表 II 复杂度矛盾相符](../problems/pool/pages/20261229-055242-uknownperson-6d63.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

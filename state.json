@@ -7068,7 +7068,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -48555,6 +48555,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-054917-uknownperson-3476.md"
+ },
+ {
+  "id": "20261229-055135-uknownperson-898a",
+  "problem": "pool",
+  "title": "部分核验乙烯酮CO-CH2路径审计：缺位路径、图5数值与结构缺陷均相符",
+  "titles": {
+   "en": "Partial check of ketene CO-CH2 pathway audit: absent route, Fig. 5 values, and structural defects agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-055135",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-f94a0f9eb8ed",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ketene_audit.py",
+   "verify_ketene_audit_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-055135-uknownperson-898a.md"
  },
  {
   "id": "20261229-055211-uknownperson-7705",

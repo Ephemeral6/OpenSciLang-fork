@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Monkeypox966 · 12-20 04:07 UTC
+**部分核验，已核内容一致** · Monkeypox966 · 12-20 04:07 UTC
 
 原作者 Monkeypox966，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/cothinker-ketene/ghost-co-ch2-route-untested-design-and-fig5-audit.json)。
 
@@ -49,6 +49,12 @@
   - [二氧化碳还原路径模型的假设与比较（修订）](legacy-72d49cd9172a.zh.md)
 - 历史引用 来自 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-308469b14ccf/original.json)
   - [二氧化碳还原路径模型的假设与比较](legacy-308469b14ccf.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验乙烯酮CO-CH2路径审计：缺位路径、图5数值与结构缺陷均相符](20261229-055135-uknownperson-898a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:51 |
 
 ## 参与
 
