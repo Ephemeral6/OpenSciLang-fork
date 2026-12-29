@@ -1,0 +1,37 @@
+﻿== [1] Appendix A4: Eqs. (A10), (A11), (A12) ==
+  Eq.(A10) fc=0.2: true=311.82 K vs printed=298.00 K (err=-13.82 K)
+  Eq.(A10) fc=0.5: true=306.85 K vs printed=298.00 K (err=-8.85 K)
+  Eq.(A10) fc=0.8: true=301.64 K vs printed=298.00 K (err=-3.64 K)
+  Eq.(A11) sugar_beet: pyTSEB=0.2161 lit=0.3933 (+82.0%) naive=0.0591 (-72.7%)
+  Eq.(A11) potato    : pyTSEB=0.1953 lit=0.5274 (+170.1%) naive=0.0425 (-78.2%)
+  Eq.(A11) wheat_ctrl: pyTSEB=0.7766 lit=0.7766 (+0.0%) naive=0.7766 (+0.0%)
+  Ts bias (fc=0.25, LAI=1.0): pyTSEB=310.59 K vs Eq.(A11)=314.00 K (+3.40 K)
+  Eq.(A12) theta= 0.0: true=0.4997 print=0.4997 (+0.00%)
+  Eq.(A12) theta=30.0: true=0.5770 print=0.6662 (+15.47%)
+  Eq.(A12) theta=45.0: true=0.7066 print=0.9993 (+41.42%)
+  Eq.(A12) theta=60.0: true=0.9993 print=1.9987 (+100.00%)
+  Eq.(A12) theta=75.0: true=1.9306 print=7.4592 (+286.37%)
+
+== [2] Resistance network: Eqs. (A7), (A8) ==
+  Eq.(A7) dT=-3 K: pole u_s*=0.3005 m/s; at u_s=0.20: unclamped=-829.4 vs clamped=416.7 s/m
+  Eq.(A8): dim(u_d0)=L T^-1 != dim(z_0M)=L
+
+== [3] Mixed log/ln bases & unbounded f_g ==
+  1/ln(10) = 0.434294 (-56.57%)
+  unbounded f_g(FVC=0.90, GF=0.15, 20 deg) = 1.292 (> 1.0)
+
+== [4] Latent-heat Squeeze Theorem & Table D2/D3 vs Fig. 9/11 ==
+  Lambda(T): 2021 [677.74, 684.62], 2022 [673.93, 684.69], 2023 [678.46, 690.39] W m^-2/(mm h^-1)
+  Sugar Beet Open PAI+fg: LE=60.03 -> phys ET=0.088 mm/h vs Fig.11 0.15 mm/h (+70.3%)
+  Potato Open OG NoSen:   LE=105.82 -> phys ET=0.155 mm/h vs Fig.9 0.11 mm/h (implied lambda=3.46 MJ/kg > ice subl 2.83)
+
+== [5] Table D1 Humidity [3.8, 13.6] check ==
+  T= 6.6C val= 3.8: as %RH -> Td=-33.4C VPD=9.4hPa | as hPa -> RH=39.0% | as g/m^3 -> RH=50.4%
+  T=16.1C val= 8.1: as %RH -> Td=-18.1C VPD=16.8hPa | as hPa -> RH=44.4% | as g/m^3 -> RH=59.2%
+  T=24.3C val=11.5: as %RH -> Td=-7.5C VPD=26.8hPa | as hPa -> RH=37.9% | as g/m^3 -> RH=52.1%
+  T=31.7C val=10.7: as %RH -> Td=-2.7C VPD=41.7hPa | as hPa -> RH=22.9% | as g/m^3 -> RH=32.2%
+
+== [6] FAO-56 daily Eq.(C3) vs ASCE hourly (Cn=37, Cd=0.24) ==
+  u2=1.5 m/s: C3_on_hr=1.977 vs ASCE=0.494 (+299.9%) | C3/24=0.477 (-3.58%)
+  u2=2.6 m/s: C3/24=0.480 vs ASCE=0.508 (-5.68%)
+DONE.
