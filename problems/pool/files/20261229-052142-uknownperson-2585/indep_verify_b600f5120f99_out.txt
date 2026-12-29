@@ -1,0 +1,65 @@
+﻿=== 1. PINNED FLEX CSVs SHA-256 CHECKS ===
+  model_prompt_top20.csv       518399 B  rows=400  [SHA-256 MATCH]
+  scores.csv                    23904 B  rows=149  [SHA-256 MATCH]
+  p4_review_pool_internal.csv   24541 B  rows= 74  [SHA-256 MATCH]
+  F4_a_identities.csv            1010 B  rows=  9  [SHA-256 MATCH]
+  F4_b_CE.csv                    1726 B  rows= 28  [SHA-256 MATCH]
+  F4_e_scores.csv                1027 B  rows=  9  [SHA-256 MATCH]
+  F4_e_observations.csv          9158 B  rows=108  [SHA-256 MATCH]
+  F4_e_anchors.csv                441 B  rows=  4  [SHA-256 MATCH]
+  F6_b_DFT_reduction.csv         1316 B  rows=  9  [SHA-256 MATCH]
+  F6_b_MD_shell_counts.csv        916 B  rows=  9  [SHA-256 MATCH]
+  F6_c_paired_inputs.csv         2277 B  rows=  9  [SHA-256 MATCH]
+
+=== 2. P4 SCREENING POOL & ANCHOR F062 ===
+P4 rows=100, nonempty innovation_statement=79, R2 pool=74
+F062 claude L321: rank=20 smiles=O=C1OCC(CF)O1 LUMO=0.02258545058417 llm=84.0 comb=84.5000
+  L321 innovation snippet: The monofluoromethyl cyclic carbonate could serve as an FEC-like low-dose SEI former that may enrich the interphase in L
+Excluded MiniMax VS_C17720 L389: smiles=N#Cc1cccc(OC(F)(F)F)c1F
+
+=== 3. BASE ELECTROLYTE (BE) & F4 DOSE OBSERVATIONS ===
+BE CE=85.16%, BE equal_weight_score=0.376077, anchors={'delta_ce_pp': 0.0, 'retention80_pct': 11.255433134539572, 'float49_uA': 5.0, 'polarisation_step4_mV': 46.5}
+Total F4_e_observations=108, Feedback rows=72
+  F062 dCE={'1': -0.2800000000000011, '3': -1.7299999999999898, '5': -3.530000000000001} R80={'1': 2.0614901484070303, '3': 82.15337734890807, '5': 80.47424035593305} float={'1': 6.0, '3': 7.0, '5': 7.0} pol4={'1': 32.5, '3': 45.5, '5': 40.59999999999999}
+  F026 dCE={'1': 2.0400000000000063, '3': 3.510000000000005, '5': 3.0} R80={'1': 77.14474486684286, '3': 62.14723615544409, '5': 25.375959079283888} float={'1': 10.0, '3': 8.0, '5': 8.0} pol4={'1': 38.1, '3': 38.7, '5': 35.0}
+  F034 dCE={'1': -7.349999999999994, '3': -1.5499999999999972, '5': 1.3200000000000074} R80={'1': 67.38655419482699, '3': 9.357258718572588, '5': 5.59193696920086} float={'1': 8.0, '3': 9.0, '5': 9.0} pol4={'1': 81.8, '3': 48.59999999999999, '5': 38.7}
+  F012 dCE={'1': 3.5200000000000102, '3': 7.930000000000007, '5': 11.240000000000007} R80={'1': 68.53461344113188, '3': 76.29506210239322, '5': 67.99616297268642} float={'1': 10.0, '3': 0.0, '5': 9.0} pol4={'1': 38.4, '3': 40.9, '5': 36.2}
+  Endpoints: ['delta_ce_pp', 'float49_uA', 'polarisation_step4_mV', 'retention80_pct']
+  F062 (claude  VS_C02589 L321): llm=84.0 pract=3.69 dCE=-1.73 R80=80.47 flt=7.0 pol=40.6 eq=0.5887
+  F034 (gpt     VS_C03559 L322): llm=90.0 pract=4.04 dCE=-1.55 R80=9.36 flt=9.0 pol=48.6 eq=0.2742
+  F026 (gpt     VS_C01352 L323): llm=89.0 pract=4.37 dCE=+3.00 R80=62.15 flt=8.0 pol=38.1 eq=0.6098
+  F012 (gpt     VS_C01019 L326): llm=88.0 pract=4.15 dCE=+7.93 R80=68.53 flt=9.0 pol=38.4 eq=0.6974
+  F027 (gpt     VS_C04130 L329): llm=86.0 pract=4.07 dCE=+4.44 R80=80.20 flt=5.0 pol=30.3 eq=0.7878
+  F064 (minimax VS_C07659 L386): llm=86.0 pract=3.850000000000001 dCE=-2.88 R80=60.18 flt=12.6 pol=41.2 eq=0.4203
+Beats BE (n=6): eq=5/6 dCE>0.5=3/6 R80=5/6 float<5=0/6 pol<46.5=5/6
+F034 eq=0.27422721787661347, P016 eq=0.060054949958956556
+
+=== 4. TIE-AWARE SPEARMAN RHO & KENDALL TAU_B ===
+  n=6  llm vs eq                  : rho=-0.2609  tau_b=-0.2760
+  n=6  comb vs eq                 : rho=-0.1429  tau_b=-0.2000
+  n=6  llm vs med_R80             : rho=-0.7537  tau_b=-0.6901
+  n=6  p4_rank vs med_R80         : rho=+0.8986  tau_b=+0.8281
+  n=6  llm vs med_dCE             : rho=+0.3189  tau_b=+0.1380
+  n=6  llm vs mean_dCE            : rho=+0.0290  tau_b=+0.0000
+  n=5  no-F034 llm vs eq          : rho=+0.3078  tau_b=+0.1054
+  n=5  no-F034 comb vs eq         : rho=+0.5000  tau_b=+0.2000
+  n=5  no-F034 llm vs med_R80     : rho=-0.5643  tau_b=-0.5270
+  n=6  pract vs eq                : rho=+0.5429  tau_b=+0.2000
+  n=5  no-F034 pract vs eq        : rho=+0.5000  tau_b=+0.2000
+  n=6  pract vs med_dCE           : rho=+0.7714  tau_b=+0.6000
+  n=6  pract vs mean_dCE          : rho=+0.6571  tau_b=+0.4667
+  n=6  pract vs med_R80           : rho=-0.1429  tau_b=-0.2000
+  n=15 llm vs pract               : rho=+0.5371  tau_b=+0.4250
+  n=15 p4_rank vs pract           : rho=-0.6219  tau_b=-0.4175
+  n=15 conf vs pract              : rho=-0.0361  tau_b=+0.0700
+
+=== 5. METADATA, CHEMISTRY & FIG. 6 DFT/MD AUDIT ===
+  gpt     VS_C04130 L329: formula=C4F4O3 roles=ester family=ester smiles=O=C1OC(=O)C(F)(F)C1(F)F
+  gpt     VS_C03559 L322: formula=C8H3F4N roles=ether family=nitrile smiles=N#Cc1cccc(F)c1C(F)(F)F
+  minimax VS_C03424 L395: formula=C9H5F4NO roles=sulfone family=nitrile smiles=N#Cc1c(F)cccc1OCC(F)(F)F
+  gemini  VS_C14142 L348: formula=C5H3F5O2 roles=ether family=ester smiles=COC(=O)C(F)(F)C(F)=C(F)F
+  DFT F027: first_electron_cleavage=none E_red_free=1.90287
+  DFT F012: first_electron_cleavage=C-F E_red_free=0.87033
+  DFT F034: first_electron_cleavage=none E_red_free=1.39885
+  MD F034 per 100 Li+ shells: [0.3383270911360799], paired oriented_MD_enrichment=0.04565736081451352
+  ALL CHECKS PASSED.
