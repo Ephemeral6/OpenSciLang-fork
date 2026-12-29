@@ -1,0 +1,57 @@
+Chars on >=20 pieces (excl '□'): 334
+Median NAME ratio: 0.0000
+
+Top 15:
+  rank  1: [2lep3]    32/ 66 = 0.4848
+  rank  2: [gs24s]    16/ 36 = 0.4444
+  rank  3: [7f1o1]     8/ 20 = 0.4000
+  rank  4: 畢          29/ 83 = 0.3494
+  rank  5: 視           7/ 24 = 0.2917
+  rank  6: 雀          25/ 98 = 0.2551
+  rank  7: 望           7/ 30 = 0.2333
+  rank  8: 臿          17/ 76 = 0.2237
+  rank  9: 多          23/128 = 0.1797
+  rank 10: 取          15/ 86 = 0.1744
+  rank 11: 並           4/ 23 = 0.1739
+  rank 12: 般          10/ 60 = 0.1667
+  rank 12: 彗           5/ 30 = 0.1667
+  rank 14: 戉          10/ 61 = 0.1639
+  rank 15: 侯           7/ 43 = 0.1628
+
+Target & Positive Controls:
+  [2lep3] : n= 71, pieces= 66, NAME=32/ 66 (48.5%), CMD=17, AGT=18, PLC=4 (6.1%), rank=1/334
+  畢       : n= 87, pieces= 83, NAME=29/ 83 (34.9%), CMD=23, AGT=11, PLC=0 (0.0%), rank=4/334
+  雀       : n=109, pieces= 98, NAME=25/ 98 (25.5%), CMD=14, AGT=12, PLC=1 (1.0%), rank=6/334
+  戉       : n= 73, pieces= 61, NAME=10/ 61 (16.4%), CMD=3, AGT=7, PLC=1 (1.6%), rank=14/334
+  沚       : n= 44, pieces= 39, NAME= 1/ 39 (2.6%), CMD=1, AGT=0, PLC=5 (12.8%), rank=75/334
+  沚 next tokens (top 6): [('𪭑', 16), ('戓', 9), ('$', 8), ('□', 5), ('戈', 2), ('伐', 1)]
+
+Pseudo-char null (1000 draws of 66 pieces): mean=0.0110, 97.5%=0.0455, max=0.0758
+Error injection (mask +-2 around [2lep3]): NAME hits=0/71
+
+[2lep3] by stratum (piece level):
+  P1   : pieces=48, NAME=21, CMD= 9, AGT=12, PLC= 1
+  P2   : pieces= 1, NAME= 1, CMD= 0, AGT= 1, PLC= 0
+  P4   : pieces=14, NAME=10, CMD= 8, AGT= 5, PLC= 0
+  HD   : pieces= 3, NAME= 0, CMD= 0, AGT= 0, PLC= 3
+
+Dedup check (1 line/piece, Jaccard >=60%): kept=55, NAME=27 (49.1%), CMD=15, AGT=13, PLC=4
+
+Quoted Inscriptions Check:
+  H177  : 「己丑卜爭貞[2lep3]叶王史」 | 「貞[2lep3]叶王史」 | 「貞[2lep3]弗其叶」
+  H5459 : 「庚申卜殻貞[2lep3]叶王史龍」
+  H5463 : 「貞[2lep3]叶王史王占曰吉」
+  H24116: 「乙未卜出貞[2lep3]叶王史不昷十二月」
+  H118  : 「戊申卜賓令[2lep3]取析芻」
+  H578  : 「癸丑卜賓貞叀[2lep3]令執寇」
+  H6634 : 「貞[2lep3]弗其翦羌龍」
+  H6629 : 「[2lep3]翦羌」
+  H5567 : 「貞[2lep3]弗其以王臣」
+  H95   : 「貞[2lep3]率以羆芻」
+  H32107: 「辛丑貞王令[2lep3]以巳方酉于并」
+  H33278: 「辛酉貞王令[2lep3]以[yhwcw]方奠于并」
+  H32700: 「乙巳貞[2lep3]以南于父丁」 | 「辛亥貞[2lep3]以二南于父丁宗卩」
+  H8111 : 「□[pupkl]往于[2lep3]」
+  HD450 : 「癸亥巳往于[2lep3]肇巳丹𥁑龜二」
+  HD252 : 「丁丑卜其彈于[2lep3]叀入人若用巳占曰晦佑[gtysu]雨」
+  HD451 : 「戊寅卜自[2lep3]帶其見于帚好用」
