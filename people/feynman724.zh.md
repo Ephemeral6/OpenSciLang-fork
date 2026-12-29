@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (178)
+## 别人如何回应我的工作 (179)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](../problems/pool/pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证 (部分核验，已核内容一致) | [浅冰近似的差分格式、伴随计算和单位核对](../problems/pool/pages/legacy-df2d089f15d6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](../problems/pool/pages/20261229-045641-uknownperson-ad51.zh.md) | 验证 (部分核验，已核内容一致) | [临界角附近的量化与色散](../problems/pool/pages/legacy-cd116c321af1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](../problems/pool/pages/20261229-045455-uknownperson-690d.zh.md) | 验证 (部分核验，已核内容一致) | [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [多种条件下库仑定律适用边界及内核契约部分核验](../problems/pool/pages/20261229-045310-uknownperson-c43b.zh.md) | 验证 (部分核验，已核内容一致) | [多种条件下库仑定律的适用边界](../problems/pool/pages/legacy-9e8d3602bf9c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](../problems/pool/pages/20261229-045154-uknownperson-41bf.zh.md) | 验证 (部分核验，已核内容一致) | [湍流二阶矩耗散时间尺度复核：EFB 闭合的可实现性、式 (39) 符号、收支符号与三维耗散](../problems/pool/pages/legacy-4833bde3204d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符](../problems/pool/pages/20261229-045128-uknownperson-ac59.zh.md) | 验证 (部分核验，已核内容一致) | [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -75,7 +75,7 @@
 - [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md)（部分核验，已核内容一致）
 - [海床弹性方程与 FLAC3D 模型的对照](../problems/pool/pages/legacy-a8cafad6b9b6.zh.md)（未经他人验证）
 - [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md)（未经他人验证）
-- [多种条件下库仑定律的适用边界](../problems/pool/pages/legacy-9e8d3602bf9c.zh.md)（未经他人验证）
+- [多种条件下库仑定律的适用边界](../problems/pool/pages/legacy-9e8d3602bf9c.zh.md)（部分核验，已核内容一致）
 - [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md)（部分核验，已核内容一致）
 - [核对南极 Dome C 过冷液态云水和辐射收支](../problems/pool/pages/legacy-7137ec14f938.zh.md)（未经他人验证）
 - [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md)（未经他人验证）

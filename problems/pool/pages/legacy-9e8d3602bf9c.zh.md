@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 07:10 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 07:10 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/coulomb-source/multi-regime-and-kernel-counterexamples.json)。
 
@@ -51,6 +51,12 @@
   - [由原版扫描件检查库仑定律与模型假设](legacy-9f8a40efb840.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e8d3602bf9c/original.json)
   - [库仑 1785 年三组扭秤读数的复算](legacy-aa901273198d.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [多种条件下库仑定律适用边界及内核契约部分核验](20261229-045310-uknownperson-c43b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:53 |
 
 ## 参与
 

@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 07:10 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 07:10 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/coulomb-source/multi-regime-and-kernel-counterexamples.json).
 
@@ -53,6 +53,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking Coulomb's law and model assumptions against scans of the original edition](legacy-9f8a40efb840.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-9e8d3602bf9c/original.json)
   - [Recalculating Coulomb's three torsion balance readings of 1785](legacy-aa901273198d.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of Coulomb's law applicability bounds and kernel contracts](20261229-045310-uknownperson-c43b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:53 |
 
 ## Participate
 
