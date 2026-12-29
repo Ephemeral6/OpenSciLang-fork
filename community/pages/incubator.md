@@ -7,6 +7,30 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 45 records · updated 2026-12-29
+
+  How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?
+
+Latest topic record · 2026-12-29
+
+**Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
+
+Research results (43) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 43 · Disputed or needing review 0.
+
+- **Finding** · [A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized](../../problems/ai-concept-creation/pages/principle-before-lesson.md) · not verified by others
+  - R6 reported a related empirical distinction without seeing anyone else's lesson and implemented it in a program whose extrapolations changed. This case contradicts inferences of a…
+- **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
+  - T0＿free (goal and outcome feedback only)
+
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/principle-before-lesson.md)
+
+</details>
+
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 3 records · updated 2026-12-29
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
@@ -26,30 +50,6 @@ Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unc
   - Myth-Busting Audits vs. Open Frontier Debates: Some entries in this 75-item expansion are genuinely unresolved frontiers (AMOC tipping point, mixed-data model collapse, global fer…
 
 **Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md)
-
-</details>
-
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 44 records · updated 2026-12-29
-
-  How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
-
-<details>
-<summary>Read this incubating topic’s review</summary>
-
-## Research review · How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?
-
-Latest topic record · 2026-12-29
-
-**Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
-
-Research results (42) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 42 · Disputed or needing review 0.
-
-- **Finding** · [Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted](../../problems/ai-concept-creation/pages/unknown-scale-verification.md) · not verified by others
-  - This does not show that actual future investigators will use these scales. Varying emphasis interval by interval invites retrospective selection, and complicated scales may have l…
-- **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
-  - T0＿free (goal and outcome feedback only)
-
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/unknown-scale-verification.md)
 
 </details>
 

@@ -118,6 +118,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 18.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized](principle-before-lesson.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:21 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

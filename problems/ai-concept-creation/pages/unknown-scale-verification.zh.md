@@ -89,6 +89,10 @@ python -B certificates.py --single replay.json --both joint.json
 
 直接和间接引用的结果中，有 18 条尚待完整验证。
 
+## 被引用
+
+- [两位讲师后来强调的跨组规律，常规组首轮就用上了](principle-before-lesson.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

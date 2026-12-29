@@ -60855,5 +60855,53 @@
   "files": [],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
+ },
+ {
+  "id": "principle-before-lesson",
+  "problem": "ai-concept-creation",
+  "title": "两位讲师后来强调的跨组规律，常规组首轮就用上了",
+  "titles": {
+   "en": "A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-162105",
+  "up": "blind-measure-transfer",
+  "uses": [
+   "blind-measure-transfer",
+   "unknown-scale-verification"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 20,
+  "files": [
+   "airfoil_self_noise.dat",
+   "exchanges.json",
+   "experiment.py",
+   "guide.md",
+   "isolated.json",
+   "isolated.py",
+   "magnetometer-lock.json",
+   "notes.json",
+   "origin-lock.json",
+   "packet.json",
+   "panels.json",
+   "prepare.py",
+   "protocol.zh.md",
+   "random.json",
+   "response-authors.json",
+   "response-plan.zh.md",
+   "response.py",
+   "reviewed.json",
+   "scout-prompts.json",
+   "sender-lock.json",
+   "teaching-plan.zh.md",
+   "unpack.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/principle-before-lesson.md"
  }
 ]
