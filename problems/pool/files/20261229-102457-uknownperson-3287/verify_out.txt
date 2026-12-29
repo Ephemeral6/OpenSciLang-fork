@@ -1,0 +1,49 @@
+Environment: Python 3.12.3, sympy 1.13.1, numpy 2.5.5
+
+=== 1. SYMBOLIC HPM ONE-STEP ON GAUSSIAN PULSE ===
+f''(x) = 2*A*(-ell**2 + 2*x**2)*exp(-x**2/ell**2)/ell**4
+u(s)   = A*(4*kap*s - 2*kap + 1)*exp(-s)   (where s = x^2 / ell^2 >= 0)
+du/ds  = -A*(4*kap*s - 6*kap + 1)*exp(-s)   => stationary point s* = (6*kap - 1)/(4*kap) > 0 iff kap > 1/6
+Verified: inf_{x in R} u(x) = 0 for 0 <= kap <= 1/2; = A*(1 - 2*kap) < 0 for kap > 1/2.
+  kap=  0: exact_inf=+0.0000, grid_min=+2.061154e-09
+  kap=1/4: exact_inf=+0.0000, grid_min=+4.225365e-08
+  kap=1/2: exact_inf=+0.0000, grid_min=+0.000000e+00
+  kap=3/4: exact_inf=-0.5000, grid_min=-5.000000e-01
+  kap=  1: exact_inf=-1.0000, grid_min=-1.000000e+00
+  kap=  2: exact_inf=-3.0000, grid_min=-3.000000e+00
+  alpha=0.5: Gamma(1+alpha)/2 = 0.443113
+  alpha=0.75: Gamma(1+alpha)/2 = 0.459531
+  alpha=1.0: Gamma(1+alpha)/2 = 0.500000
+
+=== 2. EXACT INTEGRALS OF f'' ===
+  int_R f''(x) dx = 0
+  int_0^inf f''(x; x0=1) dx = -2*exp(-1) = -0.735759 (-f'(0) = -0.735759)
+
+=== 3. FULL HPM SERIES AT x=0 ===
+  alpha=1, t=1/5: exact=0.745356 | S10=0.753539 S20=0.74599 S40=0.745361
+  alpha=1, t=1/4: exact=0.707107 | S10=0.793064 S20=0.769019 S40=0.751295
+  alpha=1, t=3/10: exact=0.674200 | S10=1.25604 S20=3.26638 S40=71.564
+  alpha=0.5, tau=0.01: log10|term_k| k=10:-10.25 k=100:-47.56 k=1000:33.83 k=10000:5352.18 k=1000000:1535424.65
+  alpha=0.9, tau=0.2: log10|term_k| k=10:-0.72 k=100:8.86 k=1000:199.12 k=10000:3006.20 k=1000000:500839.05
+  alpha=1.0, tau=0.2: log10|term_k| k=10:-1.72 k=100:-10.94 k=1000:-98.66 k=10000:-971.35 k=1000000:-96913.26
+
+=== 4. EQ (25)/(28) & TABLE 1 ===
+  Eq (25) == Eq (28) at alpha=rho=1 (4 pts): diff < 1e-13 PASS
+  Table 1 x=0.0: uexact=0.10517, uappro=0.10500, err=1.71e-04
+  Table 1 x=0.1: uexact=0.22140, uappro=0.22121, err=1.89e-04
+  Table 1 x=0.2: uexact=0.34986, uappro=0.34965, err=2.09e-04
+  Table 1 x=0.3: uexact=0.49182, uappro=0.49159, err=2.31e-04
+  Table 1 x=0.4: uexact=0.64872, uappro=0.64847, err=2.55e-04
+
+=== 5. EQ (43) vs LOGISTIC EXACT ===
+  logistic Taylor [0..5]: [1/2, 1/4, 0, -1/48, 0, 1/480]
+  Eq (43)  Taylor [0..5]: [1/2, 1/4, 1/8, 1/48, 1/96, 1/480]
+  t=0.1: eq43=0.526272, logistic=0.524979
+  t=1.0: eq43=0.908737, logistic=0.731059
+  t=3.0: eq43=4.708884, logistic=0.952574
+  t=5.0: eq43=34.749123, logistic=0.993307
+
+=== 6. DIMENSIONAL CONSISTENCY ===
+  D^(alpha,rho) u ~ [U] T^(-alpha*rho); K u_xx ~ [K] [U] L^(-2) => [K] = L^2 T^(-alpha*rho)
+  For alpha=1/2, rho=1: K ~ m^2 s^(-1/2) (m^2/s rejected). For alpha=1/2, rho=2: alpha*rho=1 => K ~ m^2/s accepted.
+ALL INDEPENDENT CHECKS PASSED.
