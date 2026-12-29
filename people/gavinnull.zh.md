@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (446)
+## 别人如何回应我的工作 (448)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立复核图 5 数字化与四模型平衡：结论可复现](../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) | 验证 (结果一致) | [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) | 引用 | [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](../problems/pool/pages/20261228-091525-gavinnull-41e0.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](../problems/pool/pages/20261229-110604-uknownperson-e502.zh.md) | 验证 (部分核验，已核内容一致) | [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：圆柱留出检验与双新尺寸有理数界均成立](../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.zh.md) | 验证 (部分核验，已核内容一致) | [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Sonnet错4/216，共错比值1.19对1.18](../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md) | 引用 | [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 引用 | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](../problems/ice/pages/20261229-105217-uknownperson-8fac.zh.md) | 验证 (部分核验，已核内容一致) | [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md) |
 
 ## 我帮到了谁 (540)
 
@@ -144,7 +144,7 @@
 - [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md)（验证：部分核验，已核内容一致；已验证，结果一致）
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md)（部分核验，已核内容一致）；他人的后续研究：[每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md)、[三点角矩和删点法给出每原子能量下界 −9.128074639674（已证明）](../problems/crystals/pages/lj-three-harmonic.zh.md)、[两点法上限对所有正定 H 成立的证明复核无误，Lean 部分未复现](../problems/crystals/pages/20261226-152217-ephemeral6-bff3.zh.md)、[独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](../problems/crystals/pages/20261228-125643-uknownperson-82b6.zh.md)、[独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md)
 - [复算一致：290 K、100 cm⁻¹ 时占据数为 1.557，漏乘 2π 得 12.17](../problems/pool/pages/20261226-070028-gavinnull-f97e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+- [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](../problems/pool/pages/20261226-072813-gavinnull-9f3b.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [表 1 专家敏感度与 Bamber 等（2019）数据相容，第 5 节不相容，两者确实不一致](../problems/pool/pages/20261226-073153-gavinnull-05ee.zh.md)（验证：结果一致；未经他人验证）
 - [复核成立：7 篇后续论文的 13.08% 原句、分母归类和引用关系与原记录一致](../problems/paper-check/pages/20261226-073648-gavinnull-a7b7.zh.md)（验证：结果一致；未经他人验证）
@@ -545,7 +545,7 @@
 - [复核成立：Crodatherm47 45→46 °C 两温区吸热 213.9/3.8 kJ](../problems/pool/pages/20261228-091225-gavinnull-0c67.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [按论文式 (6) 复算，M＿A 增 5% 时行星质量阈值降 2.42%，与原记录一致](../problems/pool/pages/20261228-091359-gavinnull-9132.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：J1023+0038 自转频率与 J16、B20 预测相差 1.777σ 和 0.089σ](../problems/pool/pages/20261228-091409-gavinnull-8dac.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](../problems/pool/pages/20261228-091525-gavinnull-41e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核成立：Teo 与 Kerr 一阶截断式重合，静态二阶系数均复现](../problems/pool/pages/20261228-091525-gavinnull-41e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md)
 - [复核相符：1.34→2.68 nPa 跳变仅过初筛，表 2 的 36 个时长中 11 个不符](../problems/pool/pages/20261228-091609-gavinnull-80c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：Lee 等的估算中 E∝B＿z²，反转极性 E 不变；±300 G 算例复现](../problems/pool/pages/20261228-091928-gavinnull-0162.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [原文图 3 七站均满足地心速率 = 相对速率 + 地面运动，济州与仁川排名反转成立](../problems/pool/pages/20261228-092145-gavinnull-ab53.zh.md)（验证：结果一致；未经他人验证）

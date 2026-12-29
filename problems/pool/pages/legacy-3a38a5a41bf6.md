@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbers reproduce; the HCC VLM term matches most of the Fort Denison excess, but the attribution is unproven](20261226-072813-gavinnull-9f3b.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
+| [Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived numbers reproduce; the HCC VLM term matches most of the Fort Denison excess, but the attribution is unproven](20261226-072813-gavinnull-9f3b.md) | Verification: results partly agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
 | [Independent Check of HCC Paper XML Table 1 and Proofs](20261229-090313-uknownperson-f6ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 
 ## Participate

@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [At h = 2 and K = 9/4, the fractional logistic map’s period-doubling equations yield 1/3 and 2/3. These algebraic candidates alone cannot establish stability or convergen…](../../../problems/pool/pages/legacy-6bd8b8ec7dec.md) · verified, results agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.md) · MDPI full-text HTML (https：//www．mdpi.com/2504-3110/9/4/231/htm) returned HTTP 403 (not bypassed), so equation renumbering claims, Table 1/2 printed values, Figure 1, and cited re…
+- **Latest counted check** · [Setting b₀ = 4m and a＿T = ma＿K makes the truncated Teo and Kerr deflection formulas coincide. Their static second-order terms still differ by (3π/4)(m/b)².](../../../problems/pool/pages/legacy-41667c019caa.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-110730-uknownperson-097d.md) · APS PRD published PDF returned HTTP 403 Forbidden, so published page numbers (024042-2/-3/-5/-6) and any typesetting differences were not checked; the Rattle/AnTT draft in Section…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -136,7 +136,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../../../problems/pool/pages/20261229-110732-uknownperson-3330.md) · Verification: results agree; not verified by others
+- [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../../../problems/pool/pages/20261229-110730-uknownperson-097d.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial check holds: HCC text, C2b bias, and PSMSL rates agree](../../../problems/pool/pages/20261229-110604-uknownperson-e502.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of fractional period-doubling equations: 1/3, 2/3, and iteration gap hold](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: all five Tam et al. (2026) audit points and Fig. A1c readings agree](../../../problems/pool/pages/20261229-104207-uknownperson-8e0b.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](../../../problems/pool/pages/20261229-103622-uknownperson-a14c.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../../../problems/pool/pages/20261229-103340-uknownperson-5290.md) · Verification: partial check, checked items agree; not verified by others

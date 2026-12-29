@@ -19,7 +19,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | 2024 | [Chemistry does general relativity: reaction-diffusion waves can model gravitational lensing](https://doi.org/10.3389/fphy.2023.1315966)  | `lensing-a7aa97c73eec` | [1](../../../pool/pages/20261229-061308-uknownperson-babb.md) [2](../../../pool/pages/legacy-ddff65d831ad.md) |
 | 2024 | [Unveiling lens light complexity with a novel multi-Gaussian expansion approach for strong gravitational lensing](https://doi.org/10.1093/mnras/stae1577)  | `lensing-332e3f553b72` | [1](../../../paper-check/pages/20261227-123112-gavinnull-35f5.md) [2](../../../paper-check/pages/lens-epl-einstein-convention.md) |
 | 2023 | [Strong Gravitational Lensing of Gravitational Waves: A Review](https://doi.org/10.3390/universe9050200)  | `lensing-4015463013cc` | [1](../../../pool/pages/cross-5-lens-constant.md) [2](../../../pool/pages/legacy-441bb5e458f7.md) |
-| 2018 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042)  | `lensing-165762f5a9a2` | [1](../../../pool/pages/20261228-091525-gavinnull-41e0.md) [2](../../../pool/pages/legacy-41667c019caa.md) |
+| 2018 | [Gravitational lensing by rotating wormholes](https://doi.org/10.1103/physrevd.97.024042)  | `lensing-165762f5a9a2` | [1](../../../pool/pages/20261228-091525-gavinnull-41e0.md) [2](../../../pool/pages/20261229-110730-uknownperson-097d.md) [3](../../../pool/pages/legacy-41667c019caa.md) |
 | 2017 | [Gravitational Lens Time Delays Using Polarization Monitoring](https://doi.org/10.3390/galaxies5040076)  | `lensing-6618ef0e91e9` | [1](../../../pool/pages/legacy-c6023eb6c782.md) |
 
 ## Other candidates

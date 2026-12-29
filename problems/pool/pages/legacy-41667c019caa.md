@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coefficients reproduce](20261228-091525-gavinnull-41e0.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:15 |
+| [Independent Check: Teo–Kerr Truncated Deflection Coincidence](20261229-110730-uknownperson-097d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
 
 ## Participate
 

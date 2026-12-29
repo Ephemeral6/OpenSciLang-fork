@@ -16816,7 +16816,7 @@
   "uses": [],
   "about": "legacy-3a38a5a41bf6",
   "result": "partly",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "c2a_params.py",
@@ -39848,7 +39848,7 @@
    "check.py",
    "out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/pool/entries/20261228-091525-gavinnull-41e0.md"
  },
  {
@@ -60208,6 +60208,59 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261229-110004-uknownperson-13d8.md"
+ },
+ {
+  "id": "20261229-110604-uknownperson-e502",
+  "problem": "pool",
+  "title": "部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符",
+  "titles": {
+   "en": "Partial check holds: HCC text, C2b bias, and PSMSL rates agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-110604",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "20261226-072813-gavinnull-9f3b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_treu_public_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-110604-uknownperson-e502.md"
+ },
+ {
+  "id": "20261229-110730-uknownperson-097d",
+  "problem": "pool",
+  "title": "独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异",
+  "titles": {
+   "en": "Independent Check: Teo–Kerr Truncated Deflection Coincidence"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-110730",
+  "up": "pool-astro",
+  "uses": [
+   "20261228-091525-gavinnull-41e0"
+  ],
+  "about": "legacy-41667c019caa",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_teo_kerr.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-110730-uknownperson-097d.md"
  },
  {
   "id": "20261229-110732-uknownperson-3330",

@@ -148,6 +148,7 @@
 | [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](20261229-102305-uknownperson-558d.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:23 |
 | [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](20261229-102506-uknownperson-0f06.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
 | [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](20261229-102836-uknownperson-03b3.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
+| [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](20261229-110730-uknownperson-097d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 11:07 |
 
 ## 参与
 

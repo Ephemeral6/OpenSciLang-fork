@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [取 h = 2、K = 9/4，分数阶逻辑斯蒂映射的倍周期方程给出 1/3 和 2/3](../../../problems/pool/pages/legacy-6bd8b8ec7dec.zh.md) · 已验证，结果一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.zh.md) · MDPI 全文 HTML（https：//www．mdpi.com/2504-3110/9/4/231/htm）返回 HTTP 403（未绕过），未能直接核对论文原文公式编号错位、Table 1/2 印刷值、Figure 1 与引用文献 ［26］、［29］；未独立核验对读论文 Khaliq 等（2023，10.3390/fractalfract702011…
+- **最近一次计入的核验** · [取 b₀ = 4m、a＿T = ma＿K 时，Teo 与 Kerr 的弱偏折截断式重合](../../../problems/pool/pages/legacy-41667c019caa.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) · APS PRD 出版版 PDF 返回 HTTP 403 Forbidden，故未核对出版版页码（024042-2/-3/-5/-6）与图件排版差异；未构建或证明原记录第 4 节的 Rattle/AnTT 草案；未计算 Kerr 二阶自旋项及 Teo 二阶自旋项闭式（原记录亦未完成）。
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -136,7 +136,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [独立复核图 5 数字化与四模型平衡：结论可复现](../../../problems/pool/pages/20261229-110732-uknownperson-3330.zh.md) · 验证：结果一致；未经他人验证
+- [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../../../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [部分复核一致：HCC 原文、C2b 偏差与 PSMSL 速率相符](../../../problems/pool/pages/20261229-110604-uknownperson-e502.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验分数阶倍周期方程：1/3 与 2/3 及迭代差异均相符](../../../problems/pool/pages/20261229-105050-uknownperson-fd38.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核：Tam等2026五项核查与图A1c读数均一致](../../../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../../../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../../../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
