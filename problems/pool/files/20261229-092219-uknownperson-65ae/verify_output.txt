@@ -1,0 +1,31 @@
+== 1. §5.2 Medium wave speeds (Eqs. 5.6a, 5.8, 5.10), Fresnel, and decoupling ==
+  Verified p^2 != 2*q^2 for all integers 1 <= q < p <= 200.
+  glass n=3/2    : Eq(5.8)=4/9 (0.666667c), Eq(5.10)=5/9 (0.745356c), diff=1/9 | R_nm=1/25 (4.00%), T_nm=24/25 (96.00%)
+  n=2            : Eq(5.8)=1/4 (0.500000c), Eq(5.10)=3/4 (0.866025c), diff=1/2 | R_nm=1/9 (11.11%), T_nm=8/9 (88.89%)
+  diamond n=12/5 : Eq(5.8)=25/144 (0.416667c), Eq(5.10)=119/144 (0.909059c), diff=47/72 | R_nm=49/289 (16.96%), T_nm=240/289 (83.04%)
+  silicon n=17/5 : Eq(5.8)=25/289 (0.294118c), Eq(5.10)=264/289 (0.955769c), diff=239/289 | R_nm=36/121 (29.75%), T_nm=85/121 (70.25%)
+  Magnetic dielectric (eps_r=16/9, mu_r=81/64, n=3/2): R=25/3481 (0.7182%)
+  Impedance-matched (eps_r=mu_r=9/4, n=3/2): R=0
+  Pure t-space wave: 5.4b_z=12==12, 5.4d_y=-6==-6, 5.7a_y=-27, 5.7b_z=-27/2
+
+== 2. §2.2 Reduction non-C-linearity, Eq. (2.8), Eq. (2.14), & 2nd continuity ==
+  Non-C-linearity (k=2,c=3,cos=4/5): E res=0, i*E LHS=0 vs RHS=-16/5
+  Eq.(2.8) charge (rho0=6,J=0,eps0=2,c=3): div_r(B'_x)=-1
+  Eq.(2.8) steady current (rho=0,J0=9): div_r(B'_x)=0, curl_r(E'_x)_z=3/2
+  Eq.(2.14) 4-eq mapping (2.12a-d) -> (2.13c,d,a,b): PASS
+  Hidden continuity: t-indep=-144/5, t-dep=0
+
+== 3. §4 Plane wave dilemma, Lorentz boost (Eq. 3.7-3.10), & §5.1 ==
+  cos=aligned (1)    : (D_u^2 / c^2) / nabla^2 = 1
+  cos=oblique (3/5)  : (D_u^2 / c^2) / nabla^2 = 9/25
+  cos=orthogonal (0) : (D_u^2 / c^2) / nabla^2 = 0
+  Boost beta=3/5, (1,1): orig=0, Eq(3.10)=0, naive L*s=-15/4
+  Clock aligned (1,0)     : dt^2/dtau^2=25/16, (vx/c)^2=9/25
+  Clock oblique (4/5,3/5) : dt^2/dtau^2=34/25, (vx/c)^2=9/34
+  Clock transverse (0,1)  : dt^2/dtau^2=1, (vx/c)^2=0
+  §5.1: vx=0 => Eq.(3.17) v_x^2 + v_tau^2 = c^2 forces (v_tau/c)^2 = 1
+
+== 4. SI dimensional exponents (M, L, T, I) & Rattle u32 bounds ==
+  SI dims PASS for Eqs. (2.11b), (2.13b), (5.2), (5.3).
+  u32 max (2q+d)^2 = 4294574089 < 2^32, max 4(q+d)q = 4294574088 < 2^32; overflow at (32768,1): 4295098369
+ALL CHECKS PASSED.
