@@ -1,0 +1,75 @@
+=== 1. Descriptive & Phenology Checks ===
+Winter cereals (n=8):
+  Printed 05-20 range: 0.756 0.875
+  Printed 05-31 range: 0.18 0.281
+  Printed 07-06 range: 0.822 0.927
+  Temp 05-31 range: 20.43 27.85
+Maize/Soy/Sunflower (n=12):
+  Printed 05-20 range: -0.115 0.178
+  Printed 05-31 range: 0.61 0.827
+  Printed 07-06 range: 0.144 0.564
+  Temp 05-31 range: 29.79 38.03
+Printed r(T, 0520) = -0.850413, r(T, 0531) = +0.889497, r(T, 0706) = -0.952993
+Printed r(0520,0531) = -0.957217, r(0520,0706) = +0.917607, r(0531,0706) = -0.939088
+
+Preprint 31 May NDVI comparison (n=24):
+  vs printed 05-20 : r = +0.902322, MAE = 0.261958
+  vs printed 05-31 : r = -0.929930, MAE = 0.490333
+  vs printed 07-06 : r = +0.994493, MAE = 0.021042
+
+Phenology counts across 6 permutations:
+  printed (0520,0531,0706)          : winter_peak_0531=0/8, summer_mono_inc=0/12
+  swap 0531<->0706 (0520,0706,0531) : winter_peak_0531=7/8, summer_mono_inc=12/12
+    exception: ('Winter oats', 95, 'East', [0.838, 0.834, 0.208])
+  swap 0520<->0531 (0531,0520,0706) : winter_peak_0531=1/8, summer_mono_inc=0/12
+  cyc (0531,0706,0520)              : winter_peak_0531=7/8, summer_mono_inc=0/12
+  cyc (0706,0520,0531)              : winter_peak_0531=1/8, summer_mono_inc=0/12
+  swap 0520<->0706 (0706,0531,0520) : winter_peak_0531=0/8, summer_mono_inc=0/12
+  Using preprint 05-31 NDVI + printed 05-20/05-31(as 07-06): winter_peak_0531=7/8
+
+Random 24x3 PSD formula control (20,000 trials): violations = 0
+
+=== 2. No-Deletion (n=24) Joint q = c^T R^-1 c ===
+  printed (0520,0531,0706)          : all=86.4933, 0.3m=95.8602, 0.6m=94.5868, 0.9m=98.7484
+  swap 0531<->0706 (0520,0706,0531) : all=0.8105, 0.3m=0.9056, 0.6m=0.9350, 0.9m=0.9093
+  swap 0520<->0531 (0531,0520,0706) : all=87.2191, 0.3m=96.3468, 0.6m=95.9289, 0.9m=99.2247
+  cyc (0531,0706,0520)              : all=26.3263, 0.3m=29.6751, 0.6m=28.2331, 0.9m=29.7823
+  cyc (0706,0520,0531)              : all=0.8779, 0.3m=0.9274, 0.6m=1.1149, 0.9m=0.9621
+  swap 0520<->0706 (0706,0531,0520) : all=25.6678, 0.3m=29.2102, 0.6m=27.0708, 0.9m=29.3588
+
+=== 3. Exact Full-Depth Sweep (combos=7,467,801, elapsed=10.97s) ===
+=== 4. Exact Single-Depth Sweep (combos=1,271,626, elapsed=3.23s) ===
+
+Exact r_ab ranges (printed column labels):
+  (T,0520)     | all: [-0.9090, -0.7903] | single: [-0.9825, -0.6395]
+  (T,0531)     | all: [+0.8527, +0.9313] | single: [+0.7274, +0.9789]
+  (T,0706)     | all: [-0.9745, -0.9456] | single: [-0.9923, -0.9088]
+  (0520,0531)  | all: [-0.9813, -0.9420] | single: [-0.9947, -0.8384]
+  (0520,0706)  | all: [+0.8949, +0.9609] | single: [+0.8280, +0.9976]
+  (0531,0706)  | all: [-0.9627, -0.9227] | single: [-0.9893, -0.8398]
+
+=== 5. Pairwise 24-test Compatibility & Gaps ===
+  printed (0520,0531,0706)          : incompatible = 16/24
+    all-depth gap range: 1.3321 - 1.4515 (4 pairs)
+    single-depth gap range: 1.3754 - 1.5796 (12 tests)
+  swap 0531<->0706 (0520,0706,0531) : incompatible = 0/24
+  swap 0520<->0531 (0531,0520,0706) : incompatible = 16/24
+    all-depth gap range: 1.2777 - 1.4515 (4 pairs)
+    single-depth gap range: 1.2584 - 1.5796 (12 tests)
+  cyc (0531,0706,0520)              : incompatible = 16/24
+    all-depth gap range: 1.2558 - 1.4428 (4 pairs)
+    single-depth gap range: 1.2207 - 1.5601 (12 tests)
+  cyc (0706,0520,0531)              : incompatible = 0/24
+  swap 0520<->0706 (0706,0531,0520) : incompatible = 16/24
+    all-depth gap range: 1.2558 - 1.4322 (4 pairs)
+    single-depth gap range: 1.2207 - 1.5594 (12 tests)
+
+=== 6. Exact Minimum Joint q = c^T R^-1 c ===
+  printed (0520,0531,0706)          : all=74.2398, 0.3m=51.3400, 0.6m=51.8996, 0.9m=53.3735
+  swap 0531<->0706 (0520,0706,0531) : all=0.8083, 0.3m=0.8931, 0.6m=0.8953, 0.9m=0.8949
+  swap 0520<->0531 (0531,0520,0706) : all=74.8480, 0.3m=51.4595, 0.6m=52.2185, 0.9m=53.4873
+  cyc (0531,0706,0520)              : all=21.6505, 0.3m=13.0845, 0.6m=12.7485, 0.9m=13.1767
+  cyc (0706,0520,0531)              : all=0.8323, 0.3m=0.8931, 0.6m=0.9550, 0.9m=0.8955
+  swap 0520<->0706 (0706,0531,0520) : all=20.9127, 0.3m=12.7448, 0.6m=11.9519, 0.9m=12.8746
+
+Total runtime: 16.34s
