@@ -1,0 +1,26 @@
+IAU 2015 B3 Eq.(2) constant = 203.2410 (printed 203.25, rel diff = -0.0044%)
+
+=== PROJECTED MASSES (K=472 m/s, P=111.436 d, const=203.25) ===
+Small-mass (const=203.25): e=0.934, M*=0.98 -> 3.9392 M_J; e=0 -> 11.0256 M_J; e=0.934, M*=1.15 -> 4.3825 M_J
+Small-mass (IAU 203.241):  e=0.934, M*=0.98 -> 3.9393 M_J; e=0 -> 11.0261 M_J
+Exact M*+m (i=89.6 deg):   e=0.934 -> 3.9495 M_J; e=0 -> 11.1058 M_J
+
+=== ANANYEVA TABLE A2 ROW 125 & NASA STASSUN (2017) ===
+Forward K (203.25): circ=168.54, e=0.934=471.73, *sin(89.29)=471.70 m/s (IAU e=0.934: 471.71)
+Using Stassun e=0.930: forward K=458.53 m/s; inverse m sin i (K=472)=4.509 M_J
+Using Moutou  e=0.934: inverse m sin i (K=472, P=111.4367)=4.382 M_J
+
+=== RV EXTREMUM SPACING (ANALYTICAL vs 400k GRID) ===
+Analytical: dt(max)=+0.2713 d, dt(min)=-1.3987 d, short gap=1.6700 d; circular P/2=55.7180 d
+400k Grid:  short gap=1.6701 d, semi-amplitude=0.5*(vmax-vmin)=472.0000 m/s
+
+=== OMEGA CONVENTION CHECK (TRANSIT & SECONDARY ECLIPSE) ===
+Secondary eclipse: pred=-0.1211 d, obs(Te-T0)=-0.1210 d, diff=-0.0001 d
+Primary transit:   pred=+5.7022 d, obs((Tt-T0) mod P)=+5.6690 d, diff=+0.0332 d
+
+=== 1-SIGMA INDEPENDENT MONTE CARLO (20000 draws) ===
+Short gap 16/50/84 pct = 1.561 / 1.670 / 1.780 d
+
+=== CONTROL CASE (e=0.6 & wrong (1-e^2) formula) ===
+e=0.6 ratio sqrt(1-e^2)=0.8000 (4/5=0.8000); wrong (1-e^2)=0.6400 (16/25=0.6400)
+Wrong (1-e^2) mass at e=0.934: 1.4074 M_J
