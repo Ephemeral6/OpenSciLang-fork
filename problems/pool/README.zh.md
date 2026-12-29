@@ -66,7 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](pages/20261229-033748-uknownperson-f622.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](pages/20261229-033631-uknownperson-14d2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
+| [独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立](pages/20261229-033613-uknownperson-3db1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 | [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](pages/20261229-033607-uknownperson-71b7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](pages/20261229-033553-uknownperson-5368.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
 | [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](pages/20261229-033513-uknownperson-b145.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
@@ -84,8 +86,6 @@
 | [核实 He (2026) 守恒误差、附录A混杂及 Mao (2024) 对审](pages/20261229-033019-uknownperson-09e6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [复核 Mwangi 等蒸散论文的源码哈希、公式与表 2 数值矛盾](pages/20261229-033018-uknownperson-43fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [独立核验 Elnashar 等（2021）蒸散审计：CE1–CE6 与对照均成立](pages/20261229-033003-uknownperson-5841.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
-| [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](pages/20261229-032952-uknownperson-be36.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
-| [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](pages/20261229-032941-uknownperson-86de.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 
 ## 参与
 

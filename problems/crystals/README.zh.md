@@ -107,7 +107,7 @@ graph LR
   e6["任意正定 H（不要求连续）的两点法上限 −8.941643 已由 Lean 4…<br/>后续记录：2"]
   e7["两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.00…<br/>后续记录：2"]
   e8["最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均…<br/>后续记录：2"]
-  e9["能量下界能比 −9.1773 提高多少？<br/>后续记录：52"]
+  e9["能量下界能比 −9.1773 提高多少？<br/>后续记录：53"]
   e10["对哪些周期排列可以证明猜想？<br/>后续记录：17"]
   e11["是否有能量低于六方密堆积的排列？<br/>后续记录：11"]
   e12["两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）<br/>后续记录：20"]
@@ -116,7 +116,7 @@ graph LR
   e15["加入三个原子之间的条件，能否得到更好的下界？<br/>后续记录：17"]
   e16["线性规划方法最多能给出多好的下界？<br/>后续记录：30"]
   e17["两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HC…<br/>后续记录：7"]
-  e18["原子为什么会排成晶体？<br/>后续记录：111"]
+  e18["原子为什么会排成晶体？<br/>后续记录：112"]
   e19["每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证…<br/>后续记录：3"]
   e20["四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界<br/>后续记录：6"]
   e21["标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）<br/>后续记录：2"]
@@ -162,7 +162,7 @@ graph LR
 
 - [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md)：被 48 条记录引用
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](pages/crystal-dual-rescale.zh.md)：被 28 条记录引用
-- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](pages/crystal-two-point-limit.zh.md)：被 21 条记录引用
+- [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](pages/crystal-two-point-limit.zh.md)：被 22 条记录引用
 - [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](pages/20261226-105642-uknownperson-6cd9.zh.md)：被 18 条记录引用
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](pages/lj-hcp-profile.zh.md)：被 14 条记录引用
 
@@ -184,6 +184,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核99cb三条障碍、627b与R36有理上限（已证明）](pages/20261229-033717-uknownperson-0a8d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](pages/20261229-033423-uknownperson-e4dd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
 | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](pages/20261229-032745-uknownperson-9995.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:27 |
 | [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证明）](pages/20261228-144232-gavinnull-25d8.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 14:42 |
@@ -191,7 +192,7 @@ graph LR
 | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](pages/20261228-134257-gavinnull-f18c.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-28 13:42 |
 | [部分核验一致：有理五原子排列能量低于FCC，间隙≥6.12×10⁻⁴（已证明）](pages/20261228-134112-uknownperson-d978.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
 | [独立核验 d058：受力平衡下界 ＞ 0.738863 及 0.7675 见证（已证明）](pages/20261228-133943-uknownperson-cb4c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:39 |
-| [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](pages/20261228-132358-gavinnull-99cb.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 13:23 |
+| [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](pages/20261228-132358-gavinnull-99cb.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-28 13:23 |
 | [独立核验 1657：去连续性插值与包络证明及静态审查一致（已证明，未重编 Lean）](pages/20261228-131355-uknownperson-0873.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:13 |
 | [独立核验 dc6d：FCC/HCP 全部盒和与区间下界一致（已证明，未重编 Lean）](pages/20261228-130200-uknownperson-225a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:02 |
 | [独立核验 9e1c：证书、区间证明与 Lean 源码审查均一致（已证明，未重编 Lean）](pages/20261228-125643-uknownperson-82b6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:56 |
@@ -203,7 +204,6 @@ graph LR
 | [独立区间复核：维里转移在间距0.9712处仍比HCP低1.8×10⁻⁴（已证明）](pages/20261228-121125-uknownperson-aa4d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:11 |
 | [独立精确核验通过：最小间距 ＞ 0.707136 等三项已证明结果均一致](pages/20261228-113555-uknownperson-4458.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 11:35 |
 | [Lean 4 已证明能量下界 −9.109469743212 严格优于两点界](pages/lj-lean-weighted.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-28 06:50 |
-| [复核一致：下界 −9.131675567 与 L(80,2) 的上下夹逼均重现（已证明）](pages/20261228-033309-gavinnull-aceb.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:33 |
 
 ## 参与
 

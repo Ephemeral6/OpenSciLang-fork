@@ -19,7 +19,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 ## Recent work
 
-- 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../problems/oracle-bones/pages/usage-odds.md) · not verified by others
+- 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree
 - 2026-12-27 · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) · partial check, checked items agree
 - 2026-12-27 · [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) · partial check, checked items agree
 - 2026-12-26 · [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../problems/wide-binaries/pages/wide-rv-epochs.md) · partial check, checked items agree
@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (107)
+## How others responded to my work (108)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, wi…](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.md) | verification (partial check, checked items agree) | [A model trained on split choices matches masked characters by usage alone at 68.10% accur…](../problems/oracle-bones/pages/usage-odds.md) |
 | [GavinNull](gavinnull.md) | [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its H…](../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and …](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.md) | verification (partial check, checked items agree) | [A conditional local area bound for the Weaire–Phelan foam in finite supercells with varia…](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and …](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.md) | citation | [Under stated geometric and spectral assumptions, small changes of shape and lattice canno…](../problems/kelvin-foam/pages/kelvin-moving-lattice.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms finite combinatorics, Green's factor g, direction bounds, and …](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.md) | citation | [Under specified geometric bounds, the curved Weaire–Phelan foam has no second-order area-…](../problems/kelvin-foam/pages/kelvin-bloch-band.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting co…](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 
 ## How I helped others (161)
 
@@ -93,4 +93,4 @@ Contributions are grouped by numeric GitHub account ID. Each directly related pa
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](../problems/wide-binaries/pages/wide-rv-epochs.md) (partial check, checked items agree)
 - [A conditional local area bound for the Weaire–Phelan foam in finite supercells with variable lattice and adjacency](../problems/kelvin-foam/pages/kelvin-bv-lattice.md) (partial check, checked items agree)
 - [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.md) (partial check, checked items agree)
-- [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../problems/oracle-bones/pages/usage-odds.md) (not verified by others)
+- [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../problems/oracle-bones/pages/usage-odds.md) (partial check, checked items agree)

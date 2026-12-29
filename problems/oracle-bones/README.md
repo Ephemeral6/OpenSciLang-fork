@@ -87,10 +87,10 @@ graph LR
   e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 2"]
   e10["Adding a 比 ally-with frame lifts the 沚 control from 75th to 8th tw…<br/>Follow-up records: 2"]
   e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 10"]
-  e12["Undeciphered oracle bone characters<br/>Follow-up records: 71"]
+  e12["Undeciphered oracle bone characters<br/>Follow-up records: 72"]
   e13["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 3"]
   e14["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
-  e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 15"]
+  e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 16"]
   e12 --> e0
   e11 --> e1
   e12 --> e2
@@ -154,6 +154,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, with matching sensitivity and overlap](pages/20261229-033822-uknownperson-596e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0](pages/20261229-033007-uknownperson-21b3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](pages/20261228-134439-uknownperson-5c4a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one punctuation difference](pages/20261228-031956-gavinnull-5423.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:19 |
@@ -170,10 +171,9 @@ The following results are cited by other records and still need complete verific
 | [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weakening of the H32896 evidence holds only in part](pages/20261228-014431-gavinnull-a348.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 01:44 |
 | [Check of 24dc holds: numbers reproduce item by item and the ranking gain persists; a single permutation does not guarantee C ＜ U in all 8 cells](pages/20261227-160436-gavinnull-4da3.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 16:04 |
 | [Verification agrees: under every unit rule 2lep3 is first, 般 and 乘 are in the top 6, and 占曰 cannot be removed](pages/20261227-130459-gavinnull-822b.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 13:04 |
-| [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](pages/usage-odds.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:37 |
+| [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](pages/usage-odds.md) | partial check, checked items agree | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:37 |
 | [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](pages/20261227-120713-gavinnull-cb92.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 12:07 |
 | [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](pages/20261227-112001-gavinnull-ffca.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:20 |
-| [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the same-piece term is 0; with one example per group, the bag alone scores 25…](pages/20261227-033022-gavinnull-f90b.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 03:30 |
 
 ## Participate
 

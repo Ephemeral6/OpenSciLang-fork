@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 02:05 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 02:05 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/630fee6fc19ea056cee968c894cc473181562bf2/contributions/sea-a6833ce4316c/vlm-frame-sign-psmsl-and-budget-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-3e1ab1bd65da/original.json)，57 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立](20261229-033613-uknownperson-3db1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 02:06 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 02:06 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/2b814dada8c2b4e00fd68e799b2afb449b4b0841/contributions/cloud-11e6a2518c7d/macquarie-island-access-am2-cre-failure-boundary-audit.json)。
 
@@ -41,6 +41,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [revised.json](../files/legacy-f94ebe7d162a/revised.json)，65 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](20261229-033748-uknownperson-f622.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 
 ## 参与
 

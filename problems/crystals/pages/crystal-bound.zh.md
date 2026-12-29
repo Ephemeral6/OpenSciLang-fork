@@ -37,9 +37,10 @@
 |---|---|---|---|---|
 | [线性规划方法最多能给出多好的下界？](crystal-two-point.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:31 |
 | [加入三个原子之间的条件，能否得到更好的下界？](crystal-three-point.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-25 16:32 |
-| [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 13:23 |
+| [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](20261228-132358-gavinnull-99cb.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-28 13:23 |
 | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](20261228-134459-gavinnull-e3ce.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-28 13:44 |
 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](20261229-033423-uknownperson-e4dd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:34 |
+| [复核99cb三条障碍、627b与R36有理上限（已证明）](20261229-033717-uknownperson-0a8d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 
 ## 参与
 

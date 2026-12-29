@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 02:06 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 02:06 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/2b814dada8c2b4e00fd68e799b2afb449b4b0841/contributions/cloud-11e6a2518c7d/macquarie-island-access-am2-cre-failure-boundary-audit.json).
 
@@ -43,6 +43,12 @@ The import notes are in Chinese. Original title: 云层重叠假设会改变模�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [revised.json](../files/legacy-f94ebe7d162a/revised.json), 65 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Pei (2023) cloud normalization and Tables 1-2: verified claims hold](20261229-033748-uknownperson-f622.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:37 |
 
 ## Participate
 

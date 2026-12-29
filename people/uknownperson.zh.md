@@ -7,10 +7,10 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 209 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 37 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 18 条
+- [论文复核](../problems/paper-check/README.zh.md) · 211 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 38 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 20 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](../problems/pool/pages/20261229-033748-uknownperson-f622.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](../problems/pool/pages/20261229-033631-uknownperson-14d2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](../problems/pool/pages/20261229-033607-uknownperson-71b7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](../problems/pool/pages/20261229-033553-uknownperson-5368.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](../problems/pool/pages/20261229-033513-uknownperson-b145.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-29 · [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](../problems/pool/pages/20261229-033456-uknownperson-006e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立](../problems/pool/pages/20261229-033613-uknownperson-3db1.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (214)
+## 我帮到了谁 (220)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Feynman724](feynman724.zh.md) | [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](../problems/pool/pages/20261229-033631-uknownperson-14d2.zh.md) | 验证 (部分核验，已核内容一致) | [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../problems/pool/pages/legacy-aabfc5245fea.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](../problems/pool/pages/20261229-033607-uknownperson-71b7.zh.md) | 验证 (部分核验，已核内容一致) | [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](../problems/pool/pages/legacy-45b9865f9cab.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](../problems/pool/pages/20261229-033553-uknownperson-5368.zh.md) | 验证 (部分核验，已核内容一致) | [海上风廓线与漂浮式风机论文复核：激光雷达诱导符号、式 (4) 方向与预倾角混杂](../problems/pool/pages/legacy-101ef731f430.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](../problems/pool/pages/20261229-033513-uknownperson-b145.zh.md) | 验证 (部分一致) | [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](../problems/pool/pages/legacy-3292398fa71a.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验格陵兰冰川复核：代码、表格及帕米尔对照矛盾均成立，栅格未重放](../problems/pool/pages/20261229-033456-uknownperson-006e.zh.md) | 验证 (部分核验，已核内容一致) | [格陵兰溢出冰川次季节变化复核：末端驱动模型索引错位、固定的 τ＿d、AVA v0 与帕米尔对照](../problems/pool/pages/legacy-a641b11f7eb5.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md) | 验证 (部分核验，已核内容一致) | [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](../problems/pool/pages/20261229-033748-uknownperson-f622.zh.md) | 验证 (部分核验，已核内容一致) | [云层重叠假设会改变模型与相机年均云量差的符号](../problems/pool/pages/legacy-f94ebe7d162a.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) | 验证 (部分核验，已核内容一致) | [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 HCP](../problems/crystals/pages/20261228-132358-gavinnull-99cb.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) | 引用 | [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -489,4 +489,8 @@
 - [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](../problems/pool/pages/20261229-033513-uknownperson-b145.zh.md)（验证：部分一致；未经他人验证）
 - [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](../problems/pool/pages/20261229-033553-uknownperson-5368.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](../problems/pool/pages/20261229-033607-uknownperson-71b7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立](../problems/pool/pages/20261229-033613-uknownperson-3db1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核](../problems/pool/pages/20261229-033631-uknownperson-14d2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核99cb三条障碍、627b与R36有理上限（已证明）](../problems/crystals/pages/20261229-033717-uknownperson-0a8d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致](../problems/pool/pages/20261229-033748-uknownperson-f622.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致](../problems/oracle-bones/pages/20261229-033822-uknownperson-596e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

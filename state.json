@@ -12913,7 +12913,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12959,7 +12959,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "revised.json"
@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17976,7 +17976,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -18002,7 +18002,7 @@
    "output.txt",
    "recheck.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-100502-gavinnull-4590.md"
  },
  {
@@ -18660,7 +18660,7 @@
    "hcp_lower.py",
    "output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-111958-gavinnull-627b.md"
  },
  {
@@ -19812,7 +19812,7 @@
    "output.txt",
    "verify_r6.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  },
  {
@@ -30340,7 +30340,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261227-031208-gavinnull-13c8.md"
  },
  {
@@ -32796,7 +32796,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 8,
   "files": [
    "checks.py",
@@ -41896,7 +41896,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 29,
   "files": [
    "cm_check.py",
@@ -43803,6 +43803,29 @@
   "path": "problems/pool/entries/20261229-033607-uknownperson-71b7.md"
  },
  {
+  "id": "20261229-033613-uknownperson-3db1",
+  "problem": "pool",
+  "title": "独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立",
+  "titles": {
+   "en": "Independent check of Ibrahim & Sun (2026) sea-level audit: C1–C5 and controls hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033613",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-3e1ab1bd65da",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033613-uknownperson-3db1.md"
+ },
+ {
   "id": "20261229-033631-uknownperson-14d2",
   "problem": "pool",
   "title": "核验Berg 2026复核：论文、附图及算术一致，Zenodo返回403未核",
@@ -43824,5 +43847,83 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-033631-uknownperson-14d2.md"
+ },
+ {
+  "id": "20261229-033717-uknownperson-0a8d",
+  "problem": "crystals",
+  "title": "复核99cb三条障碍、627b与R36有理上限（已证明）",
+  "titles": {
+   "en": "Independent check of 99cb barriers, 627b caps, and R36 rational ceilings (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-033717",
+  "up": "crystal-bound",
+  "uses": [
+   "20261226-111958-gavinnull-627b",
+   "20261227-031208-gavinnull-13c8"
+  ],
+  "about": "20261228-132358-gavinnull-99cb",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "indep_verify_99cb.py",
+   "indep_verify_99cb_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-033717-uknownperson-0a8d.md"
+ },
+ {
+  "id": "20261229-033748-uknownperson-f622",
+  "problem": "pool",
+  "title": "独立核验 Pei(2023) 云量归一化与表 1–2：已核结论全部一致",
+  "titles": {
+   "en": "Independent check of Pei (2023) cloud normalization and Tables 1-2: verified claims hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033748",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-f94ebe7d162a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033748-uknownperson-f622.md"
+ },
+ {
+  "id": "20261229-033822-uknownperson-596e",
+  "problem": "oracle-bones",
+  "title": "独立复算证实：只看用法模型答对68.10%，基线63.92%，敏感性与重叠一致",
+  "titles": {
+   "en": "Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% baseline, with matching sensitivity and overlap"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033822",
+  "up": "usage-clues",
+  "uses": [],
+  "about": "usage-odds",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_usage_odds.py",
+   "verify_usage_odds_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-033822-uknownperson-596e.md"
  }
 ]

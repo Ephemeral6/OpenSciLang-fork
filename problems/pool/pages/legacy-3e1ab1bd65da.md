@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 02:05 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 02:05 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/630fee6fc19ea056cee968c894cc473181562bf2/contributions/sea-a6833ce4316c/vlm-frame-sign-psmsl-and-budget-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-3e1ab1bd65da/original.json), 57 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Ibrahim & Sun (2026) sea-level audit: C1–C5 and controls hold](20261229-033613-uknownperson-3db1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 
 ## Participate
 
