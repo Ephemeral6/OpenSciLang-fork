@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 18:34 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 18:34 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/37744fb1f7ee1a6e783f4f0a804c4a6140b26c8b/contributions/sea-3fcb4fc4c165/wind-trend-units-figc2-swap-table2-ci-audit.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-dc649a39965f/original.json)，74 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [核验确认 Keizer 2023 风趋势单位错、图 C2 互换与表 2 区间缺陷](20261229-043130-uknownperson-5468.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 
 ## 参与
 

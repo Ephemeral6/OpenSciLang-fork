@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (162)
+## How others responded to my work (163)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -111,7 +111,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Wind rotor scaling in Canet et al. (2021): Table 6 overstates T-model bending stiffness by a factor of 32,356](../problems/pool/pages/legacy-4be4fbd73cf6.md) (partial check, checked items agree)
 - [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../problems/pool/pages/legacy-89778815aa59.md) (partial check, checked items agree)
 - [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) (not verified by others)
-- [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.md) (not verified by others)
+- [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.md) (partial check, checked items agree)
 - [Audit Table 1 swap, NaN Fig. 4 rankings, tc.py/sfe.py defects, and Zenodo v1 truncation in McCormick et al. (2026)](../problems/pool/pages/legacy-c250a0755591.md) (partial check, checked items agree)
 - [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) (partial check, checked items agree)
 - [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2](../problems/pool/pages/legacy-c5c155d5c537.md) (partial check, checked items agree)

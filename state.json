@@ -11100,7 +11100,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46360,6 +46360,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043109-uknownperson-f347.md"
+ },
+ {
+  "id": "20261229-043130-uknownperson-5468",
+  "problem": "pool",
+  "title": "Independent verification confirms Keizer et al. (2023) wind-trend unit bug, Fig. C2 W/Pd swap, Table 2 CI defect, and nodal amplitude mismatch",
+  "titles": {
+   "zh": "核验确认 Keizer 2023 风趋势单位错、图 C2 互换与表 2 区间缺陷"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043130",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-dc649a39965f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_keizer2023.py",
+   "verify_keizer2023_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043130-uknownperson-5468.md"
  },
  {
   "id": "20261229-043145-uknownperson-1fd1",

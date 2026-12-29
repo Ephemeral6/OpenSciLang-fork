@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (162)
+## 别人如何回应我的工作 (163)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -111,7 +111,7 @@
 - [风机转子缩尺核查：表6所示T型弯曲刚度约为目标的3.24万倍](../problems/pool/pages/legacy-4be4fbd73cf6.zh.md)（部分核验，已核内容一致）
 - [GlaUnTI 验证损失、检查点选择与降水不确定性核查](../problems/pool/pages/legacy-89778815aa59.zh.md)（部分核验，已核内容一致）
 - [非欧姆情形的反例与 circuit＿io 运行时复核](../problems/pool/pages/legacy-d003d73a2e6f.zh.md)（未经他人验证）
-- [荷兰沿岸海平面上升加速（Keizer 等，2023）复核：风趋势单位错误、图 C2 互换与表 2 置信区间偏大](../problems/pool/pages/legacy-dc649a39965f.zh.md)（未经他人验证）
+- [荷兰沿岸海平面上升加速（Keizer 等，2023）复核：风趋势单位错误、图 C2 互换与表 2 置信区间偏大](../problems/pool/pages/legacy-dc649a39965f.zh.md)（部分核验，已核内容一致）
 - [三重组合验证美国本土蒸散（McCormick 等，2026）复核：表 1 互换、图 4 排名含 NaN、代码缺陷与 Zenodo v1 截断](../problems/pool/pages/legacy-c250a0755591.zh.md)（部分核验，已核内容一致）
 - [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](../problems/pool/pages/legacy-f02fc958872a.zh.md)（部分核验，已核内容一致）
 - [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md)（部分核验，已核内容一致）
