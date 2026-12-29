@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold](pages/20261229-043518-uknownperson-befc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
+| [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](pages/20261229-043440-uknownperson-c396.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [Audit confirms Sedongpu rheology, weakening unit, Iken, and code flaws](pages/20261229-043421-uknownperson-49ee.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [Partial verification of HESS 2025 precipitation downscaling audit: all 5 math, matrix, and table defects hold](pages/20261229-043420-uknownperson-0bf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [Verifying Johansson et al. (2021): CRH, Units, ENSO, and Regridding Defects Hold](pages/20261229-043346-uknownperson-1c4a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:33 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](pages/20261229-042234-uknownperson-03f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [Independent verification confirms McCormick et al. (2026) HESS Table 1 swap, NaN rankings, tc.py/sfe.py defects, and Zenodo v1 truncation](pages/20261229-042216-uknownperson-540f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](pages/20261229-042133-uknownperson-77b2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
-| [Partial check agrees on Ji et al. (2026) OEM update, averaging kernel, scaling, and overlap](pages/20261229-042132-uknownperson-6483.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
-| [Verification confirms Eq. (13) coupling defect, XML equation/unit errors, and Table 4–5 R² inflation in Lee et al. (2026)](pages/20261229-042125-uknownperson-8f5d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 18:05 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 18:05 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/130dd14dd949d472ef485952c14196e00d40e0f4/contributions/evap-1e4eb8293096/ecc-formula-and-bias-reversal-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-77155c1aa0e9/original.json)，49 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](20261229-043518-uknownperson-befc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
 
 ## 参与
 

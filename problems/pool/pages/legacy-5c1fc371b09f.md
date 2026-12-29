@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 07:09 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 07:09 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/aerosol-c3bef8f7fc1e/iaerus-geo-rtm-kernel-defects.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 核对 iAERUS-GEO 辐射传输�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-5c1fc371b09f/original.json), 37 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)](20261229-043440-uknownperson-c396.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 
 ## Participate
 

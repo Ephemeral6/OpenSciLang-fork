@@ -9800,7 +9800,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -10984,7 +10984,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46490,5 +46490,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043421-uknownperson-49ee.md"
+ },
+ {
+  "id": "20261229-043440-uknownperson-c396",
+  "problem": "pool",
+  "title": "iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on five radiative-transfer kernel defects in iAERUS-GEO (2023)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043440",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-5c1fc371b09f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_5c1fc371b09f.py",
+   "indep_verify_5c1fc371b09f_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043440-uknownperson-c396.md"
+ },
+ {
+  "id": "20261229-043518-uknownperson-befc",
+  "problem": "pool",
+  "title": "复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立",
+  "titles": {
+   "en": "Verifying Fluhrer et al. (2025): ECC, PBIAS Reversal, and ETC Contradictions Hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043518",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-77155c1aa0e9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "audit_w5_t3.py",
+   "audit_w5_t3_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043518-uknownperson-befc.md"
  }
 ]

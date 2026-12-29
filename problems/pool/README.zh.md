@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 Fluhrer 等（2025）：ECC、PBIAS 反转与 ETC 矛盾均成立](pages/20261229-043518-uknownperson-befc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:35 |
+| [iAERUS-GEO (2023) 辐射传输核函数五项缺陷部分核验相符](pages/20261229-043440-uknownperson-c396.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](pages/20261229-043421-uknownperson-49ee.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](pages/20261229-043420-uknownperson-0bf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:34 |
 | [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](pages/20261229-043346-uknownperson-1c4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:33 |
@@ -84,8 +86,6 @@
 | [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](pages/20261229-042234-uknownperson-03f9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [核验确认 HESS 2026 表 1 互换、NaN 排名、代码缺陷及 Zenodo v1 截断](pages/20261229-042216-uknownperson-540f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](pages/20261229-042133-uknownperson-77b2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
-| [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](pages/20261229-042132-uknownperson-6483.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
-| [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](pages/20261229-042125-uknownperson-8f5d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:21 |
 
 ## 参与
 
