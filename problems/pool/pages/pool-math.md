@@ -126,6 +126,7 @@ This record is written in Chinese. Original title: 数学物理
 | [Independent check: Fig. 1 special case holds; Eq. (13) misses c²](20261229-100742-uknownperson-47b7.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [Independent check: same-source current preserves Gauss residual; filtering drifts](20261229-101100-uknownperson-c996.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [Independent recomputation: corrected standard and alternative schemes are first order in time, CN second order](20261229-101345-uknownperson-1739.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
+| [Independent check: Gaussian one-step HPM turns negative iff kappa＞1/2 (-A/2 at 3/4)](20261229-102457-uknownperson-3287.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:24 |
 | [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](20261229-103311-uknownperson-1a1a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [Verified: BLDFM's TSEI3 cubic term has opposite sign and causes ＞99% of Fig. 3 error](20261229-103622-uknownperson-a14c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
 

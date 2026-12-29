@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: after one HPM step a Gaussian pulse turns negative exactly when κ＞1/2, reaching −A/2 at κ=3/4](20261228-075727-gavinnull-7937.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:57 |
+| [Independent check: Gaussian one-step HPM turns negative iff kappa＞1/2 (-A/2 at 3/4)](20261229-102457-uknownperson-3287.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:24 |
 
 ## Participate
 

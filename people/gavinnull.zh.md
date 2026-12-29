@@ -3,7 +3,7 @@
 
 [English](gavinnull.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：39 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：40 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (433)
+## 别人如何回应我的工作 (436)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核一致：两点法上限−8.878496与下界−9.144303均成立](../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) | 验证 (部分核验，已核内容一致) | [Meng 等（2021）复核的公式、图注、程序行与栅格统计均可重现，图 4c 另有疑点](../problems/pool/pages/20261226-085740-gavinnull-f988.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证 (部分核验，已核内容一致) | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](../problems/pool/pages/20261229-103000-uknownperson-0a38.zh.md) | 验证 (部分核验，已核内容一致) | [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) | 验证 (部分核验，已核内容一致) | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：图8西北地中海通量距平约96而非125，多数表文矛盾成立](../problems/pool/pages/20261229-103113-uknownperson-7044.zh.md) | 验证 (部分核验，已核内容一致) | [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md) |
 
 ## 我帮到了谁 (539)
 
@@ -136,7 +136,7 @@
 - [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
-- [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+- [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷物峰值数应为 7/8](../problems/pool/pages/20261226-061604-gavinnull-06b6.zh.md)（验证：部分一致；已验证，结果一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [修订版的图 5 读数与模型平衡可复现，仅凭法拉第效率不能判断乙酸根是否增产](../problems/pool/pages/20261226-062104-gavinnull-7dc4.zh.md)（验证：结果一致；未经他人验证）
 - [表 4 体积列与取整变化率乘期末净冰面积相符但非唯一，物质平衡无单一密度](../problems/pool/pages/20261226-062456-gavinnull-6d2a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [四片中三片的位置读法属实，H7007 可能是交战地点；9 条中战争卜辞 4 到 8 条](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md)、[按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md)、[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
@@ -174,7 +174,7 @@
 - [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [复核成立：松岛冰架两峰在给定容差内只容许双自由或双固定端的第 1、2 阶模](../problems/pool/pages/20261226-091629-gavinnull-6dae.zh.md)（验证：结果一致；未经他人验证）
 - [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
-- [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
+- [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md)（验证：部分一致；部分核验，已核内容一致）；他人的后续研究：[Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../problems/pool/pages/unteraar-ice-units.zh.md)、[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)
 - [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](../problems/pool/pages/20261226-093644-gavinnull-fc72.zh.md)（验证：部分一致；未经他人验证）；他人的后续研究：[121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md)

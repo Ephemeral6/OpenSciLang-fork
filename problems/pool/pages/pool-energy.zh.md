@@ -115,6 +115,7 @@
 | [独立复核：电池四分类召回率冲突与图10差异均成立](20261229-093856-uknownperson-c49f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
 | [独立复核：钙钛矿表1容忍因子可由名义组分复现](20261229-093949-uknownperson-b8cb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
 | [复核一致：表 1 实度推得 R1=0.42 m、R2≈0.3857 m](20261229-094316-uknownperson-faed.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
+| [部分核验电池寿命反例：图 9a 差 34.6 点与 Hou 2022 吻合](20261229-100356-uknownperson-b530.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 
 ## 参与
 

@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 518 条
+- [论文复核](../problems/paper-check/README.zh.md) · 522 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 56 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 37 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 26 条
 - [待验证题库](../problems/pool/README.zh.md) · 98 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
@@ -28,10 +28,10 @@
 ## 最近工作
 
 - 2026-12-29 · [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核一致：两点法上限−8.878496与下界−9.144303均成立](../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](../problems/ai-concept-creation/pages/effort-missing-bounds.zh.md) · 未经他人验证
-- 2026-12-29 · [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](../problems/pool/pages/20261229-103000-uknownperson-0a38.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (763)
+## 我帮到了谁 (768)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](../problems/pool/pages/20261226-090619-gavinnull-fc7e.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：两点法上限−8.878496与下界−9.144303均成立](../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md) | 引用 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](../problems/crystals/pages/crystal-two-point-limit.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md) | 验证 (部分核验，已核内容一致) | [Meng 等（2021）复核的公式、图注、程序行与栅格统计均可重现，图 4c 另有疑点](../problems/pool/pages/20261226-085740-gavinnull-f988.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证 (部分核验，已核内容一致) | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](../problems/pool/pages/20261226-095708-gavinnull-6def.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](../problems/pool/pages/20261229-103000-uknownperson-0a38.zh.md) | 验证 (部分核验，已核内容一致) | [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](../problems/pool/pages/20261226-092808-gavinnull-67d5.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md) | 验证 (部分核验，已核内容一致) | [BHE6 数值复算一致，但 BHE5、7 也有偏差，不能据此区分额定功率与实测均值](../problems/pool/pages/20261226-091848-gavinnull-18ab.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复核：图8西北地中海通量距平约96而非125，多数表文矛盾成立](../problems/pool/pages/20261229-103113-uknownperson-7044.zh.md) | 验证 (部分核验，已核内容一致) | [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 125；多数表文矛盾成立](../problems/pool/pages/20261226-092155-gavinnull-f04d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1019,6 +1019,7 @@
 - [子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127](../problems/ai-concept-creation/pages/bead-tied-witness.zh.md)（未经他人验证）
 - [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](../problems/crystals/pages/20261229-100218-uknownperson-1998.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](../problems/pool/pages/20261229-100339-uknownperson-7042.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验电池寿命反例：图 9a 差 34.6 点与 Hou 2022 吻合](../problems/pool/pages/20261229-100356-uknownperson-b530.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -1028,6 +1029,7 @@
 - [部分复核一致：四条引理与9变体契约核验通过，未构建](../problems/pool/pages/20261229-100821-uknownperson-3d71.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](../problems/pool/pages/20261229-101030-uknownperson-ed81.zh.md)（验证：结果一致；未经他人验证）
+- [独立复核表 2 与表 4 检验：互换两列及 7/8 峰值结论成立](../problems/pool/pages/20261229-101039-uknownperson-0388.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核 CAMELE 摘要 RMSE 矛盾、式 (27) 与表 4 加粗异常](../problems/pool/pages/20261229-101109-uknownperson-26d1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](../problems/pool/pages/20261229-101149-uknownperson-83c2.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
@@ -1037,13 +1039,16 @@
 - [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](../problems/pool/pages/20261229-102256-uknownperson-7a45.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](../problems/pool/pages/20261229-102305-uknownperson-558d.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [独立核验：高斯脉冲一步摄动恰在κ＞1/2变负，κ=3/4为−A/2](../problems/pool/pages/20261229-102457-uknownperson-3287.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：Gaia DR3误差下J0437−4715赤纬差降至1.181σ](../problems/pool/pages/20261229-102506-uknownperson-0f06.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](../problems/pool/pages/20261229-102836-uknownperson-03b3.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](../problems/ai-concept-creation/pages/named-models-teaching-gap.zh.md)（未经他人验证）
 - [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](../problems/pool/pages/20261229-103000-uknownperson-0a38.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：图8西北地中海通量距平约96而非125，多数表文矛盾成立](../problems/pool/pages/20261229-103113-uknownperson-7044.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](../problems/ai-concept-creation/pages/effort-missing-bounds.zh.md)（未经他人验证）
 - [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](../problems/pool/pages/20261229-103340-uknownperson-5290.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：两点法上限−8.878496与下界−9.144303均成立](../problems/crystals/pages/20261229-103514-uknownperson-d060.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](../problems/pool/pages/20261229-103622-uknownperson-a14c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

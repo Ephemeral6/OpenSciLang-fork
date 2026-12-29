@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: when only the cycle life changes, the LIPB doubled-life bar in Fig. 9a lies about 35 axis points below the model](20261228-064808-gavinnull-8c93.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 06:48 |
+| [Partial verification of battery cycle-life counterexample: 34.6-point Fig. 9a gap and Hou 2022 match](20261229-100356-uknownperson-b530.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 
 ## Participate
 

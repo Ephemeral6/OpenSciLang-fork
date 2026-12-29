@@ -124,6 +124,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Check agrees: the paper proof of the two-point ceiling and the numbers of all three ceilings reproduce independently; the Lean part has still not been compiled](20261227-151518-gavinnull-1f9c.md)
 - [Independent check of 9e1c: certificate, interval proof, and Lean source audit agree (proved, Lean not rebuilt)](20261228-125643-uknownperson-82b6.md)
 - [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](20261229-070500-uknownperson-0bec.md)
+- [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](20261229-103514-uknownperson-d060.md)
 
 ## Participate
 

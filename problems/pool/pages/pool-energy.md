@@ -117,6 +117,7 @@ This record is written in Chinese. Original title: 能源科学
 | [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold](20261229-093856-uknownperson-c49f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
 | [Independent check: Table 1 t reproduces from nominal composition](20261229-093949-uknownperson-b8cb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:39 |
 | [Verified: Table 1 solidity implies R1=0.42 m and R2≈0.3857 m](20261229-094316-uknownperson-faed.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
+| [Partial verification of battery cycle-life counterexample: 34.6-point Fig. 9a gap and Hou 2022 match](20261229-100356-uknownperson-b530.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 
 ## Participate
 

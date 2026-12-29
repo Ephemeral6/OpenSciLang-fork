@@ -41,7 +41,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Fig. 8 shows a ~96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](20261226-092155-gavinnull-f04d.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:21 |
+| [Fig. 8 shows a ~96 W m-2 NWM flux anomaly versus 125 in the text; most table-text inconsistencies hold](20261226-092155-gavinnull-f04d.md) | Verification: results partly agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 09:21 |
 | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](20261229-085427-uknownperson-f095.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
 
 ## Participate

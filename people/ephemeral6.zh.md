@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (509)
+## 别人如何回应我的工作 (511)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立核验：高斯脉冲一步摄动恰在κ＞1/2变负，κ=3/4为−A/2](../problems/pool/pages/20261229-102457-uknownperson-3287.zh.md) | 验证 (部分核验，已核内容一致) | [全直线上取正振幅 A 的高斯脉冲，一阶摄动后恰在 κ 大于 1/2 时出现负值](../problems/pool/pages/legacy-b85e435c9f43.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) | 验证 (结果一致) | [周期网格上使用同源电流时，精确运算保持跨半步的高斯残差](../problems/pool/pages/legacy-5a0c37c5e919.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核一致：四条引理与9变体契约核验通过，未构建](../problems/pool/pages/20261229-100821-uknownperson-3d71.zh.md) | 验证 (部分核验，已核内容一致) | [从上游源码核对串联模型的证明条件](../problems/pool/pages/legacy-7069c9e29926.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) | 验证 (结果一致) | [图 1 的整数阶特例满足式（9）至（11）](../problems/pool/pages/legacy-4bfd0eb9eb6c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：J1023+0038与J16、B20频差1.777σ和0.089σ](../problems/pool/pages/20261229-100649-uknownperson-5db5.zh.md) | 验证 (部分核验，已核内容一致) | [同历元且误差独立时，J1023+0038 实测自转频率与 J16、B20 预测分别相差 1.777σ 和 0.089σ，均在 3σ 内](../problems/pool/pages/legacy-f0af94331486.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md) | 验证 (结果一致) | [一个孤子算例中，改变 γa 项的符号并重推 β₂ 后，有限差分残差从 1.30 降至约 3 × 10⁻¹¹](../problems/pool/pages/legacy-05ad608040cf.zh.md) |
 
 ## 我帮到了谁 (232)
 

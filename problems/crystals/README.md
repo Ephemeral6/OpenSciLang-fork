@@ -107,16 +107,16 @@ graph LR
   e6["Machine-checked in Lean 4: for every positive-definite H on ℝ³ no co…<br/>Follow-up records: 2"]
   e7["The two-point LP method cannot give a lower bound above −9.124145 pr…<br/>Follow-up records: 2"]
   e8["Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136…<br/>Follow-up records: 2"]
-  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 61"]
+  e9["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 62"]
   e10["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 23"]
   e11["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 15"]
   e12["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 21"]
   e13["Which results on this conjecture can be formally proved?<br/>Follow-up records: 6"]
   e14["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 24"]
   e15["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 19"]
-  e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 32"]
+  e16["What is the best lower bound that linear programming can give?<br/>Follow-up records: 33"]
   e17["The two-point LP method is limited to between −9.1443 and −8.8475 and…<br/>Follow-up records: 8"]
-  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 139"]
+  e18["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 140"]
   e19["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 4"]
   e20["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 7"]
   e21["The standard two-parameter HCP family has a unique optimal axial rati…<br/>Follow-up records: 3"]
@@ -162,7 +162,7 @@ The following results are cited by other records and still need complete verific
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 57)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 36)
-- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 28)
+- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 29)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 27)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 22)
 
@@ -185,6 +185,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](pages/20261229-103514-uknownperson-d060.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 | [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](pages/20261229-100218-uknownperson-1998.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:02 |
 | [Nine-direction partial check verified: examples and lemmas hold, 10-point exclusion unproved](pages/20261229-100106-uknownperson-d012.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:01 |
 | [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](pages/20261229-095312-uknownperson-bc0a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:53 |
@@ -204,7 +205,6 @@ The following results are cited by other records and still need complete verific
 | [Verification holds: finite-period inversions and all 15 ratio-scan rows match (numerical check)](pages/20261229-070953-uknownperson-e21a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 | [Static Audit of 12 Lean Files and Recomputation of Dual-Certificate Rescaling](pages/20261229-070845-uknownperson-15e7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:08 |
 | [Independent check of shell-count lower-bound ceilings and parameter conversions (holds, partial)](pages/20261229-070500-uknownperson-0bec.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:05 |
-| [Independent Check Confirms 9R Below FCC in 3-Atom Cells and Search Stats](pages/20261229-070317-uknownperson-d181.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 
 ## Participate
 

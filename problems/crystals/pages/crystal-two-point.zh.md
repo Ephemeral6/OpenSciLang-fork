@@ -35,6 +35,7 @@
 | [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](crystal-two-point-limit.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 06:59 |
 | [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](crystal-dual-rescale.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-26 07:37 |
 | [独立复核：两点法上限 −8.878496 与下界 −9.144303 均成立（已证明）](20261226-100502-gavinnull-4590.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
+| [复核一致：两点法上限−8.878496与下界−9.144303均成立](20261229-103514-uknownperson-d060.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 
 ## 参与
 

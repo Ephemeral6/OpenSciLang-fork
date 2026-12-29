@@ -42,7 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The May NDVI columns in Table 2 are incompatible with the pooled correlations in Table 4](cross-2-ndvi-dates.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 | 12-25 12:59 |
-| [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](20261226-061604-gavinnull-06b6.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
+| [Table 2 as printed is incompatible with Table 4 and a 31 May / 6 Jul column swap fits best, but only 7 of 8 winter-cereal locations then peak on 31 May](20261226-061604-gavinnull-06b6.md) | Verification: results partly agree; verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 06:16 |
 
 ## Participate
 

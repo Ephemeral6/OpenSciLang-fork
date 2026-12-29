@@ -124,6 +124,7 @@
 | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](20261229-100742-uknownperson-47b7.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](20261229-101100-uknownperson-c996.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
 | [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](20261229-101345-uknownperson-1739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
+| [独立核验：高斯脉冲一步摄动恰在κ＞1/2变负，κ=3/4为−A/2](20261229-102457-uknownperson-3287.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:24 |
 | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](20261229-103311-uknownperson-1a1a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [复核一致：BLDFM 三次项反号且贡献图 3 误差 99% 以上](20261229-103622-uknownperson-a14c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:36 |
 
