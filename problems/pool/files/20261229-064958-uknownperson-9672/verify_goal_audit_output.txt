@@ -1,0 +1,20 @@
+﻿== 1. Bit-Width Headroom & B0 Witness ==
+  series max   = 510 <= 65535 (u16)
+  voltage max  = 16711425 <= 4294967295 (u32, 24 bits)
+  circuit max  = 130050 <= 4294967295 (u32)
+  B0 witness (i=2, r1=3, r2=4): spec=14 V, mutant=12 V
+
+== 2. Exhaustive 256^2 Check of M3 (series: r1*r2 vs r1+r2) ==
+  pairs=65536, fail=65534, first=(0, 1), matches=[(0, 0), (2, 2)]
+
+== 3. Exact 256^3 Counts (Closed-Form + O(256^2) Cross-Check) ==
+  M1 (i*(r1+r1)): fail=16646400/16777216, first=(1, 0, 1)
+  M2 (i*r1 + r2): fail=16646400/16777216, first=(0, 0, 1)
+  M4 (i+(r1+r2)): fail=16777212/16777216, first=(0, 0, 1)
+  M5 (v<=130049): fail=1/16777216, first=(255, 255, 255)
+  E1 (i*(r2+r1)): fail=0 (algebraic identity on all N)
+  E2 (i*r1+i*r2): fail=0 (algebraic identity on all N)
+  64^3 brute-force positive control: ALL formulas match exactly.
+
+== 4. u8/u16/u32 Machine Arithmetic == N Value on All 256^3 Inputs ==
+  mismatch_256^3 = 0 (no u16 or u32 wrap occurs on any u8 triple)
