@@ -103,6 +103,7 @@ The literature descriptions draw on the public abstracts. The first two papers u
 - Upper-bound inversion under false positives and missed detections · [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md)
 - Exact MDL crossover sample count between abstraction and flat memorization · [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md)
 - Lossless compression savings of a surface macro dictionary · [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md)
+- Exact null expectation drift of a naive e-value under baseline underestimation · [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md)
 
 ## Progress
 
@@ -110,7 +111,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 6"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 7"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -124,11 +125,13 @@ graph LR
 | [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](pages/approximate-gating-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
+| [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](pages/miscalibrated-baseline-martingale.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:47 |
 | [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](pages/approximate-gating-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:41 |
 | [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |

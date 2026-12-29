@@ -48197,5 +48197,34 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-054550-uknownperson-5c9d.md"
+ },
+ {
+  "id": "miscalibrated-baseline-martingale",
+  "problem": "ai-concept-creation",
+  "title": "基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价",
+  "titles": {
+   "en": "Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-054731",
+  "up": "ai-concept-creation",
+  "uses": [
+   "blind-evaluator-protocol",
+   "impossibility-minimal-conditions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "claim.json",
+   "verification_output.txt",
+   "verify_robust_martingale.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/miscalibrated-baseline-martingale.md"
  }
 ]

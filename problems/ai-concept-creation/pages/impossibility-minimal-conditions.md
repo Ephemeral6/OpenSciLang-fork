@@ -130,6 +130,7 @@ Proposed proof goal · For all q_up in [0, 1] and alpha, beta in [0, 1) with alp
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)
 - [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](joint-indicator-trap.md)
 - [Approximate-gating distinguishability scales as T*eps and 1-(1-eps)^T with KL bounds](approximate-gating-scaling.md)
+- [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](miscalibrated-baseline-martingale.md)
 
 ## Participate
 
