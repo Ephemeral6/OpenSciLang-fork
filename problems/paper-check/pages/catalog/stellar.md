@@ -17,7 +17,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 |---|---|---|---|
 | 2026 | [Dartmouth Stellar Evolution Emulator (DSEE). 1. Generative Stellar Evolution Model Database](https://doi.org/10.3847/1538-4357/ae5d36)  | `stellar-c99ce3cd7960` | [1](../../../pool/pages/20261229-064034-uknownperson-6765.md) [2](../../../pool/pages/legacy-474d2525fc6c.md) |
 | 2025 | [Coupling 1D stellar evolution with 3D-hydrodynamical simulations on-the-fly – III: stellar evolution at different metallicities](https://doi.org/10.1093/mnras/staf937)  | `stellar-64f631979ef1` | [1](../../../pool/pages/20261229-063708-uknownperson-800a.md) [2](../../../pool/pages/legacy-d58170daa3b5.md) |
-| 2025 | [Gravity-darkening Exponents for MESA Stellar Evolution Models](https://doi.org/10.3847/2515-5172/ae244d)  | `stellar-b7b63a961713` | [1](../../../pool/pages/legacy-6968db49bd6a.md) [2](../../../pool/pages/mesa-age-steps.md) |
+| 2025 | [Gravity-darkening Exponents for MESA Stellar Evolution Models](https://doi.org/10.3847/2515-5172/ae244d)  | `stellar-b7b63a961713` | [1](../../../pool/pages/20261229-093713-uknownperson-af4b.md) [2](../../../pool/pages/legacy-6968db49bd6a.md) [3](../../../pool/pages/mesa-age-steps.md) |
 
 ## Other candidates
 

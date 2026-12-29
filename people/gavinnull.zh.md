@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (408)
+## 别人如何回应我的工作 (409)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md) | 验证 (部分核验，已核内容一致) | [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) | 引用 | [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) | 引用 | [平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) | 验证 (部分核验，已核内容一致) | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md) | 验证 (部分核验，已核内容一致) | [由孔隙率和干态颗粒导热率复核图 8 的砂样模型](../problems/pool/pages/legacy-1a3be4525251.zh.md) |
 
 ## 我帮到了谁 (527)
 

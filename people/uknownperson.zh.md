@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 470 条
+- [论文复核](../problems/paper-check/README.zh.md) · 473 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
 - [待验证题库](../problems/pool/README.zh.md) · 95 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 33 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核：LIG综述与ref49前提成立，APL全文403](../problems/pool/pages/20261229-093418-uknownperson-8c10.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核相符：四组光伏参数两组自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261229-093259-uknownperson-7055.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](../problems/pool/pages/20261229-093229-uknownperson-96f9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (710)
+## 我帮到了谁 (713)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md) | 验证 (部分核验，已核内容一致) | [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证 (部分核验，已核内容一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md) | 验证 (部分核验，已核内容一致) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md) | 验证 (部分核验，已核内容一致) | [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](../problems/pool/pages/legacy-e5676b67a67b.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md) | 验证 (部分核验，已核内容一致) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](../problems/pool/pages/legacy-23dd8e0ca17d.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [部分复核：LIG综述与ref49前提成立，APL全文403](../problems/pool/pages/20261229-093418-uknownperson-8c10.zh.md) | 验证 (部分核验，已核内容一致) | [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../problems/pool/pages/legacy-b42e1175eb23.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [部分复核相符：四组光伏参数两组自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261229-093259-uknownperson-7055.zh.md) | 验证 (部分核验，已核内容一致) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](../problems/pool/pages/20261229-093229-uknownperson-96f9.zh.md) | 验证 (部分核验，已核内容一致) | [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](../problems/pool/pages/legacy-d063c0b564b2.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -980,3 +980,6 @@
 - [部分复核：LIG综述与ref49前提成立，APL全文403](../problems/pool/pages/20261229-093418-uknownperson-8c10.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

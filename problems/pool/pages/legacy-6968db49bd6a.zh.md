@@ -42,6 +42,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [1.5 M☉ 轨迹的两行印出同一年龄，β 相差 0.002864](mesa-age-steps.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:51 |
+| [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](20261229-093713-uknownperson-af4b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
 
 ## 参与
 

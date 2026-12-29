@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (487)
+## 别人如何回应我的工作 (489)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证 (部分核验，已核内容一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md) | 验证 (部分核验，已核内容一致) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md) | 验证 (部分核验，已核内容一致) | [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](../problems/pool/pages/legacy-e5676b67a67b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md) | 验证 (部分核验，已核内容一致) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](../problems/pool/pages/legacy-23dd8e0ca17d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核：LIG综述与ref49前提成立，APL全文403](../problems/pool/pages/20261229-093418-uknownperson-8c10.zh.md) | 验证 (部分核验，已核内容一致) | [两篇石墨烯综述缺乏可对齐的层数与归一化信息](../problems/pool/pages/legacy-b42e1175eb23.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分复核相符：四组光伏参数两组自洽，［47］、［32］ 不自洽](../problems/pool/pages/20261229-093259-uknownperson-7055.zh.md) | 验证 (部分核验，已核内容一致) | [光伏对照论文四组效率中两组与假定辐照度下的复算相符](../problems/pool/pages/legacy-61ac00803816.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：纯 BGK 碰撞后通量达标当且仅当 τ=1 或碰撞前已达标](../problems/pool/pages/20261229-093229-uknownperson-96f9.zh.md) | 验证 (部分核验，已核内容一致) | [用各分量当前零阶矩和目标通量构造平衡态时，纯 BGK 碰撞后通量达标的充要条件是 τ = 1 或碰撞前已达标](../problems/pool/pages/legacy-d063c0b564b2.zh.md) |
 
 ## 我帮到了谁 (232)
 

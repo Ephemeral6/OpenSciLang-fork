@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](../../problems/pool/pages/20261229-093440-uknownperson-b867.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](../../problems/pool/pages/20261229-093431-uknownperson-14df.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](../../problems/pool/pages/20261229-093713-uknownperson-af4b.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of Moomkesh (2026) Table 2 delay reductions and NCC metric](../../problems/pool/pages/20261229-093629-uknownperson-bfe2.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

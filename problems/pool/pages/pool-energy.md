@@ -113,6 +113,7 @@ This record is written in Chinese. Original title: 能源科学
 | [Verified 25/30 power-factor rows within 2.2%, but Eq. (2) transcription differs from source](20261229-091047-uknownperson-ddb6.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synthetic Examples Match](20261229-092959-uknownperson-1498.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; [47] and [32] Are Not](20261229-093259-uknownperson-7055.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
+| [Independent check of Moomkesh (2026) Table 2 delay reductions and NCC metric](20261229-093629-uknownperson-bfe2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 
 ## Participate
 

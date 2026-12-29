@@ -57083,5 +57083,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-093440-uknownperson-b867.md"
+ },
+ {
+  "id": "20261229-093626-uknownperson-6061",
+  "problem": "pool",
+  "title": "部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致",
+  "titles": {
+   "en": "Partially Confirmed: Preprints Include Constant c; Dimensionless Contract and Integrals Match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-093626",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-babadd8a25fd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_babadd8a25fd.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093626-uknownperson-6061.md"
+ },
+ {
+  "id": "20261229-093629-uknownperson-bfe2",
+  "problem": "pool",
+  "title": "独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量",
+  "titles": {
+   "en": "Independent check of Moomkesh (2026) Table 2 delay reductions and NCC metric"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093629",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-5c50814b3e31",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_5c50814b3e31.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093629-uknownperson-bfe2.md"
+ },
+ {
+  "id": "20261229-093713-uknownperson-af4b",
+  "problem": "pool",
+  "title": "独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行",
+  "titles": {
+   "en": "Independent check: duplicate reversed-age row in 1.5 Msun Table 1"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093713",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-6968db49bd6a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_mrt.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093713-uknownperson-af4b.md"
  }
 ]

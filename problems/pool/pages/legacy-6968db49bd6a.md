@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Two rows on the 1.5 M☉ track have the same printed age but differ in β by 0.002864](mesa-age-steps.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 17:51 |
+| [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](20261229-093713-uknownperson-af4b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
 
 ## Participate
 

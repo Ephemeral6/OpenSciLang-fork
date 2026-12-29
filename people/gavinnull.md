@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (408)
+## How others responded to my work (409)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](../problems/pool/pages/20261229-093713-uknownperson-af4b.md) | verification (partial check, checked items agree) | [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in…](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) | citation | [Public near-wall snapshots: a single instant deviates from the long-time variance by abou…](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) |
 | [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | citation | [Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N5…](../problems/kelvin-foam/pages/kelvin-curved-tcp.md) |
 | [UknownPerson](uknownperson.md) | [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved …](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) | citation | [Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417…; flat σ, Z, C15 and…](../problems/kelvin-foam/pages/kelvin-flat-tcp.md) |
 | [UknownPerson](uknownperson.md) | [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, su…](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.md) | verification (partial check, checked items agree) | [Three papers infer different density quantities; in a toy two-layer average the sign flip…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor an…](../problems/pool/pages/20261229-085228-uknownperson-f128.md) | verification (partial check, checked items agree) | [Checking the sand sample model in Figure 8 against porosity and dry grain thermal conduct…](../problems/pool/pages/legacy-1a3be4525251.md) |
 
 ## How I helped others (527)
 
