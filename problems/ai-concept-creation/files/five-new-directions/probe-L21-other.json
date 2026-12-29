@@ -1,0 +1,53 @@
+{
+ "controls": {
+  "one_gain": true,
+  "no_gain": true,
+  "full_rank": true,
+  "gain_and_loss_equal_rank": true,
+  "plateau_rejected": true,
+  "training_only_rejected": true
+ },
+ "tag": "L21",
+ "second_method": 1,
+ "step": 0.0001,
+ "gain": {
+  "null": 56,
+  "active": 0,
+  "tie": true,
+  "smallest_visible": 0.04121763006251058,
+  "largest_ignored": 2.3417564306482984e-11,
+  "active_values": [],
+  "largest_remainder": 7.167824549072361e-11,
+  "sensitivity": {
+   "1e-07": [
+    56,
+    0
+   ],
+   "1e-05": [
+    56,
+    0
+   ]
+  },
+  "passes": false
+ },
+ "loss": {
+  "null": 56,
+  "active": 0,
+  "tie": true,
+  "smallest_visible": 0.041217630062105846,
+  "largest_ignored": 1.9576238873891956e-11,
+  "active_values": [],
+  "largest_remainder": 6.876142954233859e-11,
+  "sensitivity": {
+   "1e-07": [
+    56,
+    0
+   ],
+   "1e-05": [
+    56,
+    0
+   ]
+  },
+  "passes": false
+ }
+}
