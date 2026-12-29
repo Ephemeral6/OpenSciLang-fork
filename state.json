@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16574,7 +16574,7 @@
    "scan.txt",
    "verify_dual.py"
   ],
-  "leaning": 30,
+  "leaning": 31,
   "path": "problems/crystals/entries/crystal-two-point-limit.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17976,7 +17976,7 @@
    "check.py",
    "output.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/20261226-100203-gavinnull-5509.md"
  },
  {
@@ -18685,7 +18685,7 @@
    "output.txt",
    "ten.cpp"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/20261226-112017-gavinnull-d223.md"
  },
  {
@@ -19614,7 +19614,7 @@
    "wc_hquad.py",
    "wc_verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-124457-gavinnull-fbb2.md"
  },
  {
@@ -19812,7 +19812,7 @@
    "output.txt",
    "verify_r6.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  },
  {
@@ -22587,7 +22587,7 @@
    "verify_dual.py",
    "witness.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-151906-gavinnull-0b4d.md"
  },
  {
@@ -30340,7 +30340,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261227-031208-gavinnull-13c8.md"
  },
  {
@@ -30766,7 +30766,7 @@
    "mindist.py",
    "output.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261227-035722-gavinnull-7632.md"
  },
  {
@@ -34595,7 +34595,7 @@
    "lpcheck.py",
    "output.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261228-014828-gavinnull-785e.md"
  },
  {
@@ -41383,7 +41383,7 @@
    "w-0.7675-4.json",
    "witness.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261228-125222-gavinnull-d058.md"
  },
  {
@@ -42762,7 +42762,7 @@
    "phi_scan.py",
    "wc_slack.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261228-134459-gavinnull-e3ce.md"
  },
  {
@@ -55370,7 +55370,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 18,
   "files": [
    "construct.py",
@@ -61032,5 +61032,36 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/unasked-covariance.md"
+ },
+ {
+  "id": "lj-local-packing-audit",
+  "problem": "crystals",
+  "title": "独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）",
+  "titles": {
+   "en": "Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-165925",
+  "up": "crystal-bound",
+  "uses": [
+   "20261227-031208-gavinnull-13c8",
+   "lj-r36-fft-check",
+   "20261228-134459-gavinnull-e3ce"
+  ],
+  "about": "20261229-084732-gavinnull-fae4",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 16,
+  "files": [
+   "audit.py",
+   "audit.txt",
+   "claim.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-local-packing-audit.md"
  }
 ]

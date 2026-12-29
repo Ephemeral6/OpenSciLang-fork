@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-29 · [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../../problems/crystals/pages/lj-local-packing-audit.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](../../problems/qbo-disruptions/pages/qbo-bufr-thinning.zh.md) · 未经他人验证
-- 2026-12-29 · [在 70 种语言中，换一名测试者比换一名训练者更常失去两项颜色预测的共同改善](../../problems/color-categories/pages/color-panel-overlap.zh.md) · 未经他人验证
 - 2026-12-29 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
 - 2026-12-29 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

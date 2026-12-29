@@ -7,10 +7,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 62 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 47 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 3 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 28 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 61 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 100 records
 - [Paper checks](../problems/paper-check/README.md) · 539 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 28 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)](../problems/crystals/pages/lj-local-packing-audit.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [An agent proposed a distinction that even the evaluator's added test missed](../problems/ai-concept-creation/pages/unasked-covariance.md) · not verified by others
 - 2026-12-29 · [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](../problems/ai-concept-creation/pages/collective-answer-loss.md) · not verified by others
 - 2026-12-29 · [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](../problems/qbo-disruptions/pages/qbo-bufr-thinning.md) · not verified by others
 - 2026-12-29 · [A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized](../problems/ai-concept-creation/pages/principle-before-lesson.md) · not verified by others
-- 2026-12-29 · [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](../problems/color-categories/pages/color-panel-overlap.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | follow-up | [How far can the lower bound be raised above −9.1773?](../problems/crystals/pages/crystal-bound.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 
-## How I helped others (799)
+## How I helped others (802)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | verification (partial check, checked items agree) | [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method abo…](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) |
+| [GavinNull](gavinnull.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
+| [GavinNull](gavinnull.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | citation | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) |
 | [Ephemeral6](ephemeral6.md) | [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and…](../problems/pool/pages/20261229-111512-uknownperson-876f.md) | verification (partial check, checked items agree) | [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) |
 | [GavinNull](gavinnull.md) | [Independent check of Fig. 5 readings and four-model balances reproduces conclusions](../problems/pool/pages/20261229-110732-uknownperson-3330.md) | verification (results agree) | [Verification of the revised CO2-reduction branching benchmark: Fig. 5 readings, exact bal…](../problems/pool/pages/20261226-062104-gavinnull-7dc4.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../problems/pool/pages/20261229-110730-uknownperson-097d.md) | verification (partial check, checked items agree) | [Setting b₀ = 4m and a＿T = ma＿K makes the truncated Teo and Kerr deflection formulas coinc…](../problems/pool/pages/legacy-41667c019caa.md) |
-| [GavinNull](gavinnull.md) | [Independent Check: Teo–Kerr Truncated Deflection Coincidence](../problems/pool/pages/20261229-110730-uknownperson-097d.md) | citation | [Check holds: the Teo and Kerr first-order formulas coincide, and the second-order coeffic…](../problems/pool/pages/20261228-091525-gavinnull-41e0.md) |
-| [GavinNull](gavinnull.md) | [Partial check holds: HCC text, C2b bias, and PSMSL rates agree](../problems/pool/pages/20261229-110604-uknownperson-e502.md) | verification (partial check, checked items agree) | [Treu et al. (2024) HCC audit: the MDT unit error, parameter rescaling and archived number…](../problems/pool/pages/20261226-072813-gavinnull-9f3b.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1104,3 +1104,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](../problems/qbo-disruptions/pages/qbo-bufr-thinning.md) (not verified by others)
 - [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](../problems/ai-concept-creation/pages/collective-answer-loss.md) (not verified by others)
 - [An agent proposed a distinction that even the evaluator's added test missed](../problems/ai-concept-creation/pages/unasked-covariance.md) (not verified by others)
+- [Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)](../problems/crystals/pages/lj-local-packing-audit.md) (Verification: partial check, checked items agree; not verified by others)

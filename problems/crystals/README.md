@@ -87,6 +87,7 @@ Papers keep their own licenses. Link to them and quote only what is needed.
 - Central energy share after adding neighbours on a single shell · [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md)
 - Certifying minimum spacing and the central half-sum from interval endpoints · [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](pages/20261226-124538-uknownperson-4080.md)
 - Capped loss bound for the squared HCP layer spacing ratio · [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md)
+- Squared distance with the larger lower endpoint fixed · [Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)](pages/lj-local-packing-audit.md)
 - Squared chord test for the nine-direction shell bound · [A sharp nine-direction bound in three dimensions for angles in [57.995,62.030] or [95.970,180] degrees (proved)](pages/lj-nine-directions.md)
 - Full containment of an adjacent two-step defect · [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](pages/lj-stacking-threshold.md)
 - Cubic shell mass test · [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md)
@@ -96,12 +97,12 @@ Papers keep their own licenses. Link to them and quote only what is needed.
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 147 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 148 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 146 follow-ups · 5 omitted"]
-  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 66 follow-ups · 2 omitted"]
+  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 147 follow-ups · 5 omitted"]
+  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 67 follow-ups · 3 omitted"]
   e3["3 · What is the best lower bound that linear programming …<br/>in progress · 34 follow-ups · 2 omitted"]
   e4["4 · Can conditions on three atoms give a better lower bou…<br/>in progress · 22 follow-ups · 4 omitted"]
   e5["5 · How low can the energy of one atom and its surroundin…<br/>in progress · 24 follow-ups · 7 omitted"]
@@ -295,7 +296,7 @@ The following results are cited by other records and still need complete verific
 
 - [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 57)
 - [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 36)
-- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 30)
+- [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 31)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 27)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 22)
 
@@ -318,6 +319,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)](pages/lj-local-packing-audit.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:59 |
 | [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](pages/20261229-112542-uknownperson-2c92.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 11:25 |
 | [Partial check: -9.115582910 certificate and lemmas hold; search not rerun](pages/20261229-105757-uknownperson-525b.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:57 |
 | [Verified: two-point ceiling -8.941643688036 holds (proved via interval arithmetic)](pages/20261229-105312-uknownperson-2a19.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:53 |
@@ -333,11 +335,10 @@ The following results are cited by other records and still need complete verific
 | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](pages/20261229-085205-uknownperson-ef0e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full boxes not rerun](pages/20261229-085033-uknownperson-0e97.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Independent integer verification of all five 2D LJ certificates: lower bound −3.382174327477 holds](pages/20261229-084828-uknownperson-20f1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
-| [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method above −9.124146 (proved)](pages/20261229-084732-gavinnull-fae4.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 08:47 |
+| [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method above −9.124146 (proved)](pages/20261229-084732-gavinnull-fae4.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-29 08:47 |
 | [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](pages/20261229-083813-gavinnull-954a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 08:38 |
 | [Verification holds: 44-sublattice quadratic forms, rational bounds, and 12,000 rows match](pages/20261229-072504-uknownperson-4471.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:25 |
 | [Verification holds: 5/6-atom references, 18,300 run records, and 13 stackings match](pages/20261229-072038-uknownperson-d712.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
-| [Independent static and exact-arithmetic check of Lean 4 lower-bound package (holds, uncompiled)](pages/20261229-071729-uknownperson-6f41.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:17 |
 
 ## Participate
 
