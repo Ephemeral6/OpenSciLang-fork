@@ -1,0 +1,23 @@
+random sample of 20000 points (seed 11):
+  min A*Delta = 1.882487e-05;  min A*Delta - floor = 1.802746e-05;  min ratio A*Delta/floor = 7.5013
+
+multistart L-BFGS-B, objective A*Delta, 200 starts; best 3:
+  obj=0.000000e+00  A*Delta=0.000000e+00  floor=0.000000e+00  a=0.8550 b=0.8550 c=0.8550 p=(0.0000,0.0000) q=(0.0000,0.0000) h=0.9000 h'=0.9000
+  obj=0.000000e+00  A*Delta=0.000000e+00  floor=0.000000e+00  a=0.8550 b=0.8550 c=0.8550 p=(1.0000,0.0000) q=(1.0000,0.0000) h=0.9000 h'=0.9000
+  obj=0.000000e+00  A*Delta=0.000000e+00  floor=0.000000e+00  a=0.8550 b=0.8550 c=0.8550 p=(0.0000,1.0000) q=(0.0000,1.0000) h=0.9000 h'=0.9000
+
+multistart L-BFGS-B, objective A*Delta - floor, 200 starts; best 3:
+  obj=0.000000e+00  A*Delta=0.000000e+00  floor=0.000000e+00  a=0.8550 b=0.8550 c=0.8550 p=(0.0000,0.0000) q=(0.0000,0.0000) h=0.9000 h'=0.9000
+  obj=0.000000e+00  A*Delta=0.000000e+00  floor=0.000000e+00  a=0.8550 b=0.8550 c=0.8550 p=(1.0000,0.0000) q=(1.0000,0.0000) h=0.9000 h'=0.9000
+  obj=4.414977e-16  A*Delta=4.506665e-16  floor=9.168784e-18  a=1.0120 b=1.0206 c=1.9229 p=(0.0000,1.0000) q=(0.0000,1.0000) h=0.9000 h'=0.9000
+
+multistart L-BFGS-B, objective A*Delta / floor, 200 starts; best 3:
+  obj=6.763887e+00  A*Delta=6.769626e-09  floor=1.000848e-09  a=0.8550 b=0.8550 c=0.8550 p=(0.5995,0.0000) q=(0.4005,0.0000) h=0.9000 h'=0.8999
+  obj=6.763891e+00  A*Delta=6.805025e-09  floor=1.006081e-09  a=0.8550 b=0.8550 c=0.8550 p=(0.6210,0.4898) q=(0.3790,0.5102) h=0.8999 h'=0.9000
+  obj=6.763894e+00  A*Delta=6.771702e-09  floor=1.001154e-09  a=0.8550 b=0.8550 c=0.8553 p=(0.0000,0.4542) q=(0.0000,0.5458) h=0.9000 h'=0.8999
+
+separate constants:
+  D = 0: min of A*Delta / S over 4000 samples = 0.9432  (claimed coefficient 0.04)
+  S = 0: min of A*Delta / D^2 over 4000 samples = 4.8081  (claimed coefficient 0.69)
+
+elapsed 187 s

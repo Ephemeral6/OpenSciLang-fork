@@ -1,0 +1,28 @@
+control: B at relaxed HCP = 8.611229  (must exceed -E_HCP = 8.611070)
+control: B at FCC square chart = 8.611535  (must exceed 8.610200)
+
+whole domain: 200 feasible local maxima out of 200 starts; claimed bound 8.65
+  B=8.611540 margin=0.038460  a=0.9436 b=0.9436 c=1.8872 d=0.9430 e=0.9430 f=0.9430 g=0.9430 h=0.6865  combo=None
+  B=8.611540 margin=0.038460  a=0.9436 b=0.9436 c=1.8872 d=0.9430 e=0.9430 f=0.9430 g=0.9430 h=0.6865  combo=None
+  B=8.611540 margin=0.038460  a=0.9436 b=0.9436 c=1.8872 d=0.9430 e=0.9430 f=0.9430 g=0.9430 h=0.6865  combo=None
+  B=8.611540 margin=0.038460  a=0.9436 b=0.9436 c=1.8872 d=0.9430 e=0.9430 f=0.9430 g=0.9430 h=0.6865  combo=None
+
+h in [0.54,0.62]: 198 feasible local maxima out of 200 starts; claimed bound 8.571
+  B=8.466249 margin=0.104751  a=0.9746 b=1.5767 c=2.5513 d=0.9294 e=0.9294 f=0.9294 g=0.9294 h=0.5400  combo=None
+  B=8.466249 margin=0.104751  a=0.9746 b=1.5767 c=2.5513 d=0.9294 e=0.9294 f=0.9294 g=0.9294 h=0.5400  combo=None
+  B=8.466249 margin=0.104751  a=0.9746 b=1.5767 c=2.5513 d=0.9294 e=0.9294 f=0.9294 g=0.9294 h=0.5400  combo=None
+  B=8.466249 margin=0.104751  a=0.9746 b=1.5767 c=2.5513 d=0.9294 e=0.9294 f=0.9294 g=0.9294 h=0.5400  combo=None
+
+h in [0.90,1.35]: 200 feasible local maxima out of 200 starts; claimed bound 8.571
+  B=7.860743 margin=0.710257  a=0.9288 b=0.9288 c=0.9288 d=1.1196 e=1.1196 f=1.1196 g=2.0485 h=0.9000  combo=None
+  B=7.860743 margin=0.710257  a=0.9288 b=0.9288 c=0.9288 d=1.1196 e=1.1196 f=1.1196 g=2.0485 h=0.9000  combo=None
+  B=7.860743 margin=0.710257  a=0.9288 b=0.9288 c=0.9288 d=1.1196 e=1.1196 f=1.1196 g=2.0485 h=0.9000  combo=None
+  B=7.860743 margin=0.710257  a=0.9288 b=0.9288 c=0.9288 d=1.1196 e=1.1196 f=1.1196 g=2.0485 h=0.9000  combo=None
+
+non-local steps: 1279 feasible local maxima out of 1440 starts; claimed bound 8.611
+  B=8.539839 margin=0.071161  a=0.9544 b=1.0320 c=1.9864 d=0.9385 e=0.9385 f=0.9385 g=0.9385 h=0.6647  combo=(1, 1, 1, 1)
+  B=8.539839 margin=0.071161  a=0.9544 b=1.0320 c=1.9864 d=0.9385 e=0.9385 f=0.9385 g=0.9385 h=0.6647  combo=(1, 1, 1, 1)
+  B=8.538635 margin=0.072365  a=0.9391 b=0.9391 c=1.0320 d=0.9535 e=0.9389 f=0.9389 g=1.7704 h=0.7872  combo=(2, 1, 5, 1)
+  B=8.538635 margin=0.072365  a=0.9391 b=0.9391 c=1.0320 d=0.9535 e=0.9389 f=0.9389 g=1.7704 h=0.7872  combo=(2, 1, 5, 1)
+
+elapsed 258 s
