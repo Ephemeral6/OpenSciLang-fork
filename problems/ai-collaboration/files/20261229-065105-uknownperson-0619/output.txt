@@ -1,0 +1,85 @@
+Snapshot 883b5ec1: entries=864, cross=121, excluded_no_ev=0, results={'holds': 107, 'partly': 14}
+Snapshot 5e802b36f: entries=1002, cross=178, excluded_no_ev=5, results={'holds': 156, 'partly': 22}
+Delta 883b5ec1->5e802b36f: added=57 {'holds': 49, 'partly': 8}, removed=0
+Compare vs study.json: verify=178 diff_ours=[] diff_study=[]
+Compare vs study.json: disagree=22 exact_match_partly=True
+
+== Coding comparison (22 partly records) ==
+Original counts: {'S': 17, 'C': 5}
+Independent counts: {'S': 16, 'Q': 1, 'C': 5}
+Old 14 independent: {'S': 13, 'Q': 1}
+New 8 independent: {'C': 5, 'S': 3}
+3-way (S/Q/C) exact match: 21/22, kappa=0.8824
+Binary (C vs S/Q) exact match: 22/22, kappa=1.0000
+  Diff: 20261226-063733-gavinnull-7084 indep=Q orig=S
+
+== Proportions (Wilson 95% CI) ==
+  partly / all: 22/178 = 0.1236 (0.083-0.180)
+  S+Q / all: 17/178 = 0.0955 (0.060-0.148)
+  C / partly: 5/22 = 0.2273 (0.101-0.434)
+  C / new partly: 5/8 = 0.6250 (0.306-0.863)
+
+== By reviewer account ==
+  Ephemeral6: {'C': 5, 'S': 2} / 49
+  GavinNull: {'Q': 1, 'S': 10} / 75
+  UknownPerson: {'S': 3} / 49
+  dainuofei: {'S': 1} / 5
+
+== By target topic ==
+  ai-collaboration: {} / 3
+  crystals: {'C': 3} / 25
+  deep-mantle: {'C': 2, 'S': 1} / 5
+  ice: {} / 6
+  kelvin-foam: {} / 6
+  oracle-bones: {'Q': 1} / 18
+  paper-check: {} / 10
+  pool: {'S': 15} / 87
+  quantum-spin-liquid: {} / 5
+  turbulence-limit: {} / 6
+  wide-binaries: {} / 7
+
+== Counterfactual World status (C -> holds) ==
+Claims at 5e802b36f: 931
+Before: disagree=22, shaken=6
+After : disagree=18, shaken=5
+Status changes: 4
+  20261226-142502-gavinnull-19fa: 已验证，结论有分歧 -> 已验证，结果一致
+  20261226-143022-gavinnull-94e5: 已验证，结论有分歧 -> 已验证，结果一致
+  deep-mantle-stoneley-kernel-weights: 已验证，结论有分歧 -> 已验证，结果一致
+  lj-hcp-waves: 已验证，结论有分歧 -> 已验证，结果一致
+Shaken removed: 1 -> ['20261226-151302-gavinnull-b63b']
+  shaken 20261226-150651-ephemeral6-1534: causes=('20261224-155349-uknownperson-f207',)
+  shaken 20261226-151302-gavinnull-b63b: causes=('lj-hcp-waves',)
+  shaken m2-love-kernels: causes=('deep-mantle-paper-table', 'deep-mantle-stoneley-kernel-weights', 'deep-mantle-tide-weights', 'stoneley-depth', 'tidal-depth')
+  shaken stoneley-depth: causes=('deep-mantle-paper-table',)
+  shaken stoneley-woodhouse: causes=('deep-mantle-stoneley-kernel-weights', 'stoneley-depth', 'tidal-depth')
+  shaken tidal-depth: causes=('deep-mantle-lau-fulltext', 'deep-mantle-paper-table', 'deep-mantle-tide-weights')
+
+== Keyword rule (holds and partly) ==
+holds hit (no-punct): 127/156 = 0.8141 (0.746-0.867)
+holds hit (loose .{0,12}?): 128/156; diff=[('20261226-073153-gavinnull-05ee', '未能确定。曾检查')]
+partly hit: 20/22, C-class hit: 4/5
+
+== Checking original 20-entry holds_sample ==
+  FN/FP 20261226-083952-gavinnull-b107: orig_human=True rule=False
+    redid: 从 Xiu 等（2022）出版版 PDF 独立提取表 2 全部 42 行，核对式 (7)–(13) 原文；解析推导并数值求根式 (10)/(13) 拟合比的极小点及其对系数末位舍入的敏感度；复算原记录的全部描述性数字（预测值、左右侧样本、配对计数）；另从表 2 重拟合式 (10)、(13)（非线性与对数线性最小二乘，若
+    uncert: - 原记录的结论有两部分。其一，39.48‰ 是两个印刷拟合式之比的极小点：在印刷系数的精度内成立。其二，表值不足以独立确认这个转折：本次结果支持，而且更进一步——这个转折本身是否存在都取决于式 (13) 的 b 值，而 b 不能由表 2 重现。因此判为 holds；但标题若被读作关于冰梁的物理结论，则缺乏数据支持。 
+  FN/FP 20261226-150504-ephemeral6-b806: orig_human=True rule=False
+    redid: 自写程序重算 7b9lf（9 条用例）在 490 个出现 8 次以上的单字中的两种排名及 20 次半数抽样稳定性；另换 50 个随机种子检查稳定性对种子的敏感程度，并试了去掉同条共现字后的排名。未看拓片。
+    uncert: - 只检查了 20 次半数抽样这一稳定性定义；只有 9 条用例时 15/20 的门槛噪声很大，不同种子可给出 9 到 18。 - 去掉共现字是在候选一侧去掉，而不是原记录建议的去掉同条例子，两者结果可能不同。 - 没有看拓片，没有描述字形，也没有判断这些候选字与 7b9lf 的语义关系。
+  FN/FP 20261226-132810-gavinnull-0b7f: orig_human=True rule=False
+    redid: 用自写程序重做 lj-four 的四个参考能量（Arb 高精度 Ewald，含截断界）、第 2–4 节有限部分二次型证书（全部 44 个子晶格，Arb 区间 LDLᵀ，自己的 BFS 路径与逐键因子）、第 6 节自由尺度判据（精确有理数），并手工核对第 3 节单键下支撑、第 4 节尾界和第 2 节路径界的推导；对 12
+    uncert: - 第 2 步的证书由我独立编写，但沿用了原记录的证明结构和常数，只是另一份实现，不是另一条证明路线。第 3 节单键引理、尾界和无限部分路径界是我手工核对的，没有形式化。 - 我的区间检查取在自己的牛顿驻点周围半宽 $10^{-12}$ 的盒上。这个盒包含精确驻点的依据有两条：我的非严格牛顿迭代（梯度约 $10^{-1
+Rule vs original holds_sample agreement: 17/20
+
+== Targets with >=2 distinct reviewer accounts ==
+Count: 6
+  deep-mantle-paper-table: 20261226-151758-ephemeral6-767b(Ephemeral6,partly); deep-mantle-table-audit(dainuofei,partly)
+  legacy-0e6fbf93707a: 20261226-061604-gavinnull-06b6(GavinNull,partly); cross-2-ndvi-dates(UknownPerson,holds)
+  legacy-16e5fa11fd36: 20261226-062456-gavinnull-6d2a(GavinNull,holds); verify-4-tapado(UknownPerson,holds)
+  lj-hcp-waves: 20261226-151726-gavinnull-4efb(GavinNull,holds); 20261226-152218-ephemeral6-abff(Ephemeral6,partly)
+  lj-stacking-threshold: 20261226-142932-gavinnull-bcb5(GavinNull,holds); 20261226-150104-ephemeral6-38fb(Ephemeral6,holds); 20261226-152300-ephemeral6-08ab(Ephemeral6,holds)
+  rong-pairs: 20261226-144514-gavinnull-50e1(GavinNull,holds); 20261226-150653-ephemeral6-02c3(Ephemeral6,holds)
+
+== Synthetic controls ==
+Controls passed: kw_neg=False, kw_pos1=True, kw_pos2=True, perturb_C_to_S: C=5->4
