@@ -1,0 +1,892 @@
+{
+ "period": "dev",
+ "n": 2,
+ "stats": {
+  "X1": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1310,
+     "maximum": 853,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 768,
+     "maximum": 443,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 768,
+     "maximum": 443,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9478,
+     "maximum": 4739,
+     "hits": []
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 5199,
+     "maximum": 2652,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1240,
+     "maximum": 853,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 768,
+     "maximum": 443,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 768,
+     "maximum": 443,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9478,
+     "maximum": 4739,
+     "hits": []
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 5333,
+     "maximum": 2672,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   }
+  },
+  "X2": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4453,
+     "maximum": 4220,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 1712,
+     "maximum": 1234,
+     "hits": [
+      7920,
+      7935
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4566,
+     "maximum": 3466,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 5015,
+     "maximum": 4739,
+     "hits": [
+      7935
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 6050,
+     "maximum": 3543,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920,
+     7935
+    ],
+    "free_after_early": [
+     7920,
+     7935
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     7920,
+     7935
+    ],
+    "generic_free": [],
+    "free_not_oracle": [
+     7920
+    ],
+    "oracle_not_free": []
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 5420,
+     "maximum": 4567,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 2279,
+     "maximum": 1396,
+     "hits": [
+      7920,
+      7935
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4637,
+     "maximum": 3537,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7738,
+     "maximum": 3915,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 5015,
+     "maximum": 4739,
+     "hits": [
+      7935
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1674,
+     "maximum": 839,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920,
+     7935
+    ],
+    "free_after_early": [
+     7920,
+     7935
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     7920,
+     7935
+    ],
+    "generic_free": [],
+    "free_not_oracle": [
+     7920
+    ],
+    "oracle_not_free": []
+   }
+  },
+  "X3": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 4455,
+     "maximum": 4221,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 633,
+     "maximum": 424,
+     "hits": [
+      7920
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 417,
+     "maximum": 209,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 864,
+     "maximum": 655,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 4196,
+     "maximum": 3920,
+     "hits": [
+      7920
+     ]
+    },
+    "own": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 633,
+     "maximum": 424,
+     "hits": [
+      7920
+     ]
+    },
+    "excluded": [
+     7935
+    ],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920
+    ],
+    "free_after_early": [
+     7920
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     7920
+    ],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1708,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 3220,
+     "maximum": 2391,
+     "hits": [
+      7920
+     ]
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1337,
+     "maximum": 682,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 6645,
+     "maximum": 3368,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 4196,
+     "maximum": 3920,
+     "hits": [
+      7920
+     ]
+    },
+    "own": {
+     "pass_count": 1,
+     "errors": 0,
+     "calls": 3220,
+     "maximum": 2391,
+     "hits": [
+      7920
+     ]
+    },
+    "excluded": [
+     7935
+    ],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920
+    ],
+    "free_after_early": [
+     7920
+    ],
+    "early_without_free": [],
+    "free_after_flip": [
+     7920
+    ],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   }
+  },
+  "X4": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1026,
+     "maximum": 541,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 650,
+     "maximum": 325,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 650,
+     "maximum": 325,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9296,
+     "maximum": 4739,
+     "hits": []
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7950,
+     "maximum": 4941,
+     "hits": []
+    },
+    "excluded": [
+     7920
+    ],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1082,
+     "maximum": 583,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 650,
+     "maximum": 325,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 650,
+     "maximum": 325,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 9296,
+     "maximum": 4739,
+     "hits": []
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7851,
+     "maximum": 4931,
+     "hits": []
+    },
+    "excluded": [
+     7920
+    ],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": []
+   }
+  },
+  "X5": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 466,
+     "maximum": 233,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7675,
+     "maximum": 4335,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7675,
+     "maximum": 4335,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 1007,
+     "maximum": 549,
+     "hits": [
+      7920,
+      7935
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 2195,
+     "maximum": 1099,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920,
+     7935
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     7920,
+     7935
+    ]
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1706,
+     "maximum": 853,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7675,
+     "maximum": 4335,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7675,
+     "maximum": 4335,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7009,
+     "maximum": 3550,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 1007,
+     "maximum": 549,
+     "hits": [
+      7920,
+      7935
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1820,
+     "maximum": 910,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920,
+     7935
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     7920,
+     7935
+    ]
+   }
+  },
+  "X6": {
+   "square": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1708,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7752,
+     "maximum": 3876,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7752,
+     "maximum": 3876,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8746,
+     "maximum": 4373,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 1644,
+     "maximum": 913,
+     "hits": [
+      7920,
+      7935
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8186,
+     "maximum": 4095,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920,
+     7935
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     7920,
+     7935
+    ]
+   },
+   "absolute": {
+    "early": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 1708,
+     "maximum": 854,
+     "hits": []
+    },
+    "free": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7752,
+     "maximum": 3876,
+     "hits": []
+    },
+    "local": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 416,
+     "maximum": 208,
+     "hits": []
+    },
+    "flip": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7752,
+     "maximum": 3876,
+     "hits": []
+    },
+    "generic": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 8105,
+     "maximum": 4098,
+     "hits": []
+    },
+    "oracle": {
+     "pass_count": 2,
+     "errors": 0,
+     "calls": 1644,
+     "maximum": 913,
+     "hits": [
+      7920,
+      7935
+     ]
+    },
+    "own": {
+     "pass_count": 0,
+     "errors": 0,
+     "calls": 7917,
+     "maximum": 4004,
+     "hits": []
+    },
+    "excluded": [],
+    "two_excluded": [
+     7920,
+     7935
+    ],
+    "example_count": 2,
+    "any_success": [
+     7920,
+     7935
+    ],
+    "free_after_early": [],
+    "early_without_free": [],
+    "free_after_flip": [],
+    "generic_free": [],
+    "free_not_oracle": [],
+    "oracle_not_free": [
+     7920,
+     7935
+    ]
+   }
+  }
+ },
+ "different": [],
+ "scores": 24,
+ "inputs": 164,
+ "max_new_errsum": 5.893864968298246e-08,
+ "max_abs_errsum": 5.893864968298246e-08,
+ "max_old_gap_disagreement": 7.840942744612487e-17
+}
