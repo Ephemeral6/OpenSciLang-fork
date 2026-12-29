@@ -1,0 +1,26 @@
+=== PRIMAL CERTIFICATE (deg=26, s=3/2) ===
+  (A) p(k) > 0 on [0,inf):    True (42 pieces + tail from 64)
+  (B) V(sr)-h(r) > 0:         True (deg 33, 40 pieces + tail from 128)
+  Lower bound -h(0)/2 (down): -9.144302471843
+  Control h(0.7): closed=-1.03783023962913, quad=-1.03783023962913, diff=4.36e-46
+  Control h(2.3): closed=-0.00118696392386129, quad=-0.00118696392386129, diff=8.01e-33
+
+=== DUAL EXACT QUANTITIES (R=5, 48 shells) ===
+  F(0) = 0.574424877721  sum w/r = 244.799506  M2_glob = 8267.984044
+  A6 = 17.975883375163  A12 = 18.256799601819
+  E(lam=1, c=1) = -8.847483574254
+  Control M2_bound(a,b) >= |F''(k)| at k=0.5,5,20,60.1,200: PASS
+  Floating min F: k*=60.09656229262194, F(k*)=0.003249567649173188, lam*=1.003260161765377
+
+=== RIGOROUS DUAL PROOF (lam=6270376011/6250000000) ===
+  Status: PROVED (evals=4291, max_depth=21)
+  target 1-1/lam = 0.0032495676438310
+  Upper bound -lam*A6^2/(2*A12) (rounded up): -8.878496067952
+  Decomp: lam-only=-8.876328, c-only=-8.849645, both=-8.878496
+
+=== NEGATIVE CONTROLS ===
+  (a) p*0.999: ok_a=True, ok_b=False (expected ok_b=False)
+  (b) lam=100326016177/100000000000: ok=False, refuted at k=60.0965624 (F_hi=[0.0032495676493023342019, 0.0032495676493023342019] < target)
+  (c) w*1.01, target=0: ok=False, refuted at k=1.0000000 (F_hi=[-0.45244000336892753467, -0.45244000336892753467] < target)
+
+Elapsed: 51.70 s
