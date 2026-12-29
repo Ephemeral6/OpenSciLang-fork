@@ -1,0 +1,6 @@
+[1] Peak 7 Toluene lacks Orgueil (4/8 meteorites, 0/10 terrestrial); 2-MN=6/8+shale, 1-MN=4/8, Naph=7/8+2/10, GC-contam shared
+[2] Non-PAHs in 'these PAHs': 2/5 (Toluene, Dibenzothiophene); biphenyl control=False
+[3] Claude 7.20 int n=48 hits=[] (345/48=7.1875, 346/48=7.2083); half-int witness=7.1979+-2.3020
+    Gemini int sums=[430, 625, 598, 585, 607, 592]; pop_SD(6 means): C=1.7418, G=0.6438; Jensen SD_hyp LB=1.1751 (36-term=0.9530) >> 0.64
+[4] Table 2: 5 rows vs 'four', Row #4 nov=4/10, mean=7.80/10; Abstract 36/101=35.64%, 24/36=66.67%; Pooled 60/149=40.27%, 24/60=40.0%; cond 9/48=18.75%
+ALL CHECKS PASSED
