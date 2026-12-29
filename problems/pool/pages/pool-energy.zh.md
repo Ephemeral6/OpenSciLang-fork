@@ -60,7 +60,7 @@
 | [Wind Turbine Performance in Very Large Wind Farms: Betz Analysis Revisited](https://doi.org/10.3390/en13051078) | [代入式（14）后，平均 g 前比式（15）多一个因子 2](legacy-d76ec0ac0cc9.zh.md) | 反例 | 部分核验，已核内容一致 | Monkeypox966 |
 | [Wind Turbine Tower Deformation Measurement Using Terrestrial Laser Scanning on a 3.4 MW Wind Turbine](https://doi.org/10.3390/en14113255) | [两套仪器均测得约 0.30 Hz 的振动](legacy-36f4513e650a.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
 | [Wind tunnel experiments on wind turbine wakes in yaw: redefining the wake width](https://doi.org/10.5194/wes-3-257-2018) | [一列标为方差的归档值与剪切应力列完全相同，且含负数](legacy-d277551a780f.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021) | [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](legacy-ba1e05fc9bf2.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Wind turbine load validation in wakes using wind field reconstruction techniques and nacelle lidar wind retrievals](https://doi.org/10.5194/wes-6-841-2021) | [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](legacy-ba1e05fc9bf2.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 
 ## 后续研究
 
@@ -99,6 +99,7 @@
 | [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](20261228-135259-uknownperson-9628.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:52 |
 | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](20261229-033553-uknownperson-5368.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
 | [独立核验确认 Barry et al. (2023) AMT 的表格/单位矛盾、式 (A12) 积分缺陷、PVRAD 导数错误与损坏的 LM 更新](20261229-040904-uknownperson-1aef.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:09 |
+| [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](20261229-042809-uknownperson-734a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
 
 ## 参与
 

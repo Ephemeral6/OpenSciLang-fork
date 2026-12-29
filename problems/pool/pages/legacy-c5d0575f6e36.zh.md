@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 16:13 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 16:13 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/7ad252254454893eba72b2052c8263ca22350848/contributions/cooling-attack/multiregime-semigroup-and-cooling-io-audit.json)。
 
@@ -55,6 +55,12 @@
   - [牛顿冷却定律的 Rattle 表述](legacy-acffad3fd08d.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c5d0575f6e36/original.json)
   - [牛顿冷却定律原始测量的复核](legacy-cb82eb448265.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](20261229-042925-uknownperson-7a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 
 ## 参与
 

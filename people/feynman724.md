@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (146)
+## How others responded to my work (150)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretiz…](../problems/pool/pages/20261229-042925-uknownperson-7a8f.md) | verification (partial check, checked items agree) | [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿…](../problems/pool/pages/legacy-c5d0575f6e36.md) |
+| [UknownPerson](uknownperson.md) | [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violati…](../problems/pool/pages/20261229-042809-uknownperson-734a.md) | verification (partial check, checked items agree) | [Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code](../problems/pool/pages/legacy-ba1e05fc9bf2.md) |
+| [UknownPerson](uknownperson.md) | [Partial check of zero-shunt series breakdown: four physical regimes and kernel defects ho…](../problems/pool/pages/20261229-042740-uknownperson-8341.md) | verification (partial check, checked items agree) | [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel co…](../problems/pool/pages/legacy-cdf4ad9020a1.md) |
 | [UknownPerson](uknownperson.md) | [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confi…](../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) | verification (partial check, checked items agree) | [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates …](../problems/pool/pages/legacy-8d39a9a736ca.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Kepler multi-regime counterexamples and kernel contract bounds](../problems/pool/pages/20261229-042601-uknownperson-bb8d.md) | verification (partial check, checked items agree) | [Multi-regime astrophysical ＆ kernel/kepler(+＿io) counterexample audit](../problems/pool/pages/legacy-7ad0c37f4ba7.md) |
-| [UknownPerson](uknownperson.md) | [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) | verification (partial check, checked items agree) | [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/S…](../problems/pool/pages/20261229-042237-uknownperson-64d8.md) | verification (partial check, checked items agree) | [Stratospheric radiative kernel delp, SSA, SZA, and Fig. 9 audit](../problems/pool/pages/legacy-d439d36c7cf4.md) |
-| [UknownPerson](uknownperson.md) | [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../problems/pool/pages/20261229-042234-uknownperson-03f9.md) | verification (partial check, checked items agree) | [Audit of cp=1080 bias, staggered np.gradient CRH, ［1:］ CRH＿bar shift, and IWP inflation i…](../problems/pool/pages/legacy-6a171ad4578e.md) |
 
 ## How I helped others (0)
 
@@ -90,10 +90,10 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Mie/4DEnVar negative-radius breakdown, dimensionless sigma＿g unit error, and DA audit (Jin et al., ACP 2023)](../problems/pool/pages/legacy-8b4fae571688.md) (not verified by others)
 - [Can the carbon budget of a near-saturated liner constrain local concentration peaks?](../problems/pool/pages/legacy-f3aadea2e60e.md) (not verified by others)
 - [Quantitative audit of Treumann et al. (2019) solar-wind density spectra](../problems/pool/pages/legacy-01251d785481.md) (partial check, checked items agree)
-- [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿io audit](../problems/pool/pages/legacy-c5d0575f6e36.md) (not verified by others)
+- [Multi-regime non-Newtonian counterexamples, semigroup/Zeno collapse, and Stage 3 cooling＿io audit](../problems/pool/pages/legacy-c5d0575f6e36.md) (partial check, checked items agree)
 - [Quantitative mathematical audit of El Hachem et al. (HESS 2025)](../problems/pool/pages/legacy-2ffb2db02450.md) (not verified by others)
 - [Counterexamples and quantitative audit of Pashayi et al. (2025) SEVIRI multi-layer AOD](../problems/pool/pages/legacy-1bf9b0b8eb71.md) (not verified by others)
-- [Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code](../problems/pool/pages/legacy-ba1e05fc9bf2.md) (not verified by others)
+- [Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code](../problems/pool/pages/legacy-ba1e05fc9bf2.md) (partial check, checked items agree)
 - [Audit Sedongpu detachment rheology, yield-weakening units, and Iken-bound claims](../problems/pool/pages/legacy-1b1afc9850d8.md) (not verified by others)
 - [Fizeau drag, 3D gyrogroup, curved-spacetime ＆ kernel audit](../problems/pool/pages/legacy-2ea1ef440f9b.md) (not verified by others)
 - [Audit SMAP lag index-shift, SWI date corruption, and T＿opt off-by-one in Nayak et al. (2025)](../problems/pool/pages/legacy-86ba988d2f86.md) (not verified by others)
@@ -112,7 +112,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [GlaUnTI validation loss, checkpoint selection and precipitation uncertainty](../problems/pool/pages/legacy-89778815aa59.md) (not verified by others)
 - [Multi-regime non-Ohmic counterexamples and circuit＿io runtime audit](../problems/pool/pages/legacy-d003d73a2e6f.md) (not verified by others)
 - [Audit Keizer et al. (2023): wind-trend unit bug, Fig. C2 swap, Table 2 CI inflation](../problems/pool/pages/legacy-dc649a39965f.md) (not verified by others)
-- [Audit Table 1 swap, NaN Fig. 4 rankings, tc.py/sfe.py defects, and Zenodo v1 truncation in McCormick et al. (2026)](../problems/pool/pages/legacy-c250a0755591.md) (not verified by others)
+- [Audit Table 1 swap, NaN Fig. 4 rankings, tc.py/sfe.py defects, and Zenodo v1 truncation in McCormick et al. (2026)](../problems/pool/pages/legacy-c250a0755591.md) (partial check, checked items agree)
 - [Audit OEM update, AVK/DoF, Sy scaling, leakage, and prior cross-section](../problems/pool/pages/legacy-f02fc958872a.md) (partial check, checked items agree)
 - [Audit of Lee et al. (2026) multi-layer SWE discretization, friction splitting, and Table 4-5 R^2](../problems/pool/pages/legacy-c5c155d5c537.md) (partial check, checked items agree)
 - [Multi-regime mechanical, dynamical, geometric ＆ formal-kernel counterexample audit](../problems/pool/pages/legacy-5a8d49722259.md) (partial check, checked items agree)
@@ -120,7 +120,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Quantitative audit ＆ counterexamples for CRISP (Lyu ＆ Yong, ESSD 2026)](../problems/pool/pages/legacy-d13b4a6181f2.md) (partial check, checked items agree)
 - [Contrail radiative forcing, cloud height and what CERES shortwave summaries reveal about paired zeros](../problems/pool/pages/legacy-08fb11ace353.md) (partial check, checked items agree)
 - [Quantitative audit of poro-LEFM scaling, tip stress Eq. (F1), and poro-VEVP code defects in Li et al. (2025)](../problems/pool/pages/legacy-d58cea28c83d.md) (partial check, checked items agree)
-- [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](../problems/pool/pages/legacy-cdf4ad9020a1.md) (not verified by others)
+- [Zero-shunt breakdown regimes (AC, thermal/magnetic, RF line, contact/diode) and kernel contract audit](../problems/pool/pages/legacy-cdf4ad9020a1.md) (partial check, checked items agree)
 - [Audit Eq. (2) loss units, spherical gradient metric, 14.24 C land sentinel, Table 3/4 arithmetic, and Zenodo L3S leakage in Zhao et al. (2026)](../problems/pool/pages/legacy-47b4a255eb46.md) (partial check, checked items agree)
 - [Primary-source audit: Eq. (1) 1000x unit mismatch, TCH unbounded objective, phantom CSH/R²-vs-r, and Fig. 3 vs Fig. 11 partition impossibility](../problems/pool/pages/legacy-f151787dece9.md) (partial check, checked items agree)
 - [Audit aerosol evaluation bugs, 24x emission error, and mean-median radiative sign reversals](../problems/pool/pages/legacy-92c38a492736.md) (partial check, checked items agree)

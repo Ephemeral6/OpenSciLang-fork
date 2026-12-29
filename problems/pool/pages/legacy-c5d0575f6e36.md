@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 16:13 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 16:13 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/7ad252254454893eba72b2052c8263ca22350848/contributions/cooling-attack/multiregime-semigroup-and-cooling-io-audit.json).
 
@@ -57,6 +57,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [A Rattle formulation of Newton's law of cooling](legacy-acffad3fd08d.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-c5d0575f6e36/original.json)
   - [Checking the original measurements behind Newton's law of cooling](legacy-cb82eb448265.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on non-Newtonian cooling counterexamples, Biot bounds, and discretization](20261229-042925-uknownperson-7a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:29 |
 
 ## Participate
 

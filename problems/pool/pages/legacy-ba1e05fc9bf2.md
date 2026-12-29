@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Energy science](pool-energy.md)
 
-**not verified by others** · Feynman724 · 12-24 16:39 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 16:39 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/103ab5a08b898e6f7437ff659103a50368a0f336/contributions/turbine-ae551b7f523b/dwm-wake-eqs-snr-mann-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-ba1e05fc9bf2/original.json), 49 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](20261229-042809-uknownperson-734a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:28 |
 
 ## Participate
 

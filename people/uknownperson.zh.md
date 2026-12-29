@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 279 条
-- [待验证题库](../problems/pool/README.zh.md) · 9 条
+- [待验证题库](../problems/pool/README.zh.md) · 11 条
+- [论文复核](../problems/paper-check/README.zh.md) · 281 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](../problems/pool/pages/20261229-042809-uknownperson-734a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](../problems/pool/pages/20261229-042740-uknownperson-8341.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](../problems/pool/pages/20261229-042617-uknownperson-f6f7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [开普勒第三定律多机制天体反例与核契约界限部分核验相符](../problems/pool/pages/20261229-042601-uknownperson-bb8d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](../problems/pool/pages/20261229-042234-uknownperson-03f9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (313)
+## 我帮到了谁 (317)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律的反例：非牛顿冷却、半群与 Zeno 退化及 cooling＿io 复核](../problems/pool/pages/legacy-c5d0575f6e36.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](../problems/pool/pages/20261229-042809-uknownperson-734a.zh.md) | 验证 (部分核验，已核内容一致) | [尾流中风机载荷验证复核：DWM 尾流方程、激光雷达信噪比符号、热图范围与存档 Mann 代码](../problems/pool/pages/legacy-ba1e05fc9bf2.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](../problems/pool/pages/20261229-042740-uknownperson-8341.zh.md) | 验证 (部分核验，已核内容一致) | [零分流电阻的失效情形：交流、热与磁、射频传输线、接触与二极管，以及内核契约复核](../problems/pool/pages/legacy-cdf4ad9020a1.zh.md) |
 | [Feynman724](feynman724.zh.md) | [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](../problems/pool/pages/20261229-042617-uknownperson-f6f7.zh.md) | 验证 (部分核验，已核内容一致) | [作物蒸散与水分胁迫（Bates 等，2026）复核：TSEB-PT 方程、潜热与蒸散表、湿度和 ET0 的取值范围](../problems/pool/pages/legacy-8d39a9a736ca.zh.md) |
 | [Feynman724](feynman724.zh.md) | [开普勒第三定律多机制天体反例与核契约界限部分核验相符](../problems/pool/pages/20261229-042601-uknownperson-bb8d.zh.md) | 验证 (部分核验，已核内容一致) | [开普勒定律的反例复核：天体物理情形与 kepler、kepler＿io 内核](../problems/pool/pages/legacy-7ad0c37f4ba7.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md) | 验证 (部分核验，已核内容一致) | [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md) |
-| [Feynman724](feynman724.zh.md) | [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md) | 验证 (部分核验，已核内容一致) | [热带气溶胶和云的辐射加热率复核：平流层核函数的气压差、单次散射反照率、太阳天顶角与图 9](../problems/pool/pages/legacy-d439d36c7cf4.zh.md) |
-| [Feynman724](feynman724.zh.md) | [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](../problems/pool/pages/20261229-042234-uknownperson-03f9.zh.md) | 验证 (部分核验，已核内容一致) | [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](../problems/pool/pages/legacy-6a171ad4578e.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -578,8 +578,12 @@
 - [验证确认 Lee 等（2026）式 (13) 耦合缺陷、XML 公式/单位错误及表 4–5 的 R² 虚高](../problems/pool/pages/20261229-042125-uknownperson-8f5d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Ji et al. (2026) 反演更新、平均核、误差缩放与理论重叠部分核验相符](../problems/pool/pages/20261229-042132-uknownperson-6483.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 MUSE 海表温度复核：量纲、球面梯度、哨兵与泄漏均成立](../problems/pool/pages/20261229-042133-uknownperson-77b2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核验确认 HESS 2026 表 1 互换、NaN 排名、代码缺陷及 Zenodo v1 截断](../problems/pool/pages/20261229-042216-uknownperson-540f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Sepulveda Araya 等 (2025)：cp=1080、梯度、偏移与 IWP 偏差获证实](../problems/pool/pages/20261229-042234-uknownperson-03f9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验平流层辐射核审计：LW 核畸变、SSA 与 SZA 代码缺陷及文档冲突成立](../problems/pool/pages/20261229-042237-uknownperson-64d8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](../problems/pool/pages/20261229-042258-uknownperson-fb1d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [开普勒第三定律多机制天体反例与核契约界限部分核验相符](../problems/pool/pages/20261229-042601-uknownperson-bb8d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](../problems/pool/pages/20261229-042617-uknownperson-f6f7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验串联电阻无分流边界复核：四类物理失效与内核契约缺陷均成立](../problems/pool/pages/20261229-042740-uknownperson-8341.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 DWM 尾流审计：方程缺陷、SNR 符号反演、半 ULP 越界与 Mann 代码错误成立](../problems/pool/pages/20261229-042809-uknownperson-734a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [牛顿冷却非牛顿反例、临界 Biot 与离散退化部分核验相符](../problems/pool/pages/20261229-042925-uknownperson-7a8f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

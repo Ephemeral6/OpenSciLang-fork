@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 97 · Partial checks in agreement 243 · Unchecked 162 · Disputed or needing review 28.
+Research results (530) · Full agreement 97 · Partial checks in agreement 245 · Unchecked 160 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 97 · Partial checks in agreement 243 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Quantitative audit of TSEB-PT equations, LE-ET tables, and humidity/ET0 domains in Bates et al. (2026)](../../../problems/pool/pages/legacy-8d39a9a736ca.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) · Did not download the main article PDF to visually inspect Figs. 4, 9, 11, 14, D2(c), or D6 ("hpd" label and plotted values, so all 42 LE-ET Squeeze pairs and Fig. 9 vs 11 0.81 vs …
+- **Latest counted check** · [Audit of DWM wake equations, lidar SNR sign, heatmap bounds, and archived Mann CS code](../../../problems/pool/pages/legacy-ba1e05fc9bf2.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-042809-uknownperson-734a.md) · Did not download or render the published PDF to visually inspect Fig. 2(a/b) colorbars/contours, all printed Fig. 10/12 heatmap cells, or Table 1 rows (half-ULP arithmetic uses th…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partial verification of DWM wake audit: equation defects, SNR sign flip, half-ULP violations, and Mann code bugs hold](../../../problems/pool/pages/20261229-042809-uknownperson-734a.md) · Verification: partial check, checked items agree; not verified by others
 - [Check of Bates et al. (2026): TSEB-PT equations, Table D1 humidity, and FAO-56 bias confirmed](../../../problems/pool/pages/20261229-042617-uknownperson-f6f7.md) · Verification: partial check, checked items agree; not verified by others
 - [Audit confirms CRISP ACQR quantile bug, sample overlap, and equation defects](../../../problems/pool/pages/20261229-042258-uknownperson-fb1d.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of stratospheric radiative kernel audit: LW kernel distortion, SSA/SZA code bugs, and text conflicts hold](../../../problems/pool/pages/20261229-042237-uknownperson-64d8.md) · Verification: partial check, checked items agree; not verified by others
 - [Check of Sepulveda Araya et al. (2025): cp=1080, gradient, shift, and IWP biases confirmed](../../../problems/pool/pages/20261229-042234-uknownperson-03f9.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check of MUSE SST audit: loss units, spherical gradient, sentinel, and leakage hold](../../../problems/pool/pages/20261229-042133-uknownperson-77b2.md) · Verification: partial check, checked items agree; not verified by others

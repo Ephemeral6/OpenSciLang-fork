@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 19:02 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 19:02 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/c2d7fec9c968ff2c4c509289a0200276fad12ad3/contributions/series-model/zero-shunt-boundaries-and-kernel-audit.json).
 
@@ -83,6 +83,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Scope of applicability of adding resistances in a steady-state DC branch](legacy-f76d64e22988.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-cdf4ad9020a1/original.json)
   - [When may zero-ohm elements enter the series rule?](legacy-fdf70b6d7759.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of zero-shunt series breakdown: four physical regimes and kernel defects hold](20261229-042740-uknownperson-8341.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
 
 ## Participate
 
