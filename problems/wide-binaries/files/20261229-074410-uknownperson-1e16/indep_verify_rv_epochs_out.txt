@@ -1,0 +1,40 @@
+=== 1. JOINT.CSV SHA-256 & EXACT RATIONAL CLAIM.JSON CHECK ===
+  joint.csv SHA-256 match: True (454599b30807b80e34fd53eb99f6f6759ff6bbe254f98e511a86a95ca13205ab)
+  claim.json cases: 19/19 exact Fraction match
+  joint.csv == claim.json gaia-1..5 exact; gaia-4 (alpha=1.02214, k=4.7952) gap al-ah = 0.00131682 km/s (prose ~0.00132)
+    mutation omit-absolute-a         : killed by 3 case(s), e.g. gaia-3
+    mutation omit-absolute-b         : killed by 1 case(s), e.g. empty-b
+    mutation reverse-difference      : killed by 7 case(s), e.g. positive-shift
+    mutation ignore-difference       : killed by 3 case(s), e.g. too-high
+    mutation open-at-contact         : killed by 5 case(s), e.g. one-point
+    mutation difference-of-like-ends : killed by 4 case(s), e.g. contact-left
+    mutation difference-only         : killed by 8 case(s), e.g. gaia-1
+  mutations killed: 7/7
+
+=== 2. 15-PAIR / 30-STAR COUNTS & CONTRASTS AUDIT ===
+  stars=30, records=974 (prose 974), valid=508 (prose 508)
+  pairs=15, common=429 (prose 429), matched_valid=94 (prose 94)
+  12-conflict flagged: 95/370, nz=6, fail5=6, kept_fail5=5 (prose: 95/370, 6, 6, 5)
+  12-conflict other  : 249/350, nz=11, fail5=0 (prose: 249/350, 11, 0)
+  12-conflict paired : 55/313, nz=6, fail5=6, kept_fail5=5 (prose: 55/313, 6, 6, 5)
+  1469460 gap (c4-H4)-(c3+H3) = 26.7643 km/s (prose 26.76; slack3=26.6676558, D0=1.9069765)
+  1469460 star2 CaII lines: (54, -38, 51), range=92
+  9 reference stars max CaII range = 11.0 km/s (prose <= 11)
+  1469460 star2 core@partner: mean=0.141723, omit=[0.128719, 0.162017]
+  9 reference stars core means all < 0: True (max=-0.132203)
+
+=== 3. SB1 1641997 / 1580247 & 888354 PHOTOMETRY/TRACKING ===
+  1641997 alpha=1 k=3 matched drop=0, alpha=0 drop=20, alpha=-1 drop=29
+  1641997 alpha range k=3: [0.8770036, 1.2795383], no_gate_low=0.71891, omit_low=0.5765777
+  1641997 first k_min=4.79529220, extra3=13.05180371, k_one=4.91082956
+  1580247 first k_min=5.40363172, extra5=1.87818753, k_one=5.48799474
+  1641997 orbit corr=0.9590928, med_abs=4.3624045, max_abs=65.6309941
+  1580247 orbit corr=0.9662559, med_abs=6.0991505, pred=31.5839228, meas=31.6968797
+  SB1 tracking gains: [('1641997', 'full', '2.404592', '0.721661', '2.24179'), ('1641997', 'noCa', '4.135343', '1.166171', '3.549659'), ('1580247', 'full', '1.664813', '0.673433', '1.412747'), ('1580247', 'noCa', '1.734935', '0.674369', '1.462824')]
+  888354 G full : n=133, peak_d=0.410694429, R2=0.6007243, frozen_Q=, refit_R2=
+  888354 G early: n=74, peak_d=0.4107185459, R2=0.7972585, frozen_Q=-0.0715048, refit_R2=0.5114933
+  888354 G late : n=59, peak_d=0.4106712772, R2=0.683293, frozen_Q=0.1467912, refit_R2=0.5511052
+  888354 anchor: full-archive=4.851683s, shift_cycles=0.653332
+  negative control (shifting gaia-5 C strictly above B-A): caught (False)
+
+ALL INDEPENDENT CHECKS PASSED.
