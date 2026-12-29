@@ -1,0 +1,39 @@
+== 1. CE1: Linear rescaling Eqs. (1)-(2) ==
+  C_OLS=1.0000, C_Eq2=0.0064, gain_ratio=156.25
+  Eq1(C=1): [-0.17, -0.25, -0.33], mean=-0.2500
+  Eq1+2: [0.247312, 0.2468, 0.246288], mean=0.2468, sd=0.000512, corr=-1.0
+  2-hop OLS (rho=0.8): sd_ratio=0.64, var_ratio=0.4096
+
+== 2. CE2: Filtering & unit conventions ==
+  11-pt deg-4 SG weights (/429): [18, -45, -10, 60, 120, 143, 120, 60, -10, -45, 18]
+  f(t)=t^2 at t=0: SG=0.0, tent5=1.20, shift1=1.0
+  4500 m lapse: per-m=27.000 degC, per-km=0.027 degC
+  A1 conv: (60/100)*(25/100)*(1.30/1.00)=0.195 (=19.5%), unscaled=1950
+
+== 3. CE3: Synthetic zero-padded TVDI & 5x5 replacement ==
+  TVDI ref=17/39 (0.4359), padded=104017/16432 (6.3301)
+  dry_slope_ratio=7.98, wet_slope_ratio=28.14
+  5x5 raw mean=35.0000%, wet=88.9037%, replaced mean=32.7540% (diff=-420/187 = -2.2460 pp)
+
+== 4. CE5 & controls: Fig. 3, Fig. 4, PC1, PC5, integer SWD ==
+  Fig.3a xbar=0.3187 [0.2980, 0.3394]
+  Fig.3b xbar=0.3846 [0.3795, 0.3897]
+  Fig.3c xbar=0.3558 [0.3014, 0.4106]
+  monthly  implied RMSE=0.079906
+  seasonal implied RMSE=0.072560
+  annual   implied RMSE=0.055073
+  Fig.4 synthetic medians=(0.56,0.56), means=(0.556,0.660)
+  PC1 grid: 1234x709=874906, V2 f32=3499624 B
+  SWD int: positive=3500, floored=[2916, 2083], mean=2499.5
+
+== 5. CE4: Direct decode of downloaded Zenodo rasters ==
+  V3 2012-06 meta={'w': 1234, 'h': 709, 'scale': (0.05, 0.05), 'origin': (73.45, 53.55), 'has_nodata_tag': False}
+  V3 2012-07 meta={'w': 1234, 'h': 709, 'scale': (0.05, 0.05), 'origin': (73.45, 53.55), 'has_nodata_tag': False}
+  V3 2012-06: finite=384760, pos=384760, mean=0.128843, >0.60=1181, max=0.638649
+  V3 2012-07: finite=374226, pos=374226, mean=0.164324, >0.60=2665, max=0.699965
+  delta finite=-10534 (-2.74%), mean_rel=+27.54%
+  transition: lost=10535, gained=1, lost_interior=8993 (85.4%)
+  V3 2012-06 col_diff=[0.02768, 0.0099, 0.0101, 0.01001, 0.01063, 0.02755, 0.01013, 0.01005, 0.01019, 0.01059], (0,5)/rest=2.71
+  V3 2012-07 col_diff=[0.02097, 0.01161, 0.01908, 0.01163, 0.019, 0.01456, 0.01881, 0.01163, 0.01871, 0.01152], even/odd=1.58
+  V2 2015-07: first4hex=00000000, zeros=491600, neg=0, -999=0, pos=383306, pos_mean=0.129888
+  V2 2015-07 col_diff=[0.00781, 0.00227, 0.00901, 0.00224, 0.00885, 0.00228, 0.00865, 0.00227, 0.00907, 0.00227], even=0.008679, odd=0.002267, ratio=3.83
