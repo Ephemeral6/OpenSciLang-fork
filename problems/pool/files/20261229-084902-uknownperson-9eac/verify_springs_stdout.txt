@@ -1,0 +1,29 @@
+=== 1. Public Primary Source Checks ===
+  Wikipedia raw len=6843
+    plain text contains 'analogous to those that apply to capacitors connected in series or parallel': True
+    plain text contains 'compliance': True
+    plain text contains 'reciprocal': True
+    plain text mentions 'charge': False
+    plain text mentions 'voltage': False
+  OpenStax §16.1 len=419292
+    contains 'newtons per meter': True
+    contains 'difficulty in deforming the system': True
+    contains 'in series': True
+    contains 'in parallel': False
+  Hooke 1678 _djvu.xml OBJECT count=59
+    n2 contains 'Helix': True, 'three': True, 'Power': True, 'Spring': True
+
+=== 2. Exact Rational Derivation & Numerical Verification ===
+  Example 1 (k1=200, k2=500 N/m, F=10 N): c1=5, c2=2, c_eq=7 mm/N, k_eq=1000/7 N/m
+    series: x=70 mm (x1=50, x2=20), E_eq=7/20 J, E_sum=7/20 J
+    parallel: k_p=700 N/m, x_p=100/7 mm (14.285714), F1=20/7 N, F2=50/7 N, sum=10 N
+    ratios: x/xp=49/10, xp/x=10/49
+  Example 2 (k1=100, k2=250 N/m, F=10 N): c=10+4=14 mm/N, k_eq=500/7 N/m
+    correct x=140 mm, wrong (sum k)=200/7 mm, wrong/correct=10/49, F*(a+b)=3500, F*(200+500)=7000
+  AM-GM over 1..255: total=65025, min=4, count_eq_4=255
+  non-integer series k pairs in [1..255]^2: 64494/65025
+  divisors of 1000 in 1..255: 14 -> [1, 2, 4, 5, 8, 10, 20, 25, 40, 50, 100, 125, 200, 250]
+  admissible (1 <= 1000/k <= 255): 12 -> excluded=[1, 2]
+  u8 compliance sum max=510 (bits=9), stretch max=130050 (<=u16:False, <=u32:True)
+  Rigid bar a=1/2: F1=5 N, F2=5 N, x1=25 mm, x2=10 mm, x_load=35/2 mm (17.500000)
+  Rigid bar a=5/7: F1=20/7 N, F2=50/7 N, x1=100/7 mm, x2=100/7 mm, x_load=100/7 mm (14.285714)
