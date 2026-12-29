@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 72 条
-- [论文复核](../problems/paper-check/README.zh.md) · 419 条
+- [待验证题库](../problems/pool/README.zh.md) · 73 条
+- [论文复核](../problems/paper-check/README.zh.md) · 421 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 28 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 20 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](../problems/pool/pages/20261229-083250-uknownperson-f0cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](../problems/pool/pages/20261229-083103-uknownperson-5112.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](../problems/pool/pages/20261229-082917-uknownperson-145e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](../problems/pool/pages/20261229-082910-uknownperson-bf8a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：基尔霍夫1845原文与网孔法复算完全相符](../problems/pool/pages/20261229-082744-uknownperson-3480.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (617)
+## 我帮到了谁 (620)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](../problems/pool/pages/20261229-083250-uknownperson-f0cd.zh.md) | 验证 (部分核验，已核内容一致) | [电压模型的两类物理前提失效](../problems/pool/pages/legacy-bf91c0143051.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md) | 验证 (部分核验，已核内容一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](../problems/pool/pages/20261229-083103-uknownperson-5112.zh.md) | 验证 (部分核验，已核内容一致) | [复算波义耳 1662 年压缩表的 25 行乘积](../problems/pool/pages/legacy-b3a7665a5b4c.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](../problems/pool/pages/20261229-082917-uknownperson-145e.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆原文中的局部规律与符号方向](../problems/pool/pages/legacy-a643f79eb26a.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](../problems/pool/pages/20261229-082910-uknownperson-bf8a.zh.md) | 验证 (部分核验，已核内容一致) | [电路组合后的契约能否覆盖各项前提](../problems/pool/pages/legacy-b2df096e9c48.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：基尔霍夫1845原文与网孔法复算完全相符](../problems/pool/pages/20261229-082744-uknownperson-3480.zh.md) | 验证 (部分核验，已核内容一致) | [基尔霍夫 1845 年原文中的电路定律](../problems/pool/pages/legacy-af77ff534802.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) | 验证 (部分核验，已核内容一致) | [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -882,9 +882,12 @@
 - [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](../problems/public-data-errors/pages/20261229-082153-uknownperson-8985.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核弹簧自重、预载与量化结论，119 项检验及引文一致](../problems/pool/pages/20261229-082154-uknownperson-9e6c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](../problems/pool/pages/20261229-082230-uknownperson-2f0c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核脉冲星宽带计时 v3：式(2)与式(26b)符号相反](../problems/pool/pages/20261229-082253-uknownperson-d437.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核自热电阻失效与取整误差，52 项检验及教材引文一致](../problems/pool/pages/20261229-082517-uknownperson-4449.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：基尔霍夫1845原文与网孔法复算完全相符](../problems/pool/pages/20261229-082744-uknownperson-3480.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](../problems/pool/pages/20261229-082910-uknownperson-bf8a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](../problems/pool/pages/20261229-082917-uknownperson-145e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](../problems/pool/pages/20261229-083103-uknownperson-5112.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](../problems/pool/pages/20261229-083250-uknownperson-f0cd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

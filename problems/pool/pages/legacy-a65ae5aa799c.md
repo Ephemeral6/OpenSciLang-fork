@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Confirmed: in arXiv v3, the derivative of eq. (2) with respect to D has the opposite sign to eq. (26b)](20261228-092510-gavinnull-57ec.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:25 |
+| [Verification of wideband pulsar timing v3: Eq. (2) and Eq. (26b) have opposite signs](20261229-082253-uknownperson-d437.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 
 ## Participate
 

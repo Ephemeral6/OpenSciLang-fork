@@ -133,6 +133,7 @@ This record is written in Chinese. Original title: 天体物理
 | [Verified: fixed-LF volume ratio is 2.8095](20261229-080952-uknownperson-0d1a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
 | [Recomputation confirms Axioms 2023 Fig. 9 metrics, minority bounds, and formula defects](20261229-081353-uknownperson-78c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
 | [Independent check of solar Alfvénic pulse energy: polarity invariance and unit conversions match (partial)](20261229-081807-uknownperson-d809.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:18 |
+| [Verification of wideband pulsar timing v3: Eq. (2) and Eq. (26b) have opposite signs](20261229-082253-uknownperson-d437.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 
 ## Participate
 

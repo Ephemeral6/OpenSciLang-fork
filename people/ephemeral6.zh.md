@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (428)
+## 别人如何回应我的工作 (430)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](../problems/pool/pages/20261229-083250-uknownperson-f0cd.zh.md) | 验证 (部分核验，已核内容一致) | [电压模型的两类物理前提失效](../problems/pool/pages/legacy-bf91c0143051.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](../problems/pool/pages/20261229-083103-uknownperson-5112.zh.md) | 验证 (部分核验，已核内容一致) | [复算波义耳 1662 年压缩表的 25 行乘积](../problems/pool/pages/legacy-b3a7665a5b4c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](../problems/pool/pages/20261229-082917-uknownperson-145e.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆原文中的局部规律与符号方向](../problems/pool/pages/legacy-a643f79eb26a.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](../problems/pool/pages/20261229-082910-uknownperson-bf8a.zh.md) | 验证 (部分核验，已核内容一致) | [电路组合后的契约能否覆盖各项前提](../problems/pool/pages/legacy-b2df096e9c48.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：基尔霍夫1845原文与网孔法复算完全相符](../problems/pool/pages/20261229-082744-uknownperson-3480.zh.md) | 验证 (部分核验，已核内容一致) | [基尔霍夫 1845 年原文中的电路定律](../problems/pool/pages/legacy-af77ff534802.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) | 验证 (部分核验，已核内容一致) | [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../problems/pool/pages/legacy-bac4b15aad4d.zh.md) |
 
 ## 我帮到了谁 (232)
 

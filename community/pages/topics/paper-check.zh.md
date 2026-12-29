@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [按显示精度给舍入留出余量后，137 行灌溉记录仍有 22 行的日均值乘天数与累计量不相容](../../../problems/pool/pages/legacy-bac4b15aad4d.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) · 未逐页核对期刊官网整期 PDF（БНП №11 2020.pdf）及表格渲染图，也未从 PDF 或转载 HTML 独立重转录全部 137 行数据（测试 ［B］ 复用原记录 original.json 中的转录行，仅对 17 个关键数值在 sciup.org 转载页做了检索核对）；未编译、未运行、未形式化证明原记录中的 Rattle/AnTT 合约草案。
+- **最近一次计入的核验** · [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../../../problems/pool/pages/legacy-b0867ae5aee7.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md) · 未直接抓取 Kyvala 等 (2020, doi:10.3390/cryst10060430) 与 Yamazaki 等 (2025, doi:10.1063/5.0300010) 出版版正文全文（仅核对 Crossref 元数据与检索摘录），未直接核对未弛豫行 Ms、Fe2Hf 行 K1/Ms、晶格常数 a/c 原文及 Yamazaki 图 7(e) …
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](../../../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](../../../problems/pool/pages/20261229-082549-uknownperson-8d01.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核脉冲星宽带计时 v3：式(2)与式(26b)符号相反](../../../problems/pool/pages/20261229-082253-uknownperson-d437.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](../../../problems/pool/pages/20261229-082105-uknownperson-7944.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 Meng 2021 土壤湿度公式、程序行与三幅栅格](../../../problems/pool/pages/20261229-082042-uknownperson-02b4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../../../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）](../../../problems/pool/pages/20261229-081807-uknownperson-d809.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

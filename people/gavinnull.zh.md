@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (393)
+## 别人如何回应我的工作 (394)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md) | 验证 (部分核验，已核内容一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md) | 验证 (部分核验，已核内容一致) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核双中子星盘质量六方程比较：全表 3.1–3.3 与负值全一致（部分）](../problems/pool/pages/20261229-081353-uknownperson-4c9c.zh.md) | 验证 (部分核验，已核内容一致) | [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 GG34 组装、测序元数据、Pfam 与统计复算（已核部分一致）](../problems/pool/pages/20261229-074536-uknownperson-3ddf.zh.md) | 验证 (部分核验，已核内容一致) | [动物内含肽起源假说的证据核查](../problems/pool/pages/legacy-357922b9f835.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) | 验证 (部分核验，已核内容一致) | [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) | 引用 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) |
 
 ## 我帮到了谁 (522)
 

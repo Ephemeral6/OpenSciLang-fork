@@ -54384,6 +54384,29 @@
   "path": "problems/pool/entries/20261229-082230-uknownperson-2f0c.md"
  },
  {
+  "id": "20261229-082253-uknownperson-d437",
+  "problem": "pool",
+  "title": "复核脉冲星宽带计时 v3：式(2)与式(26b)符号相反",
+  "titles": {
+   "en": "Verification of wideband pulsar timing v3: Eq. (2) and Eq. (26b) have opposite signs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-082253",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-a65ae5aa799c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082253-uknownperson-d437.md"
+ },
+ {
   "id": "20261229-082517-uknownperson-4449",
   "problem": "pool",
   "title": "复核自热电阻失效与取整误差，52 项检验及教材引文一致",
@@ -54538,5 +54561,57 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-083103-uknownperson-5112.md"
+ },
+ {
+  "id": "20261229-083117-uknownperson-d164",
+  "problem": "pool",
+  "title": "复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³",
+  "titles": {
+   "en": "Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-083117",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-b0867ae5aee7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_kyvala2020.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-083117-uknownperson-d164.md"
+ },
+ {
+  "id": "20261229-083250-uknownperson-f0cd",
+  "problem": "pool",
+  "title": "独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）",
+  "titles": {
+   "en": "Independent check of voltage premise failures: four cases and 256³ counts match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-083250",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-bf91c0143051",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_bf91c0143051.out.txt",
+   "indep_verify_bf91c0143051.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-083250-uknownperson-f0cd.md"
  }
 ]

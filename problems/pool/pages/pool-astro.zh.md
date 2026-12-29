@@ -131,6 +131,7 @@
 | [复核一致：固定光度函数时体积比确为 2.8095](20261229-080952-uknownperson-0d1a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
 | [复算证实：Axioms 2023 图 9 指标、少数类界与公式缺陷成立](20261229-081353-uknownperson-78c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
 | [独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）](20261229-081807-uknownperson-d809.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:18 |
+| [复核脉冲星宽带计时 v3：式(2)与式(26b)符号相反](20261229-082253-uknownperson-d437.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 
 ## 参与
 

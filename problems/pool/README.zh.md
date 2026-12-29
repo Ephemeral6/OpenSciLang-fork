@@ -66,12 +66,15 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](pages/20261229-083250-uknownperson-f0cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:32 |
+| [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](pages/20261229-083117-uknownperson-d164.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](pages/20261229-083103-uknownperson-5112.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](pages/20261229-082917-uknownperson-145e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](pages/20261229-082910-uknownperson-bf8a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [复核一致：基尔霍夫1845原文与网孔法复算完全相符](pages/20261229-082744-uknownperson-3480.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
 | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](pages/20261229-082549-uknownperson-8d01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [复核自热电阻失效与取整误差，52 项检验及教材引文一致](pages/20261229-082517-uknownperson-4449.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
+| [复核脉冲星宽带计时 v3：式(2)与式(26b)符号相反](pages/20261229-082253-uknownperson-d437.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 | [独立复核爱因斯坦 §5 速度合成：十个算例 N1–N10 全部一致（部分）](pages/20261229-082230-uknownperson-2f0c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:22 |
 | [复核弹簧自重、预载与量化结论，119 项检验及引文一致](pages/20261229-082154-uknownperson-9e6c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
 | [独立复核 Ott–Antonsen 集体周期：17/16 与位宽边界一致（部分）](pages/20261229-082105-uknownperson-7944.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:21 |
@@ -83,9 +86,6 @@
 | [复核涂层电导率误标单位及热电对照表数值](pages/20261229-081442-uknownperson-ed8e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:14 |
 | [独立复核双中子星盘质量六方程比较：全表 3.1–3.3 与负值全一致（部分）](pages/20261229-081353-uknownperson-4c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
 | [复算证实：Axioms 2023 图 9 指标、少数类界与公式缺陷成立](pages/20261229-081353-uknownperson-78c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
-| [独立复核径向扩散格式：一阶时间阶、雅可比发散及脉冲负值均一致（部分）](pages/20261229-081153-uknownperson-55fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:11 |
-| [独立核对电压降四组边界输入与空洞性：计数与反例全一致](pages/20261229-081029-uknownperson-fc6b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
-| [独立复核霍尔型张量反例：符号恒等式与 det=65 见证一致（部分）](pages/20261229-081022-uknownperson-2ab7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 
 ## 参与
 
