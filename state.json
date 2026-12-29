@@ -23143,7 +23143,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "gmsl_check.py",
@@ -42129,6 +42129,32 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261228-133132-uknownperson-4633.md"
+ },
+ {
+  "id": "20261228-133241-uknownperson-235d",
+  "problem": "paper-check",
+  "title": "独立复核一致：表 1 末行 169 mm 与文中速率不符，图 1 内嵌框印 0.077 与 1992",
+  "titles": {
+   "en": "Independent check agrees: Table 1's 169 mm conflicts with stated rates, and Fig. 1 prints 0.077 and 1992"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261228-133241",
+  "up": "paper-check",
+  "uses": [],
+  "about": "20261226-154525-gavinnull-9cb4",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gmsl_indep_output.txt",
+   "gmsl_indep_verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261228-133241-uknownperson-235d.md"
  },
  {
   "id": "20261228-133538-uknownperson-9e01",

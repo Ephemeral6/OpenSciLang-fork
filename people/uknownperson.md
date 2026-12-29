@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 254 records
+- [Paper checks](../problems/paper-check/README.md) · 255 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 5 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 18 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -44,7 +44,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (284)
+## How I helped others (285)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -432,6 +432,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: power-law semi-major-axis reweighting, TV bound, and numerics agree](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.md) (Verification: partial check, checked items agree; not verified by others)
 - [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/18 cells](../problems/paper-check/pages/20261228-133021-uknownperson-8556.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-setting counts in d609](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check agrees: Table 1's 169 mm conflicts with stated rates, and Fig. 1 prints 0.077 and 1992](../problems/paper-check/pages/20261228-133241-uknownperson-235d.md) (Verification: results agree; not verified by others)
 - [Lau submitted manuscript gives 0.67% median basal excess density; no "～350 km, ～1%" claim found](../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.md) (proposed answer; not verified by others; evidence needs review)
 - [Partial verification holds: all 54 summary values across three papers reproduce, with 30 of 31 mismatches in one table](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](../problems/pool/pages/20261228-133649-uknownperson-cc52.md) (Verification: partial check, checked items agree; not verified by others)

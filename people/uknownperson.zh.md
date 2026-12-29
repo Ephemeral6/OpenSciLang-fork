@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 254 条
+- [论文复核](../problems/paper-check/README.zh.md) · 255 条
 - [待验证题库](../problems/pool/README.zh.md) · 5 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 18 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -44,7 +44,7 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (284)
+## 我帮到了谁 (285)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -432,6 +432,7 @@
 - [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](../problems/wide-binaries/pages/20261228-133016-uknownperson-3164.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：碳收支 2024 表 7/8 全相符，表 9 复现 16/18 格](../problems/paper-check/pages/20261228-133021-uknownperson-8556.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核一致：表 1 末行 169 mm 与文中速率不符，图 1 内嵌框印 0.077 与 1992](../problems/paper-check/pages/20261228-133241-uknownperson-235d.zh.md)（验证：结果一致；未经他人验证）
 - [Lau 提交稿底层中位增密 0.67%，未见“～350 km 约 1%”原文](../problems/deep-mantle/pages/20261228-133538-uknownperson-9e01.zh.md)（提交解答；未经他人验证，依据待复查）
 - [部分核验一致：三篇论文54个汇总值复算一致，31个不符中30个同出一张表](../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](../problems/pool/pages/20261228-133649-uknownperson-cc52.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
