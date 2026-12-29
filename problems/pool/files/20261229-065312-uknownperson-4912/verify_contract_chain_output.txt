@@ -1,0 +1,36 @@
+﻿== 1. Headroom & Machine Arithmetic Equivalence ==
+  goals: max_s=510, u16=65535, VB=16711425 (24 bits), u32=4294967295, mismatch_256^3=0
+  u8_sum_mutant (1,1,255): expected=256 V, u8_wrapped=0 V
+
+== 2. Weakened Callee Contract Counterexamples ==
+  series eq       : bad=     0, first=None
+  series eq_le510 : bad=     0, first=None
+  series le510    : bad=115200, first=(17, 0, 0, 17, 289, 0)
+  series max_sum  : bad= 18600, first=(17, 17, 17, 17, 289, 578)
+  series le_sum   : bad= 57600, first=(17, 0, 17, 0, 0, 289)
+  voltage eq      : bad=   0, first=None
+  voltage le_bound: bad= 782, first=(0, 0, 0, 1, 0)
+  voltage le_ir   : bad= 350, first=(51, 0, 51, 0, 2601)
+
+== 3. Fifteen Spec Variants (Three-Layer Audit) ==
+  correct     : sp0..63=True  sp3=True  a1=True  a2=True  unit=True  wrong_step3=0
+  commuted    : sp0..63=True  sp3=True  a1=True  a2=True  unit=True  wrong_step3=0
+  s_max       : sp0..63=False sp3=False a1=False a2=False unit=True  wrong_step3=614125
+  s_plus1     : sp0..63=False sp3=False a1=False a2=False unit=True  wrong_step3=628660
+  s_par_floor : sp0..63=False sp3=False a1=False a2=False unit=True  wrong_step3=628575
+  s_drop_r2   : sp0..63=False sp3=False a1=False a2=False unit=True  wrong_step3=621350
+  v_zero      : sp0..63=True  sp3=True  a1=False a2=False unit=False wrong_step3=628575
+  v_x2        : sp0..63=True  sp3=True  a1=False a2=False unit=False wrong_step3=628575
+  v_mV        : sp0..63=True  sp3=True  a1=False a2=False unit=False wrong_step3=628575
+  v_i_plus1   : sp0..63=True  sp3=True  a1=False a2=False unit=False wrong_step3=635970
+  v_i_sq      : sp0..63=True  sp3=True  a1=False a2=False unit=False wrong_step3=628575
+  v_poly      : sp0..63=True  sp3=True  a1=True  a2=False unit=False wrong_step3=628575
+  v_plus_i    : sp0..63=False sp3=False a1=False a2=False unit=False wrong_step3=628660
+  v_div       : sp0..63=False sp3=False a1=False a2=False unit=False wrong_step3=628575
+  v_wrap16    : sp0..63=True  sp3=False a1=True  a2=True  unit=True  wrong_step3=71953
+  v_poly(3,12,18)=270 (true 90); v_mV(255,65535)=16711425000 > u32_max
+
+== 4. Exact wrap16 split_voltage Failures on All 256^3 Inputs ==
+  wrap16_split_fail_256^3 = 1869936, first=(129, 254, 255)
+  at (255,255,255): W(255,510)=64514 vs 2*W(255,255)=130050
+  on 0..63: max i*(a+b) = 63*126 = 7938 < 65536 => 0 failures
