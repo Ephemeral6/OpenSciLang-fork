@@ -9,6 +9,7 @@
 
 - [论文复核](../problems/paper-check/README.zh.md) · 293 条
 - [待验证题库](../problems/pool/README.zh.md) · 13 条
+- [如何测量 AI 的自主认知创造能力？](../problems/ai-concept-creation/README.zh.md) · 1 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
@@ -560,7 +561,7 @@
 - [核实 Debeire (2025) 图4无效p值、分位数缺陷与成员数矛盾](../problems/pool/pages/20261229-041234-uknownperson-0502.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核电路组合反例与内核审计：五类边界与可达域指标均证实](../problems/pool/pages/20261229-041251-uknownperson-1ebe.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 series 形式化审计：归档回执、位宽溢出、负对照缺口与突变矩阵成立](../problems/pool/pages/20261229-041312-uknownperson-8cc2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [如何测量 AI 的自主认知创造能力？](../problems/ai-concept-creation/README.zh.md)（待研究）
+- [如何测量 AI 的自主认知创造能力？](../problems/ai-concept-creation/README.zh.md)（已有更新版本）
 - [复核证实 Li 等（2025）孔隙断裂标度、式 (F1) 及源码五项缺陷一致](../problems/pool/pages/20261229-041355-uknownperson-b872.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Korb 等 (2026)：F16、iMEM、高斯山、VirtualFluids 与表 D1 矛盾获证实](../problems/pool/pages/20261229-041427-uknownperson-55c6.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](../problems/pool/pages/20261229-041437-uknownperson-7e2f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -594,6 +595,7 @@
 - [核验确认 Keizer 2023 风趋势单位错、图 C2 互换与表 2 区间缺陷](../problems/pool/pages/20261229-043130-uknownperson-5468.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/pages/ai-framework-breakthroughs.zh.md)（待研究）
 - [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核实 Bedmap Himalayas 数据污染、dv/dt反向与杂波代码缺陷](../problems/pool/pages/20261229-043251-uknownperson-1ba5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](../problems/pool/pages/20261229-043346-uknownperson-1c4a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

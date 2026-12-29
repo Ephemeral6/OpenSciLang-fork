@@ -45574,7 +45574,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "已有更新版本",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -46438,6 +46438,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043146-uknownperson-862e.md"
+ },
+ {
+  "id": "ai-framework-breakthroughs",
+  "problem": "ai-concept-creation",
+  "title": "如何测量智能体自主突破认知框架的能力？",
+  "titles": {
+   "en": "How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-043222",
+  "up": "ai-concept-creation",
+  "uses": [],
+  "about": "ai-concept-creation",
+  "result": "replaces",
+  "status": "待研究",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/ai-framework-breakthroughs.md"
  },
  {
   "id": "20261229-043244-uknownperson-fd9d",

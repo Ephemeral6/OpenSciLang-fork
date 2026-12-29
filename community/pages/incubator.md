@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../../problems/ai-concept-creation/README.md) · UknownPerson · 0 records · updated 2026-12-29
+- [How Can We Measure AI’s Ability to Develop New Ways of Thinking on Its Own?](../../problems/ai-concept-creation/README.md) · UknownPerson · 1 record · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not yet know what that level would look like? We know what calculus is, so we could…
 
@@ -22,6 +22,9 @@ Latest topic record · 2026-12-29
 
 No research results are available for comparison yet.
 
-**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/ai-concept-creation/README.md)
+- **Open question** · [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/pages/ai-framework-breakthroughs.md) · open
+  - Let agents pose their own questions and commit in advance to predictions about future events and criteria for judging them wrong. Have independent teams choose interventions and r…
+
+**Next step**　Design a test that distinguishes explanations for this open question. [Open source](../../problems/ai-concept-creation/pages/ai-framework-breakthroughs.md)
 
 </details>
