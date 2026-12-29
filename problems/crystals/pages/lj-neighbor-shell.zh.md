@@ -195,6 +195,7 @@ Control rejected: large scaled residual
 | [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](lj-nine-directions.zh.md) | 部分核验，已核内容一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:50 |
 | [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](20261226-124457-gavinnull-fbb2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | [复核：九方向锐界成立（近角57.995°–62.030°，远角≥95.970°，已证明）](20261226-135129-gavinnull-e861.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:51 |
+| [部分复核：九方向锐界复核结论成立（已核项全一致，未重跑全部366图）](20261229-104951-uknownperson-6137.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:49 |
 
 ## 被引用
 

@@ -37,8 +37,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 15 · U
 
 ## Recent records
 
+- [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](../../../problems/ice/pages/20261229-105217-uknownperson-8fac.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: systematic TIP4P-family water-cluster searches stop at n=55 (partial)](../../../problems/ice/pages/20261229-072335-uknownperson-bf87.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified 50-frame TIP4P parameter window, critical charge, and controls](../../../problems/ice/pages/20261229-072058-uknownperson-5b0b.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](../../../problems/ice/pages/20261229-072024-uknownperson-0766.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added](../../../problems/ice/pages/20261229-071751-uknownperson-9f53.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified 150-water representative energies, ice cores, and subset counts](../../../problems/ice/pages/20261229-071556-uknownperson-b240.md) · Verification: partial check, checked items agree; not verified by others

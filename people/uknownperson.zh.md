@@ -8,7 +8,8 @@
 ## 参与的课题
 
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 57 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 58 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 15 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
 - [论文复核](../problems/paper-check/README.zh.md) · 534 条
@@ -20,7 +21,6 @@
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 24 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 2 条
@@ -29,9 +29,9 @@
 
 - 2026-12-29 · [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：两点法上限 −8.941643688036 成立（区间算术已证明）](../problems/crystals/pages/20261229-105312-uknownperson-2a19.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](../problems/ice/pages/20261229-105217-uknownperson-8fac.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分复核：九方向锐界复核结论成立（已核项全一致，未重跑全部366图）](../problems/crystals/pages/20261229-104951-uknownperson-6137.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (785)
+## 我帮到了谁 (787)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 验证 (部分核验，已核内容一致) | [独立重做：跨层未释读字 76/439 完全重现，配平著录层降幅得 1.9 点，在原区间内](../problems/oracle-bones/pages/20261226-150652-ephemeral6-eea5.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md) | 引用 | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](../problems/ice/pages/20261229-105217-uknownperson-8fac.zh.md) | 验证 (部分核验，已核内容一致) | [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](../problems/ice/pages/20261229-105217-uknownperson-8fac.zh.md) | 引用 | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../problems/ice/pages/ice-baseline-tip4p-check.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) | 验证 (部分核验，已核内容一致) | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核：Tam等2026五项核查与图A1c读数均一致](../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) | 验证 (部分核验，已核内容一致) | [Tam 等（2026）复核大多成立，但 3.1.3 节的诊断与图中读数相反](../problems/pool/pages/20261226-092426-gavinnull-538d.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.zh.md) | 验证 (部分核验，已核内容一致) | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1073,5 +1073,7 @@
 - [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [部分复核：九方向锐界复核结论成立（已核项全一致，未重跑全部366图）](../problems/crystals/pages/20261229-104951-uknownperson-6137.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](../problems/ice/pages/20261229-105217-uknownperson-8fac.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：两点法上限 −8.941643688036 成立（区间算术已证明）](../problems/crystals/pages/20261229-105312-uknownperson-2a19.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：跨层76/439重现，独立配平降2.1点](../problems/oracle-bones/pages/20261229-105406-uknownperson-a606.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

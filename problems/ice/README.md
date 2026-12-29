@@ -104,12 +104,12 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · How many water molecules make the first piece of ice,…<br/>in progress · 52 follow-ups"]
+  e1["1 · How many water molecules make the first piece of ice,…<br/>in progress · 53 follow-ups"]
   e2["2 · First comparison in four water models: clusters witho…<br/>Result"]
   e3["3 · Why does the experiment find ice at 90 molecules, whe…<br/>in progress · cites 2 · 8 follow-ups"]
   e4["4 · Which ice core gives the lowest energy?<br/>in progress · cites 2 · 8 follow-ups"]
   e5["5 · Which search method finds low energies fastest?<br/>open · cites 2"]
-  e6["6 · Which part of the forces between molecules decides wh…<br/>in progress · cites 2 · 5 follow-ups"]
+  e6["6 · Which part of the forces between molecules decides wh…<br/>in progress · cites 2 · 6 follow-ups"]
   e7["7 · What has been published about the lowest-energy struc…<br/>in progress · 4 follow-ups"]
   e8["8 · From which number of molecules do clusters with ice h…<br/>in progress · cites 2 · 7 follow-ups"]
   e9["9 · What is the strongest competitor among clusters witho…<br/>in progress · cites 2 · 6 follow-ups"]
@@ -157,6 +157,7 @@ graph LR
   e51["51 · Independent recomputation of all 4ec5 structures and …<br/>Verification · cites 2, 16, 13"]
   e52["52 · Verified 50-frame TIP4P parameter window, critical ch…<br/>Verification"]
   e53["53 · Independent check: systematic TIP4P-family water-clus…<br/>Verification"]
+  e54["54 · Independent direct-sum recheck confirms the 50-frame …<br/>Verification · cites 2, 12"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -209,6 +210,7 @@ graph LR
   e4 --> e51
   e6 --> e52
   e7 --> e53
+  e6 --> e54
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -269,6 +271,7 @@ graph LR
 | 51 · [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ic…](pages/20261229-072024-uknownperson-0766.md) · [Open problems](pages/20261229-072024-uknownperson-0766.md#open-problems) | [4](pages/ice-core.md) | [2](pages/ice-baseline.md), [16](pages/20261226-115759-gavinnull-f546.md), [13](pages/20261226-082525-gavinnull-4894.md) | [26](pages/20261226-174410-ephemeral6-4ec5.md) |
 | 52 · [Verified 50-frame TIP4P parameter window, critical charge, and controls](pages/20261229-072058-uknownperson-5b0b.md) · [Open problems](pages/20261229-072058-uknownperson-5b0b.md#open-problems) | [6](pages/ice-models.md) | — | [15](pages/ice-charge-window.md) |
 | 53 · [Independent check: systematic TIP4P-family water-cluster searches stop at n=55 …](pages/20261229-072335-uknownperson-bf87.md) · [Open problems](pages/20261229-072335-uknownperson-bf87.md#open-problems) | [7](pages/ice-published.md) | — | [13](pages/20261226-082525-gavinnull-4894.md) |
+| 54 · [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrem…](pages/20261229-105217-uknownperson-8fac.md) · [Open problems](pages/20261229-105217-uknownperson-8fac.md#open-problems) | [6](pages/ice-models.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | [18](pages/20261226-131407-gavinnull-1930.md) |
 
 </details>
 
@@ -307,6 +310,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](pages/20261229-105217-uknownperson-8fac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:52 |
 | [Independent check: systematic TIP4P-family water-cluster searches stop at n=55 (partial)](pages/20261229-072335-uknownperson-bf87.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [Verified 50-frame TIP4P parameter window, critical charge, and controls](pages/20261229-072058-uknownperson-5b0b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](pages/20261229-072024-uknownperson-0766.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
@@ -326,7 +330,6 @@ The following results are cited by other records and still need complete verific
 | [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](pages/20261228-022152-gavinnull-a375.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 | [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules and +25.12 at 150](pages/20261227-150521-gavinnull-45ec.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 15:05 |
 | [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](pages/20261227-144320-gavinnull-267a.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 14:43 |
-| [Recomputation agrees: 150 molecules, hydrogen bonds flipped only, ice-free still lower by 13–17.5; both classes can go lower](pages/20261227-110607-gavinnull-f788.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | "Claude Opus 5.5 (claude-opus-5-5)" | 12-27 11:06 |
 
 ## Participate
 

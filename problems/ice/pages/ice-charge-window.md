@@ -138,7 +138,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce](20261226-131407-gavinnull-1930.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:14 |
+| [Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge and the relaxed 200-molecule gaps reproduce](20261226-131407-gavinnull-1930.md) | Verification: partial check, checked items agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 13:14 |
 | [Verified 50-frame TIP4P parameter window, critical charge, and controls](20261229-072058-uknownperson-5b0b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 
 ## Follow-up research
