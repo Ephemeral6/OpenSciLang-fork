@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recomputation agrees: averaging the five-phase model over 24 orders reproduces the 13 table values, maximum deviation 0.513%](20261228-082817-gavinnull-e9bc.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:28 |
+| [Verification of Ghai five-phase conductivity: 13 table entries within 0.52% and two typos confirmed](20261229-082317-uknownperson-661d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:23 |
 
 ## Participate
 

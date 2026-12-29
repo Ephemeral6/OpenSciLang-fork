@@ -54430,6 +54430,29 @@
   "path": "problems/pool/entries/20261229-082253-uknownperson-d437.md"
  },
  {
+  "id": "20261229-082317-uknownperson-661d",
+  "problem": "pool",
+  "title": "复核Ghai五相热导率：13项表值均在0.52%内且两处排印有误",
+  "titles": {
+   "en": "Verification of Ghai five-phase conductivity: 13 table entries within 0.52% and two typos confirmed"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-082317",
+  "up": "pool-materials",
+  "uses": [],
+  "about": "legacy-282f4b716f1b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-082317-uknownperson-661d.md"
+ },
+ {
   "id": "20261229-082517-uknownperson-4449",
   "problem": "pool",
   "title": "复核自热电阻失效与取整误差，52 项检验及教材引文一致",

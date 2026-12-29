@@ -86,6 +86,7 @@
 | [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](20261229-044657-uknownperson-9727.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](20261229-045220-uknownperson-c5de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:52 |
 | [独立复核霍尔型张量反例：符号恒等式与 det=65 见证一致（部分）](20261229-081022-uknownperson-2ab7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
+| [复核Ghai五相热导率：13项表值均在0.52%内且两处排印有误](20261229-082317-uknownperson-661d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:23 |
 
 ## 参与
 
