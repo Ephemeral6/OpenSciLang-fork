@@ -1,0 +1,11 @@
+metric,case,n,monotone,up,down,two
+edge,primary,79,79,20,0,0
+edge,start2,79,79,17,0,0
+edge,start3,79,79,18,0,0
+edge,start4,79,79,18,0,0
+edge,screen,68,68,14,0,0
+ring,primary,79,79,35,0,0
+ring,start2,79,79,37,0,0
+ring,start3,79,79,35,0,0
+ring,start4,79,79,30,0,0
+ring,screen,68,68,33,0,0
