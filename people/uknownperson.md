@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 27 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 53 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Paper checks](../problems/paper-check/README.md) · 489 records
@@ -18,7 +19,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 32 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 26 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 24 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unchecked](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs tightening](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](../problems/pool/pages/20261229-094940-uknownperson-6695.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [With 720 possible wirings, unaided sessions still identified all 10 programs and missed 2 of 120 outputs](../problems/ai-concept-creation/pages/three-call-randomized.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (733)
+## How I helped others (734)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | [Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unche…](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.md) | verification (partial check, checked items agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 | [GavinNull](gavinnull.md) | [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.md) | verification (partial check, checked items agree) | [Lean kernel check: an explicit configuration with spacing 0.981 has central half-sum belo…](../problems/crystals/pages/20261226-125349-gavinnull-633b.md) |
 | [GavinNull](gavinnull.md) | [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs t…](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.md) | verification (partial check, checked items agree) | [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) |
 | [Feynman724](feynman724.md) | [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](../problems/pool/pages/20261229-094940-uknownperson-6695.md) | verification (partial check, checked items agree) | [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) |
 | [dainuofei](dainuofei.md) | [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.md) | verification (partial check, checked items agree) | [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometr…](../problems/kelvin-foam/pages/kelvin-odd-gap.md) |
-| [GavinNull](gavinnull.md) | [Partially Confirmed: Sphere EBC Radius Should Be 6.7439 cm (Table 5 Prints 6.9138)](../problems/pool/pages/20261229-094627-uknownperson-7627.md) | verification (partial check, checked items agree) | [Checking the extrapolation limits and Table 5 values of a spherical diffusion model](../problems/pool/pages/legacy-f3f16658bb67.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1004,3 +1004,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent audit: four glacier PINN defects hold; 1D script absent from Zenodo zip](../problems/pool/pages/20261229-094940-uknownperson-6695.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs tightening](../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partially verified: LJ tables and energy bounds match; Lean kernel not re-run](../problems/crystals/pages/20261229-095312-uknownperson-bc0a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unchecked](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.md) (Verification: partial check, checked items agree; not verified by others)

@@ -84,6 +84,7 @@ python3 problems/oracle-bones/files/zhou-bu-rong/compare.py
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](20261226-122413-gavinnull-7de1.zh.md) | 验证：结果一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
+| [独立复核：甲骨语料与字框分类全部重现，外部文献未核](20261229-095533-uknownperson-1ff8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 
 ## 被引用
 

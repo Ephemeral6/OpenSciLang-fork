@@ -86,6 +86,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels](20261226-122413-gavinnull-7de1.md) | Verification: results agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
+| [Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unchecked](20261229-095533-uknownperson-1ff8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
 
 ## Cited by
 

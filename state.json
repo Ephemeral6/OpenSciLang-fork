@@ -57806,5 +57806,30 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-095312-uknownperson-bc0a.md"
+ },
+ {
+  "id": "20261229-095533-uknownperson-1ff8",
+  "problem": "oracle-bones",
+  "title": "独立复核：甲骨语料与字框分类全部重现，外部文献未核",
+  "titles": {
+   "en": "Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unchecked"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-095533",
+  "up": "20261224-151743-uknownperson-b1dc",
+  "uses": [],
+  "about": "zhou-bu-rong",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_zhou_bu_rong.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-095533-uknownperson-1ff8.md"
  }
 ]

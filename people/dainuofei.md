@@ -27,15 +27,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 2. No limi
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (152)
+## How others responded to my work (153)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent audit: oracle-bone corpus and bbox classifications match; external PDFs unche…](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.md) | verification (partial check, checked items agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 | [UknownPerson](uknownperson.md) | [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.md) | verification (partial check, checked items agree) | [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometr…](../problems/kelvin-foam/pages/kelvin-odd-gap.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.md) | citation | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) |
 | [UknownPerson](uknownperson.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | verification (partial check, checked items agree) | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) |
 | [UknownPerson](uknownperson.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
-| [UknownPerson](uknownperson.md) | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separa…](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
 
 ## How I helped others (161)
 
