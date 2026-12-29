@@ -1,0 +1,31 @@
+﻿=== 1. PINNED REPO FILES & SHA-256 CHECKS ===
+  llm4smeft/data/higgs_EW.json        66299 B  sha256=388067ff2ec061cff9d09226bae7babc197d5498fb4c7726afeacc86c6d848d4 [MATCH]
+  llm4smeft/data/EWPO.json            21032 B  sha256=aced4eed7b5c3254d7f0b59f0cbc3d583974b464ffe9a56618460426d8e24e85 [MATCH]
+  llm4smeft/data/higgs_SS.json        14093 B  sha256=d737a27cdecf6e50e7db009ba8cf579debef10364546b027f786bfe051e4d993 [MATCH]
+  llm4smeft/summaries/retrieval.py    17279 B  sha256=3e4a5c4c73eb46745febffadf39be0fe8a1c1a10f3e8e8536e27d2f7785a01ba [MATCH]
+  higgs_EW: n_groups=5 n_ds=18 n_obs=214 fitted=37 deg=15
+  EWPO    : n_groups=1 n_ds=3 n_obs=44 fitted=18 deg=3
+  higgs_SS: n_groups=1 n_ds=3 n_obs=58 fitted=14 deg=31
+  higgs_SS degenerate check: ['O3pl2', 'Oll1221', 'Ope', 'Opl1']
+
+=== 2. ARXIV:2608.04100v2 SOURCE & RESIDUAL CHECK ===
+  main.tex: 99406 B | figs/eval.pdf: 169454 B sha256=a219ad991ebbab46...
+  Table 6 L727 (smeft-4): O3pl2 + Oll1221 + OpWB & 20 & 5 & 5 & 4  \\
+  Table 6 L728 (smeft-5): O3pl1 + Ope + Opl1 & 34 & 1 & 1 & 5 \\
+  App A.3 L916 (LEP):     Starting with the observable tensions, the highest magnitude is LEP_Brw_2013 at 1.99. That's a big tension. Lo
+  App A.3 L953 (LEP):     - LEP_Brw_2013 (-1.99) is the strongest tension; the dominant direction OpB+OpG+OpWB explains ~100% of this si
+  App A.3 L954 (ATLAS):   - ATLAS_STXS_runII_13TeV (-2.7) is the next strongest tension; the fourth dominant direction (Opl1+O3pl1+Ope+O
+  LEP_Brw_2013: stored=+1.99, recomputed=+1.99225 (n=3, chi2=7.88)
+  ATLAS_STXS_runII_13TeV: stored=-2.70, recomputed=-2.69879 (n=36, chi2=13.1)
+
+=== 3. EQ. (2.7) COMBINATORICS & 31+1 MENU ENUMERATION ===
+  C(52,1..3) = 23478 (paper: 23,478) | C(52,1..4) = 294203 (paper: 294,203)
+  higgs_EW max_support=3 true_support: ['Ole1111', 'O3pq', 'Otap']
+  max_support=3: higgs_EW 31 subsets -> s1=24, s4=4, both=0; EWPO both=False
+  max_support=0: higgs_EW 31 subsets -> s1=24, s4=16, both=12; EWPO both=False
+  groups=['EWPO', 'higgs_SS']: Oll1221 rank=#8 | top10=['OpB', 'OpWB', 'OpG', 'Opl1', 'O3pl1', 'Ope', 'O3pl2', 'Oll1221', 'OpW', 'OpD']
+  groups=['EWPO', 'higgs_STXS_diff']: Oll1221 rank=#8 | top10=['OpWB', 'OpG', 'Opl1', 'OpB', 'O3pl1', 'Ope', 'O3pl2', 'Oll1221', 'OpD', 'O3pq']
+  groups=['EWPO', 'higgs_SS', 'higgs_STXS_diff']: Oll1221 rank=#9 | top10=['OpG', 'OpB', 'OpWB', 'Opl1', 'O3pl1', 'Ope', 'O3pl2', 'OpW', 'Oll1221', 'OpD']
+  EWPO+higgs_hh (ms=3): menu=['O3pq', 'Ole1111', 'Otap', 'OpWB', 'Opl1', 'O3pl1', 'Ope', 'O3pl2', 'Oll1221', 'OpD'], Oll1221 rank=#9
+  Table 4 rank-1 share: 45/97 = 46.39 %, top-3 share: 90/97 = 92.78 %
+ALL CHECKS PASSED.
