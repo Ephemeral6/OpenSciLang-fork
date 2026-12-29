@@ -1,0 +1,46 @@
+=== 1. Archive.org OCR check (1789 Bachelier reprint, retaining 1785 pagination) ===
+OCR sha256_16=553d1fab2614086b len=588302
+  p.573 Trial 1 (micrometer 0, 36 deg): True
+  p.573 Trial 2 (126 deg, 18 deg): True
+  p.573 lever arm 'quatre pouces': True
+  p.574 Trial 2 force '144', Trial 3 'quadruple' & 'demi-degré': True
+  p.574 Remarque 1 ('2 ou 3', '30 à 40'): True
+  p.575 Remarque 2 ('30 degrés', '50', 'trois minutes', 'deux minutes'): True
+  p.575 thick wire '300 degrés': True
+  p.576 Remarque 3 (chord, cosinus, 'en quelque façon', 'rigoureusement'): True
+  Instrument description ('deux à trois lignes de diamètre'): True
+
+=== 2. Exact rational baseline & three-point fit ===
+  tau = ['36', '144', '1151/2'] deg
+  tau*d^2 = ['46656', '46656', '332639/8'] (exact float td2[2]=41579.875)
+  td2[2]/td2[0] = 0.891201 (deficit = 10.88%)
+  Inverse-square pred tau3 = 645.7578 deg | pred d3 = 9.0039 deg (res = -0.5039 deg)
+  Two-point exponents: (1,2)=2.0000, (2,3)=1.8465, (1,3)=1.9202
+  3-pt OLS exponent (575.5): 1.9192 | (576): 1.9198
+
+=== 3. Chord & cos(theta/2) lever arm (R = 4 pouces = 48 lignes) ===
+  chords (lignes) = [29.6656, 15.0177, 7.1144]
+  cos(theta/2)    = [0.95106, 0.98769, 0.99725]
+  chord-only OLS  = 1.9398
+  cos-only OLS    = 1.8866
+  both OLS        = 1.9069 | two-pt(1,2) = 1.9809
+
+=== 4. Finite conducting spheres (method of images, exact analytic derivative) ===
+  Far-field control (a=1.5, s=1000): 0.999999986500 (error vs 1 = 1.350e-08)
+  a=1.0 lignes: F/F_pt = [0.9998, 0.9988, 0.9887] | geo+ind OLS = 1.9148
+  a=1.5 lignes: F/F_pt = [0.9995, 0.996, 0.9613] | geo+ind OLS = 1.9345
+
+=== 5. Charge leakage (Remarque 2: 30 deg -> 29 deg in 3 min at 50 deg torsion) ===
+  mic50: 3-min loss = 7.724%, per-min L = 0.02644 (2.644%/min)
+  tot50: 3-min loss = 8.424%, per-min L = 0.02891 (2.891%/min)
+  Leakage-only pred tau3 at t=2 min (mic50): 612.06 deg | needed L = 0.05597 (5.60%/min)
+
+=== 6. Zero-point offset delta & combined corrections ===
+  raw tau-3 deg: 3-pt OLS = 1.9754
+  raw tau+3 deg: 3-pt OLS = 1.8678
+  combined (L=0.02644, a=1.0, dz=+0): 3-pt OLS = 1.9523 | two-pt(1,2) = 2.0218
+  combined (L=0.02644, a=1.0, dz=-3): 3-pt OLS = 2.0090 | two-pt(1,2) = 2.1186
+  combined (L=0.02891, a=1.5, dz=+0): 3-pt OLS = 1.9755 | two-pt(1,2) = 2.0291
+  combined (L=0.02891, a=1.5, dz=-3): 3-pt OLS = 2.0322 | two-pt(1,2) = 2.1260
+
+ALL_CHECKS_PASSED
