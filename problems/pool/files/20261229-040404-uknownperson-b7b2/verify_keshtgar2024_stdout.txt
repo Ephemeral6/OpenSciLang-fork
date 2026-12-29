@@ -1,0 +1,125 @@
+﻿=== 0. FILE SHA-256 ===
+  acp-24-4751-2024.xml: 173590 bytes sha256=2c7eb02cd19ba77761c689819119ca7378c5de54f8b1edc8a742cccb08acec8c
+  code.zip: 23332764 bytes sha256=2541148b15bcc6f4d153465cf1644d6553dd7279ce487afe99ead687617dd6cd
+  figure10.nc: 338090 bytes sha256=86c793791ab446c16bcc605543448c2d5a6299403ff3c04087f85e9be81a0adc
+  figure11.nc: 384277 bytes sha256=5ea3318dc0a854826da406da0185c3f8cdb7be2c20bfd15b3a369864014ca73e
+  figure9.nc: 66755 bytes sha256=f5d628384525c4a6fb670fbecb59bfb98ab546187e455b426007b4bdf52bbb1a
+
+=== 1. RHO ORIENTATION & MASS-WEIGHT REVERSAL (dp[::-1] vs rho*dz) ===
+  z_mc (len=140): z[0]=0.0100 km, z[27]=1.9957, z[28]=2.1002, z[91]=12.0795, z[-1]=25.4435 km
+  figure10 keys count=72, figure11 keys count=52
+  figure11 keys sample: ['dom01_3d_lw_error', 'dom01_3d_nt_error', 'dom01_3d_sw_error', 'dom01_hg_lw_error', 'dom01_hg_nt_error', 'dom01_hg_sw_error', 'dom01_vo_lw_error', 'dom01_vo_nt_error', 'dom01_vo_sw_error', 'dom02_3d_lw_error', 'dom02_3d_nt_error', 'dom02_3d_sw_error', 'dom02_hg_lw_error', 'dom02_hg_nt_error', 'dom02_hg_sw_error', 'dom02_ic_lw_error', 'dom02_ic_nt_error', 'dom02_ic_sw_error', 'dom02_vo_lw_error', 'dom02_vo_nt_error']
+  figure11 dom01 keys: ['dom01_3d_lw_error', 'dom01_3d_nt_error', 'dom01_3d_sw_error', 'dom01_hg_lw_error', 'dom01_hg_nt_error', 'dom01_hg_sw_error', 'dom01_vo_lw_error', 'dom01_vo_nt_error', 'dom01_vo_sw_error', 'rho_mean_icon_dom01']
+  zout (first 141) in solar_clear_sky/input_run.sh: min=0.0000, max=25.6292
+  max |z_mid - z_mc| = 0.0032 m
+  dom01: rho[0]=1.2310, rho[-1]=0.0387 | 0-2km: bug=14.52% vs true=27.90% (ratio=0.520x) | 10-12km: bug=16.40% vs true=8.44% (ratio=1.943x)
+  dom02: rho[0]=1.2161, rho[-1]=0.0380 | 0-2km: bug=14.40% vs true=27.11% (ratio=0.531x) | 10-12km: bug=15.35% vs true=8.69% (ratio=1.766x)
+  dom03: rho[0]=1.2748, rho[-1]=0.0363 | 0-2km: bug=12.49% vs true=28.43% (ratio=0.439x) | 10-12km: bug=16.30% vs true=7.91% (ratio=2.061x)
+  dom04: rho[0]=1.2923, rho[-1]=0.0372 | 0-2km: bug=13.43% vs true=28.32% (ratio=0.474x) | 10-12km: bug=16.09% vs true=8.30% (ratio=1.938x)
+
+=== 2. FIG. 12 MASS-WEIGHTED AVERAGES (BUGGY dp[::-1] vs TRUE rho*dz) ===
+  res1=[3.0e-01 2.5e+00 5.0e+00 1.0e+01 5.0e+01 1.0e+02 5.0e+02], res2=[  2.5   5.   10.   50.  100.  500. ]
+  dom03_vo_lw_error shape=(6, 140)
+  total error vars in figure11.nc: 45, sample: ['dom01_3d_lw_error', 'dom01_3d_nt_error', 'dom01_3d_sw_error', 'dom01_hg_lw_error', 'dom01_hg_nt_error', 'dom01_hg_sw_error', 'dom01_vo_lw_error', 'dom01_vo_nt_error', 'dom01_vo_sw_error', 'dom02_3d_lw_error', 'dom02_3d_nt_error', 'dom02_3d_sw_error']
+  --- dom03 @ 500 km (0..92, nt) ---
+    dom03_vo_nt_error (res=500): bug=0.0755, true=0.1074
+    dom03_ic_nt_error (res=500): bug=0.0830, true=0.0998
+    dom03_hg_nt_error (res=500): bug=0.0449, true=0.0716
+    dom03_3d_nt_error (res=500): bug=0.0060, true=0.0086
+  --- dom02 @ 100 km (0..92, nt) ---
+    dom02_vo_nt_error (res=100): bug=0.1208, true=0.1276
+    dom02_ic_nt_error (res=100): bug=0.1242, true=0.1055
+    dom02_hg_nt_error (res=100): bug=0.1222, true=0.1416
+    dom02_3d_nt_error (res=100): bug=0.0443, true=0.0499
+  Fig10 dom04 2-4km nt vo: bug=0.02378, true=0.02262, rel=+5.14%
+  Fig11 dom04 2-4km lw vo: bug=0.20044, true=0.17755, rel=+12.89%
+  Fig11 dom04 2-4km sw vo: bug=0.05009, true=0.04467, rel=+12.13%
+  Fig11 dom04 2-4km nt vo: bug=0.18543, true=0.16461, rel=+12.65%
+
+=== 3. FIG. 12d JENSEN-VIOLATING 5->10 km UPWARD JUMP ===
+  dom04_hg_nt_error: 5km->10km bug=0.15287->0.16608 (+8.64%), true=0.14565->0.15630 (+7.32%)
+  dom04_vo_nt_error: 5km->10km bug=0.17865->0.18264 (+2.23%), true=0.16661->0.16836 (+1.05%)
+  dom04_hg_lw_error: 5km->10km bug=0.18097->0.19879 (+9.85%), true=0.16968->0.18475 (+8.88%)
+  dom04_vo_lw_error: 5km->10km bug=0.21227->0.21876 (+3.06%), true=0.19545->0.19975 (+2.20%)
+
+=== 4. EQ.(4) vs EQ.(2) ON figure10.nc & figure11.nc (dom01 0-2 km) ===
+  figure10 dom01 keys: ['lwcrh_mean_lem_dom01', 'lwcrh_mean_nwp_dom01', 'lwcrh_mean_nwpfr_dom01', 'lwcrh_smean_mystic_dom01', 'lwcrh_smean_mystic_ica_dom01', 'rho_mean_icon_dom01', 'swcrh_mean_lem_dom01', 'swcrh_mean_nwp_dom01', 'swcrh_mean_nwpfr_dom01', 'swcrh_smean_mystic_dom01', 'swcrh_smean_mystic_ica_dom01']
+  d_nt shape=(9, 140)
+  dom01 3D net sign-flipping levels in 0-2 km (k<28): 15/28 -> [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+  fig10 dom01 3D net (bug dp): Eq2=0.03418, Eq4=0.05023, ratio=1.470x
+  fig10 dom01 3D net (true dz): Eq2=0.03449, Eq4=0.05101, ratio=1.479x
+  fig11 dom01_3d_nt_error[-1] (bug dp)=0.04908, (true dz)=0.04980, true ratio vs fig10 Eq2=1.444x
+  dom01 vo LW @500km (true dz): fig10(Eq2)=0.14403, fig11=0.14273, fig11/fig10=0.9910x
+  dom01 vo LW @500km (bug dp):  fig10(Eq2)=0.14511, fig11=0.14366, fig11/fig10=0.9900x
+
+=== 5. READ-ONLY CODE & XML AUDIT ===
+  figure9.ipynb cell 14: ax.set_ylim([0,3])
+  figure9.ipynb cell 14: ax.set_ylim([0,12])
+  figure9.ipynb cell 14: ax.set_ylim([0,9])
+  figure9.ipynb cell 14: ax.set_yticklabels([])
+  figure9.ipynb cell 14: ax.set_ylim([0,12])
+  figure9.ipynb cell 14: ax.set_yticklabels([])
+  figure9.ipynb cell 14: ax.set_ylim([0,3])
+  figure9.ipynb cell 14: ax.set_ylim([0,12])
+  figure9.ipynb cell 14: ax.set_ylim([0,12])
+  figure9.ipynb cell 14: ax.set_yticklabels([])
+  figure9.ipynb cell 14: ax.set_ylim([0,12])
+  figure9.ipynb cell 14: ax.set_yticklabels([])
+  figure9.nc dom03 lw_lem: max=1.7151 @ z=0.384 km (k=8), min=-3.6641 @ z=5.115 km (k=52)
+  0-9 km inside 0-12 km stretch: 12/9=1.3333x (+33.3%), 5.115*4/3=6.819 km
+  XML[7.2]: te Carlo noise, we run MYSTIC and MYSTIC-ICA with 7.2 × 10 6 photons for each sub-domain in the LEM domains at each time step and repeat the ca
+  XML[5000]:  7.2 × 10 7 photons traced per sub-domain (nearly 5000 photons per LEM column). We then average these 10 calculations to derive the radiative he
+  XML[photons]: ing the sun. At low solar zenith angles, however, photons can escape through cloud sides and lead to a reduction in shortwave cloud absorption. In 
+  offlineRT/c_cluster_solar_mystic/ccSolar/step1_makeInpFiles.sh: ['mc_photons 72500000']
+  offlineRT/c_cluster_thermal_mystic/ccThermal/step1_makeInpFiles.sh: ['mc_photons 72500000']
+  MYSTIC photons/col: 7.2e7/144060 = 499.8 vs 10*7.25e7/144060 = 5032.6
+  Constant surface O2/CO2 @ 25.44 km (mean rho_top=0.0376 kg/m3): O2=710.8%, CO2=11335 ppmv
+  offlineRT run/template .sh count=10
+    c_cluster_solar_ipa3d/ccSolar/step1_makeInpFiles.sh: 8 lines, commented=4
+    c_cluster_solar_ipa3d_cg/ccSolar/step1_makeInpFiles.sh: 8 lines, commented=4
+    c_cluster_solar_ipa3d_dl/ccSolar/step1_makeInpFiles.sh: 8 lines, commented=4
+    c_cluster_solar_mystic/ccSolar/step1_makeInpFiles.sh: 8 lines, commented=4
+    c_cluster_thermal_ipa3d/ccThermal/step1_makeInpFiles.sh: 8 lines, commented=4
+    c_cluster_thermal_ipa3d_cg/ccThermal/step1_makeInpFiles.sh: 8 lines, commented=4
+    c_cluster_thermal_ipa3d_dl/ccThermal/step1_makeInpFiles.sh: 8 lines, commented=4
+    c_cluster_thermal_mystic/ccThermal/step1_makeInpFiles.sh: 8 lines, commented=4
+    solar_clear_sky/input_run.sh: 8 lines, commented=4
+    thermal_clear_sky/input_run.sh: 8 lines, commented=4
+  Tile area ratio (420*343)/(41*33) vs true 1x1 deg: sqrt(1.22*1.22)=1.22
+  41x33 on 1.22x1.22 deg @45N: box_area=9.639 km^2 (sqrt=3.105 km) vs 1.00x1.00 deg: 6.476 km^2 (sqrt=2.545 km), ratio=1.4884x (+48.84%)
+  offlineRT/convert_libradtran_data_to_netcdf_ipa3d_nwp.py (196 lines):
+    L30: nx = 41
+    L31: ny = 33
+    L41: for time in ['05T1000','05T1030','05T1100','05T1130','05T1200','05T1230','05T1300','05T1330','05T1400']:
+    L123: 'ddt_dom33': xr.DataArray(thr_3d[32], dims=('lon','lat','height')),
+    L124: 'ddt_dom34': xr.DataArray(thr_3d[33], dims=('lon','lat','height')),
+    L160: 'ddt_cs_dom33': xr.DataArray(cshr[32], dims=('lon','lat','height')),
+    L161: 'ddt_cs_dom34': xr.DataArray(cshr[33], dims=('lon','lat','height')),
+    L189: ds_1.coords['lon'] = np.arange(0,41*6)
+    L190: ds_1.coords['lat'] = np.arange(0,33*6)
+  offlineRT/pre_process_data_for_CRH_uncertainty_calc.py (407 lines):
+    L67: tmp33=load_simulations2(2)
+    L73: ds_lib3.append(tmp33[0])
+    L74: ds_lib3.append(tmp33[1])
+    L128: xbin, ybin = 61, 49
+    L138: tmp = ds_list[i]['ddt_radlw'].groupby_bins("lon", bins=xbin).mean(dim="lon").compute()
+    L139: new_variable = tmp.groupby_bins("lat", bins=ybin).mean(dim="lat").compute()
+    L176: xbin, ybin = 61, 49
+    L186: tmp = ds_list[i]['ddt_radlw_2.5'].groupby_bins("lon_2.5", bins=xbin).mean(dim="lon_2.5").compute()
+    L187: new_variable = tmp.groupby_bins("lat_2.5", bins=ybin).mean(dim="lat_2.5").compute()
+  input_for_libradtran.ipynb cell 4: vmr_o2  = 0.20946  # Volume Mixing Ratio (mol mol–1), mol/mol *1e6 -> ppm
+  input_for_libradtran.ipynb cell 4: vmr_co2 = 348.0e-6 # 0.000348 mol/mol : (348 ppmv)
+  input_for_libradtran.ipynb cell 4: o2  = 2.95*1e-1  # kg/m3
+  input_for_libradtran.ipynb cell 4: co2 = 647*1e-6   # kg/m3
+  input_for_libradtran.ipynb cell 4: & 44.011_jprb,     & ! CO2
+  input_for_libradtran.ipynb cell 4: & 31.9988_jprb,    & ! O2
+  input_for_libradtran.ipynb cell 4: & 46.0055_jprb /)    ! NO2
+  input_for_libradtran.ipynb cell 4: m_co2 = 7.308197238577473e-26  # molecular mass of co2 kg
+  input_for_libradtran.ipynb cell 4: m_o2  = 5.3135241466744e-26    # molecular mass of o2 kg
+  input_for_libradtran.ipynb cell 4: # density of water and ice from ICON
+  input_for_libradtran.ipynb cell 6: print('Deriving temp qv, o3, density at half levels')
+  input_for_libradtran.ipynb cell 6: print('min/mean/max of density: ', modelvars['rho'].min(), modelvars['rho'].mean(), modelvars['rho'].max() )
+  input_for_libradtran.ipynb cell 6: cartvar['o3_dm'][0]*0.0 + (o2/m_o2)*1e-6,
+  input_for_libradtran.ipynb cell 6: cartvar['o3_dm'][0]*0.0 + (co2/m_co2)*1e-6))] )
+  input_for_libradtran.ipynb cell 6: cartvar['o3_dm'][i]*0.0 + (o2/m_o2)*1e-6,
+  input_for_libradtran.ipynb cell 6: cartvar['o3_dm'][i]*0.0 + (co2/m_co2)*1e-6)) \
