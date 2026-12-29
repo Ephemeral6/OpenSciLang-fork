@@ -1,0 +1,271 @@
+Output for record 20261229-071511-gavinnull-9d90 (remote Linux server, Intel Xeon Gold 6530; kfree.py on a local machine).
+Log file names on the server are kept as section labels; certificate files are in this directory.
+
+### kfree.py (exact, standard library)
+$ python3 kfree.py problems/crystals/files/20261227-031208-gavinnull-13c8/cert-R36.json
+support of cert-R36 starts at 1949/2000; scaled support starts at d + 1/1000000
+d = 0.97    E(d) <= -9.117050094   below HCP: True
+d = 1       E(d) <= -8.935476632   below HCP: True
+d = 1.01    E(d) <= -8.782801726   below HCP: True
+d = 1.017   E(d) <= -8.657454421   below HCP: True
+d = 1.018   E(d) <= -8.638488475   below HCP: True
+d = 1.019   E(d) <= -8.619278627   below HCP: True
+E(1.019423546) < HCP, so L_d < HCP for all d <= 1.019423546 (L_d non-decreasing); crossing of E(d) with HCP in [1.019423546, 1.019423547] (bisection on exact values)
+
+### prove.py outputs (exact checks)
+
+$ python3 scale_cert.py cert-R36.json 1.019 s1019.json; python3 prove.py s1019.json --procs 6
+shells 2 ramps 1664 widths [0.02091330938943048] R 9171009/243625 D 17.646840547
+envelope phi = 1 on (0, 1.019]: int phi dnu = 0.000000000 <= K0 = 0 : True
+F(0) = 6.069283e-01  |G''| <= 18507.154  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 1101
+F > 0 proved on [1/1024, 1101]: 485579 cells; smallest lower bound 1.574e-10 near k = 6.0348 (828s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.619278627
+
+$ python3 prove.py wc36.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 20.124988423
+envelope phi = -18.5 on (0, 0.91], 1 on (0.947, 0.995], 0.166667 on (1.007, 1.017], -2 on (1.07, 1.35], -4 on (1.35, 1.375], -2 on (1.375, 1.42], -1.5 on (1.42, 1.44], -0.333333 on (1.44, 1.5]: int phi dnu = 9.997948817 <= K0 = 10 : True
+F(0) = 2.021421e-01  |G''| <= 14822.611  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 552
+F > 0 proved on [1/1024, 552]: 115296 cells; smallest lower bound 2.666e-08 near k = 12.0989 (99s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -9.098281942
+
+$ python3 prove.py wc36b.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 20.128994097
+envelope phi = -18.5 on (0, 0.91], 1 on (0.947, 0.995], 0.166667 on (1.007, 1.017], -2 on (1.07, 1.35], -4 on (1.35, 1.375], -2 on (1.375, 1.42], -1.5 on (1.42, 1.44], -0.333333 on (1.44, 1.5]: int phi dnu = 9.999938807 <= K0 = 10 : True
+F(0) = 2.019833e-01  |G''| <= 14825.562  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 552
+F > 0 proved on [1/1024, 552]: 132549 cells; smallest lower bound 7.885e-10 near k = 4.5814 (168s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -9.100092863
+
+$ python3 prove.py c103.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 18.122357161
+envelope phi = 1 on (0, 1.03]: int phi dnu = 3.499299040 <= K0 = 7/2 : True
+F(0) = 9.629195e-01  |G''| <= 19283.669  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 524
+F > 0 proved on [1/1024, 524]: 175860 cells; smallest lower bound 9.820e-08 near k = 14.5119 (159s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.617011916
+
+$ python3 prove.py c1044.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 19.571666055
+envelope phi = 1 on (0, 1.044]: int phi dnu = 9.997999902 <= K0 = 10 : True
+F(0) = 2.572747e+00  |G''| <= 13776.925  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 544
+F > 0 proved on [1/1024, 544]: 112777 cells; smallest lower bound 9.213e-09 near k = 0.7546 (122s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.932255690
+
+$ python3 prove.py c106.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 18.624454892
+envelope phi = 1 on (0, 1.06]: int phi dnu = 7.398517734 <= K0 = 37/5 : True
+F(0) = 2.778673e+00  |G''| <= 17899.353  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 531
+F > 0 proved on [1/1024, 531]: 177644 cells; smallest lower bound 2.582e-08 near k = 10.0027 (127s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.615395050
+
+$ python3 prove.py c110.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 19.030577293
+envelope phi = 1 on (0, 1.1]: int phi dnu = 9.498097549 <= K0 = 19/2 : True
+F(0) = 1.253397e-01  |G''| <= 14867.282  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 537
+F > 0 proved on [1/1024, 537]: 110858 cells; smallest lower bound 5.061e-08 near k = 9.5720 (115s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.619691613
+
+$ python3 prove.py c120.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 19.275521015
+envelope phi = 1 on (0, 1.2]: int phi dnu = 11.147769380 <= K0 = 223/20 : True
+F(0) = 1.166298e-01  |G''| <= 12108.633  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 541
+F > 0 proved on [1/1024, 541]: 107502 cells; smallest lower bound 1.167e-07 near k = 1.3928 (111s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.622403997
+
+$ python3 prove.py c130.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 19.276834198
+envelope phi = 1 on (0, 1.3]: int phi dnu = 11.697658648 <= K0 = 117/10 : True
+F(0) = 1.598093e-01  |G''| <= 17435.881  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 543
+F > 0 proved on [1/1024, 543]: 179192 cells; smallest lower bound 4.708e-08 near k = 10.0334 (164s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.626888223
+
+$ python3 prove.py c140.cert.json
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 19.357337521
+envelope phi = 1 on (0, 1.4]: int phi dnu = 11.997599455 <= K0 = 12 : True
+F(0) = 1.520368e-01  |G''| <= 14591.613  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 536
+F > 0 proved on [1/1024, 536]: 107592 cells; smallest lower bound 2.440e-08 near k = 13.3504 (91s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.632496121
+
+$ python3 prove.py c150.cert.json
+shells 359 ramps 547 widths [0.02, 0.1] R 36 D 19.235324454
+envelope phi = 1 on (0, 1.5]: int phi dnu = 12.197559906 <= K0 = 61/5 : True
+F(0) = 3.212228e-01  |G''| <= 13823.266  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 537
+F > 0 proved on [1/1024, 537]: 110839 cells; smallest lower bound 1.190e-07 near k = 10.6516 (113s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.619975349
+
+$ python3 prove.py c160.cert.json
+shells 356 ramps 536 widths [0.02, 0.1] R 36 D 18.870468053
+envelope phi = 1 on (0, 1.6]: int phi dnu = 12.547489857 <= K0 = 251/20 : True
+F(0) = 8.755105e-02  |G''| <= 14090.478  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 534
+F > 0 proved on [1/1024, 534]: 117196 cells; smallest lower bound 1.671e-08 near k = 14.6745 (86s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.633607203
+
+### controls
+$ python3 prove.py ctl_big.json --procs 4   (s1019 with all coefficients x 1.05)
+shells 2 ramps 1664 widths [0.02091330938943048] R 9171009/243625 D 18.529182574
+envelope phi = 1 on (0, 1.019]: int phi dnu = 0.000000000 <= K0 = 0 : True
+F(0) = 5.872747e-01  |G''| <= 19432.512  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 1128
+NOT VALID: cannot prove F > 0 near k = 17.622055057
+$ python3 prove.py ctl_627b.json   (627b cap_K10_r1.044.json rewritten, no ramps)
+shells 56 ramps 0 widths [] R 5 D 19.208735175
+envelope phi = 1 on (0, 1.044]: int phi dnu = 10.000000000 <= K0 = 10 : True
+F(0) = 2.898861e-01  |G''| <= 219.280  [0, 1/1024] by Taylor;  |G| < 0.999 for k >= 238
+F > 0 proved on [1/1024, 238]: 6334 cells; smallest lower bound 3.258e-07 near k = 5.9970 (1s)
+VALID. ceiling E = (A12 - 2 A6)/2 <= -8.707190613
+$ python3 prove.py ctl_lowK.json   (c140 with K0 = 11.9)
+shells 361 ramps 558 widths [0.02, 0.1] R 36 D 19.357337521
+envelope phi = 1 on (0, 1.4]: int phi dnu = 11.997599455 <= K0 = 119/10 : False
+NOT VALID: envelope constraint
+
+### boundary.py logs (R = 8, single ramp width 0.02, kstep 0.02)
+STEP env=0:1.00:1 R=8.0 K0=6.000000 E=-8.92121475 Ecert=-8.92121475 viol=0.0e+00 mu=-0.017148
+STEP env=0:1.00:1 R=8.0 K0=0.000000 E=-8.79411539 Ecert=-8.79411539 viol=0.0e+00 mu=-1119142446419238144.000000
+OBSTRUCTED for every K0 >= 0
+STEP env=0:1.03:1 R=8.0 K0=8.000000 E=-8.78888531 Ecert=-8.78888531 viol=0.0e+00 mu=-0.052477
+STEP env=0:1.03:1 R=8.0 K0=4.611553 E=-8.58759896 Ecert=-8.58759466 viol=5.0e-07 mu=-0.066909
+STEP env=0:1.03:1 R=8.0 K0=4.962417 E=-8.61075114 Ecert=-8.61075114 viol=0.0e+00 mu=-0.065113
+STEP env=0:1.06:1 R=8.0 K0=9.000000 E=-8.68455821 Ecert=-8.68455821 viol=0.0e+00 mu=-0.092565
+STEP env=0:1.06:1 R=8.0 K0=8.206097 E=-8.60851909 Ecert=-8.60851909 viol=0.0e+00 mu=-0.099012
+STEP env=0:1.06:1 R=8.0 K0=8.231866 E=-8.61107520 Ecert=-8.61107520 viol=0.0e+00 mu=-0.098884
+STEP env=0:1.10:1 R=8.0 K0=10.000000 E=-8.61998847 Ecert=-8.61998847 viol=0.0e+00 mu=-0.144131
+STEP env=0:1.10:1 R=8.0 K0=9.938125 E=-8.61107816 Ecert=-8.61107816 viol=0.0e+00 mu=-0.144004
+STEP env=0:1.15:1 R=8.0 K0=11.000000 E=-8.64254709 Ecert=-8.64254709 viol=0.0e+00 mu=-0.192976
+STEP env=0:1.15:1 R=8.0 K0=10.836888 E=-8.61073958 Ecert=-8.61073958 viol=0.0e+00 mu=-0.196646
+STEP env=0:1.20:1 R=8.0 K0=11.000000 E=-8.53860309 Ecert=-8.53860309 viol=0.0e+00 mu=-0.255299
+STEP env=0:1.20:1 R=8.0 K0=11.283853 E=-8.60981989 Ecert=-8.60981989 viol=0.0e+00 mu=-0.245362
+STEP env=0:1.20:1 R=8.0 K0=11.288950 E=-8.61106923 Ecert=-8.61106923 viol=0.0e+00 mu=-0.245457
+STEP env=0:1.30:1 R=8.0 K0=12.000000 E=-8.69480974 Ecert=-8.69480974 viol=0.0e+00 mu=-0.313618
+STEP env=0:1.30:1 R=8.0 K0=11.732990 E=-8.60962337 Ecert=-8.60962337 viol=0.0e+00 mu=-0.324610
+STEP env=0:1.30:1 R=8.0 K0=11.737448 E=-8.61107144 Ecert=-8.61107144 viol=0.0e+00 mu=-0.324200
+STEP env=0:1.40:1 R=8.0 K0=13.000000 E=-8.97426689 Ecert=-8.97426689 viol=0.0e+00 mu=-0.302833
+STEP env=0:1.40:1 R=8.0 K0=11.800673 E=-8.53754819 Ecert=-8.53754819 viol=0.0e+00 mu=-0.412547
+STEP env=0:1.40:1 R=8.0 K0=11.978888 E=-8.61038517 Ecert=-8.61038517 viol=0.0e+00 mu=-0.404931
+STEP env=0:1.50:1 R=8.0 K0=12.000000 E=-8.51652752 Ecert=-8.51652752 viol=0.0e+00 mu=-0.501451
+STEP env=0:1.50:1 R=8.0 K0=12.188539 E=-8.61002585 Ecert=-8.61002585 viol=0.0e+00 mu=-0.491031
+STEP env=0:1.50:1 R=8.0 K0=12.190666 E=-8.61106223 Ecert=-8.61106223 viol=0.0e+00 mu=-0.490903
+STEP env=0:1.60:1 R=8.0 K0=16.000000 E=-9.01144945 Ecert=-9.01144945 viol=0.0e+00 mu=-0.003197
+STEP env=0:1.60:1 R=8.0 K0=0.000000 E=-0.87143465 Ecert=-0.87143465 viol=0.0e+00 mu=-184060406442.328857
+STEP env=0:1.60:1 R=8.0 K0=0.000000 E=-0.87143382 Ecert=-0.87143382 viol=0.0e+00 mu=-5023.377991
+STEP env=0:1.60:1 R=8.0 K0=0.001541 E=-0.87244238 Ecert=-0.87244238 viol=0.0e+00 mu=-0.653294
+STEP env=0:1.60:1 R=8.0 K0=11.847090 E=-8.18812121 Ecert=-8.18812121 viol=0.0e+00 mu=-0.588282
+STEP env=0:1.60:1 R=8.0 K0=12.566048 E=-8.60930660 Ecert=-8.60930660 viol=0.0e+00 mu=-0.582131
+
+### boundary.py logs (R = 36, ramps 0.02 on [0.85,6] and 0.1 on [6,36])
+STEP env=0:1.03:1 R=36.0 K0=4.800000 E=-8.70402465 Ecert=-8.70402465 viol=0.0e+00 mu=-0.062594
+STEP env=0:1.03:1 R=36.0 K0=3.314972 E=-8.60605192 Ecert=-8.60605192 viol=0.0e+00 mu=-0.068848
+STEP env=0:1.03:1 R=36.0 K0=3.387866 E=-8.61106513 Ecert=-8.61106513 viol=0.0e+00 mu=-0.068512
+STEP env=0:1.06:1 R=36.0 K0=8.100000 E=-8.68744352 Ecert=-8.68744352 viol=0.0e+00 mu=-0.097919
+STEP env=0:1.06:1 R=36.0 K0=7.320041 E=-8.60889718 Ecert=-8.60889718 viol=0.0e+00 mu=-0.103312
+STEP env=0:1.06:1 R=36.0 K0=7.341077 E=-8.61107648 Ecert=-8.61107648 viol=0.0e+00 mu=-0.103228
+STEP env=0:1.10:1 R=36.0 K0=9.800000 E=-8.66564407 Ecert=-8.66564407 viol=0.0e+00 mu=-0.146887
+STEP env=0:1.10:1 R=36.0 K0=9.428465 E=-8.61078066 Ecert=-8.61078066 viol=0.0e+00 mu=-0.149019
+STEP env=0:1.20:1 R=36.0 K0=11.200000 E=-8.63665637 Ecert=-8.63665637 viol=0.0e+00 mu=-0.249654
+STEP env=0:1.20:1 R=36.0 K0=11.097515 E=-8.61091734 Ecert=-8.61091734 viol=0.0e+00 mu=-0.252516
+STEP env=0:1.30:1 R=36.0 K0=11.600000 E=-8.59502376 Ecert=-8.59502376 viol=0.0e+00 mu=-0.337819
+STEP env=0:1.30:1 R=36.0 K0=11.647501 E=-8.61102356 Ecert=-8.61102356 viol=0.0e+00 mu=-0.336076
+STEP env=0:1.40:1 R=36.0 K0=11.900000 E=-8.59327385 Ecert=-8.59327385 viol=0.0e+00 mu=-0.411654
+STEP env=0:1.40:1 R=36.0 K0=11.943232 E=-8.61105088 Ecert=-8.61105088 viol=0.0e+00 mu=-0.409868
+STEP env=0:1.50:1 R=36.0 K0=12.100000 E=-8.57249939 Ecert=-8.57249939 viol=0.0e+00 mu=-0.494872
+STEP env=0:1.50:1 R=36.0 K0=12.177941 E=-8.61089128 Ecert=-8.61089128 viol=0.0e+00 mu=-0.490370
+STEP env=0:1.60:1 R=36.0 K0=12.500000 E=-8.60613792 Ecert=-8.60613792 viol=0.0e+00 mu=-0.583999
+STEP env=0:1.60:1 R=36.0 K0=12.508446 E=-8.61107235 Ecert=-8.61107235 viol=0.0e+00 mu=-0.583971
+
+### capmap.py RESULT lines (LP values, floating point)
+[rt8.log]
+RESULT env=0:1.30:1 K0=12.0 R=8.0 E=-8.69480974 Ecert=-8.69480974 minF=8.14e-05 envmass=11.99999999598856
+   shell r=0.9725 w=12.0000
+   shell r=1.3025 w=4.1656
+   shell r=1.6825 w=0.0015
+[rt14.log]
+RESULT env=0:1.30:1 K0=12.0 R=14.0 E=-8.71646902 Ecert=-8.71646902 minF=8.59e-05 envmass=11.999999783861329
+   shell r=0.9725 w=11.9997
+   shell r=1.3025 w=4.4629
+   shell r=1.6825 w=0.0013
+[rt20.log]
+RESULT env=0:1.30:1 K0=12.0 R=20.0 E=-8.72250406 Ecert=-8.72250406 minF=9.60e-05 envmass=11.999999787064889
+   shell r=0.9725 w=11.9994
+   shell r=1.3025 w=4.5451
+   shell r=1.6850 w=0.0013
+[ru14.log]
+RESULT env= K0=0 R=14.0 E=-9.09017872 Ecert=-9.09017872 minF=9.49e-05 envmass=None
+   shell r=0.9750 w=13.3083
+   shell r=1.5700 w=0.0010
+   shell r=1.5725 w=0.0014
+[u36.log]
+RESULT env= K0=0 R=36.0 E=-9.12357685 Ecert=-9.10464731 minF=-2.08e-03 envmass=None
+   shell r=0.9750 w=13.3843
+   shell r=1.5900 w=0.0012
+   shell r=1.5925 w=0.0036
+[k0_1.020.log]
+RESULT env=0:1.020:1 K0=0.0 R=20.0 E=-8.54360577 Ecert=-8.54360577 minF=3.10e-05 envmass=0.0
+   shell r=1.0225 w=13.3486
+   shell r=1.6575 w=0.0012
+   shell r=1.6600 w=0.0018
+[k0_1.025.log]
+RESULT env=0:1.025:1 K0=0.0 R=20.0 E=-8.44109322 Ecert=-8.44109322 minF=1.18e-05 envmass=0.0
+   shell r=1.0275 w=13.3484
+   shell r=1.6725 w=0.0011
+   shell r=1.6750 w=0.0035
+[k0_1.030.log]
+RESULT env=0:1.030:1 K0=0.0 R=20.0 E=-8.33367819 Ecert=-8.33367819 minF=5.83e-05 envmass=0.0
+   shell r=1.0325 w=13.3476
+   shell r=1.6725 w=0.0013
+   shell r=1.6750 w=0.0021
+[k0_1.035.log]
+RESULT env=0:1.035:1 K0=0.0 R=20.0 E=-8.22229286 Ecert=-8.22229286 minF=8.40e-05 envmass=0.0
+   shell r=1.0375 w=13.3472
+   shell r=1.6800 w=0.0015
+   shell r=1.6825 w=0.0025
+[k36_1.020.log, k36_1.025.log: withdrawn.  Their first shells (displayed 1.0200, 1.0250) are not on the
+ documented grid 0.85 + 0.0025n with the strict support restriction of capmap.py, and the grid actually used
+ was not recorded; the values are not used in the record.]
+[wc20.log]
+RESULT env=0:0.91:-18.5,0.947:0.995:1,1.007:1.017:0.1666667,1.07:1.35:-2,1.35:1.375:-4,1.375:1.42:-2,1.42:1.44:-1.5,1.44:1.5:-0.3333333 K0=10.0 R=20.0 E=-9.08678993 Ecert=-9.08678993 minF=9.43e-05 envmass=9.999999373585124
+   shell r=0.9725 w=1.5950
+   shell r=0.9750 w=11.6769
+   shell r=1.3750 w=0.8179
+[wc36.log]
+RESULT env=0:0.91:-18.5,0.947:0.995:1,1.007:1.017:0.1666667,1.07:1.35:-2,1.35:1.375:-4,1.375:1.42:-2,1.42:1.44:-1.5,1.44:1.5:-0.3333333 K0=10.0 R=36.0 E=-9.10010196 Ecert=-9.10010196 minF=1.00e-04 envmass=9.999948807146302
+   shell r=0.9100 w=0.0058
+   shell r=0.9725 w=0.0019
+   shell r=0.9750 w=13.2953
+[c103.lp.log]
+RESULT env=0:1.03:1 K0=3.5 R=36.0 E=-8.61873566 Ecert=-8.61873566 minF=1.00e-04 envmass=3.4999990400725745
+   shell r=0.9625 w=1.6268
+   shell r=0.9650 w=1.8731
+   shell r=1.0325 w=10.0787
+[c1044.lp.log]
+RESULT env=0:1.044:1 K0=10.0 R=36.0 E=-8.93404250 Ecert=-8.93404250 minF=4.02e-05 envmass=9.99999990150728
+   shell r=0.9700 w=9.9995
+   shell r=1.0450 w=3.6097
+   shell r=1.6175 w=0.0017
+[c106.lp.log]
+RESULT env=0:1.06:1 K0=7.4 R=36.0 E=-8.61711847 Ecert=-8.61711847 minF=9.19e-05 envmass=7.399997733838139
+   shell r=0.9675 w=7.3990
+   shell r=1.0625 w=6.4499
+   shell r=1.6500 w=0.0014
+[c110.lp.log]
+RESULT env=0:1.10:1 K0=9.5 R=36.0 E=-8.62141590 Ecert=-8.62141590 minF=9.64e-05 envmass=9.499997548542906
+   shell r=0.9675 w=9.4987
+   shell r=1.1025 w=4.6735
+   shell r=1.6550 w=0.0018
+[c120.lp.log]
+RESULT env=0:1.20:1 K0=11.15 R=36.0 E=-8.62412882 Ecert=-8.62412882 minF=1.00e-04 envmass=11.14999937991251
+   shell r=0.9700 w=11.1495
+   shell r=1.2025 w=4.0135
+   shell r=1.6750 w=0.0012
+[c130.lp.log]
+RESULT env=0:1.30:1 K0=11.7 R=36.0 E=-8.62861395 Ecert=-8.62861395 minF=1.00e-04 envmass=11.699998648109384
+   shell r=0.9725 w=11.6996
+   shell r=1.3025 w=5.3064
+   shell r=1.7175 w=0.0010
+[c140.lp.log]
+RESULT env=0:1.40:1 K0=12.0 R=36.0 E=-8.63422297 Ecert=-8.63422297 minF=1.00e-04 envmass=11.99999945465362
+   shell r=0.9725 w=11.9997
+   shell r=1.4025 w=8.8962
+[c150.lp.log]
+RESULT env=0:1.50:1 K0=12.2 R=36.0 E=-8.62169969 Ecert=-8.62169969 minF=1.00e-04 envmass=12.199999990488214
+   shell r=0.9750 w=12.1999
+   shell r=1.5025 w=15.9617
+[c160.lp.log]
+RESULT env=0:1.60:1 K0=12.55 R=36.0 E=-8.63533428 Ecert=-8.63533428 minF=6.94e-06 envmass=12.549999984160559
+   shell r=0.9825 w=12.5499
+   shell r=1.6025 w=24.4947
