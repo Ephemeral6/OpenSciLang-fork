@@ -1,0 +1,643 @@
+{
+  "source_note": "Compact live-fetched primary API summary (no local paths).",
+  "ncbi_assemblies": [
+    {
+      "accession": "GCA_000978405.1",
+      "organism": "Capra aegagrus",
+      "assembly_name": "CapAeg_1.0",
+      "contig_n50": 19347,
+      "scaffold_n50": 91317560,
+      "biosample": "SAMN03282421",
+      "release_date": "2015-04-24"
+    },
+    {
+      "accession": "GCF_030028045.1",
+      "organism": "Hippopotamus amphibius kiboko",
+      "assembly_name": "mHipAmp2.hap2",
+      "contig_n50": 50348260,
+      "scaffold_n50": 149218186,
+      "biosample": "SAMN33342074",
+      "release_date": "2023-05-18"
+    },
+    {
+      "accession": "GCA_023065765.1",
+      "organism": "Hexaprotodon liberiensis",
+      "assembly_name": "ASM2306576v1",
+      "contig_n50": 20244513,
+      "scaffold_n50": 142594368,
+      "biosample": "SAMN24113486",
+      "release_date": "2022-04-22"
+    },
+    {
+      "accession": "GCF_000442215.2",
+      "organism": "Lipotes vexillifer",
+      "assembly_name": "Lipotes_vexillifer_v1.1",
+      "contig_n50": 32029,
+      "scaffold_n50": 2434970,
+      "biosample": "SAMN02953859",
+      "release_date": "2013-07-24"
+    },
+    {
+      "accession": "GCA_004024745.2",
+      "organism": "Catagonus wagneri",
+      "assembly_name": "CatWag_v2_BIUU_UCD",
+      "contig_n50": 65965,
+      "scaffold_n50": 19204659,
+      "biosample": "SAMN07678067",
+      "release_date": "2019-07-15"
+    },
+    {
+      "accession": "GCA_028534125.1",
+      "organism": "Lama glama",
+      "assembly_name": "Lama_glama_HiC",
+      "contig_n50": 93318,
+      "scaffold_n50": 57409894,
+      "biosample": "SAMN14122070",
+      "release_date": "2023-02-09"
+    },
+    {
+      "accession": "GCA_028533215.1",
+      "organism": "Babyrousa celebensis",
+      "assembly_name": "Babyrousa_celebensis_HiC",
+      "contig_n50": 52664,
+      "scaffold_n50": 112896847,
+      "biosample": "SAMN21582226",
+      "release_date": "2023-02-09"
+    },
+    {
+      "accession": "GCA_030028035.1",
+      "organism": "Hippopotamus amphibius kiboko",
+      "assembly_name": "mHipAmp2.hap1",
+      "contig_n50": 46144666,
+      "scaffold_n50": 129786975,
+      "biosample": "SAMN33342074",
+      "release_date": "2023-05-17"
+    },
+    {
+      "accession": "GCA_964059215.1",
+      "organism": "Hexaprotodon liberiensis",
+      "assembly_name": "Assembly from San-Diego Zoo newborn",
+      "contig_n50": 54932,
+      "scaffold_n50": 111895,
+      "biosample": "SAMEA115628506",
+      "release_date": "2024-05-29"
+    }
+  ],
+  "biosamples": {
+    "SAMN21971396": {
+      "name": "hippo_1",
+      "organism": [
+        "Hippopotamus amphibius"
+      ],
+      "title": [
+        "hippo father"
+      ],
+      "sex": [
+        "male"
+      ],
+      "tissue": [
+        "Tissue"
+      ],
+      "SUBJECT_ID": [],
+      "isolate": []
+    },
+    "SAMN21971397": {
+      "name": "hippo_2",
+      "organism": [
+        "Hippopotamus amphibius"
+      ],
+      "title": [
+        "hippo mother"
+      ],
+      "sex": [
+        "female"
+      ],
+      "tissue": [
+        "Whole blood"
+      ],
+      "SUBJECT_ID": [],
+      "isolate": []
+    },
+    "SAMN21971398": {
+      "name": "hippo_3",
+      "organism": [
+        "Hippopotamus amphibius"
+      ],
+      "title": [
+        "hippo offspring"
+      ],
+      "sex": [],
+      "tissue": [
+        "Whole blood"
+      ],
+      "SUBJECT_ID": [],
+      "isolate": []
+    },
+    "SAMN07206988": {
+      "name": "Hippopotamus amphibius",
+      "organism": [
+        "Hippopotamus amphibius"
+      ],
+      "title": [
+        "Hippopotamus amphibius tissue sample"
+      ],
+      "sex": [
+        "not determined"
+      ],
+      "tissue": [],
+      "SUBJECT_ID": [],
+      "isolate": [
+        "HIP001"
+      ]
+    },
+    "SAMN07678089": {
+      "name": "HipAmp_1_DISCOVAR",
+      "organism": [
+        "Hippopotamus amphibius"
+      ],
+      "title": [
+        "Model organism or animal sample from Hippopotamus amphibius"
+      ],
+      "sex": [],
+      "tissue": [],
+      "SUBJECT_ID": [],
+      "isolate": [
+        "BS01"
+      ]
+    },
+    "SAMN33342074": {
+      "name": "Animal sample from Hippopotamus amphibius (East African hippopotamus) for VGP genome, mHipAmp2",
+      "organism": [
+        "Hippopotamus amphibius kiboko"
+      ],
+      "title": [
+        "Animal sample from Hippopotamus amphibius (East African hippopotamus) for VGP genome, mHipAmp2"
+      ],
+      "sex": [
+        "female"
+      ],
+      "tissue": [
+        "heart"
+      ],
+      "SUBJECT_ID": [],
+      "isolate": [
+        "mHipAmp2"
+      ]
+    },
+    "SAMEA112847110": {
+      "name": "5390a26a-cd7a-11ed-af0c-fa163eac3af7",
+      "organism": [
+        "Hexaprotodon liberiensis"
+      ],
+      "title": [
+        "PYGHD0001c_ds0001"
+      ],
+      "sex": [],
+      "tissue": [],
+      "SUBJECT_ID": [
+        "PYGHD0001c_ds0001"
+      ],
+      "isolate": []
+    },
+    "SAMEA112847111": {
+      "name": "5392a2ea-cd7a-11ed-af0c-fa163eac3af7",
+      "organism": [
+        "Hexaprotodon liberiensis"
+      ],
+      "title": [
+        "PYGHD0001c_ds0002"
+      ],
+      "sex": [],
+      "tissue": [],
+      "SUBJECT_ID": [
+        "PYGHD0001c_ds0002"
+      ],
+      "isolate": []
+    },
+    "SAMEA115628506": {
+      "name": "ena-SAMPLE-TAB-20-05-2024-07:34:59:447-171035",
+      "organism": [
+        "Hexaprotodon liberiensis"
+      ],
+      "title": [
+        "Genome sequencing of a captive-born pygmy hippopotamus"
+      ],
+      "sex": [
+        "Male"
+      ],
+      "tissue": [],
+      "SUBJECT_ID": [],
+      "isolate": []
+    },
+    "SAMEA115942600": {
+      "name": "RZSS_ONT_005",
+      "organism": [
+        "Hexaprotodon liberiensis"
+      ],
+      "title": [
+        "ZBQ20-07534"
+      ],
+      "sex": [
+        "Female"
+      ],
+      "tissue": [],
+      "SUBJECT_ID": [],
+      "isolate": []
+    },
+    "SAMN17516920": {
+      "name": "Pygmy hippopotamus",
+      "organism": [
+        "Hexaprotodon liberiensis"
+      ],
+      "title": [
+        "Model organism or animal sample from Hexaprotodon liberiensis"
+      ],
+      "sex": [],
+      "tissue": [
+        "liver"
+      ],
+      "SUBJECT_ID": [],
+      "isolate": []
+    },
+    "SAMN24113486": {
+      "name": "pygmy_hippo_blood",
+      "organism": [
+        "Hexaprotodon liberiensis"
+      ],
+      "title": [
+        "Model organism or animal sample from Hexaprotodon liberiensis"
+      ],
+      "sex": [
+        "male"
+      ],
+      "tissue": [
+        "blood"
+      ],
+      "SUBJECT_ID": [],
+      "isolate": [
+        "ZL_2021b"
+      ]
+    },
+    "SAMN04009372": {
+      "name": "hippopotamus",
+      "organism": [
+        "Hippopotamus amphibius"
+      ],
+      "title": [
+        "Pooled tissue samples from an adult hippo individual"
+      ],
+      "sex": [
+        "female"
+      ],
+      "tissue": [
+        "muscle, skin, heart, liver, spleen, kidney, lung and neural tissue"
+      ],
+      "SUBJECT_ID": [],
+      "isolate": [
+        "one individual"
+      ]
+    }
+  },
+  "rcsb_pdb": {
+    "7EO0": {
+      "title": "FOOT AND MOUTH DISEASE VIRUS O/TIBET/99-BOUND THE SINGLE CHAIN FRAGMEN ANTIBODY C4",
+      "resolution": [
+        3.75
+      ],
+      "entities": [
+        {
+          "entity_id": "1",
+          "chains": [
+            "1"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus"
+          ],
+          "description": "O/TIBET/99 VP1"
+        },
+        {
+          "entity_id": "2",
+          "chains": [
+            "2"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus"
+          ],
+          "description": "O/TIBET/99 VP2"
+        },
+        {
+          "entity_id": "3",
+          "chains": [
+            "3"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus"
+          ],
+          "description": "O/TIBET/99 VP3"
+        },
+        {
+          "entity_id": "4",
+          "chains": [
+            "4"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus"
+          ],
+          "description": "O/TIBET/99 VP4"
+        },
+        {
+          "entity_id": "5",
+          "chains": [
+            "H"
+          ],
+          "organisms": [
+            "Bos taurus"
+          ],
+          "description": "Ig heavy chain variable region"
+        },
+        {
+          "entity_id": "6",
+          "chains": [
+            "L"
+          ],
+          "organisms": [
+            "Bos taurus"
+          ],
+          "description": "Ig lamda chain variable region"
+        }
+      ]
+    },
+    "8GRR": {
+      "title": "Complex of FMDV A/WH/CHA/09 and bovine neutralizing scFv antibody W125",
+      "resolution": [
+        3.72
+      ],
+      "entities": [
+        {
+          "entity_id": "1",
+          "chains": [
+            "1"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP1"
+        },
+        {
+          "entity_id": "2",
+          "chains": [
+            "2"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP2"
+        },
+        {
+          "entity_id": "3",
+          "chains": [
+            "3"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP3"
+        },
+        {
+          "entity_id": "4",
+          "chains": [
+            "4"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP4"
+        },
+        {
+          "entity_id": "5",
+          "chains": [
+            "H"
+          ],
+          "organisms": [
+            "Bos taurus"
+          ],
+          "description": "IG HEAVY CHAIN VARIABLE REGION"
+        },
+        {
+          "entity_id": "6",
+          "chains": [
+            "L"
+          ],
+          "organisms": [
+            "Bos taurus"
+          ],
+          "description": "IG LAMDA CHAIN VARIABLE REGION"
+        }
+      ]
+    },
+    "8GSP": {
+      "title": "Complex of FMDV A/WH/CHA/09 and bovine neutralizing scFv antibody W2",
+      "resolution": [
+        3.75
+      ],
+      "entities": [
+        {
+          "entity_id": "1",
+          "chains": [
+            "1"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP1"
+        },
+        {
+          "entity_id": "2",
+          "chains": [
+            "2"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP2"
+        },
+        {
+          "entity_id": "3",
+          "chains": [
+            "3"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP3"
+        },
+        {
+          "entity_id": "4",
+          "chains": [
+            "4"
+          ],
+          "organisms": [
+            "Foot-and-mouth disease virus A"
+          ],
+          "description": "A/WH/CHA/09 VP4"
+        },
+        {
+          "entity_id": "5",
+          "chains": [
+            "H"
+          ],
+          "organisms": [
+            "Bos taurus"
+          ],
+          "description": "IG HEAVY CHAIN VARIABLE REGION"
+        },
+        {
+          "entity_id": "6",
+          "chains": [
+            "L"
+          ],
+          "organisms": [
+            "Bos taurus"
+          ],
+          "description": "IG LAMDA CHAIN VARIABLE REGION"
+        }
+      ]
+    },
+    "7DJX": {
+      "title": "Clec4f Nanobody 246",
+      "resolution": [
+        1.98
+      ],
+      "entities": [
+        {
+          "entity_id": "1",
+          "chains": [
+            "A"
+          ],
+          "organisms": [
+            "Lamium maculatum"
+          ],
+          "description": "Clec4f Nanobody 246"
+        }
+      ]
+    },
+    "1MEL": {
+      "title": "CRYSTAL STRUCTURE OF A CAMEL SINGLE-DOMAIN VH ANTIBODY FRAGMENT IN COMPLEX WITH LYSOZYME",
+      "resolution": [
+        2.5
+      ],
+      "entities": [
+        {
+          "entity_id": "1",
+          "chains": [
+            "A",
+            "B"
+          ],
+          "organisms": [
+            "Camelus dromedarius"
+          ],
+          "description": "VH SINGLE-DOMAIN ANTIBODY"
+        },
+        {
+          "entity_id": "2",
+          "chains": [
+            "L",
+            "M"
+          ],
+          "organisms": [
+            "Gallus gallus"
+          ],
+          "description": "LYSOZYME"
+        }
+      ]
+    },
+    "8OWT": {
+      "title": "SARS-CoV-2 spike RBD with A8 and H3 nanobodies bound",
+      "resolution": [
+        2.37
+      ],
+      "entities": [
+        {
+          "entity_id": "1",
+          "chains": [
+            "AAA",
+            "DDD"
+          ],
+          "organisms": [
+            "Lama glama"
+          ],
+          "description": "Nanobody A8"
+        },
+        {
+          "entity_id": "2",
+          "chains": [
+            "BBB",
+            "EEE"
+          ],
+          "organisms": [
+            "Severe acute respiratory syndrome coronavirus 2"
+          ],
+          "description": "Spike protein S1"
+        },
+        {
+          "entity_id": "3",
+          "chains": [
+            "CCC",
+            "FFF"
+          ],
+          "organisms": [
+            "Lama glama"
+          ],
+          "description": "Nanobody H3"
+        }
+      ]
+    }
+  },
+  "europepmc_ext": {
+    "ref2_nguyen2003": [
+      {
+        "pmid": "12709022",
+        "pmcid": null,
+        "pubYear": "2003",
+        "authorString": "Nguyen VK, Zou X, Lauwereys M, Brys L, Brüggemann M, Muyldermans S.",
+        "title": "Heavy-chain only antibodies derived from dromedary are secreted and displayed by mouse B cells."
+      }
+    ],
+    "ref7_muyldermans2013": [
+      {
+        "pmid": "23495938",
+        "pmcid": null,
+        "pubYear": "2013",
+        "authorString": "Muyldermans S.",
+        "title": "Nanobodies: natural single-domain antibodies."
+      }
+    ],
+    "ref10_govaert2012": [
+      {
+        "pmid": "22128183",
+        "pmcid": "PMC3283254",
+        "pubYear": "2012",
+        "authorString": "Govaert J, Pellis M, Deschacht N, Vincke C, Conrath K, Muyldermans S, Saerens D.",
+        "title": "Dual beneficial effect of interloop disulfide bond for single domain antibody fragments."
+      }
+    ],
+    "ref11_kolfschoten2007": [
+      {
+        "pmid": "17872445",
+        "pmcid": null,
+        "pubYear": "2007",
+        "authorString": "van der Neut Kolfschoten M, Schuurman J, Losen M, Bleeker WK, Martínez-Martínez P, Vermeulen E, den Bleker TH, Wiegman L, Vink T, Aarden LA, De Baets MH, van de Winkel JG, Aalberse RC, Parren PW.",
+        "title": "Anti-inflammatory activity of human IgG4 antibodies by dynamic Fab arm exchange."
+      }
+    ],
+    "extra_marine2018": [
+      {
+        "pmid": "29723770",
+        "pmcid": "PMC7112648",
+        "pubYear": "2018",
+        "authorString": "Li L, Rong X, Li G, Wang Y, Chen B, Ren W, Yang G, Xu S.",
+        "title": "Genomic organization and adaptive evolution of IGHC genes in marine mammals."
+      }
+    ]
+  }
+}
