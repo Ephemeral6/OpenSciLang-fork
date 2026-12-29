@@ -1,0 +1,35 @@
+== A. Symbolic & exact-Fraction conjugacy (Theorem A) + controls ==
+  [SymPy] LR : F_cj(Phi)-DPhi*F_un == 0, J_cj == DPhi*J_un*DPhi^-1, res verified
+  [SymPy] LHR: F_cj(Phi)-DPhi*F_un == 0, J_cj == DPhi*J_un*DPhi^-1, res verified
+  [SymPy] RHR: F_cj(Phi)-DPhi*F_un == 0, J_cj == DPhi*J_un*DPhi^-1, res verified
+  [Frac]  LR : C1/C2=1796/1749 (1.026872) | conj==un: True | gen==un: False | ctrl(d=0,C1=C2): True
+  [Frac]  LHR: C1/C2=449/45    (9.977778) | conj==un: True | gen==un: False | ctrl(d=0,C1=C2): True
+  [Frac]  RHR: C1/C2=583/60    (9.716667) | conj==un: True | gen==un: False | ctrl(d=0,C1=C2): True
+  [Table1 freq scaling]:
+    0.08 * 5.42 = 0.43360 (Table 1: 0.433) vs 0.08 * 5.53 = 0.44240
+    0.013 * 31.25 = 0.40625 (Table 1: 0.406)
+    0.013 * 5.76 = 0.07488 (Table 1: 0.075)
+== B. Literal Eq. (13) & Eq. (16) Routh-Hurwitz, eigenvalues & RK4 collapse ==
+  [SymPy] Damped Lorenz charpoly: lam^3 + (b1 + c + sig)*lam^2 + (b1*(rho + sig))*lam + (2*b1*sig*(-c + rho))
+  [SymPy] Routh-Hurwitz a2*a1-a0 = b1*(b1*(rho + sig) + c*(rho + 3*sig) - sig*(rho - sig))
+  Lorenz orig (c=1)     : a2=13.00 a1=76.0 a0=1080.0 RH=-92 (-92.00) | eig=[-13.361, +0.181-8.989i, +0.181+8.989i]
+  Eq. (13) (c=CL=17.96) : a2=29.96 a1=76.0 a0=401.6 RH=46884/25 (+1875.36) | eig=[-27.742, -1.109-3.640i, -1.109+3.640i]
+  Eq. (13) HR literal : (CH*x,y,z)=(-1.604535, -11.872655, -0.018138) | eig=[-2.690, -0.028-0.021i, -0.028+0.021i]
+  Eq. (16) HR literal : (CH*x,y,z)=(-1.497190, -10.207884, 3.072912) | eig=[-16.663, -0.025-0.020i, -0.025+0.020i]
+  [RK4] Eq. (13) Lorenz  -> (4.481071, 4.481071, 10.040000), tail_sd=0.00e+00
+  [RK4] Eq. (13) HR      -> (-1.604535, -11.872655, -0.018138), tail_sd=0.00e+00
+  [RK4] Eq. (16) HR      -> (-1.497190, -10.207884, 3.072912), tail_sd=0.00e+00
+== C. Independent 3D Lyapunov spectra & D_KY vs Table 1 ==
+  lorenz : exps=[+0.82492, -0.00428, -13.82056] sum=-12.99992 D_KY=2.05938 max|X|/C=0.9914 (Table 1: 0.819 / 2.059)
+  rossler: exps=[+0.08269, +0.00056, -8.71535] sum=-8.63210 D_KY=2.00955 max|X|/C=0.9999 (Table 1: 0.08 / 2.009)
+  hr     : exps=[+0.01051, -0.00089, -8.61561] sum=-8.60599 D_KY=2.00112 max|X|/C=1.0009 (Table 1: 0.013 / 2.001)
+== D. Exact Phi 1/C Cost artifact (Theorem B) & independent 3-IC coupled comparison ==
+  [RHR d=0.01] d=0 ctrl==0 | Phi shift=9.716666666667 (C1/C2=9.716666666667) | STD inv=1.000000000000,1.000000000000 | max|x_H|=1.0211
+    unscaled     | mean RAW S1=5.304e-02 S2=1.401e-03 | mean STD S1=3.203e-04 S2=1.224e-02 | per-IC STD(S2/S1)=[47, 35.3, 30.2]
+    paper_conj   | mean RAW S1=6.058e-03 S2=9.120e-04 | mean STD S1=6.361e-04 S2=1.574e-02 | per-IC STD(S2/S1)=[76.9, 30.4, 14.5]
+    genuine_norm | mean RAW S1=3.707e-03 S2=2.187e-06 | mean STD S1=3.903e-04 S2=3.720e-05 | per-IC STD(S2/S1)=[0.145, 0.167, 0.0522]
+  [LHR d=0.05] d=0 ctrl==0 | Phi shift=9.977777777778 (C1/C2=9.977777777778) | STD inv=1.000000000000,1.000000000000 | max|x_H|=1.0784
+    unscaled     | mean RAW S1=1.710e-03 S2=2.274e-01 | mean STD S1=4.214e-06 S2=4.305e+00 | per-IC STD(S2/S1)=[9.58e+05, 8.02e+05, 1.49e+06]
+    paper_conj   | mean RAW S1=1.753e-04 S2=1.174e-01 | mean STD S1=7.820e-06 S2=4.002e+00 | per-IC STD(S2/S1)=[2.52e+05, 6.78e+05, 9.3e+05]
+    genuine_norm | mean RAW S1=2.049e-04 S2=3.209e-03 | mean STD S1=9.172e-06 S2=1.094e-01 | per-IC STD(S2/S1)=[1.29e+04, 1.24e+04, 1.07e+04]
+DONE in 42.60 s
