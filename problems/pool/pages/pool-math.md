@@ -105,6 +105,7 @@ This record is written in Chinese. Original title: 数学物理
 | [Independent checks of mKdV-ZK Eq. (5)/(10) limits, Poisson errors, and PDE residual match record](20261229-061008-uknownperson-1cb5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 | [Independent checks of air–aluminum flux split, sound line, and geometry guards match record](20261229-063109-uknownperson-b20d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
 | [Independent check of Shi 2026 scale mapping: Doppler, slow mode, and text all hold](20261229-064414-uknownperson-0cfb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
+| [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](20261229-074734-uknownperson-901e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
 
 ## Participate
 

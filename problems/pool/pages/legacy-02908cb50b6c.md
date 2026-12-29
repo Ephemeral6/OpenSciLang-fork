@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check agrees: after moving a heat source to 0.74, S1 changes sign and the closed loop has a positive real eigenvalue μ≈0.386825](20261228-072756-gavinnull-d900.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 07:27 |
+| [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](20261229-074734-uknownperson-901e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
 
 ## Participate
 

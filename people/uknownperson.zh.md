@@ -7,18 +7,18 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 385 条
+- [待验证题库](../problems/pool/README.zh.md) · 53 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 26 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 14 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 4 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 25 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 24 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 25 条
-- [论文复核](../problems/paper-check/README.zh.md) · 384 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 49 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 24 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 18 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 8 条
-- [待验证题库](../problems/pool/README.zh.md) · 52 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 12 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 22 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (548)
+## 我帮到了谁 (550)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) | 验证 (部分核验，已核内容一致) | [一个热源的位置从 0.8 移至 0.74 后，S1 变号](../problems/pool/pages/legacy-02908cb50b6c.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证 (部分核验，已核内容一致) | [电压降乘法在十六位整数中首次回绕的输入](../problems/pool/pages/legacy-0451dc201f71.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) | 验证 (部分核验，已核内容一致) | [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) | 验证 (部分核验，已核内容一致) | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) | 验证 (部分核验，已核内容一致) | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.zh.md) | 验证 (部分核验，已核内容一致) | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](../problems/wide-binaries/pages/wide-rv-epochs.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.zh.md) | 验证 (部分核验，已核内容一致) | [半长轴外端截断：偏离 ε 有 (s/a₂)^(1−γ) 闭式界，高速尾部远比中位数敏感](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -819,3 +819,5 @@
 - [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

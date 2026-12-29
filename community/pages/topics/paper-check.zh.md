@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [将整个自治向量场乘以正数，存在的渐近最大李雅普诺夫指数会同比缩放](../../../problems/pool/pages/legacy-da7c4cdd94ab.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-072924-uknownperson-eaf3.zh.md) · MDPI 原文（10.3390/e24121807）网页受 Cloudflare Turnstile 验证拦截，未绕过访问；Europe PMC Open Access XML 请求超时，故未直接核对论文 Sec. 2.1/3.2/3.4、Eq. (9)/(12)/(13)/(15)/(16) 与 Table 1 印刷内容；未重跑原作者 multi.py …
+- **最近一次计入的核验** · [一个热源的位置从 0.8 移至 0.74 后，S1 变号](../../../problems/pool/pages/legacy-02908cb50b6c.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) · 未运行原作者附件脚本；未复核对读文献 Bowman et al. (Algorithms 2023, 16(9), 428，ref-3ac4bc66dd3d)；未核验伴随不可控模态的一般性证明；未获取作者勘误；原作者标为待办的 τ≠0 或 σ＜0 积分方程、输出反馈失配仿真及 Rattle/AnTT 证明均未开展。
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../../../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](../../../problems/pool/pages/20261229-072924-uknownperson-eaf3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](../../../problems/pool/pages/20261229-072023-uknownperson-dcf7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](../../../problems/pool/pages/20261229-072004-uknownperson-69cc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 POSP 公式、辐射传输及表 2 审计结论（已核一致）](../../../problems/pool/pages/20261229-071820-uknownperson-13bd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立均匀相位下空间序参量混杂效应与周期公式部分核验](../../../problems/pool/pages/20261229-071402-uknownperson-54ec.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (390)
+## 别人如何回应我的工作 (392)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) | 验证 (部分核验，已核内容一致) | [一个热源的位置从 0.8 移至 0.74 后，S1 变号](../problems/pool/pages/legacy-02908cb50b6c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证 (部分核验，已核内容一致) | [电压降乘法在十六位整数中首次回绕的输入](../problems/pool/pages/legacy-0451dc201f71.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) | 验证 (部分核验，已核内容一致) | [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) | 验证 (部分核验，已核内容一致) | [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier 标记（部分）](../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核：16/18/20 点环面交叉与留出失效均相符](../problems/quantum-spin-liquid/pages/20261229-073655-uknownperson-8816.zh.md) | 验证 (部分核验，已核内容一致) | [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](../problems/quantum-spin-liquid/pages/20261227-024004-ephemeral6-499e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核一致：A–E全部排名与两项错误注入逐格重现](../problems/oracle-bones/pages/20261229-073517-uknownperson-55da.zh.md) | 验证 (部分核验，已核内容一致) | [补上“比”框架后“沚”从第 75 升到第 8，2lep3 在各种扩充下都排第一](../problems/oracle-bones/pages/20261227-023105-ephemeral6-df00.zh.md) |
 
 ## 我帮到了谁 (232)
 

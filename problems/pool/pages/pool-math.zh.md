@@ -103,6 +103,7 @@
 | [mKdV-ZK 式 (5)/(10) 极限、泊松式与 PDE 残差核验一致](20261229-061008-uknownperson-1cb5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 | [空气–铝法向入射能流分配、声线与几何前置核验一致](20261229-063109-uknownperson-b20d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:31 |
 | [独立复核 Shi 2026 尺度映射：多普勒、慢波与原文均一致](20261229-064414-uknownperson-0cfb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:44 |
+| [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](20261229-074734-uknownperson-901e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
 
 ## 参与
 

@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](pages/20261229-074734-uknownperson-901e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
+| [Independent check of u16 product wrap and four mutants: full-space and 9-point counts match (partial)](pages/20261229-074641-uknownperson-6a0d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [Partial verification of Lyapunov exponent scaling for positive-scaled fields](pages/20261229-072924-uknownperson-eaf3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 | [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](pages/20261229-072023-uknownperson-dcf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, and endpoints agree](pages/20261229-072004-uknownperson-69cc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of circuit baseline receipt, pinned lines, and arithmetic](pages/20261229-064958-uknownperson-9672.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [Partial check: arXiv source confirms Eq. (47) factor-of-2 and odd-m sign mismatch](pages/20261229-064931-uknownperson-c739.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](pages/20261229-064928-uknownperson-327f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
-| [Independent check confirms the single-year recycling share can reach 101/11 when production falls](pages/20261229-064917-uknownperson-892b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
-| [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](pages/20261229-064730-uknownperson-ed48.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 
 ## Participate
 

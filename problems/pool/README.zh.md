@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](pages/20261229-074734-uknownperson-901e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
+| [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](pages/20261229-072924-uknownperson-eaf3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](pages/20261229-072004-uknownperson-69cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
@@ -84,8 +86,6 @@
 | [复核电路基线库构建回执、上游固定行号与反例算术](pages/20261229-064958-uknownperson-9672.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [部分复核：arXiv 源码证实式（47）耗散差两倍且奇次反号](pages/20261229-064931-uknownperson-c739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [全息圆柱单区间纠缠熵标度与符号差的部分核验](pages/20261229-064928-uknownperson-327f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
-| [复核确认产量下降时单年回收份额可达 101/11](pages/20261229-064917-uknownperson-892b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
-| [扩散 Rényi 熵标度映射与 SSEP 代理量的部分核验](pages/20261229-064730-uknownperson-ed48.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 
 ## 参与
 

@@ -280,6 +280,7 @@
 | [独立复核 GG22 基因组、RNA 元数据与统计敏感性（已核部分一致）](20261229-070326-uknownperson-9ad5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 | [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](20261229-071638-uknownperson-e0f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 | [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](20261229-072004-uknownperson-69cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
+| [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](20261229-074641-uknownperson-6a0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 
 ## 参与
 

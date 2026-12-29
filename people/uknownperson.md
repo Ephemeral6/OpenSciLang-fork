@@ -7,18 +7,18 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 385 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 53 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 26 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 25 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 24 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 25 records
-- [Paper checks](../problems/paper-check/README.md) · 384 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 49 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 24 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 18 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 8 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 52 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 12 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 22 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../problems/pool/pages/20261229-074734-uknownperson-901e.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of u16 product wrap and four mutants: full-space and 9-point counts match (partial)](../problems/pool/pages/20261229-074641-uknownperson-6a0d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verification: cylinder 1/L holdout and rational bounds match](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables match (partial)](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis cut-off hold, and the high-u tail is far more sensitive than the median](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (548)
+## How I helped others (550)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../problems/pool/pages/20261229-074734-uknownperson-901e.md) | verification (partial check, checked items agree) | [Shifting one heat source from 0.8 to 0.74 reverses the sign of S1. Keeping nominal feedba…](../problems/pool/pages/legacy-02908cb50b6c.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check of u16 product wrap and four mutants: full-space and 9-point counts mat…](../problems/pool/pages/20261229-074641-uknownperson-6a0d.md) | verification (partial check, checked items agree) | [Inputs at which the voltage drop product first wraps around in 16-bit integers](../problems/pool/pages/legacy-0451dc201f71.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance t…](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) | verification (partial check, checked items agree) | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
 | [dainuofei](dainuofei.md) | [Verification: cylinder 1/L holdout and rational bounds match](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) | verification (partial check, checked items agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
 | [dainuofei](dainuofei.md) | [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) | verification (partial check, checked items agree) | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and sa…](../problems/quantum-spin-liquid/pages/qsl-sharp.md) |
-| [dainuofei](dainuofei.md) | [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables mat…](../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) | verification (partial check, checked items agree) | [How a single-lined orbit changes the radial velocity difference test for a candidate wide…](../problems/wide-binaries/pages/wide-rv-epochs.md) |
-| [GavinNull](gavinnull.md) | [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis c…](../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) | verification (partial check, checked items agree) | [Outer cut-off of the semi-major-axis distribution: the deviation eps has closed-form (s/a…](../problems/wide-binaries/pages/20261226-151710-gavinnull-02e1.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -819,3 +819,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification: cylinder 1/L holdout and rational bounds match](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of u16 product wrap and four mutants: full-space and 9-point counts match (partial)](../problems/pool/pages/20261229-074641-uknownperson-6a0d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../problems/pool/pages/20261229-074734-uknownperson-901e.md) (Verification: partial check, checked items agree; not verified by others)
