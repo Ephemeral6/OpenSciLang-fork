@@ -1,0 +1,49 @@
+
+=== 1. Surface harmonic identities (exact GL quadrature, s=2) ===
+Max relative error across l=(11,15,25,26), m=(0,2,5) for all 4 identities: 1.309e-12
+
+=== 2. Build independent isotropic PREM mesh (order-4 GLL) ===
+DOFs=1194, elems=99, M=5.97318e+24 kg, I/Ma^2=0.33080
+g(a)=9.81897 m/s^2, g(CMB)=10.68606 m/s^2
+5600 km jump check: |dVp|=0.012 m/s, |dVs|=0.142 m/s
+0S2 = 309.265 uHz (PREM standard ~309.28 uHz)
+
+=== 3. All 8 Stoneley modes: frequencies, K2_rho shells, w(100), b*(100) ===
+mode    f_indep    f_author   f_kdr13   I(0-100) I(100-391)   w100   w100_ref   w200   b*(100)  core100  w100_noG
+1S11   2347.612   2347.612   2347.58       8.66      71.93  0.107     0.107  0.199    1.66%  -176.53    0.034
+   FD check 1S11 h0_100 rho: fd=12.8983, K0=12.8982, rel=2.64e-06
+   FD check 1S11 h0_100 vs: fd=19.6336, K0=19.6336, rel=1.53e-06
+   FD check 1S11 h0_100 vp: fd=158.8274, K0=158.8269, rel=2.88e-06
+   FD check 1S11 core_100 rho: fd=-176.6724, K0=-176.6724, rel=1.44e-07
+1S12   2555.151   2555.151   2555.09      10.97     101.88  0.097     0.097  0.219    1.86%  -204.68    0.042
+1S13   2766.360   2766.360   2766.28      12.55     130.57  0.088     0.088  0.233    2.08%  -226.00    0.044
+1S14   2975.939   2975.939   2975.83      12.70     140.78  0.083     0.083  0.249    2.22%  -215.81    0.047
+2S15   3240.388   3240.388   3240.91       8.49     163.80  0.049     0.049  0.233    3.86%  -239.07    0.021
+2S16   3443.236   3443.236   3443.51      16.19     274.21  0.056     0.056  0.258    3.39%  -368.03    0.031
+   FD check 2S16 h0_100 rho: fd=19.7087, K0=19.7086, rel=4.37e-06
+   FD check 2S16 h0_100 vs: fd=26.6909, K0=26.6909, rel=2.39e-06
+   FD check 2S16 h0_100 vp: fd=338.1866, K0=338.1862, rel=1.42e-06
+   FD check 2S16 core_100 rho: fd=-368.1020, K0=-368.1022, rel=4.81e-07
+2S25   5396.875   5396.875   5398.30      64.98     668.64  0.089     0.089  0.425    2.06%  -680.94    0.080
+3S26   5620.186   5620.186   5620.57      94.52     907.97  0.094     0.094  0.443    1.92%  -921.36    0.086
+   FD check 3S26 h0_100 rho: fd=97.7467, K0=97.7465, rel=2.69e-06
+   FD check 3S26 h0_100 vs: fd=221.1415, K0=221.1418, rel=1.42e-06
+   FD check 3S26 h0_100 vp: fd=852.4249, K0=852.4300, rel=6.03e-06
+   FD check 3S26 core_100 rho: fd=-921.1107, K0=-921.1184, rel=8.41e-06
+
+Max CMB jump sensitivity (solid vs fluid) on w100: 0.00031
+Max K0 finite-difference rel error (1S11/2S16/3S26): 8.41e-06
+
+=== 4. 8x2 layer separation (d=100 km, uHz per 1%) ===
+Singular values: 11.9989, 0.1431; cond = 83.84 (author: 84)
+Weakest direction (u, b) = (+0.098, -0.995), RMS = 0.0506 uHz/1% (author: +0.098, -0.995, 0.0506)
+Normalized G: sv = 2.605, 0.0580, cond = 44.89 (author: 44.9)
+
+=== 5. Topic profile (-0.2% upper / +0.6% bottom 100 km) ===
+signals (uHz): [np.float64(-0.092), np.float64(-0.138), np.float64(-0.186), np.float64(-0.205), np.float64(-0.277), np.float64(-0.451), np.float64(-0.947), np.float64(-1.249)]
+
+=== 6. Fine-mesh convergence check (order-4 GLL, 8 km CMB / 60 km bulk) ===
+  1S11 fine: f=2347.612 uHz, I(0-100)=8.656, I(100-391)=71.933, w100=0.1074
+  3S26 fine: f=5620.186 uHz, I(0-100)=94.522, I(100-391)=907.970, w100=0.0943
+
+DONE in 7.07s
