@@ -1,0 +1,19 @@
+[A] Fig. 8 dry/saturated anchors via Eq. (7) (n=0.45)
+  lambda(0) = 889/1000 = 0.889000 W/(m*C)
+  lambda(1) = 217/80 = 2.712500 W/(m*C)
+  Fig.4 dry4=0.49 -> lambda(0) = 557/2000 = 0.278500 W/(m*C)
+  ratios: 1.60/0.49=3.2653, 1.60/0.88=1.8182, lam8(0)/lam4(0)=3.1921
+
+[B] Water-bridge term f(0.015), predicted lambda(0.015) from dry4=0.49, and full delta 1/(A+B)
+  PS14-H    : f(0.015)=0.121212, lam(dry4,0.015)=0.349082, 1/(A+B)=2.7027
+  Sample A  : f(0.015)=0.279070, lam(dry4,0.015)=0.435903, 1/(A+B)=3.3333
+  Silica    : f(0.015)=0.205479, lam(dry4,0.015)=0.395429, 1/(A+B)=3.7037
+  Quartzite : f(0.015)=0.160256, lam(dry4,0.015)=0.370556, 1/(A+B)=3.0303
+  Fig8      : f(0.015)=0.084433, lam(dry4,0.015)=0.328853, 1/(A+B)=2.8409
+  gap (1.60-0.49) = 1.11, max f(0.015) = 0.279070 < 0.28 < 1.11
+  B needed at A=0 to reach 1.60 within Sr=0.015: 1/74 = 0.013514 (min B in Fig.5 = 0.05, ratio=0.2703)
+
+[C] Domain rejection controls
+  rejections: 4/4 passed
+
+ALL ASSERTIONS PASSED.
