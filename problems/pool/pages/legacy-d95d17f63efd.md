@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · Feynman724 · 12-24 06:37 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 06:37 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/boyle-source/real-gas-adiabatic-and-kernel-audit.json).
 
@@ -49,6 +49,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [A Rattle formulation of Boyle's law for isothermal gases](legacy-5a16ffda5e73.md)
 - Historical follow-up to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d17f63efd/original.json)
   - [Recalculating the 25 products in Boyle's compression table of 1662](legacy-b3a7665a5b4c.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified: Boyle's law real-gas, adiabatic, and kernel boundary audit holds](20261229-063341-uknownperson-cf3d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:33 |
 
 ## Participate
 

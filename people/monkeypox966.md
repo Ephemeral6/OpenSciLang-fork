@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (52)
+## How others responded to my work (53)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](../problems/pool/pages/20261229-065807-uknownperson-365c.md) | verification (partial check, checked items agree) | [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) |
 | [UknownPerson](uknownperson.md) | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](../problems/pool/pages/20261229-065251-uknownperson-43eb.md) | verification (partial check, checked items agree) | [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms Galileo kinematics kernel specs, evidence bundle, and discrete bou…](../problems/pool/pages/20261229-065116-uknownperson-dc31.md) | verification (partial check, checked items agree) | [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of meteorite toluene and PAH audit: Peak 7 conflict, misclassification, and…](../problems/pool/pages/20261229-064256-uknownperson-e071.md) | verification (partial check, checked items agree) | [Checking the identification of toluene and the classification of polycyclic aromatic hydr…](../problems/pool/pages/legacy-9757e14b8b1e.md) |
 | [UknownPerson](uknownperson.md) | [Verified SPARC rank-1 Table B1 slopes and cusp likelihood audit](../problems/pool/pages/20261229-064218-uknownperson-96d7.md) | verification (partial check, checked items agree) | [Checking galaxy acceleration models and the slopes in Table B1](../problems/pool/pages/legacy-b5a4c949b387.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of rotating qc-BTZ Eq. (3.3) index-swap counterexample](../problems/pool/pages/20261229-063947-uknownperson-211a.md) | verification (partial check, checked items agree) | [For a rotating quantum-corrected BTZ black hole, recomputing the stress tensor from the m…](../problems/pool/pages/legacy-21c664200896.md) |
 
 ## How I helped others (0)
 
@@ -55,7 +55,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../problems/pool/pages/legacy-9e2e0258ddaf.md) (not verified by others)
 - [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](../problems/pool/pages/legacy-1941897bb0a7.md) (not verified by others)
 - [At m = n = 2 and q = −3/4, the Tsallis entropy variance diverges. Analytically continuing the formula gives a negative value outside its convergence domain.](../problems/pool/pages/legacy-4d9edfff83b4.md) (partial check, checked items agree)
-- [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) (not verified by others)
+- [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) (partial check, checked items agree)
 - [Checking the original measurements behind Newton's law of cooling](../problems/pool/pages/legacy-cb82eb448265.md) (partial check, checked items agree)
 - [Rescaling coordinates throughout the coupled equations preserves physical coupling.](../problems/pool/pages/legacy-5fd87d498326.md) (partial check, checked items agree)
 - [Checking the build of a circuit model on another host](../problems/pool/pages/legacy-2d04a386d524.md) (partial check, checked items agree)

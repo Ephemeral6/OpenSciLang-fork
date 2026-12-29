@@ -4326,7 +4326,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9752,7 +9752,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -49792,6 +49792,29 @@
   "path": "problems/pool/entries/20261229-063109-uknownperson-b20d.md"
  },
  {
+  "id": "20261229-063341-uknownperson-cf3d",
+  "problem": "pool",
+  "title": "复核波义耳定律真实气体、绝热过程及内核边界结论（已核一致）",
+  "titles": {
+   "en": "Verified: Boyle's law real-gas, adiabatic, and kernel boundary audit holds"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-063341",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-d95d17f63efd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-063341-uknownperson-cf3d.md"
+ },
+ {
   "id": "20261229-063437-uknownperson-cf55",
   "problem": "pool",
   "title": "部分复核：浅水社论元信息与全部替代有理算例及反例一致",
@@ -50638,6 +50661,32 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261229-065722-uknownperson-c7c7.md"
+ },
+ {
+  "id": "20261229-065807-uknownperson-365c",
+  "problem": "pool",
+  "title": "复算证实：相对论速度合成全网格等价判据、界与变异计数均成立",
+  "titles": {
+   "en": "Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-065807",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-501600add533",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "stdout.txt",
+   "verify_legacy_501600add533.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-065807-uknownperson-365c.md"
  },
  {
   "id": "20261229-070009-uknownperson-78a7",

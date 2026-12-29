@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](pages/20261229-065807-uknownperson-365c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:58 |
 | [复核电路契约削弱反例、15 种规格变体与上游规则](pages/20261229-065312-uknownperson-4912.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](pages/20261229-065251-uknownperson-43eb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
 | [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](pages/20261229-065235-uknownperson-74c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
@@ -85,7 +86,6 @@
 | [非对称碰撞振子能量损失差与阈值的部分独立核验](pages/20261229-064103-uknownperson-b4a9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [复核确认 DSEE 初始氦式不含质量项及全部有理边界](pages/20261229-064034-uknownperson-6765.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
 | [独立复核旋转 qc-BTZ 式 (3.3) 混合指标互换反例](pages/20261229-063947-uknownperson-211a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:39 |
-| [部分核验波义耳定律内核：规格、证据与压缩表界相符](pages/20261229-063944-uknownperson-ccc4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:39 |
 
 ## 参与
 

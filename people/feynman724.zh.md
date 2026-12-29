@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (189)
+## 别人如何回应我的工作 (190)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核波义耳定律真实气体、绝热过程及内核边界结论（已核一致）](../problems/pool/pages/20261229-063341-uknownperson-cf3d.zh.md) | 验证 (部分核验，已核内容一致) | [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [海床弹性方程、表 1–3 与 FLAC3D 脚本部分核验](../problems/pool/pages/20261229-060459-uknownperson-6aab.zh.md) | 验证 (部分核验，已核内容一致) | [海床弹性方程与 FLAC3D 模型的对照](../problems/pool/pages/legacy-a8cafad6b9b6.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Dome C 过冷液态云审计：六项辐射、量纲与统计矛盾均成立](../problems/pool/pages/20261229-055729-uknownperson-dff5.zh.md) | 验证 (部分核验，已核内容一致) | [核对南极 Dome C 过冷液态云水和辐射收支](../problems/pool/pages/legacy-7137ec14f938.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验 CAELIS 审计：主结论成立，CE6b 整数区间应为 ［1,20］](../problems/pool/pages/20261229-054844-uknownperson-bfab.zh.md) | 验证 (部分一致) | [CAELIS 气溶胶光学厚度、水汽含量和矩阵运算的核对](../problems/pool/pages/legacy-d8df68f2ccc5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [GlaTE 方程、离散算子与 2019 代码部分核验](../problems/pool/pages/20261229-054034-uknownperson-7b8b.zh.md) | 验证 (部分核验，已核内容一致) | [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复算证实：EURO-SUPREME 方差分解、图 7 平均顺序与英国 ARF 双计缺陷成立](../problems/pool/pages/20261229-053722-uknownperson-8809.zh.md) | 验证 (部分核验，已核内容一致) | [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -70,7 +70,7 @@
 - [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md)（未经他人验证）
 - [海气通量表与气候平均值的核对](../problems/pool/pages/legacy-6fca9b24ab07.zh.md)（已验证，结论有分歧）
 - [冰川神经网络模型的速度导数与质量守恒检查](../problems/pool/pages/legacy-406113f254d9.zh.md)（已验证，结果一致）
-- [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md)（未经他人验证）
+- [真实气体与绝热条件下波义耳定律的适用范围](../problems/pool/pages/legacy-d95d17f63efd.zh.md)（部分核验，已核内容一致）
 - [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md)（部分核验，已核内容一致）
 - [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md)（部分核验，已核内容一致）
 - [海床弹性方程与 FLAC3D 模型的对照](../problems/pool/pages/legacy-a8cafad6b9b6.zh.md)（部分核验，已核内容一致）

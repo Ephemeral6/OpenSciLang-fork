@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (52)
+## 别人如何回应我的工作 (53)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](../problems/pool/pages/20261229-065807-uknownperson-365c.zh.md) | 验证 (部分核验，已核内容一致) | [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](../problems/pool/pages/20261229-065251-uknownperson-43eb.zh.md) | 验证 (部分核验，已核内容一致) | [折射定律的 Rattle 表述](../problems/pool/pages/legacy-8ec4d7ef48ac.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验伽利略运动学内核：规格、证据与离散界相符](../problems/pool/pages/20261229-065116-uknownperson-dc31.zh.md) | 验证 (部分核验，已核内容一致) | [伽利略运动学关系的 Rattle 表述](../problems/pool/pages/legacy-9e21a34b312b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验陨石甲苯与PAH审计：第7峰矛盾、误分类及表1-2统计缺陷均相符](../problems/pool/pages/20261229-064256-uknownperson-e071.zh.md) | 验证 (部分核验，已核内容一致) | [核对甲苯认定与多环芳烃分类](../problems/pool/pages/legacy-9757e14b8b1e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核SPARC第一名加速度模型表B1斜率与尖点似然](../problems/pool/pages/20261229-064218-uknownperson-96d7.zh.md) | 验证 (部分核验，已核内容一致) | [核对星系加速度模型与表 B1 斜率](../problems/pool/pages/legacy-b5a4c949b387.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核旋转 qc-BTZ 式 (3.3) 混合指标互换反例](../problems/pool/pages/20261229-063947-uknownperson-211a.zh.md) | 验证 (部分核验，已核内容一致) | [从量子修正的旋转 BTZ 黑洞度规重算应力张量，非对角项的混合指标与式 (3.3) 印刷次序相反](../problems/pool/pages/legacy-21c664200896.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -55,7 +55,7 @@
 - [图 9 的 TSS 为 0.980434](../problems/pool/pages/legacy-9e2e0258ddaf.zh.md)（未经他人验证）
 - [沿用引理的正号导数约定，六组图示解中有两组取同号时重合，其余四组在非奇点也有非零残差](../problems/pool/pages/legacy-1941897bb0a7.zh.md)（未经他人验证）
 - [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md)（部分核验，已核内容一致）
-- [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md)（未经他人验证）
+- [相对论速度合成的 Rattle 表述](../problems/pool/pages/legacy-501600add533.zh.md)（部分核验，已核内容一致）
 - [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md)（部分核验，已核内容一致）
 - [对整个耦合方程作坐标缩放，物理耦合保持不变](../problems/pool/pages/legacy-5fd87d498326.zh.md)（部分核验，已核内容一致）
 - [在另一台主机上复核电路模型的构建](../problems/pool/pages/legacy-2d04a386d524.zh.md)（部分核验，已核内容一致）

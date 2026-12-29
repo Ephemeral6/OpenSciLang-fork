@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](pages/20261229-065807-uknownperson-365c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:58 |
 | [Independent check of circuit contract weakening, 15 variants, and build rules](pages/20261229-065312-uknownperson-4912.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](pages/20261229-065251-uknownperson-43eb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
 | [Independent check confirms lower band limit equals 1.25× high-pass cutoff and upper limit stays 25.808 Hz across 371 grid points](pages/20261229-065235-uknownperson-74c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial Check of Impact Energy Loss Gap and Thresholds](pages/20261229-064103-uknownperson-b4a9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [Independent check confirms DSEE helium relation is mass-independent and verifies all rational bounds](pages/20261229-064034-uknownperson-6765.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
 | [Independent check of rotating qc-BTZ Eq. (3.3) index-swap counterexample](pages/20261229-063947-uknownperson-211a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:39 |
-| [Partial check confirms Boyle's law kernel specs, evidence bundle, and compression-table bounds](pages/20261229-063944-uknownperson-ccc4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:39 |
 
 ## Participate
 

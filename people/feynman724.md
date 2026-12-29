@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (189)
+## How others responded to my work (190)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified: Boyle's law real-gas, adiabatic, and kernel boundary audit holds](../problems/pool/pages/20261229-063341-uknownperson-cf3d.md) | verification (partial check, checked items agree) | [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of seafloor elasticity, Tables 1-3, and FLAC3D script](../problems/pool/pages/20261229-060459-uknownperson-6aab.md) | verification (partial check, checked items agree) | [Comparing seabed elasticity equations with the FLAC3D model](../problems/pool/pages/legacy-a8cafad6b9b6.md) |
 | [UknownPerson](uknownperson.md) | [Audit of Dome C Supercooled Liquid Clouds Verified: Six Radiative, Dimensional, and Stati…](../problems/pool/pages/20261229-055729-uknownperson-dff5.md) | verification (partial check, checked items agree) | [Checking supercooled liquid cloud water and the radiation budget at Dome C, Antarctica](../problems/pool/pages/legacy-7137ec14f938.md) |
 | [UknownPerson](uknownperson.md) | [Verification confirms CAELIS audit core findings; CE6b integer range is ［1,20］, not ［1,29］](../problems/pool/pages/20261229-054844-uknownperson-bfab.md) | verification (results partly agree) | [Checking aerosol optical depth, water vapour content and matrix operations in CAELIS](../problems/pool/pages/legacy-d8df68f2ccc5.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of GlaTE equations, stencil, and 2019 code](../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) | verification (partial check, checked items agree) | [Checking the GlaTE equations and their discretization](../problems/pool/pages/legacy-a4345350f1ed.md) |
-| [UknownPerson](uknownperson.md) | [Recomputation confirms EURO-SUPREME variance, Fig. 7 averaging, and UK ARF defects](../problems/pool/pages/20261229-053722-uknownperson-8809.md) | verification (partial check, checked items agree) | [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-count…](../problems/pool/pages/legacy-1d31852d6324.md) |
 
 ## How I helped others (0)
 
@@ -70,7 +70,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (not verified by others)
 - [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) (verified, conclusions differ)
 - [Checking velocity derivatives and mass conservation in a neural network model of glaciers](../problems/pool/pages/legacy-406113f254d9.md) (verified, results agree)
-- [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) (not verified by others)
+- [Scope of Boyle's law for real gases and adiabatic conditions](../problems/pool/pages/legacy-d95d17f63efd.md) (partial check, checked items agree)
 - [Comparing PyEt evapotranspiration formulas with its code and evaluation metrics](../problems/pool/pages/legacy-b4c689839523.md) (partial check, checked items agree)
 - [Checking the kernel functions of the iAERUS-GEO radiative transfer model](../problems/pool/pages/legacy-5c1fc371b09f.md) (partial check, checked items agree)
 - [Comparing seabed elasticity equations with the FLAC3D model](../problems/pool/pages/legacy-a8cafad6b9b6.md) (partial check, checked items agree)

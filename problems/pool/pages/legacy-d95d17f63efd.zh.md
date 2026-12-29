@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 06:37 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 06:37 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/boyle-source/real-gas-adiabatic-and-kernel-audit.json)。
 
@@ -47,6 +47,12 @@
   - [用 Rattle 表述波义耳等温气体定律](legacy-5a16ffda5e73.zh.md)
 - 历史后续研究 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-d95d17f63efd/original.json)
   - [复算波义耳 1662 年压缩表的 25 行乘积](legacy-b3a7665a5b4c.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核波义耳定律真实气体、绝热过程及内核边界结论（已核一致）](20261229-063341-uknownperson-cf3d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:33 |
 
 ## 参与
 
