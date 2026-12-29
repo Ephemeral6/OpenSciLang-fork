@@ -1,0 +1,48 @@
+== 1. Certificate parameters & exact cost ==
+  s=2, a=24/25, b=99/100, len(p)=81, len(q)=17
+  H(0) = 10226478937738075/562949953421312 (18.165875804034)
+  Q(1) = 101638897446217/1125899906842624 (0.090273475314)
+  cost = (H(0)+Q(1))/2 = 20554596772922367/2251799813685248
+  cost_float = 9.128074639673741
+  matches expected exact? True
+  H_poly vs 60-digit quadrature maxdiff = 3.686e-38
+
+== 2. Exact Mobius-Bernstein positivity of p(k) >= 0 on [0, oo) ==
+  p(0) > 0: True
+  p >= 0 on [0, 1]: ok=True, leaves=1
+  p >= 0 on [1, oo): ok=True, leaves=37
+
+== 3. Short range, tail y >= b^2, and critical points of Q' ==
+  short_slack at r=0.70: 36.97278960 (>0: True)
+  deg(P) = 87, leading > 0: True
+  tail P(y)>=0 on [b^2, 4]: ok=True, leaves=11
+  tail P(y)>=0 on [4, oo): ok=True, leaves=8
+  Q' critical points in [-1, 1]: 11
+
+== 4. Exact negative controls & scan witness at r~0.974734 and r~1.921217 ==
+  exact at r~1.921217: forced slack = 2.2504296568e-08
+  control no_reward   : cost=9.1280746397, exact_slack=-7.29477659e-03 (<0: True)
+  control p_down_1e-6 : cost=9.1280655567, exact_slack=-8.45637142e-07 (<0: True)
+  control q_down_1e-3 : cost=9.1280295029, exact_slack=-7.17537033e-06 (<0: True)
+
+== 5. Independent exact middle-range check r in [0.70, 2b] ==
+  middle [0.70, a]  (reward=False): ok=True, leaves=4
+  middle [a, b]     (reward=True ): ok=True, leaves=38
+  middle [b, 2b]    (reward=False): ok=True, leaves=49
+  endpoint r=a no_reward: exact_slack=1.95112898e-03 (>=0: True)
+  endpoint r=b no_reward: exact_slack=6.05555889e-05 (>=0: True)
+  TOTAL middle leaves = 91
+
+== 6. Section 1 & Section 4 exact algebra (SymPy + Fraction) ==
+  deletion identity diff = 0
+  disc = -B**2*(4*alpha**2 - 4*alpha - 1)/4 ; at alpha=121/100: -41*B**2/10000
+  n<=alpha*B witness (1.21,10,10,0): orig=0 vs bad_sub=1050/121
+  alpha=1 witness (49/5,20,14): -969/25
+  G Legendre match: True, G(1)/249 = 3311/249
+  alpha*B = 5929/500, excess = 115432/5 (matches 115432/5: True)
+
+== 7. Section 3 check (upper.json, L(80,2) bound) ==
+  d=80, s=2, len(dual)=81
+  upper.json keys: ['d', 's', 'dual']
+elapsed: 36.17 s
+W6-T1 CORE CHECKS PASSED.

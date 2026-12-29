@@ -1,0 +1,9 @@
+rows: k=40, x=41, total=81
+basis identity max |quad - 2t^3 U_{j+1}| = 2.178e-60
+M0 = -9.131675566769957
+delta ~ 2.942488436397e-42, delta < 1e-40: True
+bound = M0/(1+delta) <= -9.131675566769957437089: True
+actual bound (26 dec): -9.131675566769957, diff to target_ub = -1.202052e-22
+gain (-cert_cost - bound) >= 0.003600927096216550: True (0.003600927096216551)
+drop_last: M0=-9.131675566770, delta~8.940730e+13, delta<1e-40=False, ok=False
+w_up:      M0=-9.131684698446, delta~2.224502e+09, delta<1e-40=False, ok=False
