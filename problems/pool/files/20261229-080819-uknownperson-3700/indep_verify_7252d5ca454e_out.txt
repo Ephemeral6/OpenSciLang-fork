@@ -1,0 +1,40 @@
+=== 1. SI dimensional exponents (kg, m, s) ===
+  m*Omega*<x^2>/hbar = (0, 0, 0)
+
+=== 2. Fig. 3(g) exact rational ratio sigma / (sigma/Omega_a) ===
+  f_a = 37300000/493 = 75659.2292089249 Hz
+  Omega_a = 2*pi*f_a = 475380.95731805 rad/s
+  (2*pi*sigma)/(2*pi*f_a) = 0.000986
+
+=== 3. Exact quantum harmonic oscillator Q = N + 1/2 ===
+  N=0: Q=1/2, rel_err=inf
+  N=1: Q=3/2, rel_err=1/2
+  N=10: Q=21/2, rel_err=1/20
+  N=10000000000: Q=20000000001/2, rel_err=1/20000000000
+
+=== 4. Angular vs ordinary frequency substitution factor ===
+  x_rms(ang)=1.55283 nm  x_rms(Hz)=3.89236 nm
+  ratio=6.283185307 (2*pi=6.283185307)
+
+=== 5. Thermal baseline N_th = kB*T/(hbar*Omega) vs Bose-Einstein at T=300 K ===
+  f=      10.0 Hz: N_th=6.251e+11  Bose=6.251e+11  wrong_Hz=3.9276e+12  |diff|/Bose=8.0e-13
+  f=    1000.0 Hz: N_th=6.251e+9  Bose=6.251e+9  wrong_Hz=3.9276e+10  |diff|/Bose=8.0e-11
+  f=  75659.23 Hz: N_th=8.262e+7  Bose=8.262e+7  wrong_Hz=5.1912e+8  |diff|/Bose=6.05e-9
+  f=  100000.0 Hz: N_th=6.251e+7  Bose=6.251e+7  wrong_Hz=3.9276e+8  |diff|/Bose=8.0e-9
+  f=    1.4e+7 Hz: N_th=4.465e+5  Bose=4.465e+5  wrong_Hz=2.8054e+6  |diff|/Bose=1.12e-6
+
+=== 6. Comb span & tooth spacing (6000 teeth -> 5999 intervals) ===
+  5999 * 10 Hz = 59990 Hz; 14 MHz / 5999 = 2333.722287 Hz
+  f_n = [82000, 88000, 94000, 100000, 106000, 112000, 118000]
+
+=== 7. Integer scaling contract P = m_pg * omega * x2_pm2 & overflow/domain ===
+  positive        : P=1054539573824000  N=9.999694e+9  classical_ok=True
+  Hz-in-omega-slot: P=167834662336000  N=1.591496e+9  classical_ok=True
+  near-quantum    : P=1  N=9.482522e-6  classical_ok=False
+  max P = 10^27 < 2^128; P=1 gives Q=9.482522e-06 (< 0.5, Q-0.5 would be -0.49999052 < 0)
+
+=== 8. Exact g^(2)(0) scale-shift identity & synthetic estimator check ===
+  coherent: <N>=5.025000e+09  g2=1.0000  g2(2pi*N)=1.0000  div_ratio=1.005000  id_err=4.24e-16
+  thermal : <N>=1.004296e+10  g2=1.7279  g2(2pi*N)=1.7279  div_ratio=1.005000  id_err=2.60e-16
+
+Elapsed: 0.06 s
