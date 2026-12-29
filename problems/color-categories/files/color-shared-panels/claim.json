@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "statement": "同样大小的训练组与测试组均匀互斥时，在互斥平均特征值绝对值小于一的非恒定层，行列条件均值的内积给出两项改善指示量加性投影的协方差贡献。",
+  "source": {
+    "url": "https://arxiv.org/abs/1406.0142v2",
+    "version": "v2",
+    "locator": "Filmus 引理 4.3 给出按交集大小加权的矩阵共用的特征空间。本记录另推导成对分组的投影。"
+  },
+  "assumptions": [
+    "在均匀互斥分组上按同一层分解两个已中心化的改善指示量。",
+    "行、列均值均按全体同样大小的集合均匀取内积，交叉项为两个有向内积之和。"
+  ],
+  "falsifier": "若显式构造的分组指示设计给出的该层投影内积不同于计数式，则结论不成立。",
+  "limitations": [
+    "不包含互为补集时的奇异层。代数用例不能直接验证分组频率。"
+  ],
+  "method": {
+    "name": "互斥抽组下单层的加性投影",
+    "description": "两个同角色内积相加，扣除特征值乘交叉内积和，再除以一减特征值平方。",
+    "variables": {
+      "r": {
+        "type": "rational",
+        "unit": "1",
+        "description": "训练组条件均值内积"
+      },
+      "s": {
+        "type": "rational",
+        "unit": "1",
+        "description": "测试组条件均值内积"
+      },
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "角色交叉内积之和"
+      },
+      "l": {
+        "type": "rational",
+        "unit": "1",
+        "description": "互斥平均在本层的特征值"
+      }
+    },
+    "domain": "l > -1 and l < 1",
+    "expression": "(r+s-l*x)/((1-l)*(1+l))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "one training label",
+      "kind": "positive",
+      "inputs": {
+        "r": "3/16",
+        "s": "1/48",
+        "x": "-1/8",
+        "l": "-1/3"
+      },
+      "expected": "3/16"
+    },
+    {
+      "name": "opposite label",
+      "kind": "negative",
+      "inputs": {
+        "r": "-3/16",
+        "s": "-1/48",
+        "x": "1/8",
+        "l": "-1/3"
+      },
+      "expected": "-3/16"
+    },
+    {
+      "name": "different roles",
+      "kind": "example",
+      "inputs": {
+        "r": "-1/16",
+        "s": "-1/16",
+        "x": "5/24",
+        "l": "-1/3"
+      },
+      "expected": "-1/16"
+    },
+    {
+      "name": "degree two",
+      "kind": "example",
+      "inputs": {
+        "r": "1/4",
+        "s": "1/144",
+        "x": "1/12",
+        "l": "1/6"
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "complements",
+      "kind": "invalid",
+      "inputs": {
+        "r": "1/4",
+        "s": "1/4",
+        "x": "-1/2",
+        "l": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "省略修正",
+      "expression": "r+s"
+    },
+    {
+      "name": "交叉项反号",
+      "expression": "(r+s+l*x)/(1-l*l)"
+    },
+    {
+      "name": "少除行列式",
+      "expression": "r+s-l*x"
+    }
+  ]
+}
