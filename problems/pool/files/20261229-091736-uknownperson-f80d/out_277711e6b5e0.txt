@@ -1,0 +1,32 @@
+=== 1. COUNTEREXAMPLE A: STRICT UPPER BOUND (LEXICOGRAPHIC MIN) ===
+  Min (unreduced loop): key=(2, 4, 2), a=1/2, b=1/2, a+b=1, comp=4/5
+  Min (reduced loop):   key=(2, 4, 2), a=1/2, b=1/2, a+b=1, comp=4/5
+  Control (1/3, 1/3): a+b=2/3, comp=3/5
+  Control (3/5, 3/5): a+b=6/5, comp=15/17
+
+=== 2. COUNTEREXAMPLE B: SIGNED / |a|=1 DENOMINATOR CHECK ===
+  (a=1, b=-1): numerator=0, denominator=0 (undefined=True)
+  (a=2, b=-1/2): numerator=3/2, denominator=0 (undefined=True)
+  Boundary control (a=1, b=1/2): comp=1
+  Boundary control (a=-1, b=1/2): comp=-1
+  Signed grid check (-1 < a,b < 1, den<=5): all 1+ab>0 and -1<U/c<1: True
+
+=== 3. COUNTEREXAMPLE C: u8 FIXED-POINT (UNIT = c/256), ALL 65,536 PAIRS ===
+  Total pairs: 65536
+  round_impl >= 256: count=1149, strictly >256: 0
+  round_impl truncated mod 256 == 0 (excluding (0,0)): 1149
+  Min (x+y) trigger sum=341, pairs=[(86, 255), (255, 86)]
+  Min diagonal trigger x=y=241
+  Witness (86,255): exact=11173888/43733 (~255.50243523197585), round=256, round%256=0, floor=255
+  Witness (85,255): exact=22282240/87211 (~255.49804497139121), round=255, round%256=255, floor=255
+  Witness (86,254): exact=65536/257 (~255.00389105058366), round=255, round%256=255, floor=255
+  Witness (241,241): exact=31588352/123617 (~255.53404467023145), round=256, round%256=0, floor=255
+  Witness (255,255): exact=33423360/130561 (~255.99803923070442), round=256, round%256=0, floor=255
+  Contract rejects truncated 0 at (86,255): 0*d<=n<d is False
+  floor_impl >= 256: 0, floor_qspec_all_65536: True
+  Algebraic identity (256-x)(256-y)>0: True
+  max_n=33423360, max_d=130561, max_(floor+1)*d=33423616, max_(2n+d)=66977281, u32_max=4294967295 (fits u32: True)
+  max_n > 2^16-1: True, max_r1d > 2^16-1: True
+  u8 sum wrap (x+y > 255): 32640
+
+ALL INDEPENDENT CHECKS COMPLETE
