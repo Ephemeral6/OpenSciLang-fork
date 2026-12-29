@@ -1,0 +1,100 @@
+Environment: Python 3.12.3, numpy 2.5.5, mpmath=True, scipy=True
+
+=== 1. JSON AUDIT ===
+run_AB.json: complete=True eval=1455762 (sum_n=1455762) T2=722306 (722306) T1res=1248 (1248) FAIL=0 (0)
+  minlb_T2=-8.6107499063 (gap above T2 = 3.435e-08)
+  minlb_T1res=-8.6110626302 (gap above T1 = 9.180e-07)
+  vol_init=0.077247619629 vol_T2+vol_T1res=0.063527286588 (domain=0.040690104167, excess=2.283718e-02) vol_T1res=9.298062e-09
+  lam_range=[0.91584, 1.784476] sec=4195.1 T1=-8.611063548223 T2=-8.610749940641
+  residual: n=1248, vol_chk=9.298062e-09, h_lo=[0.78125, 0.78125, 0.78125], h_hi=[0.83984375, 0.83984375, 0.83984375], max_du=0.01302083 <= 0.015625, min_lb=-8.6110626302
+run_BC.json: complete=True eval=1221356 (sum_n=1221356) T2=608938 (608938) T1res=610 (610) FAIL=0 (0)
+  minlb_T2=-8.6107497860 (gap above T2 = 1.547e-07)
+  minlb_T1res=-8.6110616023 (gap above T1 = 1.946e-06)
+  vol_init=0.077247619629 vol_T2+vol_T1res=0.064000696177 (domain=0.040690104167, excess=2.331059e-02) vol_T1res=4.829886e-09
+  lam_range=[0.916251, 1.717514] sec=3382.5 T1=-8.611063548223 T2=-8.610749940641
+  residual: n=610, vol_chk=4.829886e-09, h_lo=[0.791015625, 0.791015625, 0.791015625], h_hi=[0.83984375, 0.83984375, 0.83984375], max_du=0.01302083 <= 0.015625, min_lb=-8.6110616023
+run_BA.json: complete=True eval=1219702 (sum_n=1219702) T2=608793 (608793) T1res=0 (0) FAIL=0 (0)
+  minlb_T2=-8.6107499077 (gap above T2 = 3.291e-08)
+  vol_init=0.077247619629 vol_T2+vol_T1res=0.064000837682 (domain=0.040690104167, excess=2.331073e-02) vol_T1res=0.000000e+00
+  lam_range=[0.916251, 1.717514] sec=3352.6 T1=-8.611063548223 T2=-8.610749940641
+
+Comp runs:
+  comp_AA.json: HMIN=0.625 eval=109054 sec=768.0 | K=1:-8.6107117 | K=2:-8.6107117 | K=3:-8.6107417 | K=12:-8.5337390 | K=13:-8.6107371 | K=23:-8.6107371 | K=123:-5.5046445
+  comp_AB.json: HMIN=0.625 eval=156804 sec=1207.5 | K=1:-8.6107439 | K=2:-8.6107421 | K=3:-8.6107044 | K=12:-8.5240156 | K=13:-8.6106374 | K=23:-8.6063372 | K=123:-5.4901340
+  test_comp_BA625.json: HMIN=0.625 eval=153645 sec=1157.5 | K=1:-8.6107197 | K=2:-8.6107014 | K=3:-8.6107298 | K=12:-8.5218414 | K=13:-8.6076986 | K=23:-8.6065389 | K=123:-5.4882276
+  comp_BB.json: HMIN=0.625 eval=105112 sec=690.4 | K=1:-8.6106723 | K=2:-8.6107451 | K=3:-8.6107218 | K=12:-8.5318440 | K=13:-8.6094448 | K=23:-8.5992750 | K=123:-5.5027357
+  comp_BC.json: HMIN=0.625 eval=153658 sec=1141.7 | K=1:-8.6106160 | K=2:-8.6107329 | K=3:-8.6107298 | K=12:-8.5218414 | K=13:-8.6078533 | K=23:-8.6067371 | K=123:-5.4882276
+
+Uncov runs:
+  uncov_1.json AA k=0: Emin=-6.627986 h=[0.625, 0.7072, 0.8882]
+  uncov_1.json AA k=1: Emin=-6.627986 h=[0.7072, 0.625, 0.8882]
+  uncov_1.json AA k=2: Emin=-4.083137 h=[0.3427, 0.3427, 0.625]
+  uncov_1.json AB k=0: Emin=-7.394605 h=[0.625, 0.6998, 0.6998]
+  uncov_1.json AB k=1: Emin=-7.394605 h=[0.6998, 0.625, 0.6998]
+  uncov_1.json AB k=2: Emin=-7.393508 h=[0.6999, 0.6996, 0.625]
+  uncov_1.json BA k=0: Emin=-8.237275 h=[0.2041, 0.2041, 0.2041]
+  uncov_1.json BA k=1: Emin=-8.237275 h=[0.2041, 0.2041, 0.2041]
+  uncov_1.json BA k=2: Emin=-8.237275 h=[0.2041, 0.2041, 0.2041]
+  uncov_2.json BB k=0: Emin=-6.625667 h=[0.625, 0.7075, 0.8882]
+  uncov_2.json BB k=1: Emin=-6.625667 h=[0.7075, 0.625, 0.8882]
+  uncov_2.json BB k=2: Emin=-6.571460 h=[0.02, 0.02, 0.5374]
+  uncov_2.json BC k=0: Emin=-7.393507 h=[0.625, 0.6999, 0.6996]
+  uncov_2.json BC k=1: Emin=-7.393507 h=[0.6999, 0.625, 0.6996]
+  uncov_2.json BC k=2: Emin=-7.394605 h=[0.6998, 0.6998, 0.625]
+
+=== 2. SYMMETRY REDUCTION ===
+Mirror orbits (9 -> 5): {'AA': ['AA'], 'AB': ['AB', 'AC'], 'BA': ['BA', 'CA'], 'BB': ['BB', 'CC'], 'BC': ['BC', 'CB']}
+  Gamma==X2 reps: ['AA', 'BB'] total slices: 3
+  Gamma!=X2 reps: ['AB', 'BA', 'BC'] total slices: 6
+p3m1 fundamental domain F tiling test (2000 random pts): miss=0
+  Area(F) = 0.1666666667 (expected 1/6 = 0.1666666667)
+All 9R windows mapped to canonical slices: [('AB', 'B'), ('AB', 'C'), ('BC', 'C')]
+All FCC windows mapped to canonical slices: [('BA', 'C')]
+bb.py grid: wu=0.09375, wh=0.3125, initial boxes=288
+
+=== 3. MATHEMATICAL LEMMAS ===
+mu_k same-sign check: PASS (all 9 pairs, m in [-50,50])
+tail2d P=8.0: n=6 max_direct=4.697164e-04 <= bound=8.818136e-04 (ratio=1.877); n=12 max_direct=7.760590e-10 <= bound=3.457876e-09 (ratio=4.456)
+tail2d P=16.0: n=6 max_direct=2.806925e-05 <= bound=3.850699e-05 (ratio=1.372); n=12 max_direct=6.841488e-13 <= bound=1.444938e-12 (ratio=2.112)
+Bessel bound K_nu(x) <= sqrt(pi/(2x))*exp(-x+nu^2/(2x)): PASS (max exact/bound: K2=0.999746, K5=0.999725)
+Poisson z=2.0: err6=1.331e-05 <= fc6=1.035e-04 (ratio=7.78); err12=2.652e-06 <= fc12=2.374e-05 (ratio=8.95)
+Poisson z=2.5: err6=1.814e-07 <= fc6=2.481e-06 (ratio=13.68); err12=1.764e-08 <= fc12=2.465e-07 (ratio=13.97)
+Poisson z=3.0: err6=1.811e-08 <= fc6=6.653e-08 (ratio=3.67); err12=1.546e-10 <= fc12=3.422e-09 (ratio=22.14)
+Ring n=41 vs n=1 at z=2: f6 ratio=4.616e-215, f12 ratio=1.408e-210
+Float64 fourier_corr vs 60-digit mpmath (z in [2,99]): max rel err = 7.219e-14 (margin 1e-9)
+Float64 x**(1/6) max rel err=1.808e-16, math.exp max rel err=1.080e-16 (margin 1e-13)
+phi extrema check: phi(1)=-1.0, dphi(S1)=1.219336946987 vs 72/49/S1=1.219336946987, ddphi(S2)=-1.618002259913 vs -9/S2^5=-1.618002259913
+
+=== 4. INDEPENDENT DIRECT ENERGY & OUTWARD-ROUNDED POINT BOUNDS ===
+Cross-check xc_0..xc_3 vs crystal.py reported values & author lb:
+  xc_0 (AB): indep_E=-6.228803404 vs crystal.py=-6.228803313 (diff=-9.08e-08), auth_lb=-6.228846930 (lb<=E: True)
+  xc_1 (BA): indep_E=-6.506055579 vs crystal.py=-6.506056479 (diff=+9.00e-07), auth_lb=-6.506101565 (lb<=E: True)
+  xc_2 (BC): indep_E=-4.619971712 vs crystal.py=-4.619973296 (diff=+1.58e-06), auth_lb=-4.620031203 (lb<=E: True)
+  xc_3 (AA): indep_E=-5.964996987 vs crystal.py=-5.964997430 (diff=+4.43e-07), auth_lb=-5.965127856 (lb<=E: True)
+  9R (AB): indep_E=-8.610779306, lam=0.971230, A6=14.454571, A12=12.132156
+  9R (BC): indep_E=-8.610779306, lam=0.971230, A6=14.454571, A12=12.132156
+  FCC (BA): indep_E=-8.610199266, lam=0.971234, A6=14.453920, A12=12.131880
+  AA min: indep_E=-7.978448215, lam=0.968469, A6=13.166285, A12=10.863709
+  BB min: indep_E=-7.978185488, lam=0.968443, A6=13.163756, A12=10.859893
+  BA BCC: indep_E=-8.237291813, lam=1.554450, A6=232.420844, A12=3278.956832
+  mpmath.iv 9R (AB, P=16): [-8.6108436846, -8.6106379284] (author control lb=-8.610843670, float=-8.610778871)
+  mpmath.iv FCC (BA, P=16): [-8.6102626241, -8.6100568725] (author control lb=-8.610262610, float=-8.610199503)
+Monotonicity check (30 pairs): max_inc_A6=-6.597e-02, max_inc_A12=-6.214e-03
+
+=== 5. FLOATING-POINT MARGIN AUDIT ===
+  9R center, hw=2^-10: ||H||_F=750.35, ||Hy||_F=0.0007, est_err=8.587e-19 vs margin 8.6e-12
+  AB corner h=0.625, hw=2^-10: ||H||_F=859.24, ||Hy||_F=0.0008, est_err=9.833e-19 vs margin 8.6e-12
+  AA near-aligned h3=0.625, hw=2^-8: ||H||_F=518.21, ||Hy||_F=0.0079, est_err=9.489e-18 vs margin 8.6e-12
+  BA initial box h=0.78125, hw=5/32: ||H||_F=736.32, ||Hy||_F=9.0749, est_err=1.089e-14 vs margin 8.6e-12
+  dEt/dlam check: analytic=-1.5962404815, fd=-1.5962404838, diff=2.320e-09
+
+=== 6. RANDOM COUNTEREXAMPLE SEARCH (min h_k >= 0.625) ===
+  AB outside R random min E* = -8.399302 (gap above T2 = +0.211448)
+  BA outside R random min E* = -7.850632 (gap above T2 = +0.760117)
+  BC outside R random min E* = -7.791652 (gap above T2 = +0.819098)
+  AA max h>1.25 random min E* = -6.144924 (gap above T2 = +2.465826)
+  BB max h>1.25 random min E* = -6.620102 (gap above T2 = +1.990648)
+
+|z|>100 remainder check (cz_lo=1.875): actual~1.9164e-06 <= bound=4.0871e-06
+
+ALL INDEPENDENT CHECKS PASSED in 30.65s
