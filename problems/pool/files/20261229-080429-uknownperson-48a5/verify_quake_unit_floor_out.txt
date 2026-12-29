@@ -1,0 +1,68 @@
+== 1. Analytical and numerical Eq. 19 absolute floor (1e-15) ==
+  Analytical m (A=1e-3 m, H=0.5): all valid up to q=4.7611, any valid up to q=5.3026
+  tau grid [0.5, 2.2] s: n=30, t[0]=0.5000, t[-1]=2.2000
+  unit=m  A=0.001: undef_from=5.5, n_undef=19/40, max|zeta-q/2|=1.87e-14
+    q=5.00: kept=16/30, zeta=2.500000000000
+    q=5.25: kept= 3/30, zeta=2.625000000000
+    q=5.50: kept= 0/30, zeta=undef
+    q=6.00: kept= 0/30, zeta=undef
+    q=8.00: kept= 0/30, zeta=undef
+    q=10.00: kept= 0/30, zeta=undef
+  unit=cm A=0.1: undef_from=none, n_undef=0/40, max|zeta-q/2|=8.88e-16
+    q=5.00: kept=30/30, zeta=2.500000000000
+    q=5.25: kept=30/30, zeta=2.625000000000
+    q=5.50: kept=30/30, zeta=2.750000000000
+    q=6.00: kept=30/30, zeta=3.000000000000
+    q=8.00: kept=30/30, zeta=4.000000000000
+    q=10.00: kept=30/30, zeta=5.000000000000
+  unit=mm A=1: undef_from=none, n_undef=0/40, max|zeta-q/2|=4.44e-16
+    q=5.00: kept=30/30, zeta=2.500000000000
+    q=5.25: kept=30/30, zeta=2.625000000000
+    q=5.50: kept=30/30, zeta=2.750000000000
+    q=6.00: kept=30/30, zeta=3.000000000000
+    q=8.00: kept=30/30, zeta=4.000000000000
+    q=10.00: kept=30/30, zeta=5.000000000000
+
+  Sweep tau_max across P-window range [2.1, 2.4] s and wider [5, 10] s (unit=m):
+    tau_max= 2.1 s (n=30): q_any=5.284, first_undef_q=5.25
+    tau_max= 2.2 s (n=30): q_any=5.303, first_undef_q=5.5
+    tau_max= 2.4 s (n=30): q_any=5.338, first_undef_q=5.5
+    tau_max= 5.0 s (n=30): q_any=5.659, first_undef_q=5.75
+    tau_max=10.0 s (n=30): q_any=6.000, first_undef_q=6.0
+
+  Control: relative floor M_q(tau)/max(M_q) >= 1e-15:
+    relative unit=m : n_undef=0/40, max|zeta-q/2|=4.44e-15
+    relative unit=cm: n_undef=0/40, max|zeta-q/2|=8.88e-16
+
+  Stochastic control: 186 Brownian paths (200 Hz, sigma=1e-3 m/sqrt(s), tau in [0.5, 2.2] s):
+    brownian m : q=1:0.471(30)  q=2:0.968(30)  q=4:1.946(30)  q=5:2.378(29)  q=5.5:1.963(6)  q=6:undef(0)  q=8:undef(0)  q=10:undef(0)
+    brownian cm: q=1:0.471(30)  q=2:0.968(30)  q=4:1.946(30)  q=5:2.423(30)  q=5.5:2.661(30)  q=6:2.898(30)  q=8:3.852(30)  q=10:4.816(30)
+
+== 2. Distance definitions, Table A1 boundaries, and u32/floor checks ==
+  d_epi=   1.8 km -> d_hypo=  8.4929 km, diff=6.6929 km
+  d_epi=  68.2 km -> d_hypo= 68.7032 km, diff=0.5032 km
+  d_epi= 421.4 km -> d_hypo=421.4817 km, diff=0.0817 km
+  Table A1 bound d_hypo= 82.62 km -> d_epi= 82.2020 km, gap=0.4180 km
+  Table A1 bound d_hypo=175.66 km -> d_epi=175.4638 km, gap=0.1962 km
+  u32 overflow check: 68200^2=4651240000 vs 2^32-1=4294967295
+  SPO integer sq: 68200^2 + 8300^2 = 4720130000, isqrt=68703
+  max domain isqrt(500000^2 + 50000^2) = 502493
+  boundary counterexample epi=82203 m, h=8300 m: s-bound^2=158809, d_hypo=82620.961 m, isqrt=82620 m
+  boundary counterexample epi=175464 m, h=8300 m: s-bound^2=69696, d_hypo=175660.198 m, isqrt=175660 m
+
+== 3. Arias normalized cumulative ratio invariance (Eq. 4-5) ==
+  D95 index m/s^2=257, cm/s^2=257, max|diff|=7.772e-16
+
+== 4. Sec 3.2 curve ordering flip (5 mm = 0.5 cm) ==
+  unit=cm: |dx|=0.5, M_1=0.5, M_4=0.0625 -> M_1 > M_4
+  unit=mm: |dx|=5.0, M_1=5.0, M_4=625.0 -> M_4 > M_1
+
+== 5. Eq. 18 ensemble amplitude/H-exponent & non-identifiability ==
+  same H=0.5 (r=10,100,400): q=1:0.500000  q=2:1.000000  q=5:2.500000  q=10:5.000000
+  mixed (10,0.8)+(100,0.2):  q=0.25:0.1462  q=1:0.7460  q=2:1.5878  q=5:4.0000  q=10:8.0000
+  swap  (10,0.2)+(100,0.8):  q=0.25:0.1043  q=1:0.2569  q=2:0.4136  q=5:1.0001  q=10:2.0000
+  site 4x at r=100 vs 1x at r=25:
+    q= 1: site=0.630940367377, dist=0.630940367377, |diff|=0.0e+00
+    q= 2: site=1.434061000399, dist=1.434061000399, |diff|=0.0e+00
+    q= 5: site=3.957666554084, dist=3.957666554084, |diff|=0.0e+00
+    q=10: site=7.997412484229, dist=7.997412484229, |diff|=0.0e+00
