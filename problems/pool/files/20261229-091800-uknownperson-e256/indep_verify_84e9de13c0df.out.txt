@@ -1,0 +1,22 @@
+Platform: Windows 11, Python 3.12.3
+
+[1] Air -> water positive example (n1:n2 = 3:4, R = 100)
+  h1=87: h2=261/4 (65.25), floor=65 (4*65=260!=261), theta2=40.73 deg
+  60 deg: sin(theta2)=0.649519, theta2=40.51 deg, resid=0.000e+00, valid h1=101/101
+
+[2] Glass -> air TIR failure example A (n1:n2 = 3:2, R = 100)
+  45 deg: n1/n2*sin(45)=1.060660 > 1; theta_c=41.81 deg; h1=71 -> 3*71=213 > 200; valid h1=0..66 (67 valid, 34 TIR)
+
+[3] Numerical failure example B: critical-angle float overshoot
+  (0.13, 0.11): float=1.00000000000000022, asin error='math domain error', exact Fraction equal=True
+  float (a/100,b/100) sweep: total=79401, >1=3272, first=(13, 11)
+  float (a,b)         sweep: total=79401, >1=3591, first=(13, 11)
+
+[4] Angle ratio vs sine ratio (n = 3/2) & u8 product bound
+  theta1=10 deg: angle_ratio=1.50426, sine_ratio=1.50000
+  theta1=30 deg: angle_ratio=1.54074, sine_ratio=1.50000
+  theta1=60 deg: angle_ratio=1.70143, sine_ratio=1.50000
+  theta1=80 deg: angle_ratio=1.94949, sine_ratio=1.50000
+  u8 max product: 255*255=65025 <= 65535 (u16 max)
+
+ALL CHECKS PASSED.
