@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recomputation agrees: both synthetic spectra have slope −3.708448, and 100 Hz maps to 11.2–16.6 Hz](20261228-080436-gavinnull-73dd.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 08:04 |
+| [Verified: with unknown filtering, both distorted and undistorted synthetic spectra fit slope −3.708448](20261229-092952-uknownperson-193f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 
 ## Participate
 

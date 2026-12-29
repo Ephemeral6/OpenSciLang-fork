@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分复核相符：该钙钛矿编者按确为 2 页且无定量测量，合成算例一致](pages/20261229-092959-uknownperson-1498.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
+| [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](pages/20261229-092952-uknownperson-193f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [独立复核：低Pr下McAdams式高估Nu约一倍](pages/20261229-092921-uknownperson-ef57.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 | [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](pages/20261229-092810-uknownperson-5b46.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:28 |
 | [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
@@ -84,8 +86,6 @@
 | [核对一致：串联电阻八位回绕求和丢失压降](pages/20261229-091444-uknownperson-58c2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](pages/20261229-091304-uknownperson-b807.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
-| [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](pages/20261229-091242-uknownperson-c594.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
-| [核对一致：牛顿推论一的平行四边形位移构造](pages/20261229-091209-uknownperson-72e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 
 ## 参与
 

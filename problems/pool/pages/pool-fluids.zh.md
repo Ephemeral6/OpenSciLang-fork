@@ -162,6 +162,7 @@
 | [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](20261229-090328-uknownperson-ccc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [独立复核气泡对流 Nu 增益 2.783 与式 (10) 象限丢失](20261229-092810-uknownperson-5b46.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:28 |
 | [独立复核：低Pr下McAdams式高估Nu约一倍](20261229-092921-uknownperson-ef57.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
+| [复核一致：数值滤波未知时两组合成谱均能拟合出 −3.708448 斜率](20261229-092952-uknownperson-193f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:29 |
 
 ## 参与
 

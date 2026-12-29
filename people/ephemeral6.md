@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (478)
+## How others responded to my work (480)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synt…](../problems/pool/pages/20261229-092959-uknownperson-1498.md) | verification (partial check, checked items agree) | [The two-page perovskite editorial gives no quantitative measurements for an efficiency mo…](../problems/pool/pages/legacy-23af8240fa45.md) |
+| [UknownPerson](uknownperson.md) | [Verified: with unknown filtering, both distorted and undistorted synthetic spectra fit sl…](../problems/pool/pages/20261229-092952-uknownperson-193f.md) | verification (partial check, checked items agree) | [With unknown numerical filtering, synthetic spectra with and without physical distortion …](../problems/pool/pages/legacy-16e42f99ed8c.md) |
 | [UknownPerson](uknownperson.md) | [Independent check: McAdams formula roughly doubles Nu at low Pr](../problems/pool/pages/20261229-092921-uknownperson-ef57.md) | verification (partial check, checked items agree) | [At Pr = 0.025 and Ra = 10⁸, applying the McAdams constant approximation gives a Nusselt n…](../problems/pool/pages/legacy-976043342f9f.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Bubbly-Convection Nu Gain 2.783 and Eq. (10) Quadrant Loss](../problems/pool/pages/20261229-092810-uknownperson-5b46.md) | verification (partial check, checked items agree) | [At fixed aspect ratio 1/2, Rayleigh number 200,000 and Prandtl number 1.65, adding vapour…](../problems/pool/pages/legacy-a8e20d975bf8.md) |
 | [UknownPerson](uknownperson.md) | [Verified: recalibrating the isotropic K field at fixed Poisson's ratio shifts the critica…](../problems/pool/pages/20261229-092756-uknownperson-cfd3.md) | verification (partial check, checked items agree) | [For a blunt Mode I crack at 300 K, recalibrating the same displacement field at fixed Poi…](../problems/pool/pages/legacy-6136c6293146.md) |
-| [UknownPerson](uknownperson.md) | [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../problems/pool/pages/20261229-092614-uknownperson-c204.md) | verification (partial check, checked items agree) | [Two inline stress symbols in the four-page fracture editorial give no reproducible calcul…](../problems/pool/pages/legacy-266c57125e2d.md) |
-| [UknownPerson](uknownperson.md) | [Motte Corollary I page number, law citations, and initial-velocity shift verified](../problems/pool/pages/20261229-092214-uknownperson-e69b.md) | verification (results agree) | [Page number and proof premises of Corollary I in Motte's English translation](../problems/pool/pages/legacy-7a764e1d68cc.md) |
 
 ## How I helped others (232)
 

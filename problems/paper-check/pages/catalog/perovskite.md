@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2024 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) Editorial | `perovskite-72f5f8862cf9` | [1](../../../pool/pages/20261228-083234-gavinnull-658f.md) [2](../../../pool/pages/legacy-23af8240fa45.md) |
+| 2024 | [Advances of Perovskite Solar Cells](https://doi.org/10.3390/cryst14100862) Editorial | `perovskite-72f5f8862cf9` | [1](../../../pool/pages/20261228-083234-gavinnull-658f.md) [2](../../../pool/pages/20261229-092959-uknownperson-1498.md) [3](../../../pool/pages/legacy-23af8240fa45.md) |
 | 2022 | [Ethylammonium Bromide- and Potassium-Added CH3NH3PbI3 Perovskite Solar Cells](https://doi.org/10.3390/photonics9110791)  | `perovskite-c1251c3aad0a` | [1](../../../pool/pages/20261227-015136-ephemeral6-8f79.md) [2](../../../pool/pages/legacy-88d9f52b14fc.md) |
 | 2022 | [Numerical Simulation of 30% Efficient Lead-Free Perovskite CsSnGeI3-Based Solar Cells](https://doi.org/10.3390/ma15093229)  | `perovskite-7109734d66f0` | [1](../../../pool/pages/cross-6-pce-rounding.md) [2](../../../pool/pages/legacy-cb9962fcd82e.md) |
 | 2021 | [Organic Inorganic Hybrid Perovskite Solar Cells](https://doi.org/10.3390/cryst11101171) Editorial | `perovskite-b2b0ce69328d` | [1](../../../pool/pages/20261228-083307-gavinnull-08bd.md) [2](../../../pool/pages/legacy-61ac00803816.md) |

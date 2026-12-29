@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [At Pr = 0.025 and Ra = 10⁸, applying the McAdams constant approximation gives a Nusselt number of 44.25, about twice the low-Prandtl estimate of 22.13.](../../../problems/pool/pages/legacy-976043342f9f.md) · verified, results agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-092921-uknownperson-ef57.md) · Numerical similarity-solution points plotted in Figs. 1 and 2 (Ostrach ［10］ and Sparrow-Gregg ［11］) are not tabulated in the paper and were not digitized or checked; external cite…
+- **Latest counted check** · [With unknown numerical filtering, synthetic spectra with and without physical distortion both fit a slope of −3.708448 across 76 frequencies. A single exponent cannot is…](../../../problems/pool/pages/legacy-16e42f99ed8c.md) · verified, results agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-092952-uknownperson-193f.md) · Did not obtain raw Fig. 7 spectrum data for empirical refitting or download the Zenodo repository (10.5281/zenodo.18198345); did not run the original record's embedded scripts; di…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partially Confirmed: Perovskite Editorial Is 2 Pages Without Quantitative Metrology; Synthetic Examples Match](../../../problems/pool/pages/20261229-092959-uknownperson-1498.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified: with unknown filtering, both distorted and undistorted synthetic spectra fit slope −3.708448](../../../problems/pool/pages/20261229-092952-uknownperson-193f.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: McAdams formula roughly doubles Nu at low Pr](../../../problems/pool/pages/20261229-092921-uknownperson-ef57.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Bubbly-Convection Nu Gain 2.783 and Eq. (10) Quadrant Loss](../../../problems/pool/pages/20261229-092810-uknownperson-5b46.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: recalibrating the isotropic K field at fixed Poisson's ratio shifts the critical SIF ratio](../../../problems/pool/pages/20261229-092756-uknownperson-cfd3.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent XML Check of Fracture Editorial: Only Two Inline Stress Symbols](../../../problems/pool/pages/20261229-092614-uknownperson-c204.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent Check of Florida SLR 12.7 mm/yr Scenario and Missing Datum](../../../problems/pool/pages/20261229-092211-uknownperson-d7bb.md) · Verification: partial check, checked items agree; not verified by others
