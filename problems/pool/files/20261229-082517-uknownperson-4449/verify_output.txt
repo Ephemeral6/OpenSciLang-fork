@@ -1,0 +1,9 @@
+ni i=1: K=30 V, R1=12.0579, R2=18.1305, P=30.1884 V, err=0.6281%, dT1=12.06 K, dT2=18.13 K
+ni i=2: K=60 V, R1=12.2349, R2=18.5338, P=61.5374 V, err=2.5623%, dT1=48.94 K, dT2=74.14 K
+first_fail CU: (1, 0, 1), err=0.040583; NI: (1, 0, 25), err=0.010101
+scan cu: total=65025, runaway=64990, ok1pct=0, over1pct=35
+scan ni: total=65025, runaway=63624, ok1pct=33, over1pct=1368
+round HALF_EVEN: 2A*(0.5+0.5)=0 V, worst=1.0 V/A
+round HALF_UP: 2A*(0.5+0.5)=4 V, worst=1.0 V/A
+round DOWN: 2A*(0.5+0.5)=0 V, worst=1.8 V/A
+PASS: 52 independent checks passed.
