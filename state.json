@@ -60128,5 +60128,33 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261229-105720-uknownperson-59ff.md"
+ },
+ {
+  "id": "delivery-versus-discovery",
+  "problem": "ai-concept-creation",
+  "title": "限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先",
+  "titles": {
+   "en": "A 71.09-point teaching advantage by the deadline leaves the leader after extra time undetermined"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-105826",
+  "up": "named-models-teaching-gap",
+  "uses": [
+   "named-models-teaching-gap"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "first_lock.json",
+   "protocol.zh.md",
+   "recount.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/delivery-versus-discovery.md"
  }
 ]
