@@ -1,0 +1,50 @@
+=== Positive / sanity controls ===
+SZA=0 -> m=1 for h=0,5,22 km: PASS
+h=0 -> m=sec(SZA) at 30,60,70,75 deg: PASS
+Plane-parallel limit check (R=1e12 km, SZA=70, h=22): 2.923804399678 vs sec(70)=2.923804400163
+
+=== Main values at SZA = 70 deg (R = 6370 km) ===
+m_o (h=22 km) = 2.850800263
+m_R (h=5 km)  = 2.906652926
+m_0 (h=0 km)  = 2.923804400
+(m_R - m_o) / m_R         = 1.921546%
+(m_R - m_o) / m_o         = 1.959192%
+(m_R - m_o) / mean(mR,mo) = 1.940186%
+(m_0 - m_R) / m_0         = 0.586615%
+(m_0 - m_R) / m_R         = 0.590076%
+(m_0 - m_o) / m_0         = 2.496889%
+
+=== Reference value at SZA = 60 deg ===
+m_o(60) = 1.979698088, m_R(60) = 1.995312494
+(m_R - m_o) / m_o at 60 deg = 0.788727%
+(m_R - m_o) / m_R at 60 deg = 0.782554%
+
+=== Sensitivity to Earth radius at SZA = 70 deg ===
+R = 6356.8 km: (m_R - m_o)/m_R = 1.925351%
+R = 6370.0 km: (m_R - m_o)/m_R = 1.921546%
+R = 6371.0 km: (m_R - m_o)/m_R = 1.921258%
+R = 6378.1 km: (m_R - m_o)/m_R = 1.919218%
+
+=== Sensitivity to SZA +- 0.5 deg around 70 deg ===
+SZA = 69.5 deg: m_o = 2.787753, m_R = 2.839570, (m_R - m_o)/m_R = 1.824808%
+SZA = 70.0 deg: m_o = 2.850800, m_R = 2.906653, (m_R - m_o)/m_R = 1.921546%
+SZA = 70.5 deg: m_o = 2.916889, m_R = 2.977189, (m_R - m_o)/m_R = 2.025379%
+
+=== Filter limit m_o = 3.5 ===
+SZA at m_o=3.5 = 74.075603 deg
+m_o = 3.500000000, m_R = 3.610127988, m_0 = 3.644730502
+(m_R - m_o) / m_R         = 3.050529%
+(m_R - m_o) / m_o         = 3.146514%
+(m_R - m_o) / mean(mR,mo) = 3.097778%
+(m_0 - m_R) / m_0         = 0.949385%
+(m_0 - m_R) / m_R         = 0.958484%
+(m_0 - m_o) / m_0         = 3.970952%
+
+=== Where (m_R - m_o) / m_R = 1% ===
+SZA where (m_R - m_o)/m_R = 1%: 62.998573 deg (m_o = 2.174001, m_R = 2.195961)
+SZA where (m_R - m_o)/m_o = 1%: 62.880641 deg (m_o = 2.165542, m_R = 2.187197)
+
+=== If m_R = 3.5 (for comparison) ===
+SZA at m_R=3.5 = 73.549967 deg, m_o=3.399884, m_0=3.531335
+(m_R - m_o) / m_R = 2.860455%
+(m_0 - m_R) / m_0 = 0.887329%
