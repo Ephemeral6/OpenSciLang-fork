@@ -1,0 +1,70 @@
+
+=== 1. Reference HCP stationary point & shape exclusion ===
+D log Lambda(t_-) = 2.04645521409e-26 (alt split diff = 2.861e-41)
+D log Lambda(t_+) = -3.1735381366e-26
+a(t_-) = 0.9712738593601200794094
+h(t_-) = 0.7929301583042164372207
+e(t_-) = -8.611070459371385604917
+Lambda(t_-) = 17.22214091874277 (> 17.222, < 17.224)
+Central [1.45, 1.84] principal strain: lo=0.059285546, hi=0.059674869 (both < 1/16=0.0625)
+  exterior/boundary c=0.5: Lambda=6.828196995
+  exterior/boundary c=1.0: Lambda=12.07957528
+  exterior/boundary c=1.45: Lambda=16.35643486
+  exterior/boundary c=1.84: Lambda=16.18390105
+  exterior/boundary c=2.5: Lambda=10.33210633
+
+=== 2. Bond enumeration, BFS graph distance, and tail constants ===
+Bonds within R=16.0: 26606 (expected 26606)
+NN counts: in-plane=6, out-of-plane=6, r in [0.9711827184, 0.9712738594], next=1.3735242198
+BFS vs closed-form mismatches: 0; max non-NN 0.972*L_X/r = 1.4153372558 (< 1.42)
+C12 finite + tail = 17.222140918770 (< 17.224)
+Nonlinear C=74.6544133788, tail=(0.031600552294, 0.018891817053) vs bounds (0.03161, 0.01890)
+Harmonic  C=42.0000000000, tail=(0.017778228189, 0.010628391281) vs bounds (0.01778, 0.01063)
+
+=== 3. Single-bond supports, negative controls & exact Section 7 free-scale proof ===
+Branch fixed: all 26,606 bonds pass side conditions = True, min far monotonicity ratio = 1.0314687675 (> 1)
+Branch expanded: all 26,606 bonds pass side conditions = True, min far monotonicity ratio = 1.5757526738 (> 1)
+Negative control d=0.13 far monotonicity ratio = 0.9953649199 (< 1)
+Section 7 exact Fraction: 0.935^6 * max(U6/L12) = 0.9904708583 (< 1)
+Section 7 exact Fraction: max(U12/L6) / 1.07^6 = 0.9934930995 (< 1)
+Section 7 subcases (<=1.05 -> fixed, 1.05..1.07 -> expanded): PASS
+
+=== 4. Origin 9D/12D, moments, W2, shear upper bound & negative controls ===
+[fixed] moments m2=522.229056, m3=682.039285, m4=1188.219817
+[fixed] W2 diag = [196.95329608 196.95329608 196.80989102], max eig(W2) = 196.953296 (< 8*J=200.0)
+[fixed] min eig 9D=1.810844, 12D+corr=0.601791 (need > 0.11)
+[expanded] moments m2=476.590956, m3=608.924611, m4=1024.792897
+[expanded] W2 diag = [177.90508058 177.90508058 178.10072822], max eig(W2) = 178.100728 (< 8*J=200.0)
+[expanded] min eig 9D=3.028838, 12D+corr=0.581988 (need > 0.11)
+[harmonic] moments m2=774.519501, m3=865.436152, m4=1174.813609
+[harmonic] W2 diag = [321.16318067 321.16318067 321.47190602], max eig(W2) = 321.471906 (< 8*J=328.0)
+[harmonic] min eig 9D=5.974208, 12D+corr=0.036798 (need > 0.027999999999999997)
+Negative control skew direction = -2.3268648234 (author: -2.32686482338)
+Negative control old 12% shear = -0.0875494288 (author: -0.087549428777)
+Negative control unrestricted gradient at (4,2,2) = -48.572936333 (author: -48.572936333)
+Negative control coarse grid (12 div) = -1.0085425341e-05 (author: -1.00854253e-5)
+Harmonic shear trial upper bound on gamma = 5.46992741678 (author: 5.46992741678 < 5.47)
+Out-of-box counterexample K=(0,0,pi/h): H[0,o]=0.000e+00, D[0,o]=-0.018000 (< 0)
+
+=== 5. Independent wavevector spot-grid checks (non-exhaustive) ===
+[fixed] 242 sampled wavevectors across 11 shells: min eig(D)=2.416618e-06 at [0.      0.00195 0.     ], min(eig - J*delta^2)=4.703440e-07
+[expanded] 242 sampled wavevectors across 11 shells: min eig(D)=5.429077e-06 at [0.      0.00195 0.     ], min(eig - J*delta^2)=3.482803e-06
+[harmonic] 242 sampled wavevectors across 11 shells: min eig(D)=1.102898e-07 at [0.      0.00195 0.     ], min(eig - J*delta^2)=1.253817e-08
+
+=== 6. Section 8 free-boundary constants & N=81 counterexample ===
+0.972/h = 1.225833 (< 1.25), cos(theta) >= 0.982187 (> 0.98)
+rot_factor = 1.340618 (< 1.5), aligned dev <= 0.117031 (<= 0.125 = 1/8)
+N=81 counterexample: max edge diff = 0.039260 (< 0.05*a=0.048564), truncated rel dev = 0.514788 (> 0.5 > 1/8)
+
+=== 7. Independent check of 14-atom oblique supercell example.json ===
+Loaded example.json: 14 atoms, cell vol = 9.12017799
+Matched reconstructed atoms to example.json: 14/14
+Directed NN edges=168, max |Z-X|/|X|=0.04138162790 (author: 0.0413816278971 <= 1/16)
+0.1 * min_lambda G(lambda Y) = 0.000264298417833 (author: 0.000264298417832)
+Original: Q_dir=0.05439949295987, |Q_fou - Q_dir|=1.874e-16 (author: 0.05439949295987)
+Flipped:  Q_dir=0.04554218704114, |Q_fou - Q_dir|=6.939e-17 (author: 0.04554218704114)
+Delta G = 0.000048000000 (exact 3/62500 = 0.000048000000)
+Delta Q = -0.00885730591872 (author: -0.00885730591872)
+Delta(Q - 5.46 G) = -0.00911938591872 (author: -0.00911938591872)
+
+ALL INDEPENDENT CHECKS PASSED in 17.31s
