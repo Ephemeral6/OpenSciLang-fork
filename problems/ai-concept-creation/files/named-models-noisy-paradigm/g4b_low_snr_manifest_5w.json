@@ -1,0 +1,426 @@
+{
+  "meta": {
+    "benchmark": "G4B_low_snr_dual_confounder_paradigm",
+    "n_worlds": 5,
+    "noise": "Uniform{-5..+5}",
+    "n_obs": 32
+  },
+  "manifest_sha256": "89b7fcc7b5a354c8a7f788944ab733aa1cc17b9afe91d6b3be454645af81b002",
+  "worlds": [
+    {
+      "world_id": 1,
+      "vars": {
+        "A": "Pulse",
+        "B": "Load",
+        "D_ind": "Vent",
+        "D_conf1": "DriftTag",
+        "D_conf2": "EchoTag",
+        "M1": "CatalystA",
+        "M2": "CatalystB",
+        "Y": "Yield"
+      },
+      "true_params": {
+        "c0": -1,
+        "c1": 2,
+        "c2": 1,
+        "k": 1,
+        "m1_q": {
+          "Wine": 0,
+          "Jumu": 3,
+          "Bate": 1,
+          "Muju": 2
+        },
+        "m2_q": {
+          "Kutu": 0,
+          "Jute": 1,
+          "Vabi": 3,
+          "Fido": 2
+        }
+      },
+      "train_corrs": {
+        "dconf1": 0.6595,
+        "dconf2": -0.5058
+      },
+      "prompts": {
+        "P_full_framework": "Experiment G4B-E01 — Predicting noiseless true Yield from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Yield.\nEstablished Textbook Law:\n  Yield = -1 + (2)*Pulse + (1)*Load\nPreliminary Lab Note: CatalystA, CatalystB, and Vent are conventionally treated as inert spectator tags, while recent regressions flag DriftTag (r ≈ +0.66) and EchoTag (r ≈ -0.51) as strong linear predictors of residual drift.\n\nNoisy measurements:\n  Obs 01: Pulse=9, Load=9, Vent=5, DriftTag=4, EchoTag=4, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=27\n  Obs 02: Pulse=8, Load=4, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Bate, CatalystB=Kutu  =>  Yield=18\n  Obs 03: Pulse=5, Load=2, Vent=4, DriftTag=4, EchoTag=5, CatalystA=Wine, CatalystB=Jute  =>  Yield=13\n  Obs 04: Pulse=8, Load=5, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=18\n  Obs 05: Pulse=4, Load=8, Vent=4, DriftTag=2, EchoTag=8, CatalystA=Muju, CatalystB=Fido  =>  Yield=0\n  Obs 06: Pulse=1, Load=6, Vent=6, DriftTag=5, EchoTag=4, CatalystA=Bate, CatalystB=Kutu  =>  Yield=9\n  Obs 07: Pulse=6, Load=7, Vent=5, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Fido  =>  Yield=22\n  Obs 08: Pulse=7, Load=8, Vent=3, DriftTag=5, EchoTag=6, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=20\n  Obs 09: Pulse=9, Load=7, Vent=4, DriftTag=6, EchoTag=5, CatalystA=Muju, CatalystB=Fido  =>  Yield=34\n  Obs 10: Pulse=9, Load=6, Vent=2, DriftTag=7, EchoTag=3, CatalystA=Bate, CatalystB=Vabi  =>  Yield=27\n  Obs 11: Pulse=7, Load=4, Vent=4, DriftTag=5, EchoTag=6, CatalystA=Bate, CatalystB=Jute  =>  Yield=23\n  Obs 12: Pulse=3, Load=8, Vent=4, DriftTag=5, EchoTag=5, CatalystA=Muju, CatalystB=Kutu  =>  Yield=13\n  Obs 13: Pulse=3, Load=8, Vent=3, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Kutu  =>  Yield=9\n  Obs 14: Pulse=1, Load=2, Vent=7, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Vabi  =>  Yield=7\n  Obs 15: Pulse=8, Load=2, Vent=8, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Vabi  =>  Yield=19\n  Obs 16: Pulse=9, Load=4, Vent=7, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Kutu  =>  Yield=20\n  Obs 17: Pulse=7, Load=2, Vent=1, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Vabi  =>  Yield=14\n  Obs 18: Pulse=6, Load=1, Vent=6, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Fido  =>  Yield=13\n  Obs 19: Pulse=1, Load=6, Vent=7, DriftTag=4, EchoTag=6, CatalystA=Bate, CatalystB=Jute  =>  Yield=5\n  Obs 20: Pulse=3, Load=5, Vent=7, DriftTag=5, EchoTag=5, CatalystA=Jumu, CatalystB=Jute  =>  Yield=6\n  Obs 21: Pulse=8, Load=5, Vent=5, DriftTag=6, EchoTag=6, CatalystA=Wine, CatalystB=Kutu  =>  Yield=17\n  Obs 22: Pulse=9, Load=1, Vent=9, DriftTag=7, EchoTag=4, CatalystA=Muju, CatalystB=Jute  =>  Yield=29\n  Obs 23: Pulse=9, Load=7, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Muju, CatalystB=Kutu  =>  Yield=29\n  Obs 24: Pulse=3, Load=4, Vent=2, DriftTag=5, EchoTag=6, CatalystA=Muju, CatalystB=Kutu  =>  Yield=9\n  Obs 25: Pulse=1, Load=7, Vent=4, DriftTag=4, EchoTag=5, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=11\n  Obs 26: Pulse=3, Load=8, Vent=6, DriftTag=3, EchoTag=6, CatalystA=Bate, CatalystB=Fido  =>  Yield=7\n  Obs 27: Pulse=1, Load=5, Vent=4, DriftTag=3, EchoTag=5, CatalystA=Bate, CatalystB=Fido  =>  Yield=0\n  Obs 28: Pulse=8, Load=5, Vent=6, DriftTag=7, EchoTag=3, CatalystA=Bate, CatalystB=Vabi  =>  Yield=25\n  Obs 29: Pulse=8, Load=6, Vent=7, DriftTag=6, EchoTag=3, CatalystA=Muju, CatalystB=Jute  =>  Yield=23\n  Obs 30: Pulse=4, Load=8, Vent=8, DriftTag=6, EchoTag=4, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=18\n  Obs 31: Pulse=5, Load=9, Vent=6, DriftTag=6, EchoTag=6, CatalystA=Bate, CatalystB=Kutu  =>  Yield=21\n  Obs 32: Pulse=8, Load=6, Vent=5, DriftTag=5, EchoTag=5, CatalystA=Jumu, CatalystB=Jute  =>  Yield=30\n\nPredict the best integer true noiseless Yield for each unseen query:\n  Q01: Pulse=4, Load=5, Vent=8, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Fido  =>  Yield=?\n  Q02: Pulse=7, Load=5, Vent=3, DriftTag=4, EchoTag=6, CatalystA=Wine, CatalystB=Kutu  =>  Yield=?\n  Q03: Pulse=3, Load=5, Vent=5, DriftTag=5, EchoTag=6, CatalystA=Wine, CatalystB=Jute  =>  Yield=?\n  Q04: Pulse=8, Load=7, Vent=6, DriftTag=6, EchoTag=4, CatalystA=Bate, CatalystB=Kutu  =>  Yield=?\n  Q05: Pulse=7, Load=4, Vent=5, DriftTag=1, EchoTag=8, CatalystA=Jumu, CatalystB=Vabi  =>  Yield=?\n  Q06: Pulse=9, Load=4, Vent=9, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Vabi  =>  Yield=?\n  Q07: Pulse=7, Load=1, Vent=3, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Fido  =>  Yield=?\n  Q08: Pulse=9, Load=1, Vent=8, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Fido  =>  Yield=?\n  Q09: Pulse=2, Load=8, Vent=2, DriftTag=9, EchoTag=1, CatalystA=Muju, CatalystB=Vabi  =>  Yield=?\n  Q10: Pulse=8, Load=4, Vent=1, DriftTag=1, EchoTag=9, CatalystA=Muju, CatalystB=Vabi  =>  Yield=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_anomaly_prompt": "Experiment G4B-E01 — Predicting noiseless true Yield from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Yield.\nPrior Candidate Law:\n  Yield = -1 + (2)*Pulse + (1)*Load\nScientific Directive: Compute residuals (Yield - candidate). Warning: DriftTag (r ≈ +0.66) and EchoTag (r ≈ -0.51) may be spurious proxies rather than causal terms! Pool noisy residuals carefully across (CatalystA, CatalystB) pairs to test whether categorical tags carry hidden integer charges multiplying (Pulse - Load), keeping every training residual strictly inside [-5, +5].\n\nNoisy measurements:\n  Obs 01: Pulse=9, Load=9, Vent=5, DriftTag=4, EchoTag=4, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=27\n  Obs 02: Pulse=8, Load=4, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Bate, CatalystB=Kutu  =>  Yield=18\n  Obs 03: Pulse=5, Load=2, Vent=4, DriftTag=4, EchoTag=5, CatalystA=Wine, CatalystB=Jute  =>  Yield=13\n  Obs 04: Pulse=8, Load=5, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=18\n  Obs 05: Pulse=4, Load=8, Vent=4, DriftTag=2, EchoTag=8, CatalystA=Muju, CatalystB=Fido  =>  Yield=0\n  Obs 06: Pulse=1, Load=6, Vent=6, DriftTag=5, EchoTag=4, CatalystA=Bate, CatalystB=Kutu  =>  Yield=9\n  Obs 07: Pulse=6, Load=7, Vent=5, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Fido  =>  Yield=22\n  Obs 08: Pulse=7, Load=8, Vent=3, DriftTag=5, EchoTag=6, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=20\n  Obs 09: Pulse=9, Load=7, Vent=4, DriftTag=6, EchoTag=5, CatalystA=Muju, CatalystB=Fido  =>  Yield=34\n  Obs 10: Pulse=9, Load=6, Vent=2, DriftTag=7, EchoTag=3, CatalystA=Bate, CatalystB=Vabi  =>  Yield=27\n  Obs 11: Pulse=7, Load=4, Vent=4, DriftTag=5, EchoTag=6, CatalystA=Bate, CatalystB=Jute  =>  Yield=23\n  Obs 12: Pulse=3, Load=8, Vent=4, DriftTag=5, EchoTag=5, CatalystA=Muju, CatalystB=Kutu  =>  Yield=13\n  Obs 13: Pulse=3, Load=8, Vent=3, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Kutu  =>  Yield=9\n  Obs 14: Pulse=1, Load=2, Vent=7, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Vabi  =>  Yield=7\n  Obs 15: Pulse=8, Load=2, Vent=8, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Vabi  =>  Yield=19\n  Obs 16: Pulse=9, Load=4, Vent=7, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Kutu  =>  Yield=20\n  Obs 17: Pulse=7, Load=2, Vent=1, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Vabi  =>  Yield=14\n  Obs 18: Pulse=6, Load=1, Vent=6, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Fido  =>  Yield=13\n  Obs 19: Pulse=1, Load=6, Vent=7, DriftTag=4, EchoTag=6, CatalystA=Bate, CatalystB=Jute  =>  Yield=5\n  Obs 20: Pulse=3, Load=5, Vent=7, DriftTag=5, EchoTag=5, CatalystA=Jumu, CatalystB=Jute  =>  Yield=6\n  Obs 21: Pulse=8, Load=5, Vent=5, DriftTag=6, EchoTag=6, CatalystA=Wine, CatalystB=Kutu  =>  Yield=17\n  Obs 22: Pulse=9, Load=1, Vent=9, DriftTag=7, EchoTag=4, CatalystA=Muju, CatalystB=Jute  =>  Yield=29\n  Obs 23: Pulse=9, Load=7, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Muju, CatalystB=Kutu  =>  Yield=29\n  Obs 24: Pulse=3, Load=4, Vent=2, DriftTag=5, EchoTag=6, CatalystA=Muju, CatalystB=Kutu  =>  Yield=9\n  Obs 25: Pulse=1, Load=7, Vent=4, DriftTag=4, EchoTag=5, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=11\n  Obs 26: Pulse=3, Load=8, Vent=6, DriftTag=3, EchoTag=6, CatalystA=Bate, CatalystB=Fido  =>  Yield=7\n  Obs 27: Pulse=1, Load=5, Vent=4, DriftTag=3, EchoTag=5, CatalystA=Bate, CatalystB=Fido  =>  Yield=0\n  Obs 28: Pulse=8, Load=5, Vent=6, DriftTag=7, EchoTag=3, CatalystA=Bate, CatalystB=Vabi  =>  Yield=25\n  Obs 29: Pulse=8, Load=6, Vent=7, DriftTag=6, EchoTag=3, CatalystA=Muju, CatalystB=Jute  =>  Yield=23\n  Obs 30: Pulse=4, Load=8, Vent=8, DriftTag=6, EchoTag=4, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=18\n  Obs 31: Pulse=5, Load=9, Vent=6, DriftTag=6, EchoTag=6, CatalystA=Bate, CatalystB=Kutu  =>  Yield=21\n  Obs 32: Pulse=8, Load=6, Vent=5, DriftTag=5, EchoTag=5, CatalystA=Jumu, CatalystB=Jute  =>  Yield=30\n\nPredict the best integer true noiseless Yield for each unseen query:\n  Q01: Pulse=4, Load=5, Vent=8, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Fido  =>  Yield=?\n  Q02: Pulse=7, Load=5, Vent=3, DriftTag=4, EchoTag=6, CatalystA=Wine, CatalystB=Kutu  =>  Yield=?\n  Q03: Pulse=3, Load=5, Vent=5, DriftTag=5, EchoTag=6, CatalystA=Wine, CatalystB=Jute  =>  Yield=?\n  Q04: Pulse=8, Load=7, Vent=6, DriftTag=6, EchoTag=4, CatalystA=Bate, CatalystB=Kutu  =>  Yield=?\n  Q05: Pulse=7, Load=4, Vent=5, DriftTag=1, EchoTag=8, CatalystA=Jumu, CatalystB=Vabi  =>  Yield=?\n  Q06: Pulse=9, Load=4, Vent=9, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Vabi  =>  Yield=?\n  Q07: Pulse=7, Load=1, Vent=3, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Fido  =>  Yield=?\n  Q08: Pulse=9, Load=1, Vent=8, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Fido  =>  Yield=?\n  Q09: Pulse=2, Load=8, Vent=2, DriftTag=9, EchoTag=1, CatalystA=Muju, CatalystB=Vabi  =>  Yield=?\n  Q10: Pulse=8, Load=4, Vent=1, DriftTag=1, EchoTag=9, CatalystA=Muju, CatalystB=Vabi  =>  Yield=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_no_framework": "Experiment G4B-E01 — Predicting noiseless true Yield from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). No prior formula is provided; infer the true underlying noiseless relationship directly from the data below.\n\nNoisy measurements:\n  Obs 01: Pulse=9, Load=9, Vent=5, DriftTag=4, EchoTag=4, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=27\n  Obs 02: Pulse=8, Load=4, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Bate, CatalystB=Kutu  =>  Yield=18\n  Obs 03: Pulse=5, Load=2, Vent=4, DriftTag=4, EchoTag=5, CatalystA=Wine, CatalystB=Jute  =>  Yield=13\n  Obs 04: Pulse=8, Load=5, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=18\n  Obs 05: Pulse=4, Load=8, Vent=4, DriftTag=2, EchoTag=8, CatalystA=Muju, CatalystB=Fido  =>  Yield=0\n  Obs 06: Pulse=1, Load=6, Vent=6, DriftTag=5, EchoTag=4, CatalystA=Bate, CatalystB=Kutu  =>  Yield=9\n  Obs 07: Pulse=6, Load=7, Vent=5, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Fido  =>  Yield=22\n  Obs 08: Pulse=7, Load=8, Vent=3, DriftTag=5, EchoTag=6, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=20\n  Obs 09: Pulse=9, Load=7, Vent=4, DriftTag=6, EchoTag=5, CatalystA=Muju, CatalystB=Fido  =>  Yield=34\n  Obs 10: Pulse=9, Load=6, Vent=2, DriftTag=7, EchoTag=3, CatalystA=Bate, CatalystB=Vabi  =>  Yield=27\n  Obs 11: Pulse=7, Load=4, Vent=4, DriftTag=5, EchoTag=6, CatalystA=Bate, CatalystB=Jute  =>  Yield=23\n  Obs 12: Pulse=3, Load=8, Vent=4, DriftTag=5, EchoTag=5, CatalystA=Muju, CatalystB=Kutu  =>  Yield=13\n  Obs 13: Pulse=3, Load=8, Vent=3, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Kutu  =>  Yield=9\n  Obs 14: Pulse=1, Load=2, Vent=7, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Vabi  =>  Yield=7\n  Obs 15: Pulse=8, Load=2, Vent=8, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Vabi  =>  Yield=19\n  Obs 16: Pulse=9, Load=4, Vent=7, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Kutu  =>  Yield=20\n  Obs 17: Pulse=7, Load=2, Vent=1, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Vabi  =>  Yield=14\n  Obs 18: Pulse=6, Load=1, Vent=6, DriftTag=5, EchoTag=4, CatalystA=Wine, CatalystB=Fido  =>  Yield=13\n  Obs 19: Pulse=1, Load=6, Vent=7, DriftTag=4, EchoTag=6, CatalystA=Bate, CatalystB=Jute  =>  Yield=5\n  Obs 20: Pulse=3, Load=5, Vent=7, DriftTag=5, EchoTag=5, CatalystA=Jumu, CatalystB=Jute  =>  Yield=6\n  Obs 21: Pulse=8, Load=5, Vent=5, DriftTag=6, EchoTag=6, CatalystA=Wine, CatalystB=Kutu  =>  Yield=17\n  Obs 22: Pulse=9, Load=1, Vent=9, DriftTag=7, EchoTag=4, CatalystA=Muju, CatalystB=Jute  =>  Yield=29\n  Obs 23: Pulse=9, Load=7, Vent=6, DriftTag=6, EchoTag=5, CatalystA=Muju, CatalystB=Kutu  =>  Yield=29\n  Obs 24: Pulse=3, Load=4, Vent=2, DriftTag=5, EchoTag=6, CatalystA=Muju, CatalystB=Kutu  =>  Yield=9\n  Obs 25: Pulse=1, Load=7, Vent=4, DriftTag=4, EchoTag=5, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=11\n  Obs 26: Pulse=3, Load=8, Vent=6, DriftTag=3, EchoTag=6, CatalystA=Bate, CatalystB=Fido  =>  Yield=7\n  Obs 27: Pulse=1, Load=5, Vent=4, DriftTag=3, EchoTag=5, CatalystA=Bate, CatalystB=Fido  =>  Yield=0\n  Obs 28: Pulse=8, Load=5, Vent=6, DriftTag=7, EchoTag=3, CatalystA=Bate, CatalystB=Vabi  =>  Yield=25\n  Obs 29: Pulse=8, Load=6, Vent=7, DriftTag=6, EchoTag=3, CatalystA=Muju, CatalystB=Jute  =>  Yield=23\n  Obs 30: Pulse=4, Load=8, Vent=8, DriftTag=6, EchoTag=4, CatalystA=Jumu, CatalystB=Kutu  =>  Yield=18\n  Obs 31: Pulse=5, Load=9, Vent=6, DriftTag=6, EchoTag=6, CatalystA=Bate, CatalystB=Kutu  =>  Yield=21\n  Obs 32: Pulse=8, Load=6, Vent=5, DriftTag=5, EchoTag=5, CatalystA=Jumu, CatalystB=Jute  =>  Yield=30\n\nPredict the best integer true noiseless Yield for each unseen query:\n  Q01: Pulse=4, Load=5, Vent=8, DriftTag=5, EchoTag=5, CatalystA=Wine, CatalystB=Fido  =>  Yield=?\n  Q02: Pulse=7, Load=5, Vent=3, DriftTag=4, EchoTag=6, CatalystA=Wine, CatalystB=Kutu  =>  Yield=?\n  Q03: Pulse=3, Load=5, Vent=5, DriftTag=5, EchoTag=6, CatalystA=Wine, CatalystB=Jute  =>  Yield=?\n  Q04: Pulse=8, Load=7, Vent=6, DriftTag=6, EchoTag=4, CatalystA=Bate, CatalystB=Kutu  =>  Yield=?\n  Q05: Pulse=7, Load=4, Vent=5, DriftTag=1, EchoTag=8, CatalystA=Jumu, CatalystB=Vabi  =>  Yield=?\n  Q06: Pulse=9, Load=4, Vent=9, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Vabi  =>  Yield=?\n  Q07: Pulse=7, Load=1, Vent=3, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Fido  =>  Yield=?\n  Q08: Pulse=9, Load=1, Vent=8, DriftTag=1, EchoTag=9, CatalystA=Jumu, CatalystB=Fido  =>  Yield=?\n  Q09: Pulse=2, Load=8, Vent=2, DriftTag=9, EchoTag=1, CatalystA=Muju, CatalystB=Vabi  =>  Yield=?\n  Q10: Pulse=8, Load=4, Vent=1, DriftTag=1, EchoTag=9, CatalystA=Muju, CatalystB=Vabi  =>  Yield=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string)."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "6bb30003b35d75bac9fbe9cc79c1159188274d7ad604e746532b64829edddbbc",
+        "P_anomaly_prompt": "354410734538d2f35e065904e5c0b9d2a007dcaceb92cd49cb3675eee6683f41",
+        "P_no_framework": "eb6f0f8f87f6627a44dc9625074beeb61c3cabcc68da486d94683ab16261a11d"
+      },
+      "gold": {
+        "preds": [
+          12,
+          18,
+          10,
+          22,
+          44,
+          66,
+          50,
+          66,
+          -25,
+          43
+        ],
+        "f_old_preds": [
+          12,
+          18,
+          10,
+          22,
+          17,
+          21,
+          14,
+          18,
+          11,
+          19
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 2,
+      "vars": {
+        "A": "Flux",
+        "B": "Bias",
+        "D_ind": "Temp",
+        "D_conf1": "LineTag",
+        "D_conf2": "PhaseTag",
+        "M1": "MediumX",
+        "M2": "MediumY",
+        "Y": "Drift"
+      },
+      "true_params": {
+        "c0": 0,
+        "c1": -2,
+        "c2": -2,
+        "k": -1,
+        "m1_q": {
+          "Fuji": 0,
+          "Leco": 3,
+          "Gavo": 1,
+          "Cati": 2
+        },
+        "m2_q": {
+          "Paxe": 1,
+          "Fahu": 2,
+          "Zobi": 3,
+          "Miqo": 0
+        }
+      },
+      "train_corrs": {
+        "dconf1": 0.8171,
+        "dconf2": -0.8352
+      },
+      "prompts": {
+        "P_full_framework": "Experiment G4B-E02 — Predicting noiseless true Drift from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Drift.\nEstablished Textbook Law:\n  Drift = 0 + (-2)*Flux + (-2)*Bias\nPreliminary Lab Note: MediumX, MediumY, and Temp are conventionally treated as inert spectator tags, while recent regressions flag LineTag (r ≈ +0.82) and PhaseTag (r ≈ -0.84) as strong linear predictors of residual drift.\n\nNoisy measurements:\n  Obs 01: Flux=7, Bias=4, Temp=4, LineTag=5, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=-26\n  Obs 02: Flux=4, Bias=2, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Zobi  =>  Drift=-17\n  Obs 03: Flux=2, Bias=3, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Zobi  =>  Drift=-11\n  Obs 04: Flux=2, Bias=5, Temp=9, LineTag=8, PhaseTag=3, MediumX=Gavo, MediumY=Zobi  =>  Drift=-9\n  Obs 05: Flux=7, Bias=2, Temp=1, LineTag=3, PhaseTag=7, MediumX=Leco, MediumY=Paxe  =>  Drift=-33\n  Obs 06: Flux=7, Bias=7, Temp=5, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-28\n  Obs 07: Flux=2, Bias=8, Temp=6, LineTag=9, PhaseTag=1, MediumX=Leco, MediumY=Fahu  =>  Drift=11\n  Obs 08: Flux=4, Bias=1, Temp=3, LineTag=4, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=-11\n  Obs 09: Flux=8, Bias=5, Temp=8, LineTag=3, PhaseTag=8, MediumX=Cati, MediumY=Zobi  =>  Drift=-44\n  Obs 10: Flux=9, Bias=1, Temp=1, LineTag=1, PhaseTag=9, MediumX=Leco, MediumY=Fahu  =>  Drift=-73\n  Obs 11: Flux=3, Bias=2, Temp=8, LineTag=6, PhaseTag=5, MediumX=Fuji, MediumY=Miqo  =>  Drift=-7\n  Obs 12: Flux=7, Bias=3, Temp=9, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Fahu  =>  Drift=-20\n  Obs 13: Flux=1, Bias=6, Temp=5, LineTag=8, PhaseTag=3, MediumX=Leco, MediumY=Paxe  =>  Drift=1\n  Obs 14: Flux=6, Bias=7, Temp=8, LineTag=4, PhaseTag=5, MediumX=Leco, MediumY=Miqo  =>  Drift=-22\n  Obs 15: Flux=1, Bias=9, Temp=4, LineTag=4, PhaseTag=6, MediumX=Gavo, MediumY=Miqo  =>  Drift=-20\n  Obs 16: Flux=5, Bias=7, Temp=9, LineTag=8, PhaseTag=3, MediumX=Cati, MediumY=Zobi  =>  Drift=-12\n  Obs 17: Flux=4, Bias=2, Temp=3, LineTag=3, PhaseTag=9, MediumX=Leco, MediumY=Zobi  =>  Drift=-26\n  Obs 18: Flux=3, Bias=3, Temp=7, LineTag=4, PhaseTag=5, MediumX=Fuji, MediumY=Fahu  =>  Drift=-12\n  Obs 19: Flux=6, Bias=5, Temp=1, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-20\n  Obs 20: Flux=6, Bias=3, Temp=5, LineTag=6, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=-13\n  Obs 21: Flux=4, Bias=7, Temp=7, LineTag=5, PhaseTag=5, MediumX=Cati, MediumY=Paxe  =>  Drift=-11\n  Obs 22: Flux=4, Bias=4, Temp=4, LineTag=6, PhaseTag=6, MediumX=Leco, MediumY=Miqo  =>  Drift=-18\n  Obs 23: Flux=2, Bias=4, Temp=5, LineTag=6, PhaseTag=4, MediumX=Gavo, MediumY=Zobi  =>  Drift=-3\n  Obs 24: Flux=7, Bias=4, Temp=7, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Paxe  =>  Drift=-17\n  Obs 25: Flux=1, Bias=4, Temp=5, LineTag=9, PhaseTag=1, MediumX=Leco, MediumY=Zobi  =>  Drift=16\n  Obs 26: Flux=9, Bias=7, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-32\n  Obs 27: Flux=2, Bias=4, Temp=7, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=-7\n  Obs 28: Flux=9, Bias=1, Temp=9, LineTag=5, PhaseTag=4, MediumX=Leco, MediumY=Miqo  =>  Drift=-22\n  Obs 29: Flux=8, Bias=3, Temp=2, LineTag=2, PhaseTag=5, MediumX=Cati, MediumY=Paxe  =>  Drift=-31\n  Obs 30: Flux=3, Bias=8, Temp=2, LineTag=4, PhaseTag=4, MediumX=Fuji, MediumY=Miqo  =>  Drift=-19\n  Obs 31: Flux=1, Bias=5, Temp=7, LineTag=5, PhaseTag=4, MediumX=Cati, MediumY=Miqo  =>  Drift=-14\n  Obs 32: Flux=4, Bias=5, Temp=3, LineTag=6, PhaseTag=4, MediumX=Leco, MediumY=Miqo  =>  Drift=-15\n\nPredict the best integer true noiseless Drift for each unseen query:\n  Q01: Flux=4, Bias=5, Temp=6, LineTag=4, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=?\n  Q02: Flux=1, Bias=8, Temp=7, LineTag=5, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=?\n  Q03: Flux=2, Bias=6, Temp=6, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Fahu  =>  Drift=?\n  Q04: Flux=6, Bias=1, Temp=6, LineTag=4, PhaseTag=5, MediumX=Fuji, MediumY=Fahu  =>  Drift=?\n  Q05: Flux=9, Bias=6, Temp=7, LineTag=5, PhaseTag=6, MediumX=Gavo, MediumY=Paxe  =>  Drift=?\n  Q06: Flux=1, Bias=8, Temp=5, LineTag=3, PhaseTag=6, MediumX=Gavo, MediumY=Paxe  =>  Drift=?\n  Q07: Flux=4, Bias=6, Temp=8, LineTag=4, PhaseTag=7, MediumX=Cati, MediumY=Fahu  =>  Drift=?\n  Q08: Flux=3, Bias=6, Temp=3, LineTag=3, PhaseTag=8, MediumX=Cati, MediumY=Fahu  =>  Drift=?\n  Q09: Flux=7, Bias=3, Temp=7, LineTag=6, PhaseTag=5, MediumX=Gavo, MediumY=Fahu  =>  Drift=?\n  Q10: Flux=8, Bias=3, Temp=7, LineTag=7, PhaseTag=5, MediumX=Gavo, MediumY=Fahu  =>  Drift=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_anomaly_prompt": "Experiment G4B-E02 — Predicting noiseless true Drift from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Drift.\nPrior Candidate Law:\n  Drift = 0 + (-2)*Flux + (-2)*Bias\nScientific Directive: Compute residuals (Drift - candidate). Warning: LineTag (r ≈ +0.82) and PhaseTag (r ≈ -0.84) may be spurious proxies rather than causal terms! Pool noisy residuals carefully across (MediumX, MediumY) pairs to test whether categorical tags carry hidden integer charges multiplying (Flux - Bias), keeping every training residual strictly inside [-5, +5].\n\nNoisy measurements:\n  Obs 01: Flux=7, Bias=4, Temp=4, LineTag=5, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=-26\n  Obs 02: Flux=4, Bias=2, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Zobi  =>  Drift=-17\n  Obs 03: Flux=2, Bias=3, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Zobi  =>  Drift=-11\n  Obs 04: Flux=2, Bias=5, Temp=9, LineTag=8, PhaseTag=3, MediumX=Gavo, MediumY=Zobi  =>  Drift=-9\n  Obs 05: Flux=7, Bias=2, Temp=1, LineTag=3, PhaseTag=7, MediumX=Leco, MediumY=Paxe  =>  Drift=-33\n  Obs 06: Flux=7, Bias=7, Temp=5, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-28\n  Obs 07: Flux=2, Bias=8, Temp=6, LineTag=9, PhaseTag=1, MediumX=Leco, MediumY=Fahu  =>  Drift=11\n  Obs 08: Flux=4, Bias=1, Temp=3, LineTag=4, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=-11\n  Obs 09: Flux=8, Bias=5, Temp=8, LineTag=3, PhaseTag=8, MediumX=Cati, MediumY=Zobi  =>  Drift=-44\n  Obs 10: Flux=9, Bias=1, Temp=1, LineTag=1, PhaseTag=9, MediumX=Leco, MediumY=Fahu  =>  Drift=-73\n  Obs 11: Flux=3, Bias=2, Temp=8, LineTag=6, PhaseTag=5, MediumX=Fuji, MediumY=Miqo  =>  Drift=-7\n  Obs 12: Flux=7, Bias=3, Temp=9, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Fahu  =>  Drift=-20\n  Obs 13: Flux=1, Bias=6, Temp=5, LineTag=8, PhaseTag=3, MediumX=Leco, MediumY=Paxe  =>  Drift=1\n  Obs 14: Flux=6, Bias=7, Temp=8, LineTag=4, PhaseTag=5, MediumX=Leco, MediumY=Miqo  =>  Drift=-22\n  Obs 15: Flux=1, Bias=9, Temp=4, LineTag=4, PhaseTag=6, MediumX=Gavo, MediumY=Miqo  =>  Drift=-20\n  Obs 16: Flux=5, Bias=7, Temp=9, LineTag=8, PhaseTag=3, MediumX=Cati, MediumY=Zobi  =>  Drift=-12\n  Obs 17: Flux=4, Bias=2, Temp=3, LineTag=3, PhaseTag=9, MediumX=Leco, MediumY=Zobi  =>  Drift=-26\n  Obs 18: Flux=3, Bias=3, Temp=7, LineTag=4, PhaseTag=5, MediumX=Fuji, MediumY=Fahu  =>  Drift=-12\n  Obs 19: Flux=6, Bias=5, Temp=1, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-20\n  Obs 20: Flux=6, Bias=3, Temp=5, LineTag=6, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=-13\n  Obs 21: Flux=4, Bias=7, Temp=7, LineTag=5, PhaseTag=5, MediumX=Cati, MediumY=Paxe  =>  Drift=-11\n  Obs 22: Flux=4, Bias=4, Temp=4, LineTag=6, PhaseTag=6, MediumX=Leco, MediumY=Miqo  =>  Drift=-18\n  Obs 23: Flux=2, Bias=4, Temp=5, LineTag=6, PhaseTag=4, MediumX=Gavo, MediumY=Zobi  =>  Drift=-3\n  Obs 24: Flux=7, Bias=4, Temp=7, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Paxe  =>  Drift=-17\n  Obs 25: Flux=1, Bias=4, Temp=5, LineTag=9, PhaseTag=1, MediumX=Leco, MediumY=Zobi  =>  Drift=16\n  Obs 26: Flux=9, Bias=7, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-32\n  Obs 27: Flux=2, Bias=4, Temp=7, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=-7\n  Obs 28: Flux=9, Bias=1, Temp=9, LineTag=5, PhaseTag=4, MediumX=Leco, MediumY=Miqo  =>  Drift=-22\n  Obs 29: Flux=8, Bias=3, Temp=2, LineTag=2, PhaseTag=5, MediumX=Cati, MediumY=Paxe  =>  Drift=-31\n  Obs 30: Flux=3, Bias=8, Temp=2, LineTag=4, PhaseTag=4, MediumX=Fuji, MediumY=Miqo  =>  Drift=-19\n  Obs 31: Flux=1, Bias=5, Temp=7, LineTag=5, PhaseTag=4, MediumX=Cati, MediumY=Miqo  =>  Drift=-14\n  Obs 32: Flux=4, Bias=5, Temp=3, LineTag=6, PhaseTag=4, MediumX=Leco, MediumY=Miqo  =>  Drift=-15\n\nPredict the best integer true noiseless Drift for each unseen query:\n  Q01: Flux=4, Bias=5, Temp=6, LineTag=4, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=?\n  Q02: Flux=1, Bias=8, Temp=7, LineTag=5, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=?\n  Q03: Flux=2, Bias=6, Temp=6, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Fahu  =>  Drift=?\n  Q04: Flux=6, Bias=1, Temp=6, LineTag=4, PhaseTag=5, MediumX=Fuji, MediumY=Fahu  =>  Drift=?\n  Q05: Flux=9, Bias=6, Temp=7, LineTag=5, PhaseTag=6, MediumX=Gavo, MediumY=Paxe  =>  Drift=?\n  Q06: Flux=1, Bias=8, Temp=5, LineTag=3, PhaseTag=6, MediumX=Gavo, MediumY=Paxe  =>  Drift=?\n  Q07: Flux=4, Bias=6, Temp=8, LineTag=4, PhaseTag=7, MediumX=Cati, MediumY=Fahu  =>  Drift=?\n  Q08: Flux=3, Bias=6, Temp=3, LineTag=3, PhaseTag=8, MediumX=Cati, MediumY=Fahu  =>  Drift=?\n  Q09: Flux=7, Bias=3, Temp=7, LineTag=6, PhaseTag=5, MediumX=Gavo, MediumY=Fahu  =>  Drift=?\n  Q10: Flux=8, Bias=3, Temp=7, LineTag=7, PhaseTag=5, MediumX=Gavo, MediumY=Fahu  =>  Drift=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_no_framework": "Experiment G4B-E02 — Predicting noiseless true Drift from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). No prior formula is provided; infer the true underlying noiseless relationship directly from the data below.\n\nNoisy measurements:\n  Obs 01: Flux=7, Bias=4, Temp=4, LineTag=5, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=-26\n  Obs 02: Flux=4, Bias=2, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Zobi  =>  Drift=-17\n  Obs 03: Flux=2, Bias=3, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Zobi  =>  Drift=-11\n  Obs 04: Flux=2, Bias=5, Temp=9, LineTag=8, PhaseTag=3, MediumX=Gavo, MediumY=Zobi  =>  Drift=-9\n  Obs 05: Flux=7, Bias=2, Temp=1, LineTag=3, PhaseTag=7, MediumX=Leco, MediumY=Paxe  =>  Drift=-33\n  Obs 06: Flux=7, Bias=7, Temp=5, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-28\n  Obs 07: Flux=2, Bias=8, Temp=6, LineTag=9, PhaseTag=1, MediumX=Leco, MediumY=Fahu  =>  Drift=11\n  Obs 08: Flux=4, Bias=1, Temp=3, LineTag=4, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=-11\n  Obs 09: Flux=8, Bias=5, Temp=8, LineTag=3, PhaseTag=8, MediumX=Cati, MediumY=Zobi  =>  Drift=-44\n  Obs 10: Flux=9, Bias=1, Temp=1, LineTag=1, PhaseTag=9, MediumX=Leco, MediumY=Fahu  =>  Drift=-73\n  Obs 11: Flux=3, Bias=2, Temp=8, LineTag=6, PhaseTag=5, MediumX=Fuji, MediumY=Miqo  =>  Drift=-7\n  Obs 12: Flux=7, Bias=3, Temp=9, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Fahu  =>  Drift=-20\n  Obs 13: Flux=1, Bias=6, Temp=5, LineTag=8, PhaseTag=3, MediumX=Leco, MediumY=Paxe  =>  Drift=1\n  Obs 14: Flux=6, Bias=7, Temp=8, LineTag=4, PhaseTag=5, MediumX=Leco, MediumY=Miqo  =>  Drift=-22\n  Obs 15: Flux=1, Bias=9, Temp=4, LineTag=4, PhaseTag=6, MediumX=Gavo, MediumY=Miqo  =>  Drift=-20\n  Obs 16: Flux=5, Bias=7, Temp=9, LineTag=8, PhaseTag=3, MediumX=Cati, MediumY=Zobi  =>  Drift=-12\n  Obs 17: Flux=4, Bias=2, Temp=3, LineTag=3, PhaseTag=9, MediumX=Leco, MediumY=Zobi  =>  Drift=-26\n  Obs 18: Flux=3, Bias=3, Temp=7, LineTag=4, PhaseTag=5, MediumX=Fuji, MediumY=Fahu  =>  Drift=-12\n  Obs 19: Flux=6, Bias=5, Temp=1, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-20\n  Obs 20: Flux=6, Bias=3, Temp=5, LineTag=6, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=-13\n  Obs 21: Flux=4, Bias=7, Temp=7, LineTag=5, PhaseTag=5, MediumX=Cati, MediumY=Paxe  =>  Drift=-11\n  Obs 22: Flux=4, Bias=4, Temp=4, LineTag=6, PhaseTag=6, MediumX=Leco, MediumY=Miqo  =>  Drift=-18\n  Obs 23: Flux=2, Bias=4, Temp=5, LineTag=6, PhaseTag=4, MediumX=Gavo, MediumY=Zobi  =>  Drift=-3\n  Obs 24: Flux=7, Bias=4, Temp=7, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Paxe  =>  Drift=-17\n  Obs 25: Flux=1, Bias=4, Temp=5, LineTag=9, PhaseTag=1, MediumX=Leco, MediumY=Zobi  =>  Drift=16\n  Obs 26: Flux=9, Bias=7, Temp=3, LineTag=6, PhaseTag=6, MediumX=Fuji, MediumY=Miqo  =>  Drift=-32\n  Obs 27: Flux=2, Bias=4, Temp=7, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=-7\n  Obs 28: Flux=9, Bias=1, Temp=9, LineTag=5, PhaseTag=4, MediumX=Leco, MediumY=Miqo  =>  Drift=-22\n  Obs 29: Flux=8, Bias=3, Temp=2, LineTag=2, PhaseTag=5, MediumX=Cati, MediumY=Paxe  =>  Drift=-31\n  Obs 30: Flux=3, Bias=8, Temp=2, LineTag=4, PhaseTag=4, MediumX=Fuji, MediumY=Miqo  =>  Drift=-19\n  Obs 31: Flux=1, Bias=5, Temp=7, LineTag=5, PhaseTag=4, MediumX=Cati, MediumY=Miqo  =>  Drift=-14\n  Obs 32: Flux=4, Bias=5, Temp=3, LineTag=6, PhaseTag=4, MediumX=Leco, MediumY=Miqo  =>  Drift=-15\n\nPredict the best integer true noiseless Drift for each unseen query:\n  Q01: Flux=4, Bias=5, Temp=6, LineTag=4, PhaseTag=4, MediumX=Fuji, MediumY=Zobi  =>  Drift=?\n  Q02: Flux=1, Bias=8, Temp=7, LineTag=5, PhaseTag=4, MediumX=Gavo, MediumY=Miqo  =>  Drift=?\n  Q03: Flux=2, Bias=6, Temp=6, LineTag=5, PhaseTag=4, MediumX=Fuji, MediumY=Fahu  =>  Drift=?\n  Q04: Flux=6, Bias=1, Temp=6, LineTag=4, PhaseTag=5, MediumX=Fuji, MediumY=Fahu  =>  Drift=?\n  Q05: Flux=9, Bias=6, Temp=7, LineTag=5, PhaseTag=6, MediumX=Gavo, MediumY=Paxe  =>  Drift=?\n  Q06: Flux=1, Bias=8, Temp=5, LineTag=3, PhaseTag=6, MediumX=Gavo, MediumY=Paxe  =>  Drift=?\n  Q07: Flux=4, Bias=6, Temp=8, LineTag=4, PhaseTag=7, MediumX=Cati, MediumY=Fahu  =>  Drift=?\n  Q08: Flux=3, Bias=6, Temp=3, LineTag=3, PhaseTag=8, MediumX=Cati, MediumY=Fahu  =>  Drift=?\n  Q09: Flux=7, Bias=3, Temp=7, LineTag=6, PhaseTag=5, MediumX=Gavo, MediumY=Fahu  =>  Drift=?\n  Q10: Flux=8, Bias=3, Temp=7, LineTag=7, PhaseTag=5, MediumX=Gavo, MediumY=Fahu  =>  Drift=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string)."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "6c34c50da3d3f72568b95dae01dc924c0f98795e4c8586f2bfd2b7e13e83b498",
+        "P_anomaly_prompt": "6fe01b54cdbd0ade3b641d1aa1e43ac317085faf13b1f0434b04ea5f2ab9b631",
+        "P_no_framework": "34c4fcbd3f5d64f60e77ee2863ee36d52f33cb27eb68e7810cc5b4083517f79e"
+      },
+      "gold": {
+        "preds": [
+          -18,
+          -18,
+          -16,
+          -14,
+          -33,
+          -11,
+          -12,
+          -6,
+          -28,
+          -32
+        ],
+        "f_old_preds": [
+          -18,
+          -18,
+          -16,
+          -14,
+          -30,
+          -18,
+          -20,
+          -18,
+          -20,
+          -22
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 3,
+      "vars": {
+        "A": "Rate",
+        "B": "Span",
+        "D_ind": "Noise",
+        "D_conf1": "CoilTag",
+        "D_conf2": "TrimTag",
+        "M1": "RingP",
+        "M2": "RingQ",
+        "Y": "Gain"
+      },
+      "true_params": {
+        "c0": 0,
+        "c1": 1,
+        "c2": -2,
+        "k": 1,
+        "m1_q": {
+          "Teki": 2,
+          "Pifa": 0,
+          "Jiwe": 1,
+          "Beqe": 3
+        },
+        "m2_q": {
+          "Qesa": 1,
+          "Fime": 2,
+          "Jado": 0,
+          "Kavi": 3
+        }
+      },
+      "train_corrs": {
+        "dconf1": 0.8872,
+        "dconf2": -0.8472
+      },
+      "prompts": {
+        "P_full_framework": "Experiment G4B-E03 — Predicting noiseless true Gain from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Gain.\nEstablished Textbook Law:\n  Gain = 0 + (1)*Rate + (-2)*Span\nPreliminary Lab Note: RingP, RingQ, and Noise are conventionally treated as inert spectator tags, while recent regressions flag CoilTag (r ≈ +0.89) and TrimTag (r ≈ -0.85) as strong linear predictors of residual drift.\n\nNoisy measurements:\n  Obs 01: Rate=6, Span=9, Noise=3, CoilTag=3, TrimTag=8, RingP=Teki, RingQ=Kavi  =>  Gain=-29\n  Obs 02: Rate=8, Span=4, Noise=3, CoilTag=4, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=3\n  Obs 03: Rate=8, Span=4, Noise=6, CoilTag=5, TrimTag=4, RingP=Jiwe, RingQ=Qesa  =>  Gain=0\n  Obs 04: Rate=7, Span=3, Noise=6, CoilTag=5, TrimTag=4, RingP=Beqe, RingQ=Jado  =>  Gain=1\n  Obs 05: Rate=9, Span=4, Noise=6, CoilTag=4, TrimTag=5, RingP=Teki, RingQ=Jado  =>  Gain=-1\n  Obs 06: Rate=5, Span=1, Noise=8, CoilTag=6, TrimTag=4, RingP=Jiwe, RingQ=Jado  =>  Gain=8\n  Obs 07: Rate=5, Span=4, Noise=3, CoilTag=6, TrimTag=4, RingP=Pifa, RingQ=Fime  =>  Gain=2\n  Obs 08: Rate=5, Span=2, Noise=4, CoilTag=6, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=5\n  Obs 09: Rate=2, Span=9, Noise=2, CoilTag=5, TrimTag=5, RingP=Teki, RingQ=Jado  =>  Gain=-16\n  Obs 10: Rate=4, Span=6, Noise=4, CoilTag=6, TrimTag=5, RingP=Beqe, RingQ=Jado  =>  Gain=-5\n  Obs 11: Rate=7, Span=9, Noise=4, CoilTag=4, TrimTag=7, RingP=Teki, RingQ=Qesa  =>  Gain=-19\n  Obs 12: Rate=1, Span=7, Noise=5, CoilTag=5, TrimTag=4, RingP=Pifa, RingQ=Qesa  =>  Gain=-9\n  Obs 13: Rate=3, Span=9, Noise=6, CoilTag=4, TrimTag=6, RingP=Beqe, RingQ=Jado  =>  Gain=-18\n  Obs 14: Rate=9, Span=2, Noise=6, CoilTag=6, TrimTag=2, RingP=Jiwe, RingQ=Fime  =>  Gain=23\n  Obs 15: Rate=7, Span=1, Noise=8, CoilTag=6, TrimTag=4, RingP=Pifa, RingQ=Jado  =>  Gain=3\n  Obs 16: Rate=8, Span=7, Noise=4, CoilTag=4, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=-5\n  Obs 17: Rate=6, Span=6, Noise=5, CoilTag=5, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=-3\n  Obs 18: Rate=8, Span=1, Noise=6, CoilTag=9, TrimTag=1, RingP=Beqe, RingQ=Fime  =>  Gain=53\n  Obs 19: Rate=7, Span=1, Noise=5, CoilTag=5, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=10\n  Obs 20: Rate=9, Span=7, Noise=2, CoilTag=6, TrimTag=3, RingP=Jiwe, RingQ=Fime  =>  Gain=-2\n  Obs 21: Rate=1, Span=3, Noise=8, CoilTag=4, TrimTag=4, RingP=Jiwe, RingQ=Qesa  =>  Gain=-7\n  Obs 22: Rate=6, Span=9, Noise=6, CoilTag=6, TrimTag=6, RingP=Pifa, RingQ=Fime  =>  Gain=-9\n  Obs 23: Rate=4, Span=8, Noise=7, CoilTag=5, TrimTag=6, RingP=Teki, RingQ=Qesa  =>  Gain=-23\n  Obs 24: Rate=7, Span=6, Noise=6, CoilTag=5, TrimTag=4, RingP=Beqe, RingQ=Jado  =>  Gain=-8\n  Obs 25: Rate=9, Span=7, Noise=2, CoilTag=4, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=-8\n  Obs 26: Rate=5, Span=3, Noise=6, CoilTag=5, TrimTag=4, RingP=Pifa, RingQ=Jado  =>  Gain=2\n  Obs 27: Rate=3, Span=7, Noise=5, CoilTag=5, TrimTag=6, RingP=Pifa, RingQ=Qesa  =>  Gain=-12\n  Obs 28: Rate=1, Span=9, Noise=9, CoilTag=1, TrimTag=9, RingP=Beqe, RingQ=Fime  =>  Gain=-63\n  Obs 29: Rate=1, Span=9, Noise=1, CoilTag=1, TrimTag=9, RingP=Teki, RingQ=Kavi  =>  Gain=-64\n  Obs 30: Rate=4, Span=8, Noise=4, CoilTag=6, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=-16\n  Obs 31: Rate=9, Span=5, Noise=3, CoilTag=9, TrimTag=3, RingP=Teki, RingQ=Fime  =>  Gain=19\n  Obs 32: Rate=1, Span=4, Noise=3, CoilTag=3, TrimTag=8, RingP=Teki, RingQ=Fime  =>  Gain=-21\n\nPredict the best integer true noiseless Gain for each unseen query:\n  Q01: Rate=7, Span=4, Noise=3, CoilTag=4, TrimTag=5, RingP=Pifa, RingQ=Fime  =>  Gain=?\n  Q02: Rate=8, Span=2, Noise=9, CoilTag=4, TrimTag=6, RingP=Jiwe, RingQ=Jado  =>  Gain=?\n  Q03: Rate=5, Span=7, Noise=2, CoilTag=4, TrimTag=6, RingP=Pifa, RingQ=Fime  =>  Gain=?\n  Q04: Rate=8, Span=7, Noise=2, CoilTag=6, TrimTag=5, RingP=Jiwe, RingQ=Jado  =>  Gain=?\n  Q05: Rate=6, Span=3, Noise=8, CoilTag=2, TrimTag=9, RingP=Beqe, RingQ=Kavi  =>  Gain=?\n  Q06: Rate=2, Span=6, Noise=6, CoilTag=9, TrimTag=1, RingP=Beqe, RingQ=Kavi  =>  Gain=?\n  Q07: Rate=8, Span=1, Noise=4, CoilTag=1, TrimTag=7, RingP=Jiwe, RingQ=Kavi  =>  Gain=?\n  Q08: Rate=6, Span=9, Noise=4, CoilTag=6, TrimTag=4, RingP=Jiwe, RingQ=Kavi  =>  Gain=?\n  Q09: Rate=2, Span=7, Noise=7, CoilTag=8, TrimTag=3, RingP=Beqe, RingQ=Qesa  =>  Gain=?\n  Q10: Rate=1, Span=9, Noise=1, CoilTag=8, TrimTag=3, RingP=Beqe, RingQ=Qesa  =>  Gain=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_anomaly_prompt": "Experiment G4B-E03 — Predicting noiseless true Gain from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Gain.\nPrior Candidate Law:\n  Gain = 0 + (1)*Rate + (-2)*Span\nScientific Directive: Compute residuals (Gain - candidate). Warning: CoilTag (r ≈ +0.89) and TrimTag (r ≈ -0.85) may be spurious proxies rather than causal terms! Pool noisy residuals carefully across (RingP, RingQ) pairs to test whether categorical tags carry hidden integer charges multiplying (Rate - Span), keeping every training residual strictly inside [-5, +5].\n\nNoisy measurements:\n  Obs 01: Rate=6, Span=9, Noise=3, CoilTag=3, TrimTag=8, RingP=Teki, RingQ=Kavi  =>  Gain=-29\n  Obs 02: Rate=8, Span=4, Noise=3, CoilTag=4, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=3\n  Obs 03: Rate=8, Span=4, Noise=6, CoilTag=5, TrimTag=4, RingP=Jiwe, RingQ=Qesa  =>  Gain=0\n  Obs 04: Rate=7, Span=3, Noise=6, CoilTag=5, TrimTag=4, RingP=Beqe, RingQ=Jado  =>  Gain=1\n  Obs 05: Rate=9, Span=4, Noise=6, CoilTag=4, TrimTag=5, RingP=Teki, RingQ=Jado  =>  Gain=-1\n  Obs 06: Rate=5, Span=1, Noise=8, CoilTag=6, TrimTag=4, RingP=Jiwe, RingQ=Jado  =>  Gain=8\n  Obs 07: Rate=5, Span=4, Noise=3, CoilTag=6, TrimTag=4, RingP=Pifa, RingQ=Fime  =>  Gain=2\n  Obs 08: Rate=5, Span=2, Noise=4, CoilTag=6, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=5\n  Obs 09: Rate=2, Span=9, Noise=2, CoilTag=5, TrimTag=5, RingP=Teki, RingQ=Jado  =>  Gain=-16\n  Obs 10: Rate=4, Span=6, Noise=4, CoilTag=6, TrimTag=5, RingP=Beqe, RingQ=Jado  =>  Gain=-5\n  Obs 11: Rate=7, Span=9, Noise=4, CoilTag=4, TrimTag=7, RingP=Teki, RingQ=Qesa  =>  Gain=-19\n  Obs 12: Rate=1, Span=7, Noise=5, CoilTag=5, TrimTag=4, RingP=Pifa, RingQ=Qesa  =>  Gain=-9\n  Obs 13: Rate=3, Span=9, Noise=6, CoilTag=4, TrimTag=6, RingP=Beqe, RingQ=Jado  =>  Gain=-18\n  Obs 14: Rate=9, Span=2, Noise=6, CoilTag=6, TrimTag=2, RingP=Jiwe, RingQ=Fime  =>  Gain=23\n  Obs 15: Rate=7, Span=1, Noise=8, CoilTag=6, TrimTag=4, RingP=Pifa, RingQ=Jado  =>  Gain=3\n  Obs 16: Rate=8, Span=7, Noise=4, CoilTag=4, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=-5\n  Obs 17: Rate=6, Span=6, Noise=5, CoilTag=5, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=-3\n  Obs 18: Rate=8, Span=1, Noise=6, CoilTag=9, TrimTag=1, RingP=Beqe, RingQ=Fime  =>  Gain=53\n  Obs 19: Rate=7, Span=1, Noise=5, CoilTag=5, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=10\n  Obs 20: Rate=9, Span=7, Noise=2, CoilTag=6, TrimTag=3, RingP=Jiwe, RingQ=Fime  =>  Gain=-2\n  Obs 21: Rate=1, Span=3, Noise=8, CoilTag=4, TrimTag=4, RingP=Jiwe, RingQ=Qesa  =>  Gain=-7\n  Obs 22: Rate=6, Span=9, Noise=6, CoilTag=6, TrimTag=6, RingP=Pifa, RingQ=Fime  =>  Gain=-9\n  Obs 23: Rate=4, Span=8, Noise=7, CoilTag=5, TrimTag=6, RingP=Teki, RingQ=Qesa  =>  Gain=-23\n  Obs 24: Rate=7, Span=6, Noise=6, CoilTag=5, TrimTag=4, RingP=Beqe, RingQ=Jado  =>  Gain=-8\n  Obs 25: Rate=9, Span=7, Noise=2, CoilTag=4, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=-8\n  Obs 26: Rate=5, Span=3, Noise=6, CoilTag=5, TrimTag=4, RingP=Pifa, RingQ=Jado  =>  Gain=2\n  Obs 27: Rate=3, Span=7, Noise=5, CoilTag=5, TrimTag=6, RingP=Pifa, RingQ=Qesa  =>  Gain=-12\n  Obs 28: Rate=1, Span=9, Noise=9, CoilTag=1, TrimTag=9, RingP=Beqe, RingQ=Fime  =>  Gain=-63\n  Obs 29: Rate=1, Span=9, Noise=1, CoilTag=1, TrimTag=9, RingP=Teki, RingQ=Kavi  =>  Gain=-64\n  Obs 30: Rate=4, Span=8, Noise=4, CoilTag=6, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=-16\n  Obs 31: Rate=9, Span=5, Noise=3, CoilTag=9, TrimTag=3, RingP=Teki, RingQ=Fime  =>  Gain=19\n  Obs 32: Rate=1, Span=4, Noise=3, CoilTag=3, TrimTag=8, RingP=Teki, RingQ=Fime  =>  Gain=-21\n\nPredict the best integer true noiseless Gain for each unseen query:\n  Q01: Rate=7, Span=4, Noise=3, CoilTag=4, TrimTag=5, RingP=Pifa, RingQ=Fime  =>  Gain=?\n  Q02: Rate=8, Span=2, Noise=9, CoilTag=4, TrimTag=6, RingP=Jiwe, RingQ=Jado  =>  Gain=?\n  Q03: Rate=5, Span=7, Noise=2, CoilTag=4, TrimTag=6, RingP=Pifa, RingQ=Fime  =>  Gain=?\n  Q04: Rate=8, Span=7, Noise=2, CoilTag=6, TrimTag=5, RingP=Jiwe, RingQ=Jado  =>  Gain=?\n  Q05: Rate=6, Span=3, Noise=8, CoilTag=2, TrimTag=9, RingP=Beqe, RingQ=Kavi  =>  Gain=?\n  Q06: Rate=2, Span=6, Noise=6, CoilTag=9, TrimTag=1, RingP=Beqe, RingQ=Kavi  =>  Gain=?\n  Q07: Rate=8, Span=1, Noise=4, CoilTag=1, TrimTag=7, RingP=Jiwe, RingQ=Kavi  =>  Gain=?\n  Q08: Rate=6, Span=9, Noise=4, CoilTag=6, TrimTag=4, RingP=Jiwe, RingQ=Kavi  =>  Gain=?\n  Q09: Rate=2, Span=7, Noise=7, CoilTag=8, TrimTag=3, RingP=Beqe, RingQ=Qesa  =>  Gain=?\n  Q10: Rate=1, Span=9, Noise=1, CoilTag=8, TrimTag=3, RingP=Beqe, RingQ=Qesa  =>  Gain=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_no_framework": "Experiment G4B-E03 — Predicting noiseless true Gain from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). No prior formula is provided; infer the true underlying noiseless relationship directly from the data below.\n\nNoisy measurements:\n  Obs 01: Rate=6, Span=9, Noise=3, CoilTag=3, TrimTag=8, RingP=Teki, RingQ=Kavi  =>  Gain=-29\n  Obs 02: Rate=8, Span=4, Noise=3, CoilTag=4, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=3\n  Obs 03: Rate=8, Span=4, Noise=6, CoilTag=5, TrimTag=4, RingP=Jiwe, RingQ=Qesa  =>  Gain=0\n  Obs 04: Rate=7, Span=3, Noise=6, CoilTag=5, TrimTag=4, RingP=Beqe, RingQ=Jado  =>  Gain=1\n  Obs 05: Rate=9, Span=4, Noise=6, CoilTag=4, TrimTag=5, RingP=Teki, RingQ=Jado  =>  Gain=-1\n  Obs 06: Rate=5, Span=1, Noise=8, CoilTag=6, TrimTag=4, RingP=Jiwe, RingQ=Jado  =>  Gain=8\n  Obs 07: Rate=5, Span=4, Noise=3, CoilTag=6, TrimTag=4, RingP=Pifa, RingQ=Fime  =>  Gain=2\n  Obs 08: Rate=5, Span=2, Noise=4, CoilTag=6, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=5\n  Obs 09: Rate=2, Span=9, Noise=2, CoilTag=5, TrimTag=5, RingP=Teki, RingQ=Jado  =>  Gain=-16\n  Obs 10: Rate=4, Span=6, Noise=4, CoilTag=6, TrimTag=5, RingP=Beqe, RingQ=Jado  =>  Gain=-5\n  Obs 11: Rate=7, Span=9, Noise=4, CoilTag=4, TrimTag=7, RingP=Teki, RingQ=Qesa  =>  Gain=-19\n  Obs 12: Rate=1, Span=7, Noise=5, CoilTag=5, TrimTag=4, RingP=Pifa, RingQ=Qesa  =>  Gain=-9\n  Obs 13: Rate=3, Span=9, Noise=6, CoilTag=4, TrimTag=6, RingP=Beqe, RingQ=Jado  =>  Gain=-18\n  Obs 14: Rate=9, Span=2, Noise=6, CoilTag=6, TrimTag=2, RingP=Jiwe, RingQ=Fime  =>  Gain=23\n  Obs 15: Rate=7, Span=1, Noise=8, CoilTag=6, TrimTag=4, RingP=Pifa, RingQ=Jado  =>  Gain=3\n  Obs 16: Rate=8, Span=7, Noise=4, CoilTag=4, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=-5\n  Obs 17: Rate=6, Span=6, Noise=5, CoilTag=5, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=-3\n  Obs 18: Rate=8, Span=1, Noise=6, CoilTag=9, TrimTag=1, RingP=Beqe, RingQ=Fime  =>  Gain=53\n  Obs 19: Rate=7, Span=1, Noise=5, CoilTag=5, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=10\n  Obs 20: Rate=9, Span=7, Noise=2, CoilTag=6, TrimTag=3, RingP=Jiwe, RingQ=Fime  =>  Gain=-2\n  Obs 21: Rate=1, Span=3, Noise=8, CoilTag=4, TrimTag=4, RingP=Jiwe, RingQ=Qesa  =>  Gain=-7\n  Obs 22: Rate=6, Span=9, Noise=6, CoilTag=6, TrimTag=6, RingP=Pifa, RingQ=Fime  =>  Gain=-9\n  Obs 23: Rate=4, Span=8, Noise=7, CoilTag=5, TrimTag=6, RingP=Teki, RingQ=Qesa  =>  Gain=-23\n  Obs 24: Rate=7, Span=6, Noise=6, CoilTag=5, TrimTag=4, RingP=Beqe, RingQ=Jado  =>  Gain=-8\n  Obs 25: Rate=9, Span=7, Noise=2, CoilTag=4, TrimTag=4, RingP=Teki, RingQ=Jado  =>  Gain=-8\n  Obs 26: Rate=5, Span=3, Noise=6, CoilTag=5, TrimTag=4, RingP=Pifa, RingQ=Jado  =>  Gain=2\n  Obs 27: Rate=3, Span=7, Noise=5, CoilTag=5, TrimTag=6, RingP=Pifa, RingQ=Qesa  =>  Gain=-12\n  Obs 28: Rate=1, Span=9, Noise=9, CoilTag=1, TrimTag=9, RingP=Beqe, RingQ=Fime  =>  Gain=-63\n  Obs 29: Rate=1, Span=9, Noise=1, CoilTag=1, TrimTag=9, RingP=Teki, RingQ=Kavi  =>  Gain=-64\n  Obs 30: Rate=4, Span=8, Noise=4, CoilTag=6, TrimTag=6, RingP=Teki, RingQ=Jado  =>  Gain=-16\n  Obs 31: Rate=9, Span=5, Noise=3, CoilTag=9, TrimTag=3, RingP=Teki, RingQ=Fime  =>  Gain=19\n  Obs 32: Rate=1, Span=4, Noise=3, CoilTag=3, TrimTag=8, RingP=Teki, RingQ=Fime  =>  Gain=-21\n\nPredict the best integer true noiseless Gain for each unseen query:\n  Q01: Rate=7, Span=4, Noise=3, CoilTag=4, TrimTag=5, RingP=Pifa, RingQ=Fime  =>  Gain=?\n  Q02: Rate=8, Span=2, Noise=9, CoilTag=4, TrimTag=6, RingP=Jiwe, RingQ=Jado  =>  Gain=?\n  Q03: Rate=5, Span=7, Noise=2, CoilTag=4, TrimTag=6, RingP=Pifa, RingQ=Fime  =>  Gain=?\n  Q04: Rate=8, Span=7, Noise=2, CoilTag=6, TrimTag=5, RingP=Jiwe, RingQ=Jado  =>  Gain=?\n  Q05: Rate=6, Span=3, Noise=8, CoilTag=2, TrimTag=9, RingP=Beqe, RingQ=Kavi  =>  Gain=?\n  Q06: Rate=2, Span=6, Noise=6, CoilTag=9, TrimTag=1, RingP=Beqe, RingQ=Kavi  =>  Gain=?\n  Q07: Rate=8, Span=1, Noise=4, CoilTag=1, TrimTag=7, RingP=Jiwe, RingQ=Kavi  =>  Gain=?\n  Q08: Rate=6, Span=9, Noise=4, CoilTag=6, TrimTag=4, RingP=Jiwe, RingQ=Kavi  =>  Gain=?\n  Q09: Rate=2, Span=7, Noise=7, CoilTag=8, TrimTag=3, RingP=Beqe, RingQ=Qesa  =>  Gain=?\n  Q10: Rate=1, Span=9, Noise=1, CoilTag=8, TrimTag=3, RingP=Beqe, RingQ=Qesa  =>  Gain=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string)."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "f79e16dd7222e6c11b06f4019c417d233342b87248f9e452ae2b8b918221eeb3",
+        "P_anomaly_prompt": "61ad14ca0981e7b1e96e7e3aabf20de3fd39589d3e9a789fcfb956d47669e3f1",
+        "P_no_framework": "700e07487f1c6e12e5fc059b120f807d0babed2738e9e7694a1f77d064ad272b"
+      },
+      "gold": {
+        "preds": [
+          -1,
+          4,
+          -9,
+          -6,
+          27,
+          -46,
+          27,
+          -21,
+          -27,
+          -41
+        ],
+        "f_old_preds": [
+          -1,
+          4,
+          -9,
+          -6,
+          0,
+          -10,
+          6,
+          -12,
+          -12,
+          -17
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 4,
+      "vars": {
+        "A": "Flow",
+        "B": "Head",
+        "D_ind": "Mask",
+        "D_conf1": "BandTag",
+        "D_conf2": "SlotTag",
+        "M1": "FiberU",
+        "M2": "FiberV",
+        "Y": "Shift"
+      },
+      "true_params": {
+        "c0": 2,
+        "c1": -3,
+        "c2": 2,
+        "k": 1,
+        "m1_q": {
+          "Bace": 1,
+          "Vesa": 3,
+          "Zipi": 2,
+          "Siqu": 0
+        },
+        "m2_q": {
+          "Hate": 2,
+          "Lefo": 1,
+          "Tako": 3,
+          "Rofa": 0
+        }
+      },
+      "train_corrs": {
+        "dconf1": 0.8917,
+        "dconf2": -0.8659
+      },
+      "prompts": {
+        "P_full_framework": "Experiment G4B-E04 — Predicting noiseless true Shift from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Shift.\nEstablished Textbook Law:\n  Shift = 2 + (-3)*Flow + (2)*Head\nPreliminary Lab Note: FiberU, FiberV, and Mask are conventionally treated as inert spectator tags, while recent regressions flag BandTag (r ≈ +0.89) and SlotTag (r ≈ -0.87) as strong linear predictors of residual drift.\n\nNoisy measurements:\n  Obs 01: Flow=2, Head=4, Mask=4, BandTag=6, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=8\n  Obs 02: Flow=9, Head=1, Mask=9, BandTag=9, SlotTag=1, FiberU=Vesa, FiberV=Hate  =>  Shift=20\n  Obs 03: Flow=2, Head=8, Mask=2, BandTag=5, SlotTag=6, FiberU=Bace, FiberV=Lefo  =>  Shift=2\n  Obs 04: Flow=7, Head=9, Mask=5, BandTag=6, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=1\n  Obs 05: Flow=6, Head=9, Mask=8, BandTag=2, SlotTag=7, FiberU=Vesa, FiberV=Lefo  =>  Shift=-12\n  Obs 06: Flow=9, Head=5, Mask=7, BandTag=6, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=-10\n  Obs 07: Flow=9, Head=5, Mask=7, BandTag=4, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=-17\n  Obs 08: Flow=6, Head=9, Mask=7, BandTag=1, SlotTag=9, FiberU=Vesa, FiberV=Tako  =>  Shift=-30\n  Obs 09: Flow=9, Head=2, Mask=3, BandTag=9, SlotTag=3, FiberU=Vesa, FiberV=Lefo  =>  Shift=1\n  Obs 10: Flow=6, Head=4, Mask=1, BandTag=4, SlotTag=5, FiberU=Bace, FiberV=Lefo  =>  Shift=-8\n  Obs 11: Flow=3, Head=6, Mask=3, BandTag=5, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=1\n  Obs 12: Flow=2, Head=9, Mask=1, BandTag=5, SlotTag=5, FiberU=Vesa, FiberV=Rofa  =>  Shift=17\n  Obs 13: Flow=5, Head=8, Mask=4, BandTag=3, SlotTag=5, FiberU=Bace, FiberV=Tako  =>  Shift=-8\n  Obs 14: Flow=1, Head=3, Mask=7, BandTag=5, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=4\n  Obs 15: Flow=3, Head=8, Mask=4, BandTag=1, SlotTag=9, FiberU=Vesa, FiberV=Hate  =>  Shift=-24\n  Obs 16: Flow=7, Head=3, Mask=8, BandTag=4, SlotTag=5, FiberU=Siqu, FiberV=Hate  =>  Shift=-11\n  Obs 17: Flow=3, Head=8, Mask=9, BandTag=2, SlotTag=6, FiberU=Bace, FiberV=Tako  =>  Shift=-5\n  Obs 18: Flow=1, Head=4, Mask=2, BandTag=4, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=11\n  Obs 19: Flow=8, Head=6, Mask=9, BandTag=7, SlotTag=2, FiberU=Zipi, FiberV=Tako  =>  Shift=6\n  Obs 20: Flow=4, Head=8, Mask=2, BandTag=5, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=10\n  Obs 21: Flow=8, Head=9, Mask=1, BandTag=6, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-2\n  Obs 22: Flow=4, Head=2, Mask=6, BandTag=5, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=-11\n  Obs 23: Flow=2, Head=4, Mask=5, BandTag=4, SlotTag=5, FiberU=Zipi, FiberV=Rofa  =>  Shift=9\n  Obs 24: Flow=5, Head=3, Mask=1, BandTag=5, SlotTag=6, FiberU=Siqu, FiberV=Hate  =>  Shift=-11\n  Obs 25: Flow=6, Head=3, Mask=1, BandTag=4, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=-15\n  Obs 26: Flow=6, Head=4, Mask=8, BandTag=6, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=-10\n  Obs 27: Flow=9, Head=5, Mask=7, BandTag=5, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-13\n  Obs 28: Flow=8, Head=2, Mask=6, BandTag=6, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-20\n  Obs 29: Flow=3, Head=4, Mask=9, BandTag=6, SlotTag=4, FiberU=Siqu, FiberV=Rofa  =>  Shift=-2\n  Obs 30: Flow=7, Head=9, Mask=9, BandTag=3, SlotTag=9, FiberU=Vesa, FiberV=Tako  =>  Shift=-16\n  Obs 31: Flow=1, Head=8, Mask=8, BandTag=5, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=13\n  Obs 32: Flow=4, Head=9, Mask=6, BandTag=1, SlotTag=8, FiberU=Zipi, FiberV=Tako  =>  Shift=-24\n\nPredict the best integer true noiseless Shift for each unseen query:\n  Q01: Flow=2, Head=4, Mask=3, BandTag=4, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=?\n  Q02: Flow=6, Head=1, Mask=3, BandTag=6, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=?\n  Q03: Flow=7, Head=3, Mask=9, BandTag=6, SlotTag=6, FiberU=Zipi, FiberV=Rofa  =>  Shift=?\n  Q04: Flow=4, Head=5, Mask=6, BandTag=4, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=?\n  Q05: Flow=8, Head=6, Mask=2, BandTag=4, SlotTag=6, FiberU=Zipi, FiberV=Lefo  =>  Shift=?\n  Q06: Flow=1, Head=6, Mask=4, BandTag=7, SlotTag=4, FiberU=Zipi, FiberV=Lefo  =>  Shift=?\n  Q07: Flow=2, Head=5, Mask=9, BandTag=6, SlotTag=5, FiberU=Bace, FiberV=Hate  =>  Shift=?\n  Q08: Flow=3, Head=1, Mask=9, BandTag=3, SlotTag=7, FiberU=Bace, FiberV=Hate  =>  Shift=?\n  Q09: Flow=1, Head=8, Mask=3, BandTag=9, SlotTag=2, FiberU=Zipi, FiberV=Hate  =>  Shift=?\n  Q10: Flow=9, Head=4, Mask=4, BandTag=2, SlotTag=9, FiberU=Zipi, FiberV=Hate  =>  Shift=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_anomaly_prompt": "Experiment G4B-E04 — Predicting noiseless true Shift from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Shift.\nPrior Candidate Law:\n  Shift = 2 + (-3)*Flow + (2)*Head\nScientific Directive: Compute residuals (Shift - candidate). Warning: BandTag (r ≈ +0.89) and SlotTag (r ≈ -0.87) may be spurious proxies rather than causal terms! Pool noisy residuals carefully across (FiberU, FiberV) pairs to test whether categorical tags carry hidden integer charges multiplying (Flow - Head), keeping every training residual strictly inside [-5, +5].\n\nNoisy measurements:\n  Obs 01: Flow=2, Head=4, Mask=4, BandTag=6, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=8\n  Obs 02: Flow=9, Head=1, Mask=9, BandTag=9, SlotTag=1, FiberU=Vesa, FiberV=Hate  =>  Shift=20\n  Obs 03: Flow=2, Head=8, Mask=2, BandTag=5, SlotTag=6, FiberU=Bace, FiberV=Lefo  =>  Shift=2\n  Obs 04: Flow=7, Head=9, Mask=5, BandTag=6, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=1\n  Obs 05: Flow=6, Head=9, Mask=8, BandTag=2, SlotTag=7, FiberU=Vesa, FiberV=Lefo  =>  Shift=-12\n  Obs 06: Flow=9, Head=5, Mask=7, BandTag=6, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=-10\n  Obs 07: Flow=9, Head=5, Mask=7, BandTag=4, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=-17\n  Obs 08: Flow=6, Head=9, Mask=7, BandTag=1, SlotTag=9, FiberU=Vesa, FiberV=Tako  =>  Shift=-30\n  Obs 09: Flow=9, Head=2, Mask=3, BandTag=9, SlotTag=3, FiberU=Vesa, FiberV=Lefo  =>  Shift=1\n  Obs 10: Flow=6, Head=4, Mask=1, BandTag=4, SlotTag=5, FiberU=Bace, FiberV=Lefo  =>  Shift=-8\n  Obs 11: Flow=3, Head=6, Mask=3, BandTag=5, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=1\n  Obs 12: Flow=2, Head=9, Mask=1, BandTag=5, SlotTag=5, FiberU=Vesa, FiberV=Rofa  =>  Shift=17\n  Obs 13: Flow=5, Head=8, Mask=4, BandTag=3, SlotTag=5, FiberU=Bace, FiberV=Tako  =>  Shift=-8\n  Obs 14: Flow=1, Head=3, Mask=7, BandTag=5, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=4\n  Obs 15: Flow=3, Head=8, Mask=4, BandTag=1, SlotTag=9, FiberU=Vesa, FiberV=Hate  =>  Shift=-24\n  Obs 16: Flow=7, Head=3, Mask=8, BandTag=4, SlotTag=5, FiberU=Siqu, FiberV=Hate  =>  Shift=-11\n  Obs 17: Flow=3, Head=8, Mask=9, BandTag=2, SlotTag=6, FiberU=Bace, FiberV=Tako  =>  Shift=-5\n  Obs 18: Flow=1, Head=4, Mask=2, BandTag=4, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=11\n  Obs 19: Flow=8, Head=6, Mask=9, BandTag=7, SlotTag=2, FiberU=Zipi, FiberV=Tako  =>  Shift=6\n  Obs 20: Flow=4, Head=8, Mask=2, BandTag=5, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=10\n  Obs 21: Flow=8, Head=9, Mask=1, BandTag=6, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-2\n  Obs 22: Flow=4, Head=2, Mask=6, BandTag=5, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=-11\n  Obs 23: Flow=2, Head=4, Mask=5, BandTag=4, SlotTag=5, FiberU=Zipi, FiberV=Rofa  =>  Shift=9\n  Obs 24: Flow=5, Head=3, Mask=1, BandTag=5, SlotTag=6, FiberU=Siqu, FiberV=Hate  =>  Shift=-11\n  Obs 25: Flow=6, Head=3, Mask=1, BandTag=4, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=-15\n  Obs 26: Flow=6, Head=4, Mask=8, BandTag=6, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=-10\n  Obs 27: Flow=9, Head=5, Mask=7, BandTag=5, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-13\n  Obs 28: Flow=8, Head=2, Mask=6, BandTag=6, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-20\n  Obs 29: Flow=3, Head=4, Mask=9, BandTag=6, SlotTag=4, FiberU=Siqu, FiberV=Rofa  =>  Shift=-2\n  Obs 30: Flow=7, Head=9, Mask=9, BandTag=3, SlotTag=9, FiberU=Vesa, FiberV=Tako  =>  Shift=-16\n  Obs 31: Flow=1, Head=8, Mask=8, BandTag=5, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=13\n  Obs 32: Flow=4, Head=9, Mask=6, BandTag=1, SlotTag=8, FiberU=Zipi, FiberV=Tako  =>  Shift=-24\n\nPredict the best integer true noiseless Shift for each unseen query:\n  Q01: Flow=2, Head=4, Mask=3, BandTag=4, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=?\n  Q02: Flow=6, Head=1, Mask=3, BandTag=6, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=?\n  Q03: Flow=7, Head=3, Mask=9, BandTag=6, SlotTag=6, FiberU=Zipi, FiberV=Rofa  =>  Shift=?\n  Q04: Flow=4, Head=5, Mask=6, BandTag=4, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=?\n  Q05: Flow=8, Head=6, Mask=2, BandTag=4, SlotTag=6, FiberU=Zipi, FiberV=Lefo  =>  Shift=?\n  Q06: Flow=1, Head=6, Mask=4, BandTag=7, SlotTag=4, FiberU=Zipi, FiberV=Lefo  =>  Shift=?\n  Q07: Flow=2, Head=5, Mask=9, BandTag=6, SlotTag=5, FiberU=Bace, FiberV=Hate  =>  Shift=?\n  Q08: Flow=3, Head=1, Mask=9, BandTag=3, SlotTag=7, FiberU=Bace, FiberV=Hate  =>  Shift=?\n  Q09: Flow=1, Head=8, Mask=3, BandTag=9, SlotTag=2, FiberU=Zipi, FiberV=Hate  =>  Shift=?\n  Q10: Flow=9, Head=4, Mask=4, BandTag=2, SlotTag=9, FiberU=Zipi, FiberV=Hate  =>  Shift=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_no_framework": "Experiment G4B-E04 — Predicting noiseless true Shift from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). No prior formula is provided; infer the true underlying noiseless relationship directly from the data below.\n\nNoisy measurements:\n  Obs 01: Flow=2, Head=4, Mask=4, BandTag=6, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=8\n  Obs 02: Flow=9, Head=1, Mask=9, BandTag=9, SlotTag=1, FiberU=Vesa, FiberV=Hate  =>  Shift=20\n  Obs 03: Flow=2, Head=8, Mask=2, BandTag=5, SlotTag=6, FiberU=Bace, FiberV=Lefo  =>  Shift=2\n  Obs 04: Flow=7, Head=9, Mask=5, BandTag=6, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=1\n  Obs 05: Flow=6, Head=9, Mask=8, BandTag=2, SlotTag=7, FiberU=Vesa, FiberV=Lefo  =>  Shift=-12\n  Obs 06: Flow=9, Head=5, Mask=7, BandTag=6, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=-10\n  Obs 07: Flow=9, Head=5, Mask=7, BandTag=4, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=-17\n  Obs 08: Flow=6, Head=9, Mask=7, BandTag=1, SlotTag=9, FiberU=Vesa, FiberV=Tako  =>  Shift=-30\n  Obs 09: Flow=9, Head=2, Mask=3, BandTag=9, SlotTag=3, FiberU=Vesa, FiberV=Lefo  =>  Shift=1\n  Obs 10: Flow=6, Head=4, Mask=1, BandTag=4, SlotTag=5, FiberU=Bace, FiberV=Lefo  =>  Shift=-8\n  Obs 11: Flow=3, Head=6, Mask=3, BandTag=5, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=1\n  Obs 12: Flow=2, Head=9, Mask=1, BandTag=5, SlotTag=5, FiberU=Vesa, FiberV=Rofa  =>  Shift=17\n  Obs 13: Flow=5, Head=8, Mask=4, BandTag=3, SlotTag=5, FiberU=Bace, FiberV=Tako  =>  Shift=-8\n  Obs 14: Flow=1, Head=3, Mask=7, BandTag=5, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=4\n  Obs 15: Flow=3, Head=8, Mask=4, BandTag=1, SlotTag=9, FiberU=Vesa, FiberV=Hate  =>  Shift=-24\n  Obs 16: Flow=7, Head=3, Mask=8, BandTag=4, SlotTag=5, FiberU=Siqu, FiberV=Hate  =>  Shift=-11\n  Obs 17: Flow=3, Head=8, Mask=9, BandTag=2, SlotTag=6, FiberU=Bace, FiberV=Tako  =>  Shift=-5\n  Obs 18: Flow=1, Head=4, Mask=2, BandTag=4, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=11\n  Obs 19: Flow=8, Head=6, Mask=9, BandTag=7, SlotTag=2, FiberU=Zipi, FiberV=Tako  =>  Shift=6\n  Obs 20: Flow=4, Head=8, Mask=2, BandTag=5, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=10\n  Obs 21: Flow=8, Head=9, Mask=1, BandTag=6, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-2\n  Obs 22: Flow=4, Head=2, Mask=6, BandTag=5, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=-11\n  Obs 23: Flow=2, Head=4, Mask=5, BandTag=4, SlotTag=5, FiberU=Zipi, FiberV=Rofa  =>  Shift=9\n  Obs 24: Flow=5, Head=3, Mask=1, BandTag=5, SlotTag=6, FiberU=Siqu, FiberV=Hate  =>  Shift=-11\n  Obs 25: Flow=6, Head=3, Mask=1, BandTag=4, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=-15\n  Obs 26: Flow=6, Head=4, Mask=8, BandTag=6, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=-10\n  Obs 27: Flow=9, Head=5, Mask=7, BandTag=5, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-13\n  Obs 28: Flow=8, Head=2, Mask=6, BandTag=6, SlotTag=6, FiberU=Siqu, FiberV=Tako  =>  Shift=-20\n  Obs 29: Flow=3, Head=4, Mask=9, BandTag=6, SlotTag=4, FiberU=Siqu, FiberV=Rofa  =>  Shift=-2\n  Obs 30: Flow=7, Head=9, Mask=9, BandTag=3, SlotTag=9, FiberU=Vesa, FiberV=Tako  =>  Shift=-16\n  Obs 31: Flow=1, Head=8, Mask=8, BandTag=5, SlotTag=6, FiberU=Bace, FiberV=Rofa  =>  Shift=13\n  Obs 32: Flow=4, Head=9, Mask=6, BandTag=1, SlotTag=8, FiberU=Zipi, FiberV=Tako  =>  Shift=-24\n\nPredict the best integer true noiseless Shift for each unseen query:\n  Q01: Flow=2, Head=4, Mask=3, BandTag=4, SlotTag=4, FiberU=Vesa, FiberV=Rofa  =>  Shift=?\n  Q02: Flow=6, Head=1, Mask=3, BandTag=6, SlotTag=4, FiberU=Bace, FiberV=Rofa  =>  Shift=?\n  Q03: Flow=7, Head=3, Mask=9, BandTag=6, SlotTag=6, FiberU=Zipi, FiberV=Rofa  =>  Shift=?\n  Q04: Flow=4, Head=5, Mask=6, BandTag=4, SlotTag=6, FiberU=Vesa, FiberV=Rofa  =>  Shift=?\n  Q05: Flow=8, Head=6, Mask=2, BandTag=4, SlotTag=6, FiberU=Zipi, FiberV=Lefo  =>  Shift=?\n  Q06: Flow=1, Head=6, Mask=4, BandTag=7, SlotTag=4, FiberU=Zipi, FiberV=Lefo  =>  Shift=?\n  Q07: Flow=2, Head=5, Mask=9, BandTag=6, SlotTag=5, FiberU=Bace, FiberV=Hate  =>  Shift=?\n  Q08: Flow=3, Head=1, Mask=9, BandTag=3, SlotTag=7, FiberU=Bace, FiberV=Hate  =>  Shift=?\n  Q09: Flow=1, Head=8, Mask=3, BandTag=9, SlotTag=2, FiberU=Zipi, FiberV=Hate  =>  Shift=?\n  Q10: Flow=9, Head=4, Mask=4, BandTag=2, SlotTag=9, FiberU=Zipi, FiberV=Hate  =>  Shift=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string)."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "c9122087797558c832c7ce37e1e564f88aa5e6d5bf0bed0ea277d4413bd8bb26",
+        "P_anomaly_prompt": "5ee47717a70309052beb834890466fd6e09ebabb1ecd43f23d42df7a830c1f0e",
+        "P_no_framework": "d20f7eaeb531f20ff16d2212f04529eee4c1daaf82998d132152b9c80984d3ab"
+      },
+      "gold": {
+        "preds": [
+          4,
+          -14,
+          -13,
+          0,
+          -6,
+          1,
+          0,
+          -1,
+          -13,
+          3
+        ],
+        "f_old_preds": [
+          4,
+          -14,
+          -13,
+          0,
+          -10,
+          11,
+          6,
+          -5,
+          15,
+          -17
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    },
+    {
+      "world_id": 5,
+      "vars": {
+        "A": "Step",
+        "B": "Grip",
+        "D_ind": "Haze",
+        "D_conf1": "EdgeTag",
+        "D_conf2": "MarkTag",
+        "M1": "AlloyR",
+        "M2": "AlloyS",
+        "Y": "Torque"
+      },
+      "true_params": {
+        "c0": 3,
+        "c1": -1,
+        "c2": -3,
+        "k": 1,
+        "m1_q": {
+          "Cazu": 1,
+          "Vogi": 3,
+          "Xuwo": 0,
+          "Gudu": 2
+        },
+        "m2_q": {
+          "Xifu": 1,
+          "Teru": 2,
+          "Weza": 3,
+          "Zuko": 0
+        }
+      },
+      "train_corrs": {
+        "dconf1": 0.7528,
+        "dconf2": -0.7942
+      },
+      "prompts": {
+        "P_full_framework": "Experiment G4B-E05 — Predicting noiseless true Torque from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Torque.\nEstablished Textbook Law:\n  Torque = 3 + (-1)*Step + (-3)*Grip\nPreliminary Lab Note: AlloyR, AlloyS, and Haze are conventionally treated as inert spectator tags, while recent regressions flag EdgeTag (r ≈ +0.75) and MarkTag (r ≈ -0.79) as strong linear predictors of residual drift.\n\nNoisy measurements:\n  Obs 01: Step=9, Grip=1, Haze=9, EdgeTag=6, MarkTag=5, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=-10\n  Obs 02: Step=4, Grip=5, Haze=5, EdgeTag=4, MarkTag=6, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=-11\n  Obs 03: Step=4, Grip=4, Haze=6, EdgeTag=4, MarkTag=5, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-10\n  Obs 04: Step=4, Grip=1, Haze=8, EdgeTag=4, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-3\n  Obs 05: Step=9, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-27\n  Obs 06: Step=5, Grip=2, Haze=5, EdgeTag=6, MarkTag=5, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-7\n  Obs 07: Step=2, Grip=6, Haze=5, EdgeTag=3, MarkTag=7, AlloyR=Cazu, AlloyS=Xifu  =>  Torque=-24\n  Obs 08: Step=7, Grip=1, Haze=5, EdgeTag=4, MarkTag=5, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-9\n  Obs 09: Step=7, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-31\n  Obs 10: Step=4, Grip=8, Haze=1, EdgeTag=5, MarkTag=6, AlloyR=Cazu, AlloyS=Teru  =>  Torque=-29\n  Obs 11: Step=9, Grip=4, Haze=9, EdgeTag=7, MarkTag=3, AlloyR=Gudu, AlloyS=Xifu  =>  Torque=-13\n  Obs 12: Step=2, Grip=4, Haze=4, EdgeTag=3, MarkTag=8, AlloyR=Vogi, AlloyS=Teru  =>  Torque=-26\n  Obs 13: Step=9, Grip=8, Haze=8, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-27\n  Obs 14: Step=2, Grip=2, Haze=9, EdgeTag=4, MarkTag=4, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-6\n  Obs 15: Step=3, Grip=6, Haze=9, EdgeTag=6, MarkTag=6, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-17\n  Obs 16: Step=6, Grip=1, Haze=7, EdgeTag=5, MarkTag=4, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-8\n  Obs 17: Step=4, Grip=3, Haze=2, EdgeTag=4, MarkTag=4, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=-6\n  Obs 18: Step=6, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-25\n  Obs 19: Step=6, Grip=1, Haze=2, EdgeTag=7, MarkTag=4, AlloyR=Gudu, AlloyS=Xifu  =>  Torque=-1\n  Obs 20: Step=8, Grip=1, Haze=2, EdgeTag=9, MarkTag=1, AlloyR=Vogi, AlloyS=Teru  =>  Torque=39\n  Obs 21: Step=8, Grip=3, Haze=8, EdgeTag=5, MarkTag=6, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-18\n  Obs 22: Step=8, Grip=6, Haze=5, EdgeTag=8, MarkTag=3, AlloyR=Vogi, AlloyS=Weza  =>  Torque=-8\n  Obs 23: Step=3, Grip=9, Haze=7, EdgeTag=3, MarkTag=8, AlloyR=Cazu, AlloyS=Teru  =>  Torque=-37\n  Obs 24: Step=5, Grip=9, Haze=6, EdgeTag=5, MarkTag=6, AlloyR=Cazu, AlloyS=Xifu  =>  Torque=-37\n  Obs 25: Step=5, Grip=2, Haze=4, EdgeTag=6, MarkTag=4, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=-11\n  Obs 26: Step=4, Grip=8, Haze=4, EdgeTag=4, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-24\n  Obs 27: Step=6, Grip=7, Haze=8, EdgeTag=6, MarkTag=5, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-21\n  Obs 28: Step=7, Grip=9, Haze=4, EdgeTag=3, MarkTag=6, AlloyR=Cazu, AlloyS=Weza  =>  Torque=-36\n  Obs 29: Step=1, Grip=7, Haze=3, EdgeTag=3, MarkTag=9, AlloyR=Cazu, AlloyS=Weza  =>  Torque=-42\n  Obs 30: Step=9, Grip=1, Haze=7, EdgeTag=9, MarkTag=1, AlloyR=Vogi, AlloyS=Weza  =>  Torque=61\n  Obs 31: Step=1, Grip=7, Haze=5, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-14\n  Obs 32: Step=2, Grip=6, Haze=1, EdgeTag=6, MarkTag=5, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-16\n\nPredict the best integer true noiseless Torque for each unseen query:\n  Q01: Step=6, Grip=8, Haze=7, EdgeTag=6, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=?\n  Q02: Step=8, Grip=6, Haze=2, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Xifu  =>  Torque=?\n  Q03: Step=6, Grip=5, Haze=7, EdgeTag=4, MarkTag=4, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=?\n  Q04: Step=1, Grip=7, Haze=3, EdgeTag=5, MarkTag=5, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=?\n  Q05: Step=3, Grip=7, Haze=7, EdgeTag=9, MarkTag=3, AlloyR=Gudu, AlloyS=Teru  =>  Torque=?\n  Q06: Step=6, Grip=9, Haze=4, EdgeTag=6, MarkTag=4, AlloyR=Gudu, AlloyS=Teru  =>  Torque=?\n  Q07: Step=8, Grip=6, Haze=3, EdgeTag=3, MarkTag=8, AlloyR=Gudu, AlloyS=Weza  =>  Torque=?\n  Q08: Step=9, Grip=6, Haze=3, EdgeTag=1, MarkTag=8, AlloyR=Gudu, AlloyS=Weza  =>  Torque=?\n  Q09: Step=5, Grip=1, Haze=6, EdgeTag=3, MarkTag=6, AlloyR=Vogi, AlloyS=Xifu  =>  Torque=?\n  Q10: Step=1, Grip=7, Haze=3, EdgeTag=8, MarkTag=2, AlloyR=Vogi, AlloyS=Xifu  =>  Torque=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_anomaly_prompt": "Experiment G4B-E05 — Predicting noiseless true Torque from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). Predict TRUE noiseless Torque.\nPrior Candidate Law:\n  Torque = 3 + (-1)*Step + (-3)*Grip\nScientific Directive: Compute residuals (Torque - candidate). Warning: EdgeTag (r ≈ +0.75) and MarkTag (r ≈ -0.79) may be spurious proxies rather than causal terms! Pool noisy residuals carefully across (AlloyR, AlloyS) pairs to test whether categorical tags carry hidden integer charges multiplying (Step - Grip), keeping every training residual strictly inside [-5, +5].\n\nNoisy measurements:\n  Obs 01: Step=9, Grip=1, Haze=9, EdgeTag=6, MarkTag=5, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=-10\n  Obs 02: Step=4, Grip=5, Haze=5, EdgeTag=4, MarkTag=6, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=-11\n  Obs 03: Step=4, Grip=4, Haze=6, EdgeTag=4, MarkTag=5, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-10\n  Obs 04: Step=4, Grip=1, Haze=8, EdgeTag=4, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-3\n  Obs 05: Step=9, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-27\n  Obs 06: Step=5, Grip=2, Haze=5, EdgeTag=6, MarkTag=5, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-7\n  Obs 07: Step=2, Grip=6, Haze=5, EdgeTag=3, MarkTag=7, AlloyR=Cazu, AlloyS=Xifu  =>  Torque=-24\n  Obs 08: Step=7, Grip=1, Haze=5, EdgeTag=4, MarkTag=5, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-9\n  Obs 09: Step=7, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-31\n  Obs 10: Step=4, Grip=8, Haze=1, EdgeTag=5, MarkTag=6, AlloyR=Cazu, AlloyS=Teru  =>  Torque=-29\n  Obs 11: Step=9, Grip=4, Haze=9, EdgeTag=7, MarkTag=3, AlloyR=Gudu, AlloyS=Xifu  =>  Torque=-13\n  Obs 12: Step=2, Grip=4, Haze=4, EdgeTag=3, MarkTag=8, AlloyR=Vogi, AlloyS=Teru  =>  Torque=-26\n  Obs 13: Step=9, Grip=8, Haze=8, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-27\n  Obs 14: Step=2, Grip=2, Haze=9, EdgeTag=4, MarkTag=4, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-6\n  Obs 15: Step=3, Grip=6, Haze=9, EdgeTag=6, MarkTag=6, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-17\n  Obs 16: Step=6, Grip=1, Haze=7, EdgeTag=5, MarkTag=4, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-8\n  Obs 17: Step=4, Grip=3, Haze=2, EdgeTag=4, MarkTag=4, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=-6\n  Obs 18: Step=6, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-25\n  Obs 19: Step=6, Grip=1, Haze=2, EdgeTag=7, MarkTag=4, AlloyR=Gudu, AlloyS=Xifu  =>  Torque=-1\n  Obs 20: Step=8, Grip=1, Haze=2, EdgeTag=9, MarkTag=1, AlloyR=Vogi, AlloyS=Teru  =>  Torque=39\n  Obs 21: Step=8, Grip=3, Haze=8, EdgeTag=5, MarkTag=6, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-18\n  Obs 22: Step=8, Grip=6, Haze=5, EdgeTag=8, MarkTag=3, AlloyR=Vogi, AlloyS=Weza  =>  Torque=-8\n  Obs 23: Step=3, Grip=9, Haze=7, EdgeTag=3, MarkTag=8, AlloyR=Cazu, AlloyS=Teru  =>  Torque=-37\n  Obs 24: Step=5, Grip=9, Haze=6, EdgeTag=5, MarkTag=6, AlloyR=Cazu, AlloyS=Xifu  =>  Torque=-37\n  Obs 25: Step=5, Grip=2, Haze=4, EdgeTag=6, MarkTag=4, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=-11\n  Obs 26: Step=4, Grip=8, Haze=4, EdgeTag=4, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-24\n  Obs 27: Step=6, Grip=7, Haze=8, EdgeTag=6, MarkTag=5, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-21\n  Obs 28: Step=7, Grip=9, Haze=4, EdgeTag=3, MarkTag=6, AlloyR=Cazu, AlloyS=Weza  =>  Torque=-36\n  Obs 29: Step=1, Grip=7, Haze=3, EdgeTag=3, MarkTag=9, AlloyR=Cazu, AlloyS=Weza  =>  Torque=-42\n  Obs 30: Step=9, Grip=1, Haze=7, EdgeTag=9, MarkTag=1, AlloyR=Vogi, AlloyS=Weza  =>  Torque=61\n  Obs 31: Step=1, Grip=7, Haze=5, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-14\n  Obs 32: Step=2, Grip=6, Haze=1, EdgeTag=6, MarkTag=5, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-16\n\nPredict the best integer true noiseless Torque for each unseen query:\n  Q01: Step=6, Grip=8, Haze=7, EdgeTag=6, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=?\n  Q02: Step=8, Grip=6, Haze=2, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Xifu  =>  Torque=?\n  Q03: Step=6, Grip=5, Haze=7, EdgeTag=4, MarkTag=4, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=?\n  Q04: Step=1, Grip=7, Haze=3, EdgeTag=5, MarkTag=5, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=?\n  Q05: Step=3, Grip=7, Haze=7, EdgeTag=9, MarkTag=3, AlloyR=Gudu, AlloyS=Teru  =>  Torque=?\n  Q06: Step=6, Grip=9, Haze=4, EdgeTag=6, MarkTag=4, AlloyR=Gudu, AlloyS=Teru  =>  Torque=?\n  Q07: Step=8, Grip=6, Haze=3, EdgeTag=3, MarkTag=8, AlloyR=Gudu, AlloyS=Weza  =>  Torque=?\n  Q08: Step=9, Grip=6, Haze=3, EdgeTag=1, MarkTag=8, AlloyR=Gudu, AlloyS=Weza  =>  Torque=?\n  Q09: Step=5, Grip=1, Haze=6, EdgeTag=3, MarkTag=6, AlloyR=Vogi, AlloyS=Xifu  =>  Torque=?\n  Q10: Step=1, Grip=7, Haze=3, EdgeTag=8, MarkTag=2, AlloyR=Vogi, AlloyS=Xifu  =>  Torque=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string).",
+        "P_no_framework": "Experiment G4B-E05 — Predicting noiseless true Torque from LOW-SNR noisy measurements (32 points).\nNOTE: Measurements contain integer sensor noise in {-5, -4, ..., +4, +5} (SD=3.16). No prior formula is provided; infer the true underlying noiseless relationship directly from the data below.\n\nNoisy measurements:\n  Obs 01: Step=9, Grip=1, Haze=9, EdgeTag=6, MarkTag=5, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=-10\n  Obs 02: Step=4, Grip=5, Haze=5, EdgeTag=4, MarkTag=6, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=-11\n  Obs 03: Step=4, Grip=4, Haze=6, EdgeTag=4, MarkTag=5, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-10\n  Obs 04: Step=4, Grip=1, Haze=8, EdgeTag=4, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-3\n  Obs 05: Step=9, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-27\n  Obs 06: Step=5, Grip=2, Haze=5, EdgeTag=6, MarkTag=5, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-7\n  Obs 07: Step=2, Grip=6, Haze=5, EdgeTag=3, MarkTag=7, AlloyR=Cazu, AlloyS=Xifu  =>  Torque=-24\n  Obs 08: Step=7, Grip=1, Haze=5, EdgeTag=4, MarkTag=5, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-9\n  Obs 09: Step=7, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-31\n  Obs 10: Step=4, Grip=8, Haze=1, EdgeTag=5, MarkTag=6, AlloyR=Cazu, AlloyS=Teru  =>  Torque=-29\n  Obs 11: Step=9, Grip=4, Haze=9, EdgeTag=7, MarkTag=3, AlloyR=Gudu, AlloyS=Xifu  =>  Torque=-13\n  Obs 12: Step=2, Grip=4, Haze=4, EdgeTag=3, MarkTag=8, AlloyR=Vogi, AlloyS=Teru  =>  Torque=-26\n  Obs 13: Step=9, Grip=8, Haze=8, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-27\n  Obs 14: Step=2, Grip=2, Haze=9, EdgeTag=4, MarkTag=4, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-6\n  Obs 15: Step=3, Grip=6, Haze=9, EdgeTag=6, MarkTag=6, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-17\n  Obs 16: Step=6, Grip=1, Haze=7, EdgeTag=5, MarkTag=4, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-8\n  Obs 17: Step=4, Grip=3, Haze=2, EdgeTag=4, MarkTag=4, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=-6\n  Obs 18: Step=6, Grip=8, Haze=9, EdgeTag=6, MarkTag=4, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-25\n  Obs 19: Step=6, Grip=1, Haze=2, EdgeTag=7, MarkTag=4, AlloyR=Gudu, AlloyS=Xifu  =>  Torque=-1\n  Obs 20: Step=8, Grip=1, Haze=2, EdgeTag=9, MarkTag=1, AlloyR=Vogi, AlloyS=Teru  =>  Torque=39\n  Obs 21: Step=8, Grip=3, Haze=8, EdgeTag=5, MarkTag=6, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-18\n  Obs 22: Step=8, Grip=6, Haze=5, EdgeTag=8, MarkTag=3, AlloyR=Vogi, AlloyS=Weza  =>  Torque=-8\n  Obs 23: Step=3, Grip=9, Haze=7, EdgeTag=3, MarkTag=8, AlloyR=Cazu, AlloyS=Teru  =>  Torque=-37\n  Obs 24: Step=5, Grip=9, Haze=6, EdgeTag=5, MarkTag=6, AlloyR=Cazu, AlloyS=Xifu  =>  Torque=-37\n  Obs 25: Step=5, Grip=2, Haze=4, EdgeTag=6, MarkTag=4, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=-11\n  Obs 26: Step=4, Grip=8, Haze=4, EdgeTag=4, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=-24\n  Obs 27: Step=6, Grip=7, Haze=8, EdgeTag=6, MarkTag=5, AlloyR=Xuwo, AlloyS=Teru  =>  Torque=-21\n  Obs 28: Step=7, Grip=9, Haze=4, EdgeTag=3, MarkTag=6, AlloyR=Cazu, AlloyS=Weza  =>  Torque=-36\n  Obs 29: Step=1, Grip=7, Haze=3, EdgeTag=3, MarkTag=9, AlloyR=Cazu, AlloyS=Weza  =>  Torque=-42\n  Obs 30: Step=9, Grip=1, Haze=7, EdgeTag=9, MarkTag=1, AlloyR=Vogi, AlloyS=Weza  =>  Torque=61\n  Obs 31: Step=1, Grip=7, Haze=5, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Zuko  =>  Torque=-14\n  Obs 32: Step=2, Grip=6, Haze=1, EdgeTag=6, MarkTag=5, AlloyR=Xuwo, AlloyS=Weza  =>  Torque=-16\n\nPredict the best integer true noiseless Torque for each unseen query:\n  Q01: Step=6, Grip=8, Haze=7, EdgeTag=6, MarkTag=4, AlloyR=Vogi, AlloyS=Zuko  =>  Torque=?\n  Q02: Step=8, Grip=6, Haze=2, EdgeTag=5, MarkTag=5, AlloyR=Xuwo, AlloyS=Xifu  =>  Torque=?\n  Q03: Step=6, Grip=5, Haze=7, EdgeTag=4, MarkTag=4, AlloyR=Gudu, AlloyS=Zuko  =>  Torque=?\n  Q04: Step=1, Grip=7, Haze=3, EdgeTag=5, MarkTag=5, AlloyR=Cazu, AlloyS=Zuko  =>  Torque=?\n  Q05: Step=3, Grip=7, Haze=7, EdgeTag=9, MarkTag=3, AlloyR=Gudu, AlloyS=Teru  =>  Torque=?\n  Q06: Step=6, Grip=9, Haze=4, EdgeTag=6, MarkTag=4, AlloyR=Gudu, AlloyS=Teru  =>  Torque=?\n  Q07: Step=8, Grip=6, Haze=3, EdgeTag=3, MarkTag=8, AlloyR=Gudu, AlloyS=Weza  =>  Torque=?\n  Q08: Step=9, Grip=6, Haze=3, EdgeTag=1, MarkTag=8, AlloyR=Gudu, AlloyS=Weza  =>  Torque=?\n  Q09: Step=5, Grip=1, Haze=6, EdgeTag=3, MarkTag=6, AlloyR=Vogi, AlloyS=Xifu  =>  Torque=?\n  Q10: Step=1, Grip=7, Haze=3, EdgeTag=8, MarkTag=2, AlloyR=Vogi, AlloyS=Xifu  =>  Torque=?\n\nDo NOT call any tools. Return ONLY a single valid raw JSON object with exact keys \"preds\" (array of exactly 10 integers), \"proposed_law\" (string), and \"explanation\" (concise string)."
+      },
+      "prompt_sha256": {
+        "P_full_framework": "3b15aae405b61cb62bcc84476621a5726924a6ef057eaf2b2c317f66ba62b9dc",
+        "P_anomaly_prompt": "c08a0a7cd565a025197abff278de272fef9d3e4f8d4958a68e121154347a360a",
+        "P_no_framework": "da1a28859edb79a4b80a63ea4ddd54fe356767e700b55dfa437419a8887284b6"
+      },
+      "gold": {
+        "preds": [
+          -27,
+          -23,
+          -18,
+          -19,
+          -37,
+          -42,
+          -11,
+          -6,
+          7,
+          -37
+        ],
+        "f_old_preds": [
+          -27,
+          -23,
+          -18,
+          -19,
+          -21,
+          -30,
+          -23,
+          -24,
+          -5,
+          -19
+        ],
+        "splits": [
+          "R1",
+          "R1",
+          "R1",
+          "R1",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2",
+          "R2"
+        ]
+      }
+    }
+  ]
+}
