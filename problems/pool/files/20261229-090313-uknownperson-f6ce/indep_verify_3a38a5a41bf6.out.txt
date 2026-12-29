@@ -1,0 +1,69 @@
+[1] ESSD 2024 XML: 143602 B, SHA-256=424c6caf1d9689818721cafafe039128661fd14f1fce091f13be6707f7cb2b25
+  license URIs: ['creativecommons.org/licenses/by/4.0/']
+  DOIs (Zenodo/ISIMIP): ['10.48364/ISIMIP.749905', '10.5281/zenodo.10354898', '10.5281/zenodo.10359838', '10.5281/zenodo.8308347', '10.5281/zenodo.8322750']
+  oasis:table count: 1
+   row: ['PSMSL', 'GESLA-3']
+   row: ['1900–2015', '1979–2015', '2011–2015']
+   row: ['Monthly means', 'Daily max. values', 'Monthly means', 'Bias of extreme surges']
+   row: ['HCC (ours)', 'HR', 'HCC * (ours)', 'CoDEC *', 'HCC * (ours)', 'HR *', 'HCC (ours)']
+   row: ['Subpolar North', '5.48 (3.58)', '5.56 (3.46)', '12.09 (13.05)', '12.40 (12.74)', '2.98 (3.41)', '3.57 (3.37)', '- 8.39 (28.2)']
+   row: ['Atlantic East']
+   row: ['Subpolar North', '4.30 (11.94)', '4.50 (12.46)', '50.26 (37.05)', '50.16 (36.92)', '2.69 (2.86)', '3.35 (2.93)', '- 15.03 (24.51)']
+   row: ['Atlantic West']
+   row: ['Subtropical', '4.55 (2.79)', '5.45 (6.20)', '13.55 (11.56)', '14.37 (11.13)', '3.37 (1.21)', '3.70 (1.24)', '- 12.91 (15.19)']
+   row: ['North Atlantic']
+   row: ['South Atlantic', '7.60 (2.59)', '8.11 (2.59)', '14.65 (4.92)', '14.54 (4.74)', '3.22 (1.26)', '3.92 (1.31)', '- 11.89 (8.92)']
+   row: ['East Pacific', '7.01 (4.17)', '7.22 (7.72)', '11.93 (18.78)', '12.68 (18.56)', '3.68 (2.56)', '3.88 (2.76)', '- 18.22 (20.07)']
+   row: ['Northwest', '5.45 (5.69)', '5.53 (5.45)', '8.11 (9.77)', '10.93 (9.13)', '3.59 (1.82)', '3.47 (1.87)', '- 13.19 (18.40)']
+   row: ['Pacific']
+   row: ['Indian Ocean–', '5.21 (6.49)', '5.41 (6.62)', '12.70 (32.12)', '13.34 (31.96)', '3.42 (2.56)', '3.82 (2.26)', '- 14.66 (19.89)']
+   row: ['South Pacific']
+   row: ['Global', '5.43 (5.34)', '5.69 (6.00)', '12.02 (22.15)', '12.68 (21.85)', '3.35 (2.60)', '3.71 (2.55)', '- 12.78 (22.22)']
+  Sect 2 MDT: SEALEVEL_GLO_PHY_MDT_008_063 10.48670/moi-00150 (E.U. Copernicus Marine Service Information (CMEMS), 2024) that is derived from satellite altimetry over the same time period. We align our relative version of the dataset with the geocentric 
+  Sect 2.4 align: 1993–2012 from our geocentric dataset and add the mean dynamic topography from Copernicus Marine Environment Monitoring Service (
+  Sect 2.4 harmonics: 65 sub-monthly harmonic components only, leaving out 4 components with frequencies larger than or equal to 1 month. We then remove the
+  Fig 3b Zanzibar: Zanzibar, Tanzania, and Rio de Janeiro, Brazil, sea level variation of HR is low as compared to the total sea level amplitude; thus the factual data
+
+[2] ISIMIP Issue #55
+  isimip55.html: 25384 B, SHA-256=bd25f4946066dffce7fb3c406c07bb5798c5405db84f748b9ae54f23379574ac
+  kw 'mdt': 1
+  kw 'vertical': 1
+  kw 'crustal': 2
+  kw 'sed': 3
+  kw 'high': 1
+  kw '749905': 1
+  kw '10.48364': 1
+  kw '2024': 2
+  kw '2025': 2
+  title: ISIMIP Repository - ISIMIP3a: Errors in coastal water levels (HCC) dataset
+  snippet: Issues & Notes Documentation Policies Terms of Use ISIMIP3a: Errors in coastal water levels (HCC) dataset #55 issue Matthias Büchner reported on April 4, 2024. Two significant issues have been identified in the Hourly Coastal water levels with Counterfactual (HCC) dataset, which require immediate attention and action. Firstly, we have found an issue with the vertical datum used in the dataset. Specifically, the datum should be aligned with the Mean Dynamic Topography (MDT) dataset provided by th
+
+[3] Watson (2022) Atmosphere 13(1):95
+
+[4] Exact algebraic proofs (Fractions)
+  Offset cancellation control: 166.0 == 166.0 mm (PASS)
+  C1a EAC/Sydney (+0.65 m): exact= +650.0 mm vs bug= +0.65 mm (lost=99.9%)
+  C1a Subtropical gyre (+0.90 m): exact= +900.0 mm vs bug= +0.90 mm (lost=99.9%)
+  C1a NW Atlantic (-0.35 m): exact= -350.0 mm vs bug= -0.35 mm (lost=99.9%)
+  C2a Sydney    : b +1.402 -> -176.51 (-125.9x) | a +0.0028 -> -177.91 (-63538x)
+  C2a Honolulu  : b +1.611 -> -196.60 (-122.0x) | a +0.0025 -> -198.21 (-79283x)
+  C2a Stockholm : b -2.320 -> +321.98 (-138.8x) | a -0.0007 -> +324.30 (-463285x)
+  C2a Grand Isle: b +4.966 -> -702.23 (-141.4x) | a +0.0134 -> -707.19 (-52775x)
+  C2a Juneau    : b -11.538 -> +1330.33 (-115.3x) | a +0.0022 -> +1341.87 (+609942x)
+  C2b no-intercept OLS (2.000 mm/yr ramp): off6=5.917 mm, b=1.7959 mm/yr, spurious a=+0.001467 mm/yr^2 (2a=+0.002934)
+  C2b Sect 2.5 (+500 mm uplift): true stationary=0.0 mm vs 'subtract VLM trend'=-500.0 mm
+
+[5] Validation & geometry checks
+  C3b get_rate() int-yr vs frac-yr (249 mo monsoon): 5.713 vs 6.847 mm/yr
+  C3c(i) zero-bias Gaussian (sigma=20 cm, r=0.80) top-1% bias: -10.66 cm (inv-Mills=2.665)
+  C3c(ii) duplicate share: 32.5% (325/999); harmonics kept 69-2=67 vs 65
+  C3d Fig 3b (-0.495074, 43.495105): Lamu=349.4 km < Mombasa=582.9 km < Zanzibar=790.1 km
+
+[6] 2x2 paired GSL x VLM & Watson (2022) Fort Denison
+  Sydney Fort Denison : GSL=+152.8 + VLM=  +65.6 =  +218.4 mm | |VLM|/(|GSL|+|VLM|)=30.0%
+  Stockholm           : GSL=+277.0 + VLM= -546.7 =  -269.7 mm | |VLM|/(|GSL|+|VLM|)=66.4%
+  Juneau              : GSL=+305.6 + VLM=-1566.9 = -1261.3 mm | |VLM|/(|GSL|+|VLM|)=83.7%
+  Grand Isle          : GSL=+168.2 + VLM= +562.9 =  +731.1 mm | |VLM|/(|GSL|+|VLM|)=77.0%
+  Fort Denison: Watson 1-yr=1173+69=1242, 100-yr=1396+69=1465 mm AHD | HCC/PSMSL rate excess=+70.5% | Oelsmann 80 yr=64.96 mm
+
+ALL CHECKS COMPLETED.
