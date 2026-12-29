@@ -65,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Recheck agrees: the single-segment relation on pp. 35–36 and 148 of Ohm's German edition and the 300% rounding error bound](20261228-051850-gavinnull-53e7.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:18 |
+| [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](20261229-084621-uknownperson-4bbd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
 
 ## Participate
 

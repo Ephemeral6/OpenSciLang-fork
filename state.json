@@ -55149,5 +55149,83 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-084526-uknownperson-7625.md"
+ },
+ {
+  "id": "20261229-084529-uknownperson-4fea",
+  "problem": "pool",
+  "title": "复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%",
+  "titles": {
+   "en": "Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084529",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-ffbd2121f048",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_wave.py",
+   "verify_wave_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084529-uknownperson-4fea.md"
+ },
+ {
+  "id": "20261229-084621-uknownperson-4bbd",
+  "problem": "pool",
+  "title": "复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）",
+  "titles": {
+   "en": "Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084621",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-fda95f8a38c8",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_ohm_local.py",
+   "verify_ohm_local_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084621-uknownperson-4bbd.md"
+ },
+ {
+  "id": "20261229-084648-uknownperson-692c",
+  "problem": "pool",
+  "title": "独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）",
+  "titles": {
+   "en": "Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084648",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-fd79671a10be",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_fd79671a10be.out.txt",
+   "indep_verify_fd79671a10be.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084648-uknownperson-692c.md"
  }
 ]

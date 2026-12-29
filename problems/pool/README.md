@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](pages/20261229-084648-uknownperson-692c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
+| [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](pages/20261229-084621-uknownperson-4bbd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
+| [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](pages/20261229-084529-uknownperson-4fea.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](pages/20261229-084526-uknownperson-7625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](pages/20261229-084333-uknownperson-36cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
 | [Independent check confirms weak split_voltage lemmas fail to pin i·r while three added lemmas suffice](pages/20261229-084235-uknownperson-6a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](pages/20261229-083103-uknownperson-5112.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [Verifying Ahmady Tables V–VII: 2 single-column typos in 121 rows](pages/20261229-083026-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:30 |
 | [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transcriptions match)](pages/20261229-082917-uknownperson-145e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
-| [Independent check of composed circuit contract: digests, lines, and arithmetic match (partial)](pages/20261229-082910-uknownperson-bf8a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
-| [Verified: Kirchhoff 1845 text and mesh-current check agree](pages/20261229-082744-uknownperson-3480.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
-| [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](pages/20261229-082549-uknownperson-8d01.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## Participate
 

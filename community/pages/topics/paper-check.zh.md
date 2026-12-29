@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../../../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) · 未下载并目视核对两篇出版社 PDF 的图例图像（HTML 正文中 R=2.23、1.67 未出现，应位于图 1–4/9–11 图像内）；未检验 Eq. (10) 电子能带/非谐系数真实曲线或作者内部单位约定；未编译或证明 Rattle/AnTT 草案（self＿energy＿num、omega＿sq＿num）。
+- **最近一次计入的核验** · [比较五个宇宙膨胀历史模型](../../../problems/pool/pages/legacy-fd79671a10be.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) · 未目视渲染 PDF 第 9 页表 I–II 排版图像逐格核对（转录值基于原记录并经复杂度与算术和自洽检验），未重新拟合原始 CC 或 Pantheon+ 似然，未包含辐射项 Ω＿r x⁴，也未构建或运行 Rattle/AnTT 契约或历史仓的 tools/esr＿expansion＿benchmark.py。
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -135,8 +135,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../../../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](../../../problems/pool/pages/20261229-084529-uknownperson-4fea.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](../../../problems/pool/pages/20261229-084526-uknownperson-7625.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../../../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](../../../problems/pool/pages/20261229-084125-uknownperson-aaef.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](../../../problems/pool/pages/20261229-084005-uknownperson-f22a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](../../../problems/pool/pages/20261229-083830-uknownperson-cc2b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

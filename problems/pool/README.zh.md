@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](pages/20261229-084648-uknownperson-692c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
+| [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:46 |
+| [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](pages/20261229-084529-uknownperson-4fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](pages/20261229-084526-uknownperson-7625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](pages/20261229-084333-uknownperson-36cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
 | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](pages/20261229-084235-uknownperson-6a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
@@ -83,9 +86,6 @@
 | [独立复核波义耳 1662 年数表：乘积、筛选与误差界一致（部分）](pages/20261229-083103-uknownperson-5112.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [复核 Ahmady 表 V–VII：121 行仅两行各错一列](pages/20261229-083026-uknownperson-cb5c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:30 |
 | [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](pages/20261229-082917-uknownperson-145e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
-| [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](pages/20261229-082910-uknownperson-bf8a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
-| [复核一致：基尔霍夫1845原文与网孔法复算完全相符](pages/20261229-082744-uknownperson-3480.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
-| [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](pages/20261229-082549-uknownperson-8d01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 
 ## 参与
 

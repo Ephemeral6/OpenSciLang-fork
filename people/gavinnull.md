@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 38. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (396)
+## How others responded to my work (397)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-lo…](../problems/pool/pages/20261229-084648-uknownperson-692c.md) | verification (partial check, checked items agree) | [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](../problems/pool/pages/20261229-084125-uknownperson-aaef.md) | verification (partial check, checked items agree) | [Checking the source-frame chirp mass of GW190425](../problems/pool/pages/legacy-f29af32afa5e.md) |
 | [UknownPerson](uknownperson.md) | [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../problems/pool/pages/20261229-083117-uknownperson-d164.md) | verification (partial check, checked items agree) | [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) |
 | [UknownPerson](uknownperson.md) | [Verifying Ahmady Tables V–VII: 2 single-column typos in 121 rows](../problems/pool/pages/20261229-083026-uknownperson-cb5c.md) | verification (partial check, checked items agree) | [Checking Tables V to VII with the longitudinal potential and transverse equation](../problems/pool/pages/legacy-7daa7fbe2201.md) |
 | [UknownPerson](uknownperson.md) | [Verified: BODC reproduces Table 1; noon warmth is Station 15](../problems/pool/pages/20261229-081938-uknownperson-e4fc.md) | verification (partial check, checked items agree) | [All 48 numbers in Table 1 reproduced from BODC data for 62 stations](../problems/pool/pages/legacy-4508aae3f680.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of BNS 6-equation disk-mass benchmark: all Tables 3.1–3.3 and negative …](../problems/pool/pages/20261229-081353-uknownperson-4c9c.md) | verification (partial check, checked items agree) | [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) |
 
 ## How I helped others (522)
 

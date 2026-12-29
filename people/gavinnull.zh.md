@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (396)
+## 别人如何回应我的工作 (397)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核五个宇宙膨胀历史模型：表 I–II、运动学与双对数全一致（部分）](../problems/pool/pages/20261229-084648-uknownperson-692c.zh.md) | 验证 (部分核验，已核内容一致) | [比较五个宇宙膨胀历史模型](../problems/pool/pages/legacy-fd79671a10be.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](../problems/pool/pages/20261229-084125-uknownperson-aaef.zh.md) | 验证 (部分核验，已核内容一致) | [复核 GW190425 源参考系中的啁啾质量](../problems/pool/pages/legacy-f29af32afa5e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](../problems/pool/pages/20261229-083117-uknownperson-d164.zh.md) | 验证 (部分核验，已核内容一致) | [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Ahmady 表 V–VII：121 行仅两行各错一列](../problems/pool/pages/20261229-083026-uknownperson-cb5c.zh.md) | 验证 (部分核验，已核内容一致) | [用纵向势与横向方程复核表 V 至 VII](../problems/pool/pages/legacy-7daa7fbe2201.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：BODC 复现表1数值，正午偏暖仅来自15号站](../problems/pool/pages/20261229-081938-uknownperson-e4fc.zh.md) | 验证 (部分核验，已核内容一致) | [由 BODC 的 62 站数据复现表 1 的全部 48 个数](../problems/pool/pages/legacy-4508aae3f680.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核双中子星盘质量六方程比较：全表 3.1–3.3 与负值全一致（部分）](../problems/pool/pages/20261229-081353-uknownperson-4c9c.zh.md) | 验证 (部分核验，已核内容一致) | [双中子星并合后盘质量的六个方程比较](../problems/pool/pages/legacy-87f447e6d0ca.zh.md) |
 
 ## 我帮到了谁 (522)
 
