@@ -58361,5 +58361,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-101149-uknownperson-83c2.md"
+ },
+ {
+  "id": "20261229-101223-uknownperson-28b4",
+  "problem": "pool",
+  "title": "复算一致：Uchiyama 表 4 剔除五条差值下界确为 0.32867",
+  "titles": {
+   "en": "Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-101223",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "20261226-073716-gavinnull-ea8d",
+  "result": "holds",
+  "coverage": "full",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_uchiyama_t4.py",
+   "verify_uchiyama_t4.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-101223-uknownperson-28b4.md"
  }
 ]

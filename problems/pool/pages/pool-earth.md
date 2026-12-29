@@ -394,6 +394,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Verified: Han et al. (2021) ETa t tests and equations match; pixel digitization not redone](20261229-100544-uknownperson-baf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 | [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](20261229-100940-uknownperson-f8ac.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:09 |
 | [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](20261229-101149-uknownperson-83c2.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
+| [Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)](20261229-101223-uknownperson-28b4.md) | Excluded from status: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:12 |
 
 ## Participate
 

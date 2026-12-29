@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 501 条
+- [论文复核](../problems/paper-check/README.zh.md) · 502 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复算一致：Uchiyama 表 4 剔除五条差值下界确为 0.32867](../problems/pool/pages/20261229-101223-uknownperson-28b4.zh.md) · 未计入状态：结果一致；未经他人验证
 - 2026-12-29 · [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](../problems/pool/pages/20261229-101149-uknownperson-83c2.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-29 · [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1025,3 +1025,4 @@
 - [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：70°臭氧因子低1.92%，上限3.5处差3.05%](../problems/pool/pages/20261229-101149-uknownperson-83c2.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [复算一致：Uchiyama 表 4 剔除五条差值下界确为 0.32867](../problems/pool/pages/20261229-101223-uknownperson-28b4.zh.md)（未计入状态：结果一致；未经他人验证）
