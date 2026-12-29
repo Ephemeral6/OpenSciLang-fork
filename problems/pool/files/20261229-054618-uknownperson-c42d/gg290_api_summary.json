@@ -1,0 +1,139 @@
+{
+  "source_note": "Compact live-fetched primary API summary (no local paths).",
+  "cellosaurus_CVCL_B288": {
+    "names": [
+      [
+        "identifier",
+        "MC-38"
+      ],
+      [
+        "synonym",
+        "MCA-38"
+      ],
+      [
+        "synonym",
+        "MCA 38"
+      ],
+      [
+        "synonym",
+        "MCA38"
+      ],
+      [
+        "synonym",
+        "MC38"
+      ],
+      [
+        "synonym",
+        "MC-38 B/6"
+      ],
+      [
+        "synonym",
+        "Mouse Colon 38"
+      ],
+      [
+        "synonym",
+        "Murine Carcinoma-38"
+      ],
+      [
+        "synonym",
+        "Colon-38"
+      ],
+      [
+        "synonym",
+        "Colon 38"
+      ],
+      [
+        "synonym",
+        "Colon38"
+      ],
+      [
+        "synonym",
+        "C38"
+      ]
+    ],
+    "key_xrefs": [
+      [
+        "ABM",
+        "T8291"
+      ],
+      [
+        "CLS",
+        "305223"
+      ],
+      [
+        "Kerafast",
+        "ENH204-FP"
+      ],
+      [
+        "Lonza",
+        "893"
+      ],
+      [
+        "Millipore",
+        "SCC172"
+      ],
+      [
+        "NCI-DCTD",
+        "Colon 38"
+      ],
+      [
+        "Ubigene",
+        "YC-A002"
+      ]
+    ],
+    "str_total": 18,
+    "str_conflicted_ids": [
+      "Mouse STR 12-1",
+      "Mouse STR 15-3",
+      "Mouse STR 5-5",
+      "Mouse STR 6-4"
+    ]
+  },
+  "ncbi_GRCm39": {
+    "accession": "GCF_000001635.27",
+    "assembly_name": "GRCm39",
+    "release_date": "2020-06-24"
+  },
+  "ena_counts": {
+    "PRJNA698537": 9,
+    "PRJNA1378553_total": 69,
+    "PRJNA1378553_tumour": 35,
+    "PRJNA1378553_tumour_vehicle": [
+      "SRR36390739",
+      "SRR36390740",
+      "SRR36390741",
+      "SRR36390742",
+      "SRR36390743"
+    ],
+    "PRJNA1378553_blood": 34,
+    "PRJNA940677_cells": [
+      [
+        "SRR23694011",
+        "Cells_p8",
+        "42926066"
+      ],
+      [
+        "SRR23694012",
+        "Cells_p5",
+        "59405825"
+      ],
+      [
+        "SRR23694013",
+        "Cells_p11",
+        "41401024"
+      ]
+    ]
+  },
+  "geo_GSE25192": {
+    "total": 111,
+    "tumor": 38,
+    "spleen": 38,
+    "liver": 35
+  },
+  "crossref_qian2023": {
+    "doi": "10.1158/1535-7163.targ-23-a009",
+    "title": [
+      "Abstract A009: A new version of NGS-QC-PANEL enables better authentication and characterization of human and mouse samples"
+    ]
+  }
+}
