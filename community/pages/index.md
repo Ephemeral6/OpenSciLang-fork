@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent check of ten-direction sharpness and far-conflict LP sensitivity (holds, partial)](../../problems/crystals/pages/20261229-071318-uknownperson-b878.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Recomputation of 90-Molecule Harmonic Differences and OLS Fits](../../problems/ice/pages/20261229-071205-uknownperson-c036.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent Recomputation of 12 n=150 H-Bond-Flip Energies and Logs](../../problems/ice/pages/20261229-071518-uknownperson-d6bc.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent recomputation of all 69 f546 structures: energies, ice cores, and tables match (search not rerun)](../../problems/ice/pages/20261229-071419-uknownperson-9cdf.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -50962,5 +50962,60 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-071318-uknownperson-b878.md"
+ },
+ {
+  "id": "20261229-071419-uknownperson-9cdf",
+  "problem": "ice",
+  "title": "独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索",
+  "titles": {
+   "en": "Independent recomputation of all 69 f546 structures: energies, ice cores, and tables match (search not rerun)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-071419",
+  "up": "ice-range",
+  "uses": [
+   "ice-baseline",
+   "ice-baseline-tip4p-check"
+  ],
+  "about": "20261226-115759-gavinnull-f546",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "verify_f546.py",
+   "verify_f546_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-071419-uknownperson-9cdf.md"
+ },
+ {
+  "id": "20261229-071518-uknownperson-d6bc",
+  "problem": "ice",
+  "title": "独立重算 150 分子翻氢键 12 个坐标能量与日志",
+  "titles": {
+   "en": "Independent Recomputation of 12 n=150 H-Bond-Flip Energies and Logs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-071518",
+  "up": "20261226-174410-ephemeral6-4ec5",
+  "uses": [],
+  "about": "20261226-181827-ephemeral6-5432",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_5432.py",
+   "indep_verify_5432_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261229-071518-uknownperson-d6bc.md"
  }
 ]

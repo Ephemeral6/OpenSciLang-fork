@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (368)
+## 别人如何回应我的工作 (369)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md) | 验证 (部分核验，已核内容一致) | [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](../problems/ice/pages/20261226-181827-ephemeral6-5432.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核十方向锐界与远距扣减敏感度（一致，部分覆盖）](../problems/crystals/pages/20261229-071318-uknownperson-b878.zh.md) | 引用 | [独立确认十方向上界 10 可取到；r ＞ 1.35 扣减一项只重跑了原程序](../problems/crystals/pages/20261226-151828-ephemeral6-56fe.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核邻居计数型下界上限及两项参数换算（一致，部分覆盖）](../problems/crystals/pages/20261229-070500-uknownperson-0bec.zh.md) | 引用 | [独立确认 r ≤ 1.3、K ≥ 12 的邻居计数型下界不超过 −8.644253](../problems/crystals/pages/20261226-151827-ephemeral6-0253.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核电路契约削弱反例、15 种规格变体与上游规则](../problems/pool/pages/20261229-065312-uknownperson-4912.zh.md) | 验证 (部分核验，已核内容一致) | [基线电路库中契约的覆盖范围](../problems/pool/pages/legacy-94cd85bb17d0.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](../problems/pool/pages/20261229-065235-uknownperson-74c7.zh.md) | 验证 (部分核验，已核内容一致) | [在震级 3.5 至 7.2 的 371 个格点上，精确分数核算显示可用频带下限恰为高通截止频率的 1.25 倍，上限固定为 25.808 Hz](../problems/pool/pages/legacy-a3630d7191e6.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [潜热储热 Eq.(12) 单位与相变状态前提的部分核验](../problems/pool/pages/20261229-065130-uknownperson-a140.zh.md) | 验证 (部分核验，已核内容一致) | [单一熔点平衡模型中，半熔的芒硝须保持在熔点](../problems/pool/pages/legacy-0a7f707b5393.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -370,7 +370,7 @@
 - [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](../problems/pool/pages/20261226-173413-ephemeral6-83f5.zh.md)（验证：部分一致；未经他人验证）
 - [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md)（部分核验，已核内容一致）
 - [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md)（部分核验，已核内容一致）；他人的后续研究：[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)、[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)、[Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md)、[换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)、[给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)
-- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)、[复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](../problems/ice/pages/20261227-110607-gavinnull-f788.zh.md)
+- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)、[复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](../problems/ice/pages/20261227-110607-gavinnull-f788.zh.md)、[独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md)
 - [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md)（部分核验，已核内容一致）
 - [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

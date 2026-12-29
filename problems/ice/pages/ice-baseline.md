@@ -148,6 +148,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–51% at 150 K, and ice is still not favoured](20261227-144320-gavinnull-267a.md)
 - [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower](20261228-082315-gavinnull-28cf.md)
 - [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](20261229-034928-uknownperson-e946.md)
+- [Independent recomputation of all 69 f546 structures: energies, ice cores, and tables match (search not rerun)](20261229-071419-uknownperson-9cdf.md)
 
 ## Participate
 
