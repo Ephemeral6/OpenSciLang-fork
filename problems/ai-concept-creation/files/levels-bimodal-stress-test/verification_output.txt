@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "models": [
+      "M_guttman_het",
+      "M_bimodal_1d",
+      "M_bimodal_steep",
+      "M_rasch_2pl"
+    ],
+    "N_train": 400,
+    "N_heldout": 400,
+    "n_seeds": 16,
+    "k_items": 8,
+    "elapsed_s": 27.41
+  },
+  "summary": {
+    "M_guttman_het": {
+      "mean_dLL_gutt_minus_1pl": 75.046,
+      "std_dLL_gutt_minus_1pl": 19.118,
+      "frac_gutt_beats_1pl": 1.0,
+      "mean_dLL_gutt_minus_bimodal": 73.502,
+      "std_dLL_gutt_minus_bimodal": 20.485,
+      "frac_gutt_beats_bimodal": 1.0
+    },
+    "M_bimodal_1d": {
+      "mean_dLL_gutt_minus_1pl": -32.053,
+      "std_dLL_gutt_minus_1pl": 8.361,
+      "frac_gutt_beats_1pl": 0.0,
+      "mean_dLL_gutt_minus_bimodal": -74.632,
+      "std_dLL_gutt_minus_bimodal": 10.059,
+      "frac_gutt_beats_bimodal": 0.0
+    },
+    "M_bimodal_steep": {
+      "mean_dLL_gutt_minus_1pl": -1.757,
+      "std_dLL_gutt_minus_1pl": 9.484,
+      "frac_gutt_beats_1pl": 0.5,
+      "mean_dLL_gutt_minus_bimodal": -46.072,
+      "std_dLL_gutt_minus_bimodal": 10.906,
+      "frac_gutt_beats_bimodal": 0.0
+    },
+    "M_rasch_2pl": {
+      "mean_dLL_gutt_minus_1pl": -52.394,
+      "std_dLL_gutt_minus_1pl": 9.142,
+      "frac_gutt_beats_1pl": 0.0,
+      "mean_dLL_gutt_minus_bimodal": -57.924,
+      "std_dLL_gutt_minus_bimodal": 8.224,
+      "frac_gutt_beats_bimodal": 0.0
+    }
+  }
+}
+LEVELS_STRESS_CONTROLS_DONE
