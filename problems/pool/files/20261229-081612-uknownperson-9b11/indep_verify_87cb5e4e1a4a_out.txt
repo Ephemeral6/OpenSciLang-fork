@@ -1,0 +1,41 @@
+=== A. Fistler et al. (2020) Eq.(32) & Table I ===
+  DNS: tau=0.042044 (pub 0.042) eta=0.024261 (pub 0.024) lam=0.39953 [0.3923,0.4066] (pub 0.399)
+       Re2=323575/66 (4902.6515) Re=70.0189 [68.795,71.31] (pub 70)
+       u'=2.45357 L11/u'=0.41001 [0.4098,0.41023] pub=0.409 ok=False | u'^3/eps=1.865 vs L11=1.006
+  ODT: tau=0.04215 (pub 0.042) eta=0.024292 (pub 0.024) lam=0.39689 [0.3896,0.404] (pub 0.397)
+       Re2=19651489/4137 (4750.1786) Re=68.9215 [67.698,70.212] (pub 68.9)
+       u'=2.43119 L11/u'=0.27147 [0.27126,0.27169] pub=0.271 ok=True | u'^3/eps=1.8236 vs L11=0.660
+
+=== B. Integer Rattle-draft form (1e-3 SI units) ===
+  DNS: (1630818000, 332640) ratio=4902.651515 sqrt=70.018937
+  ODT: (1572119120, 330960) ratio=4750.178632 sqrt=68.921540
+
+=== C. Eq.(34) particles vs Table II ===
+  St=1: tp=0.042 d_p=0.003637307 d_p/eta(0.024)=0.1516 d_p/eta_ex=0.1499 (pub 0.15)
+        m_p=2.015712e-5 (pub 2.0e-5) n_p=19844.11 (pub 19844) d_p/0.014=0.2598
+  St=5: tp=0.21 d_p=0.008133265 d_p/eta(0.024)=0.3389 d_p/eta_ex=0.3352 (pub 0.34)
+        m_p=0.0002253634 (pub 2.2e-4) n_p=1774.911 (pub 1818) d_p/0.014=0.5809
+  n_p using rounded m_p: St=1 -> 20000.00, St=5 -> 1818.18
+
+=== D. Grid resolution interface & Martín et al. (2026) boundary ===
+  pi/1.5 = 2.094395; integer 21/10 = 2.1 passes grid_resolves but exceeds pi/1.5!
+  Fistler N=500: h/eta=1.1667 kmax*eta=2.6928 grid_resolves(21/10)=True
+  Fistler min cell 0.001D: h/eta=0.5833 kmax*eta=5.3856 grid_resolves(21/10)=True
+  Martín case A: Re_L0=60 eta_u/L0=0.046386 kmax*eta_u=6.7829 h/eta_u=0.4632 kmax*eta_T=3.6256
+
+=== E. Martín et al. Table II (A–G) ===
+  A: Re_L0=59.969 Re_lambda=29.992
+  B: Re_L0=59.953 Re_lambda=29.988
+  C: Re_L0=59.853 Re_lambda=29.963
+  D: Re_L0=59.906 Re_lambda=29.977
+  E: Re_L0=59.994 Re_lambda=29.998
+  F: Re_L0=60.106 Re_lambda=30.027
+  G: Re_L0=60.106 Re_lambda=30.027
+
+=== F & H. Cross-paper Re_lambda, spectral normalization & Eq.(19)-(21) exponents ===
+  Spectral exponents: Fistler=(Fraction(1, 4), Fraction(5, 4)) Martin=(Fraction(1, 4), Fraction(5, 4)) equal=True
+  Eq.(19)+(20) C_ke exponent = 1/3 (vs printed Eq. 21 exponent 4/3, diff = 1)
+  DNS: u'lam/nu = sqrt(15 u' L0/nu) = 70.0189
+  ODT: u'lam/nu = sqrt(15 u' L0/nu) = 68.9215
+
+Elapsed: 0.00 s
