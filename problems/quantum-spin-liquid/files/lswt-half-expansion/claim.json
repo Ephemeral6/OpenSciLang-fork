@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "statement": "若 b_n 是双曲正割的 2n 次幂在正半轴上的积分，C_n 在同一积分中多除以 1+ε sinh²u，则 (1−ε)C_n+ε C_{n−1}=b_n。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md",
+    "version": "20261226-171302-ephemeral6-3224",
+    "locator": "待解决中两侧次级常数问题。本记录在 Néel 侧推导辅助积分递推。"
+  },
+  "assumptions": [
+    "0<ε≤1/2，n 为正整数，C_0 用同一定义。",
+    "代数控制允许任意非负有理数输入，要求递推结果也非负。"
+  ],
+  "falsifier": "若用积分定义得到的 b_n、C_{n−1}、C_n 不满足该线性关系，递推式即不成立。",
+  "limitations": [
+    "本用例只隔离递推式的代数步骤，不检验积分定义、余项或磁化零点。"
+  ],
+  "method": {
+    "name": "从前一项计算辅助积分",
+    "description": "用 b 减去 e 与前一项 x 的乘积，除以 1−e。",
+    "variables": {
+      "e": {
+        "type": "rational",
+        "unit": "1",
+        "description": "到简并点的无量纲距离 ε"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "1",
+        "description": "未加权积分或代数测试量"
+      },
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "前一项 C_{n−1} 或代数测试量"
+      }
+    },
+    "domain": "e > 0 and e <= 1/2 and x >= 0 and b >= e*x",
+    "expression": "(b-e*x)/(1-e)",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "weighted average inversion",
+      "kind": "positive",
+      "inputs": {
+        "e": "1/4",
+        "b": "5/8",
+        "x": 1
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "denominator matters",
+      "kind": "negative",
+      "inputs": {
+        "e": "1/2",
+        "b": "2/3",
+        "x": "5/6"
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "tenth",
+      "kind": "example",
+      "inputs": {
+        "e": "1/10",
+        "b": "3/5",
+        "x": "9/10"
+      },
+      "expected": "17/30"
+    },
+    {
+      "name": "equal",
+      "kind": "example",
+      "inputs": {
+        "e": "1/7",
+        "b": "2/3",
+        "x": "2/3"
+      },
+      "expected": "2/3"
+    },
+    {
+      "name": "endpoint",
+      "kind": "invalid",
+      "inputs": {
+        "e": 0,
+        "b": 1,
+        "x": 1
+      }
+    },
+    {
+      "name": "impossible sign",
+      "kind": "invalid",
+      "inputs": {
+        "e": "1/4",
+        "b": "1/5",
+        "x": 1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "错误符号",
+      "expression": "(b+e*x)/(1-e)"
+    },
+    {
+      "name": "忘记分母",
+      "expression": "b-e*x"
+    },
+    {
+      "name": "互换权重",
+      "expression": "(b-(1-e)*x)/e"
+    }
+  ]
+}
