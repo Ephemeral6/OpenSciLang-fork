@@ -9608,7 +9608,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46954,5 +46954,30 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-044959-uknownperson-c7a3.md"
+ },
+ {
+  "id": "20261229-045128-uknownperson-ac59",
+  "problem": "pool",
+  "title": "部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符",
+  "titles": {
+   "en": "Partial verification of anisotropy index and cutoff: four mathematical, table, and figure contradictions match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-045128",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-6b2385b56a30",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_roberts2018.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-045128-uknownperson-ac59.md"
  }
 ]

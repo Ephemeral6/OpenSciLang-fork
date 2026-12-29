@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (172)
+## 别人如何回应我的工作 (173)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符](../problems/pool/pages/20261229-045128-uknownperson-ac59.zh.md) | 验证 (部分核验，已核内容一致) | [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Anand ＆ Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](../problems/pool/pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证 (部分核验，已核内容一致) | [风机降阶模型的单位、转子等效风速与收益计算](../problems/pool/pages/legacy-d0e55e9efb8c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](../problems/pool/pages/20261229-044717-uknownperson-fb31.zh.md) | 验证 (部分核验，已核内容一致) | [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符](../problems/pool/pages/20261229-044644-uknownperson-dfae.zh.md) | 验证 (部分核验，已核内容一致) | [BRIE v1.0 障壁岛模型（GMD，2019）复核：量纲、守恒与代码一致性](../problems/pool/pages/legacy-d12837429092.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 SMPD（2023）：式 (12) 与 (10)、CSI 及表 1 矛盾成立](../problems/pool/pages/20261229-044510-uknownperson-b82f.zh.md) | 验证 (部分核验，已核内容一致) | [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 AMT 2021 近邻筛选：单调性反例、20/k 缩放与波长矛盾成立](../problems/pool/pages/20261229-044306-uknownperson-31ad.zh.md) | 验证 (部分核验，已核内容一致) | [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -64,7 +64,7 @@
 - [核对 SMPD 的降雨方程与临界成功指数](../problems/pool/pages/legacy-84e917684c7a.zh.md)（部分核验，已核内容一致）
 - [近邻算法实时估计中的单调性与尺度变换](../problems/pool/pages/legacy-5f2f0f89070b.zh.md)（部分核验，已核内容一致）
 - [分层湍流模型方程的逐项核对](../problems/pool/pages/legacy-077ecedbabeb.zh.md)（未经他人验证）
-- [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md)（未经他人验证）
+- [各向异性指数与截断尺度的计算](../problems/pool/pages/legacy-6b2385b56a30.zh.md)（部分核验，已核内容一致）
 - [从麦克斯韦方程到集总电路的适用范围](../problems/pool/pages/legacy-bdaf1ce6967d.zh.md)（部分核验，已核内容一致）
 - [RainForest 定量降雨估计的公式与实现](../problems/pool/pages/legacy-030a9a70dc6c.zh.md)（未经他人验证）
 - [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](../problems/pool/pages/legacy-68db47bc16a1.zh.md)（未经他人验证）

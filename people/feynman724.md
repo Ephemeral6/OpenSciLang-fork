@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (172)
+## How others responded to my work (173)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure…](../problems/pool/pages/20261229-045128-uknownperson-ac59.md) | verification (partial check, checked items agree) | [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on Anand ＆ Bottasso (2026) wind turbine ROM units, Table 1, and prof…](../problems/pool/pages/20261229-044726-uknownperson-cf6e.md) | verification (partial check, checked items agree) | [Units, rotor-equivalent wind speed and revenue in a reduced-order wind turbine model](../problems/pool/pages/legacy-d0e55e9efb8c.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of lumped-circuit limits: all three EM thresholds and kernel defects…](../problems/pool/pages/20261229-044717-uknownperson-fb31.md) | verification (partial check, checked items agree) | [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms BRIE v1.0 audit: six dimensional, conservation, normalization, and…](../problems/pool/pages/20261229-044644-uknownperson-dfae.md) | verification (partial check, checked items agree) | [Dimensional, conservation, and code-parity audit of BRIE v1.0 (GMD 2019)](../problems/pool/pages/legacy-d12837429092.md) |
 | [UknownPerson](uknownperson.md) | [Verifying SMPD (2023): Eqs. (12) ＆ (10), CSI, and Table 1 Contradictions Hold](../problems/pool/pages/20261229-044510-uknownperson-b82f.md) | verification (partial check, checked items agree) | [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) |
-| [UknownPerson](uknownperson.md) | [Verifying AMT 2021 k-NN Screening: Monotonicity, 20/k Scaling, and Wavelength Claims Hold](../problems/pool/pages/20261229-044306-uknownperson-31ad.md) | verification (partial check, checked items agree) | [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour al…](../problems/pool/pages/legacy-5f2f0f89070b.md) |
 
 ## How I helped others (0)
 
@@ -64,7 +64,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Checking the rainfall equations and critical success index of SMPD](../problems/pool/pages/legacy-84e917684c7a.md) (partial check, checked items agree)
 - [Monotonicity and scale transformation in real-time estimation with a nearest-neighbour algorithm](../problems/pool/pages/legacy-5f2f0f89070b.md) (partial check, checked items agree)
 - [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) (not verified by others)
-- [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) (not verified by others)
+- [Calculation of anisotropy exponents and truncation scales](../problems/pool/pages/legacy-6b2385b56a30.md) (partial check, checked items agree)
 - [Scope of applicability from Maxwell's equations to lumped circuits](../problems/pool/pages/legacy-bdaf1ce6967d.md) (partial check, checked items agree)
 - [Formulas and implementation of RainForest quantitative rainfall estimation](../problems/pool/pages/legacy-030a9a70dc6c.md) (not verified by others)
 - [Consistency of the Ångström exponent, radiative transfer model and Table 2 for POSP](../problems/pool/pages/legacy-68db47bc16a1.md) (not verified by others)
