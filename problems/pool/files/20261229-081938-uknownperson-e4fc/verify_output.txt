@@ -1,0 +1,27 @@
+== 1. Printed-Values-Only Bound (other 30 noon CTD stations) ==
+  exact=[-11/750, -1/250], float=[-0.014667, -0.004000] K (strictly negative: True)
+== 2. BODC Kelvin CSV Checksum & Partition Cross-Check ==
+  BODC_data_SST_Kelvin_AMT28_SOD_ISAR_EXPERIMENT.csv: 11016 B, sha256=0f4fab3d99dfadf4f029f136a3b9a472288bb6285ff9d8aa11351d176164a6b8
+  rows=62
+  Station 15: date=02/10/2018 start=13:11:00 wind=2.495 m/s PAR=1986.4
+  noon_time=31, noon_par=31, sym_diff=[]
+== 3. All 36 (eps, delta, N) Cells, LOO Sign Flips, and Exact Medians ==
+  CTD     all : N=62(True) eps=0.0614(0.06:True) delta=-0.0073(-0.01:True) pos=16/62 flips=[]
+  CTD     pre : N=31(True) eps=0.0566(0.06:True) delta=-0.0458(-0.05:True) pos= 2/31 flips=[]
+  CTD     noon: N=31(True) eps=0.0662(0.07:True) delta=+0.0311(0.03:True) pos=14/31 flips=[15]
+    no-15: mean=-0.0083 K, median=-0.003850 K (-77/20000), max_other=+0.0527 K, stn15=+1.2137 K, thr=+0.2503 K
+  ISAR    all : N=57(True) eps=0.1172(0.12:True) delta=+0.0927(0.09:True) pos=48/57 flips=[]
+  ISAR    pre : N=28(True) eps=0.1302(0.13:True) delta=+0.1302(0.13:True) pos=28/28 flips=[]
+  ISAR    noon: N=29(True) eps=0.1046(0.10:True) delta=+0.0564(0.06:True) pos=20/29 flips=[]
+    no-15: mean=+0.0507 K, median=+0.065750 K (263/4000), max_other=+0.2471 K, stn15=+0.2173 K, thr=-1.4188 K
+  TidbiT  all : N=30(True) eps=0.0524(0.05:True) delta=-0.0081(-0.01:True) pos= 4/30 flips=[]
+  TidbiT  pre : N=16(True) eps=0.0403(0.04:True) delta=-0.0403(-0.04:True) pos= 0/16 flips=[]
+  TidbiT  noon: N=14(True) eps=0.0661(0.07:True) delta=+0.0288(0.03:True) pos= 4/14 flips=[15]
+    no-15: mean=-0.0163 K, median=-0.022100 K (-221/10000), max_other=+0.0285 K, stn15=+0.6156 K, thr=+0.2124 K
+  iButton all : N=31(True) eps=0.0586(0.06:True) delta=-0.0084(-0.01:True) pos= 7/31 flips=[]
+  iButton pre : N=16(True) eps=0.0520(0.05:True) delta=-0.0519(-0.05:True) pos= 1/16 flips=[]
+  iButton noon: N=15(True) eps=0.0657(0.07:True) delta=+0.0380(0.04:True) pos= 6/15 flips=[15]
+    no-15: mean=-0.0052 K, median=-0.004800 K (-3/625), max_other=+0.0565 K, stn15=+0.6415 K, thr=+0.0722 K
+  matched_cells=36/36
+== 4. degC Cross-Check ==
+  max |diff_K - diff_degC| (CTD) = 1.00e-04
