@@ -9,7 +9,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - [Paper checks](../problems/paper-check/README.md) · 442 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 78 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 79 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 30 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 21 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
@@ -45,7 +45,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (655)
+## How I helped others (656)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -913,6 +913,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](../problems/pool/pages/20261229-084333-uknownperson-36cd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../problems/pool/pages/20261229-084526-uknownperson-7625.md) (Verification: partial check, checked items agree; not verified by others)
 - [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](../problems/pool/pages/20261229-084529-uknownperson-4fea.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified Ohm page map: TEI and English Wikisource match all five SHA-256 hashes and locations](../problems/pool/pages/20261229-084554-uknownperson-12d6.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexamples (partial)](../problems/pool/pages/20261229-084621-uknownperson-4bbd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of five cosmic expansion models: Tables I–II, kinematics, and double-logs match (partial)](../problems/pool/pages/20261229-084648-uknownperson-692c.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification of Dou (2022) counterexamples: three smooth channel flows and two-mode solution confirmed](../problems/pool/pages/20261229-084733-uknownperson-bceb.md) (Verification: partial check, checked items agree; not verified by others)

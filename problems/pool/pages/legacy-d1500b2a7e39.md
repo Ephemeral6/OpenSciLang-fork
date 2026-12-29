@@ -69,6 +69,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: the German and English page numbers for Ohm's formulas, confirmed against printed page images](20261228-053138-gavinnull-f725.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:31 |
+| [Verified Ohm page map: TEI and English Wikisource match all five SHA-256 hashes and locations](20261229-084554-uknownperson-12d6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 
 ## Participate
 

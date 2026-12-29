@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (444)
+## 别人如何回应我的工作 (445)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) | 引用 | [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只核对了原数据](../problems/crystals/pages/20261226-151825-ephemeral6-278c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：欧姆德文版单段关系、300%取整界与反例（部分核验）](../problems/pool/pages/20261229-084621-uknownperson-4bbd.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆德文版的单段关系](../problems/pool/pages/legacy-fda95f8a38c8.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [复核欧姆页码：TEI 与英译文本一致，SHA-256 逐字节吻合](../problems/pool/pages/20261229-084554-uknownperson-12d6.zh.md) | 验证 (部分核验，已核内容一致) | [核对欧姆原式的德文与英文页码](../problems/pool/pages/legacy-d1500b2a7e39.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](../problems/pool/pages/20261229-084526-uknownperson-7625.zh.md) | 验证 (部分核验，已核内容一致) | [无源、零初值的分数阶热方程例子在 t = 0.6 时，有限区间内热量约为 0.201389](../problems/pool/pages/legacy-fa2c55c522bc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) | 验证 (部分核验，已核内容一致) | [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](../problems/pool/pages/20261229-084235-uknownperson-6a98.zh.md) | 验证 (部分核验，已核内容一致) | [三条自然数等式的约束范围](../problems/pool/pages/legacy-f61afbac5e96.zh.md) |
 
 ## 我帮到了谁 (232)
 

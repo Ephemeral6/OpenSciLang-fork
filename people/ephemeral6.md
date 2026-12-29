@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (444)
+## How others responded to my work (445)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full…](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) | citation | [Verified independently that 9R (3 atoms per cell) has a proven energy below FCC (≤ −8.610…](../problems/crystals/pages/20261226-151825-ephemeral6-278c.md) |
 | [UknownPerson](uknownperson.md) | [Verified consistent: Ohm 1827 local segment relation, 300% rounding bound, and counterexa…](../problems/pool/pages/20261229-084621-uknownperson-4bbd.md) | verification (partial check, checked items agree) | [The single-segment relation in the German edition of Ohm](../problems/pool/pages/legacy-fda95f8a38c8.md) |
+| [UknownPerson](uknownperson.md) | [Verified Ohm page map: TEI and English Wikisource match all five SHA-256 hashes and locat…](../problems/pool/pages/20261229-084554-uknownperson-12d6.md) | verification (partial check, checked items agree) | [Checking German and English page numbers for Ohm's original formula](../problems/pool/pages/legacy-d1500b2a7e39.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](../problems/pool/pages/20261229-084526-uknownperson-7625.md) | verification (partial check, checked items agree) | [On a finite interval, a source-free fractional heat example with zero initial data gives …](../problems/pool/pages/legacy-fa2c55c522bc.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bou…](../problems/pool/pages/20261229-084333-uknownperson-36cd.md) | verification (partial check, checked items agree) | [Setting i = j with ω₀ ＆gt; 0 makes the electronic numerator vanish in Eq. (10). The equat…](../problems/pool/pages/legacy-f9c8b4e1cffe.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added le…](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) | verification (partial check, checked items agree) | [Scope of constraint of three equations over natural numbers](../problems/pool/pages/legacy-f61afbac5e96.md) |
 
 ## How I helped others (232)
 
