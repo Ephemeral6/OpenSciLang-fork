@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check holds: under a positive affine transform of the whole series with extrema recomputed, the SWI of Eqs. (4)–(6) is unchanged, and the attachment's examples agree](20261228-092657-gavinnull-763f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:26 |
+| [Verified: SWI is invariant under whole-series positive affine transforms with recomputed unclipped extrema](20261229-093626-uknownperson-c6f0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 
 ## Participate
 

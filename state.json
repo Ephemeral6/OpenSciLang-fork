@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 54,
+  "leaning": 55,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -55916,6 +55916,43 @@
   "path": "problems/pool/entries/20261229-090124-uknownperson-4b9a.md"
  },
  {
+  "id": "20261229-090133-gavinnull-ab57",
+  "problem": "crystals",
+  "title": "Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）",
+  "titles": {
+   "en": "Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-090133",
+  "up": "crystal-cells",
+  "uses": [
+   "lj-hcp-profile",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "bai_numeric.py",
+   "controls.py",
+   "controls_output.txt",
+   "global_output.txt",
+   "global_test.py",
+   "sep_check.py",
+   "sep_check_output.txt",
+   "single_step_output.txt",
+   "single_step_test.py",
+   "two_gap_output.txt",
+   "two_gap_test.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-090133-gavinnull-ab57.md"
+ },
+ {
   "id": "20261229-090313-uknownperson-f6ce",
   "problem": "pool",
   "title": "独立复核 HCC 论文 XML 表 1 与代数反例",
@@ -57111,6 +57148,32 @@
   "path": "problems/pool/entries/20261229-093626-uknownperson-6061.md"
  },
  {
+  "id": "20261229-093626-uknownperson-c6f0",
+  "problem": "pool",
+  "title": "复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变",
+  "titles": {
+   "en": "Verified: SWI is invariant under whole-series positive affine transforms with recomputed unclipped extrema"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093626",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-1fc986f87dd5",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_expf_swi.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093626-uknownperson-c6f0.md"
+ },
+ {
   "id": "20261229-093629-uknownperson-bfe2",
   "problem": "pool",
   "title": "独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量",
@@ -57137,6 +57200,32 @@
   "path": "problems/pool/entries/20261229-093629-uknownperson-bfe2.md"
  },
  {
+  "id": "20261229-093700-uknownperson-c790",
+  "problem": "pool",
+  "title": "复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现",
+  "titles": {
+   "en": "Verified: Fig. 12 cold-gas thresholds differ; toy gap rises 11/25 to 12/25"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093700",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-87ea9cb034be",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_threshold_counterexample.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093700-uknownperson-c790.md"
+ },
+ {
   "id": "20261229-093713-uknownperson-af4b",
   "problem": "pool",
   "title": "独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行",
@@ -57161,5 +57250,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-093713-uknownperson-af4b.md"
+ },
+ {
+  "id": "20261229-093856-uknownperson-c49f",
+  "problem": "pool",
+  "title": "独立复核：电池四分类召回率冲突与图10差异均成立",
+  "titles": {
+   "en": "Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-093856",
+  "up": "pool-energy",
+  "uses": [],
+  "about": "legacy-ba268beb11e6",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_battery.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-093856-uknownperson-c49f.md"
  }
 ]

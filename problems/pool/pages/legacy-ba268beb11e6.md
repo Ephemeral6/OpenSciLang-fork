@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Reproduced: Fig. 10 gives recalls of 75% to 98.33%, yet Table 2 prints 100.0%](20261228-094731-gavinnull-b494.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
+| [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold](20261229-093856-uknownperson-c49f.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
 
 ## Participate
 

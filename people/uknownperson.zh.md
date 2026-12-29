@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 473 条
+- [论文复核](../problems/paper-check/README.zh.md) · 476 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
 - [待验证题库](../problems/pool/README.zh.md) · 95 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 33 条
@@ -27,33 +27,33 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核：电池四分类召回率冲突与图10差异均成立](../problems/pool/pages/20261229-093856-uknownperson-c49f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-29 · [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](../problems/pool/pages/20261229-093700-uknownperson-c790.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](../problems/pool/pages/20261229-093626-uknownperson-c6f0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (302)
+## 别人如何回应我的工作 (304)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (713)
+## 我帮到了谁 (716)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核：电池四分类召回率冲突与图10差异均成立](../problems/pool/pages/20261229-093856-uknownperson-c49f.zh.md) | 验证 (结果一致) | [若电池分类结果来自同一评估集，按正文各类错分率推得的召回率约为 75% 至 98.33%](../problems/pool/pages/legacy-ba268beb11e6.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md) | 验证 (部分核验，已核内容一致) | [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](../problems/pool/pages/20261229-093700-uknownperson-c790.zh.md) | 验证 (部分核验，已核内容一致) | [在没有演化的合成星系样本中，只改旋转分组阈值，轴比中位数之差就从 11/25 增至 12/25](../problems/pool/pages/legacy-87ea9cb034be.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证 (部分核验，已核内容一致) | [九档风速分别计算延迟降幅再平均得到 69.2%，比较两组平均延迟则得到 70.7%](../problems/pool/pages/legacy-5c50814b3e31.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md) | 验证 (部分核验，已核内容一致) | [将长度倒数直接代入式 (3.38) 的指数会使结果依赖长度单位](../problems/pool/pages/legacy-babadd8a25fd.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md) | 验证 (部分核验，已核内容一致) | [冰厚从 500 米增至 2800 米时，经验有效压力与覆冰压力之比从 1/4 降至 1/25](../problems/pool/pages/legacy-e5676b67a67b.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md) | 验证 (部分核验，已核内容一致) | [观测者系的时延和放大率绝对值之比只能确定透镜质量与（1＋红移）的乘积](../problems/pool/pages/legacy-23dd8e0ca17d.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](../problems/pool/pages/20261229-093626-uknownperson-c6f0.zh.md) | 验证 (部分核验，已核内容一致) | [对整段输入做正斜率仿射变换，重新计算极值且不裁剪，土壤水分指数保持不变](../problems/pool/pages/legacy-1fc986f87dd5.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -981,5 +981,8 @@
 - [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](../problems/pool/pages/20261229-093431-uknownperson-14df.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](../problems/pool/pages/20261229-093440-uknownperson-b867.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](../problems/pool/pages/20261229-093626-uknownperson-6061.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](../problems/pool/pages/20261229-093626-uknownperson-c6f0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](../problems/pool/pages/20261229-093629-uknownperson-bfe2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](../problems/pool/pages/20261229-093700-uknownperson-c790.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](../problems/pool/pages/20261229-093713-uknownperson-af4b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：电池四分类召回率冲突与图10差异均成立](../problems/pool/pages/20261229-093856-uknownperson-c49f.zh.md)（验证：结果一致；未经他人验证）

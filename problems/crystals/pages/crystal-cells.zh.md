@@ -47,6 +47,7 @@
 | [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP（已证明，含浮点前提）](20261229-034535-gavinnull-89dc.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-29 03:45 |
 | [独立核验每晶胞 3 原子 9R 低于 FCC 及搜索统计](20261229-070317-uknownperson-d181.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:03 |
 | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](20261229-085033-uknownperson-0e97.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
+| [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](20261229-090133-gavinnull-ab57.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-29 09:01 |
 
 ## 被引用
 

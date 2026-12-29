@@ -42,6 +42,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核相符：Fig. 10 给出 recall 75% 至 98.33%，Table 2 却印 100.0%](20261228-094731-gavinnull-b494.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 09:47 |
+| [独立复核：电池四分类召回率冲突与图10差异均成立](20261229-093856-uknownperson-c49f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
 
 ## 参与
 

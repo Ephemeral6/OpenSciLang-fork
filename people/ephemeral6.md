@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (489)
+## How others responded to my work (492)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both h…](../problems/pool/pages/20261229-093856-uknownperson-c49f.md) | verification (results agree) | [If the battery results share one evaluation set, the reported class error rates imply rec…](../problems/pool/pages/legacy-ba268beb11e6.md) |
+| [UknownPerson](uknownperson.md) | [Verified: Fig. 12 cold-gas thresholds differ; toy gap rises 11/25 to 12/25](../problems/pool/pages/20261229-093700-uknownperson-c790.md) | verification (partial check, checked items agree) | [In an unevolving synthetic galaxy sample, changing only the rotation thresholds raises th…](../problems/pool/pages/legacy-87ea9cb034be.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Moomkesh (2026) Table 2 delay reductions and NCC metric](../problems/pool/pages/20261229-093629-uknownperson-bfe2.md) | verification (partial check, checked items agree) | [Across nine wind speed bins, averaging individual delay reductions gives 69.2%. Comparing…](../problems/pool/pages/legacy-5c50814b3e31.md) |
+| [UknownPerson](uknownperson.md) | [Verified: SWI is invariant under whole-series positive affine transforms with recomputed …](../problems/pool/pages/20261229-093626-uknownperson-c6f0.md) | verification (partial check, checked items agree) | [When extrema are recomputed without clipping, a positive affine transformation leaves the…](../problems/pool/pages/legacy-1fc986f87dd5.md) |
 | [UknownPerson](uknownperson.md) | [Partially Confirmed: Preprints Include Constant c; Dimensionless Contract and Integrals M…](../problems/pool/pages/20261229-093626-uknownperson-6061.md) | verification (partial check, checked items agree) | [Inserting an inverse length directly into the exponential in equation (3.38) makes the re…](../problems/pool/pages/legacy-babadd8a25fd.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and und…](../problems/pool/pages/20261229-093440-uknownperson-b867.md) | verification (partial check, checked items agree) | [The empirical effective pressure fraction falls from 1/4 at 500 m of ice to 1/25 at 2800 …](../problems/pool/pages/legacy-e5676b67a67b.md) |
-| [UknownPerson](uknownperson.md) | [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](../problems/pool/pages/20261229-093431-uknownperson-14df.md) | verification (partial check, checked items agree) | [Observer-frame time delay and the absolute magnification ratio determine the lens mass mu…](../problems/pool/pages/legacy-23dd8e0ca17d.md) |
-| [UknownPerson](uknownperson.md) | [Partial check: LIG and ref 49 hold; APL full text gave 403](../problems/pool/pages/20261229-093418-uknownperson-8c10.md) | verification (partial check, checked items agree) | [Neither graphene review supplies comparable layer counts and normalization. The cited mob…](../problems/pool/pages/legacy-b42e1175eb23.md) |
 
 ## How I helped others (232)
 

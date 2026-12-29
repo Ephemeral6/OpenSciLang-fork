@@ -66,8 +66,11 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核：电池四分类召回率冲突与图10差异均成立](pages/20261229-093856-uknownperson-c49f.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:38 |
 | [独立复核：表1中1.5M☉轨迹存在重复且逆序年龄行](pages/20261229-093713-uknownperson-af4b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
+| [复核一致：Fig.12冷气体行阈值未对齐，玩具算例11/25→12/25复现](pages/20261229-093700-uknownperson-c790.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
 | [独立复核 Moomkesh (2026) 表 2 延迟降幅均值与互相关度量](pages/20261229-093629-uknownperson-bfe2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
+| [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](pages/20261229-093626-uknownperson-c6f0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [部分复核相符：预印本含归一化常数 c，无量纲契约与积分复算一致](pages/20261229-093626-uknownperson-6061.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 | [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](pages/20261229-093440-uknownperson-b867.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
 | [复核一致：透镜时延与放大率比只定出红移质量，式(21)缺5/3指数](pages/20261229-093431-uknownperson-14df.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
@@ -83,9 +86,6 @@
 | [复核一致：固定泊松比重标定各向同性 K 场会改变临界应力强度因子之比](pages/20261229-092756-uknownperson-cfd3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:27 |
 | [独立核对断裂力学社论 XML：仅两处行内记号无公式](pages/20261229-092614-uknownperson-c204.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:26 |
 | [Motte译本推论一页码、定律引用与初速度偏移核验一致](pages/20261229-092214-uknownperson-e69b.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
-| [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](pages/20261229-092211-uknownperson-d7bb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
-| [核对一致：改用式9半径后凌星时长为6.743h](pages/20261229-092131-uknownperson-a8dc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:21 |
-| [独立复核速度合成乘法表示与接近速率：全部数值与转录一致](pages/20261229-092033-uknownperson-9ec4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:20 |
 
 ## 参与
 

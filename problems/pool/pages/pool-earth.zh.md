@@ -381,6 +381,7 @@
 | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](20261229-091304-uknownperson-b807.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 | [独立复核佛罗里达淹没情景 12.7 mm/yr 与基准缺失](20261229-092211-uknownperson-d7bb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 | [独立复核 McArthur (2023) 经验有效压力比值、锚点与下溢反例](20261229-093440-uknownperson-b867.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:34 |
+| [复核一致：整段正仿射变换且重算极值不裁剪时 SWI 保持不变](20261229-093626-uknownperson-c6f0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:36 |
 
 ## 参与
 

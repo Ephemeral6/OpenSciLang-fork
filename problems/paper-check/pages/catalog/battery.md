@@ -16,7 +16,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
 | 2025 | [Global Supply of Secondary Lithium from Lithium-Ion Battery Recycling](https://doi.org/10.3390/recycling10040122)  | `battery-30fef4a4b5e1` | [1](../../../pool/pages/20261229-064917-uknownperson-892b.md) [2](../../../pool/pages/legacy-a29dadb46b71.md) |
-| 2024 | [Lithium-Ion Battery Life Prediction Using Deep Transfer Learning](https://doi.org/10.3390/batteries10120434)  | `battery-169e4009e545` | [1](../../../pool/pages/20261228-094731-gavinnull-b494.md) [2](../../../pool/pages/legacy-ba268beb11e6.md) |
+| 2024 | [Lithium-Ion Battery Life Prediction Using Deep Transfer Learning](https://doi.org/10.3390/batteries10120434)  | `battery-169e4009e545` | [1](../../../pool/pages/20261228-094731-gavinnull-b494.md) [2](../../../pool/pages/20261229-093856-uknownperson-c49f.md) [3](../../../pool/pages/legacy-ba268beb11e6.md) |
 | 2023 | [Determination of Lithium-Ion Battery Capacity for Practical Applications](https://doi.org/10.3390/batteries9090459)  | `battery-a30c518f6b84` | [1](../../../pool/pages/20261227-015530-ephemeral6-e6f1.md) [2](../../../pool/pages/legacy-ba6378bed973.md) [3](../../../pool/pages/verify-8-battery-soe.md) |
 | 2019 | [Comparative Life Cycle Assessment of Mobile Power Banks with Lithium-Ion Battery and Lithium-Ion Polymer Battery](https://doi.org/10.3390/su11195148)  | `battery-909bd9449fc6` | [1](../../../pool/pages/20261228-064808-gavinnull-8c93.md) [2](../../../pool/pages/legacy-f2bfca58fc4e.md) |
 

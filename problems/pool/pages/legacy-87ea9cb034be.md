@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Check: the Fig. 12 cold-gas thresholds do differ between z=1 and z=0, and the 11/25 → 12/25 toy example reproduces exactly](20261228-090430-gavinnull-28c0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 09:04 |
+| [Verified: Fig. 12 cold-gas thresholds differ; toy gap rises 11/25 to 12/25](20261229-093700-uknownperson-c790.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:37 |
 
 ## Participate
 

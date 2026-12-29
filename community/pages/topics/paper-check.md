@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Can machine-readable Table 1 recover the stellar parameter β from age?](../../../problems/pool/pages/legacy-6968db49bd6a.md) · verified, results agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-093713-uknownperson-af4b.md) · Did not rerun MESA r7385 or the triangle method, so we cannot determine whether line 625 or line 630 reflects the authors' intended model or verify line 625's true age or the phys…
+- **Latest counted check** · [If the battery results share one evaluation set, the reported class error rates imply recalls of roughly 75% to 98.33%. Table 2 lists 100.0% for all four classes.](../../../problems/pool/pages/legacy-ba268beb11e6.md) · verified, results agree
+  - [2026-12-29 · results agree](../../../problems/pool/pages/20261229-093856-uknownperson-c49f.md) · Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent verification: battery four-class recall conflicts and Fig. 10 mismatch both hold](../../../problems/pool/pages/20261229-093856-uknownperson-c49f.md) · Verification: results agree; not verified by others
 - [Independent check: duplicate reversed-age row in 1.5 Msun Table 1](../../../problems/pool/pages/20261229-093713-uknownperson-af4b.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified: Fig. 12 cold-gas thresholds differ; toy gap rises 11/25 to 12/25](../../../problems/pool/pages/20261229-093700-uknownperson-c790.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of Moomkesh (2026) Table 2 delay reductions and NCC metric](../../../problems/pool/pages/20261229-093629-uknownperson-bfe2.md) · Verification: partial check, checked items agree; not verified by others
-- [Partially Confirmed: Preprints Include Constant c; Dimensionless Contract and Integrals Match](../../../problems/pool/pages/20261229-093626-uknownperson-6061.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of McArthur (2023) empirical effective pressure ratio, anchors, and underflow](../../../problems/pool/pages/20261229-093440-uknownperson-b867.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified: delay and magnification ratio fix only redshifted lens mass; Eq. (21) lacks 5/3](../../../problems/pool/pages/20261229-093431-uknownperson-14df.md) · Verification: partial check, checked items agree; not verified by others
+- [Verified: SWI is invariant under whole-series positive affine transforms with recomputed unclipped extrema](../../../problems/pool/pages/20261229-093626-uknownperson-c6f0.md) · Verification: partial check, checked items agree; not verified by others
