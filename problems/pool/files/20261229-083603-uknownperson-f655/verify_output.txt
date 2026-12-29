@@ -1,0 +1,29 @@
+== 1. Symbolic Proofs (SymPy): Item XII & Gauss Ring Coefficients ==
+  Item XII true (G-n)/G = e**4/8 + e**2/2, Kepler (A-G)/(2G) = e**4 + e**2, limit ratio = 2
+  Inner coeffs = [1, 3/4, 45/64, 175/256]; Outer coeffs = [0, 1/2, 9/16, 75/128]
+== 2. Kepler 1619 Items VIII, XI, XII Numerical Checks ==
+  Item VIII: 30^(1/3)=3.107233, 30^(2/3)=9.654894
+  Item XI: 27^2*4^3=46656, 8^2*9^3=46656
+  Item XI exact: e1=0.695415 -> r_aph1=15.2587; e2=0.102367 -> r_per2=3.5905 (vs 3.6, diff=0.26%)
+  Item XII (8,10): e=0.055728, G=8.944272, n_true=8.930372, n_Kep=8.916408, ratio=2.004672
+  Item XII (20,24): e=0.045549, G=21.908902, n_true=21.886163, n_Kep=21.863353, ratio=2.003118
+== 3. DE440 K0 & Exact Gauss Ring via scipy.integrate.quad ==
+  K0 = 1.0000377735 (+37.77 ppm)
+  Planet   |  T1(ppm) | T2a(ppm) | 2-body  | Ring(k<=3) | RingQuad  | T2a-Ring
+  Mercury  |    +33.0 |    +39.5 |   +37.6 |      +38.2 |     +38.2 |     +1.3
+  Venus    |    +21.1 |    +81.8 |   +35.3 |      +37.6 |     +37.8 |    +44.0
+  EMB      |    +27.0 |    +34.3 |   +34.7 |      +34.2 |     +34.0 |     +0.3
+  Mars     |     +0.4 |     -3.4 |   +37.5 |      +43.6 |     +43.5 |    -46.9
+  Jupiter  |   -858.3 |   -727.7 |  -916.1 |     -888.4 |    -887.3 |   +159.7
+  Saturn   |   -182.5 |  -1079.1 |  -248.0 |    -1491.5 |   -1498.5 |   +419.4
+  Uranus   |   -986.0 |   -862.0 |    -5.9 |    -1364.4 |   -1364.4 |   +502.5
+  Neptune  |  -1228.0 |  -1240.7 |   -13.7 |    -1368.5 |   -1369.8 |   +129.1
+== 4. Coplanar 5-body Yoshida-4 Symplectic Test (1800 yr, dt=0.05 yr) ==
+  |dE/E0|=2.54e-10, 200yr dt=0.05 vs 0.025 max diff=0.2468 ppm
+  Jupiter: 1800yr=  -881.1 ppm | 5b-RingQuad=  -881.2 ppm (diff=  +0.1) | 2-body= -916.1 ppm
+  Saturn : 1800yr= -1499.9 ppm | 5b-RingQuad= -1492.5 ppm (diff=  -7.4) | 2-body= -248.0 ppm
+  Uranus : 1800yr= -1378.7 ppm | 5b-RingQuad= -1358.5 ppm (diff= -20.3) | 2-body=   -5.9 ppm
+  Neptune: 1800yr= -1376.2 ppm | 5b-RingQuad= -1363.9 ppm (diff= -12.3) | 2-body=  -13.7 ppm
+== 5. Rattle Contract Bit-Width & Zero-Input Audit ==
+  worst=4835408137590130159845375 (82 bits < 128), zero_eq=(0, 0)
+  Uranus/Neptune: true_rel=-2.381412e-04, u64_wrap_rel=-0.330580
