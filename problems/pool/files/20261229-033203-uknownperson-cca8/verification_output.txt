@@ -1,0 +1,30 @@
+Independent verification summary for legacy-f757617442c7 (Lecci et al. 2026, NHESS 26, 1767-1783)
+Source checks: Crossref API (published 2026-04-16, zero update-to/updated-by), Copernicus JATS XML/PDF/PNGs, PSMSL rlr.annual/monthly.data (11 stations) and station HTML pages, NOAA STAR slr_sla_gbl_free_all_66.csv.
+
+Key outputs:
+- Table 2 annual unadjusted OLS: 20/20 non-NA exact matches (slope, SE to 0.1 mm/yr, bold p<0.05).
+- Boundary df=n_yr-2 proof: Lusi 2003-2012 n=7 (9.21±3.73, p=0.0565, not bold); Paradip 2003-2012 n=8 (9.85±3.90, p=0.0450, bold); Dalian 2013-2022 n=9 (4.82±1.94, p=0.0418, bold).
+- Mormugao 1993-2022 annual lag-1 autocorr: r1_idx=+0.404 (SE_eff=1.609, +65%), r1_idP=+0.414 (SE_eff=1.636), r1_con=+0.506 (SE_eff=1.910, +96%).
+- Xisha 2013-2022 annual lag-1 autocorr: r1_idx=+0.157 (SE_eff=5.868, +24%), r1_con=+0.198 (SE_eff=6.236, +32%).
+- Monthly deseasonalized + Santer (2000): Mormugao 1993-2022 = 7.72±0.69 (shift -0.84); Mormugao 2013-2022 = 16.34±3.16; 5 NA cells >=70% monthly completeness (Paradip 1993-2022 80.3%, Masira 2003-2012 74.2%, Nansha 2013-2022 74.2%, Lusi 1993-2022 80.8%, Lusi 1993-2002 72.5%); 3 robust non-bold->sig flips (Xisha 2003-2012 p=0.0369/0.0380, Lusi 2003-2012 p<1e-5, Dalian 2003-2012 p=0.0435/0.0403); Kanmen 1993-2002 borderline (p=0.0485/0.0513).
+- Table 1 Yellow Sea 2003-2013 (3.2±1.5, not bold): half-ULP |t| in [2.032, 2.241], df=9 t_crit=2.2622 (p>=0.0517) vs monthly df=130 t_crit=1.9784 (p<=0.0442).
+- NOAA STAR GMSL annual means:
+  1993-2023 (n=31): noGIA=3.128±0.075, +0.3GIA=3.428 (Table 1: 2.9±0.1, gap=-0.53)
+  1993-2003 (n=11): noGIA=2.715±0.223, +0.3GIA=3.015 (Table 1: 2.8±0.3)
+  2003-2013 (n=11): noGIA=2.646±0.214, +0.3GIA=2.946 (Table 1: 2.0±0.2, gap=-0.95)
+  2013-2023 (n=11): noGIA=3.909±0.161, +0.3GIA=4.209 (Table 1: 3.9±0.2)
+- Table 1 exceedance: PG 4.3 vs 2.9 = +48.28% (half-ULP [44.07%, 52.63%]); CESR 3.5..4.3 vs 3.4 = +2.94% to +26.47%.
+- Table 1 1993-2023 west-to-east Pearson r = -0.1266 (p=0.7652).
+- PSMSL 2023 availability (6/11): Mormugao, Paradip, Xisha, Nansha, Kanmen, Dalian.
+- PSMSL update gap to 2026-04-09:
+  Mormugao (1249): 2025-03-03 -> +402 days (~+13.2 months)
+  Xisha (1745):    2025-03-27 -> +378 days (~+12.4 months)
+  Nansha (1730):   2025-03-27 -> +378 days (~+12.4 months)
+  Kanmen (934):    2025-03-27 -> +378 days (~+12.4 months)
+  Dalian (723):    2025-03-27 -> +378 days (~+12.4 months)
+  Paradip (1161):  2026-02-02 -> +66 days (~+2.2 months)   <-- DISCREPANCY vs ">12 months" in draft.artifact
+  Sabang (2195):   2026-07-21 -> -103 days (~-3.4 months, post-publication)
+- Sabang 2013-2022 current PSMSL: 10/10, slope=-9.05±4.70, p=0.0902.
+- QCFLAG warnings confirmed on PSMSL web pages: Nansha (1730, note 2008-01-29 + later note 2009-02-11), Lusi (979, note 2012-06-27).
+- VLM separation (1993-2022, ASL-RSL): Mormugao -4.1±1.08 (|z|=3.81, p=0.00014); Kanmen -1.7±0.78 (|z|=2.18, p=0.02951); Xisha -0.3±1.28 (|z|=0.23); Dalian +0.3±0.50 (|z|=0.60).
+- Visual PNG checks: Fig. 2a starts ~0 mm at 1993; Fig. 6 shows 2023 blue dot only at Paradip and Sabang ending 2018; Fig. 8a Xiamen GTSMip Bias=0.604 (2.01x 0.3 m), all 4 GTSMip R=0.999; Fig. A4 colorbar 'water level (m)', title 'COAST-RP minus GTSMip'.
