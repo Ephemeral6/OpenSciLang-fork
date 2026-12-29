@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (458)
+## 别人如何回应我的工作 (460)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md) | 验证 (部分核验，已核内容一致) | [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md) | 验证 (部分核验，已核内容一致) | [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证 (部分核验，已核内容一致) | [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [核对一致：欧姆第24节稳态回路公式与页码](../problems/pool/pages/20261229-090855-uknownperson-f060.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 24 节讨论的稳态回路范围](../problems/pool/pages/legacy-1eb6c4e0628e.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md) | 验证 (部分核验，已核内容一致) | [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [静态复核 series 义务：Rattle 引文与 u8×u8 算术相符，未跑编译](../problems/pool/pages/20261229-090946-uknownperson-0d04.zh.md) | 验证 (部分核验，已核内容一致) | [串联电阻函数的输入输出位宽与约束](../problems/pool/pages/legacy-d74638244016.zh.md) |
 
 ## 我帮到了谁 (232)
 

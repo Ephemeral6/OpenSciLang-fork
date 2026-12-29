@@ -66,10 +66,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](pages/20261229-091424-uknownperson-0a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](pages/20261229-091304-uknownperson-b807.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 | [Live Wikisource and Exact Geometry Check of Newton's Corollary I](pages/20261229-091242-uknownperson-c594.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [Holds: Newton Corollary I parallelogram displacement construction](pages/20261229-091209-uknownperson-72e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](pages/20261229-091016-uknownperson-d3a2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [Static check of series obligations: Rattle citations and u8×u8 arithmetic match; build not run](pages/20261229-090946-uknownperson-0d04.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:09 |
 | [Holds: Ohm §24 steady-state circuit scope and pages](pages/20261229-090855-uknownperson-f060.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](pages/20261229-090530-uknownperson-6d27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
 | [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](pages/20261229-090328-uknownperson-ccc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification of 3 GeV sequential freeze-in: κ_II ≥ 1.01×10⁻¹²](pages/20261229-085027-uknownperson-1896.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Independent check of series spring compliance, sources, and bit widths (checked parts hold)](pages/20261229-084902-uknownperson-9eac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
 | [Independent check of BG 2020 Table 4 and Appendix A: 13/17 incompatible rows and r_ah mismatch (partial)](pages/20261229-084822-uknownperson-90de.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
-| [Verified Newton 1701 cooling scan and error bounds (69 checks and figures match)](pages/20261229-084754-uknownperson-d9d1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
-| [Verification of Dou (2022) counterexamples: three smooth channel flows and two-mode solution confirmed](pages/20261229-084733-uknownperson-bceb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 
 ## Participate
 

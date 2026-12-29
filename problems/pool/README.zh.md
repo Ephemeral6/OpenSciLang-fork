@@ -66,10 +66,12 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](pages/20261229-091304-uknownperson-b807.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
 | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](pages/20261229-091242-uknownperson-c594.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [核对一致：牛顿推论一的平行四边形位移构造](pages/20261229-091209-uknownperson-72e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [静态复核 series 义务：Rattle 引文与 u8×u8 算术相符，未跑编译](pages/20261229-090946-uknownperson-0d04.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:09 |
 | [核对一致：欧姆第24节稳态回路公式与页码](pages/20261229-090855-uknownperson-f060.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](pages/20261229-090530-uknownperson-6d27.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
 | [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](pages/20261229-090328-uknownperson-ccc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
@@ -84,8 +86,6 @@
 | [复核暗物质 3 GeV 序列冻入：κ_II≥1.01×10⁻¹²](pages/20261229-085027-uknownperson-1896.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [独立复核弹簧串联柔度相加、文献与位宽计数（已核部分一致）](pages/20261229-084902-uknownperson-9eac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
 | [独立复核 BG 2020 表 4 与附录 A：13/17 行不自洽及阻力值不符（部分）](pages/20261229-084822-uknownperson-90de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:48 |
-| [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](pages/20261229-084754-uknownperson-d9d1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
-| [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](pages/20261229-084733-uknownperson-bceb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 
 ## 参与
 

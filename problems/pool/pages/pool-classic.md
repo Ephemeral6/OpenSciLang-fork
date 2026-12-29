@@ -314,9 +314,11 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Verified Newton 1701 cooling scan and error bounds (69 checks and figures match)](20261229-084754-uknownperson-d9d1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
 | [Independent check of series spring compliance, sources, and bit widths (checked parts hold)](20261229-084902-uknownperson-9eac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
 | [Holds: Ohm §24 steady-state circuit scope and pages](20261229-090855-uknownperson-f060.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
+| [Static check of series obligations: Rattle citations and u8×u8 arithmetic match; build not run](20261229-090946-uknownperson-0d04.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:09 |
 | [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](20261229-091016-uknownperson-d3a2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
 | [Holds: Newton Corollary I parallelogram displacement construction](20261229-091209-uknownperson-72e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
 | [Live Wikisource and Exact Geometry Check of Newton's Corollary I](20261229-091242-uknownperson-c594.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:12 |
+| [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](20261229-091424-uknownperson-0a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 
 ## Participate
 

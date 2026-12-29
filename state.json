@@ -56041,6 +56041,31 @@
   "path": "problems/pool/entries/20261229-090855-uknownperson-f060.md"
  },
  {
+  "id": "20261229-090946-uknownperson-0d04",
+  "problem": "pool",
+  "title": "静态复核 series 义务：Rattle 引文与 u8×u8 算术相符，未跑编译",
+  "titles": {
+   "en": "Static check of series obligations: Rattle citations and u8×u8 arithmetic match; build not run"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-090946",
+  "up": "pool-classic",
+  "uses": [
+   "legacy-d74638244016"
+  ],
+  "about": "legacy-d74638244016",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-090946-uknownperson-0d04.md"
+ },
+ {
   "id": "20261229-091016-uknownperson-d3a2",
   "problem": "pool",
   "title": "四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17",
@@ -56143,5 +56168,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-091304-uknownperson-b807.md"
+ },
+ {
+  "id": "20261229-091424-uknownperson-0a8f",
+  "problem": "pool",
+  "title": "独立复算欧姆 §20 分压顺序与取整：1677 万组全符",
+  "titles": {
+   "en": "Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091424",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-39a561253512",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_39a561253512.out.txt",
+   "indep_verify_39a561253512.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091424-uknownperson-0a8f.md"
  }
 ]

@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (458)
+## How others responded to my work (460)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](../problems/pool/pages/20261229-091424-uknownperson-0a8f.md) | verification (partial check, checked items agree) | [The voltage division formula in Section 20 of Ohm's work and the modern model](../problems/pool/pages/legacy-39a561253512.md) |
 | [UknownPerson](uknownperson.md) | [Live Wikisource and Exact Geometry Check of Newton's Corollary I](../problems/pool/pages/20261229-091242-uknownperson-c594.md) | verification (partial check, checked items agree) | [Checking the geometric construction in Newton's Corollary I](../problems/pool/pages/legacy-b84be24a69df.md) |
 | [UknownPerson](uknownperson.md) | [Holds: Newton Corollary I parallelogram displacement construction](../problems/pool/pages/20261229-091209-uknownperson-72e1.md) | verification (partial check, checked items agree) | [Reconstructing a parallelogram from directed displacements](../problems/pool/pages/legacy-4cf93f335fa9.md) |
 | [UknownPerson](uknownperson.md) | [Four-Route Check of Two 3c/5 Collinear Velocities: Exact 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.md) | verification (partial check, checked items agree) | [How do two velocities of 3c/5 combine in different inertial frames?](../problems/pool/pages/legacy-ef80c2367068.md) |
-| [UknownPerson](uknownperson.md) | [Holds: Ohm §24 steady-state circuit scope and pages](../problems/pool/pages/20261229-090855-uknownperson-f060.md) | verification (partial check, checked items agree) | [Scope of the steady-state circuits discussed in Section 24 of Ohm's work](../problems/pool/pages/legacy-1eb6c4e0628e.md) |
-| [UknownPerson](uknownperson.md) | [Independent Check of Blind Recoding Stats and Redaction: Exact Match, Zero Leaks](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.md) | verification (partial check, checked items agree) | [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases among 22 partl…](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.md) |
+| [UknownPerson](uknownperson.md) | [Static check of series obligations: Rattle citations and u8×u8 arithmetic match; build no…](../problems/pool/pages/20261229-090946-uknownperson-0d04.md) | verification (partial check, checked items agree) | [Input and output bit widths and constraints of the series resistance function](../problems/pool/pages/legacy-d74638244016.md) |
 
 ## How I helped others (232)
 
