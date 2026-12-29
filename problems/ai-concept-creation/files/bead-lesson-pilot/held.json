@@ -1,0 +1,282 @@
+{
+  "H1": [
+    {
+      "n": 8,
+      "moves": [
+        [
+          "BAAB",
+          "CBCC"
+        ],
+        [
+          "AAAA",
+          "BACC"
+        ],
+        [
+          "ABAA",
+          "BAAC"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "BBAC",
+          "CAAC"
+        ],
+        [
+          "BACB",
+          "CBBB"
+        ],
+        [
+          "BBBA",
+          "ACAA"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "BCCC",
+          "BBAC"
+        ],
+        [
+          "CBAC",
+          "BBBB"
+        ],
+        [
+          "AACC",
+          "CCBB"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "AAAB",
+          "CABB"
+        ],
+        [
+          "AABC",
+          "AABB"
+        ],
+        [
+          "ACCA",
+          "CACB"
+        ]
+      ]
+    }
+  ],
+  "H2": [
+    {
+      "n": 8,
+      "moves": [
+        [
+          "CABA",
+          "BBBC"
+        ],
+        [
+          "BBCA",
+          "BABA"
+        ],
+        [
+          "CBBC",
+          "AABC"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "CBBC",
+          "ABAB"
+        ],
+        [
+          "CAAC",
+          "BABC"
+        ],
+        [
+          "BBCC",
+          "AAAA"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "CABC",
+          "CBCB"
+        ],
+        [
+          "ABBA",
+          "CCCB"
+        ],
+        [
+          "CBCA",
+          "BBBC"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "AACC",
+          "ABCC"
+        ],
+        [
+          "BCCB",
+          "ACAC"
+        ],
+        [
+          "BCAC",
+          "ABBA"
+        ]
+      ]
+    }
+  ],
+  "H3": [
+    {
+      "n": 8,
+      "moves": [
+        [
+          "ABBB",
+          "CCBB"
+        ],
+        [
+          "CCBC",
+          "BBBA"
+        ],
+        [
+          "BABC",
+          "BCAC"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "BBAB",
+          "AAAA"
+        ],
+        [
+          "BACA",
+          "CBCA"
+        ],
+        [
+          "AACA",
+          "CABB"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "ABCA",
+          "CABC"
+        ],
+        [
+          "BABB",
+          "CACB"
+        ],
+        [
+          "CCBB",
+          "CBAB"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "AACB",
+          "BCBB"
+        ],
+        [
+          "AABB",
+          "BAAC"
+        ],
+        [
+          "CCCA",
+          "BCBC"
+        ]
+      ]
+    }
+  ],
+  "H4": [
+    {
+      "n": 8,
+      "moves": [
+        [
+          "BBBA",
+          "CCBB"
+        ],
+        [
+          "AABA",
+          "BCBA"
+        ],
+        [
+          "BABC",
+          "AACC"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "AABC",
+          "ABAC"
+        ],
+        [
+          "BACC",
+          "BAAC"
+        ],
+        [
+          "ACBA",
+          "ABBB"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "BACA",
+          "ACBB"
+        ],
+        [
+          "CBAA",
+          "BABB"
+        ],
+        [
+          "CABC",
+          "BCAB"
+        ]
+      ]
+    },
+    {
+      "n": 8,
+      "moves": [
+        [
+          "ABCB",
+          "AAAA"
+        ],
+        [
+          "CACC",
+          "BBAA"
+        ],
+        [
+          "CCAC",
+          "CCCB"
+        ]
+      ]
+    }
+  ]
+}
