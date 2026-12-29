@@ -1,0 +1,23 @@
+run_utc=2026-12-29T09:56:04Z
+query=https://api.crossref.org/works?filter=from-pub-date:2028-01-01&select=DOI,member,publisher,created,deposited,published,resource,type
+reported_total=2288
+pages=4
+unique_dois=2288
+top_offsets=[(10, 612), (2, 585), (3, 266), (90, 95), (100, 71), (4, 61), (26, 58), (89, 43), (5, 37), (7, 32), (24, 28), (99, 27)]
+
+--- Offset group summary & controls ---
+offset=10: n=612, same_md=589, full_pub_ymd=608, janeway_url=594, dep_eq_cre=565
+offset=2: n=585, same_md=1, full_pub_ymd=216, janeway_url=0, dep_eq_cre=454
+offset=3: n=266, same_md=10, full_pub_ymd=45, janeway_url=0, dep_eq_cre=238
+offset=9: n=16, same_md=0, full_pub_ymd=14, janeway_url=0, dep_eq_cre=5
+offset=11: n=7, same_md=0, full_pub_ymd=3, janeway_url=0, dep_eq_cre=6
+offset=90: n=95, same_md=24, full_pub_ymd=59, janeway_url=0, dep_eq_cre=62
+offset=100: n=71, same_md=34, full_pub_ymd=66, janeway_url=0, dep_eq_cre=64
+
+--- Offset == 10 breakdown ---
+created_year_counts={2018: 2, 2019: 9, 2020: 1, 2021: 2, 2022: 30, 2023: 88, 2024: 106, 2025: 150, 2026: 224}
+created_2026_months={1: 4, 2: 4, 3: 11, 4: 4, 5: 9, 6: 7, 7: 15, 8: 25, 9: 27, 10: 29, 11: 42, 12: 47}
+after_2022_07=598, after_2022_07_janeway=594
+distinct_members_all=37, distinct_members_janeway=28
+types={'journal-article': 606, 'monograph': 2, 'journal-issue': 1, 'proceedings-article': 1, 'book-chapter': 2}
+top_janeway_publishers=[('University of Michigan Library', 178), ('Iowa State University', 100), ('Open Library of the Humanities', 98), ('The Ohio State University Libraries', 54), ('University of Wales Press/Gwasg Prifysgol Cymru', 25), ('University of Huddersfield Press', 22), ('UCL Press', 19), ('Ghent University', 17), ('The University of Iowa', 12), ('University of Wollongong Library', 11)]
