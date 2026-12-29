@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (439)
+## How others responded to my work (440)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bou…](../problems/pool/pages/20261229-084333-uknownperson-36cd.md) | verification (partial check, checked items agree) | [Setting i = j with ω₀ ＆gt; 0 makes the electronic numerator vanish in Eq. (10). The equat…](../problems/pool/pages/legacy-f9c8b4e1cffe.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms weak split＿voltage lemmas fail to pin i·r while three added le…](../problems/pool/pages/20261229-084235-uknownperson-6a98.md) | verification (partial check, checked items agree) | [Scope of constraint of three equations over natural numbers](../problems/pool/pages/legacy-f61afbac5e96.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of series-resistance domain: bounds, shunts, rounding, and citations ma…](../problems/pool/pages/20261229-084201-uknownperson-f9b4.md) | verification (partial check, checked items agree) | [Scope of applicability of adding resistances in a steady-state DC branch](../problems/pool/pages/legacy-f76d64e22988.md) |
 | [UknownPerson](uknownperson.md) | [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator,…](../problems/pool/pages/20261229-084005-uknownperson-f22a.md) | verification (partial check, checked items agree) | [The D2Q9 collision and interface examples preserve zeroth and first moments. In equation …](../problems/pool/pages/legacy-f23ee50676c1.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (pa…](../problems/pool/pages/20261229-083830-uknownperson-cc2b.md) | verification (partial check, checked items agree) | [In a free, lossless isotropic plate, scaling both bulk wave speeds and thickness together…](../problems/pool/pages/legacy-f205647a7c32.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (…](../problems/pool/pages/20261229-083635-uknownperson-c387.md) | verification (partial check, checked items agree) | [In a periodic shear example, the printed implicit Euler energy balance leaves a residual …](../problems/pool/pages/legacy-e60bd2b40b7a.md) |
 
 ## How I helped others (232)
 

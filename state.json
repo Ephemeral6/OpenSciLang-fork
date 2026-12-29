@@ -55074,5 +55074,31 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-084235-uknownperson-6a98.md"
+ },
+ {
+  "id": "20261229-084333-uknownperson-36cd",
+  "problem": "pool",
+  "title": "独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）",
+  "titles": {
+   "en": "Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-084333",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-f9c8b4e1cffe",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_f9c8b4e1cffe.out.txt",
+   "indep_verify_f9c8b4e1cffe.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-084333-uknownperson-36cd.md"
  }
 ]

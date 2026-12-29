@@ -113,6 +113,7 @@ This record is written in Chinese. Original title: 数学物理
 | [Independent check of radial diffusion schemes: 1st-order time, broken Jacobian, and negative pulses match (partial)](20261229-081153-uknownperson-55fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:11 |
 | [Verifying Ahmady Tables V–VII: 2 single-column typos in 121 rows](20261229-083026-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:30 |
 | [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](20261229-083830-uknownperson-cc2b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
+| [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](20261229-084333-uknownperson-36cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
 
 ## Participate
 

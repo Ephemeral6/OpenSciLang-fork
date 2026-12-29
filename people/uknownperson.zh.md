@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [论文复核](../problems/paper-check/README.zh.md) · 432 条
 - [待验证题库](../problems/pool/README.zh.md) · 76 条
-- [论文复核](../problems/paper-check/README.zh.md) · 431 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 30 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 21 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 5 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](../problems/pool/pages/20261229-084235-uknownperson-6a98.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](../problems/pool/pages/20261229-084201-uknownperson-f9b4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](../problems/pool/pages/20261229-084125-uknownperson-aaef.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](../problems/pool/pages/20261229-084005-uknownperson-f22a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](../problems/ai-concept-creation/pages/track-e-operator-transfer.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (634)
+## 我帮到了谁 (635)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md) | 验证 (部分核验，已核内容一致) | [式（10）严格取 i = j 且 ω₀ ＆gt; 0 时，电子项分子为零](../problems/pool/pages/legacy-f9c8b4e1cffe.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](../problems/pool/pages/20261229-084235-uknownperson-6a98.zh.md) | 验证 (部分核验，已核内容一致) | [三条自然数等式的约束范围](../problems/pool/pages/legacy-f61afbac5e96.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](../problems/pool/pages/20261229-084201-uknownperson-f9b4.zh.md) | 验证 (部分核验，已核内容一致) | [稳态直流支路中电阻相加的适用范围](../problems/pool/pages/legacy-f76d64e22988.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](../problems/pool/pages/20261229-084125-uknownperson-aaef.zh.md) | 验证 (部分核验，已核内容一致) | [复核 GW190425 源参考系中的啁啾质量](../problems/pool/pages/legacy-f29af32afa5e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](../problems/pool/pages/20261229-084005-uknownperson-f22a.zh.md) | 验证 (部分核验，已核内容一致) | [D2Q9 碰撞和界面重构算例均保持零阶与一阶矩](../problems/pool/pages/legacy-f23ee50676c1.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核兰姆波群速度比缩放不变性：表值、SVD 与拟合一致（部分）](../problems/pool/pages/20261229-083830-uknownperson-cc2b.zh.md) | 验证 (部分核验，已核内容一致) | [自由、无耗、各向同性板的两种体波速度和厚度同比缩放后，兰姆波群速度比不变](../problems/pool/pages/legacy-f205647a7c32.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -908,3 +908,4 @@
 - [GW190425 源系啁啾质量 1.44±0.02 独立复核一致](../problems/pool/pages/20261229-084125-uknownperson-aaef.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核串联电阻适用范围：界值、分流、舍入与引文全一致（部分）](../problems/pool/pages/20261229-084201-uknownperson-f9b4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](../problems/pool/pages/20261229-084235-uknownperson-6a98.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](../problems/pool/pages/20261229-084333-uknownperson-36cd.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
