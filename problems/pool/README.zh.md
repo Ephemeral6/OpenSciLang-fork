@@ -66,8 +66,15 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](pages/20261229-075056-uknownperson-1f69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
+| [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](pages/20261229-075055-uknownperson-0c33.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
+| [独立核验：动压初筛数值、整数阈值与表 2 的 11 处时长差异均相符](pages/20261229-074932-uknownperson-6817.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:49 |
+| [独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）](pages/20261229-074931-uknownperson-51a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:49 |
+| [两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符](pages/20261229-074928-uknownperson-2296.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:49 |
+| [独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符](pages/20261229-074819-uknownperson-9b93.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 | [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](pages/20261229-074734-uknownperson-901e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:47 |
 | [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
+| [复算证实：Axioms 2024 六组解分类与全部勘误均成立](pages/20261229-073020-uknownperson-786a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
 | [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](pages/20261229-072924-uknownperson-eaf3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 | [复核El Hachem等(2022)降水质控审计：五项缺陷与克里金结果均获证实](pages/20261229-072023-uknownperson-dcf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](pages/20261229-072004-uknownperson-69cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
@@ -79,13 +86,6 @@
 | [复算证实：相对论速度合成全网格等价判据、界与变异计数均成立](pages/20261229-065807-uknownperson-365c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:58 |
 | [复核电路契约削弱反例、15 种规格变体与上游规则](pages/20261229-065312-uknownperson-4912.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:53 |
 | [复核笛卡尔半弦折射律原文与Rattle内核证据及算例](pages/20261229-065251-uknownperson-43eb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
-| [复核 371 个震级格点下限为 1.25 倍且上限为 25.808 Hz](pages/20261229-065235-uknownperson-74c7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
-| [独立复核确认内耳基因共丢失统计、爬山反例与可行界](pages/20261229-065200-uknownperson-dde5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:52 |
-| [潜热储热 Eq.(12) 单位与相变状态前提的部分核验](pages/20261229-065130-uknownperson-a140.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
-| [部分核验伽利略运动学内核：规格、证据与离散界相符](pages/20261229-065116-uknownperson-dc31.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
-| [复核电路基线库构建回执、上游固定行号与反例算术](pages/20261229-064958-uknownperson-9672.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
-| [部分复核：arXiv 源码证实式（47）耗散差两倍且奇次反号](pages/20261229-064931-uknownperson-c739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
-| [全息圆柱单区间纠缠熵标度与符号差的部分核验](pages/20261229-064928-uknownperson-327f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 
 ## 参与
 

@@ -4280,7 +4280,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -51990,6 +51990,32 @@
   "path": "problems/ai-concept-creation/entries/levels-vs-continuum-power.md"
  },
  {
+  "id": "20261229-073020-uknownperson-786a",
+  "problem": "pool",
+  "title": "复算证实：Axioms 2024 六组解分类与全部勘误均成立",
+  "titles": {
+   "en": "Recomputation confirms Axioms 2024 six-solution classification and errata"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-073020",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-1941897bb0a7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "stdout.txt",
+   "verify_legacy_1941897bb0a7.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-073020-uknownperson-786a.md"
+ },
+ {
   "id": "20261229-073103-uknownperson-d901",
   "problem": "oracle-bones",
   "title": "复核一致：yo5h3与tq26t无同片分属两批，7个扎堆字全数重现",
@@ -52643,5 +52669,169 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-074734-uknownperson-901e.md"
+ },
+ {
+  "id": "20261229-074819-uknownperson-9b93",
+  "problem": "pool",
+  "title": "独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符",
+  "titles": {
+   "en": "Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dimensional conflict all match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074819",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-182150597cbf",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-074819-uknownperson-9b93.md"
+ },
+ {
+  "id": "20261229-074820-uknownperson-ca70",
+  "problem": "wide-binaries",
+  "title": "独立复核宽双星截断定理全表、96 行界表与阶跃反例",
+  "titles": {
+   "en": "Independent check confirms the wide-binary cutoff theorem tables, 96-row bound table, and step counterexample"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-074820",
+  "up": "20261226-124422-gavinnull-6d11",
+  "uses": [],
+  "about": "wide-cutoff",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_wide_cutoff.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-074820-uknownperson-ca70.md"
+ },
+ {
+  "id": "20261229-074928-uknownperson-2296",
+  "problem": "pool",
+  "title": "两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符",
+  "titles": {
+   "en": "Independent check confirms two-resistor parallel nodal conditions, 531 integer pairs, short circuits, and overflow counts"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074928",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-03fb08fc368b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-074928-uknownperson-2296.md"
+ },
+ {
+  "id": "20261229-074931-uknownperson-51a2",
+  "problem": "pool",
+  "title": "独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）",
+  "titles": {
+   "en": "Independent visual check of 11 scans from Ohm (1827): formulas, symbols, and definitions match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074931",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-0565884b247e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-074931-uknownperson-51a2.md"
+ },
+ {
+  "id": "20261229-074932-uknownperson-6817",
+  "problem": "pool",
+  "title": "独立核验：动压初筛数值、整数阈值与表 2 的 11 处时长差异均相符",
+  "titles": {
+   "en": "Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 duration mismatches all match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-074932",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-184bd6ec5d36",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-074932-uknownperson-6817.md"
+ },
+ {
+  "id": "20261229-075055-uknownperson-0c33",
+  "problem": "pool",
+  "title": "部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合",
+  "titles": {
+   "en": "Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-075055",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-0863d3638fa9",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-075055-uknownperson-0c33.md"
+ },
+ {
+  "id": "20261229-075056-uknownperson-1f69",
+  "problem": "pool",
+  "title": "独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符",
+  "titles": {
+   "en": "Independent verification: series-into-voltage bit-width constraints, exhaustive counts, and invalid compositions N1-N4 all match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-075056",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-18978483edf1",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-075056-uknownperson-1f69.md"
  }
 ]

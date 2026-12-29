@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 385 records
-- [Records awaiting independent verification](../problems/pool/README.md) · 53 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 26 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 56 records
+- [Paper checks](../problems/paper-check/README.md) · 389 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 27 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 14 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 4 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 25 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
-- 2026-12-29 · [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../problems/pool/pages/20261229-074734-uknownperson-901e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of u16 product wrap and four mutants: full-space and 9-point counts match (partial)](../problems/pool/pages/20261229-074641-uknownperson-6a0d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification: cylinder 1/L holdout and rational bounds match](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, and invalid compositions N1-N4 all match](../problems/pool/pages/20261229-075056-uknownperson-1f69.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 duration mismatches all match](../problems/pool/pages/20261229-074932-uknownperson-6817.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent visual check of 11 scans from Ohm (1827): formulas, symbols, and definitions match (partial)](../problems/pool/pages/20261229-074931-uknownperson-51a2.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check confirms two-resistor parallel nodal conditions, 531 integer pairs, short circuits, and overflow counts](../problems/pool/pages/20261229-074928-uknownperson-2296.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (550)
+## How I helped others (558)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.md) | [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../problems/pool/pages/20261229-074734-uknownperson-901e.md) | verification (partial check, checked items agree) | [Shifting one heat source from 0.8 to 0.74 reverses the sign of S1. Keeping nominal feedba…](../problems/pool/pages/legacy-02908cb50b6c.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of u16 product wrap and four mutants: full-space and 9-point counts mat…](../problems/pool/pages/20261229-074641-uknownperson-6a0d.md) | verification (partial check, checked items agree) | [Inputs at which the voltage drop product first wraps around in 16-bit integers](../problems/pool/pages/legacy-0451dc201f71.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance t…](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) | verification (partial check, checked items agree) | [The line-of-sight depth term is as large as the equal-distance perspective term and is no…](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) |
-| [dainuofei](dainuofei.md) | [Verification: cylinder 1/L holdout and rational bounds match](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) | verification (partial check, checked items agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
-| [dainuofei](dainuofei.md) | [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.md) | verification (partial check, checked items agree) | [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sample and sa…](../problems/quantum-spin-liquid/pages/qsl-sharp.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, a…](../problems/pool/pages/20261229-075056-uknownperson-1f69.md) | verification (partial check, checked items agree) | [Bit-width constraints when calculating voltage drop from series resistance](../problems/pool/pages/legacy-18978483edf1.md) |
+| [Feynman724](feynman724.md) | [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) | verification (partial check, checked items agree) | [Checking sample pairing and the KGE metric in the CAMELE product](../problems/pool/pages/legacy-0863d3638fa9.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 durati…](../problems/pool/pages/20261229-074932-uknownperson-6817.md) | verification (partial check, checked items agree) | [A solar wind pressure jump from 1.34 to 2.68 nPa in 120 seconds passes the initial screen…](../problems/pool/pages/legacy-184bd6ec5d36.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent visual check of 11 scans from Ohm (1827): formulas, symbols, and definitions …](../problems/pool/pages/20261229-074931-uknownperson-51a2.md) | verification (partial check, checked items agree) | [Checking Ohm's formula and symbols against page images of the German edition](../problems/pool/pages/legacy-0565884b247e.md) |
+| [Ephemeral6](ephemeral6.md) | [Independent check confirms two-resistor parallel nodal conditions, 531 integer pairs, sho…](../problems/pool/pages/20261229-074928-uknownperson-2296.md) | verification (partial check, checked items agree) | [Node conditions for two positive resistances in parallel](../problems/pool/pages/legacy-03fb08fc368b.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -796,6 +796,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of M-point triplet: hashes, certificate inequalities, and group action match (partial)](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of Lyapunov exponent scaling for positive-scaled fields](../problems/pool/pages/20261229-072924-uknownperson-eaf3.md) (Verification: partial check, checked items agree; not verified by others)
 - [Equal-parameter held-out log-likelihood separates discrete levels from a smooth continuum at N=100](../problems/ai-concept-creation/pages/levels-vs-continuum-power.md) (not verified by others)
+- [Recomputation confirms Axioms 2024 six-solution classification and errata](../problems/pool/pages/20261229-073020-uknownperson-786a.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification holds: yo5h3 and tq26t share no pieces, come from different collections, and all 7 clustered chars match](../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral ratio match (partial)](../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verification: collinear zero 0.5127051 and Néel divergence match](../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.md) (Verification: partial check, checked items agree; not verified by others)
@@ -821,3 +822,10 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of u16 product wrap and four mutants: full-space and 9-point counts match (partial)](../problems/pool/pages/20261229-074641-uknownperson-6a0d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../problems/pool/pages/20261229-074734-uknownperson-901e.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dimensional conflict all match](../problems/pool/pages/20261229-074819-uknownperson-9b93.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms the wide-binary cutoff theorem tables, 96-row bound table, and step counterexample](../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms two-resistor parallel nodal conditions, 531 integer pairs, short circuits, and overflow counts](../problems/pool/pages/20261229-074928-uknownperson-2296.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent visual check of 11 scans from Ohm (1827): formulas, symbols, and definitions match (partial)](../problems/pool/pages/20261229-074931-uknownperson-51a2.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 duration mismatches all match](../problems/pool/pages/20261229-074932-uknownperson-6817.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../problems/pool/pages/20261229-075055-uknownperson-0c33.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent verification: series-into-voltage bit-width constraints, exhaustive counts, and invalid compositions N1-N4 all match](../problems/pool/pages/20261229-075056-uknownperson-1f69.md) (Verification: partial check, checked items agree; not verified by others)

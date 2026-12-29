@@ -125,6 +125,7 @@
 | [复核确认两恒星模型光度偏差为 −0.01% 与 +0.53%](20261229-063708-uknownperson-800a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:37 |
 | [独立复核旋转 qc-BTZ 式 (3.3) 混合指标互换反例](20261229-063947-uknownperson-211a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:39 |
 | [复核确认 DSEE 初始氦式不含质量项及全部有理边界](20261229-064034-uknownperson-6765.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:40 |
+| [独立核验：动压初筛数值、整数阈值与表 2 的 11 处时长差异均相符](20261229-074932-uknownperson-6817.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:49 |
 
 ## 参与
 

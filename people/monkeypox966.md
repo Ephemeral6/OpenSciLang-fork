@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (55)
+## How others responded to my work (56)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Recomputation confirms Axioms 2024 six-solution classification and errata](../problems/pool/pages/20261229-073020-uknownperson-786a.md) | verification (partial check, checked items agree) | [Under the lemma’s positive derivative convention, two of six plotted solutions coincide u…](../problems/pool/pages/legacy-1941897bb0a7.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, …](../problems/pool/pages/20261229-072004-uknownperson-69cc.md) | verification (partial check, checked items agree) | [Checking additive classification and conclusions on defluorination](../problems/pool/pages/legacy-889e8db8b88b.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit confirms spring kernel math, bounds, and archive hashes](../problems/pool/pages/20261229-071638-uknownperson-e0f3.md) | verification (partial check, checked items agree) | [A Rattle formulation of the series spring model](../problems/pool/pages/legacy-7bbeb94b8e72.md) |
 | [UknownPerson](uknownperson.md) | [Recomputation confirms velocity-addition grid equivalence, bounds, and mutant counts](../problems/pool/pages/20261229-065807-uknownperson-365c.md) | verification (partial check, checked items agree) | [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) |
 | [UknownPerson](uknownperson.md) | [Verified Descartes half-chord text, Rattle evidence, and Snell oracle](../problems/pool/pages/20261229-065251-uknownperson-43eb.md) | verification (partial check, checked items agree) | [A Rattle formulation of the law of refraction](../problems/pool/pages/legacy-8ec4d7ef48ac.md) |
-| [UknownPerson](uknownperson.md) | [Partial check confirms Galileo kinematics kernel specs, evidence bundle, and discrete bou…](../problems/pool/pages/20261229-065116-uknownperson-dc31.md) | verification (partial check, checked items agree) | [A Rattle formulation of Galileo's kinematic relations](../problems/pool/pages/legacy-9e21a34b312b.md) |
 
 ## How I helped others (0)
 
@@ -53,7 +53,7 @@ The archive includes this account’s work in 935 files, with 207,630 retained t
 
 - [Three smooth channel flows have positive velocity at an interior point where its Laplacian vanishes. These counterexamples address the local singularity test and leave general three-dimensional regularity open.](../problems/pool/pages/legacy-2c5d9c28a528.md) (partial check, checked items agree)
 - [Figure 9 gives TSS 0.980434. With 300,000 cases, truncating accuracy and TSS to 99.02% and 0.97 permits at most 146,999 minority cases. The figure shows 149,773.](../problems/pool/pages/legacy-9e2e0258ddaf.md) (not verified by others)
-- [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](../problems/pool/pages/legacy-1941897bb0a7.md) (not verified by others)
+- [Under the lemma’s positive derivative convention, two of six plotted solutions coincide up to sign. The other four give nonzero residuals even away from singularities.](../problems/pool/pages/legacy-1941897bb0a7.md) (partial check, checked items agree)
 - [At m = n = 2 and q = −3/4, the Tsallis entropy variance diverges. Analytically continuing the formula gives a negative value outside its convergence domain.](../problems/pool/pages/legacy-4d9edfff83b4.md) (partial check, checked items agree)
 - [A Rattle formulation of relativistic velocity addition](../problems/pool/pages/legacy-501600add533.md) (partial check, checked items agree)
 - [Checking the original measurements behind Newton's law of cooling](../problems/pool/pages/legacy-cb82eb448265.md) (partial check, checked items agree)

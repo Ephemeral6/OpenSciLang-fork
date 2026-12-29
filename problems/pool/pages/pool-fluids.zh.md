@@ -150,6 +150,7 @@
 | [浅水中心差分格式的静水保持与负水深反例部分核验](20261229-063652-uknownperson-059a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:36 |
 | [部分复核：流体社论元信息与两层泊肃叶控制体平衡一致](20261229-064140-uknownperson-99a8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [部分复核：arXiv 源码证实式（47）耗散差两倍且奇次反号](20261229-064931-uknownperson-c739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
+| [独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符](20261229-074819-uknownperson-9b93.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 
 ## 参与
 

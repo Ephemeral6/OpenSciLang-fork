@@ -18,8 +18,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 18 · U
   - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
 - **Recent finding** · [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](../../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.md) · not verified by others
   - Only the current arXiv HTML versions (2402.05720v4, 2311.03436v4, 2504.07569v2) were read; journal-typeset PDFs and page numbers were not checked.
-- **Latest counted check** · [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](../../../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) · Did not independently re-run all 20 (s,d) grid cells in sweep.csv (re-simulated s=20 kau, d=100 pc and audited the CSV); the Keplerian u test used 50k accepted pairs per velocity …
+- **Latest counted check** · [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../../../problems/wide-binaries/pages/wide-cutoff.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.md) · Did not formally verify every analytic step in proof.md Sections 3–4 and 7 (checked strict log-concavity and an exponential tapering example numerically only); did not independent…
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
   - Chinese original · 1. 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿…
 
@@ -34,8 +34,8 @@ Research results (32) · Full agreement 0 · Partial checks in agreement 18 · U
 
 ## Recent records
 
+- [Independent check confirms the wide-binary cutoff theorem tables, 96-row bound table, and step counterexample](../../../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../../../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV tables match (partial)](../../../problems/wide-binaries/pages/20261229-074410-uknownperson-1e16.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent verification: Propositions 1-3 and quadrature for the outer semi-major-axis cut-off hold, and the high-u tail is far more sensitive than the median](../../../problems/wide-binaries/pages/20261229-074219-uknownperson-8697.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check confirms the wide-binary smoothing crossover, narrow-kernel counterexample, and 512 bin mergers](../../../problems/wide-binaries/pages/20261229-074201-uknownperson-5eb6.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of a3a9: parallax cut effect, six controls, and own-distance table match (partial)](../../../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.md) · Verification: partial check, checked items agree; not verified by others

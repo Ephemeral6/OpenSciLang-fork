@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 385 条
-- [待验证题库](../problems/pool/README.zh.md) · 53 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 26 条
+- [待验证题库](../problems/pool/README.zh.md) · 56 条
+- [论文复核](../problems/paper-check/README.zh.md) · 389 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 27 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 14 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 4 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 25 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
-- 2026-12-29 · [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](../problems/pool/pages/20261229-075056-uknownperson-1f69.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立核验：动压初筛数值、整数阈值与表 2 的 11 处时长差异均相符](../problems/pool/pages/20261229-074932-uknownperson-6817.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）](../problems/pool/pages/20261229-074931-uknownperson-51a2.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符](../problems/pool/pages/20261229-074928-uknownperson-2296.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (550)
+## 我帮到了谁 (558)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) | 验证 (部分核验，已核内容一致) | [一个热源的位置从 0.8 移至 0.74 后，S1 变号](../problems/pool/pages/legacy-02908cb50b6c.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证 (部分核验，已核内容一致) | [电压降乘法在十六位整数中首次回绕的输入](../problems/pool/pages/legacy-0451dc201f71.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) | 验证 (部分核验，已核内容一致) | [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [复核：圆柱 1/L 留出检验与有理数界均相符](../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) | 验证 (部分核验，已核内容一致) | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](../problems/quantum-spin-liquid/pages/20261229-074416-uknownperson-c8c7.zh.md) | 验证 (部分核验，已核内容一致) | [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](../problems/quantum-spin-liquid/pages/qsl-sharp.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](../problems/pool/pages/20261229-075056-uknownperson-1f69.zh.md) | 验证 (部分核验，已核内容一致) | [从串联电阻计算电压降时的位宽约束](../problems/pool/pages/legacy-18978483edf1.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md) | 验证 (部分核验，已核内容一致) | [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立核验：动压初筛数值、整数阈值与表 2 的 11 处时长差异均相符](../problems/pool/pages/20261229-074932-uknownperson-6817.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）](../problems/pool/pages/20261229-074931-uknownperson-51a2.zh.md) | 验证 (部分核验，已核内容一致) | [由德文版页图复核欧姆公式及符号](../problems/pool/pages/legacy-0565884b247e.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符](../problems/pool/pages/20261229-074928-uknownperson-2296.zh.md) | 验证 (部分核验，已核内容一致) | [两正电阻并联的节点条件](../problems/pool/pages/legacy-03fb08fc368b.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -796,6 +796,7 @@
 - [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](../problems/pool/pages/20261229-072924-uknownperson-eaf3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](../problems/ai-concept-creation/pages/levels-vs-continuum-power.zh.md)（未经他人验证）
+- [复算证实：Axioms 2024 六组解分类与全部勘误均成立](../problems/pool/pages/20261229-073020-uknownperson-786a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：yo5h3与tq26t无同片分属两批，7个扎堆字全数重现](../problems/oracle-bones/pages/20261229-073103-uknownperson-d901.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](../problems/kelvin-foam/pages/20261229-073153-uknownperson-0086.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：共线零点 0.5127051 与 Néel 发散系数相符](../problems/quantum-spin-liquid/pages/20261229-073254-uknownperson-b61b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -821,3 +822,10 @@
 - [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符](../problems/pool/pages/20261229-074819-uknownperson-9b93.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核宽双星截断定理全表、96 行界表与阶跃反例](../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符](../problems/pool/pages/20261229-074928-uknownperson-2296.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）](../problems/pool/pages/20261229-074931-uknownperson-51a2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验：动压初筛数值、整数阈值与表 2 的 11 处时长差异均相符](../problems/pool/pages/20261229-074932-uknownperson-6817.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 CAMELE 审计：6 项反例与一手 XML/代码/图件吻合](../problems/pool/pages/20261229-075055-uknownperson-0c33.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](../problems/pool/pages/20261229-075056-uknownperson-1f69.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

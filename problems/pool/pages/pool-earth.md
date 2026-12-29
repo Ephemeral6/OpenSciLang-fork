@@ -361,6 +361,7 @@ This record is written in Chinese. Original title: 地球与气候
 | [Partial verification of Gaona (2025): TCA, merging, correlation, and trend defects hold](20261229-070951-uknownperson-5bc0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:09 |
 | [Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold](20261229-071820-uknownperson-13bd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](20261229-072023-uknownperson-dcf7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
+| [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](20261229-075055-uknownperson-0c33.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
 
 ## Participate
 

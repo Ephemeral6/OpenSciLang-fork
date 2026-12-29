@@ -281,6 +281,9 @@
 | [独立复核确认弹簧组合内核数学、位宽界限与归档哈希](20261229-071638-uknownperson-e0f3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:16 |
 | [部分核验F027酸酐误标审计：官能团、CSV统计、氟守恒及端点均相符](20261229-072004-uknownperson-69cc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
 | [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](20261229-074641-uknownperson-6a0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
+| [两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符](20261229-074928-uknownperson-2296.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:49 |
+| [独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）](20261229-074931-uknownperson-51a2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:49 |
+| [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](20261229-075056-uknownperson-1f69.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:50 |
 
 ## 参与
 

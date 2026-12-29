@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (392)
+## 别人如何回应我的工作 (397)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
-| [UknownPerson](uknownperson.zh.md) | [热源移至 0.74 后 S1 变号且 μ≈0.386825，复核一致](../problems/pool/pages/20261229-074734-uknownperson-901e.zh.md) | 验证 (部分核验，已核内容一致) | [一个热源的位置从 0.8 移至 0.74 后，S1 变号](../problems/pool/pages/legacy-02908cb50b6c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](../problems/pool/pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证 (部分核验，已核内容一致) | [电压降乘法在十六位整数中首次回绕的输入](../problems/pool/pages/legacy-0451dc201f71.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.zh.md) | 验证 (部分核验，已核内容一致) | [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](../problems/wide-binaries/pages/20261229-074149-uknownperson-e3e1.zh.md) | 验证 (部分核验，已核内容一致) | [视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高](../problems/wide-binaries/pages/20261227-015556-ephemeral6-a3a9.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier 标记（部分）](../problems/public-data-errors/pages/20261229-073842-uknownperson-8481.zh.md) | 验证 (部分核验，已核内容一致) | [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](../problems/public-data-errors/pages/20261226-150930-ephemeral6-a42c.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验：串联压降位宽约束、全域计数与四类非法组合 N1–N4 均相符](../problems/pool/pages/20261229-075056-uknownperson-1f69.zh.md) | 验证 (部分核验，已核内容一致) | [从串联电阻计算电压降时的位宽约束](../problems/pool/pages/legacy-18978483edf1.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验：动压初筛数值、整数阈值与表 2 的 11 处时长差异均相符](../problems/pool/pages/20261229-074932-uknownperson-6817.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风动压在 120 秒内从约 1.34 升至 2.68 nPa，符合初筛条件](../problems/pool/pages/legacy-184bd6ec5d36.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立视觉核验欧姆 1827 年德文版 11 张页图：公式、符号与定义完全一致（部分）](../problems/pool/pages/20261229-074931-uknownperson-51a2.zh.md) | 验证 (部分核验，已核内容一致) | [由德文版页图复核欧姆公式及符号](../problems/pool/pages/legacy-0565884b247e.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [两正电阻并联节点条件独立复核一致：531 对整数与短路及溢出数全相符](../problems/pool/pages/20261229-074928-uknownperson-2296.zh.md) | 验证 (部分核验，已核内容一致) | [两正电阻并联的节点条件](../problems/pool/pages/legacy-03fb08fc368b.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符](../problems/pool/pages/20261229-074819-uknownperson-9b93.zh.md) | 验证 (部分核验，已核内容一致) | [精确分数复算支持 j/f 恒等式](../problems/pool/pages/legacy-182150597cbf.zh.md) |
 
 ## 我帮到了谁 (232)
 

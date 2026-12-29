@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 339 · Unchecked 61 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 340 · Unchecked 60 · Disputed or needing review 29.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../../problems/pool/pages/20261229-074734-uknownperson-901e.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-distance term, and radial velocities remove only about 40% of the excess](../../problems/wide-binaries/pages/20261229-074428-uknownperson-b0c7.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 duration mismatches all match](../../problems/pool/pages/20261229-074932-uknownperson-6817.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers not directly on top of each other and layer spacings ≥ 0.625, the energy is above HCP (pr…](../../problems/crystals/pages/20261229-034535-gavinnull-89dc.md) · not verified by others
 - 2026-12-29 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy slack ε＞0, not even one restricted to cell minimizers (proved)](../../problems/crystals/pages/20261229-032833-gavinnull-f109.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 101 · Partial checks in agreement 339 · Unchecked 61 · Disputed or needing review 29.
+Research results (530) · Full agreement 101 · Partial checks in agreement 340 · Unchecked 60 · Disputed or needing review 29.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 101 · Partial checks in agreement 339 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Shifting one heat source from 0.8 to 0.74 reverses the sign of S1. Keeping nominal feedback gives a positive eigenvalue near 0.387, challenging extrapolation to displace…](../../../problems/pool/pages/legacy-02908cb50b6c.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-074734-uknownperson-901e.md) · Did not run the author's attached script; did not check the cross-referenced paper Bowman et al. (Algorithms 2023, 16(9), 428, ref-3ac4bc66dd3d); did not prove the adjoint uncontr…
+- **Latest counted check** · [Checking sample pairing and the KGE metric in the CAMELE product](../../../problems/pool/pages/legacy-0863d3638fa9.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Did not download or reprocess CAMELE NetCDF files or raw FluxNet data; did not download the full paper PDF or supplement (verified via official XML and high-resolution figures); d…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partial check of CAMELE audit: all 6 counterexamples match primary XML, code, and figures](../../../problems/pool/pages/20261229-075055-uknownperson-0c33.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent verification: DPP screen arithmetic, integer threshold, and 11 Table 2 duration mismatches all match](../../../problems/pool/pages/20261229-074932-uknownperson-6817.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dimensional conflict all match](../../../problems/pool/pages/20261229-074819-uknownperson-9b93.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check confirms S1 sign flip at 0.74 produces positive eigenvalue μ≈0.386825](../../../problems/pool/pages/20261229-074734-uknownperson-901e.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial verification of Lyapunov exponent scaling for positive-scaled fields](../../../problems/pool/pages/20261229-072924-uknownperson-eaf3.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification of El Hachem et al. (2022) precipitation QC audit: five defects and kriging results confirmed](../../../problems/pool/pages/20261229-072023-uknownperson-dcf7.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial check of F027 anhydride mislabel audit: functional group, CSV counts, F balance, and endpoints agree](../../../problems/pool/pages/20261229-072004-uknownperson-69cc.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified: POSP Eq. (1), RTM, and Table 2 audit findings hold](../../../problems/pool/pages/20261229-071820-uknownperson-13bd.md) · Verification: partial check, checked items agree; not verified by others
+- [Recomputation confirms Axioms 2024 six-solution classification and errata](../../../problems/pool/pages/20261229-073020-uknownperson-786a.md) · Verification: partial check, checked items agree; not verified by others

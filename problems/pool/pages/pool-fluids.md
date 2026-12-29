@@ -152,6 +152,7 @@ This record is written in Chinese. Original title: 流体力学
 | [Partial Check of Still-Water Preservation and Negative-Depth Counterexamples](20261229-063652-uknownperson-059a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:36 |
 | [Partial check: fluids editorial metadata and two-layer Poiseuille CV match](20261229-064140-uknownperson-99a8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:41 |
 | [Partial check: arXiv source confirms Eq. (47) factor-of-2 and odd-m sign mismatch](20261229-064931-uknownperson-c739.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
+| [Independent verification: exact Fraction j/f identities, overflow bounds, and Eq. (6) dimensional conflict all match](20261229-074819-uknownperson-9b93.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 
 ## Participate
 
