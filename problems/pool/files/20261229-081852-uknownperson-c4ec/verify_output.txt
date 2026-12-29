@@ -1,0 +1,44 @@
+== 1. CE1: Dimensional mismatch & numerical sensitivity (Eq. 2) ==
+  daily_c=900: PET=718.7093 (rad=714.9786, aero=3.7306, aero_pct=0.52%)
+    dPET/dVPD (25C, u=3) = 1.8653 mm/yr/kPa (+0.01 kPa/yr -> 0.01865 mm/yr^2)
+    dPET/dT|_VPD = +15.318070 (FD=+15.318070) mm/yr/C, crit Rn = 24.42 MJ/m^2/yr
+  annual_c=328500: PET=2076.6540 (rad=714.9786, aero=1361.6754, aero_pct=65.57%)
+    dPET/dVPD (25C, u=3) = 680.8377 mm/yr/kPa (+0.01 kPa/yr -> 6.80838 mm/yr^2)
+    dPET/dT|_VPD = -30.439017 (FD=-30.439017) mm/yr/C, crit Rn = 8912.87 MJ/m^2/yr
+  365 * daily_PET = 2076.654007 vs c=328500 PET = 2076.654007 (diff=0.00e+00)
+  Mid-lat (15C, u=2): dPET/dVPD lit=1.8764 (+0.01 -> 0.01876), ann=684.8690 (+0.01 -> 6.8487), ratio=365.000000004142
+  Fixed-RH control (RH=0.3686): dPET/dT|_RH = +50.669615 mm/yr/C
+
+== 2. CE2: Fu-Budyko Eq. (1) domain & conservation checks ==
+  omega=1   -> ET = 0
+  omega=1/2 -> ET = -2000
+  omega=-1  -> ET = 1500
+    omega= 1.0001 -> ET=      0.1386, in(0,1000)=True
+    omega= 1.5000 -> ET=    412.5989, in(0,1000)=True
+    omega= 2.0000 -> ET=    585.7864, in(0,1000)=True
+    omega=10.0000 -> ET=    928.2265, in(0,1000)=True
+    omega= 0.9900 -> ET=    -14.0521, in(0,1000)=False
+    omega= 0.5000 -> ET=  -2000.0000, in(0,1000)=False
+    omega=-0.5000 -> ET=   1750.0000, in(0,1000)=False
+    omega=-2.0000 -> ET=   1292.8932, in(0,1000)=False
+  Pythagorean (omega=2, P=300, PET=400, ET=200): lhs=280000, rhs=280000, eq=True
+  PET<0, P>0, omega=2.5: real-valued? False (negative base raised to 5/2)
+  u32 bounds (p,pet<=20000): max_lhs=1199960001, max_rhs=1599920000, 2^32=4294967296, safe=True
+
+== 3. CE3: Eq. (4) constant-factor identity & synthetic 31-yr test ==
+  Additive control: C=[12, -5, 2, 7, -1], match=True, sum=15==E_CTL=15
+  Bilinear counterexample: C=[13, -1, -1, 13, -1], sum=23, sum-E_CTL=-1
+  Budyko 31-yr [OLS      ]: E_CTL=8.328210, sum(C)=7.904866, res=-0.423344
+    C_P=+6.988860, C_VPD=+2.186038, C_const(Rn,T1,u)=(-0.423344, -0.423344, -0.423344), pct=5.08%
+  Budyko 31-yr [Theil-Sen]: E_CTL=8.328209, sum(C)=7.897770, res=-0.430439
+    C_P=+7.001673, C_VPD=+2.187415, C_const(Rn,T1,u)=(-0.430439, -0.430439, -0.430439), pct=5.17%
+
+== 4. Table 2 & Fig. 3a arithmetic checks ==
+  Table 2 GLEAM3.0a       : sum=100.01%, P(+/-)=55.41%
+  Table 2 EartH2Observe-En: sum=99.99%, P(+/-)=62.64%
+  Table 2 GLDAS2.0-Noah   : sum=100.00%, P(+/-)=54.94%
+  Table 2 MERRA-Land      : sum=100.00%, P(+/-)=57.20%
+  Fig 3a a1 GLEAM3.0a       : sum=100.00%, Q1+Q3=90.36%
+  Fig 3a a2 EartH2Observe-En: sum=100.00%, Q1+Q3=95.15%
+  Fig 3a a3 GLDAS2.0-Noah   : sum=100.00%, Q1+Q3=88.79%
+  Fig 3a a4 MERRA-Land      : sum=100.00%, Q1+Q3=85.04%
