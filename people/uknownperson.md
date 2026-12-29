@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 514 records
+- [Paper checks](../problems/paper-check/README.md) · 516 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 36 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 98 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent check of GLAMOS r2021 error quadrature and Unteraar inflation distribution](../problems/pool/pages/20261229-103000-uknownperson-0a38.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](../problems/ai-concept-creation/pages/named-models-teaching-gap.md) · not verified by others
 - 2026-12-29 · [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../problems/pool/pages/20261229-102836-uknownperson-03b3.md) · Excluded from status: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Pine Island ice-shelf peak mode screening and exact tolerances](../problems/pool/pages/20261229-102540-uknownperson-3718.md) · Excluded from status: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; u…](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) | citation | [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.md) |
 
-## How I helped others (759)
+## How I helped others (761)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) | verification (partial check, checked items agree) | [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and t…](../problems/pool/pages/20261226-085740-gavinnull-f988.md) |
 | [GavinNull](gavinnull.md) | [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by …](../problems/pool/pages/20261229-103311-uknownperson-1a1a.md) | verification (partial check, checked items agree) | [Holds: at N = 20 and k = π/10, lowering the Courant number from 0.5 to 0.25 increases the…](../problems/pool/pages/20261226-095708-gavinnull-6def.md) |
+| [GavinNull](gavinnull.md) | [Independent check of GLAMOS r2021 error quadrature and Unteraar inflation distribution](../problems/pool/pages/20261229-103000-uknownperson-0a38.md) | verification (partial check, checked items agree) | [Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim t…](../problems/pool/pages/20261226-092808-gavinnull-67d5.md) |
 | [GavinNull](gavinnull.md) | [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power de…](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) | verification (partial check, checked items agree) | [BHE6 numbers reproduce, but BHE5 and BHE7 show similar gaps, so the row cannot separate r…](../problems/pool/pages/20261226-091848-gavinnull-18ab.md) |
 | [GavinNull](gavinnull.md) | [Independent check: all 48 Table 1 HVG λ values reproduce at 9/10 scale; complexity values…](../problems/pool/pages/20261229-101733-uknownperson-7258.md) | verification (partial check, checked items agree) | [All 48 HVG λ values in Table 1 of Koikkalainen et al. (2025) reproduce from the public da…](../problems/pool/pages/20261226-081539-gavinnull-545c.md) |
-| [GavinNull](gavinnull.md) | [Independent recomputation: corrected standard and alternative schemes are first order in …](../problems/pool/pages/20261229-101345-uknownperson-1739.md) | verification (partial check, checked items agree) | [Independent recomputation: the alternative scheme and the standard scheme with corrected …](../problems/pool/pages/20261226-080234-gavinnull-dde7.md) |
-| [GavinNull](gavinnull.md) | [Independent check of CAMELE abstract RMSE contradiction, Eq. (27), and Table 4 bolding](../problems/pool/pages/20261229-101109-uknownperson-26d1.md) | verification (partial check, checked items agree) | [CAMELE metric audit holds: abstract RMSE is the MAE, Eq. (27) lacks the bias term, Fig. 8…](../problems/pool/pages/20261226-073840-gavinnull-e8bc.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1041,4 +1041,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check: seven-BHE and hour-70 comparisons agree; BHE6 cannot separate power definitions](../problems/pool/pages/20261229-102804-uknownperson-be3f.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits](../problems/pool/pages/20261229-102836-uknownperson-03b3.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and Thinking-Effort Gaps](../problems/ai-concept-creation/pages/named-models-teaching-gap.md) (not verified by others)
+- [Independent check of GLAMOS r2021 error quadrature and Unteraar inflation distribution](../problems/pool/pages/20261229-103000-uknownperson-0a38.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified: at N = 20, lowering Courant number 0.5→0.25 increases accumulated phase lag by 24.93%](../problems/pool/pages/20261229-103311-uknownperson-1a1a.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified: Meng et al. (2021) formulas, code, rasters, and Fig. 4c whiskers reproduce](../problems/pool/pages/20261229-103340-uknownperson-5290.md) (Verification: partial check, checked items agree; not verified by others)

@@ -41,7 +41,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](20261226-092808-gavinnull-67d5.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
+| [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](20261226-092808-gavinnull-67d5.zh.md) | 验证：部分一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
 | [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](20261229-090124-uknownperson-4b9a.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 
 ## 后续研究

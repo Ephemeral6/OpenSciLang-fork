@@ -66,7 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核一致：Meng 等（2021）公式、代码、栅格与图 4c 须线均重现](pages/20261229-103340-uknownperson-5290.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
 | [复核一致：20格库朗数0.5→0.25相位滞后增24.93%](pages/20261229-103311-uknownperson-1a1a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:33 |
+| [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](pages/20261229-103000-uknownperson-0a38.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:30 |
 | [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](pages/20261229-102836-uknownperson-03b3.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 | [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](pages/20261229-102804-uknownperson-be3f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:28 |
 | [独立复核松岛冰架双峰模态筛选与精确容差界](pages/20261229-102540-uknownperson-3718.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:25 |
@@ -84,8 +86,6 @@
 | [部分复核一致：四条引理与9变体契约核验通过，未构建](pages/20261229-100821-uknownperson-3d71.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
 | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](pages/20261229-100742-uknownperson-47b7.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [独立复核：Makar 2021 指数减半与平方根回归均成立](pages/20261229-100659-uknownperson-b072.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
-| [独立复核：J1023+0038与J16、B20频差1.777σ和0.089σ](pages/20261229-100649-uknownperson-5db5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:06 |
-| [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](pages/20261229-100544-uknownperson-baf7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:05 |
 
 ## 参与
 

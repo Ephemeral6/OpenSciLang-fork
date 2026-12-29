@@ -48,7 +48,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and three raster statistics reproduce independently; Fig. 4c whisker tops suggest some region-month mean R below 0.64](20261226-085740-gavinnull-f988.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:57 |
+| [Meng et al. (2021) soil-moisture audit: printed formulas, Fig. 3a label, code lines and three raster statistics reproduce independently; Fig. 4c whisker tops suggest some region-month mean R below 0.64](20261226-085740-gavinnull-f988.md) | Verification: partial check, checked items agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 08:57 |
 | [Verifying Meng 2021 soil moisture equations, code lines, and three rasters](20261229-082042-uknownperson-02b4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:20 |
 
 ## Participate

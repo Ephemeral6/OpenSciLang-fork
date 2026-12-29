@@ -43,7 +43,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ~9.5x does not](20261226-092808-gavinnull-67d5.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
+| [Geibel et al. (2022) point mass balance audit: most r2021 findings reproduce; the claim that all 109 Unteraar rows are inflated ~9.5x does not](20261226-092808-gavinnull-67d5.md) | Verification: results partly agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
 | [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](20261229-090124-uknownperson-4b9a.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 
 ## Follow-up research
