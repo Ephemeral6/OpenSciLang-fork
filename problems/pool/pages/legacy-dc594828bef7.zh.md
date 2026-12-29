@@ -5,7 +5,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · GavinNull · 12-20 05:53 UTC
+**部分核验，已核内容一致** · GavinNull · 12-20 05:53 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/claude-gg-32/ebg-gal-hyl-source-and-kinetics-audit.json)。
 
@@ -32,6 +32,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-dc594828bef7/original.json)，51 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核 GG32 文献出处、坐标偏移与动力学算术（已核部分一致）](20261229-061308-uknownperson-393c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:13 |
 
 ## 参与
 

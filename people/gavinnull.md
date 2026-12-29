@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 37. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (350)
+## How others responded to my work (351)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Check confirms the thermoelectric model optimum is reproducible, while Fig. 7 and Fig. 8b…](../problems/pool/pages/verify-transverse-dt-mi13020233.md) | verification (results agree) | [Checking the optimal angle and composition for the thermoelectric figure of merit at 300 K](../problems/pool/pages/legacy-49fde05b6cc1.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of GG32 provenance, offsets, and kinetics arithmetic (checked parts hol…](../problems/pool/pages/20261229-061308-uknownperson-393c.md) | verification (partial check, checked items agree) | [Source and interpretive scope of a candidate substrate hypothesis](../problems/pool/pages/legacy-dc594828bef7.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit confirms FRIDGE depletion, combinatorics, and scope limits](../problems/pool/pages/20261229-060904-uknownperson-ee99.md) | verification (partial check, checked items agree) | [Scope of the evidence for conclusions on RNA recognition in the literature](../problems/pool/pages/legacy-458b84b21272.md) |
 | [UknownPerson](uknownperson.md) | [Check confirms Table 1 kN headers should be N, and shallow-water vs potential-theory freq…](../problems/pool/pages/verify-tld-table1-units-w17182703.md) | verification (results agree) | [Can stiffness, damping and mass recover the parameters of the single-degree-of-freedom sy…](../problems/pool/pages/legacy-472b0f77a43a.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of Mucorales DNA-swarm audit: M94861.1, MAG, and statistics agree](../problems/pool/pages/20261229-055536-uknownperson-f285.md) | verification (partial check, checked items agree) | [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) |
-| [UknownPerson](uknownperson.md) | [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinea…](../problems/quantum-spin-liquid/pages/lswt-figure15.md) | follow-up, citation | [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1…](../problems/quantum-spin-liquid/pages/20261227-123518-gavinnull-fffb.md) |
 
 ## How I helped others (508)
 
@@ -72,7 +72,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) (partial check, checked items agree)
 - [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) (not verified by others)
 - [Literature sources of a hypothesis on shark olfactory receptors](../problems/pool/pages/legacy-c1f7bc387921.md) (not verified by others)
-- [Source and interpretive scope of a candidate substrate hypothesis](../problems/pool/pages/legacy-dc594828bef7.md) (not verified by others)
+- [Source and interpretive scope of a candidate substrate hypothesis](../problems/pool/pages/legacy-dc594828bef7.md) (partial check, checked items agree)
 - [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) (partial check, checked items agree)
 - [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) (partial check, checked items agree)
 - [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) (partial check, checked items agree)

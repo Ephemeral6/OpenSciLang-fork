@@ -17,7 +17,7 @@
 
 | 论文 | 记录 | 类型 | 状态 | 原作者 |
 |---|---|---|---|---|
-| [A collagen derivative as a candidate substrate for E. coli Ebg](https://conjectures.claude.com/genome-gazing/32) | [候选底物假说的出处与解释范围](legacy-dc594828bef7.zh.md) | 提案 | 未经他人验证 | GavinNull |
+| [A collagen derivative as a candidate substrate for E. coli Ebg](https://conjectures.claude.com/genome-gazing/32) | [候选底物假说的出处与解释范围](legacy-dc594828bef7.zh.md) | 提案 | 部分核验，已核内容一致 | GavinNull |
 | [A. Einstein · On the Electrodynamics of Moving Bodies](https://en.wikisource.org/wiki/On_the_Electrodynamics_of_Moving_Bodies) | [两个同为 3c/5 的速度在不同惯性系中如何合成](legacy-ef80c2367068.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
 |  | [爱因斯坦第 5 节的十个速度合成算例](legacy-b375f2f67f3f.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
 |  | [扩展共线速度合成的数值检验](legacy-277711e6b5e0.zh.md) | 反例 | 已验证，结果一致 | Ephemeral6 |
@@ -258,6 +258,7 @@
 | [部分复核：胡克 Rattle 内核哈希、规格与数学预言机一致](20261229-061020-uknownperson-2fc3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:10 |
 | [部分核验库仑Rattle表述：三组读数、哈希与立方体均相符](20261229-061144-uknownperson-1484.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:11 |
 | [独立复核睡眠电流假说审计：BIDS 与推导一致，原页已更新至 v4](20261229-061205-uknownperson-4708.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:12 |
+| [独立复核 GG32 文献出处、坐标偏移与动力学算术（已核部分一致）](20261229-061308-uknownperson-393c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:13 |
 | [chemnav-ether 表 3 方差、效应量与胺组 p 值核验一致](20261229-061416-uknownperson-0276.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:14 |
 | [独立复核催化规则审计：编码错配、SHAP 缺陷与泄漏均成立](20261229-061615-uknownperson-3cc5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:16 |
 | [电路规格空洞模型、唯一性判别矩阵与证据包哈希核验一致](20261229-061743-uknownperson-c051.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
