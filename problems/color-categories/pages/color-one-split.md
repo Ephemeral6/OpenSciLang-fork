@@ -144,6 +144,7 @@ Results cited directly or indirectly still awaiting complete verification: 19.
 ## Cited by
 
 - [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](color-panel-overlap.md)
+- [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](color-add-speaker.md)
 
 ## Participate
 

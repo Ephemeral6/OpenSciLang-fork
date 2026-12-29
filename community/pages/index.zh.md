@@ -55,7 +55,7 @@
 
 找出在多种语言里反复出现的分界，也找出能稳定预测某些语言偏离共同模式的条件。
 
-共 24 项研究结果。整项核验一致 0 项，部分核验相符 1 项，尚待核验 23 项，有分歧或需复查 0 项。
+共 25 项研究结果。整项核验一致 0 项，部分核验相符 1 项，尚待核验 24 项，有分歧或需复查 0 项。
 
 研究结果 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../../problems/color-categories/pages/color-switch-counts.zh.md) · 部分核验，已核内容一致
 
@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-29 · [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../../problems/color-categories/pages/color-add-speaker.zh.md) · 未经他人验证
 - 2026-12-29 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
-- 2026-12-29 · [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](../../problems/qbo-disruptions/pages/qbo-sampling-envelope.zh.md) · 未经他人验证
 - 2026-12-29 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
 - 2026-12-29 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

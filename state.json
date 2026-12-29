@@ -61330,5 +61330,55 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-matched-neighbours.md"
+ },
+ {
+  "id": "color-add-speaker",
+  "problem": "color-categories",
+  "title": "训练组加一人，79 种语言都可能失去两项颜色预测的共同改善",
+  "titles": {
+   "en": "Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261229-191311",
+  "up": "color-shared-panels",
+  "uses": [
+   "color-shared-panels",
+   "color-one-split",
+   "color-training-sizes",
+   "color-unseen-wcs",
+   "color-perimeter",
+   "color-region-holdout"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 21,
+  "files": [
+   "averages.csv",
+   "claim.json",
+   "common.py",
+   "control.py",
+   "controls.csv",
+   "declines.csv",
+   "describe.py",
+   "direct.csv",
+   "direct.py",
+   "driver.py",
+   "expect.py",
+   "expectation.csv",
+   "language.csv",
+   "matched.csv",
+   "panels.cpp",
+   "plot.py",
+   "reverse.csv",
+   "t2.csv",
+   "t5.csv",
+   "transitions.png"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-add-speaker.md"
  }
 ]

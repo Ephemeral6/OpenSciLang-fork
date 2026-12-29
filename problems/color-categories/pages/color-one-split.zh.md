@@ -144,6 +144,7 @@ python -B plot.py out paired.png
 ## 被引用
 
 - [在 70 种语言中，换一名测试者比换一名训练者更常失去两项颜色预测的共同改善](color-panel-overlap.zh.md)
+- [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](color-add-speaker.zh.md)
 
 ## 参与
 

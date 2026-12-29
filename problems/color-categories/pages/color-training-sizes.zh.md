@@ -152,6 +152,7 @@ python -B plot.py out counts.png
 
 - [两项颜色预测同时改善的概率，共用测试组比共用训练组高 1.54 个百分点](color-shared-panels.zh.md)
 - [在 70 种语言中，换一名测试者比换一名训练者更常失去两项颜色预测的共同改善](color-panel-overlap.zh.md)
+- [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](color-add-speaker.zh.md)
 
 ## 参与
 

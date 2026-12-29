@@ -171,6 +171,7 @@ python -B plot.py out sharing.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [在 70 种语言中，换一名测试者比换一名训练者更常失去两项颜色预测的共同改善](color-panel-overlap.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 15:57 |
+| [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](color-add-speaker.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 19:13 |
 
 ## 参与
 
