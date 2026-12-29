@@ -92,7 +92,7 @@
 | [Historical gridded reconstruction of potential evapotranspiration for the UK](https://doi.org/10.5194/essd-10-951-2018) | [英国潜在蒸散历史格点重建（Tanguy 等，2018）的反例：表 2 方程、可重复性与指标表](legacy-98ef89078314.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [How aerosol size matters in aerosol optical depth (AOD) assimilation and the optimization using the Ångström exponent](https://doi.org/10.5194/acp-23-1641-2023) | [气溶胶粒径与光学厚度同化（Jin 等，2023）复核：Mie 与 4DEnVar 负半径、σ_g 单位和同化方法](legacy-8b4fae571688.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [How does cloud-radiative heating over the North Atlantic change with grid spacing, convective parameterization, and mic…](https://doi.org/10.5194/gmd-16-3535-2023) | [北大西洋云辐射加热（Sullivan 等，2023）复核：收支重复计入、3 天抽样、单位与微物理式 (4) 至 (12)](legacy-8a130eda731d.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [How does the lifetime of detrained cirrus impact the high-cloud radiative effect in the tropics?](https://doi.org/10.5194/acp-25-5617-2025) | [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](legacy-f4e7a97cc242.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [How does the lifetime of detrained cirrus impact the high-cloud radiative effect in the tropics?](https://doi.org/10.5194/acp-25-5617-2025) | [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](legacy-f4e7a97cc242.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Hygroscopic growth obscures actual variation in anthropogenic aerosol optical depth over central China during 2010–2024](https://doi.org/10.5194/acp-26-4937-2026) | [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](legacy-905d967f5bda.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Ice crystal complexity leads to weaker ice cloud radiative heating in idealized single-column simulations](https://doi.org/10.5194/acp-25-8943-2025) | [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](legacy-6a171ad4578e.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Ice speed of a Greenlandic tidewater glacier modulated by tide, melt, and rain](https://doi.org/10.5194/tc-19-525-2025) | [Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小](legacy-931117952019.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
@@ -330,6 +330,7 @@
 | [复核证实 CRISP 源码的 ACQR 分位数错误、样本重叠及公式缺陷一致](20261229-042258-uknownperson-fb1d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:22 |
 | [复核 Bates 等 (2026)：TSEB-PT 公式、表 D1 湿度与 FAO-56 偏差获证实](20261229-042617-uknownperson-f6f7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:26 |
 | [复核证实 SMAP 论文滞后索引错位、T_opt 减一及表 A1 置信区间矛盾](20261229-042727-uknownperson-c1f6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
+| [复算证实：Horner & Gryspeerdt (2025) 四项核心缺陷与符号反转均成立](20261229-042751-uknownperson-0747.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
 | [部分核验 SEVIRI 多层 AOD 审计：普朗克误差、CAD 倒置、表 4 汇总冲突成立](20261229-043109-uknownperson-f347.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [核验确认 Keizer 2023 风趋势单位错、图 C2 互换与表 2 区间缺陷](20261229-043130-uknownperson-5468.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |
 | [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](20261229-043146-uknownperson-862e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:31 |

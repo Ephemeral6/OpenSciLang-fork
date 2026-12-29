@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (171)
+## 别人如何回应我的工作 (172)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -138,7 +138,7 @@
 - [series 模型的形式化义务核对：位宽与链式溢出、负对照缺口和缺少的代数定律](../problems/pool/pages/legacy-665a0d156ad9.zh.md)（部分核验，已核内容一致）
 - [爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md)（部分核验，已核内容一致）
 - [EURO-SUPREME 次日降水极值复核：方差分解、图 7 的平均符号与英国 ARF 重复计入](../problems/pool/pages/legacy-1d31852d6324.zh.md)（未经他人验证）
-- [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（未经他人验证）
+- [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（部分核验，已核内容一致）
 - [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](../problems/pool/pages/legacy-d3c717982296.zh.md)（部分核验，已核内容一致）
 - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（部分核验，已核内容一致）
 - [Bedmap Himalayas 复核：数据集、dv/dt 符号与杂波代码](../problems/pool/pages/legacy-43ac205dabf7.zh.md)（部分核验，已核内容一致）

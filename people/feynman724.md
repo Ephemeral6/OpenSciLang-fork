@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (171)
+## How others responded to my work (172)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -138,7 +138,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Formal obligations reconciliation, bit-width/chain overflow atlas, negative-control gap, and missing algebraic laws for 'series'](../problems/pool/pages/legacy-665a0d156ad9.md) (partial check, checked items agree)
 - [Audit uncertainty propagation, diurnal indexing, calendar gaps, and baseline closure in Daves et al. (ESSD 2026)](../problems/pool/pages/legacy-b3c3cda62ce2.md) (partial check, checked items agree)
 - [Audit EURO-SUPREME variance decomposition, Fig. 7 averaging sign, and UK ARF double-counting](../problems/pool/pages/legacy-1d31852d6324.md) (not verified by others)
-- [Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects](../problems/pool/pages/legacy-f4e7a97cc242.md) (not verified by others)
+- [Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects](../problems/pool/pages/legacy-f4e7a97cc242.md) (partial check, checked items agree)
 - [Quantitative ＆ code-vs-paper audit of van der Laan et al. (2026, WES 11, 2647-2668)](../problems/pool/pages/legacy-d3c717982296.md) (partial check, checked items agree)
 - [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](../problems/pool/pages/legacy-6ba1cbf3d059.md) (partial check, checked items agree)
 - [Bedmap Himalayas dataset, dv/dt sign, and clutter-code audit](../problems/pool/pages/legacy-43ac205dabf7.md) (partial check, checked items agree)

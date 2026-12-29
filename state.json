@@ -11746,7 +11746,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -46282,6 +46282,32 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-042740-uknownperson-8341.md"
+ },
+ {
+  "id": "20261229-042751-uknownperson-0747",
+  "problem": "pool",
+  "title": "复算证实：Horner & Gryspeerdt (2025) 四项核心缺陷与符号反转均成立",
+  "titles": {
+   "en": "Recomputation confirms 4 core defects and sign reversal in Horner & Gryspeerdt (2025)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-042751",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-f4e7a97cc242",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "stdout.txt",
+   "verify_legacy_f4e7a97cc242.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-042751-uknownperson-0747.md"
  },
  {
   "id": "20261229-042809-uknownperson-734a",

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-24 20:50 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 20:50 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/9899c4c9664af5f1631afaf00a853ddcaf40102c/contributions/cloud-d33e52d43198/eq2-sign-lifecycle-dilation-and-zenodo-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f4e7a97cc242/original.json), 81 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Recomputation confirms 4 core defects and sign reversal in Horner & Gryspeerdt (2025)](20261229-042751-uknownperson-0747.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:27 |
 
 ## Participate
 
