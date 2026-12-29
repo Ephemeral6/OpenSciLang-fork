@@ -60645,10 +60645,34 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
+ },
+ {
+  "id": "untapped-high-heat-catalog",
+  "problem": "mystery-incubator",
+  "title": "跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单",
+  "titles": {
+   "en": "Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-151829",
+  "up": "mystery-incubator",
+  "uses": [
+   "mystery-incubator"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  }
 ]

@@ -79,15 +79,28 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>open"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 1 follow-ups"]
+  e2["2 · Exhaustive Catalog of 75 Untapped High-Heat Public My…<br/>Result · cites 1"]
+  e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puz…](pages/untapped-high-heat-catalog.md) · [Open problems](pages/untapped-high-heat-catalog.md#open-problems) | [1](README.md) | [1](README.md) | — |
+
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](pages/untapped-high-heat-catalog.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-
+| [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](pages/untapped-high-heat-catalog.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
 
 ## Participate
 

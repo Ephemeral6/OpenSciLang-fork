@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 1 record
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 68 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
@@ -23,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) · not verified by others
 - 2026-12-29 · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - 2026-12-29 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - 2026-12-29 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
 - 2026-12-29 · [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method above −9.124146 (proved)](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) · not verified by others
-- 2026-12-29 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](../problems/crystals/pages/20261229-083813-gavinnull-954a.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -585,4 +586,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) (not verified by others)
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) (not verified by others)
 - [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) (not verified by others)
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) (open)
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) (in progress)
+- [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) (not verified by others)

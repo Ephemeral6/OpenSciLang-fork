@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 0 records · updated 2026-12-29
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 1 record · updated 2026-12-29
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,9 +20,12 @@ Latest topic record · 2026-12-29
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-No research results are available for comparison yet.
+Research results (1) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 0.
 
-**Next step**　Choose one testable claim from the goals and specify what evidence would refute it. [Open source](../../problems/mystery-incubator/README.md)
+- **Finding** · [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) · not verified by others
+  - Relative Exhaustiveness: Cross-disciplinary open problems and regional historical mysteries are vast. While this catalog covers 75 representative high-heat topics across 9 major d…
+
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/mystery-incubator/pages/untapped-high-heat-catalog.md)
 
 </details>
 
