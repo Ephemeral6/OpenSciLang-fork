@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 342 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../../../problems/pool/pages/legacy-b0867ae5aee7.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-083117-uknownperson-d164.md) · Did not retrieve full texts of Kyvala et al. (2020, doi:10.3390/cryst10060430) or Yamazaki et al. (2025, doi:10.1063/5.0300010) (Crossref metadata and search excerpts only), so un…
+- **Latest counted check** · [In a periodic shear example, the printed implicit Euler energy balance leaves a residual of −40/1681 at the first step for n = 4. Doubling the viscous coefficient restor…](../../../problems/pool/pages/legacy-e60bd2b40b7a.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-083635-uknownperson-c387.md) · Did not download or visually inspect pages 16–18 of the publisher PDF (checked HTML/MathML only) or search for separate errata; did not test nonlinear implicit Euler steps or boun…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../../../problems/pool/pages/20261229-083635-uknownperson-c387.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](../../../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../../../problems/pool/pages/20261229-083117-uknownperson-d164.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of irrigation ET record: Eq. (1), 137 rows, and integer bounds match (partial)](../../../problems/pool/pages/20261229-082549-uknownperson-8d01.md) · Verification: partial check, checked items agree; not verified by others
 - [Verification of wideband pulsar timing v3: Eq. (2) and Eq. (26b) have opposite signs](../../../problems/pool/pages/20261229-082253-uknownperson-d437.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of Ott–Antonsen collective period: 17/16 and bit-width bounds match (partial)](../../../problems/pool/pages/20261229-082105-uknownperson-7944.md) · Verification: partial check, checked items agree; not verified by others

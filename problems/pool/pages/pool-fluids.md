@@ -158,6 +158,7 @@ This record is written in Chinese. Original title: 流体力学
 | [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](20261229-080127-uknownperson-4a84.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:01 |
 | [Independent check of turbulence scales and tables: 50-digit recomputation confirms blocks A–H (partial)](20261229-081612-uknownperson-9b11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:16 |
 | [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](20261229-083436-uknownperson-5ea4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
+| [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](20261229-083635-uknownperson-c387.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 
 ## Participate
 

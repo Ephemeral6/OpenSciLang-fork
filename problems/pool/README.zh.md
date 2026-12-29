@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）](pages/20261229-083635-uknownperson-c387.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [独立复核光学湍流 HTS 分辨率基线：原文、波纹与斜率反号一致（部分）](pages/20261229-083436-uknownperson-5ea4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
 | [独立复核电压模型前提失效：四例及 256³ 计数全一致（部分）](pages/20261229-083250-uknownperson-f0cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:32 |
 | [复核一致：弛豫行 K1 对应 173 Å³、Ms 对应 179 Å³](pages/20261229-083117-uknownperson-d164.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
@@ -85,7 +86,6 @@
 | [独立复核太阳阿尔芬脉冲能量：极性不变与全部单位换算一致（部分）](pages/20261229-081807-uknownperson-d809.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:18 |
 | [独立复核湍流尺度与表值：50 位精度复算 A–H 全部一致（部分）](pages/20261229-081612-uknownperson-9b11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:16 |
 | [复核涂层电导率误标单位及热电对照表数值](pages/20261229-081442-uknownperson-ed8e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:14 |
-| [独立复核双中子星盘质量六方程比较：全表 3.1–3.3 与负值全一致（部分）](pages/20261229-081353-uknownperson-4c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
 
 ## 参与
 

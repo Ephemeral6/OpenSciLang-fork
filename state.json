@@ -54698,5 +54698,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-083436-uknownperson-5ea4.md"
+ },
+ {
+  "id": "20261229-083635-uknownperson-c387",
+  "problem": "pool",
+  "title": "独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）",
+  "titles": {
+   "en": "Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-083635",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-e60bd2b40b7a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_e60bd2b40b7a.out.txt",
+   "indep_verify_e60bd2b40b7a.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-083635-uknownperson-c387.md"
  }
 ]

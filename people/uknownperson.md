@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 422 records
+- [Paper checks](../problems/paper-check/README.md) · 423 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 73 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 29 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 5 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../problems/pool/pages/20261229-083635-uknownperson-c387.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](../problems/pool/pages/20261229-083250-uknownperson-f0cd.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../problems/pool/pages/20261229-083117-uknownperson-d164.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](../problems/pool/pages/20261229-083103-uknownperson-5112.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Showing how many pairs each candidate table separates raised subagents' selection scores by 32.60 percentage points](../problems/ai-concept-creation/pages/bead-feedback-choice.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (622)
+## How I helped others (623)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (…](../problems/pool/pages/20261229-083635-uknownperson-c387.md) | verification (partial check, checked items agree) | [In a periodic shear example, the printed implicit Euler energy balance leaves a residual …](../problems/pool/pages/legacy-e60bd2b40b7a.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reve…](../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) | verification (partial check, checked items agree) | [The optical turbulence model fixes its 5/3 exponent. In a synthetic step test, extending …](../problems/pool/pages/legacy-e3c8b6d8c140.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](../problems/pool/pages/20261229-083250-uknownperson-f0cd.md) | verification (partial check, checked items agree) | [Failure of two kinds of physical premise in the voltage model](../problems/pool/pages/legacy-bf91c0143051.md) |
 | [GavinNull](gavinnull.md) | [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../problems/pool/pages/20261229-083117-uknownperson-d164.md) | verification (partial check, checked items agree) | [Magnetic anisotropy energy density of Fe-Hf-Sb recalculated with two sets of cell volumes](../problems/pool/pages/legacy-b0867ae5aee7.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](../problems/pool/pages/20261229-083103-uknownperson-5112.md) | verification (partial check, checked items agree) | [Recalculating the 25 products in Boyle's compression table of 1662](../problems/pool/pages/legacy-b3a7665a5b4c.md) |
-| [Ephemeral6](ephemeral6.md) | [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transc…](../problems/pool/pages/20261229-082917-uknownperson-145e.md) | verification (partial check, checked items agree) | [Local law and sign direction in Ohm's original text](../problems/pool/pages/legacy-a643f79eb26a.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -894,3 +894,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](../problems/pool/pages/20261229-083117-uknownperson-d164.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](../problems/pool/pages/20261229-083250-uknownperson-f0cd.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](../problems/pool/pages/20261229-083436-uknownperson-5ea4.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](../problems/pool/pages/20261229-083635-uknownperson-c387.md) (Verification: partial check, checked items agree; not verified by others)

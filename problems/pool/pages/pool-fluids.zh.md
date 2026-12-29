@@ -156,6 +156,7 @@
 | [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](20261229-080127-uknownperson-4a84.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:01 |
 | [独立复核湍流尺度与表值：50 位精度复算 A–H 全部一致（部分）](20261229-081612-uknownperson-9b11.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:16 |
 | [独立复核光学湍流 HTS 分辨率基线：原文、波纹与斜率反号一致（部分）](20261229-083436-uknownperson-5ea4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
+| [独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）](20261229-083635-uknownperson-c387.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 
 ## 参与
 
