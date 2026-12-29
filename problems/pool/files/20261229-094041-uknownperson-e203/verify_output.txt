@@ -1,0 +1,31 @@
+=== 1. Exact Decimal MAE arithmetic (Sec. 3.2, Abstract) ===
+train drop = 0.001671 (stated 0.001671, match=True)
+val drop   = 0.001868 (stated 0.001738, match=False)
+train rel % = 41.670823%
+val rel %   = 42.167043%
+0.001738/0.00443 = 39.232506%
+gap +BBE = 0.000223; gap -BBE = 0.00042
+Abstract val 0.0079 / Sec3.1 val 0.00443 = 1.783296
+
+=== 2. Eq. (1) degree-space metric vs great-circle distance ===
+Equal degree dist: I_P=33, I_Q=33 (equal=True); gc_P=1111.9 km, gc_Q=230.9 km, ratio=4.816
+Ranking flip: I_R=165/4, I_S=66/7, I_R/I_S=35/8; gc_R=889.6 km, gc_S=797.2 km, R_farther_but_larger_I=True
+Near flip: I_n1/I_n2=4; gc_n1=11.12 km, gc_n2=9.25 km, n1_farther_but_larger_I=True
+Zero distance (same point): I=None (undefined)
+Positive control (great-circle B/d_gc ordering matches physical distance): True
+
+=== 3. Synthetic Angstrom wavelength mismatch (tau_500 = 0.08) ===
+Critical alpha* for |tau_440 - tau_500| = 0.00401: 0.38260123
+lam=440 nm, alpha=  1: tau=0.09091, |diff|=0.01091, >0.00401=True
+lam=440 nm, alpha=3/2: tau=0.09691, |diff|=0.01691, >0.00401=True
+lam=675 nm, alpha=  1: tau=0.05926, |diff|=0.02074, >0.00401=True
+lam=675 nm, alpha=3/2: tau=0.05100, |diff|=0.02900, >0.00401=True
+lam=870 nm, alpha=  1: tau=0.04598, |diff|=0.03402, >0.00401=True
+lam=870 nm, alpha=3/2: tau=0.03486, |diff|=0.04514, >0.00401=True
+Negative control (lam=440 nm, alpha=0.2 < alpha*): |diff|=0.00207 >0.00401=False
+
+=== 4. Table 1 vs Tables 2-3 node counts ===
+Table 1 non-BBE items = 11 (9 MAN + 2 NCC) vs Table 2 input nodes = 13 (match=False)
+Table 2 (13) + BBE (2*7*3=42) = 55 vs Table 3 input nodes = 55 (match=True)
+
+ALL CHECKS PASSED
