@@ -1,0 +1,40 @@
+=== 1. MDPI XML verification (Physics 2025, 7(2), 19) ===
+XML sha256_16=cb3ebcfa2767f025 len=583930
+  Eq.(1): present ((1) i &#x2202; &#x3C8; &#x2202; t + 1 4 &#x2202; 2 &#x3C8; &#x2202; x 2 &#xB1; t x 2 &#x3C8; = 0 , &#x3C8; x ,)
+  Eq.(2): present ((2) i &#x2202; &#x3C8; &#x2202; t + 1 4 &#x2202; 2 &#x3C8; &#x2202; x 2 + t x 2 &#x3C8; = 0)
+  Eq.(21): present ((21) i &#x2202; &#x3C8; &#x2202; t + 1 4 &#x2202; 2 &#x3C8; &#x2202; x 2 &#x2212; t x 2 &#x3C8; = 0)
+  Eq.(22): present ((22) G x , y , t = 1 &#x2212; &#x3C0; i a &#x2212; t exp &#x2212; i a &#x2032; &#x2212; t &#x2212; 2 x y + b &)
+  Eq.(56): present ((56) &#x222B; &#x2212; &#x221E; &#x221E; &#x3A8; n x , t 2 d x = 1 , 0 &#x2264; t &#x2264; T)
+  Eq.(85): present ((85) &#x2211; k = 0 &#x221E; c k 1 2 = &#x2211; n = 0 &#x221E; c n 0 2 = 1 ,)
+  Eq.(A31): present ((A31) d &#x3B1; d t &#x2212; t + &#x3B1; 2 = 0 ,)
+  Keyword 'dissipat': body=0, app=0
+  Keyword 'damp': body=0, app=0
+  Keyword 'complex potential': body=0, app=0
+  Keyword 'self-adjoint': body=0, app=0
+  Keyword 'damp' in ref-list: 1
+  Appendix C.1 'real-valued functions of time': 1
+  Body 'proceed further formally': 1
+  Body 'unitarity of the time evolution': 3
+
+=== 2. Independent high-order Taylor ODE + Simpson budget (T=2, n=400, order=24) ===
+  P0 real  +t x^2 (Eq.2)   | N0=1.772453850906 | NT=1.772453850906 | dN=-2.220e-15 | int=+0.000e+00 | |dN-int|=2.22e-15
+  P1 real  -t x^2 (Eq.21)  | N0=1.772453850906 | NT=1.772453850906 | dN=+2.220e-16 | int=+0.000e+00 | |dN-int|=2.22e-16
+  P2 real static +x^2      | N0=1.772453850906 | NT=1.772453850905 | dN=-1.976e-14 | int=+0.000e+00 | |dN-int|=1.98e-14
+  P3 +t x^2, Im V=0.1      | N0=1.772453850906 | NT=1.203706149430 | dN=-5.687e-01 | int=-5.687e-01 | |dN-int|=1.30e-11
+  P4 +t x^2, gamma=0.1     | N0=1.772453850906 | NT=1.188111346935 | dN=-5.843e-01 | int=-5.843e-01 | |dN-int|=1.78e-15
+    P4 exact sqrt(pi)*exp(-0.4) = 1.188111346935032 | |err| = 1.55e-15
+  P5 +t x^2, Im V=-0.1     | N0=1.772453850906 | leaves L2 before T=2.0
+  P2 analytic y(2) check: |y_taylor - y_exact| = 3.18e-15
+
+=== 3. P5 loss of square-integrability (Re A(t) = 0) ===
+  t=1.9603: Re A = -6.231106e-06
+  t=1.9604: Re A = +3.769189e-06
+  Bisected root Re A(t*) = 0: t* = 1.960362306413
+
+=== 4. First positive zero of nu'' + t*nu = 0 vs Bessel closed form ===
+  mu'' - t*mu = 0 zero on (0, 10]: None
+  nu'' + t*nu = 0 first zero (Taylor+bisection): 2.666352690406925
+  Bessel j_{1/3,1} = 2.902586248416951 | (1.5*j)^{2/3} = 2.666352690406937
+  |z_osc - z_bessel| = 1.15e-14
+
+ALL_CHECKS_PASSED
