@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 01:04 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 01:04 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/1b11da507a7d67327e6f516b1783dd8132a7d89c/contributions/ocean-a57f7363aa72/nemo4-bulk-flux-z0-cap-warm-layer-gustiness-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-f5ce607196e0/original.json)，78 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 
 ## 参与
 

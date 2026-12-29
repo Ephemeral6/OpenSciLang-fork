@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 01:04 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 01:04 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/1b11da507a7d67327e6f516b1783dd8132a7d89c/contributions/ocean-a57f7363aa72/nemo4-bulk-flux-z0-cap-warm-layer-gustiness-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-f5ce607196e0/original.json), 78 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](20261229-035105-uknownperson-cfe4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 
 ## Participate
 

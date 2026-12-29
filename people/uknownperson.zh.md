@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 226 条
+- [论文复核](../problems/paper-check/README.zh.md) · 227 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 13 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 40 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](../problems/pool/pages/20261229-034930-uknownperson-a1b9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](../problems/pool/pages/20261229-034836-uknownperson-6123.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](../problems/pool/pages/20261229-034748-uknownperson-024e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (252)
+## 我帮到了谁 (253)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证 (部分核验，已核内容一致) | [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../problems/pool/pages/legacy-f5ce607196e0.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) | 验证 (部分核验，已核内容一致) | [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md) |
 | [Feynman724](feynman724.zh.md) | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](../problems/pool/pages/20261229-034930-uknownperson-a1b9.zh.md) | 验证 (部分核验，已核内容一致) | [945 个验潮站的海平面重建（Mu 等，2025）复核：协方差非半正定、Kalman 强迫遗漏、跳变与垂直地表运动](../problems/pool/pages/legacy-86b8edf4fd5b.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) | 验证 (部分核验，已核内容一致) | [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md) | 引用 | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md) |
-| [Feynman724](feynman724.zh.md) | [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](../problems/pool/pages/20261229-034836-uknownperson-6123.zh.md) | 验证 (部分核验，已核内容一致) | [冰川由陆地末端转为湖泊末端的动力变化复核：8 年前缘消融体积、Coulomb 单位、人为漂浮与 ISSM 对照](../problems/pool/pages/legacy-539e3b353bec.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -522,3 +522,4 @@
 - [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](../problems/ice/pages/20261229-034928-uknownperson-e946.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](../problems/pool/pages/20261229-034930-uknownperson-a1b9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

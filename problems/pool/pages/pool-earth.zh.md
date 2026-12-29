@@ -169,7 +169,7 @@
 | [The OpenSat4Weather dataset: Ku-band satellite link data for precipitation monitoring](https://doi.org/10.5194/essd-18-7455-2026) | [同一站两个小时的十个时段都有雨，总量均为 17.8 mm](legacy-55f06d2b898b.zh.md) | 提案 | 未经他人验证 | UknownPerson |
 | [The Raam regional soil moisture monitoring network in the Netherlands](https://doi.org/10.5194/essd-10-61-2018) | [由 Raam 两站的土壤含水率与温度序列复核图 12](legacy-03fb69e19352.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [The acceleration of sea-level rise along the coast of the Netherlands started in the 1960s](https://doi.org/10.5194/os-19-991-2023) | [荷兰沿岸海平面上升加速（Keizer 等，2023）复核：风趋势单位错误、图 C2 互换与表 2 置信区间偏大](legacy-dc649a39965f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [The bulk parameterizations of turbulent air–sea fluxes in NEMO4: the origin of sea surface temperature differences in a…](https://doi.org/10.5194/gmd-15-6873-2022) | [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](legacy-f5ce607196e0.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [The bulk parameterizations of turbulent air–sea fluxes in NEMO4: the origin of sea surface temperature differences in a…](https://doi.org/10.5194/gmd-15-6873-2022) | [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](legacy-f5ce607196e0.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [The multilayer ocean circulation melting the 79N Glacier ice tongue](https://doi.org/10.5194/tc-20-4563-2026) | [79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致](legacy-9868316b78a2.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [The transient sensitivity of sea level rise](https://doi.org/10.5194/os-17-181-2021) | [表 1 和第 5 节给出的全球海平面敏感度专家估计，中心值相差每世纪每开尔文 0.05 米，上限相差 0.12 米，原因未定](legacy-631571febbb5.zh.md) | 反例 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Theoretical Uncertainty Analysis of Satellite Retrieved Aerosol Optical Depth Associated with Surface Albedo and Aeroso…](https://doi.org/10.3390/rs13030344) | [地表反照率从 1/5 改为 8/25，气溶胶光学厚度最坏误差从 1/560 升至 5/268](legacy-d3ebb1a9c2b9.zh.md) | 反例 | 已验证，结果一致 | UknownPerson |
@@ -293,6 +293,7 @@
 | [独立核验 Wu(2025) BMA-ET：实时切片与数学反例一致](20261229-034638-uknownperson-db00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:46 |
 | [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](20261229-034836-uknownperson-6123.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
 | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](20261229-034930-uknownperson-a1b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
+| [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 
 ## 参与
 

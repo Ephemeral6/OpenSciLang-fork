@@ -11,7 +11,7 @@
 
 **研究目标**　依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 96 项，部分核验相符 193 项，尚待核验 215 项，有分歧或需复查 26 项。
+共 530 项研究结果。整项核验一致 96 项，部分核验相符 194 项，尚待核验 214 项，有分歧或需复查 26 项。
 
 - **研究结果** · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
   - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据上做的完整窗口计算，未必能在 2023-0…
@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../../../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md) · 部分核验，已核内容一致
-  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) · 未核查 F＿aero.c、F＿int.c、SIM0/CFD/log、stabilityDerivatives＿CFD＿mix＿woi＿V80＿NP.txt（此前请求返回 503）及表 A1–A2 全部 144 格；未下载渲染 PDF 页面（仅检查 JATS XML）；未核验对比论文 Uddin et al. (2024, 10.3390/en1714360…
+- **最近一次计入的核验** · [NEMO4 海气通量整体参数化（Bonino 等，2022）复核：ECMWF 粗糙度上限、Cen² 错误、暖层代码与阵风项泄漏](../../../problems/pool/pages/legacy-f5ce607196e0.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) · 未下载 9.82 GB DATA.zip 正文或编译运行任何 Fortran/NEMO 代码；未获取 Yao ＆ Shi (2026) 全文 XML（EuropePMC 请求超时，仅核查了 Crossref 元数据，故 C6 与 Yao–Shi 公式未直接对照原文）；未逐页检查 gmd-15-6873-2022.pdf、补充材料 PDF 与审稿记录（RC1…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -132,8 +132,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](../../../problems/pool/pages/20261229-035105-uknownperson-cfe4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](../../../problems/pool/pages/20261229-035042-uknownperson-eca3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](../../../problems/pool/pages/20261229-034930-uknownperson-a1b9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](../../../problems/pool/pages/20261229-034836-uknownperson-6123.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [核验Bonomelli 2025复核：式(8)/(21)、陡坡与表3/5一致](../../../problems/pool/pages/20261229-034748-uknownperson-024e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [部分核验 LBM 复杂地形复核：式(4)、表2–3及代码缺陷均成立](../../../problems/pool/pages/20261229-034700-uknownperson-e3f3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

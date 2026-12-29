@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](pages/20261229-035105-uknownperson-cfe4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition defects confirmed](pages/20261229-035042-uknownperson-eca3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
 | [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](pages/20261229-034930-uknownperson-a1b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 | [Verified Otero (2026) frontal ablation, Coulomb units, and Pramanik code mismatches](pages/20261229-034836-uknownperson-6123.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Ibrahim & Sun (2026) sea-level audit: C1–C5 and controls hold](pages/20261229-033613-uknownperson-3db1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 | [Partial check confirms seven core defects in Keshtgar et al. (2023)](pages/20261229-033607-uknownperson-71b7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 | [Partial Verification Holds: Eq. (2) Sign and Precedence Errors, Eq. (4) 180° Flip, and Pre-Tilt vs Fig. 2a Conflict](pages/20261229-033553-uknownperson-5368.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
-| [Independent check of lidar/turbulence audit: four main defects match, but 6×16 grid understates 1D coherence](pages/20261229-033513-uknownperson-b145.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
 
 ## Participate
 

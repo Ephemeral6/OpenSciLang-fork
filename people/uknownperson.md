@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 226 records
+- [Paper checks](../problems/paper-check/README.md) · 227 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 13 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 40 records
@@ -26,11 +26,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition defects confirmed](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](../problems/pool/pages/20261229-034930-uknownperson-a1b9.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](../problems/ice/pages/20261229-034928-uknownperson-e946.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified Otero (2026) frontal ablation, Coulomb units, and Pramanik code mismatches](../problems/pool/pages/20261229-034836-uknownperson-6123.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tables 3/5 match](../problems/pool/pages/20261229-034748-uknownperson-024e.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -44,15 +44,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (252)
+## How I helped others (253)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Feynman724](feynman724.md) | [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) | verification (partial check, checked items agree) | [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x…](../problems/pool/pages/legacy-f5ce607196e0.md) |
 | [Feynman724](feynman724.md) | [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition …](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) | verification (partial check, checked items agree) | [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CF…](../problems/pool/pages/legacy-9f5b1de5bf0b.md) |
 | [Feynman724](feynman724.md) | [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](../problems/pool/pages/20261229-034930-uknownperson-a1b9.md) | verification (partial check, checked items agree) | [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman …](../problems/pool/pages/legacy-86b8edf4fd5b.md) |
 | [GavinNull](gavinnull.md) | [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Fl…](../problems/ice/pages/20261229-034928-uknownperson-e946.md) | verification (partial check, checked items agree) | [MB-pol energy decomposition of the 12 recorded structures: with only one- and two-body te…](../problems/ice/pages/20261226-151717-gavinnull-bf6c.md) |
 | [dainuofei](dainuofei.md) | [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Fl…](../problems/ice/pages/20261229-034928-uknownperson-e946.md) | citation | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
-| [Feynman724](feynman724.md) | [Verified Otero (2026) frontal ablation, Coulomb units, and Pramanik code mismatches](../problems/pool/pages/20261229-034836-uknownperson-6123.md) | verification (partial check, checked items agree) | [frontal ablation 8-yr volume error, Coulomb units, artificial flotation ＆ ISSM comparison](../problems/pool/pages/legacy-539e3b353bec.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -522,3 +522,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and 3B-Poly Flip n=150](../problems/ice/pages/20261229-034928-uknownperson-e946.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](../problems/pool/pages/20261229-034930-uknownperson-a1b9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition defects confirmed](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) (Verification: partial check, checked items agree; not verified by others)

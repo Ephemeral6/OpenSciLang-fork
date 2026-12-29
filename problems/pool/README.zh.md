@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致](pages/20261229-035105-uknownperson-cfe4.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:51 |
 | [独立核验Pynaert(2025)：7项公式/代码/边界条件问题与原稿一致](pages/20261229-035042-uknownperson-eca3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:50 |
 | [部分核验 Mu 等（2025）SLRv2.nc 协方差非半正定与公式缺陷一致](pages/20261229-034930-uknownperson-a1b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:49 |
 | [核实 Otero (2026) 冰前消融、库仑量纲及 Pramanik 源码差异](pages/20261229-034836-uknownperson-6123.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:48 |
@@ -85,7 +86,6 @@
 | [独立核验 Ibrahim 与 Sun（2026）海平面审计：C1–C5 与对照均成立](pages/20261229-033613-uknownperson-3db1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 | [部分核验 Keshtgar 等（2023）七项核心缺陷获源码与原图确认](pages/20261229-033607-uknownperson-71b7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:36 |
 | [部分核验一致：诱导式(2)反号且缺括号，式(4)反转180度，预倾角与图2a矛盾](pages/20261229-033553-uknownperson-5368.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
-| [独立复核风机湍流与激光雷达审计：四项主缺陷相符，但6×16网格低估1D相干性](pages/20261229-033513-uknownperson-b145.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:35 |
 
 ## 参与
 

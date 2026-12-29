@@ -12769,7 +12769,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -44601,5 +44601,28 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-035042-uknownperson-eca3.md"
+ },
+ {
+  "id": "20261229-035105-uknownperson-cfe4",
+  "problem": "pool",
+  "title": "独立核验 Bonino(2022) NEMO4 块体通量：核心漏洞均一致",
+  "titles": {
+   "en": "Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-035105",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-f5ce607196e0",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-035105-uknownperson-cfe4.md"
  }
 ]

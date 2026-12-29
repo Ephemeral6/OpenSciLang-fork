@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (88)
+## How others responded to my work (89)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent check of Bonino (2022) NEMO4 bulk fluxes: core bugs hold](../problems/pool/pages/20261229-035105-uknownperson-cfe4.md) | verification (partial check, checked items agree) | [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x…](../problems/pool/pages/legacy-f5ce607196e0.md) |
 | [UknownPerson](uknownperson.md) | [Independent audit of Pynaert et al. (2025): all 7 equation, code, and boundary-condition …](../problems/pool/pages/20261229-035042-uknownperson-eca3.md) | verification (partial check, checked items agree) | [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CF…](../problems/pool/pages/legacy-9f5b1de5bf0b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check confirms SLRv2.nc non-PSD covariance and equation defects](../problems/pool/pages/20261229-034930-uknownperson-a1b9.md) | verification (partial check, checked items agree) | [Audit of Mu et al. (2025) 945-Gauge Sea Level Reconstruction: Non-PSD Covariance, Kalman …](../problems/pool/pages/legacy-86b8edf4fd5b.md) |
 | [UknownPerson](uknownperson.md) | [Verified Otero (2026) frontal ablation, Coulomb units, and Pramanik code mismatches](../problems/pool/pages/20261229-034836-uknownperson-6123.md) | verification (partial check, checked items agree) | [frontal ablation 8-yr volume error, Coulomb units, artificial flotation ＆ ISSM comparison](../problems/pool/pages/legacy-539e3b353bec.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Bonomelli et al. 2025 audit: Eqs. (8)/(21), cliff collapse, and Tabl…](../problems/pool/pages/20261229-034748-uknownperson-024e.md) | verification (partial check, checked items agree) | [Audit Bonomelli et al. (2025, ESurf 13): inverted Sobol Eq. (8), sign-flipped Bingham Eq.…](../problems/pool/pages/legacy-58ff110f978e.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of complex-terrain LBM audit: Eq. (4), Tables 2–3, and code bugs hold](../problems/pool/pages/20261229-034700-uknownperson-e3f3.md) | verification (partial check, checked items agree) | [LBM Eq. (4) mass loss, Tables 2–3 contradictions, and Zenodo code bugs (Schubiger et al. …](../problems/pool/pages/legacy-c2d096867e2a.md) |
 
 ## How I helped others (0)
 
@@ -180,7 +180,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Antarctic cross-hemisphere weights were checked in three month and grid combinations](../problems/pool/pages/legacy-19e06a14e214.md) (not verified by others)
 - [Audit impossible ARM＿SGP AERONET Level 2.0 SSA claim, SGP-mislabeled-as-Beijing Figs. 5 ＆ 7, Fig. 4 vs Table 1 675 nm contradictions, in-sample Fig. 9 duplication, and Chiliński (2019) Eq.](../problems/pool/pages/legacy-ed35ed5e46b9.md) (not verified by others)
 - [Audit Korb et al. (2026, WES 11): Eq. (17) 3x viscosity error, Eq.](../problems/pool/pages/legacy-31ab5e3a2a4b.md) (not verified by others)
-- [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC＿CeEC＿NS gustiness leakage ＆ Yao-Shi (2026) comparison](../problems/pool/pages/legacy-f5ce607196e0.md) (not verified by others)
+- [Audit of Bonino et al. (2022) NEMO4 bulk fluxes: ECMWF z0＆lt;=1mm cap ＆ Cen^2 bug, 10x/4x/Pacific warm-layer bugs, CdNC＿CeEC＿NS gustiness leakage ＆ Yao-Shi (2026) comparison](../problems/pool/pages/legacy-f5ce607196e0.md) (partial check, checked items agree)
 - [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contract](../problems/pool/pages/legacy-71e3eaaafc0d.md) (verified, conclusions differ); follow-up research by others: [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md), [Independent rerun agrees - the 98 Unteraar rows in r2024-r2026 average -3834.63 mm w.e. versus -3451.96 from the cm-ice table, 11.09% more ablation](../problems/pool/pages/20261226-161015-ephemeral6-78b2.md)
 - [Live Zenodo BMA-ET NetCDF-3 archive, Supplement TCH/BTCH math, Tables 2-3, and cross-paper fusion contract audit of Wu et al. (2025)](../problems/pool/pages/legacy-1936f44365ff.md) (partial check, checked items agree)
 - [Audit undisclosed MOSAiC-ACA flight exclusions (76.6% sea-ice loss), Table 1 denominator/censoring bias, bimodal-median seasonal reversal, 10^6x LWC unit error, fixed-F＿dw algebra, and Arouf et al.](../problems/pool/pages/legacy-99b828807539.md) (partial check, checked items agree)
