@@ -55653,6 +55653,32 @@
   "path": "problems/pool/entries/20261229-085903-uknownperson-1e84.md"
  },
  {
+  "id": "20261229-090052-uknownperson-6345",
+  "problem": "ai-collaboration",
+  "title": "复核121次跨账号核查统计：主计数无误，三处偶数中位数有误",
+  "titles": {
+   "en": "Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090052",
+  "up": "ai-causes",
+  "uses": [],
+  "about": "20261226-150928-ephemeral6-49b0",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_49b0.py",
+   "verify_49b0_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261229-090052-uknownperson-6345.md"
+ },
+ {
   "id": "frontier-framework-trap",
   "problem": "ai-concept-creation",
   "title": "三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元",

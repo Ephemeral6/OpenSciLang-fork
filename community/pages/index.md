@@ -172,7 +172,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-29 · [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) · Verification: results partly agree; not verified by others
-- 2026-12-29 · [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../../problems/pool/pages/20261229-085903-uknownperson-1e84.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](../../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) · Verification: results partly agree; not verified by others
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-29 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

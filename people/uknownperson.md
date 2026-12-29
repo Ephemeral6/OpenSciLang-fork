@@ -9,6 +9,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - [Paper checks](../problems/paper-check/README.md) · 445 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 31 records
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 13 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 52 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 22 records
@@ -20,7 +21,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 23 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 25 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 24 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 12 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 2 records
@@ -29,9 +29,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - 2026-12-29 · [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) · Verification: results partly agree; not verified by others
 - 2026-12-29 · [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](../problems/ai-concept-creation/pages/frontier-framework-trap.md) · not verified by others
+- 2026-12-29 · [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) · Verification: results partly agree; not verified by others
 - 2026-12-29 · [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../problems/pool/pages/20261229-085903-uknownperson-1e84.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, supplements unchecked](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](../problems/pool/pages/20261229-085607-uknownperson-c817.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centre…](../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
-## How I helped others (660)
+## How I helped others (661)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [Feynman724](feynman724.md) | [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
+| [Ephemeral6](ephemeral6.md) | [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) | verification (results partly agree) | [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature…](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.md) |
 | [Feynman724](feynman724.md) | [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../problems/pool/pages/20261229-085903-uknownperson-1e84.md) | verification (partial check, checked items agree) | [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) |
 | [GavinNull](gavinnull.md) | [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, su…](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.md) | verification (partial check, checked items agree) | [Three papers infer different density quantities; in a toy two-layer average the sign flip…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 | [Feynman724](feynman724.md) | [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (parti…](../problems/pool/pages/20261229-085607-uknownperson-c817.md) | verification (partial check, checked items agree) | [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) |
-| [Feynman724](feynman724.md) | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions ma…](../problems/pool/pages/20261229-085427-uknownperson-f095.md) | verification (partial check, checked items agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -929,5 +929,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](../problems/pool/pages/20261229-085607-uknownperson-c817.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic holds, supplements unchecked](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../problems/pool/pages/20261229-085903-uknownperson-1e84.md) (Verification: partial check, checked items agree; not verified by others)
+- [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) (Verification: results partly agree; not verified by others)
 - [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](../problems/ai-concept-creation/pages/frontier-framework-trap.md) (not verified by others)
 - [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) (Verification: results partly agree; not verified by others)

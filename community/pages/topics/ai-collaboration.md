@@ -23,8 +23,8 @@ Research results (7) · Full agreement 1 · Partial checks in agreement 3 · Unc
 - **Recent finding** · [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) · partial check, checked items agree
   - The material is too easy. Almost every condition is at the ceiling, so it cannot distinguish the critic from a plain re-check. The Haiku +3 comes from only 2 items, is not signifi…
   - [2026-12-28 · partial check, checked items agree](../../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) · Did not execute author scripts analyse.py, audit＿reasons.py, testset.py, testset＿b.py, testset＿c.py, pack.py, or run＿readers.py; did not re-verify all 56 items' domain derivations…
-- **Latest counted check** · [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Ran 50,000 permutations instead of 200,000; did not recompute simulated r 5%–95% intervals (−0.284 to 0.408, −0.124 to 0.621) or the 9-vs-7 GPT split mean r (0.362); did not verif…
+- **Latest counted check** · [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because literature audits assumed more than the evidence showed](../../../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.md) · verified, conclusions differ
+  - [2026-12-29 · results partly agree](../../../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) · Three even-n draft.artifact character-length medians reported in the original record are actually the upper-middle element xs［n//2］ rather than the mean of the two middle elements…
 - **Open question** · [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress
   - Compare two conditions on the same problems: the reader sees only the original material, or also an answer from someone else, which may be right or wrong. How many errors that wou…
 
@@ -46,8 +46,8 @@ Research results (7) · Full agreement 1 · Partial checks in agreement 3 · Unc
 
 ## Recent records
 
+- [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](../../../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) · Verification: results partly agree; not verified by others
 - [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: All 5 scope-only "partly" checks and counterfactual status changes reproduce](../../../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](../../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) · Verification: partial check, checked items agree; not verified by others
 - [Pilot on 56 short derivations: no planted error was missed by all plain readers, and an evidence-bound critic and a plain re-check came out almost even](../../../problems/ai-collaboration/pages/20261228-082541-gavinnull-4b80.md) · partial check, checked items agree
-- [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 and all other counts reproduce independently](../../../problems/ai-collaboration/pages/20261228-020551-gavinnull-d1df.md) · Excluded from status: results agree; not verified by others

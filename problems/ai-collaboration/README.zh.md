@@ -87,8 +87,8 @@
 graph LR
   e0["121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据<br/>后续记录：5"]
   e1["22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误<br/>后续记录：2"]:::changed
-  e2["多个 AI 为什么会犯同一个错？<br/>后续记录：7"]
-  e3["怎样让多个 AI 不犯同一个错？<br/>后续记录：25"]
+  e2["多个 AI 为什么会犯同一个错？<br/>后续记录：8"]
+  e3["怎样让多个 AI 不犯同一个错？<br/>后续记录：26"]
   e4["专门挑错的 AI 能否发现其他 AI 都漏掉的问题？<br/>后续记录：2"]
   e5["没有标准答案时，怎样看出多数可能错了？<br/>后续记录：0"]
   e6["用什么材料测试，才不会受已公开答案的影响？<br/>后续记录：0"]
@@ -132,6 +132,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](pages/20261229-090052-uknownperson-6345.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:00 |
 | [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](pages/20261229-070009-uknownperson-78a7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:00 |
 | [复核一致：5次“只是没核完”的部分一致及状态改变均可重现](pages/20261229-065105-uknownperson-0619.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
 | [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](pages/20261228-134144-uknownperson-5df2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
@@ -151,7 +152,6 @@ graph LR
 | [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](pages/20261226-100732-gavinnull-430c.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
 | [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](pages/macro-review-16.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [看到他人的答案，会不会让 AI 跟着犯错？](pages/ai-prior-exposure.zh.md) | 研究中 | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
-| [用什么材料测试，才不会受已公开答案的影响？](pages/ai-materials.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 
 ## 参与
 

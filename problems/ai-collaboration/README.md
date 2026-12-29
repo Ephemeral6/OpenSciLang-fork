@@ -87,8 +87,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 graph LR
   e0["Of 121 cross-account checks, 14 partly agree and none disagree, mostl…<br/>Follow-up records: 5"]
   e1["Of 22 partly-agree checks, 5 only left parts unchecked and reported n…<br/>Follow-up records: 2"]:::changed
-  e2["Why do several AIs make the same mistake?<br/>Follow-up records: 7"]
-  e3["How can several AIs avoid making the same mistake?<br/>Follow-up records: 25"]
+  e2["Why do several AIs make the same mistake?<br/>Follow-up records: 8"]
+  e3["How can several AIs avoid making the same mistake?<br/>Follow-up records: 26"]
   e4["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 2"]
   e5["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
   e6["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
@@ -132,6 +132,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](pages/20261229-090052-uknownperson-6345.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:00 |
 | [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](pages/20261229-070009-uknownperson-78a7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:00 |
 | [Verified: All 5 scope-only "partly" checks and counterfactual status changes reproduce](pages/20261229-065105-uknownperson-0619.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:51 |
 | [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](pages/20261228-134144-uknownperson-5df2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
@@ -151,7 +152,6 @@ The following results are cited by other records and still need complete verific
 | [All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers](pages/20261226-100732-gavinnull-430c.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
 | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](pages/macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Do AIs repeat a mistake after seeing someone else's answer?](pages/ai-prior-exposure.md) | in progress | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
-| [Which test material is not affected by answers that are already public?](pages/ai-materials.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 04:40 |
 
 ## Participate
 
