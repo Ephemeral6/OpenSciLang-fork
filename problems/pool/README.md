@@ -53,7 +53,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 44 |
-| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
+| [Condensed matter](pages/pool-matter.md) | 30 | 30 | 26 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 144 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 31 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 52 |
@@ -67,25 +67,25 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](pages/20261229-054917-uknownperson-3476.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
+| [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](pages/20261229-054618-uknownperson-c42d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 | [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembly gaps agree](pages/20261229-054550-uknownperson-5c9d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 | [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statistics match record](pages/20261229-054539-uknownperson-f07d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
+| [Partial check agrees on six-kernel contract strength, proof anchors, and velocity rounding](pages/20261229-054328-uknownperson-dead.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:43 |
 | [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, and PDB controls agree](pages/20261229-054248-uknownperson-3e50.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC full texts agree](pages/20261229-054225-uknownperson-2fe9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
+| [Partial verification of GlaTE equations, stencil, and 2019 code](pages/20261229-054034-uknownperson-7b8b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:40 |
 | [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-balance record](pages/20261229-053938-uknownperson-f32f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 | [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and unit closure](pages/20261229-053845-uknownperson-d0ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [Partial verification of axion halo-model exclusion: red exceedance, 7 spans, and blue/red ratio match](pages/20261229-053816-uknownperson-6296.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [Partial check of cooling law and kernel audit: counterexamples, quantization, 1701 enumeration, and doc bug agree](pages/20261229-053806-uknownperson-c06d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](pages/20261229-053332-uknownperson-4681.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
+| [Independent check confirms the five printed lattice constants are reversed relative to position order](pages/verify-lattice-order-polym12040802.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](pages/20261229-053127-uknownperson-0989.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [Audit of Mixed FE Shallow-Water Paper Verified: Table 1 Bound, Transpose, Coriolis, and Code Mismatches Hold](pages/20261229-053043-uknownperson-aec0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [Partial check agrees on Nadler 2025 f_gal curves and Appendix C M50 overestimate](pages/20261229-053011-uknownperson-89e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [Partial check confirms Galileo falling-body counterexamples across drag, rolling, rounding, kernel, and radial gravity](pages/20261229-052949-uknownperson-68d6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:29 |
 | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree](pages/20261229-052844-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
 | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](pages/20261229-052514-uknownperson-e24b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
-| [Partial verification of free-fermion ring vs. Gaussian state comparison: V＜=20 exact enumeration and V=32-34 crossover match](pages/20261229-052442-uknownperson-f625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:24 |
-| [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](pages/20261229-052142-uknownperson-2585.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
-| [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](pages/20261229-051907-uknownperson-2c74.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
-| [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](pages/20261229-051619-uknownperson-a6b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
 
 ## Participate
 

@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
-- [待验证题库](../problems/pool/README.zh.md) · 28 条
+- [待验证题库](../problems/pool/README.zh.md) · 30 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 7 条
-- [论文复核](../problems/paper-check/README.zh.md) · 330 条
+- [论文复核](../problems/paper-check/README.zh.md) · 332 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 7 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -29,9 +29,9 @@
 
 - 2026-12-29 · [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.zh.md) · 未经他人验证
+- 2026-12-29 · [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (389)
+## 我帮到了谁 (393)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) | 验证 (部分核验，已核内容一致) | [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证 (部分核验，已核内容一致) | [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) | 验证 (部分核验，已核内容一致) | [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md) | 验证 (部分核验，已核内容一致) | [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证 (部分核验，已核内容一致) | [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [六个内核契约强度、锚点行号与速度舍入误差部分核验相符](../problems/pool/pages/20261229-054328-uknownperson-dead.zh.md) | 验证 (部分核验，已核内容一致) | [六个计算模型中形式化约束与原始定义的对应](../problems/pool/pages/legacy-67967fb4e32c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -651,16 +651,20 @@
 - [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](../problems/pool/pages/20261229-053043-uknownperson-aec0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](../problems/ai-concept-creation/pages/benchmark-v01-harness.zh.md)（未经他人验证）
 - [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核确认五处晶格常数列表与位置顺序相反，倒序配对时有效折射率一致](../problems/pool/pages/verify-lattice-order-polym12040802.zh.md)（验证：结果一致；未经他人验证）
 - [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](../problems/ai-concept-creation/pages/joint-indicator-trap.zh.md)（未经他人验证）
 - [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](../problems/pool/pages/20261229-053816-uknownperson-6296.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](../problems/pool/pages/20261229-053845-uknownperson-d0ce.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](../problems/pool/pages/20261229-053938-uknownperson-f32f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [GlaTE 方程、离散算子与 2019 代码部分核验](../problems/pool/pages/20261229-054034-uknownperson-7b8b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界](../problems/ai-concept-creation/pages/approximate-gating-scaling.zh.md)（未经他人验证）
 - [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [六个内核契约强度、锚点行号与速度舍入误差部分核验相符](../problems/pool/pages/20261229-054328-uknownperson-dead.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效代价](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.zh.md)（未经他人验证）
 - [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

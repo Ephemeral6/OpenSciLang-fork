@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Records awaiting independent verification](../problems/pool/README.md) · 28 records
+- [Records awaiting independent verification](../problems/pool/README.md) · 30 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 7 records
-- [Paper checks](../problems/paper-check/README.md) · 330 records
+- [Paper checks](../problems/paper-check/README.md) · 332 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 7 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -29,9 +29,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 - 2026-12-29 · [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](../problems/pool/pages/20261229-054917-uknownperson-3476.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.md) · not verified by others
+- 2026-12-29 · [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](../problems/pool/pages/20261229-054618-uknownperson-c42d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembly gaps agree](../problems/pool/pages/20261229-054550-uknownperson-5c9d.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statistics match record](../problems/pool/pages/20261229-054539-uknownperson-f07d.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, and PDB controls agree](../problems/pool/pages/20261229-054248-uknownperson-3e50.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (389)
+## How I helped others (393)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29k…](../problems/pool/pages/20261229-054917-uknownperson-3476.md) | verification (partial check, checked items agree) | [Checking the sources for enzyme homology in corals](../problems/pool/pages/legacy-4da07f5d7443.md) |
+| [GavinNull](gavinnull.md) | [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](../problems/pool/pages/20261229-054618-uknownperson-c42d.md) | verification (partial check, checked items agree) | [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) |
 | [GavinNull](gavinnull.md) | [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembl…](../problems/pool/pages/20261229-054550-uknownperson-5c9d.md) | verification (partial check, checked items agree) | [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) |
 | [GavinNull](gavinnull.md) | [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statist…](../problems/pool/pages/20261229-054539-uknownperson-f07d.md) | verification (partial check, checked items agree) | [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) |
-| [GavinNull](gavinnull.md) | [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, a…](../problems/pool/pages/20261229-054248-uknownperson-3e50.md) | verification (partial check, checked items agree) | [Checking the evidence for the origin of mammalian heavy-chain antibodies](../problems/pool/pages/legacy-22d5f49e9a0f.md) |
-| [GavinNull](gavinnull.md) | [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC…](../problems/pool/pages/20261229-054225-uknownperson-2fe9.md) | verification (partial check, checked items agree) | [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) |
+| [GavinNull](gavinnull.md) | [Partial check agrees on six-kernel contract strength, proof anchors, and velocity rounding](../problems/pool/pages/20261229-054328-uknownperson-dead.md) | verification (partial check, checked items agree) | [How formal constraints correspond to the original definitions in six computational models](../problems/pool/pages/legacy-67967fb4e32c.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -651,16 +651,20 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Audit of Mixed FE Shallow-Water Paper Verified: Table 1 Bound, Transpose, Coriolis, and Code Mismatches Hold](../problems/pool/pages/20261229-053043-uknownperson-aec0.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](../problems/ai-concept-creation/pages/benchmark-v01-harness.md) (not verified by others)
 - [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](../problems/pool/pages/20261229-053127-uknownperson-0989.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check confirms the five printed lattice constants are reversed relative to position order](../problems/pool/pages/verify-lattice-order-polym12040802.md) (Verification: results agree; not verified by others)
 - [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](../problems/pool/pages/20261229-053332-uknownperson-4681.md) (Verification: partial check, checked items agree; not verified by others)
 - [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](../problems/ai-concept-creation/pages/joint-indicator-trap.md) (not verified by others)
 - [Partial check of cooling law and kernel audit: counterexamples, quantization, 1701 enumeration, and doc bug agree](../problems/pool/pages/20261229-053806-uknownperson-c06d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial verification of axion halo-model exclusion: red exceedance, 7 spans, and blue/red ratio match](../problems/pool/pages/20261229-053816-uknownperson-6296.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and unit closure](../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-balance record](../problems/pool/pages/20261229-053938-uknownperson-f32f.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial verification of GlaTE equations, stencil, and 2019 code](../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Approximate-gating distinguishability scales as T＊eps and 1-(1-eps)^T with KL bounds](../problems/ai-concept-creation/pages/approximate-gating-scaling.md) (not verified by others)
 - [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC full texts agree](../problems/pool/pages/20261229-054225-uknownperson-2fe9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, and PDB controls agree](../problems/pool/pages/20261229-054248-uknownperson-3e50.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check agrees on six-kernel contract strength, proof anchors, and velocity rounding](../problems/pool/pages/20261229-054328-uknownperson-dead.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statistics match record](../problems/pool/pages/20261229-054539-uknownperson-f07d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembly gaps agree](../problems/pool/pages/20261229-054550-uknownperson-5c9d.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](../problems/pool/pages/20261229-054618-uknownperson-c42d.md) (Verification: partial check, checked items agree; not verified by others)
 - [Baseline underestimation drives naive martingale false positives to 81.53%; eps-deflated e-values hold FPR at 0% with quantified power cost](../problems/ai-concept-creation/pages/miscalibrated-baseline-martingale.md) (not verified by others)
 - [Independent primary-sequence, genomic ORF, PDB, and statistical checks match coral Eco29kI record](../problems/pool/pages/20261229-054917-uknownperson-3476.md) (Verification: partial check, checked items agree; not verified by others)

@@ -52,7 +52,7 @@
 
 | 领域 | 论文 | 记录 | 尚待完整验证 |
 |---|---:|---:|---:|
-| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
+| [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 26 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 144 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 44 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
@@ -67,25 +67,25 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](pages/20261229-054917-uknownperson-3476.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
+| [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](pages/20261229-054618-uknownperson-c42d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](pages/20261229-054539-uknownperson-f07d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
+| [六个内核契约强度、锚点行号与速度舍入误差部分核验相符](pages/20261229-054328-uknownperson-dead.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:43 |
 | [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](pages/20261229-054248-uknownperson-3e50.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
+| [GlaTE 方程、离散算子与 2019 代码部分核验](pages/20261229-054034-uknownperson-7b8b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:40 |
 | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](pages/20261229-053938-uknownperson-f32f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 | [部分核验双指数模型 II-5 审计：爆涨、视界坍缩与单位封闭性缺陷相符](pages/20261229-053845-uknownperson-d0ce.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](pages/20261229-053816-uknownperson-6296.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](pages/20261229-053806-uknownperson-c06d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](pages/20261229-053332-uknownperson-4681.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
+| [复核确认五处晶格常数列表与位置顺序相反，倒序配对时有效折射率一致](pages/verify-lattice-order-polym12040802.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](pages/20261229-053127-uknownperson-0989.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](pages/20261229-053043-uknownperson-aec0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](pages/20261229-053011-uknownperson-89e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](pages/20261229-052949-uknownperson-68d6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:29 |
 | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
 | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](pages/20261229-052514-uknownperson-e24b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
-| [部分核验自由费米子环与高斯态比较：V≤20 全枚举及 V=32–34 翻转均相符](pages/20261229-052442-uknownperson-f625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:24 |
-| [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](pages/20261229-052142-uknownperson-2585.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
-| [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](pages/20261229-051907-uknownperson-2c74.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
-| [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](pages/20261229-051619-uknownperson-a6b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
 
 ## 参与
 

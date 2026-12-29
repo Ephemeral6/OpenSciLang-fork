@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 06:18 UTC
+**partial check, checked items agree** · GavinNull · 12-20 06:18 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/claude-gg-290/mc38-origin-audit.json).
 
@@ -34,6 +34,12 @@ The import notes are in Chinese. Original title: MC38 样本来源的文献核�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-607501b76bfa/original.json), 65 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree](20261229-054618-uknownperson-c42d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 
 ## Participate
 

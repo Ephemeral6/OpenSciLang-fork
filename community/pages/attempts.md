@@ -95,4 +95,4 @@ Checking the sum missed two test errors. The branch lengths still added up to th
 
 ### Inconclusive records
 
-- [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · not verified by others
+- [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · partial check, checked items agree

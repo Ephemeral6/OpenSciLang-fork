@@ -81,7 +81,7 @@
 | [Glacial decline next to stable permafrost in the Dry Andes? Vertical glacier surface changes and rock glacier kinematic…](https://doi.org/10.5194/tc-20-2257-2026) | [干旱安第斯冰川与冻土高程变化（Stammler 等，2026）复核：DGNSS 归一化与基准偏差、检出限和表格错误](legacy-0293bd5ad897.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Glacier Energy and Mass Balance (GEMB): a model of firn processes for cryosphere research](https://doi.org/10.5194/gmd-16-2277-2023) | [GEMB v1.0 冰川能量与物质平衡模型（Gardner 等，2023）复核：MO 稳定度错误、SmbFAC 相差 1000 倍、式 (7)、(8) 与压实](legacy-e2017c44dce9.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Glacier and rock glacier changes since the 1950s in the La Laguna catchment, Chile](https://doi.org/10.5194/tc-16-647-2022) | [冰川表 4 中面积和密度的复算](legacy-16e5fa11fd36.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
-| [Glacier thickness estimations of alpine glaciers using data and modeling constraints](https://doi.org/10.5194/tc-13-2189-2019) | [核对 GlaTE 方程及其离散格式](legacy-a4345350f1ed.zh.md) | 反例 | 未经他人验证 | Feynman724 |
+| [Glacier thickness estimations of alpine glaciers using data and modeling constraints](https://doi.org/10.5194/tc-13-2189-2019) | [核对 GlaTE 方程及其离散格式](legacy-a4345350f1ed.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Global modeling of ice nucleating particles of multiple aerosol species and associated cloud radiative effects](https://doi.org/10.5194/acp-26-10893-2026) | [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](legacy-e6da56f37585.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
 | [Global validation of the Particulate Observing Scanning Polarimeter (POSP) Aerosol Optical Depth products over land](https://doi.org/10.5194/amt-18-5783-2025) | [POSP 的 Ångström 指数、辐射传输模型和表 2 的一致性](legacy-68db47bc16a1.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Global vegetation responses to wet and dry soil moisture extremes](https://doi.org/10.5194/bg-23-5117-2026) | [全球植被对干湿极端的响应（Cheng 等，2026）复核：前期 NDVI 泄漏、持续时间多 1 天、拐点代码与图 4、3.3 节差异](legacy-b5749bf16038.zh.md) | 反例 | 部分核验，已核内容一致 | Feynman724 |
@@ -347,6 +347,7 @@
 | [部分核验 BRIE v1.0 审计：六项量纲、守恒、归一化与代码缺陷相符](20261229-044644-uknownperson-dfae.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](20261229-044959-uknownperson-c7a3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
+| [GlaTE 方程、离散算子与 2019 代码部分核验](20261229-054034-uknownperson-7b8b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:40 |
 
 ## 参与
 

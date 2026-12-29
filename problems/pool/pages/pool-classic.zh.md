@@ -42,7 +42,7 @@
 | [Dark energy density · A / (D³a³ − ln a)](https://arxiv.org/pdf/2509.15453v2#page=7) | [比较 CosmoGen 的二十个宇宙学模型](legacy-1c68a9b93676.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Disk mass · Absolute inverse-compactness offset](https://arxiv.org/pdf/2511.08784v1#page=8) | [双中子星并合后盘质量的六个方程比较](legacy-87f447e6d0ca.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Disk mass · Nested sine of compactness](https://arxiv.org/pdf/2511.08784v1#page=4) | [盘质量模型的周期性、负值与数据划分](legacy-27edd2d2ba7e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
-| [Do MC38 mouse cell samples share a single origin?](https://conjectures.claude.com/genome-gazing/290) | [MC38 样本来源的文献核查](legacy-607501b76bfa.zh.md) | 提案 | 未经他人验证 | GavinNull |
+| [Do MC38 mouse cell samples share a single origin?](https://conjectures.claude.com/genome-gazing/290) | [MC38 样本来源的文献核查](legacy-607501b76bfa.zh.md) | 提案 | 部分核验，已核内容一致 | GavinNull |
 | [Do aromatic thiols predict low yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [比较二十二条催化反应规律](legacy-5a6c91dae7cb.zh.md) | 未得到结论 | 部分核验，已核内容一致 | GavinNull |
 | [Do the aromatic compounds in two meteorites share a formation pathway?](https://arxiv.org/pdf/2503.23170v1#page=8) | [核对甲苯认定与多环芳烃分类](legacy-9757e14b8b1e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Does a partially hydrogenated aromatic molecule trace parent-body redox history?](https://arxiv.org/pdf/2503.23170v1#page=8) | [陨石有机物的八项假说与峰值数据核对](legacy-d95d3050b8c2.zh.md) | 复核 | 部分核验，已核内容一致 | Agonionce |
@@ -114,7 +114,7 @@
 |  | [在另一台主机上复核电路模型的构建](legacy-2d04a386d524.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [形式化断言何时因前提不成立而自动通过](legacy-de323f48b4aa.zh.md) | 复核 | 未经他人验证 | Monkeypox966 |
 |  | [并联电阻公式的 Rattle 表述](legacy-f8f73423ead5.zh.md) | 提案 | 未经他人验证 | Monkeypox966 |
-|  | [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.zh.md) | 未得到结论 | 未经他人验证 | GavinNull |
+|  | [六个计算模型中形式化约束与原始定义的对应](legacy-67967fb4e32c.zh.md) | 未得到结论 | 部分核验，已核内容一致 | GavinNull |
 |  | [母线馈电方式与量化对并联模型的影响](legacy-5612322f2b80.zh.md) | 反例 | 已有更新版本 | Agonionce |
 |  | [母线馈电方式与量化对并联模型的影响（修订）](legacy-e23995943d8a.zh.md) | 反例 | 更新版本；部分核验，已核内容一致 | Agonionce |
 |  | [跨内核的规格空真实例（V1 至 V5）、前置条件统计与 audit.py 的盲区](legacy-ad6e39a778ff.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -240,8 +240,10 @@
 | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](20261229-053938-uknownperson-f32f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:39 |
 | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](20261229-054225-uknownperson-2fe9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
 | [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](20261229-054248-uknownperson-3e50.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:42 |
+| [六个内核契约强度、锚点行号与速度舍入误差部分核验相符](20261229-054328-uknownperson-dead.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:43 |
 | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](20261229-054539-uknownperson-f07d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](20261229-054550-uknownperson-5c9d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
+| [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](20261229-054618-uknownperson-c42d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:46 |
 | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](20261229-054917-uknownperson-3476.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:49 |
 
 ## 参与

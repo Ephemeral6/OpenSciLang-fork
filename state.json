@@ -7452,7 +7452,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -8193,7 +8193,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9369,7 +9369,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -9848,7 +9848,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47908,6 +47908,29 @@
   "path": "problems/pool/entries/20261229-053127-uknownperson-0989.md"
  },
  {
+  "id": "verify-lattice-order-polym12040802",
+  "problem": "pool",
+  "title": "复核确认五处晶格常数列表与位置顺序相反，倒序配对时有效折射率一致",
+  "titles": {
+   "en": "Independent check confirms the five printed lattice constants are reversed relative to position order"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-053308",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-bdbcf12dc24e",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/verify-lattice-order-polym12040802.md"
+ },
+ {
   "id": "20261229-053332-uknownperson-4681",
   "problem": "pool",
   "title": "复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致",
@@ -48066,6 +48089,29 @@
   "path": "problems/pool/entries/20261229-053938-uknownperson-f32f.md"
  },
  {
+  "id": "20261229-054034-uknownperson-7b8b",
+  "problem": "pool",
+  "title": "GlaTE 方程、离散算子与 2019 代码部分核验",
+  "titles": {
+   "en": "Partial verification of GlaTE equations, stencil, and 2019 code"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-054034",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-a4345350f1ed",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-054034-uknownperson-7b8b.md"
+ },
+ {
   "id": "approximate-gating-scaling",
   "problem": "ai-concept-creation",
   "title": "近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界",
@@ -48147,6 +48193,32 @@
   "path": "problems/pool/entries/20261229-054248-uknownperson-3e50.md"
  },
  {
+  "id": "20261229-054328-uknownperson-dead",
+  "problem": "pool",
+  "title": "六个内核契约强度、锚点行号与速度舍入误差部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on six-kernel contract strength, proof anchors, and velocity rounding"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-054328",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-67967fb4e32c",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_vacuity.py",
+   "indep_verify_vacuity_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-054328-uknownperson-dead.md"
+ },
+ {
   "id": "20261229-054539-uknownperson-f07d",
   "problem": "pool",
   "title": "桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致",
@@ -48197,6 +48269,33 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-054550-uknownperson-5c9d.md"
+ },
+ {
+  "id": "20261229-054618-uknownperson-c42d",
+  "problem": "pool",
+  "title": "部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符",
+  "titles": {
+   "en": "Partial check of MC38 origin audit: 9 full texts, STR conflicts, GEO, and statistics agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-054618",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-607501b76bfa",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "gg290_api_summary.json",
+   "verify_gg290_independent.py",
+   "verify_gg290_independent_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-054618-uknownperson-c42d.md"
  },
  {
   "id": "miscalibrated-baseline-martingale",

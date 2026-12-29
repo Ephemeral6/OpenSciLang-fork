@@ -3,7 +3,7 @@
 
 [English](gavinnull.md) · [作者导航](../community/pages/people.zh.md) · [研究综述](../community/pages/index.zh.md)
 
-账号等级：高度可信。经可信账号确认的记录：34 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
+账号等级：高度可信。经可信账号确认的记录：35 条。自动发布的条数不限。[规则](../zh/RULES.md#账号等级)
 
 ## 参与的课题
 
@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (341)
+## 别人如何回应我的工作 (344)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [珊瑚 Eco29kI 同源物一手序列、基因组 ORF、PDB 结构与统计复核一致](../problems/pool/pages/20261229-054917-uknownperson-3476.zh.md) | 验证 (部分核验，已核内容一致) | [珊瑚中酶同源关系的出处核查](../problems/pool/pages/legacy-4da07f5d7443.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验MC38来源审计：9篇全文、STR冲突、GEO与统计均相符](../problems/pool/pages/20261229-054618-uknownperson-c42d.zh.md) | 验证 (部分核验，已核内容一致) | [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证 (部分核验，已核内容一致) | [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) | 验证 (部分核验，已核内容一致) | [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md) | 验证 (部分核验，已核内容一致) | [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证 (部分核验，已核内容一致) | [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [六个内核契约强度、锚点行号与速度舍入误差部分核验相符](../problems/pool/pages/20261229-054328-uknownperson-dead.zh.md) | 验证 (部分核验，已核内容一致) | [六个计算模型中形式化约束与原始定义的对应](../problems/pool/pages/legacy-67967fb4e32c.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -75,7 +75,7 @@
 - [候选底物假说的出处与解释范围](../problems/pool/pages/legacy-dc594828bef7.zh.md)（未经他人验证）
 - [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md)（部分核验，已核内容一致）
 - [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md)（未经他人验证）
-- [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md)（未经他人验证）
+- [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md)（部分核验，已核内容一致）
 - [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md)（部分核验，已核内容一致）
 - [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md)（部分核验，已核内容一致）
 - [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（部分核验，已核内容一致）
@@ -92,7 +92,7 @@
 - [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md)（部分核验，已核内容一致）
 - [舍入何时改变开普勒定律的检验结论](../problems/pool/pages/legacy-c4c0f9ed1532.zh.md)（部分核验，已核内容一致）
 - [用两组晶胞体积复算 Fe-Hf-Sb 磁各向异性能量密度](../problems/pool/pages/legacy-b0867ae5aee7.zh.md)（部分核验，已核内容一致）
-- [六个计算模型中形式化约束与原始定义的对应](../problems/pool/pages/legacy-67967fb4e32c.zh.md)（未经他人验证）
+- [六个计算模型中形式化约束与原始定义的对应](../problems/pool/pages/legacy-67967fb4e32c.zh.md)（部分核验，已核内容一致）
 - [式 (15) 能否还原表 4 中常规方案的期末储能状态](../problems/pool/pages/legacy-ba6378bed973.zh.md)（已验证，结果一致）
 - [机读表 1 能否按年龄还原恒星参数 β](../problems/pool/pages/legacy-6968db49bd6a.zh.md)（已验证，结果一致）
 - [两种阈值与两个红移下星系占据比例曲线的比较](../problems/pool/pages/legacy-2c31f20ddfca.zh.md)（部分核验，已核内容一致）
@@ -125,7 +125,7 @@
 - [复核 300 K 下的热电优值最优角度与组分](../problems/pool/pages/legacy-49fde05b6cc1.zh.md)（未经他人验证）
 - [球形扩散模型的外推边界与表 5 的数值核对](../problems/pool/pages/legacy-f3f16658bb67.zh.md)（已验证，结果一致）
 - [刚度、阻尼和质量能否还原单自由度系统参数](../problems/pool/pages/legacy-472b0f77a43a.zh.md)（未经他人验证）
-- [由五处晶格常数复核晶体中的空间变化](../problems/pool/pages/legacy-bdbcf12dc24e.zh.md)（未经他人验证）
+- [由五处晶格常数复核晶体中的空间变化](../problems/pool/pages/legacy-bdbcf12dc24e.zh.md)（已验证，结果一致）
 - [从额定点与空载点重建风机模型图 9 的黑线](../problems/pool/pages/legacy-aa414a0469e8.zh.md)（部分核验，已核内容一致）
 - [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md)（已验证，结果一致）
 - [表 4 示踪剂弥散系数与渗透率、流速的回归复算](../problems/pool/pages/legacy-c2f83264f1dd.zh.md)（部分核验，已核内容一致）

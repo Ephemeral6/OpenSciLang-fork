@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 98 · Partial checks in agreement 292 · Unchecked 112 · Disputed or needing review 28.
+Research results (530) · Full agreement 99 · Partial checks in agreement 293 · Unchecked 110 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 98 · Partial checks in agreement 292 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Limiting behaviour and unit conversion of the double-exponential model](../../../problems/pool/pages/legacy-10c91ee38754.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) · Did not compile or machine-check the AnTT sketch (rattle＿build＿executed=false); did not re-run ESR search or re-optimize likelihoods against the full Pantheon+ 1590x1590 covarianc…
+- **Latest counted check** · [Checking the GlaTE equations and their discretization](../../../problems/pool/pages/legacy-a4345350f1ed.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) · Did not run author MATLAB scripts or full-glacier LSQR inversions; did not download or parse plaine＿GPR＿data.mat; did not directly fetch the Copernicus landing-page HTML (erratum …
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partial verification of GlaTE equations, stencil, and 2019 code](../../../problems/pool/pages/20261229-054034-uknownperson-7b8b.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check confirms double-exponential II-5 audit: detonation, horizon collapse, and unit closure](../../../problems/pool/pages/20261229-053845-uknownperson-d0ce.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification of axion halo-model exclusion: red exceedance, 7 spans, and blue/red ratio match](../../../problems/pool/pages/20261229-053816-uknownperson-6296.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](../../../problems/pool/pages/20261229-053332-uknownperson-4681.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](../../../problems/pool/pages/20261229-053127-uknownperson-0989.md) · Verification: partial check, checked items agree; not verified by others
-- [Audit of Mixed FE Shallow-Water Paper Verified: Table 1 Bound, Transpose, Coriolis, and Code Mismatches Hold](../../../problems/pool/pages/20261229-053043-uknownperson-aec0.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check confirms the five printed lattice constants are reversed relative to position order](../../../problems/pool/pages/verify-lattice-order-polym12040802.md) · Verification: results agree; not verified by others

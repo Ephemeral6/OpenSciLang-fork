@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Condensed matter](pool-matter.md)
 
-**not verified by others** · GavinNull · 12-24 01:28 UTC
+**verified, results agree** · GavinNull · 12-24 01:28 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/crystal-12e4b2e5c0b7/lattice-order.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 由五处晶格常数复核晶�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-bdbcf12dc24e/original.json), 7 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check confirms the five printed lattice constants are reversed relative to position order](verify-lattice-order-polym12040802.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 
 ## Participate
 

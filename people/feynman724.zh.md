@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (183)
+## 别人如何回应我的工作 (184)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [GlaTE 方程、离散算子与 2019 代码部分核验](../problems/pool/pages/20261229-054034-uknownperson-7b8b.zh.md) | 验证 (部分核验，已核内容一致) | [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核混合有限元浅水审计：表 1 界值、矩阵转置、科氏力与代码差异均成立](../problems/pool/pages/20261229-053043-uknownperson-aec0.zh.md) | 验证 (部分核验，已核内容一致) | [混合有限元算子与浅水模型表格的对照](../problems/pool/pages/legacy-8412a83c778f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验伽利略落体反例：阻力、滚动、舍入、内核与径向重力相符](../problems/pool/pages/20261229-052949-uknownperson-68d6.zh.md) | 验证 (部分核验，已核内容一致) | [阻力、滚动与径向重力对落体模型的影响](../problems/pool/pages/legacy-b23435ea19d8.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核欧姆S=A/L至V=IR五类反例审计：文本勘误、PDE与值域枚举均相符](../problems/pool/pages/20261229-051219-uknownperson-e67e.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆由 S=A/L 到 V=IR 的推导与内核电压契约：五种情形的反例](../problems/pool/pages/legacy-674c80b24a8c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](../problems/pool/pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证 (部分核验，已核内容一致) | [浅冰近似的差分格式、伴随计算和单位核对](../problems/pool/pages/legacy-df2d089f15d6.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分复核确认 Gunell（2021）双群体电子温度、极点阶数与阻尼长度反例](../problems/pool/pages/20261229-050059-uknownperson-c2c5.zh.md) | 验证 (部分核验，已核内容一致) | [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -74,7 +74,7 @@
 - [PyEt 蒸散公式与代码及评价指标的对照](../problems/pool/pages/legacy-b4c689839523.zh.md)（部分核验，已核内容一致）
 - [核对 iAERUS-GEO 辐射传输模型的核函数](../problems/pool/pages/legacy-5c1fc371b09f.zh.md)（部分核验，已核内容一致）
 - [海床弹性方程与 FLAC3D 模型的对照](../problems/pool/pages/legacy-a8cafad6b9b6.zh.md)（未经他人验证）
-- [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md)（未经他人验证）
+- [核对 GlaTE 方程及其离散格式](../problems/pool/pages/legacy-a4345350f1ed.zh.md)（部分核验，已核内容一致）
 - [多种条件下库仑定律的适用边界](../problems/pool/pages/legacy-9e8d3602bf9c.zh.md)（部分核验，已核内容一致）
 - [CAMELE 产品的样本配对与 KGE 指标复核](../problems/pool/pages/legacy-0863d3638fa9.zh.md)（部分核验，已核内容一致）
 - [核对南极 Dome C 过冷液态云水和辐射收支](../problems/pool/pages/legacy-7137ec14f938.zh.md)（未经他人验证）

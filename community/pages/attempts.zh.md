@@ -95,4 +95,4 @@
 
 ### 未得到结论的记录
 
-- [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · 未经他人验证
+- [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · 部分核验，已核内容一致
