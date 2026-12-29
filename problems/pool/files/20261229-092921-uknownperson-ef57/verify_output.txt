@@ -1,0 +1,60 @@
+﻿== 1. Exact dimensionless group special case ==
+b=1 (1, -2, 0, 0), Uc2=1 (2, -2, 0, 0)
+Gr=100000000, Pr=1, Ra=100000000, Bo=100000000
+Nu_x(Pr=1, Ra=1e8): Ede=40.124418298585, CU=40.037406701383
+
+== 2. Eq. (12) -> Eq. (13) check ==
+lhs=1 == rhs=1
+lhs=375/2 == rhs=375/2
+negative control (wrong Tav) detected mismatch: True
+
+== 3. Appendix A/B exponent bookkeeping ==
+delta_t ~ x^1/4, delta_t/x ~ x^-3/4 = Ra^-1/4 = Bo^-1/4
+gamma=1/5: delta_t ~ x^2/5, increasing=True, concave=True
+gamma=1/4: delta_t ~ x^1/4, increasing=True, concave=True
+gamma=1/3: delta_t ~ x^0, increasing=False, concave=False
+gamma=2/5: delta_t ~ x^-1/5, increasing=False, concave=False
+
+== 4. Asymptotes vs LeFevre Eqs. (4) & (8) ==
+Pr->inf: Ede=0.504538 (exact 0.504538), CU=0.503000 (exact 0.503000), LeFevre=0.5027
+Pr->0:   Ede=0.600000 (exact 0.600000), CU=0.600588 (exact 0.600588), LeFevre=0.6004
+Relative diff vs LeFevre: Ede_inf=+0.366%, CU_inf=+0.060%, Ede_0=-0.067%, CU_0=+0.031%
+
+== 5. Table of f1(Pr), f2(Pr), Nu_CU/Nu_McAdams ==
+Pr=0.001   f1_Ede=0.1050 f1_CU=0.1054 f2_Ede=0.5906 f2_CU=0.5926 CU/McAdams=0.238
+Pr=0.005   f1_Ede=0.1540 f1_CU=0.1546 f2_Ede=0.5792 f2_CU=0.5814 CU/McAdams=0.349
+Pr=0.01    f1_Ede=0.1805 f1_CU=0.1812 f2_Ede=0.5709 f2_CU=0.5730 CU/McAdams=0.409
+Pr=0.025   f1_Ede=0.2207 f1_CU=0.2213 f2_Ede=0.5550 f2_CU=0.5565 CU/McAdams=0.500
+Pr=0.1     f1_Ede=0.2900 f1_CU=0.2901 f2_Ede=0.5157 f2_CU=0.5158 CU/McAdams=0.656
+Pr=0.7     f1_Ede=0.3863 f1_CU=0.3855 f2_Ede=0.4223 f2_CU=0.4214 CU/McAdams=0.871
+Pr=1       f1_Ede=0.4012 f1_CU=0.4004 f2_Ede=0.4012 f2_CU=0.4004 CU/McAdams=0.905
+Pr=7       f1_Ede=0.4598 f1_CU=0.4597 f2_Ede=0.2827 f2_CU=0.2826 CU/McAdams=1.039
+Pr=100     f1_Ede=0.4921 f1_CU=0.4921 f2_Ede=0.1556 f2_CU=0.1556 CU/McAdams=1.112
+Pr=1000    f1_Ede=0.5006 f1_CU=0.4999 f2_Ede=0.0890 f2_CU=0.0889 CU/McAdams=1.130
+spread f1_CU [0.7, 1000]: max/min = 1.2970
+spread f1_CU [0.001, 0.025]: max/min = 2.0999
+spread f2_CU [0.001, 0.025]: max/min = 1.0649
+
+== 6. Ra = 1e8 comparison (Pr=0.7 vs Pr=0.025) ==
+Pr=0.7: Bo=7e+07, Nu_CU(Ra)=38.545254, Nu_CU(Bo)=38.545254, Nu_Ede=38.631238, McAdams=44.250000, SG=51.680054, McAdams/Nu_CU=1.148001
+Pr=0.025: Bo=2.5e+06, Nu_CU(Ra)=22.128585, Nu_CU(Bo)=22.128585, Nu_Ede=22.067619, McAdams=44.250000, SG=22.466398, McAdams/Nu_CU=1.999676
+
+== 7. Negative & boundary controls for dims and Q encoding ==
+REJECTED mu_as_nu: nu: dim (-1, -1, 0, 1) != (2, -1, 0, 0)
+REJECTED k_as_alpha: alpha: dim (1, -3, -1, 1) != (2, -1, 0, 0)
+REJECTED beta_dT_as_beta: beta: dim (0, 0, 0, 0) != (0, 0, -1, 0)
+REJECTED dT_negative: dT: must be > 0
+REJECTED x_zero: x: must be > 0
+REJECTED beta_negative: beta: must be > 0
+REJECTED beta_zero: beta: must be > 0
+REJECTED b_overflow_2e63: out of bounded Q range: 9223372036854775808/1
+REJECTED x_overflow_2e21: out of bounded Q range: 922337203685477580800000000/1
+REJECTED alpha_den_overflow: out of bounded Q range: 92233720368547758080000/1
+REJECTED x_den_overflow: out of bounded Q range: 390625/18446744073709551616
+REJECTED raw_q den_zero: num/den out of range
+REJECTED raw_q den_neg: num/den out of range
+REJECTED raw_q den_2e64: num/den out of range
+REJECTED raw_q unreduced_2_4: fraction not reduced
+REJECTED raw_q num_2e63: num/den out of range
+ACCEPTED raw_q max_i64: 9223372036854775807
+ALL INDEPENDENT CHECKS PASSED
