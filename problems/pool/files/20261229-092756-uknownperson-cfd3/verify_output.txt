@@ -1,0 +1,46 @@
+=== 1. Exact rational check: (1+nu)*(kappa+1) at theta=pi ===
+nu=  7/200  kappa=    593/207  uy_I=4  ux_II=4
+nu=61/1000  kappa=  2939/1061  uy_I=4  ux_II=4
+nu=  9/125  kappa=     183/67  uy_I=4  ux_II=4
+nu=-11/500  kappa=   1511/489  uy_I=4  ux_II=4
+nu=  -1/40  kappa=     121/39  uy_I=4  ux_II=4
+nu=      0  kappa=          3  uy_I=4  ux_II=4
+nu=   3/10  kappa=      27/13  uy_I=4  ux_II=4
+
+=== 2. Boundary LSQ recalibration (R=65 A, 36 angles, fixed nu=0.035) ===
+used E=657, fit E=  657: K_I=  9.0000 MPa*sqrt(m) (exact=  9.0000), K_II=-8.22e-17, rel_rms=4.22e-16
+used E=657, fit E=  860: K_I= 11.7808 MPa*sqrt(m) (exact= 11.7808), K_II=-5.36e-17, rel_rms=1.64e-16
+used E=657, fit E=  919: K_I= 12.5890 MPa*sqrt(m) (exact= 12.5890), K_II=2.05e-16, rel_rms=2.13e-16
+
+=== 3. Positive control: full-field invariance across r, theta, phi ===
+max rel diff (K=9,E=657) vs (K=9*860/657,E=860), nu=0.035: 6.661e-15
+
+=== 4. Negative control: varying nu at fixed E=657 GPa ===
+fit nu=0.035 (true 0.035): K_I=9.0000 MPa*sqrt(m), rel_rms=4.221e-16
+fit nu=0.061 (true 0.035): K_I=9.0613 MPa*sqrt(m), rel_rms=7.939e-03
+fit nu=0.072 (true 0.035): K_I=9.0871 MPa*sqrt(m), rel_rms=1.133e-02
+fit nu=0.300 (true 0.035): K_I=9.6010 MPa*sqrt(m), rel_rms=8.605e-02
+
+=== 5. Exact rational K-ratio sensitivity & positive control ===
+Reported K_odd/K_even = 119/90 = 1.322222
+Positive control (both scaled by 860/657): K_odd/K_even = 1.322222 (unchanged)
+2-even 657->919 : K_even= 12.5890 MPa*sqrt(m), K_odd/K_even=0.9453
+2-even 919->657 : K_even=  6.4342 MPa*sqrt(m), K_odd/K_even=1.8495
+2-even 657->860 : K_even= 11.7808 MPa*sqrt(m), K_odd/K_even=1.0101
+2-even 919->860 : K_even=  8.4222 MPa*sqrt(m), K_odd/K_even=1.4129
+
+=== 6. Implied boundary displacement ratio & conditional G=K^2/E ratio ===
+E_x=657   : E_odd/E_even=1.3090, uy_odd/uy_even=1.0101, G_odd/G_even=1.3356
+E_y=919   : E_odd/E_even=0.9358, uy_odd/uy_even=1.4129, G_odd/G_even=1.8682
+E_odd=860 : E_odd/E_even=1.0000, uy_odd/uy_even=1.3222, G_odd/G_even=1.7483
+
+=== 7. Displacement magnitudes & radial derivative vs radial strain at theta=pi ===
+2-even K=9 E=657    : ux=1.079e-15 A, uy=17.6240 A
+2-even K=9 E=860    : ux=8.244e-16 A, uy=13.4639 A
+2-odd K=11.9 E=860  : ux=1.090e-15 A, uy=17.8023 A
+u_y/R = 0.2711, du_y/dr = u_y/(2R) = 0.1356, du_r/dr (= -du_x/dr) = -8.301e-18
+
+=== 8. Radius scaling & Fig 13a text drops ===
+sqrt(100/65) = 1.2403
+Fig 13a 0->2000 K mode I drop  = 12/25 = 0.4800
+Fig 13a 0->2000 K mode II drop = 4/23 = 0.1739
