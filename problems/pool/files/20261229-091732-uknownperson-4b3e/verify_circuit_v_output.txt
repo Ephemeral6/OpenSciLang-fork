@@ -1,0 +1,61 @@
+﻿=== EXACT QR DOMAIN AUDIT (0..255, r1+r2>0) ===
+  N: 16776960
+  excluded: 256
+  eq: 237268
+  eq_ratio: 0.014142490653849088
+  eq_not_div: 116710
+  eq_not_div_with_r0: 0
+  first_3_eq_not_div: [(1, 1, 1), (1, 1, 2), (1, 1, 3)]
+  div_implies_eq: True
+  iff_s_rk_lt_L: True
+  order_ok: True
+  sum_deficit_bounds_ok: True
+  dist_deficit_01_ok: True
+  max_diff: 254
+  max_diff_elem_ties: 4
+  max_diff_triple_ties: 4
+  max_diff_witnesses: [(254, 0, 255), (255, 1, 255), (254, 255, 0), (255, 255, 1)]
+  max_sum_def: 255
+  max_sum_def_ties: 32640
+  max_sum_def_sample: (255, 1, 255)
+  dist_hist: {0: 446546, 1: 16330414}
+  I0_dsum_ge1: 13817600
+  I0_d1_ge1_single_element: 13616228
+=== CROSS-CHECKS ===
+  brute_force_0_63_N: 262080 (PASS)
+  random_sample_0_255_N: 20000 (PASS)
+=== OVERFLOW AND BIT-WIDTH CONSTANTS ===
+  total_vL_pairs: 33423360
+  overflow_vL_pairs: 8355840
+  closed_form: 8355840
+  weighted_vr1r2_overflow: 724172800
+  v256_L1_u8: 0
+  v300_L1_u8: 44
+  five_res_rest_max: 1020
+  five_res_sum_max: 1275
+  u8_mul_max: 65025
+=== OPENSTAX EXAMPLE 10.2 ===
+  R_S: 90
+  I_exact_A: 1/10
+  I_exact_float: 0.1
+  sum_first_int_A: [0, 0, 0, 0, 0]
+  dist_first_nat: [2, 2, 2, 2, 1]
+  dist_sum: 9
+  rest_values: [70, 70, 70, 70, 80]
+  mA_values: [2000, 2000, 2000, 2000, 1000]
+  mA_sum: 9000
+  mA_I: 100
+=== OPENSTAX EXAMPLE 10.1 ===
+  {'case': '(a)', 'r_ohm': 0.1, 'R_load_ohm': 10.0, 'I_ignore_r_A': 1.2, 'I_true_A': 1.188118811881188, 'V_term_exact_V': 11.881188118811881, 'rel_overestimate': 0.01}
+  {'case': '(b)', 'r_ohm': 0.1, 'R_load_ohm': 0.5, 'I_ignore_r_A': 24.0, 'I_true_A': 20.0, 'V_term_exact_V': 10.0, 'rel_overestimate': 0.2}
+  {'case': '(d)', 'r_ohm': 0.5, 'R_load_ohm': 0.5, 'I_ignore_r_A': 24.0, 'I_true_A': 12.0, 'V_term_exact_V': 6.0, 'rel_overestimate': 1.0}
+  ex101a_textbook_subst_12-1.188*0.1: 11.8812
+=== BOUNDARY AND CONTROL CASES ===
+  {'name': 'pos_divisible_12_1_3', 'input': (12, 1, 3), 'L': 4, 'I': 3, 's': 0, 'v': (3, 9), 'd': (3, 9), 'sum_def': 0, 'dist_def': 0, 'iff_holds': True}
+  {'name': 'neg_equal_inaccurate_10_1_2', 'input': (10, 1, 2), 'L': 3, 'I': 3, 's': 1, 'v': (3, 6), 'd': (3, 6), 'sum_def': 1, 'dist_def': 1, 'iff_holds': True}
+  {'name': 'eq_not_div_1_1_1', 'input': (1, 1, 1), 'L': 2, 'I': 0, 's': 1, 'v': (0, 0), 'd': (0, 0), 'sum_def': 1, 'dist_def': 1, 'iff_holds': True}
+  {'name': 'eq_not_div_1_1_2', 'input': (1, 1, 2), 'L': 3, 'I': 0, 's': 1, 'v': (0, 0), 'd': (0, 0), 'sum_def': 1, 'dist_def': 1, 'iff_holds': True}
+  {'name': 'eq_not_div_1_1_3', 'input': (1, 1, 3), 'L': 4, 'I': 0, 's': 1, 'v': (0, 0), 'd': (0, 0), 'sum_def': 1, 'dist_def': 1, 'iff_holds': True}
+  {'name': 'max_diff_254_0_255', 'input': (254, 0, 255), 'L': 255, 'I': 0, 's': 254, 'v': (0, 0), 'd': (0, 254), 'sum_def': 254, 'dist_def': 0, 'iff_holds': True}
+  {'name': 'max_sum_def_255_1_255', 'input': (255, 1, 255), 'L': 256, 'I': 0, 's': 255, 'v': (0, 0), 'd': (0, 254), 'sum_def': 255, 'dist_def': 1, 'iff_holds': True}
+=== ELAPSED: 28.180 s ===
