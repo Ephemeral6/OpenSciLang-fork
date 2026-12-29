@@ -60782,5 +60782,31 @@
   "files": [],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
+ },
+ {
+  "id": "untapped-high-heat-catalog-vol3",
+  "problem": "mystery-incubator",
+  "title": "扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项",
+  "titles": {
+   "en": "Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-155902",
+  "up": "mystery-incubator",
+  "uses": [
+   "mystery-incubator",
+   "untapped-high-heat-catalog",
+   "untapped-high-heat-catalog-vol2"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  }
 ]

@@ -130,6 +130,10 @@ All 50 additional candidates below (`#76–#125`) are non-overlapping with Vol. 
 
 Results cited directly or indirectly still awaiting complete verification: 1.
 
+## Cited by
+
+- [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates](untapped-high-heat-catalog-vol3.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

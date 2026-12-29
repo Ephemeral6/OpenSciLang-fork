@@ -175,6 +175,7 @@
 ## 被引用
 
 - [新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项](untapped-high-heat-catalog-vol2.zh.md)
+- [扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项](untapped-high-heat-catalog-vol3.zh.md)
 
 ## 参与
 

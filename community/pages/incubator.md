@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 2 records · updated 2026-12-29
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 3 records · updated 2026-12-29
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,12 @@ Latest topic record · 2026-12-29
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (2) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 2 · Disputed or needing review 0.
+Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
 
-- **Finding** · [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) · not verified by others
-  - Living, Non-Exhaustive Scope: While Vol. 1 and Vol. 2 together catalog 125 cross-disciplinary high-heat candidates, new scientific anomalies (such as Saturn's southern decagon), r…
+- **Finding** · [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) · not verified by others
+  - Myth-Busting Audits vs. Open Frontier Debates: Some entries in this 75-item expansion are genuinely unresolved frontiers (AMOC tipping point, mixed-data model collapse, global fer…
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md)
 
 </details>
 
