@@ -126,6 +126,10 @@ python search_audit.py
 |---|---|---|---|---|
 | [在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点](bead-random-retake.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 07:34 |
 
+## 被引用
+
+- [给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点](bead-feedback-choice.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

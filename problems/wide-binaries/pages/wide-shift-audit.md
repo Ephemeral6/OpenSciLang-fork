@@ -138,6 +138,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights](20261226-124416-gavinnull-0434.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
+| [Independent check confirms Gaia eDR3 shifted-to-candidate ratio is 2.287% overall and 1.724% at fixed weights](20261229-075122-uknownperson-bde9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:51 |
 
 ## Cited by
 

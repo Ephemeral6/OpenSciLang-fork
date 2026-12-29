@@ -111,35 +111,37 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 28"]
-  e1["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 1"]
-  e2["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
-  e3["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
-  e4["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
-  e5["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
-  e6["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 3"]
-  e7["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 1"]
-  e8["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 1"]
-  e9["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
-  e10["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
-  e11["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 7"]
-  e12["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
-  e13["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 5"]
-  e14["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 3"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 29"]
+  e1["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 2"]
+  e2["On the same retest, one calculator opportunity added 56.69 percentage…<br/>Follow-up records: 1"]
+  e3["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
+  e4["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
+  e5["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
+  e6["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
+  e7["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 3"]
+  e8["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 1"]
+  e9["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 1"]
+  e10["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
+  e11["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
+  e12["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 7"]
+  e13["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
+  e14["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 5"]
+  e15["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 3"]
   e0 --> e1
-  e0 --> e2
+  e1 --> e2
   e0 --> e3
-  e5 --> e4
-  e14 --> e5
-  e0 --> e6
+  e0 --> e4
+  e6 --> e5
+  e15 --> e6
   e0 --> e7
-  e6 --> e8
-  e13 --> e9
-  e2 --> e10
-  e0 --> e11
+  e0 --> e8
+  e7 --> e9
+  e14 --> e10
+  e3 --> e11
   e0 --> e12
-  e11 --> e13
-  e9 --> e14
+  e0 --> e13
+  e12 --> e14
+  e10 --> e15
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -164,6 +166,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Showing how many pairs each candidate table separates raised subagents' selection scores by 32.60 percentage points](pages/bead-feedback-choice.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:29 |
 | [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](pages/e2-budget-scaling.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 | [Do 6 examples identify the order of two lookups? 48 of 16,384 random tasks remain ambiguous](pages/two-call-calibration.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:08 |
 | [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](pages/conflict-query-budget-pareto.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:58 |
@@ -183,7 +186,6 @@ graph LR
 | [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](pages/framework-next-discovery.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
 | [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching unmasks hidden isomorphic priors](pages/controlled-pretraining-probes.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 | [Check of the three cited background papers: metadata and summaries match with one nuance noted](pages/background-source-check.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:57 |
-| [Guttman CR alone is fooled by partial orders; double dissociations and Loevinger's H separate scales](pages/cognitive-levels-vs-continuum.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:53 |
 
 ## Participate
 

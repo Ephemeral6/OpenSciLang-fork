@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Confirmed that no exponent is fitted and 5/3 is built in; the 2.6%-threshold ripple reproduces, but Figure 9 corresponds to a threshold near 1%](20261228-065827-gavinnull-8c67.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 06:58 |
+| [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](20261229-083436-uknownperson-5ea4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
 
 ## Participate
 

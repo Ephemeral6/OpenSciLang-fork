@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 28 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 29 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (26) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 26 · Disputed or needing review 0.
+Research results (27) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 27 · Disputed or needing review 0.
 
-- **Finding** · [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](../../problems/ai-concept-creation/pages/e2-budget-scaling.md) · not verified by others
-  - Delayed grokking is not ruled out: grokking-zero-gain-phase showed flat train＿acc = 1.000 plateaus lasting 5,500–9,400 steps before generalization in mod-59 addition. Although 2,0…
+- **Finding** · [Showing how many pairs each candidate table separates raised subagents' selection scores by 32.60 percentage points](../../problems/ai-concept-creation/pages/bead-feedback-choice.md) · not verified by others
+  - These tasks had previously been selected for a feasible certificate from ordinary search. Candidates from one model family may have recognizable patterns. Displayed fractions may …
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/e2-budget-scaling.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/bead-feedback-choice.md)
 
 </details>

@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of HTS turbulence resolution baseline: sources, ripples, and slope reversal match (partial)](pages/20261229-083436-uknownperson-5ea4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:34 |
 | [Independent check of voltage premise failures: four cases and 256³ counts match (partial)](pages/20261229-083250-uknownperson-f0cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:32 |
 | [Verified: relaxed K1 fits 173 A^3 while Ms fits 179 A^3](pages/20261229-083117-uknownperson-d164.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
 | [Independent check of Boyle 1662 tables: products, filters, and bounds match (partial)](pages/20261229-083103-uknownperson-5112.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:31 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of turbulence scales and tables: 50-digit recomputation confirms blocks A–H (partial)](pages/20261229-081612-uknownperson-9b11.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:16 |
 | [Verifying Coatings Table 1 conductivity unit mismatch and comparison table](pages/20261229-081442-uknownperson-ed8e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:14 |
 | [Independent check of BNS 6-equation disk-mass benchmark: all Tables 3.1–3.3 and negative counts match (partial)](pages/20261229-081353-uknownperson-4c9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
-| [Recomputation confirms Axioms 2023 Fig. 9 metrics, minority bounds, and formula defects](pages/20261229-081353-uknownperson-78c7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:13 |
 
 ## Participate
 

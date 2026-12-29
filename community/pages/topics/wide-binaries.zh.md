@@ -38,4 +38,4 @@
 - [独立重算 18 组三维能量检验：主设定 35 对无解复现](../../../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../../../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../../../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核宽双星截断定理全表、96 行界表与阶跃反例](../../../problems/wide-binaries/pages/20261229-074820-uknownperson-ca70.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [宽双星五参数筛选后对照比 2.287% 与定权 1.724% 复核一致](../../../problems/wide-binaries/pages/20261229-075122-uknownperson-bde9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
