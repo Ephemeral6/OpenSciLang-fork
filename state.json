@@ -60577,5 +60577,56 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/blind-consequence-cost.md"
+ },
+ {
+  "id": "blind-measure-transfer",
+  "problem": "ai-concept-creation",
+  "title": "没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题",
+  "titles": {
+   "en": "Both sessions without the formula recovered it. Three sessions later proposed the same new question"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261229-130102",
+  "up": "blind-consequence-cost",
+  "uses": [
+   "blind-consequence-cost",
+   "question-before-principle",
+   "qbo-singapore-layer-lead",
+   "qbo-igra-paired-days"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "allocation.json",
+   "anchors.json",
+   "approved.json",
+   "check.py",
+   "choice.py",
+   "choices.json",
+   "crosscheck.py",
+   "evaluate.py",
+   "exchanges.json",
+   "forecasts.json",
+   "forward-plan.zh.md",
+   "forward.py",
+   "guide.md",
+   "historical-note.md",
+   "later.csv",
+   "packet.json",
+   "pair.json",
+   "pending.json",
+   "prompts.json",
+   "retrospective.py",
+   "scores.json",
+   "trial.py",
+   "unpack.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/blind-measure-transfer.md"
  }
 ]

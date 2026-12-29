@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 42 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 43 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 26 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 61 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 100 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../problems/ai-concept-creation/pages/blind-measure-transfer.md) · not verified by others
 - 2026-12-29 · [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](../problems/ai-concept-creation/pages/blind-consequence-cost.md) · not verified by others
 - 2026-12-29 · [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](../problems/color-categories/pages/color-one-split.md) · not verified by others
 - 2026-12-29 · [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](../problems/crystals/pages/20261229-112542-uknownperson-2c92.md) · Excluded from status: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](../problems/ai-concept-creation/pages/question-before-principle.md) · not verified by others
-- 2026-12-29 · [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1096,3 +1096,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](../problems/crystals/pages/20261229-112542-uknownperson-2c92.md) (Excluded from status: partial check, checked items agree; not verified by others)
 - [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](../problems/color-categories/pages/color-one-split.md) (not verified by others)
 - [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](../problems/ai-concept-creation/pages/blind-consequence-cost.md) (not verified by others)
+- [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../problems/ai-concept-creation/pages/blind-measure-transfer.md) (not verified by others)

@@ -111,7 +111,7 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 42 follow-ups"]
+  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 43 follow-ups"]
   e2["2 · Black-box interaction cannot separate independent bre…<br/>Result"]
   e3["3 · Six constructive counterexamples show that compressio…<br/>Result · cites 2 · 7 follow-ups"]
   e4["4 · Sealed forecasts with Ville martingales cut cherry-pi…<br/>Result · cites 2, 3 · 1 follow-ups"]
@@ -122,7 +122,7 @@ graph LR
   e9["9 · Baseline underestimation drives naive martingale fals…<br/>Result · cites 4, 2 · 1 follow-ups"]
   e10["10 · Guttman CR alone is fooled by partial orders； double …<br/>Result · cites 2, 3 · 2 follow-ups"]
   e11["11 · Check of the three cited background papers: metadata …<br/>Result"]
-  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 13 follow-ups"]
+  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 14 follow-ups"]
   e13["13 · Under matched tools and compute, full principle boost…<br/>Result · cites 3, 12, 4 · 2 follow-ups"]
   e14["14 · All 24 sessions improved on a second attempt, but too…<br/>Result · 3 follow-ups"]
   e15["15 · Hard-label conflict filtering fails to recover wide-n…<br/>Result · cites 8, 12, 3 · 4 follow-ups"]
@@ -135,7 +135,7 @@ graph LR
   e22["22 · Equal-parameter held-out log-likelihood separates dis…<br/>Result · cites 10, 2"]
   e23["23 · Unimodal 1PL mistakes a steep bimodal continuum for d…<br/>Result · cites 10, 2"]
   e24["24 · On the same retest, one calculator opportunity added …<br/>Result · cites 14 · 2 follow-ups"]
-  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 11 follow-ups"]
+  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 12 follow-ups"]
   e26["26 · Extending to 2,048 steps on a simpler novel rule stil…<br/>Result · cites 13, 12, 18 · 1 follow-ups"]
   e27["27 · Under fixed total query budgets, uniform wins 23/30 c…<br/>Result · cites 20, 19, 8"]
   e28["28 · Do 6 examples identify the order of two lookups? 48 o…<br/>Result · 3 follow-ups"]
@@ -144,16 +144,17 @@ graph LR
   e31["31 · Double dissociation across coverage: +x3 operator pri…<br/>Result · cites 26, 13, 12"]
   e32["32 · A single session accounted for 12 of the 13 extra cor…<br/>Result · cites 28, 25 · 2 follow-ups"]
   e33["33 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 25, 13, 4… · 1 follow-ups"]
-  e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 4 follow-ups"]
+  e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 5 follow-ups"]
   e35["35 · With 720 possible wirings, unaided sessions still ide…<br/>Result · cites 32 · 1 follow-ups"]
   e36["36 · Subagents chose correctly on 78/80 items before examp…<br/>Result · cites 30, 24, 14"]
-  e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12… · 3 follow-ups"]
+  e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12… · 4 follow-ups"]
   e38["38 · A low-setting teaching gap of at least 22.5 points in…<br/>Result · cites 35, 32"]
   e39["39 · Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind…<br/>Result · cites 37, 34, 12…"]
   e40["40 · Low-SNR Dual-Confounder Blind Test on Four Named Mode…<br/>Result · cites 33, 25, 37…"]
-  e41["41 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 37 · 2 follow-ups"]
-  e42["42 · Two sessions independently chose the same question. T…<br/>Result · cites 41, 37, 39… · 1 follow-ups"]
-  e43["43 · Checking the six largest disagreements gets most winn…<br/>Result · cites 42"]
+  e41["41 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 37 · 3 follow-ups"]
+  e42["42 · Two sessions independently chose the same question. T…<br/>Result · cites 41, 37, 39… · 2 follow-ups"]
+  e43["43 · Checking the six largest disagreements gets most winn…<br/>Result · cites 42 · 1 follow-ups"]
+  e44["44 · Both sessions without the formula recovered it. Three…<br/>Result · cites 43, 42"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -196,6 +197,7 @@ graph LR
   e37 --> e41
   e41 --> e42
   e42 --> e43
+  e43 --> e44
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -246,6 +248,7 @@ graph LR
 | 41 · [A 71.09-point teaching advantage by the deadline leaves the leader after extra …](pages/delivery-versus-discovery.md) · [Open problems](pages/delivery-versus-discovery.md#open-problems) | [37](pages/named-models-teaching-gap.md) | [37](pages/named-models-teaching-gap.md) | — |
 | 42 · [Two sessions independently chose the same question. The taught group led initia…](pages/question-before-principle.md) · [Open problems](pages/question-before-principle.md#open-problems) | [41](pages/delivery-versus-discovery.md) | [41](pages/delivery-versus-discovery.md), [37](pages/named-models-teaching-gap.md), [39](pages/discovery-hard-principle-easy.md), [40](pages/named-models-noisy-paradigm.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md) [+1](pages/question-before-principle.md) | — |
 | 43 · [Checking the six largest disagreements gets most winners right but cannot rule …](pages/blind-consequence-cost.md) · [Open problems](pages/blind-consequence-cost.md#open-problems) | [42](pages/question-before-principle.md) | [42](pages/question-before-principle.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md), [Singapore's 45 hPa mean in 20…](../qbo-disruptions/pages/qbo-igra-paired-days.md) | — |
+| 44 · [Both sessions without the formula recovered it. Three sessions later proposed t…](pages/blind-measure-transfer.md) · [Open problems](pages/blind-measure-transfer.md#open-problems) | [43](pages/blind-consequence-cost.md) | [43](pages/blind-consequence-cost.md), [42](pages/question-before-principle.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md), [Singapore's 45 hPa mean in 20…](../qbo-disruptions/pages/qbo-igra-paired-days.md) | — |
 
 </details>
 
@@ -271,6 +274,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Both sessions without the formula recovered it. Three sessions later proposed the same new question](pages/blind-measure-transfer.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
 | [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](pages/blind-consequence-cost.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 12:49 |
 | [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](pages/question-before-principle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 11:22 |
 | [A 71.09-point teaching advantage by the deadline leaves the leader after extra time undetermined](pages/delivery-versus-discovery.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:58 |
@@ -290,7 +294,6 @@ graph LR
 | [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](pages/conflict-query-budget-pareto.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:58 |
 | [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp with only +1.5pp novel gain](pages/track-e-medium-invariant.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 | [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](pages/frontier-llm-blind-replication.md) | in progress | UknownPerson | Gemini (Antigravity) | 12-29 07:36 |
-| [On the same retest, one calculator opportunity added 56.69 percentage points to the improvement on a bead task](pages/bead-random-retake.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 07:34 |
 
 ## Participate
 

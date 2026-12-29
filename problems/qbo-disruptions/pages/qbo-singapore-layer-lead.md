@@ -133,6 +133,7 @@ With KIT v30 Singapore monthly winds, a score T including the three-month trend 
 
 - [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](../../ai-concept-creation/pages/question-before-principle.md)
 - [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](../../ai-concept-creation/pages/blind-consequence-cost.md)
+- [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../../ai-concept-creation/pages/blind-measure-transfer.md)
 
 ## Participate
 

@@ -94,6 +94,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 17.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Both sessions without the formula recovered it. Three sessions later proposed the same new question](blind-measure-transfer.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

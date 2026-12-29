@@ -94,6 +94,12 @@ python -B controls.py --finite fresh.json
 
 直接和间接引用的结果中，有 17 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](blind-measure-transfer.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
