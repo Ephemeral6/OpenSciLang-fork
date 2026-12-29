@@ -1,0 +1,15 @@
+== 1. Symbolic Bridge Solution ==
+  I5(w2) = 6*(w2 - 20)/(231*w2 + 1555)
+  I5 = 0 iff w2 = [20]
+== 2. Balanced (w2=20 Ohm) and Unbalanced (w2=21 Ohm) Cases ==
+  w2=20: I=(6/95, -6/95, 4/95, -4/95, 0, Ib=2/19) A
+    V=(VA=36/19, VC=24/19, VD=24/19, VB=0) V
+    KCL=(0, 0, 0, 0), KVL=(0, 0), bat=(2, 2), wrong_KVL2=0 V
+    A->B fixed: I_AC + I_CB = 12/95 A; drops AC=12/19 V, AD=12/19 V
+  w2=21: I=(198/3203, -195/3203, 133/3203, -136/3203, 3/3203, Ib=331/3203) A
+    V=(VA=6075/3203, VC=4095/3203, VD=4080/3203, VB=0) V
+    KCL=(0, 0, 0, 0), KVL=(0, 0), bat=(2, 2), wrong_KVL2=-30/3203 V
+== 3. Single Loop & Physical Failure Cases ==
+  single_loop = 2 A
+  RC t=1ms: i_cond=3.678794 mA, C*dV/dt=3.678794 mA
+  Faraday dPhi/dt=+0.5 Wb/s, R=2 Ohm: I=-1/4 A (|I|=1/4 A)
