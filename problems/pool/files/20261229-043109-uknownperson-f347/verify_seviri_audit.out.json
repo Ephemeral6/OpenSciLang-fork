@@ -1,0 +1,218 @@
+﻿{
+  "xml_sha256_prefix": "0042a4fa234bd32c",
+  "xml_quotes": {
+    "cloud_mask_00_11_22": true,
+    "cad_outside_m100_m20": true,
+    "rf_bootstrap_text": true,
+    "table2_rf_bootstrap_false": true,
+    "table2_xgb_min_sample": true,
+    "igra_025_grid": true,
+    "sect412_10km_0075": true,
+    "warm_channels": true,
+    "no_single_wavelength_532_or_1064": true
+  },
+  "ce1_table1_290K": {
+    "IR 3.9": {
+      "corr_err_K": -0.0,
+      "ln_err_K": -21.59,
+      "log10_err_K": 277.74,
+      "raw_si_K": 12000000.0
+    },
+    "WV 6.2": {
+      "corr_err_K": 0.0,
+      "ln_err_K": -32.94,
+      "log10_err_K": 228.34,
+      "raw_si_K": 858000000.0
+    },
+    "WV 7.3": {
+      "corr_err_K": 0.0,
+      "ln_err_K": -37.46,
+      "log10_err_K": 208.25,
+      "raw_si_K": 2290000000.0
+    },
+    "IR 8.7": {
+      "corr_err_K": 0.0,
+      "ln_err_K": -43.2,
+      "log10_err_K": 185.87,
+      "raw_si_K": 5550000000.0
+    },
+    "IR 9.7": {
+      "corr_err_K": 0.0,
+      "ln_err_K": -47.08,
+      "log10_err_K": 171.3,
+      "raw_si_K": 8850000000.0
+    },
+    "IR 10.8": {
+      "corr_err_K": 0.0,
+      "ln_err_K": -51.41,
+      "log10_err_K": 156.21,
+      "raw_si_K": 13400000000.0
+    },
+    "IR 12.0": {
+      "corr_err_K": -0.0,
+      "ln_err_K": -55.57,
+      "log10_err_K": 141.07,
+      "raw_si_K": 19100000000.0
+    },
+    "IR 13.4": {
+      "corr_err_K": 0.0,
+      "ln_err_K": -60.32,
+      "log10_err_K": 124.59,
+      "raw_si_K": 26600000000.0
+    }
+  },
+  "ce2": {
+    "eq3_printed_00_11_22": [
+      2,
+      9,
+      20
+    ],
+    "eq3_alt_0_1_2": [
+      2,
+      1,
+      0
+    ],
+    "cad_selected_aer_unc_cld": [
+      0,
+      39,
+      81
+    ]
+  },
+  "ce3_xml": {
+    "table3_train_sum": 37325,
+    "table3_test_sum": 18117,
+    "spring_aod15_sigma_y_ratio_min": 3.41,
+    "annual_aod3_sigma_y_ratio_min": 1.51
+  },
+  "ce4_table4_xml": {
+    "records_parsed": 32,
+    "total_N": 799,
+    "pooled": {
+      "AOD1.5": {
+        "N": 799,
+        "RMSE": [
+          0.02536,
+          0.0249,
+          0.02583,
+          0.022
+        ],
+        "MAE": [
+          0.01608,
+          0.0156,
+          0.01657,
+          0.012
+        ],
+        "Bias": [
+          0.01088,
+          0.01041,
+          0.01134,
+          0.007
+        ],
+        "disjoint": [
+          "RMSE",
+          "MAE",
+          "Bias"
+        ]
+      },
+      "AOD3": {
+        "N": 799,
+        "RMSE": [
+          0.01274,
+          0.01227,
+          0.01321,
+          0.012
+        ],
+        "MAE": [
+          0.00812,
+          0.00549,
+          0.01075,
+          0.007
+        ],
+        "Bias": [
+          0.00608,
+          0.00563,
+          0.00653,
+          0.005
+        ],
+        "disjoint": [
+          "Bias"
+        ]
+      },
+      "AOD5": {
+        "N": 799,
+        "RMSE": [
+          0.01582,
+          0.01536,
+          0.01628,
+          0.015
+        ],
+        "MAE": [
+          0.0084,
+          0.00817,
+          0.00862,
+          0.007
+        ],
+        "Bias": [
+          0.00541,
+          0.00496,
+          0.00586,
+          0.005
+        ],
+        "disjoint": [
+          "MAE"
+        ]
+      },
+      "AOD10": {
+        "N": 799,
+        "RMSE": [
+          0.00523,
+          0.00476,
+          0.0057,
+          0.005
+        ],
+        "MAE": [
+          0.00269,
+          0.00225,
+          0.00313,
+          0.003
+        ],
+        "Bias": [
+          0.00233,
+          0.00189,
+          0.00277,
+          0.002
+        ],
+        "disjoint": []
+      }
+    },
+    "disjoint_count": 5,
+    "disjoint_list": [
+      "AOD1.5:RMSE",
+      "AOD1.5:MAE",
+      "AOD1.5:Bias",
+      "AOD3:Bias",
+      "AOD5:MAE"
+    ],
+    "hpb_aod5": [
+      {
+        "id": "HPB",
+        "n": 12,
+        "layer": "AOD5",
+        "mae": "0.01",
+        "rmse": "0.02",
+        "bias": "0.02"
+      }
+    ]
+  },
+  "ce6_wavelength_ratio_532_1064": {
+    "0.5": 1.41,
+    "1.0": 2.0,
+    "1.5": 2.83,
+    "2.0": 4.0
+  },
+  "leon_2020_table1": {
+    "R2_rep": 0.153,
+    "se_implied": 0.1,
+    "R2_from_SE001": 0.9477
+  }
+}
