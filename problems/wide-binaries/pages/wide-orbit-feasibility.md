@@ -121,6 +121,7 @@ Results cited directly or indirectly still awaiting complete verification: 13.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent interval-arithmetic recheck: 35 of 4762 pairs are infeasible in the main setting, and all seven rechecked settings agree with the original pair by pair](20261227-022452-gavinnull-d609.md) | Verification: partial check, checked items agree; partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
+| [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting](20261229-080201-uknownperson-8606.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 
 ## Follow-up research
 

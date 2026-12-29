@@ -17077,7 +17077,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18837,7 +18837,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -19559,7 +19559,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -19584,7 +19584,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19763,7 +19763,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -20364,7 +20364,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -20457,7 +20457,7 @@
    "recount.out",
    "recount.py"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
@@ -22821,7 +22821,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -22846,7 +22846,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -22873,7 +22873,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -23099,7 +23099,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -23623,7 +23623,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -24176,7 +24176,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24653,7 +24653,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -53292,5 +53292,82 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-080047-uknownperson-d692.md"
+ },
+ {
+  "id": "20261229-080127-uknownperson-4a84",
+  "problem": "pool",
+  "title": "复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价",
+  "titles": {
+   "en": "Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-080127",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-45e4f5a85c8e",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_bdnk.py",
+   "verify_bdnk_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080127-uknownperson-4a84.md"
+ },
+ {
+  "id": "20261229-080201-uknownperson-8606",
+  "problem": "wide-binaries",
+  "title": "独立重算 18 组三维能量检验：主设定 35 对无解复现",
+  "titles": {
+   "en": "Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-080201",
+  "up": "wide-high-acc",
+  "uses": [
+   "wide-high-acc"
+  ],
+  "about": "wide-orbit-feasibility",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 13,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261229-080201-uknownperson-8606.md"
+ },
+ {
+  "id": "20261229-080231-uknownperson-06fc",
+  "problem": "pool",
+  "title": "独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）",
+  "titles": {
+   "en": "Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261229-080231",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "legacy-4d9edfff83b4",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_4d9edfff83b4.py",
+   "indep_verify_4d9edfff83b4_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-080231-uknownperson-06fc.md"
  }
 ]

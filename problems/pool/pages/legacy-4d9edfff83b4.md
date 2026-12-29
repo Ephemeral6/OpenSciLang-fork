@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Re-check agrees: at m = n = 2, q = −3/4 the true Tsallis variance is infinite, while Eq. (63) formally gives −82.79](20261227-015540-ephemeral6-921c.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
+| [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](20261229-080231-uknownperson-06fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 
 ## Participate
 

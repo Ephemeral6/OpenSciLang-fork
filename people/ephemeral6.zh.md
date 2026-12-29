@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (404)
+## 别人如何回应我的工作 (405)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](../problems/pool/pages/20261229-080127-uknownperson-4a84.zh.md) | 验证 (部分核验，已核内容一致) | [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](../problems/pool/pages/legacy-45e4f5a85c8e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](../problems/pool/pages/20261229-080047-uknownperson-d692.zh.md) | 验证 (部分核验，已核内容一致) | [正向流动的矩形曼宁断面上，判据化为 F ＆gt; 3/2 + 3h/B](../problems/pool/pages/legacy-45cbeeb3a3bc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) | 验证 (部分核验，已核内容一致) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../problems/pool/pages/legacy-3d926482574d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) | 验证 (部分核验，已核内容一致) | [另设显式三点波动格式可得 CFL 必要条件](../problems/pool/pages/legacy-20c01e9c2f1d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核：三点冷却判别、辐射倍增与锑反推均相符](../problems/pool/pages/20261229-075455-uknownperson-4c69.zh.md) | 验证 (部分核验，已核内容一致) | [三点等间隔样本能否区分不同冷却模型](../problems/pool/pages/legacy-200c5c91c2ac.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 twin-period-scaling：DOP853 复算一致（部分）](../problems/pool/pages/20261229-075314-uknownperson-2962.zh.md) | 验证 (部分核验，已核内容一致) | [沿同一非平凡驱动轨道，将周期 24.00861 除以 2.77 得约 8.66737](../problems/pool/pages/legacy-214a55b2adf8.zh.md) |
 
 ## 我帮到了谁 (232)
 

@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The conformal BDNK large-wavenumber criteria (3.16) and (3.25) are equivalent: no disagreements in exact sampling, and a symbolic proof](20261228-072926-gavinnull-a7cd.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 07:29 |
+| [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](20261229-080127-uknownperson-4a84.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:01 |
 
 ## Participate
 

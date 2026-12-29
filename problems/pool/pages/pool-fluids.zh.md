@@ -152,6 +152,7 @@
 | [部分复核：arXiv 源码证实式（47）耗散差两倍且奇次反号](20261229-064931-uknownperson-c739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [独立核验：精确分数 j/f 恒等式、溢出界与式 (6) 量纲冲突均相符](20261229-074819-uknownperson-9b93.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:48 |
 | [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](20261229-080047-uknownperson-d692.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
+| [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](20261229-080127-uknownperson-4a84.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:01 |
 
 ## 参与
 

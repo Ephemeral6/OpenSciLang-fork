@@ -225,6 +225,7 @@ Ephemeral6 对前两项的[独立模拟](20261226-152231-ephemeral6-9934.zh.md)�
 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](wide-orbit-feasibility.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 18:42 |
 | [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](20261227-022452-gavinnull-d609.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-27 02:24 |
 | [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](20261228-133132-uknownperson-4633.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:31 |
+| [独立重算 18 组三维能量检验：主设定 35 对无解复现](20261229-080201-uknownperson-8606.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 
 ## 被引用
 

@@ -42,6 +42,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：m=n=2、q=−3/4 时熵方差为无穷，式 (63) 给出 −82.79](20261227-015540-ephemeral6-921c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 01:55 |
+| [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](20261229-080231-uknownperson-06fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 
 ## 参与
 

@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 397 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 29 records
+- [Paper checks](../problems/paper-check/README.md) · 399 records
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 30 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 26 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 58 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 26 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](../problems/pool/pages/20261229-080231-uknownperson-06fc.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](../problems/pool/pages/20261229-080127-uknownperson-4a84.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](../problems/pool/pages/20261229-080047-uknownperson-d692.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](../problems/ai-concept-creation/pages/conflict-query-budget-pareto.md) · not verified by others
-- 2026-12-29 · [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](../problems/pool/pages/20261229-075742-uknownperson-ac00.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](../problems/pool/pages/20261229-075721-uknownperson-fe08.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with energy sla…](../problems/crystals/pages/20261229-032833-gavinnull-f109.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 
-## How I helped others (574)
+## How I helped others (578)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.md) | [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all v…](../problems/pool/pages/20261229-080231-uknownperson-06fc.md) | verification (partial check, checked items agree) | [At m = n = 2 and q = −3/4, the Tsallis entropy variance diverges. Analytically continuing…](../problems/pool/pages/legacy-4d9edfff83b4.md) |
+| [dainuofei](dainuofei.md) | [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main set…](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) | verification (partial check, checked items agree) | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
+| [dainuofei](dainuofei.md) | [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main set…](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
+| [Ephemeral6](ephemeral6.md) | [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](../problems/pool/pages/20261229-080127-uknownperson-4a84.md) | verification (partial check, checked items agree) | [For the conformal BDNK fluid model, two large-wavenumber criteria agree on 200,000 exact …](../problems/pool/pages/legacy-45e4f5a85c8e.md) |
 | [Ephemeral6](ephemeral6.md) | [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer c…](../problems/pool/pages/20261229-080047-uknownperson-d692.md) | verification (partial check, checked items agree) | [For forward flow in a rectangular Manning channel, the threshold becomes F ＆gt; 3/2 + 3h/…](../problems/pool/pages/legacy-45cbeeb3a3bc.md) |
-| [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 a…](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) | verification (partial check, checked items agree) | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) |
-| [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 a…](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) | citation | [With separate distances and bounded errors 35 of 4762 Gaia pairs admit no negative-energy…](../problems/wide-binaries/pages/wide-orbit-feasibility.md) |
-| [dainuofei](dainuofei.md) | [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 a…](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
-| [Ephemeral6](ephemeral6.md) | [Independent check of fast-modulation phase drift: matrix lift confirms all values (partia…](../problems/pool/pages/20261229-075742-uknownperson-ac00.md) | verification (partial check, checked items agree) | [With modulation rate 20, the example accumulates about 33.53 radians of phase error by ti…](../problems/pool/pages/legacy-3d926482574d.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -846,3 +846,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering wins only at large Q on wide nets](../problems/ai-concept-creation/pages/conflict-query-budget-pareto.md) (not verified by others)
 - [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) (Verification: partial check, checked items agree; not verified by others)
 - [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](../problems/pool/pages/20261229-080047-uknownperson-d692.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](../problems/pool/pages/20261229-080127-uknownperson-4a84.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) (Verification: partial check, checked items agree; not verified by others)
+- [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](../problems/pool/pages/20261229-080231-uknownperson-06fc.md) (Verification: partial check, checked items agree; not verified by others)

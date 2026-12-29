@@ -66,6 +66,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](pages/20261229-080231-uknownperson-06fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
+| [Verifying equivalence of conformal BDNK large-k criteria (3.16) and (3.25)](pages/20261229-080127-uknownperson-4a84.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:01 |
 | [Independent check of rectangular Manning threshold: symbolic, energy bound, and integer cases match (partial)](pages/20261229-080047-uknownperson-d692.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
 | [Independent check of fast-modulation phase drift: matrix lift confirms all values (partial)](pages/20261229-075742-uknownperson-ac00.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
 | [Verification: wave CFL, 4x error drop, and Eq. (24) counterexample match](pages/20261229-075721-uknownperson-fe08.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial verification of line-equilibrium variational FTLE and LE9 equivalence](pages/20261229-074657-uknownperson-ad4a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [Independent check of u16 product wrap and four mutants: full-space and 9-point counts match (partial)](pages/20261229-074641-uknownperson-6a0d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [Independent check of GG34 assemblies, RNA metadata, Pfam, and statistics (checked parts hold)](pages/20261229-074536-uknownperson-3ddf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:45 |
-| [Recomputation confirms Axioms 2024 six-solution classification and errata](pages/20261229-073020-uknownperson-786a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
-| [Partial verification of Lyapunov exponent scaling for positive-scaled fields](pages/20261229-072924-uknownperson-eaf3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 
 ## Participate
 

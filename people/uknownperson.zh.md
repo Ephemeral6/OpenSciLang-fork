@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 397 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 29 条
+- [论文复核](../problems/paper-check/README.zh.md) · 399 条
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 30 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 26 条
 - [待验证题库](../problems/pool/README.zh.md) · 58 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 26 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](../problems/pool/pages/20261229-080127-uknownperson-4a84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](../problems/pool/pages/20261229-080047-uknownperson-d692.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](../problems/ai-concept-creation/pages/conflict-query-budget-pareto.zh.md) · 未经他人验证
-- 2026-12-29 · [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](../problems/pool/pages/20261229-075721-uknownperson-fe08.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](../problems/crystals/pages/20261229-032833-gavinnull-f109.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 
-## 我帮到了谁 (574)
+## 我帮到了谁 (578)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Monkeypox966](monkeypox966.zh.md) | [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md) | 验证 (部分核验，已核内容一致) | [取 m = n = 2、q = −3/4 时，Tsallis 熵方差发散](../problems/pool/pages/legacy-4d9edfff83b4.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md) | 验证 (部分核验，已核内容一致) | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](../problems/pool/pages/20261229-080127-uknownperson-4a84.zh.md) | 验证 (部分核验，已核内容一致) | [共形 BDNK 流体模型的两个大波数判据在 20 万组有理数精确测试中一致](../problems/pool/pages/legacy-45e4f5a85c8e.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](../problems/pool/pages/20261229-080047-uknownperson-d692.zh.md) | 验证 (部分核验，已核内容一致) | [正向流动的矩形曼宁断面上，判据化为 F ＆gt; 3/2 + 3h/B](../problems/pool/pages/legacy-45cbeeb3a3bc.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 验证 (部分核验，已核内容一致) | [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](../problems/pool/pages/20261229-075742-uknownperson-ac00.zh.md) | 验证 (部分核验，已核内容一致) | [调制参数为 20 的算例中，到时刻 2000 相位误差累积至约 33.53 弧度](../problems/pool/pages/legacy-3d926482574d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -846,3 +846,6 @@
 - [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](../problems/ai-concept-creation/pages/conflict-query-budget-pareto.zh.md)（未经他人验证）
 - [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](../problems/pool/pages/20261229-080047-uknownperson-d692.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](../problems/pool/pages/20261229-080127-uknownperson-4a84.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

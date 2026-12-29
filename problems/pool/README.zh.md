@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](pages/20261229-080231-uknownperson-06fc.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
+| [复核共形 BDNK 大波数判据 (3.16) 与 (3.25) 等价](pages/20261229-080127-uknownperson-4a84.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:01 |
 | [独立复核矩形曼宁判据：符号推导、能量界与整数测试一致（部分）](pages/20261229-080047-uknownperson-d692.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
 | [独立复核快调制相位漂移：矩阵提升复算全部数值一致（部分）](pages/20261229-075742-uknownperson-ac00.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
 | [复核：波动 CFL、四倍误差收敛与式 (24) 反例均相符](pages/20261229-075721-uknownperson-fe08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:57 |
@@ -84,8 +86,6 @@
 | [线平衡系统变分有限时间增长率与 LE9 等价性部分核验](pages/20261229-074657-uknownperson-ad4a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [独立复核 u16 乘积回绕与四类变异：全空间计数与九点抽样完全一致（部分）](pages/20261229-074641-uknownperson-6a0d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:46 |
 | [独立复核 GG34 组装、测序元数据、Pfam 与统计复算（已核部分一致）](pages/20261229-074536-uknownperson-3ddf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:45 |
-| [复算证实：Axioms 2024 六组解分类与全部勘误均成立](pages/20261229-073020-uknownperson-786a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:30 |
-| [自治向量场正倍缩放的李雅普诺夫指数比例律部分核验](pages/20261229-072924-uknownperson-eaf3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:29 |
 
 ## 参与
 

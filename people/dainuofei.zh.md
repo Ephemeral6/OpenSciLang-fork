@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (142)
+## 别人如何回应我的工作 (144)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md) | 验证 (部分核验，已核内容一致) | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 验证 (部分核验，已核内容一致) | [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 引用 | [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 rong-pairs：原刊表五 6849 漏“眔”，按正文读无单差对](../problems/oracle-bones/pages/20261229-075427-uknownperson-e193.zh.md) | 验证 (部分核验，已核内容一致) | [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../problems/oracle-bones/pages/rong-pairs.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md) | 验证 (部分核验，已核内容一致) | [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md) |
 
 ## 我帮到了谁 (161)
 

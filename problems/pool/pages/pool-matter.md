@@ -81,6 +81,7 @@ This record is written in Chinese. Original title: 凝聚态物理
 | [Partial Check of Diffusive Rényi Scaling Map and SSEP Proxy](20261229-064730-uknownperson-ed48.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:47 |
 | [Partial Check of Holographic Cylinder Entanglement Scaling and Sign Gap](20261229-064928-uknownperson-327f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 06:49 |
 | [Verification of Gupta 2020 two-gap bound: γλ ≥ 1323/425 holds](20261229-075645-uknownperson-14f2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:56 |
+| [Independent check of Tsallis variance domain: 50-digit Laguerre quadrature confirms all values (partial)](20261229-080231-uknownperson-06fc.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 
 ## Participate
 
