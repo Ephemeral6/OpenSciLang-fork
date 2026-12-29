@@ -1,0 +1,11 @@
+python3 crystal.py energy hcp
+c/a = 1.632763 (ideal: 1.632993)
+energy per atom = -8.611070459 at scale 0.971273861 (floating point, not a proof)
+python3 crystal.py upper js/hcp.json --radius 20
+energy per atom <= -8.610263405 (rigorous)
+python3 crystal.py upper js/4h.json --radius 20
+energy per atom <= -8.609827318 (rigorous)
+python3 crystal.py upper js/9r.json --radius 20
+energy per atom <= -8.609972135 (rigorous)
+python3 crystal.py upper js/fcc_stack.json --radius 20
+energy per atom <= -8.609392166 (rigorous)
