@@ -1,0 +1,47 @@
+PDF bytes: 1940430
+
+[1] Analytic bound (Eq. 9 + Eq. 14)
+g0 = 63/10 = 6.300000
+lower bound = 1323/425 = 3.11294118
+d/dr numerator (w_abc - w_ab) = +0.43 (>0: increasing in r=rho2/rho1)
+swapped numerator (w_ab - w_abc) = -0.43 (<0: opposite to Fig. 8A)
+
+[2] Two-gap model (Eq. 8 + Eq. 10, clean limit)
+Tc (printed)      = 32.588415 K
+Tc (half-digit +) = 33.664714 K
+Tc (half-digit -) = 31.712445 K
+Delta1(0.5 K) = 5.194594 meV, Delta2(0.5 K) = 3.513522 meV
+Delta2/Delta1(Tc-) = 0.182402, rho2/rho1(Tc-) = 0.033270
+gamma_lambda(Tc-) printed = 3.236960
+gamma_lambda(32.0 K) printed = 3.250005
+gamma_lambda(32.5 K) printed = 3.238805
+2*Delta1/(kB*33.7 K) = 3.5775, 2*Delta2/(kB*33.7 K) = 2.4197
+2*Delta1/(kB*Tc)     = 3.6995, 2*Delta2/(kB*Tc)     = 2.5023
+lambda_c^-2(0) = 3.0^2/18.9 = 0.476190 um^-2
+
+[3] Fig. 5 dashed-line intercepts (T -> 0)
+5A: D1=7.9434, D2=10.9562, sum=18.8997 um^-2, w_ab=0.4203
+5B: D1=2.3485, D2=0.6646, sum=3.0132 um^-2, w_ab,c=0.7794
+
+[4] Fig. 6A gap curve (11-31 K)
+max |model-img| on 11-31 K: T=30 K, model=2.4067, img=2.3855, diff=+0.0211 meV
+T=31 K: model=1.9074, img=1.8886 meV
+last red pixel above axis: T=33.016 K, Delta1=0.0416 meV
+
+[5] Fig. 8A anisotropy curve and rightmost red point
+box=(157,1181,7,873), y_top=7.5034, y_bot=1.0044
+rightmost red point center: px=(1152.0,766.0) -> T=33.981 K, gamma=1.8074
+col 1151: 7 nonwhite segs -> [(8, 9), (12, 13), (736, 737), (739, 743), (745, 745), (747, 787), (867, 872)]
+col 1152: 1 nonwhite segs -> [(8, 872)]
+col 1153: 1 nonwhite segs -> [(8, 872)]
+col 1154: 5 nonwhite segs -> [(8, 9), (14, 14), (24, 743), (746, 862), (866, 872)]
+gamma=3.237 (row 576): col 1152 RGB=(106, 66, 67)
+gamma=3.527 (row 537): col 1152 RGB=(106, 66, 67)
+black curve endpoint: T=32.409 K, gamma=3.5072
+black curve min gamma: 3.5034
+RMS (n=18, 11-32 K):
+  printed (0.42, 0.85; g0=6.3):       0.20436
+  Fig. 5 norm (0.4203, 0.7794; g0=6.3): 0.02109
+  Fig. 5 raw intercepts:              0.00369
+gamma(Tc-) Fig. 5 norm: 3.5199, lower bound: 3.3972
+gamma(Tc-) Fig. 5 raw:  3.5045, lower bound: 3.3823
