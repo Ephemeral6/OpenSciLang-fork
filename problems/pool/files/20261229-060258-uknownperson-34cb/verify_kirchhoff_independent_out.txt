@@ -1,0 +1,6 @@
+﻿[BAL] currents=['6/95', '-6/95', '4/95', '-4/95', '0', '2/19'], flip_res=12/95
+[UNB] currents=['198/3203', '-195/3203', '133/3203', '-136/3203', '3/3203', '331/3203'], wrong_loop2=-30/3203
+[BOUNDS] i16*u16=[-2147450880, 2147385345], 3term_max=6442352640, witness=3000000000
+[CUBE] total=14641, valid=10000, balanced=278, allow_zero_diff=441, wrong_cross_diff=356, kcl_grid=343, drop_kcl_pm1=10
+[MUTWIT] correct_res=0, wrong_res=-30
+ALL INDEPENDENT CHECKS PASSED
