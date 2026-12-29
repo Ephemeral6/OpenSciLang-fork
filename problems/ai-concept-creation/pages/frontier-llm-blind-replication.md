@@ -56,6 +56,7 @@ Results cited directly or indirectly still awaiting complete verification: 6.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Do 6 examples identify the order of two lookups? 48 of 16,384 random tasks remain ambiguous](two-call-calibration.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 08:08 |
+| [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](frontier-framework-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 
 ## Participate
 

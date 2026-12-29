@@ -55624,5 +55624,91 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/20261229-085748-uknownperson-fc07.md"
+ },
+ {
+  "id": "20261229-085903-uknownperson-1e84",
+  "problem": "pool",
+  "title": "独立复核 Tam 等（2026）XML 表 F1 与公式矛盾",
+  "titles": {
+   "en": "Independent Check of Tam et al. (2026) XML Table F1 and Equations"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085903",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-d39ada33bbbb",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "acp-26-4289-2026.xml",
+   "indep_verify_d39ada33bbbb.out.txt",
+   "indep_verify_d39ada33bbbb.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-085903-uknownperson-1e84.md"
+ },
+ {
+  "id": "frontier-framework-trap",
+  "problem": "ai-concept-creation",
+  "title": "三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元",
+  "titles": {
+   "en": "Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090115",
+  "up": "frontier-llm-blind-replication",
+  "uses": [
+   "frontier-llm-blind-replication",
+   "framework-next-discovery",
+   "blind-evaluator-protocol",
+   "cognitive-levels-vs-continuum"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "f2_v2_blind_judge.json",
+   "f2_v2_gen.py",
+   "f2_v2_manifest_8w.json",
+   "f2_v2_results_3tier.json",
+   "f2_v2_stats.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/frontier-framework-trap.md"
+ },
+ {
+  "id": "20261229-090124-uknownperson-4b9a",
+  "problem": "pool",
+  "title": "独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误",
+  "titles": {
+   "en": "Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090124",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-71e3eaaafc0d",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_71e3eaaafc0d.py",
+   "out_71e3eaaafc0d.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-090124-uknownperson-4b9a.md"
  }
 ]

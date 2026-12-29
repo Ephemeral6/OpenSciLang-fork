@@ -111,16 +111,16 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：30"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：31"]
   e1["24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>后续记录：2"]
   e2["在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点<br/>后续记录：1"]
   e3["封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡<br/>后续记录：1"]
   e4["单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层…<br/>后续记录：2"]
   e5["等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益<br/>后续记录：1"]
   e6["重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>后续记录：2"]
-  e7["25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直…<br/>后续记录：3"]
+  e7["25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直…<br/>后续记录：4"]
   e8["同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升<br/>后续记录：2"]
-  e9["如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>后续记录：1"]
+  e9["如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>后续记录：2"]
   e10["硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>后续记录：4"]
   e11["如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>后续记录：0"]
   e12["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：7"]
@@ -168,6 +168,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](pages/frontier-framework-trap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 | [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](pages/track-e-operator-transfer.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:39 |
 | [给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点](pages/bead-feedback-choice.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 08:29 |
 | [8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点](pages/e2-budget-scaling.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
@@ -187,7 +188,6 @@ graph LR
 | [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](pages/hard-label-conflict-provenance.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:38 |
 | [24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势](pages/bead-lesson-pilot.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 06:25 |
 | [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](pages/framework-next-discovery.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:17 |
-| [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可显露隐匿的同构先验](pages/controlled-pretraining-probes.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 06:02 |
 
 ## 参与
 

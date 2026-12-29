@@ -83,6 +83,7 @@
 ## 被引用
 
 - [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](historical-breakthrough-backtest.zh.md)
+- [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](frontier-framework-trap.zh.md)
 
 ## 参与
 

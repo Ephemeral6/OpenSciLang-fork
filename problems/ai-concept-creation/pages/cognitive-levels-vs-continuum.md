@@ -83,6 +83,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 ## Cited by
 
 - [How can de-named blind backtests on historical science calibrate the five-level protocol's error rates?](historical-breakthrough-backtest.md)
+- [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](frontier-framework-trap.md)
 
 ## Participate
 

@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
-- 2026-12-29 · [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) · 验证：部分一致；未经他人验证
+- 2026-12-29 · [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) · 未经他人验证
 - 2026-12-29 · [二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证明）](../../problems/crystals/pages/20261229-070013-gavinnull-c33f.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

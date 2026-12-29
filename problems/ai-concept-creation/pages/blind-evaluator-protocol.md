@@ -124,6 +124,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Under matched tools and compute, full principle boosts tool fluency by +62.7pp with 0pp gain on a novel invariant](framework-next-discovery.md)
 - [Multi-class e-value martingales show additive error amplifies FPR with K; ratio deflation restores control](multiclass-evalue-martingale.md)
 - [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](frontier-llm-blind-replication.md)
+- [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](frontier-framework-trap.md)
 
 ## Participate
 

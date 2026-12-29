@@ -99,6 +99,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 - [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](frontier-llm-blind-replication.md)
 - [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 pp teaching gap](e2-budget-scaling.md)
 - [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](track-e-operator-transfer.md)
+- [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](frontier-framework-trap.md)
 
 ## Participate
 

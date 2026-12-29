@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 30 records · updated 2026-12-29
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 31 records · updated 2026-12-29
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,13 +20,13 @@ Latest topic record · 2026-12-29
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (28) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 28 · Disputed or needing review 0.
+Research results (29) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 29 · Disputed or needing review 0.
 
-- **Finding** · [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.7 pp](../../problems/ai-concept-creation/pages/track-e-operator-transfer.md) · not verified by others
-  - G＿generic's tail-operator overlap is both a finding and a confound: Originally designed as a tool-free generic baseline, G＿generic held no + x3 advantage on the multiplicative rul…
+- **Finding** · [Paradigm reversal across frontier tiers: old laws trap weak models but save strong ones 33% tokens](../../problems/ai-concept-creation/pages/frontier-framework-trap.md) · not verified by others
+  - Cross-family replication not yet completed: The local claude CLI is routed to deepseek-v4.1-flash, and two smoke tests timed out with no response; thus all data here come from thr…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/track-e-operator-transfer.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/frontier-framework-trap.md)
 
 </details>
