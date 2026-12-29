@@ -73,8 +73,8 @@ Research results (28) · Full agreement 0 · Partial checks in agreement 0 · Un
 
 ## Recent records
 
+- [Independent recomputation of pipe-flow near-wall peak extrapolation and perturbation thresholds matches the target record verbatim](../../../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Momentum and production select pipe column 8 with three sign changes, but even two constant scales cannot reproduce Figure 1](../../../problems/turbulence-limit/pages/pipe-stress-signs.md) · not verified by others; evidence needs review
 - [Stationary energy balance bounds continuous pipe peaks, with mean flow and spectra using at least 73% of the gradient budget in five cases](../../../problems/turbulence-limit/pages/pipe-energy-envelope.md) · not verified by others; evidence needs review
 - [Smooth solenoidal fields attain both variance endpoints in five pipe cases while peaks between samples remain unbounded](../../../problems/turbulence-limit/pages/pipe-smooth-extension.md) · not verified by others; evidence needs review
 - [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) · Verification: results partly agree; not verified by others; evidence needs review
-- [Check confirms radial refinement shifts P by −0.077 and F→G growth fits the −1/4 law under a common offset](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.md) · Verification: partial check, checked items agree; not verified by others

@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-29 · [独立重算圆管近壁峰外推与扰动门槛：所核数值与原记录逐位一致](../../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：圆柱留出检验与双新尺寸有理数界均成立](../../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：Sonnet错4/216，共错比值1.19对1.18](../../problems/ai-collaboration/pages/20261229-105627-uknownperson-60cc.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
 - 2026-12-29 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

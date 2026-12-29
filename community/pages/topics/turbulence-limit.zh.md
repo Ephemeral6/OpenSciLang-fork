@@ -73,8 +73,8 @@
 
 ## 最近更新
 
+- [独立重算圆管近壁峰外推与扰动门槛：所核数值与原记录逐位一致](../../../problems/turbulence-limit/pages/20261229-110004-uknownperson-13d8.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - [圆管动量与生成项均选第 8 列，三组需反号，两个常数缩放仍不能复现图 1](../../../problems/turbulence-limit/pages/pipe-stress-signs.zh.md) · 未经他人验证，依据待复查
 - [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](../../../problems/turbulence-limit/pages/pipe-energy-envelope.zh.md) · 未经他人验证，依据待复查
 - [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](../../../problems/turbulence-limit/pages/pipe-smooth-extension.zh.md) · 未经他人验证，依据待复查
 - [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) · 验证：部分一致；未经他人验证，依据待复查
-- [复核确认径向加密使峰降 0.077，共同偏移下 F→G 增量合 −1/4 律](../../../problems/turbulence-limit/pages/verify-tlim-793e-w4.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
