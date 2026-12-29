@@ -1,0 +1,55 @@
+﻿=== 1. Window Enumeration Identity Check ===
+N= 5: defect_windows_match=True, alt_height_mult_match=True, terms=2
+N= 7: defect_windows_match=True, alt_height_mult_match=True, terms=3
+N= 9: defect_windows_match=True, alt_height_mult_match=True, terms=4
+N=11: defect_windows_match=True, alt_height_mult_match=True, terms=5
+
+=== 2. 2D Poisson-Bessel vs Direct Real-Space Sum (z = 2*0.5401) ===
+p= 6: pois_diff=0.0672938724193, direct_diff(R=30)=0.0672938767904, abs_err=4.371e-9, pois_last_term=3.18e-28
+p=12: pois_diff=0.157414916068, direct_diff(R=30)=0.157414916068, abs_err=2.293e-17, pois_last_term=1.84e-25
+zero_mode_sum check N=7: fast=41.63963737, direct(k<600)=41.63963733, diff=4.078e-8, tail_err=4.75e-8
+
+=== 3. Positive Control: b=0.5619, rho=0.96/0.5619, N=1001 ===
+y0=1.103753021 orig=3.90595733e-7 C=-9.47477057e-6 delta=-9.47522812e-6 U=0.0434892232 V=0.0865874601
+author: y0=1.103753 orig=3.905957e-07 C=-9.474771e-06 delta=-9.475228e-06 U=0.0434892 V=0.0865875
+
+=== 4. Finite-N Table Verification (b=0.5401, mpmath 45 dps) ===
+rho=1.45 N= 1001: y0=0.922097444 orig=-2.2804192e-5 C=-9.7312795e-6 delta=-9.731881e-6 N*delta=-0.00974161 C_inf=-1.113339e-02 tailX=2.8e-15
+rho=1.42 N= 1001: y0=0.882979297 orig=-2.2804136e-5 C=-3.8866395e-6 delta=-3.8871079e-6 N*delta=-0.00389099 C_inf=-4.991289e-03 tailX=3.1e-15
+rho=1.42 N= 4001: y0=0.888671614 orig=-5.7053088e-6 C=-1.1776822e-6 delta=-1.1777125e-6 N*delta=-0.00471203 C_inf=-4.991289e-03 tailX=4.8e-17
+rho=1.40 N= 4001: y0=0.860286103 orig=-5.7052972e-6 C=-1.792906e-7 delta=-1.7931569e-7 N*delta=-0.000717442 C_inf=-9.518147e-04 tailX=5.1e-17
+rho=1.40 N=16001: y0=0.861573267 orig=-1.4265917e-6 C=-5.5808134e-8 delta=-5.5809714e-8 N*delta=-0.000893011 C_inf=-9.518147e-04 tailX=8.0e-19
+precision_diff(45 vs 65 dps, rho=1.40, N=4001): delta_diff=1.844e-51, E_alt_opt=-8.5533333
+C_inf cross-check (b=0.5401, rho=1.40): mp=-0.000951814690395, float=-0.000951814690395, diff=4.37e-17
+
+=== 5. Ratio Scan Verification (all 15 rows, rho in [1.0, 2.5], step 0.05) ===
+b=0.5400 (b/a=0.5625): min Cinf=-4.6662e-02 at rho=1.75 roots=[1.395033] fine_roots=1 C(1.0)=2.6368e-02 C(2.5)=-1.4934e-02 end_neg=True
+b=0.5401 (b/a=0.5626): min Cinf=-4.6422e-02 at rho=1.75 roots=[1.395214] fine_roots=1 C(1.0)=2.6333e-02 C(2.5)=-1.4781e-02 end_neg=True
+b=0.5450 (b/a=0.5677): min Cinf=-3.5654e-02 at rho=1.75 roots=[1.404796] fine_roots=1 C(1.0)=2.4662e-02 C(2.5)=-8.1415e-03 end_neg=True
+b=0.5500 (b/a=0.5729): min Cinf=-2.6506e-02 at rho=1.75 roots=[1.416265] fine_roots=1 C(1.0)=2.3064e-02 C(2.5)=-2.8102e-03 end_neg=True
+b=0.5550 (b/a=0.5781): min Cinf=-1.9062e-02 at rho=1.70 roots=[1.430060, 2.422589] fine_roots=2 C(1.0)=2.1569e-02 C(2.5)=1.3288e-03 end_neg=False
+b=0.5619 (b/a=0.5853): min Cinf=-1.1083e-02 at rho=1.70 roots=[1.454935, 2.172581] fine_roots=2 C(1.0)=1.9662e-02 C(2.5)=5.4852e-03 end_neg=False
+b=0.5650 (b/a=0.5885): min Cinf=-8.1549e-03 at rho=1.70 roots=[1.469588, 2.077758] fine_roots=2 C(1.0)=1.8860e-02 C(2.5)=6.8766e-03 end_neg=False
+b=0.5700 (b/a=0.5938): min Cinf=-4.1794e-03 at rho=1.65 roots=[1.501626, 1.934276] fine_roots=2 C(1.0)=1.7634e-02 C(2.5)=8.6189e-03 end_neg=False
+b=0.5750 (b/a=0.5990): min Cinf=-1.1017e-03 at rho=1.65 roots=[1.560237, 1.780525] fine_roots=2 C(1.0)=1.6487e-02 C(2.5)=9.8478e-03 end_neg=False
+b=0.5800 (b/a=0.6042): min Cinf=1.3631e-03 at rho=1.65 roots=[none] fine_roots=0 C(1.0)=1.5414e-02 C(2.5)=1.0665e-02 end_neg=False
+b=0.6000 (b/a=0.6250): min Cinf=6.6345e-03 at rho=1.60 roots=[none] fine_roots=0 C(1.0)=1.1767e-02 C(2.5)=1.1288e-02 end_neg=False
+b=0.6500 (b/a=0.6771): min Cinf=5.9539e-03 at rho=1.00 roots=[none] fine_roots=0 C(1.0)=5.9539e-03 C(2.5)=6.9723e-03 end_neg=False
+b=0.7000 (b/a=0.7292): min Cinf=2.9668e-03 at rho=1.00 roots=[none] fine_roots=0 C(1.0)=2.9668e-03 C(2.5)=3.3277e-03 end_neg=False
+b=0.8000 (b/a=0.8333): min Cinf=6.2382e-04 at rho=2.50 roots=[none] fine_roots=0 C(1.0)=6.8003e-04 C(2.5)=6.2382e-04 end_neg=False
+b=1.0000 (b/a=1.0417): min Cinf=1.9151e-05 at rho=2.50 roots=[none] fine_roots=0 C(1.0)=2.4464e-05 C(2.5)=1.9151e-05 end_neg=False
+
+=== 6. High-Precision (30 dps) Root Brackets & Cross-Check ===
+b=0.5400: Cinf(1.39503)=5.989747e-07, Cinf(1.39504)=-1.387771e-06 (float64)
+b=0.5401: Cinf(1.39521)=8.766028e-07, Cinf(1.39522)=-1.104923e-06 (float64)
+mp(30dps) b=0.5400 rho=1.39503: Cinf=5.989747e-7
+mp(30dps) b=0.5400 rho=1.39504: Cinf=-1.3877708e-6
+mp(30dps) b=0.5800 rho=1.65: Cinf=0.0013631271
+D_6(2*0.5401) mp vs float64 diff = 2.505e-17
+D_12(2*0.5401) mp vs float64 diff = 7.888e-17
+b=0.576: min Cinf=-5.6569e-04
+b=0.577: min Cinf=-4.7776e-05
+b=0.5775: min Cinf=2.0126e-04
+b=0.578: min Cinf=4.4456e-04
+
+Completed in 75.06s (single-threaded).
