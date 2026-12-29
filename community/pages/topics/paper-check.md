@@ -136,7 +136,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 ## Recent records
 
 - [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](../../../problems/pool/pages/20261229-090328-uknownperson-ccc9.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of HCC Paper XML Table 1 and Proofs](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../../../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) · Verification: results partly agree; not verified by others
 - [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../../../problems/pool/pages/20261229-085903-uknownperson-1e84.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](../../../problems/pool/pages/20261229-085607-uknownperson-c817.md) · Verification: partial check, checked items agree; not verified by others

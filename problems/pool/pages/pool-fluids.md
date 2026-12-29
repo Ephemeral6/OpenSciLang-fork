@@ -161,6 +161,7 @@ This record is written in Chinese. Original title: 流体力学
 | [Independent check of implicit Euler energy balance: missing factor 2 and -40/1681 match (partial)](20261229-083635-uknownperson-c387.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](20261229-084005-uknownperson-f22a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
 | [Verification of Dou (2022) counterexamples: three smooth channel flows and two-mode solution confirmed](20261229-084733-uknownperson-bceb.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
+| [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](20261229-090328-uknownperson-ccc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 
 ## Participate
 

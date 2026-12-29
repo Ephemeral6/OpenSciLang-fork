@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (451)
+## 别人如何回应我的工作 (453)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md) | 验证 (部分核验，已核内容一致) | [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改 Q](../problems/ai-collaboration/pages/20261227-021913-ephemeral6-1ac3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) | 验证 (部分一致) | [方位向低模态超额来自轴向均匀的大尺度速度，z 向与高斯预测相容](../problems/turbulence-limit/pages/20261227-020439-ephemeral6-33ca.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算 B 原始场与 B–F 约简谱：主数值一致，z 向含交叉相干项](../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.zh.md) | 引用 | [快照数字全部重现，但方位向低模态大 2.5–9 倍，E 的偏差未必显著](../problems/turbulence-limit/pages/20261226-182410-ephemeral6-27ed.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.zh.md) | 验证 (部分核验，已核内容一致) | [曲面 TCP 泡沫核对未完成：平面初值与外推算术一致，曲面值未能独立复算](../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.zh.md) | 验证 (部分一致) | [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](../problems/pool/pages/20261229-085518-uknownperson-8d64.zh.md) | 验证 (部分一致) | [试样尺寸固定时，模量随平行节理数增加而下降](../problems/pool/pages/legacy-d295b7432616.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](../problems/pool/pages/20261229-090328-uknownperson-ccc9.zh.md) | 验证 (部分核验，已核内容一致) | [粗糙度恒定时，直接积分前沿方程得到的增长项比式（11）多一个因子 2](../problems/pool/pages/legacy-e9153f230291.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -390,7 +390,7 @@
 - [复核一致：按文中区间 GAIA 湿度指数约 0.52，SALib 也得不到 0.715](../problems/pool/pages/20261227-015052-ephemeral6-0d8c.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：表 1 的 t 由名义组分算出，K 须在 1.44–1.66 Å](../problems/pool/pages/20261227-015136-ephemeral6-8f79.zh.md)（验证：结果一致；未经他人验证）
 - [复核一致：适用域内 70 个努塞尔数有 7 个超出 ±15%，原文图 7 也画在虚线外](../problems/pool/pages/20261227-015246-ephemeral6-e1cc.zh.md)（验证：结果一致；未经他人验证）
-- [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md)
+- [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](../problems/ai-collaboration/pages/20261227-015345-ephemeral6-50d7.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2 次](../problems/ai-collaboration/pages/20261227-141641-gavinnull-5c75.zh.md)、[独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.zh.md)
 - [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.256](../problems/deep-mantle/pages/20261227-015429-ephemeral6-b2ec.zh.md)（提交解答；已验证，结论有分歧，依据待复查）
 - [复核一致：弛豫行 K1 用 173 Å³、Ms 用 179 Å³，同体积为 4.33 T](../problems/pool/pages/20261227-015443-ephemeral6-060b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核原项目热扩散舍入说明：r=1/4 整数 FTCS 的各项精确命题全部成立](../problems/pool/pages/20261227-015458-ephemeral6-74fb.zh.md)（部分核验，已核内容一致）

@@ -67,6 +67,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](pages/20261229-090530-uknownperson-6d27.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
+| [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](pages/20261229-090328-uknownperson-ccc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [独立复核 HCC 论文 XML 表 1 与代数反例](pages/20261229-090313-uknownperson-f6ce.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](pages/20261229-090124-uknownperson-4b9a.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 | [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](pages/20261229-085903-uknownperson-1e84.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:59 |
@@ -85,7 +86,6 @@
 | [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](pages/20261229-084529-uknownperson-4fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](pages/20261229-084526-uknownperson-7625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [独立复核声子重整化式 (10)：对角项为零、换算与边界一致（部分）](pages/20261229-084333-uknownperson-36cd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
-| [三条等式约束范围独立复核一致：弱引理不钉死 i·r，三条补齐可唯一确定](pages/20261229-084235-uknownperson-6a98.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 
 ## 参与
 

@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-29 · [Independent Check of Blind Recoding Stats and Redaction: Exact Match, Zero Leaks](../../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](../../problems/pool/pages/20261229-090530-uknownperson-6d27.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Independent Check of Case B FFT and B–F Spectra: Main Values Hold, Cross Coherent Term in z](../../problems/turbulence-limit/pages/20261229-090514-uknownperson-69ef.md) · Verification: results partly agree; not verified by others; evidence needs review
 - 2026-12-29 · [The positive part of count multipliers must extend beyond r = 1.0194; the weighted-centres lemma family is capped at −9.100092863 (proved)](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.md) · not verified by others
 - 2026-12-29 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour distances of its optimal triangular-lattice site have energy no lower than the triangular latti…](../../problems/crystals/pages/20261229-070013-gavinnull-c33f.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

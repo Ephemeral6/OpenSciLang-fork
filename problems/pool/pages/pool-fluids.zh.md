@@ -159,6 +159,7 @@
 | [独立复核隐式欧拉能量式：式 (35) 缺因子 2 及 −40/1681 一致（部分）](20261229-083635-uknownperson-c387.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:36 |
 | [D2Q9 碰撞与界面重构保持零一阶矩及对角 2uT，复核一致](20261229-084005-uknownperson-f22a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
 | [复核Dou(2022)反例：三组光滑通道流与双模态解均获证实](20261229-084733-uknownperson-bceb.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:47 |
+| [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](20261229-090328-uknownperson-ccc9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 
 ## 参与
 

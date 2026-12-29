@@ -136,7 +136,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 ## 最近更新
 
 - [独立复核 Han 等 2021 蒸散论文：显著性、质量与公式矛盾一致](../../../problems/pool/pages/20261229-090530-uknownperson-6d27.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）](../../../problems/pool/pages/20261229-090328-uknownperson-ccc9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 HCC 论文 XML 表 1 与代数反例](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../../../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) · 验证：部分一致；未经他人验证
 - [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../../../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../../../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

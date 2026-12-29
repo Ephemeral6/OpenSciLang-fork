@@ -67,6 +67,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent Check of Han et al. 2021: Trends, Mass, and Eq. Bugs Match](pages/20261229-090530-uknownperson-6d27.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:05 |
+| [Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)](pages/20261229-090328-uknownperson-ccc9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [Independent Check of HCC Paper XML Table 1 and Proofs](pages/20261229-090313-uknownperson-f6ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](pages/20261229-090124-uknownperson-4b9a.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 | [Independent Check of Tam et al. (2026) XML Table F1 and Equations](pages/20261229-085903-uknownperson-1e84.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:59 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Wave-equation difference audit holds: numerical checks match, phase-lag increase is 24.935%](pages/20261229-084529-uknownperson-4fea.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [Independent check of fractional heat budget: Q₈≈0.201389 at t=0.6 matches (partial)](pages/20261229-084526-uknownperson-7625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [Independent check of phonon renormalization Eq. (10): diagonal zero, conversions, and bounds match (partial)](pages/20261229-084333-uknownperson-36cd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:43 |
-| [Independent check confirms weak split_voltage lemmas fail to pin i·r while three added lemmas suffice](pages/20261229-084235-uknownperson-6a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 
 ## Participate
 

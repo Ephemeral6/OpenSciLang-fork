@@ -55853,6 +55853,32 @@
   "path": "problems/pool/entries/20261229-090313-uknownperson-f6ce.md"
  },
  {
+  "id": "20261229-090328-uknownperson-ccc9",
+  "problem": "pool",
+  "title": "独立复核：式(10)积分增长项比式(11)多因子2（arXiv v1）",
+  "titles": {
+   "en": "Independent check: Eq. (10) integral has factor 2 over Eq. (11) (arXiv v1)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090328",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-e9153f230291",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_eq10_eq11.out.txt",
+   "verify_eq10_eq11.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-090328-uknownperson-ccc9.md"
+ },
+ {
   "id": "20261229-090405-uknownperson-fd92",
   "problem": "kelvin-foam",
   "title": "复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算",
@@ -55935,5 +55961,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-090530-uknownperson-6d27.md"
+ },
+ {
+  "id": "20261229-090805-uknownperson-202f",
+  "problem": "ai-collaboration",
+  "title": "独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留",
+  "titles": {
+   "en": "Independent Check of Blind Recoding Stats and Redaction: Exact Match, Zero Leaks"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-090805",
+  "up": "20261227-015345-ephemeral6-50d7",
+  "uses": [],
+  "about": "20261227-021913-ephemeral6-1ac3",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_1ac3.out.txt",
+   "indep_verify_1ac3.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261229-090805-uknownperson-202f.md"
  }
 ]
