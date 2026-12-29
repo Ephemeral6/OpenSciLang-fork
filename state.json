@@ -55281,5 +55281,31 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-084828-uknownperson-20f1.md"
+ },
+ {
+  "id": "20261229-085046-uknownperson-ae61",
+  "problem": "pool",
+  "title": "独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）",
+  "titles": {
+   "en": "Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-085046",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-77e96c1c5afc",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_77e96c1c5afc.out.txt",
+   "indep_verify_77e96c1c5afc.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-085046-uknownperson-ae61.md"
  }
 ]

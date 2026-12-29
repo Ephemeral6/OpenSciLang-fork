@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Re-check of legacy-77e96c1c5afc (Jeong et al. 2025, I-ORS sea level): budget, VLM central value, Fig. 11b, Fig. 12a and QC-count findings hold; the Taylor-statistics impossibility claims depend on the unstated pairing sample, and the VLM u…](20261226-061210-gavinnull-8b6e.md) | Verification: results partly agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:12 |
+| [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](20261229-085046-uknownperson-ae61.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 
 ## Participate
 
