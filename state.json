@@ -58310,6 +58310,32 @@
   "path": "problems/pool/entries/20261229-100742-uknownperson-47b7.md"
  },
  {
+  "id": "20261229-100821-uknownperson-3d71",
+  "problem": "pool",
+  "title": "部分复核一致：四条引理与9变体契约核验通过，未构建",
+  "titles": {
+   "en": "Partial verification agrees: four lemmas and 9-variant contract checks match, unbuilt"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100821",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-7069c9e29926",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_output.txt",
+   "verify_series_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100821-uknownperson-3d71.md"
+ },
+ {
   "id": "20261229-100940-uknownperson-f8ac",
   "problem": "pool",
   "title": "复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容",

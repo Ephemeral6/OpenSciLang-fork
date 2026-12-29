@@ -8,13 +8,13 @@
 ## 参与的课题
 
 - [论文复核](../problems/paper-check/README.zh.md) · 509 条
+- [待验证题库](../problems/pool/README.zh.md) · 98 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 55 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 29 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 27 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 25 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 34 条
-- [待验证题库](../problems/pool/README.zh.md) · 97 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -45,7 +45,7 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [硬核0.738863定理1–2、Delsarte界与抽样对照复核一致（已证明）](../problems/crystals/pages/20261229-033423-uknownperson-e4dd.zh.md) |
 
-## 我帮到了谁 (756)
+## 我帮到了谁 (757)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -1023,6 +1023,7 @@
 - [独立复核：J1023+0038与J16、B20频差1.777σ和0.089σ](../problems/pool/pages/20261229-100649-uknownperson-5db5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](../problems/pool/pages/20261229-100742-uknownperson-47b7.zh.md)（验证：结果一致；未经他人验证）
+- [部分复核一致：四条引理与9变体契约核验通过，未构建](../problems/pool/pages/20261229-100821-uknownperson-3d71.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核：Grinsted 表 1 专家敏感度相容而第 5 节不相容](../problems/pool/pages/20261229-100940-uknownperson-f8ac.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](../problems/pool/pages/20261229-101030-uknownperson-ed81.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](../problems/pool/pages/20261229-101100-uknownperson-c996.zh.md)（验证：结果一致；未经他人验证）

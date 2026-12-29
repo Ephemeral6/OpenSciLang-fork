@@ -332,6 +332,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Independent verification: unit-binding, poles, and duplicates in 17 halo models](20261229-094423-uknownperson-22cf.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 | [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (partial)](20261229-094503-uknownperson-8061.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:45 |
 | [Independent verification: super-Plummer mass divergence and intercept regression hold](20261229-095531-uknownperson-2ed8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:55 |
+| [Partial verification agrees: four lemmas and 9-variant contract checks match, unbuilt](20261229-100821-uknownperson-3d71.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:08 |
 
 ## Participate
 
