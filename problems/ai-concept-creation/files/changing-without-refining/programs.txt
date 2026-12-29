@@ -1,0 +1,252 @@
+##### {"name": "L46_model1.py", "lines": 123, "crlf": [122], "newline_at_end": true}
+import numpy as np
+
+
+_F = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+      1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _gauss(z):
+    return np.exp(-0.5 * z * z)
+
+
+def _strength(y):
+    peak = np.max(y, axis=-1, keepdims=True)
+    relative = np.exp(1.15 * (y - peak))
+    return peak[..., 0] + np.log(np.mean(relative, axis=-1)) / 1.15
+
+
+def _features(x):
+    v, h, c, a = x.T
+    s = np.log(v / 0.9)
+    b = np.log(c)
+    rate = 0.21 + 0.12 * np.tanh(2.4 * (b + 0.18))
+    r = np.log(h) + rate * s
+    u = r + 0.55 * b
+
+    # Smooth features of the reference curve across conditions.
+    height = (2.35 - 0.475 * np.logaddexp(0, 2 * (u + 0.90))
+              - 0.40 * np.logaddexp(0, -2 * (u + 1.6)) - 0.18 * b
+              - 3.5 * np.maximum(0., a * np.sqrt(c) - 1.035))
+    tilt = -1.66 * np.tanh(1.02 * (u + 0.98))
+    bow = -1.35 * _gauss((u + 1.1) / 0.69)
+    angle = a * c ** 0.44
+    scale = (1.36 + 0.91 * angle - 4.3 * np.maximum(angle - 0.95, 0)
+             - 0.85 * np.maximum(-u - 1.1, 0) - 0.87 * r - 0.60 * b)
+    response = np.tanh((r - 0.17) / 0.5)
+    prior = scale + (0.95 + 1.08 * response) * s
+    return np.array([s, b, a, r, u, height, tilt, bow, angle, scale, response, prior])
+
+
+def _pair(amplitude, frequency):
+    return amplitude[:, None, :, None] * frequency[None, :, None, :]
+
+
+def _kernels(left, right, drift, shift, align):
+    s,b,a,r,u,h,p,q,angle,scale,w,_ = left[:, :, None]
+    t,d,e,z,j,g,o,m,angle2,scale2,w2,_ = right[:, None, :]
+    db, da, dr, du = b-d, a-e, r-z, u-j
+    chord = db == 0
+    same = chord & (da == 0)
+    near = np.exp(-0.5*((dr/1.25)**2 + (db/0.8)**2 + (da/0.82)**2))
+
+    # A separate regression for log-mean intensity.
+    power = (1. + 0.2*scale*scale2 + 0.055*b*d + 0.04*r*z + 0.14*_gauss((angle-angle2)/0.36)
+             + 0.06*_gauss(db/0.8)*_gauss(dr/1.3) + 0.34**2*same + 0.015*chord
+             + s*t*(0.21 + 0.22*w*w2 + 0.25**2*_gauss(dr/0.5) + 0.28**2*same))
+
+    freq = np.log(_F)
+    freq = freq - freq.mean()
+    square = freq**2 - np.mean(freq**2)
+    df = freq[:, None] - freq[None, :]
+    sat = np.tanh((r-0.05)/0.86)*np.tanh((z-0.05)/0.86)
+    level = (1. + 1.65*(0.035*b*d + 0.04*r*z + 0.025*a*e + 0.13*near + 0.05*same)
+             + 3*h*g + s*t*(2. + 1.4*sat + 0.15*_gauss(dr/0.58)*_gauss(db/1.15)
+                             + 0.115*same))
+    tilt = 1.4*p*o + 0.075*_gauss(du/0.8) + 0.035*same + 0.042*near
+    bend = 1.6*q*m + 0.3*_gauss(du) + 0.18*near
+    smooth = 0.45*(0.045 + 0.068*_gauss(du/0.85) + 0.07*near + 0.048*same)
+    fine = (0.010 + 0.011*_gauss(dr))*chord + 0.007*same
+    cov = _pair(level, np.ones_like(df))
+    cov += _pair(tilt, np.outer(freq, freq))
+    cov += _pair(bend, np.outer(square, square))
+    cov += _pair(smooth, _gauss(df/0.54)) + _pair(fine, _gauss(df/0.17))
+
+    # Fixed relative to chord, even while the velocity changes.
+    gate = 0.5 + 0.5*np.tanh((a-0.44)/0.16)*np.tanh((e-0.44)/0.16)
+    static = 0.21**2 * gate * _gauss(db) * _gauss(da)
+    diff = df[None, :, None, :]
+    cov += static[:,None,:,None] * _gauss((diff+align*db[:,None,:,None])/0.235)
+
+    # Integrate a moving response over both log-speed intervals.
+    local = _gauss(dr/1.4)*_gauss(db/1.25)*_gauss(da/1.1)
+    amp = 0.55**2 * (0.8 + local + 0.65*same)
+    # At large corrected thickness, limit transfer of shape changes.
+    left_gate = np.tanh(2. * (r - 1.1))
+    right_gate = np.tanh(2. * (z - 1.1))
+    amp = amp * (0.775 - 0.225*left_gate) * (0.775 - 0.225*right_gate)
+    excess = (np.logaddexp(0., 4.*(r-1.1)) - np.logaddexp(0., 4.*(z-1.1))) / 4.
+    registered = shift*(dr - excess + 0.20*db)
+    step = 1. / np.sqrt(12.)
+    nodes = (0.5-step, 0.5+step) if drift else (0.5,)
+    response = 0.
+    for v1 in nodes:
+        for v2 in nodes:
+            delta = registered - drift*(s*v1-t*v2)
+            response = response + _gauss((diff+delta[:,None,:,None])/0.40)
+    response = response / len(nodes)**2
+    # Discount the component that only changes level.
+    response = response - 0.65 * response.mean(axis=3,keepdims=True)
+    response = response - 0.65 * response.mean(axis=1,keepdims=True)
+    cov += (s*t*amp)[:,None,:,None] * response
+    return cov.reshape(8*left.shape[1], 8*right.shape[1]), power
+
+
+def _fit(train, y, drift=0.95, shift=0.55, align=1., mix=0.85):
+    size = len(y)
+    mat, power = _kernels(train, train, drift, shift, align)
+    noise = np.kron(np.eye(size), 0.12**2 + 0.045**2*np.eye(8))
+    weights = np.linalg.solve(mat + noise, y.reshape(-1))
+    offset = np.linalg.solve(power + 0.11**2*np.eye(size), _strength(y)-train[-1])
+
+    def predict(condition):
+        point = _features(condition[None, :])
+        cross, amp = _kernels(point, train, drift, shift, align)
+        curve = cross @ weights
+        target = point[-1, 0] + (amp @ offset)[0]
+        return curve + mix * (target - _strength(curve))
+
+    return predict
+
+
+def build(x, y):
+    train = _features(x)
+    return _fit(train, y), _fit(train, y, drift=0., shift=0.)
+##### {"name": "L46_model2.py", "lines": 127, "crlf": [126], "newline_at_end": true}
+import numpy as np
+
+
+_F = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+      1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _gauss(z):
+    return np.exp(-0.5 * z * z)
+
+
+def _strength(y):
+    peak = np.max(y, axis=-1, keepdims=True)
+    relative = np.exp(1.15 * (y - peak))
+    return peak[..., 0] + np.log(np.mean(relative, axis=-1)) / 1.15
+
+
+def _features(x):
+    v, h, c, a = x.T
+    s = np.log(v / 0.9)
+    b = np.log(c)
+    rate = 0.21 + 0.12 * np.tanh(2.4 * (b + 0.18))
+    r = np.log(h) + rate * s
+    u = r + 0.55 * b
+
+    # Smooth features of the reference curve across conditions.
+    height = (2.35 - 0.475 * np.logaddexp(0, 2 * (u + 0.90))
+              - 0.40 * np.logaddexp(0, -2 * (u + 1.6)) - 0.18 * b
+              - 3.5 * np.maximum(0., a * np.sqrt(c) - 1.035))
+    tilt = -1.66 * np.tanh(1.02 * (u + 0.98))
+    bow = -1.35 * _gauss((u + 1.1) / 0.69)
+    angle = a * c ** 0.44
+    scale = (1.36 + 0.91 * angle - 4.3 * np.maximum(angle - 0.95, 0)
+             - 0.85 * np.maximum(-u - 1.1, 0) - 0.87 * r - 0.60 * b)
+    response = np.tanh((r - 0.17) / 0.5)
+    # Partial reciprocal-speed correction for the level at high r.
+    # The coordinate for horizontal movement is unchanged.
+    large = 0.5 + 0.5 * np.tanh(2. * (r - 1.1))
+    gain = s + 0.5 * large * (-np.expm1(-s) - s)
+    prior = scale + (0.95 + 1.08 * response) * gain
+    return np.array([s, b, a, r, u, height, tilt, bow, angle, scale, response,
+                     large, gain, prior])
+
+
+def _pair(amplitude, frequency):
+    return amplitude[:, None, :, None] * frequency[None, :, None, :]
+
+
+def _kernels(left, right, drift, shift, align):
+    s,b,a,r,u,h,p,q,angle,scale,w,large,gain,_ = left[:, :, None]
+    t,d,e,z,j,g,o,m,angle2,scale2,w2,large2,gain2,_ = right[:, None, :]
+    db, da, dr, du = b-d, a-e, r-z, u-j
+    chord = db == 0
+    same = chord & (da == 0)
+    near = np.exp(-0.5*((dr/1.25)**2 + (db/0.8)**2 + (da/0.82)**2))
+
+    # A separate regression for log-mean intensity.
+    power = (1. + 0.2*scale*scale2 + 0.055*b*d + 0.04*r*z + 0.14*_gauss((angle-angle2)/0.36)
+             + 0.06*_gauss(db/0.8)*_gauss(dr/1.3) + 0.34**2*same + 0.015*chord
+             + gain*gain2*(0.21 + 0.22*w*w2 + 0.25**2*_gauss(dr/0.5)
+                    + (0.28**2 + 0.9**2*large*large2)*same))
+
+    freq = np.log(_F)
+    freq = freq - freq.mean()
+    square = freq**2 - np.mean(freq**2)
+    df = freq[:, None] - freq[None, :]
+    sat = np.tanh((r-0.05)/0.86)*np.tanh((z-0.05)/0.86)
+    level = (1. + 1.65*(0.035*b*d + 0.04*r*z + 0.025*a*e + 0.13*near + 0.05*same)
+             + 3*h*g + s*t*(2. + 1.4*sat + 0.15*_gauss(dr/0.58)*_gauss(db/1.15)
+                             + 0.115*same))
+    tilt = 1.4*p*o + 0.075*_gauss(du/0.8) + 0.035*same + 0.042*near
+    bend = 1.6*q*m + 0.3*_gauss(du) + 0.18*near
+    smooth = 0.45*(0.045 + 0.068*_gauss(du/0.85) + 0.07*near + 0.048*same)
+    fine = (0.010 + 0.011*_gauss(dr))*chord + 0.007*same
+    cov = _pair(level, np.ones_like(df))
+    cov += _pair(tilt, np.outer(freq, freq))
+    cov += _pair(bend, np.outer(square, square))
+    cov += _pair(smooth, _gauss(df/0.54)) + _pair(fine, _gauss(df/0.17))
+
+    # Fixed relative to chord, even while the velocity changes.
+    gate = 0.5 + 0.5*np.tanh((a-0.44)/0.16)*np.tanh((e-0.44)/0.16)
+    static = 0.21**2 * gate * _gauss(db) * _gauss(da)
+    diff = df[None, :, None, :]
+    cov += static[:,None,:,None] * _gauss((diff+align*db[:,None,:,None])/0.235)
+
+    # Integrate a moving response over both log-speed intervals.
+    local = _gauss(dr/1.4)*_gauss(db/1.25)*_gauss(da/1.1)
+    amp = 0.55**2 * (0.8 + local + 0.65*same)
+    # At large corrected thickness, limit transfer of shape changes.
+    amp = amp * (1. - 0.45*large) * (1. - 0.45*large2)
+    excess = (np.logaddexp(0., 4.*(r-1.1)) - np.logaddexp(0., 4.*(z-1.1))) / 4.
+    registered = shift*(dr - excess + 0.20*db)
+    step = 1. / np.sqrt(12.)
+    nodes = (0.5-step, 0.5+step) if drift else (0.5,)
+    response = 0.
+    for v1 in nodes:
+        for v2 in nodes:
+            delta = registered - drift*(s*v1-t*v2)
+            response = response + _gauss((diff+delta[:,None,:,None])/0.40)
+    response = response / len(nodes)**2
+    # Discount the component that only changes level.
+    response = response - 0.65 * response.mean(axis=3,keepdims=True)
+    response = response - 0.65 * response.mean(axis=1,keepdims=True)
+    cov += (s*t*amp)[:,None,:,None] * response
+    return cov.reshape(8*left.shape[1], 8*right.shape[1]), power
+
+
+def _fit(train, y, drift=0.95, shift=0.55, align=1., mix=0.85):
+    size = len(y)
+    mat, power = _kernels(train, train, drift, shift, align)
+    noise = np.kron(np.eye(size), 0.12**2 + 0.045**2*np.eye(8))
+    weights = np.linalg.solve(mat + noise, y.reshape(-1))
+    offset = np.linalg.solve(power + 0.11**2*np.eye(size), _strength(y)-train[-1])
+
+    def predict(condition):
+        point = _features(condition[None, :])
+        cross, amp = _kernels(point, train, drift, shift, align)
+        curve = cross @ weights
+        target = point[-1, 0] + (amp @ offset)[0]
+        return curve + mix * (target - _strength(curve))
+
+    return predict
+
+
+def build(x, y):
+    train = _features(x)
+    return _fit(train, y), _fit(train, y, drift=0., shift=0.)
