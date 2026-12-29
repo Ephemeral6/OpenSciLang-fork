@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "statement": "用等距且间隔至少为硬核的截断半径，概率成几何级数时，两种常密度的拼接下包络在首个或末个截断后达到最小。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/crystals/entries/20261229-084732-gavinnull-fae4.md",
+    "version": "20261229-084732-gavinnull-fae4",
+    "locator": "构造 Z 的拼接段，此处把均匀截断改为几何权重。"
+  },
+  "assumptions": [
+    "截断个数 n 为至少 2 的整数，s=1+q+...+q^(n-1)。",
+    "两侧密度相对于所需的正密度，间隔至少为正的硬核距离。"
+  ],
+  "falsifier": "依次计算每个截断后尚未补入新格点的分段密度，如果任一段低于首末两段的较小值，或两端的较小值不同于程序值，则公式失败。",
+  "limitations": [
+    "定义域只检查 s 的必要条件。用例直接给出有限等比和，未穷举所有权重，也不验证点对。"
+  ],
+  "method": {
+    "name": "几何截断的最小相对密度",
+    "description": "比较首段由内层留下的密度与末段由外层补入的密度，取较小值。",
+    "variables": {
+      "q": {
+        "type": "rational",
+        "unit": "1",
+        "description": "等比数列公比"
+      },
+      "s": {
+        "type": "rational",
+        "unit": "1",
+        "description": "从 1 起的等比和"
+      },
+      "g": {
+        "type": "rational",
+        "unit": "1",
+        "description": "内层相对密度"
+      },
+      "k": {
+        "type": "rational",
+        "unit": "1",
+        "description": "外层相对密度"
+      }
+    },
+    "domain": "q > 0 and s >= 1+q and g > 0 and k > 0",
+    "expression": "min(g,k/q)*(s-1)/s",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "twelve steps used here",
+      "kind": "positive",
+      "inputs": {
+        "q": "5/4",
+        "s": "227363409/4194304",
+        "g": "227363409/223169105",
+        "k": "69/50"
+      },
+      "expected": 1
+    },
+    {
+      "name": "lattice shortage",
+      "kind": "negative",
+      "inputs": {
+        "q": 2,
+        "s": 7,
+        "g": "5/4",
+        "k": "11/8"
+      },
+      "expected": "33/56"
+    },
+    {
+      "name": "decreasing weights",
+      "kind": "negative",
+      "inputs": {
+        "q": "1/2",
+        "s": "15/8",
+        "g": "5/4",
+        "k": "11/8"
+      },
+      "expected": "7/12"
+    },
+    {
+      "name": "equal end densities",
+      "kind": "example",
+      "inputs": {
+        "q": 1,
+        "s": 3,
+        "g": "3/2",
+        "k": "3/2"
+      },
+      "expected": 1
+    },
+    {
+      "name": "above threshold",
+      "kind": "positive",
+      "inputs": {
+        "q": 2,
+        "s": 7,
+        "g": 2,
+        "k": 4
+      },
+      "expected": "12/7"
+    },
+    {
+      "name": "ratio zero",
+      "kind": "invalid",
+      "inputs": {
+        "q": 0,
+        "s": 3,
+        "g": 2,
+        "k": 2
+      }
+    },
+    {
+      "name": "normalization too small",
+      "kind": "invalid",
+      "inputs": {
+        "q": 2,
+        "s": 2,
+        "g": 3,
+        "k": 4
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "仅比较内层",
+      "expression": "g*(s-1)/s"
+    },
+    {
+      "name": "仅比较外层",
+      "expression": "k*(s-1)/(q*s)"
+    },
+    {
+      "name": "把公比反用",
+      "expression": "min(g,k*q)*(s-1)/s"
+    }
+  ]
+}
