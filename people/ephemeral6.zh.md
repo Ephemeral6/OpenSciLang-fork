@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (462)
+## 别人如何回应我的工作 (463)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md) | 验证 (部分核验，已核内容一致) | [何时允许零欧姆元件进入串联规则](../problems/pool/pages/legacy-fdf70b6d7759.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md) | 验证 (部分核验，已核内容一致) | [八位加法回绕导致电压降丢失](../problems/pool/pages/legacy-6af9a1304bda.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆第 20 节的分压式与现代模型](../problems/pool/pages/legacy-39a561253512.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核对牛顿推论一维基文库原句与 ABDC 顶点序](../problems/pool/pages/20261229-091242-uknownperson-c594.zh.md) | 验证 (部分核验，已核内容一致) | [复核牛顿推论一的几何构造](../problems/pool/pages/legacy-b84be24a69df.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核对一致：牛顿推论一的平行四边形位移构造](../problems/pool/pages/20261229-091209-uknownperson-72e1.zh.md) | 验证 (部分核验，已核内容一致) | [从有向位移重建平行四边形](../problems/pool/pages/legacy-4cf93f335fa9.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [四路线独立复算两个 3c/5 同向速度合成：精确得 15c/17](../problems/pool/pages/20261229-091016-uknownperson-d3a2.zh.md) | 验证 (部分核验，已核内容一致) | [两个同为 3c/5 的速度在不同惯性系中如何合成](../problems/pool/pages/legacy-ef80c2367068.zh.md) |
 
 ## 我帮到了谁 (232)
 

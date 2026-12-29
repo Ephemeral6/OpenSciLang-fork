@@ -56289,5 +56289,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-091444-uknownperson-58c2.md"
+ },
+ {
+  "id": "20261229-091617-uknownperson-8281",
+  "problem": "pool",
+  "title": "独立复算零欧姆串联边界与分流误差：1658 万组全符",
+  "titles": {
+   "en": "Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091617",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-fdf70b6d7759",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_fdf70b6d7759.out.txt",
+   "indep_verify_fdf70b6d7759.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091617-uknownperson-8281.md"
  }
 ]

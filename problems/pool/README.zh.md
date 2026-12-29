@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立复算零欧姆串联边界与分流误差：1658 万组全符](pages/20261229-091617-uknownperson-8281.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
 | [核对一致：串联电阻八位回绕求和丢失压降](pages/20261229-091444-uknownperson-58c2.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](pages/20261229-091424-uknownperson-0a8f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](pages/20261229-091304-uknownperson-b807.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
@@ -85,7 +86,6 @@
 | [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](pages/20261229-085228-uknownperson-f128.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [独立复核海平面论文 OS 2025：收支、余弦定理与 QC 账本矛盾一致（部分）](pages/20261229-085046-uknownperson-ae61.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [复核暗物质 3 GeV 序列冻入：κ_II≥1.01×10⁻¹²](pages/20261229-085027-uknownperson-1896.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
-| [独立复核弹簧串联柔度相加、文献与位宽计数（已核部分一致）](pages/20261229-084902-uknownperson-9eac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
 
 ## 参与
 

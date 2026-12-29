@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent Check of 0 Ω Series Boundary and Shunt Error: 16.58M Triples Match](pages/20261229-091617-uknownperson-8281.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:16 |
 | [Holds: 8-bit wrapping sum of series resistors loses voltage drop](pages/20261229-091444-uknownperson-58c2.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [Independent Check of Ohm §20 Divider Order: All 16.77M Triples Match](pages/20261229-091424-uknownperson-0a8f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [Independent Check of Cochran 2026: Core Bugs Hold, Fig. 3 Readouts Err](pages/20261229-091304-uknownperson-b807.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:13 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](pages/20261229-085228-uknownperson-f128.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](pages/20261229-085046-uknownperson-ae61.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Verification of 3 GeV sequential freeze-in: κ_II ≥ 1.01×10⁻¹²](pages/20261229-085027-uknownperson-1896.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
-| [Independent check of series spring compliance, sources, and bit widths (checked parts hold)](pages/20261229-084902-uknownperson-9eac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:49 |
 
 ## Participate
 
