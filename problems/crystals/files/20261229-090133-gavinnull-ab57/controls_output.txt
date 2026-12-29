@@ -1,0 +1,17 @@
+﻿plane sum  s=(0.2,0.7) z=0.62:  Fourier 76.724357711905  direct 76.724357711905  diff 8.5e-14
+plane sum  s=(0.4,0.1) z=0.9:  Fourier -3.643105809839  direct -3.643105809839  diff -3.7e-14
+plane sum  s=(0.0,0.0) z=1.3:  Fourier -1.207850291031  direct -1.207850291031  diff 2.2e-16
+plane sum  s=(0.33,0.5) z=1.8:  Fourier -0.338691412847  direct -0.338691412847  diff -1.2e-14
+
+HCP (relaxed, crystal.py parameters): E = -8.611070458   (crystal.py: -8.611070459)
+FCC (square-chart ABAB, optimized nn=0.971233695): E = -8.610200158   (crystal.py: -8.610200157)
+
+layer formula -7.130528299   args=(0.93, 1.01, 1.12, (0.21, 0.37), (0.45, 0.18), 0.71, 0.83)
+  brute-force 3D sum, index cutoff N=40: -7.130506009  diff -2.2e-05
+  brute-force 3D sum, index cutoff N=60: -7.130521307  diff -7.0e-06
+  brute-force 3D sum, index cutoff N=90: -7.130526147  diff -2.2e-06
+
+layer formula -2.728412755   args=(0.9, 0.95, 1.4, (0.5, 0.5), (0.3, 0.6), 0.66, 0.66)
+  brute-force 3D sum, index cutoff N=40: -2.728348682  diff -6.4e-05
+  brute-force 3D sum, index cutoff N=60: -2.728393053  diff -2.0e-05
+  brute-force 3D sum, index cutoff N=90: -2.728406773  diff -6.0e-06

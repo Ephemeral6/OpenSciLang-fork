@@ -1,0 +1,31 @@
+
+control: energy() at relaxed HCP = -8.611070452
+
+G1 wide b >= 1.95: 39 feasible local minima of E from 48 starts; claim -E <= 8.61
+  E=-6.627128 (-E=6.627128)  a=0.9351 b=1.9500 c=1.9500 p=(0.718,0.563) q=(0.718,0.563) h=0.6498 h'=0.6498 minpair^2=0.9351
+  E=-6.627128 (-E=6.627128)  a=0.9351 b=1.9500 c=1.9500 p=(0.718,0.563) q=(0.718,0.563) h=0.6498 h'=0.6498 minpair^2=0.9351
+  E=-6.627128 (-E=6.627128)  a=0.9351 b=1.9500 c=1.9500 p=(0.282,0.437) q=(0.282,0.437) h=0.6498 h'=0.6498 minpair^2=0.9351
+
+G1 tall h' >= 1.30: 46 feasible local minima of E from 48 starts; claim -E <= 8.61
+  E=-6.500110 (-E=6.500110)  a=0.9511 b=0.9511 c=0.9511 p=(0.667,0.667) q=(1.000,1.000) h=0.8045 h'=1.3000 minpair^2=0.9511
+  E=-6.500110 (-E=6.500110)  a=0.9511 b=0.9511 c=0.9511 p=(0.333,0.333) q=(1.000,0.000) h=0.8045 h'=1.3000 minpair^2=0.9511
+  E=-6.500110 (-E=6.500110)  a=0.9511 b=0.9511 c=0.9511 p=(0.333,0.333) q=(0.000,1.000) h=0.8045 h'=1.3000 minpair^2=0.9511
+
+G2 small gap h <= 0.54: 42 feasible local minima of E from 48 starts; claim -E < 8.611
+  E=-8.227609 (-E=8.227609)  a=1.2042 b=1.2042 c=2.4083 p=(0.500,0.500) q=(0.500,0.500) h=0.5400 h'=0.5573 minpair^2=0.8937
+  E=-8.227609 (-E=8.227609)  a=1.2042 b=1.2042 c=2.4083 p=(0.500,0.500) q=(0.500,0.500) h=0.5400 h'=0.5573 minpair^2=0.8937
+  E=-8.227609 (-E=8.227609)  a=1.2042 b=1.2042 c=2.4083 p=(0.500,0.500) q=(0.500,0.500) h=0.5400 h'=0.5573 minpair^2=0.8937
+
+G3 ABAB support, triangular chart box: 48 feasible local minima from 48 starts; claim E_B >= e_HCP = -8.611070459
+  E_B=-8.611070458  E_B - e_HCP = 1.371e-09  chart values = 0.9434 0.9434 0.9434 0.9432 0.9432 0.9432
+  E_B=-8.611070458  E_B - e_HCP = 1.371e-09  chart values = 0.9434 0.9434 0.9434 0.9432 0.9432 0.9432
+  E_B=-8.611070458  E_B - e_HCP = 1.371e-09  chart values = 0.9434 0.9434 0.9434 0.9432 0.9432 0.9432
+
+G3 ABAB support, square chart box: 48 feasible local minima from 48 starts; claim E_B >= e_HCP = -8.611070459 strictly
+  E_B=-8.610200158  E_B - e_HCP = 8.703e-04  chart values = 0.9433 0.9433 0.9433 0.9433 0.9433 0.9433
+  E_B=-8.610200158  E_B - e_HCP = 8.703e-04  chart values = 0.9433 0.9433 0.9433 0.9433 0.9433 0.9433
+  E_B=-8.610200158  E_B - e_HCP = 8.703e-04  chart values = 0.9433 0.9433 0.9433 0.9433 0.9433 0.9433
+
+G4 convexity on 300 random reduced planes, L in [1.08,3]: min L^6 S'' = 31.6462, min L^6 S+'' = 30.9488  (claim: both > 0)
+
+elapsed 379 s
