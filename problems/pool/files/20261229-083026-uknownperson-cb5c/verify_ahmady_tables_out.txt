@@ -1,0 +1,38 @@
+== 1. SymPy identity & Eq. (44) check ==
+  Eq.(43) - (m+s*n)(m+s*(n+1)) = 0
+  Eq.(44) cc: kappa^2/(2*m_Q) = 0.12245 GeV vs sigma=0.12 GeV (diff=+2.04%)
+  Eq.(44) bb: kappa^2/(2*m_Q) = 0.12258 GeV vs sigma=0.12 GeV (diff=+2.15%)
+
+== 2. Quadrature scan M = sqrt(M_par^2 + M_perp^2) across ALL 6 LaTeX tables ==
+  Tab:light              (tHooft light      ): total_rows= 52, quad_fail=0
+  Tab:heavy-light        (tHooft heavy-light): total_rows= 61, quad_fail=0
+  Tab:heavy              (tHooft heavy-heavy): total_rows= 25, quad_fail=0
+  Tab:light-BLFQ         (sigma light       ): total_rows= 52, quad_fail=0
+  Tab:heavy-light-BLFQ   (sigma heavy-light ): total_rows= 61, quad_fail=1
+    MISMATCH: ('$\\Xi_{b}(5790)$', 5597, 2000, 5908, 5943.6)
+  Tab:heavy-BLFQ         (sigma heavy-heavy ): total_rows= 25, quad_fail=1
+    MISMATCH: ('$\\Upsilon(2S)(10020)$', 9640, 1513, 9990, 9758.01)
+
+== 3. Exact (n_par, j) fit on all unique rows of the 3 sigma-potential tables ==
+  unique_rows_checked=121, fitted_ok=119, ambiguous=0, failed=2
+  FAILED: Tab:heavy-light-BLFQ $\Xi_{b}(5790)$ (q=bqs, msum=5.500): printed=(5597, 2000, 5908)
+    n_par=0: M_par=5559.68 MeV
+    n_par=1: M_par=5679.68 MeV
+    n_par=2: M_par=5799.69 MeV
+    n_par=3: M_par=5919.70 MeV
+    repair M_par->5560: fits=[(0, 2)]
+    alt composition bs closest to 5597: n_par=3, M_par=5589.68 MeV (diff=7.32)
+  FAILED: Tab:heavy-BLFQ $\Upsilon(2S)(10020)$ (q=bb, msum=9.340): printed=(9640, 1513, 9990)
+    n_par=0: M_par=9399.81 MeV
+    n_par=1: M_par=9519.81 MeV
+    n_par=2: M_par=9639.81 MeV
+    n_par=3: M_par=9759.82 MeV
+    repair M_perp->2621: fits=[(2, 3)]
+    repair M->9758:      fits=[(2, 1)]
+    Upsilon(1S) M_perp = sqrt(2)*1.070 = 1513.21 MeV
+    2*kappa*sqrt(1.5)  = 2620.95 MeV
+
+== 4. Controls ==
+  pos control Xi_b*(5950) (5560,2449,6075): [(0, 3)]
+  pos control chi_b2(9910) (9640,2621,9990): [(2, 3)]
+  neg control sigma=0.13 on Tab:light-BLFQ: 52/52 rows fail
