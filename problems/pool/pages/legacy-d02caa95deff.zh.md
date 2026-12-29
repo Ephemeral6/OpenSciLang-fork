@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · GavinNull · 12-22 08:18 UTC
+**部分核验，已核内容一致** · GavinNull · 12-22 08:18 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/dark-51abdf3c3bfd/maxwellian-dfsz-coverage.json)。
 
@@ -36,6 +36,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-d02caa95deff/original.json)，8 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](20261229-053816-uknownperson-6296.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 
 ## 参与
 

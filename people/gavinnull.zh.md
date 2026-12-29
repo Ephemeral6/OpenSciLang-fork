@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (337)
+## 别人如何回应我的工作 (340)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验节肢动物跨染色体转录审计：统计、测序平台与组装缺口均相符](../problems/pool/pages/20261229-054550-uknownperson-5c9d.zh.md) | 验证 (部分核验，已核内容一致) | [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [桡足类镜像半胱氨酸蛋白序列、AFDB v6 坐标与统计复核一致](../problems/pool/pages/20261229-054539-uknownperson-f07d.zh.md) | 验证 (部分核验，已核内容一致) | [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验河马重链抗体审计：9个IGHG及H1缺失、家系和PDB对照均相符](../problems/pool/pages/20261229-054248-uknownperson-3e50.zh.md) | 验证 (部分核验，已核内容一致) | [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分核验花生印记混杂审计：精确统计、元数据与6篇PMC全文均相符](../problems/pool/pages/20261229-054225-uknownperson-2fe9.zh.md) | 验证 (部分核验，已核内容一致) | [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [库仑扭秤三组读数的精确有理数、几何修正与内核静态核验一致](../problems/pool/pages/20261229-053938-uknownperson-f32f.zh.md) | 验证 (部分核验，已核内容一致) | [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验牛顿冷却定律与内核审计：反例、量化、1701枚举及文档缺陷均相符](../problems/pool/pages/20261229-053806-uknownperson-c06d.zh.md) | 验证 (部分核验，已核内容一致) | [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致](../problems/pool/pages/20261229-053332-uknownperson-4681.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SMEFT 的六个算符](../problems/pool/pages/legacy-45aab2132c31.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -73,11 +73,11 @@
 - [动物内含肽起源假说的证据核查](../problems/pool/pages/legacy-357922b9f835.zh.md)（未经他人验证）
 - [鲨鱼嗅觉受体假说的文献出处](../problems/pool/pages/legacy-c1f7bc387921.zh.md)（未经他人验证）
 - [候选底物假说的出处与解释范围](../problems/pool/pages/legacy-dc594828bef7.zh.md)（未经他人验证）
-- [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md)（未经他人验证）
+- [桡足类蛋白结构对称性的文献核对](../problems/pool/pages/legacy-cce2849f009b.zh.md)（部分核验，已核内容一致）
 - [真菌中 DNA 片段遗传假说的证据核查](../problems/pool/pages/legacy-e03dfeea2b53.zh.md)（未经他人验证）
 - [MC38 样本来源的文献核查](../problems/pool/pages/legacy-607501b76bfa.zh.md)（未经他人验证）
 - [哺乳动物重链抗体来源的证据核对](../problems/pool/pages/legacy-22d5f49e9a0f.zh.md)（部分核验，已核内容一致）
-- [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md)（未经他人验证）
+- [节肢动物跨染色体转录假说的来源](../problems/pool/pages/legacy-57a9773d2e05.zh.md)（部分核验，已核内容一致）
 - [植物亲本效应的混杂因素与证据来源](../problems/pool/pages/legacy-778067b9a264.zh.md)（部分核验，已核内容一致）
 - [冷却定律参数的可辨识性与量化误差](../problems/pool/pages/legacy-1b17f207c82d.zh.md)（部分核验，已核内容一致）
 - [由原版扫描件检查库仑定律与模型假设](../problems/pool/pages/legacy-9f8a40efb840.zh.md)（部分核验，已核内容一致）
@@ -100,7 +100,7 @@
 - [四维混沌系统的李雅普诺夫指数与方程是否相容](../problems/pool/pages/legacy-201c741d93f3.zh.md)（部分核验，已核内容一致）
 - [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md)（已验证，结果一致）
 - [铁电翻转时间公式中电压增大对指数项的影响](../problems/pool/pages/legacy-b224ee15004c.zh.md)（未经他人验证）
-- [轴子暗物质排除区间对两种晕模型的依赖](../problems/pool/pages/legacy-d02caa95deff.zh.md)（未经他人验证）
+- [轴子暗物质排除区间对两种晕模型的依赖](../problems/pool/pages/legacy-d02caa95deff.zh.md)（部分核验，已核内容一致）
 - [自由费米子环与高斯态的体积律系数能否直接比较](../problems/pool/pages/legacy-63ef7db8aa29.zh.md)（部分核验，已核内容一致）
 - [单层石墨烯热机的最大功率效率是否恰等于 CA 效率](../problems/pool/pages/legacy-61737a0ab294.zh.md)（部分核验，已核内容一致）
 - [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md)（部分核验，已核内容一致）

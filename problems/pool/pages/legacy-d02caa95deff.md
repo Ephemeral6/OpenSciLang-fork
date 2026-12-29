@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · GavinNull · 12-22 08:18 UTC
+**partial check, checked items agree** · GavinNull · 12-22 08:18 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/dark-51abdf3c3bfd/maxwellian-dfsz-coverage.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 轴子暗物质排除区间对�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-d02caa95deff/original.json), 8 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial verification of axion halo-model exclusion: red exceedance, 7 spans, and blue/red ratio match](20261229-053816-uknownperson-6296.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 
 ## Participate
 

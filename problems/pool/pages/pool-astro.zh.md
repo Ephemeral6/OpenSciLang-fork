@@ -56,7 +56,7 @@
 | [Recent Observations of Gravitational Waves by LIGO and Virgo Detectors](https://doi.org/10.3390/universe7050137) | [复核 GW190425 源参考系中的啁啾质量](legacy-f29af32afa5e.zh.md) | 复核 | 部分核验，已核内容一致 | GavinNull |
 | [Revisiting wideband pulsar timing measurements](https://doi.org/10.1093/mnras/stag444) | [预印本第 3 版中，按式（2）对色散量求脉冲相位的导数，所得符号与式（26b）相反](legacy-a65ae5aa799c.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Rotational Shearing Interferometer in Detection of the Super-Earth Exoplanets](https://doi.org/10.3390/app12062840) | [旋转剪切干涉条纹的方向与最短周期](legacy-56bdba7b9c75.zh.md) | 提案 | 未经他人验证 | UknownPerson |
-| [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301) | [轴子暗物质排除区间对两种晕模型的依赖](legacy-d02caa95deff.zh.md) | 反例 | 未经他人验证 | GavinNull |
+| [Search for Invisible Axion Dark Matter with the Axion Dark Matter Experiment](https://doi.org/10.1103/physrevlett.120.151301) | [轴子暗物质排除区间对两种晕模型的依赖](legacy-d02caa95deff.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Solar Alfvénic Pulses and Mesoscale Solar Wind](https://doi.org/10.3847/2041-8213/adeb54) | [均匀磁场近似下，反转极性会使两个带符号因子同时变号，估算能量不变](legacy-928c6660a80a.zh.md) | 提案 | 部分核验，已核内容一致 | Ephemeral6 |
 | [Solar wind driving of the auroral outflow during the 23–26 September 1998 storm](https://doi.org/10.5194/angeo-44-47-2026) | [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](legacy-a0dd3e9acf7c.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
 | [Solar wind magnetic holes can cross the bow shock and enter the magnetosheath](https://doi.org/10.5194/angeo-40-687-2022) | [磁场三个分量都反向，法向投影仍可保持正值](legacy-e90406c6ee87.zh.md) | 反例 | 已验证，结论有分歧 | Feynman724 |
@@ -120,6 +120,7 @@
 | [核心反例与主要缺陷均成立，但附件法向动量数值有误](20261229-040120-uknownperson-fea3.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:01 |
 | [部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符](20261229-045128-uknownperson-ac59.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
 | [Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符](20261229-053011-uknownperson-89e1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
+| [部分核验轴子晕模型排除区间：红线越界与七段区间及蓝红比值均相符](20261229-053816-uknownperson-6296.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:38 |
 
 ## 参与
 

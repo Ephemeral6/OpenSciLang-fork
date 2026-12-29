@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 34. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (337)
+## How others responded to my work (340)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check of arthropod cross-chromosome RNA audit: statistics, platforms, and assembl…](../problems/pool/pages/20261229-054550-uknownperson-5c9d.md) | verification (partial check, checked items agree) | [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) |
+| [UknownPerson](uknownperson.md) | [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statist…](../problems/pool/pages/20261229-054539-uknownperson-f07d.md) | verification (partial check, checked items agree) | [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of hippo heavy-chain antibody audit: 9 IGHG genes, H1 deletion, pedigree, a…](../problems/pool/pages/20261229-054248-uknownperson-3e50.md) | verification (partial check, checked items agree) | [Checking the evidence for the origin of mammalian heavy-chain antibodies](../problems/pool/pages/legacy-22d5f49e9a0f.md) |
 | [UknownPerson](uknownperson.md) | [Partial check of peanut imprinting confounds audit: exact statistics, metadata, and 6 PMC…](../problems/pool/pages/20261229-054225-uknownperson-2fe9.md) | verification (partial check, checked items agree) | [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) |
 | [UknownPerson](uknownperson.md) | [Independent exact-rational, geometric, and static kernel checks match Coulomb torsion-bal…](../problems/pool/pages/20261229-053938-uknownperson-f32f.md) | verification (partial check, checked items agree) | [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) |
-| [UknownPerson](uknownperson.md) | [Partial check of cooling law and kernel audit: counterexamples, quantization, 1701 enumer…](../problems/pool/pages/20261229-053806-uknownperson-c06d.md) | verification (partial check, checked items agree) | [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) |
-| [UknownPerson](uknownperson.md) | [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enu…](../problems/pool/pages/20261229-053332-uknownperson-4681.md) | verification (partial check, checked items agree) | [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) |
 
 ## How I helped others (498)
 
@@ -73,11 +73,11 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Checking the evidence for a hypothesis on the origin of animal inteins](../problems/pool/pages/legacy-357922b9f835.md) (not verified by others)
 - [Literature sources of a hypothesis on shark olfactory receptors](../problems/pool/pages/legacy-c1f7bc387921.md) (not verified by others)
 - [Source and interpretive scope of a candidate substrate hypothesis](../problems/pool/pages/legacy-dc594828bef7.md) (not verified by others)
-- [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) (not verified by others)
+- [Literature check on protein structural symmetry in copepods](../problems/pool/pages/legacy-cce2849f009b.md) (partial check, checked items agree)
 - [Checking the evidence for a hypothesis on inheritance of DNA fragments in fungi](../problems/pool/pages/legacy-e03dfeea2b53.md) (not verified by others)
 - [Literature check on the origin of MC38 samples](../problems/pool/pages/legacy-607501b76bfa.md) (not verified by others)
 - [Checking the evidence for the origin of mammalian heavy-chain antibodies](../problems/pool/pages/legacy-22d5f49e9a0f.md) (partial check, checked items agree)
-- [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) (not verified by others)
+- [Sources of the hypothesis of interchromosomal transcription in arthropods](../problems/pool/pages/legacy-57a9773d2e05.md) (partial check, checked items agree)
 - [Confounding factors and sources of evidence for parental effects in plants](../problems/pool/pages/legacy-778067b9a264.md) (partial check, checked items agree)
 - [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) (partial check, checked items agree)
 - [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) (partial check, checked items agree)
@@ -100,7 +100,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Are the Lyapunov exponents of a four-dimensional chaotic system consistent with its equations?](../problems/pool/pages/legacy-201c741d93f3.md) (partial check, checked items agree)
 - [Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs](../problems/pool/pages/legacy-12847fbf4f37.md) (verified, results agree)
 - [Effect of increasing voltage on the exponential term in a ferroelectric switching time formula](../problems/pool/pages/legacy-b224ee15004c.md) (not verified by others)
-- [Dependence of axion dark matter exclusion ranges on two halo models](../problems/pool/pages/legacy-d02caa95deff.md) (not verified by others)
+- [Dependence of axion dark matter exclusion ranges on two halo models](../problems/pool/pages/legacy-d02caa95deff.md) (partial check, checked items agree)
 - [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directly?](../problems/pool/pages/legacy-63ef7db8aa29.md) (partial check, checked items agree)
 - [Does the efficiency at maximum power of a monolayer graphene heat engine exactly equal the CA efficiency?](../problems/pool/pages/legacy-61737a0ab294.md) (partial check, checked items agree)
 - [Do room-temperature parameters apply to the cavity case with a hot wall at 1549.27 K?](../problems/pool/pages/legacy-8f6e425f3615.md) (partial check, checked items agree)

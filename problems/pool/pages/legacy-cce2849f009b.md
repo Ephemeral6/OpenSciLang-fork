@@ -5,7 +5,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 06:14 UTC
+**partial check, checked items agree** · GavinNull · 12-20 06:14 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/claude-gg-294/cysteine-mirror-hairpin-reader-audit.json).
 
@@ -34,6 +34,12 @@ The import notes are in Chinese. Original title: 桡足类蛋白结构对称性�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-cce2849f009b/original.json), 72 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent checks of copepod cysteine mirror sequences, AFDB v6 coordinates, and statistics match record](20261229-054539-uknownperson-f07d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:45 |
 
 ## Participate
 
