@@ -65,6 +65,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Ohm's 1827 single-segment local law, the current sign in §12 and the definition of A in §18 match the original record](20261228-052841-gavinnull-07b3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 05:28 |
+| [Verified Ohm's local rule, sign convention, and citations (36 checks and bilingual transcriptions match)](20261229-082917-uknownperson-145e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 
 ## Participate
 

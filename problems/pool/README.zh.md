@@ -66,6 +66,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核欧姆局部律、符号与页码，36 项检验及双语转录一致](pages/20261229-082917-uknownperson-145e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
+| [独立复核电路组合契约：摘要、行号与算术界全相符（部分）](pages/20261229-082910-uknownperson-bf8a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:29 |
 | [复核一致：基尔霍夫1845原文与网孔法复算完全相符](pages/20261229-082744-uknownperson-3480.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:27 |
 | [独立复核灌溉蒸散发记录：式 (1)、137 行与整数界一致（部分）](pages/20261229-082549-uknownperson-8d01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
 | [复核自热电阻失效与取整误差，52 项检验及教材引文一致](pages/20261229-082517-uknownperson-4449.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:25 |
@@ -84,8 +86,6 @@
 | [独立核对电压降四组边界输入与空洞性：计数与反例全一致](pages/20261229-081029-uknownperson-fc6b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 | [独立复核霍尔型张量反例：符号恒等式与 det=65 见证一致（部分）](pages/20261229-081022-uknownperson-2ab7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:10 |
 | [复核一致：固定光度函数时体积比确为 2.8095](pages/20261229-080952-uknownperson-0d1a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
-| [复核开普勒第三定律：行星 ±0.13%、月球差 574 倍](pages/20261229-080938-uknownperson-5198.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
-| [独立核对串联组合顺序：256³ 三元组等价与取整网格全一致](pages/20261229-080914-uknownperson-dbd6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:09 |
 
 ## 参与
 
