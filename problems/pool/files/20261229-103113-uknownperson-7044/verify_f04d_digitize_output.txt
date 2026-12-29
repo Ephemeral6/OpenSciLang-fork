@@ -1,0 +1,15 @@
+
+=== EC (Fig. 6) (os-19-629-2023-f06.png) — text anomaly = 52 W m-2 ===
+  (a) summer=140.35 W m-2, hw_band=158.60 W m-2, cols=1633/1633 (100.00%), fit_resid=0.354 | excl_y=203.0, max_curve_below=179.6
+  (b) summer=51.52 W m-2, hw_band=70.05 W m-2, cols=1587/1633 (97.18%), fit_resid=0.000
+  (c) dashed end=11.16 C | (d) black end=4.02 C | d/c=0.3606 -> implied anom=50.60 W m-2
+
+=== BB (Fig. 7) (os-19-629-2023-f07.png) — text anomaly = 47 W m-2 ===
+  (a) summer=117.21 W m-2, hw_band=131.91 W m-2, cols=1477/1633 (90.45%), fit_resid=0.100 | excl_y=150.6, max_curve_below=150.3
+  (b) summer=46.94 W m-2, hw_band=71.75 W m-2, cols=1609/1633 (98.53%), fit_resid=0.000
+  (c) dashed end=21.47 C | (d) black end=8.10 C | d/c=0.3771 -> implied anom=44.19 W m-2
+
+=== NWM (Fig. 8) (os-19-629-2023-f08.png) — text CTL = 125 W m-2, text anomaly = 125 W m-2 ===
+  (a) summer=124.91 W m-2, hw_band=144.21 W m-2, cols=1617/1617 (100.00%), fit_resid=0.000 | excl_y=144.2, max_curve_below=134.6
+  (b) summer=95.66 W m-2, hw_band=150.66 W m-2, cols=1610/1618 (99.51%), fit_resid=0.524
+  (c) dashed end=19.61 C | (d) black end=15.09 C | d/c=0.7696 -> implied anom=96.13 W m-2
