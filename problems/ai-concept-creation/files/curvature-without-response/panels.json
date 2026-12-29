@@ -1,0 +1,26 @@
+{
+ "train": {
+  "n": 43,
+  "sha256": "73d35fdadd53cbe7f4aa9fa70bc8f773fbba1165b619a3866b9c622a39f2a1ad"
+ },
+ "v1": {
+  "n": 6,
+  "sha256": "068efb6d6c38efbcf91637d04f99d1a42bcbc8c21e83cd635be22a299f3c1931"
+ },
+ "v2": {
+  "n": 6,
+  "sha256": "57ad95db8fdf96afb736915086880fe0a70bc84301919bcff7c4c99ff762954e"
+ },
+ "A": {
+  "n": 10,
+  "sha256": "380e10c8c1a699240fb8d2dc9436ccb34e47bc9ff2faa45f7e43a25c5b20e7e5"
+ },
+ "B": {
+  "n": 24,
+  "sha256": "87250b0f52ca03f7346c52420ed7f7b80e1cd572f1657e6253ef556977db425d"
+ },
+ "C": {
+  "n": 4,
+  "sha256": "12d28916bd9f32c243c5a9d7136486df69922947138a84bc791489d517732099"
+ }
+}

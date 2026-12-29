@@ -1,0 +1,793 @@
+##### {"name": "L21_model1.py", "lines": 153, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+def _basis():
+    # The first three projections are mean, signed tilt and quadratic bend.
+    t = np.linspace(-1., 1., 8)
+    q = np.linalg.qr(np.vander(t, 8, increasing=True))[0]
+    return q * np.sign(q[-1]) / np.sqrt(8.)
+
+
+def _coords(x):
+    u, d, c, a = x.T
+    v = np.log(u / .905)
+    b = np.log(c)
+    ell = np.log(d) + v * (.23 + .10 * np.tanh(1.7 * b))
+    return np.stack((ell, b, a), axis=1), v
+
+
+def _square(v):
+    # Linear continuation of the second-order term outside the local interval.
+    return v*v - np.maximum(np.abs(v) - .35, 0.)**2
+
+
+def _positive(q):
+    return np.logaddexp(0., 6*q) / 6
+
+
+def _size(ell):
+    return np.exp(np.minimum(ell, 2.7)) * (1. + np.maximum(ell - 2.7, 0.))
+
+
+def _template(g):
+    ell, b, a = g.T
+    p = ell + b
+    out = np.zeros((len(g), 8))
+    out[:, 0] = (1.7 - .8*b - .35*ell - .18*_size(ell)
+                 - .63*_positive(-p - 1.1) + .13*_positive(ell - 1.)
+                 - .55*_positive(a - 1.1))
+    out[:, 1] = -.84 + .85*_positive(-ell - .22*b)
+    out[:, 2] = .07 - .45*(.5 - .5*np.tanh(p/.55))
+    return out
+
+
+def _rb(x, y, scale):
+    return np.exp(-.5*((x[:, None] - y)/scale)**2)
+
+
+def _base_kernels(g, h):
+    l, b, a = g.T
+    L, B, A = h.T
+    close = _rb(l, L, .8)*_rb(b, B, .65)*_rb(a, A, .55)
+    wide = _rb(l, L, 1.3)*_rb(b, B, 1.)*_rb(a, A, .85)
+    p, P = l + b, L + B
+    z, Z = l + .25*b, L + .25*B
+    level = (1. + .10*np.outer(b, B) + .06*np.outer(l, L) + .06*np.outer(a, A)
+             + .003*np.outer(_size(l), _size(L)) + .035*wide + .05*close)
+    tilt = (.14 + .1*np.outer(_positive(-z), _positive(-Z))
+            + .04*_rb(z, Z, .7) + .04*close)
+    bend = (.03 + .045*np.outer(.5 - .5*np.tanh(2*p), .5 - .5*np.tanh(2*P))
+            + .01*_rb(p, P, .6) + .014*close)
+    fine = .001 + .006*close + .004*(b[:, None] == B)*_rb(l, L, 1.5)
+    return level, tilt, bend, fine
+
+
+def _response(g, tilt):
+    ell = g[:, 0]
+    gate = .5 - .5*np.tanh((ell - .82)*2.5)
+    hill = gate*np.exp(-.5*((tilt + .32)/.34)**2)
+    slope = np.zeros((len(g), 8))
+    accel = np.zeros_like(slope)
+    slope[:, 0] = 1. + np.tanh(1.35*ell)
+    slope[:, 1] = .80*hill
+    slope[:, 2] = .52*tilt + .20*(1. - gate)
+    slope[:, 3] = .09 - .26*hill - .15*np.maximum(tilt, 0.)
+    accel[:, 1] = .8*gate*np.clip((.4 - tilt)*1.4, 0., 1.)
+    accel[:, 3] = -.36*gate
+    return slope, accel
+
+
+def _slope_kernels(g, h):
+    l, b, a = g.T
+    L, B, A = h.T
+    near = _rb(l, L, 1.2)*_rb(b, B, 1.2)*_rb(a, A, .7)
+    same = (b[:, None] == B) & (a[:, None] == A)
+    return (.025 + .085*near + .11*same, .006 + .014*near + .017*same,
+            .005 + .012*near + .012*same, .001 + .003*near + .002*same)
+
+
+def _solve(kernels, penalties, rhs, weight):
+    eye = np.eye(len(rhs))
+    results = []
+    for i, (k, penalty) in enumerate(zip(kernels, penalties)):
+        part = rhs[:, i:i+1] if i < 3 else rhs[:, i:]
+        results.append(np.linalg.solve(weight*k + penalty*eye, part))
+    return results
+
+
+def _combine(kernels, weights):
+    return np.hstack([k @ w for k, w in zip(kernels, weights)])
+
+
+def _fit(x, y, measured):
+    basis = _basis()
+    modes = y @ basis
+    coords, v = _coords(x)
+    keys, index = np.unique(x[:, 2:], axis=0, return_inverse=True)
+    index = index.ravel()
+    membership = np.arange(len(keys))[:, None] == index
+    avg = membership / membership.sum(axis=1, keepdims=True)
+    g = avg @ coords
+    vbar, v2bar = avg @ v, avg @ _square(v)
+    group_mean = avg @ modes
+    template = _template(g)
+    # The ablation changes only the source of the reference tilt.
+    if measured:
+        raw = group_mean[:, 1]
+        first, second = _response(g, raw)
+        tilt = raw - vbar*first[:, 1] - .5*v2bar*second[:, 1]
+    else:
+        tilt = template[:, 1]
+    slope, accel = _response(g, tilt)
+    slope[:, 4:] -= .2*group_mean[:, 4:]
+
+    # Group-centered products eliminate the unknown group intercept.
+    dv = v - vbar[index]
+    residual = modes - v[:, None]*slope[index] - .5*_square(v)[:, None]*accel[index]
+    cross = avg @ (dv[:, None]*residual)
+    variance = avg @ (dv**2)
+    kernels = _slope_kernels(g, g)
+    sw = _solve(kernels, (.005, .0012, .0011, .00065), cross, variance[:, None])
+    slope += _combine(kernels, sw)
+    base = group_mean - vbar[:, None]*slope - .5*v2bar[:, None]*accel
+    bw = _solve(_base_kernels(g, g), (.039, .021, .009, .007), base-template, 1.)
+
+    def evaluate(z):
+        h, w = _coords(z[None, :])
+        match = np.flatnonzero(np.all(keys == z[2:], axis=1))
+        if len(match):
+            i = match[0]
+            pred = base[i] + w*slope[i] + .5*_square(w)*accel[i]
+        else:
+            ref = _template(h) + _combine(_base_kernels(h, g), bw)
+            speed, curve = _response(h, ref[:, 1])
+            speed[:, 4:] -= .2*ref[:, 4:]
+            speed += _combine(_slope_kernels(h, g), sw)
+            pred = (ref + w*speed + .5*_square(w)*curve)[0]
+        return 8*(pred @ basis.T)
+
+    return evaluate
+
+
+def build(x, y):
+    return _fit(x, y, True), _fit(x, y, False)
+##### {"name": "L21_question.py", "lines": 10, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+def measure(y):
+    w = np.exp(y - np.max(y))
+    s = np.cumsum(w)
+    h = 0.5 * s[-1]
+    i = int(np.searchsorted(s, h))
+    left = s[i - 1] if i else 0.0
+    return float(i + (h - left) / w[i])
+##### {"name": "L22_model1.py", "lines": 149, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+_FREQ = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+         1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _coordinates(x):
+    s = np.log(x[:, 0] / .86)
+    b = np.log(x[:, 1]) + .25 * s
+    return s, np.column_stack((b, np.log(x[:, 2]), x[:, 3]))
+
+
+def _expand(x):
+    return x[:, None, :, None]
+
+
+def _response(z, start, stop, r, left, right, drift):
+    # Covariance of two interval-averaged rates. Each interval has two
+    # Gauss nodes, also when predicting backwards or over a zero span.
+    b, c, a = z.T
+    q, h, e = r.T
+    db = b[:, None] - q
+    dc = c[:, None] - h
+    da = a[:, None] - e
+    near = np.exp(-.5 * ((db / 1.5)**2 + (dc / 2.5)**2 + da**2))
+    same = (dc == 0) & (da == 0)
+    trend = 2 + .30 * np.outer(b, q) + .45 * near
+    f = np.log(_FREQ)
+    df = f[None, :, None, None] - f[None, None, None, :]
+    offset = df + _expand(.55 * db)
+
+    def wave(d):
+        v = (d / .70)**2
+        return (1 - v) * np.exp(-.5 * v)
+
+    def nodes(lo, hi):
+        center = (lo + hi) * .5
+        radius = (hi - lo) / np.sqrt(12.)
+        return center - radius, center + radius
+
+    total = 0.
+    for i in nodes(start, stop):
+        for j in nodes(left, right):
+            move = _expand(drift * (i[:, None] - j))
+            total = total + _expand(near) * wave(offset - move)
+            total = total + .35 * _expand(same) * wave(df - move)
+    return (_expand(trend) + .25 * total).reshape(8 * len(z), 8 * len(r))
+
+
+def _geometry(z):
+    b, c, a = z.T
+    return b, c, a * (1 + .48 * np.exp(1.5 * c))
+
+
+def _height(z, r):
+    def design(w):
+        b, c, a = _geometry(w)
+        thickness = np.exp(b)
+        thickness = thickness - .6 * np.maximum(thickness - 16., 0.)
+        return np.column_stack((2 * np.ones_like(c), c, .35 * c**2,
+                                .23 * thickness, .6 * a**2.5, .2 * a))
+
+    b, c, a = _geometry(z)
+    q, h, e = _geometry(r)
+    d2 = ((b[:, None] - q) / 1.1)**2 + ((c[:, None] - h) / .55)**2
+    d2 = d2 + ((a[:, None] - e) / .72)**2
+    return design(z) @ design(r).T + .04 * np.exp(-.5 * d2)
+
+
+def _shape(z, r):
+    b, c, a = _geometry(z)
+    q, h, e = _geometry(r)
+    db = b[:, None] - q
+    dc = c[:, None] - h
+    da = a[:, None] - e
+    d2 = (db / 1.7)**2 + (dc / 1.4)**2 + (da / .7)**2
+    near = _expand(np.exp(-.5 * d2))
+    f = np.log(_FREQ)
+    df = f[None, :, None, None] - f[None, None, None, :]
+    t = (f - f.mean()) / np.log(2.)
+    # Broad profile, fixed detail, detail at equal f*x3, and tilt.
+    k = near * np.exp(-.5 * ((df + _expand(.7 * db + .65 * dc)) / .7)**2)
+    k = k + .25 * (1 + near) * np.exp(-.5 * (df / .7)**2)
+    k = k + .08 * _expand((dc == 0) * np.exp(-.5 * (da / .8)**2)) * np.exp(-.5 * (df / .2)**2)
+    detail = np.exp(-.5 * ((da / .7)**2 + (dc / .85)**2))
+    k = k + .075 * _expand(detail) * np.exp(-.5 * ((df + _expand(dc)) / .17)**2)
+    inv = np.exp(-1.2 * (np.maximum(b[:, None], -2.) + np.maximum(q, -2.)))
+    k = k + _expand(inv) * np.outer(t, t)[None, :, None, :]
+    k = k - k.mean(axis=3, keepdims=True)
+    k = k - k.mean(axis=1, keepdims=True)
+    return k.reshape(8 * len(z), 8 * len(r))
+
+
+def _fit(x, y, drift):
+    s, features = _coordinates(x)
+    groups, ix = np.unique(x[:, 2:], axis=0, return_inverse=True)
+    ix = ix.reshape(-1)
+    table = (np.arange(len(groups))[:, None] == ix)
+    pool = table / table.sum(axis=1, keepdims=True)
+    z = pool @ features
+    # Keep identical configuration keys exactly equal despite averaging.
+    z = np.column_stack((z[:, 0], np.log(groups[:, 0]), groups[:, 1]))
+    order = np.lexsort((s, ix))
+    use = (np.diff(ix[order]) == 0) & (np.diff(s[order]) > 1e-9)
+    i, j = order[:-1][use], order[1:][use]
+    left, right = s[i], s[j]
+    r = z[ix[i]]
+    eye = np.eye(len(s))
+    diff = (eye[j] - eye[i]) / (right - left)[:, None]
+    # Adjacent secants share one noisy curve with opposite signs.
+    noise = .065**2 * np.eye(8) + .10**2 * np.ones((8, 8))
+    k = _response(r, left, right, r, left, right, drift)
+    k = k + np.kron(diff @ diff.T, noise)
+    alpha = np.linalg.solve(k, (diff @ y).ravel())
+
+    def change(w, start, stop):
+        cov = _response(w, start, stop, r, left, right, drift)
+        return (cov @ alpha).reshape(len(w), 8) * (stop - start)[:, None]
+
+    # Estimate a reference spectrum for predicting unseen configurations.
+    centered = pool @ (y + change(z[ix], s, np.zeros_like(s)))
+    level = centered.mean(axis=1)
+    f = np.log(_FREQ)
+    prior = -.9 * (f - f.mean()) / np.log(2.)
+    residual = centered - level[:, None] - prior
+    height = np.linalg.solve(_height(z, z) + .09 * np.eye(len(z)), level)
+    shape = np.linalg.solve(_shape(z, z) + .04 * np.eye(8 * len(z)), residual.ravel())
+
+    def predict(point):
+        t, w = _coordinates(point[None, :])
+        match = (groups[:, 0] == point[2]) & (groups[:, 1] == point[3])
+        if np.any(match):
+            ids = match[ix]
+            return (y[ids] + change(z[ix[ids]], s[ids], t)).mean(axis=0)
+        baseline = (_height(w, z) @ height)[0] + prior + _shape(w, z) @ shape
+        return baseline + change(w, np.zeros_like(t), t)[0]
+
+    return predict
+
+
+def build(x, y):
+    predict = _fit(x, y, .8)
+    stationary = _fit(x, y, 0.)
+
+    def ablate(point):
+        return stationary(point)
+
+    return predict, ablate
+##### {"name": "L22_question.py", "lines": 11, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+def measure(y):
+    f = np.array([0.571428571, 0.714285714, 0.892857143, 1.142857143,
+                  1.428571429, 1.785714286, 2.25, 2.857142857])
+    t = np.log2(f)
+    t = t - t.mean()
+    v = t * t
+    v = v - v.mean() - t * ((t @ v) / (t @ t))
+    return float((-v / (v @ v)) @ y)
+##### {"name": "L23_model1.py", "lines": 116, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+_F = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+      1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _coords(x, reference=None):
+    t = np.log(x[:, 0] / .91)
+    b = np.log(x[:, 1]) + .25 * t
+    c = np.log(x[:, 2])
+    a = x[:, 3]
+    if reference is None:
+        ref_c, ref_a, ref_b = c, a, b
+    else:
+        _, ref_b, ref_c, ref_a = reference
+    match = (np.abs(c[:, None] - ref_c) + np.abs(a[:, None] - ref_a) < 1.e-7)
+    n = match.sum(axis=1)
+    b = np.where(n > 0, (match @ ref_b) / np.maximum(n, 1), b)
+    return t, b, c, a
+
+
+def _mean(coords):
+    t, b, c, a = coords
+    center = 1.3 - .45*b - .72*c - .15*b*b - .15*b*c - .2*c*c - .40*a*a
+    slope = .25 + .75*(1. + np.tanh((b - .2) / .55))
+    return (center + slope*t + .33*t*t)[:, None]
+
+
+def _shift(b, c, a):
+    soft = b - (.4 / 3.) * np.logaddexp(0., 3.*(b - .65))
+    return .52*soft + .43*c + .10*a
+
+
+def _rbf(r):
+    return np.exp(-.5*r*r)
+
+
+def _block(q):
+    return q[:, :, None, None]
+
+
+def _center(k, amount=1.):
+    return (k - amount*(k.mean(-2, keepdims=True) + k.mean(-1, keepdims=True))
+            + amount**2*k.mean((-2, -1), keepdims=True))
+
+
+def _moving(distance, drift, width, direction):
+    if direction == 0:
+        return .5*(_rbf((distance - drift) / width) + _rbf((distance + drift) / width))
+    return _rbf((distance - direction*drift) / width)
+
+
+def _kernel(left, right, direction):
+    t, b, c, a = [q[:, None] for q in left]
+    v, d, e, f = right
+    dt, db, dc, da = t-v, b-d, c-e, a-f
+    group = (np.abs(dc) + np.abs(da) < 1.e-7).astype(float)
+    chord = (np.abs(dc) < 1.e-7).astype(float)
+    local = _rbf(db/.86)*_rbf(dc/.72)*_rbf(da/.83)
+    near = _rbf(db/.45)*_rbf(dc/.36)
+    wide = _rbf(db/1.6)*_rbf(dc/1.1)
+    single = group*_rbf(dt/.02)
+
+    # Level, including coherent errors affecting a whole curve.
+    k = 3. + .15*(1.4*b*d + c*e + .7*a*f) + .32**2*(local + .4*near + .4*group)
+    k += .15*(.16**2*(b*d)**2 + .25**2*b*c*d*e + .4**2*((a*f)**2 + (c*e)**2))
+    k += t*v*(.12*(1. + .28*b*d + .48*wide) + .22**2*group)
+    k += .10**2*_rbf(dt/.39)*group + .09**2*single
+
+    # The last two axes index the two sets of eight observations.
+    z = np.log(_F)
+    dz = z[:, None] - z
+    fixed = .35 + .15**2*(3*local + near + .65*group) + .16*c*e + .06*b*d
+    cov = _block(k) + _block(fixed)*_center(_rbf(dz/.68))
+    cov += _block(.14**2*t*v*(1. + 2*local + 2*group))*_center(_rbf(dz/.55))
+    cov += _block(.13**2*t*v*group + .026**2*single)*np.eye(8)
+    cov += _block(.08**2*_rbf(dt/.31)*group)*_center(_rbf(dz/.42))
+
+    # Fine structure stays almost fixed. Broad structure moves in aligned coordinates.
+    fine = _moving(dz, _block(-.06*dt), .22, direction)
+    strength = .08 + .20*group + .70*chord*_rbf(da/.40) + .1*local
+    cov += _block(.245**2*strength)*_center(fine)
+    offset = _shift(b, c, a) - _shift(d, e, f)
+    broad = _moving(dz + _block(offset), _block(.84*dt), .72, direction)
+    cov += _block(.65**2*(1. + .25*local))*_center(broad, .35)
+    return cov.transpose(0, 2, 1, 3).reshape(8*len(t), -1)
+
+
+def build(x, y):
+    data = _coords(np.array(x, dtype=float, copy=True))
+    residual = (np.asarray(y, dtype=float) - _mean(data)).ravel()
+
+    def fit(direction):
+        gram = _kernel(data, data, direction)
+        alpha = np.linalg.solve(gram + 1.e-7*np.eye(len(residual)), residual)
+
+        def forecast(z):
+            test = _coords(np.asarray(z, dtype=float)[None, :], data)
+            return _mean(test)[0] + _kernel(test, data, direction) @ alpha
+
+        return forecast
+
+    directed = fit(1)
+    ablate = fit(0)
+
+    def predict(z):
+        x0 = np.asarray(z, dtype=float)
+        _, _, c, a = data
+        known = np.any(np.abs(c - np.log(x0[2])) + np.abs(a - x0[3]) < 1.e-7)
+        if known:
+            return directed(x0)
+        # No curve in this group to identify which features should move.
+        return (directed(x0) + 2.*ablate(x0)) / 3.
+
+    return predict, ablate
+##### {"name": "L23_question.py", "lines": 10, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+def measure(y):
+    d = np.diff(y)
+    scale = np.max(np.abs(d))
+    if scale == 0:
+        return 0.0
+    weight = (d / scale) ** 2
+    return float(np.dot(np.arange(-3, 4), weight) / weight.sum())
+##### {"name": "L24_model1.py", "lines": 138, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+_F = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+      1.428571429, 1.785714286, 2.25, 2.857142857)
+
+# Per component: standard deviation, five length scales, four shifts.
+# A zero fifth length scale denotes an offset common to the entire curve.
+_SHIFT = (
+    (.50, 1.30, .95, 1.30, .38, 0., 0., 0., 0., 0.),
+    (.90, 1.45, 1.65, 2.20, .95, .85, -.65, .40, .60, 0.),
+    (.23, 1.25, 2., 1.2, 1., .245, 0., 0., 1., 0.),
+    (.14, 1., .235, .16, .57, .195, .12, 0., 0., 0.),
+    (.38, .50, .95, .80, .48, .55, 0., 0., 0., 0.),
+)
+_FIXED = (
+    (.54, 1.25, 1.09, 1.15, .43, 0., 0., 0., 0., 0.),
+    (1.02, 1.02, 1.13, 1.26, 1.07, .834, 0., 0., 0., 0.),
+    (.23, 1.59, 2.35, .23, .93, .241, 0., 0., 0., 0.),
+    (.198, .53, .232, .152, .535, .234, 0., 0., 0., 0.),
+    (.37, .55, .74, .89, .78, .515, 0., 0., 0., 0.),
+)
+
+
+def _data(x):
+    v, d, c, a = x.T
+    t = np.log(v/.9)
+    z = np.log(d) + .23*t
+    h = np.log(c)
+    return t, z, h, a
+
+
+def _grid(data):
+    t, z, h, a = data
+    f = np.tile(np.log(_F)-.25, len(t))
+    return (np.repeat(t, 8), np.repeat(z, 8), np.repeat(h, 8),
+            np.repeat(a, 8), f)
+
+
+def _kernel(left, right, pars):
+    t, z, h, a, f = left
+    T, Z, H, A, F = right
+    dt, dz, dh, da, df = (u[:, None] - v for u, v in zip(left, right))
+    time = np.outer(t, T)
+    k = (4. + np.outer(z, Z) + np.outer(h, H) + np.outer(f, F)
+         + time*(1.+np.outer(np.tanh(z+.3), np.tanh(Z+.3))))
+    k += .25**2*np.outer(a*np.exp(z), A*np.exp(Z))
+    for j, (sd, lt, lz, lh, la, lf, ut, uz, uh, ua) in enumerate(pars):
+        r = (dt/lt)**2 + (dz/lz)**2 + (dh/lh)**2 + (da/la)**2
+        if lf:
+            r += ((df + ut*dt + uz*dz + uh*dh + ua*da)/lf)**2
+        cov = sd**2 * np.exp(-.5*r)
+        if j == 2:
+            g = 1./(1.+np.exp(-5.*(z-.18)))
+            G = 1./(1.+np.exp(-5.*(Z-.18)))
+            cov *= .15 + .85*np.outer(g, G)
+        if j == 4:
+            cov *= time
+        k += cov
+    return k
+
+
+def _slope_fit(data, means):
+    t, z, h, a = data
+    # Estimate the shared response using only differences within groups.
+    same = ((h[:, None] == h) & (a[:, None] == a))
+    w = same/same.sum(axis=1, keepdims=True)
+    dt = t - w@t
+    dm = means - w@means
+    basis = np.column_stack((np.ones_like(z), np.tanh((w@z-.1)/.9)))
+    phi = basis*dt[:, None]
+    return np.linalg.solve(phi.T@phi + .001*np.eye(2), phi.T@dm)
+
+
+def _anchored(u, data, means, slope, fallback):
+    t, z, h, a = data
+    T, Z, H, A = u
+    mask = (h == H[0]) & (a == A[0])
+    if not np.any(mask):
+        return fallback
+    tm, zm, mm = t[mask], z[mask], means[mask]
+    rate = slope[0] + slope[1]*np.tanh((zm.mean()-.1)/.9)
+    dt = tm-tm.mean()
+    rate += (dt @ (mm-rate*dt))/(dt@dt+.24)
+    return mm.mean() + (T[0]-tm.mean())*rate
+
+
+def _offset_features(data, slope):
+    t, z, h, a = data
+    drift = t*(slope[0] + slope[1]*np.tanh((z-.1)/.9))
+    features = np.column_stack((np.ones_like(t), np.exp(h), a*np.exp(z)))
+    return drift, features
+
+
+def _reference(data, means, slope):
+    # Transfer the level to a new group via a trend and a smooth residual.
+    drift, basis = _offset_features(data, slope)
+    coef = np.linalg.lstsq(basis, means-drift, rcond=None)[0]
+    t, z, h, a = data
+
+    def kernel(query):
+        T, Z, H, A = query
+        d2 = (((T[:, None]-t)/1.7)**2 + ((Z[:, None]-z)/1.15)**2
+              + ((H[:, None]-h)/.7)**2 + ((A[:, None]-a)/.55)**2)
+        return (.5**2*np.exp(-.5*d2) + .45**2*np.outer(Z,z)
+                + np.outer(H,h)+.7**2*np.outer(A,a)+4.)
+
+    res = means-drift-basis@coef
+    weights = np.linalg.solve(kernel(data) + .12**2*np.eye(len(t)), res)
+
+    def predict(query):
+        d, b = _offset_features(query, slope)
+        return (d+b@coef + kernel(query)@weights)[0]
+    return predict
+
+
+def build(x, y):
+    data = _data(np.array(x, dtype=float, copy=True))
+    grid = _grid(data)
+    means = y.mean(axis=1)
+    slope = _slope_fit(data, means)
+    reference = _reference(data, means, slope)
+
+    def fit(pars, row_sd, point_sd):
+        k = _kernel(grid, grid, pars)
+        k += row_sd**2*np.kron(np.eye(len(x)), np.ones((8, 8)))
+        k += point_sd**2*np.eye(len(k))
+        weights = np.linalg.solve(k, y.ravel())
+
+        def evaluate(u):
+            query = _data(u[None, :])
+            curve = _kernel(_grid(query), grid, pars) @ weights
+            fallback = .6*reference(query) + .4*curve.mean()
+            level = _anchored(query, data, means, slope, fallback)
+            return curve + (level - curve.mean())
+
+        return evaluate
+    return fit(_SHIFT, .10, .03), fit(_FIXED, .102, .02)
+##### {"name": "L24_question.py", "lines": 9, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+def measure(y):
+    t = np.log(np.array([0.571428571, 0.714285714, 0.892857143, 1.142857143,
+                         1.428571429, 1.785714286, 2.25, 2.857142857]))
+    u = (t - t[0]) / (t[-1] - t[0])
+    residual = y - ((1.0 - u) * y[0] + u * y[-1])
+    return float(np.dot(np.diff(u), 0.5 * residual[1:] + 0.5 * residual[:-1]))
+##### {"name": "L25_model1.py", "lines": 76, "crlf": [], "newline_at_end": true}
+import numpy as np
+
+
+def _coordinates(x):
+    u = np.log(x[:, 0] / .88)
+    t = np.log(x[:, 1])
+    c = np.log(x[:, 2])
+    a = x[:, 3].astype(float)
+    b = t + .2 * u
+    f = np.array([.571428571, .714285714, .892857143, 1.142857143,
+                  1.428571429, 1.785714286, 2.25, 2.857142857])
+    l = np.log(f / 1.28)
+    wide = l + (.5 * (t + c) - u)[:, None]
+    local = x[:, 2, None] * f
+    return u, b, c, a, l, wide, local
+
+
+def _mean(p):
+    u, b, c, a, l, _, _ = p
+    z = (l + (.8 + .75*b + .45*c - .6*u)[:, None]) / .55
+    height = (2.35 - .2*c + (.35 + .55*np.tanh(b))*u
+              - (.25 + .35*u)*np.tanh(1.5*c)*np.exp(-3*a))
+    return height[:, None] + .1*l - .825*(np.logaddexp(z, -z) - np.log(2.))
+
+
+def _matern(d2):
+    r = np.sqrt(5*d2)
+    return (1 + r + r*r/3) * np.exp(-r)
+
+
+def _squared(x, y):
+    return (x[:, None] - y[None, :])**2
+
+
+def _components(p, q):
+    u, b, c, a, l, wide, local = p
+    v, h, d, e, j, w, z = q
+    du, db = _squared(u, v), _squared(b, h)
+    dc, da = _squared(c, d), _squared(a, e)
+    geom = (db + dc/.65**2 + da/.72**2)/.7**2
+    offset = .26**2 * _matern((db + dc/.7**2 + da/.75**2)/.25**2 + du/1.3**2)
+    offset += .06**2 * np.exp(-200*(geom + du))
+    dw = (wide[:, :, None, None] - w[None, None, :, :])**2
+    base = .23**2 * _matern((geom + du/.85**2)[:, None, :, None] + dw/.65**2)
+    base += offset[:, None, :, None]
+    base += .08**2 * _matern((dc/.12**2)[:, None, :, None]
+                             + _squared(l, j)[None, :, None, :]/.25**2)
+
+    # Only the local component has zero average within each spectrum.
+    delta = local[:, :, None, None] - z[None, None, :, :]
+    k = np.exp(-.5*(delta/.37)**2)
+    k = k - k.mean(axis=1, keepdims=True)
+    k = k - k.mean(axis=3, keepdims=True)
+    similarity = np.exp(-.5*(da/.44**2 + db/.6**2 + du/.68**2))
+    k *= (.26**2 * (.45 + .55*similarity))[:, None, :, None]
+    same = (dc == 0)[:, None, :, None]
+    shape = (len(u)*8, len(v)*8)
+    return (base + k).reshape(shape), (base + k*same).reshape(shape)
+
+
+def build(x, y):
+    p = _coordinates(x)
+    residual = (y - _mean(p)).ravel()
+    kernels = _components(p, p)
+    reg = .085**2 * np.eye(residual.size)
+
+    def fit(which):
+        weights = np.linalg.solve(kernels[which] + reg, residual)
+
+        def forecast(row):
+            r = _coordinates(np.asarray(row, dtype=float)[None, :])
+            return _mean(r)[0] + _components(r, p)[which] @ weights
+
+        return forecast
+
+    return fit(0), fit(1)
+##### {"name": "L25_question.py", "lines": 8, "crlf": [], "newline_at_end": true}
+import math
+
+
+def measure(y):
+    left = math.log((0.892857143 * 1.142857143) / (0.571428571 * 0.714285714))
+    right = math.log((2.25 * 2.857142857) / (1.428571429 * 1.785714286))
+    return float(((y[2] - y[0]) + (y[3] - y[1])) / left
+                 - ((y[6] - y[4]) + (y[7] - y[5])) / right)
+##### {"name": "L26_model1.py", "lines": 94, "crlf": [], "newline_at_end": false}
+import numpy as np
+
+
+_T = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+      1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _features(x):
+    u, b, c, a = x.T
+    s = np.log(u / 0.90)
+    l = np.log(c)
+    h = np.log(u * c / 0.85)
+    # Approximate the excess over the zero-angle log(b/c) trend.
+    r = np.log(b / (0.385 * c)) + np.where(h < 0., 0.114 * h, 0.32 * h)
+    p = a * c
+    g = 1. / (1. + p**2)
+    # Continue the quadratic term linearly beyond the initial speed range.
+    q2 = s**2 - np.maximum(np.abs(s) - 0.30, 0.)**2
+    return s, l, r, a, p, g, q2
+
+
+def _sq(u, v):
+    return (u[:, None] - v[None, :])**2
+
+
+def _aligned(t, shift1, shift2, width, amplitude):
+    left = (t[None, :] + shift1[:, None]).ravel()
+    right = (t[None, :] + shift2[:, None]).ravel()
+    return np.kron(amplitude, np.ones((8, 8))) * np.exp(-0.5 * _sq(left, right) / width**2)
+
+
+def _cov(left, right, transport, rate=1., slide=0., bend=1., flex=1.):
+    s, l, r, a, p, g, q = left
+    S, L, R, A, P, G, Q = right
+    t = np.log(np.array(_T))
+    t = t - t.mean()
+    dl, dr, da, dp = _sq(l, L), _sq(r, R), _sq(a, A), _sq(p, P)
+    same = ((dl == 0.) & (da == 0.)).astype(float)
+    local = np.exp(-0.5 * (dl / 0.47**2 + dr / 0.97**2 + dp / 0.60**2))
+    geom = np.exp(-0.5 * (dl / 0.32**2 + da / 0.87**2))
+    large = np.exp(-0.5 * (dl / 1.05**2 + dr / 1.75**2 + dp / 1.05**2))
+    z, Z = r + 0.75 * l - 1., R + 0.75 * L - 1.
+    level = np.exp(-0.5 * _sq(z, Z) / 1.35**2)
+    regime = np.outer(g, G) + np.outer(1. - g, 1. - G)
+    ss, qq = np.outer(s, S), np.outer(q, Q)
+    one = np.ones((8, 8))
+    ff = _sq(t, t)
+
+    # Level, tilt and residual changes shared to different degrees.
+    mean = (2. + 0.5 * (np.outer(l, L) + np.outer(r, R) + np.outer(z, Z)) +
+            0.5 * large + 0.6 * level + 0.18 * local + 0.03 * same +
+            0.12 * np.exp(-0.5 * da / 0.45**2) +
+            ss * (0.5 + 0.6 * level + 0.035 * same) + 0.2 * qq)
+    tilt = (0.35 + 0.3 * large + 0.06 * local +
+            ss * (0.1 + 0.1 * level) + bend * 0.55 * qq)
+    k = np.kron(mean, one) + np.kron(tilt, np.outer(t, t))
+    k += np.kron(0.025 * geom + 0.02 * local + 0.006 * same +
+                 flex * ss * (0.03 + 0.05 * level + 0.045 * same),
+                 np.exp(-0.5 * ff / 0.55**2))
+    k += np.kron(0.035 * geom + 0.022 * local + 0.008 * same +
+                 ss * (0.015 + 0.025 * geom + 0.03 * same),
+                 np.exp(-0.5 * ff / 0.22**2))
+
+    # Short features align with log(f*c), independent of speed.
+    k += _aligned(t, rate * l - slide * s, rate * L - slide * S, 0.24,
+                  0.06 * regime * (0.5 + 0.5 * np.exp(-dp / 1.8)))
+    # Only the broad component has an explicit speed-dependent shift.
+    shift = 0.65 * l + 0.45 * r - transport * s * (0.7 + 0.3 * g)
+    Shift = 0.65 * L + 0.45 * R - transport * S * (0.7 + 0.3 * G)
+    k += _aligned(t, shift, Shift, 0.78, 0.42 * regime + 0.055 * local)
+    return k
+
+
+def _noise(n):
+    t = np.log(np.array(_T))
+    return np.kron(np.eye(n), 0.08**2 + 0.042**2 * np.exp(-_sq(t, t) / 0.18)
+                   + 0.027**2 * np.eye(8))
+
+
+def _fit(right, target, noise, transport):
+    weights = np.linalg.solve(_cov(right, right, transport) + noise, target)
+
+    def forecast(condition):
+        left = _features(np.asarray(condition, dtype=float).reshape(1, 4))
+        return _cov(left, right, transport) @ weights
+
+    return forecast
+
+
+def build(x, y):
+    right = _features(np.array(x, dtype=float, copy=True))
+    target = np.asarray(y, dtype=float).ravel()
+    noise = _noise(len(x))
+    return _fit(right, target, noise, 0.8), _fit(right, target, noise, 0.)
+##### {"name": "L26_question.py", "lines": 7, "crlf": [], "newline_at_end": false}
+import numpy as np
+
+
+def measure(y):
+    t = np.log(np.array([0.571428571, 0.892857143, 1.785714286, 2.857142857]))
+    edge = 0.5 * ((y[2] - y[0]) / (t[1] - t[0]) + (y[7] - y[5]) / (t[3] - t[2]))
+    return float((t[2] - t[1]) * edge - (y[5] - y[2]))

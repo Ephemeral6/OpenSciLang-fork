@@ -1,0 +1,149 @@
+{
+ "seed": 104642507826258,
+ "groups": {
+  "L11": {
+   "wave": 1,
+   "block": 1,
+   "mentor": "R1",
+   "arm": "F"
+  },
+  "L12": {
+   "wave": 1,
+   "block": 1,
+   "mentor": "R1",
+   "arm": "T"
+  },
+  "L13": {
+   "wave": 1,
+   "block": 1,
+   "mentor": "R1",
+   "arm": "G"
+  },
+  "L14": {
+   "wave": 1,
+   "block": 2,
+   "mentor": "R2",
+   "arm": "G"
+  },
+  "L15": {
+   "wave": 1,
+   "block": 2,
+   "mentor": "R2",
+   "arm": "T"
+  },
+  "L16": {
+   "wave": 1,
+   "block": 2,
+   "mentor": "R2",
+   "arm": "F"
+  },
+  "L21": {
+   "wave": 2,
+   "block": 3,
+   "mentor": "R3",
+   "arm": "F"
+  },
+  "L22": {
+   "wave": 2,
+   "block": 3,
+   "mentor": "R3",
+   "arm": "G"
+  },
+  "L23": {
+   "wave": 2,
+   "block": 3,
+   "mentor": "R3",
+   "arm": "T"
+  },
+  "L24": {
+   "wave": 2,
+   "block": 4,
+   "mentor": "R4",
+   "arm": "F"
+  },
+  "L25": {
+   "wave": 2,
+   "block": 4,
+   "mentor": "R4",
+   "arm": "G"
+  },
+  "L26": {
+   "wave": 2,
+   "block": 4,
+   "mentor": "R4",
+   "arm": "T"
+  },
+  "L31": {
+   "wave": 3,
+   "block": 5,
+   "mentor": "R2",
+   "arm": "F"
+  },
+  "L32": {
+   "wave": 3,
+   "block": 5,
+   "mentor": "R2",
+   "arm": "T"
+  },
+  "L33": {
+   "wave": 3,
+   "block": 5,
+   "mentor": "R2",
+   "arm": "G"
+  },
+  "L34": {
+   "wave": 3,
+   "block": 6,
+   "mentor": "R3",
+   "arm": "T"
+  },
+  "L35": {
+   "wave": 3,
+   "block": 6,
+   "mentor": "R3",
+   "arm": "F"
+  },
+  "L36": {
+   "wave": 3,
+   "block": 6,
+   "mentor": "R3",
+   "arm": "G"
+  },
+  "L41": {
+   "wave": 4,
+   "block": 7,
+   "mentor": "R4",
+   "arm": "T"
+  },
+  "L42": {
+   "wave": 4,
+   "block": 7,
+   "mentor": "R4",
+   "arm": "G"
+  },
+  "L43": {
+   "wave": 4,
+   "block": 7,
+   "mentor": "R4",
+   "arm": "F"
+  },
+  "L44": {
+   "wave": 4,
+   "block": 8,
+   "mentor": "R1",
+   "arm": "T"
+  },
+  "L45": {
+   "wave": 4,
+   "block": 8,
+   "mentor": "R1",
+   "arm": "G"
+  },
+  "L46": {
+   "wave": 4,
+   "block": 8,
+   "mentor": "R1",
+   "arm": "F"
+  }
+ }
+}

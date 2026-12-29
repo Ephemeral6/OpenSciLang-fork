@@ -1,0 +1,10 @@
+{
+ "utc": "2026-12-29T21:34:20.242494+00:00",
+ "note": "Local sampling plan before wave 3 or 4. L24 candidate already selected and run on early data.",
+ "sha256": {
+  "snap-plan.zh.md": "97417a0e26c3c72e0aee44f5a965439ecdcf19103e3a81fb6d61aacf46ec049a",
+  "grab.py": "b888571ae10bd4981074cfd30eb5cb971fc9b8a2cfea64e918f4d682dc9142af",
+  "candidate-initial.txt": "a1cffae52ed878f2d4999ff566a3a05958a19074df01e0946bff6a5e6c9b97d4",
+  "before_submission.py": "4327fa5a595f4e0376139bc03db7c07e9efcb5a4463fb0ed04a677e34bce964f"
+ }
+}

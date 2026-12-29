@@ -1,0 +1,41 @@
+import numpy as np
+
+
+def _features(x):
+    v, d, c, a = x.T
+    t = np.log(v / 0.9)
+    z = np.log(d) + 0.23 * t
+    h = np.log(c)
+    return t, z, h, a
+
+
+def _kernel(left, right, separate):
+    t, z, h, a = _features(left)
+    T, Z, H, A = _features(right)
+    ds = z[:, None] - Z
+    dc = h[:, None] - H
+    da = a[:, None] - A
+    dt = t[:, None] - T
+    r = (ds / 1.25)**2 + (dc / 0.85)**2 + (da / 0.85)**2
+    base = 4.0 + np.outer(z, Z) + 0.5 * np.outer(h, H)
+    if separate:
+        sig = np.tanh(z + 0.25)
+        Sig = np.tanh(Z + 0.25)
+        g = (sig[:, None] - Sig)**2 + dc**2 * 0.3 + da**2
+        return (base + np.exp(-0.5*r) + 0.035*np.exp(-3*r)
+                + np.outer(t, T) * (1 + np.outer(sig, Sig) + 0.8*np.exp(-1.5*g))
+                + 0.6*np.outer(t*t, T*T))
+    return (base + np.outer(t, T) + np.exp(-0.5*r - 0.7*dt**2)
+            + 0.035*np.exp(-3*r - dt**2))
+
+
+def build(x, y):
+    def fit(separate):
+        k = _kernel(x, x, separate)
+        coef = np.linalg.solve(k + 0.015*np.eye(len(x)), y)
+
+        def evaluate(u):
+            return (_kernel(u[None, :], x, separate) @ coef)[0]
+
+        return evaluate
+    return fit(True), fit(False)
