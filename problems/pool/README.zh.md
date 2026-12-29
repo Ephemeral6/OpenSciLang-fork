@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](pages/20261229-052142-uknownperson-2585.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
 | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](pages/20261229-051907-uknownperson-2c74.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 | [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](pages/20261229-051619-uknownperson-a6b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
 | [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](pages/20261229-051142-uknownperson-6f12.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
@@ -85,7 +86,6 @@
 | [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 | [Anand & Bottasso (2026) 风机降阶模型量纲、表 1 与利润矛盾部分核验相符](pages/20261229-044726-uknownperson-cf6e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
 | [部分核验集总电路适用范围反例：三类电磁失效阈值与内核位宽缺陷均相符](pages/20261229-044717-uknownperson-fb31.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:47 |
-| [复核裂纹 ω 展开式误差界：独立积分证实式 (16) Σ 端点失配](pages/20261229-044657-uknownperson-9727.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:46 |
 
 ## 参与
 

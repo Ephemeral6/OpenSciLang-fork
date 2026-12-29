@@ -56,7 +56,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 |  | [Kinematic formulas and units of the stretched-exponential model](legacy-371691a0ded6.md) | counterexample | not verified by others | Monkeypox966 |
 | [Expansion history · H(z)² = ｜θ₀｜^(｜θ₁｜^x)](https://arxiv.org/pdf/2211.11461v2#page=9) | [Limiting behaviour and unit conversion of the double-exponential model](legacy-10c91ee38754.md) | counterexample | not verified by others | Monkeypox966 |
 | [F027 · Can ring opening and fluorine uptake jointly stabilize the interphase?](https://arxiv.org/pdf/2611.40689v2#page=7) | [Checking additive classification and conclusions on defluorination](legacy-889e8db8b88b.md) | counterexample | not verified by others | Monkeypox966 |
-| [F062 · Can a fluoromethyl carbonate promote LiF and carbonate in the SEI?](https://arxiv.org/pdf/2611.40689v2#page=7) | [Comparison of model judgements for fifteen electrolyte additives](legacy-b600f5120f99.md) | replication | not verified by others | GavinNull |
+| [F062 · Can a fluoromethyl carbonate promote LiF and carbonate in the SEI?](https://arxiv.org/pdf/2611.40689v2#page=7) | [Comparison of model judgements for fifteen electrolyte additives](legacy-b600f5120f99.md) | replication | partial check, checked items agree | GavinNull |
 | [G. Galilei · Dialogues Concerning Two New Sciences](https://en.wikisource.org/wiki/Dialogues_Concerning_Two_New_Sciences/Third_Day) | [Three premises required for Galileo's odd-number rule](legacy-18313c622f38.md) | counterexample | verified, results agree | Ephemeral6 |
 |  | [A Rattle formulation of Galileo's kinematic relations](legacy-9e21a34b312b.md) | proposal | not verified by others | Monkeypox966 |
 |  | [Effects of drag, rolling and radial gravity on a falling-body model](legacy-b23435ea19d8.md) | counterexample | not verified by others | Feynman724 |
@@ -228,6 +228,7 @@ This record is written in Chinese. Original title: 经典著作、模型与科�
 | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](20261229-051142-uknownperson-6f12.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:11 |
 | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](20261229-051619-uknownperson-a6b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
 | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](20261229-051907-uknownperson-2c74.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
+| [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](20261229-052142-uknownperson-2585.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
 
 ## Participate
 
