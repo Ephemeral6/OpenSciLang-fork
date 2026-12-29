@@ -1,0 +1,75 @@
+﻿{
+  "sources_checked": 3,
+  "all_claims_supported_by_abstract": true,
+  "sources": [
+    {
+      "key": "chollet_2019",
+      "url": "https://arxiv.org/abs/1911.01547",
+      "title": "On the Measure of Intelligence",
+      "authors": [
+        "Chollet, François"
+      ],
+      "date": "2019/11/05",
+      "venue": "arXiv preprint",
+      "license_note": "arXiv non-exclusive distribution license",
+      "topic_claim": "Discusses how prior knowledge and experience affect skill measurement.",
+      "keyword_checks": {
+        "prior knowledge": true,
+        "experience": true,
+        "skill": true,
+        "intelligence": true
+      },
+      "abstract_char_len": 1915,
+      "abstract_excerpt": "To make deliberate progress towards more intelligent and more human-like artificial systems, we need to be following an appropriate feedback signal: we need to be able to define and evaluate intelligence in a way that enables comparisons between two systems, as well as comparisons with humans. Over the past hundred years, there has been an abundance of attempts to define and me..."
+    },
+    {
+      "key": "ellis_2020_dreamcoder",
+      "url": "https://arxiv.org/abs/2006.08381",
+      "title": "DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning",
+      "authors": [
+        "Ellis, Kevin",
+        "Wong, Catherine",
+        "Nye, Maxwell",
+        "Sable-Meyer, Mathias",
+        "Cary, Luc",
+        "Morales, Lucas",
+        "Hewitt, Luke",
+        "Solar-Lezama, Armando",
+        "Tenenbaum, Joshua B."
+      ],
+      "date": "2020/06/15",
+      "venue": "arXiv preprint",
+      "license_note": "arXiv non-exclusive distribution license",
+      "topic_claim": "DreamCoder extracts reusable abstractions from programs that solve problems.",
+      "keyword_checks": {
+        "DreamCoder": true,
+        "programs": true,
+        "abstractions": true,
+        "transferrable": true
+      },
+      "abstract_char_len": 1119,
+      "abstract_excerpt": "Expert problem-solving is driven by powerful languages for thinking about problems and their solutions. Acquiring expertise means learning these languages -- systems of concepts, alongside the skills to use them. We present DreamCoder, a system that learns to solve problems by writing programs. It builds expertise by creating programming languages for expressing domain concepts..."
+    },
+    {
+      "key": "wu_2024_counterfactual",
+      "url": "https://aclanthology.org/2024.naacl-long.102/",
+      "title": "Reasoning or Reciting? Exploring the Capabilities and Limitations of Language Models Through Counterfactual Tasks",
+      "authors": [
+        "Wu, Zhaofeng and Qiu, Linlu and Ross, Alexis and Akyürek, Ekin and Chen, Boyuan and Wang, Bailin and Kim, Najoung and Andreas, Jacob and Kim, Yoon"
+      ],
+      "date": "2024-jun",
+      "venue": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+      "license_note": "ACL CC BY 4.0",
+      "topic_claim": "Observed a drop in language model performance when changing default task assumptions.",
+      "keyword_checks": {
+        "counterfactual": true,
+        "default assumptions": true,
+        "degrades": true,
+        "11 tasks": true
+      },
+      "abstract_char_len": 917,
+      "abstract_excerpt": "The impressive performance of recent language models across a wide range of tasks suggests that they possess a degree of abstract reasoning skills. Are these skills general and transferable, or specialized to specific tasks seen during pretraining? To disentangle these effects, we propose an evaluation framework based on “counterfactual” task variants that deviate from the defa..."
+    }
+  ]
+}
+ALL_3_BACKGROUND_SOURCES_VERIFIED
