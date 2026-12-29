@@ -1,0 +1,102 @@
+﻿=== 1. NCBI RefSeq NC_000913.3 (3,220,000..3,233,000) ===
+  b3075 (ebgR): 3221466..3222449 (+) len=984 bp
+  b3076 (ebgA): 3222633..3225725 (+) len=3093 bp
+  b3077 (ebgC): 3225722..3226171 (+) len=450 bp
+  b3078 (ygjI): 3226234..3227667 (+) len=1434 bp
+  b3079 (ygjJ): 3227801..3228871 (+) len=1071 bp
+  b3080 (ygjK): 3228888..3231239 (+) len=2352 bp
+  ebgA-ebgC overlap: 4 bp, seq=ATGA
+  gap b3075->b3076: 183 bp
+  gap b3077->b3078: 62 bp
+  gap b3078->b3079: 133 bp
+  gap b3079->b3080: 16 bp
+  span ebgR-ygjK: 9774 bp
+  span ebgA-ebgC: 3539 bp
+  span ebgR-ebgC: 4706 bp
+  span ebgA-ygjK: 8607 bp
+  ebgA_end..ygjK_start intervening bases: 3162 (coord diff: 3163)
+
+=== 2. UniProtKB (7 reviewed entries) ===
+  P06846 (ebgR): 327 aa, 36210 Da, PDB=0, AFDB=1, SMR=1, Pfam=['PF00356', 'PF13377'], Signal=[], ActiveSite=[]
+  P06864 (ebgA): 1030 aa, 117879 Da, PDB=0, AFDB=1, SMR=1, Pfam=['PF02929', 'PF00703', 'PF02836', 'PF02837', 'PF16353'], Signal=[], ActiveSite=[(449, 'Proton donor', ['ECO:0000269'], ['6411710']), (512, 'Nucleophile', ['ECO:0000250'], [])]
+  P0AC73 (ebgC): 149 aa, 17457 Da, PDB=0, AFDB=1, SMR=1, Pfam=['PF04074'], Signal=[], ActiveSite=[]
+  P42590 (ygjI): 477 aa, 52147 Da, PDB=0, AFDB=1, SMR=1, Pfam=['PF13520'], Signal=[], ActiveSite=[]
+  P42591 (ygjJ): 356 aa, 40099 Da, PDB=0, AFDB=1, SMR=0, Pfam=['PF27458'], Signal=[(1, 21, ['ECO:0000255'])], ActiveSite=[]
+  P42592 (ygjK): 783 aa, 88321 Da, PDB=19, AFDB=1, SMR=1, Pfam=['PF22422', 'PF21152'], Signal=[(1, 22, ['ECO:0000255'])], ActiveSite=[(524, 'Proton donor', ['ECO:0000250'], []), (750, 'Proton acceptor', ['ECO:0000250'], [])]
+    PDB 3D3I: {'Method': 'X-ray', 'Resolution': '1.78 A', 'Chains': 'A/B=23-783'}
+    PDB 3W7S: {'Method': 'X-ray', 'Resolution': '1.90 A', 'Chains': 'A/B=24-783'}
+    PDB 3W7W: {'Method': 'X-ray', 'Resolution': '2.00 A', 'Chains': 'A/B=24-783'}
+    PDB 3W7X: {'Method': 'X-ray', 'Resolution': '2.70 A', 'Chains': 'A/B=24-783'}
+    PDB 5GW7: {'Method': 'X-ray', 'Resolution': '2.20 A', 'Chains': 'A/B=24-783'}
+  P00722 (lacZ): 1024 aa, 116483 Da, PDB=83, AFDB=1, SMR=1, Pfam=['PF02929', 'PF00703', 'PF02836', 'PF02837', 'PF16353'], Signal=[], ActiveSite=[(462, 'Proton donor', ['ECO:0000269'], ['6420154']), (538, 'Nucleophile', ['ECO:0000269'], ['1350782'])]
+  P06864 E512 context (508-516): RIICEYAHA, C511=C, E512=E
+  P06864 D92-E93 context (87-97): KLQYTDEGFPF, D92=D, E93=E
+  P06864 W976 context (971-981): LGSNSWGSEVL, W976=W
+  P00722 E538 context (534-542): LILCEYAHA, C537=C, E538=E
+  P42592 pos23 start: ANADNYKN; pos24 start: NADNYKNV
+  P42592 pos727: YRDDALK (D727); pos750: PIQENYN (E750)
+  P42592 pos524: SGRDDAA (D524); pos347: WPWDTWK (D347)
+
+=== 3. RCSB PDB polymer entities (3D3I, 3W7S, 5GW7, 3W7W, 3W7X) ===
+  3D3I: len=761, mut_count=0, start=ANADNYKNVI
+    vs P42592[23..783]: 0 diffs -> []
+  3W7S: len=760, mut_count=0, start=NADNYKNVIN
+    vs P42592[24..783]: 0 diffs -> []
+  5GW7: len=760, mut_count=1, start=NADNYKNVIN
+    vs P42592[24..783]: 1 diffs -> [(727, 'E', 'A', 750)]
+  3W7W: len=760, mut_count=1, start=NADNYKNVIN
+    vs P42592[24..783]: 1 diffs -> [(727, 'E', 'A', 750)]
+  3W7X: len=760, mut_count=1, start=NADNYKNVIN
+    vs P42592[24..783]: 1 diffs -> [(324, 'D', 'N', 347)]
+
+=== 4. PubChem CID 123986 ===
+  props: {"CID": 123986, "MolecularFormula": "C12H24N2O8", "MolecularWeight": "324.33", "InChI": "InChI=1S/C12H24N2O8/c13-3-5(1-2-6(14)11(19)20)21-12-10(18)9(17)8(16)7(4-15)22-12/h5-10,12,15-18H,1-4,13-14H2,(H,19,20)/t5?,6-,7+,8-,9-,10+,12+/m0/s1", "InChIKey": "OWGKYELXGFKIHH-ODPZDSJBSA-N", "Title": "Galactosylhydroxylysine"}
+  count: {"heavy_atom": 22, "atom_chiral": 7, "atom_chiral_def": 6, "atom_chiral_undef": 1, "bond_chiral": 0, "bond_chiral_def": 0, "bond_chiral_undef": 0, "isotope_atom": 0, "covalent_unit": 1, "tautomers": -1}
+  CAS 32448-36-5 present: True
+
+=== 5. Europe PMC verification (18 PMIDs) ===
+  PMID 4124306 (1973, pmcid=PMC433609): abs_len=958 | Evolution of a second gene for beta-galactosidase in Escherichia 
+  PMID 4594529 (1974, pmcid=): abs_len=0 | Second naturally occurring beta-galactosidase in E. coli.
+  PMID 6793063 (1981, pmcid=): abs_len=1202 | Changes in the substrate specificities of an enzyme during direct
+  PMID 1540130 (1992, pmcid=PMC1130902): abs_len=2392 | The catalytic consequences of experimental evolution. Studies on 
+    key_terms: a4b4=True, 152+/-19=True, 44M=True, 40M=True, Asp-97=True, Trp-977=True
+  PMID 9718732 (1998, pmcid=): abs_len=1625 | Determining the evolutionary potential of a gene.
+  PMID 12868605 (2003, pmcid=): abs_len=944 | The EBG system of E. coli: origin and evolution of a novel beta-g
+  PMID 18586271 (2008, pmcid=): abs_len=1533 | Structural insights into the substrate specificity and function o
+  PMID 23826932 (2013, pmcid=): abs_len=1251 | Structure of a bacterial glycoside hydrolase family 63 enzyme in 
+  PMID 27688023 (2016, pmcid=): abs_len=1367 | Crystal structure of the enzyme-product complex reveals sugar rin
+  PMID 3127029 (1988, pmcid=): abs_len=635 | Urinary beta-1-galactosyl-0-hydroxylysine (GH) as a marker of col
+  PMID 3134655 (1988, pmcid=PMC281667): abs_len=1700 | Electrostatic complementarity within the substrate-binding pocket
+  PMID 26303108 (2015, pmcid=PMC4560832): abs_len=1114 | Sialic acid catabolism drives intestinal inflammation and microbi
+  PMID 25947163 (2015, pmcid=PMC5027898): abs_len=1732 | Collagen degradation and MMP9 activation by Enterococcus faecalis
+  PMID 6254948 (1980, pmcid=PMC294796): abs_len=453 | The ebg operon consists of at least two genes.
+    key_terms: 79000=True, Tn5_Tn9=True
+  PMID 3939708 (1985, pmcid=): abs_len=1087 | Sequence of the ebgR gene of Escherichia coli: evidence that the 
+  PMID 2515108 (1989, pmcid=PMC1203876): abs_len=1387 | DNA sequence analysis of artificially evolved ebg enzyme and ebg 
+  PMID 7492325 (1995, pmcid=PMC1136256): abs_len=2283 | Catalysis by the large subunit of the second beta-galactosidase o
+    key_terms: 6-200-fold=True, 200-fold_degal=True
+  PMID 8554546 (1995, pmcid=PMC1136208): abs_len=2472 | Catalytic consequences of experimental evolution: catalysis by a 
+    key_terms: Asp92=True, Glu93=True, Trp977=True
+
+=== 6. Exact Fraction Arithmetic ===
+  alpha-beta=135336 Da, alpha4beta4=541344 Da, LacZ4=465932 Da
+  holoenzyme=67/400 (0.1675) uM; EbgAC=90.68 ug/mL; LacZ=78.04 ug/mL
+  [S]0/[E] = 1000000/67 ≈ 14925.37
+  dt=64500 s, dt/t1=215
+  0->5m 20%: turnovers=200000/67 ≈ 2985.1, k_app=2000/201 ≈ 9.950 s^-1
+  0->5m 26.5%: turnovers=265000/67 ≈ 3955.2, k_app=2650/201 ≈ 13.184 s^-1
+  0->5m 33%: turnovers=330000/67 ≈ 4925.4, k_app=1100/67 ≈ 16.418 s^-1
+  20%->40%: k2=400/8643 ≈ 0.04628 s^-1, slowdown=215
+  26.5%->32.5%: k2=40/2881 ≈ 0.01388 s^-1, slowdown=11395/12 ≈ 949.58x
+  30%->31%: slowdown=6450x
+  eq conv at Kc=152 M: 99.9934%
+  eq conv at Kc=44 M: 99.9773%
+  eq conv at Kc=40 M: 99.9750%
+  eq conv at Kc=0.40 M: 97.6177%
+  req Kc for 25%: 1/1200 ≈ 8.333333e-04 M
+  req Kc for 33%: 1089/670000 ≈ 1.625373e-03 M
+  req Kc for 40%: 1/375 ≈ 2.666667e-03 M
+  EbgAC(5m)/LacZ(18h) rate ratio (at exact 1/3) = 648x
+  20%: LacZ_18h k_app≈0.01536 s^-1; EbgA_18h(1/200)=21.60%
+  33%: LacZ_18h k_app≈0.02534 s^-1; EbgA_18h(1/200)=35.64%
+  genomics 5.9/0.9=59/9 ≈ 6.5556x, envelope=[117/19, 7] ≈ [6.1579x, 7.0000x]
