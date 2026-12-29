@@ -21,7 +21,7 @@ The strongest included lower bound per atom is −9.109469743212, about 0.498400
 
 Determine how much reliable evidence usage alone can give about undeciphered characters.
 
-Research results (24) · Full agreement 9 · Partial checks in agreement 9 · Unchecked 3 · Disputed or needing review 3.
+Research results (24) · Full agreement 9 · Partial checks in agreement 10 · Unchecked 2 · Disputed or needing review 3.
 
 Finding · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../problems/oracle-bones/pages/zhou-bu-rong.md) · verified, results agree
 
@@ -159,7 +159,7 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 160 · Unchecked 252 · Disputed or needing review 22.
+Research results (530) · Full agreement 96 · Partial checks in agreement 162 · Unchecked 249 · Disputed or needing review 23.
 
 Finding · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-29 · [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](../../problems/pool/pages/20261229-032937-uknownperson-f85a.md) · Verification: results partly agree; not verified by others
-- 2026-12-29 · [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions match; Nowak 1994a unchecked](../../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../../problems/pool/pages/20261229-033027-uknownperson-092e.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0](../../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-28 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances from its HCP site have energy no lower than HCP (proved)](../../problems/crystals/pages/20261228-144232-gavinnull-25d8.md) · not verified by others
 - 2026-12-28 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling; with Blichfeldt-type or single-shell count constraints added the two-point meth…](../../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

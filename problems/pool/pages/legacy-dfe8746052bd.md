@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Fluid mechanics](pool-fluids.md)
 
-**not verified by others** · Feynman724 · 12-25 02:47 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 02:47 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/1b5eb6a42f2b06f14558614fdd65d9bf57aa0d31/contributions/porous-80075a332c9c/li-2026-porous-eddy-solute-transport-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-dfe8746052bd/original.json), 73 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](20261229-033027-uknownperson-092e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 
 ## Participate
 

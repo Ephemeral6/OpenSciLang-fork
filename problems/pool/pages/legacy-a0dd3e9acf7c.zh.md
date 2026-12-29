@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [天体物理](pool-astro.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 08:34 UTC
+**已验证，结论有分歧** · Feynman724 · 12-25 08:34 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/3bb0ab73fbebe5ea252ec3de1f63ec9ea7cd7db9/contributions/solar-738ce593b73e/auroral-outflow-altitude-table1-and-coupling-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-a0dd3e9acf7c/original.json)，47 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](20261229-032941-uknownperson-86de.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 
 ## 参与
 

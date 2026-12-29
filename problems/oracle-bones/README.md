@@ -78,19 +78,19 @@ graph LR
   e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 8"]
   e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 3"]
   e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 6"]
-  e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 9"]
+  e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 10"]
   e4["Independent recount holds - the spiked circle tq26t follows 在/于/往 a…<br/>Follow-up records: 2"]
   e5["Independent check of zhou-bu-rong: all corpus counts reproduce, and Z…<br/>Follow-up records: 4"]
-  e6["Matching each distractor's catalogue-stratum composition to the corre…<br/>Follow-up records: 6"]
-  e7["Adding the catalogue stratum to usage usage + 0.5 × stratum cosine, …<br/>Follow-up records: 3"]
+  e6["Matching each distractor's catalogue-stratum composition to the corre…<br/>Follow-up records: 7"]
+  e7["Adding the catalogue stratum to usage usage + 0.5 × stratum cosine, …<br/>Follow-up records: 4"]
   e8["\Man with open hands\ 2lep3 mostly sits where officials' names si…<br/>Follow-up records: 4"]
-  e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 1"]
+  e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 2"]
   e10["Adding a 比 ally-with frame lifts the 沚 control from 75th to 8th tw…<br/>Follow-up records: 2"]
   e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 10"]
-  e12["Undeciphered oracle bone characters<br/>Follow-up records: 70"]
+  e12["Undeciphered oracle bone characters<br/>Follow-up records: 71"]
   e13["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 3"]
   e14["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
-  e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 14"]
+  e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 15"]
   e12 --> e0
   e11 --> e1
   e12 --> e2
@@ -154,6 +154,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0](pages/20261229-033007-uknownperson-21b3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
 | [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](pages/20261228-134439-uknownperson-5c4a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:44 |
 | [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one punctuation difference](pages/20261228-031956-gavinnull-5423.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:19 |
 | [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all reproduce with my own program](pages/20261228-031929-gavinnull-8911.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:19 |
@@ -172,8 +173,7 @@ The following results are cited by other records and still need complete verific
 | [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](pages/usage-odds.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-27 12:37 |
 | [Recomputation agrees: the two signs share no piece and come from two batches, and the cluster list reproduces item by item; "all in the 8000 range" refers to the cluster range](pages/20261227-120713-gavinnull-cb92.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 12:07 |
 | [Recomputation agrees: 32 of 66 pieces, first among 334 characters; under a strict narrow frame 22 pieces, tied for first with another character](pages/20261227-112001-gavinnull-ffca.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-27 11:20 |
-| [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the same-piece term is 0; with one example per group, the bag alone scores 25…](pages/20261227-033022-gavinnull-f90b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-27 03:30 |
-| [Independent recomputation reproduces df00's main comparison table; the rise of 沚 comes from the 比 frame, and 2lep3 ranks first in all five configurations at every piece threshold from 20 to 66, but not below 20](pages/20261227-030603-gavinnull-9478.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 03:06 |
+| [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the same-piece term is 0; with one example per group, the bag alone scores 25…](pages/20261227-033022-gavinnull-f90b.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-27 03:30 |
 
 ## Participate
 

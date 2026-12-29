@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 07:03 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 07:03 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/70a0f56492cfa8141ab48bf2b822a0115ad4b77b/contributions/glacier-e9d1750adae7/albedo-anomaly-dataset-eq5-and-iamb-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-2599d685d6da/original.json), 75 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singularity, and Sect. 5.2 Attribution Contradiction](20261229-032952-uknownperson-be36.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 
 ## Participate
 

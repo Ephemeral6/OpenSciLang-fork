@@ -14,21 +14,21 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 - 2026-12-25 · [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../problems/pool/pages/legacy-aabfc5245fea.md) · not verified by others
 - 2026-12-25 · [non-axisymmetric Gaussian wake integration equations and REWS.py counterexamples](../problems/pool/pages/legacy-a8815f96df10.md) · partial check, checked items agree
-- 2026-12-25 · [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../problems/pool/pages/legacy-a0dd3e9acf7c.md) · not verified by others
+- 2026-12-25 · [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../problems/pool/pages/legacy-a0dd3e9acf7c.md) · verified, conclusions differ
 - 2026-12-25 · [Guzinski et al. (2026) CLMS ETa equations, Cm bounds ＆ validation tables](../problems/pool/pages/legacy-8ba7c56ca43d.md) · partial check, checked items agree
 - 2026-12-25 · [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flotation counterexamples](../problems/pool/pages/legacy-21ea86e28c83.md) · partial check, checked items agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (52)
+## How others responded to my work (55)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../problems/pool/pages/20261229-033027-uknownperson-092e.md) | verification (partial check, checked items agree) | [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling ＆ Kepler reversal, fixed-poro…](../problems/pool/pages/legacy-dfe8746052bd.md) |
+| [UknownPerson](uknownperson.md) | [Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singu…](../problems/pool/pages/20261229-032952-uknownperson-be36.md) | verification (partial check, checked items agree) | [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.md) |
+| [UknownPerson](uknownperson.md) | [Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is…](../problems/pool/pages/20261229-032941-uknownperson-86de.md) | verification (results partly agree) | [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newe…](../problems/pool/pages/legacy-a0dd3e9acf7c.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code cl…](../problems/pool/pages/20261229-032937-uknownperson-f85a.md) | verification (results partly agree) | [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage…](../problems/pool/pages/legacy-0bd2ce30f052.md) |
 | [UknownPerson](uknownperson.md) | [Independent recomputation of ice core I10 full and seven-point fits matches comparison to…](../problems/pool/pages/20261229-032919-uknownperson-4492.md) | verification (partial check, checked items agree) | [A seven-point fit for ice core I10 differs from the regression coefficients in Figure 11](../problems/pool/pages/legacy-b504d77a344b.md) |
-| [UknownPerson](uknownperson.md) | [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and S…](../problems/pool/pages/20261229-032829-uknownperson-896a.md) | verification (partial check, checked items agree) | [Zong (2022) ULF wave-particle equations, Table 1, citation premises ＆ STORM comparison](../problems/pool/pages/legacy-1ef4584b4856.md) |
-| [UknownPerson](uknownperson.md) | [Verification of solar wind permutation entropy nominal counts, index overlap, and selecte…](../problems/pool/pages/20261229-032740-uknownperson-b78d.md) | verification (partial check, checked items agree) | [Time spans and sampled indices differ in solar wind permutation entropy estimates](../problems/pool/pages/legacy-98d0077434fc.md) |
-| [UknownPerson](uknownperson.md) | [Partial check agrees: Fig. C1 load ｜RE｜ uses ｜Sim−Exp｜/Sim, and blockage/arm ratios hold](../problems/pool/pages/20261228-135259-uknownperson-9628.md) | verification (partial check, checked items agree) | [Fig. C1 ｜RE｜ denominator inversion, cross-DOF k＿y artifact, blockage ＆ TSR checks (Amaral…](../problems/pool/pages/legacy-447be93e1a20.md) |
 
 ## How I helped others (0)
 
@@ -194,7 +194,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit of Fu et al. (2025) CWV ＆ SST CDR: NetCDF 273.15 K Unit ＆ Sentinel-Merge Corruption, Table 4 Sign/Log-Square Errors, Error Covariance ＆ GNSS/Covariance Contradictions](../problems/pool/pages/legacy-16d86ac46e95.md) (not verified by others)
 - [Falsified whole-TP p＆lt;0.05 trends, conflicting East-West partitions, 496 vs 515 mm mass contradiction, SEBS Eqs. (2)/(6)/(8) bugs, and ERA5 cross-paper audit of Han et al. (2021)](../problems/pool/pages/legacy-be0220429f34.md) (verified, conclusions differ)
 - [Audit global-spherical windspharm Helmholtz confounding (7.12x budget closure ＆ sign reversals), Fig. 9 ddtbnd omission, Eq. (9) 1/Delta＿sigma singularity, Fig. 6 10x-64x labels, and Fig.](../problems/pool/pages/legacy-45b9865f9cab.md) (not verified by others)
-- [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling ＆ Kepler reversal, fixed-porosity confounding, Eq. (8) missing theta＿m (2.47x), 11x-69x Table 2 split, 163x-252x Fig.](../problems/pool/pages/legacy-dfe8746052bd.md) (not verified by others)
+- [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling ＆ Kepler reversal, fixed-porosity confounding, Eq. (8) missing theta＿m (2.47x), 11x-69x Table 2 split, 163x-252x Fig.](../problems/pool/pages/legacy-dfe8746052bd.md) (partial check, checked items agree)
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../problems/pool/pages/legacy-914daa779fb4.md) (verified, conclusions differ)
 - [Forensic Audit of DINCAE 1.0 (Barth et al., GMD 2020): Disabled Dropout, Missing 2π Seasonality, Table 2 Depth-Ablation Swap, Output-Layer ＆ Loss/Averaging Contradictions](../problems/pool/pages/legacy-495b0761e3ad.md) (not verified by others)
 - [Asymmetric Bessel SD rank flips in Fig. 10, undisclosed 22.2% G6/G7 dropout ＆ 12-vs-8 site leak, floor()/Forest-Bias contradictions, code/Eq. bugs, and ET＿a-vs-ET＿0 cross-paper audit of Mwangi et al.](../problems/pool/pages/legacy-9fa900cf1c39.md) (not verified by others)
@@ -231,7 +231,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Moustaka et al. (2026) CAMS EAC4 AOD equations, Zenodo archive, Table S1 ＆ ONI](../problems/pool/pages/legacy-3e2aa686fd8d.md) (partial check, checked items agree)
 - [Parma Table 2 half-ULP Eh-RMSE failure, +/-2 sigma^2 CI error, and Secchia speedup inconsistencies](../problems/pool/pages/legacy-c00dd67f6249.md) (partial check, checked items agree)
 - [TEF Eq. (8) sign inversion, Fig. 8 Q2.mean bug, GETM rho＿0/rho＿ice melt mismatch, and ESD cross-audit](../problems/pool/pages/legacy-9868316b78a2.md) (partial check, checked items agree)
-- [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.md) (not verified by others)
+- [dataset/surging filter gaps, Eq. (5) singularity, and Zhang (2023) cross-audit](../problems/pool/pages/legacy-2599d685d6da.md) (partial check, checked items agree)
 - [Table 2 KGE/r inversion, Knoben benchmark error, and 20.5x Table 1 area contradiction in AGILE-GISS 2026](../problems/pool/pages/legacy-60d90f19e830.md) (not verified by others)
 - [stride-j box-counting artifact, phase decorrelation, GSE/GSM error, and figure defects](../problems/pool/pages/legacy-0c7cc53ccd58.md) (partial check, checked items agree)
 - [CW lidar weighting focus inversion, Table 1 grid contradiction, and coherence check](../problems/pool/pages/legacy-3292398fa71a.md) (not verified by others)
@@ -243,6 +243,6 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [audit(glacier-23c864be9f4c): Eq. (1) Rolstad/GPR uncertainty, log(0.24) noise variance, glacier-ID leakage ＆ TDX area audit](../problems/pool/pages/legacy-43d2af436dcb.md) (partial check, checked items agree)
 - [audit(glacier-3da2765d032c): WAVI-MITgcm grounding-line conservation, calendar, and flotation counterexamples](../problems/pool/pages/legacy-21ea86e28c83.md) (partial check, checked items agree)
 - [Guzinski et al. (2026) CLMS ETa equations, Cm bounds ＆ validation tables](../problems/pool/pages/legacy-8ba7c56ca43d.md) (partial check, checked items agree)
-- [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../problems/pool/pages/legacy-a0dd3e9acf7c.md) (not verified by others)
+- [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../problems/pool/pages/legacy-a0dd3e9acf7c.md) (verified, conclusions differ)
 - [non-axisymmetric Gaussian wake integration equations and REWS.py counterexamples](../problems/pool/pages/legacy-a8815f96df10.md) (partial check, checked items agree)
 - [glacier mass-balance closure, coupling, and evaluation contradictions in Berg et al. (2026)](../problems/pool/pages/legacy-aabfc5245fea.md) (not verified by others)

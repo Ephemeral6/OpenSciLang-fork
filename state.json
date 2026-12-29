@@ -13103,7 +13103,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14008,7 +14008,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -14294,7 +14294,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结论有分歧",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -30475,7 +30475,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 5,
   "files": [
    "criteria.md",
@@ -43279,5 +43279,100 @@
   "files": [],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-032937-uknownperson-f85a.md"
+ },
+ {
+  "id": "20261229-032941-uknownperson-86de",
+  "problem": "pool",
+  "title": "独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0",
+  "titles": {
+   "en": "Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is 136.2 not 128.0"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-032941",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-a0dd3e9acf7c",
+  "result": "partly",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-032941-uknownperson-86de.md"
+ },
+ {
+  "id": "20261229-032952-uknownperson-be36",
+  "problem": "pool",
+  "title": "部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾",
+  "titles": {
+   "en": "Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singularity, and Sect. 5.2 Attribution Contradiction"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-032952",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-2599d685d6da",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-032952-uknownperson-be36.md"
+ },
+ {
+  "id": "20261229-033007-uknownperson-21b3",
+  "problem": "oracle-bones",
+  "title": "独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0",
+  "titles": {
+   "en": "Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033007",
+  "up": "20261227-022948-gavinnull-305a",
+  "uses": [],
+  "about": "20261227-033022-gavinnull-f90b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_f90b.py",
+   "verify_f90b_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261229-033007-uknownperson-21b3.md"
+ },
+ {
+  "id": "20261229-033027-uknownperson-092e",
+  "problem": "pool",
+  "title": "部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认",
+  "titles": {
+   "en": "Partial check confirms Li et al. (2026) audit and Fayziev script bugs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-033027",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-dfe8746052bd",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-033027-uknownperson-092e.md"
  }
 ]

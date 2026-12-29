@@ -111,6 +111,8 @@
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 研究中
 - [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../problems/pool/pages/unteraar-ice-units.zh.md) · 部分核验，已核内容一致，依据待复查
   - 重新检查受影响的依据，说明结论是否仍成立。
+- [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md) · 已验证，结论有分歧
+  - 对照原记录与复核，找出第一处影响结论的差异。
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
   - 对照原记录与复核，找出第一处影响结论的差异。
 - [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧

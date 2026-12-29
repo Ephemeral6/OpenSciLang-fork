@@ -11,7 +11,7 @@
 
 **研究目标**　依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 96 项，部分核验相符 160 项，尚待核验 252 项，有分歧或需复查 22 项。
+共 530 项研究结果。整项核验一致 96 项，部分核验相符 162 项，尚待核验 249 项，有分歧或需复查 23 项。
 
 - **研究结果** · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
   - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据上做的完整窗口计算，未必能在 2023-0…
@@ -20,8 +20,8 @@
   - [2026-12-27 · 部分一致](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.zh.md) · 热水羽流论文复核部分成立：主要数字可复现，密度有三种组合得 2.4%
 - **新报告的结果** · [GCB 2023 复算：含前一年 11 年对数线性拟合命中 10/10，唯一最优](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.zh.md) · 未经他人验证
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
-- **最近一次计入的核验** · [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../../../problems/pool/pages/legacy-0bd2ce30f052.zh.md) · 已验证，结论有分歧
-  - [2026-12-29 · 部分一致](../../../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) · 原记录 C5 第 4 条称“两份 MCMC 脚本（emulator＿firststage＿mcmc.py:27-32、emulator＿secondstage＿mcmc.py:26-31）均将 5 月归为 summer”，但核对 Zenodo 存档原文件发现，仅 emulator＿firststage＿mcmc.py:30 为 5: "summer"，em…
+- **最近一次计入的核验** · [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../../../problems/pool/pages/legacy-dfe8746052bd.zh.md) · 部分核验，已核内容一致
+  - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) · MDPI 对 Fayziev 等（2025）PDF 返回 HTTP 403，未直接核对论文表 1–3 的 75/75 格数值复现、式 (17) 的 10.1× 误差以及式 (26)/(35) 原文；未运行固定孔隙率有限体积 MIM 数值探针与未编译的 Rattle/AnTT 模型草案；Li 等（2026）未公开 COMSOL 文件与原始穿透曲线，无法重做表…
 - **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
@@ -86,6 +86,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 - [编程题：用其他年份的全球碳收支检验十年增长率是否用含前一年的 11 年窗口](../../../problems/paper-check/pages/gcb-growth-window-other-editions.zh.md) · 研究中
 - [入门题：逐级追查“一棵成年树每年吸收约 22 公斤二氧化碳”的最初出处](../../../problems/paper-check/pages/tree-co2-22kg-source.zh.md) · 研究中
 - [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 部分核验，已核内容一致，依据待复查
+- [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../../../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md) · 已验证，结论有分歧
 - [非饱和多孔介质半连续模型（Kmec 等，2023）复核：单位、K＿PS、表 2 数据合并与代码错误](../../../problems/pool/pages/legacy-033313c2ccbe.zh.md) · 已验证，结论有分歧
 - [蒸散分割综述（Cochran 等，2026）复核：表 2 的矛盾、PP18 数据、引用归属与式 (8)、(15)](../../../problems/pool/pages/legacy-016450d9c51c.zh.md) · 已验证，结论有分歧
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../../../problems/pool/pages/legacy-914daa779fb4.zh.md) · 已验证，结论有分歧
@@ -128,8 +129,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../../../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../../../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../../../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md) · 验证：部分一致；未经他人验证
 - [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../../../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) · 验证：部分一致；未经他人验证
 - [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../../../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](../../../problems/pool/pages/20261229-032919-uknownperson-4492.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](../../../problems/pool/pages/20261229-032829-uknownperson-896a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](../../../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -14,21 +14,21 @@
 
 - 2026-12-25 · [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../problems/pool/pages/legacy-aabfc5245fea.zh.md) · 未经他人验证
 - 2026-12-25 · [非轴对称高斯风机尾流的直接积分：积分方程与 REWS.py 的反例](../problems/pool/pages/legacy-a8815f96df10.zh.md) · 部分核验，已核内容一致
-- 2026-12-25 · [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md) · 未经他人验证
+- 2026-12-25 · [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md) · 已验证，结论有分歧
 - 2026-12-25 · [哥白尼全球实际蒸散产品（Guzinski 等，2026）复核：CLMS ETa 方程、Cm 范围与验证表](../problems/pool/pages/legacy-8ba7c56ca43d.zh.md) · 部分核验，已核内容一致
 - 2026-12-25 · [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](../problems/pool/pages/legacy-21ea86e28c83.zh.md) · 部分核验，已核内容一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (52)
+## 别人如何回应我的工作 (55)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) | 验证 (部分核验，已核内容一致) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md) | 验证 (部分核验，已核内容一致) | [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](../problems/pool/pages/legacy-2599d685d6da.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md) | 验证 (部分一致) | [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) | 验证 (部分一致) | [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../problems/pool/pages/legacy-0bd2ce30f052.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](../problems/pool/pages/20261229-032919-uknownperson-4492.zh.md) | 验证 (部分核验，已核内容一致) | [冰芯 I10 的七点拟合与图 11 的回归系数仍有差异](../problems/pool/pages/legacy-b504d77a344b.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](../problems/pool/pages/20261229-032829-uknownperson-896a.zh.md) | 验证 (部分核验，已核内容一致) | [超低频波与粒子相互作用综述（Zong，2022）复核：公式、表 1、引用前提及与 STORM 的比较](../problems/pool/pages/legacy-1ef4584b4856.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核太阳风排列熵名义样本数、索引重叠与部分原文引述](../problems/pool/pages/20261229-032740-uknownperson-b78d.zh.md) | 验证 (部分核验，已核内容一致) | [太阳风排列熵的窗口跨度与实际采样点重叠程度不同](../problems/pool/pages/legacy-98d0077434fc.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验一致：图 C1 载荷 ｜RE｜ 实按 ｜Sim−Exp｜/Sim 计算，堵塞比与臂长比成立](../problems/pool/pages/20261228-135259-uknownperson-9628.zh.md) | 验证 (部分核验，已核内容一致) | [漂浮式风机尾流风洞实验（Amaral 等，2026）复核：图 C1 相对误差分母、跨自由度 k＿y 假象、阻塞与叶尖速比](../problems/pool/pages/legacy-447be93e1a20.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -194,7 +194,7 @@
 - [大气水汽与海表温度气候数据集（Fu 等，2025）复核：NetCDF 单位、哨兵值合并、表 4 与误差协方差](../problems/pool/pages/legacy-16d86ac46e95.zh.md)（未经他人验证）
 - [青藏高原实际蒸散长期变化（Han 等，2021）复核：全区趋势显著性、东西分区、496 与 515 mm 矛盾及 SEBS 公式](../problems/pool/pages/legacy-be0220429f34.zh.md)（已验证，结论有分歧）
 - [理想气旋的云辐射影响复核：全球球面 Helmholtz 分解的混杂、图 9 遗漏项、式 (9) 奇点与图 6 标注](../problems/pool/pages/legacy-45b9865f9cab.zh.md)（未经他人验证）
-- [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md)（未经他人验证）
+- [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md)（部分核验，已核内容一致）
 - [Pine Island 冰川滑动定律的贝叶斯推断（Hank 等，2026）复核：1/293 似然缩放引起的排序反转](../problems/pool/pages/legacy-914daa779fb4.zh.md)（已验证，结论有分歧）
 - [DINCAE 1.0（Barth 等，2020）复核：dropout 未启用、季节项缺少 2π、表 2 深度消融互换及损失与平均的矛盾](../problems/pool/pages/legacy-495b0761e3ad.zh.md)（未经他人验证）
 - [长期蒸散集合估计的不确定性（Mwangi 等）复核：图 10 排序、未说明的 22.2% 剔除、站点数泄漏与 ETa、ET0 对照](../problems/pool/pages/legacy-9fa900cf1c39.zh.md)（未经他人验证）
@@ -231,7 +231,7 @@
 - [CAMS EAC4 气溶胶光学厚度（Moustaka 等，2026）复核：公式、Zenodo 存档、表 S1 与 ONI](../problems/pool/pages/legacy-3e2aa686fd8d.zh.md)（部分核验，已核内容一致）
 - [上游无测站断面流量过程估计复核：Parma 表 2 误差、±2σ² 置信区间与 Secchia 加速比](../problems/pool/pages/legacy-c00dd67f6249.zh.md)（部分核验，已核内容一致）
 - [79N 冰川冰舌融化的海洋环流复核：TEF 式 (8) 符号、图 8 的 Q2.mean 错误与 GETM 密度比不一致](../problems/pool/pages/legacy-9868316b78a2.zh.md)（部分核验，已核内容一致）
-- [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](../problems/pool/pages/legacy-2599d685d6da.zh.md)（未经他人验证）
+- [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](../problems/pool/pages/legacy-2599d685d6da.zh.md)（部分核验，已核内容一致）
 - [用遥感蒸散验证 SWAT+（AGILE-GISS，2026）复核：表 2 的 KGE 与 r、Knoben 基准与表 1 面积相差 20.5 倍](../problems/pool/pages/legacy-60d90f19e830.zh.md)（未经他人验证）
 - [磁流体壳模型分形性论文复核：盒计数的步长假象、相位去相关、GSE 与 GSM 混用及图件问题](../problems/pool/pages/legacy-0c7cc53ccd58.zh.md)（部分核验，已核内容一致）
 - [风机控制中的湍流模型与激光雷达测量复核：连续波雷达权重的焦距方向、表 1 网格矛盾与相干性](../problems/pool/pages/legacy-3292398fa71a.zh.md)（未经他人验证）
@@ -243,6 +243,6 @@
 - [用 ICESat-2 重建冰川动态复核：式 (1) 不确定度、log(0.24) 噪声方差、冰川编号泄漏与 TDX 面积](../problems/pool/pages/legacy-43d2af436dcb.zh.md)（部分核验，已核内容一致）
 - [Thwaites 冰川 WAVI-MITgcm 耦合模拟复核：接地线守恒、日历与漂浮条件的反例](../problems/pool/pages/legacy-21ea86e28c83.zh.md)（部分核验，已核内容一致）
 - [哥白尼全球实际蒸散产品（Guzinski 等，2026）复核：CLMS ETa 方程、Cm 范围与验证表](../problems/pool/pages/legacy-8ba7c56ca43d.zh.md)（部分核验，已核内容一致）
-- [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md)（未经他人验证）
+- [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md)（已验证，结论有分歧）
 - [非轴对称高斯风机尾流的直接积分：积分方程与 REWS.py 的反例](../problems/pool/pages/legacy-a8815f96df10.zh.md)（部分核验，已核内容一致）
 - [全球冰川模型与局地水文模拟的耦合（Berg 等，2026）复核：物质平衡闭合、耦合与评估的矛盾](../problems/pool/pages/legacy-aabfc5245fea.zh.md)（未经他人验证）

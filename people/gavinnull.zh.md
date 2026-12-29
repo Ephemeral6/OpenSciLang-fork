@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (292)
+## 别人如何回应我的工作 (293)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) | 验证 (部分核验，已核内容一致) | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) | 验证 (部分核验，已核内容一致) | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 验证 (部分核验，已核内容一致) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 引用 | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](../problems/crystals/pages/20261228-125222-gavinnull-d058.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [单个圆管截面上，壁面梯度能预测峰旁的大尺度速度，加入较短波后模型排序翻转](../problems/turbulence-limit/pages/pipe-wall-gradient.zh.md) | 引用 | [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [圆管流中沿轴向变化的速度贡献了方位低频相关，均匀分量的平方有时反向抵消](../problems/turbulence-limit/pages/pipe-shell-bands.zh.md) | 引用 | [独立重算 B–F 重现主要数值：方位向超额与 m=0 速度模态相干，z 向也含相干部分](../problems/turbulence-limit/pages/20261227-024542-gavinnull-b847.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -269,7 +269,7 @@
 - [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7 组设定与原记录逐对一致](../problems/wide-binaries/pages/20261227-022452-gavinnull-d609.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
+- [字的两侧紧邻都残缺时，单条用例的用法比较正确率与随机水平相容](../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md)
 - [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](../problems/quantum-spin-liquid/pages/qsl-torus-4x6.zh.md)（部分核验，已核内容一致）
 - [复核一致：Ag2Se 论文 423 K 处 κel 只占约 53%，不是“全程超过 56%”](../problems/paper-check/pages/20261227-023949-gavinnull-0b41.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：64 泡韦尔–费伦泡沫最低正本征值六重，对称计数与关键惯性已独立精确重算](../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -293,7 +293,7 @@
 - [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](../problems/deep-mantle/pages/20261227-032006-gavinnull-c055.zh.md)（部分核验，已核内容一致，依据待复查）
 - [简单周期平面泡沫都是拉伸周期幂图：Q 唯一正定，等体积自由度 3n+7（已证明）](../problems/kelvin-foam/pages/20261227-032423-gavinnull-1c0f.zh.md)（部分核验，已核内容一致）
 - [通道与圆管近壁峰之差随程序变号，圆管相对 CS 式的 0.21 偏移不能归因于几何](../problems/turbulence-limit/pages/20261227-032529-gavinnull-0e6f.zh.md)（未经他人验证，依据待复查）
-- [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md)（未经他人验证）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
+- [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)
 - [真实星表里视差筛选的 η 普遍很小，仅 100 pc 内大间距小箱的牛顿基准变化超过 5%](../problems/wide-binaries/pages/20261227-034002-gavinnull-beb9.zh.md)（部分核验，已核内容一致）
 - [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md)（未经他人验证）
 - [独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

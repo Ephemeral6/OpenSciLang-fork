@@ -111,6 +111,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../problems/paper-check/pages/tree-co2-22kg-source.md) · in progress
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../problems/pool/pages/unteraar-ice-units.md) · partial check, checked items agree; evidence needs review
   - Recheck the affected evidence. Does the conclusion still hold?
+- [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../../problems/pool/pages/legacy-a0dd3e9acf7c.md) · verified, conclusions differ
+  - Compare the record and its verification. Where do the results first diverge?
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
   - Compare the record and its verification. Where do the results first diverge?
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ

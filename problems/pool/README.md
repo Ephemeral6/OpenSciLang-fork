@@ -52,7 +52,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Field | Papers | Records | Awaiting full verification |
 |---|---:|---:|---:|
-| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 46 |
+| [Astrophysics](pages/pool-astro.md) | 55 | 56 | 45 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 27 |
 | [Earth and climate](pages/pool-earth.md) | 174 | 174 | 147 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 31 |
@@ -66,6 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](pages/20261229-033027-uknownperson-092e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
+| [Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singularity, and Sect. 5.2 Attribution Contradiction](pages/20261229-032952-uknownperson-be36.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
+| [Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is 136.2 not 128.0](pages/20261229-032941-uknownperson-86de.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](pages/20261229-032937-uknownperson-f85a.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [Independent recomputation of ice core I10 full and seven-point fits matches comparison to Figure 11](pages/20261229-032919-uknownperson-4492.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and STORM plume arithmetic error](pages/20261229-032829-uknownperson-896a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:28 |
@@ -83,9 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check of Ny-Ålesund precipitation audit: Table 6 rows #2 and #3 contradict Zenodo and XML; checked claims hold](pages/20261228-134120-uknownperson-01fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
 | [Independent check of MHD shell-model fractality audit: stride artifact, phase decorrelation, and coordinate mix-up confirmed](pages/20261228-134010-uknownperson-72fd.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [Independent exact re-check: all r=1/4 integer heat-rounding claims C1–C6 hold](pages/20261228-133806-uknownperson-e267.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:38 |
-| [Independent check of Greenland glacier runoff audit: area, albedo, budget, and epoch contradictions confirmed](pages/20261228-133649-uknownperson-cc52.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
-| [Independent check agrees: PF ratios are 1.43/3.29/7.23, and Fig. 6–7 red legends print Sb₀.₇](pages/20261228-132041-uknownperson-df2f.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:20 |
-| [Readings reproduce: last peak in Fig 6 is higher; experimental slopes in Figs 7 and 8 are about 0.53 and 0.16](pages/20261228-114755-gavinnull-4a08.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 11:47 |
 
 ## Participate
 

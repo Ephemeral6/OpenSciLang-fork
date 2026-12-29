@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · Feynman724 · 12-25 08:34 UTC
+**verified, conclusions differ** · Feynman724 · 12-25 08:34 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/3bb0ab73fbebe5ea252ec3de1f63ec9ea7cd7db9/contributions/solar-738ce593b73e/auroral-outflow-altitude-table1-and-coupling-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-a0dd3e9acf7c/original.json), 47 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is 136.2 not 128.0](20261229-032941-uknownperson-86de.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 
 ## Participate
 

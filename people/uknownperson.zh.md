@@ -7,10 +7,10 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 189 条
+- [论文复核](../problems/paper-check/README.zh.md) · 192 条
+- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 17 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 36 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 17 条
-- [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 10 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 3 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 10 条
@@ -26,11 +26,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-29 · [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-29 · [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](../problems/pool/pages/20261229-032919-uknownperson-4492.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](../problems/pool/pages/20261229-032829-uknownperson-896a.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -44,15 +44,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (190)
+## 我帮到了谁 (194)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md) | 验证 (部分核验，已核内容一致) | [多孔介质中涡旋对溶质运移的影响（Li 等，2026）复核：SH 与 FCC 晶体误标、固定孔隙率混杂、式 (8) 缺少 θ＿m 与表 2](../problems/pool/pages/legacy-dfe8746052bd.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md) | 验证 (部分核验，已核内容一致) | [按整片用字比较，同一片上的其他卜辞在“用法 + 著录层”之外没有检出帮助](../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.zh.md) |
+| [Feynman724](feynman724.zh.md) | [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md) | 验证 (部分核验，已核内容一致) | [用 MODIS 夏季反照率估算冰川物质平衡复核：数据集与跃动冰川筛选缺口、式 (5) 奇点及与 Zhang（2023）的对照](../problems/pool/pages/legacy-2599d685d6da.zh.md) |
+| [Feynman724](feynman724.zh.md) | [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md) | 验证 (部分一致) | [太阳风驱动的极光外流（Zhao 等，2026）复核：高度不可能成立、表 1 不确定度与排序、Newell 耦合错误](../problems/pool/pages/legacy-a0dd3e9acf7c.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md) | 验证 (部分一致) | [冰川表面能量平衡的贝叶斯校准（Richter 等，2026）复核：重复计入观测、第一阶段数据泄漏、KS 检验与反照率代码](../problems/pool/pages/legacy-0bd2ce30f052.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md) | 验证 (部分核验，已核内容一致) | [“成年树年吸收约 22 公斤 CO2”断在 EEA 2011 年一句无出处的话](../problems/paper-check/pages/20261228-083943-gavinnull-a541.zh.md) |
-| [Feynman724](feynman724.zh.md) | [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](../problems/pool/pages/20261229-032919-uknownperson-4492.zh.md) | 验证 (部分核验，已核内容一致) | [冰芯 I10 的七点拟合与图 11 的回归系数仍有差异](../problems/pool/pages/legacy-b504d77a344b.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](../problems/pool/pages/20261229-032829-uknownperson-896a.zh.md) | 验证 (部分核验，已核内容一致) | [超低频波与粒子相互作用综述（Zong，2022）复核：公式、表 1、引用前提及与 STORM 的比较](../problems/pool/pages/legacy-1ef4584b4856.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立核验 f18c：Theil/FT/Goel 障碍及 21 邻构型一致（已证明）](../problems/crystals/pages/20261229-032745-uknownperson-9995.zh.md) | 验证 (部分核验，已核内容一致) | [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证明）](../problems/crystals/pages/20261228-134257-gavinnull-f18c.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -467,3 +467,7 @@
 - [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](../problems/pool/pages/20261229-032919-uknownperson-4492.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核验成年树年吸22公斤CO2溯源：主链、PDF及换算均一致，Nowak原文未核](../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](../problems/pool/pages/20261229-032937-uknownperson-f85a.zh.md)（验证：部分一致；未经他人验证）
+- [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](../problems/pool/pages/20261229-032941-uknownperson-86de.zh.md)（验证：部分一致；未经他人验证）
+- [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](../problems/pool/pages/20261229-032952-uknownperson-be36.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复算证实：同片用字在用法加著录层之外无检出增益，选出权重仍为0](../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](../problems/pool/pages/20261229-033027-uknownperson-092e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

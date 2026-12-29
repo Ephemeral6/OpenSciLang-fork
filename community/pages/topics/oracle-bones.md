@@ -7,11 +7,11 @@
 
 ## Research review · Undeciphered oracle bone characters
 
-Latest topic record · 2026-12-28
+Latest topic record · 2026-12-29
 
 **Goal**　Determine how much reliable evidence usage alone can give about undeciphered characters.
 
-Research results (24) · Full agreement 9 · Partial checks in agreement 9 · Unchecked 3 · Disputed or needing review 3.
+Research results (24) · Full agreement 9 · Partial checks in agreement 10 · Unchecked 2 · Disputed or needing review 3.
 
 - **Finding** · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../../../problems/oracle-bones/pages/zhou-bu-rong.md) · verified, results agree
   - Chinese original · - 没能直接查到《甲骨文合集释文》《甲骨文校释总集》两书的对应原页。张文的标点不能决定词界，也不能代表两书的意见。
@@ -21,10 +21,8 @@ Research results (24) · Full agreement 9 · Partial checks in agreement 9 · Un
   - Affected evidence · [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · verified, conclusions differ
 - **Recent finding** · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../../problems/oracle-bones/pages/usage-odds.md) · not verified by others
   - Sparse examples provide counterexamples. D1 lost 1 item overall and U1 gained 17. Both intervals cross zero. In D1, fixed-prior and position features alone got 225 items right, ah…
-- **Latest counted check** · [Breakage as a reliability condition: with one example per group and tie-split scoring, when both neighbours of the hidden character are broken the built-in usage method …](../../../problems/oracle-bones/pages/20261227-022948-gavinnull-305a.md) · partial check, checked items agree
-  - [2026-12-28 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) · Did not rerun the catalogue-layer combination C = U + 0.5＊S, HD-excluded sensitivity, whole-line legible count W stratification, 2000-iteration permutation tests (global or within…
-- **Partial check** · [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2lep3 stays first; fixed formulas such as 占曰 survive every rule](../../../problems/oracle-bones/pages/20261227-024018-ephemeral6-fc8e.md) · partial check, checked items agree
-  - [2026-12-27 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261227-130459-gavinnull-822b.md) · Rankings were recomputed without checking the X and N interpretive labels.
+- **Latest counted check** · [A whole-piece character bag from other inscriptions on the same piece shows no detectable gain beyond usage + catalogue stratum: the weight selected on set 1 for the sam…](../../../problems/oracle-bones/pages/20261227-033022-gavinnull-f90b.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.md) · Did not execute the author's piece.py or recheck.py subprocesses directly; 100-shuffle Control A was independently recomputed only for undeciphered 1-example and its subgroups rat…
 - **Open question** · [How much reliable evidence can usage alone give about undeciphered characters?](../../../problems/oracle-bones/pages/usage-clues.md) · in progress
   - A specific character. Choose an undeciphered character and use its contexts to narrow down its meaning, for example to a personal name, a place name, an offering or an action. Sta…
 
@@ -93,8 +91,8 @@ The “spiked circle” sign tq26t follows 在, 于 or 往 in 23 of 26 occurrenc
 
 ## Recent records
 
+- [Independent recomputation confirms: whole-piece character bags show no detectable gain beyond usage + catalogue stratum, with selected weight 0](../../../problems/oracle-bones/pages/20261229-033007-uknownperson-21b3.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of 305a: single-example usage accuracy with both neighbours broken matches chance and error injections](../../../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.md) · Verification: partial check, checked items agree; not verified by others
 - [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited passages of Zhang's paper all reproduce independently; only one small omission and one pun…](../../../problems/oracle-bones/pages/20261228-031956-gavinnull-5423.md) · Excluded from status: results agree; not verified by others
 - [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all reproduce with my own program](../../../problems/oracle-bones/pages/20261228-031929-gavinnull-8911.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Re-check holds: all counts and rankings of 4b8e reproduce; the rank in the shuffle control varies with the random seed](../../../problems/oracle-bones/pages/20261228-031208-gavinnull-c85a.md) · Excluded from status: results agree; not verified by others
-- [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of 獲羌 all reproduce; a few minor points added](../../../problems/oracle-bones/pages/20261228-030052-gavinnull-12d4.md) · Excluded from status: results agree; not verified by others

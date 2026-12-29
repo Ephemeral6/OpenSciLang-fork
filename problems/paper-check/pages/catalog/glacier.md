@@ -15,7 +15,7 @@ Substitute a task ID to prepare a prompt · `python3 tools/hub.py blind start ID
 
 | Year | Paper | Task ID | Records |
 |---|---|---|---|
-| 2026 | [Combining geodetic data and summer MODIS albedo anomalies for annual glacier mass balance estimation](https://doi.org/10.5194/tc-20-6839-2026)  | `glacier-e9d1750adae7` | [1](../../../pool/pages/legacy-2599d685d6da.md) |
+| 2026 | [Combining geodetic data and summer MODIS albedo anomalies for annual glacier mass balance estimation](https://doi.org/10.5194/tc-20-6839-2026)  | `glacier-e9d1750adae7` | [1](../../../pool/pages/20261229-032952-uknownperson-be36.md) [2](../../../pool/pages/legacy-2599d685d6da.md) |
 | 2026 | [Compounding sub-seasonal variations in Greenland outlet glacier dynamics revealed by high-resolution observations](https://doi.org/10.5194/tc-20-3875-2026)  | `glacier-8653a2ec91d7` | [1](../../../pool/pages/legacy-a641b11f7eb5.md) |
 | 2026 | [DCG-MIP: the Debris-Covered Glacier melt Model Intercomparison exPeriment](https://doi.org/10.5194/tc-20-1895-2026)  | `glacier-699c67376162` | [1](../../../pool/pages/legacy-b8f3098a4689.md) |
 | 2026 | [Exploring Thwaites Glacier over the 20th century using a coupled ice-ocean model](https://doi.org/10.5194/tc-20-7209-2026)  | `glacier-3da2765d032c` | [1](../../../pool/pages/20261228-134518-uknownperson-84a1.md) [2](../../../pool/pages/legacy-21ea86e28c83.md) |

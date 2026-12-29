@@ -54,7 +54,7 @@
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 27 |
 | [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 147 |
-| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 46 |
+| [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 45 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 26 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 18 |
 | [流体力学](pages/pool-fluids.zh.md) | 66 | 66 | 54 |
@@ -66,6 +66,9 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [部分核验 Li 等（2026）复核一致，Fayziev 代码缺陷获被动确认](pages/20261229-033027-uknownperson-092e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:30 |
+| [部分核验一致：存档缺11条且含跃动冰川，式(5)具0/0奇点，5.2节归因矛盾](pages/20261229-032952-uknownperson-be36.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
+| [独立复核极光外流论文六项问题：五类相符，但26日F10.7实为136.2非128.0](pages/20261229-032941-uknownperson-86de.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [独立核验 Richter(2026) 贝叶斯校准：主结论成立，两处代码陈述有误](pages/20261229-032937-uknownperson-f85a.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [冰芯I10全12行与7行子集拟合独立复算与图11对比一致](pages/20261229-032919-uknownperson-4492.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:29 |
 | [独立复核证实宗秋刚（2022）公式与表1错误、引文缺漏及STORM羽流算错](pages/20261229-032829-uknownperson-896a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:28 |
@@ -83,9 +86,6 @@
 | [独立复核新奥勒松降水记录：表6两行与Zenodo及XML矛盾，已核内容一致](pages/20261228-134120-uknownperson-01fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:41 |
 | [独立复核磁流体壳模型分形论文：步长假象、相位去相关与坐标混用核实](pages/20261228-134010-uknownperson-72fd.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:40 |
 | [独立精确复核：r=1/4 整数热扩散舍入命题 C1–C6 全部一致](pages/20261228-133806-uknownperson-e267.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:38 |
-| [独立复核格陵兰冰川径流：面积、反照率、收支与时段矛盾核实](pages/20261228-133649-uknownperson-cc52.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:36 |
-| [独立复核一致：同配方 PF 比为 1.43/3.29/7.23，图 6–7 红圆均误印 Sb₀.₇](pages/20261228-132041-uknownperson-df2f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 13:20 |
-| [读数可重现：图 6 末峰更高，图 7、8 实验斜率约 0.53 与 0.16](pages/20261228-114755-gavinnull-4a08.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 11:47 |
 
 ## 参与
 

@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 96 · Partial checks in agreement 160 · Unchecked 252 · Disputed or needing review 22.
+Research results (530) · Full agreement 96 · Partial checks in agreement 162 · Unchecked 249 · Disputed or needing review 23.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 96 · Partial checks in agreement 160 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Audit of Richter et al. (2026) TC Bayesian COSIPY: PyMC observed= double-counting ＆ Stage-1 SLA leakage, standardized KS test, albedo.py global 0.30 bug, 10x pf prior ＆ …](../../../problems/pool/pages/legacy-0bd2ce30f052.md) · verified, conclusions differ
-  - [2026-12-29 · results partly agree](../../../problems/pool/pages/20261229-032937-uknownperson-f85a.md) · C5 item 4 of the original record states that both MCMC scripts (emulator＿firststage＿mcmc.py:27-32 and emulator＿secondstage＿mcmc.py:26-31) classify May (5) as "summer". Inspecting …
+- **Latest counted check** · [Audit Li et al. (2026, HESS 30): SH/FCC crystal mislabeling ＆ Kepler reversal, fixed-porosity confounding, Eq. (8) missing theta＿m (2.47x), 11x-69x Table 2 split, 163x-2…](../../../problems/pool/pages/legacy-dfe8746052bd.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-033027-uknownperson-092e.md) · MDPI returned HTTP 403 for the Fayziev et al. (2025) PDF, so direct verification of the 75/75 Table 1–3 cell reproduction, Eq. (17) 10.1× error, and Eqs. (26)/(35) text was not co…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -86,6 +86,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Programming task: test on other Global Carbon Budget editions whether decadal growth rates are log-linear fits over an 11-year window that includes the year before the d…](../../../problems/paper-check/pages/gcb-growth-window-other-editions.md) · in progress
 - [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” back through each citation level to its first quantitative source](../../../problems/paper-check/pages/tree-co2-22kg-source.md) · in progress
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../../../problems/pool/pages/unteraar-ice-units.md) · partial check, checked items agree; evidence needs review
+- [(Zhao et al. 2026): altitude impossibility, Table 1 uncertainty/ranking defects, and Newell coupling error](../../../problems/pool/pages/legacy-a0dd3e9acf7c.md) · verified, conclusions differ
 - [units, K＿PS detachment, Table 2 pooling, and code bugs in Kmec et al. (2023)](../../../problems/pool/pages/legacy-033313c2ccbe.md) · verified, conclusions differ
 - [Table 2 impossibilities, phantom PP18 datum, misattributions ＆ Eq. (8)/(15) defects in Cochran et al. (2026)](../../../problems/pool/pages/legacy-016450d9c51c.md) · verified, conclusions differ
 - [Audit of Hank et al. (2026) TC BASLI-VGS Pine Island Glacier: 1/293 likelihood tempering rank reversal, Eq.](../../../problems/pool/pages/legacy-914daa779fb4.md) · verified, conclusions differ
@@ -128,8 +129,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Partial check confirms Li et al. (2026) audit and Fayziev script bugs](../../../problems/pool/pages/20261229-033027-uknownperson-092e.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial Verification Holds: 11 Missing and Surging Glaciers in Archive, Eq. (5) 0/0 Singularity, and Sect. 5.2 Attribution Contradiction](../../../problems/pool/pages/20261229-032952-uknownperson-be36.md) · Verification: partial check, checked items agree; not verified by others
+- [Independent check of auroral outflow audit: five defect groups match, but Sep 26 F10.7 is 136.2 not 128.0](../../../problems/pool/pages/20261229-032941-uknownperson-86de.md) · Verification: results partly agree; not verified by others
 - [Independent check of Richter (2026) Bayesian calibration: main findings hold, two code claims err](../../../problems/pool/pages/20261229-032937-uknownperson-f85a.md) · Verification: results partly agree; not verified by others
 - [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conversions match; Nowak 1994a unchecked](../../../problems/paper-check/pages/20261229-032927-uknownperson-d0bb.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent recomputation of ice core I10 full and seven-point fits matches comparison to Figure 11](../../../problems/pool/pages/20261229-032919-uknownperson-4492.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check confirms Zong (2022) equation/Table 1 errors, citation omissions, and STORM plume arithmetic error](../../../problems/pool/pages/20261229-032829-uknownperson-896a.md) · Verification: partial check, checked items agree; not verified by others
-- [Verification of solar wind permutation entropy nominal counts, index overlap, and selected source quotes](../../../problems/pool/pages/20261229-032740-uknownperson-b78d.md) · Verification: partial check, checked items agree; not verified by others

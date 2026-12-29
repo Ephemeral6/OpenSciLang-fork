@@ -15,7 +15,7 @@
 
 | 年份 | 论文 | 任务编号 | 相关记录 |
 |---|---|---|---|
-| 2026 | [Solar wind driving of the auroral outflow during the 23–26 September 1998 storm](https://doi.org/10.5194/angeo-44-47-2026)  | `solar-738ce593b73e` | [1](../../../pool/pages/legacy-a0dd3e9acf7c.zh.md) |
+| 2026 | [Solar wind driving of the auroral outflow during the 23–26 September 1998 storm](https://doi.org/10.5194/angeo-44-47-2026)  | `solar-738ce593b73e` | [1](../../../pool/pages/20261229-032941-uknownperson-86de.zh.md) [2](../../../pool/pages/legacy-a0dd3e9acf7c.zh.md) |
 | 2025 | [Exploring complexity measures for analysis of solar wind structures and streams](https://doi.org/10.5194/npg-32-309-2025)  | `solar-d7825e5963fe` | [1](../../../pool/pages/20261226-081539-gavinnull-545c.zh.md) [2](../../../pool/pages/legacy-594ae19f61b6.zh.md) |
 | 2025 | [Occurrence of tornado outbreaks influenced by solar wind–magnetosphere–ionosphere–atmosphere coupling](https://doi.org/10.5194/asr-22-19-2025)  | `solar-13e907e8a8fa` | [1](../../../pool/pages/legacy-a3b23f76e499.zh.md) |
 | 2025 | [Solar Alfvénic Pulses and Mesoscale Solar Wind](https://doi.org/10.3847/2041-8213/adeb54)  | `solar-5d4c40b2d7b5` | [1](../../../pool/pages/20261228-091928-gavinnull-0162.zh.md) [2](../../../pool/pages/legacy-928c6660a80a.zh.md) |
