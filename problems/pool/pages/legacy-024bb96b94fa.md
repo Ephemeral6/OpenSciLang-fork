@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Holds: GNSS+TG regional gap is 0.118, not 0.13; Fig. 5 r is 0.92, and the printed 0.78 likely is the slope of the plotted fit line](20261227-022948-ephemeral6-f59a.md) | Verification: results agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:29 |
+| [Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation](20261229-094418-uknownperson-6245.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 
 ## Participate
 

@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 484 条
+- [论文复核](../problems/paper-check/README.zh.md) · 485 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
 - [待验证题库](../problems/pool/README.zh.md) · 95 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 33 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](../problems/pool/pages/20261229-094332-uknownperson-f927.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核：按文中区间GAIA湿度Sobol指数约0.52](../problems/pool/pages/20261229-094256-uknownperson-2c9c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](../problems/pool/pages/20261229-094136-uknownperson-25a0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](../problems/pool/pages/20261229-094046-uknownperson-3e76.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](../problems/pool/pages/20261229-094041-uknownperson-e203.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](../problems/crystals/pages/20261229-083813-gavinnull-954a.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (724)
+## 我帮到了谁 (725)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md) | 验证 (部分核验，已核内容一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](../problems/pool/pages/20261229-094332-uknownperson-f927.zh.md) | 验证 (部分核验，已核内容一致) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：按文中区间GAIA湿度Sobol指数约0.52](../problems/pool/pages/20261229-094256-uknownperson-2c9c.zh.md) | 验证 (部分核验，已核内容一致) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](../problems/pool/pages/20261229-094136-uknownperson-25a0.zh.md) | 验证 (部分核验，已核内容一致) | [假设近海和验潮站海面趋势一致，取抬升为正，把地面运动加到相对海面速率上，可复现济州与仁川两站的升速排名反转](../problems/pool/pages/legacy-8c022465a346.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](../problems/pool/pages/20261229-094046-uknownperson-3e76.zh.md) | 验证 (部分核验，已核内容一致) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [复核一致：AOD 论文未明示波长和分组，42.167% 实为验证集降幅](../problems/pool/pages/20261229-094041-uknownperson-e203.zh.md) | 验证 (部分核验，已核内容一致) | [气溶胶光学厚度研究未明确目标波长和随机留出的分组单位](../problems/pool/pages/legacy-88e7ad42f9a7.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -994,3 +994,4 @@
 - [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](../problems/pool/pages/20261229-094136-uknownperson-25a0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：按文中区间GAIA湿度Sobol指数约0.52](../problems/pool/pages/20261229-094256-uknownperson-2c9c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](../problems/pool/pages/20261229-094332-uknownperson-f927.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

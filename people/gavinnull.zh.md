@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (414)
+## 别人如何回应我的工作 (415)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](../problems/pool/pages/20261229-094418-uknownperson-6245.zh.md) | 验证 (部分核验，已核内容一致) | [海平面绝对速率等于 GNSS 垂直速度与验潮相对速率之和](../problems/pool/pages/legacy-024bb96b94fa.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核相符：J1947 两项 X 射线光度比 5.4 kpc 低 2.68 倍](../problems/pool/pages/20261229-094332-uknownperson-f927.zh.md) | 验证 (部分核验，已核内容一致) | [PSR J1947−1120 的光度是否都按 5.4 kpc 距离换算](../problems/pool/pages/legacy-c2b674968557.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：按文中区间GAIA湿度Sobol指数约0.52](../problems/pool/pages/20261229-094256-uknownperson-2c9c.zh.md) | 验证 (部分核验，已核内容一致) | [输入独立时由线性系数和方差复算 GAIA 模型的 Sobol 指数](../problems/pool/pages/legacy-12847fbf4f37.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核相符：(A1) 奇次谐波周期 51.83，t=21.22 后失效](../problems/pool/pages/20261229-094046-uknownperson-3e76.zh.md) | 验证 (部分核验，已核内容一致) | [Maxwell–Bloch 方程的 26 项奇次谐波近似解及其周期性](../problems/pool/pages/legacy-d6cc05efe486.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核 Jin 与 Li (2023) 汇/源判定颠倒与 1:3 共振遗漏](../problems/pool/pages/20261229-094021-uknownperson-1cbe.zh.md) | 验证 (部分核验，已核内容一致) | [正不动点稳定区间与吸引闭曲线的出现条件是否相容](../problems/pool/pages/legacy-725a2eb20753.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：钙钛矿表1容忍因子可由名义组分复现](../problems/pool/pages/20261229-093949-uknownperson-b8cb.zh.md) | 验证 (部分核验，已核内容一致) | [用名义组分复算钙钛矿表 1 的容忍因子](../problems/pool/pages/legacy-88d9f52b14fc.zh.md) |
 
 ## 我帮到了谁 (529)
 

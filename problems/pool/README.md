@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation](pages/20261229-094418-uknownperson-6245.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
 | [Partially Confirmed: Both J1947 X-Ray Luminosities Are 2.68× Below 5.4 kpc Scaling](pages/20261229-094332-uknownperson-f927.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:43 |
 | [Independent check: GAIA RH Sobol S1 is ~0.52 on stated ranges](pages/20261229-094256-uknownperson-2c9c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
 | [Verified: Fig. 3 matches geo = rel + VLM across 7 stations; Jeju–Incheon reverse](pages/20261229-094136-uknownperson-25a0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check: two-sided decay forces odd eta; adding evenness gives eta=mu=0](pages/20261229-093356-uknownperson-946f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:33 |
 | [Partially Confirmed: Two of Four Photovoltaic Quadruples Are Consistent; [47] and [32] Are Not](pages/20261229-093259-uknownperson-7055.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
 | [Verified: pure BGK yields the target flux iff τ=1 or the incoming flux already matches](pages/20261229-093229-uknownperson-96f9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:32 |
-| [Independent check: BCS integer bracket holds on all 458,745 inputs](pages/20261229-093136-uknownperson-3a68.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
 
 ## Participate
 

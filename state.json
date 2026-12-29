@@ -57484,5 +57484,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-094332-uknownperson-f927.md"
+ },
+ {
+  "id": "20261229-094418-uknownperson-6245",
+  "problem": "pool",
+  "title": "独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数",
+  "titles": {
+   "en": "Independent check of Zhou (2019) Bohai sea-level regional gaps and Fig. 5 correlation"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094418",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-024bb96b94fa",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_024bb96b94fa.py",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094418-uknownperson-6245.md"
  }
 ]
