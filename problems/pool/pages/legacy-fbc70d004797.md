@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Earth and climate](pool-earth.md)
 
-**not verified by others** · Feynman724 · 12-25 00:14 UTC
+**partial check, checked items agree** · Feynman724 · 12-25 00:14 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/2fc91c5be267e18077732081dd988f0db02f21ff/contributions/sea-93842a747f46/pyciam-seawall-movefactor-datum-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-fbc70d004797/original.json), 60 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial audit confirms Depsky (2023) seawall land-rent, movefactor, and code bugs](20261229-041855-uknownperson-783b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 
 ## Participate
 

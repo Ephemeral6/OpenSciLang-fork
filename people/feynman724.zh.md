@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (160)
+## 别人如何回应我的工作 (162)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -141,7 +141,7 @@
 - [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](../problems/pool/pages/legacy-f4e7a97cc242.zh.md)（未经他人验证）
 - [风机 CFD 替代模型（van der Laan 等，2026）的定量复核与代码对照](../problems/pool/pages/legacy-d3c717982296.zh.md)（部分核验，已核内容一致）
 - [电路模型的端到端信任链、组合 Hoare 可靠性与溢出反例](../problems/pool/pages/legacy-6ba1cbf3d059.zh.md)（部分核验，已核内容一致）
-- [Bedmap Himalayas 复核：数据集、dv/dt 符号与杂波代码](../problems/pool/pages/legacy-43ac205dabf7.zh.md)（未经他人验证）
+- [Bedmap Himalayas 复核：数据集、dv/dt 符号与杂波代码](../problems/pool/pages/legacy-43ac205dabf7.zh.md)（部分核验，已核内容一致）
 - [陆地降水预估的因果约束（Debeire 等，2025）复核：NetCDF 标签错乱、二次项 p 值无效、F1 与分位数缺陷](../problems/pool/pages/legacy-f0a483106e3d.zh.md)（部分核验，已核内容一致）
 - [南大洋云辐射偏差的机器学习评估（Fiddes 等，2024）复核：SHAP 与偏差评价](../problems/pool/pages/legacy-6eb2c874bdf1.zh.md)（部分核验，已核内容一致）
 - [光伏系统反演辐照度与云光学厚度（Barry 等，2023）复核：AMT 论文模型、PVRAD 代码与 Zenodo 存档](../problems/pool/pages/legacy-03fc4294fe54.zh.md)（部分核验，已核内容一致）
@@ -171,7 +171,7 @@
 - [火山平流层硫注入与气溶胶光学厚度（Sigl 等，2022）复核：传递误差、图 8 与正文矛盾、图 S7a 速率相差 2 倍与 NetCDF 错误](../problems/pool/pages/legacy-ba7383bcc6be.zh.md)（部分核验，已核内容一致）
 - [机载风能系统气动伺服模拟（Pynaert 等，2025）复核：公式错误、update＿dcm 转置、惯量不对称、NaN 与粗糙度不一致](../problems/pool/pages/legacy-9f5b1de5bf0b.zh.md)（部分核验，已核内容一致）
 - [Rosetta 彗星离子声波（Gunell 等，2021）复核：双群体电子温度、外向极点阶数、旋度计算与 Landau 阻尼长度](../problems/pool/pages/legacy-75f95ba3e765.zh.md)（未经他人验证）
-- [DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面](../problems/pool/pages/legacy-fbc70d004797.zh.md)（未经他人验证）
+- [DSCIM-Coastal v1.1（Depsky 等，2023）与 Guaraglia 等（2026）复核：海堤地租相差 1000 倍、GDP 与迁移系数、查找表和基准面](../problems/pool/pages/legacy-fbc70d004797.zh.md)（部分核验，已核内容一致）
 - [Thornthwaite 潜在蒸散全球校正（Aschonitis 等，2022）复核：公式、加权估计、干旱指数、GeoTIFF 与验证泄漏](../problems/pool/pages/legacy-e356d06b5487.zh.md)（部分核验，已核内容一致）
 - [龙卷风补表所列 1967 年 10 月 15 日与目录记录相差一年](../problems/pool/pages/legacy-a3b23f76e499.zh.md)（部分核验，已核内容一致）
 - [任意结构 C 网格的平方守恒格式（Zhou 等，2020）复核：静水状态 0/0、干湿负水深、NRK4 的 τ 矛盾与 TMCORE v1.0 错误](../problems/pool/pages/legacy-e5f48e0d6e03.zh.md)（部分核验，已核内容一致）

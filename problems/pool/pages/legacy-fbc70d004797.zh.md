@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [地球与气候](pool-earth.zh.md)
 
-**未经他人验证** · Feynman724 · 12-25 00:14 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-25 00:14 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/2fc91c5be267e18077732081dd988f0db02f21ff/contributions/sea-93842a747f46/pyciam-seawall-movefactor-datum-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-fbc70d004797/original.json)，60 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分复核确认 Depsky（2023）海堤地租、迁移系数与代码缺陷](20261229-041855-uknownperson-783b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:18 |
 
 ## 参与
 

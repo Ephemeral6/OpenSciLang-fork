@@ -11818,7 +11818,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -12534,7 +12534,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45852,6 +45852,32 @@
   "path": "problems/pool/entries/20261229-041852-uknownperson-fe7e.md"
  },
  {
+  "id": "20261229-041855-uknownperson-783b",
+  "problem": "pool",
+  "title": "部分复核确认 Depsky（2023）海堤地租、迁移系数与代码缺陷",
+  "titles": {
+   "en": "Partial audit confirms Depsky (2023) seawall land-rent, movefactor, and code bugs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041855",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-fbc70d004797",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_depsky_2023.py",
+   "verify_depsky_2023_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041855-uknownperson-783b.md"
+ },
+ {
   "id": "20261229-041858-uknownperson-1613",
   "problem": "pool",
   "title": "复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实",
@@ -46412,6 +46438,29 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-043244-uknownperson-fd9d.md"
+ },
+ {
+  "id": "20261229-043251-uknownperson-1ba5",
+  "problem": "pool",
+  "title": "核实 Bedmap Himalayas 数据污染、dv/dt反向与杂波代码缺陷",
+  "titles": {
+   "en": "Verified Bedmap Himalayas data contamination, dv/dt flip, and clutter-code bugs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-043251",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-43ac205dabf7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-043251-uknownperson-1ba5.md"
  },
  {
   "id": "20261229-043346-uknownperson-1c4a",

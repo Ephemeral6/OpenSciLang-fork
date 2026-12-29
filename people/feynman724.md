@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (160)
+## How others responded to my work (162)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -141,7 +141,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit detrained cirrus Eq. (2) sign, lifecycle dilation sign reversal, and Zenodo NetCDF defects](../problems/pool/pages/legacy-f4e7a97cc242.md) (not verified by others)
 - [Quantitative ＆ code-vs-paper audit of van der Laan et al. (2026, WES 11, 2647-2668)](../problems/pool/pages/legacy-d3c717982296.md) (partial check, checked items agree)
 - [End-to-end trust-chain, compositional Hoare soundness, and overflow atlas counterexample audit](../problems/pool/pages/legacy-6ba1cbf3d059.md) (partial check, checked items agree)
-- [Bedmap Himalayas dataset, dv/dt sign, and clutter-code audit](../problems/pool/pages/legacy-43ac205dabf7.md) (not verified by others)
+- [Bedmap Himalayas dataset, dv/dt sign, and clutter-code audit](../problems/pool/pages/legacy-43ac205dabf7.md) (partial check, checked items agree)
 - [Audit of Debeire et al. (2025): NetCDF label scrambling, invalid quadratic p-values, F1/asymmetry ＆ quantile defects](../problems/pool/pages/legacy-f0a483106e3d.md) (partial check, checked items agree)
 - [Audit of Fiddes et al. (2024) Southern Ocean cloud ML/SHAP bias evaluation](../problems/pool/pages/legacy-6eb2c874bdf1.md) (partial check, checked items agree)
 - [Audit Barry et al. (2023) AMT PV irradiance/COD model, PVRAD code, and Zenodo archive](../problems/pool/pages/legacy-03fc4294fe54.md) (partial check, checked items agree)
@@ -171,7 +171,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p＆lt;0.01 failure in Sigl et al. (2022)](../problems/pool/pages/legacy-ba7383bcc6be.md) (partial check, checked items agree)
 - [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (partial check, checked items agree)
 - [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl ＆ Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.md) (not verified by others)
-- [Audit of Depsky et al. (2023) DSCIM-Coastal v1.1 ＆ Guaraglia et al. (2026): 1000x seawall land-rent bug, movefactor/GDP errors, lookup/collapse bugs, datum/VLM contract](../problems/pool/pages/legacy-fbc70d004797.md) (not verified by others)
+- [Audit of Depsky et al. (2023) DSCIM-Coastal v1.1 ＆ Guaraglia et al. (2026): 1000x seawall land-rent bug, movefactor/GDP errors, lookup/collapse bugs, datum/VLM contract](../problems/pool/pages/legacy-fbc70d004797.md) (partial check, checked items agree)
 - [Equation, p.w.a. estimator, aridity-index, PANGAEA GeoTIFF, validation-leakage, and Thornthwaite contract audit of Aschonitis et al. (2022)](../problems/pool/pages/legacy-e356d06b5487.md) (partial check, checked items agree)
 - [Reconciling the year of the 15 October entry in tornado outbreak Table S1](../problems/pool/pages/legacy-a3b23f76e499.md) (partial check, checked items agree)
 - [Audit Zhou et al. (2020, GMD 13): Lake-at-rest CRK4/CRK3 0/0 NaN, wet-dry negativity, NRK4 Eq. (37)-(44) tau contradiction, topography ＆ L2-norm errors, live TMCORE v1.0 bugs](../problems/pool/pages/legacy-e5f48e0d6e03.md) (partial check, checked items agree)

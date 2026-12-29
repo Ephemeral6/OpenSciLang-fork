@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 289 条
+- [论文复核](../problems/paper-check/README.zh.md) · 291 条
 - [待验证题库](../problems/pool/README.zh.md) · 13 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 19 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 16 条
@@ -44,7 +44,7 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (329)
+## 我帮到了谁 (331)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -571,6 +571,7 @@
 - [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [Y998 只有对调两列能通过协方差检查，却与三个公开时刻的速度难以相容](../problems/turbulence-limit/pages/pipe-y998-fields.zh.md)（未经他人验证，依据待复查）
 - [复核冰前湖 ISSM 审计：C2–C6 均成立，但 C1 速度读取错误指控不实](../problems/pool/pages/20261229-041852-uknownperson-fe7e.zh.md)（验证：部分一致；未经他人验证）
+- [部分复核确认 Depsky（2023）海堤地租、迁移系数与代码缺陷](../problems/pool/pages/20261229-041855-uknownperson-783b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Price 等（2026）：评估缩放、24 倍排放与均值中位数反转均证实](../problems/pool/pages/20261229-041858-uknownperson-1613.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核SWEET v1.0审计：REXI符号、图8/9及浅水不变量均一致](../problems/pool/pages/20261229-041907-uknownperson-5f3d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核证实航迹云 LUT 结构、式 (1) 及短波汇总量合成反例与修订稿一致](../problems/pool/pages/20261229-041919-uknownperson-7ecc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -593,6 +594,7 @@
 - [胡克定律多机制物理反例与离散核边界部分核验相符](../problems/pool/pages/20261229-043145-uknownperson-1fd1.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 GlaUnTI（2026）：验证损失、正则坐标与降水不确定性均成立](../problems/pool/pages/20261229-043146-uknownperson-862e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核证实 Fizeau 拖曳、三维陀螺群、广义相对论边界及定点算法反例全部一致](../problems/pool/pages/20261229-043244-uknownperson-fd9d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [核实 Bedmap Himalayas 数据污染、dv/dt反向与杂波代码缺陷](../problems/pool/pages/20261229-043251-uknownperson-1ba5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Johansson 等（2021）：CRH、单位、ENSO 与重网格缺陷均成立](../problems/pool/pages/20261229-043346-uknownperson-1c4a.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验 HESS 2025 降水降尺度审计：5 项数学、矩阵与表格缺陷全部成立](../problems/pool/pages/20261229-043420-uknownperson-0bf7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核证实色东普冰崩论文流变符号、弱化量纲、Iken 边界及代码五项矛盾](../problems/pool/pages/20261229-043421-uknownperson-49ee.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
