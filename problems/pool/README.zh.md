@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](pages/20261229-052514-uknownperson-e24b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](pages/20261229-052142-uknownperson-2585.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
 | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](pages/20261229-051907-uknownperson-2c74.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 | [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](pages/20261229-051619-uknownperson-a6b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
@@ -75,6 +76,7 @@
 | [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](pages/20261229-050756-uknownperson-2eb6.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [复核指数膨胀模型的运动学、视界坍缩、DEC 与 MDL 算术，已核项全部一致](pages/20261229-050725-uknownperson-b080.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [复核浅冰近似审计：差分、伴随、激活边界与水当量问题均成立](pages/20261229-050143-uknownperson-ae7b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
+| [部分复核确认 Gunell（2021）双群体电子温度、极点阶数与阻尼长度反例](pages/20261229-050059-uknownperson-c2c5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](pages/20261229-050004-uknownperson-aec9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [复核 ChemNav 六条设计规则的统计、哈希与种子筛选，已核项全部一致](pages/20261229-045906-uknownperson-ed99.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
 | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](pages/20261229-045829-uknownperson-07d0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
@@ -84,8 +86,6 @@
 | [多种条件下库仑定律适用边界及内核契约部分核验](pages/20261229-045310-uknownperson-c43b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:53 |
 | [多层石墨烯热机朗道能级求和与 CA 效率对照部分核验相符](pages/20261229-045220-uknownperson-c5de.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:52 |
 | [部分核验 EFB 闭合审计：式(39)符号、可实现性、预算符号与耗散项缺陷相符](pages/20261229-045154-uknownperson-41bf.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
-| [部分核验各向异性指数与截断尺度：四类数学、表格与图文矛盾均相符](pages/20261229-045128-uknownperson-ac59.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
-| [中等震级下 B/C 类场地位移比与衰减步长部分核验相符](pages/20261229-044959-uknownperson-c7a3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 
 ## 参与
 

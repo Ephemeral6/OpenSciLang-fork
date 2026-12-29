@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 08:37 UTC
+**partial check, checked items agree** · GavinNull · 12-20 08:37 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/rlmrf-1-15/rlmrf-22-rules-unified-benchmark.json).
 
@@ -45,6 +45,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking the encoding of catalysis data and the interpretation of the model](legacy-0a4699aa4cab.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-5a6c91dae7cb/original.json)
   - [Checking the encoding of catalysis data and the interpretation of the model](legacy-0a4699aa4cab.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](20261229-052514-uknownperson-e24b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 
 ## Participate
 

@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](pages/20261229-052514-uknownperson-e24b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](pages/20261229-052142-uknownperson-2585.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
 | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](pages/20261229-051907-uknownperson-2c74.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](pages/20261229-051619-uknownperson-a6b9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
@@ -75,6 +76,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Verification confirms De Angelis (2018) truncation constants and all 40 Table 2 entries](pages/20261229-050756-uknownperson-2eb6.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; checked items agree](pages/20261229-050725-uknownperson-b080.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:07 |
 | [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Hold](pages/20261229-050143-uknownperson-ae7b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:01 |
+| [Partial audit confirms Gunell (2021) OML T_ec, m=6 pole, and damping-length defects](pages/20261229-050059-uknownperson-c2c5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. [33] typo](pages/20261229-050004-uknownperson-aec9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agree](pages/20261229-045906-uknownperson-ed99.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
 | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](pages/20261229-045829-uknownperson-07d0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial verification of Coulomb's law applicability bounds and kernel contracts](pages/20261229-045310-uknownperson-c43b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:53 |
 | [Partial check agrees on multilayer graphene Landau-level sum vs. CA efficiency](pages/20261229-045220-uknownperson-c5de.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:52 |
 | [Partial check confirms EFB closure audit: Eq. (39) sign, realizability, budget signs, and 3D dissipation](pages/20261229-045154-uknownperson-41bf.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
-| [Partial verification of anisotropy index and cutoff: four mathematical, table, and figure contradictions match](pages/20261229-045128-uknownperson-ac59.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:51 |
-| [Partial check agrees on moderate-magnitude B/C site displacement ratios and step decay](pages/20261229-044959-uknownperson-c7a3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:49 |
 
 ## Participate
 

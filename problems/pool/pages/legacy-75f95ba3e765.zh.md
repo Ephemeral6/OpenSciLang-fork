@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [数学物理](pool-math.zh.md)
 
-**未经他人验证** · Feynman724 · 12-24 23:49 UTC
+**部分核验，已核内容一致** · Feynman724 · 12-24 23:49 UTC
 
 原作者 Feynman724，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/c3fdb08e8f534463c9b1066a45c9c2d598c79e9e/contributions/acoustic-9a150011a7f7/rosetta-67p-ion-acoustic-oml-dispersion-audit.json)。
 
@@ -34,6 +34,12 @@
 附件由参与者提供，未经安全检查。运行其中的程序前，请先阅读内容。
 
 - [original.json](../files/legacy-75f95ba3e765/original.json)，66 KB
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [部分复核确认 Gunell（2021）双群体电子温度、极点阶数与阻尼长度反例](20261229-050059-uknownperson-c2c5.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 
 ## 参与
 

@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · GavinNull · 12-20 08:37 UTC
+**部分核验，已核内容一致** · GavinNull · 12-20 08:37 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/rlmrf-1-15/rlmrf-22-rules-unified-benchmark.json)。
 
@@ -43,6 +43,12 @@
   - [核对催化数据的编码与模型解释](legacy-0a4699aa4cab.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-5a6c91dae7cb/original.json)
   - [核对催化数据的编码与模型解释](legacy-0a4699aa4cab.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](20261229-052514-uknownperson-e24b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 
 ## 参与
 

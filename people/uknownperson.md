@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 320 records
+- [Paper checks](../problems/paper-check/README.md) · 322 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 2 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 18 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](../problems/pool/pages/20261229-052142-uknownperson-2585.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](../problems/pool/pages/20261229-051907-uknownperson-2c74.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Partial check agrees on 4D chaotic system escape rate, Hurwitz failure, and contradictions](../problems/pool/pages/20261229-051150-uknownperson-3f86.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](../problems/pool/pages/20261229-051142-uknownperson-6f12.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (366)
+## How I helped others (368)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checke…](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) | verification (partial check, checked items agree) | [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) |
 | [GavinNull](gavinnull.md) | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked ite…](../problems/pool/pages/20261229-052142-uknownperson-2585.md) | verification (partial check, checked items agree) | [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) |
 | [GavinNull](gavinnull.md) | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked…](../problems/pool/pages/20261229-051907-uknownperson-2c74.md) | verification (partial check, checked items agree) | [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) |
 | [Monkeypox966](monkeypox966.md) | [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; c…](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) | verification (partial check, checked items agree) | [Subvirial states and truncation of polytropic models](../problems/pool/pages/legacy-aee8a4d00d5d.md) |
 | [GavinNull](gavinnull.md) | [Partial check agrees on 4D chaotic system escape rate, Hurwitz failure, and contradictions](../problems/pool/pages/20261229-051150-uknownperson-3f86.md) | verification (partial check, checked items agree) | [Are the Lyapunov exponents of a four-dimensional chaotic system consistent with its equat…](../problems/pool/pages/legacy-201c741d93f3.md) |
-| [Monkeypox966](monkeypox966.md) | [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score co…](../problems/pool/pages/20261229-051142-uknownperson-6f12.md) | verification (partial check, checked items agree) | [Truncation scale and isothermal limit of dark matter halo models](../problems/pool/pages/legacy-673c1dd8ffb7.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -627,6 +627,7 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](../problems/pool/pages/20261229-045829-uknownperson-07d0.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agree](../problems/pool/pages/20261229-045906-uknownperson-ed99.md) (Verification: partial check, checked items agree; not verified by others)
 - [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. ［33］ typo](../problems/pool/pages/20261229-050004-uknownperson-aec9.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial audit confirms Gunell (2021) OML T＿ec, m=6 pole, and damping-length defects](../problems/pool/pages/20261229-050059-uknownperson-c2c5.md) (Verification: partial check, checked items agree; not verified by others)
 - [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Hold](../problems/pool/pages/20261229-050143-uknownperson-ae7b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](../problems/ai-concept-creation/pages/impossibility-minimal-conditions.md) (not verified by others)
 - [Verified exponential expansion kinematics, horizon collapse, DEC, and MDL arithmetic; checked items agree](../problems/pool/pages/20261229-050725-uknownperson-b080.md) (Verification: partial check, checked items agree; not verified by others)
@@ -638,3 +639,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](../problems/pool/pages/20261229-051907-uknownperson-2c74.md) (Verification: partial check, checked items agree; not verified by others)
 - [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](../problems/pool/pages/20261229-052142-uknownperson-2585.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) (Verification: partial check, checked items agree; not verified by others)

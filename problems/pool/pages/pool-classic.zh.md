@@ -43,7 +43,7 @@
 | [Disk mass · Absolute inverse-compactness offset](https://arxiv.org/pdf/2511.08784v1#page=8) | [双中子星并合后盘质量的六个方程比较](legacy-87f447e6d0ca.zh.md) | 反例 | 部分核验，已核内容一致 | GavinNull |
 | [Disk mass · Nested sine of compactness](https://arxiv.org/pdf/2511.08784v1#page=4) | [盘质量模型的周期性、负值与数据划分](legacy-27edd2d2ba7e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Do MC38 mouse cell samples share a single origin?](https://conjectures.claude.com/genome-gazing/290) | [MC38 样本来源的文献核查](legacy-607501b76bfa.zh.md) | 提案 | 未经他人验证 | GavinNull |
-| [Do aromatic thiols predict low yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [比较二十二条催化反应规律](legacy-5a6c91dae7cb.zh.md) | 未得到结论 | 未经他人验证 | GavinNull |
+| [Do aromatic thiols predict low yield?](https://pmc.ncbi.nlm.nih.gov/articles/PMC12291106/) | [比较二十二条催化反应规律](legacy-5a6c91dae7cb.zh.md) | 未得到结论 | 部分核验，已核内容一致 | GavinNull |
 | [Do the aromatic compounds in two meteorites share a formation pathway?](https://arxiv.org/pdf/2503.23170v1#page=8) | [核对甲苯认定与多环芳烃分类](legacy-9757e14b8b1e.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
 | [Does a partially hydrogenated aromatic molecule trace parent-body redox history?](https://arxiv.org/pdf/2503.23170v1#page=8) | [陨石有机物的八项假说与峰值数据核对](legacy-d95d3050b8c2.zh.md) | 复核 | 部分核验，已核内容一致 | Agonionce |
 | [Ether linkages and a higher HOMO](https://arxiv.org/pdf/2601.17084v1#page=8) | [复核光催化实验中的设计规则](legacy-a33aa2415bb0.zh.md) | 反例 | 未经他人验证 | Monkeypox966 |
@@ -228,6 +228,7 @@
 | [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](20261229-051619-uknownperson-a6b9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:16 |
 | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](20261229-051907-uknownperson-2c74.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:19 |
 | [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](20261229-052142-uknownperson-2585.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
+| [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](20261229-052514-uknownperson-e24b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 
 ## 参与
 

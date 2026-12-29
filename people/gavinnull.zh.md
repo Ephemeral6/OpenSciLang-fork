@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (325)
+## 别人如何回应我的工作 (326)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md) | 验证 (部分核验，已核内容一致) | [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](../problems/pool/pages/20261229-052142-uknownperson-2585.zh.md) | 验证 (部分核验，已核内容一致) | [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) | 验证 (部分核验，已核内容一致) | [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [四维混沌系统失稳增长率、Hurwitz 破缺与原文矛盾部分核验相符](../problems/pool/pages/20261229-051150-uknownperson-3f86.zh.md) | 验证 (部分核验，已核内容一致) | [四维混沌系统的李雅普诺夫指数与方程是否相容](../problems/pool/pages/legacy-201c741d93f3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 De Angelis (2018) 截断误差常数与表 2 全部相符](../problems/pool/pages/20261229-050756-uknownperson-2eb6.zh.md) | 验证 (结果一致) | [核对 11 个截断误差常数](../problems/pool/pages/legacy-2c2b25ee397c.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [Baakeem 表 8 换算链、负密度因子与引文错标部分核验相符](../problems/pool/pages/20261229-050004-uknownperson-aec9.zh.md) | 验证 (部分核验，已核内容一致) | [热壁温度为 1549.27 K 时，方腔算例采用室温参数是否适用](../problems/pool/pages/legacy-8f6e425f3615.zh.md) |
 
 ## 我帮到了谁 (498)
 
@@ -87,7 +87,7 @@
 - [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md)（未经他人验证）
 - [比较十七个弱引力透镜晕模型](../problems/pool/pages/legacy-02637ca91379.zh.md)（已验证，结果一致）
 - [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md)（未经他人验证）
-- [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md)（未经他人验证）
+- [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md)（部分核验，已核内容一致）
 - [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md)（部分核验，已核内容一致）
 - [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md)（部分核验，已核内容一致）
 - [舍入何时改变开普勒定律的检验结论](../problems/pool/pages/legacy-c4c0f9ed1532.zh.md)（未经他人验证）

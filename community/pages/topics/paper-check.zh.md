@@ -11,7 +11,7 @@
 
 **研究目标**　依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
 
-共 530 项研究结果。整项核验一致 98 项，部分核验相符 283 项，尚待核验 121 项，有分歧或需复查 28 项。
+共 530 项研究结果。整项核验一致 98 项，部分核验相符 284 项，尚待核验 120 项，有分歧或需复查 28 项。
 
 - **研究结果** · [南极海冰论文的 −5.86σ 在 2024 年存档近实时数据上可复现，终版为 −5.65σ](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.zh.md) · 已验证，结果一致
   - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据上做的完整窗口计算，未必能在 2023-0…
@@ -22,7 +22,7 @@
   - 本次使用 Robbie Andrew 的公开 CSV 镜像而非直接从 ICOS 许可确认页下载的官方 .xlsx 文件；在 GCB 2024 正向对照中，OECD 分组与官方表存在 0.03 个百分点差异（导致 15/18 而非 16/18），因此对 OECD 成员汇总口径需以官方 .xlsx 为准。
 - **最近一次计入的核验** · [比较十五种电解液添加剂的模型判断](../../../problems/pool/pages/legacy-b600f5120f99.zh.md) · 部分核验，已核内容一致
   - [2026-12-29 · 部分核验，已核内容一致](../../../problems/pool/pages/20261229-052142-uknownperson-2585.zh.md) · 未获取或核对 arXiv:2611.40689v2 编译 PDF（3,955,464 字节）的字节哈希及图 5/Methods 4.6–4.7 中 F027 与 P031 的 XPS/SEM/XRD 表征标注；未读取或运行上游 tools/flex＿benchmark.py 与 tests/test＿flex＿benchmark.py；未独立核查 docs…
-- **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
+- **受阻尝试** · [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
   - 原作者在附件的 draft.limitations 中列出限制，搬入时未独立复核。
 - **部分核验** · [随机抽 10 篇弹性模量论文复算 54 个汇总值：31 个不符中 30 个出自同一张表](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.zh.md) · 部分核验，已核内容一致
   - [2026-12-28 · 部分核验，已核内容一致](../../../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.zh.md) · 未独立逐篇查阅其余 7 篇抽样论文（Polymers 15:909、Macromolecules、Appl. Sci. 12:8540、Molecules 25:5107、Crystals 12:7、Friction 6(4):387–394、Materials 18:3779）的全文或补充材料以排除遗漏可复算表，也未核实 Polymers 15:909 …
@@ -116,7 +116,7 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 - [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · 已验证，结果一致
 - [冰川测厚数据库两个版本的测线长度相差 1000 倍，原因是单位由米改为千米](../../../problems/paper-check/pages/glacier-length-units.zh.md) · 部分核验，已核内容一致
-- [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 未经他人验证
+- [比较二十二条催化反应规律](../../../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) · 部分核验，已核内容一致
 - [磁化率张量按迹为 3 归一化时，k′ 乘以平均磁化率绝对值的倒数](../../../problems/pool/pages/legacy-9a403026a657.zh.md) · 未经他人验证
 - [浅水模型一步后出现水深为零而流量非零的单元](../../../problems/pool/pages/legacy-017d7c5b42e0.zh.md) · 未经他人验证
 - [这篇四页流体力学社论没有图表或边界平衡式](../../../problems/pool/pages/legacy-f45b4b35517f.zh.md) · 未经他人验证
@@ -134,8 +134,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../../../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](../../../problems/pool/pages/20261229-052142-uknownperson-2585.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../../../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](../../../problems/pool/pages/20261229-051619-uknownperson-a6b9.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [四维混沌系统失稳增长率、Hurwitz 破缺与原文矛盾部分核验相符](../../../problems/pool/pages/20261229-051150-uknownperson-3f86.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- [复核暗物质晕截断模型的 Poisson 外延、Pohozaev 诊断与评分对照，已核项全部一致](../../../problems/pool/pages/20261229-051142-uknownperson-6f12.zh.md) · 验证：部分核验，已核内容一致；未经他人验证

@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Mathematical physics](pool-math.md)
 
-**not verified by others** · Feynman724 · 12-24 23:49 UTC
+**partial check, checked items agree** · Feynman724 · 12-24 23:49 UTC
 
 Original author: Feynman724. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/c3fdb08e8f534463c9b1066a45c9c2d598c79e9e/contributions/acoustic-9a150011a7f7/rosetta-67p-ion-acoustic-oml-dispersion-audit.json).
 
@@ -36,6 +36,12 @@ The import notes are in Chinese.
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-75f95ba3e765/original.json), 66 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial audit confirms Gunell (2021) OML T_ec, m=6 pole, and damping-length defects](20261229-050059-uknownperson-c2c5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 
 ## Participate
 

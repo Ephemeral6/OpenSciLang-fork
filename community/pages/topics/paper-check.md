@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 98 · Partial checks in agreement 283 · Unchecked 121 · Disputed or needing review 28.
+Research results (530) · Full agreement 98 · Partial checks in agreement 284 · Unchecked 120 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -22,7 +22,7 @@ Research results (530) · Full agreement 98 · Partial checks in agreement 283 �
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
 - **Latest counted check** · [Comparison of model judgements for fifteen electrolyte additives](../../../problems/pool/pages/legacy-b600f5120f99.md) · partial check, checked items agree
   - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-052142-uknownperson-2585.md) · Did not fetch or verify the compiled arXiv:2611.40689v2 PDF (3,955,464 bytes) byte hash or Fig. 5 / Methods 4.6-4.7 spectroscopy annotations for F027 and P031; did not read or exe…
-- **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
+- **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
   - [2026-12-28 · partial check, checked items agree](../../../problems/paper-check/pages/20261228-133636-uknownperson-ecb1.md) · Did not independently read the full texts or supplements of the other 7 sampled papers (Polymers 15:909, Macromolecules, Appl. Sci. 12:8540, Molecules 25:5107, Crystals 12:7, Fric…
@@ -116,7 +116,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](../../../problems/paper-check/pages/transit-tss-two-groups.md) · verified, results agree
 - [Survey lengths in two versions of a glacier thickness database differ by a factor of 1000 because the unit was changed from metres to kilometres](../../../problems/paper-check/pages/glacier-length-units.md) · partial check, checked items agree
-- [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · not verified by others
+- [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
 - [Normalizing the magnetic susceptibility tensor to trace three rescales k′ by the reciprocal absolute mean susceptibility. A negative mean reverses eigenvalue order and f…](../../../problems/pool/pages/legacy-9a403026a657.md) · not verified by others
 - [The editorial provides no update equation. In a separate Rusanov test over a sloping bed, one step leaves a dry cell carrying nonzero discharge despite nonnegative depth.](../../../problems/pool/pages/legacy-017d7c5b42e0.md) · not verified by others
 - [The four-page fluids editorial contains no figures, tables or boundary balance. A separate two-layer channel model illustrates how to check pressure, momentum flux and w…](../../../problems/pool/pages/legacy-f45b4b35517f.md) · not verified by others
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](../../../problems/pool/pages/20261229-052514-uknownperson-e24b.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](../../../problems/pool/pages/20261229-052142-uknownperson-2585.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked items agree](../../../problems/pool/pages/20261229-051907-uknownperson-2c74.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified polytrope halo model sub-virial truncation, variance decomposition, and score; checked items agree](../../../problems/pool/pages/20261229-051619-uknownperson-a6b9.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial check agrees on 4D chaotic system escape rate, Hurwitz failure, and contradictions](../../../problems/pool/pages/20261229-051150-uknownperson-3f86.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified dark-matter halo cutoff Poisson continuation, Pohozaev diagnostics, and score comparison; checked items agree](../../../problems/pool/pages/20261229-051142-uknownperson-6f12.md) · Verification: partial check, checked items agree; not verified by others

@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (179)
+## How others responded to my work (180)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Audit of Shallow-Ice Approximation Verified: Stencil, Adjoint, Bounds, and Unit Issues Ho…](../problems/pool/pages/20261229-050143-uknownperson-ae7b.md) | verification (partial check, checked items agree) | [Checking the finite-difference scheme, adjoint calculation and units of the shallow-ice a…](../problems/pool/pages/legacy-df2d089f15d6.md) |
+| [UknownPerson](uknownperson.md) | [Partial audit confirms Gunell (2021) OML T＿ec, m=6 pole, and damping-length defects](../problems/pool/pages/20261229-050059-uknownperson-c2c5.md) | verification (partial check, checked items agree) | [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) …](../problems/pool/pages/legacy-75f95ba3e765.md) |
 | [UknownPerson](uknownperson.md) | [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial…](../problems/pool/pages/20261229-045641-uknownperson-ad51.md) | verification (partial check, checked items agree) | [Quantization and dispersion near the critical angle](../problems/pool/pages/legacy-cd116c321af1.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of stratified turbulence equation audit: four mathematical, dimensio…](../problems/pool/pages/20261229-045455-uknownperson-690d.md) | verification (partial check, checked items agree) | [Item-by-item check of the equations of a stratified turbulence model](../problems/pool/pages/legacy-077ecedbabeb.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification of Coulomb's law applicability bounds and kernel contracts](../problems/pool/pages/20261229-045310-uknownperson-c43b.md) | verification (partial check, checked items agree) | [Limits of applicability of Coulomb's law under several conditions](../problems/pool/pages/legacy-9e8d3602bf9c.md) |
-| [UknownPerson](uknownperson.md) | [Partial check confirms EFB closure audit: Eq. (39) sign, realizability, budget signs, and…](../problems/pool/pages/20261229-045154-uknownperson-41bf.md) | verification (partial check, checked items agree) | [Audit EFB closure realizability, Eq. (39) sign, budget signs, and 3D dissipation](../problems/pool/pages/legacy-4833bde3204d.md) |
 
 ## How I helped others (0)
 
@@ -170,7 +170,7 @@ The archive includes this account’s work in 8 files, with 1,441 retained text 
 - [Checks on rescaling, downscaling and validation statistics for the 2002–2018 China soil moisture dataset](../problems/pool/pages/legacy-74ab8ce7c8cf.md) (partial check, checked items agree)
 - [Audit 43% vs +75.4% transfer error, Fig. 8/Abstract/Sect. 3.1 contradictions, Fig. S7a 2x rate bug, NetCDF sigma/lat corruptions, Table 3 math, and Fig. S10 p＆lt;0.01 failure in Sigl et al. (2022)](../problems/pool/pages/legacy-ba7383bcc6be.md) (partial check, checked items agree)
 - [Audit Pynaert et al. (2025, WES 10): Eqs. (11)/(12)/(28)-(30)/(A3) errors, live f＿aero＿CFDFW.py transposed update＿dcm bug, asymmetric J, ABL UDF NaN ＆ roughness mismatches](../problems/pool/pages/legacy-9f5b1de5bf0b.md) (partial check, checked items agree)
-- [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl ＆ Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.md) (not verified by others)
+- [Audit of Gunell et al. (2021) Rosetta 67P ion acoustic waves: 2-pop OML T＿ec (2.8x-3.0x) defect, hidden m=6 outbound pole order, scalar-｜B｜ curl ＆ Landau damping length](../problems/pool/pages/legacy-75f95ba3e765.md) (partial check, checked items agree)
 - [Audit of Depsky et al. (2023) DSCIM-Coastal v1.1 ＆ Guaraglia et al. (2026): 1000x seawall land-rent bug, movefactor/GDP errors, lookup/collapse bugs, datum/VLM contract](../problems/pool/pages/legacy-fbc70d004797.md) (partial check, checked items agree)
 - [Equation, p.w.a. estimator, aridity-index, PANGAEA GeoTIFF, validation-leakage, and Thornthwaite contract audit of Aschonitis et al. (2022)](../problems/pool/pages/legacy-e356d06b5487.md) (partial check, checked items agree)
 - [Reconciling the year of the 15 October entry in tornado outbreak Table S1](../problems/pool/pages/legacy-a3b23f76e499.md) (partial check, checked items agree)
