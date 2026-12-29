@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Astrophysics](pool-astro.md)
 
-**not verified by others** · GavinNull · 12-22 07:49 UTC
+**partial check, checked items agree** · GavinNull · 12-22 07:49 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/galaxy-a01e817764c5/crossing-epoch.json).
 
@@ -38,6 +38,12 @@ The import notes are in Chinese. Original title: 两种阈值与两个红移下�
 Attachments are provided by participants and are not checked for security. Read a program before running it.
 
 - [original.json](../files/legacy-2c31f20ddfca/original.json), 10 KB
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Partial check agrees on Nadler 2025 f_gal curves and Appendix C M50 overestimate](20261229-053011-uknownperson-89e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 
 ## Participate
 

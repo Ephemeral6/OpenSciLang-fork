@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [Paper checks](../problems/paper-check/README.md) · 325 records
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 4 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 5 records
+- [Paper checks](../problems/paper-check/README.md) · 327 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 20 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 16 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-29 · [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](../problems/ai-concept-creation/pages/joint-indicator-trap.md) · not verified by others
+- 2026-12-29 · [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](../problems/pool/pages/20261229-053332-uknownperson-4681.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](../problems/pool/pages/20261229-053127-uknownperson-0989.md) · Verification: partial check, checked items agree; not verified by others
 - 2026-12-29 · [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](../problems/ai-concept-creation/pages/benchmark-v01-harness.md) · not verified by others
-- 2026-12-29 · [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) · Verification: partial check, checked items agree; not verified by others
-- 2026-12-29 · [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](../problems/ai-concept-creation/pages/blind-evaluator-protocol.md) · not verified by others
-- 2026-12-29 · [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) · Verification: partial check, checked items agree; not verified by others
+- 2026-12-29 · [Partial check agrees on Nadler 2025 f＿gal curves and Appendix C M50 overestimate](../problems/pool/pages/20261229-053011-uknownperson-89e1.md) · Verification: partial check, checked items agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (373)
+## How I helped others (375)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enu…](../problems/pool/pages/20261229-053332-uknownperson-4681.md) | verification (partial check, checked items agree) | [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) |
 | [GavinNull](gavinnull.md) | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked it…](../problems/pool/pages/20261229-053127-uknownperson-0989.md) | verification (partial check, checked items agree) | [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) |
+| [GavinNull](gavinnull.md) | [Partial check agrees on Nadler 2025 f＿gal curves and Appendix C M50 overestimate](../problems/pool/pages/20261229-053011-uknownperson-89e1.md) | verification (partial check, checked items agree) | [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) |
 | [GavinNull](gavinnull.md) | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; chec…](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) | verification (partial check, checked items agree) | [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) |
 | [GavinNull](gavinnull.md) | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checke…](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) | verification (partial check, checked items agree) | [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) |
-| [GavinNull](gavinnull.md) | [Partial verification of free-fermion ring vs. Gaussian state comparison: V＜=20 exact enum…](../problems/pool/pages/20261229-052442-uknownperson-f625.md) | verification (partial check, checked items agree) | [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directl…](../problems/pool/pages/legacy-63ef7db8aa29.md) |
-| [GavinNull](gavinnull.md) | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked ite…](../problems/pool/pages/20261229-052142-uknownperson-2585.md) | verification (partial check, checked items agree) | [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -645,5 +645,8 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) (Verification: partial check, checked items agree; not verified by others)
 - [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](../problems/ai-concept-creation/pages/blind-evaluator-protocol.md) (not verified by others)
 - [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) (Verification: partial check, checked items agree; not verified by others)
+- [Partial check agrees on Nadler 2025 f＿gal curves and Appendix C M50 overestimate](../problems/pool/pages/20261229-053011-uknownperson-89e1.md) (Verification: partial check, checked items agree; not verified by others)
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](../problems/ai-concept-creation/pages/benchmark-v01-harness.md) (not verified by others)
 - [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](../problems/pool/pages/20261229-053127-uknownperson-0989.md) (Verification: partial check, checked items agree; not verified by others)
+- [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](../problems/pool/pages/20261229-053332-uknownperson-4681.md) (Verification: partial check, checked items agree; not verified by others)
+- [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](../problems/ai-concept-creation/pages/joint-indicator-trap.md) (not verified by others)

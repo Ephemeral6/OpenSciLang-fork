@@ -66,7 +66,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](pages/20261229-053332-uknownperson-4681.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](pages/20261229-053127-uknownperson-0989.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
+| [Partial check agrees on Nadler 2025 f_gal curves and Appendix C M50 overestimate](pages/20261229-053011-uknownperson-89e1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:30 |
 | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree](pages/20261229-052844-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
 | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](pages/20261229-052514-uknownperson-e24b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [Partial verification of free-fermion ring vs. Gaussian state comparison: V＜=20 exact enumeration and V=32-34 crossover match](pages/20261229-052442-uknownperson-f625.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:24 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial audit confirms Gunell (2021) OML T_ec, m=6 pole, and damping-length defects](pages/20261229-050059-uknownperson-c2c5.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [Partial check agrees on Baakeem Table 8 conversion, negative density factor, and Ref. [33] typo](pages/20261229-050004-uknownperson-aec9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:00 |
 | [Verified ChemNav six design rules statistics, hashes, and seed screens; checked items agree](pages/20261229-045906-uknownperson-ed99.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:59 |
-| [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](pages/20261229-045829-uknownperson-07d0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
-| [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](pages/20261229-045654-uknownperson-1f62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 
 ## Participate
 

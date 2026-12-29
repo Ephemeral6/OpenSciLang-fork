@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 08:27 UTC
+**partial check, checked items agree** · GavinNull · 12-20 08:27 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/smeft-1/smeft-six-operator-benchmark.json).
 
@@ -45,6 +45,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking the hypothesis of Fisher information and parameter decoupling](legacy-df9d5da1d40a.md)
 - Same primary source · https://arxiv.org/pdf/2608.04100v2#page=20
   - [Checking the hypothesis of Fisher information and parameter decoupling](legacy-df9d5da1d40a.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](20261229-053332-uknownperson-4681.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:33 |
 
 ## Participate
 

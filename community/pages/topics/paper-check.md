@@ -11,7 +11,7 @@ Latest topic record · 2026-12-29
 
 **Goal**　Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
 
-Research results (530) · Full agreement 98 · Partial checks in agreement 287 · Unchecked 117 · Disputed or needing review 28.
+Research results (530) · Full agreement 98 · Partial checks in agreement 289 · Unchecked 115 · Disputed or needing review 28.
 
 - **Finding** · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the near-real-time data, the −5.86 sigma JJA mean and the Table 1 ranking reproduce (four Tabl…](../../../problems/paper-check/pages/antarctic-ice-2023-sigma.md) · verified, results agree
   - Chinese original · - 参考文献只写明日值数据页面 “［Accessed 1 September 2023］”，作者实际获取数据的日期和版本并不知道。我能找到的最早第 3 版快照是 2024-05-07，在此之前近实时数值可能有过小幅修订，我无法核对。另外，8 月 31 日的居中 5 日均值需要用到 9 月 2 日的观测，所以我在存档数据…
@@ -20,8 +20,8 @@ Research results (530) · Full agreement 98 · Partial checks in agreement 287 �
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Comparison of ten radial acceleration relations for SPARC](../../../problems/pool/pages/legacy-a02a5b0e425a.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-053127-uknownperson-0989.md) · Did not inspect the compiled arXiv:2301.04368v2 PDF pages 7, 8, and 15 or full prose of Table B1; did not read or execute upstream tools/sparc＿rar＿benchmark.py or tests/test＿sparc…
+- **Latest counted check** · [Comparison of six SMEFT operators](../../../problems/pool/pages/legacy-45aab2132c31.md) · partial check, checked items agree
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-053332-uknownperson-4681.md) · Did not verify the compiled arXiv:2608.04100v2 PDF (2,522,195 bytes) byte hash or other rendered pages; did not check the official SMEFiT Warsaw basis dictionary or wcxf.py; did n…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -134,8 +134,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree](../../../problems/pool/pages/20261229-053332-uknownperson-4681.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](../../../problems/pool/pages/20261229-053127-uknownperson-0989.md) · Verification: partial check, checked items agree; not verified by others
+- [Partial check agrees on Nadler 2025 f＿gal curves and Appendix C M50 overestimate](../../../problems/pool/pages/20261229-053011-uknownperson-89e1.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree](../../../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](../../../problems/pool/pages/20261229-052514-uknownperson-e24b.md) · Verification: partial check, checked items agree; not verified by others
-- [Partial verification of free-fermion ring vs. Gaussian state comparison: V＜=20 exact enumeration and V=32-34 crossover match](../../../problems/pool/pages/20261229-052442-uknownperson-f625.md) · Verification: partial check, checked items agree; not verified by others
-- [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](../../../problems/pool/pages/20261229-052142-uknownperson-2585.md) · Verification: partial check, checked items agree; not verified by others

@@ -101,6 +101,7 @@ The literature descriptions draw on the public abstracts. The first two papers u
 - Expected naive accuracy of a top-gamma cherry-picking control · [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](pages/blind-evaluator-protocol.md)
 - Upper-bound inversion under false positives and missed detections · [Black-box interaction cannot separate independent breakthroughs from gated pre-installed knowledge, with exact blindness upper bounds and three incomparable minimal condition sets](pages/impossibility-minimal-conditions.md)
 - Exact MDL crossover sample count between abstraction and flat memorization · [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md)
+- Lossless compression savings of a surface macro dictionary · [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md)
 
 ## Progress
 
@@ -108,7 +109,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 4"]
+  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 5"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -120,11 +121,13 @@ graph LR
 | [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
 | [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](pages/blind-evaluator-protocol.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
+| [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](pages/joint-indicator-trap.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](pages/benchmark-v01-harness.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](pages/blind-evaluator-protocol.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](pages/indicator-counterexamples.md) | not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |

@@ -128,6 +128,7 @@ Proposed proof goal · For all q_up in [0, 1] and alpha, beta in [0, 1) with alp
 - [Six constructive counterexamples show that compression, transfer, and downstream help are each neither sufficient nor necessary alone](indicator-counterexamples.md)
 - [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0.1% and quantify five evidence levels](blind-evaluator-protocol.md)
 - [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing when results stay comparable, need recalibration, or fail](benchmark-v01-harness.md)
+- [A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes](joint-indicator-trap.md)
 
 ## Participate
 

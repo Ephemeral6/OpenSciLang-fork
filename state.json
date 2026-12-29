@@ -7785,7 +7785,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -8265,7 +8265,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47742,6 +47742,32 @@
   "path": "problems/pool/entries/20261229-052844-uknownperson-cb5c.md"
  },
  {
+  "id": "20261229-053011-uknownperson-89e1",
+  "problem": "pool",
+  "title": "Nadler 2025 星系占据曲线与附录 C 偏高量部分核验相符",
+  "titles": {
+   "en": "Partial check agrees on Nadler 2025 f_gal curves and Appendix C M50 overestimate"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-053011",
+  "up": "pool-astro",
+  "uses": [],
+  "about": "legacy-2c31f20ddfca",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_nadler.py",
+   "indep_verify_nadler_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-053011-uknownperson-89e1.md"
+ },
+ {
   "id": "benchmark-v01-harness",
   "problem": "ai-concept-creation",
   "title": "可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用",
@@ -47795,5 +47821,60 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-053127-uknownperson-0989.md"
+ },
+ {
+  "id": "20261229-053332-uknownperson-4681",
+  "problem": "pool",
+  "title": "复核 SMEFT 六假设审计的图 2/表 6 对调、残差符号反转与菜单枚举，已核项全部一致",
+  "titles": {
+   "en": "Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enumeration; checked items agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-053332",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-45aab2132c31",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_45aab2132c31.py",
+   "indep_verify_45aab2132c31_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-053332-uknownperson-4681.md"
+ },
+ {
+  "id": "joint-indicator-trap",
+  "problem": "ai-concept-creation",
+  "title": "单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零",
+  "titles": {
+   "en": "A single agent can pass compression, transfer, and downstream-help indicators simultaneously while scoring 0.0% on all four external probes"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-053635",
+  "up": "ai-concept-creation",
+  "uses": [
+   "impossibility-minimal-conditions",
+   "indicator-counterexamples"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "claim.json",
+   "verification_output.txt",
+   "verify_joint_indicator_trap.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/joint-indicator-trap.md"
  }
 ]

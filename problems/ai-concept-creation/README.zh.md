@@ -101,6 +101,7 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 - 前 gamma 比例挑题对照的期望朴素准确率 · [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](pages/blind-evaluator-protocol.zh.md)
 - 含误判与漏检的突破概率上界反演 · [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上限律与三组不可比较的最小充分条件](pages/impossibility-minimal-conditions.zh.md)
 - 抽象描述与扁平记忆的精确 MDL 交叉样本数 · [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](pages/indicator-counterexamples.zh.md)
+- 表面宏字典无损压缩节省率 · [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](pages/joint-indicator-trap.zh.md)
 
 ## 研究进展
 
@@ -108,7 +109,7 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：4"]
+  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：5"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -120,11 +121,13 @@ graph LR
 | [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](pages/indicator-counterexamples.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |
 | [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](pages/blind-evaluator-protocol.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](pages/benchmark-v01-harness.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
+| [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](pages/joint-indicator-trap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](pages/joint-indicator-trap.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:36 |
 | [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](pages/benchmark-v01-harness.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](pages/blind-evaluator-protocol.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](pages/indicator-counterexamples.zh.md) | 未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:08 |

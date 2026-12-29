@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 34. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (330)
+## How others responded to my work (332)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified SMEFT six-hypothesis audit Fig. 2/Table 6 swap, residual sign flip, and menu enu…](../problems/pool/pages/20261229-053332-uknownperson-4681.md) | verification (partial check, checked items agree) | [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) |
 | [UknownPerson](uknownperson.md) | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked it…](../problems/pool/pages/20261229-053127-uknownperson-0989.md) | verification (partial check, checked items agree) | [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) |
+| [UknownPerson](uknownperson.md) | [Partial check agrees on Nadler 2025 f＿gal curves and Appendix C M50 overestimate](../problems/pool/pages/20261229-053011-uknownperson-89e1.md) | verification (partial check, checked items agree) | [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) |
 | [UknownPerson](uknownperson.md) | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; chec…](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) | verification (partial check, checked items agree) | [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) |
 | [UknownPerson](uknownperson.md) | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checke…](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) | verification (partial check, checked items agree) | [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) |
-| [UknownPerson](uknownperson.md) | [Partial verification of free-fermion ring vs. Gaussian state comparison: V＜=20 exact enum…](../problems/pool/pages/20261229-052442-uknownperson-f625.md) | verification (partial check, checked items agree) | [Can volume-law coefficients of free-fermion rings and Gaussian states be compared directl…](../problems/pool/pages/legacy-63ef7db8aa29.md) |
-| [UknownPerson](uknownperson.md) | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked ite…](../problems/pool/pages/20261229-052142-uknownperson-2585.md) | verification (partial check, checked items agree) | [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) |
 
 ## How I helped others (498)
 
@@ -82,7 +82,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Identifiability of cooling law parameters and quantization error](../problems/pool/pages/legacy-1b17f207c82d.md) (not verified by others)
 - [Checking Coulomb's law and model assumptions against scans of the original edition](../problems/pool/pages/legacy-9f8a40efb840.md) (not verified by others)
 - [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) (partial check, checked items agree)
-- [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) (not verified by others)
+- [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) (partial check, checked items agree)
 - [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) (partial check, checked items agree)
 - [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) (partial check, checked items agree)
 - [Comparison of seventeen weak-lensing halo models](../problems/pool/pages/legacy-02637ca91379.md) (verified, results agree)
@@ -95,7 +95,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [How formal constraints correspond to the original definitions in six computational models](../problems/pool/pages/legacy-67967fb4e32c.md) (not verified by others)
 - [Can Eq. (15) recover the final stored energy of the conventional scheme in Table 4?](../problems/pool/pages/legacy-ba6378bed973.md) (verified, results agree)
 - [Can machine-readable Table 1 recover the stellar parameter β from age?](../problems/pool/pages/legacy-6968db49bd6a.md) (verified, results agree)
-- [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) (not verified by others)
+- [Comparison of galaxy occupation fraction curves for two thresholds at two redshifts](../problems/pool/pages/legacy-2c31f20ddfca.md) (partial check, checked items agree)
 - [Tolerance factors in Table 1 for perovskites recalculated from nominal compositions](../problems/pool/pages/legacy-88d9f52b14fc.md) (verified, results agree)
 - [Are the Lyapunov exponents of a four-dimensional chaotic system consistent with its equations?](../problems/pool/pages/legacy-201c741d93f3.md) (partial check, checked items agree)
 - [Sobol indices of the GAIA model recalculated from linear coefficients and variances under independent inputs](../problems/pool/pages/legacy-12847fbf4f37.md) (verified, results agree)
