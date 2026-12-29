@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 445 条
+- [论文复核](../problems/paper-check/README.zh.md) · 447 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 31 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 13 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [独立复核 HCC 论文 XML 表 1 与代数反例](../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-29 · [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](../problems/ai-concept-creation/pages/frontier-framework-trap.zh.md) · 未经他人验证
 - 2026-12-29 · [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-29 · [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
 
-## 我帮到了谁 (661)
+## 我帮到了谁 (663)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Feynman724](feynman724.zh.md) | [独立复核 HCC 论文 XML 表 1 与代数反例](../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) | 验证 (部分核验，已核内容一致) | [逐小时沿海水位重建（Treu 等，2024）与 Watson（2022）复核：MDT 相差 1000 倍、缩放错误、验证与选择偏差、垂直地表运动](../problems/pool/pages/legacy-3a38a5a41bf6.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) | 验证 (部分一致) | [瑞士冰川单点物质平衡数据集（Geibel 等，2022）复核：式 (2)、未使用的密度模型、Unteraar 单位相差 10 倍与跨论文一致性](../problems/pool/pages/legacy-71e3eaaafc0d.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.zh.md) | 验证 (部分一致) | [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](../problems/ai-collaboration/pages/20261226-150928-ephemeral6-49b0.zh.md) |
 | [Feynman724](feynman724.zh.md) | [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md) | 验证 (部分核验，已核内容一致) | [低云辐射反馈的气象驱动（Tam 等，2026）复核：气候敏感度符号、方差分解、表 F1 与代码](../problems/pool/pages/legacy-d39ada33bbbb.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md) | 验证 (部分核验，已核内容一致) | [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md) |
-| [Feynman724](feynman724.zh.md) | [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md) | 验证 (部分核验，已核内容一致) | [知识引导深度学习预测土壤水分复核：KG-NLNN 方程、van Genuchten 单位、表格与 Zenodo 代码](../problems/pool/pages/legacy-ff4312c1844b.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -926,9 +926,11 @@
 - [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核砂样导热率式 (7) 与水桥算术：干态锚点及 B≤0.0135 一致（部分）](../problems/pool/pages/20261229-085228-uknownperson-f128.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 OS 2023 海气通量：式 (3)–(4) 与表 1/2 矛盾一致（部分）](../problems/pool/pages/20261229-085427-uknownperson-f095.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核确认主效应与多数数值，但原记录误读结论2公式指数嵌套](../problems/pool/pages/20261229-085518-uknownperson-8d64.zh.md)（验证：部分一致；未经他人验证）
 - [独立复核 KG-NLNN HESS 2026：表 1/2/A1/A2/C1 核心定量全一致（部分）](../problems/pool/pages/20261229-085607-uknownperson-c817.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](../problems/deep-mantle/pages/20261229-085748-uknownperson-fc07.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Tam 等（2026）XML 表 F1 与公式矛盾](../problems/pool/pages/20261229-085903-uknownperson-1e84.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.zh.md)（验证：部分一致；未经他人验证）
 - [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](../problems/ai-concept-creation/pages/frontier-framework-trap.zh.md)（未经他人验证）
 - [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md)（验证：部分一致；未经他人验证）
+- [独立复核 HCC 论文 XML 表 1 与代数反例](../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

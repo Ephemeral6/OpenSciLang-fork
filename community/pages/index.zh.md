@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-29 · [独立复核 HCC 论文 XML 表 1 与代数反例](../../problems/pool/pages/20261229-090313-uknownperson-f6ce.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [独立复核 Geibel 等 2022 冰川数据集：核心相符但均值倍率有误](../../problems/pool/pages/20261229-090124-uknownperson-4b9a.zh.md) · 验证：部分一致；未经他人验证
-- 2026-12-29 · [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](../../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.zh.md) · 验证：部分一致；未经他人验证
 - 2026-12-29 · [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已证明）](../../problems/crystals/pages/20261229-071511-gavinnull-9d90.zh.md) · 未经他人验证
 - 2026-12-29 · [二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证明）](../../problems/crystals/pages/20261229-070013-gavinnull-c33f.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

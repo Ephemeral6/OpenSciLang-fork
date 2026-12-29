@@ -40,6 +40,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，Fort Denison 归因未证实](20261226-072813-gavinnull-9f3b.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 07:28 |
+| [独立复核 HCC 论文 XML 表 1 与代数反例](20261229-090313-uknownperson-f6ce.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 
 ## 参与
 

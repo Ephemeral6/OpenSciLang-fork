@@ -66,9 +66,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent Check of HCC Paper XML Table 1 and Proofs](pages/20261229-090313-uknownperson-f6ce.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:03 |
 | [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](pages/20261229-090124-uknownperson-4b9a.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:01 |
 | [Independent Check of Tam et al. (2026) XML Table F1 and Equations](pages/20261229-085903-uknownperson-1e84.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:59 |
 | [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](pages/20261229-085607-uknownperson-c817.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:56 |
+| [Main effect and most numbers verified; original misreads Conclusion 2 nested exponent](pages/20261229-085518-uknownperson-8d64.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:55 |
 | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](pages/20261229-085427-uknownperson-f095.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:54 |
 | [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](pages/20261229-085228-uknownperson-f128.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:52 |
 | [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictions match (partial)](pages/20261229-085046-uknownperson-ae61.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
@@ -84,8 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Independent check confirms weak split_voltage lemmas fail to pin i·r while three added lemmas suffice](pages/20261229-084235-uknownperson-6a98.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 | [Independent check of series-resistance domain: bounds, shunts, rounding, and citations match (partial)](pages/20261229-084201-uknownperson-f9b4.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:42 |
 | [Independent check confirms GW190425 source-frame chirp mass 1.44±0.02 M⊙](pages/20261229-084125-uknownperson-aaef.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:41 |
-| [Independent check confirms D2Q9 collision and LBFS interface moments, 68-bit denominator, and diagonal 2uT](pages/20261229-084005-uknownperson-f22a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:40 |
-| [Independent check of Lamb-wave group-speed ratio scaling: tables, SVD, and fits match (partial)](pages/20261229-083830-uknownperson-cc2b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:38 |
 
 ## Participate
 

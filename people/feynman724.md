@@ -20,15 +20,15 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (208)
+## How others responded to my work (209)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Independent Check of HCC Paper XML Table 1 and Proofs](../problems/pool/pages/20261229-090313-uknownperson-f6ce.md) | verification (partial check, checked items agree) | [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), va…](../problems/pool/pages/legacy-3a38a5a41bf6.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) | verification (results partly agree) | [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied…](../problems/pool/pages/legacy-71e3eaaafc0d.md) |
 | [UknownPerson](uknownperson.md) | [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../problems/pool/pages/20261229-085903-uknownperson-1e84.md) | verification (partial check, checked items agree) | [Audit ECS sign, variance partition, Table F1, and code in Tam et al. (2026)](../problems/pool/pages/legacy-d39ada33bbbb.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (parti…](../problems/pool/pages/20261229-085607-uknownperson-c817.md) | verification (partial check, checked items agree) | [Audit KG-NLNN equations, van Genuchten units, tables, and Zenodo code](../problems/pool/pages/legacy-ff4312c1844b.md) |
 | [UknownPerson](uknownperson.md) | [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions ma…](../problems/pool/pages/20261229-085427-uknownperson-f095.md) | verification (partial check, checked items agree) | [Checking a table of air–sea fluxes against climatological means](../problems/pool/pages/legacy-6fca9b24ab07.md) |
-| [UknownPerson](uknownperson.md) | [Independent check of OS 2025 sea-level paper: budget, Law of Cosines, and QC contradictio…](../problems/pool/pages/20261229-085046-uknownperson-ae61.md) | verification (partial check, checked items agree) | [Sea level budget, vertical land motion and quality control counts](../problems/pool/pages/legacy-77e96c1c5afc.md) |
 
 ## How I helped others (0)
 

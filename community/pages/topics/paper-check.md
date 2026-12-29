@@ -20,8 +20,8 @@ Research results (530) · Full agreement 102 · Partial checks in agreement 343 
   - [2026-12-27 · results partly agree](../../../problems/paper-check/pages/20261227-025615-gavinnull-fa25.md) · Hot-water plume paper: Pe, Table 2 and 47%/56% reproduce, but three of four density conventions round to 2.4% (not one) and R＿max from the printed Eq. (3) rounds to 1.8; the workb…
 - **Recent finding** · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniquely best](../../../problems/paper-check/pages/20261228-132807-uknownperson-69f0.md) · not verified by others
   - Used Robbie Andrew's public CSV mirrors rather than the official ICOS Excel files behind the license confirmation page; the GCB 2024 positive control differs on OECD by 0.03 perce…
-- **Latest counted check** · [Audit of Geibel et al. (2022) Swiss Point Mass Balance Dataset: Broken Eq. (2), Unapplied Eq. (1)/539 Density Model, 10x Unteraar Unit Corruption ＆ UG1 Cross-Paper Contr…](../../../problems/pool/pages/legacy-71e3eaaafc0d.md) · verified, conclusions differ
-  - [2026-12-29 · results partly agree](../../../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) · The original record summary states that all 109 Unteraar rows suffer "～9.5x mb＿error inflation (mean 796.50 vs true 2% 92.65 mm w.e.)". In fact, only single row L48 reaches 9.5471…
+- **Latest counted check** · [Audit of Treu et al. (2024) HCC ＆ Watson (2022): 1000x MDT bug, unfixed rescale(data), validation/selection-bias errors, VLM confounding](../../../problems/pool/pages/legacy-3a38a5a41bf6.md) · verified, conclusions differ
+  - [2026-12-29 · partial check, checked items agree](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.md) · Did not download or inspect the large Zenodo NetCDF and code archives (10359838, 15341523, 10354898, 14917518, 8308347), so the 999-station 1993–2012 geocentric means, 24 raw Tabl…
 - **Inconclusive attempt** · [Comparison of twenty-two rules for catalytic reactions](../../../problems/pool/pages/legacy-5a6c91dae7cb.md) · partial check, checked items agree
   - See draft.limitations in the original attachment. Import did not verify the result.
 - **Partial check** · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: 30 of the 31 mismatches come from one table](../../../problems/paper-check/pages/20261228-115012-gavinnull-a306.md) · partial check, checked items agree
@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent Check of HCC Paper XML Table 1 and Proofs](../../../problems/pool/pages/20261229-090313-uknownperson-f6ce.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Check of Geibel et al. 2022: Core Claims Match, Mean Ratio Errs](../../../problems/pool/pages/20261229-090124-uknownperson-4b9a.md) · Verification: results partly agree; not verified by others
 - [Independent Check of Tam et al. (2026) XML Table F1 and Equations](../../../problems/pool/pages/20261229-085903-uknownperson-1e84.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check of KG-NLNN HESS 2026: Tables 1, 2, A1, A2, and C1 findings match (partial)](../../../problems/pool/pages/20261229-085607-uknownperson-c817.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of OS 2023 air-sea fluxes: Eqs. (3)–(4) and Table 1/2 contradictions match (partial)](../../../problems/pool/pages/20261229-085427-uknownperson-f095.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check of sand conductivity Eq. (7) and water-bridge arithmetic: dry anchor and B≤0.0135 match (partial)](../../../problems/pool/pages/20261229-085228-uknownperson-f128.md) · Verification: partial check, checked items agree; not verified by others
+- [Main effect and most numbers verified; original misreads Conclusion 2 nested exponent](../../../problems/pool/pages/20261229-085518-uknownperson-8d64.md) · Verification: results partly agree; not verified by others
