@@ -1,0 +1,25 @@
+=== [1] Eq. (1) missing sqrt: scaling & DE-Rus inflation ===
+  sigma=(0.15,0.175), rho=0.20: true=+0.200000, Eq.(1)=+7.619048 (38.10x)
+  unit 8-day (c=8)     : Eq.(1)=+0.119048 (ratio=0.015625 == 1/64.00)
+  unit W/m2 (c=28.40)  : Eq.(1)=+0.009446 (ratio=0.001240 == 1/806.57)
+
+=== [2] Eq. (3) bias, rho/(1-rho), and negative-variance sign flip ===
+  asymmetric beta=(1.25,0.80): Eq.(3) bias=-0.054687, exact=-0.054687
+  sym rho=-0.7000: sqrt+Eq3=-0.4118, Eq1+Eq3=-2.6913
+  sym rho=+0.3333: sqrt+Eq3=+0.5000, Eq1+Eq3=+8.3333
+  sym rho=+0.5000: sqrt+Eq3=+1.0000, Eq1+Eq3=+22.2222
+  sym rho=+0.8000: sqrt+Eq3=+4.0000, Eq1+Eq3=+222.2222
+  flip (0.15,0.35,rho=0.50): var_i=-0.003750, var_j=+0.096250, Eq1+Eq3=-72.73
+  finite-sample N=853: QC ECC=+0.2704, Eq1+Eq3=+19.2416
+
+=== [3] Supplement Fig. S7 120-cell PBIAS transitivity (read from decoded PDF image) ===
+  DE-Hai: max_err=1.24%, lowest=ICOS, highest=GLDAS-2
+  DE-Rus: max_err=0.74%, lowest=MODIS, highest=ERA5-land
+  CH-Lae: max_err=0.30%, lowest=MODIS, highest=SEVIRI
+  max transitivity residual across 120 cells = 1.24%, MODIS_highest=0, ICOS_highest=0
+
+=== [4] Footprint geometry, FAO-56 lambda, and Table S1 annual P ===
+  disk R=3 vs 3x3: 28.274 vs 9.000 km^2 (ratio=3.1416x), inscribed=7.069 km^2 (ratio=4.0000x)
+  FAO-56 lambda(20 C)=2.45378 MJ/kg vs 2.434 (T=28.38 C, +0.813% ET)
+  Table S1 annual P: 459.9-1109.6 mm/yr; 0.76 mm = 0.068%-0.165%
+ALL T3 INDEPENDENT CHECKS PASSED.
