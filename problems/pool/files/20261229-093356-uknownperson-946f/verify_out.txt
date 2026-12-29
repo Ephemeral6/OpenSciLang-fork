@@ -1,0 +1,32 @@
+Environment: Python 3.12.3, sympy 1.13.1, numpy 2.5.5
+
+=== 1. L1: SYMBOLIC ZERO-CURVATURE (m(s) = delta(s - s0)) ===
+Ft[0,0] = -mu*ub/2 - nu*u/2
+Ft[0,1] = eta*u - 2*I*mu*s0
+Ft[1,0] = eta*ub + 2*I*nu*s0
+ZC - [(Qx+Qt)/2 + (1/4)[S3,F]] = Matrix([[0, 0], [0, 0]])
+ZC[0,1] = mu/2 - ut/2 - ux/2 | ZC[1,0] = -nu/2 + ubt/2 + ubx/2
+
+=== 2. L2: REDUCTION CONFLICTS ===
+L2(b) difference =  ub*(eta + eta_r) => ub*(eta + eta_r) = 0 => eta_r = -eta where ub != 0
+
+=== 3. L3: PT PARITY OF eta_t RHS & DECAY ===
+R(t,x) - R(-t,-x) = 0
+d/dt(eta(t,x)+eta(-t,-x)) = 0 identically; with decay as t->+-inf => eta(-t,-x) = -eta(t,x).
+With evenness eta(-t,-x)=eta(t,x) => eta == 0 => d/dt|mu|^2 = 0 => with decay, mu == 0.
+
+=== 4. L4: BLOCH INVARIANT (SYMBOLIC) ===
+d/dt(eta^2 + mu*nu) = 0
+
+=== 5. S2: NON-DECAYING EXACT SOLUTION (Omega=0, u=1, lambda=0) ===
+S2 residuals all identically 0; invariant == c^2; eta odd (eta(-t) = -eta(t)).
+
+=== 6. L5/L6/S1: ONE-SOLITON EQ. (19) ===
+Closed-form |u|^2 check (50 pts): max diff = 1.776e-15
+Fig. 1 peak: xi* = -0.0965170189, |u|_max = 1.6186202676 (paper says 1.67; diff=-0.051380), |u(0)| = 1.5508062419
+H'(xi) global lower bound = 27.28 cosh(6.2 xi) - 0.40 >= 26.88 > 0 (unique max proved)
+L5 denominator: a1*ah1=+1 min|den|=1.916207618 (|den(0)|=2.000000000); a1*ah1=-1 min|den|=0.000e+00 (|den(0)|=0.000e+00)
+|u(3)|=1.906e-05, |u(-3)|=4.219e-03
+
+=== 7. ALGEBRAIC DRAFTS 1-2 (EXACT RING IDENTITIES) ===
+Draft 1 (rhs_pt_even) and Draft 2 (bloch_invariant) exact ring identities: PASS
