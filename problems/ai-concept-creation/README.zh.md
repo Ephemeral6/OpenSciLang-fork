@@ -107,55 +107,135 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["如何测量智能体自主突破认知框架的能力？<br/>后续记录：38"]
-  e1["给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点<br/>后续记录：1"]
-  e2["24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>后续记录：3"]
-  e3["在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点<br/>后续记录：2"]
-  e4["封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡<br/>后续记录：1"]
-  e5["单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层…<br/>后续记录：2"]
-  e6["等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益<br/>后续记录：1"]
-  e7["重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>后续记录：2"]
-  e8["25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直…<br/>后续记录：9"]
-  e9["同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升<br/>后续记录：2"]
-  e10["如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>后续记录：7"]
-  e11["不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差<br/>后续记录：1"]
-  e12["硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>后续记录：4"]
-  e13["如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>后续记录：0"]
-  e14["六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要<br/>后续记录：7"]
-  e15["基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并…<br/>后续记录：1"]
-  e16["测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>后续记录：5"]
-  e17["对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和<br/>后续记录：3"]
-  e18["候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错…<br/>后续记录：1"]
-  e19["扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1…<br/>后续记录：1"]
-  e20["6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48 道仍有歧义<br/>后续记录：3"]
-  e21["两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话<br/>后续记录：2"]
-  e3 --> e1
-  e0 --> e2
-  e2 --> e3
-  e0 --> e4
-  e0 --> e5
-  e7 --> e6
-  e17 --> e7
-  e0 --> e8
-  e0 --> e9
-  e8 --> e10
-  e10 --> e11
-  e16 --> e12
-  e4 --> e13
-  e0 --> e14
-  e0 --> e15
-  e14 --> e16
-  e12 --> e17
-  e21 --> e18
-  e9 --> e19
-  e10 --> e20
-  e20 --> e21
+  e1["1 · 如何测量智能体自主突破认知框架的能力？<br/>研究中 · 后续 38"]
+  e2["2 · 黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上限律与三…<br/>成果"]
+  e3["3 · 六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充…<br/>成果 · 引用 2 · 后续 7"]
+  e4["4 · 封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据…<br/>成果 · 引用 2, 3 · 后续 1"]
+  e5["5 · 可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重…<br/>成果 · 引用 2, 3, 4"]
+  e6["6 · 单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针…<br/>成果 · 引用 2, 3"]
+  e7["7 · 近似门控误差下的区分度按 Tε 与 1-（1-ε）^T 标度并给出…<br/>成果 · 引用 2"]
+  e8["8 · 测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>成果 · 引用 3 · 后续 5"]
+  e9["9 · 基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值…<br/>成果 · 引用 4, 2 · 后续 1"]
+  e10["10 · 单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H …<br/>成果 · 引用 2, 3 · 后续 2"]
+  e11["11 · 核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关…<br/>成果"]
+  e12["12 · 25 个受控 Transformer 复现 +45.7pp 教学落…<br/>成果 · 引用 2, 3, 4 · 后续 9"]
+  e13["13 · 同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶…<br/>成果 · 引用 3, 12, 4 · 后续 2"]
+  e14["14 · 24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>成果 · 后续 3"]
+  e15["15 · 硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>成果 · 引用 8, 12, 3 · 后续 4"]
+  e16["16 · 对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽…<br/>成果 · 引用 15, 8 · 后续 3"]
+  e17["17 · 如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>待研究 · 引用 4, 5, 2…"]
+  e18["18 · 零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化…<br/>成果 · 引用 3, 12, 8"]
+  e19["19 · 重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>成果 · 引用 16, 15, 8 · 后续 2"]
+  e20["20 · 等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益<br/>成果 · 引用 19, 16, 15… · 后续 1"]
+  e21["21 · 多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻…<br/>成果 · 引用 9, 4, 2"]
+  e22["22 · 等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与…<br/>成果 · 引用 10, 2"]
+  e23["23 · 单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压…<br/>成果 · 引用 10, 2"]
+  e24["24 · 在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百…<br/>成果 · 引用 14 · 后续 2"]
+  e25["25 · 如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>研究中 · 引用 12, 13, 4… · 后续 7"]
+  e26["26 · 扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新…<br/>成果 · 引用 13, 12, 18 · 后续 1"]
+  e27["27 · 固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预…<br/>成果 · 引用 20, 19, 8"]
+  e28["28 · 6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48…<br/>成果 · 后续 3"]
+  e29["29 · 8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点<br/>成果 · 引用 12, 13, 18"]
+  e30["30 · 给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60…<br/>成果 · 引用 24, 14 · 后续 1"]
+  e31["31 · 覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp<br/>成果 · 引用 26, 13, 12"]
+  e32["32 · 两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距…<br/>成果 · 引用 28, 25 · 后续 2"]
+  e33["33 · 三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元<br/>成果 · 引用 25, 13, 4…"]
+  e34["34 · 不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差<br/>成果 · 引用 25, 12, 21 · 后续 1"]
+  e35["35 · 候选接法增至 720 种后，自主组仍找对全部 10 条接法，120…<br/>成果 · 引用 32 · 后续 1"]
+  e36["36 · 子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 1…<br/>成果 · 引用 30, 24, 14"]
+  e37["37 · 四款实名模型不可分符号盲测：提示与思考强度带来显著落差<br/>成果 · 引用 34, 25, 12…"]
+  e38["38 · 3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 2…<br/>成果 · 引用 35, 32"]
+  e39["39 · 发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应<br/>成果 · 引用 37, 34, 12…"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e3 --> e8
+  e1 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e1 --> e13
+  e1 --> e14
+  e8 --> e15
+  e15 --> e16
+  e4 --> e17
+  e3 --> e18
+  e16 --> e19
+  e19 --> e20
+  e9 --> e21
+  e10 --> e22
+  e10 --> e23
+  e14 --> e24
+  e12 --> e25
+  e13 --> e26
+  e20 --> e27
+  e25 --> e28
+  e12 --> e29
+  e24 --> e30
+  e26 --> e31
+  e28 --> e32
+  e25 --> e33
+  e25 --> e34
+  e32 --> e35
+  e30 --> e36
+  e34 --> e37
+  e35 --> e38
+  e1 --> e39
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>展开图中记录、引用与验证对象</summary>
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [如何测量智能体自主突破认知框架的能力？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上限律与三组不可比较的最小充分…](pages/impossibility-minimal-conditions.zh.md) · [待解决](pages/impossibility-minimal-conditions.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 3 · [六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充分也不必要](pages/indicator-counterexamples.zh.md) · [待解决](pages/indicator-counterexamples.zh.md#待解决) | [1](README.zh.md) | [2](pages/impossibility-minimal-conditions.zh.md) | — |
+| 4 · [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](pages/blind-evaluator-protocol.zh.md) · [待解决](pages/blind-evaluator-protocol.zh.md#待解决) | [1](README.zh.md) | [2](pages/impossibility-minimal-conditions.zh.md), [3](pages/indicator-counterexamples.zh.md) | — |
+| 5 · [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可比、需重校或应弃用](pages/benchmark-v01-harness.zh.md) · [待解决](pages/benchmark-v01-harness.zh.md#待解决) | [1](README.zh.md) | [2](pages/impossibility-minimal-conditions.zh.md), [3](pages/indicator-counterexamples.zh.md), [4](pages/blind-evaluator-protocol.zh.md) | — |
+| 6 · [单一智能体可同时通过压缩、迁移与下游帮助三项指标，却在四项外部探针上全数归零](pages/joint-indicator-trap.zh.md) · [待解决](pages/joint-indicator-trap.zh.md#待解决) | [1](README.zh.md) | [2](pages/impossibility-minimal-conditions.zh.md), [3](pages/indicator-counterexamples.zh.md) | — |
+| 7 · [近似门控误差下的区分度按 Tε 与 1-(1-ε)^T 标度并给出 KL 界](pages/approximate-gating-scaling.zh.md) · [待解决](pages/approximate-gating-scaling.zh.md#待解决) | [1](README.zh.md) | [2](pages/impossibility-minimal-conditions.zh.md) | — |
+| 8 · [测验给的答案越多，有时越难从准确率看出网络学过哪条规则](pages/probe-budget-twins.zh.md) · [待解决](pages/probe-budget-twins.zh.md#待解决) | [3](pages/indicator-counterexamples.zh.md) | [3](pages/indicator-counterexamples.zh.md) | — |
+| 9 · [基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值可将其归零并刻画功效…](pages/miscalibrated-baseline-martingale.zh.md) · [待解决](pages/miscalibrated-baseline-martingale.zh.md#待解决) | [1](README.zh.md) | [4](pages/blind-evaluator-protocol.zh.md), [2](pages/impossibility-minimal-conditions.zh.md) | — |
+| 10 · [单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H 区分单标尺层次与多维…](pages/cognitive-levels-vs-continuum.zh.md) · [待解决](pages/cognitive-levels-vs-continuum.zh.md#待解决) | [1](README.zh.md) | [2](pages/impossibility-minimal-conditions.zh.md), [3](pages/indicator-counterexamples.zh.md) | — |
+| 11 · [核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关键限定](pages/background-source-check.zh.md) · [待解决](pages/background-source-check.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 12 · [25 个受控 Transformer 复现 +45.7pp 教学落差，并发现直接教学可…](pages/controlled-pretraining-probes.zh.md) · [待解决](pages/controlled-pretraining-probes.zh.md#待解决) | [1](README.zh.md) | [2](pages/impossibility-minimal-conditions.zh.md), [3](pages/indicator-counterexamples.zh.md), [4](pages/blind-evaluator-protocol.zh.md) | — |
+| 13 · [同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶不变量为零提升](pages/framework-next-discovery.zh.md) · [待解决](pages/framework-next-discovery.zh.md#待解决) | [1](README.zh.md) | [3](pages/indicator-counterexamples.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [4](pages/blind-evaluator-protocol.zh.md) | — |
+| 14 · [24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势](pages/bead-lesson-pilot.zh.md) · [待解决](pages/bead-lesson-pilot.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 15 · [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](pages/hard-label-conflict-provenance.zh.md) · [待解决](pages/hard-label-conflict-provenance.zh.md#待解决) | [8](pages/probe-budget-twins.zh.md) | [8](pages/probe-budget-twins.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [3](pages/indicator-counterexamples.zh.md) | — |
+| 16 · [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](pages/symmetric-conflict-provenance.zh.md) · [待解决](pages/symmetric-conflict-provenance.zh.md#待解决) | [15](pages/hard-label-conflict-provenance.zh.md) | [15](pages/hard-label-conflict-provenance.zh.md), [8](pages/probe-budget-twins.zh.md) | — |
+| 17 · [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](pages/historical-breakthrough-backtest.zh.md) · [待解决](pages/historical-breakthrough-backtest.zh.md#待解决) | [4](pages/blind-evaluator-protocol.zh.md) | [4](pages/blind-evaluator-protocol.zh.md), [5](pages/benchmark-v01-harness.zh.md), [2](pages/impossibility-minimal-conditions.zh.md), [10](pages/cognitive-levels-vs-continuum.zh.md) | — |
+| 18 · [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](pages/grokking-zero-gain-phase.zh.md) · [待解决](pages/grokking-zero-gain-phase.zh.md#待解决) | [3](pages/indicator-counterexamples.zh.md) | [3](pages/indicator-counterexamples.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [8](pages/probe-budget-twins.zh.md) | — |
+| 19 · [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](pages/conflict-roc-recalibration.zh.md) · [待解决](pages/conflict-roc-recalibration.zh.md#待解决) | [16](pages/symmetric-conflict-provenance.zh.md) | [16](pages/symmetric-conflict-provenance.zh.md), [15](pages/hard-label-conflict-provenance.zh.md), [8](pages/probe-budget-twins.zh.md) | — |
+| 20 · [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](pages/conflict-matched-slice-size.zh.md) · [待解决](pages/conflict-matched-slice-size.zh.md#待解决) | [19](pages/conflict-roc-recalibration.zh.md) | [19](pages/conflict-roc-recalibration.zh.md), [16](pages/symmetric-conflict-provenance.zh.md), [15](pages/hard-label-conflict-provenance.zh.md), [8](pages/probe-budget-twins.zh.md) | — |
+| 21 · [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](pages/multiclass-evalue-martingale.zh.md) · [待解决](pages/multiclass-evalue-martingale.zh.md#待解决) | [9](pages/miscalibrated-baseline-martingale.zh.md) | [9](pages/miscalibrated-baseline-martingale.zh.md), [4](pages/blind-evaluator-protocol.zh.md), [2](pages/impossibility-minimal-conditions.zh.md) | — |
+| 22 · [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](pages/levels-vs-continuum-power.zh.md) · [待解决](pages/levels-vs-continuum-power.zh.md#待解决) | [10](pages/cognitive-levels-vs-continuum.zh.md) | [10](pages/cognitive-levels-vs-continuum.zh.md), [2](pages/impossibility-minimal-conditions.zh.md) | — |
+| 23 · [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](pages/levels-bimodal-stress-test.zh.md) · [待解决](pages/levels-bimodal-stress-test.zh.md#待解决) | [10](pages/cognitive-levels-vs-continuum.zh.md) | [10](pages/cognitive-levels-vs-continuum.zh.md), [2](pages/impossibility-minimal-conditions.zh.md) | — |
+| 24 · [在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点](pages/bead-random-retake.zh.md) · [待解决](pages/bead-random-retake.zh.md#待解决) | [14](pages/bead-lesson-pilot.zh.md) | [14](pages/bead-lesson-pilot.zh.md) | — |
+| 25 · [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](pages/frontier-llm-blind-replication.zh.md) · [待解决](pages/frontier-llm-blind-replication.zh.md#待解决) | [12](pages/controlled-pretraining-probes.zh.md) | [12](pages/controlled-pretraining-probes.zh.md), [13](pages/framework-next-discovery.zh.md), [4](pages/blind-evaluator-protocol.zh.md), [9](pages/miscalibrated-baseline-martingale.zh.md) | — |
+| 26 · [扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1.5pp](pages/track-e-medium-invariant.zh.md) · [待解决](pages/track-e-medium-invariant.zh.md#待解决) | [13](pages/framework-next-discovery.zh.md) | [13](pages/framework-next-discovery.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [18](pages/grokking-zero-gain-phase.zh.md) | — |
+| 27 · [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](pages/conflict-query-budget-pareto.zh.md) | [20](pages/conflict-matched-slice-size.zh.md) | [20](pages/conflict-matched-slice-size.zh.md), [19](pages/conflict-roc-recalibration.zh.md), [8](pages/probe-budget-twins.zh.md) | — |
+| 28 · [6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48 道仍有歧义](pages/two-call-calibration.zh.md) · [待解决](pages/two-call-calibration.zh.md#待解决) | [25](pages/frontier-llm-blind-replication.zh.md) | — | — |
+| 29 · [8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点](pages/e2-budget-scaling.zh.md) · [待解决](pages/e2-budget-scaling.zh.md#待解决) | [12](pages/controlled-pretraining-probes.zh.md) | [12](pages/controlled-pretraining-probes.zh.md), [13](pages/framework-next-discovery.zh.md), [18](pages/grokking-zero-gain-phase.zh.md) | — |
+| 30 · [给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点](pages/bead-feedback-choice.zh.md) · [待解决](pages/bead-feedback-choice.zh.md#待解决) | [24](pages/bead-random-retake.zh.md) | [24](pages/bead-random-retake.zh.md), [14](pages/bead-lesson-pilot.zh.md) | — |
+| 31 · [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](pages/track-e-operator-transfer.zh.md) · [待解决](pages/track-e-operator-transfer.zh.md#待解决) | [26](pages/track-e-medium-invariant.zh.md) | [26](pages/track-e-medium-invariant.zh.md), [13](pages/framework-next-discovery.zh.md), [12](pages/controlled-pretraining-probes.zh.md) | — |
+| 32 · [两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话](pages/two-call-field-test.zh.md) · [待解决](pages/two-call-field-test.zh.md#待解决) | [28](pages/two-call-calibration.zh.md) | [28](pages/two-call-calibration.zh.md), [25](pages/frontier-llm-blind-replication.zh.md) | — |
+| 33 · [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](pages/frontier-framework-trap.zh.md) · [待解决](pages/frontier-framework-trap.zh.md#待解决) | [25](pages/frontier-llm-blind-replication.zh.md) | [25](pages/frontier-llm-blind-replication.zh.md), [13](pages/framework-next-discovery.zh.md), [4](pages/blind-evaluator-protocol.zh.md), [10](pages/cognitive-levels-vs-continuum.zh.md) | — |
+| 34 · [不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差](pages/frontier-teaching-gap-blind.zh.md) · [待解决](pages/frontier-teaching-gap-blind.zh.md#待解决) | [25](pages/frontier-llm-blind-replication.zh.md) | [25](pages/frontier-llm-blind-replication.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [21](pages/multiclass-evalue-martingale.zh.md) | — |
+| 35 · [候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错了 2 个](pages/three-call-randomized.zh.md) · [待解决](pages/three-call-randomized.zh.md#待解决) | [32](pages/two-call-field-test.zh.md) | [32](pages/two-call-field-test.zh.md) | — |
+| 36 · [子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127](pages/bead-tied-witness.zh.md) · [待解决](pages/bead-tied-witness.zh.md#待解决) | [30](pages/bead-feedback-choice.zh.md) | [30](pages/bead-feedback-choice.zh.md), [24](pages/bead-random-retake.zh.md), [14](pages/bead-lesson-pilot.zh.md) | — |
+| 37 · [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](pages/named-models-teaching-gap.zh.md) · [待解决](pages/named-models-teaching-gap.zh.md#待解决) | [34](pages/frontier-teaching-gap-blind.zh.md) | [34](pages/frontier-teaching-gap-blind.zh.md), [25](pages/frontier-llm-blind-replication.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [21](pages/multiclass-evalue-martingale.zh.md) | — |
+| 38 · [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](pages/effort-missing-bounds.zh.md) · [待解决](pages/effort-missing-bounds.zh.md#待解决) | [35](pages/three-call-randomized.zh.md) | [35](pages/three-call-randomized.zh.md), [32](pages/two-call-field-test.zh.md) | — |
+| 39 · [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](pages/discovery-hard-principle-easy.zh.md) · [待解决](pages/discovery-hard-principle-easy.zh.md#待解决) | [1](README.zh.md) | [37](pages/named-models-teaching-gap.zh.md), [34](pages/frontier-teaching-gap-blind.zh.md), [12](pages/controlled-pretraining-probes.zh.md), [21](pages/multiclass-evalue-martingale.zh.md) | — |
+
+</details>
 
 ## 后续研究
 

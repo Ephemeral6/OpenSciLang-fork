@@ -44,6 +44,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Independent check agrees - substituting the printed soliton (22)-(23) directly into Eq. (1) leaves the residual -2iε(k1+k2-3)sech³z tanh z·(1+i)e^{it}, so it is a solution for ε≠0 only when k1+k2=3, not on the stated line k2=k1-3 (except a…](20261226-152900-ephemeral6-8080.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-26 15:29 |
+| [Independent check: soliton iff k1+k2=3 and all four families verified](20261229-091448-uknownperson-42e9.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 
 ## Participate
 

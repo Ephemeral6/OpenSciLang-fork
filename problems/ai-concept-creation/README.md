@@ -107,55 +107,135 @@ The literature descriptions draw on the public abstracts. The first two papers u
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["How Can We Measure an Agent’s Capacity for Independent Cognitive Brea…<br/>Follow-up records: 38"]
-  e1["Showing how many pairs each candidate table separates raised subagent…<br/>Follow-up records: 1"]
-  e2["All 24 sessions improved on a second attempt, but too little room rem…<br/>Follow-up records: 3"]
-  e3["On the same retest, one calculator opportunity added 56.69 percentage…<br/>Follow-up records: 2"]
-  e4["Sealed forecasts with Ville martingales cut cherry-picking false posi…<br/>Follow-up records: 1"]
-  e5["Guttman CR alone is fooled by partial orders double dissociations an…<br/>Follow-up records: 2"]
-  e6["Matched-size control isolates slice value: narrow-net loss is inheren…<br/>Follow-up records: 1"]
-  e7["After threshold recalibration, uniform evaluation dominates symmetri…<br/>Follow-up records: 2"]
-  e8["25 controlled Transformers show a +45.7pp learn-vs-discover gap, and …<br/>Follow-up records: 9"]
-  e9["Under matched tools and compute, full principle boosts tool fluency b…<br/>Follow-up records: 2"]
-  e10["How can pre-sealed blind evaluations replicate the discovery gap and …<br/>Follow-up records: 7"]
-  e11["Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap…<br/>Follow-up records: 1"]
-  e12["Hard-label conflict filtering fails to recover wide-net provenance o…<br/>Follow-up records: 4"]
-  e13["How can de-named blind backtests on historical science calibrate the …<br/>Follow-up records: 0"]
-  e14["Six constructive counterexamples show that compression, transfer, and…<br/>Follow-up records: 7"]
-  e15["Baseline underestimation drives naive martingale false positives to 8…<br/>Follow-up records: 1"]
-  e16["Giving a probe more answers can make prior training harder to identif…<br/>Follow-up records: 5"]
-  e17["Symmetric conflict filtering removes bias and boosts mid-budget signa…<br/>Follow-up records: 3"]
-  e18["With 720 possible wirings, unaided sessions still identified all 10 p…<br/>Follow-up records: 1"]
-  e19["Extending to 2,048 steps on a simpler novel rule still boosts fluency…<br/>Follow-up records: 1"]
-  e20["Do 6 examples identify the order of two lookups? 48 of 16,384 random …<br/>Follow-up records: 3"]
-  e21["A single session accounted for 12 of the 13 extra correct predictions…<br/>Follow-up records: 2"]
-  e3 --> e1
-  e0 --> e2
-  e2 --> e3
-  e0 --> e4
-  e0 --> e5
-  e7 --> e6
-  e17 --> e7
-  e0 --> e8
-  e0 --> e9
-  e8 --> e10
-  e10 --> e11
-  e16 --> e12
-  e4 --> e13
-  e0 --> e14
-  e0 --> e15
-  e14 --> e16
-  e12 --> e17
-  e21 --> e18
-  e9 --> e19
-  e10 --> e20
-  e20 --> e21
+  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 38 follow-ups"]
+  e2["2 · Black-box interaction cannot separate independent bre…<br/>Result"]
+  e3["3 · Six constructive counterexamples show that compressio…<br/>Result · cites 2 · 7 follow-ups"]
+  e4["4 · Sealed forecasts with Ville martingales cut cherry-pi…<br/>Result · cites 2, 3 · 1 follow-ups"]
+  e5["5 · Reproducible benchmark harness v0.1 quantifies three-…<br/>Result · cites 2, 3, 4"]
+  e6["6 · A single agent can pass compression, transfer, and do…<br/>Result · cites 2, 3"]
+  e7["7 · Approximate-gating distinguishability scales as T＊eps…<br/>Result · cites 2"]
+  e8["8 · Giving a probe more answers can make prior training h…<br/>Result · cites 3 · 5 follow-ups"]
+  e9["9 · Baseline underestimation drives naive martingale fals…<br/>Result · cites 4, 2 · 1 follow-ups"]
+  e10["10 · Guttman CR alone is fooled by partial orders； double …<br/>Result · cites 2, 3 · 2 follow-ups"]
+  e11["11 · Check of the three cited background papers: metadata …<br/>Result"]
+  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 9 follow-ups"]
+  e13["13 · Under matched tools and compute, full principle boost…<br/>Result · cites 3, 12, 4 · 2 follow-ups"]
+  e14["14 · All 24 sessions improved on a second attempt, but too…<br/>Result · 3 follow-ups"]
+  e15["15 · Hard-label conflict filtering fails to recover wide-n…<br/>Result · cites 8, 12, 3 · 4 follow-ups"]
+  e16["16 · Symmetric conflict filtering removes bias and boosts …<br/>Result · cites 15, 8 · 3 follow-ups"]
+  e17["17 · How can de-named blind backtests on historical scienc…<br/>open · cites 4, 5, 2…"]
+  e18["18 · Internal Fourier reorganization leads generalization …<br/>Result · cites 3, 12, 8"]
+  e19["19 · After threshold recalibration, uniform evaluation dom…<br/>Result · cites 16, 15, 8 · 2 follow-ups"]
+  e20["20 · Matched-size control isolates slice value: narrow-net…<br/>Result · cites 19, 16, 15… · 1 follow-ups"]
+  e21["21 · Multi-class e-value martingales show additive error a…<br/>Result · cites 9, 4, 2"]
+  e22["22 · Equal-parameter held-out log-likelihood separates dis…<br/>Result · cites 10, 2"]
+  e23["23 · Unimodal 1PL mistakes a steep bimodal continuum for d…<br/>Result · cites 10, 2"]
+  e24["24 · On the same retest, one calculator opportunity added …<br/>Result · cites 14 · 2 follow-ups"]
+  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 7 follow-ups"]
+  e26["26 · Extending to 2,048 steps on a simpler novel rule stil…<br/>Result · cites 13, 12, 18 · 1 follow-ups"]
+  e27["27 · Under fixed total query budgets, uniform wins 23/30 c…<br/>Result · cites 20, 19, 8"]
+  e28["28 · Do 6 examples identify the order of two lookups? 48 o…<br/>Result · 3 follow-ups"]
+  e29["29 · Component pretraining stalls across an 8x outcome-onl…<br/>Result · cites 12, 13, 18"]
+  e30["30 · Showing how many pairs each candidate table separates…<br/>Result · cites 24, 14 · 1 follow-ups"]
+  e31["31 · Double dissociation across coverage: +x3 operator pri…<br/>Result · cites 26, 13, 12"]
+  e32["32 · A single session accounted for 12 of the 13 extra cor…<br/>Result · cites 28, 25 · 2 follow-ups"]
+  e33["33 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 25, 13, 4…"]
+  e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 1 follow-ups"]
+  e35["35 · With 720 possible wirings, unaided sessions still ide…<br/>Result · cites 32 · 1 follow-ups"]
+  e36["36 · Subagents chose correctly on 78/80 items before examp…<br/>Result · cites 30, 24, 14"]
+  e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12…"]
+  e38["38 · A low-setting teaching gap of at least 22.5 points in…<br/>Result · cites 35, 32"]
+  e39["39 · Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind…<br/>Result · cites 37, 34, 12…"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e3 --> e8
+  e1 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e1 --> e13
+  e1 --> e14
+  e8 --> e15
+  e15 --> e16
+  e4 --> e17
+  e3 --> e18
+  e16 --> e19
+  e19 --> e20
+  e9 --> e21
+  e10 --> e22
+  e10 --> e23
+  e14 --> e24
+  e12 --> e25
+  e13 --> e26
+  e20 --> e27
+  e25 --> e28
+  e12 --> e29
+  e24 --> e30
+  e26 --> e31
+  e28 --> e32
+  e25 --> e33
+  e25 --> e34
+  e32 --> e35
+  e30 --> e36
+  e34 --> e37
+  e35 --> e38
+  e1 --> e39
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Black-box interaction cannot separate independent breakthroughs from gated pre-…](pages/impossibility-minimal-conditions.md) · [Open problems](pages/impossibility-minimal-conditions.md#open-problems) | [1](README.md) | — | — |
+| 3 · [Six constructive counterexamples show that compression, transfer, and downstrea…](pages/indicator-counterexamples.md) · [Open problems](pages/indicator-counterexamples.md#open-problems) | [1](README.md) | [2](pages/impossibility-minimal-conditions.md) | — |
+| 4 · [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0…](pages/blind-evaluator-protocol.md) · [Open problems](pages/blind-evaluator-protocol.md#open-problems) | [1](README.md) | [2](pages/impossibility-minimal-conditions.md), [3](pages/indicator-counterexamples.md) | — |
+| 5 · [Reproducible benchmark harness v0.1 quantifies three-era scale drift, showing w…](pages/benchmark-v01-harness.md) · [Open problems](pages/benchmark-v01-harness.md#open-problems) | [1](README.md) | [2](pages/impossibility-minimal-conditions.md), [3](pages/indicator-counterexamples.md), [4](pages/blind-evaluator-protocol.md) | — |
+| 6 · [A single agent can pass compression, transfer, and downstream-help indicators s…](pages/joint-indicator-trap.md) · [Open problems](pages/joint-indicator-trap.md#open-problems) | [1](README.md) | [2](pages/impossibility-minimal-conditions.md), [3](pages/indicator-counterexamples.md) | — |
+| 7 · [Approximate-gating distinguishability scales as T＊eps and 1-(1-eps)^T with KL b…](pages/approximate-gating-scaling.md) · [Open problems](pages/approximate-gating-scaling.md#open-problems) | [1](README.md) | [2](pages/impossibility-minimal-conditions.md) | — |
+| 8 · [Giving a probe more answers can make prior training harder to identify from acc…](pages/probe-budget-twins.md) · [Open problems](pages/probe-budget-twins.md#open-problems) | [3](pages/indicator-counterexamples.md) | [3](pages/indicator-counterexamples.md) | — |
+| 9 · [Baseline underestimation drives naive martingale false positives to 81.53%; eps…](pages/miscalibrated-baseline-martingale.md) · [Open problems](pages/miscalibrated-baseline-martingale.md#open-problems) | [1](README.md) | [4](pages/blind-evaluator-protocol.md), [2](pages/impossibility-minimal-conditions.md) | — |
+| 10 · [Guttman CR alone is fooled by partial orders; double dissociations and Loevinge…](pages/cognitive-levels-vs-continuum.md) · [Open problems](pages/cognitive-levels-vs-continuum.md#open-problems) | [1](README.md) | [2](pages/impossibility-minimal-conditions.md), [3](pages/indicator-counterexamples.md) | — |
+| 11 · [Check of the three cited background papers: metadata and summaries match with o…](pages/background-source-check.md) · [Open problems](pages/background-source-check.md#open-problems) | [1](README.md) | — | — |
+| 12 · [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching u…](pages/controlled-pretraining-probes.md) · [Open problems](pages/controlled-pretraining-probes.md#open-problems) | [1](README.md) | [2](pages/impossibility-minimal-conditions.md), [3](pages/indicator-counterexamples.md), [4](pages/blind-evaluator-protocol.md) | — |
+| 13 · [Under matched tools and compute, full principle boosts tool fluency by +62.7pp …](pages/framework-next-discovery.md) · [Open problems](pages/framework-next-discovery.md#open-problems) | [1](README.md) | [3](pages/indicator-counterexamples.md), [12](pages/controlled-pretraining-probes.md), [4](pages/blind-evaluator-protocol.md) | — |
+| 14 · [All 24 sessions improved on a second attempt, but too little room remained to t…](pages/bead-lesson-pilot.md) · [Open problems](pages/bead-lesson-pilot.md#open-problems) | [1](README.md) | — | — |
+| 15 · [Hard-label conflict filtering fails to recover wide-net provenance; one-sided f…](pages/hard-label-conflict-provenance.md) · [Open problems](pages/hard-label-conflict-provenance.md#open-problems) | [8](pages/probe-budget-twins.md) | [8](pages/probe-budget-twins.md), [12](pages/controlled-pretraining-probes.md), [3](pages/indicator-counterexamples.md) | — |
+| 16 · [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spi…](pages/symmetric-conflict-provenance.md) · [Open problems](pages/symmetric-conflict-provenance.md#open-problems) | [15](pages/hard-label-conflict-provenance.md) | [15](pages/hard-label-conflict-provenance.md), [8](pages/probe-budget-twins.md) | — |
+| 17 · [How can de-named blind backtests on historical science calibrate the five-level…](pages/historical-breakthrough-backtest.md) · [Open problems](pages/historical-breakthrough-backtest.md#open-problems) | [4](pages/blind-evaluator-protocol.md) | [4](pages/blind-evaluator-protocol.md), [5](pages/benchmark-v01-harness.md), [2](pages/impossibility-minimal-conditions.md), [10](pages/cognitive-levels-vs-continuum.md) | — |
+| 18 · [Internal Fourier reorganization leads generalization jump by 400–3,200 steps ac…](pages/grokking-zero-gain-phase.md) · [Open problems](pages/grokking-zero-gain-phase.md#open-problems) | [3](pages/indicator-counterexamples.md) | [3](pages/indicator-counterexamples.md), [12](pages/controlled-pretraining-probes.md), [8](pages/probe-budget-twins.md) | — |
+| 19 · [After threshold recalibration, uniform evaluation dominates; symmetric filterin…](pages/conflict-roc-recalibration.md) · [Open problems](pages/conflict-roc-recalibration.md#open-problems) | [16](pages/symmetric-conflict-provenance.md) | [16](pages/symmetric-conflict-provenance.md), [15](pages/hard-label-conflict-provenance.md), [8](pages/probe-budget-twins.md) | — |
+| 20 · [Matched-size control isolates slice value: narrow-net loss is inherent, wide-ne…](pages/conflict-matched-slice-size.md) · [Open problems](pages/conflict-matched-slice-size.md#open-problems) | [19](pages/conflict-roc-recalibration.md) | [19](pages/conflict-roc-recalibration.md), [16](pages/symmetric-conflict-provenance.md), [15](pages/hard-label-conflict-provenance.md), [8](pages/probe-budget-twins.md) | — |
+| 21 · [Multi-class e-value martingales show additive error amplifies FPR with K; ratio…](pages/multiclass-evalue-martingale.md) · [Open problems](pages/multiclass-evalue-martingale.md#open-problems) | [9](pages/miscalibrated-baseline-martingale.md) | [9](pages/miscalibrated-baseline-martingale.md), [4](pages/blind-evaluator-protocol.md), [2](pages/impossibility-minimal-conditions.md) | — |
+| 22 · [Equal-parameter held-out log-likelihood separates discrete levels from a smooth…](pages/levels-vs-continuum-power.md) · [Open problems](pages/levels-vs-continuum-power.md#open-problems) | [10](pages/cognitive-levels-vs-continuum.md) | [10](pages/cognitive-levels-vs-continuum.md), [2](pages/impossibility-minimal-conditions.md) | — |
+| 23 · [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the …](pages/levels-bimodal-stress-test.md) · [Open problems](pages/levels-bimodal-stress-test.md#open-problems) | [10](pages/cognitive-levels-vs-continuum.md) | [10](pages/cognitive-levels-vs-continuum.md), [2](pages/impossibility-minimal-conditions.md) | — |
+| 24 · [On the same retest, one calculator opportunity added 56.69 percentage points to…](pages/bead-random-retake.md) · [Open problems](pages/bead-random-retake.md#open-problems) | [14](pages/bead-lesson-pilot.md) | [14](pages/bead-lesson-pilot.md) | — |
+| 25 · [How can pre-sealed blind evaluations replicate the discovery gap and fluency de…](pages/frontier-llm-blind-replication.md) · [Open problems](pages/frontier-llm-blind-replication.md#open-problems) | [12](pages/controlled-pretraining-probes.md) | [12](pages/controlled-pretraining-probes.md), [13](pages/framework-next-discovery.md), [4](pages/blind-evaluator-protocol.md), [9](pages/miscalibrated-baseline-martingale.md) | — |
+| 26 · [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp w…](pages/track-e-medium-invariant.md) · [Open problems](pages/track-e-medium-invariant.md#open-problems) | [13](pages/framework-next-discovery.md) | [13](pages/framework-next-discovery.md), [12](pages/controlled-pretraining-probes.md), [18](pages/grokking-zero-gain-phase.md) | — |
+| 27 · [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering …](pages/conflict-query-budget-pareto.md) | [20](pages/conflict-matched-slice-size.md) | [20](pages/conflict-matched-slice-size.md), [19](pages/conflict-roc-recalibration.md), [8](pages/probe-budget-twins.md) | — |
+| 28 · [Do 6 examples identify the order of two lookups? 48 of 16,384 random tasks rema…](pages/two-call-calibration.md) · [Open problems](pages/two-call-calibration.md#open-problems) | [25](pages/frontier-llm-blind-replication.md) | — | — |
+| 29 · [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 …](pages/e2-budget-scaling.md) · [Open problems](pages/e2-budget-scaling.md#open-problems) | [12](pages/controlled-pretraining-probes.md) | [12](pages/controlled-pretraining-probes.md), [13](pages/framework-next-discovery.md), [18](pages/grokking-zero-gain-phase.md) | — |
+| 30 · [Showing how many pairs each candidate table separates raised subagents' selecti…](pages/bead-feedback-choice.md) · [Open problems](pages/bead-feedback-choice.md#open-problems) | [24](pages/bead-random-retake.md) | [24](pages/bead-random-retake.md), [14](pages/bead-lesson-pilot.md) | — |
+| 31 · [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.…](pages/track-e-operator-transfer.md) · [Open problems](pages/track-e-operator-transfer.md#open-problems) | [26](pages/track-e-medium-invariant.md) | [26](pages/track-e-medium-invariant.md), [13](pages/framework-next-discovery.md), [12](pages/controlled-pretraining-probes.md) | — |
+| 32 · [A single session accounted for 12 of the 13 extra correct predictions with dire…](pages/two-call-field-test.md) · [Open problems](pages/two-call-field-test.md#open-problems) | [28](pages/two-call-calibration.md) | [28](pages/two-call-calibration.md), [25](pages/frontier-llm-blind-replication.md) | — |
+| 33 · [Paradigm reversal across frontier tiers: old laws trap weak models but save str…](pages/frontier-framework-trap.md) · [Open problems](pages/frontier-framework-trap.md#open-problems) | [25](pages/frontier-llm-blind-replication.md) | [25](pages/frontier-llm-blind-replication.md), [13](pages/framework-next-discovery.md), [4](pages/blind-evaluator-protocol.md), [10](pages/cognitive-levels-vs-continuum.md) | — |
+| 34 · [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on fronti…](pages/frontier-teaching-gap-blind.md) · [Open problems](pages/frontier-teaching-gap-blind.md#open-problems) | [25](pages/frontier-llm-blind-replication.md) | [25](pages/frontier-llm-blind-replication.md), [12](pages/controlled-pretraining-probes.md), [21](pages/multiclass-evalue-martingale.md) | — |
+| 35 · [With 720 possible wirings, unaided sessions still identified all 10 programs an…](pages/three-call-randomized.md) · [Open problems](pages/three-call-randomized.md#open-problems) | [32](pages/two-call-field-test.md) | [32](pages/two-call-field-test.md) | — |
+| 36 · [Subagents chose correctly on 78/80 items before examples, and a rule-blind shor…](pages/bead-tied-witness.md) · [Open problems](pages/bead-tied-witness.md#open-problems) | [30](pages/bead-feedback-choice.md) | [30](pages/bead-feedback-choice.md), [24](pages/bead-random-retake.md), [14](pages/bead-lesson-pilot.md) | — |
+| 37 · [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and…](pages/named-models-teaching-gap.md) · [Open problems](pages/named-models-teaching-gap.md#open-problems) | [34](pages/frontier-teaching-gap-blind.md) | [34](pages/frontier-teaching-gap-blind.md), [25](pages/frontier-llm-blind-replication.md), [12](pages/controlled-pretraining-probes.md), [21](pages/multiclass-evalue-martingale.md) | — |
+| 38 · [A low-setting teaching gap of at least 22.5 points in the sample, but no comple…](pages/effort-missing-bounds.md) · [Open problems](pages/effort-missing-bounds.md#open-problems) | [35](pages/three-call-randomized.md) | [35](pages/three-call-randomized.md), [32](pages/two-call-field-test.md) | — |
+| 39 · [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named …](pages/discovery-hard-principle-easy.md) · [Open problems](pages/discovery-hard-principle-easy.md#open-problems) | [1](README.md) | [37](pages/named-models-teaching-gap.md), [34](pages/frontier-teaching-gap-blind.md), [12](pages/controlled-pretraining-probes.md), [21](pages/multiclass-evalue-martingale.md) | — |
+
+</details>
 
 ## Follow-up research
 

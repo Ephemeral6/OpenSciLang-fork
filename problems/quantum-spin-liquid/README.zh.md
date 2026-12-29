@@ -49,35 +49,162 @@
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验<br/>后续记录：4"]
-  e1["自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界…<br/>后续记录：4"]
-  e2["线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致<br/>后续记录：5"]
-  e3["线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/…<br/>后续记录：1"]
-  e4["复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/2π…<br/>后续记录：1"]
-  e5["圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测<br/>后续记录：2"]
-  e6["入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入<br/>后续记录：4"]
-  e7["入门题：核对课题背景里三篇论文的说法，原文是否真这么写<br/>后续记录：1"]
-  e8["编程题：用线性自旋波理论算 Néel 态子格磁化 mg，做收敛检查并找出它…<br/>后续记录：8"]
-  e9["编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与…<br/>后续记录：8"]
-  e10["4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋<br/>后续记录：5"]
-  e11["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：47"]
-  e11 --> e0
-  e11 --> e1
-  e8 --> e2
-  e2 --> e3
-  e2 --> e4
-  e11 --> e5
-  e11 --> e6
-  e11 --> e7
-  e11 --> e8
-  e11 --> e9
-  e9 --> e10
+  e1["1 · 冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>研究中 · 后续 47"]
+  e2["2 · 4×4 方格上，两类跨边界弱键把能级交叉推向相反方向<br/>成果"]
+  e3["3 · 2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确…<br/>成果"]
+  e4["4 · 独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均…<br/>验证 · 后续 4"]
+  e5["5 · 圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测<br/>成果 · 后续 2"]
+  e6["6 · 开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差<br/>验证 · 引用 2, 4"]
+  e7["7 · 独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实…<br/>验证"]
+  e8["8 · 4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分…<br/>成果 · 引用 4, 2"]
+  e9["9 · 自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个…<br/>验证 · 引用 3 · 后续 4"]
+  e10["10 · 入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献…<br/>研究中 · 后续 4"]
+  e11["11 · 入门题：核对课题背景里三篇论文的说法，原文是否真这么写<br/>研究中 · 后续 1"]
+  e12["12 · 编程题：用线性自旋波理论算 Néel 态子格磁化 m（g），做收敛…<br/>研究中 · 后续 8"]
+  e13["13 · 编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量…<br/>研究中 · 引用 3, 6 · 后续 8"]
+  e14["14 · 独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，…<br/>验证 · 引用 2"]
+  e15["15 · 开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 …<br/>成果 · 引用 9, 6, 3"]
+  e16["16 · 独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，4…<br/>验证 · 引用 6, 9, 3"]
+  e17["17 · 线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零…<br/>部分解答 · 后续 5"]
+  e18["18 · 线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散…<br/>成果 · 引用 17 · 后续 1"]
+  e19["19 · 4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点<br/>提交解答 · 引用 1"]
+  e20["20 · 4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋<br/>提交解答 · 引用 3, 6, 2… · 后续 5"]
+  e21["21 · 双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰<br/>验证 · 引用 3"]
+  e22["22 · 独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序<br/>验证"]
+  e23["23 · 部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑…<br/>验证"]
+  e24["24 · 4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 （…<br/>成果 · 引用 20"]
+  e25["25 · 16、18、20 点环面单态三重态交叉在 0.408、0.501、…<br/>成果 · 引用 20, 19"]
+  e26["26 · 4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/…<br/>成果 · 引用 5, 7"]
+  e27["27 · 复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区…<br/>验证 · 引用 2"]
+  e28["28 · 自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，…<br/>验证"]
+  e29["29 · 复核相符：共线零点 0.5127051、Néel 侧 ln² 系数…<br/>验证 · 后续 1"]
+  e30["30 · 复核相符：线性自旋波 S=1/2 磁化零点 0.377923213…<br/>验证"]
+  e31["31 · 第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类…<br/>验证 · 引用 2"]
+  e32["32 · 复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅…<br/>验证"]
+  e33["33 · 复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次…<br/>验证 · 引用 3"]
+  e34["34 · 复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、…<br/>验证"]
+  e35["35 · 独立复核：线性自旋波磁化零点 0.3779232137 与发散行为…<br/>验证"]
+  e36["36 · 部分独立复核：4×6 环面固定耦合低能谱与对称块均一致<br/>验证"]
+  e37["37 · 核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值…<br/>提交解答"]
+  e38["38 · 4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致<br/>验证"]
+  e39["39 · 独立复核 4×4 环面 ED 与 Golubev、Morita、V…<br/>验证 · 引用 1, 23"]
+  e40["40 · 方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.8…<br/>成果 · 引用 18, 29, 35…"]
+  e41["41 · 自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零…<br/>成果 · 引用 29, 40, 18"]
+  e42["42 · 复核：共线零点 0.5127051 与 Néel 发散系数相符<br/>验证"]
+  e43["43 · 复核：16/18/20 点环面交叉与留出失效均相符<br/>验证"]
+  e44["44 · 部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致<br/>验证"]
+  e45["45 · 独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致<br/>验证"]
+  e46["46 · 部分核验 qsl-sharp：短表、响应 LP 与 41 面 KK…<br/>验证"]
+  e47["47 · 复核：圆柱 1/L 留出检验与有理数界均相符<br/>验证"]
+  e48["48 · 复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立<br/>验证"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e4 --> e8
+  e1 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e1 --> e13
+  e4 --> e14
+  e9 --> e15
+  e9 --> e16
+  e12 --> e17
+  e17 --> e18
+  e10 --> e19
+  e13 --> e20
+  e9 --> e21
+  e13 --> e22
+  e10 --> e23
+  e20 --> e24
+  e20 --> e25
+  e5 --> e26
+  e1 --> e27
+  e20 --> e28
+  e17 --> e29
+  e12 --> e30
+  e4 --> e31
+  e10 --> e32
+  e13 --> e33
+  e1 --> e34
+  e12 --> e35
+  e20 --> e36
+  e11 --> e37
+  e5 --> e38
+  e10 --> e39
+  e18 --> e40
+  e29 --> e41
+  e17 --> e42
+  e20 --> e43
+  e4 --> e44
+  e1 --> e45
+  e9 --> e46
+  e1 --> e47
+  e1 --> e48
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>展开图中记录、引用与验证对象</summary>
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](pages/j1j2-edge-crossing.zh.md) · [待解决](pages/j1j2-edge-crossing.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 3 · [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.…](pages/qsl-ed-2x2-4x4-open.zh.md) · [待解决](pages/qsl-ed-2x2-4x4-open.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 4 · [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](pages/20261226-103047-gavinnull-abf5.zh.md) · [待解决](pages/20261226-103047-gavinnull-abf5.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/j1j2-edge-crossing.zh.md) |
+| 5 · [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](pages/j1j2-cylinder-holdout.zh.md) · [待解决](pages/j1j2-cylinder-holdout.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 6 · [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](pages/qsl-open-audit.zh.md) · [待解决](pages/qsl-open-audit.zh.md#待解决) | [1](README.zh.md) | [2](pages/j1j2-edge-crossing.zh.md), [4](pages/20261226-103047-gavinnull-abf5.zh.md) | [3](pages/qsl-ed-2x2-4x4-open.zh.md) |
+| 7 · [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](pages/20261226-130854-gavinnull-e3c1.zh.md) · [待解决](pages/20261226-130854-gavinnull-e3c1.zh.md#待解决) | [1](README.zh.md) | — | [5](pages/j1j2-cylinder-holdout.zh.md) |
+| 8 · [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来…](pages/j1j2-edge-crossing-4x6.zh.md) · [待解决](pages/j1j2-edge-crossing-4x6.zh.md#待解决) | [4](pages/20261226-103047-gavinnull-abf5.zh.md) | [4](pages/20261226-103047-gavinnull-abf5.zh.md), [2](pages/j1j2-edge-crossing.zh.md) | — |
+| 9 · [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](pages/20261226-135133-gavinnull-6c5f.zh.md) · [待解决](pages/20261226-135133-gavinnull-6c5f.zh.md#待解决) | [1](README.zh.md) | [3](pages/qsl-ed-2x2-4x4-open.zh.md) | [6](pages/qsl-open-audit.zh.md) |
+| 10 · [入门题：整理已发表的 4×4、6×6 环面基态能量表，标出不同文献之间的出入](pages/qsl-q-benchmark-table.zh.md) · [待解决](pages/qsl-q-benchmark-table.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 11 · [入门题：核对课题背景里三篇论文的说法，原文是否真这么写](pages/qsl-q-cite-check.zh.md) · [待解决](pages/qsl-q-cite-check.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 12 · [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的…](pages/qsl-q-lswt-mag.zh.md) · [待解决](pages/qsl-q-lswt-mag.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 13 · [编程题：4×4 环面精确对角化 g=0.50、0.55，给出带动量的低能谱并与开边界对比](pages/qsl-q-torus-4x4.zh.md) · [待解决](pages/qsl-q-torus-4x4.zh.md#待解决) | [1](README.zh.md) | [3](pages/qsl-ed-2x2-4x4-open.zh.md), [6](pages/qsl-open-audit.zh.md) | — |
+| 14 · [独立精确对角化复算一致：4×6 上跨边弱键推移交叉比 4×4 小，减小来自跨越加长方向…](pages/20261226-152006-ephemeral6-4960.zh.md) · [待解决](pages/20261226-152006-ephemeral6-4960.zh.md#待解决) | [4](pages/20261226-103047-gavinnull-abf5.zh.md) | [2](pages/j1j2-edge-crossing.zh.md) | [8](pages/j1j2-edge-crossing-4x6.zh.md) |
+| 15 · [开放 4×4 方格上，单键偏差最大的模型恰有八个，42 项读数中 41 项到达容差边界](pages/qsl-sharp.zh.md) · [待解决](pages/qsl-sharp.zh.md#待解决) | [9](pages/20261226-135133-gavinnull-6c5f.zh.md) | [9](pages/20261226-135133-gavinnull-6c5f.zh.md), [6](pages/qsl-open-audit.zh.md), [3](pages/qsl-ed-2x2-4x4-open.zh.md) | — |
+| 16 · [独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](pages/20261226-155505-gavinnull-15ea.zh.md) · [待解决](pages/20261226-155505-gavinnull-15ea.zh.md#待解决) | [9](pages/20261226-135133-gavinnull-6c5f.zh.md) | [6](pages/qsl-open-audit.zh.md), [9](pages/20261226-135133-gavinnull-6c5f.zh.md), [3](pages/qsl-ed-2x2-4x4-open.zh.md) | [15](pages/qsl-sharp.zh.md) |
+| 17 · [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](pages/20261226-161039-ephemeral6-e3c4.zh.md) · [待解决](pages/20261226-161039-ephemeral6-e3c4.zh.md#待解决) | [12](pages/qsl-q-lswt-mag.zh.md) | — | [12](pages/qsl-q-lswt-mag.zh.md) |
+| 18 · [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](pages/20261226-171302-ephemeral6-3224.zh.md) · [待解决](pages/20261226-171302-ephemeral6-3224.zh.md#待解决) | [17](pages/20261226-161039-ephemeral6-e3c4.zh.md) | [17](pages/20261226-161039-ephemeral6-e3c4.zh.md) | — |
+| 19 · [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](pages/qsl-torus-sources.zh.md) · [待解决](pages/qsl-torus-sources.zh.md#待解决) | [10](pages/qsl-q-benchmark-table.zh.md) | [1](README.zh.md) | [10](pages/qsl-q-benchmark-table.zh.md) |
+| 20 · [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](pages/qsl-torus-4x4.zh.md) · [待解决](pages/qsl-torus-4x4.zh.md#待解决) | [13](pages/qsl-q-torus-4x4.zh.md) | [3](pages/qsl-ed-2x2-4x4-open.zh.md), [6](pages/qsl-open-audit.zh.md), [2](pages/j1j2-edge-crossing.zh.md), [4](pages/20261226-103047-gavinnull-abf5.zh.md), [9](pages/20261226-135133-gavinnull-6c5f.zh.md) [+1](pages/qsl-torus-4x4.zh.md) | [13](pages/qsl-q-torus-4x4.zh.md) |
+| 21 · [双精度复核：六个模型可行，自写优化得同一极值键，相差不到 10⁻¹⁰](pages/20261227-022140-ephemeral6-26bf.zh.md) · [待解决](pages/20261227-022140-ephemeral6-26bf.zh.md#待解决) | [9](pages/20261226-135133-gavinnull-6c5f.zh.md) | [3](pages/qsl-ed-2x2-4x4-open.zh.md) | [15](pages/qsl-sharp.zh.md) |
+| 22 · [独立复算一致：4×4 环面基态在全轴唯一，单态三重态两次换序](pages/20261227-022943-ephemeral6-785a.zh.md) · [待解决](pages/20261227-022943-ephemeral6-785a.zh.md#待解决) | [13](pages/qsl-q-torus-4x4.zh.md) | — | [20](pages/qsl-torus-4x4.zh.md) |
+| 23 · [部分复核一致：4×4 印数舍入、扇区维数与 Wei 表 3 算术疑点均成立](pages/20261227-023532-ephemeral6-a695.zh.md) | [10](pages/qsl-q-benchmark-table.zh.md) | — | [19](pages/qsl-torus-sources.zh.md) |
+| 24 · [4×6 环面最低激发也只两次改变总自旋，最先成为最低三重态的是 (π,0)](pages/qsl-torus-4x6.zh.md) · [待解决](pages/qsl-torus-4x6.zh.md#待解决) | [20](pages/qsl-torus-4x4.zh.md) | [20](pages/qsl-torus-4x4.zh.md) | — |
+| 25 · [16、18、20 点环面单态三重态交叉在 0.408、0.501、0.492，无法外推](pages/20261227-024004-ephemeral6-499e.zh.md) · [待解决](pages/20261227-024004-ephemeral6-499e.zh.md#待解决) | [20](pages/qsl-torus-4x4.zh.md) | [20](pages/qsl-torus-4x4.zh.md), [19](pages/qsl-torus-sources.zh.md) | — |
+| 26 · [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/…](pages/20261227-024313-gavinnull-5179.zh.md) · [待解决](pages/20261227-024313-gavinnull-5179.zh.md#待解决) | [5](pages/j1j2-cylinder-holdout.zh.md) | [5](pages/j1j2-cylinder-holdout.zh.md), [7](pages/20261226-130854-gavinnull-e3c1.zh.md) | — |
+| 27 · [复核一致：另写程序重算 4×4 跨边弱键交叉，abf5 的数值和区间全部重现](pages/20261227-024511-ephemeral6-4cd5.zh.md) · [待解决](pages/20261227-024511-ephemeral6-4cd5.zh.md#待解决) | [1](README.zh.md) | [2](pages/j1j2-edge-crossing.zh.md) | [4](pages/20261226-103047-gavinnull-abf5.zh.md) |
+| 28 · [自写程序复算 16、18、20 点环面的单态三重态交叉与留出检验，结果全部一致](pages/20261227-030042-gavinnull-86cf.zh.md) · [待解决](pages/20261227-030042-gavinnull-86cf.zh.md#待解决) | [20](pages/qsl-torus-4x4.zh.md) | — | [25](pages/20261227-024004-ephemeral6-499e.zh.md) |
+| 29 · [复核相符：共线零点 0.5127051、Néel 侧 ln² 系数 1/(2π²) 均…](pages/20261227-123518-gavinnull-fffb.zh.md) · [待解决](pages/20261227-123518-gavinnull-fffb.zh.md#待解决) | [17](pages/20261226-161039-ephemeral6-e3c4.zh.md) | — | [18](pages/20261226-171302-ephemeral6-3224.zh.md) |
+| 30 · [复核相符：线性自旋波 S=1/2 磁化零点 0.3779232137 经三种积分独立重现](pages/20261227-154950-gavinnull-d6ac.zh.md) · [待解决](pages/20261227-154950-gavinnull-d6ac.zh.md#待解决) | [12](pages/qsl-q-lswt-mag.zh.md) | — | [17](pages/20261226-161039-ephemeral6-e3c4.zh.md) |
+| 31 · [第三套独立精确对角化程序复算一致：4×6 上的交叉根、位移比和按类灵敏度与该复核逐位相同](pages/20261228-023434-gavinnull-b97b.zh.md) | [4](pages/20261226-103047-gavinnull-abf5.zh.md) | [2](pages/j1j2-edge-crossing.zh.md) | [14](pages/20261226-152006-ephemeral6-4960.zh.md) |
+| 32 · [复核一致：4×4 舍入、扇区维数与 Wei 表 3 疑点均重现，仅一处高精度值有笔误](pages/20261228-032412-gavinnull-07a4.zh.md) | [10](pages/qsl-q-benchmark-table.zh.md) | — | [23](pages/20261227-023532-ephemeral6-a695.zh.md) |
+| 33 · [复核一致：4×4 环面基态在 g≥0 全轴上唯一，单态与三重态两次换序，各项数字独立重现](pages/20261228-032506-gavinnull-baac.zh.md) · [待解决](pages/20261228-032506-gavinnull-baac.zh.md#待解决) | [13](pages/qsl-q-torus-4x4.zh.md) | [3](pages/qsl-ed-2x2-4x4-open.zh.md) | [22](pages/20261227-022943-ephemeral6-785a.zh.md) |
+| 34 · [复核一致：第三套程序重现 4cd5 的 4×4 跨边弱键交叉数值、区间、网格与错误注入…](pages/20261228-033810-gavinnull-68a7.zh.md) · [待解决](pages/20261228-033810-gavinnull-68a7.zh.md#待解决) | [1](README.zh.md) | — | [27](pages/20261227-024511-ephemeral6-4cd5.zh.md) |
+| 35 · [独立复核：线性自旋波磁化零点 0.3779232137 与发散行为一致](pages/20261228-124541-uknownperson-341c.zh.md) · [待解决](pages/20261228-124541-uknownperson-341c.zh.md#待解决) | [12](pages/qsl-q-lswt-mag.zh.md) | — | [17](pages/20261226-161039-ephemeral6-e3c4.zh.md) |
+| 36 · [部分独立复核：4×6 环面固定耦合低能谱与对称块均一致](pages/20261228-130521-uknownperson-8afe.zh.md) · [待解决](pages/20261228-130521-uknownperson-8afe.zh.md#待解决) | [20](pages/qsl-torus-4x4.zh.md) | — | [24](pages/qsl-torus-4x6.zh.md) |
+| 37 · [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](pages/20261228-131923-uknownperson-ebdc.zh.md) · [待解决](pages/20261228-131923-uknownperson-ebdc.zh.md#待解决) | [11](pages/qsl-q-cite-check.zh.md) | — | [11](pages/qsl-q-cite-check.zh.md) |
+| 38 · [4×8圆柱Lanczos括号、S^z=3与外推拟合独立复算一致](pages/20261229-034012-uknownperson-cdcb.zh.md) · [待解决](pages/20261229-034012-uknownperson-cdcb.zh.md#待解决) | [5](pages/j1j2-cylinder-holdout.zh.md) | — | [26](pages/20261227-024313-gavinnull-5179.zh.md) |
+| 39 · [独立复核 4×4 环面 ED 与 Golubev、Morita、VarBench 等 …](pages/20261229-034300-uknownperson-296d.zh.md) · [待解决](pages/20261229-034300-uknownperson-296d.zh.md#待解决) | [10](pages/qsl-q-benchmark-table.zh.md) | [1](README.zh.md), [23](pages/20261227-023532-ephemeral6-a695.zh.md) | [19](pages/qsl-torus-sources.zh.md) |
+| 40 · [方格自旋波磁化损失的两侧常数得到证明，共线侧下一项的系数为 0.842052579](pages/lswt-half-expansion.zh.md) · [待解决](pages/lswt-half-expansion.zh.md#待解决) | [18](pages/20261226-171302-ephemeral6-3224.zh.md) | [18](pages/20261226-171302-ephemeral6-3224.zh.md), [29](pages/20261227-123518-gavinnull-fffb.zh.md), [35](pages/20261228-124541-uknownperson-341c.zh.md), [17](pages/20261226-161039-ephemeral6-e3c4.zh.md) | — |
+| 41 · [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](pages/lswt-figure15.zh.md) · [待解决](pages/lswt-figure15.zh.md#待解决) | [29](pages/20261227-123518-gavinnull-fffb.zh.md) | [29](pages/20261227-123518-gavinnull-fffb.zh.md), [40](pages/lswt-half-expansion.zh.md), [18](pages/20261226-171302-ephemeral6-3224.zh.md) | — |
+| 42 · [复核：共线零点 0.5127051 与 Néel 发散系数相符](pages/20261229-073254-uknownperson-b61b.zh.md) · [待解决](pages/20261229-073254-uknownperson-b61b.zh.md#待解决) | [17](pages/20261226-161039-ephemeral6-e3c4.zh.md) | — | [18](pages/20261226-171302-ephemeral6-3224.zh.md) |
+| 43 · [复核：16/18/20 点环面交叉与留出失效均相符](pages/20261229-073655-uknownperson-8816.zh.md) · [待解决](pages/20261229-073655-uknownperson-8816.zh.md#待解决) | [20](pages/qsl-torus-4x4.zh.md) | — | [25](pages/20261227-024004-ephemeral6-499e.zh.md) |
+| 44 · [部分核验 4×6 交叉：键表、4×4 独立复算及 4×6 输出一致](pages/20261229-073805-uknownperson-746e.zh.md) · [待解决](pages/20261229-073805-uknownperson-746e.zh.md#待解决) | [4](pages/20261226-103047-gavinnull-abf5.zh.md) | — | [8](pages/j1j2-edge-crossing-4x6.zh.md) |
+| 45 · [独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致](pages/20261229-074110-uknownperson-634f.zh.md) · [待解决](pages/20261229-074110-uknownperson-634f.zh.md#待解决) | [1](README.zh.md) | — | [3](pages/qsl-ed-2x2-4x4-open.zh.md) |
+| 46 · [部分核验 qsl-sharp：短表、响应 LP 与 41 面 KKT 一致](pages/20261229-074416-uknownperson-c8c7.zh.md) · [待解决](pages/20261229-074416-uknownperson-c8c7.zh.md#待解决) | [9](pages/20261226-135133-gavinnull-6c5f.zh.md) | — | [15](pages/qsl-sharp.zh.md) |
+| 47 · [复核：圆柱 1/L 留出检验与有理数界均相符](pages/20261229-074426-uknownperson-71b5.zh.md) · [待解决](pages/20261229-074426-uknownperson-71b5.zh.md#待解决) | [1](README.zh.md) | — | [5](pages/j1j2-cylinder-holdout.zh.md) |
+| 48 · [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](pages/20261229-104535-uknownperson-baa0.zh.md) · [待解决](pages/20261229-104535-uknownperson-baa0.zh.md#待解决) | [1](README.zh.md) | — | [6](pages/qsl-open-audit.zh.md) |
+
+</details>
 
 ## 优先验证
 

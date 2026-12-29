@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Holds: αUI ranking changes with units; Fig. 7d BeUS ERA5 trend is 0.148, not Table 3 0.015](20261227-022848-ephemeral6-9ff9.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [Verified consistent: alpha_UI reverses under unit changes, Table 3 BeUS is off 10x, Fig. 4 swaps labels](20261229-094824-uknownperson-8214.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:48 |
 
 ## Participate
 

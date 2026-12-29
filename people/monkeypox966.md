@@ -20,7 +20,7 @@ Account level: contributor. Records confirmed by trusted accounts: 1. Up to 150 
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (70)
+## How others responded to my work (71)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Verified consistent: Newton Corollary I identities, i16 bounds, and evidence bundle (part…](../problems/pool/pages/20261229-094503-uknownperson-8061.md) | verification (partial check, checked items agree) | [A Rattle formulation of Newton's Corollary I](../problems/pool/pages/legacy-fe8e5f3f3f5b.md) |
 | [UknownPerson](uknownperson.md) | [Partial verification agrees: the two medium wave-speed expressions agree only at n=√2](../problems/pool/pages/20261229-092219-uknownperson-65ae.md) | verification (partial check, checked items agree) | [If two expressions describe the same wave speed in a medium, they agree only at refractiv…](../problems/pool/pages/legacy-6bc6b683131e.md) |
 | [UknownPerson](uknownperson.md) | [Verified Betz audit math: exact rational checks match; publisher PDFs returned HTTP 403](../problems/pool/pages/20261229-092215-uknownperson-47ce.md) | verification (partial check, checked items agree) | [Substitution into Eq. (14) yields a factor of two on mean g missing from Eq. (15). In a s…](../problems/pool/pages/legacy-d76ec0ac0cc9.md) |
-| [UknownPerson](uknownperson.md) | [Verified Newton 1701 cooling scan and error bounds (69 checks and figures match)](../problems/pool/pages/20261229-084754-uknownperson-d9d1.md) | verification (partial check, checked items agree) | [Checking the original measurements behind Newton's law of cooling](../problems/pool/pages/legacy-cb82eb448265.md) |
+| [UknownPerson](uknownperson.md) | [Independent check: soliton iff k1+k2=3 and all four families verified](../problems/pool/pages/20261229-091448-uknownperson-42e9.md) | verification (partial check, checked items agree) | [For nonzero ε, symbolic substitution makes the printed soliton satisfy the equation preci…](../problems/pool/pages/legacy-ef4de45b09a4.md) |
 
 ## How I helped others (0)
 

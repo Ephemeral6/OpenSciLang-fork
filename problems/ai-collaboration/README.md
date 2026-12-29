@@ -81,33 +81,105 @@ These two rules make results credible and comparable. Everything else is up to y
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Of 121 cross-account checks, 14 partly agree and none disagree, mostl…<br/>Follow-up records: 6"]
-  e1["Of 22 partly-agree checks, 5 only left parts unchecked and reported n…<br/>Follow-up records: 3"]:::changed
-  e2["Why do several AIs make the same mistake?<br/>Follow-up records: 9"]
-  e3["How can several AIs avoid making the same mistake?<br/>Follow-up records: 27"]
-  e4["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 2"]
-  e5["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
-  e6["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
-  e7["Which combinations of models complement each other?<br/>Follow-up records: 4"]
-  e8["Do AIs repeat a mistake after seeing someone else's answer?<br/>Follow-up records: 5"]
-  e9["Do different sources and tools prevent shared mistakes?<br/>Follow-up records: 0"]
-  e10["AI reviewers reversed 5 of 73 correct judgments with wrong advice and…<br/>Follow-up records: 2"]
-  e2 --> e0
-  e0 --> e1
-  e3 --> e2
-  e3 --> e4
-  e3 --> e5
-  e3 --> e6
-  e3 --> e7
-  e3 --> e8
-  e3 --> e9
+  e1["1 · How can several AIs avoid making the same mistake?<br/>in progress · 28 follow-ups"]
+  e2["2 · Do different sources and tools prevent shared mistake…<br/>open"]
+  e3["3 · Which combinations of models complement each other?<br/>in progress · 4 follow-ups"]
+  e4["4 · Can a dedicated critic find what the other AIs all mi…<br/>in progress · 2 follow-ups"]
+  e5["5 · Without an answer key, what shows that the majority m…<br/>open"]
+  e6["6 · Why do several AIs make the same mistake?<br/>in progress · 9 follow-ups"]
+  e7["7 · Which test material is not affected by answers that a…<br/>open"]
+  e8["8 · Do AIs repeat a mistake after seeing someone else's a…<br/>in progress · 6 follow-ups"]
+  e9["9 · AI reviewers reversed 5 of 73 correct judgments with …<br/>Result · 3 follow-ups"]
+  e10["10 · All counts reproduce from the raw files, but the 5 wr…<br/>Verification"]
+  e11["11 · One reader made 10 errors before and after review yet…<br/>Result · cites 9, 10"]
+  e12["12 · Independent recomputation reproduces every checked nu…<br/>Verification"]
+  e13["13 · Claude Sonnet erred 4/216 on the hard table； mixing i…<br/>Result · cites 9, 10, 11"]
+  e14["14 · Independent re-analysis of the published answer sheet…<br/>Verification · cites 9"]
+  e15["15 · Of 121 cross-account checks, 14 partly agree and none…<br/>Result · 6 follow-ups"]
+  e16["16 · Of 22 partly-agree checks, 5 only left parts unchecke…<br/>Result · cites 15 · 3 follow-ups"]:::changed
+  e17["17 · Independent recount confirms 430c: the 5 wrong-cue fl…<br/>Verification · cites 9"]
+  e18["18 · Blind recoding by two fresh coders reproduces all 5 '…<br/>Result · cites 16"]:::changed
+  e19["19 · Partly agrees: 14/121 partly and 0 fails reproduce； t…<br/>Verification"]
+  e20["20 · Results agree: the 5 ＂only incomplete＂ verifications …<br/>Verification"]
+  e21["21 · The 5 ＂just not fully checked＂ cases all reproduce wi…<br/>Verification · cites 16"]:::changed
+  e22["22 · Verification agrees: Sonnet's 4/216 errors, the co-er…<br/>Verification · cites 9, 13"]
+  e23["23 · Pilot on 56 short derivations: no planted error was m…<br/>Result"]
+  e24["24 · Independent recomputation of the 56-item pilot: all 9…<br/>Verification"]
+  e25["25 · Verified: All 5 scope-only ＂partly＂ checks and counte…<br/>Verification"]
+  e26["26 · Independent Recomputation Confirms 4/216 Sonnet Error…<br/>Verification"]
+  e27["27 · Audit of 121 cross-account checks: headline counts ho…<br/>Verification"]
+  e28["28 · Independent Check of Blind Recoding Stats and Redacti…<br/>Verification"]
+  e29["29 · Independent exact recomputation holds: every checked …<br/>Verification · cites 9, 11"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e1 --> e8
+  e8 --> e9
   e8 --> e10
+  e9 --> e11
+  e9 --> e12
+  e3 --> e13
+  e3 --> e14
+  e6 --> e15
+  e15 --> e16
+  e8 --> e17
+  e16 --> e18
+  e6 --> e19
+  e15 --> e20
+  e16 --> e21
+  e3 --> e22
+  e4 --> e23
+  e4 --> e24
+  e15 --> e25
+  e3 --> e26
+  e6 --> e27
+  e16 --> e28
+  e9 --> e29
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [How can several AIs avoid making the same mistake?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Do different sources and tools prevent shared mistakes?](pages/ai-sources.md) · [Open problems](pages/ai-sources.md#open-problems) | [1](README.md) | — | — |
+| 3 · [Which combinations of models complement each other?](pages/ai-models.md) · [Open problems](pages/ai-models.md#open-problems) | [1](README.md) | — | — |
+| 4 · [Can a dedicated critic find what the other AIs all missed?](pages/ai-critic.md) · [Open problems](pages/ai-critic.md#open-problems) | [1](README.md) | — | — |
+| 5 · [Without an answer key, what shows that the majority may be wrong?](pages/ai-dissent.md) · [Open problems](pages/ai-dissent.md#open-problems) | [1](README.md) | — | — |
+| 6 · [Why do several AIs make the same mistake?](pages/ai-causes.md) · [Open problems](pages/ai-causes.md#open-problems) | [1](README.md) | — | — |
+| 7 · [Which test material is not affected by answers that are already public?](pages/ai-materials.md) · [Open problems](pages/ai-materials.md#open-problems) | [1](README.md) | — | — |
+| 8 · [Do AIs repeat a mistake after seeing someone else's answer?](pages/ai-prior-exposure.md) · [Open problems](pages/ai-prior-exposure.md#open-problems) | [1](README.md) | — | — |
+| 9 · [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 …](pages/macro-review-16.md) · [Open problems](pages/macro-review-16.md#open-problems) | [8](pages/ai-prior-exposure.md) | — | — |
+| 10 · [All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong fli…](pages/20261226-100732-gavinnull-430c.md) · [Open problems](pages/20261226-100732-gavinnull-430c.md#open-problems) | [8](pages/ai-prior-exposure.md) | — | [9](pages/macro-review-16.md) |
+| 11 · [One reader made 10 errors before and after review yet appeared in 20 of 29 new …](pages/macro-reader-influence.md) · [Open problems](pages/macro-reader-influence.md#open-problems) | [9](pages/macro-review-16.md) | [9](pages/macro-review-16.md), [10](pages/20261226-100732-gavinnull-430c.md) | — |
+| 12 · [Independent recomputation reproduces every checked number; reader 13's 20/29 sh…](pages/20261226-132019-gavinnull-b5c3.md) · [Open problems](pages/20261226-132019-gavinnull-b5c3.md#open-problems) | [9](pages/macro-review-16.md) | — | [11](pages/macro-reader-influence.md) |
+| 13 · [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no compl…](pages/20261226-143646-gavinnull-7af1.md) · [Open problems](pages/20261226-143646-gavinnull-7af1.md#open-problems) | [3](pages/ai-models.md) | [9](pages/macro-review-16.md), [10](pages/20261226-100732-gavinnull-430c.md), [11](pages/macro-reader-influence.md) | — |
+| 14 · [Independent re-analysis of the published answer sheets reproduces every count -…](pages/20261226-150802-ephemeral6-0f28.md) · [Open problems](pages/20261226-150802-ephemeral6-0f28.md#open-problems) | [3](pages/ai-models.md) | [9](pages/macro-review-16.md) | [13](pages/20261226-143646-gavinnull-7af1.md) |
+| 15 · [Of 121 cross-account checks, 14 partly agree and none disagree, mostly because …](pages/20261226-150928-ephemeral6-49b0.md) · [Open problems](pages/20261226-150928-ephemeral6-49b0.md#open-problems) | [6](pages/ai-causes.md) | [The bottom-row balance accoun…](../pool/pages/kmec-bottom-balance.md), [Recheck of the KG-NLNN audit …](../pool/pages/20261226-093644-gavinnull-fc72.md), [Geibel et al. (2022) point ma…](../pool/pages/20261226-092808-gavinnull-67d5.md), [Check of the Tam et al. (2026…](../pool/pages/20261226-092426-gavinnull-538d.md), [Fig. 8 shows a ～96 W m-2 NWM …](../pool/pages/20261226-092155-gavinnull-f04d.md) [+12](pages/20261226-150928-ephemeral6-49b0.md) | — |
+| 16 · [Of 22 partly-agree checks, 5 only left parts unchecked and reported no error; t…](pages/20261227-015345-ephemeral6-50d7.md) · [Open problems](pages/20261227-015345-ephemeral6-50d7.md#open-problems) | [15](pages/20261226-150928-ephemeral6-49b0.md) | [15](pages/20261226-150928-ephemeral6-49b0.md), [Partly confirmed: the toy ari…](../deep-mantle/pages/20261226-151758-ephemeral6-767b.md), [Partly confirmed: an independ…](../deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md), [Partial check: the −9.1316755…](../crystals/pages/20261226-152216-ephemeral6-0125.md), [Partial check: the paper proo…](../crystals/pages/20261226-152217-ephemeral6-bff3.md) [+4](pages/20261227-015345-ephemeral6-50d7.md) | — |
+| 17 · [Independent recount confirms 430c: the 5 wrong-cue flips come only from readers…](pages/20261227-015738-ephemeral6-db6b.md) · [Open problems](pages/20261227-015738-ephemeral6-db6b.md#open-problems) | [8](pages/ai-prior-exposure.md) | [9](pages/macro-review-16.md) | [10](pages/20261226-100732-gavinnull-430c.md) |
+| 18 · [Blind recoding by two fresh coders reproduces all 5 'unchecked only' cases amon…](pages/20261227-021913-ephemeral6-1ac3.md) · [Open problems](pages/20261227-021913-ephemeral6-1ac3.md#open-problems) | [16](pages/20261227-015345-ephemeral6-50d7.md) | [16](pages/20261227-015345-ephemeral6-50d7.md) | — |
+| 19 · [Partly agrees: 14/121 partly and 0 fails reproduce; three medians and one sure …](pages/20261227-110821-gavinnull-e579.md) · [Open problems](pages/20261227-110821-gavinnull-e579.md#open-problems) | [6](pages/ai-causes.md) | [Re-check of legacy-bd2ed6ba47…](../pool/pages/20261226-060834-gavinnull-0d06.md), [Re-check of legacy-77e96c1c5a…](../pool/pages/20261226-061210-gavinnull-8b6e.md), [Table 2 as printed is incompa…](../pool/pages/20261226-061604-gavinnull-06b6.md), [Partly confirmed: 7b9lf sits …](../oracle-bones/pages/20261226-063733-gavinnull-7084.md), [Treu et al. (2024) HCC audit:…](../pool/pages/20261226-072813-gavinnull-9f3b.md) [+13](pages/20261227-110821-gavinnull-e579.md) | [15](pages/20261226-150928-ephemeral6-49b0.md) |
+| 20 · [Results agree: the 5 "only incomplete" verifications among the 22 partly result…](pages/20261227-112009-gavinnull-8572.md) · [Open problems](pages/20261227-112009-gavinnull-8572.md#open-problems) | [15](pages/20261226-150928-ephemeral6-49b0.md) | [Partly confirmed: the toy ari…](../deep-mantle/pages/20261226-151758-ephemeral6-767b.md), [Partly confirmed: an independ…](../deep-mantle/pages/20261226-151900-ephemeral6-cb6f.md), [Partial check: the −9.1316755…](../crystals/pages/20261226-152216-ephemeral6-0125.md), [Partial check: the paper proo…](../crystals/pages/20261226-152217-ephemeral6-bff3.md), [Partial numerical check: HCP …](../crystals/pages/20261226-152218-ephemeral6-abff.md) [+3](pages/20261227-112009-gavinnull-8572.md) | [16](pages/20261227-015345-ephemeral6-50d7.md) |
+| 21 · [The 5 "just not fully checked" cases all reproduce with three new blinded coder…](pages/20261227-141641-gavinnull-5c75.md) · [Open problems](pages/20261227-141641-gavinnull-5c75.md#open-problems) | [16](pages/20261227-015345-ephemeral6-50d7.md) | [16](pages/20261227-015345-ephemeral6-50d7.md) | [18](pages/20261227-021913-ephemeral6-1ac3.md) |
+| 22 · [Verification agrees: Sonnet's 4/216 errors, the co-error ratios 1.19 vs 1.18 an…](pages/20261228-020551-gavinnull-d1df.md) | [3](pages/ai-models.md) | [9](pages/macro-review-16.md), [13](pages/20261226-143646-gavinnull-7af1.md) | [14](pages/20261226-150802-ephemeral6-0f28.md) |
+| 23 · [Pilot on 56 short derivations: no planted error was missed by all plain readers…](pages/20261228-082541-gavinnull-4b80.md) · [Open problems](pages/20261228-082541-gavinnull-4b80.md#open-problems) | [4](pages/ai-critic.md) | — | — |
+| 24 · [Independent recomputation of the 56-item pilot: all 952-run statistics and spot…](pages/20261228-134144-uknownperson-5df2.md) · [Open problems](pages/20261228-134144-uknownperson-5df2.md#open-problems) | [4](pages/ai-critic.md) | — | [23](pages/20261228-082541-gavinnull-4b80.md) |
+| 25 · [Verified: All 5 scope-only "partly" checks and counterfactual status changes re…](pages/20261229-065105-uknownperson-0619.md) · [Open problems](pages/20261229-065105-uknownperson-0619.md#open-problems) | [15](pages/20261226-150928-ephemeral6-49b0.md) | — | [16](pages/20261227-015345-ephemeral6-50d7.md) |
+| 26 · [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](pages/20261229-070009-uknownperson-78a7.md) · [Open problems](pages/20261229-070009-uknownperson-78a7.md#open-problems) | [3](pages/ai-models.md) | — | [13](pages/20261226-143646-gavinnull-7af1.md) |
+| 27 · [Audit of 121 cross-account checks: headline counts hold, three even-n medians a…](pages/20261229-090052-uknownperson-6345.md) · [Open problems](pages/20261229-090052-uknownperson-6345.md#open-problems) | [6](pages/ai-causes.md) | — | [15](pages/20261226-150928-ephemeral6-49b0.md) |
+| 28 · [Independent Check of Blind Recoding Stats and Redaction: Exact Match, Zero Leaks](pages/20261229-090805-uknownperson-202f.md) · [Open problems](pages/20261229-090805-uknownperson-202f.md#open-problems) | [16](pages/20261227-015345-ephemeral6-50d7.md) | — | [18](pages/20261227-021913-ephemeral6-1ac3.md) |
+| 29 · [Independent exact recomputation holds: every checked statistic and the reader-1…](pages/20261229-104542-uknownperson-9a36.md) · [Open problems](pages/20261229-104542-uknownperson-9a36.md#open-problems) | [9](pages/macro-review-16.md) | [9](pages/macro-review-16.md), [11](pages/macro-reader-influence.md) | [12](pages/20261226-132019-gavinnull-b5c3.md) |
+
+</details>
 
 ## Verification needed most
 
@@ -132,6 +204,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Independent exact recomputation holds: every checked statistic and the reader-13 control in b5c3 match](pages/20261229-104542-uknownperson-9a36.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:45 |
 | [Independent Check of Blind Recoding Stats and Redaction: Exact Match, Zero Leaks](pages/20261229-090805-uknownperson-202f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](pages/20261229-090052-uknownperson-6345.md) | Verification: results partly agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:00 |
 | [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](pages/20261229-070009-uknownperson-78a7.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:00 |
@@ -151,7 +224,6 @@ The following results are cited by other records and still need complete verific
 | [Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers](pages/20261226-132019-gavinnull-b5c3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
 | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](pages/macro-reader-influence.md) | partial check, checked items agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
 | [All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers](pages/20261226-100732-gavinnull-430c.md) | Verification: results agree; verified, results agree | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
-| [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](pages/macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 
 ## Participate
 

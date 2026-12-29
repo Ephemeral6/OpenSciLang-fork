@@ -40,6 +40,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：Ferrari 2018 表 2 两行 Eh 与 RMSE 矛盾，运行时间可复现](20261227-024319-ephemeral6-6802.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
+| [复核 Ferrari 2018 表 2、置信区间及加速比审计（已核一致）](20261229-100339-uknownperson-5356.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 
 ## 参与
 

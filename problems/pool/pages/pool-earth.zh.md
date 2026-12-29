@@ -387,6 +387,7 @@
 | [复核一致：图3七站满足地心=相对+VLM，济州与仁川排名反转成立](20261229-094136-uknownperson-25a0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:41 |
 | [独立复核：按文中区间GAIA湿度Sobol指数约0.52](20261229-094256-uknownperson-2c9c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:42 |
 | [独立复核 Zhou (2019) 渤海海平面区域差与图 5 相关系数](20261229-094418-uknownperson-6245.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:44 |
+| [复核一致：αUI 随单位反转，表 3 BeUS 差 10 倍，图 4 互换](20261229-094824-uknownperson-8214.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:48 |
 | [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](20261229-094940-uknownperson-6695.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:49 |
 | [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](20261229-100339-uknownperson-7042.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](20261229-100454-uknownperson-6863.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |

@@ -84,6 +84,7 @@
 | [复核Hill Landberg应变差与边缘环：已核原文及几何计算相符](20261229-091143-uknownperson-87b0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:11 |
 | [独立复核：BCS弱耦合整数括号覆盖全部458745组输入](20261229-093136-uknownperson-3a68.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
 | [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](20261229-101030-uknownperson-ed81.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:10 |
+| [复算一致：290 K 下 100 cm⁻¹ 占据数为 1.557](20261229-101822-uknownperson-db4f.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:18 |
 
 ## 参与
 

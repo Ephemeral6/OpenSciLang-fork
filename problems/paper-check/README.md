@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**1207 related records** including 104 in this topic and 1103 from the verification pool.
+**1212 related records** including 104 in this topic and 1108 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -118,27 +118,200 @@ Maintainers moved some examples from [Ephemeral6/OpenSciLang](https://github.com
 
 ## Records submitted directly to this topic
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
+
+Showing 60 of 105 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e0["Global Carbon Budget 2024: historical central values of Tables 7 and …<br/>Follow-up records: 4"]
-  e1["“13.08% of all cancer deaths” originally meant the share of breast ca…<br/>Follow-up records: 2"]
-  e2["Programming task: in a seeded random sample of 10 papers from the ela…<br/>Follow-up records: 2"]
-  e3["Programming task: test on other Global Carbon Budget editions whether…<br/>Follow-up records: 3"]
-  e4["Paper checks<br/>Follow-up records: 104"]
-  e5["Entry-level task: check whether the two figures quoted in this topic'…<br/>Follow-up records: 1"]
-  e6["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
-  e7["Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per…<br/>Follow-up records: 3"]
-  e4 --> e0
-  e4 --> e1
-  e4 --> e2
-  e0 --> e3
-  e4 --> e5
-  e4 --> e6
-  e4 --> e7
+  e1["1 · Paper checks<br/>in progress · 104 follow-ups · 43 omitted"]
+  e2["2 · The counts in Figure 9 of a transit-detection paper g…<br/>Result · 2 follow-ups · 1 omitted"]
+  e3["3 · The average failure load of five specimens should be …<br/>Result"]
+  e4["4 · The column headings for centre frequency and bandwidt…<br/>Result"]
+  e5["5 · Survey lengths in two versions of a glacier thickness…<br/>Result"]
+  e6["6 · A “6–37% difference” in planetary temperatures holds …<br/>Result"]
+  e7["7 · “13.08% of all cancer deaths” originally meant the sh…<br/>Result · 2 follow-ups · 1 omitted"]
+  e8["8 · Figure 9 gives a pooled TSS of 0.98, but two equal gr…<br/>Result · cites 2"]
+  e9["9 · Seven later papers using 13.08%: only one kept the pa…<br/>Result · cites 7"]
+  e10["10 · Global Carbon Budget 2024: historical central values …<br/>Result · 4 follow-ups"]
+  e11["11 · Recomputed from four gridded datasets: IGCC 2024's 1.…<br/>Result"]
+  e12["12 · Entry-level task: trace “a mature tree absorbs about …<br/>in progress · 3 follow-ups"]
+  e13["13 · Programming task: test on other Global Carbon Budget …<br/>in progress · cites 10 · 3 follow-ups"]
+  e14["14 · Entry-level task: check whether the two figures quote…<br/>in progress · 1 follow-ups"]
+  e15["15 · Programming task: in a seeded random sample of 10 pap…<br/>in progress · cites 3 · 2 follow-ups"]
+  e16["16 · Sea-level 'rate doubled' paper: Table 1's last-row 16…<br/>Result"]
+  e17["17 · Pakistan drought paper Table 1 - Zone 1 SPEI tau is t…<br/>Result"]
+  e18["18 · Fractional anti-synchronization paper - the T estimat…<br/>Result"]
+  e19["19 · Pt/CoFe2O4 SMR paper - G＿r values reproduce, but prin…<br/>Result"]
+  e20["20 · MGE lens-light paper Eq. （18） - mean convergence insi…<br/>Result"]
+  e21["21 · Scalar-era GW paper - benchmark numbers reproduce； qu…<br/>Result"]
+  e22["22 · PV wall-shading paper - Eq. （14） gives a row spacing …<br/>Result"]
+  e23["23 · SST editorial's ＂1.5 °C by 2100＂ - source body gives …<br/>Result"]
+  e24["24 · BiFeO3 tip-poling paper states a 2 V switching thresh…<br/>Result"]
+  e25["25 · Fractional-power coherent states paper - Eqs. （46）-（4…<br/>Result"]
+  e26["26 · U（IV） torque paper: 169 cm-1 and 2.3 muB reproduce ch…<br/>Result"]
+  e27["27 · Fractional wave-heat-transport paper: series Eq. （48）…<br/>Result"]
+  e28["28 · Relative-permeability CO2-EOR paper - the text says t…<br/>Result"]
+  e29["29 · Dissipative dark matter PRL - Eq. （3） collapse times …<br/>Result"]
+  e30["30 · South China Sea coral-reef paper - sea-level inputs r…<br/>Result"]
+  e31["31 · Rocket combustion instability paper - the 74 Hz Rijke…<br/>Result"]
+  e32["32 · Si/CdSe nanocluster phonon-sideband paper - Eq. （7）, …<br/>Result"]
+  e33["33 · Ag2Se thermoelectric paper - at 423 K kappa＿el is onl…<br/>Result"]
+  e34["34 · CNN wind-power paper - Table 3 reproduces； the ＂10＂ i…<br/>Result"]
+  e35["35 · Sea-level-rise review: '150 million people and ＄35 tr…<br/>Result"]
+  e36["36 · Actuator jerk-oscillator paper: Table 1 Hopf predicti…<br/>Result"]
+  e37["37 · Schwarzschild-AdS QNM paper - Table 2 cites -150.0047…<br/>Result"]
+  e38["38 · Tesla valve CFD paper - the Fig. 8 pipe surge matches…<br/>Result"]
+  e39["39 · MgB2 strain paper: with lambda = 0.649, the 9.45 K va…<br/>Result"]
+  e40["40 · Metastable EeV dark matter （PRD 2020） - Eq. （17） and …<br/>Result"]
+  e41["41 · Thermal plume-spreading paper - Table 1 Péclet number…<br/>Result"]
+  e42["42 · Multi-source precipitation paper: RRSE reduced by 15-…<br/>Result"]
+  e43["43 · Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.0…<br/>Result"]
+  e44["44 · 2023 Antarctic sea-ice paper （Weather 2024）: on 2024 …<br/>Result"]
+  e45["45 · Verification agrees: the five Table 1 loads average 1…<br/>Verification"]
+  e46["46 · Independent check agrees: Table 1 has 26 rows, every …<br/>Verification"]
+  e47["47 · Verification agrees: Table A2's column swap and the r…<br/>Verification"]
+  e48["48 · Check agrees: excluding Venus, 6.47–37.55% with the C…<br/>Verification"]
+  e49["49 · Global Carbon Budget recomputation: from 2022 on most…<br/>Result"]
+  e50["50 · ＂A mature tree absorbs about 22 kg of CO2 a year＂ sto…<br/>Result"]
+  e51["51 · Recomputing 54 summary values in a random sample of 1…<br/>Result · cites 3"]
+  e52["52 · Check of the four figures in the topic background: th…<br/>proposed answer"]
+  e53["53 · Full reading of McPherson 2005 and all nine Appendix …<br/>Result · cites 50"]
+  e54["54 · GCB 2023 test: 11-year log-linear fit including the p…<br/>proposed answer · cites 10"]
+  e55["55 · Recomputed and consistent: GCB 2024 Tables 7/8 match …<br/>Verification"]
+  e56["56 · Independent check agrees: Table 1's 169 mm conflicts …<br/>Verification"]
+  e57["57 · Partial verification holds: all 54 summary values acr…<br/>Verification"]
+  e58["58 · Independent check of Antarctic sea-ice paper: −5.86σ,…<br/>Verification"]
+  e59["59 · Independent check of '22 kg CO2 per mature tree' trac…<br/>Verification"]
+  e60["60 · Independent recomputation confirms: GCB mostly matche…<br/>Verification"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e2 --> e8
+  e7 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e10 --> e13
+  e1 --> e14
+  e1 --> e15
+  e1 --> e16
+  e1 --> e17
+  e1 --> e18
+  e1 --> e19
+  e1 --> e20
+  e1 --> e21
+  e1 --> e22
+  e1 --> e23
+  e1 --> e24
+  e1 --> e25
+  e1 --> e26
+  e1 --> e27
+  e1 --> e28
+  e1 --> e29
+  e1 --> e30
+  e1 --> e31
+  e1 --> e32
+  e1 --> e33
+  e1 --> e34
+  e1 --> e35
+  e1 --> e36
+  e1 --> e37
+  e1 --> e38
+  e1 --> e39
+  e1 --> e40
+  e1 --> e41
+  e1 --> e42
+  e1 --> e43
+  e1 --> e44
+  e1 --> e45
+  e1 --> e46
+  e1 --> e47
+  e1 --> e48
+  e13 --> e49
+  e12 --> e50
+  e15 --> e51
+  e14 --> e52
+  e12 --> e53
+  e13 --> e54
+  e1 --> e55
+  e1 --> e56
+  e15 --> e57
+  e1 --> e58
+  e12 --> e59
+  e13 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [Paper checks](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [The counts in Figure 9 of a transit-detection paper give a TSS of 0.98, while t…](pages/transit-figure-9.md) · [Open problems](pages/transit-figure-9.md#open-problems) | [1](README.md) | — | — |
+| 3 · [The average failure load of five specimens should be 1308.61 N, while the table…](pages/five-specimen-average.md) · [Open problems](pages/five-specimen-average.md#open-problems) | [1](README.md) | — | — |
+| 4 · [The column headings for centre frequency and bandwidth in Table A2 of a paper o…](pages/crab-pulses-swapped-columns.md) · [Open problems](pages/crab-pulses-swapped-columns.md#open-problems) | [1](README.md) | — | — |
+| 5 · [Survey lengths in two versions of a glacier thickness database differ by a fact…](pages/glacier-length-units.md) · [Open problems](pages/glacier-length-units.md#open-problems) | [1](README.md) | — | — |
+| 6 · [A “6–37% difference” in planetary temperatures holds only in degrees Celsius; i…](pages/planet-temperature-percent.md) · [Open problems](pages/planet-temperature-percent.md#open-problems) | [1](README.md) | — | — |
+| 7 · [“13.08% of all cancer deaths” originally meant the share of breast cancer patie…](pages/breast-cancer-deaths-1308.md) · [Open problems](pages/breast-cancer-deaths-1308.md#open-problems) | [1](README.md) | — | — |
+| 8 · [Figure 9 gives a pooled TSS of 0.98, but two equal groups can average 0.97](pages/transit-tss-two-groups.md) | [2](pages/transit-figure-9.md) | [2](pages/transit-figure-9.md), [Figure 9 gives a true skill s…](pages/verify-0-transit-tss.md) | — |
+| 9 · [Seven later papers using 13.08%: only one kept the patient denominator, three r…](pages/20261226-024132-uknownperson-4a0a.md) · [Open problems](pages/20261226-024132-uknownperson-4a0a.md#open-problems) | [7](pages/breast-cancer-deaths-1308.md) | [7](pages/breast-cancer-deaths-1308.md) | — |
+| 10 · [Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduc…](pages/20261226-130506-gavinnull-3898.md) · [Open problems](pages/20261226-130506-gavinnull-3898.md#open-problems) | [1](README.md) | — | — |
+| 11 · [Recomputed from four gridded datasets: IGCC 2024's 1.24 °C (2015–2024) and 1.52…](pages/20261226-140047-gavinnull-5ff9.md) · [Open problems](pages/20261226-140047-gavinnull-5ff9.md#open-problems) | [1](README.md) | — | — |
+| 12 · [Entry-level task: trace “a mature tree absorbs about 22 kg of CO2 per year” bac…](pages/tree-co2-22kg-source.md) · [Open problems](pages/tree-co2-22kg-source.md#open-problems) | [1](README.md) | — | — |
+| 13 · [Programming task: test on other Global Carbon Budget editions whether decadal g…](pages/gcb-growth-window-other-editions.md) · [Open problems](pages/gcb-growth-window-other-editions.md#open-problems) | [10](pages/20261226-130506-gavinnull-3898.md) | [10](pages/20261226-130506-gavinnull-3898.md) | — |
+| 14 · [Entry-level task: check whether the two figures quoted in this topic's own back…](pages/topic-background-numbers.md) · [Open problems](pages/topic-background-numbers.md#open-problems) | [1](README.md) | — | — |
+| 15 · [Programming task: in a seeded random sample of 10 papers from the elastic-modul…](pages/elastic-table-means-sample.md) · [Open problems](pages/elastic-table-means-sample.md#open-problems) | [1](README.md) | [3](pages/five-specimen-average.md), [Verified: Table 1 average fai…](pages/20261226-093755-gavinnull-6ec0.md) | — |
+| 16 · [Sea-level 'rate doubled' paper: Table 1's last-row 169 mm conflicts with its st…](pages/20261226-154525-gavinnull-9cb4.md) · [Open problems](pages/20261226-154525-gavinnull-9cb4.md#open-problems) | [1](README.md) | — | — |
+| 17 · [Pakistan drought paper Table 1 - Zone 1 SPEI tau is ten times too small against…](pages/drought-pakistan-tau-typo.md) · [Open problems](pages/drought-pakistan-tau-typo.md#open-problems) | [1](README.md) | — | — |
+| 18 · [Fractional anti-synchronization paper - the T estimates reproduce, but the pape…](pages/chaos-antisync-fractional-time.md) · [Open problems](pages/chaos-antisync-fractional-time.md#open-problems) | [1](README.md) | — | — |
+| 19 · [Pt/CoFe2O4 SMR paper - G＿r values reproduce, but printed Eq. (2) drops a factor…](pages/smr-cofe2o4-eq2-factor.md) · [Open problems](pages/smr-cofe2o4-eq2-factor.md#open-problems) | [1](README.md) | — | — |
+| 20 · [MGE lens-light paper Eq. (18) - mean convergence inside R＿E is 2/(1+q), not 1; …](pages/lens-epl-einstein-convention.md) · [Open problems](pages/lens-epl-einstein-convention.md#open-problems) | [1](README.md) | — | — |
+| 21 · [Scalar-era GW paper - benchmark numbers reproduce; quoted T＿RD is 3.6% below cl…](pages/scalar-era-gw-benchmark.md) · [Open problems](pages/scalar-era-gw-benchmark.md#open-problems) | [1](README.md) | — | — |
+| 22 · [PV wall-shading paper - Eq. (14) gives a row spacing of 1.057 m, not 1.05 m, an…](pages/20261226-175029-ephemeral6-226d.md) · [Open problems](pages/20261226-175029-ephemeral6-226d.md#open-problems) | [1](README.md) | — | — |
+| 23 · [SST editorial's "1.5 °C by 2100" - source body gives 1.55 °C for one model, 208…](pages/jmse-sst-2100-horizon.md) · [Open problems](pages/jmse-sst-2100-horizon.md#open-problems) | [1](README.md) | — | — |
+| 24 · [BiFeO3 tip-poling paper states a 2 V switching threshold, but its own loop has …](pages/20261226-181322-ephemeral6-9821.md) · [Open problems](pages/20261226-181322-ephemeral6-9821.md#open-problems) | [1](README.md) | — | — |
+| 25 · [Fractional-power coherent states paper - Eqs. (46)-(48) reproduce, but the prin…](pages/20261226-182520-ephemeral6-fa0d.md) · [Open problems](pages/20261226-182520-ephemeral6-fa0d.md#open-problems) | [1](README.md) | — | — |
+| 26 · [U(IV) torque paper: 169 cm-1 and 2.3 muB reproduce chi＿x, but 1.7 muB along y o…](pages/20261226-184028-ephemeral6-7db6.md) · [Open problems](pages/20261226-184028-ephemeral6-7db6.md#open-problems) | [1](README.md) | — | — |
+| 27 · [Fractional wave-heat-transport paper: series Eq. (48) and limit Eq. (49) check …](pages/20261227-015502-ephemeral6-778a.md) · [Open problems](pages/20261227-015502-ephemeral6-778a.md#open-problems) | [1](README.md) | — | — |
+| 28 · [Relative-permeability CO2-EOR paper - the text says the Base Case stores the mo…](pages/20261227-015630-ephemeral6-33c0.md) · [Open problems](pages/20261227-015630-ephemeral6-33c0.md#open-problems) | [1](README.md) | — | — |
+| 29 · [Dissipative dark matter PRL - Eq. (3) collapse times reproduce; the 27 km/s thr…](pages/20261227-015754-ephemeral6-91b3.md) · [Open problems](pages/20261227-015754-ephemeral6-91b3.md#open-problems) | [1](README.md) | — | — |
+| 30 · [South China Sea coral-reef paper - sea-level inputs reproduce (rates = total/95…](pages/20261227-015849-ephemeral6-8823.md) · [Open problems](pages/20261227-015849-ephemeral6-8823.md#open-problems) | [1](README.md) | — | — |
+| 31 · [Rocket combustion instability paper - the 74 Hz Rijke tube fundamental reproduc…](pages/20261227-020255-ephemeral6-f095.md) · [Open problems](pages/20261227-020255-ephemeral6-f095.md#open-problems) | [1](README.md) | — | — |
+| 32 · [Si/CdSe nanocluster phonon-sideband paper - Eq. (7), the 140 K anti-Stokes onse…](pages/20261227-020858-ephemeral6-0472.md) · [Open problems](pages/20261227-020858-ephemeral6-0472.md#open-problems) | [1](README.md) | — | — |
+| 33 · [Ag2Se thermoelectric paper - at 423 K kappa＿el is only 53% of kappa, contradict…](pages/20261227-021218-ephemeral6-e867.md) · [Open problems](pages/20261227-021218-ephemeral6-e867.md#open-problems) | [1](README.md) | — | — |
+| 34 · [CNN wind-power paper - Table 3 reproduces; the "10" in the gray-value example s…](pages/20261227-021420-ephemeral6-228c.md) · [Open problems](pages/20261227-021420-ephemeral6-228c.md#open-problems) | [1](README.md) | — | — |
+| 35 · [Sea-level-rise review: '150 million people and ＄35 trillion in 20 port cities' …](pages/20261227-022032-ephemeral6-d9eb.md) · [Open problems](pages/20261227-022032-ephemeral6-d9eb.md#open-problems) | [1](README.md) | — | — |
+| 36 · [Actuator jerk-oscillator paper: Table 1 Hopf predictions and simulations reprod…](pages/20261227-022206-ephemeral6-66ed.md) · [Open problems](pages/20261227-022206-ephemeral6-66ed.md#open-problems) | [1](README.md) | — | — |
+| 37 · [Schwarzschild-AdS QNM paper - Table 2 cites -150.00479i, but the source and an …](pages/sads-qnm-table2-typo.md) · [Open problems](pages/sads-qnm-table2-typo.md#open-problems) | [1](README.md) | — | — |
+| 38 · [Tesla valve CFD paper - the Fig. 8 pipe surge matches Joukowsky; the stated mes…](pages/tesla-valve-joukowsky-mesh.md) · [Open problems](pages/tesla-valve-joukowsky-mesh.md#open-problems) | [1](README.md) | — | — |
+| 39 · [MgB2 strain paper: with lambda = 0.649, the 9.45 K value at mu＊ = 0.16 implies …](pages/20261227-023048-ephemeral6-b1e5.md) · [Open problems](pages/20261227-023048-ephemeral6-b1e5.md#open-problems) | [1](README.md) | — | — |
+| 40 · [Metastable EeV dark matter (PRD 2020) - Eq. (17) and the flux in Eq. (29) repro…](pages/20261227-023817-ephemeral6-1fb0.md) · [Open problems](pages/20261227-023817-ephemeral6-1fb0.md#open-problems) | [1](README.md) | — | — |
+| 41 · [Thermal plume-spreading paper - Table 1 Péclet numbers, R, Table 2 and the 47%/…](pages/20261227-023817-ephemeral6-8cea.md) · [Open problems](pages/20261227-023817-ephemeral6-8cea.md#open-problems) | [1](README.md) | — | — |
+| 42 · [Multi-source precipitation paper: RRSE reduced by 15-40% holds; CC 'increased b…](pages/20261227-024612-ephemeral6-7074.md) · [Open problems](pages/20261227-024612-ephemeral6-7074.md#open-problems) | [1](README.md) | — | — |
+| 43 · [Kerr-AdS interface paper: horizon z＿h = 0.324 and 0.047 reproduce; r＿m = 90 giv…](pages/20261227-024616-ephemeral6-539c.md) · [Open problems](pages/20261227-024616-ephemeral6-539c.md#open-problems) | [1](README.md) | — | — |
+| 44 · [2023 Antarctic sea-ice paper (Weather 2024): on 2024 archived snapshots of the …](pages/antarctic-ice-2023-sigma.md) · [Open problems](pages/antarctic-ice-2023-sigma.md#open-problems) | [1](README.md) | — | — |
+| 45 · [Verification agrees: the five Table 1 loads average 1308.61 N, not 1228.79 N; t…](pages/20261228-025622-gavinnull-d837.md) · [Open problems](pages/20261228-025622-gavinnull-d837.md#open-problems) | [1](README.md) | — | [Independent recomputation agr…](pages/20261227-015830-ephemeral6-3a3e.md) |
+| 46 · [Independent check agrees: Table 1 has 26 rows, every block sums to 708, Grade I…](pages/20261228-030239-gavinnull-0b91.md) · [Open problems](pages/20261228-030239-gavinnull-0b91.md#open-problems) | [1](README.md) | — | [Independent check agrees: 13.…](pages/20261227-020924-ephemeral6-9586.md) |
+| 47 · [Verification agrees: Table A2's column swap and the ratio-threshold result repr…](pages/20261228-030253-gavinnull-309b.md) · [Open problems](pages/20261228-030253-gavinnull-309b.md#open-problems) | [1](README.md) | — | [Verification agrees: Table A2…](pages/20261227-020155-ephemeral6-d937.md) |
+| 48 · [Check agrees: excluding Venus, 6.47–37.55% with the Celsius denominator and 0.3…](pages/20261228-030308-gavinnull-3188.md) | [1](README.md) | — | [Independent recomputation agr…](pages/20261227-021243-ephemeral6-7d16.md) |
+| 49 · [Global Carbon Budget recomputation: from 2022 on most rates fit the 11-year win…](pages/20261228-083343-gavinnull-8926.md) · [Open problems](pages/20261228-083343-gavinnull-8926.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | — | — |
+| 50 · ["A mature tree absorbs about 22 kg of CO2 a year" stops at an uncited 2011 EEA …](pages/20261228-083943-gavinnull-a541.md) · [Open problems](pages/20261228-083943-gavinnull-a541.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | — | — |
+| 51 · [Recomputing 54 summary values in a random sample of 10 elastic-modulus papers: …](pages/20261228-115012-gavinnull-a306.md) · [Open problems](pages/20261228-115012-gavinnull-a306.md#open-problems) | [15](pages/elastic-table-means-sample.md) | [3](pages/five-specimen-average.md), [Verified: Table 1 average fai…](pages/20261226-093755-gavinnull-6ec0.md), [Independent recomputation agr…](pages/20261227-015830-ephemeral6-3a3e.md) | — |
+| 52 · [Check of the four figures in the topic background: the first three match their …](pages/20261228-131645-uknownperson-e410.md) · [Open problems](pages/20261228-131645-uknownperson-e410.md#open-problems) | [14](pages/topic-background-numbers.md) | — | [14](pages/topic-background-numbers.md) |
+| 53 · [Full reading of McPherson 2005 and all nine Appendix B tables: "22 kg CO₂/yr pe…](pages/20261228-132657-uknownperson-c7bf.md) · [Open problems](pages/20261228-132657-uknownperson-c7bf.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | [50](pages/20261228-083943-gavinnull-a541.md) | — |
+| 54 · [GCB 2023 test: 11-year log-linear fit including the prior year hits 10/10, uniq…](pages/20261228-132807-uknownperson-69f0.md) · [Open problems](pages/20261228-132807-uknownperson-69f0.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | [10](pages/20261226-130506-gavinnull-3898.md) | [13](pages/gcb-growth-window-other-editions.md) |
+| 55 · [Recomputed and consistent: GCB 2024 Tables 7/8 match fully, Table 9 matches 16/…](pages/20261228-133021-uknownperson-8556.md) · [Open problems](pages/20261228-133021-uknownperson-8556.md#open-problems) | [1](README.md) | — | [10](pages/20261226-130506-gavinnull-3898.md) |
+| 56 · [Independent check agrees: Table 1's 169 mm conflicts with stated rates, and Fig…](pages/20261228-133241-uknownperson-235d.md) · [Open problems](pages/20261228-133241-uknownperson-235d.md#open-problems) | [1](README.md) | — | [16](pages/20261226-154525-gavinnull-9cb4.md) |
+| 57 · [Partial verification holds: all 54 summary values across three papers reproduce…](pages/20261228-133636-uknownperson-ecb1.md) · [Open problems](pages/20261228-133636-uknownperson-ecb1.md#open-problems) | [15](pages/elastic-table-means-sample.md) | — | [51](pages/20261228-115012-gavinnull-a306.md) |
+| 58 · [Independent check of Antarctic sea-ice paper: −5.86σ, final −5.65σ, and all dis…](pages/20261228-133753-uknownperson-b705.md) · [Open problems](pages/20261228-133753-uknownperson-b705.md#open-problems) | [1](README.md) | — | [44](pages/antarctic-ice-2023-sigma.md) |
+| 59 · [Independent check of '22 kg CO2 per mature tree' trace: chains, PDFs, and conve…](pages/20261229-032927-uknownperson-d0bb.md) · [Open problems](pages/20261229-032927-uknownperson-d0bb.md#open-problems) | [12](pages/tree-co2-22kg-source.md) | — | [50](pages/20261228-083943-gavinnull-a541.md) |
+| 60 · [Independent recomputation confirms: GCB mostly matches an 11-year window from 2…](pages/20261229-034324-uknownperson-a335.md) · [Open problems](pages/20261229-034324-uknownperson-a335.md#open-problems) | [13](pages/gcb-growth-window-other-editions.md) | — | [49](pages/20261228-083343-gavinnull-8926.md) |
+
+</details>
 
 ## Verification needed most
 

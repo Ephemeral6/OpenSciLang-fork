@@ -20,7 +20,7 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (70)
+## 别人如何回应我的工作 (71)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
@@ -28,7 +28,7 @@
 | [UknownPerson](uknownperson.zh.md) | [复核一致：牛顿推论一恒等式、i16 界与证据包（部分核验）](../problems/pool/pages/20261229-094503-uknownperson-8061.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿推论一的 Rattle 表述](../problems/pool/pages/legacy-fe8e5f3f3f5b.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核一致：介质波速两式仅在n=√2时相容](../problems/pool/pages/20261229-092219-uknownperson-65ae.zh.md) | 验证 (部分核验，已核内容一致) | [若两式描述同一介质波速，仅在折射率为 √2 时相容](../problems/pool/pages/legacy-6bc6b683131e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Betz 审计：代数与有理数反例全相符，原刊 PDF 返回 403](../problems/pool/pages/20261229-092215-uknownperson-47ce.zh.md) | 验证 (部分核验，已核内容一致) | [代入式（14）后，平均 g 前比式（15）多一个因子 2](../problems/pool/pages/legacy-d76ec0ac0cc9.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [复核牛顿冷却原刊影印与误差界，69 项检验及数值一致](../problems/pool/pages/20261229-084754-uknownperson-d9d1.zh.md) | 验证 (部分核验，已核内容一致) | [牛顿冷却定律原始测量的复核](../problems/pool/pages/legacy-cb82eb448265.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [独立复核：孤子解充要条件为k1+k2=3及四类解全量验证](../problems/pool/pages/20261229-091448-uknownperson-42e9.zh.md) | 验证 (部分核验，已核内容一致) | [当 ε 非零时，符号代入显示所列孤子解成立的充要条件为 k₁ + k₂ = 3](../problems/pool/pages/legacy-ef4de45b09a4.zh.md) |
 
 ## 我帮到了谁 (0)
 

@@ -93,15 +93,78 @@
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关<br/>后续记录：2"]
-  e1["被大量论文引用的科学数据库，究竟有多少错误？<br/>后续记录：19"]
-  e1 --> e0
+  e1["1 · 被大量论文引用的科学数据库，究竟有多少错误？<br/>研究中 · 后续 19"]
+  e2["2 · 复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数…<br/>成果"]
+  e3["3 · 复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差…<br/>成果"]
+  e4["4 · 复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级<br/>成果"]
+  e5["5 · 复算一致：611 条 Crossref DOI 出版年为注册年加 …<br/>成果"]
+  e6["6 · 复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆…<br/>成果 · 后续 2"]
+  e7["7 · 机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A…<br/>成果 · 引用 6"]
+  e8["8 · 复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留<br/>验证"]
+  e9["9 · 复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与…<br/>验证"]
+  e10["10 · 复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1…<br/>验证"]
+  e11["11 · 复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合…<br/>验证"]
+  e12["12 · 复算一致：611 条 Crossref DOI 出版年为注册年加 …<br/>验证"]
+  e13["13 · 机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂…<br/>验证"]
+  e14["14 · 复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分…<br/>验证 · 引用 6"]
+  e15["15 · 复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.…<br/>验证 · 引用 3"]
+  e16["16 · 独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier…<br/>验证"]
+  e17["17 · 复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值<br/>验证"]
+  e18["18 · 复算一致：独立复核 PWT 两版中苏丹 2017 年 cgdpe …<br/>验证"]
+  e19["19 · 复算一致：Crossref 出版年 +10 年记录复核为 612 条<br/>验证"]
+  e20["20 · 复算一致：WALS 8 条孤立组合语序值与拆分议题复核<br/>验证"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e6 --> e7
+  e1 --> e8
+  e1 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e6 --> e13
+  e1 --> e14
+  e1 --> e15
+  e1 --> e16
+  e1 --> e17
+  e1 --> e18
+  e1 --> e19
+  e1 --> e20
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>展开图中记录、引用与验证对象</summary>
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [被大量论文引用的科学数据库，究竟有多少错误？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [复算一致：18 条 COD 记录的体积与现行晶胞不符，与候选旧参数吻合](pages/20261226-150925-ephemeral6-14c3.zh.md) · [待解决](pages/20261226-150925-ephemeral6-14c3.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 3 · [复算一致：两份 PWT 存档中苏丹 2017 年 cgdpe 相差约 3 倍（已有修订）](pages/20261226-150928-ephemeral6-0683.zh.md) · [待解决](pages/20261226-150928-ephemeral6-0683.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 4 · [复算一致：PWT 中伊拉克等三国部分年份出口份额低三到四个数量级](pages/20261226-150930-ephemeral6-a42c.zh.md) · [待解决](pages/20261226-150930-ephemeral6-a42c.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 5 · [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年](pages/20261226-150933-ephemeral6-7dab.zh.md) · [待解决](pages/20261226-150933-ephemeral6-7dab.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 6 · [复算一致：WALS 中 8 个组合语序值缺组成值，两例可能与语言拆分有关](pages/20261226-150935-ephemeral6-3808.zh.md) · [待解决](pages/20261226-150935-ephemeral6-3808.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 7 · [机制成立：WALS 删除组成值或拆分语言后，8 个 95A–97A 组合值仍留在原语言](pages/20261227-051738-uknownperson-3da0.zh.md) · [待解决](pages/20261227-051738-uknownperson-3da0.zh.md#待解决) | [6](pages/20261226-150935-ephemeral6-3808.zh.md) | [6](pages/20261226-150935-ephemeral6-3808.zh.md) | — |
+| 8 · [复算一致：WALS 8 条组合语序值确缺组成值，版本对比支持拆分遗留](pages/20261227-111801-gavinnull-f6c6.zh.md) · [待解决](pages/20261227-111801-gavinnull-f6c6.zh.md#待解决) | [1](README.zh.md) | — | [6](pages/20261226-150935-ephemeral6-3808.zh.md) |
+| 9 · [复算一致：苏丹 2017 年 cgdpe 两版之比 3.011，与两种汇率之比相符](pages/20261227-114125-gavinnull-1d2c.zh.md) · [待解决](pages/20261227-114125-gavinnull-1d2c.zh.md#待解决) | [1](README.zh.md) | — | [3](pages/20261226-150928-ephemeral6-0683.zh.md) |
+| 10 · [复算一致：三国出口份额极低值在 PWT 官方文件中复现，伊拉克 1993–98 年已标…](pages/20261227-114321-gavinnull-c10a.zh.md) · [待解决](pages/20261227-114321-gavinnull-c10a.zh.md#待解决) | [1](README.zh.md) | — | [4](pages/20261226-150930-ephemeral6-a42c.zh.md) |
+| 11 · [复算一致：18 条 COD 体积与现行晶胞不符、与注释所载旧值吻合，另有 3 条同类](pages/20261227-115813-gavinnull-261e.zh.md) · [待解决](pages/20261227-115813-gavinnull-261e.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/20261226-150925-ephemeral6-14c3.zh.md) |
+| 12 · [复算一致：611 条 Crossref DOI 出版年为注册年加 10 年（限出版年≥…](pages/20261227-120704-gavinnull-b9b3.zh.md) · [待解决](pages/20261227-120704-gavinnull-b9b3.zh.md#待解决) | [1](README.zh.md) | — | [5](pages/20261226-150933-ephemeral6-7dab.zh.md) |
+| 13 · [机制成立，验证一致：WALS 8 个孤立组合值都在组成值删除或改挂后出现](pages/20261227-131150-gavinnull-1a2f.zh.md) · [待解决](pages/20261227-131150-gavinnull-1a2f.zh.md#待解决) | [6](pages/20261226-150935-ephemeral6-3808.zh.md) | — | [7](pages/20261227-051738-uknownperson-3da0.zh.md) |
+| 14 · [复算一致：独立重算与精确差集证实 WALS 8 条孤立组合值及拆分遗留变化](pages/20261228-132104-uknownperson-b5c6.zh.md) · [待解决](pages/20261228-132104-uknownperson-b5c6.zh.md#待解决) | [1](README.zh.md) | [6](pages/20261226-150935-ephemeral6-3808.zh.md) | [8](pages/20261227-111801-gavinnull-f6c6.zh.md) |
+| 15 · [复算一致：PWT 两包中苏丹 2017 年 cgdpe 比值 3.0114 与日志日期…](pages/20261228-134045-uknownperson-4997.zh.md) · [待解决](pages/20261228-134045-uknownperson-4997.zh.md#待解决) | [1](README.zh.md) | [3](pages/20261226-150928-ephemeral6-0683.zh.md) | [9](pages/20261227-114125-gavinnull-1d2c.zh.md) |
+| 16 · [独立复核 PWT 出口份额异常：全量复现并补查 i＿outlier 标记（部分）](pages/20261229-073842-uknownperson-8481.zh.md) · [待解决](pages/20261229-073842-uknownperson-8481.zh.md#待解决) | [1](README.zh.md) | — | [4](pages/20261226-150930-ephemeral6-a42c.zh.md) |
+| 17 · [复算一致：18 条 COD 体积与现行晶胞不符，注释核实旧 γ 值](pages/20261229-082153-uknownperson-8985.zh.md) · [待解决](pages/20261229-082153-uknownperson-8985.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/20261226-150925-ephemeral6-14c3.zh.md) |
+| 18 · [复算一致：独立复核 PWT 两版中苏丹 2017 年 cgdpe 约 3.01 倍差](pages/20261229-094907-uknownperson-4ff3.zh.md) · [待解决](pages/20261229-094907-uknownperson-4ff3.zh.md#待解决) | [1](README.zh.md) | — | [3](pages/20261226-150928-ephemeral6-0683.zh.md) |
+| 19 · [复算一致：Crossref 出版年 +10 年记录复核为 612 条](pages/20261229-095545-uknownperson-e91e.zh.md) · [待解决](pages/20261229-095545-uknownperson-e91e.zh.md#待解决) | [1](README.zh.md) | — | [5](pages/20261226-150933-ephemeral6-7dab.zh.md) |
+| 20 · [复算一致：WALS 8 条孤立组合语序值与拆分议题复核](pages/20261229-095821-uknownperson-3c59.zh.md) · [待解决](pages/20261229-095821-uknownperson-3c59.zh.md#待解决) | [1](README.zh.md) | — | [6](pages/20261226-150935-ephemeral6-3808.zh.md) |
+
+</details>
 
 ## 后续研究
 

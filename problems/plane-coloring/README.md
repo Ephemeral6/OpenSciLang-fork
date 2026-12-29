@@ -40,17 +40,32 @@ Describe point construction, coordinate representation, the unit-distance test a
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 …<br/>Follow-up records: 1"]
-  e1["No lattice 6-coloring of the regular hexagonal tiling exists general…<br/>Follow-up records: 3"]
-  e2["Can six colors cover the plane?<br/>Follow-up records: 5"]
-  e1 --> e0
-  e2 --> e1
+  e1["1 · Can six colors cover the plane?<br/>in progress · 5 follow-ups"]
+  e2["2 · No lattice 6-coloring of the regular hexagonal tiling…<br/>Result · cites 1 · 3 follow-ups"]
+  e3["3 · No index-6 lattice Voronoi tiling of the plane admits…<br/>Result · cites 2, 1"]
+  e4["4 · Exact Q（sqrt（3）, sqrt（11）） chromatic numbers and 4-co…<br/>Result · cites 1"]
+  e5["5 · No aperiodic open regular hexagon tiling is 6-colorab…<br/>Result · cites 2 · 1 follow-ups"]
+  e6["6 · No aperiodic open regular hexagon tiling is 6-colorab…<br/>Result · cites 5, 2"]
+  e1 --> e2
+  e2 --> e3
+  e1 --> e4
+  e2 --> e5
+  e5 --> e6
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [Can six colors cover the plane?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [No lattice 6-coloring of the regular hexagonal tiling exists; general Voronoi 6…](pages/hex-tiling-6color.md) · [Open problems](pages/hex-tiling-6color.md#open-problems) | [1](README.md) | [1](README.md) | — |
+| 3 · [No index-6 lattice Voronoi tiling of the plane admits a unit-distance-free 6-co…](pages/voronoi-6color-exact.md) · [Open problems](pages/voronoi-6color-exact.md#open-problems) | [2](pages/hex-tiling-6color.md) | [2](pages/hex-tiling-6color.md), [1](README.md) | — |
+| 4 · [Exact Q(sqrt(3), sqrt(11)) chromatic numbers and 4-color constraints for five u…](pages/udg-exact-gadgets.md) · [Open problems](pages/udg-exact-gadgets.md#open-problems) | [1](README.md) | [1](README.md) | — |
+| 5 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/7 (exact proo…](pages/hex-gap-chromatic.md) · [Open problems](pages/hex-gap-chromatic.md#open-problems) | [2](pages/hex-tiling-6color.md) | [2](pages/hex-tiling-6color.md) | — |
+| 6 · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/sqrt(97) (exa…](pages/hex-below-seventh.md) · [Open problems](pages/hex-below-seventh.md#open-problems) | [5](pages/hex-gap-chromatic.md) | [5](pages/hex-gap-chromatic.md), [2](pages/hex-tiling-6color.md) | — |
 
 ## Follow-up research
 

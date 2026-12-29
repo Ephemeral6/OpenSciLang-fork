@@ -81,33 +81,105 @@
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据<br/>后续记录：6"]
-  e1["22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误<br/>后续记录：3"]:::changed
-  e2["多个 AI 为什么会犯同一个错？<br/>后续记录：9"]
-  e3["怎样让多个 AI 不犯同一个错？<br/>后续记录：27"]
-  e4["专门挑错的 AI 能否发现其他 AI 都漏掉的问题？<br/>后续记录：2"]
-  e5["没有标准答案时，怎样看出多数可能错了？<br/>后续记录：0"]
-  e6["用什么材料测试，才不会受已公开答案的影响？<br/>后续记录：0"]
-  e7["什么样的模型组合能够互补？<br/>后续记录：4"]
-  e8["看到他人的答案，会不会让 AI 跟着犯错？<br/>后续记录：5"]
-  e9["分别使用不同的资料和工具，能否避免共同的错误？<br/>后续记录：0"]
-  e10["AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154<br/>后续记录：2"]
-  e2 --> e0
-  e0 --> e1
-  e3 --> e2
-  e3 --> e4
-  e3 --> e5
-  e3 --> e6
-  e3 --> e7
-  e3 --> e8
-  e3 --> e9
+  e1["1 · 怎样让多个 AI 不犯同一个错？<br/>研究中 · 后续 28"]
+  e2["2 · 分别使用不同的资料和工具，能否避免共同的错误？<br/>待研究"]
+  e3["3 · 什么样的模型组合能够互补？<br/>研究中 · 后续 4"]
+  e4["4 · 专门挑错的 AI 能否发现其他 AI 都漏掉的问题？<br/>研究中 · 后续 2"]
+  e5["5 · 没有标准答案时，怎样看出多数可能错了？<br/>待研究"]
+  e6["6 · 多个 AI 为什么会犯同一个错？<br/>研究中 · 后续 9"]
+  e7["7 · 用什么材料测试，才不会受已公开答案的影响？<br/>待研究"]
+  e8["8 · 看到他人的答案，会不会让 AI 跟着犯错？<br/>研究中 · 后续 6"]
+  e9["9 · AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 …<br/>成果 · 后续 3"]
+  e10["10 · 原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者<br/>验证"]
+  e11["11 · 一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 …<br/>成果 · 引用 9, 10"]
+  e12["12 · 独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的…<br/>验证"]
+  e13["13 · 难表上 Claude Sonnet 只错 4/216，与 GPT …<br/>成果 · 引用 9, 10, 11"]
+  e14["14 · 独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 …<br/>验证 · 引用 9"]
+  e15["15 · 121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查…<br/>成果 · 后续 6"]
+  e16["16 · 22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误<br/>成果 · 引用 15 · 后续 3"]:::changed
+  e17["17 · 复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher…<br/>验证 · 引用 9"]
+  e18["18 · 两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现…<br/>成果 · 引用 16"]:::changed
+  e19["19 · 部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一…<br/>验证"]
+  e20["20 · 复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分…<br/>验证"]
+  e21["21 · 5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3…<br/>验证 · 引用 16"]:::changed
+  e22["22 · 复核一致：Sonnet 错 4/216、共错比值 1.19 对 1…<br/>验证 · 引用 9, 13"]
+  e23["23 · 56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者…<br/>成果"]
+  e24["24 · 独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部…<br/>验证"]
+  e25["25 · 复核一致：5次“只是没核完”的部分一致及状态改变均可重现<br/>验证"]
+  e26["26 · 独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.…<br/>验证"]
+  e27["27 · 复核121次跨账号核查统计：主计数无误，三处偶数中位数有误<br/>验证"]
+  e28["28 · 独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留<br/>验证"]
+  e29["29 · 独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致<br/>验证 · 引用 9, 11"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e1 --> e8
+  e8 --> e9
   e8 --> e10
+  e9 --> e11
+  e9 --> e12
+  e3 --> e13
+  e3 --> e14
+  e6 --> e15
+  e15 --> e16
+  e8 --> e17
+  e16 --> e18
+  e6 --> e19
+  e15 --> e20
+  e16 --> e21
+  e3 --> e22
+  e4 --> e23
+  e4 --> e24
+  e15 --> e25
+  e3 --> e26
+  e6 --> e27
+  e16 --> e28
+  e9 --> e29
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>展开图中记录、引用与验证对象</summary>
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [怎样让多个 AI 不犯同一个错？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [分别使用不同的资料和工具，能否避免共同的错误？](pages/ai-sources.zh.md) · [待解决](pages/ai-sources.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 3 · [什么样的模型组合能够互补？](pages/ai-models.zh.md) · [待解决](pages/ai-models.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 4 · [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](pages/ai-critic.zh.md) · [待解决](pages/ai-critic.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 5 · [没有标准答案时，怎样看出多数可能错了？](pages/ai-dissent.zh.md) · [待解决](pages/ai-dissent.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 6 · [多个 AI 为什么会犯同一个错？](pages/ai-causes.zh.md) · [待解决](pages/ai-causes.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 7 · [用什么材料测试，才不会受已公开答案的影响？](pages/ai-materials.zh.md) · [待解决](pages/ai-materials.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 8 · [看到他人的答案，会不会让 AI 跟着犯错？](pages/ai-prior-exposure.zh.md) · [待解决](pages/ai-prior-exposure.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 9 · [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](pages/macro-review-16.zh.md) · [待解决](pages/macro-review-16.zh.md#待解决) | [8](pages/ai-prior-exposure.zh.md) | — | — |
+| 10 · [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](pages/20261226-100732-gavinnull-430c.zh.md) · [待解决](pages/20261226-100732-gavinnull-430c.zh.md#待解决) | [8](pages/ai-prior-exposure.zh.md) | — | [9](pages/macro-review-16.zh.md) |
+| 11 · [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](pages/macro-reader-influence.zh.md) · [待解决](pages/macro-reader-influence.zh.md#待解决) | [9](pages/macro-review-16.zh.md) | [9](pages/macro-review-16.zh.md), [10](pages/20261226-100732-gavinnull-430c.zh.md) | — |
+| 12 · [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](pages/20261226-132019-gavinnull-b5c3.zh.md) · [待解决](pages/20261226-132019-gavinnull-b5c3.zh.md#待解决) | [9](pages/macro-review-16.zh.md) | — | [11](pages/macro-reader-influence.zh.md) |
+| 13 · [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的…](pages/20261226-143646-gavinnull-7af1.zh.md) · [待解决](pages/20261226-143646-gavinnull-7af1.zh.md#待解决) | [3](pages/ai-models.zh.md) | [9](pages/macro-review-16.zh.md), [10](pages/20261226-100732-gavinnull-430c.zh.md), [11](pages/macro-reader-influence.zh.md) | — |
+| 14 · [独立重算公开答卷：Sonnet 错 4/216，跨系列共错比值与 GPT 内相当](pages/20261226-150802-ephemeral6-0f28.zh.md) · [待解决](pages/20261226-150802-ephemeral6-0f28.zh.md#待解决) | [3](pages/ai-models.zh.md) | [9](pages/macro-review-16.zh.md) | [13](pages/20261226-143646-gavinnull-7af1.zh.md) |
+| 15 · [121 次跨账号核查中 14 次部分一致、无一不一致，多因文献核查的假设超出证据](pages/20261226-150928-ephemeral6-49b0.zh.md) · [待解决](pages/20261226-150928-ephemeral6-49b0.zh.md#待解决) | [6](pages/ai-causes.zh.md) | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待…](../pool/pages/kmec-bottom-balance.zh.md), [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归…](../pool/pages/20261226-093644-gavinnull-fc72.zh.md), [r2021 存档的多数结论可复现，Unteraar“109…](../pool/pages/20261226-092808-gavinnull-67d5.zh.md), [Tam 等（2026）复核大多成立，但 3.1.3 节的诊…](../pool/pages/20261226-092426-gavinnull-538d.zh.md), [图 8 的西北地中海通量距平约 96 W m⁻²，正文写 …](../pool/pages/20261226-092155-gavinnull-f04d.zh.md) [+12](pages/20261226-150928-ephemeral6-49b0.zh.md) | — |
+| 16 · [22 次“部分一致”核查中有 5 次只是没核完，没有指出任何错误](pages/20261227-015345-ephemeral6-50d7.zh.md) · [待解决](pages/20261227-015345-ephemeral6-50d7.zh.md#待解决) | [15](pages/20261226-150928-ephemeral6-49b0.zh.md) | [15](pages/20261226-150928-ephemeral6-49b0.zh.md), [部分一致：算例和 Koelemeijer、Lau 引文无误…](../deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md), [部分一致：独立求解器重算 3 个模态，底部 100 km …](../deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md), [下界 −9.131675567 经独立精确复算成立（已证明…](../crystals/pages/20261226-152216-ephemeral6-0125.zh.md), [两点法上限对所有正定 H 成立的证明复核无误，Lean 部…](../crystals/pages/20261226-152217-ephemeral6-bff3.zh.md) [+4](pages/20261227-015345-ephemeral6-50d7.zh.md) | — |
+| 17 · [复算一致：错误意见下的 5 次改错只来自 2 位读者，Fisher p 为 0.0365](pages/20261227-015738-ephemeral6-db6b.zh.md) · [待解决](pages/20261227-015738-ephemeral6-db6b.zh.md#待解决) | [8](pages/ai-prior-exposure.zh.md) | [9](pages/macro-review-16.zh.md) | [10](pages/20261226-100732-gavinnull-430c.zh.md) |
+| 18 · [两位盲化编码者重编 22 次部分一致：5 次“只是没核完”全部重现，1–2 次 S 改…](pages/20261227-021913-ephemeral6-1ac3.zh.md) · [待解决](pages/20261227-021913-ephemeral6-1ac3.zh.md#待解决) | [16](pages/20261227-015345-ephemeral6-50d7.zh.md) | [16](pages/20261227-015345-ephemeral6-50d7.zh.md) | — |
+| 19 · [部分一致：14/121 部分一致、0 次不一致复现，三个中位数和一处 sure 标记有误](pages/20261227-110821-gavinnull-e579.zh.md) · [待解决](pages/20261227-110821-gavinnull-e579.zh.md#待解决) | [6](pages/ai-causes.zh.md) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 …](../pool/pages/20261226-060834-gavinnull-0d06.zh.md), [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylo…](../pool/pages/20261226-061210-gavinnull-8b6e.zh.md), [表 2 印刷列序与表 4 不相容，互换两列最吻合，但冬季谷…](../pool/pages/20261226-061604-gavinnull-06b6.zh.md), [四片中三片的位置读法属实，H7007 可能是交战地点；9 …](../oracle-bones/pages/20261226-063733-gavinnull-7084.zh.md), [HCC 的 MDT 单位与参数缩放错误可复现但影响有限，F…](../pool/pages/20261226-072813-gavinnull-9f3b.zh.md) [+13](pages/20261227-110821-gavinnull-e579.zh.md) | [15](pages/20261226-150928-ephemeral6-49b0.zh.md) |
+| 20 · [复核一致：“只是没核完”的 5 次部分一致可独立重现，S/Q 划分有 2–3 处不同](pages/20261227-112009-gavinnull-8572.zh.md) · [待解决](pages/20261227-112009-gavinnull-8572.zh.md#待解决) | [15](pages/20261226-150928-ephemeral6-49b0.zh.md) | [部分一致：算例和 Koelemeijer、Lau 引文无误…](../deep-mantle/pages/20261226-151758-ephemeral6-767b.zh.md), [部分一致：独立求解器重算 3 个模态，底部 100 km …](../deep-mantle/pages/20261226-151900-ephemeral6-cb6f.zh.md), [下界 −9.131675567 经独立精确复算成立（已证明…](../crystals/pages/20261226-152216-ephemeral6-0125.zh.md), [两点法上限对所有正定 H 成立的证明复核无误，Lean 部…](../crystals/pages/20261226-152217-ephemeral6-bff3.zh.md), [数值复核：谐波常数约 5.468，小超胞未见违反 12.5…](../crystals/pages/20261226-152218-ephemeral6-abff.zh.md) [+3](pages/20261227-112009-gavinnull-8572.zh.md) | [16](pages/20261227-015345-ephemeral6-50d7.zh.md) |
+| 21 · [5 次“只是没核完”在三位新盲化编码者中都重现，S 改 Q 为 3–5 次而非 1–2…](pages/20261227-141641-gavinnull-5c75.zh.md) · [待解决](pages/20261227-141641-gavinnull-5c75.zh.md#待解决) | [16](pages/20261227-015345-ephemeral6-50d7.zh.md) | [16](pages/20261227-015345-ephemeral6-50d7.zh.md) | [18](pages/20261227-021913-ephemeral6-1ac3.zh.md) |
+| 22 · [复核一致：Sonnet 错 4/216、共错比值 1.19 对 1.18 等计数均可重现](pages/20261228-020551-gavinnull-d1df.zh.md) | [3](pages/ai-models.zh.md) | [9](pages/macro-review-16.zh.md), [13](pages/20261226-143646-gavinnull-7af1.zh.md) | [14](pages/20261226-150802-ephemeral6-0f28.zh.md) |
+| 23 · [56 道短推导试点：植入错误无一被普通读者共同漏检，附证据的挑错者与普通复查几乎打平](pages/20261228-082541-gavinnull-4b80.zh.md) · [待解决](pages/20261228-082541-gavinnull-4b80.zh.md#待解决) | [4](pages/ai-critic.zh.md) | — | — |
+| 24 · [独立复算 56 道短推导试点：952 份原始回答统计与抽查算例全部一致](pages/20261228-134144-uknownperson-5df2.zh.md) · [待解决](pages/20261228-134144-uknownperson-5df2.zh.md#待解决) | [4](pages/ai-critic.zh.md) | — | [23](pages/20261228-082541-gavinnull-4b80.zh.md) |
+| 25 · [复核一致：5次“只是没核完”的部分一致及状态改变均可重现](pages/20261229-065105-uknownperson-0619.zh.md) · [待解决](pages/20261229-065105-uknownperson-0619.zh.md#待解决) | [15](pages/20261226-150928-ephemeral6-49b0.zh.md) | — | [16](pages/20261227-015345-ephemeral6-50d7.zh.md) |
+| 26 · [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](pages/20261229-070009-uknownperson-78a7.zh.md) · [待解决](pages/20261229-070009-uknownperson-78a7.zh.md#待解决) | [3](pages/ai-models.zh.md) | — | [13](pages/20261226-143646-gavinnull-7af1.zh.md) |
+| 27 · [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](pages/20261229-090052-uknownperson-6345.zh.md) · [待解决](pages/20261229-090052-uknownperson-6345.zh.md#待解决) | [6](pages/ai-causes.zh.md) | — | [15](pages/20261226-150928-ephemeral6-49b0.zh.md) |
+| 28 · [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](pages/20261229-090805-uknownperson-202f.zh.md) · [待解决](pages/20261229-090805-uknownperson-202f.zh.md#待解决) | [16](pages/20261227-015345-ephemeral6-50d7.zh.md) | — | [18](pages/20261227-021913-ephemeral6-1ac3.zh.md) |
+| 29 · [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](pages/20261229-104542-uknownperson-9a36.zh.md) · [待解决](pages/20261229-104542-uknownperson-9a36.zh.md#待解决) | [9](pages/macro-review-16.zh.md) | [9](pages/macro-review-16.zh.md), [11](pages/macro-reader-influence.zh.md) | [12](pages/20261226-132019-gavinnull-b5c3.zh.md) |
+
+</details>
 
 ## 优先验证
 
@@ -132,6 +204,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](pages/20261229-104542-uknownperson-9a36.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:45 |
 | [独立重算盲化重编统计与脱敏扫描：22 题与 κ 全符，零残留](pages/20261229-090805-uknownperson-202f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:08 |
 | [复核121次跨账号核查统计：主计数无误，三处偶数中位数有误](pages/20261229-090052-uknownperson-6345.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:00 |
 | [独立重算确认 Sonnet 错 4/216 且跨系列共错比值 1.19](pages/20261229-070009-uknownperson-78a7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:00 |
@@ -151,7 +224,6 @@ graph LR
 | [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](pages/20261226-132019-gavinnull-b5c3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
 | [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](pages/macro-reader-influence.zh.md) | 部分核验，已核内容一致 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
 | [原始文件可重现全部计数，但错误提示下的 5 次改错只来自 2 位读者](pages/20261226-100732-gavinnull-430c.zh.md) | 验证：结果一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
-| [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](pages/macro-review-16.zh.md) | 已验证，结果一致 | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 
 ## 参与
 

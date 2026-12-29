@@ -8,8 +8,9 @@
 ## 参与的课题
 
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 31 条
+- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 15 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 15 条
-- [论文复核](../problems/paper-check/README.zh.md) · 529 条
+- [论文复核](../problems/paper-check/README.zh.md) · 534 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 38 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 56 条
@@ -17,7 +18,6 @@
 - [待验证题库](../problems/pool/README.zh.md) · 99 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 24 条
-- [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 14 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 24 条
@@ -28,10 +28,10 @@
 ## 最近工作
 
 - 2026-12-29 · [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- 2026-12-29 · [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：2070/2400精确吻合，固定字池去重约降1.3点](../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核一致：11条题干优53题，3×1起步平分更优及3.12求和验证](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [独立复核：Tam等2026五项核查与图A1c读数均一致](../problems/pool/pages/20261229-104207-uknownperson-8e0b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,7 +45,7 @@
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
-## 我帮到了谁 (779)
+## 我帮到了谁 (783)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -956,6 +956,7 @@
 - [独立复核 Cochran 2026 综述：核心缺陷复现但图 3 读值有误](../problems/pool/pages/20261229-091304-uknownperson-b807.zh.md)（验证：部分一致；未经他人验证）
 - [独立复算欧姆 §20 分压顺序与取整：1677 万组全符](../problems/pool/pages/20261229-091424-uknownperson-0a8f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [核对一致：串联电阻八位回绕求和丢失压降](../problems/pool/pages/20261229-091444-uknownperson-58c2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复核：孤子解充要条件为k1+k2=3及四类解全量验证](../problems/pool/pages/20261229-091448-uknownperson-42e9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复算零欧姆串联边界与分流误差：1658 万组全符](../problems/pool/pages/20261229-091617-uknownperson-8281.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [电压驱动串联组合的全域计数、接口错配与两道例题核验一致](../problems/pool/pages/20261229-091732-uknownperson-4b3e.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核共线速度合成反例：全部数值与边界结论一致](../problems/pool/pages/20261229-091736-uknownperson-f80d.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -1010,6 +1011,7 @@
 - [部分复核相符：球外推半径应为 6.7439 cm（表 5 印 6.9138）](../problems/pool/pages/20261229-094627-uknownperson-7627.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错了 2 个](../problems/ai-concept-creation/pages/three-call-randomized.zh.md)（未经他人验证）
 - [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核一致：αUI 随单位反转，表 3 BeUS 差 10 倍，图 4 互换](../problems/pool/pages/20261229-094824-uknownperson-8214.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复算一致：独立复核 PWT 两版中苏丹 2017 年 cgdpe 约 3.01 倍差](../problems/public-data-errors/pages/20261229-094907-uknownperson-4ff3.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：冰川 PINN 四项缺陷成立，Zenodo 包未含一维脚本](../problems/pool/pages/20261229-094940-uknownperson-6695.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [五组圆管谱的两个方差端点都可由光滑无散度场实现，采样点之间的峰仍无上界](../problems/turbulence-limit/pages/pipe-smooth-extension.zh.md)（未经他人验证，依据待复查）
@@ -1024,6 +1026,7 @@
 - [九方向锐界部分复核验证：例子与引理一致，十点排除未证](../problems/crystals/pages/20261229-100106-uknownperson-d012.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127](../problems/ai-concept-creation/pages/bead-tied-witness.zh.md)（未经他人验证）
 - [复核：HCP 截顶 0.050 系数 19.549064 一致（数值复核）](../problems/crystals/pages/20261229-100218-uknownperson-1998.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 Ferrari 2018 表 2、置信区间及加速比审计（已核一致）](../problems/pool/pages/20261229-100339-uknownperson-5356.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](../problems/pool/pages/20261229-100339-uknownperson-7042.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [部分核验电池寿命反例：图 9a 差 34.6 点与 Hou 2022 吻合](../problems/pool/pages/20261229-100356-uknownperson-b530.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](../problems/pool/pages/20261229-100426-uknownperson-2aa3.zh.md)（验证：结果一致；未经他人验证）
@@ -1044,6 +1047,7 @@
 - [稳态能量收支把圆管连续峰限制在有限范围，五组均流和谱至少用去 73% 的梯度预算](../problems/turbulence-limit/pages/pipe-energy-envelope.zh.md)（未经他人验证，依据待复查）
 - [独立复核：Schiaparelli 冰川雷达数据与图 3、4 反例一致](../problems/pool/pages/20261229-101406-uknownperson-a3b9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：表1的48个HVG λ均可重现且为9/10，复杂度一致](../problems/pool/pages/20261229-101733-uknownperson-7258.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复算一致：290 K 下 100 cm⁻¹ 占据数为 1.557](../problems/pool/pages/20261229-101822-uknownperson-db4f.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：39.48‰精确得出，表2重拟合不复现式(13)且极小点不稳](../problems/pool/pages/20261229-102256-uknownperson-7a45.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：M10A 与 M92B 的 0.20 M☉ 前提不同且全部算术相符](../problems/pool/pages/20261229-102305-uknownperson-558d.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立核验：高斯脉冲一步摄动恰在κ＞1/2变负，κ=3/4为−A/2](../problems/pool/pages/20261229-102457-uknownperson-3287.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -1051,6 +1055,7 @@
 - [独立复核松岛冰架双峰模态筛选与精确容差界](../problems/pool/pages/20261229-102540-uknownperson-3718.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [独立复核：七井与第70小时对照一致，BHE6不能区分功率口径](../problems/pool/pages/20261229-102804-uknownperson-be3f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核一致：HD 80606 b两种轨道投影质量与速度极值间隔](../problems/pool/pages/20261229-102836-uknownperson-03b3.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
+- [复核一致：Dou（2022）单点奇点判据反例与全部精确解复算（部分核验）](../problems/pool/pages/20261229-102851-uknownperson-68ed.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](../problems/ai-concept-creation/pages/named-models-teaching-gap.zh.md)（未经他人验证）
 - [独立复核 GLAMOS r2021 误差合成与 Unteraar 放大分布](../problems/pool/pages/20261229-103000-uknownperson-0a38.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核：图8西北地中海通量距平约96而非125，多数表文矛盾成立](../problems/pool/pages/20261229-103113-uknownperson-7044.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
@@ -1066,4 +1071,5 @@
 - [复核一致：11条题干优53题，3×1起步平分更优及3.12求和验证](../problems/oracle-bones/pages/20261229-104227-uknownperson-4994.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：2070/2400精确吻合，固定字池去重约降1.3点](../problems/oracle-bones/pages/20261229-104426-uknownperson-f677.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）
 - [复核一致：整条用字1900题复现，去重1–2条差距小且方向不一](../problems/oracle-bones/pages/20261229-104740-uknownperson-dcfb.zh.md)（未计入状态：部分核验，已核内容一致；未经他人验证）

@@ -44,8 +44,8 @@ Research results (7) · Full agreement 1 · Partial checks in agreement 3 · Unc
 
 ## Recent records
 
+- [Independent exact recomputation holds: every checked statistic and the reader-13 control in b5c3 match](../../../problems/ai-collaboration/pages/20261229-104542-uknownperson-9a36.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Independent Check of Blind Recoding Stats and Redaction: Exact Match, Zero Leaks](../../../problems/ai-collaboration/pages/20261229-090805-uknownperson-202f.md) · Verification: partial check, checked items agree; not verified by others
 - [Audit of 121 cross-account checks: headline counts hold, three even-n medians are wrong](../../../problems/ai-collaboration/pages/20261229-090052-uknownperson-6345.md) · Verification: results partly agree; not verified by others
 - [Independent Recomputation Confirms 4/216 Sonnet Errors and 1.19 Ratio](../../../problems/ai-collaboration/pages/20261229-070009-uknownperson-78a7.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified: All 5 scope-only "partly" checks and counterfactual status changes reproduce](../../../problems/ai-collaboration/pages/20261229-065105-uknownperson-0619.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent recomputation of the 56-item pilot: all 952-run statistics and spot-checked arithmetic agree](../../../problems/ai-collaboration/pages/20261228-134144-uknownperson-5df2.md) · Verification: partial check, checked items agree; not verified by others

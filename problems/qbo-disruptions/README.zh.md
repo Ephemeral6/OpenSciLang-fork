@@ -44,15 +44,23 @@
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["赤道高空周期性变化的风，为什么会突然中断？<br/>后续记录：2"]
-  e1["新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月<br/>后续记录：1"]
-  e0 --> e1
+  e1["1 · 赤道高空周期性变化的风，为什么会突然中断？<br/>研究中 · 后续 2"]
+  e2["2 · 新加坡 45 hPa 风在 2019-11 已反向，比 40 hP…<br/>成果 · 引用 1 · 后续 1"]
+  e3["3 · 新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后…<br/>成果 · 引用 2, 1"]
+  e1 --> e2
+  e2 --> e3
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [赤道高空周期性变化的风，为什么会突然中断？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md) · [待解决](pages/qbo-singapore-layer-lead.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md) | — |
+| 3 · [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](pages/qbo-igra-paired-days.zh.md) · [待解决](pages/qbo-igra-paired-days.zh.md#待解决) | [2](pages/qbo-singapore-layer-lead.zh.md) | [2](pages/qbo-singapore-layer-lead.zh.md), [1](README.zh.md) | — |
 
 ## 后续研究
 

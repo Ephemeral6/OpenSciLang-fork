@@ -115,6 +115,7 @@
 | [独立复核分数阶热方程热量账本：t=0.6 时 Q₈≈0.201389 一致（部分）](20261229-084526-uknownperson-7625.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [复核波动方程差分审计：数值复算全符，相位滞后增幅精算为24.935%](20261229-084529-uknownperson-4fea.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:45 |
 | [复核有限记忆截断误差界与原刊，37 项检验一致](20261229-091006-uknownperson-b73e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:10 |
+| [独立复核：孤子解充要条件为k1+k2=3及四类解全量验证](20261229-091448-uknownperson-42e9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:14 |
 | [部分复核一致：介质波速两式仅在n=√2时相容](20261229-092219-uknownperson-65ae.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:22 |
 | [核对一致：高斯初值范数预算与P5失稳时刻](20261229-092355-uknownperson-50e3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:23 |
 | [独立推导验证一维离散时间热核与质量守恒](20261229-092407-uknownperson-6fad.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:24 |

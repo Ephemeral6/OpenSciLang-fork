@@ -119,6 +119,7 @@ If a readers remain wrong and b change from right to wrong on the same question,
 ## Cited by
 
 - [Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy](20261226-143646-gavinnull-7af1.md)
+- [Independent exact recomputation holds: every checked statistic and the reader-13 control in b5c3 match](20261229-104542-uknownperson-9a36.md)
 
 ## Participate
 

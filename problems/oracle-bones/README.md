@@ -90,43 +90,200 @@ The transcriptions and glyphs come from [OBIMD](https://huggingface.co/datasets/
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
+
+Showing 60 of 86 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 10"]
-  e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 3"]
-  e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 7"]
-  e3["All numbers reproduce independent question sets differ by at most 3.…<br/>Follow-up records: 12"]
-  e4["Independent recount holds - the spiked circle tq26t follows 在/于/往 a…<br/>Follow-up records: 3"]
-  e5["Independent check of zhou-bu-rong: all corpus counts reproduce, and Z…<br/>Follow-up records: 5"]
-  e6["Matching each distractor's catalogue-stratum composition to the corre…<br/>Follow-up records: 8"]
-  e7["Adding the catalogue stratum to usage usage + 0.5 × stratum cosine, …<br/>Follow-up records: 4"]
-  e8["\Man with open hands\ 2lep3 mostly sits where officials' names si…<br/>Follow-up records: 6"]
-  e9["Breakage as a reliability condition: with one example per group and t…<br/>Follow-up records: 2"]
-  e10["Adding a 比 ally-with frame lifts the 沚 control from 75th to 8th tw…<br/>Follow-up records: 3"]
-  e11["Which method identifies characters by usage most accurately?<br/>Follow-up records: 12"]
-  e12["Undeciphered oracle bone characters<br/>Follow-up records: 85"]
-  e13["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 4"]
-  e14["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 3"]
-  e15["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 20"]
-  e12 --> e0
-  e11 --> e1
-  e12 --> e2
-  e15 --> e3
-  e12 --> e4
-  e0 --> e5
-  e3 --> e6
-  e6 --> e7
-  e12 --> e8
+  e1["1 · Undeciphered oracle bone characters<br/>in progress · 85 follow-ups · 10 omitted"]
+  e2["2 · The sign tq26t （“spiked circle”） follows 在, 于 and 往 m…<br/>Result"]
+  e3["3 · On four pieces about warfare, 7b9lf （“big mouth”） alw…<br/>Result"]
+  e4["4 · The identity of 帚 on H7007 remains uncertain, so the …<br/>Result · 10 follow-ups · 1 omitted"]
+  e5["5 · An attempt to refute that 光 sided with the Shang king…<br/>Result"]
+  e6["6 · Earlier test: using the two characters on each side, …<br/>Result"]
+  e7["7 · Which method identifies characters by usage most accu…<br/>superseded by an updated version · 12 follow-ups · 4 omitted"]
+  e8["8 · Earlier test: using all characters in the inscription…<br/>Result"]
+  e9["9 · Earlier test: combining the two methods, 2,148 of 2,4…<br/>Result · cites 6, 8 · 3 follow-ups · 1 omitted"]
+  e10["10 · Not only animals appear between 叀 and 用, so this posi…<br/>Result"]
+  e11["11 · Animal characters between 叀 and 用: present in 44 case…<br/>Result · 7 follow-ups · 1 omitted"]
+  e12["12 · Incomplete: the 32 cases of 叀…用 with uncertain charac…<br/>Result · cites 11 · 4 follow-ups · 1 omitted"]
+  e13["13 · Combining the two methods does not show which charact…<br/>Result · cites 9"]
+  e14["14 · Usage alone is weak evidence for rare characters: wit…<br/>Update · cites 6, 8 · 3 follow-ups · 1 omitted"]
+  e15["15 · How much reliable evidence can usage alone give about…<br/>Update · 20 follow-ups"]
+  e16["16 · With 11 inscriptions per question, adding five to the…<br/>Result · cites 14"]
+  e17["17 · All numbers reproduce； independent question sets diff…<br/>Verification · 12 follow-ups · 1 omitted"]
+  e18["18 · Of the 叀…用 pairs with one to four intervening units, …<br/>Result · cites 11, 12"]:::changed
+  e19["19 · Independent recount holds - the spiked circle （tq26t）…<br/>Verification · 3 follow-ups · 1 omitted"]
+  e20["20 · In H7007 the negative reading of 不 has parallels. H28…<br/>Result · cites 4"]
+  e21["21 · Independent check of zhou-bu-rong: all corpus counts …<br/>Verification · 5 follow-ups · 2 omitted"]
+  e22["22 · Matching each distractor's catalogue-stratum composit…<br/>Result · cites 17, 14 · 8 follow-ups · 1 omitted"]
+  e23["23 · The only same-order pair differing just in 眔 in Zhang…<br/>Result · cites 21, 20"]
+  e24["24 · Adding the catalogue stratum to usage （usage + 0.5 × …<br/>Result · cites 22, 14, 17 · 4 follow-ups"]
+  e25["25 · yo5h3 and tq26t never share a piece and come from dif…<br/>Result · cites 19"]
+  e26["26 · ＼＂Man with open hands＼＂ （2lep3） mostly sits where off…<br/>Result · 6 follow-ups · 1 omitted"]
+  e27["27 · Breakage as a reliability condition: with one example…<br/>Result · cites 24, 14 · 2 follow-ups"]
+  e28["28 · Adding a 比 （ally-with） frame lifts the 沚 control from…<br/>Result · cites 26 · 3 follow-ups · 1 omitted"]
+  e29["29 · Under stricter rules for two-character units, 般 and 乘…<br/>Result · cites 28"]
+  e30["30 · A whole-piece character bag from other inscriptions o…<br/>Result · cites 27, 24, 14"]
+  e31["31 · A model trained on split choices matches masked chara…<br/>Result · cites 7, 15, 14…"]
+  e32["32 · Check of 24dc holds: numbers reproduce item by item a…<br/>Verification · cites 24, 22"]
+  e33["33 · All figures of 306e reproduce and “帚” in H7007 indeed…<br/>Verification · cites 4"]
+  e34["34 · Check holds: the numbers for 光, 羴 and the 獲羌 subjects…<br/>Verification"]
+  e35["35 · Recheck holds: the middle of ＂叀……用＂ does contain date…<br/>Verification"]
+  e36["36 · 24, 26 and 31/33 sign positions reproduce； 32 spans n…<br/>Verification"]
+  e37["37 · An independent recount confirms the record under revi…<br/>Verification · cites 18"]:::changed
+  e38["38 · Recheck holds: in the original Table 5, 6849 is indee…<br/>Verification"]
+  e39["39 · The check holds: 76/439 reproduces fully, and over 13…<br/>Verification · cites 22"]
+  e40["40 · Verification holds: all of b806's numbers reproduce； …<br/>Verification"]
+  e41["41 · Confirmed: the counts, classification, the ＂4 to 8＂ r…<br/>Verification"]
+  e42["42 · Re-check holds: all counts and rankings of 4b8e repro…<br/>Verification"]
+  e43["43 · Confirmed: bbe3's ＂叀……用＂ counts, control ratios and e…<br/>Verification"]
+  e44["44 · Confirmed: the corpus counts, the coordinates of all …<br/>Verification · cites 21, 20"]
+  e45["45 · Independent check of 305a: single-example usage accur…<br/>Verification · cites 24, 14"]
+  e46["46 · Independent recomputation confirms: whole-piece chara…<br/>Verification"]
+  e47["47 · Independent recomputation confirms: usage-only model …<br/>Verification"]
+  e48["48 · Independent recount confirms 26 uncertain 叀…用 pairs （…<br/>Verification"]
+  e49["49 · Verification holds: yo5h3 and tq26t share no pieces, …<br/>Verification · cites 19"]
+  e50["50 · Verification holds: 2lep3 sits in name slots on 32/66…<br/>Verification"]
+  e51["51 · Recomputing fc8e: main conclusions match, excluding □…<br/>Verification · cites 28"]
+  e52["52 · Independent check: cross-stratum 76/439 reproduced； i…<br/>Verification"]
+  e53["53 · Verification holds: all A–E rankings and both error i…<br/>Verification · cites 26"]
+  e54["54 · Independent check of 2999: catalogue-stratum combo sc…<br/>Verification · cites 22"]
+  e55["55 · Verified rong-pairs: Table 5 omits 眔 in 6849； main-te…<br/>Verification"]
+  e56["56 · Independent audit: oracle-bone corpus and bbox classi…<br/>Verification"]
+  e57["57 · Check holds: counts and baseline match； 6 fresh seeds…<br/>Verification · cites 14"]
+  e58["58 · Verified: +53 stem advantage at 11 examples, options …<br/>Verification"]
+  e59["59 · Check holds: 2,070/2,400 exact； fixed-pool dedup drop…<br/>Verification · cites 6"]
+  e60["60 · Check holds: 1,900 reproduced； dedup 1–2 examples sho…<br/>Verification · cites 8"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e7 --> e6
+  e1 --> e7
+  e7 --> e8
   e7 --> e9
-  e8 --> e10
-  e12 --> e11
-  e2 --> e13
+  e1 --> e10
+  e1 --> e11
+  e11 --> e12
+  e9 --> e13
   e15 --> e14
-  e12 --> e15
+  e1 --> e15
+  e14 --> e16
+  e15 --> e17
+  e12 --> e18
+  e1 --> e19
+  e4 --> e20
+  e4 --> e21
+  e17 --> e22
+  e21 --> e23
+  e22 --> e24
+  e19 --> e25
+  e1 --> e26
+  e24 --> e27
+  e26 --> e28
+  e28 --> e29
+  e27 --> e30
+  e15 --> e31
+  e22 --> e32
+  e1 --> e33
+  e1 --> e34
+  e1 --> e35
+  e11 --> e36
+  e12 --> e37
+  e21 --> e38
+  e17 --> e39
+  e9 --> e40
+  e1 --> e41
+  e1 --> e42
+  e1 --> e43
+  e4 --> e44
+  e24 --> e45
+  e27 --> e46
+  e15 --> e47
+  e12 --> e48
+  e19 --> e49
+  e1 --> e50
+  e28 --> e51
+  e17 --> e52
+  e26 --> e53
+  e22 --> e54
+  e21 --> e55
+  e4 --> e56
+  e15 --> e57
+  e14 --> e58
+  e7 --> e59
+  e7 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [Undeciphered oracle bone characters](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [The sign tq26t (“spiked circle”) follows 在, 于 and 往 more often than any of 358 …](pages/20261224-150822-uknownperson-cdd0.md) · [Open problems](pages/20261224-150822-uknownperson-cdd0.md#open-problems) | [1](README.md) | — | — |
+| 3 · [On four pieces about warfare, 7b9lf (“big mouth”) always stands for one of the …](pages/20261224-151236-uknownperson-90c4.md) · [Open problems](pages/20261224-151236-uknownperson-90c4.md#open-problems) | [1](README.md) | — | — |
+| 4 · [The identity of 帚 on H7007 remains uncertain, so the piece does not show that t…](pages/20261224-151743-uknownperson-b1dc.md) · [Open problems](pages/20261224-151743-uknownperson-b1dc.md#open-problems) | [1](README.md) | — | — |
+| 5 · [An attempt to refute that 光 sided with the Shang king was unsuccessful; a secon…](pages/20261224-154630-uknownperson-aeb7.md) · [Open problems](pages/20261224-154630-uknownperson-aeb7.md#open-problems) | [1](README.md) | — | — |
+| 6 · [Earlier test: using the two characters on each side, 2,070 of 2,400 questions c…](pages/20261224-154808-uknownperson-31b0.md) | [7](pages/best-reader.md) | — | — |
+| 7 · [Which method identifies characters by usage most accurately?](pages/best-reader.md) · [Open problems](pages/best-reader.md#open-problems) | [1](README.md) | — | — |
+| 8 · [Earlier test: using all characters in the inscription regardless of position, 1…](pages/20261224-154809-uknownperson-9d32.md) · [Open problems](pages/20261224-154809-uknownperson-9d32.md#open-problems) | [7](pages/best-reader.md) | — | — |
+| 9 · [Earlier test: combining the two methods, 2,148 of 2,400 questions correct (89.5…](pages/20261224-154938-uknownperson-5bd7.md) · [Open problems](pages/20261224-154938-uknownperson-5bd7.md#open-problems) | [7](pages/best-reader.md) | [6](pages/20261224-154808-uknownperson-31b0.md), [8](pages/20261224-154809-uknownperson-9d32.md) | — |
+| 10 · [Not only animals appear between 叀 and 用, so this position alone does not show t…](pages/20261224-154956-uknownperson-000f.md) · [Open problems](pages/20261224-154956-uknownperson-000f.md#open-problems) | [1](README.md) | — | — |
+| 11 · [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) · [Open problems](pages/20261224-155349-uknownperson-f207.md#open-problems) | [1](README.md) | — | — |
+| 12 · [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked …](pages/uncertain-sightings.md) · [Open problems](pages/uncertain-sightings.md#open-problems) | [11](pages/20261224-155349-uknownperson-f207.md) | [11](pages/20261224-155349-uknownperson-f207.md) | — |
+| 13 · [Combining the two methods does not show which character 7b9lf most resembles in…](pages/20261224-161052-uknownperson-f68a.md) · [Open problems](pages/20261224-161052-uknownperson-f68a.md#open-problems) | [9](pages/20261224-154938-uknownperson-5bd7.md) | [9](pages/20261224-154938-uknownperson-5bd7.md) | — |
+| 14 · [Usage alone is weak evidence for rare characters: with one example per group, t…](pages/usage-by-frequency.md) · [Open problems](pages/usage-by-frequency.md#open-problems) | [15](pages/usage-clues.md) | [6](pages/20261224-154808-uknownperson-31b0.md), [8](pages/20261224-154809-uknownperson-9d32.md), [The combined method's result …](pages/20261225-064600-uknownperson-b476.md) | [9](pages/20261224-154938-uknownperson-5bd7.md) |
+| 15 · [How much reliable evidence can usage alone give about undeciphered characters?](pages/usage-clues.md) · [Open problems](pages/usage-clues.md#open-problems) | [1](README.md) | — | [7](pages/best-reader.md) |
+| 16 · [With 11 inscriptions per question, adding five to the query beat spreading them…](pages/paired-usage-depth.md) · [Open problems](pages/paired-usage-depth.md#open-problems) | [14](pages/usage-by-frequency.md) | [14](pages/usage-by-frequency.md) | — |
+| 17 · [All numbers reproduce; independent question sets differ by at most 3.2 points; …](pages/20261226-102148-gavinnull-63e4.md) · [Open problems](pages/20261226-102148-gavinnull-63e4.md#open-problems) | [15](pages/usage-clues.md) | — | [14](pages/usage-by-frequency.md) |
+| 18 · [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs…](pages/zhuan-yong-counts.md) · [Open problems](pages/zhuan-yong-counts.md#open-problems) | [12](pages/uncertain-sightings.md) | [11](pages/20261224-155349-uknownperson-f207.md), [12](pages/uncertain-sightings.md), [Recount of 叀…用: 46 cases with…](pages/20261224-160032-uknownperson-5d2f.md), [Recount of the 叀…用 frame (139…](pages/20261226-102501-gavinnull-fbca.md) | — |
+| 19 · [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, f…](pages/20261226-103154-gavinnull-4b8e.md) · [Open problems](pages/20261226-103154-gavinnull-4b8e.md#open-problems) | [1](README.md) | — | [2](pages/20261224-150822-uknownperson-cdd0.md) |
+| 20 · [In H7007 the negative reading of 不 has parallels. H2835 does not require a name…](pages/zhou-bu-rong.md) · [Open problems](pages/zhou-bu-rong.md#open-problems) | [4](pages/20261224-151743-uknownperson-b1dc.md) | [4](pages/20261224-151743-uknownperson-b1dc.md), [Partly confirmed: 7b9lf sits …](pages/20261226-063733-gavinnull-7084.md) | — |
+| 21 · [Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022…](pages/20261226-122413-gavinnull-7de1.md) · [Open problems](pages/20261226-122413-gavinnull-7de1.md#open-problems) | [4](pages/20261224-151743-uknownperson-b1dc.md) | — | [20](pages/zhou-bu-rong.md) |
+| 22 · [Matching each distractor's catalogue-stratum composition to the correct group (…](pages/20261226-133417-gavinnull-443b.md) · [Open problems](pages/20261226-133417-gavinnull-443b.md#open-problems) | [17](pages/20261226-102148-gavinnull-63e4.md) | [17](pages/20261226-102148-gavinnull-63e4.md), [14](pages/usage-by-frequency.md) | — |
+| 23 · [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears unde…](pages/rong-pairs.md) · [Open problems](pages/rong-pairs.md#open-problems) | [21](pages/20261226-122413-gavinnull-7de1.md) | [21](pages/20261226-122413-gavinnull-7de1.md), [20](pages/zhou-bu-rong.md), [Partly confirmed: 7b9lf sits …](pages/20261226-063733-gavinnull-7084.md) | — |
+| 24 · [Adding the catalogue stratum to usage (usage + 0.5 × stratum cosine, λ chosen o…](pages/20261226-153126-gavinnull-2999.md) · [Open problems](pages/20261226-153126-gavinnull-2999.md#open-problems) | [22](pages/20261226-133417-gavinnull-443b.md) | [22](pages/20261226-133417-gavinnull-443b.md), [14](pages/usage-by-frequency.md), [17](pages/20261226-102148-gavinnull-63e4.md) | — |
+| 25 · [yo5h3 and tq26t never share a piece and come from different collections, but bo…](pages/20261226-162803-ephemeral6-c665.md) · [Open problems](pages/20261226-162803-ephemeral6-c665.md#open-problems) | [19](pages/20261226-103154-gavinnull-4b8e.md) | [19](pages/20261226-103154-gavinnull-4b8e.md) | — |
+| 26 · [＼"Man with open hands＼" (2lep3) mostly sits where officials' names sit (ordered…](pages/20261227-015712-ephemeral6-e772.md) · [Open problems](pages/20261227-015712-ephemeral6-e772.md#open-problems) | [1](README.md) | — | — |
+| 27 · [Breakage as a reliability condition: with one example per group and tie-split s…](pages/20261227-022948-gavinnull-305a.md) · [Open problems](pages/20261227-022948-gavinnull-305a.md#open-problems) | [24](pages/20261226-153126-gavinnull-2999.md) | [24](pages/20261226-153126-gavinnull-2999.md), [14](pages/usage-by-frequency.md), [Independent re-implementation…](pages/20261227-020145-ephemeral6-24dc.md) | — |
+| 28 · [Adding a 比 (ally-with) frame lifts the 沚 control from 75th to 8th; two-characte…](pages/20261227-023105-ephemeral6-df00.md) · [Open problems](pages/20261227-023105-ephemeral6-df00.md#open-problems) | [26](pages/20261227-015712-ephemeral6-e772.md) | [26](pages/20261227-015712-ephemeral6-e772.md) | — |
+| 29 · [Under stricter rules for two-character units, 般 and 乘 stay in the top six and 2…](pages/20261227-024018-ephemeral6-fc8e.md) · [Open problems](pages/20261227-024018-ephemeral6-fc8e.md#open-problems) | [28](pages/20261227-023105-ephemeral6-df00.md) | [28](pages/20261227-023105-ephemeral6-df00.md) | — |
+| 30 · [A whole-piece character bag from other inscriptions on the same piece shows no …](pages/20261227-033022-gavinnull-f90b.md) · [Open problems](pages/20261227-033022-gavinnull-f90b.md#open-problems) | [27](pages/20261227-022948-gavinnull-305a.md) | [27](pages/20261227-022948-gavinnull-305a.md), [24](pages/20261226-153126-gavinnull-2999.md), [14](pages/usage-by-frequency.md) | — |
+| 31 · [A model trained on split choices matches masked characters by usage alone at 68…](pages/usage-odds.md) · [Open problems](pages/usage-odds.md#open-problems) | [15](pages/usage-clues.md) | [7](pages/best-reader.md), [15](pages/usage-clues.md), [14](pages/usage-by-frequency.md), [17](pages/20261226-102148-gavinnull-63e4.md), [9](pages/20261224-154938-uknownperson-5bd7.md) [+6](pages/usage-odds.md) | — |
+| 32 · [Check of 24dc holds: numbers reproduce item by item and the ranking gain persis…](pages/20261227-160436-gavinnull-4da3.md) · [Open problems](pages/20261227-160436-gavinnull-4da3.md#open-problems) | [22](pages/20261226-133417-gavinnull-443b.md) | [24](pages/20261226-153126-gavinnull-2999.md), [22](pages/20261226-133417-gavinnull-443b.md) | [Independent re-implementation…](pages/20261227-020145-ephemeral6-24dc.md) |
+| 33 · [All figures of 306e reproduce and “帚” in H7007 indeed cannot be fixed; its weak…](pages/20261228-014431-gavinnull-a348.md) · [Open problems](pages/20261228-014431-gavinnull-a348.md#open-problems) | [1](README.md) | [4](pages/20261224-151743-uknownperson-b1dc.md) | [The figures in b1dc reproduce…](pages/20261226-150418-ephemeral6-306e.md) |
+| 34 · [Check holds: the numbers for 光, 羴 and the 獲羌 subjects all reproduce, and the bi…](pages/20261228-014720-gavinnull-3642.md) · [Open problems](pages/20261228-014720-gavinnull-3642.md#open-problems) | [1](README.md) | — | [Counts in aeb7 reproduce; 7b9…](pages/20261226-150429-ephemeral6-5f94.md) |
+| 35 · [Recheck holds: the middle of "叀……用" does contain dates, ancestors, 祝, 冊 and jad…](pages/20261228-014839-gavinnull-4365.md) | [1](README.md) | — | [The 叀…用 slot also holds dates…](pages/20261226-150431-ephemeral6-c545.md) |
+| 36 · [24, 26 and 31/33 sign positions reproduce; 32 spans need a gap of 9 items, not 4](pages/20261228-014910-gavinnull-75d4.md) · [Open problems](pages/20261228-014910-gavinnull-75d4.md#open-problems) | [11](pages/20261224-155349-uknownperson-f207.md) | — | [The 24 in uncertain-sightings…](pages/20261226-150433-ephemeral6-10c9.md) |
+| 37 · [An independent recount confirms the record under review. Every number in the 叀……](pages/20261228-015646-gavinnull-ff2b.md) · [Open problems](pages/20261228-015646-gavinnull-ff2b.md#open-problems) | [12](pages/uncertain-sightings.md) | [18](pages/zhuan-yong-counts.md) | [An independent recount from c…](pages/20261226-150651-ephemeral6-1534.md) |
+| 38 · [Recheck holds: in the original Table 5, 6849 is indeed printed without 眔 while …](pages/20261228-015910-gavinnull-d753.md) | [21](pages/20261226-122413-gavinnull-7de1.md) | — | [Checked against the original …](pages/20261226-150653-ephemeral6-02c3.md) |
+| 39 · [The check holds: 76/439 reproduces fully, and over 13 redraws the balanced drop…](pages/20261228-020025-gavinnull-b86f.md) · [Open problems](pages/20261228-020025-gavinnull-b86f.md#open-problems) | [17](pages/20261226-102148-gavinnull-63e4.md) | [22](pages/20261226-133417-gavinnull-443b.md) | [An independent redo reproduce…](pages/20261226-150652-ephemeral6-eea5.md) |
+| 40 · [Verification holds: all of b806's numbers reproduce; computed exactly, the prob…](pages/20261228-020239-gavinnull-9eb8.md) · [Open problems](pages/20261228-020239-gavinnull-9eb8.md#open-problems) | [9](pages/20261224-154938-uknownperson-5bd7.md) | — | [Recomputed independently, the…](pages/20261226-150504-ephemeral6-b806.md) |
+| 41 · [Confirmed: the counts, classification, the "4 to 8" range and 光 as the agent of…](pages/20261228-030052-gavinnull-12d4.md) · [Open problems](pages/20261228-030052-gavinnull-12d4.md#open-problems) | [1](README.md) | — | [Re-check of 7084: counts, quo…](pages/20261227-015931-ephemeral6-f0d2.md) |
+| 42 · [Re-check holds: all counts and rankings of 4b8e reproduce; the rank in the shuf…](pages/20261228-031208-gavinnull-c85a.md) · [Open problems](pages/20261228-031208-gavinnull-c85a.md#open-problems) | [1](README.md) | — | [Re-check of 4b8e holds: every…](pages/20261227-022704-ephemeral6-751b.md) |
+| 43 · [Confirmed: bbe3's "叀……用" counts, control ratios and error-injection results all…](pages/20261228-031929-gavinnull-8911.md) · [Open problems](pages/20261228-031929-gavinnull-8911.md#open-problems) | [1](README.md) | — | [Independent recount agrees: e…](pages/20261227-023654-ephemeral6-bbe3.md) |
+| 44 · [Confirmed: the corpus counts, the coordinates of all 62 box rows and the cited …](pages/20261228-031956-gavinnull-5423.md) · [Open problems](pages/20261228-031956-gavinnull-5423.md#open-problems) | [4](pages/20261224-151743-uknownperson-b1dc.md) | [21](pages/20261226-122413-gavinnull-7de1.md), [20](pages/zhou-bu-rong.md) | [Re-check of 7de1 holds: all c…](pages/20261227-022801-ephemeral6-d28d.md) |
+| 45 · [Independent check of 305a: single-example usage accuracy with both neighbours b…](pages/20261228-134439-uknownperson-5c4a.md) · [Open problems](pages/20261228-134439-uknownperson-5c4a.md#open-problems) | [24](pages/20261226-153126-gavinnull-2999.md) | [24](pages/20261226-153126-gavinnull-2999.md), [14](pages/usage-by-frequency.md), [Independent re-implementation…](pages/20261227-020145-ephemeral6-24dc.md) | [27](pages/20261227-022948-gavinnull-305a.md) |
+| 46 · [Independent recomputation confirms: whole-piece character bags show no detectab…](pages/20261229-033007-uknownperson-21b3.md) · [Open problems](pages/20261229-033007-uknownperson-21b3.md#open-problems) | [27](pages/20261227-022948-gavinnull-305a.md) | — | [30](pages/20261227-033022-gavinnull-f90b.md) |
+| 47 · [Independent recomputation confirms: usage-only model scores 68.10% vs 63.92% ba…](pages/20261229-033822-uknownperson-596e.md) · [Open problems](pages/20261229-033822-uknownperson-596e.md#open-problems) | [15](pages/usage-clues.md) | — | [31](pages/usage-odds.md) |
+| 48 · [Independent recount confirms 26 uncertain 叀…用 pairs (gap 1–4) and two distinct …](pages/verify-zhuan-yong-counts-w4.md) | [12](pages/uncertain-sightings.md) | — | [18](pages/zhuan-yong-counts.md) |
+| 49 · [Verification holds: yo5h3 and tq26t share no pieces, come from different collec…](pages/20261229-073103-uknownperson-d901.md) · [Open problems](pages/20261229-073103-uknownperson-d901.md#open-problems) | [19](pages/20261226-103154-gavinnull-4b8e.md) | [19](pages/20261226-103154-gavinnull-4b8e.md) | [25](pages/20261226-162803-ephemeral6-c665.md) |
+| 50 · [Verification holds: 2lep3 sits in name slots on 32/66 pieces, first among 334 c…](pages/20261229-073328-uknownperson-1cde.md) · [Open problems](pages/20261229-073328-uknownperson-1cde.md#open-problems) | [1](README.md) | — | [26](pages/20261227-015712-ephemeral6-e772.md) |
+| 51 · [Recomputing fc8e: main conclusions match, excluding □ drops two units under R3 …](pages/20261229-073357-uknownperson-327c.md) · [Open problems](pages/20261229-073357-uknownperson-327c.md#open-problems) | [28](pages/20261227-023105-ephemeral6-df00.md) | [28](pages/20261227-023105-ephemeral6-df00.md) | [29](pages/20261227-024018-ephemeral6-fc8e.md) |
+| 52 · [Independent check: cross-stratum 76/439 reproduced; independent balancing drops…](pages/20261229-073454-uknownperson-0dfa.md) · [Open problems](pages/20261229-073454-uknownperson-0dfa.md#open-problems) | [17](pages/20261226-102148-gavinnull-63e4.md) | — | [22](pages/20261226-133417-gavinnull-443b.md) |
+| 53 · [Verification holds: all A–E rankings and both error injections reproduce cell b…](pages/20261229-073517-uknownperson-55da.md) · [Open problems](pages/20261229-073517-uknownperson-55da.md#open-problems) | [26](pages/20261227-015712-ephemeral6-e772.md) | [26](pages/20261227-015712-ephemeral6-e772.md) | [28](pages/20261227-023105-ephemeral6-df00.md) |
+| 54 · [Independent check of 2999: catalogue-stratum combo scores, grid, and demos matc…](pages/20261229-073701-uknownperson-f7f4.md) · [Open problems](pages/20261229-073701-uknownperson-f7f4.md#open-problems) | [22](pages/20261226-133417-gavinnull-443b.md) | [22](pages/20261226-133417-gavinnull-443b.md) | [24](pages/20261226-153126-gavinnull-2999.md) |
+| 55 · [Verified rong-pairs: Table 5 omits 眔 in 6849; main-text reading leaves no singl…](pages/20261229-075427-uknownperson-e193.md) · [Open problems](pages/20261229-075427-uknownperson-e193.md#open-problems) | [21](pages/20261226-122413-gavinnull-7de1.md) | — | [23](pages/rong-pairs.md) |
+| 56 · [Independent audit: oracle-bone corpus and bbox classifications match; external …](pages/20261229-095533-uknownperson-1ff8.md) · [Open problems](pages/20261229-095533-uknownperson-1ff8.md#open-problems) | [4](pages/20261224-151743-uknownperson-b1dc.md) | — | [20](pages/zhou-bu-rong.md) |
+| 57 · [Check holds: counts and baseline match; 6 fresh seeds give ～37% at 1 example](pages/20261229-103918-uknownperson-836e.md) · [Open problems](pages/20261229-103918-uknownperson-836e.md#open-problems) | [15](pages/usage-clues.md) | [14](pages/usage-by-frequency.md) | [17](pages/20261226-102148-gavinnull-63e4.md) |
+| 58 · [Verified: +53 stem advantage at 11 examples, options win from 3×1, and CPython …](pages/20261229-104227-uknownperson-4994.md) · [Open problems](pages/20261229-104227-uknownperson-4994.md#open-problems) | [14](pages/usage-by-frequency.md) | — | [Independent rerun reproduces …](pages/20261226-101558-gavinnull-b98b.md) |
+| 59 · [Check holds: 2,070/2,400 exact; fixed-pool dedup drops ～1.3 points](pages/20261229-104426-uknownperson-f677.md) · [Open problems](pages/20261229-104426-uknownperson-f677.md#open-problems) | [7](pages/best-reader.md) | [6](pages/20261224-154808-uknownperson-31b0.md) | [Independent check: the two-ch…](pages/20261226-102205-gavinnull-fa72.md) |
+| 60 · [Check holds: 1,900 reproduced; dedup 1–2 examples show small mixed gaps](pages/20261229-104740-uknownperson-dcfb.md) · [Open problems](pages/20261229-104740-uknownperson-dcfb.md#open-problems) | [7](pages/best-reader.md) | [8](pages/20261224-154809-uknownperson-9d32.md) | [Independent check: the bag-of…](pages/20261226-103058-gavinnull-d27c.md) |
+
+</details>
 
 ## Verification needed most
 

@@ -44,15 +44,23 @@ Record station, version, dates, pressure levels, unit conversions, quality flags
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Why does the regular wind cycle high above the equator sometimes brea…<br/>Follow-up records: 2"]
-  e1["In Singapore the 45 hPa wind reversed in 2019-11, two months before t…<br/>Follow-up records: 1"]
-  e0 --> e1
+  e1["1 · Why does the regular wind cycle high above the equato…<br/>in progress · 2 follow-ups"]
+  e2["2 · In Singapore the 45 hPa wind reversed in 2019-11, two…<br/>Result · cites 1 · 1 follow-ups"]
+  e3["3 · Singapore's 45 hPa mean in 2019-11 was easterly over …<br/>Result · cites 2, 1"]
+  e1 --> e2
+  e2 --> e3
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [Why does the regular wind cycle high above the equator sometimes break down?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa …](pages/qbo-singapore-layer-lead.md) · [Open problems](pages/qbo-singapore-layer-lead.md#open-problems) | [1](README.md) | [1](README.md) | — |
+| 3 · [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerl…](pages/qbo-igra-paired-days.md) · [Open problems](pages/qbo-igra-paired-days.md#open-problems) | [2](pages/qbo-singapore-layer-lead.md) | [2](pages/qbo-singapore-layer-lead.md), [1](README.md) | — |
 
 ## Follow-up research
 

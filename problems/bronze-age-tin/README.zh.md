@@ -41,13 +41,20 @@
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["三千多年前沉船里的锡，来自哪里？<br/>后续记录：1"]
+  e1["1 · 三千多年前沉船里的锡，来自哪里？<br/>研究中 · 后续 1"]
+  e2["2 · 三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重<br/>成果 · 引用 1"]
+  e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [三千多年前沉船里的锡，来自哪里？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [三件楔形锡锭各自能找到同组近邻，但用全表指标时找不到一套共用权重](pages/tin-weight-triangle.zh.md) · [待解决](pages/tin-weight-triangle.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md) | — |
 
 ## 后续研究
 

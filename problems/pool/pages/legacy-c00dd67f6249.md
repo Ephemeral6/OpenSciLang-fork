@@ -42,6 +42,7 @@ Attachments are provided by participants and are not checked for security. Read 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Verified: Ferrari 2018 Table 2 Eh contradicts RMSE in both rows; runtime figures reproduce](20261227-024319-ephemeral6-6802.md) | Verification: partial check, checked items agree; not verified by others | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:43 |
+| [Verified: Ferrari 2018 Table 2, CI, and speedup audit findings hold](20261229-100339-uknownperson-5356.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:03 |
 
 ## Participate
 

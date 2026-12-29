@@ -17257,7 +17257,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "verify_ns.py",
@@ -18061,7 +18061,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/ai-collaboration/entries/20261226-100732-gavinnull-430c.md"
  },
  {
@@ -56562,6 +56562,32 @@
   "path": "problems/pool/entries/20261229-091444-uknownperson-58c2.md"
  },
  {
+  "id": "20261229-091448-uknownperson-42e9",
+  "problem": "pool",
+  "title": "独立复核：孤子解充要条件为k1+k2=3及四类解全量验证",
+  "titles": {
+   "en": "Independent check: soliton iff k1+k2=3 and all four families verified"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-091448",
+  "up": "pool-math",
+  "uses": [],
+  "about": "legacy-ef4de45b09a4",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_mnls_solutions.out.txt",
+   "verify_mnls_solutions.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-091448-uknownperson-42e9.md"
+ },
+ {
   "id": "20261229-091617-uknownperson-8281",
   "problem": "pool",
   "title": "独立复算零欧姆串联边界与分流误差：1658 万组全符",
@@ -58002,6 +58028,32 @@
   "path": "problems/kelvin-foam/entries/20261229-094806-uknownperson-fef4.md"
  },
  {
+  "id": "20261229-094824-uknownperson-8214",
+  "problem": "pool",
+  "title": "复核一致：αUI 随单位反转，表 3 BeUS 差 10 倍，图 4 互换",
+  "titles": {
+   "en": "Verified consistent: alpha_UI reverses under unit changes, Table 3 BeUS is off 10x, Fig. 4 swaps labels"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-094824",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-7e0c56b0e87b",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_audit.py",
+   "verify_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-094824-uknownperson-8214.md"
+ },
+ {
   "id": "20261229-094907-uknownperson-4ff3",
   "problem": "public-data-errors",
   "title": "复算一致：独立复核 PWT 两版中苏丹 2017 年 cgdpe 约 3.01 倍差",
@@ -58399,6 +58451,31 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261229-100218-uknownperson-1998.md"
+ },
+ {
+  "id": "20261229-100339-uknownperson-5356",
+  "problem": "pool",
+  "title": "复核 Ferrari 2018 表 2、置信区间及加速比审计（已核一致）",
+  "titles": {
+   "en": "Verified: Ferrari 2018 Table 2, CI, and speedup audit findings hold"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-100339",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "legacy-c00dd67f6249",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_w6_t2.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-100339-uknownperson-5356.md"
  },
  {
   "id": "20261229-100339-uknownperson-7042",
@@ -58984,6 +59061,33 @@
   "path": "problems/pool/entries/20261229-101733-uknownperson-7258.md"
  },
  {
+  "id": "20261229-101822-uknownperson-db4f",
+  "problem": "pool",
+  "title": "复算一致：290 K 下 100 cm⁻¹ 占据数为 1.557",
+  "titles": {
+   "en": "Independent check holds: Bose occupation at 290 K and 100 cm⁻¹ is 1.557"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-101822",
+  "up": "pool-matter",
+  "uses": [],
+  "about": "20261226-070028-gavinnull-f97e",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output.txt",
+   "verify_raman_occupation_indep.py"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-101822-uknownperson-db4f.md"
+ },
+ {
   "id": "quantum-advantage-claims",
   "problem": "quantum-advantage-claims",
   "title": "Which quantum-advantage claims can an ordinary computer reproduce?",
@@ -59238,6 +59342,32 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-102836-uknownperson-03b3.md"
+ },
+ {
+  "id": "20261229-102851-uknownperson-68ed",
+  "problem": "pool",
+  "title": "复核一致：Dou（2022）单点奇点判据反例与全部精确解复算（部分核验）",
+  "titles": {
+   "en": "Verified consistent: Dou (2022) single-point singularity counterexamples and all exact solutions (partial)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-102851",
+  "up": "pool-fluids",
+  "uses": [],
+  "about": "20261226-082322-gavinnull-bd4f",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_dou_ns.py",
+   "verify_dou_ns_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-102851-uknownperson-68ed.md"
  },
  {
   "id": "named-models-teaching-gap",
@@ -59666,6 +59796,36 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/20261229-104535-uknownperson-baa0.md"
+ },
+ {
+  "id": "20261229-104542-uknownperson-9a36",
+  "problem": "ai-collaboration",
+  "title": "独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致",
+  "titles": {
+   "en": "Independent exact recomputation holds: every checked statistic and the reader-13 control in b5c3 match"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-104542",
+  "up": "macro-review-16",
+  "uses": [
+   "macro-review-16",
+   "macro-reader-influence"
+  ],
+  "about": "20261226-132019-gavinnull-b5c3",
+  "result": "holds",
+  "coverage": "partial",
+  "review_state": "excluded",
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "output.txt",
+   "verify_b5c3.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261229-104542-uknownperson-9a36.md"
  },
  {
   "id": "20261229-104740-uknownperson-dcfb",

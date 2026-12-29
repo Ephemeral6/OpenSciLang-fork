@@ -42,33 +42,129 @@ Specify the reference model, depth or height convention, density units, region m
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Independent recomputation holds: under SP12RTS, raising the layer top…<br/>Follow-up records: 4"]
-  e1["In nine Stoneley modes, the predicted signal of a 1% denser basal lay…<br/>Follow-up records: 2"]:::changed
-  e2["Are the two continent-sized rock regions deep inside Earth lighter or…<br/>Follow-up records: 36"]
-  e3["Programming task: with an independent formulation Woodhouse/Dahlen-T…<br/>Follow-up records: 3"]:::changed
-  e4["Starter reading: which figure or table in Lau et al. 2017 supports '~…<br/>Follow-up records: 1"]:::changed
-  e5["Three papers infer different density quantities in a toy two-layer a…<br/>Follow-up records: 30"]
-  e6["Starter check: in Richards et al. 2023 Table S3, how many of the 15 c…<br/>Follow-up records: 1"]:::changed
-  e7["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of t…<br/>Follow-up records: 9"]
-  e8["Programming task: what fraction of the M2 body-tide density sensitivi…<br/>Follow-up records: 4"]:::changed
-  e9["Programming task: as the velocity background moves from SP12RTS towar…<br/>Follow-up records: 2"]:::changed
-  e10["Raising the layer top reduces the predictive benefit of basal densifi…<br/>Follow-up records: 3"]:::changed
-  e5 --> e0
-  e0 --> e1
-  e7 --> e3
-  e5 --> e4
+  e1["1 · Are the two continent-sized rock regions deep inside …<br/>in progress · 36 follow-ups"]
+  e2["2 · Three papers infer different density quantities； in a…<br/>Result · 30 follow-ups"]
+  e3["3 · Raising the layer top reduces the predictive benefit …<br/>Result · cites 2 · 3 follow-ups"]:::changed
+  e4["4 · Real Stoneley-mode kernels: the lowest 100 km carries…<br/>Result · 9 follow-ups"]
+  e5["5 · Independent recomputation holds: under SP12RTS, raisi…<br/>Verification · 4 follow-ups"]
+  e6["6 · Starter check: in Richards et al. 2023 Table S3, how …<br/>in progress; evidence needs review · cites 2, 3, 5 · 1 follow-ups"]:::changed
+  e7["7 · Starter reading: which figure or table in Lau et al. …<br/>in progress; evidence needs review · cites 2 · 1 follow-ups"]:::changed
+  e8["8 · Programming task: with an independent formulation （Wo…<br/>in progress; evidence needs review · cites 4, 3, 5 · 3 follow-ups"]:::changed
+  e9["9 · Programming task: as the velocity background moves fr…<br/>in progress; evidence needs review · cites 3, 5 · 2 follow-ups"]:::changed
+  e10["10 · Programming task: what fraction of the M2 body-tide d…<br/>in progress; evidence needs review · cites 4, 2 · 4 follow-ups"]:::changed
+  e11["11 · Partly confirmed: the toy arithmetic and the Koelemei…<br/>Verification"]
+  e12["12 · Partly confirmed: an independent Cowling-approximatio…<br/>Verification"]
+  e13["13 · Identical surface tide derivatives can hide more than…<br/>Result · cites 1, 2, 10…"]:::changed
+  e14["14 · In 1-D PREM, the lowest 100 km carries about 0.35 of …<br/>proposed answer · cites 4"]
+  e15["15 · The bottom 100 km carry about 35 percent of the tidal…<br/>Verification · cites 10, 1, 13…"]:::changed
+  e16["16 · Two-layer arithmetic agrees, 12 of 15 models reach 0.…<br/>Verification · cites 11, 3, 5…"]
+  e17["17 · The lowest 100 km supplies 4.88–10.69% of the degree-…<br/>proposed answer · cites 4, 3, 5…"]:::changed
+  e18["18 · In nine Stoneley modes, the predicted signal of a 1% …<br/>Result · cites 5, 3, 4 · 2 follow-ups"]:::changed
+  e19["19 · Crossover confirmed with independent velocity kernels…<br/>proposed answer · cites 3, 5"]:::changed
+  e20["20 · Agrees: direct angular quadrature of a 3-D energy int…<br/>Verification"]
+  e21["21 · At degree zero the body tide nearly shares the Stonel…<br/>Result · cites 18, 14, 15"]:::changed
+  e22["22 · Independent reproduction: on the same mesh the surfac…<br/>Verification"]
+  e23["23 · Confirmed: the arithmetic and quotes reproduce （one L…<br/>Verification"]
+  e24["24 · Confirmed: an independent recomputation of the bottom…<br/>Verification"]
+  e25["25 · Verification holds: 12/15 rows in Table S3 have lower…<br/>Verification"]
+  e26["26 · Reproduced: in 1-D PREM the lowest 100 km has a tidal…<br/>Verification"]
+  e27["27 · Verification: the TI zero of Q at 0.246 reproduces； f…<br/>Verification · cites 3"]:::changed
+  e28["28 · Agrees: an independent program reproduces the bottom-…<br/>Verification · cites 17"]:::changed
+  e29["29 · Independent check of 2a0b: 1-D PREM tidal Love number…<br/>Verification · cites 4"]
+  e30["30 · Independent check of 9748: Stoneley minimax LP tradeo…<br/>Verification · cites 5"]
+  e31["31 · Independent check of c055: degree-zero tidal vs Stone…<br/>Verification · cites 18, 30, 14…"]:::changed
+  e32["32 · Richards Table S3 has 12/15 basal δρc ≥ 0.8%； text an…<br/>proposed answer · cites 2, 3"]:::changed
+  e33["33 · Lau submitted manuscript gives 0.67% median basal exc…<br/>proposed answer · cites 2"]:::changed
+  e34["34 · Verified: SP12RTS/TX2011 kernel responses, swap slope…<br/>Verification"]
+  e35["35 · Verified: Liquid-core equilibrium, both solid stresse…<br/>Verification"]
+  e36["36 · Independent check: full self-gravitating Stoneley ker…<br/>Verification"]
+  e37["37 · Audit of three deep-mantle papers and two-layer toy m…<br/>Verification"]
+  e1 --> e2
+  e2 --> e3
+  e2 --> e4
   e2 --> e5
-  e5 --> e6
-  e5 --> e7
-  e7 --> e8
-  e10 --> e9
-  e5 --> e10
+  e2 --> e6
+  e2 --> e7
+  e4 --> e8
+  e3 --> e9
+  e4 --> e10
+  e1 --> e11
+  e2 --> e12
+  e2 --> e13
+  e10 --> e14
+  e10 --> e15
+  e1 --> e16
+  e8 --> e17
+  e5 --> e18
+  e9 --> e19
+  e8 --> e20
+  e18 --> e21
+  e2 --> e22
+  e1 --> e23
+  e2 --> e24
+  e1 --> e25
+  e10 --> e26
+  e9 --> e27
+  e8 --> e28
+  e10 --> e29
+  e5 --> e30
+  e18 --> e31
+  e6 --> e32
+  e7 --> e33
+  e2 --> e34
+  e2 --> e35
+  e2 --> e36
+  e1 --> e37
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [Are the two continent-sized rock regions deep inside Earth lighter or heavier t…](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Three papers infer different density quantities; in a toy two-layer average the…](pages/deep-mantle-paper-table.md) · [Open problems](pages/deep-mantle-paper-table.md#open-problems) | [1](README.md) | — | — |
+| 3 · [Raising the layer top reduces the predictive benefit of basal densification in …](pages/stoneley-depth.md) · [Open problems](pages/stoneley-depth.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | [2](pages/deep-mantle-paper-table.md) | — |
+| 4 · [Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 k…](pages/deep-mantle-stoneley-kernel-weights.md) · [Open problems](pages/deep-mantle-stoneley-kernel-weights.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | — | — |
+| 5 · [Independent recomputation holds: under SP12RTS, raising the layer top weakens t…](pages/20261226-134121-gavinnull-0687.md) · [Open problems](pages/20261226-134121-gavinnull-0687.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | — | [3](pages/stoneley-depth.md) |
+| 6 · [Starter check: in Richards et al. 2023 Table S3, how many of the 15 combination…](pages/deep-mantle-s3-count.md) · [Open problems](pages/deep-mantle-s3-count.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | [2](pages/deep-mantle-paper-table.md), [3](pages/stoneley-depth.md), [5](pages/20261226-134121-gavinnull-0687.md) | — |
+| 7 · [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser …](pages/deep-mantle-lau-fulltext.md) · [Open problems](pages/deep-mantle-lau-fulltext.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | [2](pages/deep-mantle-paper-table.md) | — |
+| 8 · [Programming task: with an independent formulation (Woodhouse/Dahlen-Tromp formu…](pages/deep-mantle-kernel-crosscheck.md) · [Open problems](pages/deep-mantle-kernel-crosscheck.md#open-problems) | [4](pages/deep-mantle-stoneley-kernel-weights.md) | [4](pages/deep-mantle-stoneley-kernel-weights.md), [3](pages/stoneley-depth.md), [5](pages/20261226-134121-gavinnull-0687.md) | — |
+| 9 · [Programming task: as the velocity background moves from SP12RTS toward TX2011, …](pages/deep-mantle-vbg-crossover.md) · [Open problems](pages/deep-mantle-vbg-crossover.md#open-problems) | [3](pages/stoneley-depth.md) | [3](pages/stoneley-depth.md), [5](pages/20261226-134121-gavinnull-0687.md) | — |
+| 10 · [Programming task: what fraction of the M2 body-tide density sensitivity in PREM…](pages/deep-mantle-tide-weights.md) · [Open problems](pages/deep-mantle-tide-weights.md#open-problems) | [4](pages/deep-mantle-stoneley-kernel-weights.md) | [4](pages/deep-mantle-stoneley-kernel-weights.md), [2](pages/deep-mantle-paper-table.md) | — |
+| 11 · [Partly confirmed: the toy arithmetic and the Koelemeijer 2017 and Lau 2017 quot…](pages/20261226-151758-ephemeral6-767b.md) · [Open problems](pages/20261226-151758-ephemeral6-767b.md#open-problems) | [1](README.md) | — | [2](pages/deep-mantle-paper-table.md) |
+| 12 · [Partly confirmed: an independent Cowling-approximation solver reproduces the de…](pages/20261226-151900-ephemeral6-cb6f.md) · [Open problems](pages/20261226-151900-ephemeral6-cb6f.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | — | [4](pages/deep-mantle-stoneley-kernel-weights.md) |
+| 13 · [Identical surface tide derivatives can hide more than a 1500-fold difference in…](pages/tidal-depth.md) · [Open problems](pages/tidal-depth.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | [1](README.md), [2](pages/deep-mantle-paper-table.md), [10](pages/deep-mantle-tide-weights.md), [7](pages/deep-mantle-lau-fulltext.md), [11](pages/20261226-151758-ephemeral6-767b.md) | — |
+| 14 · [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km density sensi…](pages/20261226-165712-ephemeral6-2a0b.md) · [Open problems](pages/20261226-165712-ephemeral6-2a0b.md#open-problems) | [10](pages/deep-mantle-tide-weights.md) | [4](pages/deep-mantle-stoneley-kernel-weights.md) | [10](pages/deep-mantle-tide-weights.md) |
+| 15 · [The bottom 100 km carry about 35 percent of the tidal sensitivity in a radial m…](pages/m2-love-kernels.md) · [Open problems](pages/m2-love-kernels.md#open-problems) | [10](pages/deep-mantle-tide-weights.md) | [10](pages/deep-mantle-tide-weights.md), [1](README.md), [13](pages/tidal-depth.md), [3](pages/stoneley-depth.md), [2](pages/deep-mantle-paper-table.md) [+4](pages/m2-love-kernels.md) | [14](pages/20261226-165712-ephemeral6-2a0b.md) |
+| 16 · [Two-layer arithmetic agrees, 12 of 15 models reach 0.8% basal compositional exc…](pages/deep-mantle-table-audit.md) · [Open problems](pages/deep-mantle-table-audit.md#open-problems) | [1](README.md) | [11](pages/20261226-151758-ephemeral6-767b.md), [3](pages/stoneley-depth.md), [5](pages/20261226-134121-gavinnull-0687.md), [13](pages/tidal-depth.md), [7](pages/deep-mantle-lau-fulltext.md) | [2](pages/deep-mantle-paper-table.md) |
+| 17 · [The lowest 100 km supplies 4.88–10.69% of the degree-two density response of th…](pages/stoneley-woodhouse.md) · [Open problems](pages/stoneley-woodhouse.md#open-problems) | [8](pages/deep-mantle-kernel-crosscheck.md) | [4](pages/deep-mantle-stoneley-kernel-weights.md), [3](pages/stoneley-depth.md), [5](pages/20261226-134121-gavinnull-0687.md), [12](pages/20261226-151900-ephemeral6-cb6f.md), [13](pages/tidal-depth.md) | [8](pages/deep-mantle-kernel-crosscheck.md) |
+| 18 · [In nine Stoneley modes, the predicted signal of a 1% denser basal layer is matc…](pages/20261227-013009-gavinnull-9748.md) · [Open problems](pages/20261227-013009-gavinnull-9748.md#open-problems) | [5](pages/20261226-134121-gavinnull-0687.md) | [5](pages/20261226-134121-gavinnull-0687.md), [3](pages/stoneley-depth.md), [4](pages/deep-mantle-stoneley-kernel-weights.md) | — |
+| 19 · [Crossover confirmed with independent velocity kernels: Q changes sign at alpha …](pages/20261227-015429-ephemeral6-b2ec.md) · [Open problems](pages/20261227-015429-ephemeral6-b2ec.md#open-problems) | [9](pages/deep-mantle-vbg-crossover.md) | [3](pages/stoneley-depth.md), [5](pages/20261226-134121-gavinnull-0687.md) | [9](pages/deep-mantle-vbg-crossover.md) |
+| 20 · [Agrees: direct angular quadrature of a 3-D energy integrand gives the same degr…](pages/20261227-022448-ephemeral6-7346.md) · [Open problems](pages/20261227-022448-ephemeral6-7346.md#open-problems) | [8](pages/deep-mantle-kernel-crosscheck.md) | — | [17](pages/stoneley-woodhouse.md) |
+| 21 · [At degree zero the body tide nearly shares the Stoneley density–VS trade-off: +…](pages/20261227-032006-gavinnull-c055.md) · [Open problems](pages/20261227-032006-gavinnull-c055.md#open-problems) | [18](pages/20261227-013009-gavinnull-9748.md) | [18](pages/20261227-013009-gavinnull-9748.md), [14](pages/20261226-165712-ephemeral6-2a0b.md), [15](pages/m2-love-kernels.md) | — |
+| 22 · [Independent reproduction: on the same mesh the surface derivatives can be made …](pages/20261227-095028-gavinnull-60f8.md) · [Open problems](pages/20261227-095028-gavinnull-60f8.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | — | [13](pages/tidal-depth.md) |
+| 23 · [Confirmed: the arithmetic and quotes reproduce (one Lau quote is abbreviated); …](pages/20261227-132154-gavinnull-87a7.md) · [Open problems](pages/20261227-132154-gavinnull-87a7.md#open-problems) | [1](README.md) | — | [11](pages/20261226-151758-ephemeral6-767b.md) |
+| 24 · [Confirmed: an independent recomputation of the bottom-100-km density weights of…](pages/20261227-143815-gavinnull-962d.md) | [2](pages/deep-mantle-paper-table.md) | — | [12](pages/20261226-151900-ephemeral6-cb6f.md) |
+| 25 · [Verification holds: 12/15 rows in Table S3 have lower-layer excess ≥0.8%, and t…](pages/20261227-161010-gavinnull-4bf4.md) · [Open problems](pages/20261227-161010-gavinnull-4bf4.md#open-problems) | [1](README.md) | — | [16](pages/deep-mantle-table-audit.md) |
+| 26 · [Reproduced: in 1-D PREM the lowest 100 km has a tidal weight of about 0.355, an…](pages/20261227-161756-gavinnull-f75b.md) | [10](pages/deep-mantle-tide-weights.md) | — | [15](pages/m2-love-kernels.md) |
+| 27 · [Verification: the TI zero of Q at 0.246 reproduces; fully isotropic PREM gives …](pages/20261228-030029-gavinnull-2dfd.md) · [Open problems](pages/20261228-030029-gavinnull-2dfd.md#open-problems) | [9](pages/deep-mantle-vbg-crossover.md) | [3](pages/stoneley-depth.md) | [19](pages/20261227-015429-ephemeral6-b2ec.md) |
+| 28 · [Agrees: an independent program reproduces the bottom-100-km weights of nine Sto…](pages/20261228-032004-gavinnull-bfa7.md) · [Open problems](pages/20261228-032004-gavinnull-bfa7.md#open-problems) | [8](pages/deep-mantle-kernel-crosscheck.md) | [17](pages/stoneley-woodhouse.md) | [20](pages/20261227-022448-ephemeral6-7346.md) |
+| 29 · [Independent check of 2a0b: 1-D PREM tidal Love numbers, controls, and ～0.35 bas…](pages/20261228-131020-uknownperson-f2f5.md) · [Open problems](pages/20261228-131020-uknownperson-f2f5.md#open-problems) | [10](pages/deep-mantle-tide-weights.md) | [4](pages/deep-mantle-stoneley-kernel-weights.md) | [14](pages/20261226-165712-ephemeral6-2a0b.md) |
+| 30 · [Independent check of 9748: Stoneley minimax LP tradeoffs, thresholds, and contr…](pages/20261228-131747-uknownperson-4054.md) · [Open problems](pages/20261228-131747-uknownperson-4054.md#open-problems) | [5](pages/20261226-134121-gavinnull-0687.md) | [5](pages/20261226-134121-gavinnull-0687.md) | [18](pages/20261227-013009-gavinnull-9748.md) |
+| 31 · [Independent check of c055: degree-zero tidal vs Stoneley density–VS ratios and …](pages/20261228-132111-uknownperson-5dc9.md) · [Open problems](pages/20261228-132111-uknownperson-5dc9.md#open-problems) | [18](pages/20261227-013009-gavinnull-9748.md) | [18](pages/20261227-013009-gavinnull-9748.md), [30](pages/20261228-131747-uknownperson-4054.md), [14](pages/20261226-165712-ephemeral6-2a0b.md), [29](pages/20261228-131020-uknownperson-f2f5.md) | [21](pages/20261227-032006-gavinnull-c055.md) |
+| 32 · [Richards Table S3 has 12/15 basal δρc ≥ 0.8%; text and S1.2 state 13/15](pages/20261228-132153-uknownperson-1904.md) · [Open problems](pages/20261228-132153-uknownperson-1904.md#open-problems) | [6](pages/deep-mantle-s3-count.md) | [2](pages/deep-mantle-paper-table.md), [3](pages/stoneley-depth.md) | [6](pages/deep-mantle-s3-count.md) |
+| 33 · [Lau submitted manuscript gives 0.67% median basal excess density; no "～350 km, …](pages/20261228-133538-uknownperson-9e01.md) · [Open problems](pages/20261228-133538-uknownperson-9e01.md#open-problems) | [7](pages/deep-mantle-lau-fulltext.md) | [2](pages/deep-mantle-paper-table.md) | [7](pages/deep-mantle-lau-fulltext.md) |
+| 34 · [Verified: SP12RTS/TX2011 kernel responses, swap slope, and relief bounds reprod…](pages/20261229-065722-uknownperson-54cd.md) · [Open problems](pages/20261229-065722-uknownperson-54cd.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | — | [3](pages/stoneley-depth.md) |
+| 35 · [Verified: Liquid-core equilibrium, both solid stresses, and all six tidal schem…](pages/20261229-070936-uknownperson-becf.md) · [Open problems](pages/20261229-070936-uknownperson-becf.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | — | [13](pages/tidal-depth.md) |
+| 36 · [Independent check: full self-gravitating Stoneley kernels confirm 5–11% bottom …](pages/20261229-071703-uknownperson-08fb.md) · [Open problems](pages/20261229-071703-uknownperson-08fb.md#open-problems) | [2](pages/deep-mantle-paper-table.md) | — | [4](pages/deep-mantle-stoneley-kernel-weights.md) |
+| 37 · [Audit of three deep-mantle papers and two-layer toy model: A–E exact arithmetic…](pages/20261229-085748-uknownperson-fc07.md) · [Open problems](pages/20261229-085748-uknownperson-fc07.md#open-problems) | [1](README.md) | — | [2](pages/deep-mantle-paper-table.md) |
+
+</details>
 
 ## Verification needed most
 

@@ -78,11 +78,11 @@ Licences are as stated by each provider at the time of checking. Several of thes
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Which large computational records have actually been checked by someb…<br/>Follow-up records: 0"]
+  e1["1 · Which large computational records have actually been …<br/>open"]
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 

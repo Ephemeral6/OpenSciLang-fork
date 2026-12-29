@@ -41,13 +41,20 @@ Preserve museum numbers and original group labels. Specify sheet, columns, units
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Where did the tin on a Bronze Age shipwreck come from?<br/>Follow-up records: 1"]
+  e1["1 · Where did the tin on a Bronze Age shipwreck come from?<br/>in progress · 1 follow-ups"]
+  e2["2 · Each of three wedge ingots can have a neighbor in its…<br/>Result · cites 1"]
+  e1 --> e2
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [Where did the tin on a Bronze Age shipwreck come from?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Each of three wedge ingots can have a neighbor in its group, but no common weig…](pages/tin-weight-triangle.md) · [Open problems](pages/tin-weight-triangle.md#open-problems) | [1](README.md) | [1](README.md) | — |
 
 ## Follow-up research
 

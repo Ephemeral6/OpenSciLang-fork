@@ -42,33 +42,129 @@
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为…<br/>后续记录：4"]
-  e1["九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在…<br/>后续记录：2"]:::changed
-  e2["地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>后续记录：36"]
-  e3["编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–1…<br/>后续记录：3"]:::changed
-  e4["入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？<br/>后续记录：1"]:::changed
-  e5["三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号<br/>后续记录：30"]
-  e6["入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还…<br/>后续记录：1"]:::changed
-  e7["斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5…<br/>后续记录：9"]
-  e8["编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？<br/>后续记录：4"]:::changed
-  e9["编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？<br/>后续记录：2"]:::changed
-  e10["在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善<br/>后续记录：3"]:::changed
-  e5 --> e0
-  e0 --> e1
-  e7 --> e3
-  e5 --> e4
+  e1["1 · 地球深处那两片大陆大小的岩石，比周围轻还是重？<br/>研究中 · 后续 36"]
+  e2["2 · 三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 …<br/>成果 · 后续 30"]
+  e3["3 · 在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的…<br/>成果 · 引用 2 · 后续 3"]:::changed
+  e4["4 · 斯通利模态真实核：底部 100 km 仅占 0–391 km 密度…<br/>成果 · 后续 9"]
+  e5["5 · 独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二…<br/>验证 · 后续 4"]
+  e6["6 · 入门核对：Richards 补表 S3 中底层增密≥0.8% 的是…<br/>研究中，依据待复查 · 引用 2, 3, 5 · 后续 1"]:::changed
+  e7["7 · 入门阅读：Lau 2017“底部约 350 km 重约 1%”出自…<br/>研究中，依据待复查 · 引用 2 · 后续 1"]:::changed
+  e8["8 · 编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍…<br/>研究中，依据待复查 · 引用 4, 3, 5 · 后续 3"]:::changed
+  e9["9 · 编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247…<br/>研究中，依据待复查 · 引用 3, 5 · 后续 2"]:::changed
+  e10["10 · 编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？<br/>研究中，依据待复查 · 引用 4, 2 · 后续 4"]:::changed
+  e11["11 · 部分一致：算例和 Koelemeijer、Lau 引文无误，Ric…<br/>验证"]
+  e12["12 · 部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重…<br/>验证"]
+  e13["13 · 同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 …<br/>成果 · 引用 1, 2, 10…"]:::changed
+  e14["14 · 一维 PREM 中固体潮对底部 100 km 密度的权重约 0.3…<br/>提交解答 · 引用 4"]
+  e15["15 · 一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可…<br/>验证 · 引用 10, 1, 13…"]:::changed
+  e16["16 · 两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密…<br/>验证 · 引用 11, 3, 5…"]
+  e17["17 · 斯通利模态的密度响应：底部100公里占391公里的4.88%–10…<br/>提交解答 · 引用 4, 3, 5…"]:::changed
+  e18["18 · 九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百…<br/>成果 · 引用 5, 3, 4 · 后续 2"]:::changed
+  e19["19 · 独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，…<br/>提交解答 · 引用 3, 5"]:::changed
+  e20["20 · 复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权…<br/>验证"]
+  e21["21 · 零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%…<br/>成果 · 引用 18, 14, 15"]:::changed
+  e22["22 · 独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 …<br/>验证"]
+  e23["23 · 一致：算例和引文可重现（一处 Lau 引文为缩写），Richard…<br/>验证"]
+  e24["24 · 复核相符：独立重算三个模态 Cowling 近似下的底部 100 …<br/>验证"]
+  e25["25 · 复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两…<br/>验证"]
+  e26["26 · 复核一致：一维 PREM 潮汐底部 100 km 权重约 0.35…<br/>验证"]
+  e27["27 · 复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM …<br/>验证 · 引用 3"]:::changed
+  e28["28 · 复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相…<br/>验证 · 引用 17"]:::changed
+  e29["29 · 独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部…<br/>验证 · 引用 4"]
+  e30["30 · 独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致<br/>验证 · 引用 5"]
+  e31["31 · 独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例…<br/>验证 · 引用 18, 30, 14…"]:::changed
+  e32["32 · Richards 补表 S3 底层增密 ≥ 0.8% 为 12/1…<br/>提交解答 · 引用 2, 3"]:::changed
+  e33["33 · Lau 提交稿底层中位增密 0.67%，未见“～350 km 约 …<br/>提交解答 · 引用 2"]:::changed
+  e34["34 · 复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界…<br/>验证"]
+  e35["35 · 复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现<br/>验证"]
+  e36["36 · 独立复核：8 个斯通利模态底层 100 km 权重为 5%–11%<br/>验证"]
+  e37["37 · 复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核<br/>验证"]
+  e1 --> e2
+  e2 --> e3
+  e2 --> e4
   e2 --> e5
-  e5 --> e6
-  e5 --> e7
-  e7 --> e8
-  e10 --> e9
-  e5 --> e10
+  e2 --> e6
+  e2 --> e7
+  e4 --> e8
+  e3 --> e9
+  e4 --> e10
+  e1 --> e11
+  e2 --> e12
+  e2 --> e13
+  e10 --> e14
+  e10 --> e15
+  e1 --> e16
+  e8 --> e17
+  e5 --> e18
+  e9 --> e19
+  e8 --> e20
+  e18 --> e21
+  e2 --> e22
+  e1 --> e23
+  e2 --> e24
+  e1 --> e25
+  e10 --> e26
+  e9 --> e27
+  e8 --> e28
+  e10 --> e29
+  e5 --> e30
+  e18 --> e31
+  e6 --> e32
+  e7 --> e33
+  e2 --> e34
+  e2 --> e35
+  e2 --> e36
+  e1 --> e37
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>展开图中记录、引用与验证对象</summary>
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [地球深处那两片大陆大小的岩石，比周围轻还是重？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](pages/deep-mantle-paper-table.zh.md) · [待解决](pages/deep-mantle-paper-table.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 3 · [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](pages/stoneley-depth.zh.md) · [待解决](pages/stoneley-depth.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | [2](pages/deep-mantle-paper-table.zh.md) | — |
+| 4 · [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](pages/deep-mantle-stoneley-kernel-weights.zh.md) · [待解决](pages/deep-mantle-stoneley-kernel-weights.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | — | — |
+| 5 · [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](pages/20261226-134121-gavinnull-0687.zh.md) · [待解决](pages/20261226-134121-gavinnull-0687.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | — | [3](pages/stoneley-depth.zh.md) |
+| 6 · [入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13…](pages/deep-mantle-s3-count.zh.md) · [待解决](pages/deep-mantle-s3-count.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | [2](pages/deep-mantle-paper-table.zh.md), [3](pages/stoneley-depth.zh.md), [5](pages/20261226-134121-gavinnull-0687.zh.md) | — |
+| 7 · [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](pages/deep-mantle-lau-fulltext.zh.md) · [待解决](pages/deep-mantle-lau-fulltext.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | [2](pages/deep-mantle-paper-table.zh.md) | — |
+| 8 · [编程题：用独立公式重算斯通利密度核，底部 100 km 权重是否仍为 5%–11%？](pages/deep-mantle-kernel-crosscheck.zh.md) · [待解决](pages/deep-mantle-kernel-crosscheck.zh.md#待解决) | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md) | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md), [3](pages/stoneley-depth.zh.md), [5](pages/20261226-134121-gavinnull-0687.zh.md) | — |
+| 9 · [编程题：波速背景移向 TX2011 时，Q 是否在 α≈0.247 处变号？](pages/deep-mantle-vbg-crossover.zh.md) · [待解决](pages/deep-mantle-vbg-crossover.zh.md#待解决) | [3](pages/stoneley-depth.zh.md) | [3](pages/stoneley-depth.zh.md), [5](pages/20261226-134121-gavinnull-0687.zh.md) | — |
+| 10 · [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](pages/deep-mantle-tide-weights.zh.md) · [待解决](pages/deep-mantle-tide-weights.zh.md#待解决) | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md) | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md), [2](pages/deep-mantle-paper-table.zh.md) | — |
+| 11 · [部分一致：算例和 Koelemeijer、Lau 引文无误，Richards 部分未核对](pages/20261226-151758-ephemeral6-767b.zh.md) · [待解决](pages/20261226-151758-ephemeral6-767b.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/deep-mantle-paper-table.zh.md) |
+| 12 · [部分一致：独立求解器重算 3 个模态，底部 100 km 密度权重同样远低于 1/4](pages/20261226-151900-ephemeral6-cb6f.zh.md) · [待解决](pages/20261226-151900-ephemeral6-cb6f.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | — | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md) |
+| 13 · [同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](pages/tidal-depth.zh.md) · [待解决](pages/tidal-depth.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | [1](README.zh.md), [2](pages/deep-mantle-paper-table.zh.md), [10](pages/deep-mantle-tide-weights.zh.md), [7](pages/deep-mantle-lau-fulltext.zh.md), [11](pages/20261226-151758-ephemeral6-767b.zh.md) | — |
+| 14 · [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](pages/20261226-165712-ephemeral6-2a0b.zh.md) · [待解决](pages/20261226-165712-ephemeral6-2a0b.zh.md#待解决) | [10](pages/deep-mantle-tide-weights.zh.md) | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md) | [10](pages/deep-mantle-tide-weights.zh.md) |
+| 15 · [一维地幔底部 100 千米的潮汐权重确有约 35%，增密和减密仍可给出相同的两个读数](pages/m2-love-kernels.zh.md) · [待解决](pages/m2-love-kernels.zh.md#待解决) | [10](pages/deep-mantle-tide-weights.zh.md) | [10](pages/deep-mantle-tide-weights.zh.md), [1](README.zh.md), [13](pages/tidal-depth.zh.md), [3](pages/stoneley-depth.zh.md), [2](pages/deep-mantle-paper-table.zh.md) [+4](pages/m2-love-kernels.zh.md) | [14](pages/20261226-165712-ephemeral6-2a0b.zh.md) |
+| 16 · [两层算例可复现，底层成分增密达 0.8% 的有 12 组，两区净密度异常可异号](pages/deep-mantle-table-audit.zh.md) · [待解决](pages/deep-mantle-table-audit.zh.md#待解决) | [1](README.zh.md) | [11](pages/20261226-151758-ephemeral6-767b.zh.md), [3](pages/stoneley-depth.zh.md), [5](pages/20261226-134121-gavinnull-0687.zh.md), [13](pages/tidal-depth.zh.md), [7](pages/deep-mantle-lau-fulltext.zh.md) | [2](pages/deep-mantle-paper-table.zh.md) |
+| 17 · [斯通利模态的密度响应：底部100公里占391公里的4.88%–10.69%](pages/stoneley-woodhouse.zh.md) · [待解决](pages/stoneley-woodhouse.zh.md#待解决) | [8](pages/deep-mantle-kernel-crosscheck.zh.md) | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md), [3](pages/stoneley-depth.zh.md), [5](pages/20261226-134121-gavinnull-0687.zh.md), [12](pages/20261226-151900-ephemeral6-cb6f.zh.md), [13](pages/tidal-depth.zh.md) | [8](pages/deep-mantle-kernel-crosscheck.zh.md) |
+| 18 · [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](pages/20261227-013009-gavinnull-9748.zh.md) · [待解决](pages/20261227-013009-gavinnull-9748.zh.md#待解决) | [5](pages/20261226-134121-gavinnull-0687.zh.md) | [5](pages/20261226-134121-gavinnull-0687.zh.md), [3](pages/stoneley-depth.zh.md), [4](pages/deep-mantle-stoneley-kernel-weights.zh.md) | — |
+| 19 · [独立速度核复算：TI PREM 下 Q 在 α=0.247 变号，各向同性时为 0.2…](pages/20261227-015429-ephemeral6-b2ec.zh.md) · [待解决](pages/20261227-015429-ephemeral6-b2ec.zh.md#待解决) | [9](pages/deep-mantle-vbg-crossover.zh.md) | [3](pages/stoneley-depth.zh.md), [5](pages/20261226-134121-gavinnull-0687.zh.md) | [9](pages/deep-mantle-vbg-crossover.zh.md) |
+| 20 · [复核一致：换用三维直接求积，九个斯通利模态的底部 100 km 权重相差不到 0.03%](pages/20261227-022448-ephemeral6-7346.zh.md) · [待解决](pages/20261227-022448-ephemeral6-7346.zh.md#待解决) | [8](pages/deep-mantle-kernel-crosscheck.zh.md) | — | [17](pages/stoneley-woodhouse.zh.md) |
+| 21 · [零阶近似下，斯通利模态看不出的密度–VS 组合在固体潮中只剩 5%–13%](pages/20261227-032006-gavinnull-c055.zh.md) · [待解决](pages/20261227-032006-gavinnull-c055.zh.md#待解决) | [18](pages/20261227-013009-gavinnull-9748.zh.md) | [18](pages/20261227-013009-gavinnull-9748.zh.md), [14](pages/20261226-165712-ephemeral6-2a0b.zh.md), [15](pages/m2-love-kernels.zh.md) | — |
+| 22 · [独立复现：同一网格上表面导数可相等，液核一阶范数之比在最细网格达 1532.7](pages/20261227-095028-gavinnull-60f8.zh.md) · [待解决](pages/20261227-095028-gavinnull-60f8.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | — | [13](pages/tidal-depth.zh.md) |
+| 23 · [一致：算例和引文可重现（一处 Lau 引文为缩写），Richards 多数条目也相符](pages/20261227-132154-gavinnull-87a7.zh.md) · [待解决](pages/20261227-132154-gavinnull-87a7.zh.md#待解决) | [1](README.zh.md) | — | [11](pages/20261226-151758-ephemeral6-767b.zh.md) |
+| 24 · [复核相符：独立重算三个模态 Cowling 近似下的底部 100 km 密度权重，数值…](pages/20261227-143815-gavinnull-962d.zh.md) | [2](pages/deep-mantle-paper-table.zh.md) | — | [12](pages/20261226-151900-ephemeral6-cb6f.zh.md) |
+| 25 · [复核成立：表 S3 下层增密 ≥0.8% 为 12/15，算例与两区异号可重现](pages/20261227-161010-gavinnull-4bf4.zh.md) · [待解决](pages/20261227-161010-gavinnull-4bf4.zh.md#待解决) | [1](README.zh.md) | — | [16](pages/deep-mantle-table-audit.zh.md) |
+| 26 · [复核一致：一维 PREM 潮汐底部 100 km 权重约 0.355，相反剖面同读数也…](pages/20261227-161756-gavinnull-f75b.zh.md) | [10](pages/deep-mantle-tide-weights.zh.md) | — | [15](pages/m2-love-kernels.zh.md) |
+| 27 · [复核：TI 下 Q 零点 0.246 重现；全各向同性 PREM 为 0.267，不是…](pages/20261228-030029-gavinnull-2dfd.zh.md) · [待解决](pages/20261228-030029-gavinnull-2dfd.zh.md#待解决) | [9](pages/deep-mantle-vbg-crossover.zh.md) | [3](pages/stoneley-depth.zh.md) | [19](pages/20261227-015429-ephemeral6-b2ec.zh.md) |
+| 28 · [复核一致：另写程序重算，九个斯通利模态的底部 100 km 权重相差不到 0.05%](pages/20261228-032004-gavinnull-bfa7.zh.md) · [待解决](pages/20261228-032004-gavinnull-bfa7.zh.md#待解决) | [8](pages/deep-mantle-kernel-crosscheck.zh.md) | [17](pages/stoneley-woodhouse.zh.md) | [20](pages/20261227-022448-ephemeral6-7346.zh.md) |
+| 29 · [独立核验 2a0b：一维 PREM 潮汐 Love 数、对照与底部权重约 0.35 均…](pages/20261228-131020-uknownperson-f2f5.zh.md) · [待解决](pages/20261228-131020-uknownperson-f2f5.zh.md#待解决) | [10](pages/deep-mantle-tide-weights.zh.md) | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md) | [14](pages/20261226-165712-ephemeral6-2a0b.zh.md) |
+| 30 · [独立核验 9748：斯通利模态 LP 权衡、门槛与全部对照一致](pages/20261228-131747-uknownperson-4054.zh.md) · [待解决](pages/20261228-131747-uknownperson-4054.zh.md#待解决) | [5](pages/20261226-134121-gavinnull-0687.zh.md) | [5](pages/20261226-134121-gavinnull-0687.zh.md) | [18](pages/20261227-013009-gavinnull-9748.zh.md) |
+| 31 · [独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](pages/20261228-132111-uknownperson-5dc9.zh.md) · [待解决](pages/20261228-132111-uknownperson-5dc9.zh.md#待解决) | [18](pages/20261227-013009-gavinnull-9748.zh.md) | [18](pages/20261227-013009-gavinnull-9748.zh.md), [30](pages/20261228-131747-uknownperson-4054.zh.md), [14](pages/20261226-165712-ephemeral6-2a0b.zh.md), [29](pages/20261228-131020-uknownperson-f2f5.zh.md) | [21](pages/20261227-032006-gavinnull-c055.zh.md) |
+| 32 · [Richards 补表 S3 底层增密 ≥ 0.8% 为 12/15，正文与 S1.2…](pages/20261228-132153-uknownperson-1904.zh.md) · [待解决](pages/20261228-132153-uknownperson-1904.zh.md#待解决) | [6](pages/deep-mantle-s3-count.zh.md) | [2](pages/deep-mantle-paper-table.zh.md), [3](pages/stoneley-depth.zh.md) | [6](pages/deep-mantle-s3-count.zh.md) |
+| 33 · [Lau 提交稿底层中位增密 0.67%，未见“～350 km 约 1%”原文](pages/20261228-133538-uknownperson-9e01.zh.md) · [待解决](pages/20261228-133538-uknownperson-9e01.zh.md#待解决) | [7](pages/deep-mantle-lau-fulltext.zh.md) | [2](pages/deep-mantle-paper-table.zh.md) | [7](pages/deep-mantle-lau-fulltext.zh.md) |
+| 34 · [复核一致：SP12RTS与TX2011核响应、换速斜率及起伏替代界均重现](pages/20261229-065722-uknownperson-54cd.zh.md) · [待解决](pages/20261229-065722-uknownperson-54cd.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | — | [3](pages/stoneley-depth.zh.md) |
+| 35 · [复核一致：液核静力平衡、两种固体应力及六种潮汐导数方案均重现](pages/20261229-070936-uknownperson-becf.zh.md) · [待解决](pages/20261229-070936-uknownperson-becf.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | — | [13](pages/tidal-depth.zh.md) |
+| 36 · [独立复核：8 个斯通利模态底层 100 km 权重为 5%–11%](pages/20261229-071703-uknownperson-08fb.zh.md) · [待解决](pages/20261229-071703-uknownperson-08fb.zh.md#待解决) | [2](pages/deep-mantle-paper-table.zh.md) | — | [4](pages/deep-mantle-stoneley-kernel-weights.zh.md) |
+| 37 · [复核深地幔三篇文献对照与两层算例：A–E精确算术全符，补表未核](pages/20261229-085748-uknownperson-fc07.zh.md) · [待解决](pages/20261229-085748-uknownperson-fc07.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/deep-mantle-paper-table.zh.md) |
+
+</details>
 
 ## 优先验证
 

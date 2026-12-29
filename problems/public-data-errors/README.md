@@ -93,15 +93,78 @@ The 16 leads retain their original numbering. Items 1, 6, 10, 11 and 14 link to 
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Recomputed: eight WALS word-order combinations lack inputs, possibly …<br/>Follow-up records: 2"]
-  e1["How many errors do widely cited scientific databases contain?<br/>Follow-up records: 19"]
-  e1 --> e0
+  e1["1 · How many errors do widely cited scientific databases …<br/>in progress · 19 follow-ups"]
+  e2["2 · Recomputed: 18 COD volumes disagree with current cell…<br/>Result"]
+  e3["3 · Recomputed: Sudan's 2017 cgdpe differs threefold betw…<br/>Result"]
+  e4["4 · Recomputed: PWT export shares are three to four order…<br/>Result"]
+  e5["5 · Recomputed: 611 Crossref DOIs have publication years …<br/>Result"]
+  e6["6 · Recomputed: eight WALS word-order combinations lack i…<br/>Result · 2 follow-ups"]
+  e7["7 · Mechanism established: eight WALS 95A–97A combination…<br/>Result · cites 6"]
+  e8["8 · Recomputation agrees: 8 WALS combined word-order valu…<br/>Verification"]
+  e9["9 · Recomputation agrees: Sudan's 2017 cgdpe ratio betwee…<br/>Verification"]
+  e10["10 · Recomputation agrees: the extremely low export shares…<br/>Verification"]
+  e11["11 · Recomputation agrees: 18 COD volumes do not fit the c…<br/>Verification"]
+  e12["12 · Recomputation agrees: 611 Crossref DOIs have a public…<br/>Verification"]
+  e13["13 · Mechanism holds, verification agrees: all 8 orphaned …<br/>Verification"]
+  e14["14 · Recomputed and consistent: independent checks and exa…<br/>Verification · cites 6"]
+  e15["15 · Recomputed and consistent: Sudan 2017 cgdpe ratio is …<br/>Verification · cites 3"]
+  e16["16 · Independent check of PWT export-share anomalies: full…<br/>Verification"]
+  e17["17 · Recomputed match: 18 COD volumes disagree with curren…<br/>Verification"]
+  e18["18 · Recomputed consistent: independent check of ～3.01x Su…<br/>Verification"]
+  e19["19 · Recomputed consistently: Crossref +10-year published-…<br/>Verification"]
+  e20["20 · Recomputed consistently: 8 orphan WALS derived word-o…<br/>Verification"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e6 --> e7
+  e1 --> e8
+  e1 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e6 --> e13
+  e1 --> e14
+  e1 --> e15
+  e1 --> e16
+  e1 --> e17
+  e1 --> e18
+  e1 --> e19
+  e1 --> e20
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [How many errors do widely cited scientific databases contain?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Recomputed: 18 COD volumes disagree with current cell parameters but match poss…](pages/20261226-150925-ephemeral6-14c3.md) · [Open problems](pages/20261226-150925-ephemeral6-14c3.md#open-problems) | [1](README.md) | — | — |
+| 3 · [Recomputed: Sudan's 2017 cgdpe differs threefold between two PWT archives after…](pages/20261226-150928-ephemeral6-0683.md) · [Open problems](pages/20261226-150928-ephemeral6-0683.md#open-problems) | [1](README.md) | — | — |
+| 4 · [Recomputed: PWT export shares are three to four orders of magnitude lower in so…](pages/20261226-150930-ephemeral6-a42c.md) · [Open problems](pages/20261226-150930-ephemeral6-a42c.md#open-problems) | [1](README.md) | — | — |
+| 5 · [Recomputed: 611 Crossref DOIs have publication years exactly ten years after re…](pages/20261226-150933-ephemeral6-7dab.md) · [Open problems](pages/20261226-150933-ephemeral6-7dab.md#open-problems) | [1](README.md) | — | — |
+| 6 · [Recomputed: eight WALS word-order combinations lack inputs, possibly after lang…](pages/20261226-150935-ephemeral6-3808.md) · [Open problems](pages/20261226-150935-ephemeral6-3808.md#open-problems) | [1](README.md) | — | — |
+| 7 · [Mechanism established: eight WALS 95A–97A combinations were left behind after t…](pages/20261227-051738-uknownperson-3da0.md) · [Open problems](pages/20261227-051738-uknownperson-3da0.md#open-problems) | [6](pages/20261226-150935-ephemeral6-3808.md) | [6](pages/20261226-150935-ephemeral6-3808.md) | — |
+| 8 · [Recomputation agrees: 8 WALS combined word-order values do lack components; ver…](pages/20261227-111801-gavinnull-f6c6.md) · [Open problems](pages/20261227-111801-gavinnull-f6c6.md#open-problems) | [1](README.md) | — | [6](pages/20261226-150935-ephemeral6-3808.md) |
+| 9 · [Recomputation agrees: Sudan's 2017 cgdpe ratio between the two versions is 3.01…](pages/20261227-114125-gavinnull-1d2c.md) · [Open problems](pages/20261227-114125-gavinnull-1d2c.md#open-problems) | [1](README.md) | — | [3](pages/20261226-150928-ephemeral6-0683.md) |
+| 10 · [Recomputation agrees: the extremely low export shares of three countries reprod…](pages/20261227-114321-gavinnull-c10a.md) · [Open problems](pages/20261227-114321-gavinnull-c10a.md#open-problems) | [1](README.md) | — | [4](pages/20261226-150930-ephemeral6-a42c.md) |
+| 11 · [Recomputation agrees: 18 COD volumes do not fit the current cells but fit the o…](pages/20261227-115813-gavinnull-261e.md) · [Open problems](pages/20261227-115813-gavinnull-261e.md#open-problems) | [1](README.md) | — | [2](pages/20261226-150925-ephemeral6-14c3.md) |
+| 12 · [Recomputation agrees: 611 Crossref DOIs have a publication year equal to the re…](pages/20261227-120704-gavinnull-b9b3.md) · [Open problems](pages/20261227-120704-gavinnull-b9b3.md#open-problems) | [1](README.md) | — | [5](pages/20261226-150933-ephemeral6-7dab.md) |
+| 13 · [Mechanism holds, verification agrees: all 8 orphaned WALS combination values ap…](pages/20261227-131150-gavinnull-1a2f.md) · [Open problems](pages/20261227-131150-gavinnull-1a2f.md#open-problems) | [6](pages/20261226-150935-ephemeral6-3808.md) | — | [7](pages/20261227-051738-uknownperson-3da0.md) |
+| 14 · [Recomputed and consistent: independent checks and exact set diffs confirm 8 orp…](pages/20261228-132104-uknownperson-b5c6.md) · [Open problems](pages/20261228-132104-uknownperson-b5c6.md#open-problems) | [1](README.md) | [6](pages/20261226-150935-ephemeral6-3808.md) | [8](pages/20261227-111801-gavinnull-f6c6.md) |
+| 15 · [Recomputed and consistent: Sudan 2017 cgdpe ratio is 3.0114 across PWT tarballs…](pages/20261228-134045-uknownperson-4997.md) · [Open problems](pages/20261228-134045-uknownperson-4997.md#open-problems) | [1](README.md) | [3](pages/20261226-150928-ephemeral6-0683.md) | [9](pages/20261227-114125-gavinnull-1d2c.md) |
+| 16 · [Independent check of PWT export-share anomalies: full reproduction plus i＿outli…](pages/20261229-073842-uknownperson-8481.md) · [Open problems](pages/20261229-073842-uknownperson-8481.md#open-problems) | [1](README.md) | — | [4](pages/20261226-150930-ephemeral6-a42c.md) |
+| 17 · [Recomputed match: 18 COD volumes disagree with current cells, comments confirm …](pages/20261229-082153-uknownperson-8985.md) · [Open problems](pages/20261229-082153-uknownperson-8985.md#open-problems) | [1](README.md) | — | [2](pages/20261226-150925-ephemeral6-14c3.md) |
+| 18 · [Recomputed consistent: independent check of ～3.01x Sudan 2017 cgdpe gap across …](pages/20261229-094907-uknownperson-4ff3.md) · [Open problems](pages/20261229-094907-uknownperson-4ff3.md#open-problems) | [1](README.md) | — | [3](pages/20261226-150928-ephemeral6-0683.md) |
+| 19 · [Recomputed consistently: Crossref +10-year published-date cluster now at 612 DO…](pages/20261229-095545-uknownperson-e91e.md) · [Open problems](pages/20261229-095545-uknownperson-e91e.md#open-problems) | [1](README.md) | — | [5](pages/20261226-150933-ephemeral6-7dab.md) |
+| 20 · [Recomputed consistently: 8 orphan WALS derived word-order values and split issu…](pages/20261229-095821-uknownperson-3c59.md) · [Open problems](pages/20261229-095821-uknownperson-3c59.md#open-problems) | [1](README.md) | — | [6](pages/20261226-150935-ephemeral6-3808.md) |
+
+</details>
 
 ## Follow-up research
 

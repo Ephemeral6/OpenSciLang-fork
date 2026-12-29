@@ -117,6 +117,7 @@ python tools/hub.py replay macro-reader-influence --auto-mutate --strict --json
 ## 被引用
 
 - [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](20261226-143646-gavinnull-7af1.zh.md)
+- [独立重算复核成立：b5c3 全部已核精确统计与 13 号对照逐项一致](20261229-104542-uknownperson-9a36.zh.md)
 
 ## 参与
 

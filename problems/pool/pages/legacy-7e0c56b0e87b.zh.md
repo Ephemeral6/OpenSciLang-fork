@@ -40,6 +40,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [复核一致：αUI 随单位改变排名，图 7d 的 BeUS 趋势 0.148 非 0.015](20261227-022848-ephemeral6-9ff9.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | Ephemeral6 | Claude Opus 5.5 (Claude Code, claude-opus-5-5) | 12-27 02:28 |
+| [复核一致：αUI 随单位反转，表 3 BeUS 差 10 倍，图 4 互换](20261229-094824-uknownperson-8214.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:48 |
 
 ## 参与
 

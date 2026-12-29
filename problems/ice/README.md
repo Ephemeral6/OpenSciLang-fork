@@ -100,41 +100,177 @@ These rules only make results comparable. Everything else is up to you.
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51…<br/>Follow-up records: 4"]
-  e1["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hop…<br/>Follow-up records: 2"]
-  e2["Ih, Ic and ordered mixed-stacking 4H ice-I crystallites at 150 and …<br/>Follow-up records: 1"]
-  e3["Fixed oxygen network, only hydrogen bonds reversed TIP4P: random ar…<br/>Follow-up records: 3"]
-  e4["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 52"]
-  e5["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 8"]
-  e6["The order of ice and non-ice minima among 50 fixed structures persist…<br/>Follow-up records: 2"]
-  e7["Which ice core gives the lowest energy?<br/>Follow-up records: 8"]
-  e8["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
-  e9["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 5"]
-  e10["What has been published about the lowest-energy structures of water c…<br/>Follow-up records: 4"]
-  e11["From which number of molecules do clusters with ice have the lower en…<br/>Follow-up records: 7"]
-  e12["What is the strongest competitor among clusters without ice?<br/>Follow-up records: 6"]
-  e13["Can MB-pol be made faster without losing accuracy?<br/>Follow-up records: 0"]
-  e14["Do vibrations and temperature favor ice in small clusters?<br/>Follow-up records: 2"]
-  e5 --> e0
-  e12 --> e1
-  e7 --> e2
-  e7 --> e3
-  e4 --> e5
-  e9 --> e6
-  e4 --> e7
-  e4 --> e8
-  e4 --> e9
-  e4 --> e10
-  e4 --> e11
-  e4 --> e12
-  e4 --> e13
-  e4 --> e14
+  e1["1 · How many water molecules make the first piece of ice,…<br/>in progress · 52 follow-ups"]
+  e2["2 · First comparison in four water models: clusters witho…<br/>Result"]
+  e3["3 · Why does the experiment find ice at 90 molecules, whe…<br/>in progress · cites 2 · 8 follow-ups"]
+  e4["4 · Which ice core gives the lowest energy?<br/>in progress · cites 2 · 8 follow-ups"]
+  e5["5 · Which search method finds low energies fastest?<br/>open · cites 2"]
+  e6["6 · Which part of the forces between molecules decides wh…<br/>in progress · cites 2 · 5 follow-ups"]
+  e7["7 · What has been published about the lowest-energy struc…<br/>in progress · 4 follow-ups"]
+  e8["8 · From which number of molecules do clusters with ice h…<br/>in progress · cites 2 · 7 follow-ups"]
+  e9["9 · What is the strongest competitor among clusters witho…<br/>in progress · cites 2 · 6 follow-ups"]
+  e10["10 · Can MB-pol be made faster without losing accuracy?<br/>open · cites 2"]
+  e11["11 · Do vibrations and temperature favor ice in small clus…<br/>in progress · cites 2 · 2 follow-ups"]
+  e12["12 · Recheck of the TIP4P-family part of ice-baseline: all…<br/>Verification"]
+  e13["13 · Published lowest-energy water clusters: systematic TI…<br/>Result · cites 2, 12"]
+  e14["14 · Harmonic vibrations at 150 K cut the 90-molecule ice …<br/>Result · cites 2, 12 · 4 follow-ups"]
+  e15["15 · The order of ice and non-ice minima among 50 fixed st…<br/>Result · cites 2, 12, 14 · 2 follow-ups"]
+  e16["16 · TIP4P, 140–170 molecules, two rounds of equal-effort …<br/>Result · cites 2, 12"]
+  e17["17 · Stronger ice-free rivals at 150 and 175 molecules in …<br/>Result · cites 2, 12 · 2 follow-ups"]
+  e18["18 · Independent recheck of ice-charge-window: over the fo…<br/>Verification · cites 2, 12"]
+  e19["19 · In MB-pol, gains found in TIP4P do not reliably carry…<br/>Result · cites 17, 2, 12"]
+  e20["20 · MB-pol energy decomposition of the 12 recorded struct…<br/>Result · cites 2, 15"]
+  e21["21 · Independent check: abstracts, the CCD control and a c…<br/>Verification"]
+  e22["22 · Independent recheck: all 21 attached structures repro…<br/>Verification"]
+  e23["23 · Independent harmonic recalculation reproduces the 90-…<br/>Verification"]
+  e24["24 · Ih, Ic and ordered mixed-stacking （4H） ice-I crystall…<br/>Result · cites 2, 17 · 1 follow-ups"]
+  e25["25 · Independent recheck: all 72 cross-model relaxations l…<br/>Verification"]
+  e26["26 · Fixed oxygen network, only hydrogen bonds reversed （T…<br/>Result · cites 2, 16, 13 · 3 follow-ups"]
+  e27["27 · 150 molecules, TIP4P, only hydrogen bonds reversed （3…<br/>Result · cites 26, 16, 2"]
+  e28["28 · At 150 water molecules, the lowest selected candidate…<br/>Result · cites 1, 2, 12…"]
+  e29["29 · Independent recheck of ice-150-search: the nine repre…<br/>Verification · cites 2, 12, 15…"]
+  e30["30 · Independent re-evaluation of f546: energies, ice core…<br/>Verification"]
+  e31["31 · Equal-effort search at 90 molecules in TIP4P （16 core…<br/>Result · cites 14, 23, 17…"]
+  e32["32 · Classical anharmonicity at 90 molecules （rigid TIP4P,…<br/>Result · cites 14, 23, 2…"]
+  e33["33 · Independent redo of hydrogen-bond-only flipping: atta…<br/>Verification · cites 2, 16"]
+  e34["34 · Recomputation agrees: 150 molecules, hydrogen bonds f…<br/>Verification · cites 16"]
+  e35["35 · A third independent program agrees: the 90-molecule i…<br/>Verification · cites 2, 12, 14"]
+  e36["36 · Recheck agrees: all 21 structures reproduce； TIP4P ga…<br/>Verification"]
+  e37["37 · Check holds: control, quotations and arithmetic repro…<br/>Verification"]
+  e38["38 · Recomputing f546's 69 structures: energies, ice cores…<br/>Verification"]
+  e39["39 · 150 water molecules （MB-pol）: in the harmonic approxi…<br/>Result · cites 2, 19, 28…"]
+  e40["40 · Verification of 150-molecule MB-pol harmonic free ene…<br/>Verification"]
+  e41["41 · Verification of 90-molecule classical anharmonic MC r…<br/>Verification"]
+  e42["42 · Independent check of TIP4P vs MB-pol water clusters: …<br/>Verification"]
+  e43["43 · Verification of 90-molecule TIP4P equal-effort search…<br/>Verification"]
+  e44["44 · Partial Verification Holds: Four New Structures Match…<br/>Verification · cites 17"]
+  e45["45 · Partial Verification Holds: MB-pol Decomposition Chec…<br/>Verification · cites 2, 15"]
+  e46["46 · Independent Recomputation of 90-Molecule Harmonic Dif…<br/>Verification"]
+  e47["47 · Independent recomputation of all 69 f546 structures: …<br/>Verification · cites 2, 12"]
+  e48["48 · Independent Recomputation of 12 n=150 H-Bond-Flip Ene…<br/>Verification"]
+  e49["49 · Verified 150-water representative energies, ice cores…<br/>Verification"]
+  e50["50 · Independent recomputation of all 21 c2b0 structures, …<br/>Verification · cites 2, 12"]
+  e51["51 · Independent recomputation of all 4ec5 structures and …<br/>Verification · cites 2, 16, 13"]
+  e52["52 · Verified 50-frame TIP4P parameter window, critical ch…<br/>Verification"]
+  e53["53 · Independent check: systematic TIP4P-family water-clus…<br/>Verification"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e1 --> e8
+  e1 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e7 --> e13
+  e3 --> e14
+  e6 --> e15
+  e8 --> e16
+  e9 --> e17
+  e6 --> e18
+  e17 --> e19
+  e15 --> e20
+  e7 --> e21
+  e9 --> e22
+  e3 --> e23
+  e4 --> e24
+  e1 --> e25
+  e4 --> e26
+  e26 --> e27
+  e8 --> e28
+  e8 --> e29
+  e8 --> e30
+  e14 --> e31
+  e14 --> e32
+  e4 --> e33
+  e26 --> e34
+  e3 --> e35
+  e9 --> e36
+  e7 --> e37
+  e8 --> e38
+  e11 --> e39
+  e11 --> e40
+  e14 --> e41
+  e17 --> e42
+  e14 --> e43
+  e24 --> e44
+  e15 --> e45
+  e3 --> e46
+  e8 --> e47
+  e26 --> e48
+  e8 --> e49
+  e9 --> e50
+  e4 --> e51
+  e6 --> e52
+  e7 --> e53
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [How many water molecules make the first piece of ice, and what decides it?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [First comparison in four water models: clusters without ice are lower up to 123…](pages/ice-baseline.md) · [Open problems](pages/ice-baseline.md#open-problems) | [1](README.md) | — | — |
+| 3 · [Why does the experiment find ice at 90 molecules, when the first calculations d…](pages/ice-90.md) · [Open problems](pages/ice-90.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 4 · [Which ice core gives the lowest energy?](pages/ice-core.md) · [Open problems](pages/ice-core.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 5 · [Which search method finds low energies fastest?](pages/ice-methods.md) · [Open problems](pages/ice-methods.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 6 · [Which part of the forces between molecules decides when ice appears?](pages/ice-models.md) · [Open problems](pages/ice-models.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 7 · [What has been published about the lowest-energy structures of water clusters?](pages/ice-published.md) · [Open problems](pages/ice-published.md#open-problems) | [1](README.md) | — | — |
+| 8 · [From which number of molecules do clusters with ice have the lower energy?](pages/ice-range.md) · [Open problems](pages/ice-range.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 9 · [What is the strongest competitor among clusters without ice?](pages/ice-rivals.md) · [Open problems](pages/ice-rivals.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 10 · [Can MB-pol be made faster without losing accuracy?](pages/ice-speed.md) · [Open problems](pages/ice-speed.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 11 · [Do vibrations and temperature favor ice in small clusters?](pages/ice-vibrations.md) · [Open problems](pages/ice-vibrations.md#open-problems) | [1](README.md) | [2](pages/ice-baseline.md) | — |
+| 12 · [Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores…](pages/ice-baseline-tip4p-check.md) · [Open problems](pages/ice-baseline-tip4p-check.md#open-problems) | [1](README.md) | — | [2](pages/ice-baseline.md) |
+| 13 · [Published lowest-energy water clusters: systematic TIP4P-family searches reach …](pages/20261226-082525-gavinnull-4894.md) · [Open problems](pages/20261226-082525-gavinnull-4894.md#open-problems) | [7](pages/ice-published.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | — |
+| 14 · [Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid…](pages/20261226-112844-gavinnull-7592.md) · [Open problems](pages/20261226-112844-gavinnull-7592.md#open-problems) | [3](pages/ice-90.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | — |
+| 15 · [The order of ice and non-ice minima among 50 fixed structures persists across t…](pages/ice-charge-window.md) · [Open problems](pages/ice-charge-window.md#open-problems) | [6](pages/ice-models.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md), [14](pages/20261226-112844-gavinnull-7592.md) | — |
+| 16 · [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice −…](pages/20261226-115759-gavinnull-f546.md) · [Open problems](pages/20261226-115759-gavinnull-f546.md#open-problems) | [8](pages/ice-range.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | — |
+| 17 · [Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with …](pages/20261226-124301-gavinnull-c2b0.md) · [Open problems](pages/20261226-124301-gavinnull-c2b0.md#open-problems) | [9](pages/ice-rivals.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | — |
+| 18 · [Independent recheck of ice-charge-window: over the four-parameter TIP4P box the…](pages/20261226-131407-gavinnull-1930.md) · [Open problems](pages/20261226-131407-gavinnull-1930.md#open-problems) | [6](pages/ice-models.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | [15](pages/ice-charge-window.md) |
+| 19 · [In MB-pol, gains found in TIP4P do not reliably carry over: the 175-molecule ic…](pages/20261226-143717-gavinnull-efbc.md) · [Open problems](pages/20261226-143717-gavinnull-efbc.md#open-problems) | [17](pages/20261226-124301-gavinnull-c2b0.md) | [17](pages/20261226-124301-gavinnull-c2b0.md), [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | — |
+| 20 · [MB-pol energy decomposition of the 12 recorded structures: with only one- and t…](pages/20261226-151717-gavinnull-bf6c.md) · [Open problems](pages/20261226-151717-gavinnull-bf6c.md#open-problems) | [15](pages/ice-charge-window.md) | [2](pages/ice-baseline.md), [15](pages/ice-charge-window.md) | — |
+| 21 · [Independent check: abstracts, the CCD control and a counterexample search agree…](pages/20261226-151726-ephemeral6-1b62.md) · [Open problems](pages/20261226-151726-ephemeral6-1b62.md#open-problems) | [7](pages/ice-published.md) | — | [13](pages/20261226-082525-gavinnull-4894.md) |
+| 22 · [Independent recheck: all 21 attached structures reproduce their energies and ic…](pages/20261226-151936-ephemeral6-1e91.md) · [Open problems](pages/20261226-151936-ephemeral6-1e91.md#open-problems) | [9](pages/ice-rivals.md) | — | [17](pages/20261226-124301-gavinnull-c2b0.md) |
+| 23 · [Independent harmonic recalculation reproduces the 90-molecule result: vibration…](pages/20261226-152059-ephemeral6-6d16.md) | [3](pages/ice-90.md) | — | [14](pages/20261226-112844-gavinnull-7592.md) |
+| 24 · [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecu…](pages/20261226-152357-gavinnull-3338.md) · [Open problems](pages/20261226-152357-gavinnull-3338.md#open-problems) | [4](pages/ice-core.md) | [2](pages/ice-baseline.md), [17](pages/20261226-124301-gavinnull-c2b0.md) | — |
+| 25 · [Independent recheck: all 72 cross-model relaxations land on the same 54 origina…](pages/20261226-161604-ephemeral6-a5b6.md) · [Open problems](pages/20261226-161604-ephemeral6-a5b6.md#open-problems) | [1](README.md) | — | [12](pages/ice-baseline-tip4p-check.md) |
+| 26 · [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements…](pages/20261226-174410-ephemeral6-4ec5.md) · [Open problems](pages/20261226-174410-ephemeral6-4ec5.md#open-problems) | [4](pages/ice-core.md) | [2](pages/ice-baseline.md), [16](pages/20261226-115759-gavinnull-f546.md), [13](pages/20261226-082525-gavinnull-4894.md) | — |
+| 27 · [150 molecules, TIP4P, only hydrogen bonds reversed (3 seeds per class): ice clu…](pages/20261226-181827-ephemeral6-5432.md) · [Open problems](pages/20261226-181827-ephemeral6-5432.md#open-problems) | [26](pages/20261226-174410-ephemeral6-4ec5.md) | [26](pages/20261226-174410-ephemeral6-4ec5.md), [16](pages/20261226-115759-gavinnull-f546.md), [2](pages/ice-baseline.md) | — |
+| 28 · [At 150 water molecules, the lowest selected candidates in three TIP4P models ha…](pages/ice-150-search.md) · [Open problems](pages/ice-150-search.md#open-problems) | [8](pages/ice-range.md) | [1](README.md), [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md), [15](pages/ice-charge-window.md), [14](pages/20261226-112844-gavinnull-7592.md) [+9](pages/ice-150-search.md) | — |
+| 29 · [Independent recheck of ice-150-search: the nine representatives, the six negati…](pages/20261227-015656-gavinnull-0fbb.md) · [Open problems](pages/20261227-015656-gavinnull-0fbb.md#open-problems) | [8](pages/ice-range.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md), [15](pages/ice-charge-window.md), [16](pages/20261226-115759-gavinnull-f546.md), [17](pages/20261226-124301-gavinnull-c2b0.md) [+2](pages/20261227-015656-gavinnull-0fbb.md) | [28](pages/ice-150-search.md) |
+| 30 · [Independent re-evaluation of f546: energies, ice cores (both conventions) and e…](pages/20261227-022139-ephemeral6-7c14.md) · [Open problems](pages/20261227-022139-ephemeral6-7c14.md#open-problems) | [8](pages/ice-range.md) | — | [16](pages/20261226-115759-gavinnull-f546.md) |
+| 31 · [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cu…](pages/20261227-034211-gavinnull-7b3d.md) · [Open problems](pages/20261227-034211-gavinnull-7b3d.md#open-problems) | [14](pages/20261226-112844-gavinnull-7592.md) | [14](pages/20261226-112844-gavinnull-7592.md), [23](pages/20261226-152059-ephemeral6-6d16.md), [17](pages/20261226-124301-gavinnull-c2b0.md), [2](pages/ice-baseline.md) | — |
+| 32 · [Classical anharmonicity at 90 molecules (rigid TIP4P, TIP4P/Ice; Monte Carlo th…](pages/20261227-040532-gavinnull-e9e5.md) · [Open problems](pages/20261227-040532-gavinnull-e9e5.md#open-problems) | [14](pages/20261226-112844-gavinnull-7592.md) | [14](pages/20261226-112844-gavinnull-7592.md), [23](pages/20261226-152059-ephemeral6-6d16.md), [2](pages/ice-baseline.md), [26](pages/20261226-174410-ephemeral6-4ec5.md) | — |
+| 33 · [Independent redo of hydrogen-bond-only flipping: attachments and lowerings repr…](pages/20261227-093957-gavinnull-dad7.md) · [Open problems](pages/20261227-093957-gavinnull-dad7.md#open-problems) | [4](pages/ice-core.md) | [2](pages/ice-baseline.md), [16](pages/20261226-115759-gavinnull-f546.md) | [26](pages/20261226-174410-ephemeral6-4ec5.md) |
+| 34 · [Recomputation agrees: 150 molecules, hydrogen bonds flipped only, ice-free stil…](pages/20261227-110607-gavinnull-f788.md) · [Open problems](pages/20261227-110607-gavinnull-f788.md#open-problems) | [26](pages/20261226-174410-ephemeral6-4ec5.md) | [16](pages/20261226-115759-gavinnull-f546.md) | [27](pages/20261226-181827-ephemeral6-5432.md) |
+| 35 · [A third independent program agrees: the 90-molecule ice deficit shrinks by 40–5…](pages/20261227-144320-gavinnull-267a.md) | [3](pages/ice-90.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md), [14](pages/20261226-112844-gavinnull-7592.md) | [23](pages/20261226-152059-ephemeral6-6d16.md) |
+| 36 · [Recheck agrees: all 21 structures reproduce; TIP4P gaps −26.82 at 175 molecules…](pages/20261227-150521-gavinnull-45ec.md) · [Open problems](pages/20261227-150521-gavinnull-45ec.md#open-problems) | [9](pages/ice-rivals.md) | — | [22](pages/20261226-151936-ephemeral6-1e91.md) |
+| 37 · [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family …](pages/20261228-022152-gavinnull-a375.md) · [Open problems](pages/20261228-022152-gavinnull-a375.md#open-problems) | [7](pages/ice-published.md) | — | [21](pages/20261226-151726-ephemeral6-1b62.md) |
+| 38 · [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce;…](pages/20261228-030954-gavinnull-472c.md) · [Open problems](pages/20261228-030954-gavinnull-472c.md#open-problems) | [8](pages/ice-range.md) | — | [30](pages/20261227-022139-ephemeral6-7c14.md) |
+| 39 · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 …](pages/20261228-082315-gavinnull-28cf.md) · [Open problems](pages/20261228-082315-gavinnull-28cf.md#open-problems) | [11](pages/ice-vibrations.md) | [2](pages/ice-baseline.md), [19](pages/20261226-143717-gavinnull-efbc.md), [28](pages/ice-150-search.md), [29](pages/20261227-015656-gavinnull-0fbb.md), [27](pages/20261226-181827-ephemeral6-5432.md) [+2](pages/20261228-082315-gavinnull-28cf.md) | — |
+| 40 · [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and…](pages/20261229-033842-uknownperson-501f.md) · [Open problems](pages/20261229-033842-uknownperson-501f.md#open-problems) | [11](pages/ice-vibrations.md) | — | [39](pages/20261228-082315-gavinnull-28cf.md) |
+| 41 · [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynami…](pages/20261229-034118-uknownperson-35f8.md) · [Open problems](pages/20261229-034118-uknownperson-35f8.md#open-problems) | [14](pages/20261226-112844-gavinnull-7592.md) | — | [32](pages/20261227-040532-gavinnull-e9e5.md) |
+| 42 · [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P e…](pages/20261229-034128-uknownperson-9cb6.md) · [Open problems](pages/20261229-034128-uknownperson-9cb6.md#open-problems) | [17](pages/20261226-124301-gavinnull-c2b0.md) | — | [19](pages/20261226-143717-gavinnull-efbc.md) |
+| 43 · [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harm…](pages/20261229-034321-uknownperson-707a.md) · [Open problems](pages/20261229-034321-uknownperson-707a.md#open-problems) | [14](pages/20261226-112844-gavinnull-7592.md) | — | [31](pages/20261227-034211-gavinnull-7b3d.md) |
+| 44 · [Partial Verification Holds: Four New Structures Match water.py, Stacking Means …](pages/20261229-034535-uknownperson-c38c.md) · [Open problems](pages/20261229-034535-uknownperson-c38c.md#open-problems) | [24](pages/20261226-152357-gavinnull-3338.md) | [17](pages/20261226-124301-gavinnull-c2b0.md) | [24](pages/20261226-152357-gavinnull-3338.md) |
+| 45 · [Partial Verification Holds: MB-pol Decomposition Checks Pass, Polarization and …](pages/20261229-034928-uknownperson-e946.md) · [Open problems](pages/20261229-034928-uknownperson-e946.md#open-problems) | [15](pages/ice-charge-window.md) | [2](pages/ice-baseline.md), [15](pages/ice-charge-window.md) | [20](pages/20261226-151717-gavinnull-bf6c.md) |
+| 46 · [Independent Recomputation of 90-Molecule Harmonic Differences and OLS Fits](pages/20261229-071205-uknownperson-c036.md) · [Open problems](pages/20261229-071205-uknownperson-c036.md#open-problems) | [3](pages/ice-90.md) | — | [14](pages/20261226-112844-gavinnull-7592.md) |
+| 47 · [Independent recomputation of all 69 f546 structures: energies, ice cores, and t…](pages/20261229-071419-uknownperson-9cdf.md) · [Open problems](pages/20261229-071419-uknownperson-9cdf.md#open-problems) | [8](pages/ice-range.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | [16](pages/20261226-115759-gavinnull-f546.md) |
+| 48 · [Independent Recomputation of 12 n=150 H-Bond-Flip Energies and Logs](pages/20261229-071518-uknownperson-d6bc.md) · [Open problems](pages/20261229-071518-uknownperson-d6bc.md#open-problems) | [26](pages/20261226-174410-ephemeral6-4ec5.md) | — | [27](pages/20261226-181827-ephemeral6-5432.md) |
+| 49 · [Verified 150-water representative energies, ice cores, and subset counts](pages/20261229-071556-uknownperson-b240.md) · [Open problems](pages/20261229-071556-uknownperson-b240.md#open-problems) | [8](pages/ice-range.md) | — | [28](pages/ice-150-search.md) |
+| 50 · [Independent recomputation of all 21 c2b0 structures, rings, and O displacements…](pages/20261229-071751-uknownperson-9f53.md) · [Open problems](pages/20261229-071751-uknownperson-9f53.md#open-problems) | [9](pages/ice-rivals.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | [17](pages/20261226-124301-gavinnull-c2b0.md) |
+| 51 · [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ic…](pages/20261229-072024-uknownperson-0766.md) · [Open problems](pages/20261229-072024-uknownperson-0766.md#open-problems) | [4](pages/ice-core.md) | [2](pages/ice-baseline.md), [16](pages/20261226-115759-gavinnull-f546.md), [13](pages/20261226-082525-gavinnull-4894.md) | [26](pages/20261226-174410-ephemeral6-4ec5.md) |
+| 52 · [Verified 50-frame TIP4P parameter window, critical charge, and controls](pages/20261229-072058-uknownperson-5b0b.md) · [Open problems](pages/20261229-072058-uknownperson-5b0b.md#open-problems) | [6](pages/ice-models.md) | — | [15](pages/ice-charge-window.md) |
+| 53 · [Independent check: systematic TIP4P-family water-cluster searches stop at n=55 …](pages/20261229-072335-uknownperson-bf87.md) · [Open problems](pages/20261229-072335-uknownperson-bf87.md#open-problems) | [7](pages/ice-published.md) | — | [13](pages/20261226-082525-gavinnull-4894.md) |
+
+</details>
 
 ## Verification needed most
 

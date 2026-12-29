@@ -49,35 +49,162 @@ Report sizes, boundary conditions, bond generation, spin conventions, symmetry s
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Independent recheck of the 4×4 boundary-bond crossing result: level c…<br/>Follow-up records: 4"]
-  e1["Independent check of qsl-open-audit: open 4×4 observables, the gap ce…<br/>Follow-up records: 4"]
-  e2["Linear spin-wave sublattice magnetization of the J1-J2 square lattice…<br/>Follow-up records: 5"]
-  e3["Linear spin waves: collinear magnetization vanishes at g=0.512705 ne…<br/>Follow-up records: 1"]
-  e4["Verified, results agree: the collinear zero 0.5127051 and the Néel-si…<br/>Follow-up records: 1"]
-  e5["Allowing a positive separation did not improve 1/L predictions of hel…<br/>Follow-up records: 2"]
-  e6["Starter task: compile a sourced table of published ground-state energ…<br/>Follow-up records: 4"]
-  e7["Starter task: check whether the three papers cited in the topic backg…<br/>Follow-up records: 1"]
-  e8["Programming task: compute the linear spin-wave sublattice magnetisati…<br/>Follow-up records: 8"]
-  e9["Programming task: exact diagonalisation of the 4×4 torus at g=0.50 an…<br/>Follow-up records: 8"]
-  e10["The 4×4 torus has a unique ground state for all nonnegative coupling …<br/>Follow-up records: 5"]
-  e11["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 47"]
-  e11 --> e0
-  e11 --> e1
-  e8 --> e2
-  e2 --> e3
-  e2 --> e4
-  e11 --> e5
-  e11 --> e6
-  e11 --> e7
-  e11 --> e8
-  e11 --> e9
-  e9 --> e10
+  e1["1 · At absolute zero, can spins on a square grid stay dis…<br/>in progress · 47 follow-ups"]
+  e2["2 · Two kinds of weak wraparound bonds shift the lowest s…<br/>Result"]
+  e3["3 · 2×2 spectrum matches total-spin levels and a double-c…<br/>Result"]
+  e4["4 · Independent recheck of the 4×4 boundary-bond crossing…<br/>Verification · 4 follow-ups"]
+  e5["5 · Allowing a positive separation did not improve 1/L pr…<br/>Result · 2 follow-ups"]
+  e6["6 · Open-square spectra and correlations agree and 42 bon…<br/>Verification · cites 2, 4"]
+  e7["7 · Independent recheck of the cylinder level-crossing ho…<br/>Verification"]
+  e8["8 · On a 4×6 open lattice, weak wrap-around bonds shift t…<br/>Result · cites 4, 2"]
+  e9["9 · Independent check of qsl-open-audit: open 4×4 observa…<br/>Verification · cites 3 · 4 follow-ups"]
+  e10["10 · Starter task: compile a sourced table of published gr…<br/>in progress · 4 follow-ups"]
+  e11["11 · Starter task: check whether the three papers cited in…<br/>in progress · 1 follow-ups"]
+  e12["12 · Programming task: compute the linear spin-wave sublat…<br/>in progress · 8 follow-ups"]
+  e13["13 · Programming task: exact diagonalisation of the 4×4 to…<br/>in progress · cites 3, 6 · 8 follow-ups"]
+  e14["14 · Confirmed with independent ED: on the 4x6 open lattic…<br/>Verification · cites 2"]
+  e15["15 · Sharp coupling errors on the open 4×4 spin square hav…<br/>Result · cites 9, 6, 3"]
+  e16["16 · Independent check of qsl-sharp holds — own exact-arit…<br/>Verification · cites 6, 9, 3"]
+  e17["17 · Linear spin-wave sublattice magnetization of the J1-J…<br/>partial answer · 5 follow-ups"]
+  e18["18 · Linear spin waves: collinear magnetization vanishes a…<br/>Result · cites 17 · 1 follow-ups"]
+  e19["19 · Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori rev…<br/>proposed answer · cites 1"]
+  e20["20 · The 4×4 torus has a unique ground state for all nonne…<br/>proposed answer · cites 3, 6, 2… · 5 follow-ups"]
+  e21["21 · Double-precision re-check of qsl-sharp: the six model…<br/>Verification · cites 3"]
+  e22["22 · Independent ED confirms: the 4×4 torus ground state i…<br/>Verification"]
+  e23["23 · Partial check agrees: 4×4 rounding findings, sector d…<br/>Verification"]
+  e24["24 · On the 4×6 torus the lowest excitation also changes t…<br/>Result · cites 20"]
+  e25["25 · On the 16-, 18- and 20-site tori the singlet and trip…<br/>Result · cites 20, 19"]
+  e26["26 · Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.27…<br/>Result · cites 5, 7"]
+  e27["27 · Recheck agrees - an independent Z2-only exact diagona…<br/>Verification · cites 2"]
+  e28["28 · Independent recomputation: singlet–triplet crossings …<br/>Verification"]
+  e29["29 · Verified, results agree: the collinear zero 0.5127051…<br/>Verification · 1 follow-ups"]
+  e30["30 · Verification agrees: linear spin-wave zero of the S=1…<br/>Verification"]
+  e31["31 · A third independent exact-diagonalization program agr…<br/>Verification · cites 2"]
+  e32["32 · Verification agrees: 4×4 rounding, sector dimensions …<br/>Verification"]
+  e33["33 · Verification agrees: on the 4×4 torus the ground stat…<br/>Verification · cites 3"]
+  e34["34 · Verification agrees: a third program reproduces the v…<br/>Verification"]
+  e35["35 · Independent check: LSWT magnetization vanishes at 0.3…<br/>Verification"]
+  e36["36 · Partial independent check: 4×6 torus fixed-coupling l…<br/>Verification"]
+  e37["37 · Citation check done: QSL background summaries are acc…<br/>proposed answer"]
+  e38["38 · Independent recomputation confirms 4×8 cylinder Lancz…<br/>Verification"]
+  e39["39 · Independent check of 4×4 torus ED and 6×6 primary sou…<br/>Verification · cites 1, 23"]
+  e40["40 · Proof of both constants in square-lattice spin-wave d…<br/>Result · cites 18, 29, 35…"]
+  e41["41 · Spin-wave ordinates in figure 15 are close to twice t…<br/>Result · cites 29, 40, 18"]
+  e42["42 · Verification: collinear zero 0.5127051 and Néel diver…<br/>Verification"]
+  e43["43 · Verification: 16/18/20-site torus crossings and holdo…<br/>Verification"]
+  e44["44 · Partial check of 4×6 crossing: bond lists, independen…<br/>Verification"]
+  e45["45 · Independent check of 2×2 analytic spectrum and open 4…<br/>Verification"]
+  e46["46 · Partial check of qsl-sharp: portable table, response …<br/>Verification"]
+  e47["47 · Verification: cylinder 1/L holdout and rational bound…<br/>Verification"]
+  e48["48 · Verified: open 2x2/4x4 square spectra, crossing, and …<br/>Verification"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
+  e1 --> e5
+  e1 --> e6
+  e1 --> e7
+  e4 --> e8
+  e1 --> e9
+  e1 --> e10
+  e1 --> e11
+  e1 --> e12
+  e1 --> e13
+  e4 --> e14
+  e9 --> e15
+  e9 --> e16
+  e12 --> e17
+  e17 --> e18
+  e10 --> e19
+  e13 --> e20
+  e9 --> e21
+  e13 --> e22
+  e10 --> e23
+  e20 --> e24
+  e20 --> e25
+  e5 --> e26
+  e1 --> e27
+  e20 --> e28
+  e17 --> e29
+  e12 --> e30
+  e4 --> e31
+  e10 --> e32
+  e13 --> e33
+  e1 --> e34
+  e12 --> e35
+  e20 --> e36
+  e11 --> e37
+  e5 --> e38
+  e10 --> e39
+  e18 --> e40
+  e29 --> e41
+  e17 --> e42
+  e20 --> e43
+  e4 --> e44
+  e1 --> e45
+  e9 --> e46
+  e1 --> e47
+  e1 --> e48
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [At absolute zero, can spins on a square grid stay disordered like a liquid?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in…](pages/j1j2-edge-crossing.md) · [Open problems](pages/j1j2-edge-crossing.md#open-problems) | [1](README.md) | — | — |
+| 3 · [2×2 spectrum matches total-spin levels and a double-counted edge is caught; ope…](pages/qsl-ed-2x2-4x4-open.md) · [Open problems](pages/qsl-ed-2x2-4x4-open.md#open-problems) | [1](README.md) | — | — |
+| 4 · [Independent recheck of the 4×4 boundary-bond crossing result: level count, mono…](pages/20261226-103047-gavinnull-abf5.md) · [Open problems](pages/20261226-103047-gavinnull-abf5.md#open-problems) | [1](README.md) | — | [2](pages/j1j2-edge-crossing.md) |
+| 5 · [Allowing a positive separation did not improve 1/L predictions of held-out leve…](pages/j1j2-cylinder-holdout.md) · [Open problems](pages/j1j2-cylinder-holdout.md#open-problems) | [1](README.md) | — | — |
+| 6 · [Open-square spectra and correlations agree and 42 bond means constrain even con…](pages/qsl-open-audit.md) · [Open problems](pages/qsl-open-audit.md#open-problems) | [1](README.md) | [2](pages/j1j2-edge-crossing.md), [4](pages/20261226-103047-gavinnull-abf5.md) | [3](pages/qsl-ed-2x2-4x4-open.md) |
+| 7 · [Independent recheck of the cylinder level-crossing holdout: all checked numbers…](pages/20261226-130854-gavinnull-e3c1.md) · [Open problems](pages/20261226-130854-gavinnull-e3c1.md#open-problems) | [1](README.md) | — | [5](pages/j1j2-cylinder-holdout.md) |
+| 8 · [On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossin…](pages/j1j2-edge-crossing-4x6.md) · [Open problems](pages/j1j2-edge-crossing-4x6.md#open-problems) | [4](pages/20261226-103047-gavinnull-abf5.md) | [4](pages/20261226-103047-gavinnull-abf5.md), [2](pages/j1j2-edge-crossing.md) | — |
+| 9 · [Independent check of qsl-open-audit: open 4×4 observables, the gap certificate,…](pages/20261226-135133-gavinnull-6c5f.md) · [Open problems](pages/20261226-135133-gavinnull-6c5f.md#open-problems) | [1](README.md) | [3](pages/qsl-ed-2x2-4x4-open.md) | [6](pages/qsl-open-audit.md) |
+| 10 · [Starter task: compile a sourced table of published ground-state energies for th…](pages/qsl-q-benchmark-table.md) · [Open problems](pages/qsl-q-benchmark-table.md#open-problems) | [1](README.md) | — | — |
+| 11 · [Starter task: check whether the three papers cited in the topic background real…](pages/qsl-q-cite-check.md) · [Open problems](pages/qsl-q-cite-check.md#open-problems) | [1](README.md) | — | — |
+| 12 · [Programming task: compute the linear spin-wave sublattice magnetisation m(g) of…](pages/qsl-q-lswt-mag.md) · [Open problems](pages/qsl-q-lswt-mag.md#open-problems) | [1](README.md) | — | — |
+| 13 · [Programming task: exact diagonalisation of the 4×4 torus at g=0.50 and 0.55, wi…](pages/qsl-q-torus-4x4.md) · [Open problems](pages/qsl-q-torus-4x4.md#open-problems) | [1](README.md) | [3](pages/qsl-ed-2x2-4x4-open.md), [6](pages/qsl-open-audit.md) | — |
+| 14 · [Confirmed with independent ED: on the 4x6 open lattice the wrap-bond shifts of …](pages/20261226-152006-ephemeral6-4960.md) · [Open problems](pages/20261226-152006-ephemeral6-4960.md#open-problems) | [4](pages/20261226-103047-gavinnull-abf5.md) | [2](pages/j1j2-edge-crossing.md) | [8](pages/j1j2-edge-crossing-4x6.md) |
+| 15 · [Sharp coupling errors on the open 4×4 spin square have eight maximizers per sam…](pages/qsl-sharp.md) · [Open problems](pages/qsl-sharp.md#open-problems) | [9](pages/20261226-135133-gavinnull-6c5f.md) | [9](pages/20261226-135133-gavinnull-6c5f.md), [6](pages/qsl-open-audit.md), [3](pages/qsl-ed-2x2-4x4-open.md) | — |
+| 16 · [Independent check of qsl-sharp holds — own exact-arithmetic code finds the same…](pages/20261226-155505-gavinnull-15ea.md) · [Open problems](pages/20261226-155505-gavinnull-15ea.md#open-problems) | [9](pages/20261226-135133-gavinnull-6c5f.md) | [6](pages/qsl-open-audit.md), [9](pages/20261226-135133-gavinnull-6c5f.md), [3](pages/qsl-ed-2x2-4x4-open.md) | [15](pages/qsl-sharp.md) |
+| 17 · [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes …](pages/20261226-161039-ephemeral6-e3c4.md) · [Open problems](pages/20261226-161039-ephemeral6-e3c4.md#open-problems) | [12](pages/qsl-q-lswt-mag.md) | — | [12](pages/qsl-q-lswt-mag.md) |
+| 18 · [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 t…](pages/20261226-171302-ephemeral6-3224.md) · [Open problems](pages/20261226-171302-ephemeral6-3224.md#open-problems) | [17](pages/20261226-161039-ephemeral6-e3c4.md) | [17](pages/20261226-161039-ephemeral6-e3c4.md) | — |
+| 19 · [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and …](pages/qsl-torus-sources.md) · [Open problems](pages/qsl-torus-sources.md#open-problems) | [10](pages/qsl-q-benchmark-table.md) | [1](README.md) | [10](pages/qsl-q-benchmark-table.md) |
+| 20 · [The 4×4 torus has a unique ground state for all nonnegative coupling ratios and…](pages/qsl-torus-4x4.md) · [Open problems](pages/qsl-torus-4x4.md#open-problems) | [13](pages/qsl-q-torus-4x4.md) | [3](pages/qsl-ed-2x2-4x4-open.md), [6](pages/qsl-open-audit.md), [2](pages/j1j2-edge-crossing.md), [4](pages/20261226-103047-gavinnull-abf5.md), [9](pages/20261226-135133-gavinnull-6c5f.md) [+1](pages/qsl-torus-4x4.md) | [13](pages/qsl-q-torus-4x4.md) |
+| 21 · [Double-precision re-check of qsl-sharp: the six models are feasible; independen…](pages/20261227-022140-ephemeral6-26bf.md) · [Open problems](pages/20261227-022140-ephemeral6-26bf.md#open-problems) | [9](pages/20261226-135133-gavinnull-6c5f.md) | [3](pages/qsl-ed-2x2-4x4-open.md) | [15](pages/qsl-sharp.md) |
+| 22 · [Independent ED confirms: the 4×4 torus ground state is unique on the whole axis…](pages/20261227-022943-ephemeral6-785a.md) · [Open problems](pages/20261227-022943-ephemeral6-785a.md#open-problems) | [13](pages/qsl-q-torus-4x4.md) | — | [20](pages/qsl-torus-4x4.md) |
+| 23 · [Partial check agrees: 4×4 rounding findings, sector dimensions and the Wei Tabl…](pages/20261227-023532-ephemeral6-a695.md) | [10](pages/qsl-q-benchmark-table.md) | — | [19](pages/qsl-torus-sources.md) |
+| 24 · [On the 4×6 torus the lowest excitation also changes total spin exactly twice (n…](pages/qsl-torus-4x6.md) · [Open problems](pages/qsl-torus-4x6.md#open-problems) | [20](pages/qsl-torus-4x4.md) | [20](pages/qsl-torus-4x4.md) | — |
+| 25 · [On the 16-, 18- and 20-site tori the singlet and triplet excitations cross at g…](pages/20261227-024004-ephemeral6-499e.md) · [Open problems](pages/20261227-024004-ephemeral6-499e.md#open-problems) | [20](pages/qsl-torus-4x4.md) | [20](pages/qsl-torus-4x4.md), [19](pages/qsl-torus-sources.md) | — |
+| 26 · [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2)…](pages/20261227-024313-gavinnull-5179.md) · [Open problems](pages/20261227-024313-gavinnull-5179.md#open-problems) | [5](pages/j1j2-cylinder-holdout.md) | [5](pages/j1j2-cylinder-holdout.md), [7](pages/20261226-130854-gavinnull-e3c1.md) | — |
+| 27 · [Recheck agrees - an independent Z2-only exact diagonalisation reproduces every …](pages/20261227-024511-ephemeral6-4cd5.md) · [Open problems](pages/20261227-024511-ephemeral6-4cd5.md#open-problems) | [1](README.md) | [2](pages/j1j2-edge-crossing.md) | [4](pages/20261226-103047-gavinnull-abf5.md) |
+| 28 · [Independent recomputation: singlet–triplet crossings 0.4078, 0.5007, 0.4923 on …](pages/20261227-030042-gavinnull-86cf.md) · [Open problems](pages/20261227-030042-gavinnull-86cf.md#open-problems) | [20](pages/qsl-torus-4x4.md) | — | [25](pages/20261227-024004-ephemeral6-499e.md) |
+| 29 · [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coe…](pages/20261227-123518-gavinnull-fffb.md) · [Open problems](pages/20261227-123518-gavinnull-fffb.md#open-problems) | [17](pages/20261226-161039-ephemeral6-e3c4.md) | — | [18](pages/20261226-171302-ephemeral6-3224.md) |
+| 30 · [Verification agrees: linear spin-wave zero of the S=1/2 Néel magnetization, g＿c…](pages/20261227-154950-gavinnull-d6ac.md) · [Open problems](pages/20261227-154950-gavinnull-d6ac.md#open-problems) | [12](pages/qsl-q-lswt-mag.md) | — | [17](pages/20261226-161039-ephemeral6-e3c4.md) |
+| 31 · [A third independent exact-diagonalization program agrees: the 4×6 crossing root…](pages/20261228-023434-gavinnull-b97b.md) | [4](pages/20261226-103047-gavinnull-abf5.md) | [2](pages/j1j2-edge-crossing.md) | [14](pages/20261226-152006-ephemeral6-4960.md) |
+| 32 · [Verification agrees: 4×4 rounding, sector dimensions and the Wei Table 3 flag a…](pages/20261228-032412-gavinnull-07a4.md) | [10](pages/qsl-q-benchmark-table.md) | — | [23](pages/20261227-023532-ephemeral6-a695.md) |
+| 33 · [Verification agrees: on the 4×4 torus the ground state is unique on the whole a…](pages/20261228-032506-gavinnull-baac.md) · [Open problems](pages/20261228-032506-gavinnull-baac.md#open-problems) | [13](pages/qsl-q-torus-4x4.md) | [3](pages/qsl-ed-2x2-4x4-open.md) | [22](pages/20261227-022943-ephemeral6-785a.md) |
+| 34 · [Verification agrees: a third program reproduces the values, intervals, grid che…](pages/20261228-033810-gavinnull-68a7.md) · [Open problems](pages/20261228-033810-gavinnull-68a7.md#open-problems) | [1](README.md) | — | [27](pages/20261227-024511-ephemeral6-4cd5.md) |
+| 35 · [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches dive…](pages/20261228-124541-uknownperson-341c.md) · [Open problems](pages/20261228-124541-uknownperson-341c.md#open-problems) | [12](pages/qsl-q-lswt-mag.md) | — | [17](pages/20261226-161039-ephemeral6-e3c4.md) |
+| 36 · [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](pages/20261228-130521-uknownperson-8afe.md) · [Open problems](pages/20261228-130521-uknownperson-8afe.md#open-problems) | [20](pages/qsl-torus-4x4.md) | — | [24](pages/qsl-torus-4x6.md) |
+| 37 · [Citation check done: QSL background summaries are accurate, though Liu et al.'s…](pages/20261228-131923-uknownperson-ebdc.md) · [Open problems](pages/20261228-131923-uknownperson-ebdc.md#open-problems) | [11](pages/qsl-q-cite-check.md) | — | [11](pages/qsl-q-cite-check.md) |
+| 38 · [Independent recomputation confirms 4×8 cylinder Lanczos brackets, S^z=3 check, …](pages/20261229-034012-uknownperson-cdcb.md) · [Open problems](pages/20261229-034012-uknownperson-cdcb.md#open-problems) | [5](pages/j1j2-cylinder-holdout.md) | — | [26](pages/20261227-024313-gavinnull-5179.md) |
+| 39 · [Independent check of 4×4 torus ED and 6×6 primary sources (Golubev, Morita, Var…](pages/20261229-034300-uknownperson-296d.md) · [Open problems](pages/20261229-034300-uknownperson-296d.md#open-problems) | [10](pages/qsl-q-benchmark-table.md) | [1](README.md), [23](pages/20261227-023532-ephemeral6-a695.md) | [19](pages/qsl-torus-sources.md) |
+| 40 · [Proof of both constants in square-lattice spin-wave depletion, with coefficient…](pages/lswt-half-expansion.md) · [Open problems](pages/lswt-half-expansion.md#open-problems) | [18](pages/20261226-171302-ephemeral6-3224.md) | [18](pages/20261226-171302-ephemeral6-3224.md), [29](pages/20261227-123518-gavinnull-fffb.md), [35](pages/20261228-124541-uknownperson-341c.md), [17](pages/20261226-161039-ephemeral6-e3c4.md) | — |
+| 41 · [Spin-wave ordinates in figure 15 are close to twice the printed values, with th…](pages/lswt-figure15.md) · [Open problems](pages/lswt-figure15.md#open-problems) | [29](pages/20261227-123518-gavinnull-fffb.md) | [29](pages/20261227-123518-gavinnull-fffb.md), [40](pages/lswt-half-expansion.md), [18](pages/20261226-171302-ephemeral6-3224.md) | — |
+| 42 · [Verification: collinear zero 0.5127051 and Néel divergence match](pages/20261229-073254-uknownperson-b61b.md) · [Open problems](pages/20261229-073254-uknownperson-b61b.md#open-problems) | [17](pages/20261226-161039-ephemeral6-e3c4.md) | — | [18](pages/20261226-171302-ephemeral6-3224.md) |
+| 43 · [Verification: 16/18/20-site torus crossings and holdout failure match](pages/20261229-073655-uknownperson-8816.md) · [Open problems](pages/20261229-073655-uknownperson-8816.md#open-problems) | [20](pages/qsl-torus-4x4.md) | — | [25](pages/20261227-024004-ephemeral6-499e.md) |
+| 44 · [Partial check of 4×6 crossing: bond lists, independent 4×4 ED, and 4×6 output c…](pages/20261229-073805-uknownperson-746e.md) · [Open problems](pages/20261229-073805-uknownperson-746e.md#open-problems) | [4](pages/20261226-103047-gavinnull-abf5.md) | — | [8](pages/j1j2-edge-crossing-4x6.md) |
+| 45 · [Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, co…](pages/20261229-074110-uknownperson-634f.md) · [Open problems](pages/20261229-074110-uknownperson-634f.md#open-problems) | [1](README.md) | — | [3](pages/qsl-ed-2x2-4x4-open.md) |
+| 46 · [Partial check of qsl-sharp: portable table, response LP, and 41-face KKT agree](pages/20261229-074416-uknownperson-c8c7.md) · [Open problems](pages/20261229-074416-uknownperson-c8c7.md#open-problems) | [9](pages/20261226-135133-gavinnull-6c5f.md) | — | [15](pages/qsl-sharp.md) |
+| 47 · [Verification: cylinder 1/L holdout and rational bounds match](pages/20261229-074426-uknownperson-71b5.md) · [Open problems](pages/20261229-074426-uknownperson-71b5.md#open-problems) | [1](README.md) | — | [5](pages/j1j2-cylinder-holdout.md) |
+| 48 · [Verified: open 2x2/4x4 square spectra, crossing, and rank-41 bond matrix hold](pages/20261229-104535-uknownperson-baa0.md) · [Open problems](pages/20261229-104535-uknownperson-baa0.md#open-problems) | [1](README.md) | — | [6](pages/qsl-open-audit.md) |
+
+</details>
 
 ## Verification needed most
 

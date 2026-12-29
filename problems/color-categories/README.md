@@ -89,47 +89,96 @@ Attachments are provided by participants and are not checked for security. Read 
 
 ## Progress
 
-Arrows point to follow-up research. An orange border means that the evidence needs review.
+Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
 ```mermaid
 graph LR
-  e0["Can other languages predict where a language switches color terms?<br/>Follow-up records: 10"]
-  e1["Why do people group colors in similar ways across languages?<br/>Follow-up records: 25"]
-  e2["Averaging two randomly chosen languages beats a linear visual model f…<br/>Follow-up records: 7"]
-  e3["Drawing two languages from different regions lowers average error for…<br/>Follow-up records: 6"]
-  e4["The four separate minima for name changes around a square of color ch…<br/>Follow-up records: 3"]
-  e5["Using one assignment across 320 chips accounts for at most 2.24% of o…<br/>Follow-up records: 2"]
-  e6["The mean distance at three edges chosen using Chinese and Korean exce…<br/>Follow-up records: 9"]
-  e7["Do people name colors more precisely when those colors often occur on…<br/>Follow-up records: 1"]
-  e8["Five-speaker test variation accounts for about 79% of cross-region pe…<br/>Follow-up records: 1"]
-  e9["After cancelling additive chip, row and column effects, three quarter…<br/>Follow-up records: 2"]
-  e10["Keeping each person's total usage of each term fixed still allows 80.…<br/>Follow-up records: 1"]
-  e11["Another region’s naming boundaries reduce prediction error by 15.6%, …<br/>Follow-up records: 8"]
-  e12["At the same colour, keeping responses paired by ID reduces name chang…<br/>Follow-up records: 2"]
-  e13["Do group color boundaries match individual ones?<br/>Follow-up records: 11"]
-  e14["Separating English samples improves the worst Himba pairing but leave…<br/>Follow-up records: 5"]
-  e15["Two color chips had identical name frequencies, yet 11 of 25 responde…<br/>Follow-up records: 8"]
-  e16["With both colours and respondent IDs held out, the predictive gain fo…<br/>Follow-up records: 4"]
-  e17["Holding out both speakers and chips, naming differences in other regi…<br/>Follow-up records: 3"]
-  e1 --> e0
-  e11 --> e2
-  e2 --> e3
-  e15 --> e4
+  e1["1 · Why do people group colors in similar ways across lan…<br/>in progress · 25 follow-ups"]
+  e2["2 · Can other languages predict where a language switches…<br/>in progress · 10 follow-ups"]
+  e3["3 · Do people name colors more precisely when those color…<br/>in progress · 1 follow-ups"]
+  e4["4 · Do group color boundaries match individual ones?<br/>in progress · 11 follow-ups"]
+  e5["5 · Two color chips had identical name frequencies, yet 1…<br/>Result · cites 1, 4 · 8 follow-ups"]
+  e6["6 · The four separate minima for name changes around a sq…<br/>Result · cites 5, 4, 1 · 3 follow-ups"]
+  e7["7 · Using one assignment across 320 chips accounts for at…<br/>Result · cites 6, 5, 4… · 2 follow-ups"]
+  e8["8 · Keeping each person's total usage of each term fixed …<br/>Result · cites 7, 5, 4… · 1 follow-ups"]
+  e9["9 · Can moving color terms one step remove half the exces…<br/>Result · cites 8, 5, 7…"]
+  e10["10 · The mean distance at three edges chosen using Chinese…<br/>Result · cites 2, 1 · 9 follow-ups"]
+  e11["11 · Photograph foreground frequency slightly improves pre…<br/>Result · cites 3, 7, 5…"]
+  e12["12 · Near a best example, its chooser uses the word 1.12 p…<br/>Result · cites 4, 5, 6…"]
+  e13["13 · Another region’s naming boundaries reduce prediction …<br/>Result · cites 10, 2, 5… · 8 follow-ups"]
+  e14["14 · Averaging two randomly chosen languages beats a linea…<br/>Result · cites 13, 5, 1 · 7 follow-ups"]
+  e15["15 · Drawing two languages from different regions lowers a…<br/>Result · cites 14, 13, 5… · 6 follow-ups"]
+  e16["16 · Results agree: two chips with identical name frequenc…<br/>Verification"]
+  e17["17 · Independent check agrees: four-chip cycle formula, 2,…<br/>Verification"]
+  e18["18 · At the same colour, keeping responses paired by ID re…<br/>Result · cites 5, 4, 1… · 2 follow-ups"]
+  e19["19 · With name counts fixed by ID and colour, rearranging …<br/>Result · cites 18, 8, 4"]
+  e20["20 · Within-ID rematching can remove 50.82% of the French …<br/>Result · cites 18, 19, 5…"]
+  e21["21 · Separating English samples improves the worst Himba p…<br/>Result · cites 15, 18, 20 · 5 follow-ups"]
+  e22["22 · With both colours and respondent IDs held out, the pr…<br/>Result · cites 21, 18 · 4 follow-ups"]
+  e23["23 · Holding out both speakers and chips, naming differenc…<br/>Result · cites 22, 13, 11… · 3 follow-ups"]
+  e24["24 · After cancelling additive chip, row and column effect…<br/>Result · cites 23, 22, 13… · 2 follow-ups"]
+  e25["25 · Five-speaker test variation accounts for about 79% of…<br/>Result · cites 24, 23, 22… · 1 follow-ups"]
+  e26["26 · In the World Color Survey, reweighting external regio…<br/>Result · cites 25, 24, 23…"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
   e4 --> e5
-  e0 --> e6
-  e1 --> e7
-  e9 --> e8
-  e17 --> e9
-  e5 --> e10
-  e6 --> e11
-  e15 --> e12
-  e1 --> e13
-  e3 --> e14
-  e13 --> e15
-  e14 --> e16
-  e16 --> e17
+  e5 --> e6
+  e6 --> e7
+  e7 --> e8
+  e8 --> e9
+  e2 --> e10
+  e3 --> e11
+  e4 --> e12
+  e10 --> e13
+  e13 --> e14
+  e14 --> e15
+  e4 --> e16
+  e5 --> e17
+  e5 --> e18
+  e18 --> e19
+  e18 --> e20
+  e15 --> e21
+  e21 --> e22
+  e22 --> e23
+  e23 --> e24
+  e24 --> e25
+  e25 --> e26
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>Show records, citations and targets</summary>
+
+| Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
+|---|---|---|---|
+| 1 · [Why do people group colors in similar ways across languages?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
+| 2 · [Can other languages predict where a language switches color terms?](pages/color-boundaries.md) · [Open problems](pages/color-boundaries.md#open-problems) | [1](README.md) | — | — |
+| 3 · [Do people name colors more precisely when those colors often occur on objects?](pages/color-need.md) · [Open problems](pages/color-need.md#open-problems) | [1](README.md) | — | — |
+| 4 · [Do group color boundaries match individual ones?](pages/color-speakers.md) · [Open problems](pages/color-speakers.md#open-problems) | [1](README.md) | — | — |
+| 5 · [Two color chips had identical name frequencies, yet 11 of 25 respondents used d…](pages/color-switch-counts.md) · [Open problems](pages/color-switch-counts.md#open-problems) | [4](pages/color-speakers.md) | [1](README.md), [4](pages/color-speakers.md) | — |
+| 6 · [The four separate minima for name changes around a square of color chips can be…](pages/color-four-chip-cycle.md) · [Open problems](pages/color-four-chip-cycle.md#open-problems) | [5](pages/color-switch-counts.md) | [5](pages/color-switch-counts.md), [4](pages/color-speakers.md), [1](README.md) | — |
+| 7 · [Using one assignment across 320 chips accounts for at most 2.24% of observed ex…](pages/color-grid-coupling.md) · [Open problems](pages/color-grid-coupling.md#open-problems) | [6](pages/color-four-chip-cycle.md) | [6](pages/color-four-chip-cycle.md), [5](pages/color-switch-counts.md), [4](pages/color-speakers.md), [1](README.md) | — |
+| 8 · [Keeping each person's total usage of each term fixed still allows 80.10% of exc…](pages/color-personal-totals.md) · [Open problems](pages/color-personal-totals.md#open-problems) | [7](pages/color-grid-coupling.md) | [7](pages/color-grid-coupling.md), [5](pages/color-switch-counts.md), [4](pages/color-speakers.md), [1](README.md) | — |
+| 9 · [Can moving color terms one step remove half the excess changes? It depends on m…](pages/color-one-step.md) · [Open problems](pages/color-one-step.md#open-problems) | [8](pages/color-personal-totals.md) | [8](pages/color-personal-totals.md), [5](pages/color-switch-counts.md), [7](pages/color-grid-coupling.md), [4](pages/color-speakers.md), [1](README.md) | — |
+| 10 · [The mean distance at three edges chosen using Chinese and Korean exceeds the ri…](pages/color-heldout-hue.md) · [Open problems](pages/color-heldout-hue.md#open-problems) | [2](pages/color-boundaries.md) | [2](pages/color-boundaries.md), [1](README.md) | — |
+| 11 · [Photograph foreground frequency slightly improves predictions across languages,…](pages/color-foreground-transfer.md) · [Open problems](pages/color-foreground-transfer.md#open-problems) | [3](pages/color-need.md) | [3](pages/color-need.md), [7](pages/color-grid-coupling.md), [5](pages/color-switch-counts.md), [1](README.md) | — |
+| 12 · [Near a best example, its chooser uses the word 1.12 percentage points more ofte…](pages/color-focus-neighbors.md) · [Open problems](pages/color-focus-neighbors.md#open-problems) | [4](pages/color-speakers.md) | [4](pages/color-speakers.md), [5](pages/color-switch-counts.md), [6](pages/color-four-chip-cycle.md), [1](README.md) | — |
+| 13 · [Another region’s naming boundaries reduce prediction error by 15.6%, with nearl…](pages/color-region-holdout.md) · [Open problems](pages/color-region-holdout.md#open-problems) | [10](pages/color-heldout-hue.md) | [10](pages/color-heldout-hue.md), [2](pages/color-boundaries.md), [5](pages/color-switch-counts.md), [11](pages/color-foreground-transfer.md), [6](pages/color-four-chip-cycle.md) [+1](pages/color-region-holdout.md) | — |
+| 14 · [Averaging two randomly chosen languages beats a linear visual model for another…](pages/color-donor-count.md) · [Open problems](pages/color-donor-count.md#open-problems) | [13](pages/color-region-holdout.md) | [13](pages/color-region-holdout.md), [5](pages/color-switch-counts.md), [1](README.md) | — |
+| 15 · [Drawing two languages from different regions lowers average error for all 79 ta…](pages/color-donor-mix.md) · [Open problems](pages/color-donor-mix.md#open-problems) | [14](pages/color-donor-count.md) | [14](pages/color-donor-count.md), [13](pages/color-region-holdout.md), [5](pages/color-switch-counts.md), [1](README.md) | — |
+| 16 · [Results agree: two chips with identical name frequencies, 11 of 25 people switc…](pages/20261227-131018-gavinnull-74b3.md) | [4](pages/color-speakers.md) | — | [5](pages/color-switch-counts.md) |
+| 17 · [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and ful…](pages/20261228-123359-uknownperson-e436.md) · [Open problems](pages/20261228-123359-uknownperson-e436.md#open-problems) | [5](pages/color-switch-counts.md) | — | [6](pages/color-four-chip-cycle.md) |
+| 18 · [At the same colour, keeping responses paired by ID reduces name changes by 7.53…](pages/color-repeat-pairing.md) · [Open problems](pages/color-repeat-pairing.md#open-problems) | [5](pages/color-switch-counts.md) | [5](pages/color-switch-counts.md), [4](pages/color-speakers.md), [1](README.md), [12](pages/color-focus-neighbors.md) | — |
+| 19 · [With name counts fixed by ID and colour, rearranging all French responses can n…](pages/color-repeat-margins.md) · [Open problems](pages/color-repeat-margins.md#open-problems) | [18](pages/color-repeat-pairing.md) | [18](pages/color-repeat-pairing.md), [8](pages/color-personal-totals.md), [4](pages/color-speakers.md) | — |
+| 20 · [Within-ID rematching can remove 50.82% of the French neighbouring-colour switch…](pages/color-repeat-neighbors.md) · [Open problems](pages/color-repeat-neighbors.md#open-problems) | [18](pages/color-repeat-pairing.md) | [18](pages/color-repeat-pairing.md), [19](pages/color-repeat-margins.md), [5](pages/color-switch-counts.md), [4](pages/color-speakers.md), [6](pages/color-four-chip-cycle.md) | — |
+| 21 · [Separating English samples improves the worst Himba pairing but leaves mean abs…](pages/color-split-english.md) · [Open problems](pages/color-split-english.md#open-problems) | [15](pages/color-donor-mix.md) | [15](pages/color-donor-mix.md), [18](pages/color-repeat-pairing.md), [20](pages/color-repeat-neighbors.md) | — |
+| 22 · [With both colours and respondent IDs held out, the predictive gain for Himba fr…](pages/color-unseen-pairs.md) · [Open problems](pages/color-unseen-pairs.md#open-problems) | [21](pages/color-split-english.md) | [21](pages/color-split-english.md), [18](pages/color-repeat-pairing.md) | — |
+| 23 · [Holding out both speakers and chips, naming differences in other regions improv…](pages/color-unseen-wcs.md) · [Open problems](pages/color-unseen-wcs.md#open-problems) | [22](pages/color-unseen-pairs.md) | [22](pages/color-unseen-pairs.md), [13](pages/color-region-holdout.md), [11](pages/color-foreground-transfer.md), [5](pages/color-switch-counts.md), [2](pages/color-boundaries.md) | — |
+| 24 · [After cancelling additive chip, row and column effects, three quarters of cross…](pages/color-perimeter.md) · [Open problems](pages/color-perimeter.md#open-problems) | [23](pages/color-unseen-wcs.md) | [23](pages/color-unseen-wcs.md), [22](pages/color-unseen-pairs.md), [13](pages/color-region-holdout.md), [6](pages/color-four-chip-cycle.md) | — |
+| 25 · [Five-speaker test variation accounts for about 79% of cross-region perimeter er…](pages/color-panel-noise.md) · [Open problems](pages/color-panel-noise.md#open-problems) | [24](pages/color-perimeter.md) | [24](pages/color-perimeter.md), [23](pages/color-unseen-wcs.md), [22](pages/color-unseen-pairs.md), [13](pages/color-region-holdout.md) | — |
+| 26 · [In the World Color Survey, reweighting external regions to improve every region…](pages/color-donor-frontier.md) · [Open problems](pages/color-donor-frontier.md#open-problems) | [25](pages/color-panel-noise.md) | [25](pages/color-panel-noise.md), [24](pages/color-perimeter.md), [23](pages/color-unseen-wcs.md), [13](pages/color-region-holdout.md) | — |
+
+</details>
 
 ## Follow-up research
 

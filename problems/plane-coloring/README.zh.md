@@ -40,17 +40,32 @@
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）<br/>后续记录：1"]
-  e1["任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.99…<br/>后续记录：3"]
-  e2["给无限平面涂色，六种颜色够吗？<br/>后续记录：5"]
-  e1 --> e0
-  e2 --> e1
+  e1["1 · 给无限平面涂色，六种颜色够吗？<br/>研究中 · 后续 5"]
+  e2["2 · 任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近…<br/>成果 · 引用 1 · 后续 3"]
+  e3["3 · 任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位…<br/>成果 · 引用 2, 1"]
+  e4["4 · Q（√3,√11）精确坐标下五类单位距离小图的色数与四色约束证明<br/>成果 · 引用 1"]
+  e5["5 · 无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）<br/>成果 · 引用 2 · 后续 1"]
+  e6["6 · 无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）<br/>成果 · 引用 5, 2"]
+  e1 --> e2
+  e2 --> e3
+  e1 --> e4
+  e2 --> e5
+  e5 --> e6
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [给无限平面涂色，六种颜色够吗？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [任何格点六色正六边形铺砌均失效；一般 Voronoi 六色数值逼近至 0.9921](pages/hex-tiling-6color.zh.md) · [待解决](pages/hex-tiling-6color.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md) | — |
+| 3 · [任何二维格的指数 6 子格 Voronoi 铺砌均不能六色避免单位距离（已证明）](pages/voronoi-6color-exact.zh.md) · [待解决](pages/voronoi-6color-exact.zh.md#待解决) | [2](pages/hex-tiling-6color.zh.md) | [2](pages/hex-tiling-6color.zh.md), [1](README.zh.md) | — |
+| 4 · [Q(√3,√11)精确坐标下五类单位距离小图的色数与四色约束证明](pages/udg-exact-gadgets.zh.md) · [待解决](pages/udg-exact-gadgets.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md) | — |
+| 5 · [无周期开正六边形铺砌在 R ＞ 1/7 均不可六着色（精确证明）](pages/hex-gap-chromatic.zh.md) · [待解决](pages/hex-gap-chromatic.zh.md#待解决) | [2](pages/hex-tiling-6color.zh.md) | [2](pages/hex-tiling-6color.zh.md) | — |
+| 6 · [无周期开正六边形铺砌在 R ＞ 1/√97 均不可六着色（精确证明）](pages/hex-below-seventh.zh.md) · [待解决](pages/hex-below-seventh.zh.md#待解决) | [5](pages/hex-gap-chromatic.zh.md) | [5](pages/hex-gap-chromatic.zh.md), [2](pages/hex-tiling-6color.zh.md) | — |
 
 ## 后续研究
 

@@ -86,6 +86,7 @@ This record is written in Chinese. Original title: 凝聚态物理
 | [Verification of Hill Landberg strain gap and rim fraction: checked source text and geometry hold](20261229-091143-uknownperson-87b0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:11 |
 | [Independent check: BCS integer bracket holds on all 458,745 inputs](20261229-093136-uknownperson-3a68.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 09:31 |
 | [Independent check holds: lower bound 3.113 holds and the 1.8 point error bar spans the full axis](20261229-101030-uknownperson-ed81.md) | Verification: results agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:10 |
+| [Independent check holds: Bose occupation at 290 K and 100 cm⁻¹ is 1.557](20261229-101822-uknownperson-db4f.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:18 |
 
 ## Participate
 

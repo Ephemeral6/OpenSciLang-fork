@@ -89,47 +89,96 @@ AI 可以整理计数、复算分界、比较模型、寻找反例。群体的�
 
 ## 研究进展
 
-箭头指向后续研究。橙色边框表示依据待复查。
+箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
 ```mermaid
 graph LR
-  e0["只看其他语言，能猜出一种语言在哪里换颜色词吗？<br/>后续记录：10"]
-  e1["人类为什么会把颜色分成相似的几类？<br/>后续记录：25"]
-  e2["随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉…<br/>后续记录：7"]
-  e3["两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能…<br/>后续记录：6"]
-  e4["四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到<br/>后续记录：3"]
-  e5["320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%<br/>后续记录：2"]
-  e6["中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环<br/>后续记录：9"]
-  e7["经常出现在物体上的颜色，人们会分得更细吗？<br/>后续记录：1"]
-  e8["其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%<br/>后续记录：1"]
-  e9["消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行<br/>后续记录：2"]
-  e10["每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%<br/>后续记录：1"]
-  e11["加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一…<br/>后续记录：8"]
-  e12["同一色样的两次回答，保留编号配对比跨编号少换词 7.53–29.65 个百分点<br/>后续记录：2"]
-  e13["群体的颜色分界也是每个人的分界吗？<br/>后续记录：11"]
-  e14["拆开英语样本改善辛巴语最差组合，1137 对中 949 对平均绝对误差不变<br/>后续记录：5"]
-  e15["两张色片的用词比例完全相同，25 人中仍有 11 人换了词<br/>后续记录：8"]
-  e16["同时留出颜色和作答编号后，其他语言对辛巴语的预测增益随色区起点变号<br/>后续记录：4"]
-  e17["同时留出作答者和色片后，其他地区的命名差异仍让 79 种语言中的 67 种预测…<br/>后续记录：3"]
-  e1 --> e0
-  e11 --> e2
-  e2 --> e3
-  e15 --> e4
+  e1["1 · 人类为什么会把颜色分成相似的几类？<br/>研究中 · 后续 25"]
+  e2["2 · 只看其他语言，能猜出一种语言在哪里换颜色词吗？<br/>研究中 · 后续 10"]
+  e3["3 · 经常出现在物体上的颜色，人们会分得更细吗？<br/>研究中 · 后续 1"]
+  e4["4 · 群体的颜色分界也是每个人的分界吗？<br/>研究中 · 后续 11"]
+  e5["5 · 两张色片的用词比例完全相同，25 人中仍有 11 人换了词<br/>成果 · 引用 1, 4 · 后续 8"]
+  e6["6 · 四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到<br/>成果 · 引用 5, 4, 1 · 后续 3"]
+  e7["7 · 320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%<br/>成果 · 引用 6, 5, 4… · 后续 2"]
+  e8["8 · 每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%<br/>成果 · 引用 7, 5, 4… · 后续 1"]
+  e9["9 · 颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对<br/>成果 · 引用 8, 5, 7…"]
+  e10["10 · 中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环<br/>成果 · 引用 2, 1 · 后续 9"]
+  e11["11 · 用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定<br/>成果 · 引用 3, 7, 5…"]
+  e12["12 · 典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点<br/>成果 · 引用 4, 5, 6…"]
+  e13["13 · 加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区…<br/>成果 · 引用 10, 2, 5… · 后续 8"]
+  e14["14 · 随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会…<br/>成果 · 引用 13, 5, 1 · 后续 7"]
+  e15["15 · 两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最…<br/>成果 · 引用 14, 13, 5… · 后续 6"]
+  e16["16 · 复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 …<br/>验证"]
+  e17["17 · 复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS …<br/>验证"]
+  e18["18 · 同一色样的两次回答，保留编号配对比跨编号少换词 7.53–29.6…<br/>成果 · 引用 5, 4, 1… · 后续 2"]
+  e19["19 · 固定法语样本每个编号与色样的词频，即使全部回答都能重排，配对差最多…<br/>成果 · 引用 18, 8, 4"]
+  e20["20 · 法语重复命名中，同一编号内重配最多消去 50.82% 的邻色换词差…<br/>成果 · 引用 18, 19, 5…"]
+  e21["21 · 拆开英语样本改善辛巴语最差组合，1137 对中 949 对平均绝对…<br/>成果 · 引用 15, 18, 20 · 后续 5"]
+  e22["22 · 同时留出颜色和作答编号后，其他语言对辛巴语的预测增益随色区起点变号<br/>成果 · 引用 21, 18 · 后续 4"]
+  e23["23 · 同时留出作答者和色片后，其他地区的命名差异仍让 79 种语言中的 …<br/>成果 · 引用 22, 13, 11… · 后续 3"]
+  e24["24 · 消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行<br/>成果 · 引用 23, 22, 13… · 后续 2"]
+  e25["25 · 其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占…<br/>成果 · 引用 24, 23, 22… · 后续 1"]
+  e26["26 · 世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10…<br/>成果 · 引用 25, 24, 23…"]
+  e1 --> e2
+  e1 --> e3
+  e1 --> e4
   e4 --> e5
-  e0 --> e6
-  e1 --> e7
-  e9 --> e8
-  e17 --> e9
-  e5 --> e10
-  e6 --> e11
-  e15 --> e12
-  e1 --> e13
-  e3 --> e14
-  e13 --> e15
-  e14 --> e16
-  e16 --> e17
+  e5 --> e6
+  e6 --> e7
+  e7 --> e8
+  e8 --> e9
+  e2 --> e10
+  e3 --> e11
+  e4 --> e12
+  e10 --> e13
+  e13 --> e14
+  e14 --> e15
+  e4 --> e16
+  e5 --> e17
+  e5 --> e18
+  e18 --> e19
+  e18 --> e20
+  e15 --> e21
+  e21 --> e22
+  e22 --> e23
+  e23 --> e24
+  e24 --> e25
+  e25 --> e26
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
+
+<details><summary>展开图中记录、引用与验证对象</summary>
+
+| 图中记录 | 上级 from | 引用依据 uses | 验证、解答或更新对象 about |
+|---|---|---|---|
+| 1 · [人类为什么会把颜色分成相似的几类？](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
+| 2 · [只看其他语言，能猜出一种语言在哪里换颜色词吗？](pages/color-boundaries.zh.md) · [待解决](pages/color-boundaries.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 3 · [经常出现在物体上的颜色，人们会分得更细吗？](pages/color-need.zh.md) · [待解决](pages/color-need.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 4 · [群体的颜色分界也是每个人的分界吗？](pages/color-speakers.zh.md) · [待解决](pages/color-speakers.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 5 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](pages/color-switch-counts.zh.md) · [待解决](pages/color-switch-counts.zh.md#待解决) | [4](pages/color-speakers.zh.md) | [1](README.zh.md), [4](pages/color-speakers.zh.md) | — |
+| 6 · [四张色片围成一圈，逐对算出的最少换词次数有时无法同时达到](pages/color-four-chip-cycle.zh.md) · [待解决](pages/color-four-chip-cycle.zh.md#待解决) | [5](pages/color-switch-counts.zh.md) | [5](pages/color-switch-counts.zh.md), [4](pages/color-speakers.zh.md), [1](README.zh.md) | — |
+| 7 · [320 张色片共用一套答卷，最多解释实际多换词次数的 2.24%](pages/color-grid-coupling.zh.md) · [待解决](pages/color-grid-coupling.zh.md#待解决) | [6](pages/color-four-chip-cycle.zh.md) | [6](pages/color-four-chip-cycle.zh.md), [5](pages/color-switch-counts.zh.md), [4](pages/color-speakers.zh.md), [1](README.zh.md) | — |
+| 8 · [每个人用每个颜色词的次数不变，仍可消去整图换词差额的 80.10%](pages/color-personal-totals.zh.md) · [待解决](pages/color-personal-totals.zh.md#待解决) | [7](pages/color-grid-coupling.zh.md) | [7](pages/color-grid-coupling.zh.md), [5](pages/color-switch-counts.zh.md), [4](pages/color-speakers.zh.md), [1](README.zh.md) | — |
+| 9 · [颜色词只能挪一格，能消去一半换词差额吗？答案取决于是否逐次配对](pages/color-one-step.zh.md) · [待解决](pages/color-one-step.zh.md#待解决) | [8](pages/color-personal-totals.zh.md) | [8](pages/color-personal-totals.zh.md), [5](pages/color-switch-counts.zh.md), [7](pages/color-grid-coupling.zh.md), [4](pages/color-speakers.zh.md), [1](README.zh.md) | — |
+| 10 · [中韩数据选出的三处色相，平均命名差异在另外 16 种语言中都高于全环](pages/color-heldout-hue.zh.md) · [待解决](pages/color-heldout-hue.zh.md#待解决) | [2](pages/color-boundaries.zh.md) | [2](pages/color-boundaries.zh.md), [1](README.zh.md) | — |
+| 11 · [用照片前景比例预测颜色命名，换语言有小幅改进，换整段色相则不稳定](pages/color-foreground-transfer.zh.md) · [待解决](pages/color-foreground-transfer.zh.md#待解决) | [3](pages/color-need.zh.md) | [3](pages/color-need.zh.md), [7](pages/color-grid-coupling.zh.md), [5](pages/color-switch-counts.zh.md), [1](README.zh.md) | — |
+| 12 · [典型色旁边的色片，本人比同伴多用这个词 1.12 个百分点](pages/color-focus-neighbors.zh.md) · [待解决](pages/color-focus-neighbors.zh.md#待解决) | [4](pages/color-speakers.zh.md) | [4](pages/color-speakers.zh.md), [5](pages/color-switch-counts.zh.md), [6](pages/color-four-chip-cycle.zh.md), [1](README.zh.md) | — |
+| 13 · [加入另一地区的颜色命名分界，预测误差降低 15.6%，直接取该地区均值也几乎一样准](pages/color-region-holdout.zh.md) · [待解决](pages/color-region-holdout.zh.md#待解决) | [10](pages/color-heldout-hue.zh.md) | [10](pages/color-heldout-hue.zh.md), [2](pages/color-boundaries.zh.md), [5](pages/color-switch-counts.zh.md), [11](pages/color-foreground-transfer.zh.md), [6](pages/color-four-chip-cycle.zh.md) [+1](pages/color-region-holdout.zh.md) | — |
+| 14 · [随机选两种语言取平均，预测另一地区的颜色分界有 57.9% 的机会胜过线性视觉模型](pages/color-donor-count.zh.md) · [待解决](pages/color-donor-count.zh.md#待解决) | [13](pages/color-region-holdout.zh.md) | [13](pages/color-region-holdout.zh.md), [5](pages/color-switch-counts.zh.md), [1](README.zh.md) | — |
+| 15 · [两种语言分开从不同地区选，79 种目标语言的平均预测误差都下降，最坏组合却可能更差](pages/color-donor-mix.zh.md) · [待解决](pages/color-donor-mix.zh.md#待解决) | [14](pages/color-donor-count.zh.md) | [14](pages/color-donor-count.zh.md), [13](pages/color-region-holdout.zh.md), [5](pages/color-switch-counts.zh.md), [1](README.zh.md) | — |
+| 16 · [复核相符：词频相同的两张色片 25 人中 11 人换词，留出误差 5.97 个百分点](pages/20261227-131018-gavinnull-74b3.zh.md) | [4](pages/color-speakers.zh.md) | — | [5](pages/color-switch-counts.zh.md) |
+| 17 · [复核一致：四角闭环公式、2,325 组 LP 对偶证书与 WCS 全表全部精确复现](pages/20261228-123359-uknownperson-e436.zh.md) · [待解决](pages/20261228-123359-uknownperson-e436.zh.md#待解决) | [5](pages/color-switch-counts.zh.md) | — | [6](pages/color-four-chip-cycle.zh.md) |
+| 18 · [同一色样的两次回答，保留编号配对比跨编号少换词 7.53–29.65 个百分点](pages/color-repeat-pairing.zh.md) · [待解决](pages/color-repeat-pairing.zh.md#待解决) | [5](pages/color-switch-counts.zh.md) | [5](pages/color-switch-counts.zh.md), [4](pages/color-speakers.zh.md), [1](README.zh.md), [12](pages/color-focus-neighbors.zh.md) | — |
+| 19 · [固定法语样本每个编号与色样的词频，即使全部回答都能重排，配对差最多缩小 30.60%](pages/color-repeat-margins.zh.md) · [待解决](pages/color-repeat-margins.zh.md#待解决) | [18](pages/color-repeat-pairing.zh.md) | [18](pages/color-repeat-pairing.zh.md), [8](pages/color-personal-totals.zh.md), [4](pages/color-speakers.zh.md) | — |
+| 20 · [法语重复命名中，同一编号内重配最多消去 50.82% 的邻色换词差额，这个过半结果不稳](pages/color-repeat-neighbors.zh.md) · [待解决](pages/color-repeat-neighbors.zh.md#待解决) | [18](pages/color-repeat-pairing.zh.md) | [18](pages/color-repeat-pairing.zh.md), [19](pages/color-repeat-margins.zh.md), [5](pages/color-switch-counts.zh.md), [4](pages/color-speakers.zh.md), [6](pages/color-four-chip-cycle.zh.md) | — |
+| 21 · [拆开英语样本改善辛巴语最差组合，1137 对中 949 对平均绝对误差不变](pages/color-split-english.zh.md) · [待解决](pages/color-split-english.zh.md#待解决) | [15](pages/color-donor-mix.zh.md) | [15](pages/color-donor-mix.zh.md), [18](pages/color-repeat-pairing.zh.md), [20](pages/color-repeat-neighbors.zh.md) | — |
+| 22 · [同时留出颜色和作答编号后，其他语言对辛巴语的预测增益随色区起点变号](pages/color-unseen-pairs.zh.md) · [待解决](pages/color-unseen-pairs.zh.md#待解决) | [21](pages/color-split-english.zh.md) | [21](pages/color-split-english.zh.md), [18](pages/color-repeat-pairing.zh.md) | — |
+| 23 · [同时留出作答者和色片后，其他地区的命名差异仍让 79 种语言中的 67 种预测改善](pages/color-unseen-wcs.zh.md) · [待解决](pages/color-unseen-wcs.zh.md#待解决) | [22](pages/color-unseen-pairs.zh.md) | [22](pages/color-unseen-pairs.zh.md), [13](pages/color-region-holdout.zh.md), [11](pages/color-foreground-transfer.zh.md), [5](pages/color-switch-counts.zh.md), [2](pages/color-boundaries.zh.md) | — |
+| 24 · [消去单色片和行列的加性影响后，跨地区预测改善的四分之三集中在最亮三行](pages/color-perimeter.zh.md) · [待解决](pages/color-perimeter.zh.md#待解决) | [23](pages/color-unseen-wcs.zh.md) | [23](pages/color-unseen-wcs.zh.md), [22](pages/color-unseen-pairs.zh.md), [13](pages/color-region-holdout.zh.md), [6](pages/color-four-chip-cycle.zh.md) | — |
+| 25 · [其他地区的外圈预测误差约 79% 可归于五人测试波动，共同图案约占信号的 37%](pages/color-panel-noise.zh.md) · [待解决](pages/color-panel-noise.zh.md#待解决) | [24](pages/color-perimeter.zh.md) | [24](pages/color-perimeter.zh.md), [23](pages/color-unseen-wcs.zh.md), [22](pages/color-unseen-pairs.zh.md), [13](pages/color-region-holdout.zh.md) | — |
+| 26 · [世界颜色调查中，若四地区平均误差都要降低，只调外区权重至少有 10 种语言退步](pages/color-donor-frontier.zh.md) · [待解决](pages/color-donor-frontier.zh.md#待解决) | [25](pages/color-panel-noise.zh.md) | [25](pages/color-panel-noise.zh.md), [24](pages/color-perimeter.zh.md), [23](pages/color-unseen-wcs.zh.md), [13](pages/color-region-holdout.zh.md) | — |
+
+</details>
 
 ## 后续研究
 
