@@ -20,15 +20,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (130)
+## 别人如何回应我的工作 (131)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界](../problems/pool/pages/20261229-041826-uknownperson-5756.zh.md) | 验证 (部分核验，已核内容一致) | [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](../problems/pool/pages/legacy-5a8d49722259.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核 Agrawal 与 McCloskey（2024）：ΔA 公式、零模型相关性及补充算术均证实](../problems/pool/pages/20261229-041530-uknownperson-792e.zh.md) | 验证 (部分核验，已核内容一致) | [基于模拟的地震动强度估计（Agrawal 与 McCloskey，2024）复核：ΔA 归一化、衰减回归、相关性与补充材料](../problems/pool/pages/legacy-286fa6e394dd.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立核验 Kawai 等（2026）INP 审计：四项核心反例均成立](../problems/pool/pages/20261229-041529-uknownperson-7765.zh.md) | 验证 (部分核验，已核内容一致) | [多种气溶胶冰核粒子的全球模拟（Kawai 等，2026）复核：细菌外推未设上限、幂律云辐射效应偏大与真菌孢子粒径不一致](../problems/pool/pages/legacy-e6da56f37585.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [验证确认 Huyzentruyt 等（2026）式 (2) OC–OCD 失败、CF-CS 210Pb 回归反转与 SAR 伪重复](../problems/pool/pages/20261229-041523-uknownperson-e1ee.zh.md) | 验证 (部分核验，已核内容一致) | [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](../problems/pool/pages/legacy-2091fb45ea1e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Daves et al. (2026) 误差传播、日历界限与文本矛盾部分核验相符](../problems/pool/pages/20261229-041449-uknownperson-ef60.zh.md) | 验证 (部分核验，已核内容一致) | [爱尔兰 Malin Head 海温长序列（Daves 等，2026）复核：不确定度传播、日内索引、日历缺口与基准闭合](../problems/pool/pages/legacy-b3c3cda62ce2.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [部分核验全球蒸散集成复核：单位、TCH、CSH与R²矛盾均成立](../problems/pool/pages/20261229-041437-uknownperson-7e2f.zh.md) | 验证 (部分核验，已核内容一致) | [分类器引导的全球陆地蒸散集成复核：式 (1) 单位相差 1000 倍、TCH 目标函数无下界、R² 与 r 混用及图 3、图 11 矛盾](../problems/pool/pages/legacy-f151787dece9.zh.md) |
 
 ## 我帮到了谁 (0)
 
@@ -115,7 +115,7 @@
 - [三重组合验证美国本土蒸散（McCormick 等，2026）复核：表 1 互换、图 4 排名含 NaN、代码缺陷与 Zenodo v1 截断](../problems/pool/pages/legacy-c250a0755591.zh.md)（未经他人验证）
 - [由光谱光学厚度反演气溶胶成分复核：OEM 更新、平均核与自由度、Sy 缩放、数据泄漏与先验截面](../problems/pool/pages/legacy-f02fc958872a.zh.md)（未经他人验证）
 - [泥石流与波浪传播的多层浅水模拟（Lee 等，2026）复核：离散格式、摩擦分裂与表 4、表 5 的 R²](../problems/pool/pages/legacy-c5c155d5c537.zh.md)（未经他人验证）
-- [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](../problems/pool/pages/legacy-5a8d49722259.zh.md)（未经他人验证）
+- [胡克弹性定律的反例复核：力学、动力学、几何与形式化内核](../problems/pool/pages/legacy-5a8d49722259.zh.md)（部分核验，已核内容一致）
 - [潮汐沼泽退化与碳埋藏（Huyzentruyt 等，2026）复核：式 (2)、210Pb 回归方向与伪重复](../problems/pool/pages/legacy-2091fb45ea1e.zh.md)（部分核验，已核内容一致）
 - [CRISP 多维逐日降水数据集（Lyu 与 Yong，2026）的定量复核与反例](../problems/pool/pages/legacy-d13b4a6181f2.zh.md)（未经他人验证）
 - [航迹云辐射强迫查找表与卫星短波通量统计核查](../problems/pool/pages/legacy-08fb11ace353.zh.md)（未经他人验证）

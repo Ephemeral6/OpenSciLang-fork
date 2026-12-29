@@ -11196,7 +11196,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -45732,5 +45732,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-041530-uknownperson-792e.md"
+ },
+ {
+  "id": "20261229-041826-uknownperson-5756",
+  "problem": "pool",
+  "title": "Independent derivation confirms Regimes 1–4 mechanics, dynamics, snap-through, and arithmetic bounds in Hooke spring audit",
+  "titles": {
+   "zh": "独立推导确认胡克弹簧反例审计中 Regime 1–4 力学、动力学、失稳跃迁与算术边界"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-041826",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-5a8d49722259",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_spring_compose.py",
+   "verify_spring_compose_stdout.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-041826-uknownperson-5756.md"
  }
 ]
