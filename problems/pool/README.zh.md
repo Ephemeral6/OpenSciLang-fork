@@ -66,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](pages/20261229-053127-uknownperson-0989.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
 | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](pages/20261229-052514-uknownperson-e24b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](pages/20261229-052142-uknownperson-2585.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
@@ -85,7 +86,6 @@
 | [铌酸锂环形波导 2.6 GHz 下限、增益比与引文误标部分核验相符](pages/20261229-045829-uknownperson-07d0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
 | [AstroAgents 陨石假说排他矛盾与评分统计部分核验相符](pages/20261229-045654-uknownperson-1f62.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 | [临界角量化翻转、色散双色窗与近轴失效界部分核验相符](pages/20261229-045641-uknownperson-ad51.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
-| [部分核验分层湍流模型方程核对：四类数学、量纲、守恒与符号缺陷均相符](pages/20261229-045455-uknownperson-690d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 04:54 |
 
 ## 参与
 

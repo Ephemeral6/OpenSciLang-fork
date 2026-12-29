@@ -66,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](pages/20261229-053127-uknownperson-0989.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; checked items agree](pages/20261229-052844-uknownperson-cb5c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:28 |
 | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checked items agree](pages/20261229-052514-uknownperson-e24b.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:25 |
 | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked items agree](pages/20261229-052142-uknownperson-2585.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:21 |
@@ -85,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | [Partial check agrees on LN ring waveguide 2.6 GHz floor, gain ratios, and citation mismatch](pages/20261229-045829-uknownperson-07d0.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:58 |
 | [Partial check agrees on AstroAgents meteorite hypothesis conflicts and score statistics](pages/20261229-045654-uknownperson-1f62.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
 | [Partial check agrees on critical-angle quantization flips, dichroic windows, and paraxial bounds](pages/20261229-045641-uknownperson-ad51.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:56 |
-| [Partial verification of stratified turbulence equation audit: four mathematical, dimensional, conservation, and sign defects match](pages/20261229-045455-uknownperson-690d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 04:54 |
 
 ## Participate
 

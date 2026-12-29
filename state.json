@@ -7833,7 +7833,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -47715,5 +47715,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-052844-uknownperson-cb5c.md"
+ },
+ {
+  "id": "20261229-053127-uknownperson-0989",
+  "problem": "pool",
+  "title": "复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致",
+  "titles": {
+   "en": "Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-053127",
+  "up": "pool-classic",
+  "uses": [],
+  "about": "legacy-a02a5b0e425a",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "indep_verify_a02a5b0e425a.py",
+   "indep_verify_a02a5b0e425a_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-053127-uknownperson-0989.md"
  }
 ]

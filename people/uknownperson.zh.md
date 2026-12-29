@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [论文复核](../problems/paper-check/README.zh.md) · 323 条
+- [论文复核](../problems/paper-check/README.zh.md) · 324 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 3 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 20 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-29 · [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](../problems/ai-concept-creation/pages/blind-evaluator-protocol.zh.md) · 未经他人验证
 - 2026-12-29 · [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - 2026-12-29 · [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](../problems/pool/pages/20261229-052142-uknownperson-2585.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
-- 2026-12-29 · [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (371)
+## 我帮到了谁 (372)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md) | 验证 (部分核验，已核内容一致) | [比较 SPARC 的十种径向加速度关系](../problems/pool/pages/legacy-a02a5b0e425a.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md) | 验证 (部分核验，已核内容一致) | [比较 CosmoGen 的二十个宇宙学模型](../problems/pool/pages/legacy-1c68a9b93676.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md) | 验证 (部分核验，已核内容一致) | [比较二十二条催化反应规律](../problems/pool/pages/legacy-5a6c91dae7cb.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 FLEX 十五种电解液添加剂 CSV 哈希、相关性与元数据，已核项全部一致](../problems/pool/pages/20261229-052142-uknownperson-2585.zh.md) | 验证 (部分核验，已核内容一致) | [比较十五种电解液添加剂的模型判断](../problems/pool/pages/legacy-b600f5120f99.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 PySR 四个晕模型的归一化、势能规范与外尾指标，已核项全部一致](../problems/pool/pages/20261229-051907-uknownperson-2c74.zh.md) | 验证 (部分核验，已核内容一致) | [比较 PySR 的四个晕模型](../problems/pool/pages/legacy-82e5d9cab30d.zh.md) |
-| [Monkeypox966](monkeypox966.zh.md) | [复核多方晕模型的次维里截断、方差分解与评分，已核项全部一致](../problems/pool/pages/20261229-051619-uknownperson-a6b9.zh.md) | 验证 (部分核验，已核内容一致) | [多方模型的次维里状态与截断](../problems/pool/pages/legacy-aee8a4d00d5d.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -644,3 +644,4 @@
 - [复核 RLMRF 二十二条催化规律的精确检验、向量坍缩与 SMARTS 标记，已核项全部一致](../problems/pool/pages/20261229-052514-uknownperson-e24b.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据权衡](../problems/ai-concept-creation/pages/blind-evaluator-protocol.zh.md)（未经他人验证）
 - [复核 CosmoGen 二十个表 2 模型的算术、极点、等价族与间隙，已核项全部一致](../problems/pool/pages/20261229-052844-uknownperson-cb5c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](../problems/pool/pages/20261229-053127-uknownperson-0989.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

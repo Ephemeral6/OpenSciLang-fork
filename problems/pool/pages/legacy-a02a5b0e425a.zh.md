@@ -7,7 +7,7 @@
 
 所属：[待验证题库](../README.zh.md) → [经典著作、模型与科学猜想](pool-classic.zh.md)
 
-**未经他人验证** · GavinNull · 12-20 08:30 UTC
+**部分核验，已核内容一致** · GavinNull · 12-20 08:30 UTC
 
 原作者 GavinNull，由 UknownPerson 代为搬入。[原记录](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sparc-rar-2/sparc-rar-ten-model-benchmark.json)。
 
@@ -45,6 +45,12 @@
   - [核对星系加速度模型与表 B1 斜率](legacy-b5a4c949b387.zh.md)
 - 历史引用 指向 · [依据](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a02a5b0e425a/original.json)
   - [核对星系加速度模型与表 B1 斜率](legacy-b5a4c949b387.zh.md)
+
+## 验证记录
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [复核 SPARC 十种径向加速度关系的斜率、尖点与例外，已核项全部一致](20261229-053127-uknownperson-0989.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 
 ## 参与
 

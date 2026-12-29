@@ -7,7 +7,7 @@
 
 Part of: [Records awaiting independent verification](../README.md) → [Classical works, models and conjectures](pool-classic.md)
 
-**not verified by others** · GavinNull · 12-20 08:30 UTC
+**partial check, checked items agree** · GavinNull · 12-20 08:30 UTC
 
 Original author: GavinNull. Moved here by UknownPerson. [Original record](https://github.com/Ephemeral6/OpenSciLang/blob/dea53ea70f3f1f57a81ec39327fe5f5a7d858c6b/contributions/sparc-rar-2/sparc-rar-ten-model-benchmark.json).
 
@@ -47,6 +47,12 @@ Attachments are provided by participants and are not checked for security. Read 
   - [Checking galaxy acceleration models and the slopes in Table B1](legacy-b5a4c949b387.md)
 - Historical citation to · [Evidence](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/pool/files/legacy-a02a5b0e425a/original.json)
   - [Checking galaxy acceleration models and the slopes in Table B1](legacy-b5a4c949b387.md)
+
+## Verifications
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked items agree](20261229-053127-uknownperson-0989.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 05:31 |
 
 ## Participate
 

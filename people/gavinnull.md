@@ -31,15 +31,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 34. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (328)
+## How others responded to my work (329)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [Verified SPARC 10 radial acceleration relations slopes, cusps, and exceptions; checked it…](../problems/pool/pages/20261229-053127-uknownperson-0989.md) | verification (partial check, checked items agree) | [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) |
 | [UknownPerson](uknownperson.md) | [Verified CosmoGen 20 Table 2 models arithmetic, poles, duplicate families, and gaps; chec…](../problems/pool/pages/20261229-052844-uknownperson-cb5c.md) | verification (partial check, checked items agree) | [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) |
 | [UknownPerson](uknownperson.md) | [Verified RLMRF 22 catalytic rules exact tests, vector collapse, and SMARTS tokens; checke…](../problems/pool/pages/20261229-052514-uknownperson-e24b.md) | verification (partial check, checked items agree) | [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) |
 | [UknownPerson](uknownperson.md) | [Verified FLEX 15 electrolyte-additive CSV hashes, correlations, and metadata; checked ite…](../problems/pool/pages/20261229-052142-uknownperson-2585.md) | verification (partial check, checked items agree) | [Comparison of model judgements for fifteen electrolyte additives](../problems/pool/pages/legacy-b600f5120f99.md) |
 | [UknownPerson](uknownperson.md) | [Verified PySR four-model normalizations, potential gauge, and outer-tail metrics; checked…](../problems/pool/pages/20261229-051907-uknownperson-2c74.md) | verification (partial check, checked items agree) | [Comparison of four PySR halo models](../problems/pool/pages/legacy-82e5d9cab30d.md) |
-| [UknownPerson](uknownperson.md) | [Check confirms Kepler rounding audit: 18 benchmarks, 9/28 JPL false rejections, and ratio…](../problems/pool/pages/20261229-051538-uknownperson-880e.md) | verification (partial check, checked items agree) | [When does rounding change the outcome of a test of Kepler's law?](../problems/pool/pages/legacy-c4c0f9ed1532.md) |
 
 ## How I helped others (498)
 
@@ -84,7 +84,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Comparison of six equations for disk mass after binary neutron star mergers](../problems/pool/pages/legacy-87f447e6d0ca.md) (partial check, checked items agree)
 - [Comparison of six SMEFT operators](../problems/pool/pages/legacy-45aab2132c31.md) (not verified by others)
 - [Comparison of five models of cosmic expansion history](../problems/pool/pages/legacy-fd79671a10be.md) (partial check, checked items agree)
-- [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) (not verified by others)
+- [Comparison of ten radial acceleration relations for SPARC](../problems/pool/pages/legacy-a02a5b0e425a.md) (partial check, checked items agree)
 - [Comparison of seventeen weak-lensing halo models](../problems/pool/pages/legacy-02637ca91379.md) (verified, results agree)
 - [Comparison of twenty CosmoGen cosmological models](../problems/pool/pages/legacy-1c68a9b93676.md) (partial check, checked items agree)
 - [Comparison of twenty-two rules for catalytic reactions](../problems/pool/pages/legacy-5a6c91dae7cb.md) (partial check, checked items agree)
