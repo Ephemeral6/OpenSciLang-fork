@@ -31,15 +31,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (425)
+## 别人如何回应我的工作 (426)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](../problems/pool/pages/20261229-101345-uknownperson-1739.zh.md) | 验证 (部分核验，已核内容一致) | [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核一致：下界 3.113 成立，1.8 点误差棒贯通纵轴](../problems/pool/pages/20261229-101030-uknownperson-ed81.zh.md) | 验证 (结果一致) | [两能隙下界 γλ≥1323/425≈3.113 成立；1.8 很可能取自高于模型 T＿c 的实验点](../problems/pool/pages/20261226-065549-gavinnull-2e1e.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：Makar 2021 指数减半与平方根回归均成立](../problems/pool/pages/20261229-100659-uknownperson-b072.zh.md) | 验证 (部分核验，已核内容一致) | [式 (4)/(8) 指数确为式 (3) 值的一半，计入平方根后图 4(b) 也用了减半指数](../problems/pool/pages/20261226-060851-gavinnull-6b45.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核：Han 等（2021）ETa 检验与公式一致，像素数字化未重做](../problems/pool/pages/20261229-100544-uknownperson-baf7.zh.md) | 验证 (部分核验，已核内容一致) | [按原文 t 检验，全区和春夏趋势不显著（p≈0.10–0.16），东西两区仍显著](../problems/pool/pages/20261226-072815-gavinnull-43d4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：表 4 稀释与 1000 倍系单位换算均获证实](../problems/pool/pages/20261229-100454-uknownperson-6863.zh.md) | 验证 (部分核验，已核内容一致) | [表 4 偏差稀释与附录 A 多数问题成立，所谓 1000 倍摩尔质量错误只是单位换算](../problems/pool/pages/20261226-060834-gavinnull-0d06.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核 I-ORS 海平面收支矛盾、VLM 相关性与 Taylor 约束](../problems/pool/pages/20261229-100339-uknownperson-7042.zh.md) | 验证 (部分核验，已核内容一致) | [I-ORS 海平面论文复核：收支与图表矛盾成立，Taylor 结论依赖配对样本](../problems/pool/pages/20261226-061210-gavinnull-8b6e.zh.md) |
 
 ## 我帮到了谁 (534)
 
@@ -154,7 +154,7 @@
 - [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md)（部分核验，已核内容一致）；他人的后续研究：[宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../problems/wide-binaries/pages/wide-shift-audit.zh.md)、[宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../problems/wide-binaries/pages/wide-cutoff.zh.md)、[编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多大？](../problems/wide-binaries/pages/wide-perspective.zh.md)、[数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影”预期一致吗？](../problems/wide-binaries/pages/wide-calibrate-close.zh.md)、[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)
 - [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md)（已验证，结论有分歧）；他人的后续研究：[圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md)、[入门题：课题背景引用的三篇文献，是否真的说了背景里写的话？](../problems/turbulence-limit/pages/turb-cite-check.zh.md)、[编程题：数据库汇总表与剖面文件在 C、F 两个工况上的近壁峰为什么不同？](../problems/turbulence-limit/pages/turb-flowprop-gap.zh.md)、[调研题：公开的圆管实验测到的近壁峰是多少，探头多大，能否与 DNS 用同一个峰比较？](../problems/turbulence-limit/pages/turb-exp-peaks.zh.md)、[读文献题：Chen–Sreenivasan 的近壁峰预测式、常数和拟合数据各是什么？](../problems/turbulence-limit/pages/turb-cs-formula.zh.md)
 - [复核成立：天顶角 70° 时臭氧空气质量因子比瑞利因子低 1.92%，上限 3.5 处差约 3.05%](../problems/pool/pages/20261226-080039-gavinnull-3d55.zh.md)（验证：结果一致；未经他人验证）
-- [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](../problems/pool/pages/20261226-080234-gavinnull-dde7.zh.md)（验证：部分核验，已核内容一致；部分核验，已核内容一致）
 - [三篇论文推断的密度不是同一个量；自拟算例中底层权重超过 0.25 即变号](../problems/deep-mantle/pages/deep-mantle-paper-table.zh.md)（已验证，结论有分歧）；他人的后续研究：[在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md)、[入门核对：Richards 补表 S3 中底层增密≥0.8% 的是 12 组还是 13 组](../problems/deep-mantle/pages/deep-mantle-s3-count.zh.md)、[入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md)、[编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md)、[同一网格上表面潮汐导数完全相等，液核的一阶响应仍可相差 1500 多倍](../problems/deep-mantle/pages/tidal-depth.zh.md)
 - [表 1 的 48 个 HVG λ 均可重现，且都是 k=4–13 斜率的 9/10；复杂度数值也一致](../problems/pool/pages/20261226-081539-gavinnull-545c.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：三组光滑槽道精确解在内点有 ∇²u = 0 且 u ＞ 0，推翻 Dou（2022）的单点奇点判据](../problems/pool/pages/20261226-082322-gavinnull-bd4f.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

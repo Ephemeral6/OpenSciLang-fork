@@ -135,8 +135,8 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 ## Recent records
 
+- [Independent recomputation: corrected standard and alternative schemes are first order in time, CN second order](../../../problems/pool/pages/20261229-101345-uknownperson-1739.md) · Verification: partial check, checked items agree; not verified by others
 - [Recomputed consistently: Uchiyama Table 4 dropped-5-row bound is 0.32867 (RMSE over N)](../../../problems/pool/pages/20261229-101223-uknownperson-28b4.md) · Excluded from status: results agree; not verified by others
 - [Independent check: at 70° SZA ozone air mass is 1.92% below Rayleigh, and 3.05% below at the 3.5 limit](../../../problems/pool/pages/20261229-101149-uknownperson-83c2.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Independent check: same-source current preserves Gauss residual; filtering drifts](../../../problems/pool/pages/20261229-101100-uknownperson-c996.md) · Verification: results agree; not verified by others
 - [Independent check holds: lower bound 3.113 holds and the 1.8 point error bar spans the full axis](../../../problems/pool/pages/20261229-101030-uknownperson-ed81.md) · Verification: results agree; not verified by others
-- [Verified: Grinsted Table 1 expert TSLS is compatible with Bamber (2019); Section 5 is not](../../../problems/pool/pages/20261229-100940-uknownperson-f8ac.md) · Excluded from status: partial check, checked items agree; not verified by others

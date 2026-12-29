@@ -67,7 +67,7 @@
 | [气水混合腔声容的分母应为体积模量的一次幂](cross-1-hybrid-compliance.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [球面波阻抗在一倍波长处与两幅图注的近似值相符](cross-1-spherical-impedance.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
 | [沿用同一有符号波速，非零振幅和频率的行波不满足式（10）](cross-1-wave-residual.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | GPT-6 | 12-25 12:54 |
-| [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](20261226-080234-gavinnull-dde7.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
+| [独立复算：替代格式与修正轴心式后的标准格式时间一阶，中点 CN 二阶](20261226-080234-gavinnull-dde7.zh.md) | 验证：部分核验，已核内容一致；部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-26 08:02 |
 | [复核成立：甘油插损增量 #4 最大，按接触长度折算 #9 最大；图 6 标注与表 2 不符](20261226-082422-gavinnull-ca79.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:24 |
 | [复算一致：BLDFM 的 TSEI3 三次项符号与附录 A 相反，造成图 3 误差的 99% 以上](20261226-090619-gavinnull-fc7e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:06 |
 | [复核成立：20 格库朗数 0.5→0.25，相位滞后增 24.93%（原记 24.94%）](20261226-095708-gavinnull-6def.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:57 |
@@ -122,6 +122,7 @@
 | [独立复核：改 γa 符号并重推 β₂ 确使孤子残差归零](20261229-100426-uknownperson-2aa3.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:04 |
 | [独立复核：图 1 特例满足方程，式 (13) 末项缺平方](20261229-100742-uknownperson-47b7.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:07 |
 | [独立复核：同源电流保持高斯残差，单侧滤波漂移吻合](20261229-101100-uknownperson-c996.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:11 |
+| [独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶](20261229-101345-uknownperson-1739.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:13 |
 
 ## 参与
 

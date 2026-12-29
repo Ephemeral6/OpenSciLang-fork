@@ -17180,7 +17180,7 @@
   "result": "holds",
   "reported_result": "holds",
   "coverage": "partial",
-  "status": "未经他人验证",
+  "status": "部分核验，已核内容一致",
   "unchecked": 0,
   "files": [
    "order_check.py",
@@ -58414,5 +58414,31 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-101223-uknownperson-28b4.md"
+ },
+ {
+  "id": "20261229-101345-uknownperson-1739",
+  "problem": "pool",
+  "title": "独立复算：修正轴心式后标准与替代格式均时间一阶，CN二阶",
+  "titles": {
+   "en": "Independent recomputation: corrected standard and alternative schemes are first order in time, CN second order"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261229-101345",
+  "up": "pool-math",
+  "uses": [],
+  "about": "20261226-080234-gavinnull-dde7",
+  "result": "holds",
+  "coverage": "partial",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify_dde7.py",
+   "verify_dde7_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/20261229-101345-uknownperson-1739.md"
  }
 ]
