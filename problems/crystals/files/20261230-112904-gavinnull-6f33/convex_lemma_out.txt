@@ -1,0 +1,10 @@
+(a) int_0^oo (t^2 - t^5/120)(2st-1)e^{-st} dt = (10*s**3 - 11)/s**6   [positive iff s^3 > 11/10]
+    int_0^oo t^2 (2st-1) e^{-st} dt = 10/s**3
+    threshold L = (11/10)^(1/6) = 1.01601186777339 ; half of it (gap) = 0.508005933886694
+    g(T) = 0 ; w(x) = (2*s**3 - 1)/s**6
+(b) N=2: 4|D|^2 - sum (D_i+D_{i+1})^2 - sum (D_i-D_{i+1})^2 = 0
+(b) N=3: 4|D|^2 - sum (D_i+D_{i+1})^2 - sum (D_i-D_{i+1})^2 = 0
+(b) N=4: 4|D|^2 - sum (D_i+D_{i+1})^2 - sum (D_i-D_{i+1})^2 = 0
+(b) N=5: 4|D|^2 - sum (D_i+D_{i+1})^2 - sum (D_i-D_{i+1})^2 = 0
+    N=3, sum D = 0: sum (D_i - D_{i+1})^2 - 3 sum D_i^2 = 0
+(c) window matrices c_j(i,n)/n doubly stochastic for N=3, n=1..12: True
