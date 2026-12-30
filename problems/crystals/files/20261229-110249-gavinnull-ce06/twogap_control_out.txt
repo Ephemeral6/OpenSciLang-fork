@@ -1,0 +1,49 @@
+(1) Bessel bounds: lower <= K_d ratio <= upper
+   min(upper-ratio, ratio-lower) over d=2..7, x in [5,80]: 5.368150368667557e-12
+(2) plane sum F(s,z): Fourier vs direct (N=400 square of indices)
+   a=0.900 b=0.950 m=0.300 z=0.70  Fourier=17.568995326980 direct=17.568995327106 diff=-1.26e-10
+   a=1.000 b=1.020 m=0.500 z=1.30  Fourier=-1.051337612736 direct=-1.051337612599 diff=-1.37e-10
+   a=0.860 b=1.030 m=0.000 z=0.62  Fourier=19.167043138625 direct=19.167043126818 diff=1.18e-08
+(3) random crystals: A*Delta (direct 3D, RC=18) vs layer formula vs bound
+   #00 slab 5 S=7.115e-07 D=0.0029  layer=0.00004537  bound=0.00000611  ratio=7.43  direct=0.00004548 (diff 1.0e-07)
+   #01 slab 4 S=9.947e-04 D=-0.0679  layer=0.05573577  bound=0.00397292  ratio=14.03  direct=0.05574013 (diff 4.4e-06)
+   #02 slab 4 S=2.439e-06 D=0.0021  layer=0.00006283  bound=0.00000403  ratio=15.60  direct=0.00006296 (diff 1.4e-07)
+   #03 slab 5 S=1.079e-03 D=0.0214  layer=0.00602297  bound=0.00037071  ratio=16.25  direct=0.00602447 (diff 1.5e-06)
+   #04 slab 2 S=3.064e-08 D=0.0004  layer=0.00000084  bound=0.00000014  ratio=5.81  direct=0.00000096 (diff 1.3e-07)
+   #05 slab 4 S=9.729e-05 D=-0.0834  layer=0.09164987  bound=0.00588952  ratio=15.56  direct=0.09165626 (diff 6.4e-06)
+   #06 slab 5 S=4.642e-05 D=-0.0047  layer=0.00053859  bound=0.00001735  ratio=31.04  direct=0.00053983 (diff 1.2e-06)
+   #07 slab 4 S=2.321e-03 D=0.0464  layer=0.04319926  bound=0.00198066  ratio=21.81  direct=0.04320224 (diff 3.0e-06)
+   #08 slab 5 S=2.639e-06 D=0.0088  layer=0.00043525  bound=0.00005496  ratio=7.92
+   #09 slab 4 S=1.274e-03 D=0.0524  layer=0.03697101  bound=0.00241341  ratio=15.32
+   #10 slab 2 S=7.650e-06 D=0.0067  layer=0.00069255  bound=0.00005069  ratio=13.66
+   #11 slab 3 S=7.663e-04 D=-0.1054  layer=0.11621357  bound=0.01099812  ratio=10.57
+   #12 slab 4 S=1.137e-04 D=-0.0247  layer=0.01099328  bound=0.00052246  ratio=21.04
+   #13 slab 2 S=2.703e-03 D=0.0113  layer=0.00725713  bound=0.00041763  ratio=17.38
+   #14 slab 4 S=6.420e-06 D=0.0146  layer=0.00197098  bound=0.00018011  ratio=10.94
+   #15 slab 3 S=9.028e-04 D=0.0663  layer=0.05376272  bound=0.00440629  ratio=12.20
+   #16 slab 5 S=6.953e-06 D=-0.0214  layer=0.00417278  bound=0.00032123  ratio=12.99
+   #17 slab 4 S=1.311e-04 D=0.0121  layer=0.00278543  bound=0.00013317  ratio=20.92
+   #18 slab 3 S=2.461e-05 D=-0.0117  layer=0.00244984  bound=0.00013754  ratio=17.81
+   #19 slab 2 S=8.268e-04 D=0.0401  layer=0.04241496  bound=0.00187973  ratio=22.56
+   #20 slab 4 S=3.127e-05 D=-0.0162  layer=0.00223579  bound=0.00022355  ratio=10.00
+   #21 slab 3 S=1.799e-04 D=0.0359  layer=0.01047269  bound=0.00128061  ratio=8.18
+   #22 slab 1 S=1.053e-06 D=-0.0013  layer=0.00002315  bound=0.00000233  ratio=9.95
+   #23 slab 3 S=9.040e-04 D=0.0498  layer=0.04584351  bound=0.00252134  ratio=18.18
+   #24 slab 1 S=3.607e-06 D=-0.0202  layer=0.00547458  bound=0.00050543  ratio=10.83
+   #25 slab 5 S=6.005e-03 D=-0.0373  layer=0.04144352  bound=0.00124434  ratio=33.31
+   #26 slab 4 S=3.556e-07 D=0.0025  layer=0.00006016  bound=0.00000514  ratio=11.71
+   #27 slab 1 S=8.262e-05 D=0.0590  layer=0.03104306  bound=0.00431788  ratio=7.19
+   #28 slab 5 S=1.269e-05 D=0.0033  layer=0.00021978  bound=0.00000836  ratio=26.30
+   #29 slab 3 S=5.306e-03 D=-0.0523  layer=0.06399397  bound=0.00315337  ratio=20.29
+   #30 slab 5 S=6.987e-06 D=-0.0088  layer=0.00070571  bound=0.00005412  ratio=13.04
+   #31 slab 4 S=1.103e-04 D=0.0155  layer=0.00560224  bound=0.00021154  ratio=26.48
+   #32 slab 5 S=4.086e-06 D=0.0032  layer=0.00007433  bound=0.00000755  ratio=9.85
+   #33 slab 5 S=4.257e-03 D=-0.0018  layer=0.00715184  bound=0.00019061  ratio=37.52
+   #34 slab 2 S=8.985e-05 D=-0.0019  layer=0.00023972  bound=0.00001307  ratio=18.33
+   #35 slab 4 S=1.536e-03 D=0.0951  layer=0.12886403  bound=0.00776389  ratio=16.60
+   #36 slab 2 S=3.783e-06 D=0.0007  layer=0.00001488  bound=0.00000101  ratio=14.74
+   #37 slab 1 S=5.987e-04 D=0.0346  layer=0.01612756  bound=0.00154669  ratio=10.43
+   #38 slab 4 S=1.259e-08 D=0.0119  layer=0.00115687  bound=0.00011980  ratio=9.66
+   #39 slab 2 S=7.678e-04 D=-0.0427  layer=0.03785789  bound=0.00211215  ratio=17.92
+   max |direct - layer| over first 8: 6.38867184446501e-06
+   min layer/bound: 5.808353695766217  violations: 0
