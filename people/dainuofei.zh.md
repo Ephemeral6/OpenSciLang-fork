@@ -27,15 +27,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (155)
+## 别人如何回应我的工作 (156)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核成立：lj-four 四类界与能量一致（精确/区间与数值）](../problems/crystals/pages/20261229-105144-uknownperson-780b.zh.md) | 引用 | [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：开放方格 2×2/4×4 能谱、交叉与秩 41 均成立](../problems/quantum-spin-liquid/pages/20261229-104535-uknownperson-baa0.zh.md) | 验证 (部分核验，已核内容一致) | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核：甲骨语料与字框分类全部重现，外部文献未核](../problems/oracle-bones/pages/20261229-095533-uknownperson-1ff8.zh.md) | 验证 (部分核验，已核内容一致) | [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../problems/oracle-bones/pages/zhou-bu-rong.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.zh.md) | 验证 (部分核验，已核内容一致) | [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](../problems/crystals/pages/20261229-085205-uknownperson-ef0e.zh.md) | 引用 | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) |
 
 ## 我帮到了谁 (161)
 
@@ -78,7 +78,7 @@
 - [让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立重取 Gaia DR4 并重算，高速对 147→125 与预定比较 98→82 均重现](../problems/wide-binaries/pages/20261227-022517-gavinnull-12c9.zh.md)、[独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md)、[从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](../problems/wide-binaries/pages/20261227-024118-gavinnull-bc9e.zh.md)、[星表视差筛选抬高牛顿高速比例：近距大间距达 5–10%，wide-high-acc 可忽略](../problems/wide-binaries/pages/20261227-041144-gavinnull-432f.zh.md)、[独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](../problems/wide-binaries/pages/20261228-133132-uknownperson-4633.zh.md)
 - [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md)、[独立重算 DR4 三维负能量检验：无解对 35 增至 50，逐对名单与原记录一致](../problems/wide-binaries/pages/20261227-034718-gavinnull-f1b3.zh.md)、[独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.zh.md)
 - [给定几何界，曲面韦尔–费伦泡沫在任意有限超胞中没有二阶省膜方向](../problems/kelvin-foam/pages/kelvin-bloch-band.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立精确复算：变格子记录的有限代数部分全部成立，连续统一强凸性一步未重做](../problems/kelvin-foam/pages/20261227-022016-gavinnull-e94d.zh.md)、[复核一致：64 泡韦尔–费伦泡沫最低正本征值六重，对称计数与关键惯性已独立精确重算](../problems/kelvin-foam/pages/20261227-024004-gavinnull-b15a.zh.md)、[独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md)、[独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](../problems/kelvin-foam/pages/20261229-072901-uknownperson-3b2a.zh.md)、[独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）](../problems/kelvin-foam/pages/20261229-072843-uknownperson-0678.zh.md)
-- [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md)
+- [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md)、[预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md)
 - [给定几何和谱界，即使周期盒也能变形，曲面韦尔–费伦泡沫在任意周期的小形变下仍不能省膜](../problems/kelvin-foam/pages/kelvin-moving-lattice.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](../problems/kelvin-foam/pages/20261228-133931-uknownperson-6b5d.zh.md)
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)（部分核验，已核内容一致）；他人的后续研究：[独立复算：原误差设定下，同样 41 对的视向速度差超出束缚上限，7 个间距界成立](../problems/wide-binaries/pages/20261227-022550-gavinnull-00f2.zh.md)、[独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md)
 - [平面等体积 A15 在自由晶格和任意超胞下严格局部极小，给出统一半径和全波矢下界](../problems/kelvin-foam/pages/kelvin-a15-local.zh.md)（部分核验，已核内容一致）；他人的后续研究：[平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加 N56 对照穷尽核对](../problems/kelvin-foam/pages/20261227-035100-gavinnull-bc6a.zh.md)、[独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-122015-uknownperson-55c4.zh.md)、[独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](../problems/kelvin-foam/pages/20261228-124433-uknownperson-b957.zh.md)

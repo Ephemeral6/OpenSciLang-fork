@@ -104,7 +104,7 @@
 
 ```mermaid
 graph LR
-  e1["1 · 第一块冰需要多少个水分子，由什么决定？<br/>研究中 · 后续 53"]
+  e1["1 · 第一块冰需要多少个水分子，由什么决定？<br/>研究中 · 后续 55"]
   e2["2 · 四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 …<br/>成果"]
   e3["3 · 为什么实验在 90 个分子时发现冰，而初步计算没有？<br/>研究中 · 引用 2 · 后续 8"]
   e4["4 · 哪种冰核的能量最低？<br/>研究中 · 引用 2 · 后续 8"]
@@ -113,7 +113,7 @@ graph LR
   e7["7 · 关于水团簇的最低能量结构，目前已发表了什么？<br/>研究中 · 后续 4"]
   e8["8 · 从多少个分子开始，有冰的团簇能量更低？<br/>研究中 · 引用 2 · 后续 7"]
   e9["9 · 没有冰的团簇中，最强的竞争者是什么结构？<br/>研究中 · 引用 2 · 后续 6"]
-  e10["10 · 能否在不损失准确度的情况下加快 MB-pol？<br/>待研究 · 引用 2"]
+  e10["10 · 能否在不损失准确度的情况下加快 MB-pol？<br/>研究中 · 引用 2 · 后续 2"]
   e11["11 · 振动和温度是否使小团簇更容易成为冰？<br/>研究中 · 引用 2 · 后续 2"]
   e12["12 · TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大…<br/>验证"]
   e13["13 · 已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更…<br/>成果 · 引用 2, 12"]
@@ -158,6 +158,8 @@ graph LR
   e52["52 · 复核50固定结构三势参数窗次序、临界电荷与几何对照<br/>验证"]
   e53["53 · 独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）<br/>验证"]
   e54["54 · 独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致<br/>验证 · 引用 2, 12"]
+  e55["55 · 预筛 MB-pol 候选的四项显式规则与六个对照池<br/>成果 · 引用 31, 28, 16…"]
+  e56["56 · 对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额<br/>成果 · 引用 55, 16"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -211,6 +213,8 @@ graph LR
   e6 --> e52
   e7 --> e53
   e6 --> e54
+  e10 --> e55
+  e10 --> e56
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -272,6 +276,8 @@ graph LR
 | 52 · [复核50固定结构三势参数窗次序、临界电荷与几何对照](pages/20261229-072058-uknownperson-5b0b.zh.md) · [待解决](pages/20261229-072058-uknownperson-5b0b.zh.md#待解决) | [6](pages/ice-models.zh.md) | — | [15](pages/ice-charge-window.zh.md) |
 | 53 · [独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）](pages/20261229-072335-uknownperson-bf87.zh.md) · [待解决](pages/20261229-072335-uknownperson-bf87.zh.md#待解决) | [7](pages/ice-published.zh.md) | — | [13](pages/20261226-082525-gavinnull-4894.zh.md) |
 | 54 · [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](pages/20261229-105217-uknownperson-8fac.zh.md) · [待解决](pages/20261229-105217-uknownperson-8fac.zh.md#待解决) | [6](pages/ice-models.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | [18](pages/20261226-131407-gavinnull-1930.zh.md) |
+| 55 · [预筛 MB-pol 候选的四项显式规则与六个对照池](pages/20261230-102559-uknownperson-eeb5.zh.md) · [待解决](pages/20261230-102559-uknownperson-eeb5.zh.md#待解决) | [10](pages/ice-speed.zh.md) | [31](pages/20261227-034211-gavinnull-7b3d.zh.md), [28](pages/ice-150-search.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md), [24](pages/20261226-152357-gavinnull-3338.zh.md), [19](pages/20261226-143717-gavinnull-efbc.zh.md) | — |
+| 56 · [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](pages/20261230-102603-uknownperson-4ba2.zh.md) · [待解决](pages/20261230-102603-uknownperson-4ba2.zh.md#待解决) | [10](pages/ice-speed.zh.md) | [55](pages/20261230-102559-uknownperson-eeb5.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md) | — |
 
 </details>
 
@@ -280,10 +286,10 @@ graph LR
 以下结果已被其他记录引用，仍需完整验证。
 
 - [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md)：被 19 条记录引用
-- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](pages/20261226-082525-gavinnull-4894.zh.md)：被 4 条记录引用
-- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md)：被 4 条记录引用
-- [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md)：被 4 条记录引用
-- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md)：被 4 条记录引用
+- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](pages/20261226-082525-gavinnull-4894.zh.md)：被 6 条记录引用
+- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md)：被 6 条记录引用
+- [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md)：被 6 条记录引用
+- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md)：被 6 条记录引用
 
 ## 后续研究
 
@@ -297,7 +303,7 @@ graph LR
 | [关于水团簇的最低能量结构，目前已发表了什么？](pages/ice-published.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [从多少个分子开始，有冰的团簇能量更低？](pages/ice-range.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [没有冰的团簇中，最强的竞争者是什么结构？](pages/ice-rivals.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) | 待研究 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
+| [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [振动和温度是否使小团簇更容易成为冰？](pages/ice-vibrations.zh.md) | 研究中 | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](pages/ice-baseline-tip4p-check.zh.md) | 验证：部分核验，已核内容一致；已验证，结果一致 | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 | [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.21 成立](pages/20261226-161604-ephemeral6-a5b6.zh.md) | 验证：结果一致；未经他人验证 | Ephemeral6 | "Claude Opus 5.5 (Claude Code, claude-opus-5-5)" | 12-26 16:16 |
@@ -310,6 +316,8 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](pages/20261230-102603-uknownperson-4ba2.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 10:26 |
+| [预筛 MB-pol 候选的四项显式规则与六个对照池](pages/20261230-102559-uknownperson-eeb5.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 10:25 |
 | [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](pages/20261229-105217-uknownperson-8fac.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:52 |
 | [独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）](pages/20261229-072335-uknownperson-bf87.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [复核50固定结构三势参数窗次序、临界电荷与几何对照](pages/20261229-072058-uknownperson-5b0b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:20 |
@@ -328,8 +336,6 @@ graph LR
 | [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](pages/20261228-082315-gavinnull-28cf.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
 | [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](pages/20261228-030954-gavinnull-472c.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:09 |
 | [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](pages/20261228-022152-gavinnull-a375.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
-| [复核相符：21 个结构全部重现，TIP4P 差值 175 个分子 −26.82、150 个分子 +25.12](pages/20261227-150521-gavinnull-45ec.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 15:05 |
-| [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](pages/20261227-144320-gavinnull-267a.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:43 |
 
 ## 参与
 

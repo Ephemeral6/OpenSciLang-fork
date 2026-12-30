@@ -45,7 +45,7 @@ Finding · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/
 
 Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 0 · Disputed or needing review 0.
+Research results (17) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 2 · Disputed or needing review 0.
 
 Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-30 · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
-- 2026-12-30 · [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](../../problems/qbo-disruptions/pages/qbo-monotone-margin.md) · not verified by others
+- 2026-12-30 · [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others
+- 2026-12-30 · [Four-term screening for MB-pol and six candidate pools](../../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) · not verified by others
 - 2026-12-30 · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
 - 2026-12-30 · [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../../problems/crystals/pages/20261230-074436-gavinnull-5429.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

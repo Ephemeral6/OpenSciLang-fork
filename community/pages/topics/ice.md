@@ -7,15 +7,17 @@
 
 ## Research review · How many water molecules make the first piece of ice, and what decides it?
 
-Latest topic record · 2026-12-29
+Latest topic record · 2026-12-30
 
 **Goal**　Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (15) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 0 · Disputed or needing review 0.
+Research results (17) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 2 · Disputed or needing review 0.
 
 - **Finding** · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
   - Harmonic approximation. 150 K is close to a possible melting temperature of clusters of this size; in the MD, the number of hydrogen bonds (geometric criterion of water.bonds) dro…
   - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Did not compile or execute MBX (libmbx.so) and did not recompute MB-pol energies, gradients, Hessians, the 1,344 frequencies, 1D O-H stretch scans, 12 classical Langevin MD trajec…
+- **Recent finding** · [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../../../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others
+  - Relaxation of 22 starts was a secondary endpoint in the local experiment. The paired criterion and cap of 5 were proposed after inspecting results. The Git archive is retrospectiv…
 - **Latest counted check** · [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fou…](../../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · partial check, checked items agree
   - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-072335-uknownperson-bf87.md) · Full texts and supplementary materials behind paywalls or timing-out endpoints were not verified: Europe PMC fullTextXML timed out for both PMC6900515 and PMC6900708, so we did no…
 - **Open question** · [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · in progress
@@ -26,7 +28,7 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 15 · U
 ## Open calls and checks
 
 - [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · in progress
-- [Can MB-pol be made faster without losing accuracy?](../../../problems/ice/pages/ice-speed.md) · open
+- [Can MB-pol be made faster without losing accuracy?](../../../problems/ice/pages/ice-speed.md) · in progress
 - [What is the strongest competitor among clusters without ice?](../../../problems/ice/pages/ice-rivals.md) · in progress
 - [From which number of molecules do clusters with ice have the lower energy?](../../../problems/ice/pages/ice-range.md) · in progress
 - [What has been published about the lowest-energy structures of water clusters?](../../../problems/ice/pages/ice-published.md) · in progress
@@ -37,8 +39,8 @@ Research results (15) · Full agreement 0 · Partial checks in agreement 15 · U
 
 ## Recent records
 
+- [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../../../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others
+- [Four-term screening for MB-pol and six candidate pools](../../../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) · not verified by others
 - [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](../../../problems/ice/pages/20261229-105217-uknownperson-8fac.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent check: systematic TIP4P-family water-cluster searches stop at n=55 (partial)](../../../problems/ice/pages/20261229-072335-uknownperson-bf87.md) · Verification: partial check, checked items agree; not verified by others
 - [Verified 50-frame TIP4P parameter window, critical charge, and controls](../../../problems/ice/pages/20261229-072058-uknownperson-5b0b.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](../../../problems/ice/pages/20261229-072024-uknownperson-0766.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added](../../../problems/ice/pages/20261229-071751-uknownperson-9f53.md) · Verification: partial check, checked items agree; not verified by others

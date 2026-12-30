@@ -16035,7 +16035,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 1,
   "files": [],
   "leaning": 0,
@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 10,
+  "leaning": 12,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -17311,7 +17311,7 @@
   "files": [
    "ccd-check.txt"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/ice/entries/20261226-082525-gavinnull-4894.md"
  },
  {
@@ -18774,7 +18774,7 @@
    "water-check-tip4p-ice.txt",
    "water-check-tip4p.txt"
   ],
-  "leaning": 3,
+  "leaning": 5,
   "path": "problems/ice/entries/20261226-112844-gavinnull-7592.md"
  },
  {
@@ -18977,7 +18977,7 @@
    "xyz/n20.xyz",
    "xyz/relaxed.xyz"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/ice/entries/ice-charge-window.md"
  },
  {
@@ -19092,7 +19092,7 @@
    "water-check-r2.txt",
    "water-check.txt"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/ice/entries/20261226-115759-gavinnull-f546.md"
  },
  {
@@ -19532,7 +19532,7 @@
    "tip4p-n175-second.xyz",
    "tip4p-n175.xyz"
   ],
-  "leaning": 2,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-124301-gavinnull-c2b0.md"
  },
  {
@@ -19972,7 +19972,7 @@
    "make_frames.py",
    "relax.py"
   ],
-  "leaning": 1,
+  "leaning": 3,
   "path": "problems/ice/entries/20261226-131407-gavinnull-1930.md"
  },
  {
@@ -20761,7 +20761,7 @@
    "tip4p-bh-i175-t4.xyz",
    "tip4p-bh-i175-t5.xyz"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/ice/entries/20261226-143717-gavinnull-efbc.md"
  },
  {
@@ -22256,7 +22256,7 @@
    "table.py",
    "table.txt"
   ],
-  "leaning": 1,
+  "leaning": 3,
   "path": "problems/ice/entries/20261226-151717-gavinnull-bf6c.md"
  },
  {
@@ -22617,7 +22617,7 @@
    "myharm.py",
    "tip4p-n175-bh-from-baseline.xyz"
   ],
-  "leaning": 2,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-151936-ephemeral6-1e91.md"
  },
  {
@@ -22676,7 +22676,7 @@
    "out-tip4p-ice.txt",
    "out-tip4p.txt"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/ice/entries/20261226-152059-ephemeral6-6d16.md"
  },
  {
@@ -23007,7 +23007,7 @@
    "tip4p-n150-ice.xyz",
    "tip4p-n175-ice.xyz"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/ice/entries/20261226-152357-gavinnull-3338.md"
  },
  {
@@ -23498,7 +23498,7 @@
    "water-check-frommbpol.txt",
    "water-check.txt"
   ],
-  "leaning": 3,
+  "leaning": 5,
   "path": "problems/ice/entries/20261226-161604-ephemeral6-a5b6.md"
  },
  {
@@ -24241,7 +24241,7 @@
    "tip4p-n90-ice.xyz",
    "water-check.txt"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/ice/entries/20261226-174410-ephemeral6-4ec5.md"
  },
  {
@@ -24705,7 +24705,7 @@
    "tip4p-n150-noice-seed3.xyz",
    "water-check.txt"
   ],
-  "leaning": 3,
+  "leaning": 5,
   "path": "problems/ice/entries/20261226-181827-ephemeral6-5432.md"
  },
  {
@@ -25461,7 +25461,7 @@
    "verify.py",
    "witnesses.py"
   ],
-  "leaning": 1,
+  "leaning": 3,
   "path": "problems/ice/entries/ice-150-search.md"
  },
  {
@@ -26123,7 +26123,7 @@
    "validate.py",
    "validate_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261227-012813-gavinnull-99bc.md"
  },
  {
@@ -30668,7 +30668,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 0,
+  "leaning": 2,
   "path": "problems/ice/entries/20261227-034211-gavinnull-7b3d.md"
  },
  {
@@ -63593,5 +63593,241 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-month-placebos.md"
+ },
+ {
+  "id": "20261230-102555-uknownperson-e362",
+  "problem": "crystals",
+  "title": "周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）",
+  "titles": {
+   "en": "A 64-byte predictor for 5,940 close-packed stacking classes at periods 17 and 18 (numerical forecast archive)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-102555",
+  "up": "crystal-cells",
+  "uses": [
+   "20261227-012813-gavinnull-99bc"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "SOURCES.md",
+   "bound.py",
+   "certify.py",
+   "dictionary.json",
+   "ewald3.py",
+   "fit.py",
+   "fits.json",
+   "forecast.csv",
+   "freeze.json",
+   "geometry.py",
+   "hl.json",
+   "input/PROOF.md",
+   "input/draw.py",
+   "input/freeze.json",
+   "input/layers.csv",
+   "input/pilot.py",
+   "input/refined.csv",
+   "layers.py",
+   "lock.py",
+   "models.py",
+   "predictions.json.gz",
+   "runs.py",
+   "seed.json",
+   "words.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-102555-uknownperson-e362.md"
+ },
+ {
+  "id": "20261230-102559-uknownperson-eeb5",
+  "problem": "ice",
+  "title": "预筛 MB-pol 候选的四项显式规则与六个对照池",
+  "titles": {
+   "en": "Four-term screening for MB-pol and six candidate pools"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-102559",
+  "up": "ice-speed",
+  "uses": [
+   "20261227-034211-gavinnull-7b3d",
+   "ice-150-search",
+   "20261226-115759-gavinnull-f546",
+   "20261226-152357-gavinnull-3338",
+   "20261226-143717-gavinnull-efbc"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 17,
+  "files": [
+   "SOURCES.md",
+   "catalog.csv",
+   "catalog_full.csv",
+   "common.py",
+   "dictionary.json",
+   "features.py",
+   "forecast.csv",
+   "hl.json",
+   "laws.json",
+   "prediction_lock.json",
+   "predictions.csv",
+   "protocol.json",
+   "search.csv",
+   "train_checks.csv",
+   "train_labels.csv",
+   "xyz/w0225f1393467.xyz",
+   "xyz/w0641a9aa7a44.xyz",
+   "xyz/w0ddf723b0e7a.xyz",
+   "xyz/w0fc492a39655.xyz",
+   "xyz/w12046a75cd2c.xyz",
+   "xyz/w135598bddf63.xyz",
+   "xyz/w15acd2aa6b14.xyz",
+   "xyz/w17a1663aac20.xyz",
+   "xyz/w1b672b3e05fd.xyz",
+   "xyz/w1df88fa262a0.xyz",
+   "xyz/w1e9aa7425c2f.xyz",
+   "xyz/w2003502ae4d9.xyz",
+   "xyz/w2188e48700ae.xyz",
+   "xyz/w22d32c285511.xyz",
+   "xyz/w22f339ccbb6a.xyz",
+   "xyz/w23d62d24182a.xyz",
+   "xyz/w24b7762a0193.xyz",
+   "xyz/w28a4865c0b27.xyz",
+   "xyz/w2933e13e8b7c.xyz",
+   "xyz/w2ad079e23202.xyz",
+   "xyz/w2b8852cded1e.xyz",
+   "xyz/w31ce0dd3fc60.xyz",
+   "xyz/w346d8746e1ef.xyz",
+   "xyz/w39f4d471b35a.xyz",
+   "xyz/w3cd4d2f6a529.xyz",
+   "xyz/w3f401b7af508.xyz",
+   "xyz/w42001a0ecd98.xyz",
+   "xyz/w47eae7350966.xyz",
+   "xyz/w488006e14fe1.xyz",
+   "xyz/w489a87277d91.xyz",
+   "xyz/w4b2f5350ec64.xyz",
+   "xyz/w4c62ae6c1f69.xyz",
+   "xyz/w4f27acf08067.xyz",
+   "xyz/w50709dcd0b32.xyz",
+   "xyz/w56e0b33b6981.xyz",
+   "xyz/w5743ab067024.xyz",
+   "xyz/w594b50c8838a.xyz",
+   "xyz/w5be992650652.xyz",
+   "xyz/w5fdc5ccfa0f9.xyz",
+   "xyz/w612288abd02a.xyz",
+   "xyz/w63a3219faf53.xyz",
+   "xyz/w63b67fe4276b.xyz",
+   "xyz/w68c1da285d99.xyz",
+   "xyz/w696099cd73c5.xyz",
+   "xyz/w6985427c929b.xyz",
+   "xyz/w69eeffb716af.xyz",
+   "xyz/w6f04c6857b83.xyz",
+   "xyz/w702562e7ccbc.xyz",
+   "xyz/w728ae9d31e23.xyz",
+   "xyz/w735b10ebb820.xyz",
+   "xyz/w7876bb835094.xyz",
+   "xyz/w7a3c40f9350a.xyz",
+   "xyz/w7ea435d365bd.xyz",
+   "xyz/w7f827920a396.xyz",
+   "xyz/w7fc0a6aafcd7.xyz",
+   "xyz/w804e923d1454.xyz",
+   "xyz/w85cc7916e3f8.xyz",
+   "xyz/w8900ae7c0d62.xyz",
+   "xyz/w89c3c818bc10.xyz",
+   "xyz/w8abe71963b46.xyz",
+   "xyz/w8dc415ec1e60.xyz",
+   "xyz/w8f068cd834d4.xyz",
+   "xyz/w908f72e9f8d8.xyz",
+   "xyz/w9226debbed6b.xyz",
+   "xyz/w9300604d4f07.xyz",
+   "xyz/w9448430390bf.xyz",
+   "xyz/w945a0d92f7f3.xyz",
+   "xyz/w94b45ebea679.xyz",
+   "xyz/w9807e9eba23f.xyz",
+   "xyz/w9940f1db80b1.xyz",
+   "xyz/wa11c6fc35a87.xyz",
+   "xyz/wa12efc72c1fc.xyz",
+   "xyz/wa40f9ac59b3d.xyz",
+   "xyz/wa8c1b01fabc3.xyz",
+   "xyz/wa8ca111eb856.xyz",
+   "xyz/waa214c885a34.xyz",
+   "xyz/waa9cd8209eeb.xyz",
+   "xyz/waa9fe34554af.xyz",
+   "xyz/waafca64dbb44.xyz",
+   "xyz/wac74f9731b32.xyz",
+   "xyz/wad9c61187323.xyz",
+   "xyz/wae9344da6e18.xyz",
+   "xyz/wb2fd023e6e02.xyz",
+   "xyz/wb49e993c5316.xyz",
+   "xyz/wb82643be1515.xyz",
+   "xyz/wb8b7f32cbae2.xyz",
+   "xyz/wb9bd2df01d40.xyz",
+   "xyz/wbc254b3812dd.xyz",
+   "xyz/wc2450a91cd12.xyz",
+   "xyz/wc30083a8580c.xyz",
+   "xyz/wc5ca96f6328b.xyz",
+   "xyz/wc94c59235d5e.xyz",
+   "xyz/wcfaa33136050.xyz",
+   "xyz/wcfeba51eb57b.xyz",
+   "xyz/wd08105b3d04a.xyz",
+   "xyz/wd0f2e8736b85.xyz",
+   "xyz/wd7b9aa1a8067.xyz",
+   "xyz/wd7c09e92129d.xyz",
+   "xyz/wd983b5cd4950.xyz",
+   "xyz/wda75fa48bca7.xyz",
+   "xyz/wdbe3a924e088.xyz",
+   "xyz/wdca4b20749e8.xyz",
+   "xyz/wdda5353fc991.xyz",
+   "xyz/wdf8d5e9658ee.xyz",
+   "xyz/we304966242d6.xyz",
+   "xyz/wec491461c8c5.xyz",
+   "xyz/wee90961595b2.xyz",
+   "xyz/wf27a2847c48f.xyz",
+   "xyz/wf2e8b30496a1.xyz",
+   "xyz/wf7261acf43d0.xyz",
+   "xyz/wf7e0fd3a215f.xyz",
+   "xyz/wf9df3a3c9464.xyz",
+   "xyz/wfb75426cf865.xyz",
+   "xyz/wfed5b9954492.xyz"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261230-102559-uknownperson-eeb5.md"
+ },
+ {
+  "id": "20261230-102603-uknownperson-4ba2",
+  "problem": "ice",
+  "title": "对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额",
+  "titles": {
+   "en": "Screening for competing ice-core classes with 22 fixed starts and two slots per pool"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-102603",
+  "up": "ice-speed",
+  "uses": [
+   "20261230-102559-uknownperson-eeb5",
+   "20261226-115759-gavinnull-f546"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "dictionary.json",
+   "forecast.csv",
+   "hl.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261230-102603-uknownperson-4ba2.md"
  }
 ]

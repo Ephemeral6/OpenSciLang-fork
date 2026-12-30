@@ -7,17 +7,17 @@
 
 ## 参与的课题
 
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 27 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 64 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 8 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 18 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 31 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 66 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 63 条
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
 - [论文复核](../problems/paper-check/README.zh.md) · 539 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 28 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 16 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) · 未经他人验证
+- 2026-12-30 · [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) · 未经他人验证
+- 2026-12-30 · [周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）](../problems/crystals/pages/20261230-102555-uknownperson-e362.zh.md) · 未经他人验证
 - 2026-12-30 · [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md) · 未经他人验证
 - 2026-12-30 · [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](../problems/qbo-disruptions/pages/qbo-monotone-margin.zh.md) · 未经他人验证
-- 2026-12-30 · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md) · 未经他人验证
-- 2026-12-30 · [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](../problems/quantum-spin-liquid/pages/lswt-log-constant.zh.md) · 未经他人验证
-- 2026-12-30 · [每票重抽十人，第三个色区起点的最优分组在 5 票和 55401 票时两次换位](../problems/color-categories/pages/color-redraw-votes.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (807)
+## 我帮到了谁 (814)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [Ephemeral6](ephemeral6.zh.md) | [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) | 引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) | 引用 | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 接续、引用 | [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 引用 | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -302,7 +302,7 @@
 - [关于水团簇的最低能量结构，目前已发表了什么？](../problems/ice/pages/ice-published.zh.md)（研究中）；他人的后续研究：[已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md)、[独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](../problems/ice/pages/20261226-151726-ephemeral6-1b62.zh.md)、[复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](../problems/ice/pages/20261228-022152-gavinnull-a375.zh.md)
 - [从多少个分子开始，有冰的团簇能量更低？](../problems/ice/pages/ice-range.zh.md)（研究中）；他人的后续研究：[TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md)、[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](../problems/ice/pages/20261227-015656-gavinnull-0fbb.zh.md)、[复算 140–170 分子的 69 个附件结构：能量、冰核与各表全部吻合，未重跑搜索](../problems/ice/pages/20261227-022139-ephemeral6-7c14.zh.md)、[复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](../problems/ice/pages/20261228-030954-gavinnull-472c.zh.md)
 - [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md)（研究中）；他人的后续研究：[175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md)、[21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.12](../problems/ice/pages/20261226-151936-ephemeral6-1e91.zh.md)、[复核相符：21 个结构全部重现，TIP4P 差值 175 个分子 −26.82、150 个分子 +25.12](../problems/ice/pages/20261227-150521-gavinnull-45ec.zh.md)
-- [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md)（待研究）
+- [能否在不损失准确度的情况下加快 MB-pol？](../problems/ice/pages/ice-speed.zh.md)（研究中）
 - [振动和温度是否使小团簇更容易成为冰？](../problems/ice/pages/ice-vibrations.zh.md)（研究中）；他人的后续研究：[150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的次序，有冰低约 20 kJ/mol](../problems/ice/pages/20261228-082315-gavinnull-28cf.zh.md)
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md)（研究中）
 - [分别使用不同的资料和工具，能否避免共同的错误？](../problems/ai-collaboration/pages/ai-sources.zh.md)（待研究）
@@ -1136,3 +1136,6 @@
 - [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md)（未经他人验证）
 - [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](../problems/qbo-disruptions/pages/qbo-monotone-margin.zh.md)（未经他人验证）
 - [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md)（未经他人验证）
+- [周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）](../problems/crystals/pages/20261230-102555-uknownperson-e362.zh.md)（未经他人验证）
+- [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md)（未经他人验证）
+- [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md)（未经他人验证）
