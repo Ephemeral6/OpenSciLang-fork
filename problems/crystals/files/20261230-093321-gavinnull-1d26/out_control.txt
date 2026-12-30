@@ -1,0 +1,4 @@
+float HCP-branch reference (grid min) -8.611069577
+symmetric weights: 200 samples, min E - bound(3) = 4.885e-06 (at p, a, rho = (2, 0.815972012900464, 0.0))
+  min (E - bound)/rho over rho>0 = 3.096e-04 ; min E - e_HCP(float) = 1.328e-02
+one-sided weights m_i = b_i (negative control): 39 of 40 adversarial samples violate, min E - bound' = -5.261e-07

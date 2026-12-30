@@ -1,0 +1,9 @@
+t_min = 0.95 : LHS <= 6.8179, 2.8 pi/A = 10.1573, beta >= 70.72, holds: True
+t_min = 0.90 : LHS <= 9.9856, 2.8 pi/A = 10.1573, beta >= 69.69, holds: True
+t_min = 0.85 : LHS <= 15.1454, 2.8 pi/A = 10.1573, beta >= 68.11, holds: False
+t_min = 0.80 : LHS <= 23.9225, 2.8 pi/A = 10.1573, beta >= 65.69, holds: False
+t_min = 0.78 : LHS <= 29.0897, 2.8 pi/A = 10.1573, beta >= 64.40, holds: False
+t_min = 0.76 : LHS <= 35.6526, 2.8 pi/A = 10.1573, beta >= 62.88, holds: False
+t_min = 0.74 : LHS <= 44.0600, 2.8 pi/A = 10.1573, beta >= 61.09, holds: False
+t_min = 0.72 : LHS <= 54.9269, 2.8 pi/A = 10.1573, beta >= 58.98, holds: False
+t_min = 0.70 : LHS <= 69.1042, 2.8 pi/A = 10.1573, beta >= 56.49, holds: False
