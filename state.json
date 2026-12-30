@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -64232,5 +64232,45 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/lswt-exact-recurrence.md"
+ },
+ {
+  "id": "lswt-circle-asymptotics",
+  "problem": "quantum-spin-liquid",
+  "title": "自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项",
+  "titles": {
+   "en": "Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-114310",
+  "up": "lswt-exact-recurrence",
+  "uses": [
+   "lswt-exact-recurrence",
+   "lswt-convergence",
+   "lswt-log-constant",
+   "lswt-finite-brackets",
+   "lswt-half-expansion"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 10,
+  "files": [
+   "branches.py",
+   "claim.json",
+   "coefficients.csv",
+   "corrected.csv",
+   "corrections.png",
+   "cut.csv",
+   "cut.py",
+   "endpoint.py",
+   "local.csv",
+   "plot.py",
+   "tails.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-circle-asymptotics.md"
  }
 ]

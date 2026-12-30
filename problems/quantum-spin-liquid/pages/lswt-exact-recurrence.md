@@ -217,6 +217,12 @@ At a simple zero of the highest coefficient in a fourth-order equation, the indi
 
 Results cited directly or indirectly still awaiting complete verification: 9.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](lswt-circle-asymptotics.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 11:43 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

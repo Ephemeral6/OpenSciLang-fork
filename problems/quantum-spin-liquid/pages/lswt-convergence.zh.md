@@ -241,6 +241,10 @@ python -B mixed.py ../lswt-finite-brackets out
 |---|---|---|---|---|
 | [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](lswt-exact-recurrence.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 11:30 |
 
+## 被引用
+
+- [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](lswt-circle-asymptotics.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
