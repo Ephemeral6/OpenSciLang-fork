@@ -1,0 +1,5 @@
+kappa = [1.3800000000000000000000000000000000 +/- 2.17e-36]  parameter boxes proved: 1788  v-boxes checked: 2824679  max tau: 5.921067228636415e-08
+PROVED: U(w+u,h)-U(w,h) >= kappa |u|^2 on T_w for all a in [0.94,1.0], h in [0.76,0.88]
+real 203.92
+user 2236.66
+sys 0.26
