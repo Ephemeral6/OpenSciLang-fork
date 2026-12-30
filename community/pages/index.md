@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) · not verified by others
 - 2026-12-30 · [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others
-- 2026-12-30 · [Four-term screening for MB-pol and six candidate pools](../../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) · not verified by others
 - 2026-12-30 · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
 - 2026-12-30 · [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../../problems/crystals/pages/20261230-074436-gavinnull-5429.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

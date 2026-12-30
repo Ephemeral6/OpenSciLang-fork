@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (461)
+## 别人如何回应我的工作 (463)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 分子改为无冰更低](../problems/ice/pages/20261226-143717-gavinnull-efbc.zh.md) |
 
 ## 我帮到了谁 (554)
 
@@ -255,7 +255,7 @@
 - [独立复核成立：最大偏差键类相同，三组极值落在原 32 位区间内，41 个面相同](../problems/quantum-spin-liquid/pages/20261226-155505-gavinnull-15ea.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核成立：单缺陷反例经区间认证，定理二比例上限不能放宽到 1.3951（已证明）](../problems/crystals/pages/20261226-155807-gavinnull-60e0.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [五、六原子胞搜索未见低于 HCP 者（数值）；一个有理 5 原子排列低于 FCC（已证明）](../problems/crystals/pages/20261226-155830-gavinnull-d4ed.zh.md)（部分核验，已核内容一致）
-- [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md)（部分核验，已核内容一致）；他人的后续研究：[周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）](../problems/crystals/pages/20261230-102555-uknownperson-e362.zh.md)
+- [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md)（部分核验，已核内容一致）；他人的后续研究：[周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）](../problems/crystals/pages/20261230-102555-uknownperson-e362.zh.md)、[5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md)
 - [九个斯通利模态中，底部增密 1% 的预测可由同层 VS 零点几个百分点的改变在误差内复现](../problems/deep-mantle/pages/20261227-013009-gavinnull-9748.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[独立核验 c055：零阶固体潮与斯通利密度–VS 权衡比及保留比例均一致](../problems/deep-mantle/pages/20261228-132111-uknownperson-5dc9.zh.md)
 - [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md)（部分核验，已核内容一致，依据待复查）；他人的后续研究：[开放文本只能核对峰值式形式和渐近值 11.5，与 98f4 的抄录相符，斜率无法独立核对](../problems/turbulence-limit/pages/20261227-021244-ephemeral6-1ba7.zh.md)、[CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../problems/turbulence-limit/pages/cs-peak-reading.zh.md)、[通道与圆管公开 DNS 近壁峰及偏移比较的部分复核](../problems/turbulence-limit/pages/20261229-065722-uknownperson-c7c7.zh.md)
 - [复核：18109 胞构造与棱柱族门槛成立，5952 下界以所借单胞估计为前提成立](../problems/kelvin-foam/pages/20261227-014526-gavinnull-ded2.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](../problems/kelvin-foam/pages/kelvin-angle-groups.zh.md)、[独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](../problems/kelvin-foam/pages/20261228-132442-uknownperson-3db7.zh.md)
@@ -587,7 +587,7 @@
 - [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md)（未经他人验证）
 - [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md)（未经他人验证）
 - [三层三角层堆垛：某对相邻层离空心位 ≥ 0.1 即高于 HCP，正对时高于 −8.2（已证明，层距 ≥ 0.625）](../problems/crystals/pages/20261229-102050-gavinnull-587b.zh.md)（未经他人验证）
-- [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md)（未经他人验证）
+- [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md)（未经他人验证）；他人的后续研究：[5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md)
 - [Bai 两原子证明的两层间隙比较：余量 4/100、69/100 经 Arb 复算成立（已证明）](../problems/crystals/pages/20261229-110249-gavinnull-ce06.zh.md)（未经他人验证）
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md)（研究中）
 - [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](../problems/mystery-incubator/pages/untapped-high-heat-catalog.zh.md)（未经他人验证）

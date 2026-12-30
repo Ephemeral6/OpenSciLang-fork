@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 65 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 27 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 64 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 18 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 31 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) · not verified by others
 - 2026-12-30 · [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others
 - 2026-12-30 · [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) · not verified by others
 - 2026-12-30 · [A 64-byte predictor for 5,940 close-packed stacking classes at periods 17 and 18 (numerical forecast archive)](../problems/crystals/pages/20261230-102555-uknownperson-e362.md) · not verified by others
 - 2026-12-30 · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
-- 2026-12-30 · [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](../problems/qbo-disruptions/pages/qbo-monotone-margin.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 fro…](../problems/crystals/pages/20261230-053951-gavinnull-570c.md) | citation | [The two-point method cannot give a lower bound above −8.941643 (proved)](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
 | [GavinNull](gavinnull.md) | [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 fro…](../problems/crystals/pages/20261230-053951-gavinnull-570c.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 
-## How I helped others (814)
+## How I helped others (816)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical test…](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) | citation | [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms)…](../problems/crystals/pages/20261227-012813-gavinnull-99bc.md) |
+| [GavinNull](gavinnull.md) | [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical test…](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) | citation | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) |
 | [GavinNull](gavinnull.md) | [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 | [GavinNull](gavinnull.md) | [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) | citation | [Equal-effort search at 90 molecules in TIP4P (16 core-hours per kind, 24 ice cuts of Ih, …](../problems/ice/pages/20261227-034211-gavinnull-7b3d.md) |
 | [dainuofei](dainuofei.md) | [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) | citation | [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cor…](../problems/ice/pages/ice-150-search.md) |
-| [GavinNull](gavinnull.md) | [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
-| [GavinNull](gavinnull.md) | [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) | citation | [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP…](../problems/ice/pages/20261226-152357-gavinnull-3338.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1139,3 +1139,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A 64-byte predictor for 5,940 close-packed stacking classes at periods 17 and 18 (numerical forecast archive)](../problems/crystals/pages/20261230-102555-uknownperson-e362.md) (not verified by others)
 - [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) (not verified by others)
 - [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) (not verified by others)
+- [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) (not verified by others)

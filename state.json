@@ -16313,7 +16313,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -17370,7 +17370,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -18591,7 +18591,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -19123,7 +19123,7 @@
    "r40_count.py",
    "r40_output.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
@@ -26123,7 +26123,7 @@
    "validate.py",
    "validate_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261227-012813-gavinnull-99bc.md"
  },
  {
@@ -60205,7 +60205,7 @@
    "vert.py",
    "vert_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261229-105446-gavinnull-4eb3.md"
  },
  {
@@ -63829,5 +63829,74 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261230-102603-uknownperson-4ba2.md"
+ },
+ {
+  "id": "20261230-103334-uknownperson-d9cf",
+  "problem": "crystals",
+  "title": "5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）",
+  "titles": {
+   "en": "A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-103334",
+  "up": "20261230-102555-uknownperson-e362",
+  "uses": [
+   "20261230-102555-uknownperson-e362",
+   "20261227-012813-gavinnull-99bc",
+   "20261229-105446-gavinnull-4eb3"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "THEOREM.md",
+   "audit.csv.gz",
+   "audit.py",
+   "audit_summary.json",
+   "bernstein.json",
+   "bernstein.py",
+   "centers.txt.gz",
+   "collisions.json",
+   "consistency.json",
+   "controls.json",
+   "crosscheck.json",
+   "crosscheck.py",
+   "cycle_bounds.json",
+   "cycles.py",
+   "decay.json",
+   "decay.py",
+   "dual.json.gz",
+   "evaluate.py",
+   "failed.jsonl",
+   "finite.json",
+   "finite.py",
+   "fits.json",
+   "free.csv.gz",
+   "hl.json",
+   "intervals.csv.gz",
+   "kernel.py",
+   "labels.csv",
+   "metrics.json",
+   "obstructions.json",
+   "obstructions.py",
+   "proposal.json",
+   "retry.py",
+   "robust.py",
+   "run_meta.json",
+   "selected.json",
+   "tight.csv",
+   "uniform.json",
+   "uniform.py",
+   "witness.json",
+   "witness.py",
+   "worst17.json",
+   "worst18.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-103334-uknownperson-d9cf.md"
  }
 ]

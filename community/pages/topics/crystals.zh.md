@@ -43,6 +43,7 @@
 
 ### 待审读，未计入比较
 
+- 请核对结论和适用范围 · [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）](../../../problems/crystals/pages/20261230-102555-uknownperson-e362.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../../../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
@@ -152,8 +153,8 @@
 
 ## 最近更新
 
+- [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) · 未经他人验证
 - [周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）](../../../problems/crystals/pages/20261230-102555-uknownperson-e362.zh.md) · 未经他人验证
 - [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../../../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
 - [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
 - [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
-- [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证

@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) · 未经他人验证
 - 2026-12-30 · [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) · 未经他人验证
-- 2026-12-30 · [预筛 MB-pol 候选的四项显式规则与六个对照池](../../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) · 未经他人验证
 - 2026-12-30 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
