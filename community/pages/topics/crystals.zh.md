@@ -44,6 +44,7 @@
 ### 待审读，未计入比较
 
 - 请核对结论和适用范围 · [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../../../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证
+- 请核对结论和适用范围 · [Bai 两原子证明的两层间隙比较：余量 4/100、69/100 经 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../../../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
@@ -138,5 +139,5 @@
 - [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../../../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证
 - [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../../../problems/crystals/pages/lj-local-packing-audit.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核一致：−9.128074639674下界经精确验算成立（已证明）](../../../problems/crystals/pages/20261229-112542-uknownperson-2c92.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
+- [Bai 两原子证明的两层间隙比较：余量 4/100、69/100 经 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.zh.md) · 未经他人验证
 - [部分复核：−9.115582910证书与引理成立，穷举未重跑](../../../problems/crystals/pages/20261229-105757-uknownperson-525b.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../../../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) · 未经他人验证

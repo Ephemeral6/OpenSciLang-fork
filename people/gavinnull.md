@@ -8,7 +8,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 ## Topics
 
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 69 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 70 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -27,8 +27,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 - 2026-12-29 · [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) · not verified by others
 - 2026-12-29 · [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) · not verified by others
 - 2026-12-29 · [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) · not verified by others
+- 2026-12-29 · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others
 - 2026-12-29 · [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) · not verified by others
-- 2026-12-29 · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -587,6 +587,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) (not verified by others)
 - [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) (not verified by others)
 - [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) (not verified by others)
+- [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) (not verified by others)
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) (in progress)
 - [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) (not verified by others)
 - [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) (not verified by others)
