@@ -1,0 +1,14 @@
+== lp48.log
+[    0.0s] R 48.0 h 0.02 ramps 2356 shells 101 columns 2458 rows 96874
+[  373.0s] round 0: ipm its 70 E -9.1271430015 min G -1.000103065615 viol 1.03e-04 E/(1+viol) -9.1262024038 D 20.18152215 ramps>0 2279 shells>0 1 new rows 167
+[  759.3s] round 1: ipm its 78 E -9.1271452634 min G -1.000016256402 viol 1.63e-05 E/(1+viol) -9.1269968913 D 20.18173601 ramps>0 2287 shells>0 3 new rows 161
+[ 1142.9s] round 2: ipm its 72 E -9.1271456070 min G -1.000012479356 viol 1.25e-05 E/(1+viol) -9.1270317075 D 20.18149617 ramps>0 2276 shells>0 2 new rows 161
+== lp60.log
+[    0.0s] R 60.0 h 0.02 ramps 2956 shells 101 columns 3058 rows 104374
+[  593.2s] round 0: ipm its 82 E -9.1285379186 min G -1.000194259916 viol 1.94e-04 E/(1+viol) -9.1267649540 D 20.18387475 ramps>0 2866 shells>0 1 new rows 207
+[ 1133.7s] round 1: ipm its 72 E -9.1285434176 min G -1.000044594858 viol 4.46e-05 E/(1+viol) -9.1281363496 D 20.18424223 ramps>0 2876 shells>0 1 new rows 208
+[ 1832.9s] round 2: ipm its 80 E -9.1285430550 min G -1.000016947804 viol 1.69e-05 E/(1+viol) -9.1283883489 D 20.18388890 ramps>0 2879 shells>0 1 new rows 198
+== lp72.log
+[    0.0s] R 72.0 h 0.02 ramps 3556 shells 101 columns 3658 rows 109374
+[  928.4s] round 0: ipm its 78 E -9.1293249981 min G -1.000317371720 viol 3.17e-04 E/(1+viol) -9.1264285278 D 20.18502581 ramps>0 3466 shells>0 1 new rows 258
+[ 2104.0s] round 1: ipm its 103 E -9.1293294031 min G -1.000156153658 viol 1.56e-04 E/(1+viol) -9.1279040475 D 20.18555541 ramps>0 3466 shells>0 2 new rows 255
