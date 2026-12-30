@@ -1,0 +1,8 @@
+fcc     R0(lat)=17.220400245104 R(proto)=17.220400313408 diff=-6.8e-08  |grad(proto)-FD(lat)|=2.4e-05  E=-R/2=-8.610200123
+fcc_b   R0(lat)=17.220400245104 R(proto)=17.220400313403 diff=-6.8e-08  |grad(proto)-FD(lat)|=2.5e-05  E=-R/2=-8.610200123
+bcc     R0(lat)=16.474583733234 R(proto)=16.474583820020 diff=-8.7e-08  |grad(proto)-FD(lat)|=3.4e-05  E=-R/2=-8.237291867
+sc      R0(lat)=11.381913849999 R(proto)=11.381913908056 diff=-5.8e-08  |grad(proto)-FD(lat)|=6.9e-05  E=-R/2=-5.690956925
+rand4   R0(lat)=10.730835107448 R(proto)=10.730835189642 diff=-8.2e-08  |grad(proto)-FD(lat)|=2.8e-06  E=-R/2=-5.365417554
+rand5   R0(lat)=4.673976111218 R(proto)=4.673866707644 diff=1.1e-04  |grad(proto)-FD(lat)|=3.2e-04  E=-R/2=-2.336988056
+rand6   R0(lat)=4.721150685510 R(proto)=4.721135391289 diff=1.5e-05  |grad(proto)-FD(lat)|=6.7e-05  E=-R/2=-2.360575343
+rand7   R0(lat)=7.840841900702 R(proto)=7.840841359799 diff=5.4e-07  |grad(proto)-FD(lat)|=4.9e-06  E=-R/2=-3.920420950
