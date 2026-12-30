@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "statement": "若十人名单等可能给出组内单次通过率 x 和 y，先固定名单再作三次多数，比每次重抽名单的通过概率多 3*(1-x-y)*(x-y)**2/4。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/color-categories/entries/color-ten-recruits.md",
+    "version": "color-ten-recruits",
+    "locator": "先抽名单，再分角色。此处专取三次与两种等权名单。"
+  },
+  "assumptions": [
+    "两类名单等可能，给定名单后独立有放回地分配角色，三次取多数。",
+    "x 和 y 为相应的单次通过概率。"
+  ],
+  "falsifier": "如果把两个三次二项多数概率等权平均，再减去以平均率计算的三次多数概率，不等于该式，则公式失效。",
+  "limitations": [
+    "仅为两点等权的代数例子，不检验真实语言记录。"
+  ],
+  "method": {
+    "name": "三次多数中固定和重抽名单的通过率差",
+    "description": "以 3/4 乘 1-x-y 及 x-y 的平方。",
+    "variables": {
+      "x": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第一种通过率"
+      },
+      "y": {
+        "type": "rational",
+        "unit": "1",
+        "description": "第二种通过率"
+      }
+    },
+    "domain": "0 <= x and x <= 1 and 0 <= y and y <= 1",
+    "expression": "((x-y)**2-(x-y)**2*(x+y))*3/4",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "low",
+      "kind": "positive",
+      "inputs": {
+        "x": 0,
+        "y": "1/2"
+      },
+      "expected": "3/32"
+    },
+    {
+      "name": "high",
+      "kind": "negative",
+      "inputs": {
+        "x": 1,
+        "y": "1/2"
+      },
+      "expected": "-3/32"
+    },
+    {
+      "name": "opposite",
+      "kind": "boundary",
+      "inputs": {
+        "x": 0,
+        "y": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "equal",
+      "kind": "example",
+      "inputs": {
+        "x": "1/4",
+        "y": "1/4"
+      },
+      "expected": 0
+    },
+    {
+      "name": "asymmetric",
+      "kind": "example",
+      "inputs": {
+        "x": "1/4",
+        "y": "1/2"
+      },
+      "expected": "3/256"
+    },
+    {
+      "name": "swap",
+      "kind": "example",
+      "inputs": {
+        "x": "1/2",
+        "y": "1/4"
+      },
+      "expected": "3/256"
+    }
+  ],
+  "mutations": [
+    {
+      "name": "去掉平方",
+      "expression": "3*(1-x-y)*(x-y)/4"
+    },
+    {
+      "name": "差倒置",
+      "expression": "3*(x+y-1)*(x-y)**2/4"
+    }
+  ]
+}
