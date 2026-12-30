@@ -1,0 +1,6 @@
+positive control: 60 samples outside W, min(E_direct - box bound) = 1.517e-02 (must be >= 0), min(E_direct - T1) = 0.0994
+negative control: box around relaxed HCP (inside W), relaxed bound -8.613073701 vs T1 -8.611063548 -> below T1 (window needed)
+negative control: point value of the relaxed bound at relaxed HCP (zero-width box) -8.613072009
+direct energy of the ABC (FCC) member at the same (lam,h): -8.610159929
+face lam=0.96: min direct E(ABC, equal h) = -8.586475 at lam*h = 0.795; min relaxed bound (point value) = -8.589275 at lam*h = 0.795
+face lam=0.99: min direct E(ABC, equal h) = -8.557735 at lam*h = 0.785; min relaxed bound (point value) = -8.560891 at lam*h = 0.785
