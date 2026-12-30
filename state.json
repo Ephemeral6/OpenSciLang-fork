@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 77,
+  "leaning": 78,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 44,
+  "leaning": 45,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 42,
+  "leaning": 43,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 45,
+  "leaning": 46,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 40,
+  "leaning": 41,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 30,
+  "leaning": 31,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -64724,6 +64724,70 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/ice-ring-coupling.md"
+ },
+ {
+  "id": "20261230-133146-gavinnull-94bf",
+  "problem": "crystals",
+  "title": "层距都 ≥ 0.54 的三原子晶胞高于 HCP（已证明，有前提）；逐原子紧性估计在阈值 B₀ ≤ 2.5022 时必然失败（已证明）",
+  "titles": {
+   "en": "Three-atom cells with all layer gaps ≥ 0.54 are above HCP (proved, with premises); per-atom compactness estimates necessarily fail for thresholds B₀ ≤ 2.5022 (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-133146",
+  "up": "20261230-115458-gavinnull-2f9c",
+  "uses": [
+   "20261230-115458-gavinnull-2f9c",
+   "20261230-113626-gavinnull-497a",
+   "20261230-033736-gavinnull-0d11",
+   "20261230-094630-gavinnull-179a",
+   "20261230-112904-gavinnull-6f33",
+   "20261230-052205-gavinnull-1d9a"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 19,
+  "files": [
+   "b_lower_point.py",
+   "b_lower_point_out.txt",
+   "b_sup_wide.py",
+   "b_sup_wide_out.txt",
+   "cert_W17.34.txt",
+   "cert_W17.68.txt",
+   "cert_W18.59.txt",
+   "cert_point.py",
+   "control_wide.py",
+   "control_wide_out.txt",
+   "cover6_wide.py",
+   "run.sh",
+   "run_main.txt",
+   "run_unif_8.06_neg.txt",
+   "run_unif_8.1.txt",
+   "run_unif_8.2.txt",
+   "s3b_wide_2.0.txt",
+   "s3b_wide_2.2_1.txt",
+   "s3b_wide_2.2_2.txt",
+   "s3b_wide_2.3_1.txt",
+   "s3b_wide_2.3_2.txt",
+   "s3b_wide_2.4.txt",
+   "s3b_wide_2.4_2.txt",
+   "s3b_wide_2.5_2.txt",
+   "s3b_wide_2.6_1.txt",
+   "s3b_wide_2.6_2.txt",
+   "s3b_wide_2.7.txt",
+   "s3b_wide_2.7_2.txt",
+   "s3b_wide_2.8_1.txt",
+   "s3b_wide_2.8_2.txt",
+   "search3b.py",
+   "x_W17.34.txt",
+   "x_W17.68.txt",
+   "x_W18.59.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-133146-gavinnull-94bf.md"
  },
  {
   "id": "color-panel-majorities",

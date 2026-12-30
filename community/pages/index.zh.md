@@ -172,8 +172,8 @@
 ## 最近的研究记录
 
 - 2026-12-30 · [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../../problems/color-categories/pages/color-panel-majorities.zh.md) · 未经他人验证
+- 2026-12-30 · [层距都 ≥ 0.54 的三原子晶胞高于 HCP（已证明，有前提）；逐原子紧性估计在阈值 B₀ ≤ 2.5022 时必然失败（已证明）](../../problems/crystals/pages/20261230-133146-gavinnull-94bf.zh.md) · 未经他人验证
 - 2026-12-30 · [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../../problems/ice/pages/ice-ring-coupling.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) · 未经他人验证
-- 2026-12-30 · [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致
