@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 78,
+  "leaning": 79,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 45,
+  "leaning": 46,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 43,
+  "leaning": 44,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 46,
+  "leaning": 47,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 41,
+  "leaning": 42,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 31,
+  "leaning": 32,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -41180,7 +41180,7 @@
    "indep_verify_p3cert.py",
    "p3cert_verify_out.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261228-122610-uknownperson-a8f5.md"
  },
  {
@@ -64788,6 +64788,81 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-133146-gavinnull-94bf.md"
+ },
+ {
+  "id": "20261230-133428-gavinnull-b87a",
+  "problem": "crystals",
+  "title": "3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成",
+  "titles": {
+   "en": "Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); covering not completed"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-133428",
+  "up": "20261230-113930-gavinnull-9e3c",
+  "uses": [
+   "20261230-113930-gavinnull-9e3c",
+   "20261230-094630-gavinnull-179a"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 19,
+  "files": [
+   "cert_hex.sh",
+   "climb_fcc_out.txt",
+   "coupled.py",
+   "ctrl1.sh",
+   "ctrl1_out.txt",
+   "ctrl2.sh",
+   "ctrl2_out.txt",
+   "dbg.py",
+   "direct.py",
+   "fcc_point_cert_final.txt",
+   "fccchk.py",
+   "fccchk_out.txt",
+   "gx.py",
+   "ia.h",
+   "infeas.sh",
+   "infeas_out.txt",
+   "libmtest.c",
+   "libmtest_out.txt",
+   "local.sh",
+   "local9.py",
+   "local9_out.txt",
+   "local_out.txt",
+   "obs0.sh",
+   "obs0_out.txt",
+   "pairdec.py",
+   "pcheck.py",
+   "pcheck2.sh",
+   "pcheck2_out.txt",
+   "pcheck3.py",
+   "pcheck3_out.txt",
+   "pcheck_out.txt",
+   "pclimb.py",
+   "penlp.py",
+   "plib.c",
+   "plp.py",
+   "plp_fcc_out.txt",
+   "pnum.c",
+   "pray.py",
+   "pscan.py",
+   "pscan_all.txt",
+   "rays_out.txt",
+   "rerun_rig.sh",
+   "rig.c",
+   "run_final.log",
+   "run_final.sh",
+   "t2.sh",
+   "t3.sh",
+   "t4.sh",
+   "t4_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-133428-gavinnull-b87a.md"
  },
  {
   "id": "color-panel-majorities",

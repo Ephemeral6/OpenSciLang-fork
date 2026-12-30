@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); co…](../../../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) · not verified by others
 - Check the claim and its scope · [Three-atom cells with all layer gaps ≥ 0.54 are above HCP (proved, with premises); per-atom compactness estimates necessarily fail for thresholds B₀ ≤ 2.5022 (proved)](../../../problems/crystals/pages/20261230-133146-gavinnull-94bf.md) · not verified by others
 - Check the claim and its scope · [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../../../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) · not verified by others
 - Check the claim and its scope · [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../../../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) · not verified by others
@@ -161,8 +162,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); co…](../../../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) · not verified by others
 - [Three-atom cells with all layer gaps ≥ 0.54 are above HCP (proved, with premises); per-atom compactness estimates necessarily fail for thresholds B₀ ≤ 2.5022 (proved)](../../../problems/crystals/pages/20261230-133146-gavinnull-94bf.md) · not verified by others
 - [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../../../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) · not verified by others
 - [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../../../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) · not verified by others
 - [The bound for local steps tightens to 8.614, and three-atom cells with gaps in ［0.54, 1.35］ are all above HCP (proved, with premises)](../../../problems/crystals/pages/20261230-115458-gavinnull-2f9c.md) · not verified by others
-- [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the threshold both inside and outside the FCC neighbourhood (proved); after removing t…](../../../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) · not verified by others
