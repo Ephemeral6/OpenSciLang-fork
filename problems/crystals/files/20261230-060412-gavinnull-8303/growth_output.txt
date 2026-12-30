@@ -1,0 +1,7 @@
+direct -2E at the ab57 maximiser 16.45515741297818
+half-width 1e-07  bound 16.53659  excess 0.08143  time 0.86s
+half-width 0.001  bound 16.57823  excess 0.12307  time 0.86s
+half-width 0.002  bound 16.62960  excess 0.17444  time 0.88s
+half-width 0.004  bound 16.93232  excess 0.47716  time 0.95s
+half-width 0.008  bound 17.46008  excess 1.00492  time 2.36s
+half-width 0.016  bound 18.23706  excess 1.78190  time 3.77s

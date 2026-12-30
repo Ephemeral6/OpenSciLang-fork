@@ -1,0 +1,13 @@
+point (a,b,m,h,h') = ['70867/50000', '142181/100000', '1713/50000', '42847/100000', '21577/50000']
+H^2 - b = -0.682193, D = 0.682193
+M(h)    z=(1/2, 1/2)  lower bound 3.68689731110  (min s = 0.87624)
+MD(h)   D-restricted admissible set is empty (exact check, t = 1/5)
+M(h')   z=(1/2, 1/2)  lower bound 3.72644731990  (min s = 0.87888)
+MD(h')  D-restricted admissible set is empty (exact check, t = 1/5)
+M_b(H)  z=(511611/1000000, 519659/1000000)  lower bound 2.45459124317  (min s = 1.42181)
+C0 lower bound      2.76182194743
+pair lower bound    unavailable   (without D: M(h)+M(h') >= 7.41334463100)
+2 M_b(H) lower bd   4.90918248635
+layers n=1..3 (lb)  2.50472307370
+M* (with D-coupling) = -infinity: both D-restricted sets are empty
+M0 (no coupling)     lower bound    17.589072138   exceeds 17.222: True
