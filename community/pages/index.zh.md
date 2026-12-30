@@ -171,9 +171,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md) · 未经他人验证
 - 2026-12-30 · [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md) · 未经他人验证
 - 2026-12-30 · [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](../../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.zh.md) · 未经他人验证
 - 2026-12-30 · [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md) · 未经他人验证
-- 2026-12-30 · [三原子晶胞的三台阶比较在 Bai 局部区域（h＿j ∈ ［0.62, 0.90］）内成立（已证明）](../../problems/crystals/pages/20261230-112904-gavinnull-6f33.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致
