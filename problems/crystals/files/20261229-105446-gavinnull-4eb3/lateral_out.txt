@@ -1,0 +1,17 @@
+$ time python3 lateral.py 3.55 14 48 6
+kappa = [3.5500000000000000000000000000000000 +/- 3.62e-36]  parameter boxes proved: 1016  v-boxes checked: 1842779  max tau: 4.080575483468994e-08
+PROVED: U(w+u,h)-U(w,h) >= kappa |u|^2 on T_w for all a in [0.96,0.99], h in [0.76,0.83]
+real	2m13.409s
+user	24m4.892s
+
+$ time python3 lateral.py 3.4 14 48 6
+kappa = [3.4000000000000000000000000000000000 +/- 4.82e-36]  parameter boxes proved: 917  v-boxes checked: 1595272  max tau: 4.080575483468994e-08
+PROVED: U(w+u,h)-U(w,h) >= kappa |u|^2 on T_w for all a in [0.96,0.99], h in [0.76,0.83]
+real	1m34.651s
+user	21m19.406s
+
+$ time python3 lateral.py 3.8 14 48 6      # negative control (numerical minimum is about 3.642)
+(multiprocessing traceback omitted; last line:)
+RuntimeError: FAILED on a=[0.9850000000006667,0.9850781250006719] Z=[0.8423755787042454,0.842407123810254]
+real	5m17.099s
+user	48m40.512s
