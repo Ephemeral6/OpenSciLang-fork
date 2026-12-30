@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "statement": "半径 r 小于 1/2 时，混合矩平方估计中的两个放大因子之积可化为只含 r 的有理式。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/lswt-finite-brackets.md",
+    "version": "lswt-finite-brackets",
+    "locator": "左侧有限表的轴递推和混合递推。此处核查本篇对递推使用的系数化简。"
+  },
+  "assumptions": [
+    "r 是非负有理半径，2r<1。按正文取轴放大量和混合路径放大量，去掉 512 的平方。"
+  ],
+  "falsifier": "若分别代入两个递推的放大系数所得积与有理式不同，化简有误。",
+  "limitations": [
+    "只检查公式化简，没有验证积分推导、范数界或级数极限。"
+  ],
+  "method": {
+    "name": "混合矩平方界中的放大系数",
+    "description": "取 (1-r) 的三次方乘 (1-r²)，再除以 (1-2r) 的三次方与 (1-4r²) 的积。",
+    "variables": {
+      "r": {
+        "type": "rational",
+        "unit": "1",
+        "description": "复圆盘半径"
+      }
+    },
+    "domain": "0 <= r and r*2 < 1",
+    "expression": "(1-r)**3*(1-r**2)/((1-r*2)**3*(1-r**2*4))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "radius 0",
+      "kind": "boundary",
+      "inputs": {
+        "r": "0"
+      },
+      "expected": "1"
+    },
+    {
+      "name": "radius 1/8",
+      "kind": "negative",
+      "inputs": {
+        "r": "1/8"
+      },
+      "expected": "2401/1440"
+    },
+    {
+      "name": "radius 1/4",
+      "kind": "example",
+      "inputs": {
+        "r": "1/4"
+      },
+      "expected": "135/32"
+    },
+    {
+      "name": "radius 1/3",
+      "kind": "example",
+      "inputs": {
+        "r": "1/3"
+      },
+      "expected": "64/5"
+    },
+    {
+      "name": "radius 2/5",
+      "kind": "example",
+      "inputs": {
+        "r": "2/5"
+      },
+      "expected": "63"
+    },
+    {
+      "name": "radius 47/100",
+      "kind": "positive",
+      "inputs": {
+        "r": "47/100"
+      },
+      "expected": "386633569/83808"
+    },
+    {
+      "name": "radius 49/100",
+      "kind": "example",
+      "inputs": {
+        "r": "49/100"
+      },
+      "expected": "112001661/352"
+    },
+    {
+      "name": "radius 1/2",
+      "kind": "invalid",
+      "inputs": {
+        "r": "1/2"
+      }
+    },
+    {
+      "name": "radius -1/4",
+      "kind": "invalid",
+      "inputs": {
+        "r": "-1/4"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略混合路径",
+      "expression": "(1-r)**3/(1-r*2)**3"
+    },
+    {
+      "name": "少计一个轴因子",
+      "expression": "(1-r)**2*(1-r**2)/((1-r*2)**2*(1-r**2*4))"
+    }
+  ]
+}
