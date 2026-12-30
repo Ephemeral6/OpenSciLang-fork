@@ -1,0 +1,31 @@
+{
+ "kind": "late",
+ "begin": "2026-12-30 01:46:46 UTC",
+ "end": "2026-12-30 01:46:56 UTC",
+ "urls": [
+  [
+   "https://services.swpc.noaa.gov/json/goes/primary/magnetometers-1-day.json",
+   "primary-late.json"
+  ],
+  [
+   "https://services.swpc.noaa.gov/json/goes/secondary/magnetometers-1-day.json",
+   "secondary-late.json"
+  ]
+ ],
+ "files": {
+  "primary": {
+   "digest": "56967558b8be4aceb38b8915a75953a08e555ee00acceb6c56c099ff9340c45f",
+   "rows": 1439,
+   "first": "2026-12-29T01:46:00Z",
+   "last": "2026-12-30T01:44:00Z",
+   "unique": 1439
+  },
+  "secondary": {
+   "digest": "03ce4c5729d0d6b24574b38d6a60b8ed736673c947c01710565557cf7298926f",
+   "rows": 1439,
+   "first": "2026-12-29T01:46:00Z",
+   "last": "2026-12-30T01:44:00Z",
+   "unique": 1439
+  }
+ }
+}

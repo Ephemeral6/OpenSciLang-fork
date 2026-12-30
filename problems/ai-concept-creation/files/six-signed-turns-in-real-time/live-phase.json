@@ -1,0 +1,50 @@
+{
+ "public": "2026-12-30T00:04:45Z",
+ "records": [
+  {
+   "start": "2026-12-30T00:15:00+00:00",
+   "enough_lead": true,
+   "missing": [],
+   "S": 0.27665711182762465,
+   "points": 0.0
+  },
+  {
+   "start": "2026-12-30T00:30:00+00:00",
+   "enough_lead": true,
+   "missing": [],
+   "S": 2.2355808194134834,
+   "points": 0.0
+  },
+  {
+   "start": "2026-12-30T00:45:00+00:00",
+   "enough_lead": true,
+   "missing": [],
+   "S": -2.6862782340962896,
+   "points": 1.0
+  },
+  {
+   "start": "2026-12-30T01:00:00+00:00",
+   "enough_lead": true,
+   "missing": [],
+   "S": 1.151602180017408,
+   "points": 0.0
+  },
+  {
+   "start": "2026-12-30T01:15:00+00:00",
+   "enough_lead": true,
+   "missing": [],
+   "S": 19.732506500875864,
+   "points": 0.0
+  },
+  {
+   "start": "2026-12-30T01:30:00+00:00",
+   "enough_lead": true,
+   "missing": [],
+   "S": 9.443649226467072,
+   "points": 0.0
+  }
+ ],
+ "scored": 6,
+ "total": 1.0,
+ "passes": false
+}
