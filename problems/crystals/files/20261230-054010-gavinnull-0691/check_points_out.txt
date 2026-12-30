@@ -1,0 +1,14 @@
+point                    lat.py -Rt(c)/2     direct -R/2    (box half-width 2^-20)
+FCC (60 deg basis)       -8.610199662        -8.610200125   box bound 17.220433899  >= R_direct: True
+FCC (1,1,0,1/2,1/2)      -8.610199662        -8.610200125   box bound 17.220433899  >= R_direct: True
+BCC                      -8.237291614        -8.237291819   box bound 16.474604742  >= R_direct: True
+SC                       -5.690956636        -5.690956848   box bound 11.381933699  >= R_direct: True
+rand A                   -3.792083341        -3.792083807   box bound 7.584543069  >= R_direct: True
+rand B                   -1.417621005        -1.417797237   box bound 2.862298243  >= R_direct: True
+
+FCC box half-width 2^-8: bound 17.2526204  (R0 19.01960, Rt(c) 17.2203993, negdef False, delta3 1.53e-05)
+FCC box half-width 2^-9: bound 17.2264055  (R0 18.09833, Rt(c) 17.2203993, negdef False, delta3 1.49e-05)
+FCC box half-width 2^-10: bound 17.2217060  (R0 17.65410, Rt(c) 17.2203993, negdef False, delta3 1.47e-05)
+FCC box half-width 2^-11: bound 17.2207266  (R0 17.43597, Rt(c) 17.2203993, negdef False, delta3 1.46e-05)
+FCC box half-width 2^-12: bound 17.2204729  (R0 17.32788, Rt(c) 17.2203993, negdef True, delta3 1.46e-05)
+FCC box half-width 2^-13: bound 17.2204434  (R0 17.27407, Rt(c) 17.2203993, negdef True, delta3 1.45e-05)

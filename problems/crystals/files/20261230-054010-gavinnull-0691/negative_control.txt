@@ -1,0 +1,8 @@
+python3 t_fcc.py 17.22039 11
+{'evaluated': 14053, 'passed': 6629, 'split': 7322, 'failed': 102, 'discarded': 592, 'maxpass': 17.220388798896035, 'minw_pass': 0.00048828125, 'negdef': 223} 57.9
+recorded fails 102 == failed: True
+fails containing FCC 1
+max sup-distance box->FCC 0.00146484375
+half-width on split axis: min 0.000244140625 max 0.000244140625
+max half-width over coords: min 0.000244140625 max 0.00048828125
+fail bounds: min 17.22039038068061 max 17.22049231774507

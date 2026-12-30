@@ -1,0 +1,14 @@
+$ python3 problems/crystals/tools/crystal.py energy problems/crystals/files/20261230-054010-gavinnull-0691/cells/fcc60.json
+energy per atom = -8.610200157 at scale 0.971233691 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy problems/crystals/files/20261230-054010-gavinnull-0691/cells/fcc_b.json
+energy per atom = -8.610200157 at scale 0.971233691 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy problems/crystals/files/20261230-054010-gavinnull-0691/cells/bcc.json
+energy per atom = -8.237291910 at scale 0.951864818 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy problems/crystals/files/20261230-054010-gavinnull-0691/cells/sc.json
+energy per atom = -5.690956954 at scale 0.950664424 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy problems/crystals/files/20261230-054010-gavinnull-0691/cells/randA.json
+energy per atom = -3.792083812 at scale 0.913976978 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy problems/crystals/files/20261230-054010-gavinnull-0691/cells/randB.json
+energy per atom = -1.417797248 at scale 0.971789558 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py upper problems/crystals/files/20261230-054010-gavinnull-0691/cells/fcc_scaled.json
+energy per atom <= -8.609392931 (rigorous)
