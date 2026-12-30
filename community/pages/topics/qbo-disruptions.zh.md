@@ -7,21 +7,21 @@
 
 ## 研究综述 · 赤道高空周期性变化的风，为什么会突然中断？
 
-课题最近记录 · 2026-12-29
+课题最近记录 · 2026-12-30
 
 **研究目标**　找出中断与普通风带下移之间可重复测量的差别。比较扰动的强度、持续时间和中断前的风速剖面，检验哪些量能提前区分中断和正常周期。给出一种预警规则在哪些年份误报或漏报，也能推进研究。
 
-共 5 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 5 项，有分歧或需复查 0 项。
+共 6 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 6 项，有分歧或需复查 0 项。
 
-- **研究结果** · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
-  - 不同站对、并列站集和删窗结果高度相关。稀疏取层和共同日期的选择都能影响小幅正负号。站表位置只用于筛选，标称同时也不保证在同一时刻到达目标气压。未估计仪器误差或风场的空间相关长度。插值根保留的小数仅便于核算。结果限于这些月份和配对规则，不能据此判定整个赤道带的风、反转的物理成因或先后顺序。
+- **研究结果** · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../../../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md) · 未经他人验证
+  - 只有两次历史目标，已知年份后做的回顾性分析。未核查当时各站发布时间与资料延迟，不能把使用已归档月份的结果解释为实时预报表现。平票照事先约定不报警。依照固定日历计分会惩罚当地较晚反向的站。
 
-**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md)
+**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md)
 
 ## 最近更新
 
+- [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../../../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md) · 未经他人验证
 - [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
 - [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](../../../problems/qbo-disruptions/pages/qbo-sampling-envelope.zh.md) · 未经他人验证
 - [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](../../../problems/qbo-disruptions/pages/qbo-bufr-thinning.zh.md) · 未经他人验证
 - [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](../../../problems/qbo-disruptions/pages/qbo-igra-paired-days.zh.md) · 未经他人验证
-- [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](../../../problems/qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) · 未经他人验证

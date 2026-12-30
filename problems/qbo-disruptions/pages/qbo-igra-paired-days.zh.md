@@ -143,6 +143,7 @@ python plot.py out new-calendar.png
 - [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](../../ai-concept-creation/pages/blind-measure-transfer.zh.md)
 - [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](qbo-sampling-envelope.zh.md)
 - [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](qbo-matched-neighbours.zh.md)
+- [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](qbo-transfer-test.zh.md)
 
 ## 参与
 

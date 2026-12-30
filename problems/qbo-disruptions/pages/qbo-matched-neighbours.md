@@ -128,6 +128,10 @@ On one segment affine in log pressure, with one wind curve going from nonnegativ
 
 Results cited directly or indirectly still awaiting complete verification: 4.
 
+## Cited by
+
+- [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](qbo-transfer-test.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

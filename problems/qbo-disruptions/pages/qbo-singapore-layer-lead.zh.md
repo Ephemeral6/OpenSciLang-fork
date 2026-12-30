@@ -128,6 +128,7 @@ python figure.py out/months.csv new-winds.png
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后由东风变西风](qbo-igra-paired-days.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
+| [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](qbo-transfer-test.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 09:28 |
 
 ## 被引用
 

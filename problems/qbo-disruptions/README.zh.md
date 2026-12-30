@@ -44,6 +44,7 @@
 - 反向过零的共同负值长度 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](pages/qbo-matched-neighbours.zh.md)
 - 三天取两天的最大均值 · [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](pages/qbo-sampling-envelope.zh.md)
 - 用三个月变化外推中层风速的单步判据 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md)
+- 严格多数下的单站强制触发 · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md)
 
 ## 研究进展
 
@@ -51,17 +52,19 @@
 
 ```mermaid
 graph LR
-  e1["1 · 赤道高空周期性变化的风，为什么会突然中断？<br/>研究中 · 后续 5"]
-  e2["2 · 新加坡 45 hPa 风在 2019-11 已反向，比 40 hP…<br/>成果 · 引用 1 · 后续 4"]
+  e1["1 · 赤道高空周期性变化的风，为什么会突然中断？<br/>研究中 · 后续 6"]
+  e2["2 · 新加坡 45 hPa 风在 2019-11 已反向，比 40 hP…<br/>成果 · 引用 1 · 后续 5"]
   e3["3 · 新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后…<br/>成果 · 引用 2, 1 · 后续 3"]
   e4["4 · 新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛…<br/>成果 · 引用 3, 2, 1 · 后续 2"]
   e5["5 · 新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留…<br/>成果 · 引用 4, 3, 2… · 后续 1"]
   e6["6 · 2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多…<br/>成果 · 引用 5, 4, 3…"]
+  e7["7 · 邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 201…<br/>成果 · 引用 1, 2, 6…"]
   e1 --> e2
   e2 --> e3
   e3 --> e4
   e4 --> e5
   e5 --> e6
+  e2 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -73,6 +76,7 @@ graph LR
 | 4 · [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](pages/qbo-bufr-thinning.zh.md) · [待解决](pages/qbo-bufr-thinning.zh.md#待解决) | [3](pages/qbo-igra-paired-days.zh.md) | [3](pages/qbo-igra-paired-days.zh.md), [2](pages/qbo-singapore-layer-lead.zh.md), [1](README.zh.md) | — |
 | 5 · [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](pages/qbo-sampling-envelope.zh.md) · [待解决](pages/qbo-sampling-envelope.zh.md#待解决) | [4](pages/qbo-bufr-thinning.zh.md) | [4](pages/qbo-bufr-thinning.zh.md), [3](pages/qbo-igra-paired-days.zh.md), [2](pages/qbo-singapore-layer-lead.zh.md), [1](README.zh.md) | — |
 | 6 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](pages/qbo-matched-neighbours.zh.md) · [待解决](pages/qbo-matched-neighbours.zh.md#待解决) | [5](pages/qbo-sampling-envelope.zh.md) | [5](pages/qbo-sampling-envelope.zh.md), [4](pages/qbo-bufr-thinning.zh.md), [3](pages/qbo-igra-paired-days.zh.md), [1](README.zh.md) | — |
+| 7 · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md) · [待解决](pages/qbo-transfer-test.zh.md#待解决) | [2](pages/qbo-singapore-layer-lead.zh.md) | [1](README.zh.md), [2](pages/qbo-singapore-layer-lead.zh.md), [6](pages/qbo-matched-neighbours.zh.md), [3](pages/qbo-igra-paired-days.zh.md) | — |
 
 ## 后续研究
 
@@ -86,11 +90,13 @@ graph LR
 - [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](pages/qbo-bufr-thinning.zh.md)
 - [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](pages/qbo-sampling-envelope.zh.md)
 - [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](pages/qbo-matched-neighbours.zh.md)
+- [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md)
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 09:28 |
 | [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](pages/qbo-matched-neighbours.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 18:58 |
 | [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](pages/qbo-sampling-envelope.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 18:07 |
 | [新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛选后取层也能变号](pages/qbo-bufr-thinning.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 16:39 |

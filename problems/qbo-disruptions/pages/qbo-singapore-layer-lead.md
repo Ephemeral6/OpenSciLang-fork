@@ -128,6 +128,7 @@ With KIT v30 Singapore monthly winds, a score T including the three-month trend 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](qbo-igra-paired-days.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 09:39 |
+| [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](qbo-transfer-test.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 09:28 |
 
 ## Cited by
 

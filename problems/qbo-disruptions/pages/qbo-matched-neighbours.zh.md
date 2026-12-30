@@ -128,6 +128,10 @@ python3 problems/qbo-disruptions/files/qbo-matched-neighbours/archive_scan.py da
 
 直接和间接引用的结果中，有 4 条尚待完整验证。
 
+## 被引用
+
+- [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](qbo-transfer-test.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

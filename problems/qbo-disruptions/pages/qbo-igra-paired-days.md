@@ -143,6 +143,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 - [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../../ai-concept-creation/pages/blind-measure-transfer.md)
 - [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](qbo-sampling-envelope.md)
 - [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](qbo-matched-neighbours.md)
+- [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](qbo-transfer-test.md)
 
 ## Participate
 

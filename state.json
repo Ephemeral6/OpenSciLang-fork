@@ -63405,5 +63405,60 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/lswt-log-constant.md"
+ },
+ {
+  "id": "qbo-transfer-test",
+  "problem": "qbo-disruptions",
+  "title": "邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报",
+  "titles": {
+   "en": "A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-092857",
+  "up": "qbo-singapore-layer-lead",
+  "uses": [
+   "qbo-disruptions",
+   "qbo-singapore-layer-lead",
+   "qbo-matched-neighbours",
+   "qbo-igra-paired-days"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "claim.json",
+   "controls.py",
+   "coverage.csv",
+   "crosscheck.py",
+   "dominance.png",
+   "flags.csv",
+   "forced.csv",
+   "frontier.csv",
+   "matched_rules.csv",
+   "monotone.py",
+   "networks.csv",
+   "plot.py",
+   "pools.csv",
+   "primary.csv",
+   "profiles.py",
+   "quality.csv",
+   "quorum.csv",
+   "reach.csv",
+   "runs.csv",
+   "scores.csv",
+   "segments.csv",
+   "skills.csv",
+   "stations.csv",
+   "targets.csv",
+   "transfer.py",
+   "validation.csv",
+   "witnesses.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-transfer-test.md"
  }
 ]
