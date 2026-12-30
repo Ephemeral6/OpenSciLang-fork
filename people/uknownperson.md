@@ -8,8 +8,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Topics
 
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 65 records
+- [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 9 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 27 records
-- [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 8 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 18 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 31 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 66 records
@@ -28,10 +28,10 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 ## Recent work
 
 - 2026-12-30 · [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) · not verified by others
+- 2026-12-30 · [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](../problems/qbo-disruptions/pages/qbo-threshold-placebos.md) · not verified by others
 - 2026-12-30 · [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others
 - 2026-12-30 · [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) · not verified by others
 - 2026-12-30 · [A 64-byte predictor for 5,940 close-packed stacking classes at periods 17 and 18 (numerical forecast archive)](../problems/crystals/pages/20261230-102555-uknownperson-e362.md) · not verified by others
-- 2026-12-30 · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1139,4 +1139,5 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A 64-byte predictor for 5,940 close-packed stacking classes at periods 17 and 18 (numerical forecast archive)](../problems/crystals/pages/20261230-102555-uknownperson-e362.md) (not verified by others)
 - [Four-term screening for MB-pol and six candidate pools](../problems/ice/pages/20261230-102559-uknownperson-eeb5.md) (not verified by others)
 - [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) (not verified by others)
+- [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](../problems/qbo-disruptions/pages/qbo-threshold-placebos.md) (not verified by others)
 - [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) (not verified by others)

@@ -46,6 +46,7 @@ Record station, version, dates, pressure levels, unit conversions, quality flags
 - Closed-interval dominance in four coordinates · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](pages/qbo-month-placebos.md)
 - Maximum mean over two of three days · [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](pages/qbo-sampling-envelope.md)
 - A one-step test extrapolating the middle-level wind from the three-month change · [In Singapore the 45 hPa wind reversed in 2019-11, two months before the 40 hPa wind](pages/qbo-singapore-layer-lead.md)
+- Change to a strict majority upon adding one station · [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](pages/qbo-threshold-placebos.md)
 - Single-station implication of a strict majority · [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](pages/qbo-transfer-test.md)
 
 ## Progress
@@ -54,15 +55,16 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · Why does the regular wind cycle high above the equato…<br/>in progress · 8 follow-ups"]
-  e2["2 · In Singapore the 45 hPa wind reversed in 2019-11, two…<br/>Result · cites 1 · 7 follow-ups"]
+  e1["1 · Why does the regular wind cycle high above the equato…<br/>in progress · 9 follow-ups"]
+  e2["2 · In Singapore the 45 hPa wind reversed in 2019-11, two…<br/>Result · cites 1 · 8 follow-ups"]
   e3["3 · Singapore's 45 hPa mean in 2019-11 was easterly over …<br/>Result · cites 2, 1 · 3 follow-ups"]
   e4["4 · Day selection reverses Singapore’s 2019-11 mean wind …<br/>Result · cites 3, 2, 1 · 2 follow-ups"]
   e5["5 · Singapore's 45 hPa mean changes sign with day deletio…<br/>Result · cites 4, 3, 2… · 1 follow-ups"]
   e6["6 · Singapore and 24 stations have negative paired 45 hPa…<br/>Result · cites 5, 4, 3…"]
-  e7["7 · A majority alert in 2015-12 forces a late alert in 20…<br/>Result · cites 1, 2, 6… · 2 follow-ups"]
-  e8["8 · Two sets of wind thresholds can retrospectively isola…<br/>Result · cites 7, 2, 6… · 1 follow-ups"]
-  e9["9 · Retrospective monotone wind rules can isolate 15350 o…<br/>Result · cites 8, 7, 1…"]
+  e7["7 · A majority alert in 2015-12 forces a late alert in 20…<br/>Result · cites 1, 2, 6… · 3 follow-ups"]
+  e8["8 · Two sets of wind thresholds can retrospectively isola…<br/>Result · cites 7, 2, 6… · 2 follow-ups"]
+  e9["9 · Retrospective monotone wind rules can isolate 15350 o…<br/>Result · cites 8, 7, 1… · 1 follow-ups"]
+  e10["10 · Two wind threshold sets can isolate 52 of 136 Decembe…<br/>Result · cites 9, 8, 7…"]
   e1 --> e2
   e2 --> e3
   e3 --> e4
@@ -71,6 +73,7 @@ graph LR
   e2 --> e7
   e7 --> e8
   e8 --> e9
+  e9 --> e10
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -85,6 +88,7 @@ graph LR
 | 7 · [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit…](pages/qbo-transfer-test.md) · [Open problems](pages/qbo-transfer-test.md#open-problems) | [2](pages/qbo-singapore-layer-lead.md) | [1](README.md), [2](pages/qbo-singapore-layer-lead.md), [6](pages/qbo-matched-neighbours.md), [3](pages/qbo-igra-paired-days.md) | — |
 | 8 · [Two sets of wind thresholds can retrospectively isolate both target months, whi…](pages/qbo-monotone-margin.md) · [Open problems](pages/qbo-monotone-margin.md#open-problems) | [7](pages/qbo-transfer-test.md) | [7](pages/qbo-transfer-test.md), [2](pages/qbo-singapore-layer-lead.md), [6](pages/qbo-matched-neighbours.md), [1](README.md) | — |
 | 9 · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](pages/qbo-month-placebos.md) · [Open problems](pages/qbo-month-placebos.md#open-problems) | [8](pages/qbo-monotone-margin.md) | [8](pages/qbo-monotone-margin.md), [7](pages/qbo-transfer-test.md), [1](README.md), [6](pages/qbo-matched-neighbours.md) | — |
+| 10 · [Two wind threshold sets can isolate 52 of 136 December pairs and three can isol…](pages/qbo-threshold-placebos.md) · [Open problems](pages/qbo-threshold-placebos.md#open-problems) | [9](pages/qbo-month-placebos.md) | [9](pages/qbo-month-placebos.md), [8](pages/qbo-monotone-margin.md), [7](pages/qbo-transfer-test.md), [1](README.md), [6](pages/qbo-matched-neighbours.md) | — |
 
 ## Follow-up research
 
@@ -101,11 +105,13 @@ graph LR
 - [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](pages/qbo-transfer-test.md)
 - [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](pages/qbo-monotone-margin.md)
 - [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](pages/qbo-month-placebos.md)
+- [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](pages/qbo-threshold-placebos.md)
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](pages/qbo-threshold-placebos.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:32 |
 | [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](pages/qbo-month-placebos.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:05 |
 | [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](pages/qbo-monotone-margin.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 09:51 |
 | [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](pages/qbo-transfer-test.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 09:28 |

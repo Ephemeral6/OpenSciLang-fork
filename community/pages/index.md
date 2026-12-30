@@ -129,9 +129,9 @@ Finding · [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km de
 
 Find reproducible differences between disruptions and ordinary descent. Compare disturbance strength, duration and the preceding wind profile to identify signals that distinguish …
 
-Research results (8) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 8 · Disputed or needing review 0.
+Research results (9) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 9 · Disputed or needing review 0.
 
-Finding · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
+Finding · [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](../../problems/qbo-disruptions/pages/qbo-threshold-placebos.md) · not verified by others
 
 [Requirements and records](../../problems/qbo-disruptions/README.md) · [Read the guide and find a task](topics/qbo-disruptions.md)
 
@@ -172,7 +172,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-30 · [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) · not verified by others
-- 2026-12-30 · [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others
+- 2026-12-30 · [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](../../problems/qbo-disruptions/pages/qbo-threshold-placebos.md) · not verified by others
 - 2026-12-30 · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
 - 2026-12-30 · [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../../problems/crystals/pages/20261230-074436-gavinnull-5429.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

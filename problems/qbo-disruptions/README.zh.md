@@ -46,6 +46,7 @@
 - 四坐标下的闭区间支配 · [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](pages/qbo-month-placebos.zh.md)
 - 三天取两天的最大均值 · [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](pages/qbo-sampling-envelope.zh.md)
 - 用三个月变化外推中层风速的单步判据 · [新加坡 45 hPa 风在 2019-11 已反向，比 40 hPa 早两个月](pages/qbo-singapore-layer-lead.zh.md)
+- 补入一站后的严格多数翻转 · [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](pages/qbo-threshold-placebos.zh.md)
 - 严格多数下的单站强制触发 · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md)
 
 ## 研究进展
@@ -54,15 +55,16 @@
 
 ```mermaid
 graph LR
-  e1["1 · 赤道高空周期性变化的风，为什么会突然中断？<br/>研究中 · 后续 8"]
-  e2["2 · 新加坡 45 hPa 风在 2019-11 已反向，比 40 hP…<br/>成果 · 引用 1 · 后续 7"]
+  e1["1 · 赤道高空周期性变化的风，为什么会突然中断？<br/>研究中 · 后续 9"]
+  e2["2 · 新加坡 45 hPa 风在 2019-11 已反向，比 40 hP…<br/>成果 · 引用 1 · 后续 8"]
   e3["3 · 新加坡 2019-11 的 45 hPa 月均风，限双时次齐全日后…<br/>成果 · 引用 2, 1 · 后续 3"]
   e4["4 · 新加坡 2019-11 的 45 hPa 月均风随选日变号，放宽筛…<br/>成果 · 引用 3, 2, 1 · 后续 2"]
   e5["5 · 新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留…<br/>成果 · 引用 4, 3, 2… · 后续 1"]
   e6["6 · 2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多…<br/>成果 · 引用 5, 4, 3…"]
-  e7["7 · 邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 201…<br/>成果 · 引用 1, 2, 6… · 后续 2"]
-  e8["8 · 高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数…<br/>成果 · 引用 7, 2, 6… · 后续 1"]
-  e9["9 · 高空风单调规则能事后单独选出 20706 个月份对中的 15350…<br/>成果 · 引用 8, 7, 1…"]
+  e7["7 · 邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 201…<br/>成果 · 引用 1, 2, 6… · 后续 3"]
+  e8["8 · 高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数…<br/>成果 · 引用 7, 2, 6… · 后续 2"]
+  e9["9 · 高空风单调规则能事后单独选出 20706 个月份对中的 15350…<br/>成果 · 引用 8, 7, 1… · 后续 1"]
+  e10["10 · 136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 6…<br/>成果 · 引用 9, 8, 7…"]
   e1 --> e2
   e2 --> e3
   e3 --> e4
@@ -71,6 +73,7 @@ graph LR
   e2 --> e7
   e7 --> e8
   e8 --> e9
+  e9 --> e10
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -85,6 +88,7 @@ graph LR
 | 7 · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md) · [待解决](pages/qbo-transfer-test.zh.md#待解决) | [2](pages/qbo-singapore-layer-lead.zh.md) | [1](README.zh.md), [2](pages/qbo-singapore-layer-lead.zh.md), [6](pages/qbo-matched-neighbours.zh.md), [3](pages/qbo-igra-paired-days.zh.md) | — |
 | 8 · [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](pages/qbo-monotone-margin.zh.md) · [待解决](pages/qbo-monotone-margin.zh.md#待解决) | [7](pages/qbo-transfer-test.zh.md) | [7](pages/qbo-transfer-test.zh.md), [2](pages/qbo-singapore-layer-lead.zh.md), [6](pages/qbo-matched-neighbours.zh.md), [1](README.zh.md) | — |
 | 9 · [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](pages/qbo-month-placebos.zh.md) · [待解决](pages/qbo-month-placebos.zh.md#待解决) | [8](pages/qbo-monotone-margin.zh.md) | [8](pages/qbo-monotone-margin.zh.md), [7](pages/qbo-transfer-test.zh.md), [1](README.zh.md), [6](pages/qbo-matched-neighbours.zh.md) | — |
+| 10 · [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](pages/qbo-threshold-placebos.zh.md) · [待解决](pages/qbo-threshold-placebos.zh.md#待解决) | [9](pages/qbo-month-placebos.zh.md) | [9](pages/qbo-month-placebos.zh.md), [8](pages/qbo-monotone-margin.zh.md), [7](pages/qbo-transfer-test.zh.md), [1](README.zh.md), [6](pages/qbo-matched-neighbours.zh.md) | — |
 
 ## 后续研究
 
@@ -101,11 +105,13 @@ graph LR
 - [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md)
 - [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](pages/qbo-monotone-margin.zh.md)
 - [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](pages/qbo-month-placebos.zh.md)
+- [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](pages/qbo-threshold-placebos.zh.md)
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](pages/qbo-threshold-placebos.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 10:32 |
 | [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](pages/qbo-month-placebos.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 10:05 |
 | [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](pages/qbo-monotone-margin.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 09:51 |
 | [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](pages/qbo-transfer-test.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 09:28 |

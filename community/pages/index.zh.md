@@ -129,9 +129,9 @@
 
 找出中断与普通风带下移之间可重复测量的差别。比较扰动的强度、持续时间和中断前的风速剖面，检验哪些量能提前区分中断和正常周期。给出一种预警规则在哪些年份误报或漏报，也能推进研究。
 
-共 8 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 8 项，有分歧或需复查 0 项。
+共 9 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 9 项，有分歧或需复查 0 项。
 
-研究结果 · [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](../../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md) · 未经他人验证
+研究结果 · [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](../../problems/qbo-disruptions/pages/qbo-threshold-placebos.zh.md) · 未经他人验证
 
 [研究要求和全部记录](../../problems/qbo-disruptions/README.zh.md) · [读综述，找下一步](topics/qbo-disruptions.zh.md)
 
@@ -172,7 +172,7 @@
 ## 最近的研究记录
 
 - 2026-12-30 · [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) · 未经他人验证
-- 2026-12-30 · [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) · 未经他人验证
+- 2026-12-30 · [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](../../problems/qbo-disruptions/pages/qbo-threshold-placebos.zh.md) · 未经他人验证
 - 2026-12-30 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

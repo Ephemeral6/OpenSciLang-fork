@@ -133,6 +133,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 - [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](qbo-transfer-test.md)
 - [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](qbo-monotone-margin.md)
 - [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](qbo-month-placebos.md)
+- [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](qbo-threshold-placebos.md)
 
 ## Participate
 

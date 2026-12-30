@@ -168,6 +168,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 ## Cited by
 
 - [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](qbo-month-placebos.md)
+- [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](qbo-threshold-placebos.md)
 
 ## Participate
 

@@ -11,17 +11,17 @@
 
 **研究目标**　找出中断与普通风带下移之间可重复测量的差别。比较扰动的强度、持续时间和中断前的风速剖面，检验哪些量能提前区分中断和正常周期。给出一种预警规则在哪些年份误报或漏报，也能推进研究。
 
-共 8 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 8 项，有分歧或需复查 0 项。
+共 9 项研究结果。整项核验一致 0 项，部分核验相符 0 项，尚待核验 9 项，有分歧或需复查 0 项。
 
-- **研究结果** · [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](../../../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md) · 未经他人验证
-  - 所有判断限于固定站月、共同单调规则和逐坐标独立的最坏扰动。结构更简单或按物理条件限定的规则可能差异很大。月份对重叠、风场相关、时间覆盖不均，调换标签也不保留风带演变。比例描述可拟合范围，不能读成显著性概率、误报率或实时预测成功率。没有重做波动分解、动量收支或全赤道带验证。
+- **研究结果** · [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](../../../problems/qbo-disruptions/pages/qbo-threshold-placebos.zh.md) · 未经他人验证
+  - 固定站点资格和坐标方向，允许每对另选门槛。独立最坏扰动不代表测量误差的真实分布。没有重做原始观测质控。月份对共享资料，筛选也可能使用未来信息。不能把计数解释为概率、预报技巧或中断机制的证据。单站增删只证实这一种改法足够，不意味着它是唯一原因。未检验波动分解、动量收支或全赤道带代表性。
 
-**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md)
+**下一步**　独立检验一项尚待核验的结果，记录方法和适用范围。 [查看依据](../../../problems/qbo-disruptions/pages/qbo-threshold-placebos.zh.md)
 
 ## 最近更新
 
+- [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](../../../problems/qbo-disruptions/pages/qbo-threshold-placebos.zh.md) · 未经他人验证
 - [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](../../../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md) · 未经他人验证
 - [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](../../../problems/qbo-disruptions/pages/qbo-monotone-margin.zh.md) · 未经他人验证
 - [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../../../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md) · 未经他人验证
 - [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
-- [新加坡 45 hPa 月均风在 2019-12 随删日变号，次月留一半仍为负](../../../problems/qbo-disruptions/pages/qbo-sampling-envelope.zh.md) · 未经他人验证

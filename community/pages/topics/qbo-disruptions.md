@@ -11,17 +11,17 @@ Latest topic record · 2026-12-30
 
 **Goal**　Find reproducible differences between disruptions and ordinary descent. Compare disturbance strength, duration and the preceding wind profile to identify signals that distinguish …
 
-Research results (8) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 8 · Disputed or needing review 0.
+Research results (9) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 9 · Disputed or needing review 0.
 
-- **Finding** · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../../../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
-  - All decisions concern fixed station months, a common monotone rule and independent worst-case coordinate perturbations. Simpler or physically constrained rules could behave differ…
+- **Finding** · [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](../../../problems/qbo-disruptions/pages/qbo-threshold-placebos.md) · not verified by others
+  - Station eligibility and coordinate directions are fixed within each sample, with thresholds chosen separately for each pair. Independent worst-case perturbations do not represent …
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/qbo-disruptions/pages/qbo-month-placebos.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/qbo-disruptions/pages/qbo-threshold-placebos.md)
 
 ## Recent records
 
+- [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](../../../problems/qbo-disruptions/pages/qbo-threshold-placebos.md) · not verified by others
 - [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../../../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
 - [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](../../../problems/qbo-disruptions/pages/qbo-monotone-margin.md) · not verified by others
 - [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](../../../problems/qbo-disruptions/pages/qbo-transfer-test.md) · not verified by others
 - [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](../../../problems/qbo-disruptions/pages/qbo-matched-neighbours.md) · not verified by others
-- [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](../../../problems/qbo-disruptions/pages/qbo-sampling-envelope.md) · not verified by others

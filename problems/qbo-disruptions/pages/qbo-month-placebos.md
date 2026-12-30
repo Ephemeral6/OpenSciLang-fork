@@ -132,6 +132,12 @@ If the target point minus the control point is at most 2r in every one of four o
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Two wind threshold sets can isolate 52 of 136 December pairs and three can isolate 69](qbo-threshold-placebos.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:32 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
