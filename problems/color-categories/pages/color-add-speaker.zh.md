@@ -157,6 +157,10 @@ python -B plot.py out transitions.png
 |---|---|---|---|---|
 | [固定十人做颜色预测，单次分组五五分领先，至少五票的奇数次表决中六四分领先](color-ten-recruits.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 08:15 |
 
+## 被引用
+
+- [每票重抽十人，第三个色区起点的最优分组在 5 票和 55401 票时两次换位](color-redraw-votes.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
