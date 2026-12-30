@@ -1,0 +1,22 @@
+spec: a=1150897/1250000 b=9891197/5000000 m=3/500000 h=['4777831/10000000', '4761291/10000000', '4779297/10000000'] p=[['1351349/2500000', '624993/1250000'], ['5141297/10000000', '5000097/10000000'], ['676577/1250000', '499999/1000000']]; K=20, LMAX=15
+H^2 - b = [0.07193182660 +/- 4.40e-12]
+configuration min inter-layer squared distance (n != 3k, within window) = [0.9127002638 +/- 3.27e-11]
+C0 >= 2.821712705
+  actual i=0 n=1 shift=(0.5405396, 0.4999944) L=0.4777831 : C >= 4.334811739
+  actual i=0 n=2 shift=(0.0546693, 4.1e-06) L=0.9539122 : C >= 1.921508903
+  actual i=0 n=3 shift=(0.5959309, 0.5000031) L=1.4318419 : C >= 0.518962074
+  actual i=1 n=1 shift=(0.5141297, 0.5000097) L=0.4761291 : C >= 4.395839763
+  actual i=1 n=2 shift=(0.0553913, 8.7e-06) L=0.9540588 : C >= 1.922291731
+  actual i=1 n=3 shift=(0.5959309, 0.5000031) L=1.4318419 : C >= 0.518962074
+  actual i=2 n=1 shift=(0.5412616, 0.499999) L=0.4779297 : C >= 4.332729419
+  actual i=2 n=2 shift=(0.0818012, 0.9999934) L=0.9557128 : C >= 1.942630078
+  actual i=2 n=3 shift=(0.5959309, 0.5000031) L=1.4318419 : C >= 0.518962074
+true -2E >= 17.096628296
+n=3 layer at exhibited shift ['0', '0']: C >= 0.564070517 (actual C >= 0.518962074); min squared distance [2.050171227 +/- 4.05e-10] >= b: True
+checks: min h = 0.4761291 <= 0.54: True; all squared distances >= 0.735: True; same-coset vectors >= b: True
+N_F check: sigma_hat >= 0.045789682 (float sv [1.024005 1.017602 0.95421 ]), tau_hat = [0.017163848 +/- 1.27e-10]; outside rows [True, True, True, True, True]; outside N_F: True
+U2 >= 17.186845183 ; U2 - 17.222 >= -0.035154817 ; not proved
+n=2 layer i=0 at exhibited shift ['1/2', '0']: C >= 2.320043631; min squared distance [1.140127885 +/- 3.09e-10] >= config min: True
+n=2 layer i=1 at exhibited shift ['1/2', '1']: C >= 2.319271742; min squared distance [1.140407594 +/- 1.43e-10] >= config min: True
+n=2 layer i=2 at exhibited shift ['1/2', '0']: C >= 2.310533865; min squared distance [1.143566356 +/- 8.39e-11] >= config min: True
+U1 >= 17.962457534 ; U1 - 17.222 >= 0.740457534 ; EXCEEDS 17.222

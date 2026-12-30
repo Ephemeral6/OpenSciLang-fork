@@ -1,0 +1,1 @@
+max sigma_hat over vertices+samples = 0.043426 (certified bound 0.045593); max tau_hat = 0.032519 (certified bound 0.032524)
