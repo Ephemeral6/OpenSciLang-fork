@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "kind": "evaluation",
+  "freeze": "20261230-102559-uknownperson-eeb5",
+  "freeze_commit": "d263fd16f021d38c8a6fc78d8c4e62de2a0f9256",
+  "freeze_sha256": "6605730ad742f43d379a1dd0955bfd0eb2790045e61e55e8462c498c5c17de8f",
+  "labels_sha256": "8fb3b60cd536fb9e2d5c44c84631498ed367f2b10bc2a40499fe992da01fc62f"
+}
