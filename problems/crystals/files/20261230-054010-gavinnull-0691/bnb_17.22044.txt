@@ -1,0 +1,15 @@
+{
+ "evaluated": 1324658,
+ "passed": 576081,
+ "split": 748577,
+ "failed": 0,
+ "discarded": 181304,
+ "maxpass": 17.220439999742,
+ "minw_pass": 6.103515625e-05,
+ "negdef": 2071,
+ "fails": [],
+ "initial": 8808,
+ "RSTAR": 17.22044,
+ "count_check": true,
+ "seconds": 343.7
+}
