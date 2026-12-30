@@ -1,0 +1,54 @@
+{
+ "UV": {
+  "errors": [
+   0.498019121184727,
+   0.488304336087003,
+   0.6288110764016276
+  ],
+  "original": {
+   "positive": 12,
+   "total": 13.453705043707277
+  },
+  "common_removed": {
+   "positive": 11,
+   "total": 10.403671289270196
+  }
+ },
+ "VW": {
+  "errors": [
+   0.6390707158171575,
+   0.6497330858860833,
+   0.7724089145065003
+  ],
+  "original": {
+   "positive": 11,
+   "total": 13.207047812813919
+  },
+  "common_removed": {
+   "positive": 9,
+   "total": 6.782813017894995
+  }
+ },
+ "UW": {
+  "errors": [
+   0.6537062268090141,
+   0.8332111536009756,
+   0.9659853251611643
+  ],
+  "original": {
+   "positive": 14,
+   "total": 32.512815934120624
+  },
+  "common_removed": {
+   "positive": 12,
+   "total": 28.617903789871278
+  }
+ },
+ "primary": {
+  "forward": true,
+  "backward": false,
+  "useful": false
+ },
+ "checks": 81,
+ "max_error": 2.4868995751603507e-14
+}
