@@ -1,0 +1,7 @@
+shells 2 ramps 2272 h 1/50 R 48 D 20.181496166 lam 312496069/312500000 = 0.999987420800
+G(0) = 2.880326812404  F(0) = 3.880291e+00
+|G''| <= M = 30116.927534;  [0, 1/1024] by Taylor at 0;  tail bound: lam*|G| < 0.999 for k >= K = 1533
+F > 0 proved on [1/1024, 1533] with 607646 cells (max depth 10); smallest cell lower bound 1.667e-10 near k = 21.142702  (1141s)
+A6 = 18.250996992647867  A12 = 18.247702771275605  c^6 = A12/A6 = 0.999819504580
+VALID: L <= -9.127030794820 (radii unchanged)
+VALID: L <= -9.127031092165 (radii scaled by c)
