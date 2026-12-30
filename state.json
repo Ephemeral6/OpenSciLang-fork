@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 68,
+  "leaning": 69,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 36,
+  "leaning": 37,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 31,
+  "leaning": 32,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -63184,6 +63184,48 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-074119-gavinnull-cdc2.md"
+ },
+ {
+  "id": "20261230-074436-gavinnull-5429",
+  "problem": "crystals",
+  "title": "Bai 小间隙排除：耦合上界 $M_B$ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）",
+  "titles": {
+   "en": "Bai's small-gap step: the numerical supremum of the coupled majorant $M_B$ is about 16.4817, about 0.740 below the threshold (numerical result only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-074436",
+  "up": "20261230-060412-gavinnull-8303",
+  "uses": [
+   "20261230-060412-gavinnull-8303"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "cert.py",
+   "cert_ctrl_output.txt",
+   "cert_opt_output.txt",
+   "cert_peak_output.txt",
+   "de1_MB.txt",
+   "de2_MB.txt",
+   "direct.py",
+   "direct_output.txt",
+   "jump_check.py",
+   "jump_check_output.txt",
+   "ms_MB.txt",
+   "msup.py",
+   "refine.py",
+   "refine_output.txt",
+   "spec_ctrl.json",
+   "spec_opt.json",
+   "spec_peak.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-074436-gavinnull-5429.md"
  },
  {
   "id": "lswt-finite-brackets",

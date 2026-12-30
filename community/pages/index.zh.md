@@ -173,7 +173,7 @@
 
 - 2026-12-30 · [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](../../problems/quantum-spin-liquid/pages/lswt-log-constant.zh.md) · 未经他人验证
 - 2026-12-30 · [每票重抽十人，第三个色区起点的最优分组在 5 票和 55401 票时两次换位](../../problems/color-categories/pages/color-redraw-votes.zh.md) · 未经他人验证
+- 2026-12-30 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
 - 2026-12-30 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
-- 2026-12-30 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

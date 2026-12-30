@@ -43,6 +43,7 @@
 
 ### 待审读，未计入比较
 
+- 请核对结论和适用范围 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../../../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) · 未经他人验证
@@ -149,8 +150,8 @@
 
 ## 最近更新
 
+- [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
 - [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
 - [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证
 - [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../../../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) · 未经他人验证
 - [Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 17.222（已证明）](../../../problems/crystals/pages/20261230-060412-gavinnull-8303.zh.md) · 未经他人验证
-- [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../../../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) · 未经他人验证

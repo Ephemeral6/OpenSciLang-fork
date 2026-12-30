@@ -173,7 +173,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 - 2026-12-30 · [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](../../problems/quantum-spin-liquid/pages/lswt-log-constant.md) · not verified by others
 - 2026-12-30 · [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](../../problems/color-categories/pages/color-redraw-votes.md) · not verified by others
+- 2026-12-30 · [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../../problems/crystals/pages/20261230-074436-gavinnull-5429.md) · not verified by others
 - 2026-12-30 · [FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)](../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.md) · not verified by others
-- 2026-12-30 · [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree

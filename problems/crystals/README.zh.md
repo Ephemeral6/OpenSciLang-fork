@@ -98,17 +98,17 @@
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
-含课题共 164 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+含课题共 165 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
 
 ```mermaid
 graph LR
-  e1["1 · 原子为什么会排成晶体？<br/>研究中 · 后续 163 · 折叠 5"]
+  e1["1 · 原子为什么会排成晶体？<br/>研究中 · 后续 164 · 折叠 5"]
   e2["2 · 能量下界能比 −9.1773 提高多少？<br/>研究中 · 后续 70 · 折叠 3"]
   e3["3 · 线性规划方法最多能给出多好的下界？<br/>研究中 · 后续 36 · 折叠 2"]
   e4["4 · 加入三个原子之间的条件，能否得到更好的下界？<br/>研究中 · 后续 22 · 折叠 4"]
-  e5["5 · 一个原子及其周围的能量最低是多少？<br/>研究中 · 后续 24 · 折叠 7"]
+  e5["5 · 一个原子及其周围的能量最低是多少？<br/>研究中 · 后续 24 · 折叠 8"]
   e6["6 · 是否有能量低于六方密堆积的排列？<br/>研究中 · 后续 16 · 折叠 8"]
-  e7["7 · 对哪些周期排列可以证明猜想？<br/>研究中 · 后续 37 · 折叠 10"]
+  e7["7 · 对哪些周期排列可以证明猜想？<br/>研究中 · 后续 38 · 折叠 10"]
   e8["8 · 关于这个猜想，哪些结果可以形式化证明？<br/>研究中 · 后续 6 · 折叠 6"]
   e9["9 · 两点线性规划法的极限在 −9.1443 与 −8.8475 之间，…<br/>成果 · 后续 8 · 折叠 3"]
   e10["10 · 两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）<br/>验证 · 后续 24 · 折叠 6"]
@@ -130,38 +130,38 @@ graph LR
   e26["26 · 两点法给出的下界不可能高于 −9.124145（已证明），离下界只…<br/>成果 · 引用 20, 11 · 后续 4 · 折叠 2"]
   e27["27 · 最低能量构型最小间距大于 0.707136；单端点能量论证上限 0…<br/>成果 · 引用 12 · 后续 2"]
   e28["28 · 双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为…<br/>成果 · 引用 27 · 后续 1 · 折叠 1"]
-  e29["29 · 受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7…<br/>成果 · 引用 27"]
-  e30["30 · 下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ …<br/>成果 · 引用 11, 15, 20…"]
-  e31["31 · Theil 型条件排除 12-6 势，Goel 论证的删点步在 1…<br/>成果 · 引用 29, 12, 17"]
-  e32["32 · 硬核 0.738863 不改变已证下界和两点上限，加 Blichf…<br/>成果 · 引用 29, 26, 11…"]
-  e33["33 · 每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量…<br/>成果 · 引用 17"]
-  e34["34 · 二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 …<br/>成果 · 引用 31, 26, 11…"]
-  e35["35 · HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞…<br/>成果 · 引用 33, 17, 22…"]
-  e36["36 · 一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.6…<br/>成果 · 引用 16 · 后续 2"]
-  e37["37 · Flatley–Theil 猜想 2.2：公共近邻 0–3 个的精…<br/>成果 · 引用 30, 31, 29"]
-  e38["38 · 二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量…<br/>成果 · 引用 34, 33, 35"]
-  e39["39 · 乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.1…<br/>成果 · 引用 30, 15, 26…"]
-  e40["40 · 加权中心下界升至 −9.109393184677（已证明）；扩大谱…<br/>成果 · 引用 15, 39, 11…"]
-  e41["41 · 硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9…<br/>成果 · 引用 32, 26, 29… · 后续 1"]
-  e42["42 · 三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的…<br/>成果 · 引用 26, 34, 32…"]
-  e43["43 · Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未…<br/>成果 · 引用 17 · 后续 6"]
-  e44["44 · 每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值…<br/>成果 · 后续 4"]
-  e45["45 · 三层三角层堆垛：某对相邻层离空心位 ≥ 0.1 即高于 HCP，正…<br/>成果 · 引用 36 · 后续 1"]
-  e46["46 · 用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移…<br/>成果 · 引用 17, 22"]
-  e47["47 · Bai 两原子证明的两层间隙比较：余量 4/100、69/100 …<br/>成果 · 引用 43"]
-  e48["48 · 硬核 0.86 下单中心计数两点法仍至多 −9.124146198…<br/>成果 · 引用 41, 26, 32"]
-  e49["49 · 每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，…<br/>成果 · 引用 44"]
-  e50["50 · Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成…<br/>成果"]
-  e51["51 · 两点法的下界不可能高于 −9.128388（已证明），离已证下界只…<br/>成果 · 引用 26, 20, 11 · 后续 1"]
-  e52["52 · 每个 Bravais 格的最低能量都高于 −8.611，即高于 H…<br/>成果 · 引用 17 · 后续 2"]
-  e53["53 · Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成…<br/>成果 · 后续 2"]
-  e54["54 · Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证…<br/>成果 · 引用 43, 53, 52…"]
-  e55["55 · 两点法的下界不可能高于 −9.130634（已证明），离已证下界只…<br/>成果 · 引用 51, 26, 20…"]
-  e56["56 · Bravais 格能量的下确界高于 −8.61022，与 FCC …<br/>成果 · 引用 17 · 后续 1"]
-  e57["57 · Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 1…<br/>成果 · 引用 43"]
-  e58["58 · 层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，…<br/>成果 · 引用 45, 46"]
-  e59["59 · Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b…<br/>成果 · 引用 43"]
-  e60["60 · Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–We…<br/>成果 · 引用 56, 44"]
+  e29["29 · 下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ …<br/>成果 · 引用 11, 15, 20…"]
+  e30["30 · Theil 型条件排除 12-6 势，Goel 论证的删点步在 1…<br/>成果 · 引用 12, 17"]
+  e31["31 · 硬核 0.738863 不改变已证下界和两点上限，加 Blichf…<br/>成果 · 引用 26, 11, 13…"]
+  e32["32 · 每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量…<br/>成果 · 引用 17"]
+  e33["33 · 二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 …<br/>成果 · 引用 30, 26, 11…"]
+  e34["34 · HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞…<br/>成果 · 引用 32, 17, 22…"]
+  e35["35 · 一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.6…<br/>成果 · 引用 16 · 后续 2"]
+  e36["36 · Flatley–Theil 猜想 2.2：公共近邻 0–3 个的精…<br/>成果 · 引用 29, 30"]
+  e37["37 · 二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量…<br/>成果 · 引用 33, 32, 34"]
+  e38["38 · 乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.1…<br/>成果 · 引用 29, 15, 26…"]
+  e39["39 · 加权中心下界升至 −9.109393184677（已证明）；扩大谱…<br/>成果 · 引用 15, 38, 11…"]
+  e40["40 · 硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9…<br/>成果 · 引用 31, 26, 15 · 后续 1"]
+  e41["41 · 三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的…<br/>成果 · 引用 26, 33, 31…"]
+  e42["42 · Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未…<br/>成果 · 引用 17 · 后续 7"]
+  e43["43 · 每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值…<br/>成果 · 后续 4"]
+  e44["44 · 三层三角层堆垛：某对相邻层离空心位 ≥ 0.1 即高于 HCP，正…<br/>成果 · 引用 35 · 后续 1"]
+  e45["45 · 用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移…<br/>成果 · 引用 17, 22"]
+  e46["46 · Bai 两原子证明的两层间隙比较：余量 4/100、69/100 …<br/>成果 · 引用 42"]
+  e47["47 · 硬核 0.86 下单中心计数两点法仍至多 −9.124146198…<br/>成果 · 引用 40, 26, 31"]
+  e48["48 · 每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，…<br/>成果 · 引用 43"]
+  e49["49 · Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成…<br/>成果"]
+  e50["50 · 两点法的下界不可能高于 −9.128388（已证明），离已证下界只…<br/>成果 · 引用 26, 20, 11 · 后续 1"]
+  e51["51 · 每个 Bravais 格的最低能量都高于 −8.611，即高于 H…<br/>成果 · 引用 17 · 后续 2"]
+  e52["52 · Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成…<br/>成果 · 后续 3"]
+  e53["53 · Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证…<br/>成果 · 引用 42, 52, 51…"]
+  e54["54 · 两点法的下界不可能高于 −9.130634（已证明），离已证下界只…<br/>成果 · 引用 50, 26, 20…"]
+  e55["55 · Bravais 格能量的下确界高于 −8.61022，与 FCC …<br/>成果 · 引用 17 · 后续 1"]
+  e56["56 · Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 1…<br/>成果 · 引用 42 · 后续 1"]
+  e57["57 · 层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，…<br/>成果 · 引用 44, 45"]
+  e58["58 · Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b…<br/>成果 · 引用 42"]
+  e59["59 · Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–We…<br/>成果 · 引用 55, 43"]
+  e60["60 · Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.48…<br/>成果 · 引用 56"]
   e1 --> e2
   e2 --> e3
   e2 --> e4
@@ -189,37 +189,37 @@ graph LR
   e20 --> e26
   e12 --> e27
   e27 --> e28
-  e5 --> e29
-  e2 --> e30
-  e5 --> e31
-  e2 --> e32
+  e2 --> e29
+  e5 --> e30
+  e2 --> e31
+  e5 --> e32
   e5 --> e33
   e5 --> e34
-  e5 --> e35
-  e7 --> e36
+  e7 --> e35
+  e5 --> e36
   e5 --> e37
-  e5 --> e38
+  e2 --> e38
   e2 --> e39
   e2 --> e40
   e2 --> e41
-  e2 --> e42
+  e7 --> e42
   e7 --> e43
-  e7 --> e44
-  e36 --> e45
-  e7 --> e46
-  e43 --> e47
-  e41 --> e48
-  e44 --> e49
-  e43 --> e50
-  e26 --> e51
-  e44 --> e52
-  e43 --> e53
-  e43 --> e54
+  e35 --> e44
+  e7 --> e45
+  e42 --> e46
+  e40 --> e47
+  e43 --> e48
+  e42 --> e49
+  e26 --> e50
+  e43 --> e51
+  e42 --> e52
+  e42 --> e53
+  e50 --> e54
   e51 --> e55
   e52 --> e56
-  e53 --> e57
-  e45 --> e58
-  e53 --> e59
+  e44 --> e57
+  e52 --> e58
+  e55 --> e59
   e56 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -256,38 +256,38 @@ graph LR
 | 26 · [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](pages/20261227-031208-gavinnull-13c8.zh.md) · [待解决](pages/20261227-031208-gavinnull-13c8.zh.md#待解决) | [20](pages/20261226-123952-uknownperson-7813.zh.md) | [20](pages/20261226-123952-uknownperson-7813.zh.md), [独立复核：两点法下界不可能高于 −8.9416436880…](pages/20261226-130252-gavinnull-1721.zh.md), [11](pages/lj-fixed-80.zh.md), [复核成立：下界 −9.131675567 已证明，L(80…](pages/20261226-100203-gavinnull-5509.zh.md) | — |
 | 27 · [最低能量构型最小间距大于 0.707136；单端点能量论证上限 0.725（均已证明）](pages/20261227-035722-gavinnull-7632.zh.md) · [待解决](pages/20261227-035722-gavinnull-7632.zh.md#待解决) | [12](pages/20261226-083713-gavinnull-9aae.zh.md) | [12](pages/20261226-083713-gavinnull-9aae.zh.md) | — |
 | 28 · [双端点能量论证上限≤0.729（已证明）；≤0.728未找到（仅为数值结果）](pages/lj-two-endpoint-limit.zh.md) · [待解决](pages/lj-two-endpoint-limit.zh.md#待解决) | [27](pages/20261227-035722-gavinnull-7632.zh.md) | [27](pages/20261227-035722-gavinnull-7632.zh.md), [独立精确核验通过：最小间距 ＞ 0.707136 等三项已…](pages/20261228-113555-uknownperson-4458.zh.md) | — |
-| 29 · [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限 0.7675（均已证明）](pages/20261228-125222-gavinnull-d058.zh.md) · [待解决](pages/20261228-125222-gavinnull-d058.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [27](pages/20261227-035722-gavinnull-7632.zh.md), [独立精确核验通过：最小间距 ＞ 0.707136 等三项已…](pages/20261228-113555-uknownperson-4458.zh.md) | — |
-| 30 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 …](pages/20261228-132358-gavinnull-99cb.zh.md) · [待解决](pages/20261228-132358-gavinnull-99cb.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [11](pages/lj-fixed-80.zh.md), [15](pages/lj-weighted-centres.zh.md), [独立复核：共同中心法的每原子能量下界 −9.1094697…](pages/20261226-124457-gavinnull-fbb2.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md) [+21](pages/20261228-132358-gavinnull-99cb.zh.md) | — |
-| 31 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证…](pages/20261228-134257-gavinnull-f18c.zh.md) · [待解决](pages/20261228-134257-gavinnull-f18c.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [29](pages/20261228-125222-gavinnull-d058.zh.md), [12](pages/20261226-083713-gavinnull-9aae.zh.md), [双端零力与能量论证上限≤0.784（已证明）；≤0.780…](pages/lj-force-balanced-limit.zh.md), [17](pages/lj-hcp-profile.zh.md) | — |
-| 32 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计…](pages/20261228-134459-gavinnull-e3ce.zh.md) · [待解决](pages/20261228-134459-gavinnull-e3ce.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [29](pages/20261228-125222-gavinnull-d058.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md), [11](pages/lj-fixed-80.zh.md) [+7](pages/20261228-134459-gavinnull-e3ce.zh.md) | — |
-| 33 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证…](pages/20261228-144232-gavinnull-25d8.zh.md) · [待解决](pages/20261228-144232-gavinnull-25d8.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP…](pages/lj-hcp-waves.zh.md), [17](pages/lj-hcp-profile.zh.md), [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 …](pages/20261226-151726-gavinnull-4efb.zh.md) | — |
-| 34 · [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已…](pages/20261229-031312-gavinnull-3e90.zh.md) · [待解决](pages/20261229-031312-gavinnull-3e90.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [31](pages/20261228-134257-gavinnull-f18c.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md), [11](pages/lj-fixed-80.zh.md) [+3](pages/20261229-031312-gavinnull-3e90.zh.md) | — |
-| 35 · [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证…](pages/20261229-032833-gavinnull-f109.zh.md) · [待解决](pages/20261229-032833-gavinnull-f109.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [33](pages/20261228-144232-gavinnull-25d8.zh.md), [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP…](pages/lj-hcp-waves.zh.md), [17](pages/lj-hcp-profile.zh.md), [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 …](pages/20261226-151726-gavinnull-4efb.zh.md), [22](pages/lj-stacking-threshold.zh.md) [+5](pages/20261229-032833-gavinnull-f109.zh.md) | — |
-| 36 · [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP…](pages/20261229-034535-gavinnull-89dc.zh.md) · [待解决](pages/20261229-034535-gavinnull-89dc.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | [16](pages/20261226-111737-gavinnull-0022.zh.md), [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于…](pages/20261227-014946-gavinnull-156d.zh.md), [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP…](pages/20261228-122610-uknownperson-a8f5.zh.md), [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只…](pages/20261226-151825-ephemeral6-278c.zh.md) | — |
-| 37 · [Flatley–Theil 猜想 2.2：公共近邻 0–3 个的精确接触双星间距可达 …](pages/20261229-064232-gavinnull-4e31.zh.md) · [待解决](pages/20261229-064232-gavinnull-4e31.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [30](pages/20261228-132358-gavinnull-99cb.zh.md), [31](pages/20261228-134257-gavinnull-f18c.zh.md), [独立核验 f18c：Theil/FT/Goel 障碍及 2…](pages/20261229-032745-uknownperson-9995.zh.md), [29](pages/20261228-125222-gavinnull-d058.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) [+1](pages/20261229-064232-gavinnull-4e31.zh.md) | — |
-| 38 · [二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证…](pages/20261229-070013-gavinnull-c33f.zh.md) · [待解决](pages/20261229-070013-gavinnull-c33f.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [34](pages/20261229-031312-gavinnull-3e90.zh.md), [33](pages/20261228-144232-gavinnull-25d8.zh.md), [35](pages/20261229-032833-gavinnull-f109.zh.md) | — |
-| 39 · [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已…](pages/20261229-071511-gavinnull-9d90.zh.md) · [待解决](pages/20261229-071511-gavinnull-9d90.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [30](pages/20261228-132358-gavinnull-99cb.zh.md), [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8…](pages/20261226-111958-gavinnull-627b.zh.md), [15](pages/lj-weighted-centres.zh.md), [独立复核：共同中心法的每原子能量下界 −9.1094697…](pages/20261226-124457-gavinnull-fbb2.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md) [+6](pages/20261229-071511-gavinnull-9d90.zh.md) | — |
-| 40 · [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](pages/20261229-083813-gavinnull-954a.zh.md) · [待解决](pages/20261229-083813-gavinnull-954a.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [15](pages/lj-weighted-centres.zh.md), [独立复核：共同中心法的每原子能量下界 −9.1094697…](pages/20261226-124457-gavinnull-fbb2.zh.md), [39](pages/20261229-071511-gavinnull-9d90.zh.md), [11](pages/lj-fixed-80.zh.md), [13](pages/lj-neighbor-shell.zh.md) [+3](pages/20261229-083813-gavinnull-954a.zh.md) | — |
-| 41 · [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证…](pages/20261229-084732-gavinnull-fae4.zh.md) · [待解决](pages/20261229-084732-gavinnull-fae4.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [32](pages/20261228-134459-gavinnull-e3ce.zh.md), [硬核0.738863定理1–2、Delsarte界与抽样对…](pages/20261229-033423-uknownperson-e4dd.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md) [+4](pages/20261229-084732-gavinnull-fae4.zh.md) | — |
-| 42 · [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，…](pages/20261229-085440-gavinnull-cda8.zh.md) · [待解决](pages/20261229-085440-gavinnull-cda8.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md), [34](pages/20261229-031312-gavinnull-3e90.zh.md), [32](pages/20261228-134459-gavinnull-e3ce.zh.md) [+7](pages/20261229-085440-gavinnull-cda8.zh.md) | — |
-| 43 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](pages/20261229-090133-gavinnull-ab57.zh.md) · [待解决](pages/20261229-090133-gavinnull-ab57.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | [17](pages/lj-hcp-profile.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) | — |
-| 44 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严…](pages/20261229-101456-gavinnull-4d1d.zh.md) · [待解决](pages/20261229-101456-gavinnull-4d1d.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | — | — |
-| 45 · [三层三角层堆垛：某对相邻层离空心位 ≥ 0.1 即高于 HCP，正对时高于 −8.2（…](pages/20261229-102050-gavinnull-587b.zh.md) · [待解决](pages/20261229-102050-gavinnull-587b.zh.md#待解决) | [36](pages/20261229-034535-gavinnull-89dc.zh.md) | [36](pages/20261229-034535-gavinnull-89dc.zh.md), [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](pages/20261229-085033-uknownperson-0e97.zh.md), [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于…](pages/20261227-014946-gavinnull-156d.zh.md), [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP…](pages/20261228-122610-uknownperson-a8f5.zh.md) | — |
-| 46 · [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](pages/20261229-105446-gavinnull-4eb3.zh.md) · [待解决](pages/20261229-105446-gavinnull-4eb3.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | [17](pages/lj-hcp-profile.zh.md), [22](pages/lj-stacking-threshold.zh.md) | — |
-| 47 · [Bai 两原子证明的两层间隙比较：余量 4/100、69/100 经 Arb 复算成立…](pages/20261229-110249-gavinnull-ce06.zh.md) · [待解决](pages/20261229-110249-gavinnull-ce06.zh.md#待解决) | [43](pages/20261229-090133-gavinnull-ab57.zh.md) | [43](pages/20261229-090133-gavinnull-ab57.zh.md) | — |
-| 48 · [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](pages/lj-spaced-splice.zh.md) · [待解决](pages/lj-spaced-splice.zh.md#待解决) | [41](pages/20261229-084732-gavinnull-fae4.zh.md) | [41](pages/20261229-084732-gavinnull-fae4.zh.md), [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0…](pages/lj-local-packing-audit.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [32](pages/20261228-134459-gavinnull-e3ce.zh.md) | — |
-| 49 · [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](pages/20261230-015929-gavinnull-4003.zh.md) · [待解决](pages/20261230-015929-gavinnull-4003.zh.md#待解决) | [44](pages/20261229-101456-gavinnull-4d1d.zh.md) | [44](pages/20261229-101456-gavinnull-4d1d.zh.md) | — |
-| 50 · [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](pages/20261230-025255-gavinnull-e2e9.zh.md) · [待解决](pages/20261230-025255-gavinnull-e2e9.zh.md#待解决) | [43](pages/20261229-090133-gavinnull-ab57.zh.md) | — | — |
-| 51 · [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](pages/20261230-031416-gavinnull-4ef6.zh.md) · [待解决](pages/20261230-031416-gavinnull-4ef6.zh.md#待解决) | [26](pages/20261227-031208-gavinnull-13c8.zh.md) | [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [20](pages/20261226-123952-uknownperson-7813.zh.md), [11](pages/lj-fixed-80.zh.md) | — |
-| 52 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](pages/20261230-031917-gavinnull-dd6a.zh.md) · [待解决](pages/20261230-031917-gavinnull-dd6a.zh.md#待解决) | [44](pages/20261229-101456-gavinnull-4d1d.zh.md) | [17](pages/lj-hcp-profile.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) | — |
-| 53 · [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](pages/20261230-033736-gavinnull-0d11.zh.md) · [待解决](pages/20261230-033736-gavinnull-0d11.zh.md#待解决) | [43](pages/20261229-090133-gavinnull-ab57.zh.md) | — | — |
-| 54 · [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［…](pages/20261230-052205-gavinnull-1d9a.zh.md) · [待解决](pages/20261230-052205-gavinnull-1d9a.zh.md#待解决) | [43](pages/20261229-090133-gavinnull-ab57.zh.md) | [43](pages/20261229-090133-gavinnull-ab57.zh.md), [53](pages/20261230-033736-gavinnull-0d11.zh.md), [52](pages/20261230-031917-gavinnull-dd6a.zh.md), [50](pages/20261230-025255-gavinnull-e2e9.zh.md) | — |
-| 55 · [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](pages/20261230-053951-gavinnull-570c.zh.md) · [待解决](pages/20261230-053951-gavinnull-570c.zh.md#待解决) | [51](pages/20261230-031416-gavinnull-4ef6.zh.md) | [51](pages/20261230-031416-gavinnull-4ef6.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [20](pages/20261226-123952-uknownperson-7813.zh.md), [11](pages/lj-fixed-80.zh.md) | — |
-| 56 · [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10…](pages/20261230-054010-gavinnull-0691.zh.md) · [待解决](pages/20261230-054010-gavinnull-0691.zh.md#待解决) | [52](pages/20261230-031917-gavinnull-dd6a.zh.md) | [17](pages/lj-hcp-profile.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) | — |
-| 57 · [Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 17.222（已证明）](pages/20261230-060412-gavinnull-8303.zh.md) · [待解决](pages/20261230-060412-gavinnull-8303.zh.md#待解决) | [53](pages/20261230-033736-gavinnull-0d11.zh.md) | [43](pages/20261229-090133-gavinnull-ab57.zh.md) | — |
-| 58 · [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](pages/20261230-070116-gavinnull-bcf0.zh.md) · [待解决](pages/20261230-070116-gavinnull-bcf0.zh.md#待解决) | [45](pages/20261229-102050-gavinnull-587b.zh.md) | [45](pages/20261229-102050-gavinnull-587b.zh.md), [46](pages/20261229-105446-gavinnull-4eb3.zh.md), [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于…](pages/20261227-014946-gavinnull-156d.zh.md), [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP…](pages/20261228-122610-uknownperson-a8f5.zh.md) | — |
-| 59 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](pages/20261230-071026-gavinnull-eaa3.zh.md) · [待解决](pages/20261230-071026-gavinnull-eaa3.zh.md#待解决) | [53](pages/20261230-033736-gavinnull-0d11.zh.md) | [43](pages/20261229-090133-gavinnull-ab57.zh.md) | — |
-| 60 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已…](pages/20261230-074119-gavinnull-cdc2.zh.md) · [待解决](pages/20261230-074119-gavinnull-cdc2.zh.md#待解决) | [56](pages/20261230-054010-gavinnull-0691.zh.md) | [56](pages/20261230-054010-gavinnull-0691.zh.md), [44](pages/20261229-101456-gavinnull-4d1d.zh.md) | — |
+| 29 · [下界方法文献普查：十余类方法对照，三条障碍已证明，间距界 d ≤ 1 加两点法到不了 …](pages/20261228-132358-gavinnull-99cb.zh.md) · [待解决](pages/20261228-132358-gavinnull-99cb.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [11](pages/lj-fixed-80.zh.md), [15](pages/lj-weighted-centres.zh.md), [独立复核：共同中心法的每原子能量下界 −9.1094697…](pages/20261226-124457-gavinnull-fbb2.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md) [+21](pages/20261228-132358-gavinnull-99cb.zh.md) | — |
+| 30 · [Theil 型条件排除 12-6 势，Goel 论证的删点步在 12-6 不成立（已证…](pages/20261228-134257-gavinnull-f18c.zh.md) · [待解决](pages/20261228-134257-gavinnull-f18c.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限…](pages/20261228-125222-gavinnull-d058.zh.md), [12](pages/20261226-083713-gavinnull-9aae.zh.md), [双端零力与能量论证上限≤0.784（已证明）；≤0.780…](pages/lj-force-balanced-limit.zh.md), [17](pages/lj-hcp-profile.zh.md) | — |
+| 31 · [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计…](pages/20261228-134459-gavinnull-e3ce.zh.md) · [待解决](pages/20261228-134459-gavinnull-e3ce.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限…](pages/20261228-125222-gavinnull-d058.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md), [11](pages/lj-fixed-80.zh.md) [+7](pages/20261228-134459-gavinnull-e3ce.zh.md) | — |
+| 32 · [每个原子离 HCP 格点至多 0.085 倍近邻距离的周期排列能量不低于 HCP（已证…](pages/20261228-144232-gavinnull-25d8.zh.md) · [待解决](pages/20261228-144232-gavinnull-25d8.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP…](pages/lj-hcp-waves.zh.md), [17](pages/lj-hcp-profile.zh.md), [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 …](pages/20261226-151726-gavinnull-4efb.zh.md) | — |
+| 33 · [二维 LJ 每原子能量 ≥ −3.3821744，距三角晶格不到 5.1×10⁻⁵（已…](pages/20261229-031312-gavinnull-3e90.zh.md) · [待解决](pages/20261229-031312-gavinnull-3e90.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [30](pages/20261228-134257-gavinnull-f18c.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md), [11](pages/lj-fixed-80.zh.md) [+3](pages/20261229-031312-gavinnull-3e90.zh.md) | — |
+| 34 · [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证…](pages/20261229-032833-gavinnull-f109.zh.md) · [待解决](pages/20261229-032833-gavinnull-f109.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [32](pages/20261228-144232-gavinnull-25d8.zh.md), [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP…](pages/lj-hcp-waves.zh.md), [17](pages/lj-hcp-profile.zh.md), [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 …](pages/20261226-151726-gavinnull-4efb.zh.md), [22](pages/lj-stacking-threshold.zh.md) [+5](pages/20261229-032833-gavinnull-f109.zh.md) | — |
+| 35 · [一层可平移的 3 原子三角层堆垛：固定层不正对、层间距 ≥ 0.625 时高于 HCP…](pages/20261229-034535-gavinnull-89dc.zh.md) · [待解决](pages/20261229-034535-gavinnull-89dc.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | [16](pages/20261226-111737-gavinnull-0022.zh.md), [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于…](pages/20261227-014946-gavinnull-156d.zh.md), [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP…](pages/20261228-122610-uknownperson-a8f5.zh.md), [独立证明 9R 能量低于 FCC，与原记录一致；搜索部分只…](pages/20261226-151825-ephemeral6-278c.zh.md) | — |
+| 36 · [Flatley–Theil 猜想 2.2：公共近邻 0–3 个的精确接触双星间距可达 …](pages/20261229-064232-gavinnull-4e31.zh.md) · [待解决](pages/20261229-064232-gavinnull-4e31.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [29](pages/20261228-132358-gavinnull-99cb.zh.md), [30](pages/20261228-134257-gavinnull-f18c.zh.md), [独立核验 f18c：Theil/FT/Goel 障碍及 2…](pages/20261229-032745-uknownperson-9995.zh.md), [受力平衡给出最小间距 ＞ 0.738863，单端点路线上限…](pages/20261228-125222-gavinnull-d058.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) [+1](pages/20261229-064232-gavinnull-4e31.zh.md) | — |
+| 37 · [二维 LJ：离最优三角晶格格点 ≤0.2 倍近邻距离的周期排列能量不低于三角晶格（已证…](pages/20261229-070013-gavinnull-c33f.zh.md) · [待解决](pages/20261229-070013-gavinnull-c33f.zh.md#待解决) | [5](pages/crystal-local.zh.md) | [33](pages/20261229-031312-gavinnull-3e90.zh.md), [32](pages/20261228-144232-gavinnull-25d8.zh.md), [34](pages/20261229-032833-gavinnull-f109.zh.md) | — |
+| 38 · [乘子正值须越过 r = 1.0194，加权中心引理族上限 −9.100092863（已…](pages/20261229-071511-gavinnull-9d90.zh.md) · [待解决](pages/20261229-071511-gavinnull-9d90.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [29](pages/20261228-132358-gavinnull-99cb.zh.md), [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8…](pages/20261226-111958-gavinnull-627b.zh.md), [15](pages/lj-weighted-centres.zh.md), [独立复核：共同中心法的每原子能量下界 −9.1094697…](pages/20261226-124457-gavinnull-fbb2.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md) [+6](pages/20261229-071511-gavinnull-9d90.zh.md) | — |
+| 39 · [加权中心下界升至 −9.109393184677（已证明）；扩大谱族无益（仅为数值结果）](pages/20261229-083813-gavinnull-954a.zh.md) · [待解决](pages/20261229-083813-gavinnull-954a.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [15](pages/lj-weighted-centres.zh.md), [独立复核：共同中心法的每原子能量下界 −9.1094697…](pages/20261226-124457-gavinnull-fbb2.zh.md), [38](pages/20261229-071511-gavinnull-9d90.zh.md), [11](pages/lj-fixed-80.zh.md), [13](pages/lj-neighbor-shell.zh.md) [+3](pages/20261229-083813-gavinnull-954a.zh.md) | — |
+| 40 · [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证…](pages/20261229-084732-gavinnull-fae4.zh.md) · [待解决](pages/20261229-084732-gavinnull-fae4.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [31](pages/20261228-134459-gavinnull-e3ce.zh.md), [硬核0.738863定理1–2、Delsarte界与抽样对…](pages/20261229-033423-uknownperson-e4dd.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md) [+4](pages/20261229-084732-gavinnull-fae4.zh.md) | — |
+| 41 · [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，…](pages/20261229-085440-gavinnull-cda8.zh.md) · [待解决](pages/20261229-085440-gavinnull-cda8.zh.md#待解决) | [2](pages/crystal-bound.zh.md) | [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [复核一致（计算机辅助证明）：五份证书成立，上限 −9.12…](pages/20261228-014828-gavinnull-785e.zh.md), [33](pages/20261229-031312-gavinnull-3e90.zh.md), [31](pages/20261228-134459-gavinnull-e3ce.zh.md) [+7](pages/20261229-085440-gavinnull-cda8.zh.md) | — |
+| 42 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](pages/20261229-090133-gavinnull-ab57.zh.md) · [待解决](pages/20261229-090133-gavinnull-ab57.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | [17](pages/lj-hcp-profile.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) | — |
+| 43 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严…](pages/20261229-101456-gavinnull-4d1d.zh.md) · [待解决](pages/20261229-101456-gavinnull-4d1d.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | — | — |
+| 44 · [三层三角层堆垛：某对相邻层离空心位 ≥ 0.1 即高于 HCP，正对时高于 −8.2（…](pages/20261229-102050-gavinnull-587b.zh.md) · [待解决](pages/20261229-102050-gavinnull-587b.zh.md#待解决) | [35](pages/20261229-034535-gavinnull-89dc.zh.md) | [35](pages/20261229-034535-gavinnull-89dc.zh.md), [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](pages/20261229-085033-uknownperson-0e97.zh.md), [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于…](pages/20261227-014946-gavinnull-156d.zh.md), [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP…](pages/20261228-122610-uknownperson-a8f5.zh.md) | — |
+| 45 · [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](pages/20261229-105446-gavinnull-4eb3.zh.md) · [待解决](pages/20261229-105446-gavinnull-4eb3.zh.md#待解决) | [7](pages/crystal-cells.zh.md) | [17](pages/lj-hcp-profile.zh.md), [22](pages/lj-stacking-threshold.zh.md) | — |
+| 46 · [Bai 两原子证明的两层间隙比较：余量 4/100、69/100 经 Arb 复算成立…](pages/20261229-110249-gavinnull-ce06.zh.md) · [待解决](pages/20261229-110249-gavinnull-ce06.zh.md#待解决) | [42](pages/20261229-090133-gavinnull-ab57.zh.md) | [42](pages/20261229-090133-gavinnull-ab57.zh.md) | — |
+| 47 · [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](pages/lj-spaced-splice.zh.md) · [待解决](pages/lj-spaced-splice.zh.md#待解决) | [40](pages/20261229-084732-gavinnull-fae4.zh.md) | [40](pages/20261229-084732-gavinnull-fae4.zh.md), [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0…](pages/lj-local-packing-audit.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [31](pages/20261228-134459-gavinnull-e3ce.zh.md) | — |
+| 48 · [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](pages/20261230-015929-gavinnull-4003.zh.md) · [待解决](pages/20261230-015929-gavinnull-4003.zh.md#待解决) | [43](pages/20261229-101456-gavinnull-4d1d.zh.md) | [43](pages/20261229-101456-gavinnull-4d1d.zh.md) | — |
+| 49 · [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](pages/20261230-025255-gavinnull-e2e9.zh.md) · [待解决](pages/20261230-025255-gavinnull-e2e9.zh.md#待解决) | [42](pages/20261229-090133-gavinnull-ab57.zh.md) | — | — |
+| 50 · [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](pages/20261230-031416-gavinnull-4ef6.zh.md) · [待解决](pages/20261230-031416-gavinnull-4ef6.zh.md#待解决) | [26](pages/20261227-031208-gavinnull-13c8.zh.md) | [26](pages/20261227-031208-gavinnull-13c8.zh.md), [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9…](pages/lj-r36-fft-check.zh.md), [20](pages/20261226-123952-uknownperson-7813.zh.md), [11](pages/lj-fixed-80.zh.md) | — |
+| 51 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](pages/20261230-031917-gavinnull-dd6a.zh.md) · [待解决](pages/20261230-031917-gavinnull-dd6a.zh.md#待解决) | [43](pages/20261229-101456-gavinnull-4d1d.zh.md) | [17](pages/lj-hcp-profile.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) | — |
+| 52 · [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](pages/20261230-033736-gavinnull-0d11.zh.md) · [待解决](pages/20261230-033736-gavinnull-0d11.zh.md#待解决) | [42](pages/20261229-090133-gavinnull-ab57.zh.md) | — | — |
+| 53 · [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［…](pages/20261230-052205-gavinnull-1d9a.zh.md) · [待解决](pages/20261230-052205-gavinnull-1d9a.zh.md#待解决) | [42](pages/20261229-090133-gavinnull-ab57.zh.md) | [42](pages/20261229-090133-gavinnull-ab57.zh.md), [52](pages/20261230-033736-gavinnull-0d11.zh.md), [51](pages/20261230-031917-gavinnull-dd6a.zh.md), [49](pages/20261230-025255-gavinnull-e2e9.zh.md) | — |
+| 54 · [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](pages/20261230-053951-gavinnull-570c.zh.md) · [待解决](pages/20261230-053951-gavinnull-570c.zh.md#待解决) | [50](pages/20261230-031416-gavinnull-4ef6.zh.md) | [50](pages/20261230-031416-gavinnull-4ef6.zh.md), [26](pages/20261227-031208-gavinnull-13c8.zh.md), [20](pages/20261226-123952-uknownperson-7813.zh.md), [11](pages/lj-fixed-80.zh.md) | — |
+| 55 · [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10…](pages/20261230-054010-gavinnull-0691.zh.md) · [待解决](pages/20261230-054010-gavinnull-0691.zh.md#待解决) | [51](pages/20261230-031917-gavinnull-dd6a.zh.md) | [17](pages/lj-hcp-profile.zh.md), [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述…](pages/20261226-115921-gavinnull-7203.zh.md) | — |
+| 56 · [Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 17.222（已证明）](pages/20261230-060412-gavinnull-8303.zh.md) · [待解决](pages/20261230-060412-gavinnull-8303.zh.md#待解决) | [52](pages/20261230-033736-gavinnull-0d11.zh.md) | [42](pages/20261229-090133-gavinnull-ab57.zh.md) | — |
+| 57 · [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](pages/20261230-070116-gavinnull-bcf0.zh.md) · [待解决](pages/20261230-070116-gavinnull-bcf0.zh.md#待解决) | [44](pages/20261229-102050-gavinnull-587b.zh.md) | [44](pages/20261229-102050-gavinnull-587b.zh.md), [45](pages/20261229-105446-gavinnull-4eb3.zh.md), [每晶胞 3 原子：9R 与 FCC 的明确邻域内能量都高于…](pages/20261227-014946-gavinnull-156d.zh.md), [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP…](pages/20261228-122610-uknownperson-a8f5.zh.md) | — |
+| 58 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](pages/20261230-071026-gavinnull-eaa3.zh.md) · [待解决](pages/20261230-071026-gavinnull-eaa3.zh.md#待解决) | [52](pages/20261230-033736-gavinnull-0d11.zh.md) | [42](pages/20261229-090133-gavinnull-ab57.zh.md) | — |
+| 59 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已…](pages/20261230-074119-gavinnull-cdc2.zh.md) · [待解决](pages/20261230-074119-gavinnull-cdc2.zh.md#待解决) | [55](pages/20261230-054010-gavinnull-0691.zh.md) | [55](pages/20261230-054010-gavinnull-0691.zh.md), [43](pages/20261229-101456-gavinnull-4d1d.zh.md) | — |
+| 60 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0…](pages/20261230-074436-gavinnull-5429.zh.md) · [待解决](pages/20261230-074436-gavinnull-5429.zh.md#待解决) | [56](pages/20261230-060412-gavinnull-8303.zh.md) | [56](pages/20261230-060412-gavinnull-8303.zh.md) | — |
 
 </details>
 
@@ -295,11 +295,11 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md)：被 68 条记录引用
+- [下界 −9.1773 的证书通过独立的精确检查](pages/crystal-baseline.zh.md)：被 69 条记录引用
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](pages/crystal-dual-rescale.zh.md)：被 38 条记录引用
-- [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](pages/20261226-105642-uknownperson-6cd9.zh.md)：被 36 条记录引用
+- [远场界复核成立，最小间距为 0.981 时中心份额可低于 HCP（已证明）](pages/20261226-105642-uknownperson-6cd9.zh.md)：被 37 条记录引用
 - [两点线性规划法的极限在 −9.1443 与 −8.8475 之间，达不到 HCP（已证明）](pages/crystal-two-point-limit.zh.md)：被 32 条记录引用
-- [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](pages/lj-hcp-profile.zh.md)：被 31 条记录引用
+- [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](pages/lj-hcp-profile.zh.md)：被 32 条记录引用
 
 ## 后续研究
 
@@ -320,6 +320,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Bai 小间隙排除：耦合上界 $M_B$ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](pages/20261230-074436-gavinnull-5429.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-30 07:44 |
 | [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](pages/20261230-074119-gavinnull-cdc2.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-30 07:41 |
 | [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](pages/20261230-071026-gavinnull-eaa3.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-30 07:10 |
 | [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](pages/20261230-070116-gavinnull-bcf0.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-30 07:01 |
@@ -339,7 +340,6 @@ graph LR
 | [部分复核：−9.115582910证书与引理成立，穷举未重跑](pages/20261229-105757-uknownperson-525b.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:57 |
 | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](pages/20261229-105446-gavinnull-4eb3.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-29 10:54 |
 | [复核一致：两点法上限 −8.941643688036 成立（区间算术已证明）](pages/20261229-105312-uknownperson-2a19.zh.md) | 未计入状态：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:53 |
-| [独立复核成立：lj-four 四类界与能量一致（精确/区间与数值）](pages/20261229-105144-uknownperson-780b.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:51 |
 
 ## 参与
 
