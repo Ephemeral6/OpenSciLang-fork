@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 80,
+  "leaning": 81,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 48,
+  "leaning": 49,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 43,
+  "leaning": 44,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -63454,6 +63454,42 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-transfer-test.md"
+ },
+ {
+  "id": "20261230-093321-gavinnull-1d26",
+  "problem": "crystals",
+  "title": "任意周期层堆垛：Damböck 的局部混合一步及其常数成立（已证明），横移约化一步未核",
+  "titles": {
+   "en": "Layer stacks of any period: Damböck's local-mixture step and its constants hold (proved); the lateral-reduction step is unchecked"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-093321",
+  "up": "20261229-105446-gavinnull-4eb3",
+  "uses": [
+   "20261230-054010-gavinnull-0691",
+   "lj-hcp-profile",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "conc_scan.py",
+   "control.py",
+   "mixcert.py",
+   "out_all.txt",
+   "out_conc_scan.txt",
+   "out_control.txt",
+   "out_words.txt",
+   "run.sh",
+   "words.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-093321-gavinnull-1d26.md"
  },
  {
   "id": "20261230-094248-gavinnull-fc3a",

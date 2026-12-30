@@ -8,7 +8,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 ## Topics
 
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 2 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 95 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 96 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -42,7 +42,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../problems/ice/pages/20261230-103744-uknownperson-3708.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 | [UknownPerson](uknownperson.md) | [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hyb…](../problems/ice/pages/20261230-103739-uknownperson-b714.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 
-## How I helped others (558)
+## How I helped others (559)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -606,6 +606,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) (not verified by others)
 - [FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)](../problems/crystals/pages/20261230-074119-gavinnull-cdc2.md) (not verified by others)
 - [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../problems/crystals/pages/20261230-074436-gavinnull-5429.md) (not verified by others)
+- [Layer stacks of any period: Damböck's local-mixture step and its constants hold (proved); the lateral-reduction step is unchecked](../problems/crystals/pages/20261230-093321-gavinnull-1d26.md) (not verified by others)
 - [In six windows, triangular-layer stackings of any period are not below HCP; the gap ends reach 0.64 and 0.88 (proved)](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.md) (not verified by others)
 - [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../problems/crystals/pages/20261230-094630-gavinnull-179a.md) (not verified by others)
 - [The three-step comparison for three-atom cells holds in Bai's local region (h＿j ∈ ［0.62, 0.90］) (proved)](../problems/crystals/pages/20261230-112904-gavinnull-6f33.md) (not verified by others)

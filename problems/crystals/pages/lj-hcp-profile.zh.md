@@ -368,6 +368,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](20261229-105446-gavinnull-4eb3.zh.md)
 - [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](20261230-031917-gavinnull-dd6a.zh.md)
 - [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](20261230-054010-gavinnull-0691.zh.md)
+- [任意周期层堆垛：Damböck 的局部混合一步及其常数成立（已证明），横移约化一步未核](20261230-093321-gavinnull-1d26.zh.md)
 - [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](20261230-094248-gavinnull-fc3a.zh.md)
 - [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](20261230-123656-gavinnull-c2ba.zh.md)
 - [复核 2f9c 拼接与 6f33 覆盖未见缺口；40 万起点未找到低于 9R 的三原子晶胞（仅为数值结果）](20261230-133144-gavinnull-865e.zh.md)

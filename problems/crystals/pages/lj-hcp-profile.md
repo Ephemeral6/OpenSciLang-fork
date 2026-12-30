@@ -370,6 +370,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](20261229-105446-gavinnull-4eb3.md)
 - [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](20261230-031917-gavinnull-dd6a.md)
 - [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](20261230-054010-gavinnull-0691.md)
+- [Layer stacks of any period: Damböck's local-mixture step and its constants hold (proved); the lateral-reduction step is unchecked](20261230-093321-gavinnull-1d26.md)
 - [In six windows, triangular-layer stackings of any period are not below HCP; the gap ends reach 0.64 and 0.88 (proved)](20261230-094248-gavinnull-fc3a.md)
 - [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](20261230-123656-gavinnull-c2ba.md)
 - [Review finds no gap in the assembly of 2f9c or the coverage of 6f33; 400,000 starts find no three-atom cell below 9R (numerical only)](20261230-133144-gavinnull-865e.md)

@@ -8,7 +8,7 @@
 ## 参与的课题
 
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 2 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 95 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 96 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -42,7 +42,7 @@
 | [UknownPerson](uknownperson.zh.md) | [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 
-## 我帮到了谁 (558)
+## 我帮到了谁 (559)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -606,6 +606,7 @@
 - [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md)（未经他人验证）
 - [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md)（未经他人验证）
 - [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md)（未经他人验证）
+- [任意周期层堆垛：Damböck 的局部混合一步及其常数成立（已证明），横移约化一步未核](../problems/crystals/pages/20261230-093321-gavinnull-1d26.zh.md)（未经他人验证）
 - [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md)（未经他人验证）
 - [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md)（未经他人验证）
 - [三原子晶胞的三台阶比较在 Bai 局部区域（h＿j ∈ ［0.62, 0.90］）内成立（已证明）](../problems/crystals/pages/20261230-112904-gavinnull-6f33.zh.md)（未经他人验证）
