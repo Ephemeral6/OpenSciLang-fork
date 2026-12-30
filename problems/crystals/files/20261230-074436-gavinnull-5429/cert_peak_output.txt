@@ -1,0 +1,9 @@
+outer constraints (a<=b, m<=a/2, h<=0.54, h<=h'<=1.30, h^2+rho>=0.72, H^2>=b-rho): [True, True, True, True, True, True]
+H^2-b = 0.000001382, D = 0.000000000
+C0                >= 4.005696963
+M_D(h) + M(h')    >= 8.026528154  (min sq dist 0.893515, 0.912378)
+2 M_b(H)          >= 3.292289058  (min sq dist 1.203831 >= b = 1.203830)
+Bai tail (R(L))   >= 1.157165810
+far layers (expl) >= 1.099570650  (9 layers, others omitted: all their sq distances > 0.794)
+MB(G)    >= 16.481679986   certified MB > 17.222: False;  certified 17.222 - MB(G) <= 0.740320014
+Mstar(G) >= 16.424084826
