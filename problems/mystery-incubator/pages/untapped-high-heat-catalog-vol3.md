@@ -163,6 +163,10 @@ All 75 additional candidates (`#126–#200`) span 7 brand-new tracks, have zero 
 
 Results cited directly or indirectly still awaiting complete verification: 2.
 
+## Cited by
+
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](curated-shortlist-29.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

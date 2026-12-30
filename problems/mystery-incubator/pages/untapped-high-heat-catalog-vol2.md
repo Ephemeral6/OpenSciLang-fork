@@ -133,6 +133,7 @@ Results cited directly or indirectly still awaiting complete verification: 1.
 ## Cited by
 
 - [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates](untapped-high-heat-catalog-vol3.md)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](curated-shortlist-29.md)
 
 ## Participate
 

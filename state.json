@@ -64908,5 +64908,32 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-panel-majorities.md"
+ },
+ {
+  "id": "curated-shortlist-29",
+  "problem": "mystery-incubator",
+  "title": "经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单",
+  "titles": {
+   "en": "Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261230-151703",
+  "up": "mystery-incubator",
+  "uses": [
+   "mystery-incubator",
+   "untapped-high-heat-catalog",
+   "untapped-high-heat-catalog-vol2",
+   "untapped-high-heat-catalog-vol3"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  }
 ]

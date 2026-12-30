@@ -176,6 +176,7 @@
 
 - [新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项](untapped-high-heat-catalog-vol2.zh.md)
 - [扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项](untapped-high-heat-catalog-vol3.zh.md)
+- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](curated-shortlist-29.zh.md)
 
 ## 参与
 

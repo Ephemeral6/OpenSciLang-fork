@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 4 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 94 records
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-30 · [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](../problems/mystery-incubator/pages/curated-shortlist-29.md) · not verified by others
 - 2026-12-30 · [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); covering not completed](../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) · not verified by others
 - 2026-12-30 · [Three-atom cells with all layer gaps ≥ 0.54 are above HCP (proved, with premises); per-atom compactness estimates necessarily fail for thresholds B₀ ≤ 2.5022 (proved)](../problems/crystals/pages/20261230-133146-gavinnull-94bf.md) · not verified by others
 - 2026-12-30 · [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) · not verified by others
 - 2026-12-30 · [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) · not verified by others
-- 2026-12-30 · [The bound for local steps tightens to 8.614, and three-atom cells with gaps in ［0.54, 1.35］ are all above HCP (proved, with premises)](../problems/crystals/pages/20261230-115458-gavinnull-2f9c.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -616,3 +616,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) (not verified by others)
 - [Three-atom cells with all layer gaps ≥ 0.54 are above HCP (proved, with premises); per-atom compactness estimates necessarily fail for thresholds B₀ ≤ 2.5022 (proved)](../problems/crystals/pages/20261230-133146-gavinnull-94bf.md) (not verified by others)
 - [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); covering not completed](../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) (not verified by others)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](../problems/mystery-incubator/pages/curated-shortlist-29.md) (not verified by others)

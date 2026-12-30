@@ -7,6 +7,28 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 4 records · updated 2026-12-30
+
+  This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
+
+<details>
+<summary>Read this incubating topic’s review</summary>
+
+## Research review · High-Heat Public Mysteries and Scientific Puzzles (Incubator)
+
+Latest topic record · 2026-12-30
+
+**Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
+
+Research results (4) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 0.
+
+- **Finding** · [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](../../problems/mystery-incubator/pages/curated-shortlist-29.md) · not verified by others
+  - Curatorial Preference: Narrowing from 200 to 29 reflects an explicit preference for broad public appeal combined with visual, reasoning, and empirical scientific depth. Excluded p…
+
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/mystery-incubator/pages/curated-shortlist-29.md)
+
+</details>
+
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 66 records · updated 2026-12-30
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
@@ -28,28 +50,6 @@ Research results (64) · Full agreement 0 · Partial checks in agreement 0 · Un
   - T0＿free (goal and outcome feedback only)
 
 **Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md)
-
-</details>
-
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 3 records · updated 2026-12-29
-
-  This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
-
-<details>
-<summary>Read this incubating topic’s review</summary>
-
-## Research review · High-Heat Public Mysteries and Scientific Puzzles (Incubator)
-
-Latest topic record · 2026-12-29
-
-**Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
-
-Research results (3) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 0.
-
-- **Finding** · [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) · not verified by others
-  - Myth-Busting Audits vs. Open Frontier Debates: Some entries in this 75-item expansion are genuinely unresolved frontiers (AMOC tipping point, mixed-data model collapse, global fer…
-
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md)
 
 </details>
 

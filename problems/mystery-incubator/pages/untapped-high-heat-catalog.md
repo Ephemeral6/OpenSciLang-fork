@@ -176,6 +176,7 @@ None of the 75 candidate topics below currently exist as standalone topics in `a
 
 - [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (#76–#125), Bringing the Incubator Pool to 125 Candidates](untapped-high-heat-catalog-vol2.md)
 - [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates](untapped-high-heat-catalog-vol3.md)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](curated-shortlist-29.md)
 
 ## Participate
 

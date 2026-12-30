@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 4 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 94 条
-- [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](../problems/mystery-incubator/pages/curated-shortlist-29.zh.md) · 未经他人验证
 - 2026-12-30 · [3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成](../problems/crystals/pages/20261230-133428-gavinnull-b87a.zh.md) · 未经他人验证
 - 2026-12-30 · [层距都 ≥ 0.54 的三原子晶胞高于 HCP（已证明，有前提）；逐原子紧性估计在阈值 B₀ ≤ 2.5022 时必然失败（已证明）](../problems/crystals/pages/20261230-133146-gavinnull-94bf.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md) · 未经他人验证
-- 2026-12-30 · [局部台阶上界收紧到 8.614，间距在 ［0.54, 1.35］ 的三原子晶胞都高于 HCP（已证明，有前提）](../problems/crystals/pages/20261230-115458-gavinnull-2f9c.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -616,3 +616,4 @@
 - [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md)（未经他人验证）
 - [层距都 ≥ 0.54 的三原子晶胞高于 HCP（已证明，有前提）；逐原子紧性估计在阈值 B₀ ≤ 2.5022 时必然失败（已证明）](../problems/crystals/pages/20261230-133146-gavinnull-94bf.zh.md)（未经他人验证）
 - [3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成](../problems/crystals/pages/20261230-133428-gavinnull-b87a.zh.md)（未经他人验证）
+- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](../problems/mystery-incubator/pages/curated-shortlist-29.zh.md)（未经他人验证）
