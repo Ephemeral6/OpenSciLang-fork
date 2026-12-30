@@ -109,9 +109,11 @@ The literature descriptions draw on the public abstracts. The first two papers u
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
+Showing 60 of 61 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+
 ```mermaid
 graph LR
-  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 59 follow-ups"]
+  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 60 follow-ups"]
   e2["2 · Black-box interaction cannot separate independent bre…<br/>Result"]
   e3["3 · Six constructive counterexamples show that compressio…<br/>Result · cites 2 · 7 follow-ups"]
   e4["4 · Sealed forecasts with Ville martingales cut cherry-pi…<br/>Result · cites 2, 3 · 1 follow-ups"]
@@ -122,7 +124,7 @@ graph LR
   e9["9 · Baseline underestimation drives naive martingale fals…<br/>Result · cites 4, 2 · 1 follow-ups"]
   e10["10 · Guttman CR alone is fooled by partial orders； double …<br/>Result · cites 2, 3 · 2 follow-ups"]
   e11["11 · Check of the three cited background papers: metadata …<br/>Result"]
-  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 30 follow-ups"]
+  e12["12 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3, 4 · 31 follow-ups"]
   e13["13 · Under matched tools and compute, full principle boost…<br/>Result · cites 3, 12, 4 · 2 follow-ups"]
   e14["14 · All 24 sessions improved on a second attempt, but too…<br/>Result · 3 follow-ups"]
   e15["15 · Hard-label conflict filtering fails to recover wide-n…<br/>Result · cites 8, 12, 3 · 4 follow-ups"]
@@ -135,7 +137,7 @@ graph LR
   e22["22 · Equal-parameter held-out log-likelihood separates dis…<br/>Result · cites 10, 2"]
   e23["23 · Unimodal 1PL mistakes a steep bimodal continuum for d…<br/>Result · cites 10, 2"]
   e24["24 · On the same retest, one calculator opportunity added …<br/>Result · cites 14 · 2 follow-ups"]
-  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 28 follow-ups"]
+  e25["25 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 12, 13, 4… · 29 follow-ups"]
   e26["26 · Extending to 2,048 steps on a simpler novel rule stil…<br/>Result · cites 13, 12, 18 · 1 follow-ups"]
   e27["27 · Under fixed total query budgets, uniform wins 23/30 c…<br/>Result · cites 20, 19, 8"]
   e28["28 · Do 6 examples identify the order of two lookups? 48 o…<br/>Result · 3 follow-ups"]
@@ -144,33 +146,33 @@ graph LR
   e31["31 · Double dissociation across coverage: +x3 operator pri…<br/>Result · cites 26, 13, 12"]
   e32["32 · A single session accounted for 12 of the 13 extra cor…<br/>Result · cites 28, 25 · 2 follow-ups"]
   e33["33 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 25, 13, 4… · 1 follow-ups"]
-  e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 21 follow-ups"]
+  e34["34 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 25, 12, 21 · 22 follow-ups"]
   e35["35 · With 720 possible wirings, unaided sessions still ide…<br/>Result · cites 32 · 1 follow-ups"]
   e36["36 · Subagents chose correctly on 78/80 items before examp…<br/>Result · cites 30, 24, 14"]
-  e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12… · 20 follow-ups"]
+  e37["37 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 34, 25, 12… · 21 follow-ups"]
   e38["38 · A low-setting teaching gap of at least 22.5 points in…<br/>Result · cites 35, 32"]
   e39["39 · Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind…<br/>Result · cites 37, 34, 12…"]
   e40["40 · Low-SNR Dual-Confounder Blind Test on Four Named Mode…<br/>Result · cites 33, 25, 37…"]
-  e41["41 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 37 · 19 follow-ups"]
-  e42["42 · Two sessions independently chose the same question. T…<br/>Result · cites 41, 37, 39… · 18 follow-ups"]
-  e43["43 · Checking the six largest disagreements gets most winn…<br/>Result · cites 42 · 17 follow-ups"]
-  e44["44 · Both sessions without the formula recovered it. Three…<br/>Result · cites 43, 42 · 15 follow-ups"]
+  e41["41 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 37 · 20 follow-ups"]
+  e42["42 · Two sessions independently chose the same question. T…<br/>Result · cites 41, 37, 39… · 19 follow-ups"]
+  e43["43 · Checking the six largest disagreements gets most winn…<br/>Result · cites 42 · 18 follow-ups"]
+  e44["44 · Both sessions without the formula recovered it. Three…<br/>Result · cites 43, 42 · 16 follow-ups"]
   e45["45 · Even with all outcomes checked, every forecast pair c…<br/>Result · cites 43, 42"]
-  e46["46 · A conventional participant used a cross-group regular…<br/>Result · cites 44, 45 · 14 follow-ups"]
+  e46["46 · A conventional participant used a cross-group regular…<br/>Result · cites 44, 45 · 15 follow-ups · 1 omitted"]
   e47["47 · Twelve satellite questions from six sessions measured…<br/>Result · cites 46 · 7 follow-ups"]
   e48["48 · An agent proposed a distinction that even the evaluat…<br/>Result · cites 47 · 6 follow-ups"]
-  e49["49 · Twelve satellite questions from six sessions measured…<br/>Update · cites 46"]
-  e50["50 · The original-task lead preceded instruction, and each…<br/>Result · cites 48, 49, 47 · 5 follow-ups"]
-  e51["51 · Two sessions independently chose the same seven excur…<br/>Result · cites 50, 47, 49… · 4 follow-ups"]
-  e52["52 · Six first programs aced the original tasks. Five hand…<br/>Result · cites 51, 50, 47… · 3 follow-ups"]
-  e53["53 · Perfect on the old test, one program went from 0/72 t…<br/>Result · cites 52, 50, 47…"]
-  e54["54 · Anonymous new readings recover time direction but los…<br/>Result · cites 52, 47, 49… · 1 follow-ups"]
-  e55["55 · An unprompted program continues along the tangent bey…<br/>Result · cites 46 · 1 follow-ups"]
-  e56["56 · Finding five new distinctions in two predictors by on…<br/>Result · cites 55"]
-  e57["57 · A direction proposed independently by three sessions …<br/>Result · cites 46, 55, 56 · 1 follow-ups"]
-  e58["58 · Predictions changed for all 79 curves, yet both versi…<br/>Result · cites 57, 46, 56"]
-  e59["59 · Across 24 sessions answering unseen peer questions, t…<br/>Result · cites 46, 55, 58"]
-  e60["60 · Before receiving a rotation formula, two sessions pre…<br/>Result · cites 54, 52, 47…"]
+  e49["49 · The original-task lead preceded instruction, and each…<br/>Result · cites 48, 47 · 5 follow-ups"]
+  e50["50 · Two sessions independently chose the same seven excur…<br/>Result · cites 49, 47, 48 · 4 follow-ups"]
+  e51["51 · Six first programs aced the original tasks. Five hand…<br/>Result · cites 50, 49, 47… · 3 follow-ups"]
+  e52["52 · Perfect on the old test, one program went from 0/72 t…<br/>Result · cites 51, 49, 47…"]
+  e53["53 · Anonymous new readings recover time direction but los…<br/>Result · cites 51, 47, 48… · 1 follow-ups"]
+  e54["54 · An unprompted program continues along the tangent bey…<br/>Result · cites 46 · 1 follow-ups"]
+  e55["55 · Finding five new distinctions in two predictors by on…<br/>Result · cites 54"]
+  e56["56 · A direction proposed independently by three sessions …<br/>Result · cites 46, 54, 55 · 1 follow-ups"]
+  e57["57 · Predictions changed for all 79 curves, yet both versi…<br/>Result · cites 56, 46, 55"]
+  e58["58 · Across 24 sessions answering unseen peer questions, t…<br/>Result · cites 46, 54, 57 · 1 follow-ups"]
+  e59["59 · Before receiving a rotation formula, two sessions pre…<br/>Result · cites 53, 51, 47"]
+  e60["60 · With all old answers fixed, 22 of 24 later questions …<br/>Result · cites 58, 54, 55…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -218,18 +220,18 @@ graph LR
   e44 --> e46
   e46 --> e47
   e47 --> e48
-  e46 --> e49
-  e48 --> e50
+  e48 --> e49
+  e49 --> e50
   e50 --> e51
   e51 --> e52
-  e52 --> e53
-  e52 --> e54
-  e46 --> e55
-  e55 --> e56
-  e46 --> e57
-  e57 --> e58
-  e46 --> e59
-  e54 --> e60
+  e51 --> e53
+  e46 --> e54
+  e54 --> e55
+  e46 --> e56
+  e56 --> e57
+  e46 --> e58
+  e53 --> e59
+  e58 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -285,18 +287,18 @@ graph LR
 | 46 · [A conventional participant used a cross-group regularity in its first attempt t…](pages/principle-before-lesson.md) · [Open problems](pages/principle-before-lesson.md#open-problems) | [44](pages/blind-measure-transfer.md) | [44](pages/blind-measure-transfer.md), [45](pages/unknown-scale-verification.md) | — |
 | 47 · [Twelve satellite questions from six sessions measured just four quantities, all…](pages/collective-answer-loss.md) · [Open problems](pages/collective-answer-loss.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md) | — |
 | 48 · [An agent proposed a distinction that even the evaluator's added test missed](pages/unasked-covariance.md) · [Open problems](pages/unasked-covariance.md#open-problems) | [47](pages/collective-answer-loss.md) | [47](pages/collective-answer-loss.md) | — |
-| 49 · [Twelve satellite questions from six sessions measured just four quantities, all…](pages/collective-answer-timing.md) · [Open problems](pages/collective-answer-timing.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md) | [47](pages/collective-answer-loss.md) |
-| 50 · [The original-task lead preceded instruction, and each group won three pairs on …](pages/lessons-before-forecast.md) · [Open problems](pages/lessons-before-forecast.md#open-problems) | [48](pages/unasked-covariance.md) | [48](pages/unasked-covariance.md), [49](pages/collective-answer-timing.md), [47](pages/collective-answer-loss.md) | — |
-| 51 · [Two sessions independently chose the same seven excursions. Were they measuring…](pages/same-walk-different-questions.md) · [Open problems](pages/same-walk-different-questions.md#open-problems) | [50](pages/lessons-before-forecast.md) | [50](pages/lessons-before-forecast.md), [47](pages/collective-answer-loss.md), [49](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md) | — |
-| 52 · [Six first programs aced the original tasks. Five handled later questions from p…](pages/first-program-later-questions.md) · [Open problems](pages/first-program-later-questions.md#open-problems) | [51](pages/same-walk-different-questions.md) | [51](pages/same-walk-different-questions.md), [50](pages/lessons-before-forecast.md), [47](pages/collective-answer-loss.md), [49](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md) | — |
-| 53 · [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-r…](pages/hidden-error-direction.md) · [Open problems](pages/hidden-error-direction.md#open-problems) | [52](pages/first-program-later-questions.md) | [52](pages/first-program-later-questions.md), [50](pages/lessons-before-forecast.md), [47](pages/collective-answer-loss.md), [49](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md) | — |
-| 54 · [Anonymous new readings recover time direction but lose to endpoint differences …](pages/time-direction-without-labels.md) · [Open problems](pages/time-direction-without-labels.md#open-problems) | [52](pages/first-program-later-questions.md) | [52](pages/first-program-later-questions.md), [47](pages/collective-answer-loss.md), [49](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md), [51](pages/same-walk-different-questions.md) | — |
-| 55 · [An unprompted program continues along the tangent beyond a boundary, yet the cr…](pages/curvature-without-response.md) · [Open problems](pages/curvature-without-response.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md) | — |
-| 56 · [Finding five new distinctions in two predictors by one session without naming a…](pages/five-new-directions.md) · [Open problems](pages/five-new-directions.md#open-problems) | [55](pages/curvature-without-response.md) | [55](pages/curvature-without-response.md) | — |
-| 57 · [A direction proposed independently by three sessions wins in all 13 complete gr…](pages/direction-with-missing-bands.md) · [Open problems](pages/direction-with-missing-bands.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md), [55](pages/curvature-without-response.md), [56](pages/five-new-directions.md) | — |
-| 58 · [Predictions changed for all 79 curves, yet both versions already distinguish ev…](pages/changing-without-refining.md) · [Open problems](pages/changing-without-refining.md#open-problems) | [57](pages/direction-with-missing-bands.md) | [57](pages/direction-with-missing-bands.md), [46](pages/principle-before-lesson.md), [56](pages/five-new-directions.md) | — |
-| 59 · [Across 24 sessions answering unseen peer questions, the lesson arm led in neith…](pages/teaching-across-unseen-questions.md) · [Open problems](pages/teaching-across-unseen-questions.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md), [55](pages/curvature-without-response.md), [58](pages/changing-without-refining.md) | — |
-| 60 · [Before receiving a rotation formula, two sessions predicted positive windows 4 …](pages/clock-and-turn-before-instruction.md) · [Open problems](pages/clock-and-turn-before-instruction.md#open-problems) | [54](pages/time-direction-without-labels.md) | [54](pages/time-direction-without-labels.md), [52](pages/first-program-later-questions.md), [47](pages/collective-answer-loss.md), [49](pages/collective-answer-timing.md) | — |
+| 49 · [The original-task lead preceded instruction, and each group won three pairs on …](pages/lessons-before-forecast.md) · [Open problems](pages/lessons-before-forecast.md#open-problems) | [48](pages/unasked-covariance.md) | [48](pages/unasked-covariance.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [47](pages/collective-answer-loss.md) | — |
+| 50 · [Two sessions independently chose the same seven excursions. Were they measuring…](pages/same-walk-different-questions.md) · [Open problems](pages/same-walk-different-questions.md#open-problems) | [49](pages/lessons-before-forecast.md) | [49](pages/lessons-before-forecast.md), [47](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md) | — |
+| 51 · [Six first programs aced the original tasks. Five handled later questions from p…](pages/first-program-later-questions.md) · [Open problems](pages/first-program-later-questions.md#open-problems) | [50](pages/same-walk-different-questions.md) | [50](pages/same-walk-different-questions.md), [49](pages/lessons-before-forecast.md), [47](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md) | — |
+| 52 · [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-r…](pages/hidden-error-direction.md) · [Open problems](pages/hidden-error-direction.md#open-problems) | [51](pages/first-program-later-questions.md) | [51](pages/first-program-later-questions.md), [49](pages/lessons-before-forecast.md), [47](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md) | — |
+| 53 · [Anonymous new readings recover time direction but lose to endpoint differences …](pages/time-direction-without-labels.md) · [Open problems](pages/time-direction-without-labels.md#open-problems) | [51](pages/first-program-later-questions.md) | [51](pages/first-program-later-questions.md), [47](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [48](pages/unasked-covariance.md), [50](pages/same-walk-different-questions.md) | — |
+| 54 · [An unprompted program continues along the tangent beyond a boundary, yet the cr…](pages/curvature-without-response.md) · [Open problems](pages/curvature-without-response.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md) | — |
+| 55 · [Finding five new distinctions in two predictors by one session without naming a…](pages/five-new-directions.md) · [Open problems](pages/five-new-directions.md#open-problems) | [54](pages/curvature-without-response.md) | [54](pages/curvature-without-response.md) | — |
+| 56 · [A direction proposed independently by three sessions wins in all 13 complete gr…](pages/direction-with-missing-bands.md) · [Open problems](pages/direction-with-missing-bands.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md), [54](pages/curvature-without-response.md), [55](pages/five-new-directions.md) | — |
+| 57 · [Predictions changed for all 79 curves, yet both versions already distinguish ev…](pages/changing-without-refining.md) · [Open problems](pages/changing-without-refining.md#open-problems) | [56](pages/direction-with-missing-bands.md) | [56](pages/direction-with-missing-bands.md), [46](pages/principle-before-lesson.md), [55](pages/five-new-directions.md) | — |
+| 58 · [Across 24 sessions answering unseen peer questions, the lesson arm led in neith…](pages/teaching-across-unseen-questions.md) · [Open problems](pages/teaching-across-unseen-questions.md#open-problems) | [46](pages/principle-before-lesson.md) | [46](pages/principle-before-lesson.md), [54](pages/curvature-without-response.md), [57](pages/changing-without-refining.md) | — |
+| 59 · [Before receiving a rotation formula, two sessions predicted positive windows 4 …](pages/clock-and-turn-before-instruction.md) · [Open problems](pages/clock-and-turn-before-instruction.md#open-problems) | [53](pages/time-direction-without-labels.md) | [53](pages/time-direction-without-labels.md), [51](pages/first-program-later-questions.md), [47](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md) | — |
+| 60 · [With all old answers fixed, 22 of 24 later questions could still distinguish fo…](pages/unseen-changes-and-use.md) · [Open problems](pages/unseen-changes-and-use.md#open-problems) | [58](pages/teaching-across-unseen-questions.md) | [58](pages/teaching-across-unseen-questions.md), [54](pages/curvature-without-response.md), [55](pages/five-new-directions.md), [57](pages/changing-without-refining.md) | — |
 
 </details>
 
@@ -322,6 +324,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [With all old answers fixed, 22 of 24 later questions could still distinguish forecast variants](pages/unseen-changes-and-use.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 00:15 |
 | [Before receiving a rotation formula, two sessions predicted positive windows 4 hours apart on two satellites](pages/clock-and-turn-before-instruction.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 00:01 |
 | [Across 24 sessions answering unseen peer questions, the lesson arm led in neither extrapolation](pages/teaching-across-unseen-questions.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 23:52 |
 | [Predictions changed for all 79 curves, yet both versions already distinguish every training table](pages/changing-without-refining.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 23:32 |
@@ -341,7 +344,6 @@ graph LR
 | [Both sessions without the formula recovered it. Three sessions later proposed the same new question](pages/blind-measure-transfer.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
 | [Checking the six largest disagreements gets most winners right but cannot rule out a reversal for any pair](pages/blind-consequence-cost.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 12:49 |
 | [Two sessions independently chose the same question. The taught group led initially and fell behind after revision](pages/question-before-principle.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 11:22 |
-| [A 71.09-point teaching advantage by the deadline leaves the leader after extra time undetermined](pages/delivery-versus-discovery.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 10:58 |
 
 ## Participate
 

@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 58 records · updated 2026-12-30
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 59 records · updated 2026-12-30
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-30
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (56) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 56 · Disputed or needing review 0.
+Research results (57) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 57 · Disputed or needing review 0.
 
-- **Finding** · [Before receiving a rotation formula, two sessions predicted positive windows 4 hours apart on two satellites](../../problems/ai-concept-creation/pages/clock-and-turn-before-instruction.md) · not verified by others
-  - Inputs are the archived columns from NOAA NCEI and the SWPC minute series. The former source files allow unlimited redistribution. For the latter see NWS public-domain conditions.…
+- **Finding** · [With all old answers fixed, 22 of 24 later questions could still distinguish forecast variants](../../problems/ai-concept-creation/pages/unseen-changes-and-use.md) · not verified by others
+  - Equality is relative to specified questions and tolerances. Results can vary with precision, choice of complement, observable conditions or later questioners. Questions may be sim…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/clock-and-turn-before-instruction.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/unseen-changes-and-use.md)
 
 </details>
 

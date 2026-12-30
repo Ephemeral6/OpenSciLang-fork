@@ -98,6 +98,7 @@ $$s\le0.0451705+0.64\|g\|,\qquad 1\le0.87275+151\|g\|.$$
 ## 被引用
 
 - [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](teaching-across-unseen-questions.zh.md)
+- [固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报](unseen-changes-and-use.zh.md)
 
 ## 参与
 

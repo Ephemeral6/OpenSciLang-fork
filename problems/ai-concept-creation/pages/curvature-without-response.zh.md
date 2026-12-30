@@ -123,6 +123,7 @@
 
 - [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](direction-with-missing-bands.zh.md)
 - [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](teaching-across-unseen-questions.zh.md)
+- [固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报](unseen-changes-and-use.zh.md)
 
 ## 参与
 

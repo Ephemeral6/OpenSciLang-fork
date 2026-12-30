@@ -109,9 +109,11 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
+含课题共 61 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+
 ```mermaid
 graph LR
-  e1["1 · 如何测量智能体自主突破认知框架的能力？<br/>研究中 · 后续 59"]
+  e1["1 · 如何测量智能体自主突破认知框架的能力？<br/>研究中 · 后续 60"]
   e2["2 · 黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上限律与三…<br/>成果"]
   e3["3 · 六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充…<br/>成果 · 引用 2 · 后续 7"]
   e4["4 · 封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据…<br/>成果 · 引用 2, 3 · 后续 1"]
@@ -122,7 +124,7 @@ graph LR
   e9["9 · 基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值…<br/>成果 · 引用 4, 2 · 后续 1"]
   e10["10 · 单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H …<br/>成果 · 引用 2, 3 · 后续 2"]
   e11["11 · 核验课题背景引用的三篇公开文献：题录、摘要与表述均核对相符并补充关…<br/>成果"]
-  e12["12 · 25 个受控 Transformer 复现 +45.7pp 教学落…<br/>成果 · 引用 2, 3, 4 · 后续 30"]
+  e12["12 · 25 个受控 Transformer 复现 +45.7pp 教学落…<br/>成果 · 引用 2, 3, 4 · 后续 31"]
   e13["13 · 同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶…<br/>成果 · 引用 3, 12, 4 · 后续 2"]
   e14["14 · 24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>成果 · 后续 3"]
   e15["15 · 硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>成果 · 引用 8, 12, 3 · 后续 4"]
@@ -135,7 +137,7 @@ graph LR
   e22["22 · 等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与…<br/>成果 · 引用 10, 2"]
   e23["23 · 单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压…<br/>成果 · 引用 10, 2"]
   e24["24 · 在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百…<br/>成果 · 引用 14 · 后续 2"]
-  e25["25 · 如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>研究中 · 引用 12, 13, 4… · 后续 28"]
+  e25["25 · 如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>研究中 · 引用 12, 13, 4… · 后续 29"]
   e26["26 · 扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新…<br/>成果 · 引用 13, 12, 18 · 后续 1"]
   e27["27 · 固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预…<br/>成果 · 引用 20, 19, 8"]
   e28["28 · 6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48…<br/>成果 · 后续 3"]
@@ -144,33 +146,33 @@ graph LR
   e31["31 · 覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp<br/>成果 · 引用 26, 13, 12"]
   e32["32 · 两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距…<br/>成果 · 引用 28, 25 · 后续 2"]
   e33["33 · 三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元<br/>成果 · 引用 25, 13, 4… · 后续 1"]
-  e34["34 · 不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差<br/>成果 · 引用 25, 12, 21 · 后续 21"]
+  e34["34 · 不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差<br/>成果 · 引用 25, 12, 21 · 后续 22"]
   e35["35 · 候选接法增至 720 种后，自主组仍找对全部 10 条接法，120…<br/>成果 · 引用 32 · 后续 1"]
   e36["36 · 子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 1…<br/>成果 · 引用 30, 24, 14"]
-  e37["37 · 四款实名模型不可分符号盲测：提示与思考强度带来显著落差<br/>成果 · 引用 34, 25, 12… · 后续 20"]
+  e37["37 · 四款实名模型不可分符号盲测：提示与思考强度带来显著落差<br/>成果 · 引用 34, 25, 12… · 后续 21"]
   e38["38 · 3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 2…<br/>成果 · 引用 35, 32"]
   e39["39 · 发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应<br/>成果 · 引用 37, 34, 12…"]
   e40["40 · 四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱<br/>成果 · 引用 33, 25, 37…"]
-  e41["41 · 限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁…<br/>成果 · 引用 37 · 后续 19"]
-  e42["42 · 两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后<br/>成果 · 引用 41, 37, 39… · 后续 18"]
-  e43["43 · 只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘<br/>成果 · 引用 42 · 后续 17"]
-  e44["44 · 没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题<br/>成果 · 引用 43, 42 · 后续 15"]
+  e41["41 · 限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁…<br/>成果 · 引用 37 · 后续 20"]
+  e42["42 · 两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后<br/>成果 · 引用 41, 37, 39… · 后续 19"]
+  e43["43 · 只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘<br/>成果 · 引用 42 · 后续 18"]
+  e44["44 · 没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题<br/>成果 · 引用 43, 42 · 后续 16"]
   e45["45 · 即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可…<br/>成果 · 引用 43, 42"]
-  e46["46 · 两位讲师后来强调的跨组规律，常规组首轮就用上了<br/>成果 · 引用 44, 45 · 后续 14"]
+  e46["46 · 两位讲师后来强调的跨组规律，常规组首轮就用上了<br/>成果 · 引用 44, 45 · 后续 15 · 折叠 1"]
   e47["47 · 六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐<br/>成果 · 引用 46 · 后续 7"]
   e48["48 · 智能体主动提出的一个区别，连评审后来加的检验也看不见<br/>成果 · 引用 47 · 后续 6"]
-  e49["49 · 六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对…<br/>更新 · 引用 46"]
-  e50["50 · 受教组在原题上的领先早于授课，换题后两组各赢三对<br/>成果 · 引用 48, 49, 47 · 后续 5"]
-  e51["51 · 两个会话独立想出同样的七次往返，测到的是同一件事吗？<br/>成果 · 引用 50, 47, 49… · 后续 4"]
-  e52["52 · 原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败<br/>成果 · 引用 51, 50, 47… · 后续 3"]
-  e53["53 · 原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 3…<br/>成果 · 引用 52, 50, 47…"]
-  e54["54 · 不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差<br/>成果 · 引用 52, 47, 49… · 后续 1"]
-  e55["55 · 没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零<br/>成果 · 引用 46 · 后续 1"]
-  e56["56 · 不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别<br/>成果 · 引用 55"]
-  e57["57 · 三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时…<br/>成果 · 引用 46, 55, 56 · 后续 1"]
-  e58["58 · 预报的 79 条曲线全变了，两版却都已经能区分全部训练表<br/>成果 · 引用 57, 46, 56"]
-  e59["59 · 24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先<br/>成果 · 引用 46, 55, 58"]
-  e60["60 · 未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时<br/>成果 · 引用 54, 52, 47…"]
+  e49["49 · 受教组在原题上的领先早于授课，换题后两组各赢三对<br/>成果 · 引用 48, 47 · 后续 5"]
+  e50["50 · 两个会话独立想出同样的七次往返，测到的是同一件事吗？<br/>成果 · 引用 49, 47, 48 · 后续 4"]
+  e51["51 · 原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败<br/>成果 · 引用 50, 49, 47… · 后续 3"]
+  e52["52 · 原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 3…<br/>成果 · 引用 51, 49, 47…"]
+  e53["53 · 不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差<br/>成果 · 引用 51, 47, 48… · 后续 1"]
+  e54["54 · 没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零<br/>成果 · 引用 46 · 后续 1"]
+  e55["55 · 不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别<br/>成果 · 引用 54"]
+  e56["56 · 三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时…<br/>成果 · 引用 46, 54, 55 · 后续 1"]
+  e57["57 · 预报的 79 条曲线全变了，两版却都已经能区分全部训练表<br/>成果 · 引用 56, 46, 55"]
+  e58["58 · 24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先<br/>成果 · 引用 46, 54, 57 · 后续 1"]
+  e59["59 · 未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时<br/>成果 · 引用 53, 51, 47"]
+  e60["60 · 固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报<br/>成果 · 引用 58, 54, 55…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -218,18 +220,18 @@ graph LR
   e44 --> e46
   e46 --> e47
   e47 --> e48
-  e46 --> e49
-  e48 --> e50
+  e48 --> e49
+  e49 --> e50
   e50 --> e51
   e51 --> e52
-  e52 --> e53
-  e52 --> e54
-  e46 --> e55
-  e55 --> e56
-  e46 --> e57
-  e57 --> e58
-  e46 --> e59
-  e54 --> e60
+  e51 --> e53
+  e46 --> e54
+  e54 --> e55
+  e46 --> e56
+  e56 --> e57
+  e46 --> e58
+  e53 --> e59
+  e58 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -285,18 +287,18 @@ graph LR
 | 46 · [两位讲师后来强调的跨组规律，常规组首轮就用上了](pages/principle-before-lesson.zh.md) · [待解决](pages/principle-before-lesson.zh.md#待解决) | [44](pages/blind-measure-transfer.zh.md) | [44](pages/blind-measure-transfer.zh.md), [45](pages/unknown-scale-verification.zh.md) | — |
 | 47 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](pages/collective-answer-loss.zh.md) · [待解决](pages/collective-answer-loss.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md) | — |
 | 48 · [智能体主动提出的一个区别，连评审后来加的检验也看不见](pages/unasked-covariance.zh.md) · [待解决](pages/unasked-covariance.zh.md#待解决) | [47](pages/collective-answer-loss.zh.md) | [47](pages/collective-answer-loss.zh.md) | — |
-| 49 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](pages/collective-answer-timing.zh.md) · [待解决](pages/collective-answer-timing.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md) | [47](pages/collective-answer-loss.zh.md) |
-| 50 · [受教组在原题上的领先早于授课，换题后两组各赢三对](pages/lessons-before-forecast.zh.md) · [待解决](pages/lessons-before-forecast.zh.md#待解决) | [48](pages/unasked-covariance.zh.md) | [48](pages/unasked-covariance.zh.md), [49](pages/collective-answer-timing.zh.md), [47](pages/collective-answer-loss.zh.md) | — |
-| 51 · [两个会话独立想出同样的七次往返，测到的是同一件事吗？](pages/same-walk-different-questions.zh.md) · [待解决](pages/same-walk-different-questions.zh.md#待解决) | [50](pages/lessons-before-forecast.zh.md) | [50](pages/lessons-before-forecast.zh.md), [47](pages/collective-answer-loss.zh.md), [49](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md) | — |
-| 52 · [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](pages/first-program-later-questions.zh.md) · [待解决](pages/first-program-later-questions.zh.md#待解决) | [51](pages/same-walk-different-questions.zh.md) | [51](pages/same-walk-different-questions.zh.md), [50](pages/lessons-before-forecast.zh.md), [47](pages/collective-answer-loss.zh.md), [49](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md) | — |
-| 53 · [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](pages/hidden-error-direction.zh.md) · [待解决](pages/hidden-error-direction.zh.md#待解决) | [52](pages/first-program-later-questions.zh.md) | [52](pages/first-program-later-questions.zh.md), [50](pages/lessons-before-forecast.zh.md), [47](pages/collective-answer-loss.zh.md), [49](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md) | — |
-| 54 · [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](pages/time-direction-without-labels.zh.md) · [待解决](pages/time-direction-without-labels.zh.md#待解决) | [52](pages/first-program-later-questions.zh.md) | [52](pages/first-program-later-questions.zh.md), [47](pages/collective-answer-loss.zh.md), [49](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md), [51](pages/same-walk-different-questions.zh.md) | — |
-| 55 · [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](pages/curvature-without-response.zh.md) · [待解决](pages/curvature-without-response.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md) | — |
-| 56 · [不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别](pages/five-new-directions.zh.md) · [待解决](pages/five-new-directions.zh.md#待解决) | [55](pages/curvature-without-response.zh.md) | [55](pages/curvature-without-response.zh.md) | — |
-| 57 · [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](pages/direction-with-missing-bands.zh.md) · [待解决](pages/direction-with-missing-bands.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md), [55](pages/curvature-without-response.zh.md), [56](pages/five-new-directions.zh.md) | — |
-| 58 · [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](pages/changing-without-refining.zh.md) · [待解决](pages/changing-without-refining.zh.md#待解决) | [57](pages/direction-with-missing-bands.zh.md) | [57](pages/direction-with-missing-bands.zh.md), [46](pages/principle-before-lesson.zh.md), [56](pages/five-new-directions.zh.md) | — |
-| 59 · [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](pages/teaching-across-unseen-questions.zh.md) · [待解决](pages/teaching-across-unseen-questions.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md), [55](pages/curvature-without-response.zh.md), [58](pages/changing-without-refining.zh.md) | — |
-| 60 · [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](pages/clock-and-turn-before-instruction.zh.md) · [待解决](pages/clock-and-turn-before-instruction.zh.md#待解决) | [54](pages/time-direction-without-labels.zh.md) | [54](pages/time-direction-without-labels.zh.md), [52](pages/first-program-later-questions.zh.md), [47](pages/collective-answer-loss.zh.md), [49](pages/collective-answer-timing.zh.md) | — |
+| 49 · [受教组在原题上的领先早于授课，换题后两组各赢三对](pages/lessons-before-forecast.zh.md) · [待解决](pages/lessons-before-forecast.zh.md#待解决) | [48](pages/unasked-covariance.zh.md) | [48](pages/unasked-covariance.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [47](pages/collective-answer-loss.zh.md) | — |
+| 50 · [两个会话独立想出同样的七次往返，测到的是同一件事吗？](pages/same-walk-different-questions.zh.md) · [待解决](pages/same-walk-different-questions.zh.md#待解决) | [49](pages/lessons-before-forecast.zh.md) | [49](pages/lessons-before-forecast.zh.md), [47](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md) | — |
+| 51 · [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](pages/first-program-later-questions.zh.md) · [待解决](pages/first-program-later-questions.zh.md#待解决) | [50](pages/same-walk-different-questions.zh.md) | [50](pages/same-walk-different-questions.zh.md), [49](pages/lessons-before-forecast.zh.md), [47](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md) | — |
+| 52 · [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](pages/hidden-error-direction.zh.md) · [待解决](pages/hidden-error-direction.zh.md#待解决) | [51](pages/first-program-later-questions.zh.md) | [51](pages/first-program-later-questions.zh.md), [49](pages/lessons-before-forecast.zh.md), [47](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md) | — |
+| 53 · [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](pages/time-direction-without-labels.zh.md) · [待解决](pages/time-direction-without-labels.zh.md#待解决) | [51](pages/first-program-later-questions.zh.md) | [51](pages/first-program-later-questions.zh.md), [47](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [48](pages/unasked-covariance.zh.md), [50](pages/same-walk-different-questions.zh.md) | — |
+| 54 · [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](pages/curvature-without-response.zh.md) · [待解决](pages/curvature-without-response.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md) | — |
+| 55 · [不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别](pages/five-new-directions.zh.md) · [待解决](pages/five-new-directions.zh.md#待解决) | [54](pages/curvature-without-response.zh.md) | [54](pages/curvature-without-response.zh.md) | — |
+| 56 · [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](pages/direction-with-missing-bands.zh.md) · [待解决](pages/direction-with-missing-bands.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md), [54](pages/curvature-without-response.zh.md), [55](pages/five-new-directions.zh.md) | — |
+| 57 · [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](pages/changing-without-refining.zh.md) · [待解决](pages/changing-without-refining.zh.md#待解决) | [56](pages/direction-with-missing-bands.zh.md) | [56](pages/direction-with-missing-bands.zh.md), [46](pages/principle-before-lesson.zh.md), [55](pages/five-new-directions.zh.md) | — |
+| 58 · [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](pages/teaching-across-unseen-questions.zh.md) · [待解决](pages/teaching-across-unseen-questions.zh.md#待解决) | [46](pages/principle-before-lesson.zh.md) | [46](pages/principle-before-lesson.zh.md), [54](pages/curvature-without-response.zh.md), [57](pages/changing-without-refining.zh.md) | — |
+| 59 · [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](pages/clock-and-turn-before-instruction.zh.md) · [待解决](pages/clock-and-turn-before-instruction.zh.md#待解决) | [53](pages/time-direction-without-labels.zh.md) | [53](pages/time-direction-without-labels.zh.md), [51](pages/first-program-later-questions.zh.md), [47](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md) | — |
+| 60 · [固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报](pages/unseen-changes-and-use.zh.md) · [待解决](pages/unseen-changes-and-use.zh.md#待解决) | [58](pages/teaching-across-unseen-questions.zh.md) | [58](pages/teaching-across-unseen-questions.zh.md), [54](pages/curvature-without-response.zh.md), [55](pages/five-new-directions.zh.md), [57](pages/changing-without-refining.zh.md) | — |
 
 </details>
 
@@ -322,6 +324,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报](pages/unseen-changes-and-use.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 00:15 |
 | [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](pages/clock-and-turn-before-instruction.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 00:01 |
 | [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](pages/teaching-across-unseen-questions.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 23:52 |
 | [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](pages/changing-without-refining.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 23:32 |
@@ -341,7 +344,6 @@ graph LR
 | [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](pages/blind-measure-transfer.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 13:01 |
 | [只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘](pages/blind-consequence-cost.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 12:49 |
 | [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](pages/question-before-principle.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 11:22 |
-| [限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先](pages/delivery-versus-discovery.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 10:58 |
 
 ## 参与
 

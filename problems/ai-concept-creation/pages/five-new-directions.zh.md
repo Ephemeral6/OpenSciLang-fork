@@ -108,6 +108,7 @@ $$\hat m_i=\bar m+(v_i-\bar v)s+\tfrac12(v_i^2-\overline{v^2})a.$$
 
 - [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](direction-with-missing-bands.zh.md)
 - [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](changing-without-refining.zh.md)
+- [固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报](unseen-changes-and-use.zh.md)
 
 ## 参与
 
