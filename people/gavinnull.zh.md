@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 91 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 92 条
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
@@ -28,7 +28,7 @@
 - 2026-12-30 · [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md) · 未经他人验证
 - 2026-12-30 · [局部台阶上界收紧到 8.614，间距在 ［0.54, 1.35］ 的三原子晶胞都高于 HCP（已证明，有前提）](../problems/crystals/pages/20261230-115458-gavinnull-2f9c.zh.md) · 未经他人验证
 - 2026-12-30 · [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md) · 未经他人验证
-- 2026-12-30 · [三原子晶胞的三台阶比较在 Bai 局部区域（h＿j ∈ ［0.62, 0.90］）内成立（已证明）](../problems/crystals/pages/20261230-112904-gavinnull-6f33.zh.md) · 未经他人验证
+- 2026-12-30 · [每晶胞 3 原子：能量 ≤ −8.61 迫使 b ＜ 2.95、层距 ＜ 1.3（已证明）](../problems/crystals/pages/20261230-113626-gavinnull-497a.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -609,6 +609,7 @@
 - [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md)（未经他人验证）
 - [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md)（未经他人验证）
 - [三原子晶胞的三台阶比较在 Bai 局部区域（h＿j ∈ ［0.62, 0.90］）内成立（已证明）](../problems/crystals/pages/20261230-112904-gavinnull-6f33.zh.md)（未经他人验证）
+- [每晶胞 3 原子：能量 ≤ −8.61 迫使 b ＜ 2.95、层距 ＜ 1.3（已证明）](../problems/crystals/pages/20261230-113626-gavinnull-497a.zh.md)（未经他人验证）
 - [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md)（未经他人验证）
 - [局部台阶上界收紧到 8.614，间距在 ［0.54, 1.35］ 的三原子晶胞都高于 HCP（已证明，有前提）](../problems/crystals/pages/20261230-115458-gavinnull-2f9c.zh.md)（未经他人验证）
 - [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md)（未经他人验证）
