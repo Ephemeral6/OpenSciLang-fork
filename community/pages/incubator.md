@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 59 records · updated 2026-12-30
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 60 records · updated 2026-12-30
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-30
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (57) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 57 · Disputed or needing review 0.
+Research results (58) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 58 · Disputed or needing review 0.
 
-- **Finding** · [With all old answers fixed, 22 of 24 later questions could still distinguish forecast variants](../../problems/ai-concept-creation/pages/unseen-changes-and-use.md) · not verified by others
-  - Equality is relative to specified questions and tolerances. Results can vary with precision, choice of complement, observable conditions or later questioners. Questions may be sim…
+- **Finding** · [A fourth measured setting supports two directional predictions but leaves general weakening of ripples unproven](../../problems/ai-concept-creation/pages/direction-and-decay.md) · not verified by others
+  - The readings come from one experiment. The directional findings concern fixed bands and spans. Errors can be correlated even with a distinct middle observation. Unequal spacing, a…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/unseen-changes-and-use.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/direction-and-decay.md)
 
 </details>
 

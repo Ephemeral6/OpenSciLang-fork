@@ -62099,5 +62099,43 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/unseen-changes-and-use.md"
+ },
+ {
+  "id": "direction-and-decay",
+  "problem": "ai-concept-creation",
+  "title": "第四档实测支持两项方向预期，仍不足以说波纹普遍变浅",
+  "titles": {
+   "en": "A fourth measured setting supports two directional predictions but leaves general weakening of ripples unproven"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-002829",
+  "up": "direction-with-missing-bands",
+  "uses": [
+   "direction-with-missing-bands",
+   "teaching-across-unseen-questions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 26,
+  "files": [
+   "audit-fourth.json",
+   "audit_fourth.py",
+   "check_detail.py",
+   "detail-check.json",
+   "detail-plan.zh.md",
+   "detail.json",
+   "detail.py",
+   "directions-fourth.json",
+   "followup-lock.json",
+   "guide.md",
+   "parents.json",
+   "recover.py"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/direction-and-decay.md"
  }
 ]
