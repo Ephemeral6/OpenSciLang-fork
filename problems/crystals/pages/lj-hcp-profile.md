@@ -368,6 +368,7 @@ Results cited directly or indirectly still awaiting complete verification: 2.
 - [Independent audit of HCP rigidity bridge theorem: all constants match, proof logic holds](20261229-085205-uknownperson-ef0e.md)
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](20261229-090133-gavinnull-ab57.md)
 - [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](20261229-105446-gavinnull-4eb3.md)
+- [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](20261230-031917-gavinnull-dd6a.md)
 
 ## Participate
 

@@ -35,15 +35,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (320)
+## How others responded to my work (321)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
 | [GavinNull](gavinnull.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
 | [GavinNull](gavinnull.md) | [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hol…](../problems/crystals/pages/20261229-102050-gavinnull-587b.md) | citation | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full…](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) |
-| [GavinNull](gavinnull.md) | [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hol…](../problems/crystals/pages/20261229-102050-gavinnull-587b.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 
 ## How I helped others (805)
 

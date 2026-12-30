@@ -366,6 +366,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](20261229-085205-uknownperson-ef0e.zh.md)
 - [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](20261229-090133-gavinnull-ab57.zh.md)
 - [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](20261229-105446-gavinnull-4eb3.zh.md)
+- [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](20261230-031917-gavinnull-dd6a.zh.md)
 
 ## 参与
 

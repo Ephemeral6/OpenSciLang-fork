@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md) · 未经他人验证
-- 2026-12-30 · [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](../../problems/crystals/pages/20261230-015929-gavinnull-4003.zh.md) · 未经他人验证
 - 2026-12-29 · [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../../problems/color-categories/pages/color-add-speaker.zh.md) · 未经他人验证
 - 2026-12-29 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

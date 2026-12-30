@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 59,
+  "leaning": 60,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 29,
+  "leaning": 30,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -62754,5 +62754,56 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-025255-gavinnull-e2e9.md"
+ },
+ {
+  "id": "20261230-031917-gavinnull-dd6a",
+  "problem": "crystals",
+  "title": "每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）",
+  "titles": {
+   "en": "The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-031917",
+  "up": "20261229-101456-gavinnull-4d1d",
+  "uses": [
+   "lj-hcp-profile",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "bnb.py",
+   "cells/bcc.json",
+   "cells/fcc.json",
+   "cells/fcc_b.json",
+   "cells/rand4.json",
+   "cells/rand5.json",
+   "cells/rand6.json",
+   "cells/rand7.json",
+   "cells/sc.json",
+   "check_gh.py",
+   "check_lat.py",
+   "check_lat_out.txt",
+   "crystal_py_out.txt",
+   "full.txt",
+   "gh_10_200.txt",
+   "gh_10_50.txt",
+   "gh_12_200.txt",
+   "gh_12_50.txt",
+   "ivl.py",
+   "lat.py",
+   "lemma_ab.py",
+   "lemma_ab_out.txt",
+   "proto.py",
+   "run_checks.sh",
+   "runbnb.sh"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-031917-gavinnull-dd6a.md"
  }
 ]
