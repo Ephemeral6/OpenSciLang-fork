@@ -1,0 +1,29 @@
+﻿== t20_none.log
+[    0.0s] R 20.0 h 0.02 ramps 956 shells 101 tails 0 columns 1058 rows 61874
+[   32.9s]   ipm stop at 48, best max(gap, rp, rd) = 1.2e-06
+[   55.6s] round 0: ipm its 48 E -9.1101717490 min G -1.000034816686 viol 3.48e-05 E/(1+viol) -9.1098545740 D 20.17800690 ramps>0 956 shells>0 101 tails>0 0 sum c 0.0000 (D R = 403.5601) new rows 44
+[   91.9s]   ipm stop at 58, best max(gap, rp, rd) = 2.0e-05
+[  116.2s] round 1: ipm its 58 E -9.1101775975 min G -1.000113334465 viol 1.13e-04 E/(1+viol) -9.1091452174 D 20.17904373 ramps>0 885 shells>0 2 tails>0 0 sum c 0.0000 (D R = 403.5809) new rows 80
+[  154.6s]   ipm stop at 58, best max(gap, rp, rd) = 1.7e-05
+[  177.4s] round 2: ipm its 58 E -9.1101798459 min G -1.000007664550 viol 7.66e-06 E/(1+viol) -9.1101100211 D 20.17898102 ramps>0 885 shells>0 2 tails>0 0 sum c 0.0000 (D R = 403.5796) new rows 72
+[  217.8s]   ipm stop at 60, best max(gap, rp, rd) = 1.2e-05
+[  241.4s] round 3: ipm its 60 E -9.1101811382 min G -1.000046769508 viol 4.68e-05 E/(1+viol) -9.1097550794 D 20.18074297 ramps>0 881 shells>0 2 tails>0 0 sum c 0.0000 (D R = 403.6149) new rows 75
+[  241.4s] best -9.110110021052344 round 2
+== t20_tail.log
+[    2.9s] R 20.0 h 0.02 ramps 956 shells 101 tails 1983 columns 3041 rows 61874
+[  223.1s]   ipm stop at 58, best max(gap, rp, rd) = 2.4e-07
+[  440.1s] round 0: ipm its 58 E -9.1306864719 min G -1.009804580232 viol 9.80e-03 E/(1+viol) -9.0420331326 D 20.18871493 ramps>0 956 shells>0 101 tails>0 1983 sum c 403.7111 (D R = 403.7743) new rows 130
+[  710.0s]   ipm stop at 76, best max(gap, rp, rd) = 2.1e-05
+[  915.7s] round 1: ipm its 76 E -9.1307070308 min G -1.000850245835 viol 8.50e-04 E/(1+viol) -9.1229502803 D 20.18882157 ramps>0 865 shells>0 1 tails>0 1983 sum c 403.7392 (D R = 403.7764) new rows 376
+[ 1168.8s]   ipm stop at 64, best max(gap, rp, rd) = 6.1e-06
+[ 1378.9s] round 2: ipm its 64 E -9.1306342627 min G -0.999999161381 viol 0.00e+00 E/(1+viol) -9.1306342627 D 20.18857281 ramps>0 956 shells>0 101 tails>0 1983 sum c 403.7129 (D R = 403.7715) new rows 19
+[ 1378.9s] best -9.130634262660235 round 2
+== t28_tail.log
+[    2.4s] R 28.0 h 0.02 ramps 1356 shells 101 tails 1983 columns 3441 rows 66874
+[  394.4s]   ipm stop at 83, best max(gap, rp, rd) = 1.7e-05
+[  650.3s] round 0: ipm its 83 E -9.1307554572 min G -1.011692988594 viol 1.17e-02 E/(1+viol) -9.0252236203 D 20.18890265 ramps>0 1278 shells>0 1 tails>0 1983 sum c 565.1483 (D R = 565.2893) new rows 392
+== t20_w.log
+[    2.3s] R 20.0 h 0.02 ramps 956 shells 101 tails 1788 columns 2846 rows 90374
+[  316.1s]   ipm stop at 56, best max(gap, rp, rd) = 5.3e-06
+[  518.3s] round 0: ipm its 56 E -9.1307482354 min G -0.999997567673 viol 0.00e+00 E/(1+viol) -9.1307482354 D 20.18853265 ramps>0 956 shells>0 101 tails>0 1788 sum c 2893748.9807 (D R = 403.7707) new rows 18
+[  518.3s] best -9.130748235370477 round 0

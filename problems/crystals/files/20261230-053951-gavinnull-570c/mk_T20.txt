@@ -1,0 +1,3 @@
+tails: 1983 columns, sum c 403.7129 -> 1322 terms, sum c 299.2876
+sum c <= D R = 403.7715 (otherwise verify3.py checks pointwise positivity)
+shells 101 ramps 956 tails 1322  K(scan) 668  min G = -0.9999991613769 at k = 4.446259  lam = 1.000000000000

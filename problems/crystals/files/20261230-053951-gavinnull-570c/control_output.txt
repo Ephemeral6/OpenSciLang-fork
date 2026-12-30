@@ -1,0 +1,8 @@
+﻿python3 control3.py cert-T20.json 12
+s = 12.0: pairing space 0.015593132962  frequency 0.015593133208  difference -2.45e-10
+python3 control3.py cert-T20.json 25
+s = 25.0: pairing space 0.025114743318  frequency 0.025114742681  difference 6.37e-10
+python3 control3.py cert-R20.json 12          (cert-R20.json of record 13c8)
+s = 12.0: pairing space 0.027782387227  frequency 0.027782387501  difference -2.74e-10
+python control3.py cert-R20.json 6            (local Windows machine)
+s = 6.0: pairing space 0.016143496965  frequency 0.016143497001  difference -3.53e-11

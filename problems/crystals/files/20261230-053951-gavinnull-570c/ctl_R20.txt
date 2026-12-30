@@ -1,0 +1,9 @@
+R 20 D 20.174815266 lam 199993436731/200000000000 = 0.999967183655; shells 2 ramps 878 tails 0
+(P) sum c = 0.000000 <= D R = 403.496305: radial measure >= 0
+F(0) = [3.281749431e-5 +/- 1.08e-15];  |G''| <= M = 3677.0 (shell/ramp/ball 3675.7, tail const 0.000e+00, tail far 0.0)
+[0, 1/16384] by Taylor at 0;  for k >= K = 642: lam |G| < 0.999
+F > 0 proved on [1/16384, 642] with 74958 cells (max depth 11); smallest cell lower bound 3.173e-09 near k = 41.183342  (30s)
+A6 = [18.25288580128692 +/- 4.92e-15]  A12 = [18.28544061237044 +/- 6.91e-16]  (tail parts 0, 0)
+VALID: L <= -9.109866532766 (radii unchanged)
+VALID: L <= -9.109895511585 (radii scaled by c)
+F >= eta = 3.169e-09 on [0, inf): with lam/(1-eta), L <= -9.109895540458 (radii scaled by c)
