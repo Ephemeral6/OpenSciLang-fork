@@ -80,6 +80,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](lessons-after-autonomous-turns.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 00:42 |
+| [GOES-18 六段转向都预报为负，只有 1 段命中](six-signed-turns-in-real-time.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 01:43 |
 
 ## 参与
 

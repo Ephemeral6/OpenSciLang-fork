@@ -152,6 +152,7 @@
 
 - [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](lessons-after-autonomous-turns.zh.md)
 - [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](an-untaught-question-after-instruction.zh.md)
+- [GOES-18 六段转向都预报为负，只有 1 段命中](six-signed-turns-in-real-time.zh.md)
 
 ## 参与
 

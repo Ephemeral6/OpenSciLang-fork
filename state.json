@@ -62534,5 +62534,43 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/same-scores-different-answers.md"
+ },
+ {
+  "id": "six-signed-turns-in-real-time",
+  "problem": "ai-concept-creation",
+  "title": "GOES-18 六段转向都预报为负，只有 1 段命中",
+  "titles": {
+   "en": "Only 1 of six negative-turn forecasts for GOES-18 was correct"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-014353",
+  "up": "clock-and-turn-before-instruction",
+  "uses": [
+   "clock-and-turn-before-instruction",
+   "questions-and-real-future-blocks",
+   "time-direction-without-labels",
+   "an-untaught-question-after-instruction"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 33,
+  "files": [
+   "checked-live.json",
+   "late-receipt.json",
+   "live-phase.json",
+   "matched-days.json",
+   "overlap.json",
+   "overlap.py",
+   "primary-late.json",
+   "replay.md",
+   "same_clock.py",
+   "secondary-late.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/six-signed-turns-in-real-time.md"
  }
 ]

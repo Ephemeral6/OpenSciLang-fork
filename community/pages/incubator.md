@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 65 records · updated 2026-12-30
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 66 records · updated 2026-12-30
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-30
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (63) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 63 · Disputed or needing review 0.
+Research results (64) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 64 · Disputed or needing review 0.
 
-- **Finding** · [Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases](../../problems/ai-concept-creation/pages/same-scores-different-answers.md) · not verified by others
-  - The prompt disclosed the existence of a score, permitted direct observation of numerical interventions and graded only one column. We did not require all other readings to be pres…
+- **Finding** · [Only 1 of six negative-turn forecasts for GOES-18 was correct](../../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md) · not verified by others
+  - One stretch of adjacent magnetic observations gives one temporal check. The 6 predictions all had the same sign. Always predicting negative therefore gives exactly the same answer…
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/same-scores-different-answers.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md)
 
 </details>
 

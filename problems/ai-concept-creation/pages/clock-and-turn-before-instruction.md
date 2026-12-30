@@ -80,6 +80,7 @@ Results cited directly or indirectly still awaiting complete verification: 28.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](lessons-after-autonomous-turns.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 00:42 |
+| [Only 1 of six negative-turn forecasts for GOES-18 was correct](six-signed-turns-in-real-time.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 01:43 |
 
 ## Participate
 
