@@ -62725,5 +62725,34 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-015929-gavinnull-4003.md"
+ },
+ {
+  "id": "20261230-025255-gavinnull-e2e9",
+  "problem": "crystals",
+  "title": "Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）",
+  "titles": {
+   "en": "The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-025255",
+  "up": "20261229-090133-gavinnull-ab57",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "abab_control.py",
+   "abab_control_out.txt",
+   "abab_scan.py",
+   "abab_scan_out.txt",
+   "abab_support.py",
+   "abab_support_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-025255-gavinnull-e2e9.md"
  }
 ]

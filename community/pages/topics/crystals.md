@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) · not verified by others
 - Check the claim and its scope · [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - Check the claim and its scope · [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard core 0.86 (proved)](../../../problems/crystals/pages/lj-spaced-splice.md) · not verified by others
 - Check the claim and its scope · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others
@@ -138,8 +139,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) · not verified by others
 - [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard core 0.86 (proved)](../../../problems/crystals/pages/lj-spaced-splice.md) · not verified by others
 - [Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)](../../../problems/crystals/pages/lj-local-packing-audit.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](../../../problems/crystals/pages/20261229-112542-uknownperson-2c92.md) · Excluded from status: partial check, checked items agree; not verified by others
-- [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others

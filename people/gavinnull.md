@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 72 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 73 records
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-30 · [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) · not verified by others
 - 2026-12-30 · [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - 2026-12-29 · [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) · not verified by others
 - 2026-12-29 · [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) · not verified by others
 - 2026-12-29 · [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) · not verified by others
-- 2026-12-29 · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -594,3 +594,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) (not verified by others)
 - [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) (not verified by others)
 - [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../problems/crystals/pages/20261230-015929-gavinnull-4003.md) (not verified by others)
+- [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) (not verified by others)

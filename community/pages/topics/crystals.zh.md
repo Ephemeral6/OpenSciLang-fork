@@ -43,6 +43,7 @@
 
 ### 待审读，未计入比较
 
+- 请核对结论和适用范围 · [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../../../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bai 两原子证明的两层间隙比较：余量 4/100、69/100 经 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.zh.md) · 未经他人验证
@@ -138,8 +139,8 @@
 
 ## 最近更新
 
+- [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md) · 未经他人验证
 - [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.zh.md) · 未经他人验证
 - [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../../../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证
 - [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../../../problems/crystals/pages/lj-local-packing-audit.zh.md) · 验证：部分核验，已核内容一致；未经他人验证
 - [部分复核一致：−9.128074639674下界经精确验算成立（已证明）](../../../problems/crystals/pages/20261229-112542-uknownperson-2c92.zh.md) · 未计入状态：部分核验，已核内容一致；未经他人验证
-- [Bai 两原子证明的两层间隙比较：余量 4/100、69/100 经 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.zh.md) · 未经他人验证
