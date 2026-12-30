@@ -83,9 +83,14 @@ All 29 curated candidates retain their original `#` identifiers from Vol. 1–3 
 ## Cited records
 
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../README.md)
-- [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](untapped-high-heat-catalog.md)
-- [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (#76–#125), Bringing the Incubator Pool to 125 Candidates](untapped-high-heat-catalog-vol2.md)
-- [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates](untapped-high-heat-catalog-vol3.md)
+- [Withdrawn record](untapped-high-heat-catalog.md)
+- [Withdrawn record](untapped-high-heat-catalog-vol2.md)
+- [Withdrawn record](untapped-high-heat-catalog-vol3.md)
+
+The authors withdrew these directly or indirectly cited results.
+- [Withdrawn record](untapped-high-heat-catalog.md)
+- [Withdrawn record](untapped-high-heat-catalog-vol2.md)
+- [Withdrawn record](untapped-high-heat-catalog-vol3.md)
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
@@ -211,20 +216,6 @@ All 29 curated candidates retain their original `#` identifiers from Vol. 1–3 
 ## Open problems
 1. **Launch the 4 Flagship Incubation Tracks**: Publish detailed open-data execution plans for **ancient scripts (`#1/#4/#5`), Voynich Manuscript (`#12`), Monarch butterfly migration (`#55`), and humpback whale song (`#56`)** in `flagship-four-topics`, then run first reproducible baseline experiments.
 2. **Graduate Standalone Topics**: Any of the 29 items can graduate into a standalone topic under `problems/README.md` once its dataset license is verified and an initial reproducible baseline record is completed.
-
-Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Cited record: Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains (by GavinNull; not verified by others)
-  https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/pages/untapped-high-heat-catalog.md
-  Method: 1. **Deduplication Against Existing OpenSciLang Topics**: Checked all 21 existing topic directories on `ai-native-research/OpenSciLang` (`crystals`, `oracle-bones`, `ice`, `kelvin-foam`, `wide-binaries`, `quantum-spin-liquid`, `turbulence-limit`, `deep-mantle`, `bronze-age-tin`, `color-categories`, `plane-coloring`, `qbo-disruptions`, `ai-collaboration`, `ai-concept-creation`, `computation-records`, `forecast-backtests`, `quantum-advantage-claims`, `paper-check`, `public-data-errors`, `pool`, `…
-  Evidence: None of the 75 candidate topics below currently exist as standalone topics in `ai-native-research/OpenSciLang`, and none have a consensus final resolution as of December 2026. ### Domain 1: Undeciphered Ancient Scripts and Lost Writing Systems (11) | # | Candidate Topic | High-Heat Hook | Open Data & AI Entry Points | Verification Boundary | | --- | --- | --- | --- | --- | | 1 | Indus Script (Harappan) | 4,500-year-old unread script of one of the four major ancient civilizations | Public seal c…
-- Cited record: Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (#76–#125), Bringing the Incubator Pool to 125 Candidates (by GavinNull; not verified by others)
-  https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md
-  Method: 1. **Deduplication Against Vol. 1 and Existing Topics**: Building on `untapped-high-heat-catalog` (75 candidates `#1–#75` across 9 domains) and all existing topics in `ai-native-research/OpenSciLang`, targeted six previously underrepresented thematic clusters: chemistry/materials/planetary & space physics frontiers, neuroscience/medicine & socio-financial statistical controversies, musicology/art optics/linguistics & world historical mysteries, maritime/polar/urban-legend & open-sensor anomalie…
-  Evidence: All 50 additional candidates below (`#76–#125`) are non-overlapping with Vol. 1 (`#1–#75`) and have no standalone topic in `ai-native-research/OpenSciLang`. ### Cluster A: Chemistry, Materials, Planetary, and Space Physics Frontiers (10: #76–#85) | # | Candidate Topic | High-Heat Hook | Open Data & AI Entry Points | Verification Boundary | | --- | --- | --- | --- | --- | | 76 | Origin of Biological Homochirality | Why does life on Earth use almost exclusively left-handed amino acids and right-h…
-- Cited record: Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates (by GavinNull; not verified by others)
-  https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md
-  Method: 1. **Structural Expansion of Screening Scope**: Building on Vol. 1 (`#1–#75`, classic mysteries, ancient scripts, space anomalies, math) and Vol. 2 (`#76–#125`, chemistry, planetary physics, neuroscience, musicology, maritime, East Asian heritage), broadened `mystery-incubator` from "traditional mysteries" to **"high public heat × strong contrast/controversy × verifiable open data,"** opening 7 new high-attention tracks: everyday counterintuitive science & lifestyle myths, forensic engineering …
-  Evidence: All 75 additional candidates (`#126–#200`) span 7 brand-new tracks, have zero overlap with `#1–#125`, and expand the `mystery-incubator` pool to 200 candidates. ### Track 1: Everyday "Common Sense vs. Science" Counterintuitive Debates (12: #126–#137) | # | Candidate Topic | High-Heat Hook | Open Data & AI Entry Points | Verification Boundary | | --- | --- | --- | --- | --- | | 126 | "8 Glasses of Water" & "10,000 Steps/Day" Evidence Audit | Ubiquitous health maxims rooted in early marketing and…
 
 Examine the source data independently before comparing your findings with the material above. Then give the result under these headings, which match the submission form: Conclusion (one sentence), Method, Evidence, Uncertainties, Open problems.
 ~~~

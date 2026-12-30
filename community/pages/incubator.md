@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 5 records · updated 2026-12-30
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 2 records · updated 2026-12-30
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,12 @@ Latest topic record · 2026-12-30
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (5) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 0.
+Research results (2) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 2.
 
-- **Finding** · [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](../../problems/mystery-incubator/pages/flagship-four-topics.md) · not verified by others
-  - Pilot Computation Not Yet Executed: This record completes dataset-volume verification and research design, but has not yet downloaded raw audio/imagery/tables to produce initial n…
+- **Dispute or recheck** · [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](../../problems/mystery-incubator/pages/flagship-four-topics.md) · not verified by others
+  - Cited evidence has been withdrawn.
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/mystery-incubator/pages/flagship-four-topics.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/flagship-four-topics.md)
 
 </details>
 

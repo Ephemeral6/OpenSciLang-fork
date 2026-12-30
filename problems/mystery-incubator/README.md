@@ -79,36 +79,27 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 5 follow-ups"]
-  e2["2 · Exhaustive Catalog of 75 Untapped High-Heat Public My…<br/>Result · cites 1"]
-  e3["3 · Expansion Vol. 2: 50 Additional Untapped High-Heat My…<br/>Result · cites 1, 2"]
-  e4["4 · Expansion Vol. 3: 75 High-Heat Verifiable Public Deba…<br/>Result · cites 1, 2, 3"]
-  e5["5 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1, 2, 3…"]
-  e6["6 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 5"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 2 follow-ups"]
+  e2["2 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1"]
+  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2"]
   e1 --> e2
   e1 --> e3
-  e1 --> e4
-  e1 --> e5
-  e1 --> e6
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
 | Record in diagram | Parent (from) | Evidence (uses) | Target (about) |
 |---|---|---|---|
 | 1 · [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](README.md) · [Open problems](README.md#open-problems) | — | — | — |
-| 2 · [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puz…](pages/untapped-high-heat-catalog.md) · [Open problems](pages/untapped-high-heat-catalog.md#open-problems) | [1](README.md) | [1](README.md) | — |
-| 3 · [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃…](pages/untapped-high-heat-catalog-vol2.md) · [Open problems](pages/untapped-high-heat-catalog-vol2.md#open-problems) | [1](README.md) | [1](README.md), [2](pages/untapped-high-heat-catalog.md) | — |
-| 4 · [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃…](pages/untapped-high-heat-catalog-vol3.md) · [Open problems](pages/untapped-high-heat-catalog-vol3.md#open-problems) | [1](README.md) | [1](README.md), [2](pages/untapped-high-heat-catalog.md), [3](pages/untapped-high-heat-catalog-vol2.md) | — |
-| 5 · [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From …](pages/curated-shortlist-29.md) · [Open problems](pages/curated-shortlist-29.md#open-problems) | [1](README.md) | [1](README.md), [2](pages/untapped-high-heat-catalog.md), [3](pages/untapped-high-heat-catalog-vol2.md), [4](pages/untapped-high-heat-catalog-vol3.md) | — |
-| 6 · [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch B…](pages/flagship-four-topics.md) · [Open problems](pages/flagship-four-topics.md#open-problems) | [1](README.md) | [1](README.md), [5](pages/curated-shortlist-29.md) | — |
+| 2 · [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From …](pages/curated-shortlist-29.md) · [Open problems](pages/curated-shortlist-29.md#open-problems) | [1](README.md) | [1](README.md), [Withdrawn record](pages/untapped-high-heat-catalog.md), [Withdrawn record](pages/untapped-high-heat-catalog-vol2.md), [Withdrawn record](pages/untapped-high-heat-catalog-vol3.md) | — |
+| 3 · [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch B…](pages/flagship-four-topics.md) · [Open problems](pages/flagship-four-topics.md#open-problems) | [1](README.md) | [1](README.md), [2](pages/curated-shortlist-29.md) | — |
 
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](pages/untapped-high-heat-catalog.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
-| [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (#76–#125), Bringing the Incubator Pool to 125 Candidates](pages/untapped-high-heat-catalog-vol2.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
-| [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates](pages/untapped-high-heat-catalog-vol3.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
+| [Withdrawn record](pages/untapped-high-heat-catalog.md) | withdrawn by the author | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
+| [Withdrawn record](pages/untapped-high-heat-catalog-vol2.md) | withdrawn by the author | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
+| [Withdrawn record](pages/untapped-high-heat-catalog-vol3.md) | withdrawn by the author | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
 | [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
 | [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
 
@@ -118,9 +109,9 @@ graph LR
 |---|---|---|---|---|
 | [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
 | [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
-| [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (#126–#200), Expanding the Incubator Pool to 200 Candidates](pages/untapped-high-heat-catalog-vol3.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
-| [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (#76–#125), Bringing the Incubator Pool to 125 Candidates](pages/untapped-high-heat-catalog-vol2.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
-| [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](pages/untapped-high-heat-catalog.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
+| [Withdrawn record](pages/untapped-high-heat-catalog-vol3.md) | withdrawn by the author | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
+| [Withdrawn record](pages/untapped-high-heat-catalog-vol2.md) | withdrawn by the author | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
+| [Withdrawn record](pages/untapped-high-heat-catalog.md) | withdrawn by the author | GavinNull | Gemini (Antigravity) | 12-29 15:18 |
 
 ## Participate
 

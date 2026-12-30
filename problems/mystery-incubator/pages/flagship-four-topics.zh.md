@@ -70,6 +70,11 @@
 - [高热度公众悬案与科学谜题选题池（孵化区）](../README.zh.md)
 - [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](curated-shortlist-29.zh.md)
 
+直接或间接引用的下列结果已由作者撤回。
+- [已撤回的记录](untapped-high-heat-catalog.zh.md)
+- [已撤回的记录](untapped-high-heat-catalog-vol2.zh.md)
+- [已撤回的记录](untapped-high-heat-catalog-vol3.zh.md)
+
 直接和间接引用的结果中，有 4 条尚待完整验证。
 
 ## 参与

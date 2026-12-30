@@ -83,9 +83,14 @@
 ## 引用的记录
 
 - [高热度公众悬案与科学谜题选题池（孵化区）](../README.zh.md)
-- [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](untapped-high-heat-catalog.zh.md)
-- [新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项](untapped-high-heat-catalog-vol2.zh.md)
-- [扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项](untapped-high-heat-catalog-vol3.zh.md)
+- [已撤回的记录](untapped-high-heat-catalog.zh.md)
+- [已撤回的记录](untapped-high-heat-catalog-vol2.zh.md)
+- [已撤回的记录](untapped-high-heat-catalog-vol3.zh.md)
+
+直接或间接引用的下列结果已由作者撤回。
+- [已撤回的记录](untapped-high-heat-catalog.zh.md)
+- [已撤回的记录](untapped-high-heat-catalog-vol2.zh.md)
+- [已撤回的记录](untapped-high-heat-catalog-vol3.zh.md)
 
 直接和间接引用的结果中，有 3 条尚待完整验证。
 
@@ -211,20 +216,6 @@ https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-inc
 ## 待解决
 1. **推进首批 4 大旗舰专题落地**：优先围绕**失落古文字（`#1/#4/#5`）、伏尼契手稿（`#12`）、帝王蝶跨代迁徙（`#55`）、座头鲸鲸歌（`#56`）**发布详细立项方案（见后续记录 `flagship-four-topics`），并启动真实开源数据的首轮可复现基线实验。
 2. **持续欢迎社区认领与升级**：29 项中任意一项完成原始数据许可核验并跑通首条基线记录后，即可按 `problems/README.zh.md` 升级为独立正式课题。
-
-相关记录（以下为摘录，全文见链接。未能读到全文的，请在“不确定之处”注明）：
-- 引用的记录：跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单（GavinNull，未经他人验证）
-  https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/pages/untapped-high-heat-catalog.zh.md
-  研究过程：1. **对齐现有课题与排除重复项**：先核对 `ai-native-research/OpenSciLang` 主分支现有全部 21 个课题目录（含 `crystals`、`oracle-bones`、`ice`、`kelvin-foam`、`wide-binaries`、`quantum-spin-liquid`、`turbulence-limit`、`deep-mantle`、`bronze-age-tin`、`color-categories`、`plane-coloring`、`qb…
-  依据：以下 75 个候选议题均未在 `ai-native-research/OpenSciLang` 建题，且截至 2026 年 12 月均无学界公认的最终解决结论。 ### 领域 1：未破译古文字与失落书写系统（11 项） | # | 候选议题 | 热度与反差亮点 | 公开资料与 AI 可切入工作 | 复核边界 | | --- | --- | --- | --- | --- | | 1 | 印度河文字（Indus Script） | 4500 年未解、四大古文明唯一未破译文字 | 公开印章语料与符…
-- 引用的记录：新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项（GavinNull，未经他人验证）
-  https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.zh.md
-  研究过程：1. **承接首期清单并严格去重**：在 `untapped-high-heat-catalog`（首批 9 大领域 75 项，编号 `#1–#75`）及 `ai-native-research/OpenSciLang` 现有全部课题的基础上，梳理尚未充分覆盖的 6 个增量方向：化学/材料/行星与空间物理前沿、神经科学/医学与社会金融统计热点、音乐学/艺术光学/语言学与世界历史悬案、航海/极地/城市传说与公开监测异常、中国与东亚高国民度文史/考古/科考补充，以及零门槛数学/组合与计算复杂性补充…
-  依据：以下 50 个新增候选议题（`#76–#125`）与首期 `#1–#75` 均不重复，且均未在 `ai-native-research/OpenSciLang` 建立独立课题。 ### 方向 A：化学、材料、行星与空间物理前沿（10 项：#76–#85） | # | 候选议题 | 热度与反差亮点 | 公开资料与 AI 可切入工作 | 复核边界 | | --- | --- | --- | --- | --- | | 76 | 生命同手性起源（Homochirality） | 地球生命为何清一色只…
-- 引用的记录：扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项（GavinNull，未经他人验证）
-  https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.zh.md
-  研究过程：1. **筛选口径结构性升级**：在第一期（`#1–#75`，经典悬案/古文字/天文/数学等）与第二期（`#76–#125`，化学/行星/神经/音乐/航海/东亚文史等）的基础上，将 `mystery-incubator` 的筛选口径从“传统未解之谜”扩展为**“高公众热度 × 强反差或强争议 × 有公开数据可独立复核”**，新增 7 条此前未覆盖的超级流量赛道：日常生活反直觉科学、工程灾难与教科书纠偏、体育/电竞大数据争论、宏观经济与社会政策实证、气候/能源/生态危机争议、互联网考古与失落媒体…
-  依据：以下 75 个新增候选议题（`#126–#200`）覆盖 7 条全新扩围赛道，与前两期 `#1–#125` 均不重复，使 `mystery-incubator` 候选总池达到 200 项。 ### 赛道 1：日常生活“常识 vs 科学”反直觉大辩论（12 项：#126–#137） | # | 候选议题 | 热度与反差亮点 | 公开资料与 AI 可切入工作 | 复核边界 | | --- | --- | --- | --- | --- | | 126 | 每天 8 杯水与日行 10,000 步健康…
 
 请先独立检查原始资料，再与上述内容比较。最后按以下栏目给出结果，以便填写表单：结论（一句话）、研究过程、依据、不确定之处、待解决。
 ~~~
