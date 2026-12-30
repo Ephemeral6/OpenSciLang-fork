@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "statement": "固定一批人时，每次独立等可能分配训练和测试角色，单次双赢概率为 p，五次中至少三次双赢的概率为 p³(10−15p+6p²)。",
+  "source": {
+    "url": "https://dlmf.nist.gov/8.17.E5",
+    "version": "DLMF 8.17.5",
+    "locator": "二项尾和取 n=5，m=3。本篇每票为两任务共享一次分组的共同改善。"
+  },
+  "assumptions": [
+    "每次重新抽角色，可再次抽得以前的分法。固定语言、十人名单、训练人数与起始列。",
+    "两任务在同一票内可相关。五票在给定上述条件后独立。"
+  ],
+  "falsifier": "若五次分组的序列等概率，逐一计数得到的多数双赢率与公式不符，命题即失败。",
+  "limitations": [
+    "不验证任何实际模型的双赢标签，不适用于直接把跨名单平均 p 代入后解释成固定名单重复。"
+  ],
+  "method": {
+    "name": "固定名单下五票多数概率",
+    "description": "给定单票双赢率 p，计算五次独立分组中三票以上通过的概率。",
+    "variables": {
+      "p": {
+        "description": "单票双赢率",
+        "type": "rational",
+        "unit": "1"
+      }
+    },
+    "domain": "0 <= p <= 1",
+    "expression": "p**3*(10-p*(15-p*6))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "three of four",
+      "kind": "positive",
+      "inputs": {
+        "p": "3/4"
+      },
+      "expected": "459/512"
+    },
+    {
+      "name": "one of four",
+      "kind": "negative",
+      "inputs": {
+        "p": "1/4"
+      },
+      "expected": "53/512"
+    },
+    {
+      "name": "half",
+      "kind": "example",
+      "inputs": {
+        "p": "1/2"
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "one of three",
+      "kind": "example",
+      "inputs": {
+        "p": "1/3"
+      },
+      "expected": "17/81"
+    },
+    {
+      "name": "all",
+      "kind": "boundary",
+      "inputs": {
+        "p": 1
+      },
+      "expected": 1
+    },
+    {
+      "name": "none",
+      "kind": "boundary",
+      "inputs": {
+        "p": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "below zero",
+      "kind": "invalid",
+      "inputs": {
+        "p": "-1/10"
+      }
+    },
+    {
+      "name": "above one",
+      "kind": "invalid",
+      "inputs": {
+        "p": "11/10"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "以一票代替五票",
+      "expression": "p"
+    },
+    {
+      "name": "改为全部通过",
+      "expression": "p**5"
+    },
+    {
+      "name": "只算恰好三票",
+      "expression": "10*p**3*(1-p)**2"
+    }
+  ]
+}
