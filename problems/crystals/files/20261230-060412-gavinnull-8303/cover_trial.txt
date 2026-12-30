@@ -1,0 +1,4 @@
+initial boxes 1024 threshold 17.2219
+51 {'boxes': 87, 'closed': 5, 'empty': 64, 'maxdepth': 9, 'worst': np.float64(-1.7976931348623151e+308)} fails 0 40s
+102 {'boxes': 174, 'closed': 10, 'empty': 128, 'maxdepth': 11, 'worst': np.float64(16.398842376523582)} fails 0 74s
+153 {'boxes': 787, 'closed': 124, 'empty': 346, 'maxdepth': 16, 'worst': np.float64(17.20236552563082)} fails 0 369s
