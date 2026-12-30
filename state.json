@@ -62212,5 +62212,58 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/lessons-after-autonomous-turns.md"
+ },
+ {
+  "id": "an-untaught-question-after-instruction",
+  "problem": "ai-concept-creation",
+  "title": "受教者找到了讲义会忽略的区别，但它对新观测的预测失效了",
+  "titles": {
+   "en": "A learner found a distinction missed by the lesson, but the prediction failed on new observations"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-005419",
+  "up": "lessons-after-autonomous-turns",
+  "uses": [
+   "lessons-after-autonomous-turns",
+   "time-direction-without-labels",
+   "first-program-later-questions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 30,
+  "files": [
+   "after-peak.zh.md",
+   "audit.json",
+   "audit.py",
+   "dev1.csv",
+   "dev2.csv",
+   "development.json",
+   "epn-202601.csv",
+   "epn-202604.csv",
+   "epn-202607.csv",
+   "epn-202610.csv",
+   "extract_l2.py",
+   "extraction.json",
+   "guide.md",
+   "limits.json",
+   "limits.py",
+   "measure.py",
+   "outcome.json",
+   "retrieval.json",
+   "rows-202601.csv",
+   "rows-202604.csv",
+   "rows-202607.csv",
+   "rows-202610.csv",
+   "rows-development.csv",
+   "sources.json",
+   "supply.py",
+   "train.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/an-untaught-question-after-instruction.md"
  }
 ]

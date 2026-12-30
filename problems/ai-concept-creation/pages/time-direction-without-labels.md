@@ -151,6 +151,7 @@ Results cited directly or indirectly still awaiting complete verification: 27.
 ## Cited by
 
 - [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](lessons-after-autonomous-turns.md)
+- [A learner found a distinction missed by the lesson, but the prediction failed on new observations](an-untaught-question-after-instruction.md)
 
 ## Participate
 

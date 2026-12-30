@@ -215,6 +215,7 @@ Results cited directly or indirectly still awaiting complete verification: 26.
 
 - [Before receiving a rotation formula, two sessions predicted positive windows 4 hours apart on two satellites](clock-and-turn-before-instruction.md)
 - [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](lessons-after-autonomous-turns.md)
+- [A learner found a distinction missed by the lesson, but the prediction failed on new observations](an-untaught-question-after-instruction.md)
 
 ## Participate
 
