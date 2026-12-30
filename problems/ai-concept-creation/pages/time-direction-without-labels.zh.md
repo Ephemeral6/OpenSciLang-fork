@@ -148,6 +148,10 @@
 |---|---|---|---|---|
 | [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](clock-and-turn-before-instruction.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 00:01 |
 
+## 被引用
+
+- [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](lessons-after-autonomous-turns.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

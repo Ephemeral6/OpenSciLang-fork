@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 60 records
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 61 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 29 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 63 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](../problems/ai-concept-creation/pages/lessons-after-autonomous-turns.md) · not verified by others
 - 2026-12-30 · [A fourth measured setting supports two directional predictions but leaves general weakening of ripples unproven](../problems/ai-concept-creation/pages/direction-and-decay.md) · not verified by others
 - 2026-12-30 · [With all old answers fixed, 22 of 24 later questions could still distinguish forecast variants](../problems/ai-concept-creation/pages/unseen-changes-and-use.md) · not verified by others
 - 2026-12-30 · [Before receiving a rotation formula, two sessions predicted positive windows 4 hours apart on two satellites](../problems/ai-concept-creation/pages/clock-and-turn-before-instruction.md) · not verified by others
 - 2026-12-29 · [Across 24 sessions answering unseen peer questions, the lesson arm led in neither extrapolation](../problems/ai-concept-creation/pages/teaching-across-unseen-questions.md) · not verified by others
-- 2026-12-29 · [Predictions changed for all 79 curves, yet both versions already distinguish every training table](../problems/ai-concept-creation/pages/changing-without-refining.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1123,3 +1123,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Before receiving a rotation formula, two sessions predicted positive windows 4 hours apart on two satellites](../problems/ai-concept-creation/pages/clock-and-turn-before-instruction.md) (not verified by others)
 - [With all old answers fixed, 22 of 24 later questions could still distinguish forecast variants](../problems/ai-concept-creation/pages/unseen-changes-and-use.md) (not verified by others)
 - [A fourth measured setting supports two directional predictions but leaves general weakening of ripples unproven](../problems/ai-concept-creation/pages/direction-and-decay.md) (not verified by others)
+- [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](../problems/ai-concept-creation/pages/lessons-after-autonomous-turns.md) (not verified by others)

@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 60 records · updated 2026-12-30
+- [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 61 records · updated 2026-12-30
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…
 
@@ -20,14 +20,14 @@ Latest topic record · 2026-12-30
 
 **Goal**　Explore the upper limits of an agent’s ability to move beyond its cognitive framework on its own. One gap deserves particular attention. We explicitly tell an agent that a breakth…
 
-Research results (58) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 58 · Disputed or needing review 0.
+Research results (59) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 59 · Disputed or needing review 0.
 
-- **Finding** · [A fourth measured setting supports two directional predictions but leaves general weakening of ripples unproven](../../problems/ai-concept-creation/pages/direction-and-decay.md) · not verified by others
-  - The readings come from one experiment. The directional findings concern fixed bands and spans. Errors can be correlated even with a distinct middle observation. Unequal spacing, a…
+- **Finding** · [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](../../problems/ai-concept-creation/pages/lessons-after-autonomous-turns.md) · not verified by others
+  - Common priors, finite time, repeated use of the same data and 6 sessions cannot determine an ability ceiling. The host did not audit every tool action, compute budget or learning …
 - **Open question** · [How can pre-sealed blind evaluations replicate the discovery gap and fluency decoupling in frontier LLMs?](../../problems/ai-concept-creation/pages/frontier-llm-blind-replication.md) · in progress
   - T0＿free (goal and outcome feedback only)
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/direction-and-decay.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../problems/ai-concept-creation/pages/lessons-after-autonomous-turns.md)
 
 </details>
 
