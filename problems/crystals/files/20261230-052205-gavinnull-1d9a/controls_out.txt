@@ -1,0 +1,15 @@
+layer formula vs 3D direct sum (direct sum cut at R=9, no tail):
+  FCC  (p,p,p)       layer -8.610200154  direct(R=9) -8.601357167  diff -8.84e-03
+  HCP ideal (p,-p)   layer -8.611069730  direct(R=9) -8.602154667  diff -8.92e-03
+  9R   (p,-p,p)      layer -8.610779533  direct(R=9) -8.601910055  diff -8.87e-03
+  dhcp (p,p,-p,-p)   layer -8.610634435  direct(R=9) -8.601725966  diff -8.91e-03
+  random0: layer -5.640728195 direct(R=9) -5.632854191 diff -7.87e-03
+     A*(E - mean E_B) = 0.0160481632   delta() = 0.0160481632
+  random1: layer -7.088935331 direct(R=9) -7.081342254 diff -7.59e-03
+     A*(E - mean E_B) = 0.0113224675   delta() = 0.0113224675
+  random2: layer -6.367324165 direct(R=9) -6.360681668 diff -6.64e-03
+     A*(E - mean E_B) = 0.0022123317   delta() = 0.0022123317
+reference values: crystal.py energy fcc = -8.610200157 (dd6a); relaxed HCP -8.611070459
+
+N=2: Bai's bound A*Delta >= (4S+69D^2)/100 on random points of his region
+  min ratio over 300 random points = 8.519  (ab57 found 6.76 by optimisation)
