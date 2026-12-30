@@ -1,0 +1,16 @@
+{
+ "max_diff": 1.0103029524088925e-14,
+ "effects": 40,
+ "summary": {
+  "U": {
+   "total": 20,
+   "usable": 20,
+   "agree": 17,
+   "correct": 6,
+   "activity": 6,
+   "persistence": 9,
+   "reconstruct": 19
+  }
+ },
+ "exact_tests": 4
+}

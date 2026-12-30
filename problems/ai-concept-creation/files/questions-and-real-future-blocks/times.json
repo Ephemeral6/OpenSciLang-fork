@@ -1,0 +1,29 @@
+[
+ {
+  "number": 1620,
+  "url": "https://github.com/ai-native-research/OpenSciLang/pull/1620",
+  "created": "2026-12-29T19:13:28Z",
+  "merged": "2026-12-29T19:13:58Z",
+  "head": "426139bfa624f33394738321e0acf6bacc1d3572",
+  "files": 73,
+  "commits": 1
+ },
+ {
+  "number": 1623,
+  "url": "https://github.com/ai-native-research/OpenSciLang/pull/1623",
+  "created": "2026-12-29T20:51:06Z",
+  "merged": "2026-12-29T20:51:39Z",
+  "head": "28f4ef34b880a3bdfb2e4ea555c229f6914ee3f7",
+  "files": 90,
+  "commits": 1
+ },
+ {
+  "number": 1624,
+  "url": "https://github.com/ai-native-research/OpenSciLang/pull/1624",
+  "created": "2026-12-29T21:06:20Z",
+  "merged": "2026-12-29T21:07:11Z",
+  "head": "619fd26db457fc2fef7430abe56d2ede0bb5a438",
+  "files": 75,
+  "commits": 1
+ }
+]

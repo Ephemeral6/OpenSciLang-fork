@@ -1,0 +1,8 @@
+{
+ "max_original_difference": 0.0,
+ "n": 12,
+ "rerun_outputs": 864,
+ "decoder_outputs": 2160,
+ "max_difference": 6.394884621840902e-14,
+ "max_scaled_difference": 4.009540794112606e-14
+}

@@ -1,0 +1,147 @@
+{
+ "example": {
+  "background": [
+   0.0,
+   3.3124122531000717
+  ],
+  "current": [
+   6.0,
+   3.5344333987132655
+  ],
+  "P_returns": [
+   12.429670336895285,
+   3.3124122531000717
+  ],
+  "D_returns": [
+   0.0,
+   3.7564545443264596
+  ],
+  "history_HV": [
+   [
+    5.202546296295912e-05,
+    2.149463838236369e-06
+   ],
+   [
+    0.0008332754629629605,
+    3.162983445515276e-05
+   ]
+  ]
+ },
+ "all": {
+  "blocks": 20,
+  "n": 20,
+  "H": {
+   "future_H": {
+    "positive": 11,
+    "negative": 9,
+    "zero": 0,
+    "correct": 13,
+    "led_positive": 7,
+    "led_negative": 6,
+    "balanced": 0.6515151515151515
+   },
+   "future_V": {
+    "positive": 7,
+    "negative": 13,
+    "zero": 0,
+    "correct": 11,
+    "led_positive": 4,
+    "led_negative": 7,
+    "balanced": 0.554945054945055
+   },
+   "larger_move": {
+    "positive": 13,
+    "negative": 7,
+    "zero": 0,
+    "correct": 11,
+    "led_positive": 7,
+    "led_negative": 4,
+    "balanced": 0.554945054945055
+   },
+   "mean_link": {
+    "positive": 13,
+    "negative": 7,
+    "zero": 0,
+    "correct": 11,
+    "led_positive": 7,
+    "led_negative": 4,
+    "balanced": 0.554945054945055
+   },
+   "guess_zero": 0,
+   "joint_00_01_10_11": [
+    4,
+    5,
+    5,
+    6
+   ],
+   "gap": 0.0,
+   "at_least_ten_points": false
+  },
+  "V": {
+   "future_H": {
+    "positive": 11,
+    "negative": 9,
+    "zero": 0,
+    "correct": 12,
+    "led_positive": 6,
+    "led_negative": 6,
+    "balanced": 0.606060606060606
+   },
+   "future_V": {
+    "positive": 7,
+    "negative": 13,
+    "zero": 0,
+    "correct": 10,
+    "led_positive": 3,
+    "led_negative": 7,
+    "balanced": 0.48351648351648346
+   },
+   "larger_move": {
+    "positive": 13,
+    "negative": 7,
+    "zero": 0,
+    "correct": 10,
+    "led_positive": 6,
+    "led_negative": 4,
+    "balanced": 0.5164835164835164
+   },
+   "mean_link": {
+    "positive": 13,
+    "negative": 7,
+    "zero": 0,
+    "correct": 10,
+    "led_positive": 6,
+    "led_negative": 4,
+    "balanced": 0.5164835164835164
+   },
+   "guess_zero": 0,
+   "joint_00_01_10_11": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "gap": 0.0,
+   "at_least_ten_points": false
+  },
+  "q": {
+   "main": 0.30922407674848756,
+   "alt": 0.30682904984848913,
+   "nocross": 0.30682904984848913,
+   "plain": 0.3101770416111854,
+   "changed_alt": 13,
+   "changed_nocross": 13,
+   "changed_plain": 7
+  },
+  "r": {
+   "main": 0.15701905695000418,
+   "alt": 0.1610343504191914,
+   "nocross": 0.15395580611664134,
+   "plain": 0.15983463851010474,
+   "changed_alt": 20,
+   "changed_nocross": 18,
+   "changed_plain": 7
+  },
+  "q_alt_m2_max": 0.0
+ }
+}
