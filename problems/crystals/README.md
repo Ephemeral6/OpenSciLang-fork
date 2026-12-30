@@ -98,20 +98,20 @@ Papers keep their own licenses. Link to them and quote only what is needed.
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 159 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 160 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 158 follow-ups · 5 omitted"]
-  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 69 follow-ups · 3 omitted"]
-  e3["3 · What is the best lower bound that linear programming …<br/>in progress · 35 follow-ups · 2 omitted"]
+  e1["1 · Why do atoms arrange themselves into crystals?<br/>in progress · 159 follow-ups · 5 omitted"]
+  e2["2 · How far can the lower bound be raised above −9.1773?<br/>in progress · 70 follow-ups · 3 omitted"]
+  e3["3 · What is the best lower bound that linear programming …<br/>in progress · 36 follow-ups · 2 omitted"]
   e4["4 · Can conditions on three atoms give a better lower bou…<br/>in progress · 22 follow-ups · 4 omitted"]
   e5["5 · How low can the energy of one atom and its surroundin…<br/>in progress · 24 follow-ups · 7 omitted"]
   e6["6 · Is there an arrangement with a lower energy than hexa…<br/>in progress · 16 follow-ups · 8 omitted"]
   e7["7 · For which periodic arrangements can the conjecture be…<br/>in progress · 33 follow-ups · 10 omitted"]
   e8["8 · Which results on this conjecture can be formally prov…<br/>in progress · 6 follow-ups · 6 omitted"]
   e9["9 · The two-point LP method is limited to between −9.1443…<br/>Result · 8 follow-ups · 3 omitted"]
-  e10["10 · The two-point ceiling drops to −8.878496 and both ori…<br/>Verification · 23 follow-ups · 6 omitted"]
+  e10["10 · The two-point ceiling drops to −8.878496 and both ori…<br/>Verification · 24 follow-ups · 6 omitted"]
   e11["11 · Energy per atom is at least −9.131675567 and the degr…<br/>Result · cites 9, 10 · 4 follow-ups · 4 omitted"]
   e12["12 · Explicit bound on far atoms （proved）； for spacing ＜= …<br/>Result · 9 follow-ups · 3 omitted"]
   e13["13 · A lower bound of −9.115582910 per atom from common-ne…<br/>Result · cites 11 · 12 follow-ups · 3 omitted"]
@@ -121,46 +121,46 @@ graph LR
   e17["17 · The standard two-parameter HCP family has a unique op…<br/>Result · cites 12 · 3 follow-ups · 3 omitted"]
   e18["18 · No energy below HCP in 12,000 four-atom cell searches…<br/>Result · cites 17 · 7 follow-ups · 7 omitted"]
   e19["19 · A sharp nine-direction bound in three dimensions for …<br/>Result · cites 13, 15 · 2 follow-ups · 2 omitted"]
-  e20["20 · The two-point method cannot give a lower bound above …<br/>Result · cites 10, 11 · 8 follow-ups · 4 omitted"]
+  e20["20 · The two-point method cannot give a lower bound above …<br/>Result · cites 10, 11 · 9 follow-ups · 4 omitted"]
   e21["21 · Radial shift verified. At spacing 0.9822 one central …<br/>Verification · cites 17 · 2 follow-ups · 2 omitted"]
   e22["22 · The sharp gap threshold for alternating triangular st…<br/>Result · cites 17 · 3 follow-ups · 3 omitted"]
   e23["23 · Two-point dual ceilings hold for every positive-defin…<br/>Result · cites 10, 9, 20 · 4 follow-ups · 1 omitted"]
-  e24["24 · Two-point ceiling −8.878496067952 fully machine-check…<br/>Result · cites 10, 9 · 2 follow-ups · 1 omitted"]
+  e24["24 · Two-point ceiling −8.878496067952 fully machine-check…<br/>Result · cites 10, 9 · 2 follow-ups · 2 omitted"]
   e25["25 · Machine-checked in Lean 4: for every positive-definit…<br/>Result · cites 23, 20 · 2 follow-ups · 1 omitted"]
-  e26["26 · Lean 4: FCC energy ＞= -8.6126 and HCP （c/a ＞= 1） ＞= -…<br/>Result · cites 24"]
-  e27["27 · The two-point LP method cannot give a lower bound abo…<br/>Result · cites 20, 11 · 3 follow-ups · 1 omitted"]
-  e28["28 · Every N-point Lennard-Jones minimiser has minimal dis…<br/>Result · cites 12 · 2 follow-ups"]
-  e29["29 · Removing continuity leaves the best two-point bound u…<br/>Result · cites 25"]
-  e30["30 · The common-neighbor bound beats all positive definite…<br/>Result · cites 27, 13, 25…"]
-  e31["31 · Lean 4 proves the energy bound −9.109469743212 strict…<br/>Result · cites 15, 30, 13"]
-  e32["32 · Two-endpoint energy argument capped at ＜= 0.729 （prov…<br/>Result · cites 28 · 1 follow-ups"]
-  e33["33 · Force-balanced two-endpoint LJ argument capped at ＜= …<br/>Result · cites 32, 28"]
-  e34["34 · Force balance gives minimal distance ＞ 0.738863； the …<br/>Result · cites 28"]
-  e35["35 · Survey of literature methods for the lower bound: ove…<br/>Result · cites 11, 15, 20…"]
-  e36["36 · Theil-type conditions exclude the 12-6 potential, and…<br/>Result · cites 34, 12, 33…"]
-  e37["37 · The hard core 0.738863 changes neither the proved low…<br/>Result · cites 34, 27, 11…"]
-  e38["38 · Periodic arrangements with each atom at most 0.085 ne…<br/>Result · cites 17"]
-  e39["39 · 2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ …<br/>Result · cites 36, 27, 11…"]
-  e40["40 · The HCP-neighbourhood theorems cannot be joined to an…<br/>Result · cites 38, 17, 22…"]
-  e41["41 · 3-atom triangular-layer stackings with one sliding la…<br/>Result · cites 16 · 1 follow-ups"]
-  e42["42 · Flatley–Theil Conjecture 2.2: exact-contact two-stars…<br/>Result · cites 35, 36, 34"]
-  e43["43 · 2D LJ: periodic arrangements with every atom within 0…<br/>Result · cites 39, 38, 40"]
-  e44["44 · The positive part of count multipliers must extend be…<br/>Result · cites 35, 15, 27…"]
-  e45["45 · Weighted-centres lower bound raised to −9.10939318467…<br/>Result · cites 15, 44, 11…"]
-  e46["46 · No single-atom count lemma under a hard core a ≤ 0.78…<br/>Result · cites 37, 27, 34… · 1 follow-ups"]
-  e47["47 · The 3D two-point dual is a pseudo-structure with abou…<br/>Result · cites 27, 39, 37…"]
-  e48["48 · Check of Bai's two-atoms-per-cell proof: the separati…<br/>Result · cites 17 · 4 follow-ups"]
-  e49["49 · One atom per cell: a numerical check agrees with Luo–…<br/>Result · 3 follow-ups"]
-  e50["50 · Three-layer triangular stackings: above HCP if some a…<br/>Result · cites 41"]
-  e51["51 · Independent re-check of Damböck's triangular-layer st…<br/>Result · cites 17, 22"]
-  e52["52 · Two-gap comparison in Bai's two-atom proof: the margi…<br/>Result · cites 48"]
-  e53["53 · The two-point bound with single-centre counts still c…<br/>Result · cites 46, 27, 37"]
-  e54["54 · One atom per cell: an interval proof that FCC is glob…<br/>Result · cites 49"]
-  e55["55 · The ABAB local quadratic support in Bai's two-atom pr…<br/>Result"]
-  e56["56 · The two-point lower bound cannot exceed −9.128388 （pr…<br/>Result · cites 27, 20, 11"]
-  e57["57 · The minimum energy of every Bravais lattice is above …<br/>Result · cites 17 · 1 follow-ups"]
-  e58["58 · Six-coordinate cover in Bai's two-atom-cell proof: th…<br/>Result"]
-  e59["59 · Obstacles to extending Bai's proof to three-atom cell…<br/>Result · cites 48, 58, 57…"]
+  e26["26 · The two-point LP method cannot give a lower bound abo…<br/>Result · cites 20, 11 · 4 follow-ups · 1 omitted"]
+  e27["27 · Every N-point Lennard-Jones minimiser has minimal dis…<br/>Result · cites 12 · 2 follow-ups"]
+  e28["28 · Removing continuity leaves the best two-point bound u…<br/>Result · cites 25"]
+  e29["29 · The common-neighbor bound beats all positive definite…<br/>Result · cites 26, 13, 25…"]
+  e30["30 · Lean 4 proves the energy bound −9.109469743212 strict…<br/>Result · cites 15, 29, 13"]
+  e31["31 · Two-endpoint energy argument capped at ＜= 0.729 （prov…<br/>Result · cites 27 · 1 follow-ups"]
+  e32["32 · Force-balanced two-endpoint LJ argument capped at ＜= …<br/>Result · cites 31, 27"]
+  e33["33 · Force balance gives minimal distance ＞ 0.738863； the …<br/>Result · cites 27"]
+  e34["34 · Survey of literature methods for the lower bound: ove…<br/>Result · cites 11, 15, 20…"]
+  e35["35 · Theil-type conditions exclude the 12-6 potential, and…<br/>Result · cites 33, 12, 32…"]
+  e36["36 · The hard core 0.738863 changes neither the proved low…<br/>Result · cites 33, 26, 11…"]
+  e37["37 · Periodic arrangements with each atom at most 0.085 ne…<br/>Result · cites 17"]
+  e38["38 · 2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ …<br/>Result · cites 35, 26, 11…"]
+  e39["39 · The HCP-neighbourhood theorems cannot be joined to an…<br/>Result · cites 37, 17, 22…"]
+  e40["40 · 3-atom triangular-layer stackings with one sliding la…<br/>Result · cites 16 · 1 follow-ups"]
+  e41["41 · Flatley–Theil Conjecture 2.2: exact-contact two-stars…<br/>Result · cites 34, 35, 33"]
+  e42["42 · 2D LJ: periodic arrangements with every atom within 0…<br/>Result · cites 38, 37, 39"]
+  e43["43 · The positive part of count multipliers must extend be…<br/>Result · cites 34, 15, 26…"]
+  e44["44 · Weighted-centres lower bound raised to −9.10939318467…<br/>Result · cites 15, 43, 11…"]
+  e45["45 · No single-atom count lemma under a hard core a ≤ 0.78…<br/>Result · cites 36, 26, 33… · 1 follow-ups"]
+  e46["46 · The 3D two-point dual is a pseudo-structure with abou…<br/>Result · cites 26, 38, 36…"]
+  e47["47 · Check of Bai's two-atoms-per-cell proof: the separati…<br/>Result · cites 17 · 4 follow-ups"]
+  e48["48 · One atom per cell: a numerical check agrees with Luo–…<br/>Result · 3 follow-ups"]
+  e49["49 · Three-layer triangular stackings: above HCP if some a…<br/>Result · cites 40"]
+  e50["50 · Independent re-check of Damböck's triangular-layer st…<br/>Result · cites 17, 22"]
+  e51["51 · Two-gap comparison in Bai's two-atom proof: the margi…<br/>Result · cites 47"]
+  e52["52 · The two-point bound with single-centre counts still c…<br/>Result · cites 45, 26, 36"]
+  e53["53 · One atom per cell: an interval proof that FCC is glob…<br/>Result · cites 48"]
+  e54["54 · The ABAB local quadratic support in Bai's two-atom pr…<br/>Result"]
+  e55["55 · The two-point lower bound cannot exceed −9.128388 （pr…<br/>Result · cites 26, 20, 11 · 1 follow-ups"]
+  e56["56 · The minimum energy of every Bravais lattice is above …<br/>Result · cites 17 · 1 follow-ups"]
+  e57["57 · Six-coordinate cover in Bai's two-atom-cell proof: th…<br/>Result"]
+  e58["58 · Obstacles to extending Bai's proof to three-atom cell…<br/>Result · cites 47, 57, 56…"]
+  e59["59 · The two-point method cannot give a lower bound above …<br/>Result · cites 55, 26, 20…"]
   e60["60 · The infimum of the energy over Bravais lattices is ab…<br/>Result · cites 17"]
   e1 --> e2
   e2 --> e3
@@ -186,41 +186,41 @@ graph LR
   e10 --> e23
   e10 --> e24
   e23 --> e25
-  e24 --> e26
-  e20 --> e27
-  e12 --> e28
-  e25 --> e29
-  e27 --> e30
-  e15 --> e31
-  e28 --> e32
-  e32 --> e33
-  e5 --> e34
-  e2 --> e35
-  e5 --> e36
-  e2 --> e37
+  e20 --> e26
+  e12 --> e27
+  e25 --> e28
+  e26 --> e29
+  e15 --> e30
+  e27 --> e31
+  e31 --> e32
+  e5 --> e33
+  e2 --> e34
+  e5 --> e35
+  e2 --> e36
+  e5 --> e37
   e5 --> e38
   e5 --> e39
-  e5 --> e40
-  e7 --> e41
+  e7 --> e40
+  e5 --> e41
   e5 --> e42
-  e5 --> e43
+  e2 --> e43
   e2 --> e44
   e2 --> e45
   e2 --> e46
-  e2 --> e47
+  e7 --> e47
   e7 --> e48
-  e7 --> e49
-  e41 --> e50
-  e7 --> e51
-  e48 --> e52
-  e46 --> e53
-  e49 --> e54
-  e48 --> e55
-  e27 --> e56
-  e49 --> e57
-  e48 --> e58
-  e48 --> e59
-  e57 --> e60
+  e40 --> e49
+  e7 --> e50
+  e47 --> e51
+  e45 --> e52
+  e48 --> e53
+  e47 --> e54
+  e26 --> e55
+  e48 --> e56
+  e47 --> e57
+  e47 --> e58
+  e55 --> e59
+  e56 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -253,41 +253,41 @@ graph LR
 | 23 · [Two-point dual ceilings hold for every positive-definite H (paper proof); machi…](pages/20261226-143022-gavinnull-94e5.md) · [Open problems](pages/20261226-143022-gavinnull-94e5.md#open-problems) | [10](pages/crystal-dual-rescale.md) | [10](pages/crystal-dual-rescale.md), [9](pages/crystal-two-point-limit.md), [20](pages/20261226-123952-uknownperson-7813.md), [Independent recheck: the two-…](pages/20261226-100502-gavinnull-4590.md), [Independent check: the two-po…](pages/20261226-130252-gavinnull-1721.md) | — |
 | 24 · [Two-point ceiling −8.878496067952 fully machine-checked in Lean 4 (proved, for …](pages/20261226-143305-gavinnull-9e1c.md) · [Open problems](pages/20261226-143305-gavinnull-9e1c.md#open-problems) | [10](pages/crystal-dual-rescale.md) | [10](pages/crystal-dual-rescale.md), [9](pages/crystal-two-point-limit.md) | — |
 | 25 · [Machine-checked in Lean 4: for every positive-definite H on ℝ³ (no continuity o…](pages/20261227-021349-gavinnull-1657.md) · [Open problems](pages/20261227-021349-gavinnull-1657.md#open-problems) | [23](pages/20261226-143022-gavinnull-94e5.md) | [23](pages/20261226-143022-gavinnull-94e5.md), [Machine-checked in Lean 4: en…](pages/20261226-151820-uknownperson-5100.md), [20](pages/20261226-123952-uknownperson-7813.md) | — |
-| 26 · [Lean 4: FCC energy ＞= -8.6126 and HCP (c/a ＞= 1) ＞= -8.62 at every scale, above…](pages/20261227-022428-gavinnull-dc6d.md) · [Open problems](pages/20261227-022428-gavinnull-dc6d.md#open-problems) | [24](pages/20261226-143305-gavinnull-9e1c.md) | [24](pages/20261226-143305-gavinnull-9e1c.md) | — |
-| 27 · [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0…](pages/20261227-031208-gavinnull-13c8.md) · [Open problems](pages/20261227-031208-gavinnull-13c8.md#open-problems) | [20](pages/20261226-123952-uknownperson-7813.md) | [20](pages/20261226-123952-uknownperson-7813.md), [Independent check: the two-po…](pages/20261226-130252-gavinnull-1721.md), [11](pages/lj-fixed-80.md), [Independent exact check of lj…](pages/20261226-100203-gavinnull-5509.md) | — |
-| 28 · [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, …](pages/20261227-035722-gavinnull-7632.md) · [Open problems](pages/20261227-035722-gavinnull-7632.md#open-problems) | [12](pages/20261226-083713-gavinnull-9aae.md) | [12](pages/20261226-083713-gavinnull-9aae.md) | — |
-| 29 · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](pages/lj-pd-supremum.md) · [Open problems](pages/lj-pd-supremum.md#open-problems) | [25](pages/20261227-021349-gavinnull-1657.md) | [25](pages/20261227-021349-gavinnull-1657.md), [Machine-checked in Lean 4: en…](pages/20261226-151820-uknownperson-5100.md) | — |
-| 30 · [The common-neighbor bound beats all positive definite two-point bounds by at le…](pages/lj-lean-separation.md) · [Open problems](pages/lj-lean-separation.md#open-problems) | [27](pages/20261227-031208-gavinnull-13c8.md) | [27](pages/20261227-031208-gavinnull-13c8.md), [The two-point LP method canno…](pages/20261226-151906-gavinnull-0b4d.md), [13](pages/lj-neighbor-shell.md), [Independent check: the -9.115…](pages/20261226-112017-gavinnull-d223.md), [Machine-checked in Lean 4: en…](pages/20261226-151820-uknownperson-5100.md) [+4](pages/lj-lean-separation.md) | — |
-| 31 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bou…](pages/lj-lean-weighted.md) · [Open problems](pages/lj-lean-weighted.md#open-problems) | [15](pages/lj-weighted-centres.md) | [15](pages/lj-weighted-centres.md), [30](pages/lj-lean-separation.md), [13](pages/lj-neighbor-shell.md), [Machine-checked in Lean 4: en…](pages/20261226-151820-uknownperson-5100.md) | — |
-| 32 · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728…](pages/lj-two-endpoint-limit.md) · [Open problems](pages/lj-two-endpoint-limit.md#open-problems) | [28](pages/20261227-035722-gavinnull-7632.md) | [28](pages/20261227-035722-gavinnull-7632.md), [Independent exact verificatio…](pages/20261228-113555-uknownperson-4458.md) | — |
-| 33 · [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 u…](pages/lj-force-balanced-limit.md) · [Open problems](pages/lj-force-balanced-limit.md#open-problems) | [32](pages/lj-two-endpoint-limit.md) | [32](pages/lj-two-endpoint-limit.md), [28](pages/20261227-035722-gavinnull-7632.md) | — |
-| 34 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is c…](pages/20261228-125222-gavinnull-d058.md) · [Open problems](pages/20261228-125222-gavinnull-d058.md#open-problems) | [5](pages/crystal-local.md) | [28](pages/20261227-035722-gavinnull-7632.md), [Independent exact verificatio…](pages/20261228-113555-uknownperson-4458.md) | — |
-| 35 · [Survey of literature methods for the lower bound: over ten families compared, t…](pages/20261228-132358-gavinnull-99cb.md) · [Open problems](pages/20261228-132358-gavinnull-99cb.md#open-problems) | [2](pages/crystal-bound.md) | [11](pages/lj-fixed-80.md), [15](pages/lj-weighted-centres.md), [Independent check: the common…](pages/20261226-124457-gavinnull-fbb2.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md) [+21](pages/20261228-132358-gavinnull-99cb.md) | — |
-| 36 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel'…](pages/20261228-134257-gavinnull-f18c.md) · [Open problems](pages/20261228-134257-gavinnull-f18c.md#open-problems) | [5](pages/crystal-local.md) | [34](pages/20261228-125222-gavinnull-d058.md), [12](pages/20261226-083713-gavinnull-9aae.md), [33](pages/lj-force-balanced-limit.md), [17](pages/lj-hcp-profile.md) | — |
-| 37 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-poin…](pages/20261228-134459-gavinnull-e3ce.md) · [Open problems](pages/20261228-134459-gavinnull-e3ce.md#open-problems) | [2](pages/crystal-bound.md) | [34](pages/20261228-125222-gavinnull-d058.md), [27](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md), [11](pages/lj-fixed-80.md) [+7](pages/20261228-134459-gavinnull-e3ce.md) | — |
-| 38 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances …](pages/20261228-144232-gavinnull-25d8.md) · [Open problems](pages/20261228-144232-gavinnull-25d8.md#open-problems) | [5](pages/crystal-local.md) | [Relaxed HCP is locally optima…](pages/lj-hcp-waves.md), [17](pages/lj-hcp-profile.md), [Independent check (proved): r…](pages/20261226-151726-gavinnull-4efb.md) | — |
-| 39 · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice …](pages/20261229-031312-gavinnull-3e90.md) · [Open problems](pages/20261229-031312-gavinnull-3e90.md#open-problems) | [5](pages/crystal-local.md) | [36](pages/20261228-134257-gavinnull-f18c.md), [27](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md), [11](pages/lj-fixed-80.md) [+3](pages/20261229-031312-gavinnull-3e90.md) | — |
-| 40 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with …](pages/20261229-032833-gavinnull-f109.md) · [Open problems](pages/20261229-032833-gavinnull-f109.md#open-problems) | [5](pages/crystal-local.md) | [38](pages/20261228-144232-gavinnull-25d8.md), [Relaxed HCP is locally optima…](pages/lj-hcp-waves.md), [17](pages/lj-hcp-profile.md), [Independent check (proved): r…](pages/20261226-151726-gavinnull-4efb.md), [22](pages/lj-stacking-threshold.md) [+5](pages/20261229-032833-gavinnull-f109.md) | — |
-| 41 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers…](pages/20261229-034535-gavinnull-89dc.md) · [Open problems](pages/20261229-034535-gavinnull-89dc.md#open-problems) | [7](pages/crystal-cells.md) | [16](pages/20261226-111737-gavinnull-0022.md), [Three atoms per cell: energy …](pages/20261227-014946-gavinnull-156d.md), [Independent check: 9R and all…](pages/20261228-122610-uknownperson-a8f5.md), [Verified independently that 9…](pages/20261226-151825-ephemeral6-278c.md) | — |
-| 42 · [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbour…](pages/20261229-064232-gavinnull-4e31.md) · [Open problems](pages/20261229-064232-gavinnull-4e31.md#open-problems) | [5](pages/crystal-local.md) | [35](pages/20261228-132358-gavinnull-99cb.md), [36](pages/20261228-134257-gavinnull-f18c.md), [Independent check of f18c: Th…](pages/20261229-032745-uknownperson-9995.md), [34](pages/20261228-125222-gavinnull-d058.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) [+1](pages/20261229-064232-gavinnull-4e31.md) | — |
-| 43 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour dista…](pages/20261229-070013-gavinnull-c33f.md) · [Open problems](pages/20261229-070013-gavinnull-c33f.md#open-problems) | [5](pages/crystal-local.md) | [39](pages/20261229-031312-gavinnull-3e90.md), [38](pages/20261228-144232-gavinnull-25d8.md), [40](pages/20261229-032833-gavinnull-f109.md) | — |
-| 44 · [The positive part of count multipliers must extend beyond r = 1.0194; the weigh…](pages/20261229-071511-gavinnull-9d90.md) · [Open problems](pages/20261229-071511-gavinnull-9d90.md#open-problems) | [2](pages/crystal-bound.md) | [35](pages/20261228-132358-gavinnull-99cb.md), [Shell-count lower bounds with…](pages/20261226-111958-gavinnull-627b.md), [15](pages/lj-weighted-centres.md), [Independent check: the common…](pages/20261226-124457-gavinnull-fbb2.md), [27](pages/20261227-031208-gavinnull-13c8.md) [+6](pages/20261229-071511-gavinnull-9d90.md) | — |
-| 45 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectr…](pages/20261229-083813-gavinnull-954a.md) · [Open problems](pages/20261229-083813-gavinnull-954a.md#open-problems) | [2](pages/crystal-bound.md) | [15](pages/lj-weighted-centres.md), [Independent check: the common…](pages/20261226-124457-gavinnull-fbb2.md), [44](pages/20261229-071511-gavinnull-9d90.md), [11](pages/lj-fixed-80.md), [13](pages/lj-neighbor-shell.md) [+3](pages/20261229-083813-gavinnull-954a.md) | — |
-| 46 · [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point …](pages/20261229-084732-gavinnull-fae4.md) · [Open problems](pages/20261229-084732-gavinnull-fae4.md#open-problems) | [2](pages/crystal-bound.md) | [37](pages/20261228-134459-gavinnull-e3ce.md), [Independent check of e3ce The…](pages/20261229-033423-uknownperson-e4dd.md), [27](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md) [+4](pages/20261229-084732-gavinnull-fae4.md) | — |
-| 47 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √…](pages/20261229-085440-gavinnull-cda8.md) · [Open problems](pages/20261229-085440-gavinnull-cda8.md#open-problems) | [2](pages/crystal-bound.md) | [27](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md), [39](pages/20261229-031312-gavinnull-3e90.md), [37](pages/20261228-134459-gavinnull-e3ce.md) [+7](pages/20261229-085440-gavinnull-cda8.md) | — |
-| 48 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); n…](pages/20261229-090133-gavinnull-ab57.md) · [Open problems](pages/20261229-090133-gavinnull-ab57.md#open-problems) | [7](pages/crystal-cells.md) | [17](pages/lj-hcp-profile.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) | — |
-| 49 · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at f…](pages/20261229-101456-gavinnull-4d1d.md) · [Open problems](pages/20261229-101456-gavinnull-4d1d.md#open-problems) | [7](pages/crystal-cells.md) | — | — |
-| 50 · [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from…](pages/20261229-102050-gavinnull-587b.md) · [Open problems](pages/20261229-102050-gavinnull-587b.md#open-problems) | [41](pages/20261229-034535-gavinnull-89dc.md) | [41](pages/20261229-034535-gavinnull-89dc.md), [Independent check: 3-atom sta…](pages/20261229-085033-uknownperson-0e97.md), [Three atoms per cell: energy …](pages/20261227-014946-gavinnull-156d.md), [Independent check: 9R and all…](pages/20261228-122610-uknownperson-a8f5.md) | — |
-| 51 · [Independent re-check of Damböck's triangular-layer stacking theorem with a diff…](pages/20261229-105446-gavinnull-4eb3.md) · [Open problems](pages/20261229-105446-gavinnull-4eb3.md#open-problems) | [7](pages/crystal-cells.md) | [17](pages/lj-hcp-profile.md), [22](pages/lj-stacking-threshold.md) | — |
-| 52 · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold o…](pages/20261229-110249-gavinnull-ce06.md) · [Open problems](pages/20261229-110249-gavinnull-ce06.md#open-problems) | [48](pages/20261229-090133-gavinnull-ab57.md) | [48](pages/20261229-090133-gavinnull-ab57.md) | — |
-| 53 · [The two-point bound with single-centre counts still cannot exceed −9.1241461989…](pages/lj-spaced-splice.md) · [Open problems](pages/lj-spaced-splice.md#open-problems) | [46](pages/20261229-084732-gavinnull-fae4.md) | [46](pages/20261229-084732-gavinnull-fae4.md), [Independent agreement on the …](pages/lj-local-packing-audit.md), [27](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [37](pages/20261228-134459-gavinnull-e3ce.md) | — |
-| 54 · [One atom per cell: an interval proof that FCC is globally optimal is blocked ne…](pages/20261230-015929-gavinnull-4003.md) · [Open problems](pages/20261230-015929-gavinnull-4003.md#open-problems) | [49](pages/20261229-101456-gavinnull-4d1d.md) | [49](pages/20261229-101456-gavinnull-4d1d.md) | — |
-| 55 · [The ABAB local quadratic support in Bai's two-atom proof holds on independent A…](pages/20261230-025255-gavinnull-e2e9.md) · [Open problems](pages/20261230-025255-gavinnull-e2e9.md#open-problems) | [48](pages/20261229-090133-gavinnull-ab57.md) | — | — |
-| 56 · [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from th…](pages/20261230-031416-gavinnull-4ef6.md) · [Open problems](pages/20261230-031416-gavinnull-4ef6.md#open-problems) | [27](pages/20261227-031208-gavinnull-13c8.md) | [27](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [20](pages/20261226-123952-uknownperson-7813.md), [11](pages/lj-fixed-80.md) | — |
-| 57 · [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (pr…](pages/20261230-031917-gavinnull-dd6a.md) · [Open problems](pages/20261230-031917-gavinnull-dd6a.md#open-problems) | [49](pages/20261229-101456-gavinnull-4d1d.md) | [17](pages/lj-hcp-profile.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) | — |
-| 58 · [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds…](pages/20261230-033736-gavinnull-0d11.md) · [Open problems](pages/20261230-033736-gavinnull-0d11.md#open-problems) | [48](pages/20261229-090133-gavinnull-ab57.md) | — | — |
-| 59 · [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the smal…](pages/20261230-052205-gavinnull-1d9a.md) · [Open problems](pages/20261230-052205-gavinnull-1d9a.md#open-problems) | [48](pages/20261229-090133-gavinnull-ab57.md) | [48](pages/20261229-090133-gavinnull-ab57.md), [58](pages/20261230-033736-gavinnull-0d11.md), [57](pages/20261230-031917-gavinnull-dd6a.md), [55](pages/20261230-025255-gavinnull-e2e9.md) | — |
-| 60 · [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×1…](pages/20261230-054010-gavinnull-0691.md) · [Open problems](pages/20261230-054010-gavinnull-0691.md#open-problems) | [57](pages/20261230-031917-gavinnull-dd6a.md) | [17](pages/lj-hcp-profile.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) | — |
+| 26 · [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0…](pages/20261227-031208-gavinnull-13c8.md) · [Open problems](pages/20261227-031208-gavinnull-13c8.md#open-problems) | [20](pages/20261226-123952-uknownperson-7813.md) | [20](pages/20261226-123952-uknownperson-7813.md), [Independent check: the two-po…](pages/20261226-130252-gavinnull-1721.md), [11](pages/lj-fixed-80.md), [Independent exact check of lj…](pages/20261226-100203-gavinnull-5509.md) | — |
+| 27 · [Every N-point Lennard-Jones minimiser has minimal distance ＞ 0.707136 (proved, …](pages/20261227-035722-gavinnull-7632.md) · [Open problems](pages/20261227-035722-gavinnull-7632.md#open-problems) | [12](pages/20261226-083713-gavinnull-9aae.md) | [12](pages/20261226-083713-gavinnull-9aae.md) | — |
+| 28 · [Removing continuity leaves the best two-point bound unchanged (proved in Lean 4)](pages/lj-pd-supremum.md) · [Open problems](pages/lj-pd-supremum.md#open-problems) | [25](pages/20261227-021349-gavinnull-1657.md) | [25](pages/20261227-021349-gavinnull-1657.md), [Machine-checked in Lean 4: en…](pages/20261226-151820-uknownperson-5100.md) | — |
+| 29 · [The common-neighbor bound beats all positive definite two-point bounds by at le…](pages/lj-lean-separation.md) · [Open problems](pages/lj-lean-separation.md#open-problems) | [26](pages/20261227-031208-gavinnull-13c8.md) | [26](pages/20261227-031208-gavinnull-13c8.md), [The two-point LP method canno…](pages/20261226-151906-gavinnull-0b4d.md), [13](pages/lj-neighbor-shell.md), [Independent check: the -9.115…](pages/20261226-112017-gavinnull-d223.md), [Machine-checked in Lean 4: en…](pages/20261226-151820-uknownperson-5100.md) [+4](pages/lj-lean-separation.md) | — |
+| 30 · [Lean 4 proves the energy bound −9.109469743212 strictly beats all two-point bou…](pages/lj-lean-weighted.md) · [Open problems](pages/lj-lean-weighted.md#open-problems) | [15](pages/lj-weighted-centres.md) | [15](pages/lj-weighted-centres.md), [29](pages/lj-lean-separation.md), [13](pages/lj-neighbor-shell.md), [Machine-checked in Lean 4: en…](pages/20261226-151820-uknownperson-5100.md) | — |
+| 31 · [Two-endpoint energy argument capped at ＜= 0.729 (proved); search at 0.725-0.728…](pages/lj-two-endpoint-limit.md) · [Open problems](pages/lj-two-endpoint-limit.md#open-problems) | [27](pages/20261227-035722-gavinnull-7632.md) | [27](pages/20261227-035722-gavinnull-7632.md), [Independent exact verificatio…](pages/20261228-113555-uknownperson-4458.md) | — |
+| 32 · [Force-balanced two-endpoint LJ argument capped at ＜= 0.784 (proved); ＜= 0.780 u…](pages/lj-force-balanced-limit.md) · [Open problems](pages/lj-force-balanced-limit.md#open-problems) | [31](pages/lj-two-endpoint-limit.md) | [31](pages/lj-two-endpoint-limit.md), [27](pages/20261227-035722-gavinnull-7632.md) | — |
+| 33 · [Force balance gives minimal distance ＞ 0.738863; the single-endpoint route is c…](pages/20261228-125222-gavinnull-d058.md) · [Open problems](pages/20261228-125222-gavinnull-d058.md#open-problems) | [5](pages/crystal-local.md) | [27](pages/20261227-035722-gavinnull-7632.md), [Independent exact verificatio…](pages/20261228-113555-uknownperson-4458.md) | — |
+| 34 · [Survey of literature methods for the lower bound: over ten families compared, t…](pages/20261228-132358-gavinnull-99cb.md) · [Open problems](pages/20261228-132358-gavinnull-99cb.md#open-problems) | [2](pages/crystal-bound.md) | [11](pages/lj-fixed-80.md), [15](pages/lj-weighted-centres.md), [Independent check: the common…](pages/20261226-124457-gavinnull-fbb2.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md) [+21](pages/20261228-132358-gavinnull-99cb.md) | — |
+| 35 · [Theil-type conditions exclude the 12-6 potential, and the pruning step of Goel'…](pages/20261228-134257-gavinnull-f18c.md) · [Open problems](pages/20261228-134257-gavinnull-f18c.md#open-problems) | [5](pages/crystal-local.md) | [33](pages/20261228-125222-gavinnull-d058.md), [12](pages/20261226-083713-gavinnull-9aae.md), [32](pages/lj-force-balanced-limit.md), [17](pages/lj-hcp-profile.md) | — |
+| 36 · [The hard core 0.738863 changes neither the proved lower bounds nor the two-poin…](pages/20261228-134459-gavinnull-e3ce.md) · [Open problems](pages/20261228-134459-gavinnull-e3ce.md#open-problems) | [2](pages/crystal-bound.md) | [33](pages/20261228-125222-gavinnull-d058.md), [26](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md), [11](pages/lj-fixed-80.md) [+7](pages/20261228-134459-gavinnull-e3ce.md) | — |
+| 37 · [Periodic arrangements with each atom at most 0.085 nearest-neighbour distances …](pages/20261228-144232-gavinnull-25d8.md) · [Open problems](pages/20261228-144232-gavinnull-25d8.md#open-problems) | [5](pages/crystal-local.md) | [Relaxed HCP is locally optima…](pages/lj-hcp-waves.md), [17](pages/lj-hcp-profile.md), [Independent check (proved): r…](pages/20261226-151726-gavinnull-4efb.md) | — |
+| 38 · [2D LJ: energy per atom ≥ −3.3821744, within 5.1×10⁻⁵ of the triangular lattice …](pages/20261229-031312-gavinnull-3e90.md) · [Open problems](pages/20261229-031312-gavinnull-3e90.md#open-problems) | [5](pages/crystal-local.md) | [35](pages/20261228-134257-gavinnull-f18c.md), [26](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md), [11](pages/lj-fixed-80.md) [+3](pages/20261229-031312-gavinnull-3e90.md) | — |
+| 39 · [The HCP-neighbourhood theorems cannot be joined to any rigidity statement with …](pages/20261229-032833-gavinnull-f109.md) · [Open problems](pages/20261229-032833-gavinnull-f109.md#open-problems) | [5](pages/crystal-local.md) | [37](pages/20261228-144232-gavinnull-25d8.md), [Relaxed HCP is locally optima…](pages/lj-hcp-waves.md), [17](pages/lj-hcp-profile.md), [Independent check (proved): r…](pages/20261226-151726-gavinnull-4efb.md), [22](pages/lj-stacking-threshold.md) [+5](pages/20261229-032833-gavinnull-f109.md) | — |
+| 40 · [3-atom triangular-layer stackings with one sliding layer: with the fixed layers…](pages/20261229-034535-gavinnull-89dc.md) · [Open problems](pages/20261229-034535-gavinnull-89dc.md#open-problems) | [7](pages/crystal-cells.md) | [16](pages/20261226-111737-gavinnull-0022.md), [Three atoms per cell: energy …](pages/20261227-014946-gavinnull-156d.md), [Independent check: 9R and all…](pages/20261228-122610-uknownperson-a8f5.md), [Verified independently that 9…](pages/20261226-151825-ephemeral6-278c.md) | — |
+| 41 · [Flatley–Theil Conjecture 2.2: exact-contact two-stars with 0–3 common neighbour…](pages/20261229-064232-gavinnull-4e31.md) · [Open problems](pages/20261229-064232-gavinnull-4e31.md#open-problems) | [5](pages/crystal-local.md) | [34](pages/20261228-132358-gavinnull-99cb.md), [35](pages/20261228-134257-gavinnull-f18c.md), [Independent check of f18c: Th…](pages/20261229-032745-uknownperson-9995.md), [33](pages/20261228-125222-gavinnull-d058.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) [+1](pages/20261229-064232-gavinnull-4e31.md) | — |
+| 42 · [2D LJ: periodic arrangements with every atom within 0.2 nearest-neighbour dista…](pages/20261229-070013-gavinnull-c33f.md) · [Open problems](pages/20261229-070013-gavinnull-c33f.md#open-problems) | [5](pages/crystal-local.md) | [38](pages/20261229-031312-gavinnull-3e90.md), [37](pages/20261228-144232-gavinnull-25d8.md), [39](pages/20261229-032833-gavinnull-f109.md) | — |
+| 43 · [The positive part of count multipliers must extend beyond r = 1.0194; the weigh…](pages/20261229-071511-gavinnull-9d90.md) · [Open problems](pages/20261229-071511-gavinnull-9d90.md#open-problems) | [2](pages/crystal-bound.md) | [34](pages/20261228-132358-gavinnull-99cb.md), [Shell-count lower bounds with…](pages/20261226-111958-gavinnull-627b.md), [15](pages/lj-weighted-centres.md), [Independent check: the common…](pages/20261226-124457-gavinnull-fbb2.md), [26](pages/20261227-031208-gavinnull-13c8.md) [+6](pages/20261229-071511-gavinnull-9d90.md) | — |
+| 44 · [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectr…](pages/20261229-083813-gavinnull-954a.md) · [Open problems](pages/20261229-083813-gavinnull-954a.md#open-problems) | [2](pages/crystal-bound.md) | [15](pages/lj-weighted-centres.md), [Independent check: the common…](pages/20261226-124457-gavinnull-fbb2.md), [43](pages/20261229-071511-gavinnull-9d90.md), [11](pages/lj-fixed-80.md), [13](pages/lj-neighbor-shell.md) [+3](pages/20261229-083813-gavinnull-954a.md) | — |
+| 45 · [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point …](pages/20261229-084732-gavinnull-fae4.md) · [Open problems](pages/20261229-084732-gavinnull-fae4.md#open-problems) | [2](pages/crystal-bound.md) | [36](pages/20261228-134459-gavinnull-e3ce.md), [Independent check of e3ce The…](pages/20261229-033423-uknownperson-e4dd.md), [26](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md) [+4](pages/20261229-084732-gavinnull-fae4.md) | — |
+| 46 · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √…](pages/20261229-085440-gavinnull-cda8.md) · [Open problems](pages/20261229-085440-gavinnull-cda8.md#open-problems) | [2](pages/crystal-bound.md) | [26](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [Results agree (computer-assis…](pages/20261228-014828-gavinnull-785e.md), [38](pages/20261229-031312-gavinnull-3e90.md), [36](pages/20261228-134459-gavinnull-e3ce.md) [+7](pages/20261229-085440-gavinnull-cda8.md) | — |
+| 47 · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); n…](pages/20261229-090133-gavinnull-ab57.md) · [Open problems](pages/20261229-090133-gavinnull-ab57.md#open-problems) | [7](pages/crystal-cells.md) | [17](pages/lj-hcp-profile.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) | — |
+| 48 · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at f…](pages/20261229-101456-gavinnull-4d1d.md) · [Open problems](pages/20261229-101456-gavinnull-4d1d.md#open-problems) | [7](pages/crystal-cells.md) | — | — |
+| 49 · [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from…](pages/20261229-102050-gavinnull-587b.md) · [Open problems](pages/20261229-102050-gavinnull-587b.md#open-problems) | [40](pages/20261229-034535-gavinnull-89dc.md) | [40](pages/20261229-034535-gavinnull-89dc.md), [Independent check: 3-atom sta…](pages/20261229-085033-uknownperson-0e97.md), [Three atoms per cell: energy …](pages/20261227-014946-gavinnull-156d.md), [Independent check: 9R and all…](pages/20261228-122610-uknownperson-a8f5.md) | — |
+| 50 · [Independent re-check of Damböck's triangular-layer stacking theorem with a diff…](pages/20261229-105446-gavinnull-4eb3.md) · [Open problems](pages/20261229-105446-gavinnull-4eb3.md#open-problems) | [7](pages/crystal-cells.md) | [17](pages/lj-hcp-profile.md), [22](pages/lj-stacking-threshold.md) | — |
+| 51 · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold o…](pages/20261229-110249-gavinnull-ce06.md) · [Open problems](pages/20261229-110249-gavinnull-ce06.md#open-problems) | [47](pages/20261229-090133-gavinnull-ab57.md) | [47](pages/20261229-090133-gavinnull-ab57.md) | — |
+| 52 · [The two-point bound with single-centre counts still cannot exceed −9.1241461989…](pages/lj-spaced-splice.md) · [Open problems](pages/lj-spaced-splice.md#open-problems) | [45](pages/20261229-084732-gavinnull-fae4.md) | [45](pages/20261229-084732-gavinnull-fae4.md), [Independent agreement on the …](pages/lj-local-packing-audit.md), [26](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [36](pages/20261228-134459-gavinnull-e3ce.md) | — |
+| 53 · [One atom per cell: an interval proof that FCC is globally optimal is blocked ne…](pages/20261230-015929-gavinnull-4003.md) · [Open problems](pages/20261230-015929-gavinnull-4003.md#open-problems) | [48](pages/20261229-101456-gavinnull-4d1d.md) | [48](pages/20261229-101456-gavinnull-4d1d.md) | — |
+| 54 · [The ABAB local quadratic support in Bai's two-atom proof holds on independent A…](pages/20261230-025255-gavinnull-e2e9.md) · [Open problems](pages/20261230-025255-gavinnull-e2e9.md#open-problems) | [47](pages/20261229-090133-gavinnull-ab57.md) | — | — |
+| 55 · [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from th…](pages/20261230-031416-gavinnull-4ef6.md) · [Open problems](pages/20261230-031416-gavinnull-4ef6.md#open-problems) | [26](pages/20261227-031208-gavinnull-13c8.md) | [26](pages/20261227-031208-gavinnull-13c8.md), [Independent check agrees and …](pages/lj-r36-fft-check.md), [20](pages/20261226-123952-uknownperson-7813.md), [11](pages/lj-fixed-80.md) | — |
+| 56 · [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (pr…](pages/20261230-031917-gavinnull-dd6a.md) · [Open problems](pages/20261230-031917-gavinnull-dd6a.md#open-problems) | [48](pages/20261229-101456-gavinnull-4d1d.md) | [17](pages/lj-hcp-profile.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) | — |
+| 57 · [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds…](pages/20261230-033736-gavinnull-0d11.md) · [Open problems](pages/20261230-033736-gavinnull-0d11.md#open-problems) | [47](pages/20261229-090133-gavinnull-ab57.md) | — | — |
+| 58 · [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the smal…](pages/20261230-052205-gavinnull-1d9a.md) · [Open problems](pages/20261230-052205-gavinnull-1d9a.md#open-problems) | [47](pages/20261229-090133-gavinnull-ab57.md) | [47](pages/20261229-090133-gavinnull-ab57.md), [57](pages/20261230-033736-gavinnull-0d11.md), [56](pages/20261230-031917-gavinnull-dd6a.md), [54](pages/20261230-025255-gavinnull-e2e9.md) | — |
+| 59 · [The two-point method cannot give a lower bound above −9.130634 (proved), only 0…](pages/20261230-053951-gavinnull-570c.md) · [Open problems](pages/20261230-053951-gavinnull-570c.md#open-problems) | [55](pages/20261230-031416-gavinnull-4ef6.md) | [55](pages/20261230-031416-gavinnull-4ef6.md), [26](pages/20261227-031208-gavinnull-13c8.md), [20](pages/20261226-123952-uknownperson-7813.md), [11](pages/lj-fixed-80.md) | — |
+| 60 · [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×1…](pages/20261230-054010-gavinnull-0691.md) · [Open problems](pages/20261230-054010-gavinnull-0691.md#open-problems) | [56](pages/20261230-031917-gavinnull-dd6a.md) | [17](pages/lj-hcp-profile.md), [Independent check (proved): i…](pages/20261226-115921-gavinnull-7203.md) | — |
 
 </details>
 
@@ -295,8 +295,8 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 63)
-- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 37)
+- [The certificate for the lower bound −9.1773 passes an independent exact check](pages/crystal-baseline.md) (citing records: 64)
+- [The two-point ceiling drops to −8.878496 and both original certificates pass an independent proof](pages/crystal-dual-rescale.md) (citing records: 38)
 - [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) (citing records: 32)
 - [The two-point LP method is limited to between −9.1443 and −8.8475 and cannot reach HCP (proved)](pages/crystal-two-point-limit.md) (citing records: 32)
 - [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](pages/lj-hcp-profile.md) (citing records: 27)
@@ -321,6 +321,7 @@ The following results are cited by other records and still need complete verific
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](pages/20261230-054010-gavinnull-0691.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-30 05:40 |
+| [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 from the proved lower bound](pages/20261230-053951-gavinnull-570c.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-30 05:39 |
 | [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the small-gap region (proved); no counterexample to the three-step comparison was found for h_j ∈ [0.62, 0.90] (numerical only)](pages/20261230-052205-gavinnull-1d9a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-30 05:22 |
 | [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](pages/20261230-033736-gavinnull-0d11.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-30 03:37 |
 | [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](pages/20261230-031917-gavinnull-dd6a.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-30 03:19 |
@@ -339,7 +340,6 @@ The following results are cited by other records and still need complete verific
 | [Verified: two-point upper limit −8.878496 and lower bound −9.144303 both hold](pages/20261229-103514-uknownperson-d060.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:35 |
 | [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hollow site, above −8.2 if eclipsed (proved, spacings ≥ 0.625)](pages/20261229-102050-gavinnull-587b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 10:20 |
 | [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](pages/20261229-101456-gavinnull-4d1d.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-29 10:14 |
-| [Audit: HCP cap-0.050 coefficient 19.549064 matches (numerical re-check)](pages/20261229-100218-uknownperson-1998.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:02 |
 
 ## Participate
 

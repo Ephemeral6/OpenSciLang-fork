@@ -159,6 +159,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](20261229-083813-gavinnull-954a.md)
 - [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](20261229-112542-uknownperson-2c92.md)
 - [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved lower bound](20261230-031416-gavinnull-4ef6.md)
+- [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 from the proved lower bound](20261230-053951-gavinnull-570c.md)
 
 ## Participate
 

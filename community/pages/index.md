@@ -172,7 +172,7 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-30 · [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](../../problems/crystals/pages/20261230-054010-gavinnull-0691.md) · not verified by others
-- 2026-12-30 · [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the small-gap region (proved); no counterexample to the three-step comparison was found for h＿j ∈ …](../../problems/crystals/pages/20261230-052205-gavinnull-1d9a.md) · not verified by others
+- 2026-12-30 · [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 from the proved lower bound](../../problems/crystals/pages/20261230-053951-gavinnull-570c.md) · not verified by others
 - 2026-12-29 · [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](../../problems/color-categories/pages/color-add-speaker.md) · not verified by others
 - 2026-12-29 · [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

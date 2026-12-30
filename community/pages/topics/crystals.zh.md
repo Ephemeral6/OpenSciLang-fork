@@ -44,6 +44,7 @@
 ### 待审读，未计入比较
 
 - 请核对结论和适用范围 · [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../../../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) · 未经他人验证
+- 请核对结论和适用范围 · [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../../../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［0.62, 0.90］ 内三台阶比较未见反例（仅为数值结果）](../../../problems/crystals/pages/20261230-052205-gavinnull-1d9a.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../../../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../../../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
@@ -145,7 +146,7 @@
 ## 最近更新
 
 - [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../../../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) · 未经他人验证
+- [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../../../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) · 未经他人验证
 - [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［0.62, 0.90］ 内三台阶比较未见反例（仅为数值结果）](../../../problems/crystals/pages/20261230-052205-gavinnull-1d9a.zh.md) · 未经他人验证
 - [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../../../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md) · 未经他人验证
 - [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../../../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
-- [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../../../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) · 未经他人验证

@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 63,
+  "leaning": 64,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 37,
+  "leaning": 38,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 35,
+  "leaning": 36,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -62927,6 +62927,49 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-052205-gavinnull-1d9a.md"
+ },
+ {
+  "id": "20261230-053951-gavinnull-570c",
+  "problem": "crystals",
+  "title": "两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104",
+  "titles": {
+   "en": "The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 from the proved lower bound"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-053951",
+  "up": "20261230-031416-gavinnull-4ef6",
+  "uses": [
+   "20261230-031416-gavinnull-4ef6",
+   "20261227-031208-gavinnull-13c8",
+   "20261226-123952-uknownperson-7813",
+   "lj-fixed-80"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "cert-T20.json",
+   "control3.py",
+   "control_output.txt",
+   "ctl_R20.txt",
+   "diag.py",
+   "diag_output.txt",
+   "lp3.py",
+   "lp_logs.txt",
+   "make_cert3.py",
+   "mk_T20.txt",
+   "negctl3.py",
+   "negctl_T20.txt",
+   "run.sh",
+   "ver_T20.txt",
+   "verify3.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-053951-gavinnull-570c.md"
  },
  {
   "id": "20261230-054010-gavinnull-0691",
