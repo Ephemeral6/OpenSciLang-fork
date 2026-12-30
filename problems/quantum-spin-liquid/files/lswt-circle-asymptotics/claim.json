@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "statement": "若正负端点的非解析部分都由同一函数 h 乘 A 给出，除去公共主因子后，下一阶系数由奇偶性、h 的值和导数确定。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/lswt-exact-recurrence.md",
+    "version": "lswt-exact-recurrence",
+    "locator": "收敛圆周一节。本篇将两个端点的贡献合并到下一阶。"
+  },
+  "assumptions": [
+    "p 为正整数阶 n 的 (-1)^n，y 为 h 在 log 8 的值，d 为对数自变量的一阶导数。",
+    "只输入有理的 y 和 d。"
+  ],
+  "falsifier": "将两端点的半整数幂逐项换成二项式系数，若提取的下一阶系数与本式不符则失败。",
+  "limitations": [
+    "只检验给定输入的线性组合，不核查振幅或高阶误差。"
+  ],
+  "method": {
+    "name": "两端点的首个奇偶修正",
+    "description": "用 1/2 减 p/4 后乘 y，再减去 3d/2。",
+    "variables": {
+      "p": {
+        "type": "integer",
+        "unit": "1",
+        "description": "偶数阶为 1，奇数阶为 -1"
+      },
+      "y": {
+        "type": "rational",
+        "unit": "1",
+        "description": "局部乘子的值"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "局部乘子的导数"
+      }
+    },
+    "domain": "p == 1 or p == -1",
+    "expression": "y*(1/2-p/4)-d*3/2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "even A",
+      "kind": "positive",
+      "inputs": {
+        "p": 1,
+        "y": 1,
+        "d": 0
+      },
+      "expected": "1/4"
+    },
+    {
+      "name": "odd A",
+      "kind": "example",
+      "inputs": {
+        "p": -1,
+        "y": 1,
+        "d": 0
+      },
+      "expected": "3/4"
+    },
+    {
+      "name": "even D",
+      "kind": "example",
+      "inputs": {
+        "p": 1,
+        "y": "1/4",
+        "d": 0
+      },
+      "expected": "1/16"
+    },
+    {
+      "name": "odd D",
+      "kind": "example",
+      "inputs": {
+        "p": -1,
+        "y": "1/4",
+        "d": 0
+      },
+      "expected": "3/16"
+    },
+    {
+      "name": "frozen G",
+      "kind": "example",
+      "inputs": {
+        "p": -1,
+        "y": 0,
+        "d": -2
+      },
+      "expected": 3
+    },
+    {
+      "name": "frozen F",
+      "kind": "negative",
+      "inputs": {
+        "p": 1,
+        "y": 0,
+        "d": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "unit slope",
+      "kind": "boundary",
+      "inputs": {
+        "p": 1,
+        "y": 1,
+        "d": 1
+      },
+      "expected": "-5/4"
+    },
+    {
+      "name": "mixed",
+      "kind": "example",
+      "inputs": {
+        "p": -1,
+        "y": 2,
+        "d": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "bad parity",
+      "kind": "invalid",
+      "inputs": {
+        "p": 0,
+        "y": 1,
+        "d": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉奇偶项",
+      "expression": "y/2-d*3/2"
+    },
+    {
+      "name": "漏掉一阶导数",
+      "expression": "(1/2-p/4)*y"
+    }
+  ]
+}
