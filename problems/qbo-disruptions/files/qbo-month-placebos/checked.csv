@@ -1,0 +1,9 @@
+pool,test,checked,accepted,rejected,largest_blocker_list,peak_states
+eligible,zero,20706,15350,5356,12,119
+eligible,five_cm,20706,14788,5918,12,592
+eligible,open,20706,12248,8458,15,433
+eligible,closed,20706,12093,8613,15,433
+issue,zero,21528,16024,5504,19,159
+issue,five_cm,21528,15325,6203,16,506
+issue,open,21528,12843,8685,17,433
+issue,closed,21528,12683,8845,17,433
