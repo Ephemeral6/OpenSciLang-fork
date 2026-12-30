@@ -235,6 +235,12 @@ For radius r below 1/2 the product of the two amplification factors in the squar
 
 Results cited directly or indirectly still awaiting complete verification: 8.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](lswt-exact-recurrence.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 11:30 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

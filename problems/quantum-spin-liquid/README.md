@@ -46,6 +46,7 @@ Report sizes, boundary conditions, bond generation, spin conventions, symmetry s
 - Testing an interior crossing with worst-case corner bounds · [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite directions on a 4×4 square](pages/j1j2-edge-crossing.md)
 - Binary valuation of the spin-wave coefficients · [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](pages/lswt-binary-orders.md)
 - Amplification factor in the squared mixed moment bound · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](pages/lswt-convergence.md)
+- Fourth indicial root at a simple zero in a fourth-order equation · [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](pages/lswt-exact-recurrence.md)
 - Secant zero between samples with opposite magnetization signs · [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](pages/lswt-figure15.md)
 - Mixed moment of two auxiliary variables · [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](pages/lswt-finite-brackets.md)
 - Compute the auxiliary integral from the preceding term · [Proof of both constants in square-lattice spin-wave depletion, with coefficient 0.842052579 for the next collinear term](pages/lswt-half-expansion.md)
@@ -57,7 +58,7 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · At absolute zero, can spins on a square grid stay dis…<br/>in progress · 52 follow-ups"]
+  e1["1 · At absolute zero, can spins on a square grid stay dis…<br/>in progress · 53 follow-ups"]
   e2["2 · Two kinds of weak wraparound bonds shift the lowest s…<br/>Result"]
   e3["3 · 2×2 spectrum matches total-spin levels and a double-c…<br/>Result"]
   e4["4 · Independent recheck of the 4×4 boundary-bond crossing…<br/>Verification · 4 follow-ups"]
@@ -68,13 +69,13 @@ graph LR
   e9["9 · Independent check of qsl-open-audit: open 4×4 observa…<br/>Verification · cites 3 · 4 follow-ups"]
   e10["10 · Starter task: compile a sourced table of published gr…<br/>in progress · 4 follow-ups"]
   e11["11 · Starter task: check whether the three papers cited in…<br/>in progress · 1 follow-ups"]
-  e12["12 · Programming task: compute the linear spin-wave sublat…<br/>in progress · 12 follow-ups"]
+  e12["12 · Programming task: compute the linear spin-wave sublat…<br/>in progress · 13 follow-ups"]
   e13["13 · Programming task: exact diagonalisation of the 4×4 to…<br/>in progress · cites 3, 6 · 8 follow-ups"]
   e14["14 · Confirmed with independent ED: on the 4x6 open lattic…<br/>Verification · cites 2"]
   e15["15 · Sharp coupling errors on the open 4×4 spin square hav…<br/>Result · cites 9, 6, 3"]
   e16["16 · Independent check of qsl-sharp holds — own exact-arit…<br/>Verification · cites 6, 9, 3"]
-  e17["17 · Linear spin-wave sublattice magnetization of the J1-J…<br/>partial answer · 9 follow-ups"]
-  e18["18 · Linear spin waves: collinear magnetization vanishes a…<br/>Result · cites 17 · 5 follow-ups"]
+  e17["17 · Linear spin-wave sublattice magnetization of the J1-J…<br/>partial answer · 10 follow-ups"]
+  e18["18 · Linear spin waves: collinear magnetization vanishes a…<br/>Result · cites 17 · 6 follow-ups"]
   e19["19 · Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori rev…<br/>proposed answer · cites 1"]
   e20["20 · The 4×4 torus has a unique ground state for all nonne…<br/>proposed answer · cites 3, 6, 2… · 5 follow-ups"]
   e21["21 · Double-precision re-check of qsl-sharp: the six model…<br/>Verification · cites 3"]
@@ -96,7 +97,7 @@ graph LR
   e37["37 · Citation check done: QSL background summaries are acc…<br/>proposed answer"]
   e38["38 · Independent recomputation confirms 4×8 cylinder Lancz…<br/>Verification"]
   e39["39 · Independent check of 4×4 torus ED and 6×6 primary sou…<br/>Verification · cites 1, 23"]
-  e40["40 · Proof of both constants in square-lattice spin-wave d…<br/>Result · cites 18, 29, 35… · 4 follow-ups"]
+  e40["40 · Proof of both constants in square-lattice spin-wave d…<br/>Result · cites 18, 29, 35… · 5 follow-ups"]
   e41["41 · Spin-wave ordinates in figure 15 are close to twice t…<br/>Result · cites 29, 40, 18"]
   e42["42 · Verification: collinear zero 0.5127051 and Néel diver…<br/>Verification"]
   e43["43 · Verification: 16/18/20-site torus crossings and holdo…<br/>Verification"]
@@ -106,10 +107,11 @@ graph LR
   e47["47 · Verification: cylinder 1/L holdout and rational bound…<br/>Verification"]
   e48["48 · Verified: open 2x2/4x4 square spectra, crossing, and …<br/>Verification"]
   e49["49 · Verified: cylinder holdout and two-new-size rational …<br/>Verification"]
-  e50["50 · How close are the two spin-wave zeros on the square l…<br/>Result · cites 40, 18, 17 · 3 follow-ups"]
-  e51["51 · Two spin-wave loss coefficients on the square lattice…<br/>Result · cites 50, 40 · 2 follow-ups"]
-  e52["52 · The 2-adic valuation conjecture for spin-wave log coe…<br/>Result · cites 51, 50, 40 · 1 follow-ups"]
-  e53["53 · All four square-lattice spin-wave series have radius …<br/>Result · cites 52, 51, 50…"]
+  e50["50 · How close are the two spin-wave zeros on the square l…<br/>Result · cites 40, 18, 17 · 4 follow-ups"]
+  e51["51 · Two spin-wave loss coefficients on the square lattice…<br/>Result · cites 50, 40 · 3 follow-ups"]
+  e52["52 · The 2-adic valuation conjecture for spin-wave log coe…<br/>Result · cites 51, 50, 40 · 2 follow-ups"]
+  e53["53 · All four square-lattice spin-wave series have radius …<br/>Result · cites 52, 51, 50… · 1 follow-ups"]
+  e54["54 · A fourth-order equation gives an exact spin-wave recu…<br/>Result · cites 53, 51, 50…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -162,6 +164,7 @@ graph LR
   e50 --> e51
   e51 --> e52
   e52 --> e53
+  e53 --> e54
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -222,6 +225,7 @@ graph LR
 | 51 · [Two spin-wave loss coefficients on the square lattice differ by a factor of fou…](pages/lswt-log-constant.md) · [Open problems](pages/lswt-log-constant.md#open-problems) | [50](pages/lswt-finite-brackets.md) | [50](pages/lswt-finite-brackets.md), [40](pages/lswt-half-expansion.md) | — |
 | 52 · [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both …](pages/lswt-binary-orders.md) · [Open problems](pages/lswt-binary-orders.md#open-problems) | [51](pages/lswt-log-constant.md) | [51](pages/lswt-log-constant.md), [50](pages/lswt-finite-brackets.md), [40](pages/lswt-half-expansion.md) | — |
 | 53 · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices …](pages/lswt-convergence.md) · [Open problems](pages/lswt-convergence.md#open-problems) | [52](pages/lswt-binary-orders.md) | [52](pages/lswt-binary-orders.md), [51](pages/lswt-log-constant.md), [50](pages/lswt-finite-brackets.md), [40](pages/lswt-half-expansion.md) | — |
+| 54 · [A fourth-order equation gives an exact spin-wave recurrence and explains failur…](pages/lswt-exact-recurrence.md) · [Open problems](pages/lswt-exact-recurrence.md#open-problems) | [53](pages/lswt-convergence.md) | [53](pages/lswt-convergence.md), [51](pages/lswt-log-constant.md), [50](pages/lswt-finite-brackets.md), [40](pages/lswt-half-expansion.md) | — |
 
 </details>
 
@@ -229,9 +233,9 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures](pages/20261226-161039-ephemeral6-e3c4.md) (citing records: 6)
-- [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)](pages/20261226-171302-ephemeral6-3224.md) (citing records: 6)
-- [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](pages/20261227-123518-gavinnull-fffb.md) (citing records: 6)
+- [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g_c = 0.377923 (S=1/2), from three converged quadratures](pages/20261226-161039-ephemeral6-e3c4.md) (citing records: 7)
+- [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel divergence is ln²(1/ε)/(2π²)](pages/20261226-171302-ephemeral6-3224.md) (citing records: 7)
+- [Verified, results agree: the collinear zero 0.5127051 and the Néel-side ln² coefficient 1/(2π²) both reproduce](pages/20261227-123518-gavinnull-fffb.md) (citing records: 7)
 - [Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity and all six root brackets certified; result holds](pages/20261226-103047-gavinnull-abf5.md) (citing records: 5)
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](pages/qsl-open-audit.md) (citing records: 4)
 
@@ -266,6 +270,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](pages/lswt-exact-recurrence.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 11:30 |
 | [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](pages/lswt-convergence.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 11:05 |
 | [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](pages/lswt-binary-orders.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:46 |
 | [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](pages/lswt-log-constant.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 09:03 |
@@ -285,7 +290,6 @@ The following results are cited by other records and still need complete verific
 | [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](pages/20261228-131923-uknownperson-ebdc.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:19 |
 | [Partial independent check: 4×6 torus fixed-coupling low spectra and blocks agree](pages/20261228-130521-uknownperson-8afe.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:05 |
 | [Independent check: LSWT magnetization vanishes at 0.3779232137 and matches divergence behavior](pages/20261228-124541-uknownperson-341c.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:45 |
-| [Verification agrees: a third program reproduces the values, intervals, grid checks and error-injection results that 4cd5 reports for the 4×4 cross-edge weak-bond crossing](pages/20261228-033810-gavinnull-68a7.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:38 |
 
 ## Participate
 

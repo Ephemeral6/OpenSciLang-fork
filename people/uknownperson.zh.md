@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 20 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 21 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 29 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 65 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 9 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.zh.md) · 未经他人验证
 - 2026-12-30 · [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](../problems/quantum-spin-liquid/pages/lswt-convergence.zh.md) · 未经他人验证
 - 2026-12-30 · [自旋波对数系数的 2 进赋值猜想成立，归一化后的两列还有相同的最小周期](../problems/quantum-spin-liquid/pages/lswt-binary-orders.zh.md) · 未经他人验证
 - 2026-12-30 · [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) · 未经他人验证
 - 2026-12-30 · [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) · 未经他人验证
-- 2026-12-30 · [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1145,3 +1145,4 @@
 - [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md)（未经他人验证）
 - [自旋波对数系数的 2 进赋值猜想成立，归一化后的两列还有相同的最小周期](../problems/quantum-spin-liquid/pages/lswt-binary-orders.zh.md)（未经他人验证）
 - [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](../problems/quantum-spin-liquid/pages/lswt-convergence.zh.md)（未经他人验证）
+- [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.zh.md)（未经他人验证）

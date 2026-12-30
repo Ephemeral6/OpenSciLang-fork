@@ -242,6 +242,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 - [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](lswt-log-constant.md)
 - [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](lswt-binary-orders.md)
 - [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](lswt-convergence.md)
+- [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](lswt-exact-recurrence.md)
 
 ## Participate
 

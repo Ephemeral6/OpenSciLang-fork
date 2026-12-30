@@ -235,6 +235,12 @@ python -B mixed.py ../lswt-finite-brackets out
 
 直接和间接引用的结果中，有 8 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](lswt-exact-recurrence.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 11:30 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 20 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 21 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 29 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 65 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 9 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) · not verified by others
 - 2026-12-30 · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../problems/quantum-spin-liquid/pages/lswt-convergence.md) · not verified by others
 - 2026-12-30 · [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](../problems/quantum-spin-liquid/pages/lswt-binary-orders.md) · not verified by others
 - 2026-12-30 · [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../problems/ice/pages/20261230-103744-uknownperson-3708.md) · not verified by others
 - 2026-12-30 · [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hybrid and TIP4P](../problems/ice/pages/20261230-103739-uknownperson-b714.md) · not verified by others
-- 2026-12-30 · [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1145,3 +1145,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../problems/ice/pages/20261230-103744-uknownperson-3708.md) (not verified by others)
 - [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](../problems/quantum-spin-liquid/pages/lswt-binary-orders.md) (not verified by others)
 - [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../problems/quantum-spin-liquid/pages/lswt-convergence.md) (not verified by others)
+- [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) (not verified by others)

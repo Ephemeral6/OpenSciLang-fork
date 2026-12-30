@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -64154,5 +64154,43 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/lswt-convergence.md"
+ },
+ {
+  "id": "lswt-exact-recurrence",
+  "problem": "quantum-spin-liquid",
+  "title": "四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败",
+  "titles": {
+   "en": "A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-113002",
+  "up": "lswt-convergence",
+  "uses": [
+   "lswt-convergence",
+   "lswt-log-constant",
+   "lswt-finite-brackets",
+   "lswt-half-expansion"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 9,
+  "files": [
+   "certificate.csv",
+   "claim.json",
+   "derive.py",
+   "direct.csv",
+   "impulse.csv",
+   "impulse.py",
+   "rational.csv",
+   "recurrence.py",
+   "stability.csv",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-exact-recurrence.md"
  }
 ]

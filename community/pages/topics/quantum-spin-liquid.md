@@ -11,13 +11,13 @@ Latest topic record · 2026-12-30
 
 **Goal**　At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (18) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 7 · Disputed or needing review 0.
+Research results (19) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 8 · Disputed or needing review 0.
 
 - **Finding** · [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · verified, results agree
   - Chinese original · - 以上都是 ＄N=16＄、开放边界下的有限系统精确值。数值误差约 ＄10^{-12}＄，由残差和两种构造的一致性给出；没有统计误差，也没有截断误差。这些数不包含任何无限尺寸信息，不能用来定位相变，也不能判断中间相是否存在。
   - [2026-12-29 · results agree](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.md) · Independent check of 2×2 analytic spectrum and open 4×4 benchmarks: spectra, correlations, and controls agree
-- **Recent finding** · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../../../problems/quantum-spin-liquid/pages/lswt-convergence.md) · not verified by others
-  - This proves convergence in the open disk and analytic continuation of combinations at the positive endpoint. The truncation bound does not establish absolute convergence of indivi…
+- **Recent finding** · [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../../../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) · not verified by others
+  - The proof uses the specified integral representation and the earlier initial values and analyticity in the disk. I did not prove minimality of the differential order. The single-p…
 - **Latest counted check** · [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) · partial check, checked items agree
   - [2026-12-29 · partial check, checked items agree](../../../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.md) · Did not inspect the compiled qq.pdf via pypdf/Poppler or check byte-for-byte stream identity against the source tarball, nor extract Fig. 2c or the SM Fig. 5 dashed-line intercept…
 - **Partial check** · [Exact diagonalization of the 4×8 cylinder: Q＿4 = 0.272494(3), T＿4 = 0.474184(2); predicted from L=6–14 data, 1/L lines miss by 0.003 and 0.008, 1/L² lines by 0.061 and 0…](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.md) · partial check, checked items agree
@@ -36,8 +36,8 @@ Research results (18) · Full agreement 2 · Partial checks in agreement 9 · Un
 
 ## Recent records
 
+- [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../../../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) · not verified by others
 - [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../../../problems/quantum-spin-liquid/pages/lswt-convergence.md) · not verified by others
 - [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](../../../problems/quantum-spin-liquid/pages/lswt-binary-orders.md) · not verified by others
 - [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](../../../problems/quantum-spin-liquid/pages/lswt-log-constant.md) · not verified by others
 - [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](../../../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) · not verified by others
-- [Verified: cylinder holdout and two-new-size rational bounds hold](../../../problems/quantum-spin-liquid/pages/20261229-105720-uknownperson-59ff.md) · Verification: partial check, checked items agree; not verified by others
