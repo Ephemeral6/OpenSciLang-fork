@@ -1,0 +1,38 @@
+initial box lo [0.71875, 2.0, 2.0, 0.71875, 0.71875, 0.71875] hi [3.0, 3.0, 6.0, 8.0, 8.0, 8.0] UNIF_THR None LOCAL_THR 8.63
+depth 12: frontier 3806  nodes 4096  excl 108  empty 2085  0s  worst ub-thr 856296.2288 at lo=[0.7188, 2.0, 4.0, 1.6289, 0.7188, 5.2695]
+depth 13: frontier 5840  nodes 7902  excl 262  empty 2817  1s  worst ub-thr 846649.3440 at lo=[0.7188, 2.0, 4.0, 1.6289, 1.1738, 5.2695]
+depth 14: frontier 9422  nodes 13742  excl 575  empty 3633  1s  worst ub-thr 683315.8613 at lo=[0.7188, 2.0, 4.0, 2.5391, 3.4492, 3.9043]
+depth 15: frontier 14946  nodes 23164  excl 1288  empty 4869  2s  worst ub-thr 692235.5530 at lo=[0.7188, 2.0, 4.0, 0.9463, 1.6289, 2.084]
+depth 16: frontier 23010  nodes 38110  excl 2661  empty 6937  3s  worst ub-thr 551267.3985 at lo=[0.7188, 2.0, 4.0, 1.8564, 3.4492, 1.6289]
+depth 17: frontier 35090  nodes 61120  excl 5082  empty 9981  4s  worst ub-thr 472886.9712 at lo=[0.7188, 2.0, 4.0, 1.1738, 2.5391, 1.4014]
+depth 18: frontier 51246  nodes 96210  excl 9672  empty 14858  6s  worst ub-thr 386124.1884 at lo=[0.7188, 2.0, 4.5, 2.5391, 3.9043, 2.3115]
+depth 19: frontier 69306  nodes 147456  excl 17637  empty 23486  10s  worst ub-thr 313072.6244 at lo=[0.7188, 2.0, 4.5, 1.6289, 0.7756, 1.6289]
+depth 20: frontier 92182  nodes 216762  excl 30134  empty 34204  14s  worst ub-thr 300790.3364 at lo=[0.7188, 2.0, 4.5, 1.1738, 1.9702, 2.084]
+depth 21: frontier 115748  nodes 308944  excl 50451  empty 48195  19s  worst ub-thr 304067.6732 at lo=[0.7188, 2.0, 4.5, 1.1738, 1.7427, 2.4253]
+depth 22: frontier 141180  nodes 424692  excl 78214  empty 65590  26s  worst ub-thr 75231.3413 at lo=[0.7188, 2.0, 4.75, 1.4014, 1.8564, 2.4253]
+depth 23: frontier 164958  nodes 565872  excl 114674  empty 87831  34s  worst ub-thr 8117.5573 at lo=[0.7188, 2.0, 4.5, 1.4014, 1.5151, 2.9941]
+depth 24: frontier 178284  nodes 730830  excl 160964  empty 117357  43s  worst ub-thr 3310.3052 at lo=[0.7188, 2.0, 3.5, 2.3115, 1.8564, 0.7188]
+depth 25: frontier 182696  nodes 909114  excl 216908  empty 148349  53s  worst ub-thr 1156.9845 at lo=[0.7188, 2.0, 3.5, 2.084, 1.8564, 0.7188]
+depth 26: frontier 181990  nodes 1091810  excl 274697  empty 182261  63s  worst ub-thr 598.9475 at lo=[0.7188, 2.0, 3.0, 1.1738, 0.9463, 0.7188]
+depth 27: frontier 186574  nodes 1273800  excl 331696  empty 213965  73s  worst ub-thr 529.8839 at lo=[0.7188, 2.0, 3.0, 1.4014, 0.9463, 0.7188]
+depth 28: frontier 185972  nodes 1460374  excl 386507  empty 252742  83s  worst ub-thr 251.7005 at lo=[0.7188, 2.0, 3.0, 1.1738, 0.9463, 0.7188]
+depth 29: frontier 182944  nodes 1646346  excl 442833  empty 290916  93s  worst ub-thr 140.0250 at lo=[0.7544, 2.0, 3.0, 2.084, 1.6289, 0.733]
+depth 30: frontier 177640  nodes 1829290  excl 498602  empty 329271  103s  worst ub-thr 133.3806 at lo=[0.7188, 2.0, 3.0, 2.084, 1.6289, 0.733]
+depth 31: frontier 158188  nodes 2006930  excl 556413  empty 370006  113s  worst ub-thr 31.7632 at lo=[0.7366, 2.0, 3.0, 2.084, 2.084, 0.733]
+depth 32: frontier 125776  nodes 2165118  excl 611857  empty 409862  122s  worst ub-thr 10.0433 at lo=[0.7277, 2.75, 2.5, 1.6289, 0.9463, 0.733]
+depth 33: frontier 89830  nodes 2290894  excl 654107  empty 448473  129s  worst ub-thr 7.6737 at lo=[0.7277, 2.5, 2.5, 1.6289, 0.9463, 0.7188]
+depth 34: frontier 61658  nodes 2380724  excl 679604  empty 481977  135s  worst ub-thr 5.1498 at lo=[0.7188, 2.25, 3.0, 1.4014, 1.1738, 0.7472]
+depth 35: frontier 39460  nodes 2442382  excl 695328  empty 508181  138s  worst ub-thr 4.6133 at lo=[0.7188, 2.0625, 2.875, 1.7427, 1.1738, 1.2876]
+depth 36: frontier 24016  nodes 2481842  excl 703855  empty 527106  140s  worst ub-thr 5.0214 at lo=[0.8613, 2.0, 2.875, 1.2876, 1.1454, 0.8325]
+depth 37: frontier 9818  nodes 2505858  excl 709312  empty 540756  142s  worst ub-thr 4.8520 at lo=[0.7188, 2.0938, 2.9375, 1.6289, 1.2023, 1.1738]
+depth 38: frontier 2436  nodes 2515676  excl 712066  empty 546602  142s  worst ub-thr 1.0968 at lo=[0.8257, 2.0, 2.875, 1.2307, 1.1738, 0.8041]
+depth 39: frontier 1314  nodes 2518112  excl 713046  empty 547401  142s  worst ub-thr 0.3292 at lo=[0.8257, 2.0938, 2.9375, 1.1454, 1.0601, 0.8325]
+depth 40: frontier 564  nodes 2519426  excl 713614  empty 547865  143s  worst ub-thr 0.1819 at lo=[0.9326, 2.0, 2.875, 0.9463, 0.9747, 1.0032]
+depth 41: frontier 82  nodes 2519990  excl 713873  empty 548129  143s  worst ub-thr 0.0875 at lo=[0.9326, 2.0, 2.875, 0.9463, 0.989, 1.0032]
+depth 42: frontier 0  nodes 2520072  excl 713916  empty 548168  143s
+initial uniform split: 12 levels (4096 boxes)
+nodes 2520072  score exclusions 713916  geometric exclusions 548168  max depth 42
+smallest margin thr - ub among score exclusions: {8.63: 9.0, 8.611: 2.52e-05, 8.571: 3.81e-07}
+largest bound among score-excluded boxes: 8.610975
+RESULT: ALL BOXES EXCLUDED
+elapsed 143 s
