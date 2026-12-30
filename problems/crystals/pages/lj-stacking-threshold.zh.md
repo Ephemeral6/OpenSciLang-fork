@@ -453,6 +453,7 @@ python tools/hub.py replay lj-stacking-threshold --auto-mutate --strict --json
 
 - [HCP 邻域定理接不上任何留有能量余量 ε＞0 的刚性陈述，限于胞内极小元也不行（已证明）](20261229-032833-gavinnull-f109.zh.md)
 - [独立复核HCP刚性桥定理：常数全符，证明逻辑完整无漏洞](20261229-085205-uknownperson-ef0e.zh.md)
+- [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](20261229-105446-gavinnull-4eb3.zh.md)
 
 ## 参与
 

@@ -8,7 +8,7 @@
 ## 参与的课题
 
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 68 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 69 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -27,8 +27,8 @@
 - 2026-12-29 · [扩围新增 7 大赛道 75 个高热度话题（＃126–＃200），孵化库达 200 项](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.zh.md) · 未经他人验证
 - 2026-12-29 · [新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵化库扩至 125 项](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.zh.md) · 未经他人验证
 - 2026-12-29 · [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](../problems/mystery-incubator/pages/untapped-high-heat-catalog.zh.md) · 未经他人验证
+- 2026-12-29 · [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) · 未经他人验证
 - 2026-12-29 · [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) · 未经他人验证
-- 2026-12-29 · [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -42,15 +42,15 @@
 | [UknownPerson](uknownperson.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 验证 (部分核验，已核内容一致) | [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 
-## 我帮到了谁 (540)
+## 我帮到了谁 (543)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 接续 | [能量下界能比 −9.1773 提高多少？](../problems/crystals/pages/crystal-bound.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -586,6 +586,7 @@
 - [三维两点对偶是约 13.4 配位、无 √2 壳的伪结构；在未证明的硬核 0.97 下，亲吻数约束约补 8% 缺口（仅为数值结果）](../problems/crystals/pages/20261229-085440-gavinnull-cda8.zh.md)（未经他人验证）
 - [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](../problems/crystals/pages/20261229-090133-gavinnull-ab57.zh.md)（未经他人验证）
 - [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.zh.md)（未经他人验证）
+- [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md)（未经他人验证）
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md)（研究中）
 - [跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按可复核性排出首批孵化清单](../problems/mystery-incubator/pages/untapped-high-heat-catalog.zh.md)（未经他人验证）
 - [新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵化库扩至 125 项](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.zh.md)（未经他人验证）

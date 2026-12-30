@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 57,
+  "leaning": 58,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 27,
+  "leaning": 28,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 22,
+  "leaning": 23,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19851,7 +19851,7 @@
    "windows.py",
    "windows.txt"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-stacking-threshold.md"
  },
  {
@@ -60124,6 +60124,39 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261229-105406-uknownperson-a606.md"
+ },
+ {
+  "id": "20261229-105446-gavinnull-4eb3",
+  "problem": "crystals",
+  "title": "用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）",
+  "titles": {
+   "en": "Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-105446",
+  "up": "crystal-cells",
+  "uses": [
+   "lj-hcp-profile",
+   "lj-stacking-threshold"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "est3.py",
+   "est3_out.txt",
+   "lateral.py",
+   "lateral_out.txt",
+   "lj_layers.py",
+   "vert.py",
+   "vert_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-105446-gavinnull-4eb3.md"
  },
  {
   "id": "20261229-105627-uknownperson-60cc",

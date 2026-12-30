@@ -49,6 +49,7 @@
 | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](20261229-085033-uknownperson-0e97.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:50 |
 | [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](20261229-090133-gavinnull-ab57.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-29 09:01 |
 | [每晶胞 1 原子：Luo–Wei“自由尺度下 FCC 最优”的数值复核一致；FCC 严格局部最优和长格排除已证明，全局未证](20261229-101456-gavinnull-4d1d.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-29 10:14 |
+| [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](20261229-105446-gavinnull-4eb3.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-29 10:54 |
 
 ## 被引用
 
