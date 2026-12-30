@@ -1,0 +1,24 @@
+N=2: 7 index-2 sublattices of FCC
+  phi=(0, 0, 1): |u|^2=1 |v|^2=1 u.v=0.5  H=1.632993  gaps=[0.816497, 0.816497]  largest H among checked planes=1.632993
+  phi=(0, 1, 0): |u|^2=1 |v|^2=1 u.v=0.5  H=1.632993  gaps=[0.816497, 0.816497]  largest H among checked planes=1.632993
+  phi=(0, 1, 1): |u|^2=1 |v|^2=1 u.v=0  H=1.414214  gaps=[0.707107, 0.707107]  largest H among checked planes=1.414214
+  phi=(1, 0, 0): |u|^2=1 |v|^2=1 u.v=0.5  H=1.632993  gaps=[0.816497, 0.816497]  largest H among checked planes=1.632993
+  phi=(1, 0, 1): |u|^2=1 |v|^2=1 u.v=0  H=1.414214  gaps=[0.707107, 0.707107]  largest H among checked planes=1.414214
+  phi=(1, 1, 0): |u|^2=1 |v|^2=1 u.v=0  H=1.414214  gaps=[0.707107, 0.707107]  largest H among checked planes=1.414214
+  phi=(1, 1, 1): |u|^2=1 |v|^2=1 u.v=0.5  H=1.632993  gaps=[0.816497, 0.816497]  largest H among checked planes=1.632993
+  descriptions with a gap < 0.54 at FCC reference scale nn = 0.971230848 (156d; optimum ~0.971234): 0
+N=3: 13 index-3 sublattices of FCC
+  phi=(0, 0, 1): |u|^2=1 |v|^2=1 u.v=0.5  H=2.449490  gaps=[0.816497, 0.816497, 0.816497]  largest H among checked planes=2.449490
+  phi=(0, 1, 0): |u|^2=1 |v|^2=1 u.v=0.5  H=2.449490  gaps=[0.816497, 0.816497, 0.816497]  largest H among checked planes=2.449490
+  phi=(0, 1, 1): |u|^2=1 |v|^2=1 u.v=0  H=2.121320  gaps=[0.707107, 0.707107, 0.707107]  largest H among checked planes=2.121320
+  phi=(0, 1, 2): |u|^2=1 |v|^2=2 u.v=0  H=1.500000  gaps=[0.5, 0.5, 0.5]  largest H among checked planes=1.500000
+  phi=(1, 0, 0): |u|^2=1 |v|^2=1 u.v=0.5  H=2.449490  gaps=[0.816497, 0.816497, 0.816497]  largest H among checked planes=2.449490
+  phi=(1, 0, 1): |u|^2=1 |v|^2=1 u.v=0  H=2.121320  gaps=[0.707107, 0.707107, 0.707107]  largest H among checked planes=2.121320
+  phi=(1, 0, 2): |u|^2=1 |v|^2=2 u.v=0  H=1.500000  gaps=[0.5, 0.5, 0.5]  largest H among checked planes=1.500000
+  phi=(1, 1, 0): |u|^2=1 |v|^2=1 u.v=0  H=2.121320  gaps=[0.707107, 0.707107, 0.707107]  largest H among checked planes=2.121320
+  phi=(1, 1, 1): |u|^2=1 |v|^2=1 u.v=0.5  H=2.449490  gaps=[0.816497, 0.816497, 0.816497]  largest H among checked planes=2.449490
+  phi=(1, 1, 2): |u|^2=1 |v|^2=2 u.v=0  H=1.500000  gaps=[0.5, 0.5, 0.5]  largest H among checked planes=1.500000
+  phi=(1, 2, 0): |u|^2=1 |v|^2=2 u.v=0  H=1.500000  gaps=[0.5, 0.5, 0.5]  largest H among checked planes=1.500000
+  phi=(1, 2, 1): |u|^2=1 |v|^2=2 u.v=0  H=1.500000  gaps=[0.5, 0.5, 0.5]  largest H among checked planes=1.500000
+  phi=(1, 2, 2): |u|^2=1 |v|^2=2 u.v=0  H=1.500000  gaps=[0.5, 0.5, 0.5]  largest H among checked planes=1.500000
+  descriptions with a gap < 0.54 at FCC reference scale nn = 0.971230848 (156d; optimum ~0.971234): 6
