@@ -1,0 +1,40 @@
+# traceback paths shortened to file names before publication
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "latw.py", line 169, in check_param_box
+    out += check_param_box((kap100, a0, a1, z0, z1, depth + 1))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "latw.py", line 169, in check_param_box
+    out += check_param_box((kap100, a0, a1, z0, z1, depth + 1))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "latw.py", line 169, in check_param_box
+    out += check_param_box((kap100, a0, a1, z0, z1, depth + 1))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 3 more times]
+  File "latw.py", line 162, in check_param_box
+    raise RuntimeError('FAILED on a=[%r,%r] Z=[%r,%r]' % (alo, ahi, zlo, zhi))
+RuntimeError: FAILED on a=[0.9900781250006694,0.990156250000672] Z=[0.8887125997337963,0.8887621897160672]
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "latw.py", line 192, in <module>
+    res = pool.map(check_param_box, jobs, chunksize=1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "multiprocessing/pool.py", line 774, in get
+    raise self._value
+RuntimeError: FAILED on a=[0.9900781250006694,0.990156250000672] Z=[0.8887125997337963,0.8887621897160672]
+real 205.81
+user 1679.19
+sys 0.39

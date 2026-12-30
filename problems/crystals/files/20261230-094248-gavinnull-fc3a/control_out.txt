@@ -1,0 +1,28 @@
+spot check U(w,0.8) a=0.97: Fourier -4.5142092775 real-space(R=80) -4.5142091575
+spot check U(w,1.6) a=0.97: Fourier -0.5810277279 real-space(R=80) -0.5810276080
+samples 200  min (E - E_HCP(a,hbar)) - rhs = 5.249e-04
+worst sample: p=2 a=0.9669 h=[0.7934, 0.7985] eps=[-1, 1] scale=[0.02, 0.0]
+spot check U(w,0.8) a=0.97: Fourier -4.5142092775 real-space(R=80) -4.5142091575
+spot check U(w,1.6) a=0.97: Fourier -0.5810277279 real-space(R=80) -0.5810276080
+samples 200  min (E - E_HCP(a,hbar)) - rhs = 7.719e-04
+worst sample: p=2 a=0.9860 h=[0.7946, 0.7965] eps=[1, -1] scale=[0.02, 0.02]
+spot check U(w,0.8) a=0.97: Fourier -4.5142092775 real-space(R=80) -4.5142091575
+spot check U(w,1.6) a=0.97: Fourier -0.5810277279 real-space(R=80) -0.5810276080
+samples 200  min (E - E_HCP(a,hbar)) - rhs = 1.357e-03
+worst sample: p=2 a=0.9705 h=[0.7363, 0.7319] eps=[1, -1] scale=[0.0, 0.0]
+spot check U(w,0.8) a=0.97: Fourier -4.5142092775 real-space(R=80) -4.5142091575
+spot check U(w,1.6) a=0.97: Fourier -0.5810277279 real-space(R=80) -0.5810276080
+samples 200  min (E - E_HCP(a,hbar)) - rhs = 4.556e-04
+worst sample: p=2 a=0.9569 h=[0.7851, 0.7886] eps=[-1, 1] scale=[0.0, 0.0]
+spot check U(w,0.8) a=0.97: Fourier -4.5142092775 real-space(R=80) -4.5142091575
+spot check U(w,1.6) a=0.97: Fourier -0.5810277279 real-space(R=80) -0.5810276080
+samples 200  min (E - E_HCP(a,hbar)) - rhs = 7.516e-04
+worst sample: p=2 a=0.9410 h=[0.7968, 0.795] eps=[1, -1] scale=[0.02, 0.0]
+spot check U(w,0.8) a=0.97: Fourier -4.5142092775 real-space(R=80) -4.5142091575
+spot check U(w,1.6) a=0.97: Fourier -0.5810277279 real-space(R=80) -0.5810276080
+samples 200  min (E - E_HCP(a,hbar)) - rhs = 3.289e-04
+worst sample: p=2 a=0.9560 h=[0.7827, 0.7816] eps=[1, -1] scale=[0.0, 0.02]
+spot check U(w,0.8) a=0.97: Fourier -4.5142092775 real-space(R=80) -4.5142091575
+spot check U(w,1.6) a=0.97: Fourier -0.5810277279 real-space(R=80) -0.5810276080
+samples 200  min (E - E_HCP(a,hbar)) - rhs = 6.443e-04
+worst sample: p=2 a=1.0312 h=[0.8218, 0.8185] eps=[1, -1] scale=[0.02, 0.0]
