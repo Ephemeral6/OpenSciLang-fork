@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 79 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 80 条
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 17.222（已证明）](../problems/crystals/pages/20261230-060412-gavinnull-8303.zh.md) · 未经他人验证
 - 2026-12-30 · [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) · 未经他人验证
 - 2026-12-30 · [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［0.62, 0.90］ 内三台阶比较未见反例（仅为数值结果）](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md) · 未经他人验证
-- 2026-12-30 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -601,3 +601,4 @@
 - [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［0.62, 0.90］ 内三台阶比较未见反例（仅为数值结果）](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.zh.md)（未经他人验证）
 - [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md)（未经他人验证）
 - [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md)（未经他人验证）
+- [Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 17.222（已证明）](../problems/crystals/pages/20261230-060412-gavinnull-8303.zh.md)（未经他人验证）

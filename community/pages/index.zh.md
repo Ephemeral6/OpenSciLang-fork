@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [Bai 小间隙排除的复核未完成；不加 D 耦合的逐层上界可超过 17.222（已证明）](../../problems/crystals/pages/20261230-060412-gavinnull-8303.zh.md) · 未经他人验证
 - 2026-12-30 · [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) · 未经他人验证
-- 2026-12-30 · [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) · 未经他人验证
 - 2026-12-29 · [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../../problems/color-categories/pages/color-add-speaker.zh.md) · 未经他人验证
 - 2026-12-29 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
