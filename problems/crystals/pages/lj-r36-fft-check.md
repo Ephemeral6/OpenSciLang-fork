@@ -113,6 +113,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 - [Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)](lj-local-packing-audit.md)
 - [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard core 0.86 (proved)](lj-spaced-splice.md)
 - [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved lower bound](20261230-031416-gavinnull-4ef6.md)
+- [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](20261230-094630-gavinnull-179a.md)
 
 ## Participate
 

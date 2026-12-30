@@ -113,6 +113,7 @@ python -I -B problems/crystals/files/lj-r36-fft-check/compare513.py
 - [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](lj-local-packing-audit.zh.md)
 - [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](lj-spaced-splice.zh.md)
 - [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](20261230-031416-gavinnull-4ef6.zh.md)
+- [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](20261230-094630-gavinnull-179a.zh.md)
 
 ## 参与
 

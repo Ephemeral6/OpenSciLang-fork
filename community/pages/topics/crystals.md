@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
 - Check the claim and its scope · [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../../../problems/crystals/pages/20261230-074436-gavinnull-5429.md) · not verified by others
 - Check the claim and its scope · [FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)](../../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.md) · not verified by others
 - Check the claim and its scope · [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) · not verified by others
@@ -150,8 +151,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
 - [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../../../problems/crystals/pages/20261230-074436-gavinnull-5429.md) · not verified by others
 - [FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)](../../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.md) · not verified by others
 - [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) · not verified by others
 - [Every three-layer triangular-layer stacking with layer spacings ≥ 0.625 lies above HCP (proved, computer-assisted)](../../../problems/crystals/pages/20261230-070116-gavinnull-bcf0.md) · not verified by others
-- [Re-check of Bai's small-gap exclusion not completed; layer-wise bounds without the D-coupling can exceed 17.222 (proved)](../../../problems/crystals/pages/20261230-060412-gavinnull-8303.md) · not verified by others

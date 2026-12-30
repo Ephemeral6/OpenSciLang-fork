@@ -172,8 +172,8 @@
 ## 最近的研究记录
 
 - 2026-12-30 · [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](../../problems/qbo-disruptions/pages/qbo-monotone-margin.zh.md) · 未经他人验证
+- 2026-12-30 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
 - 2026-12-30 · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
-- 2026-12-30 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

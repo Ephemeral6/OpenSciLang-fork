@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 69,
+  "leaning": 70,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 38,
+  "leaning": 39,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 36,
+  "leaning": 37,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 37,
+  "leaning": 38,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 32,
+  "leaning": 33,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 24,
+  "leaning": 25,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -63460,6 +63460,51 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-transfer-test.md"
+ },
+ {
+  "id": "20261230-094630-gavinnull-179a",
+  "problem": "crystals",
+  "title": "每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 > 0.72（已证明）",
+  "titles": {
+   "en": "With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance > 0.72 (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-094630",
+  "up": "20261230-052205-gavinnull-1d9a",
+  "uses": [
+   "20261230-052205-gavinnull-1d9a",
+   "lj-r36-fft-check"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 14,
+  "files": [
+   "bai_f.json",
+   "cert_N2_s19_25.json",
+   "cert_N3_s147_200.json",
+   "cert_N3_s18_25.json",
+   "cert_N4_s18_25.json",
+   "cert_N5_s7_10.json",
+   "cert_out.txt",
+   "cert_sep.py",
+   "check2.py",
+   "control_ft.py",
+   "control_ft_out.txt",
+   "controls.sh",
+   "controls_out.txt",
+   "negctl.py",
+   "obstruction.py",
+   "obstruction_out.txt",
+   "run.sh",
+   "scan_summary.txt",
+   "sep_lp2.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-094630-gavinnull-179a.md"
  },
  {
   "id": "qbo-monotone-margin",
