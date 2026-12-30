@@ -1,0 +1,114 @@
+{
+ "utc": "2026-12-30T01:06:53.725540+00:00",
+ "method": "secrets.randbelow(20), lexicographic triples, zero based",
+ "k": 12,
+ "T": [
+  "J2",
+  "J3",
+  "J6"
+ ],
+ "G": [
+  "J1",
+  "J4",
+  "J5"
+ ],
+ "receipt": {
+  "J1": {
+   "1": {
+    "at": "2026-12-30T00:56:37.828251+00:00",
+    "hashes": {
+     "review1.md": "f052e3915fc6ab651e1a5de91c91c34157c24ec3a50b3a93a67209ab718769dd",
+     "edits1.csv": "7980fd59373fffcc3a805df48f883ded0b7ef02f95dc2df34bcba38995f8fcf2"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:06:23.118094+00:00",
+    "hashes": {
+     "review2.md": "7b14e6d47df27aaaa3de1e60766fe81f705b3ff655a02b8f924ebd392faa6fe2",
+     "edits2.csv": "851a38613154eceb173e1037a8cef53b351577b15061b32580a971d6f7f4e9ef"
+    }
+   }
+  },
+  "J2": {
+   "1": {
+    "at": "2026-12-30T00:53:23.562483+00:00",
+    "hashes": {
+     "review1.md": "30213a335d8e2f5b207e1a100390ed921be993d9b49849b4539523c00a31fbbf",
+     "edits1.csv": "e42b0a9ea40d16f6607ecc184e0cd7ff980684d69ee0ce549236a415938d0908"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:05:46.046251+00:00",
+    "hashes": {
+     "review2.md": "6e16db97286b1627d1c3a8764cae60d9921e2d59355b5894fbe941e9188ff60a",
+     "edits2.csv": "652caeaf33d73e864851c315a11a28c0e74aae4d9437c8d83660c141eaf522f5"
+    }
+   }
+  },
+  "J3": {
+   "1": {
+    "at": "2026-12-30T00:56:59.246027+00:00",
+    "hashes": {
+     "review1.md": "5a6b92d3962dcf922b2e5a5a20a911744b4546acd29cc428bbc9db31b101c231",
+     "edits1.csv": "a891c8a72348b113a87aa6aa287ab859bfcff4fa18702519d7594244abd467ef"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:06:23.128320+00:00",
+    "hashes": {
+     "review2.md": "e90dc0c369d8bd833544e4deca17c6379f3dce1c17480c4239e7091829d848ee",
+     "edits2.csv": "7c4ca5db180cd6239d30b10a1fb998e1bd380caf640885a0507e07d3342d1461"
+    }
+   }
+  },
+  "J4": {
+   "1": {
+    "at": "2026-12-30T00:52:41.869862+00:00",
+    "hashes": {
+     "review1.md": "57014c265e9dea7a3e7414dcb7c9e3eff5584d7329ba45bc1270f60313b2721a",
+     "edits1.csv": "2d9dcb8b411ffc451957e1ea5a2ac2c4178e3a89b7a2e8b8d118bf6baaa53ce1"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:05:10.823557+00:00",
+    "hashes": {
+     "review2.md": "64232008977f34deefe724c487693cd1eb326f119d672ac188f4e68033b92314",
+     "edits2.csv": "17ed6a7bae79cbc92e48f396a0ff7c612f3ca2310903621ae18d1b38342a00a7"
+    }
+   }
+  },
+  "J5": {
+   "1": {
+    "at": "2026-12-30T00:55:01.409937+00:00",
+    "hashes": {
+     "review1.md": "b19e50456c4d3734fe2af279ef1d54d6b58693221f50ce1d36a70ca257d116c1",
+     "edits1.csv": "e83c44e3fc552065eec69bd07afd85f552fc6b260b42e6b3e7c2226bc3d727c0"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:06:23.139340+00:00",
+    "hashes": {
+     "review2.md": "bcdfcc3f98ce3b97c1c3766b4e5888f22b027092f19a704bceed9f152b9cf5d2",
+     "edits2.csv": "1d1071bbad2787b8132040bf1349aa24f8229adc326804266a60b44042daaa22"
+    }
+   }
+  },
+  "J6": {
+   "1": {
+    "at": "2026-12-30T00:55:53.408003+00:00",
+    "hashes": {
+     "review1.md": "466eab02d618ee0f2db847484919bca6415c0d294e00b298e61d73f1b09b9e48",
+     "edits1.csv": "8226fb5e1378221413c91187096192dee41b44d0dcc2dc921ec375b85d901c4d"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:06:23.150378+00:00",
+    "hashes": {
+     "review2.md": "767674cbcbbea95d7580bb5f1a4f0da47c7bfaac31f7ed1334d479dfcf9cf08d",
+     "edits2.csv": "0ca0a6c2159f923e590e7c6034ddaa99d0ad30a987e1559294b2ad7277bdec80"
+    }
+   }
+  }
+ },
+ "history": "88a14fe03fd691f45d8bee1b8f292638ed9eb84207cef1cb5de67c630a57f492"
+}

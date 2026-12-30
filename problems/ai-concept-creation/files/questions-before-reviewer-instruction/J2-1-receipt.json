@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "arrays": {
+  "delta": {
+   "shape": [
+    16,
+    344
+   ],
+   "sha": "88a834c9a7867656fad1ca435bfb5300ea6004c044495f340efa9ec4bf7640f3"
+  },
+  "plus": {
+   "shape": [
+    2,
+    16,
+    43,
+    8
+   ],
+   "sha": "7b569640067224cae2096c5cd20afbc1e8178e8e60dab1e5d1639c520c81e231"
+  },
+  "minus": {
+   "shape": [
+    2,
+    16,
+    43,
+    8
+   ],
+   "sha": "fd09eb5e4f35ef8cdc9fe237796088e893d506b6a2551def2e8157e9377131fb"
+  }
+ }
+}

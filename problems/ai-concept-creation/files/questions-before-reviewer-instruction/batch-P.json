@@ -1,0 +1,42 @@
+{
+ "x": {
+  "shape": [
+   43,
+   4
+  ],
+  "sha": "d5c558c7a3ebaa4c363717a81811332a9f05f834faa2d4f914ea27d5f4512f6a"
+ },
+ "y": {
+  "shape": [
+   43,
+   8
+  ],
+  "sha": "498fa91f0daaafde3d258f1cc4561b308816f06fd63ccd9c5bebee4ddf1f9327"
+ },
+ "base": {
+  "shape": [
+   2,
+   43,
+   8
+  ],
+  "sha": "99bd2f3dae78ab4683268010f35a364287893c6686ad91bcbce915c74ef54a77"
+ },
+ "plus": {
+  "shape": [
+   2,
+   344,
+   43,
+   8
+  ],
+  "sha": "a2e40b65f7f7cab4755204114f040b0361584b124177e2c77fecf819113bf7f8"
+ },
+ "minus": {
+  "shape": [
+   2,
+   344,
+   43,
+   8
+  ],
+  "sha": "9a78a6fc7b6de1d15ed4341d4d31638d191c590de7ce60311423ad2b8e13f09c"
+ }
+}
