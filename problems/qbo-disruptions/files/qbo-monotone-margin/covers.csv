@@ -1,0 +1,13 @@
+pool,boxes,shift,min_boxes,maximal_sets,successful
+eligible,2,0,2,6,6
+eligible,2,6307523531,2,8,1
+eligible,2,6307523532,3,9,12
+eligible,3,0,2,6,6
+eligible,3,10084189154,3,8,6
+eligible,3,10084189155,99,0,0
+issue,2,0,2,6,6
+issue,2,6307523531,2,8,1
+issue,2,6307523532,3,9,17
+issue,3,0,2,6,6
+issue,3,10084189154,3,8,9
+issue,3,10084189155,99,0,0
