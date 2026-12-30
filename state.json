@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -64086,5 +64086,40 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/20261230-103744-uknownperson-3708.md"
+ },
+ {
+  "id": "lswt-binary-orders",
+  "problem": "quantum-spin-liquid",
+  "title": "自旋波对数系数的 2 进赋值猜想成立，归一化后的两列还有相同的最小周期",
+  "titles": {
+   "en": "The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-104659",
+  "up": "lswt-log-constant",
+  "uses": [
+   "lswt-log-constant",
+   "lswt-finite-brackets",
+   "lswt-half-expansion"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "algebra.py",
+   "claim.json",
+   "duplication.csv",
+   "orders.csv",
+   "orders.py",
+   "partial.csv",
+   "periods.csv",
+   "rational.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-binary-orders.md"
  }
 ]

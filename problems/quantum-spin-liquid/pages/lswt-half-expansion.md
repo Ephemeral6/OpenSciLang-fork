@@ -240,6 +240,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 
 - [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](lswt-figure15.md)
 - [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](lswt-log-constant.md)
+- [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](lswt-binary-orders.md)
 
 ## Participate
 

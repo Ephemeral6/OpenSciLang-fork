@@ -251,6 +251,10 @@ python -B plot.py out out/zeros.png
 |---|---|---|---|---|
 | [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](lswt-log-constant.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 09:03 |
 
+## 被引用
+
+- [自旋波对数系数的 2 进赋值猜想成立，归一化后的两列还有相同的最小周期](lswt-binary-orders.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
