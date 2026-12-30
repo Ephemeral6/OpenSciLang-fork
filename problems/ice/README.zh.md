@@ -98,18 +98,21 @@
 
 - 固定对照与可选候选之间的双侧能量分离 · [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](pages/ice-150-search.zh.md)
 - 保留冰核类别的单环降能 · [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](pages/ice-direct-rings.zh.md)
+- 冻结电荷对的混合差 · [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](pages/ice-ring-coupling.zh.md)
 - 两个氢键环的能量交互项 · [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](pages/ice-second-rings.zh.md)
 
 ## 研究进展
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
+含课题共 61 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+
 ```mermaid
 graph LR
-  e1["1 · 第一块冰需要多少个水分子，由什么决定？<br/>研究中 · 后续 59"]
+  e1["1 · 第一块冰需要多少个水分子，由什么决定？<br/>研究中 · 后续 60 · 折叠 1"]
   e2["2 · 四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 …<br/>成果"]
   e3["3 · 为什么实验在 90 个分子时发现冰，而初步计算没有？<br/>研究中 · 引用 2 · 后续 8"]
-  e4["4 · 哪种冰核的能量最低？<br/>研究中 · 引用 2 · 后续 10"]
+  e4["4 · 哪种冰核的能量最低？<br/>研究中 · 引用 2 · 后续 11"]
   e5["5 · 哪种搜索方法能最快找到低能量结构？<br/>待研究 · 引用 2"]
   e6["6 · 分子之间作用力的哪一部分决定冰何时出现？<br/>研究中 · 引用 2 · 后续 6"]
   e7["7 · 关于水团簇的最低能量结构，目前已发表了什么？<br/>研究中 · 后续 4"]
@@ -117,55 +120,55 @@ graph LR
   e9["9 · 没有冰的团簇中，最强的竞争者是什么结构？<br/>研究中 · 引用 2 · 后续 6"]
   e10["10 · 能否在不损失准确度的情况下加快 MB-pol？<br/>研究中 · 引用 2 · 后续 4"]
   e11["11 · 振动和温度是否使小团簇更容易成为冰？<br/>研究中 · 引用 2 · 后续 2"]
-  e12["12 · TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大…<br/>验证"]
-  e13["13 · 已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更…<br/>成果 · 引用 2, 12"]
-  e14["14 · 谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，…<br/>成果 · 引用 2, 12 · 后续 4"]
-  e15["15 · 三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量…<br/>成果 · 引用 2, 12, 14 · 后续 2"]
-  e16["16 · TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起…<br/>成果 · 引用 2, 12"]
-  e17["17 · 175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰…<br/>成果 · 引用 2, 12 · 后续 2"]
-  e18["18 · 独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现<br/>验证 · 引用 2, 12"]
-  e19["19 · TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至…<br/>成果 · 引用 17, 2, 12"]
-  e20["20 · MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分…<br/>成果 · 引用 2, 15"]
-  e21["21 · 独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更…<br/>验证"]
-  e22["22 · 21 个结构全部重现：175 个分子冰的优势 26.82，150 …<br/>验证"]
-  e23["23 · 独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 4…<br/>验证"]
-  e24["24 · 三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ…<br/>成果 · 引用 2, 17 · 后续 1"]
-  e25["25 · 独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.…<br/>验证"]
-  e26["26 · 只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/16…<br/>成果 · 引用 2, 16, 13 · 后续 5"]
-  e27["27 · 150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值…<br/>成果 · 引用 26, 16, 2"]
-  e28["28 · 150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核…<br/>成果 · 引用 1, 2, 12…"]
-  e29["29 · 独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 17…<br/>验证 · 引用 2, 12, 15…"]
-  e30["30 · 复算 140–170 分子的 69 个附件结构：能量、冰核与各表全…<br/>验证"]
-  e31["31 · 90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mo…<br/>成果 · 引用 14, 23, 17…"]
-  e32["32 · 90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 …<br/>成果 · 引用 14, 23, 2…"]
-  e33["33 · 只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值…<br/>验证 · 引用 2, 16"]
-  e34["34 · 复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降<br/>验证 · 引用 16"]
-  e35["35 · 第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 …<br/>验证 · 引用 2, 12, 14"]
-  e36["36 · 复核相符：21 个结构全部重现，TIP4P 差值 175 个分子 …<br/>验证"]
-  e37["37 · 复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 …<br/>验证"]
-  e38["38 · 复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位…<br/>验证"]
-  e39["39 · 150 个水分子（MB-pol）：谐振子近似下 0–300 K 内…<br/>成果 · 引用 2, 19, 28…"]
-  e40["40 · 复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表<br/>验证"]
-  e41["41 · 复核 90 分子经典非谐 MC 原始块平均与热力学积分<br/>验证"]
-  e42["42 · 核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一…<br/>验证"]
-  e43["43 · 复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差<br/>验证"]
-  e44["44 · 部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核…<br/>验证 · 引用 17"]
-  e45["45 · 部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与…<br/>验证 · 引用 2, 15"]
-  e46["46 · 独立复算 90 分子谐自由能差值表与附近极小值回归<br/>验证"]
-  e47["47 · 独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索<br/>验证 · 引用 2, 12"]
-  e48["48 · 独立重算 150 分子翻氢键 12 个坐标能量与日志<br/>验证"]
-  e49["49 · 复核150分子三势代表结构能量、冰核与子集计数<br/>验证"]
-  e50["50 · 独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核<br/>验证 · 引用 2, 12"]
-  e51["51 · 独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核<br/>验证 · 引用 2, 16, 13"]
-  e52["52 · 复核50固定结构三势参数窗次序、临界电荷与几何对照<br/>验证"]
-  e53["53 · 独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）<br/>验证"]
-  e54["54 · 独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致<br/>验证 · 引用 2, 12"]
-  e55["55 · 预筛 MB-pol 候选的四项显式规则与六个对照池<br/>成果 · 引用 31, 28, 16… · 后续 1"]
-  e56["56 · 对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额<br/>成果 · 引用 55, 16 · 后续 1"]
-  e57["57 · 132 选 29，混合规则与 TIP4P 均命中 6 池 MB-p…<br/>成果 · 引用 55, 16, 24"]
-  e58["58 · 三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者<br/>成果 · 引用 56, 55, 57…"]
-  e59["59 · 翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留…<br/>成果 · 引用 26, 2, 16 · 后续 1"]
-  e60["60 · 两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价<br/>成果 · 引用 59, 26, 2…"]
+  e12["12 · 已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更…<br/>成果 · 引用 2"]
+  e13["13 · 谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，…<br/>成果 · 引用 2 · 后续 4"]
+  e14["14 · 三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量…<br/>成果 · 引用 2, 13 · 后续 2"]
+  e15["15 · TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起…<br/>成果 · 引用 2"]
+  e16["16 · 175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰…<br/>成果 · 引用 2 · 后续 2"]
+  e17["17 · 独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现<br/>验证 · 引用 2"]
+  e18["18 · TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至…<br/>成果 · 引用 16, 2"]
+  e19["19 · MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分…<br/>成果 · 引用 2, 14"]
+  e20["20 · 独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更…<br/>验证"]
+  e21["21 · 21 个结构全部重现：175 个分子冰的优势 26.82，150 …<br/>验证"]
+  e22["22 · 独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 4…<br/>验证"]
+  e23["23 · 三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ…<br/>成果 · 引用 2, 16 · 后续 1"]
+  e24["24 · 独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.…<br/>验证"]
+  e25["25 · 只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/16…<br/>成果 · 引用 2, 15, 12 · 后续 6"]
+  e26["26 · 150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值…<br/>成果 · 引用 25, 15, 2"]
+  e27["27 · 150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核…<br/>成果 · 引用 1, 2, 14…"]
+  e28["28 · 独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 17…<br/>验证 · 引用 2, 14, 15…"]
+  e29["29 · 复算 140–170 分子的 69 个附件结构：能量、冰核与各表全…<br/>验证"]
+  e30["30 · 90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mo…<br/>成果 · 引用 13, 22, 16…"]
+  e31["31 · 90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 …<br/>成果 · 引用 13, 22, 2…"]
+  e32["32 · 只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值…<br/>验证 · 引用 2, 15"]
+  e33["33 · 复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降<br/>验证 · 引用 15"]
+  e34["34 · 第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 …<br/>验证 · 引用 2, 13"]
+  e35["35 · 复核相符：21 个结构全部重现，TIP4P 差值 175 个分子 …<br/>验证"]
+  e36["36 · 复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 …<br/>验证"]
+  e37["37 · 复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位…<br/>验证"]
+  e38["38 · 150 个水分子（MB-pol）：谐振子近似下 0–300 K 内…<br/>成果 · 引用 2, 18, 27…"]
+  e39["39 · 复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表<br/>验证"]
+  e40["40 · 复核 90 分子经典非谐 MC 原始块平均与热力学积分<br/>验证"]
+  e41["41 · 核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一…<br/>验证"]
+  e42["42 · 复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差<br/>验证"]
+  e43["43 · 部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核…<br/>验证 · 引用 16"]
+  e44["44 · 部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与…<br/>验证 · 引用 2, 14"]
+  e45["45 · 独立复算 90 分子谐自由能差值表与附近极小值回归<br/>验证"]
+  e46["46 · 独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索<br/>验证 · 引用 2"]
+  e47["47 · 独立重算 150 分子翻氢键 12 个坐标能量与日志<br/>验证"]
+  e48["48 · 复核150分子三势代表结构能量、冰核与子集计数<br/>验证"]
+  e49["49 · 独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核<br/>验证 · 引用 2"]
+  e50["50 · 独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核<br/>验证 · 引用 2, 15, 12"]
+  e51["51 · 复核50固定结构三势参数窗次序、临界电荷与几何对照<br/>验证"]
+  e52["52 · 独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）<br/>验证"]
+  e53["53 · 独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致<br/>验证 · 引用 2"]
+  e54["54 · 预筛 MB-pol 候选的四项显式规则与六个对照池<br/>成果 · 引用 30, 27, 15… · 后续 1"]
+  e55["55 · 对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额<br/>成果 · 引用 54, 15 · 后续 1"]
+  e56["56 · 132 选 29，混合规则与 TIP4P 均命中 6 池 MB-p…<br/>成果 · 引用 54, 15, 23"]
+  e57["57 · 三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者<br/>成果 · 引用 55, 54, 56…"]
+  e58["58 · 翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留…<br/>成果 · 引用 25, 2, 15 · 后续 2"]
+  e59["59 · 两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价<br/>成果 · 引用 58, 25, 2… · 后续 1"]
+  e60["60 · 水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号<br/>成果 · 引用 59, 58, 2…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -176,54 +179,54 @@ graph LR
   e1 --> e9
   e1 --> e10
   e1 --> e11
-  e1 --> e12
-  e7 --> e13
-  e3 --> e14
-  e6 --> e15
-  e8 --> e16
-  e9 --> e17
-  e6 --> e18
-  e17 --> e19
-  e15 --> e20
-  e7 --> e21
-  e9 --> e22
-  e3 --> e23
-  e4 --> e24
-  e1 --> e25
-  e4 --> e26
-  e26 --> e27
+  e7 --> e12
+  e3 --> e13
+  e6 --> e14
+  e8 --> e15
+  e9 --> e16
+  e6 --> e17
+  e16 --> e18
+  e14 --> e19
+  e7 --> e20
+  e9 --> e21
+  e3 --> e22
+  e4 --> e23
+  e1 --> e24
+  e4 --> e25
+  e25 --> e26
+  e8 --> e27
   e8 --> e28
   e8 --> e29
-  e8 --> e30
-  e14 --> e31
-  e14 --> e32
-  e4 --> e33
-  e26 --> e34
-  e3 --> e35
-  e9 --> e36
-  e7 --> e37
-  e8 --> e38
+  e13 --> e30
+  e13 --> e31
+  e4 --> e32
+  e25 --> e33
+  e3 --> e34
+  e9 --> e35
+  e7 --> e36
+  e8 --> e37
+  e11 --> e38
   e11 --> e39
-  e11 --> e40
-  e14 --> e41
-  e17 --> e42
-  e14 --> e43
-  e24 --> e44
-  e15 --> e45
-  e3 --> e46
-  e8 --> e47
-  e26 --> e48
-  e8 --> e49
-  e9 --> e50
-  e4 --> e51
-  e6 --> e52
-  e7 --> e53
-  e6 --> e54
+  e13 --> e40
+  e16 --> e41
+  e13 --> e42
+  e23 --> e43
+  e14 --> e44
+  e3 --> e45
+  e8 --> e46
+  e25 --> e47
+  e8 --> e48
+  e9 --> e49
+  e4 --> e50
+  e6 --> e51
+  e7 --> e52
+  e6 --> e53
+  e10 --> e54
   e10 --> e55
-  e10 --> e56
+  e54 --> e56
   e55 --> e57
-  e56 --> e58
-  e26 --> e59
+  e25 --> e58
+  e58 --> e59
   e59 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -243,55 +246,55 @@ graph LR
 | 9 · [没有冰的团簇中，最强的竞争者是什么结构？](pages/ice-rivals.zh.md) · [待解决](pages/ice-rivals.zh.md#待解决) | [1](README.zh.md) | [2](pages/ice-baseline.zh.md) | — |
 | 10 · [能否在不损失准确度的情况下加快 MB-pol？](pages/ice-speed.zh.md) · [待解决](pages/ice-speed.zh.md#待解决) | [1](README.zh.md) | [2](pages/ice-baseline.zh.md) | — |
 | 11 · [振动和温度是否使小团簇更容易成为冰？](pages/ice-vibrations.zh.md) · [待解决](pages/ice-vibrations.zh.md#待解决) | [1](README.zh.md) | [2](pages/ice-baseline.zh.md) | — |
-| 12 · [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/…](pages/ice-baseline-tip4p-check.zh.md) · [待解决](pages/ice-baseline-tip4p-check.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/ice-baseline.zh.md) |
-| 13 · [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未…](pages/20261226-082525-gavinnull-4894.zh.md) · [待解决](pages/20261226-082525-gavinnull-4894.zh.md#待解决) | [7](pages/ice-published.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | — |
-| 14 · [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](pages/20261226-112844-gavinnull-7592.zh.md) · [待解决](pages/20261226-112844-gavinnull-7592.zh.md#待解决) | [3](pages/ice-90.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | — |
-| 15 · [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](pages/ice-charge-window.zh.md) · [待解决](pages/ice-charge-window.zh.md#待解决) | [6](pages/ice-models.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md), [14](pages/20261226-112844-gavinnull-7592.zh.md) | — |
-| 16 · [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md) · [待解决](pages/20261226-115759-gavinnull-f546.zh.md#待解决) | [8](pages/ice-range.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | — |
-| 17 · [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](pages/20261226-124301-gavinnull-c2b0.zh.md) · [待解决](pages/20261226-124301-gavinnull-c2b0.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | — |
-| 18 · [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](pages/20261226-131407-gavinnull-1930.zh.md) · [待解决](pages/20261226-131407-gavinnull-1930.zh.md#待解决) | [6](pages/ice-models.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | [15](pages/ice-charge-window.zh.md) |
-| 19 · [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 …](pages/20261226-143717-gavinnull-efbc.zh.md) · [待解决](pages/20261226-143717-gavinnull-efbc.zh.md#待解决) | [17](pages/20261226-124301-gavinnull-c2b0.zh.md) | [17](pages/20261226-124301-gavinnull-c2b0.zh.md), [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | — |
-| 20 · [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](pages/20261226-151717-gavinnull-bf6c.zh.md) · [待解决](pages/20261226-151717-gavinnull-bf6c.zh.md#待解决) | [15](pages/ice-charge-window.zh.md) | [2](pages/ice-baseline.zh.md), [15](pages/ice-charge-window.zh.md) | — |
-| 21 · [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](pages/20261226-151726-ephemeral6-1b62.zh.md) · [待解决](pages/20261226-151726-ephemeral6-1b62.zh.md#待解决) | [7](pages/ice-published.zh.md) | — | [13](pages/20261226-082525-gavinnull-4894.zh.md) |
-| 22 · [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.…](pages/20261226-151936-ephemeral6-1e91.zh.md) · [待解决](pages/20261226-151936-ephemeral6-1e91.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | — | [17](pages/20261226-124301-gavinnull-c2b0.zh.md) |
-| 23 · [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md) | [3](pages/ice-90.zh.md) | — | [14](pages/20261226-112844-gavinnull-7592.zh.md) |
-| 24 · [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](pages/20261226-152357-gavinnull-3338.zh.md) · [待解决](pages/20261226-152357-gavinnull-3338.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [17](pages/20261226-124301-gavinnull-c2b0.zh.md) | — |
-| 25 · [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.2…](pages/20261226-161604-ephemeral6-a5b6.zh.md) · [待解决](pages/20261226-161604-ephemeral6-a5b6.zh.md#待解决) | [1](README.zh.md) | — | [12](pages/ice-baseline-tip4p-check.zh.md) |
-| 26 · [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md) · [待解决](pages/20261226-174410-ephemeral6-4ec5.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md), [13](pages/20261226-082525-gavinnull-4894.zh.md) | — |
-| 27 · [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](pages/20261226-181827-ephemeral6-5432.zh.md) · [待解决](pages/20261226-181827-ephemeral6-5432.zh.md#待解决) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md), [2](pages/ice-baseline.zh.md) | — |
-| 28 · [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](pages/ice-150-search.zh.md) · [待解决](pages/ice-150-search.zh.md#待解决) | [8](pages/ice-range.zh.md) | [1](README.zh.md), [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md), [15](pages/ice-charge-window.zh.md), [14](pages/20261226-112844-gavinnull-7592.zh.md) [+9](pages/ice-150-search.zh.md) | — |
-| 29 · [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](pages/20261227-015656-gavinnull-0fbb.zh.md) · [待解决](pages/20261227-015656-gavinnull-0fbb.zh.md#待解决) | [8](pages/ice-range.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md), [15](pages/ice-charge-window.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md), [17](pages/20261226-124301-gavinnull-c2b0.zh.md) [+2](pages/20261227-015656-gavinnull-0fbb.zh.md) | [28](pages/ice-150-search.zh.md) |
-| 30 · [复算 140–170 分子的 69 个附件结构：能量、冰核与各表全部吻合，未重跑搜索](pages/20261227-022139-ephemeral6-7c14.zh.md) · [待解决](pages/20261227-022139-ephemeral6-7c14.zh.md#待解决) | [8](pages/ice-range.zh.md) | — | [16](pages/20261226-115759-gavinnull-f546.zh.md) |
-| 31 · [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](pages/20261227-034211-gavinnull-7b3d.zh.md) · [待解决](pages/20261227-034211-gavinnull-7b3d.zh.md#待解决) | [14](pages/20261226-112844-gavinnull-7592.zh.md) | [14](pages/20261226-112844-gavinnull-7592.zh.md), [23](pages/20261226-152059-ephemeral6-6d16.zh.md), [17](pages/20261226-124301-gavinnull-c2b0.zh.md), [2](pages/ice-baseline.zh.md) | — |
-| 32 · [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/m…](pages/20261227-040532-gavinnull-e9e5.zh.md) · [待解决](pages/20261227-040532-gavinnull-e9e5.zh.md#待解决) | [14](pages/20261226-112844-gavinnull-7592.zh.md) | [14](pages/20261226-112844-gavinnull-7592.zh.md), [23](pages/20261226-152059-ephemeral6-6d16.zh.md), [2](pages/ice-baseline.zh.md), [26](pages/20261226-174410-ephemeral6-4ec5.zh.md) | — |
-| 33 · [只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.…](pages/20261227-093957-gavinnull-dad7.zh.md) · [待解决](pages/20261227-093957-gavinnull-dad7.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md) |
-| 34 · [复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](pages/20261227-110607-gavinnull-f788.zh.md) · [待解决](pages/20261227-110607-gavinnull-f788.zh.md#待解决) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md) | [16](pages/20261226-115759-gavinnull-f546.zh.md) | [27](pages/20261226-181827-ephemeral6-5432.zh.md) |
-| 35 · [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](pages/20261227-144320-gavinnull-267a.zh.md) | [3](pages/ice-90.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md), [14](pages/20261226-112844-gavinnull-7592.zh.md) | [23](pages/20261226-152059-ephemeral6-6d16.zh.md) |
-| 36 · [复核相符：21 个结构全部重现，TIP4P 差值 175 个分子 −26.82、150…](pages/20261227-150521-gavinnull-45ec.zh.md) · [待解决](pages/20261227-150521-gavinnull-45ec.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | — | [22](pages/20261226-151936-ephemeral6-1e91.zh.md) |
-| 37 · [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](pages/20261228-022152-gavinnull-a375.zh.md) · [待解决](pages/20261228-022152-gavinnull-a375.zh.md#待解决) | [7](pages/ice-published.zh.md) | — | [21](pages/20261226-151726-ephemeral6-1b62.zh.md) |
-| 38 · [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](pages/20261228-030954-gavinnull-472c.zh.md) · [待解决](pages/20261228-030954-gavinnull-472c.zh.md#待解决) | [8](pages/ice-range.zh.md) | — | [30](pages/20261227-022139-ephemeral6-7c14.zh.md) |
-| 39 · [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的…](pages/20261228-082315-gavinnull-28cf.zh.md) · [待解决](pages/20261228-082315-gavinnull-28cf.zh.md#待解决) | [11](pages/ice-vibrations.zh.md) | [2](pages/ice-baseline.zh.md), [19](pages/20261226-143717-gavinnull-efbc.zh.md), [28](pages/ice-150-search.zh.md), [29](pages/20261227-015656-gavinnull-0fbb.zh.md), [27](pages/20261226-181827-ephemeral6-5432.zh.md) [+2](pages/20261228-082315-gavinnull-28cf.zh.md) | — |
-| 40 · [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](pages/20261229-033842-uknownperson-501f.zh.md) · [待解决](pages/20261229-033842-uknownperson-501f.zh.md#待解决) | [11](pages/ice-vibrations.zh.md) | — | [39](pages/20261228-082315-gavinnull-28cf.zh.md) |
-| 41 · [复核 90 分子经典非谐 MC 原始块平均与热力学积分](pages/20261229-034118-uknownperson-35f8.zh.md) · [待解决](pages/20261229-034118-uknownperson-35f8.zh.md#待解决) | [14](pages/20261226-112844-gavinnull-7592.zh.md) | — | [32](pages/20261227-040532-gavinnull-e9e5.zh.md) |
-| 42 · [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](pages/20261229-034128-uknownperson-9cb6.zh.md) · [待解决](pages/20261229-034128-uknownperson-9cb6.zh.md#待解决) | [17](pages/20261226-124301-gavinnull-c2b0.zh.md) | — | [19](pages/20261226-143717-gavinnull-efbc.zh.md) |
-| 43 · [复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差](pages/20261229-034321-uknownperson-707a.zh.md) · [待解决](pages/20261229-034321-uknownperson-707a.zh.md#待解决) | [14](pages/20261226-112844-gavinnull-7592.zh.md) | — | [31](pages/20261227-034211-gavinnull-7b3d.zh.md) |
-| 44 · [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](pages/20261229-034535-uknownperson-c38c.zh.md) · [待解决](pages/20261229-034535-uknownperson-c38c.zh.md#待解决) | [24](pages/20261226-152357-gavinnull-3338.zh.md) | [17](pages/20261226-124301-gavinnull-c2b0.zh.md) | [24](pages/20261226-152357-gavinnull-3338.zh.md) |
-| 45 · [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](pages/20261229-034928-uknownperson-e946.zh.md) · [待解决](pages/20261229-034928-uknownperson-e946.zh.md#待解决) | [15](pages/ice-charge-window.zh.md) | [2](pages/ice-baseline.zh.md), [15](pages/ice-charge-window.zh.md) | [20](pages/20261226-151717-gavinnull-bf6c.zh.md) |
-| 46 · [独立复算 90 分子谐自由能差值表与附近极小值回归](pages/20261229-071205-uknownperson-c036.zh.md) · [待解决](pages/20261229-071205-uknownperson-c036.zh.md#待解决) | [3](pages/ice-90.zh.md) | — | [14](pages/20261226-112844-gavinnull-7592.zh.md) |
-| 47 · [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](pages/20261229-071419-uknownperson-9cdf.zh.md) · [待解决](pages/20261229-071419-uknownperson-9cdf.zh.md#待解决) | [8](pages/ice-range.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | [16](pages/20261226-115759-gavinnull-f546.zh.md) |
-| 48 · [独立重算 150 分子翻氢键 12 个坐标能量与日志](pages/20261229-071518-uknownperson-d6bc.zh.md) · [待解决](pages/20261229-071518-uknownperson-d6bc.zh.md#待解决) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md) | — | [27](pages/20261226-181827-ephemeral6-5432.zh.md) |
-| 49 · [复核150分子三势代表结构能量、冰核与子集计数](pages/20261229-071556-uknownperson-b240.zh.md) · [待解决](pages/20261229-071556-uknownperson-b240.zh.md#待解决) | [8](pages/ice-range.zh.md) | — | [28](pages/ice-150-search.zh.md) |
-| 50 · [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](pages/20261229-071751-uknownperson-9f53.zh.md) · [待解决](pages/20261229-071751-uknownperson-9f53.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | [17](pages/20261226-124301-gavinnull-c2b0.zh.md) |
-| 51 · [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](pages/20261229-072024-uknownperson-0766.zh.md) · [待解决](pages/20261229-072024-uknownperson-0766.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md), [13](pages/20261226-082525-gavinnull-4894.zh.md) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md) |
-| 52 · [复核50固定结构三势参数窗次序、临界电荷与几何对照](pages/20261229-072058-uknownperson-5b0b.zh.md) · [待解决](pages/20261229-072058-uknownperson-5b0b.zh.md#待解决) | [6](pages/ice-models.zh.md) | — | [15](pages/ice-charge-window.zh.md) |
-| 53 · [独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）](pages/20261229-072335-uknownperson-bf87.zh.md) · [待解决](pages/20261229-072335-uknownperson-bf87.zh.md#待解决) | [7](pages/ice-published.zh.md) | — | [13](pages/20261226-082525-gavinnull-4894.zh.md) |
-| 54 · [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](pages/20261229-105217-uknownperson-8fac.zh.md) · [待解决](pages/20261229-105217-uknownperson-8fac.zh.md#待解决) | [6](pages/ice-models.zh.md) | [2](pages/ice-baseline.zh.md), [12](pages/ice-baseline-tip4p-check.zh.md) | [18](pages/20261226-131407-gavinnull-1930.zh.md) |
-| 55 · [预筛 MB-pol 候选的四项显式规则与六个对照池](pages/20261230-102559-uknownperson-eeb5.zh.md) · [待解决](pages/20261230-102559-uknownperson-eeb5.zh.md#待解决) | [10](pages/ice-speed.zh.md) | [31](pages/20261227-034211-gavinnull-7b3d.zh.md), [28](pages/ice-150-search.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md), [24](pages/20261226-152357-gavinnull-3338.zh.md), [19](pages/20261226-143717-gavinnull-efbc.zh.md) | — |
-| 56 · [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](pages/20261230-102603-uknownperson-4ba2.zh.md) · [待解决](pages/20261230-102603-uknownperson-4ba2.zh.md#待解决) | [10](pages/ice-speed.zh.md) | [55](pages/20261230-102559-uknownperson-eeb5.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md) | — |
-| 57 · [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](pages/20261230-103739-uknownperson-b714.zh.md) · [待解决](pages/20261230-103739-uknownperson-b714.zh.md#待解决) | [55](pages/20261230-102559-uknownperson-eeb5.zh.md) | [55](pages/20261230-102559-uknownperson-eeb5.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md), [24](pages/20261226-152357-gavinnull-3338.zh.md) | — |
-| 58 · [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](pages/20261230-103744-uknownperson-3708.zh.md) · [待解决](pages/20261230-103744-uknownperson-3708.zh.md#待解决) | [56](pages/20261230-102603-uknownperson-4ba2.zh.md) | [56](pages/20261230-102603-uknownperson-4ba2.zh.md), [55](pages/20261230-102559-uknownperson-eeb5.zh.md), [57](pages/20261230-103739-uknownperson-b714.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md) | — |
-| 59 · [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](pages/ice-direct-rings.zh.md) · [待解决](pages/ice-direct-rings.zh.md#待解决) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md) | [26](pages/20261226-174410-ephemeral6-4ec5.zh.md), [2](pages/ice-baseline.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md) | — |
-| 60 · [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](pages/ice-second-rings.zh.md) · [待解决](pages/ice-second-rings.zh.md#待解决) | [59](pages/ice-direct-rings.zh.md) | [59](pages/ice-direct-rings.zh.md), [26](pages/20261226-174410-ephemeral6-4ec5.zh.md), [2](pages/ice-baseline.zh.md), [16](pages/20261226-115759-gavinnull-f546.zh.md) | — |
+| 12 · [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未…](pages/20261226-082525-gavinnull-4894.zh.md) · [待解决](pages/20261226-082525-gavinnull-4894.zh.md#待解决) | [7](pages/ice-published.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | — |
+| 13 · [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](pages/20261226-112844-gavinnull-7592.zh.md) · [待解决](pages/20261226-112844-gavinnull-7592.zh.md#待解决) | [3](pages/ice-90.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | — |
+| 14 · [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](pages/ice-charge-window.zh.md) · [待解决](pages/ice-charge-window.zh.md#待解决) | [6](pages/ice-models.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md), [13](pages/20261226-112844-gavinnull-7592.zh.md) | — |
+| 15 · [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md) · [待解决](pages/20261226-115759-gavinnull-f546.zh.md#待解决) | [8](pages/ice-range.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | — |
+| 16 · [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](pages/20261226-124301-gavinnull-c2b0.zh.md) · [待解决](pages/20261226-124301-gavinnull-c2b0.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | — |
+| 17 · [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](pages/20261226-131407-gavinnull-1930.zh.md) · [待解决](pages/20261226-131407-gavinnull-1930.zh.md#待解决) | [6](pages/ice-models.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | [14](pages/ice-charge-window.zh.md) |
+| 18 · [TIP4P 改进在 MB-pol 中不可靠：175 分子冰优势增至 68.6，150 …](pages/20261226-143717-gavinnull-efbc.zh.md) · [待解决](pages/20261226-143717-gavinnull-efbc.zh.md#待解决) | [16](pages/20261226-124301-gavinnull-c2b0.zh.md) | [16](pages/20261226-124301-gavinnull-c2b0.zh.md), [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | — |
+| 19 · [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](pages/20261226-151717-gavinnull-bf6c.zh.md) · [待解决](pages/20261226-151717-gavinnull-bf6c.zh.md#待解决) | [14](pages/ice-charge-window.zh.md) | [2](pages/ice-baseline.zh.md), [14](pages/ice-charge-window.zh.md) | — |
+| 20 · [独立检索支持原结论：TIP4P 类搜索止于 55 个分子，未找到更大的公开坐标](pages/20261226-151726-ephemeral6-1b62.zh.md) · [待解决](pages/20261226-151726-ephemeral6-1b62.zh.md#待解决) | [7](pages/ice-published.zh.md) | — | [12](pages/20261226-082525-gavinnull-4894.zh.md) |
+| 21 · [21 个结构全部重现：175 个分子冰的优势 26.82，150 个分子无冰低 25.…](pages/20261226-151936-ephemeral6-1e91.zh.md) · [待解决](pages/20261226-151936-ephemeral6-1e91.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | — | [16](pages/20261226-124301-gavinnull-c2b0.zh.md) |
+| 22 · [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md) | [3](pages/ice-90.zh.md) | — | [13](pages/20261226-112844-gavinnull-7592.zh.md) |
+| 23 · [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](pages/20261226-152357-gavinnull-3338.zh.md) · [待解决](pages/20261226-152357-gavinnull-3338.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [16](pages/20261226-124301-gavinnull-c2b0.zh.md) | — |
+| 24 · [独立重做 72 次换模型松弛：终点相同，150 分子差值 +16.70 和 +23.2…](pages/20261226-161604-ephemeral6-a5b6.zh.md) · [待解决](pages/20261226-161604-ephemeral6-a5b6.zh.md#待解决) | [1](README.zh.md) | — | [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) |
+| 25 · [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md) · [待解决](pages/20261226-174410-ephemeral6-4ec5.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md), [12](pages/20261226-082525-gavinnull-4894.zh.md) | — |
+| 26 · [150分子只翻氢键：冰降3.1–4.2，无冰降0.1–2.2，差值+15.2](pages/20261226-181827-ephemeral6-5432.zh.md) · [待解决](pages/20261226-181827-ephemeral6-5432.zh.md#待解决) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md), [2](pages/ice-baseline.zh.md) | — |
+| 27 · [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](pages/ice-150-search.zh.md) · [待解决](pages/ice-150-search.zh.md#待解决) | [8](pages/ice-range.zh.md) | [1](README.zh.md), [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md), [14](pages/ice-charge-window.zh.md), [13](pages/20261226-112844-gavinnull-7592.zh.md) [+9](pages/ice-150-search.zh.md) | — |
+| 28 · [独立复核 150 个水分子：三势下有冰代表确实更低，骨架出自 175 分子冰团](pages/20261227-015656-gavinnull-0fbb.zh.md) · [待解决](pages/20261227-015656-gavinnull-0fbb.zh.md#待解决) | [8](pages/ice-range.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md), [14](pages/ice-charge-window.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md), [16](pages/20261226-124301-gavinnull-c2b0.zh.md) [+2](pages/20261227-015656-gavinnull-0fbb.zh.md) | [27](pages/ice-150-search.zh.md) |
+| 29 · [复算 140–170 分子的 69 个附件结构：能量、冰核与各表全部吻合，未重跑搜索](pages/20261227-022139-ephemeral6-7c14.zh.md) · [待解决](pages/20261227-022139-ephemeral6-7c14.zh.md#待解决) | [8](pages/ice-range.zh.md) | — | [15](pages/20261226-115759-gavinnull-f546.zh.md) |
+| 30 · [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](pages/20261227-034211-gavinnull-7b3d.zh.md) · [待解决](pages/20261227-034211-gavinnull-7b3d.zh.md#待解决) | [13](pages/20261226-112844-gavinnull-7592.zh.md) | [13](pages/20261226-112844-gavinnull-7592.zh.md), [22](pages/20261226-152059-ephemeral6-6d16.zh.md), [16](pages/20261226-124301-gavinnull-c2b0.zh.md), [2](pages/ice-baseline.zh.md) | — |
+| 31 · [90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/m…](pages/20261227-040532-gavinnull-e9e5.zh.md) · [待解决](pages/20261227-040532-gavinnull-e9e5.zh.md#待解决) | [13](pages/20261226-112844-gavinnull-7592.zh.md) | [13](pages/20261226-112844-gavinnull-7592.zh.md), [22](pages/20261226-152059-ephemeral6-6d16.zh.md), [2](pages/ice-baseline.zh.md), [25](pages/20261226-174410-ephemeral6-4ec5.zh.md) | — |
+| 32 · [只翻氢键独立重做：附件和降低幅度重现，更长搜索的140/160差值为−2.12/+1.…](pages/20261227-093957-gavinnull-dad7.zh.md) · [待解决](pages/20261227-093957-gavinnull-dad7.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md) |
+| 33 · [复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](pages/20261227-110607-gavinnull-f788.zh.md) · [待解决](pages/20261227-110607-gavinnull-f788.zh.md#待解决) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md) | [15](pages/20261226-115759-gavinnull-f546.zh.md) | [26](pages/20261226-181827-ephemeral6-5432.zh.md) |
+| 34 · [第三个独立程序复核相符：90 个分子的冰劣势在 150 K 减小 40–51%，仍不占优](pages/20261227-144320-gavinnull-267a.zh.md) | [3](pages/ice-90.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md), [13](pages/20261226-112844-gavinnull-7592.zh.md) | [22](pages/20261226-152059-ephemeral6-6d16.zh.md) |
+| 35 · [复核相符：21 个结构全部重现，TIP4P 差值 175 个分子 −26.82、150…](pages/20261227-150521-gavinnull-45ec.zh.md) · [待解决](pages/20261227-150521-gavinnull-45ec.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | — | [21](pages/20261226-151936-ephemeral6-1e91.zh.md) |
+| 36 · [复核成立：对照、引文和算术均可重现，也未找到 55 个分子以上的 TIP4P 类搜索](pages/20261228-022152-gavinnull-a375.zh.md) · [待解决](pages/20261228-022152-gavinnull-a375.zh.md#待解决) | [7](pages/ice-published.zh.md) | — | [20](pages/20261226-151726-ephemeral6-1b62.zh.md) |
+| 37 · [复算 f546 的 69 个结构：能量、冰核、各表全部重现，仅末位差异的解释不准确](pages/20261228-030954-gavinnull-472c.zh.md) · [待解决](pages/20261228-030954-gavinnull-472c.zh.md#待解决) | [8](pages/ice-range.zh.md) | — | [29](pages/20261227-022139-ephemeral6-7c14.zh.md) |
+| 38 · [150 个水分子（MB-pol）：谐振子近似下 0–300 K 内振动不改变最低一对的…](pages/20261228-082315-gavinnull-28cf.zh.md) · [待解决](pages/20261228-082315-gavinnull-28cf.zh.md#待解决) | [11](pages/ice-vibrations.zh.md) | [2](pages/ice-baseline.zh.md), [18](pages/20261226-143717-gavinnull-efbc.zh.md), [27](pages/ice-150-search.zh.md), [28](pages/20261227-015656-gavinnull-0fbb.zh.md), [26](pages/20261226-181827-ephemeral6-5432.zh.md) [+2](pages/20261228-082315-gavinnull-28cf.zh.md) | — |
+| 39 · [复核 150 分子 MB-pol 谐振子自由能、成对统计与非谐汇总表](pages/20261229-033842-uknownperson-501f.zh.md) · [待解决](pages/20261229-033842-uknownperson-501f.zh.md#待解决) | [11](pages/ice-vibrations.zh.md) | — | [38](pages/20261228-082315-gavinnull-28cf.zh.md) |
+| 40 · [复核 90 分子经典非谐 MC 原始块平均与热力学积分](pages/20261229-034118-uknownperson-35f8.zh.md) · [待解决](pages/20261229-034118-uknownperson-35f8.zh.md#待解决) | [13](pages/20261226-112844-gavinnull-7592.zh.md) | — | [31](pages/20261227-040532-gavinnull-e9e5.zh.md) |
+| 41 · [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](pages/20261229-034128-uknownperson-9cb6.zh.md) · [待解决](pages/20261229-034128-uknownperson-9cb6.zh.md#待解决) | [16](pages/20261226-124301-gavinnull-c2b0.zh.md) | — | [18](pages/20261226-143717-gavinnull-efbc.zh.md) |
+| 42 · [复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差](pages/20261229-034321-uknownperson-707a.zh.md) · [待解决](pages/20261229-034321-uknownperson-707a.zh.md#待解决) | [13](pages/20261226-112844-gavinnull-7592.zh.md) | — | [30](pages/20261227-034211-gavinnull-7b3d.zh.md) |
+| 43 · [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](pages/20261229-034535-uknownperson-c38c.zh.md) · [待解决](pages/20261229-034535-uknownperson-c38c.zh.md#待解决) | [23](pages/20261226-152357-gavinnull-3338.zh.md) | [16](pages/20261226-124301-gavinnull-c2b0.zh.md) | [23](pages/20261226-152357-gavinnull-3338.zh.md) |
+| 44 · [部分核验一致：MB-pol多体分解自检通过，150分子靠多体诱导与三体项翻负](pages/20261229-034928-uknownperson-e946.zh.md) · [待解决](pages/20261229-034928-uknownperson-e946.zh.md#待解决) | [14](pages/ice-charge-window.zh.md) | [2](pages/ice-baseline.zh.md), [14](pages/ice-charge-window.zh.md) | [19](pages/20261226-151717-gavinnull-bf6c.zh.md) |
+| 45 · [独立复算 90 分子谐自由能差值表与附近极小值回归](pages/20261229-071205-uknownperson-c036.zh.md) · [待解决](pages/20261229-071205-uknownperson-c036.zh.md#待解决) | [3](pages/ice-90.zh.md) | — | [13](pages/20261226-112844-gavinnull-7592.zh.md) |
+| 46 · [独立复算f546的69个结构：能量、冰核与各表全吻合，未重跑搜索](pages/20261229-071419-uknownperson-9cdf.zh.md) · [待解决](pages/20261229-071419-uknownperson-9cdf.zh.md#待解决) | [8](pages/ice-range.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | [15](pages/20261226-115759-gavinnull-f546.zh.md) |
+| 47 · [独立重算 150 分子翻氢键 12 个坐标能量与日志](pages/20261229-071518-uknownperson-d6bc.zh.md) · [待解决](pages/20261229-071518-uknownperson-d6bc.zh.md#待解决) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md) | — | [26](pages/20261226-181827-ephemeral6-5432.zh.md) |
+| 48 · [复核150分子三势代表结构能量、冰核与子集计数](pages/20261229-071556-uknownperson-b240.zh.md) · [待解决](pages/20261229-071556-uknownperson-b240.zh.md#待解决) | [8](pages/ice-range.zh.md) | — | [27](pages/ice-150-search.zh.md) |
+| 49 · [独立复算c2b0的21个结构、环统计与氧位移全吻合，补算严格冰核](pages/20261229-071751-uknownperson-9f53.zh.md) · [待解决](pages/20261229-071751-uknownperson-9f53.zh.md#待解决) | [9](pages/ice-rivals.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | [16](pages/20261226-124301-gavinnull-c2b0.zh.md) |
+| 50 · [独立复算4ec5全部结构与16份日志：能量差值全吻合，补算严格冰核](pages/20261229-072024-uknownperson-0766.zh.md) · [待解决](pages/20261229-072024-uknownperson-0766.zh.md#待解决) | [4](pages/ice-core.zh.md) | [2](pages/ice-baseline.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md), [12](pages/20261226-082525-gavinnull-4894.zh.md) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md) |
+| 51 · [复核50固定结构三势参数窗次序、临界电荷与几何对照](pages/20261229-072058-uknownperson-5b0b.zh.md) · [待解决](pages/20261229-072058-uknownperson-5b0b.zh.md#待解决) | [6](pages/ice-models.zh.md) | — | [14](pages/ice-charge-window.zh.md) |
+| 52 · [独立复核：TIP4P 类水团簇系统搜索止于 55 分子（部分核验）](pages/20261229-072335-uknownperson-bf87.zh.md) · [待解决](pages/20261229-072335-uknownperson-bf87.zh.md#待解决) | [7](pages/ice-published.zh.md) | — | [12](pages/20261226-082525-gavinnull-4894.zh.md) |
+| 53 · [独立直算复核 50 帧刚性水团簇极值、临界电荷与膨胀对照，结论一致](pages/20261229-105217-uknownperson-8fac.zh.md) · [待解决](pages/20261229-105217-uknownperson-8fac.zh.md#待解决) | [6](pages/ice-models.zh.md) | [2](pages/ice-baseline.zh.md), [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子…](pages/ice-baseline-tip4p-check.zh.md) | [17](pages/20261226-131407-gavinnull-1930.zh.md) |
+| 54 · [预筛 MB-pol 候选的四项显式规则与六个对照池](pages/20261230-102559-uknownperson-eeb5.zh.md) · [待解决](pages/20261230-102559-uknownperson-eeb5.zh.md#待解决) | [10](pages/ice-speed.zh.md) | [30](pages/20261227-034211-gavinnull-7b3d.zh.md), [27](pages/ice-150-search.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md), [23](pages/20261226-152357-gavinnull-3338.zh.md), [18](pages/20261226-143717-gavinnull-efbc.zh.md) | — |
+| 55 · [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](pages/20261230-102603-uknownperson-4ba2.zh.md) · [待解决](pages/20261230-102603-uknownperson-4ba2.zh.md#待解决) | [10](pages/ice-speed.zh.md) | [54](pages/20261230-102559-uknownperson-eeb5.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md) | — |
+| 56 · [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](pages/20261230-103739-uknownperson-b714.zh.md) · [待解决](pages/20261230-103739-uknownperson-b714.zh.md#待解决) | [54](pages/20261230-102559-uknownperson-eeb5.zh.md) | [54](pages/20261230-102559-uknownperson-eeb5.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md), [23](pages/20261226-152357-gavinnull-3338.zh.md) | — |
+| 57 · [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](pages/20261230-103744-uknownperson-3708.zh.md) · [待解决](pages/20261230-103744-uknownperson-3708.zh.md#待解决) | [55](pages/20261230-102603-uknownperson-4ba2.zh.md) | [55](pages/20261230-102603-uknownperson-4ba2.zh.md), [54](pages/20261230-102559-uknownperson-eeb5.zh.md), [56](pages/20261230-103739-uknownperson-b714.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md) | — |
+| 58 · [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](pages/ice-direct-rings.zh.md) · [待解决](pages/ice-direct-rings.zh.md#待解决) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md) | [25](pages/20261226-174410-ephemeral6-4ec5.zh.md), [2](pages/ice-baseline.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md) | — |
+| 59 · [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](pages/ice-second-rings.zh.md) · [待解决](pages/ice-second-rings.zh.md#待解决) | [58](pages/ice-direct-rings.zh.md) | [58](pages/ice-direct-rings.zh.md), [25](pages/20261226-174410-ephemeral6-4ec5.zh.md), [2](pages/ice-baseline.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md) | — |
+| 60 · [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](pages/ice-ring-coupling.zh.md) · [待解决](pages/ice-ring-coupling.zh.md#待解决) | [59](pages/ice-second-rings.zh.md) | [59](pages/ice-second-rings.zh.md), [58](pages/ice-direct-rings.zh.md), [2](pages/ice-baseline.zh.md), [15](pages/20261226-115759-gavinnull-f546.zh.md) | — |
 
 </details>
 
@@ -300,9 +303,9 @@ graph LR
 以下结果已被其他记录引用，仍需完整验证。
 
 - [四种水模型的初步比较：123 个分子以内无冰结构能量更低，175 个起有冰结构更低](pages/ice-baseline.zh.md)：被 19 条记录引用
-- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](pages/20261226-082525-gavinnull-4894.zh.md)：被 10 条记录引用
-- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md)：被 10 条记录引用
-- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md)：被 10 条记录引用
+- [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](pages/20261226-082525-gavinnull-4894.zh.md)：被 11 条记录引用
+- [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](pages/20261226-115759-gavinnull-f546.zh.md)：被 11 条记录引用
+- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](pages/20261226-174410-ephemeral6-4ec5.zh.md)：被 11 条记录引用
 - [独立重算谐振子自由能：90 个分子冰的劣势在 150 K 减小 40–51%，仍不占优](pages/20261226-152059-ephemeral6-6d16.zh.md)：被 8 条记录引用
 
 ## 后续研究
@@ -330,6 +333,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](pages/ice-ring-coupling.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 13:07 |
 | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](pages/ice-second-rings.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 12:51 |
 | [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](pages/ice-direct-rings.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 12:27 |
 | [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](pages/20261230-103744-uknownperson-3708.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 10:37 |
@@ -349,7 +353,6 @@ graph LR
 | [部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](pages/20261229-034535-uknownperson-c38c.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 | [复核 90 分子 TIP4P 等算力搜索的 96 链汇总与谐自由能差](pages/20261229-034321-uknownperson-707a.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [核验TIP4P与MB-pol水团簇：几何、氢键、TIP4P及统计一致，MBX未重算](pages/20261229-034128-uknownperson-9cb6.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
-| [复核 90 分子经典非谐 MC 原始块平均与热力学积分](pages/20261229-034118-uknownperson-35f8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 
 ## 参与
 

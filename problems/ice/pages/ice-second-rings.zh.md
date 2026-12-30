@@ -122,6 +122,12 @@ python -B contrast.py ../ice-direct-rings out
 
 直接和间接引用的结果中，有 5 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](ice-ring-coupling.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 13:07 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

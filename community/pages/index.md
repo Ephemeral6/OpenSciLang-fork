@@ -45,7 +45,7 @@ Finding · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/
 
 Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (21) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 6 · Disputed or needing review 0.
+Research results (22) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 7 · Disputed or needing review 0.
 
 Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
 
@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../../problems/ice/pages/ice-ring-coupling.md) · not verified by others
 - 2026-12-30 · [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../../problems/ice/pages/ice-second-rings.md) · not verified by others
 - 2026-12-30 · [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) · not verified by others
-- 2026-12-30 · [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../../problems/ice/pages/ice-direct-rings.md) · not verified by others
 - 2026-12-30 · [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree

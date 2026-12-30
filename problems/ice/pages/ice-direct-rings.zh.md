@@ -129,6 +129,10 @@ python -B plot.py out out/rings.png
 |---|---|---|---|---|
 | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](ice-second-rings.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 12:51 |
 
+## 被引用
+
+- [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](ice-ring-coupling.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

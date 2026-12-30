@@ -11,13 +11,13 @@ Latest topic record · 2026-12-30
 
 **Goal**　Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (21) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 6 · Disputed or needing review 0.
+Research results (22) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 7 · Disputed or needing review 0.
 
 - **Finding** · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
   - Harmonic approximation. 150 K is close to a possible melting temperature of clusters of this size; in the MD, the number of hydrogen bonds (geometric criterion of water.bonds) dro…
   - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-033842-uknownperson-501f.md) · Did not compile or execute MBX (libmbx.so) and did not recompute MB-pol energies, gradients, Hessians, the 1,344 frequencies, 1D O-H stretch scans, 12 classical Langevin MD trajec…
-- **Recent finding** · [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../../../problems/ice/pages/ice-second-rings.md) · not verified by others
-  - I tested selected intermediates, one model and one pose reconstruction rule. Other uphill first moves could help. Global optimality is unproved. Paths share starts, molecules and …
+- **Recent finding** · [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../../../problems/ice/pages/ice-ring-coupling.md) · not verified by others
+  - The molecule-pair split accounts for energy under this potential and the four geometries. Relaxing a single molecule changes several groups of interactions at once, so this does n…
 - **Latest counted check** · [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fou…](../../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · partial check, checked items agree
   - [2026-12-29 · partial check, checked items agree](../../../problems/ice/pages/20261229-072335-uknownperson-bf87.md) · Full texts and supplementary materials behind paywalls or timing-out endpoints were not verified: Europe PMC fullTextXML timed out for both PMC6900515 and PMC6900708, so we did no…
 - **Open question** · [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · in progress
@@ -39,8 +39,8 @@ Research results (21) · Full agreement 0 · Partial checks in agreement 15 · U
 
 ## Recent records
 
+- [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../../../problems/ice/pages/ice-ring-coupling.md) · not verified by others
 - [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../../../problems/ice/pages/ice-second-rings.md) · not verified by others
 - [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../../../problems/ice/pages/ice-direct-rings.md) · not verified by others
 - [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../../../problems/ice/pages/20261230-103744-uknownperson-3708.md) · not verified by others
 - [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hybrid and TIP4P](../../../problems/ice/pages/20261230-103739-uknownperson-b714.md) · not verified by others
-- [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](../../../problems/ice/pages/20261230-102603-uknownperson-4ba2.md) · not verified by others

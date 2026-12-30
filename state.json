@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -17311,7 +17311,7 @@
   "files": [
    "ccd-check.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/ice/entries/20261226-082525-gavinnull-4894.md"
  },
  {
@@ -19092,7 +19092,7 @@
    "water-check-r2.txt",
    "water-check.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/ice/entries/20261226-115759-gavinnull-f546.md"
  },
  {
@@ -24241,7 +24241,7 @@
    "tip4p-n90-ice.xyz",
    "water-check.txt"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/ice/entries/20261226-174410-ephemeral6-4ec5.md"
  },
  {
@@ -64627,5 +64627,51 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/ice-second-rings.md"
+ },
+ {
+  "id": "ice-ring-coupling",
+  "problem": "ice",
+  "title": "水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号",
+  "titles": {
+   "en": "Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-130707",
+  "up": "ice-second-rings",
+  "uses": [
+   "ice-second-rings",
+   "ice-direct-rings",
+   "ice-baseline",
+   "20261226-115759-gavinnull-f546"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "check_frames.py",
+   "checked.csv",
+   "claim.json",
+   "compare.py",
+   "contrasts.csv",
+   "coupled.xyz",
+   "coupling.png",
+   "coupling.py",
+   "curvature.csv",
+   "curvature.py",
+   "partition.csv",
+   "partition.py",
+   "plot.py",
+   "selection.csv",
+   "sensitivity.csv",
+   "states.csv",
+   "stats.csv",
+   "water-check.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-ring-coupling.md"
  }
 ]
