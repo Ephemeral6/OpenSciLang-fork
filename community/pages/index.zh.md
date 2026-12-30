@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证
-- 2026-12-30 · [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) · 未经他人验证
 - 2026-12-29 · [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../../problems/color-categories/pages/color-add-speaker.zh.md) · 未经他人验证
 - 2026-12-29 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

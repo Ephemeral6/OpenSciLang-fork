@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 67,
+  "leaning": 68,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 35,
+  "leaning": 36,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 30,
+  "leaning": 31,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -63147,5 +63147,42 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-071026-gavinnull-eaa3.md"
+ },
+ {
+  "id": "20261230-074119-gavinnull-cdc2",
+  "problem": "crystals",
+  "title": "Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）",
+  "titles": {
+   "en": "FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-074119",
+  "up": "20261230-054010-gavinnull-0691",
+  "uses": [
+   "20261230-054010-gavinnull-0691",
+   "20261229-101456-gavinnull-4d1d"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "bnb.py",
+   "bnb_final.json",
+   "check_ball.py",
+   "check_ball_out.txt",
+   "local.py",
+   "local_out.txt",
+   "local_summary.txt",
+   "neg_rep1_T2e-9.json",
+   "pos_rep1_T5_512.json",
+   "rerun_0691_out.txt",
+   "summ.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-074119-gavinnull-cdc2.md"
  }
 ]

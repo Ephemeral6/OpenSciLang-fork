@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 82 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 83 records
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-30 · [FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)](../problems/crystals/pages/20261230-074119-gavinnull-cdc2.md) · not verified by others
 - 2026-12-30 · [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) · not verified by others
 - 2026-12-30 · [Every three-layer triangular-layer stacking with layer spacings ≥ 0.625 lies above HCP (proved, computer-assisted)](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.md) · not verified by others
 - 2026-12-30 · [Re-check of Bai's small-gap exclusion not completed; layer-wise bounds without the D-coupling can exceed 17.222 (proved)](../problems/crystals/pages/20261230-060412-gavinnull-8303.md) · not verified by others
 - 2026-12-30 · [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](../problems/crystals/pages/20261230-054010-gavinnull-0691.md) · not verified by others
-- 2026-12-30 · [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 from the proved lower bound](../problems/crystals/pages/20261230-053951-gavinnull-570c.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -604,3 +604,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Re-check of Bai's small-gap exclusion not completed; layer-wise bounds without the D-coupling can exceed 17.222 (proved)](../problems/crystals/pages/20261230-060412-gavinnull-8303.md) (not verified by others)
 - [Every three-layer triangular-layer stacking with layer spacings ≥ 0.625 lies above HCP (proved, computer-assisted)](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.md) (not verified by others)
 - [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) (not verified by others)
+- [FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)](../problems/crystals/pages/20261230-074119-gavinnull-cdc2.md) (not verified by others)
