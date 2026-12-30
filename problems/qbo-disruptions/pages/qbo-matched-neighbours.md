@@ -131,6 +131,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 ## Cited by
 
 - [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](qbo-transfer-test.md)
+- [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](qbo-monotone-margin.md)
 
 ## Participate
 

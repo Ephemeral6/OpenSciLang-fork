@@ -131,6 +131,7 @@ python3 problems/qbo-disruptions/files/qbo-matched-neighbours/archive_scan.py da
 ## 被引用
 
 - [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](qbo-transfer-test.zh.md)
+- [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](qbo-monotone-margin.zh.md)
 
 ## 参与
 

@@ -63460,5 +63460,45 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-transfer-test.md"
+ },
+ {
+  "id": "qbo-monotone-margin",
+  "problem": "qbo-disruptions",
+  "title": "高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行",
+  "titles": {
+   "en": "Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-095106",
+  "up": "qbo-transfer-test",
+  "uses": [
+   "qbo-transfer-test",
+   "qbo-singapore-layer-lead",
+   "qbo-matched-neighbours",
+   "qbo-disruptions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "anchors.csv",
+   "boxes.py",
+   "changes.csv",
+   "check.py",
+   "claim.json",
+   "controls.csv",
+   "convex.csv",
+   "covers.csv",
+   "cross.csv",
+   "months.csv",
+   "results.csv",
+   "upper.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-monotone-margin.md"
  }
 ]

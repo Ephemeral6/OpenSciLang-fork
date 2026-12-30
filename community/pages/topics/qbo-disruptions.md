@@ -11,17 +11,17 @@ Latest topic record · 2026-12-30
 
 **Goal**　Find reproducible differences between disruptions and ordinary descent. Compare disturbance strength, duration and the preceding wind profile to identify signals that distinguish …
 
-Research results (6) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 6 · Disputed or needing review 0.
+Research results (7) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 7 · Disputed or needing review 0.
 
-- **Finding** · [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](../../../problems/qbo-disruptions/pages/qbo-transfer-test.md) · not verified by others
-  - Only two historical targets were available and their years were known. I did not check contemporary station release times or delays. Archived monthly inputs do not establish real-…
+- **Finding** · [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](../../../problems/qbo-disruptions/pages/qbo-monotone-margin.md) · not verified by others
+  - All optimality statements assume these coordinates, monotonicity, a common rule, strict majority and fixed station months. Radii concern the displayed discrete monthly table. The …
 
-**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/qbo-disruptions/pages/qbo-transfer-test.md)
+**Next step**　Independently test an unchecked result and document the method and scope. [Open source](../../../problems/qbo-disruptions/pages/qbo-monotone-margin.md)
 
 ## Recent records
 
+- [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](../../../problems/qbo-disruptions/pages/qbo-monotone-margin.md) · not verified by others
 - [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](../../../problems/qbo-disruptions/pages/qbo-transfer-test.md) · not verified by others
 - [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](../../../problems/qbo-disruptions/pages/qbo-matched-neighbours.md) · not verified by others
 - [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](../../../problems/qbo-disruptions/pages/qbo-sampling-envelope.md) · not verified by others
 - [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](../../../problems/qbo-disruptions/pages/qbo-bufr-thinning.md) · not verified by others
-- [Singapore's 45 hPa mean in 2019-11 was easterly over available days but westerly over days with both times](../../../problems/qbo-disruptions/pages/qbo-igra-paired-days.md) · not verified by others

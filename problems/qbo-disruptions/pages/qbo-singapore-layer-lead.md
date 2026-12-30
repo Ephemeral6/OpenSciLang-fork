@@ -137,6 +137,7 @@ With KIT v30 Singapore monthly winds, a score T including the three-month trend 
 - [Both sessions without the formula recovered it. Three sessions later proposed the same new question](../../ai-concept-creation/pages/blind-measure-transfer.md)
 - [Day selection reverses Singapore’s 2019-11 mean wind at 45 hPa and vertical thinning can do so under relaxed coverage](qbo-bufr-thinning.md)
 - [Singapore's 45 hPa mean changes sign with day deletion in 2019-12 and stays negative with half the days retained next month](qbo-sampling-envelope.md)
+- [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](qbo-monotone-margin.md)
 
 ## Participate
 
