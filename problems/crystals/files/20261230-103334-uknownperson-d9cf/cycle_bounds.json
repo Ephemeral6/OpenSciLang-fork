@@ -1,0 +1,95 @@
+{
+  "unit": "1e-22",
+  "models": {
+    "E_old": {
+      "positive": {
+        "raw": 3545241783170,
+        "interval_index": 63,
+        "extra": 76141032073,
+        "upper": 3621382815243
+      },
+      "negative": {
+        "raw": 12943939999348,
+        "interval_index": -8,
+        "extra": 96136883778,
+        "upper": 13040076883126
+      },
+      "max_bound": 13040076883126
+    },
+    "E": {
+      "positive": {
+        "raw": 3255241783170,
+        "interval_index": 63,
+        "extra": 76141032073,
+        "upper": 3331382815243
+      },
+      "negative": {
+        "raw": 8885259788134,
+        "interval_index": -11,
+        "extra": 96136883778,
+        "upper": 8981396671912
+      },
+      "max_bound": 8981396671912
+    },
+    "G": {
+      "positive": {
+        "raw": 2275241783170,
+        "interval_index": 63,
+        "extra": 76141032073,
+        "upper": 2351382815243
+      },
+      "negative": {
+        "raw": 6625609657188,
+        "interval_index": -1,
+        "extra": 96136883778,
+        "upper": 6721746540966
+      },
+      "max_bound": 6721746540966
+    },
+    "H": {
+      "positive": {
+        "raw": 3105241783171,
+        "interval_index": 63,
+        "extra": 76141032073,
+        "upper": 3181382815244
+      },
+      "negative": {
+        "raw": 4502054884924,
+        "interval_index": -23,
+        "extra": 96136883778,
+        "upper": 4598191768702
+      },
+      "max_bound": 4598191768702
+    },
+    "J": {
+      "positive": {
+        "raw": 745241783170,
+        "interval_index": 63,
+        "extra": 76141032073,
+        "upper": 821382815243
+      },
+      "negative": {
+        "raw": 2807510711219,
+        "interval_index": -5,
+        "extra": 96136883778,
+        "upper": 2903647594997
+      },
+      "max_bound": 2903647594997
+    },
+    "R": {
+      "positive": {
+        "raw": 1028452222880,
+        "interval_index": -18,
+        "extra": 76141032073,
+        "upper": 1104593254953
+      },
+      "negative": {
+        "raw": 990720330881,
+        "interval_index": -44,
+        "extra": 96136883778,
+        "upper": 1086857214659
+      },
+      "max_bound": 1104593254953
+    }
+  }
+}
