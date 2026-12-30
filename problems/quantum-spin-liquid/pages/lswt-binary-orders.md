@@ -174,6 +174,12 @@ For a positive order n, the number s of binary ones and the number v of trailing
 
 Results cited directly or indirectly still awaiting complete verification: 7.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](lswt-convergence.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 11:05 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

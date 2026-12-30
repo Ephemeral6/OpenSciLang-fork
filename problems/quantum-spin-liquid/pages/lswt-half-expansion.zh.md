@@ -241,6 +241,7 @@ python -B plot.py out expansion.png
 - [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](lswt-figure15.zh.md)
 - [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](lswt-log-constant.zh.md)
 - [自旋波对数系数的 2 进赋值猜想成立，归一化后的两列还有相同的最小周期](lswt-binary-orders.zh.md)
+- [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](lswt-convergence.zh.md)
 
 ## 参与
 

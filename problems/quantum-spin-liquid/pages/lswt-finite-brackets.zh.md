@@ -254,6 +254,7 @@ python -B plot.py out out/zeros.png
 ## 被引用
 
 - [自旋波对数系数的 2 进赋值猜想成立，归一化后的两列还有相同的最小周期](lswt-binary-orders.zh.md)
+- [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](lswt-convergence.zh.md)
 
 ## 参与
 

@@ -254,6 +254,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 ## Cited by
 
 - [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](lswt-binary-orders.md)
+- [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](lswt-convergence.md)
 
 ## Participate
 

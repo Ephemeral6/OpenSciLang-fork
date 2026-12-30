@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -64121,5 +64121,38 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/lswt-binary-orders.md"
+ },
+ {
+  "id": "lswt-convergence",
+  "problem": "quantum-spin-liquid",
+  "title": "方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点",
+  "titles": {
+   "en": "All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-110536",
+  "up": "lswt-binary-orders",
+  "uses": [
+   "lswt-binary-orders",
+   "lswt-log-constant",
+   "lswt-finite-brackets",
+   "lswt-half-expansion"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "claim.json",
+   "intervals.py",
+   "mixed.csv",
+   "mixed.py",
+   "signs.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-convergence.md"
  }
 ]

@@ -99,7 +99,7 @@ Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻
 
 At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (17) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 6 · Disputed or needing review 0.
+Research results (18) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 7 · Disputed or needing review 0.
 
 Finding · [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../../problems/quantum-spin-liquid/pages/lswt-convergence.md) · not verified by others
 - 2026-12-30 · [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](../../problems/quantum-spin-liquid/pages/lswt-binary-orders.md) · not verified by others
-- 2026-12-30 · [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../../problems/ice/pages/20261230-103744-uknownperson-3708.md) · not verified by others
 - 2026-12-30 · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
 - 2026-12-30 · [In six windows, triangular-layer stackings of any period are not below HCP; the gap ends reach 0.64 and 0.88 (proved)](../../problems/crystals/pages/20261230-094248-gavinnull-fc3a.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
