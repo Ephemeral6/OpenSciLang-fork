@@ -1,0 +1,14 @@
+[tri] numerical X*: lambda* = 0.666479001674, a* = 0.9433740754, d* = 0.9431970371, E(X*) (Q0<48^2, no tail) = -8.6110066501
+[tri] max |Z(linear forms) - Z(3D positions)| over 1242 indices x random X: 2.49e-14
+[tri] gradient (1/2) sum phi'(Q) A over Q0<12^2: -2.12e-03 -2.12e-03 -2.12e-03 -2.13e-03 -2.13e-03 -2.13e-03
+[tri] gradient (1/2) sum phi'(Q) A over Q0<24^2: -2.37e-04 -2.37e-04 -2.37e-04 -2.37e-04 -2.37e-04 -2.37e-04
+[tri] gradient (1/2) sum phi'(Q) A over Q0<48^2: +2.50e-15 +8.72e-15 +4.09e-15 -3.58e-15 -8.59e-15 -6.57e-15
+[tri] 400 valid random X in the box: min[(E(X)-E(X*)) - Y^T M Y] = 1.662e-04, min (E(X)-E(X*))/(Y^T M Y) = 1.3707
+[tri] negative control: the quadratic bound fails in 6/60 random directions, first at |Y|_inf = 0.1800 (box radius 0.09)
+[sq] numerical X*: lambda* = 0.500000000000, a* = 0.9432960480, d* = 0.9432960480, E(X*) (Q0<48^2, no tail) = -8.6101363238
+[sq] max |Z(linear forms) - Z(3D positions)| over 1252 indices x random X: 2.13e-14
+[sq] gradient (1/2) sum phi'(Q) A over Q0<12^2: -2.15e-03 -2.15e-03 -2.15e-03 -2.15e-03 -2.15e-03 -2.15e-03
+[sq] gradient (1/2) sum phi'(Q) A over Q0<24^2: -2.38e-04 -2.38e-04 -2.38e-04 -2.38e-04 -2.38e-04 -2.38e-04
+[sq] gradient (1/2) sum phi'(Q) A over Q0<48^2: -1.34e-15 -4.58e-15 -2.95e-15 -8.47e-15 -1.24e-14 -3.87e-15
+[sq] 400 valid random X in the box: min[(E(X)-E(X*)) - Y^T M Y] = 2.580e-04, min (E(X)-E(X*))/(Y^T M Y) = 1.4449
+[sq] negative control: the quadratic bound fails in 10/60 random directions, first at |Y|_inf = 0.2025 (box radius 0.09)
