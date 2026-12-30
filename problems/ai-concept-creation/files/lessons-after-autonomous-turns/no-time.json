@@ -1,0 +1,2174 @@
+{
+ "Y1": {
+  "months": {
+   "202512": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 658,
+      "ties": 0,
+      "losses": 110,
+      "accuracy": 0.8567708333333334,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 399,
+      "ties": 0,
+      "losses": 369,
+      "accuracy": 0.51953125,
+      "gap": 5.987950629173202
+     },
+     "six": {
+      "n": 768,
+      "wins": 395,
+      "ties": 0,
+      "losses": 373,
+      "accuracy": 0.5143229166666666,
+      "gap": 4.4471301539073815
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 206,
+      "ties": 0,
+      "losses": 562,
+      "accuracy": 0.2682291666666667,
+      "gap": 5.890412100019583
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 429,
+      "ties": 0,
+      "losses": 339,
+      "accuracy": 0.55859375,
+      "gap": 5.499184713721695
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 610,
+      "ties": 0,
+      "losses": 158,
+      "accuracy": 0.7942708333333334,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 433,
+      "ties": 0,
+      "losses": 335,
+      "accuracy": 0.5638020833333334,
+      "gap": 5.9540284589492884
+     },
+     "six": {
+      "n": 768,
+      "wins": 439,
+      "ties": 0,
+      "losses": 329,
+      "accuracy": 0.5716145833333334,
+      "gap": 5.216181960479385
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 334,
+      "ties": 0,
+      "losses": 434,
+      "accuracy": 0.4348958333333333,
+      "gap": 5.8420037850186635
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 486,
+      "ties": 0,
+      "losses": 282,
+      "accuracy": 0.6328125,
+      "gap": 4.859553002363811
+     }
+    }
+   },
+   "202603": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 536,
+      "ties": 0,
+      "losses": 232,
+      "accuracy": 0.6979166666666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 342,
+      "ties": 0,
+      "losses": 426,
+      "accuracy": 0.4453125,
+      "gap": 5.967248501776984
+     },
+     "six": {
+      "n": 768,
+      "wins": 355,
+      "ties": 0,
+      "losses": 413,
+      "accuracy": 0.4622395833333333,
+      "gap": 4.459147659598372
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 201,
+      "ties": 0,
+      "losses": 567,
+      "accuracy": 0.26171875,
+      "gap": 5.915743281395793
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 319,
+      "ties": 0,
+      "losses": 449,
+      "accuracy": 0.4153645833333333,
+      "gap": 5.576284268224155
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 441,
+      "ties": 0,
+      "losses": 327,
+      "accuracy": 0.57421875,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 302,
+      "ties": 0,
+      "losses": 466,
+      "accuracy": 0.3932291666666667,
+      "gap": 4.933247166276024
+     },
+     "six": {
+      "n": 768,
+      "wins": 355,
+      "ties": 0,
+      "losses": 413,
+      "accuracy": 0.4622395833333333,
+      "gap": 4.949604895223795
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 315,
+      "ties": 0,
+      "losses": 453,
+      "accuracy": 0.41015625,
+      "gap": 4.224938774581511
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 288,
+      "ties": 0,
+      "losses": 480,
+      "accuracy": 0.375,
+      "gap": 4.405300074604654
+     }
+    }
+   },
+   "202606": {
+    "R": {
+     "usual": {
+      "n": 765,
+      "wins": 579,
+      "ties": 0,
+      "losses": 186,
+      "accuracy": 0.7568627450980392,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 300,
+      "ties": 0,
+      "losses": 465,
+      "accuracy": 0.39215686274509803,
+      "gap": 6.030606768309643
+     },
+     "six": {
+      "n": 765,
+      "wins": 334,
+      "ties": 0,
+      "losses": 431,
+      "accuracy": 0.4366013071895425,
+      "gap": 4.509576789454512
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 146,
+      "ties": 0,
+      "losses": 619,
+      "accuracy": 0.19084967320261437,
+      "gap": 6.498514538117474
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 293,
+      "ties": 0,
+      "losses": 472,
+      "accuracy": 0.38300653594771245,
+      "gap": 5.584093081446888
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 765,
+      "wins": 407,
+      "ties": 0,
+      "losses": 358,
+      "accuracy": 0.5320261437908497,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 261,
+      "ties": 0,
+      "losses": 504,
+      "accuracy": 0.3411764705882353,
+      "gap": 5.181833312971536
+     },
+     "six": {
+      "n": 765,
+      "wins": 279,
+      "ties": 0,
+      "losses": 486,
+      "accuracy": 0.36470588235294116,
+      "gap": 5.11409368292301
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 259,
+      "ties": 0,
+      "losses": 506,
+      "accuracy": 0.338562091503268,
+      "gap": 4.096140200457298
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 237,
+      "ties": 0,
+      "losses": 528,
+      "accuracy": 0.30980392156862746,
+      "gap": 4.974007499063752
+     }
+    }
+   },
+   "202609": {
+    "R": {
+     "usual": {
+      "n": 749,
+      "wins": 634,
+      "ties": 0,
+      "losses": 115,
+      "accuracy": 0.8464619492656876,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 339,
+      "ties": 0,
+      "losses": 410,
+      "accuracy": 0.45260347129506007,
+      "gap": 7.084141725693679
+     },
+     "six": {
+      "n": 749,
+      "wins": 424,
+      "ties": 0,
+      "losses": 325,
+      "accuracy": 0.5660881174899867,
+      "gap": 5.781301781915341
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 114,
+      "ties": 0,
+      "losses": 635,
+      "accuracy": 0.15220293724966621,
+      "gap": 6.894719131761892
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 334,
+      "ties": 0,
+      "losses": 415,
+      "accuracy": 0.4459279038718291,
+      "gap": 6.171754374851647
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 749,
+      "wins": 491,
+      "ties": 0,
+      "losses": 258,
+      "accuracy": 0.6555407209612817,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 340,
+      "ties": 0,
+      "losses": 409,
+      "accuracy": 0.4539385847797063,
+      "gap": 5.396549684884139
+     },
+     "six": {
+      "n": 749,
+      "wins": 408,
+      "ties": 0,
+      "losses": 341,
+      "accuracy": 0.5447263017356475,
+      "gap": 4.6569294908817245
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 317,
+      "ties": 0,
+      "losses": 432,
+      "accuracy": 0.4232309746328438,
+      "gap": 5.110155195904261
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 361,
+      "ties": 0,
+      "losses": 388,
+      "accuracy": 0.4819759679572764,
+      "gap": 4.700556577324894
+     }
+    }
+   }
+  },
+  "query_gap": 7.084141725693679,
+  "query_same": false,
+  "all_zero_gap": 6.171754374851647,
+  "all_zero_same": false,
+  "minima": {
+   "usual": 0.5320261437908497,
+   "zero": 0.3411764705882353,
+   "both_zero": 0.30980392156862746
+  },
+  "sufficient": {
+   "usual": false,
+   "zero": false,
+   "both_zero": false
+  }
+ },
+ "Y2": {
+  "months": {
+   "202512": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 654,
+      "ties": 0,
+      "losses": 114,
+      "accuracy": 0.8515625,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 400,
+      "ties": 0,
+      "losses": 368,
+      "accuracy": 0.5208333333333334,
+      "gap": 3.4836059774233115
+     },
+     "six": {
+      "n": 768,
+      "wins": 386,
+      "ties": 0,
+      "losses": 382,
+      "accuracy": 0.5026041666666666,
+      "gap": 2.4980858031548894
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 222,
+      "ties": 0,
+      "losses": 546,
+      "accuracy": 0.2890625,
+      "gap": 3.44434959552209
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 522,
+      "ties": 0,
+      "losses": 246,
+      "accuracy": 0.6796875,
+      "gap": 1.9030220380437999
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 599,
+      "ties": 0,
+      "losses": 169,
+      "accuracy": 0.7799479166666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 438,
+      "ties": 0,
+      "losses": 330,
+      "accuracy": 0.5703125,
+      "gap": 3.204072362301986
+     },
+     "six": {
+      "n": 768,
+      "wins": 419,
+      "ties": 0,
+      "losses": 349,
+      "accuracy": 0.5455729166666666,
+      "gap": 2.7476169846023604
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 350,
+      "ties": 0,
+      "losses": 418,
+      "accuracy": 0.4557291666666667,
+      "gap": 3.316028658428383
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 531,
+      "ties": 0,
+      "losses": 237,
+      "accuracy": 0.69140625,
+      "gap": 1.5852130622660379
+     }
+    }
+   },
+   "202603": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 547,
+      "ties": 0,
+      "losses": 221,
+      "accuracy": 0.7122395833333334,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 357,
+      "ties": 0,
+      "losses": 411,
+      "accuracy": 0.46484375,
+      "gap": 2.83072886541653
+     },
+     "six": {
+      "n": 768,
+      "wins": 362,
+      "ties": 0,
+      "losses": 406,
+      "accuracy": 0.4713541666666667,
+      "gap": 2.56239395204336
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 219,
+      "ties": 0,
+      "losses": 549,
+      "accuracy": 0.28515625,
+      "gap": 2.7465379321455887
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 358,
+      "ties": 0,
+      "losses": 410,
+      "accuracy": 0.4661458333333333,
+      "gap": 1.426063356729511
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 431,
+      "ties": 0,
+      "losses": 337,
+      "accuracy": 0.5611979166666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 330,
+      "ties": 0,
+      "losses": 438,
+      "accuracy": 0.4296875,
+      "gap": 2.7352761567287316
+     },
+     "six": {
+      "n": 768,
+      "wins": 381,
+      "ties": 0,
+      "losses": 387,
+      "accuracy": 0.49609375,
+      "gap": 2.7352761567287316
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 354,
+      "ties": 0,
+      "losses": 414,
+      "accuracy": 0.4609375,
+      "gap": 2.612986237758555
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 345,
+      "ties": 0,
+      "losses": 423,
+      "accuracy": 0.44921875,
+      "gap": 1.617276418326606
+     }
+    }
+   },
+   "202606": {
+    "R": {
+     "usual": {
+      "n": 765,
+      "wins": 594,
+      "ties": 0,
+      "losses": 171,
+      "accuracy": 0.7764705882352941,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 322,
+      "ties": 0,
+      "losses": 443,
+      "accuracy": 0.42091503267973857,
+      "gap": 3.098882823339261
+     },
+     "six": {
+      "n": 765,
+      "wins": 337,
+      "ties": 0,
+      "losses": 428,
+      "accuracy": 0.44052287581699345,
+      "gap": 2.4279409769850178
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 155,
+      "ties": 0,
+      "losses": 610,
+      "accuracy": 0.20261437908496732,
+      "gap": 3.4621255144969068
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 280,
+      "ties": 0,
+      "losses": 485,
+      "accuracy": 0.3660130718954248,
+      "gap": 1.7252219955786052
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 765,
+      "wins": 417,
+      "ties": 0,
+      "losses": 348,
+      "accuracy": 0.5450980392156862,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 311,
+      "ties": 0,
+      "losses": 454,
+      "accuracy": 0.4065359477124183,
+      "gap": 3.061872320519195
+     },
+     "six": {
+      "n": 765,
+      "wins": 321,
+      "ties": 0,
+      "losses": 444,
+      "accuracy": 0.4196078431372549,
+      "gap": 2.2061393173826005
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 310,
+      "ties": 0,
+      "losses": 455,
+      "accuracy": 0.40522875816993464,
+      "gap": 2.5384016258555775
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 288,
+      "ties": 0,
+      "losses": 477,
+      "accuracy": 0.3764705882352941,
+      "gap": 1.470196405841403
+     }
+    }
+   },
+   "202609": {
+    "R": {
+     "usual": {
+      "n": 749,
+      "wins": 646,
+      "ties": 0,
+      "losses": 103,
+      "accuracy": 0.8624833110814419,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 354,
+      "ties": 0,
+      "losses": 395,
+      "accuracy": 0.472630173564753,
+      "gap": 3.8543166997965246
+     },
+     "six": {
+      "n": 749,
+      "wins": 416,
+      "ties": 0,
+      "losses": 333,
+      "accuracy": 0.5554072096128171,
+      "gap": 2.617462667816092
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 115,
+      "ties": 0,
+      "losses": 634,
+      "accuracy": 0.15353805073431243,
+      "gap": 3.5177296495698682
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 434,
+      "ties": 0,
+      "losses": 315,
+      "accuracy": 0.5794392523364486,
+      "gap": 1.8599458664108854
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 749,
+      "wins": 496,
+      "ties": 0,
+      "losses": 253,
+      "accuracy": 0.6622162883845126,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 378,
+      "ties": 0,
+      "losses": 371,
+      "accuracy": 0.5046728971962616,
+      "gap": 3.0843030987502544
+     },
+     "six": {
+      "n": 749,
+      "wins": 419,
+      "ties": 0,
+      "losses": 330,
+      "accuracy": 0.5594125500667557,
+      "gap": 2.413502828109455
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 332,
+      "ties": 0,
+      "losses": 417,
+      "accuracy": 0.4432576769025367,
+      "gap": 2.852910318219946
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 434,
+      "ties": 0,
+      "losses": 315,
+      "accuracy": 0.5794392523364486,
+      "gap": 1.4662388916407463
+     }
+    }
+   }
+  },
+  "query_gap": 3.8543166997965246,
+  "query_same": false,
+  "all_zero_gap": 1.9030220380437999,
+  "all_zero_same": false,
+  "minima": {
+   "usual": 0.5450980392156862,
+   "zero": 0.4065359477124183,
+   "both_zero": 0.3764705882352941
+  },
+  "sufficient": {
+   "usual": false,
+   "zero": false,
+   "both_zero": false
+  }
+ },
+ "Y3": {
+  "months": {
+   "202512": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 658,
+      "ties": 0,
+      "losses": 110,
+      "accuracy": 0.8567708333333334,
+      "gap": 0.3789427818850061
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 600,
+      "ties": 0,
+      "losses": 168,
+      "accuracy": 0.78125,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 600,
+      "ties": 0,
+      "losses": 168,
+      "accuracy": 0.78125,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 600,
+      "ties": 0,
+      "losses": 168,
+      "accuracy": 0.78125,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 600,
+      "ties": 0,
+      "losses": 168,
+      "accuracy": 0.78125,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 597,
+      "ties": 0,
+      "losses": 171,
+      "accuracy": 0.77734375,
+      "gap": 0.33381980620761886
+     }
+    }
+   },
+   "202603": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 541,
+      "ties": 0,
+      "losses": 227,
+      "accuracy": 0.7044270833333334,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 541,
+      "ties": 0,
+      "losses": 227,
+      "accuracy": 0.7044270833333334,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 541,
+      "ties": 0,
+      "losses": 227,
+      "accuracy": 0.7044270833333334,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 541,
+      "ties": 0,
+      "losses": 227,
+      "accuracy": 0.7044270833333334,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 537,
+      "ties": 0,
+      "losses": 231,
+      "accuracy": 0.69921875,
+      "gap": 0.34343744672901555
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 456,
+      "ties": 0,
+      "losses": 312,
+      "accuracy": 0.59375,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 456,
+      "ties": 0,
+      "losses": 312,
+      "accuracy": 0.59375,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 456,
+      "ties": 0,
+      "losses": 312,
+      "accuracy": 0.59375,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 456,
+      "ties": 0,
+      "losses": 312,
+      "accuracy": 0.59375,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 465,
+      "ties": 0,
+      "losses": 303,
+      "accuracy": 0.60546875,
+      "gap": 0.35995035795753694
+     }
+    }
+   },
+   "202606": {
+    "R": {
+     "usual": {
+      "n": 765,
+      "wins": 540,
+      "ties": 0,
+      "losses": 225,
+      "accuracy": 0.7058823529411765,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 540,
+      "ties": 0,
+      "losses": 225,
+      "accuracy": 0.7058823529411765,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 765,
+      "wins": 540,
+      "ties": 0,
+      "losses": 225,
+      "accuracy": 0.7058823529411765,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 540,
+      "ties": 0,
+      "losses": 225,
+      "accuracy": 0.7058823529411765,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 545,
+      "ties": 0,
+      "losses": 220,
+      "accuracy": 0.7124183006535948,
+      "gap": 0.29089631150105866
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 765,
+      "wins": 429,
+      "ties": 0,
+      "losses": 336,
+      "accuracy": 0.5607843137254902,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 429,
+      "ties": 0,
+      "losses": 336,
+      "accuracy": 0.5607843137254902,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 765,
+      "wins": 429,
+      "ties": 0,
+      "losses": 336,
+      "accuracy": 0.5607843137254902,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 429,
+      "ties": 0,
+      "losses": 336,
+      "accuracy": 0.5607843137254902,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 440,
+      "ties": 0,
+      "losses": 325,
+      "accuracy": 0.5751633986928104,
+      "gap": 0.3009369872061405
+     }
+    }
+   },
+   "202609": {
+    "R": {
+     "usual": {
+      "n": 749,
+      "wins": 640,
+      "ties": 0,
+      "losses": 109,
+      "accuracy": 0.8544726301735648,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 640,
+      "ties": 0,
+      "losses": 109,
+      "accuracy": 0.8544726301735648,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 749,
+      "wins": 640,
+      "ties": 0,
+      "losses": 109,
+      "accuracy": 0.8544726301735648,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 640,
+      "ties": 0,
+      "losses": 109,
+      "accuracy": 0.8544726301735648,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 640,
+      "ties": 0,
+      "losses": 109,
+      "accuracy": 0.8544726301735648,
+      "gap": 0.2830429572579465
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 749,
+      "wins": 504,
+      "ties": 0,
+      "losses": 245,
+      "accuracy": 0.6728971962616822,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 504,
+      "ties": 0,
+      "losses": 245,
+      "accuracy": 0.6728971962616822,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 749,
+      "wins": 504,
+      "ties": 0,
+      "losses": 245,
+      "accuracy": 0.6728971962616822,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 504,
+      "ties": 0,
+      "losses": 245,
+      "accuracy": 0.6728971962616822,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 496,
+      "ties": 0,
+      "losses": 253,
+      "accuracy": 0.6622162883845126,
+      "gap": 0.2787372143919376
+     }
+    }
+   }
+  },
+  "query_gap": 0.0,
+  "query_same": true,
+  "all_zero_gap": 0.3789427818850061,
+  "all_zero_same": false,
+  "minima": {
+   "usual": 0.5607843137254902,
+   "zero": 0.5607843137254902,
+   "both_zero": 0.5751633986928104
+  },
+  "sufficient": {
+   "usual": true,
+   "zero": true,
+   "both_zero": true
+  }
+ },
+ "Y4": {
+  "months": {
+   "202512": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 674,
+      "ties": 0,
+      "losses": 94,
+      "accuracy": 0.8776041666666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 674,
+      "ties": 0,
+      "losses": 94,
+      "accuracy": 0.8776041666666666,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 674,
+      "ties": 0,
+      "losses": 94,
+      "accuracy": 0.8776041666666666,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 674,
+      "ties": 0,
+      "losses": 94,
+      "accuracy": 0.8776041666666666,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 674,
+      "ties": 0,
+      "losses": 94,
+      "accuracy": 0.8776041666666666,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 597,
+      "ties": 0,
+      "losses": 171,
+      "accuracy": 0.77734375,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 597,
+      "ties": 0,
+      "losses": 171,
+      "accuracy": 0.77734375,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 597,
+      "ties": 0,
+      "losses": 171,
+      "accuracy": 0.77734375,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 597,
+      "ties": 0,
+      "losses": 171,
+      "accuracy": 0.77734375,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 597,
+      "ties": 0,
+      "losses": 171,
+      "accuracy": 0.77734375,
+      "gap": 0.0
+     }
+    }
+   },
+   "202603": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 561,
+      "ties": 0,
+      "losses": 207,
+      "accuracy": 0.73046875,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 561,
+      "ties": 0,
+      "losses": 207,
+      "accuracy": 0.73046875,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 561,
+      "ties": 0,
+      "losses": 207,
+      "accuracy": 0.73046875,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 561,
+      "ties": 0,
+      "losses": 207,
+      "accuracy": 0.73046875,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 561,
+      "ties": 0,
+      "losses": 207,
+      "accuracy": 0.73046875,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 475,
+      "ties": 0,
+      "losses": 293,
+      "accuracy": 0.6184895833333334,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 475,
+      "ties": 0,
+      "losses": 293,
+      "accuracy": 0.6184895833333334,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 475,
+      "ties": 0,
+      "losses": 293,
+      "accuracy": 0.6184895833333334,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 475,
+      "ties": 0,
+      "losses": 293,
+      "accuracy": 0.6184895833333334,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 475,
+      "ties": 0,
+      "losses": 293,
+      "accuracy": 0.6184895833333334,
+      "gap": 0.0
+     }
+    }
+   },
+   "202606": {
+    "R": {
+     "usual": {
+      "n": 765,
+      "wins": 584,
+      "ties": 0,
+      "losses": 181,
+      "accuracy": 0.7633986928104575,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 584,
+      "ties": 0,
+      "losses": 181,
+      "accuracy": 0.7633986928104575,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 765,
+      "wins": 584,
+      "ties": 0,
+      "losses": 181,
+      "accuracy": 0.7633986928104575,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 584,
+      "ties": 0,
+      "losses": 181,
+      "accuracy": 0.7633986928104575,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 584,
+      "ties": 0,
+      "losses": 181,
+      "accuracy": 0.7633986928104575,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 765,
+      "wins": 456,
+      "ties": 0,
+      "losses": 309,
+      "accuracy": 0.596078431372549,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 456,
+      "ties": 0,
+      "losses": 309,
+      "accuracy": 0.596078431372549,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 765,
+      "wins": 456,
+      "ties": 0,
+      "losses": 309,
+      "accuracy": 0.596078431372549,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 456,
+      "ties": 0,
+      "losses": 309,
+      "accuracy": 0.596078431372549,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 456,
+      "ties": 0,
+      "losses": 309,
+      "accuracy": 0.596078431372549,
+      "gap": 0.0
+     }
+    }
+   },
+   "202609": {
+    "R": {
+     "usual": {
+      "n": 749,
+      "wins": 631,
+      "ties": 0,
+      "losses": 118,
+      "accuracy": 0.842456608811749,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 631,
+      "ties": 0,
+      "losses": 118,
+      "accuracy": 0.842456608811749,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 749,
+      "wins": 631,
+      "ties": 0,
+      "losses": 118,
+      "accuracy": 0.842456608811749,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 631,
+      "ties": 0,
+      "losses": 118,
+      "accuracy": 0.842456608811749,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 631,
+      "ties": 0,
+      "losses": 118,
+      "accuracy": 0.842456608811749,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 749,
+      "wins": 481,
+      "ties": 0,
+      "losses": 268,
+      "accuracy": 0.6421895861148198,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 481,
+      "ties": 0,
+      "losses": 268,
+      "accuracy": 0.6421895861148198,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 749,
+      "wins": 481,
+      "ties": 0,
+      "losses": 268,
+      "accuracy": 0.6421895861148198,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 481,
+      "ties": 0,
+      "losses": 268,
+      "accuracy": 0.6421895861148198,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 481,
+      "ties": 0,
+      "losses": 268,
+      "accuracy": 0.6421895861148198,
+      "gap": 0.0
+     }
+    }
+   }
+  },
+  "query_gap": 0.0,
+  "query_same": true,
+  "all_zero_gap": 0.0,
+  "all_zero_same": true,
+  "minima": {
+   "usual": 0.596078431372549,
+   "zero": 0.596078431372549,
+   "both_zero": 0.596078431372549
+  },
+  "sufficient": {
+   "usual": true,
+   "zero": true,
+   "both_zero": true
+  }
+ },
+ "Y5": {
+  "months": {
+   "202512": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 655,
+      "ties": 0,
+      "losses": 113,
+      "accuracy": 0.8528645833333334,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 364,
+      "ties": 0,
+      "losses": 404,
+      "accuracy": 0.4739583333333333,
+      "gap": 4.903993607698556
+     },
+     "six": {
+      "n": 768,
+      "wins": 367,
+      "ties": 0,
+      "losses": 401,
+      "accuracy": 0.4778645833333333,
+      "gap": 3.653179535358308
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 202,
+      "ties": 0,
+      "losses": 566,
+      "accuracy": 0.2630208333333333,
+      "gap": 4.906099001253827
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 501,
+      "ties": 0,
+      "losses": 267,
+      "accuracy": 0.65234375,
+      "gap": 2.5650827675735743
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 603,
+      "ties": 0,
+      "losses": 165,
+      "accuracy": 0.78515625,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 398,
+      "ties": 0,
+      "losses": 370,
+      "accuracy": 0.5182291666666666,
+      "gap": 2.9747141701798228
+     },
+     "six": {
+      "n": 768,
+      "wins": 378,
+      "ties": 0,
+      "losses": 390,
+      "accuracy": 0.4921875,
+      "gap": 2.5139196671382917
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 311,
+      "ties": 0,
+      "losses": 457,
+      "accuracy": 0.4049479166666667,
+      "gap": 3.0795153862072677
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 500,
+      "ties": 0,
+      "losses": 268,
+      "accuracy": 0.6510416666666666,
+      "gap": 1.549227500109989
+     }
+    }
+   },
+   "202603": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 561,
+      "ties": 0,
+      "losses": 207,
+      "accuracy": 0.73046875,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 360,
+      "ties": 0,
+      "losses": 408,
+      "accuracy": 0.46875,
+      "gap": 3.9908551513313633
+     },
+     "six": {
+      "n": 768,
+      "wins": 340,
+      "ties": 0,
+      "losses": 428,
+      "accuracy": 0.4427083333333333,
+      "gap": 3.3314223603475317
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 210,
+      "ties": 0,
+      "losses": 558,
+      "accuracy": 0.2734375,
+      "gap": 4.0408974190593545
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 369,
+      "ties": 0,
+      "losses": 399,
+      "accuracy": 0.48046875,
+      "gap": 2.523084641264148
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 449,
+      "ties": 0,
+      "losses": 319,
+      "accuracy": 0.5846354166666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 341,
+      "ties": 0,
+      "losses": 427,
+      "accuracy": 0.4440104166666667,
+      "gap": 2.2703627646576394
+     },
+     "six": {
+      "n": 768,
+      "wins": 367,
+      "ties": 0,
+      "losses": 401,
+      "accuracy": 0.4778645833333333,
+      "gap": 2.2461453145800836
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 343,
+      "ties": 0,
+      "losses": 425,
+      "accuracy": 0.4466145833333333,
+      "gap": 2.287077537417144
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 374,
+      "ties": 0,
+      "losses": 394,
+      "accuracy": 0.4869791666666667,
+      "gap": 1.3542785193382139
+     }
+    }
+   },
+   "202606": {
+    "R": {
+     "usual": {
+      "n": 765,
+      "wins": 610,
+      "ties": 0,
+      "losses": 155,
+      "accuracy": 0.7973856209150327,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 334,
+      "ties": 0,
+      "losses": 431,
+      "accuracy": 0.4366013071895425,
+      "gap": 5.357164989891177
+     },
+     "six": {
+      "n": 765,
+      "wins": 343,
+      "ties": 0,
+      "losses": 422,
+      "accuracy": 0.44836601307189544,
+      "gap": 3.727783514401156
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 140,
+      "ties": 0,
+      "losses": 625,
+      "accuracy": 0.1830065359477124,
+      "gap": 5.698896130441234
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 302,
+      "ties": 0,
+      "losses": 463,
+      "accuracy": 0.39477124183006534,
+      "gap": 3.007590964159756
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 765,
+      "wins": 469,
+      "ties": 0,
+      "losses": 296,
+      "accuracy": 0.6130718954248366,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 301,
+      "ties": 0,
+      "losses": 464,
+      "accuracy": 0.3934640522875817,
+      "gap": 2.9452918693320758
+     },
+     "six": {
+      "n": 765,
+      "wins": 307,
+      "ties": 0,
+      "losses": 458,
+      "accuracy": 0.4013071895424837,
+      "gap": 2.273151439873663
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 264,
+      "ties": 0,
+      "losses": 501,
+      "accuracy": 0.34509803921568627,
+      "gap": 2.618083039081199
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 301,
+      "ties": 0,
+      "losses": 464,
+      "accuracy": 0.3934640522875817,
+      "gap": 1.6026012188301526
+     }
+    }
+   },
+   "202609": {
+    "R": {
+     "usual": {
+      "n": 749,
+      "wins": 643,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8584779706275033,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 334,
+      "ties": 0,
+      "losses": 415,
+      "accuracy": 0.4459279038718291,
+      "gap": 5.0367327268550435
+     },
+     "six": {
+      "n": 749,
+      "wins": 421,
+      "ties": 0,
+      "losses": 328,
+      "accuracy": 0.562082777036048,
+      "gap": 3.6556646177909524
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 134,
+      "ties": 0,
+      "losses": 615,
+      "accuracy": 0.17890520694259013,
+      "gap": 5.134475035853164
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 444,
+      "ties": 0,
+      "losses": 305,
+      "accuracy": 0.5927903871829105,
+      "gap": 2.6756311217104902
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 749,
+      "wins": 508,
+      "ties": 0,
+      "losses": 241,
+      "accuracy": 0.678237650200267,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 362,
+      "ties": 0,
+      "losses": 387,
+      "accuracy": 0.4833110814419226,
+      "gap": 2.5300505155364377
+     },
+     "six": {
+      "n": 749,
+      "wins": 410,
+      "ties": 0,
+      "losses": 339,
+      "accuracy": 0.5473965287049399,
+      "gap": 2.2078690817244455
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 310,
+      "ties": 0,
+      "losses": 439,
+      "accuracy": 0.41388518024032045,
+      "gap": 2.5429461770740343
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 443,
+      "ties": 0,
+      "losses": 306,
+      "accuracy": 0.5914552736982643,
+      "gap": 1.372663187359894
+     }
+    }
+   }
+  },
+  "query_gap": 5.698896130441234,
+  "query_same": false,
+  "all_zero_gap": 3.007590964159756,
+  "all_zero_same": false,
+  "minima": {
+   "usual": 0.5846354166666666,
+   "zero": 0.3934640522875817,
+   "both_zero": 0.3934640522875817
+  },
+  "sufficient": {
+   "usual": true,
+   "zero": false,
+   "both_zero": false
+  }
+ },
+ "Y6": {
+  "months": {
+   "202512": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 662,
+      "ties": 0,
+      "losses": 106,
+      "accuracy": 0.8619791666666666,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 614,
+      "ties": 0,
+      "losses": 154,
+      "accuracy": 0.7994791666666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 614,
+      "ties": 0,
+      "losses": 154,
+      "accuracy": 0.7994791666666666,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 614,
+      "ties": 0,
+      "losses": 154,
+      "accuracy": 0.7994791666666666,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 614,
+      "ties": 0,
+      "losses": 154,
+      "accuracy": 0.7994791666666666,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 614,
+      "ties": 0,
+      "losses": 154,
+      "accuracy": 0.7994791666666666,
+      "gap": 0.0
+     }
+    }
+   },
+   "202603": {
+    "R": {
+     "usual": {
+      "n": 768,
+      "wins": 558,
+      "ties": 0,
+      "losses": 210,
+      "accuracy": 0.7265625,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 558,
+      "ties": 0,
+      "losses": 210,
+      "accuracy": 0.7265625,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 558,
+      "ties": 0,
+      "losses": 210,
+      "accuracy": 0.7265625,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 558,
+      "ties": 0,
+      "losses": 210,
+      "accuracy": 0.7265625,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 558,
+      "ties": 0,
+      "losses": 210,
+      "accuracy": 0.7265625,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 768,
+      "wins": 434,
+      "ties": 0,
+      "losses": 334,
+      "accuracy": 0.5651041666666666,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 768,
+      "wins": 434,
+      "ties": 0,
+      "losses": 334,
+      "accuracy": 0.5651041666666666,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 768,
+      "wins": 434,
+      "ties": 0,
+      "losses": 334,
+      "accuracy": 0.5651041666666666,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 768,
+      "wins": 434,
+      "ties": 0,
+      "losses": 334,
+      "accuracy": 0.5651041666666666,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 768,
+      "wins": 434,
+      "ties": 0,
+      "losses": 334,
+      "accuracy": 0.5651041666666666,
+      "gap": 0.0
+     }
+    }
+   },
+   "202606": {
+    "R": {
+     "usual": {
+      "n": 765,
+      "wins": 563,
+      "ties": 0,
+      "losses": 202,
+      "accuracy": 0.7359477124183007,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 563,
+      "ties": 0,
+      "losses": 202,
+      "accuracy": 0.7359477124183007,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 765,
+      "wins": 563,
+      "ties": 0,
+      "losses": 202,
+      "accuracy": 0.7359477124183007,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 563,
+      "ties": 0,
+      "losses": 202,
+      "accuracy": 0.7359477124183007,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 563,
+      "ties": 0,
+      "losses": 202,
+      "accuracy": 0.7359477124183007,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 765,
+      "wins": 394,
+      "ties": 0,
+      "losses": 371,
+      "accuracy": 0.515032679738562,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 765,
+      "wins": 394,
+      "ties": 0,
+      "losses": 371,
+      "accuracy": 0.515032679738562,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 765,
+      "wins": 394,
+      "ties": 0,
+      "losses": 371,
+      "accuracy": 0.515032679738562,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 765,
+      "wins": 394,
+      "ties": 0,
+      "losses": 371,
+      "accuracy": 0.515032679738562,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 765,
+      "wins": 394,
+      "ties": 0,
+      "losses": 371,
+      "accuracy": 0.515032679738562,
+      "gap": 0.0
+     }
+    }
+   },
+   "202609": {
+    "R": {
+     "usual": {
+      "n": 749,
+      "wins": 651,
+      "ties": 0,
+      "losses": 98,
+      "accuracy": 0.8691588785046729,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 651,
+      "ties": 0,
+      "losses": 98,
+      "accuracy": 0.8691588785046729,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 749,
+      "wins": 651,
+      "ties": 0,
+      "losses": 98,
+      "accuracy": 0.8691588785046729,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 651,
+      "ties": 0,
+      "losses": 98,
+      "accuracy": 0.8691588785046729,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 651,
+      "ties": 0,
+      "losses": 98,
+      "accuracy": 0.8691588785046729,
+      "gap": 0.0
+     }
+    },
+    "F": {
+     "usual": {
+      "n": 749,
+      "wins": 491,
+      "ties": 0,
+      "losses": 258,
+      "accuracy": 0.6555407209612817,
+      "gap": 0.0
+     },
+     "zero": {
+      "n": 749,
+      "wins": 491,
+      "ties": 0,
+      "losses": 258,
+      "accuracy": 0.6555407209612817,
+      "gap": 0.0
+     },
+     "six": {
+      "n": 749,
+      "wins": 491,
+      "ties": 0,
+      "losses": 258,
+      "accuracy": 0.6555407209612817,
+      "gap": 0.0
+     },
+     "twelve": {
+      "n": 749,
+      "wins": 491,
+      "ties": 0,
+      "losses": 258,
+      "accuracy": 0.6555407209612817,
+      "gap": 0.0
+     },
+     "both_zero": {
+      "n": 749,
+      "wins": 491,
+      "ties": 0,
+      "losses": 258,
+      "accuracy": 0.6555407209612817,
+      "gap": 0.0
+     }
+    }
+   }
+  },
+  "query_gap": 0.0,
+  "query_same": true,
+  "all_zero_gap": 0.0,
+  "all_zero_same": true,
+  "minima": {
+   "usual": 0.515032679738562,
+   "zero": 0.515032679738562,
+   "both_zero": 0.515032679738562
+  },
+  "sufficient": {
+   "usual": false,
+   "zero": false,
+   "both_zero": false
+  }
+ }
+}

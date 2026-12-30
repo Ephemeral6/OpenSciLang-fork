@@ -1,0 +1,20 @@
+{
+ "utc": "2026-12-29T22:12:32.965203+00:00",
+ "note": "Before Y delivery, after the host read the earlier X and seasonal results. Host scoring code, controls and local input digests.",
+ "sha256": {
+  "trials.py": "f45ce963ea2df944247c2ed577ece27a7b72ce89815ab78186c7c4a89750b23c",
+  "references.py": "f42863ad9433f2ff3f6eb776328eca90ef884d8814083070b43668d3cf042ece",
+  "judgment.py": "5741f67c71954fa7e80f54021f0fc5c809e703047f98d2e5e8805b53f1bd465f",
+  "audit.py": "b512e7159a008aad2c3b1887db3630f3601bfc9972e74cf3c237c048d5a41ffe",
+  "batch.py": "b0d8b2161c94f53c7f0866f1f885f631167e66e4dbc721cbbaef769dea3285ab",
+  "controls.json": "579bd1b46669e5af787fa686d56464208e9eb7272c01d14f1dbb24b009e657f4",
+  "checks-controls.json": "b0beb1be5845c3e7da73101492f3a471e94f99253274ad20c72efe3b0d412fb0",
+  "train.csv": "d52f74dbb32f51c30c2f3414aa5279e9708159f28b4b21358d97f9790ba8f72d",
+  "dev1.csv": "06e968f01096513a71ac4d0a58a9d101ffcdd570c0981d06bfebe7b0a3338bc1",
+  "dev2.csv": "9cfc565afde0d031764a722a3abc4cd613c08b06f193ef7fdc556ff70fcd0ed8",
+  "epn-202512.csv": "113bf9c2337c1a4191c70a5ac7bc2feed6f5f2ac4b9a24c5f55a0075e389a227",
+  "epn-202603.csv": "f59c2a6f24db061d9673a48d2f42c62c7c29ca4f4c9a7e174fac8ce7047fa1f4",
+  "epn-202606.csv": "a41cc2cedbda192c200ed664b8d23d32cc9971916c8d2681b77e041e0566ed3e",
+  "epn-202609.csv": "c4a7bbcc0aa457c3179f7ffe21df8cee608ac54d9283a3c9c338090fc8ebae91"
+ }
+}
