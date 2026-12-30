@@ -1,0 +1,2 @@
+WIDE b0=46/25: 165 cells, max bound 17.16464468 at a=[0.937500,0.945312] (D=1.603672, E=1.202754, chain=1.007954, rows=0.728518, layers=1.829967, coset=10.004528, tail=0.013620); cells not below 17.22: 0
+RESULT: ALL CELLS BELOW 17.22

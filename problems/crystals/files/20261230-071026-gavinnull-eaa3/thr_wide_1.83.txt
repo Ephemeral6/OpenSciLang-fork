@@ -1,0 +1,2 @@
+WIDE b0=183/100: 165 cells, max bound 17.26357989 at a=[0.937500,0.945312] (D=1.593672, E=1.195254, chain=1.007954, rows=0.740842, layers=1.854436, coset=10.029877, tail=0.013620); cells not below 17.22: 9
+RESULT: FAILED

@@ -1,0 +1,2 @@
+EXACT wide a=[2,None] bound=13.2698174959 below 17.22: True
+  chain=0.2387067579, rows=0.6274388997, layers=1.5205591478, coset=8.4806443628, tail=0.0078817612
