@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "statement": "只有 TIP4P 单次翻转降低超过 0.001 kJ/mol 并保留起点冰核类别，才计入同类改进。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/20261226-174410-ephemeral6-4ec5.md",
+    "version": "20261226-174410-ephemeral6-4ec5",
+    "locator": "研究过程中的能量降低和冰核判据。本篇对两类都要求类别不变。"
+  },
+  "assumptions": [
+    "输入 d 是松弛后减起点的能量差，单位 kJ/mol。a、b 是前后最大连通冰核的分子数。",
+    "只用于经核查的完全松弛终点。"
+  ],
+  "falsifier": "若降低未超过阈值、或者跨越 10 分子类别边界的终点通过判定，则计数有误。",
+  "limitations": [
+    "只检验最终判定，不能重算能量、冰核或收敛性。"
+  ],
+  "method": {
+    "name": "保留冰核类别的单环降能",
+    "description": "检查 d 严格小于 −0.001，并且 a 和 b 都小于 10 或都至少为 10。",
+    "variables": {
+      "d": {
+        "type": "rational",
+        "unit": "kJ/mol",
+        "description": "松弛后的相对能量"
+      },
+      "a": {
+        "type": "integer",
+        "unit": "1",
+        "description": "初始冰核大小"
+      },
+      "b": {
+        "type": "integer",
+        "unit": "1",
+        "description": "终点冰核大小"
+      }
+    },
+    "domain": "a >= 0 and b >= 0",
+    "expression": "d < -0.001 and ((a < 10 and b < 10) or (a >= 10 and b >= 10))",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "keeps ten",
+      "kind": "positive",
+      "inputs": {
+        "d": "-1.72819",
+        "a": 12,
+        "b": 10
+      },
+      "expected": true
+    },
+    {
+      "name": "loses core",
+      "kind": "negative",
+      "inputs": {
+        "d": "-0.11875",
+        "a": 11,
+        "b": 9
+      },
+      "expected": false
+    },
+    {
+      "name": "threshold",
+      "kind": "boundary",
+      "inputs": {
+        "d": "-0.001",
+        "a": 0,
+        "b": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "new core",
+      "kind": "example",
+      "inputs": {
+        "d": "-2",
+        "a": 9,
+        "b": 10
+      },
+      "expected": false
+    },
+    {
+      "name": "stays below",
+      "kind": "example",
+      "inputs": {
+        "d": "-2.12527",
+        "a": 0,
+        "b": 1
+      },
+      "expected": true
+    },
+    {
+      "name": "positive cost",
+      "kind": "example",
+      "inputs": {
+        "d": "1.1",
+        "a": 12,
+        "b": 12
+      },
+      "expected": false
+    },
+    {
+      "name": "below threshold",
+      "kind": "example",
+      "inputs": {
+        "d": "-0.00099",
+        "a": 0,
+        "b": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "keeps core",
+      "kind": "example",
+      "inputs": {
+        "d": "-0.01",
+        "a": 10,
+        "b": 11
+      },
+      "expected": true
+    },
+    {
+      "name": "nine remains nine",
+      "kind": "example",
+      "inputs": {
+        "d": "-1",
+        "a": 9,
+        "b": 9
+      },
+      "expected": true
+    },
+    {
+      "name": "bad size",
+      "kind": "invalid",
+      "inputs": {
+        "d": "0",
+        "a": -1,
+        "b": 1
+      }
+    },
+    {
+      "name": "from ten to nine",
+      "kind": "example",
+      "inputs": {
+        "a": 10,
+        "b": 9,
+        "d": -1
+      },
+      "expected": false
+    },
+    {
+      "name": "exactly ten",
+      "kind": "example",
+      "inputs": {
+        "a": 10,
+        "b": 10,
+        "d": "-0.1"
+      },
+      "expected": true
+    }
+  ],
+  "mutations": [
+    {
+      "name": "只看能量",
+      "expression": "d < -0.001"
+    },
+    {
+      "name": "允许升格",
+      "expression": "d < -0.001 and (a < 10 or b >= 10)"
+    }
+  ]
+}

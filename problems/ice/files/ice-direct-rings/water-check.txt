@@ -1,0 +1,896 @@
+starts.xyz: tip4p  n = 12  E = -492.9082 kJ/mol  per molecule -41.0757  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+starts.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+starts.xyz: tip4p  n = 90  E = -4342.2518 kJ/mol  per molecule -48.2472  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+starts.xyz: tip4p  n = 90  E = -4396.5961 kJ/mol  per molecule -48.8511  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+starts.xyz: tip4p  n = 140  E = -6903.9782 kJ/mol  per molecule -49.3141  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+starts.xyz: tip4p  n = 140  E = -6907.2875 kJ/mol  per molecule -49.3378  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+starts.xyz: tip4p  n = 160  E = -7936.1618 kJ/mol  per molecule -49.6010  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+starts.xyz: tip4p  n = 160  E = -7937.6459 kJ/mol  per molecule -49.6103  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -489.6841 kJ/mol  per molecule -40.8070  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.86. Use water.py relax
+end.xyz: tip4p  n = 12  E = -492.8792 kJ/mol  per molecule -41.0733  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -490.0401 kJ/mol  per molecule -40.8367  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.5. Use water.py relax
+end.xyz: tip4p  n = 12  E = -492.8928 kJ/mol  per molecule -41.0744  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -490.0401 kJ/mol  per molecule -40.8367  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.4. Use water.py relax
+end.xyz: tip4p  n = 12  E = -492.8928 kJ/mol  per molecule -41.0744  hydrogen bonds 20  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.6557 kJ/mol  per molecule -39.3880  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 27. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.8721 kJ/mol  per molecule -39.4060  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 24.3. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.6557 kJ/mol  per molecule -39.3880  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.1. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.6557 kJ/mol  per molecule -39.3880  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.6557 kJ/mol  per molecule -39.3880  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.7. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.3578 kJ/mol  per molecule -40.0298  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.8721 kJ/mol  per molecule -39.4060  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.9. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.8721 kJ/mol  per molecule -39.4060  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.8. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -472.8721 kJ/mol  per molecule -39.4060  hydrogen bonds 18  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25. Use water.py relax
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 12  E = -480.6110 kJ/mol  per molecule -40.0509  hydrogen bonds 19  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -869.3339 kJ/mol  per molecule -43.4667  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 7.72. Use water.py relax
+end.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -869.5829 kJ/mol  per molecule -43.4791  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 7.41. Use water.py relax
+end.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -863.5190 kJ/mol  per molecule -43.1760  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 27. Use water.py relax
+end.xyz: tip4p  n = 20  E = -869.4030 kJ/mol  per molecule -43.4702  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -866.3260 kJ/mol  per molecule -43.3163  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23.9. Use water.py relax
+end.xyz: tip4p  n = 20  E = -870.5273 kJ/mol  per molecule -43.5264  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -865.9924 kJ/mol  per molecule -43.2996  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 27.4. Use water.py relax
+end.xyz: tip4p  n = 20  E = -870.5568 kJ/mol  per molecule -43.5278  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -856.9540 kJ/mol  per molecule -42.8477  hydrogen bonds 32  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.5. Use water.py relax
+end.xyz: tip4p  n = 20  E = -866.2207 kJ/mol  per molecule -43.3110  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -853.7081 kJ/mol  per molecule -42.6854  hydrogen bonds 32  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.6. Use water.py relax
+end.xyz: tip4p  n = 20  E = -867.3967 kJ/mol  per molecule -43.3698  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -868.3071 kJ/mol  per molecule -43.4154  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 9.47. Use water.py relax
+end.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -852.6672 kJ/mol  per molecule -42.6334  hydrogen bonds 32  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23.6. Use water.py relax
+end.xyz: tip4p  n = 20  E = -862.9433 kJ/mol  per molecule -43.1472  hydrogen bonds 33  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -862.9433 kJ/mol  per molecule -43.1472  hydrogen bonds 33  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -868.2257 kJ/mol  per molecule -43.4113  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 10.3. Use water.py relax
+end.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -872.9887 kJ/mol  per molecule -43.6494  hydrogen bonds 34  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -849.8767 kJ/mol  per molecule -42.4938  hydrogen bonds 32  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 29.9. Use water.py relax
+end.xyz: tip4p  n = 20  E = -860.7475 kJ/mol  per molecule -43.0374  hydrogen bonds 33  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -860.7475 kJ/mol  per molecule -43.0374  hydrogen bonds 33  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -854.1888 kJ/mol  per molecule -42.7094  hydrogen bonds 32  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23.5. Use water.py relax
+end.xyz: tip4p  n = 20  E = -863.2462 kJ/mol  per molecule -43.1623  hydrogen bonds 33  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 20  E = -863.2462 kJ/mol  per molecule -43.1623  hydrogen bonds 33  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4335.7364 kJ/mol  per molecule -48.1748  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 14.6. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4341.3743 kJ/mol  per molecule -48.2375  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4331.8749 kJ/mol  per molecule -48.1319  hydrogen bonds 160  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 23.3. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4338.2527 kJ/mol  per molecule -48.2028  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4337.3726 kJ/mol  per molecule -48.1930  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 12.5. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4341.2307 kJ/mol  per molecule -48.2359  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4334.6338 kJ/mol  per molecule -48.1626  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 12.2. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4338.3868 kJ/mol  per molecule -48.2043  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4328.5147 kJ/mol  per molecule -48.0946  hydrogen bonds 159  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 18.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4335.5933 kJ/mol  per molecule -48.1733  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4333.1607 kJ/mol  per molecule -48.1462  hydrogen bonds 160  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 17. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4336.7403 kJ/mol  per molecule -48.1860  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4329.1419 kJ/mol  per molecule -48.1016  hydrogen bonds 159  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 20.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4335.5091 kJ/mol  per molecule -48.1723  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4332.2446 kJ/mol  per molecule -48.1361  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 30.6. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4341.3400 kJ/mol  per molecule -48.2371  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4330.6101 kJ/mol  per molecule -48.1179  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 21.5. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4337.2984 kJ/mol  per molecule -48.1922  hydrogen bonds 161  Ih 11  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 90  E = -4321.2940 kJ/mol  per molecule -48.0144  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 16.1. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4333.9491 kJ/mol  per molecule -48.1550  hydrogen bonds 161  Ih 10  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 90  E = -4333.9491 kJ/mol  per molecule -48.1550  hydrogen bonds 161  Ih 10  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 90  E = -4330.5935 kJ/mol  per molecule -48.1177  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 18.5. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4337.6437 kJ/mol  per molecule -48.1960  hydrogen bonds 161  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 90  E = -4337.6437 kJ/mol  per molecule -48.1960  hydrogen bonds 161  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 90  E = -4338.2067 kJ/mol  per molecule -48.2023  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 14.2. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4341.2617 kJ/mol  per molecule -48.2362  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4341.2617 kJ/mol  per molecule -48.2362  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4333.0846 kJ/mol  per molecule -48.1454  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 25.2. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4343.9800 kJ/mol  per molecule -48.2664  hydrogen bonds 161  Ih 11  Ic 0  largest group 10  ice core: yes
+end.xyz: tip4p  n = 90  E = -4343.9800 kJ/mol  per molecule -48.2664  hydrogen bonds 161  Ih 11  Ic 0  largest group 10  ice core: yes
+end.xyz: tip4p  n = 90  E = -4337.7757 kJ/mol  per molecule -48.1975  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 7.63. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4340.6866 kJ/mol  per molecule -48.2299  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4340.6866 kJ/mol  per molecule -48.2299  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4336.2893 kJ/mol  per molecule -48.1810  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 7.88. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4339.3000 kJ/mol  per molecule -48.2144  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4339.3000 kJ/mol  per molecule -48.2144  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4335.9692 kJ/mol  per molecule -48.1774  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 11.8. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4339.4746 kJ/mol  per molecule -48.2164  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4339.4746 kJ/mol  per molecule -48.2164  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4332.6293 kJ/mol  per molecule -48.1403  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 10.3. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4338.5121 kJ/mol  per molecule -48.2057  hydrogen bonds 161  Ih 11  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 90  E = -4338.5121 kJ/mol  per molecule -48.2057  hydrogen bonds 161  Ih 11  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 90  E = -4336.6579 kJ/mol  per molecule -48.1851  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 7.9. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4340.5457 kJ/mol  per molecule -48.2283  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4340.5457 kJ/mol  per molecule -48.2283  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4320.8308 kJ/mol  per molecule -48.0092  hydrogen bonds 160  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 21.8. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4333.4198 kJ/mol  per molecule -48.1491  hydrogen bonds 160  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 90  E = -4333.4198 kJ/mol  per molecule -48.1491  hydrogen bonds 160  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 90  E = -4330.4303 kJ/mol  per molecule -48.1159  hydrogen bonds 159  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 19.7. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4338.5529 kJ/mol  per molecule -48.2061  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4338.5529 kJ/mol  per molecule -48.2061  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4332.5898 kJ/mol  per molecule -48.1399  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 22.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4338.8974 kJ/mol  per molecule -48.2100  hydrogen bonds 161  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 90  E = -4338.8974 kJ/mol  per molecule -48.2100  hydrogen bonds 161  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 90  E = -4330.0643 kJ/mol  per molecule -48.1118  hydrogen bonds 160  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 22.9. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4336.9722 kJ/mol  per molecule -48.1886  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4336.9722 kJ/mol  per molecule -48.1886  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4339.1678 kJ/mol  per molecule -48.2130  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 6.31. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4340.4577 kJ/mol  per molecule -48.2273  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4340.4577 kJ/mol  per molecule -48.2273  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4322.8910 kJ/mol  per molecule -48.0321  hydrogen bonds 160  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 17.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4330.7452 kJ/mol  per molecule -48.1194  hydrogen bonds 160  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4330.7452 kJ/mol  per molecule -48.1194  hydrogen bonds 160  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4334.1644 kJ/mol  per molecule -48.1574  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 25.7. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4339.5591 kJ/mol  per molecule -48.2173  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4339.5591 kJ/mol  per molecule -48.2173  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4326.2706 kJ/mol  per molecule -48.0697  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+  not relaxed: largest force 18.1. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4335.3366 kJ/mol  per molecule -48.1704  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4335.3366 kJ/mol  per molecule -48.1704  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 90  E = -4389.2081 kJ/mol  per molecule -48.7690  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.3. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4393.8494 kJ/mol  per molecule -48.8205  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4393.2949 kJ/mol  per molecule -48.8144  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 15.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4395.3159 kJ/mol  per molecule -48.8368  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4376.9632 kJ/mol  per molecule -48.6329  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 17.6. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4384.1851 kJ/mol  per molecule -48.7132  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4388.3779 kJ/mol  per molecule -48.7598  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.8. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4395.2324 kJ/mol  per molecule -48.8359  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4386.8908 kJ/mol  per molecule -48.7432  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 16.3. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4392.1231 kJ/mol  per molecule -48.8014  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4390.1652 kJ/mol  per molecule -48.7796  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.1. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4394.6771 kJ/mol  per molecule -48.8297  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4386.2110 kJ/mol  per molecule -48.7357  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12.6. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4389.5443 kJ/mol  per molecule -48.7727  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4388.5458 kJ/mol  per molecule -48.7616  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.1. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4395.3111 kJ/mol  per molecule -48.8368  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4391.7730 kJ/mol  per molecule -48.7975  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 15.9. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4394.7786 kJ/mol  per molecule -48.8309  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4392.6797 kJ/mol  per molecule -48.8076  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4395.0001 kJ/mol  per molecule -48.8333  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4389.9681 kJ/mol  per molecule -48.7774  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 17.1. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4393.8388 kJ/mol  per molecule -48.8204  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4389.1523 kJ/mol  per molecule -48.7684  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.2. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4394.1428 kJ/mol  per molecule -48.8238  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4389.5995 kJ/mol  per molecule -48.7733  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.2. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4393.4751 kJ/mol  per molecule -48.8164  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4371.4151 kJ/mol  per molecule -48.5713  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.3. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4384.7450 kJ/mol  per molecule -48.7194  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4383.1400 kJ/mol  per molecule -48.7016  hydrogen bonds 163  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4389.1402 kJ/mol  per molecule -48.7682  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4393.3631 kJ/mol  per molecule -48.8151  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.9. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4395.9255 kJ/mol  per molecule -48.8436  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4377.3358 kJ/mol  per molecule -48.6371  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.7. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4389.4512 kJ/mol  per molecule -48.7717  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4377.8889 kJ/mol  per molecule -48.6432  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.6. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4392.0681 kJ/mol  per molecule -48.8008  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4390.5636 kJ/mol  per molecule -48.7840  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12.3. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4395.7211 kJ/mol  per molecule -48.8413  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4395.7211 kJ/mol  per molecule -48.8413  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4379.4356 kJ/mol  per molecule -48.6604  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4386.5596 kJ/mol  per molecule -48.7396  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4386.5596 kJ/mol  per molecule -48.7396  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4388.8473 kJ/mol  per molecule -48.7650  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.1. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4392.8705 kJ/mol  per molecule -48.8097  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4392.8705 kJ/mol  per molecule -48.8097  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4383.3965 kJ/mol  per molecule -48.7044  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4390.8939 kJ/mol  per molecule -48.7877  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4390.8939 kJ/mol  per molecule -48.7877  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4376.1368 kJ/mol  per molecule -48.6237  hydrogen bonds 163  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.4. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4387.1818 kJ/mol  per molecule -48.7465  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4387.1818 kJ/mol  per molecule -48.7465  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4373.8468 kJ/mol  per molecule -48.5983  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.5. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4383.1658 kJ/mol  per molecule -48.7018  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4383.1658 kJ/mol  per molecule -48.7018  hydrogen bonds 164  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4382.3548 kJ/mol  per molecule -48.6928  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.3. Use water.py relax
+end.xyz: tip4p  n = 90  E = -4392.7279 kJ/mol  per molecule -48.8081  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 90  E = -4392.7279 kJ/mol  per molecule -48.8081  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6883.6391 kJ/mol  per molecule -49.1689  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 24.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6891.8388 kJ/mol  per molecule -49.2274  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6897.9998 kJ/mol  per molecule -49.2714  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 21.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6901.1060 kJ/mol  per molecule -49.2936  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6874.2462 kJ/mol  per molecule -49.1018  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 19.9. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6886.6128 kJ/mol  per molecule -49.1901  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6896.9485 kJ/mol  per molecule -49.2639  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 25.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.5785 kJ/mol  per molecule -49.2898  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6897.8463 kJ/mol  per molecule -49.2703  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 13.3. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6901.3479 kJ/mol  per molecule -49.2953  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6896.5809 kJ/mol  per molecule -49.2613  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 12. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6899.9437 kJ/mol  per molecule -49.2853  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6882.2373 kJ/mol  per molecule -49.1588  hydrogen bonds 258  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 22.7. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6895.3287 kJ/mol  per molecule -49.2523  hydrogen bonds 261  Ih 10  Ic 0  largest group 10  ice core: yes
+end.xyz: tip4p  n = 140  E = -6884.8085 kJ/mol  per molecule -49.1772  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 23.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6897.1017 kJ/mol  per molecule -49.2650  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6897.6208 kJ/mol  per molecule -49.2687  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 9.93. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6899.7926 kJ/mol  per molecule -49.2842  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6880.0962 kJ/mol  per molecule -49.1435  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 31.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6894.9078 kJ/mol  per molecule -49.2493  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6890.1622 kJ/mol  per molecule -49.2154  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 20.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6898.2298 kJ/mol  per molecule -49.2731  hydrogen bonds 261  Ih 10  Ic 0  largest group 10  ice core: yes
+end.xyz: tip4p  n = 140  E = -6893.7156 kJ/mol  per molecule -49.2408  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 16.8. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.0309 kJ/mol  per molecule -49.2859  hydrogen bonds 261  Ih 11  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6880.5695 kJ/mol  per molecule -49.1469  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 23. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6894.0552 kJ/mol  per molecule -49.2433  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6887.7927 kJ/mol  per molecule -49.1985  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 24.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6898.5037 kJ/mol  per molecule -49.2750  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6902.9032 kJ/mol  per molecule -49.3065  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 12.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6904.5895 kJ/mol  per molecule -49.3185  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6900.4846 kJ/mol  per molecule -49.2892  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 21.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6902.6264 kJ/mol  per molecule -49.3045  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6892.9754 kJ/mol  per molecule -49.2355  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 21.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.4089 kJ/mol  per molecule -49.2886  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6890.1003 kJ/mol  per molecule -49.2150  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 22.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6897.3811 kJ/mol  per molecule -49.2670  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6863.3818 kJ/mol  per molecule -49.0242  hydrogen bonds 258  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 37. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6888.5266 kJ/mol  per molecule -49.2038  hydrogen bonds 261  Ih 10  Ic 0  largest group 10  ice core: yes
+end.xyz: tip4p  n = 140  E = -6897.6781 kJ/mol  per molecule -49.2691  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 13.9. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.9250 kJ/mol  per molecule -49.2923  hydrogen bonds 261  Ih 10  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 140  E = -6893.4357 kJ/mol  per molecule -49.2388  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 16.8. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6897.2029 kJ/mol  per molecule -49.2657  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6870.6032 kJ/mol  per molecule -49.0757  hydrogen bonds 257  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 39.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6893.2031 kJ/mol  per molecule -49.2372  hydrogen bonds 260  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6862.3747 kJ/mol  per molecule -49.0170  hydrogen bonds 258  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 32.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6885.8734 kJ/mol  per molecule -49.1848  hydrogen bonds 260  Ih 9  Ic 1  largest group 9  ice core: no
+end.xyz: tip4p  n = 140  E = -6899.0394 kJ/mol  per molecule -49.2789  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 11.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6903.4166 kJ/mol  per molecule -49.3101  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6903.4166 kJ/mol  per molecule -49.3101  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6895.6996 kJ/mol  per molecule -49.2550  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 20.9. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6905.5274 kJ/mol  per molecule -49.3252  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6905.5274 kJ/mol  per molecule -49.3252  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6898.5702 kJ/mol  per molecule -49.2755  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 23.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6901.5675 kJ/mol  per molecule -49.2969  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6901.5675 kJ/mol  per molecule -49.2969  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6899.5597 kJ/mol  per molecule -49.2826  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 7.91. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6902.4192 kJ/mol  per molecule -49.3030  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6902.4192 kJ/mol  per molecule -49.3030  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6890.9961 kJ/mol  per molecule -49.2214  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 22.7. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6898.3002 kJ/mol  per molecule -49.2736  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6898.3002 kJ/mol  per molecule -49.2736  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6898.2086 kJ/mol  per molecule -49.2729  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 18.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6902.7248 kJ/mol  per molecule -49.3052  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6902.7248 kJ/mol  per molecule -49.3052  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6901.9458 kJ/mol  per molecule -49.2996  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 9.15. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6904.0969 kJ/mol  per molecule -49.3150  hydrogen bonds 261  Ih 9  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 140  E = -6904.0969 kJ/mol  per molecule -49.3150  hydrogen bonds 261  Ih 9  Ic 0  largest group 9  ice core: no
+end.xyz: tip4p  n = 140  E = -6886.5563 kJ/mol  per molecule -49.1897  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 26.8. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6896.6835 kJ/mol  per molecule -49.2620  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6896.6835 kJ/mol  per molecule -49.2620  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6893.2702 kJ/mol  per molecule -49.2376  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 29.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6901.4048 kJ/mol  per molecule -49.2957  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6901.4048 kJ/mol  per molecule -49.2957  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6891.3024 kJ/mol  per molecule -49.2236  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 17.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6897.4076 kJ/mol  per molecule -49.2672  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6897.4076 kJ/mol  per molecule -49.2672  hydrogen bonds 261  Ih 11  Ic 1  largest group 12  ice core: yes
+end.xyz: tip4p  n = 140  E = -6899.8474 kJ/mol  per molecule -49.2846  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 9.38. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6903.1037 kJ/mol  per molecule -49.3079  hydrogen bonds 261  Ih 11  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6903.1037 kJ/mol  per molecule -49.3079  hydrogen bonds 261  Ih 11  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6857.7971 kJ/mol  per molecule -48.9843  hydrogen bonds 258  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 34.3. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6884.7370 kJ/mol  per molecule -49.1767  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6884.7370 kJ/mol  per molecule -49.1767  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6861.7258 kJ/mol  per molecule -49.0123  hydrogen bonds 256  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 40.1. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6892.1422 kJ/mol  per molecule -49.2296  hydrogen bonds 261  Ih 12  Ic 1  largest group 13  ice core: yes
+end.xyz: tip4p  n = 140  E = -6892.1422 kJ/mol  per molecule -49.2296  hydrogen bonds 261  Ih 12  Ic 1  largest group 13  ice core: yes
+end.xyz: tip4p  n = 140  E = -6884.9119 kJ/mol  per molecule -49.1779  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 27.8. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6896.6132 kJ/mol  per molecule -49.2615  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6896.6132 kJ/mol  per molecule -49.2615  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6878.2603 kJ/mol  per molecule -49.1304  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 23.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6892.7221 kJ/mol  per molecule -49.2337  hydrogen bonds 261  Ih 11  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6892.7221 kJ/mol  per molecule -49.2337  hydrogen bonds 261  Ih 11  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6887.4373 kJ/mol  per molecule -49.1960  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 17.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6894.0589 kJ/mol  per molecule -49.2433  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6894.0589 kJ/mol  per molecule -49.2433  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6896.6349 kJ/mol  per molecule -49.2617  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 11.1. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6899.9177 kJ/mol  per molecule -49.2851  hydrogen bonds 261  Ih 9  Ic 1  largest group 10  ice core: yes
+end.xyz: tip4p  n = 140  E = -6899.9177 kJ/mol  per molecule -49.2851  hydrogen bonds 261  Ih 9  Ic 1  largest group 10  ice core: yes
+end.xyz: tip4p  n = 140  E = -6879.7379 kJ/mol  per molecule -49.1410  hydrogen bonds 259  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 23.1. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6892.9283 kJ/mol  per molecule -49.2352  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6892.9283 kJ/mol  per molecule -49.2352  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6890.1592 kJ/mol  per molecule -49.2154  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 17.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6899.8801 kJ/mol  per molecule -49.2849  hydrogen bonds 261  Ih 12  Ic 1  largest group 13  ice core: yes
+end.xyz: tip4p  n = 140  E = -6899.8801 kJ/mol  per molecule -49.2849  hydrogen bonds 261  Ih 12  Ic 1  largest group 13  ice core: yes
+end.xyz: tip4p  n = 140  E = -6886.8097 kJ/mol  per molecule -49.1915  hydrogen bonds 260  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 23.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6898.9626 kJ/mol  per molecule -49.2783  hydrogen bonds 261  Ih 12  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6898.9626 kJ/mol  per molecule -49.2783  hydrogen bonds 261  Ih 12  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6893.9275 kJ/mol  per molecule -49.2423  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+  not relaxed: largest force 32. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.2162 kJ/mol  per molecule -49.2873  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6900.2162 kJ/mol  per molecule -49.2873  hydrogen bonds 261  Ih 10  Ic 1  largest group 11  ice core: yes
+end.xyz: tip4p  n = 140  E = -6894.4619 kJ/mol  per molecule -49.2462  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 24. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.8740 kJ/mol  per molecule -49.2920  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6892.2072 kJ/mol  per molecule -49.2301  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.7. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6899.5913 kJ/mol  per molecule -49.2828  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6903.1413 kJ/mol  per molecule -49.3082  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.55. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6904.5859 kJ/mol  per molecule -49.3185  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6899.6959 kJ/mol  per molecule -49.2835  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6905.8088 kJ/mol  per molecule -49.3272  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6890.7793 kJ/mol  per molecule -49.2199  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 17.1. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6897.0293 kJ/mol  per molecule -49.2645  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6901.8418 kJ/mol  per molecule -49.2989  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6906.4078 kJ/mol  per molecule -49.3315  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6900.6947 kJ/mol  per molecule -49.2907  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6903.4738 kJ/mol  per molecule -49.3105  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6890.6235 kJ/mol  per molecule -49.2187  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6896.4305 kJ/mol  per molecule -49.2602  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6906.0679 kJ/mol  per molecule -49.3291  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.1. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6909.4127 kJ/mol  per molecule -49.3529  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6890.2948 kJ/mol  per molecule -49.2164  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.7. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.3368 kJ/mol  per molecule -49.2881  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6894.9544 kJ/mol  per molecule -49.2497  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6902.5360 kJ/mol  per molecule -49.3038  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6896.3611 kJ/mol  per molecule -49.2597  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6902.6907 kJ/mol  per molecule -49.3049  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6900.9537 kJ/mol  per molecule -49.2925  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 14.3. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6906.0674 kJ/mol  per molecule -49.3291  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6897.2005 kJ/mol  per molecule -49.2657  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 28.1. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6903.0402 kJ/mol  per molecule -49.3074  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6903.6251 kJ/mol  per molecule -49.3116  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6905.8161 kJ/mol  per molecule -49.3273  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6885.4556 kJ/mol  per molecule -49.1818  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.3. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6895.8651 kJ/mol  per molecule -49.2562  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6888.5917 kJ/mol  per molecule -49.2042  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 35.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6901.4549 kJ/mol  per molecule -49.2961  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6888.6188 kJ/mol  per molecule -49.2044  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 17.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6897.3981 kJ/mol  per molecule -49.2671  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6891.7323 kJ/mol  per molecule -49.2267  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 28.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6901.2775 kJ/mol  per molecule -49.2948  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6898.5987 kJ/mol  per molecule -49.2757  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23.7. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6903.5611 kJ/mol  per molecule -49.3112  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6880.3327 kJ/mol  per molecule -49.1452  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.9. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6895.1822 kJ/mol  per molecule -49.2513  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6901.9933 kJ/mol  per molecule -49.3000  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6904.6755 kJ/mol  per molecule -49.3191  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6885.7495 kJ/mol  per molecule -49.1839  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 15.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6898.7051 kJ/mol  per molecule -49.2765  hydrogen bonds 264  Ih 2  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6898.7051 kJ/mol  per molecule -49.2765  hydrogen bonds 264  Ih 2  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6896.8889 kJ/mol  per molecule -49.2635  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 14.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6902.5679 kJ/mol  per molecule -49.3041  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6902.5679 kJ/mol  per molecule -49.3041  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6900.0459 kJ/mol  per molecule -49.2860  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6904.6373 kJ/mol  per molecule -49.3188  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6904.6373 kJ/mol  per molecule -49.3188  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6899.6559 kJ/mol  per molecule -49.2833  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 9.7. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6903.2452 kJ/mol  per molecule -49.3089  hydrogen bonds 264  Ih 2  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6903.2452 kJ/mol  per molecule -49.3089  hydrogen bonds 264  Ih 2  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6881.3426 kJ/mol  per molecule -49.1524  hydrogen bonds 261  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.9. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6895.9471 kJ/mol  per molecule -49.2568  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6895.9471 kJ/mol  per molecule -49.2568  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6897.5018 kJ/mol  per molecule -49.2679  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 15.3. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6904.2624 kJ/mol  per molecule -49.3162  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6904.2624 kJ/mol  per molecule -49.3162  hydrogen bonds 264  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6900.2339 kJ/mol  per molecule -49.2874  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 9.33. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6905.2497 kJ/mol  per molecule -49.3232  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6905.2497 kJ/mol  per molecule -49.3232  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6893.3967 kJ/mol  per molecule -49.2385  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 24.1. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6901.5182 kJ/mol  per molecule -49.2966  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6901.5182 kJ/mol  per molecule -49.2966  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6883.3295 kJ/mol  per molecule -49.1666  hydrogen bonds 261  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.8. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6896.6907 kJ/mol  per molecule -49.2621  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6896.6907 kJ/mol  per molecule -49.2621  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6881.9151 kJ/mol  per molecule -49.1565  hydrogen bonds 261  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 17.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6894.8555 kJ/mol  per molecule -49.2490  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6894.8555 kJ/mol  per molecule -49.2490  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6888.1708 kJ/mol  per molecule -49.2012  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.6. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6898.7248 kJ/mol  per molecule -49.2766  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6898.7248 kJ/mol  per molecule -49.2766  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6873.6531 kJ/mol  per molecule -49.0975  hydrogen bonds 260  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.4. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6887.4842 kJ/mol  per molecule -49.1963  hydrogen bonds 263  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6887.4842 kJ/mol  per molecule -49.1963  hydrogen bonds 263  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6898.5819 kJ/mol  per molecule -49.2756  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 28. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6904.8031 kJ/mol  per molecule -49.3200  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6904.8031 kJ/mol  per molecule -49.3200  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6888.3962 kJ/mol  per molecule -49.2028  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6893.6597 kJ/mol  per molecule -49.2404  hydrogen bonds 263  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6893.6597 kJ/mol  per molecule -49.2404  hydrogen bonds 263  Ih 1  Ic 0  largest group 1  ice core: no
+end.xyz: tip4p  n = 140  E = -6901.6375 kJ/mol  per molecule -49.2974  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 17.3. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6906.6754 kJ/mol  per molecule -49.3334  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6906.6754 kJ/mol  per molecule -49.3334  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6895.5686 kJ/mol  per molecule -49.2541  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.2. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6899.8506 kJ/mol  per molecule -49.2846  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6899.8506 kJ/mol  per molecule -49.2846  hydrogen bonds 264  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6884.8373 kJ/mol  per molecule -49.1774  hydrogen bonds 262  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 20.3. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6896.6162 kJ/mol  per molecule -49.2615  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6896.6162 kJ/mol  per molecule -49.2615  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6890.8176 kJ/mol  per molecule -49.2201  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21.5. Use water.py relax
+end.xyz: tip4p  n = 140  E = -6900.5709 kJ/mol  per molecule -49.2898  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 140  E = -6900.5709 kJ/mol  per molecule -49.2898  hydrogen bonds 263  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7927.7019 kJ/mol  per molecule -49.5481  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 31.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.3133 kJ/mol  per molecule -49.5645  hydrogen bonds 298  Ih 11  Ic 0  largest group 7  ice core: no
+end.xyz: tip4p  n = 160  E = -7929.7893 kJ/mol  per molecule -49.5612  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 21.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.2150 kJ/mol  per molecule -49.5951  hydrogen bonds 298  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 160  E = -7925.2774 kJ/mol  per molecule -49.5330  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 32.5. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.4269 kJ/mol  per molecule -49.5714  hydrogen bonds 297  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7923.0450 kJ/mol  per molecule -49.5190  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 12.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7928.4874 kJ/mol  per molecule -49.5530  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7876.6581 kJ/mol  per molecule -49.2291  hydrogen bonds 295  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 38.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7910.1214 kJ/mol  per molecule -49.4383  hydrogen bonds 297  Ih 14  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 160  E = -7914.5169 kJ/mol  per molecule -49.4657  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 23.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7927.3026 kJ/mol  per molecule -49.5456  hydrogen bonds 298  Ih 16  Ic 0  largest group 16  ice core: yes
+end.xyz: tip4p  n = 160  E = -7933.7516 kJ/mol  per molecule -49.5859  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 14. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.7513 kJ/mol  per molecule -49.5984  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7928.4540 kJ/mol  per molecule -49.5528  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 17.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7934.5267 kJ/mol  per molecule -49.5908  hydrogen bonds 298  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7932.3779 kJ/mol  per molecule -49.5774  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 10. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.1700 kJ/mol  per molecule -49.5948  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7912.9003 kJ/mol  per molecule -49.4556  hydrogen bonds 296  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 31.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7928.0975 kJ/mol  per molecule -49.5506  hydrogen bonds 299  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7919.0400 kJ/mol  per molecule -49.4940  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 25.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.8262 kJ/mol  per molecule -49.5677  hydrogen bonds 297  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7920.1525 kJ/mol  per molecule -49.5010  hydrogen bonds 296  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 21.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7927.4268 kJ/mol  per molecule -49.5464  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7900.4313 kJ/mol  per molecule -49.3777  hydrogen bonds 294  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 33.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7918.3156 kJ/mol  per molecule -49.4895  hydrogen bonds 297  Ih 13  Ic 0  largest group 8  ice core: no
+end.xyz: tip4p  n = 160  E = -7933.1217 kJ/mol  per molecule -49.5820  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 16.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7936.8363 kJ/mol  per molecule -49.6052  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7922.0166 kJ/mol  per molecule -49.5126  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 40.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7934.6285 kJ/mol  per molecule -49.5914  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7897.4629 kJ/mol  per molecule -49.3591  hydrogen bonds 296  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 24.8. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7919.4892 kJ/mol  per molecule -49.4968  hydrogen bonds 298  Ih 12  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 160  E = -7908.7927 kJ/mol  per molecule -49.4300  hydrogen bonds 296  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 31.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7926.1882 kJ/mol  per molecule -49.5387  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7922.0782 kJ/mol  per molecule -49.5130  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 18.5. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7927.3090 kJ/mol  per molecule -49.5457  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7916.8500 kJ/mol  per molecule -49.4803  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 31.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7928.8727 kJ/mol  per molecule -49.5555  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7913.3835 kJ/mol  per molecule -49.4586  hydrogen bonds 295  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 24.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7933.5300 kJ/mol  per molecule -49.5846  hydrogen bonds 296  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7927.2862 kJ/mol  per molecule -49.5455  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 15.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.2802 kJ/mol  per molecule -49.5768  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7932.2802 kJ/mol  per molecule -49.5768  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7927.9134 kJ/mol  per molecule -49.5495  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 11.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.3086 kJ/mol  per molecule -49.5769  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7932.3086 kJ/mol  per molecule -49.5769  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7928.9493 kJ/mol  per molecule -49.5559  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 8.28. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.1441 kJ/mol  per molecule -49.5697  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7931.1441 kJ/mol  per molecule -49.5697  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7932.5021 kJ/mol  per molecule -49.5781  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 11.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7936.1508 kJ/mol  per molecule -49.6009  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7936.1508 kJ/mol  per molecule -49.6009  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7906.3373 kJ/mol  per molecule -49.4146  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 28.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7922.9964 kJ/mol  per molecule -49.5187  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7922.9964 kJ/mol  per molecule -49.5187  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7920.8663 kJ/mol  per molecule -49.5054  hydrogen bonds 296  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 15.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7928.6078 kJ/mol  per molecule -49.5538  hydrogen bonds 298  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7928.6078 kJ/mol  per molecule -49.5538  hydrogen bonds 298  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7912.2282 kJ/mol  per molecule -49.4514  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 18.9. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7922.6135 kJ/mol  per molecule -49.5163  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7922.6135 kJ/mol  per molecule -49.5163  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7928.1519 kJ/mol  per molecule -49.5509  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 29.5. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.7744 kJ/mol  per molecule -49.5986  hydrogen bonds 298  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7935.7744 kJ/mol  per molecule -49.5986  hydrogen bonds 298  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7918.9757 kJ/mol  per molecule -49.4936  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 25.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.3243 kJ/mol  per molecule -49.5708  hydrogen bonds 298  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 160  E = -7931.3243 kJ/mol  per molecule -49.5708  hydrogen bonds 298  Ih 11  Ic 0  largest group 11  ice core: yes
+end.xyz: tip4p  n = 160  E = -7912.8171 kJ/mol  per molecule -49.4551  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 27.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7928.4590 kJ/mol  per molecule -49.5529  hydrogen bonds 298  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 160  E = -7928.4590 kJ/mol  per molecule -49.5529  hydrogen bonds 298  Ih 12  Ic 0  largest group 12  ice core: yes
+end.xyz: tip4p  n = 160  E = -7931.7089 kJ/mol  per molecule -49.5732  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 17.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.5334 kJ/mol  per molecule -49.5971  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7935.5334 kJ/mol  per molecule -49.5971  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7922.1701 kJ/mol  per molecule -49.5136  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 17.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.5532 kJ/mol  per molecule -49.5660  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7930.5532 kJ/mol  per molecule -49.5660  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7908.6039 kJ/mol  per molecule -49.4288  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 20.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7925.6696 kJ/mol  per molecule -49.5354  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7925.6696 kJ/mol  per molecule -49.5354  hydrogen bonds 298  Ih 14  Ic 0  largest group 14  ice core: yes
+end.xyz: tip4p  n = 160  E = -7900.7032 kJ/mol  per molecule -49.3794  hydrogen bonds 295  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 27.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7920.1348 kJ/mol  per molecule -49.5008  hydrogen bonds 299  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7920.1348 kJ/mol  per molecule -49.5008  hydrogen bonds 299  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7883.5768 kJ/mol  per molecule -49.2724  hydrogen bonds 295  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 32. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7914.6621 kJ/mol  per molecule -49.4666  hydrogen bonds 299  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7914.6621 kJ/mol  per molecule -49.4666  hydrogen bonds 299  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7926.5958 kJ/mol  per molecule -49.5412  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 10.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.2787 kJ/mol  per molecule -49.5705  hydrogen bonds 298  Ih 16  Ic 0  largest group 16  ice core: yes
+end.xyz: tip4p  n = 160  E = -7931.2787 kJ/mol  per molecule -49.5705  hydrogen bonds 298  Ih 16  Ic 0  largest group 16  ice core: yes
+end.xyz: tip4p  n = 160  E = -7928.3081 kJ/mol  per molecule -49.5519  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 17.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.7549 kJ/mol  per molecule -49.5797  hydrogen bonds 298  Ih 16  Ic 0  largest group 16  ice core: yes
+end.xyz: tip4p  n = 160  E = -7932.7549 kJ/mol  per molecule -49.5797  hydrogen bonds 298  Ih 16  Ic 0  largest group 16  ice core: yes
+end.xyz: tip4p  n = 160  E = -7920.5606 kJ/mol  per molecule -49.5035  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 31. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7929.9867 kJ/mol  per molecule -49.5624  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7929.9867 kJ/mol  per molecule -49.5624  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7925.2466 kJ/mol  per molecule -49.5328  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 19.9. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.3187 kJ/mol  per molecule -49.5707  hydrogen bonds 299  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7931.3187 kJ/mol  per molecule -49.5707  hydrogen bonds 299  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7927.1840 kJ/mol  per molecule -49.5449  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 10.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.2466 kJ/mol  per molecule -49.5765  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7932.2466 kJ/mol  per molecule -49.5765  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7930.1174 kJ/mol  per molecule -49.5632  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 19.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7934.0213 kJ/mol  per molecule -49.5876  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7934.0213 kJ/mol  per molecule -49.5876  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7925.6357 kJ/mol  per molecule -49.5352  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 24.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.2221 kJ/mol  per molecule -49.5764  hydrogen bonds 298  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7932.2221 kJ/mol  per molecule -49.5764  hydrogen bonds 298  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7922.2684 kJ/mol  per molecule -49.5142  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 21.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7928.2117 kJ/mol  per molecule -49.5513  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7928.2117 kJ/mol  per molecule -49.5513  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7920.1886 kJ/mol  per molecule -49.5012  hydrogen bonds 297  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 28.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.1148 kJ/mol  per molecule -49.5695  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7931.1148 kJ/mol  per molecule -49.5695  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7924.1463 kJ/mol  per molecule -49.5259  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 19.3. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7933.3965 kJ/mol  per molecule -49.5837  hydrogen bonds 299  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7933.3965 kJ/mol  per molecule -49.5837  hydrogen bonds 299  Ih 15  Ic 0  largest group 15  ice core: yes
+end.xyz: tip4p  n = 160  E = -7929.5480 kJ/mol  per molecule -49.5597  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 22.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7936.1169 kJ/mol  per molecule -49.6007  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7936.1169 kJ/mol  per molecule -49.6007  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7924.3508 kJ/mol  per molecule -49.5272  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+  not relaxed: largest force 30. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7937.0482 kJ/mol  per molecule -49.6066  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7937.0482 kJ/mol  per molecule -49.6066  hydrogen bonds 298  Ih 13  Ic 0  largest group 13  ice core: yes
+end.xyz: tip4p  n = 160  E = -7925.2302 kJ/mol  per molecule -49.5327  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.8. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.8517 kJ/mol  per molecule -49.5741  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7930.3981 kJ/mol  per molecule -49.5650  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.0864 kJ/mol  per molecule -49.5943  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7925.0678 kJ/mol  per molecule -49.5317  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 28.3. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.2179 kJ/mol  per molecule -49.5764  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7930.6595 kJ/mol  per molecule -49.5666  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 14.3. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.0194 kJ/mol  per molecule -49.5939  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7936.0995 kJ/mol  per molecule -49.6006  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 6.34. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7937.0121 kJ/mol  per molecule -49.6063  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7932.6983 kJ/mol  per molecule -49.5794  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7934.7228 kJ/mol  per molecule -49.5920  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7932.0742 kJ/mol  per molecule -49.5755  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 15. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.1863 kJ/mol  per molecule -49.5949  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7928.3677 kJ/mol  per molecule -49.5523  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 11. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.0927 kJ/mol  per molecule -49.5631  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7934.5686 kJ/mol  per molecule -49.5911  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 7.85. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7936.7127 kJ/mol  per molecule -49.6045  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7913.7561 kJ/mol  per molecule -49.4610  hydrogen bonds 297  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 36.5. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7934.8611 kJ/mol  per molecule -49.5929  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7935.2077 kJ/mol  per molecule -49.5950  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 8.64. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7937.0803 kJ/mol  per molecule -49.6068  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7907.5574 kJ/mol  per molecule -49.4222  hydrogen bonds 297  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.3. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7916.7734 kJ/mol  per molecule -49.4798  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7929.8381 kJ/mol  per molecule -49.5615  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 13. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.2040 kJ/mol  per molecule -49.5763  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7933.1595 kJ/mol  per molecule -49.5822  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 7.98. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.6372 kJ/mol  per molecule -49.5977  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7917.9565 kJ/mol  per molecule -49.4872  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.1975 kJ/mol  per molecule -49.5637  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7922.6185 kJ/mol  per molecule -49.5164  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 19.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.6058 kJ/mol  per molecule -49.5663  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7924.2030 kJ/mol  per molecule -49.5263  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 16.9. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7929.9373 kJ/mol  per molecule -49.5621  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7913.6176 kJ/mol  per molecule -49.4601  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 24.8. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7922.9349 kJ/mol  per molecule -49.5183  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7915.0817 kJ/mol  per molecule -49.4693  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7924.6074 kJ/mol  per molecule -49.5288  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7922.1628 kJ/mol  per molecule -49.5135  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.4510 kJ/mol  per molecule -49.5653  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7929.4686 kJ/mol  per molecule -49.5592  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 11.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7934.2305 kJ/mol  per molecule -49.5889  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7931.6814 kJ/mol  per molecule -49.5730  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 27.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7936.4508 kJ/mol  per molecule -49.6028  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7912.1331 kJ/mol  per molecule -49.4508  hydrogen bonds 296  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.9. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7929.3072 kJ/mol  per molecule -49.5582  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7912.5968 kJ/mol  per molecule -49.4537  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 30.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7929.7522 kJ/mol  per molecule -49.5610  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7909.5776 kJ/mol  per molecule -49.4349  hydrogen bonds 297  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 32.4. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7933.0642 kJ/mol  per molecule -49.5817  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7902.5171 kJ/mol  per molecule -49.3907  hydrogen bonds 297  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7916.6536 kJ/mol  per molecule -49.4791  hydrogen bonds 297  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7934.3916 kJ/mol  per molecule -49.5899  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 9.25. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7937.1549 kJ/mol  per molecule -49.6072  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7937.1549 kJ/mol  per molecule -49.6072  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7930.1403 kJ/mol  per molecule -49.5634  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18.9. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7937.2749 kJ/mol  per molecule -49.6080  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7937.2749 kJ/mol  per molecule -49.6080  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7906.9018 kJ/mol  per molecule -49.4181  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 24.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7923.0927 kJ/mol  per molecule -49.5193  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7923.0927 kJ/mol  per molecule -49.5193  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7911.8539 kJ/mol  per molecule -49.4491  hydrogen bonds 297  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 21. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7924.2103 kJ/mol  per molecule -49.5263  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7924.2103 kJ/mol  per molecule -49.5263  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7921.6309 kJ/mol  per molecule -49.5102  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.7956 kJ/mol  per molecule -49.5737  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7931.7956 kJ/mol  per molecule -49.5737  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7925.1245 kJ/mol  per molecule -49.5320  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12.7. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.8622 kJ/mol  per molecule -49.5741  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7931.8622 kJ/mol  per molecule -49.5741  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7920.4536 kJ/mol  per molecule -49.5028  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 26.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7933.5643 kJ/mol  per molecule -49.5848  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7933.5643 kJ/mol  per molecule -49.5848  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7915.1422 kJ/mol  per molecule -49.4696  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7928.1616 kJ/mol  per molecule -49.5510  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7928.1616 kJ/mol  per molecule -49.5510  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7933.6701 kJ/mol  per molecule -49.5854  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7937.9955 kJ/mol  per molecule -49.6125  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7937.9955 kJ/mol  per molecule -49.6125  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7915.2535 kJ/mol  per molecule -49.4703  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 36. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7929.9348 kJ/mol  per molecule -49.5621  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7929.9348 kJ/mol  per molecule -49.5621  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7921.6957 kJ/mol  per molecule -49.5106  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 24.9. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.6532 kJ/mol  per molecule -49.5666  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7930.6532 kJ/mol  per molecule -49.5666  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7921.8082 kJ/mol  per molecule -49.5113  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.2. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7931.2987 kJ/mol  per molecule -49.5706  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7931.2987 kJ/mol  per molecule -49.5706  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7915.5820 kJ/mol  per molecule -49.4724  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.5. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7927.3434 kJ/mol  per molecule -49.5459  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7927.3434 kJ/mol  per molecule -49.5459  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7931.8498 kJ/mol  per molecule -49.5741  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 12.1. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.2736 kJ/mol  per molecule -49.5955  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7935.2736 kJ/mol  per molecule -49.5955  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7922.2802 kJ/mol  per molecule -49.5143  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 14.8. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7929.6624 kJ/mol  per molecule -49.5604  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7929.6624 kJ/mol  per molecule -49.5604  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7924.0885 kJ/mol  per molecule -49.5256  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.5. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7933.6484 kJ/mol  per molecule -49.5853  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7933.6484 kJ/mol  per molecule -49.5853  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7929.8465 kJ/mol  per molecule -49.5615  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 18. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7936.4549 kJ/mol  per molecule -49.6028  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7936.4549 kJ/mol  per molecule -49.6028  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7925.2747 kJ/mol  per molecule -49.5330  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 22.8. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7932.6357 kJ/mol  per molecule -49.5790  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7932.6357 kJ/mol  per molecule -49.5790  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7933.1999 kJ/mol  per molecule -49.5825  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 14. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7937.6622 kJ/mol  per molecule -49.6104  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7937.6622 kJ/mol  per molecule -49.6104  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7926.6685 kJ/mol  per molecule -49.5417  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 23.8. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7935.7853 kJ/mol  per molecule -49.5987  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7935.7853 kJ/mol  per molecule -49.5987  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7921.1045 kJ/mol  per molecule -49.5069  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 32. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7933.3921 kJ/mol  per molecule -49.5837  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7933.3921 kJ/mol  per molecule -49.5837  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7909.5272 kJ/mol  per molecule -49.4345  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 27.9. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7922.9029 kJ/mol  per molecule -49.5181  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7922.9029 kJ/mol  per molecule -49.5181  hydrogen bonds 299  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7916.6704 kJ/mol  per molecule -49.4792  hydrogen bonds 298  Ih 0  Ic 0  largest group 0  ice core: no
+  not relaxed: largest force 25.6. Use water.py relax
+end.xyz: tip4p  n = 160  E = -7930.9308 kJ/mol  per molecule -49.5683  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
+end.xyz: tip4p  n = 160  E = -7930.9308 kJ/mol  per molecule -49.5683  hydrogen bonds 300  Ih 0  Ic 0  largest group 0  ice core: no
