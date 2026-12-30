@@ -1,0 +1,12 @@
+{
+ "sha256": {
+  "detail-plan.zh.md": "360f36425ef25ec284a2c6d613cd2f74ff7b6350db83556c8fd10869e34c65e5",
+  "without-cards.zh.md": "1885dea60099b112baa7b0821f8e5b35a13da294198b16fb5fb1775c4bf2b5de",
+  "choice-plan.zh.md": "c45b874b060e69a8a462535b79cbd1879185caa41a8d74fa975fd0bc09cbc124",
+  "L44_model3.py": "8615c5c5b3560b17d826ecb4cc5383ca41626be121ba7b2563f08d7c82a772ec",
+  "L45_model3.py": "50a4ecb3f5a7224af38314a78fc5413bee7e645df5fa6144bf9730478d7e7503",
+  "L46_model3.py": "2635bc9741010ffbc708c480d47ab52dc2a5549ec3557f77f43832dffe09f2c7"
+ },
+ "local": "2026-12-29 23:44:58 UTC",
+ "state": "before external evaluation"
+}

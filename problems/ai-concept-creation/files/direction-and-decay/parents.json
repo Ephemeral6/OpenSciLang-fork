@@ -1,0 +1,23 @@
+{
+ "teaching-across-unseen-questions": {
+  "prepare.py": "05f43e9e8094cdccbae57a71688f212dbe278aa8a024215b964b5728489d45b7",
+  "panels.json": "7bd9af116a1cc937ff1ca010881c39b2e6d94a026b4cc39433feb3b43737ad41",
+  "airfoil_self_noise.dat": "74c75fd71783f1e6b71f8a622b993dc592897a97cd689c5090a07147a1b097b3",
+  "programs.txt": "9ee487f49f1989b916065e9d8e734fe5138772869f83ed2e5ccd9f710bc91d17",
+  "reviewed.json": "c182713a28477d613f75b2efb6dae9f9ccddd9c4bb50ef41eae8459f9a8943e6",
+  "assemble.py": "c88f2ef84cc1c27cd8e30516351576aae7f66f859991d464b15f01de933fa3a2",
+  "unpack.py": "208c83f84301735aed6b911b43ae8f9ec32f7b461ba7dff92d46cf6c23b970de",
+  "experiment.py": "0aea9696f82ad35f81bfc761d353a00038455857a8e7324bc2dd1c80179767d9",
+  "assess.py": "07b226dd0a17fd1d39dee6496c65b0492c4003061ea50565224b17661827c19b",
+  "random.json": "2dabb8ab7cebdc70ebd1c75fec2f1f93b80bc122a98067d5b8c0ad79857f77ed",
+  "exchanges.json": "ce105ec5f724e0114573306ab30e96e93a2526120e956e56112350594a0873a1",
+  "notes.json": "a7512d32559b931725d20c3cc309b488a14cf26d5bc2468b35fc757a1ec0644a",
+  "choice-plan.zh.md": "c45b874b060e69a8a462535b79cbd1879185caa41a8d74fa975fd0bc09cbc124",
+  "without-cards.zh.md": "1885dea60099b112baa7b0821f8e5b35a13da294198b16fb5fb1775c4bf2b5de"
+ },
+ "direction-with-missing-bands": {
+  "band_change.py": "aeeab35a2acbfc7b2bad40ac5723075396c7590b56429854f265f90c4a8311bd",
+  "direction-plan.json": "9b00d8ecf20ccfda9eeade2f538891f40f2ea91a2115d5e96d41a4164053cd53",
+  "direction-plan.zh.md": "f636b4cca00f2510dc336e19992e2588b9a4fb875b4589e359e8dc8ac0fee412"
+ }
+}
