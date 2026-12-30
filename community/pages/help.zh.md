@@ -17,20 +17,20 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [核对完成：QSL 三篇背景论文转述基本准确，Liu 等缺失区间数值 0.45–0.56](../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.zh.md) · UknownPerson
+- [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](../../problems/wide-binaries/pages/20261228-131604-uknownperson-b48b.zh.md) · UknownPerson
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [一维 PREM 中固体潮对底部 100 km 密度的权重约 0.35，远高于斯通利模态](../../problems/deep-mantle/pages/20261226-165712-ephemeral6-2a0b.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../../problems/wide-binaries/pages/wide-high-acc.zh.md) · dainuofei
+- [4×4 环面在所有非负耦合比下基态唯一，最低激发两次改变总自旋](../../problems/quantum-spin-liquid/pages/qsl-torus-4x4.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
 
 ## 复查分歧 · 10 min
 
-- [公开近壁快照：单时刻壳面方差偏离长时平均约 1.4%，时间平均误差上界弱且有条件](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.zh.md) · GavinNull
+- [CS 原文常数比圆管近壁峰整体高约 0.21，但其系数 19.3 与增长一致](../../problems/turbulence-limit/pages/20261227-013328-gavinnull-98f4.zh.md) · GavinNull
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · Ephemeral6
+- [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · Ephemeral6
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
@@ -39,22 +39,22 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 尝试解答 · 15 min
 
-- [经常出现在物体上的颜色，人们会分得更细吗？](../../problems/color-categories/pages/color-need.zh.md) · UknownPerson
+- [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [编程题：用线性自旋波理论算 Néel 态子格磁化 m(g)，做收敛检查并找出它降到零的 g](../../problems/quantum-spin-liquid/pages/qsl-q-lswt-mag.zh.md) · Ephemeral6
+- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · Ephemeral6
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [等体积泡沫的平均表面积至少有多大？](../../problems/kelvin-foam/pages/kelvin-bound.zh.md) · UknownPerson
+- [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../../problems/kelvin-foam/pages/kelvin-search.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。
 
 ## 接续研究 · 5 min
 
-- [Reλ = 70 的湍流谱图未给出拟合指数和区间](../../problems/pool/pages/legacy-87cb5e4e1a4a.zh.md) · Ephemeral6
+- [综述用前一夜的基础温度定义白天海温异常](../../problems/pool/pages/legacy-f7559f30ae6a.zh.md) · Ephemeral6
+  - 针对一处局限或待解决问题，设计一个尚未做过的对照。
+- [结合两种方法分析 7b9lf，仍不能确定它与哪个字的用法最接近](../../problems/oracle-bones/pages/20261224-161052-uknownperson-f68a.zh.md) · UknownPerson
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
 - [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · GavinNull
-  - 针对一处局限或待解决问题，设计一个尚未做过的对照。
-- [下界 −9.1773 的证书通过独立的精确检查](../../problems/crystals/pages/crystal-baseline.zh.md) · UknownPerson
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
 
 **可以交回**　对照方案、所需数据和判断标准。

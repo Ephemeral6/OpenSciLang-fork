@@ -61992,5 +61992,44 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/teaching-across-unseen-questions.md"
+ },
+ {
+  "id": "clock-and-turn-before-instruction",
+  "problem": "ai-concept-creation",
+  "title": "未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时",
+  "titles": {
+   "en": "Before receiving a rotation formula, two sessions predicted positive windows 4 hours apart on two satellites"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-000136",
+  "up": "time-direction-without-labels",
+  "uses": [
+   "time-direction-without-labels",
+   "first-program-later-questions",
+   "collective-answer-loss",
+   "collective-answer-timing"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 28,
+  "files": [
+   "assignment.zh.md",
+   "early-candidates.json",
+   "guide.md",
+   "independent.py",
+   "observations.json",
+   "phase.py",
+   "plan.zh.md",
+   "result.json",
+   "sources.json",
+   "train.csv",
+   "validation.json"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/clock-and-turn-before-instruction.md"
  }
 ]

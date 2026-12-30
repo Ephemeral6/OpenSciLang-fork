@@ -142,6 +142,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 27.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Before receiving a rotation formula, two sessions predicted positive windows 4 hours apart on two satellites](clock-and-turn-before-instruction.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 00:01 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:
