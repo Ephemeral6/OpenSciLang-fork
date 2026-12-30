@@ -1,0 +1,2 @@
+wide case b >= 1.88: 291 a-boxes, max bound 26.79186338 at a in [0.890625, 0.8984375] (own 6.741326, coset 10.025269 each, D 1.655391); boxes not below 17.22: 172
+RESULT: FAILED

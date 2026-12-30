@@ -1,0 +1,6 @@
+wide case b >= 2.95: 291 a-boxes, max bound 16.92087162 at a in [0.890625, 0.8984375] (own 3.364796, coset 6.778038 each, D 2.725391); boxes not below 17.22: 0
+RESULT: ALL BOXES BELOW 17.22
+
+real	1m3.233s
+user	0m35.575s
+sys	0m27.640s

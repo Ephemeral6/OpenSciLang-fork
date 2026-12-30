@@ -1,0 +1,3 @@
+random rows: min(P - direct) = 0.00016515013919291
+wide class: 150 crystals, max W 7.9115, min(bound - W) 5.2618
+tall class: 150 crystals, max W 7.0991, min(bound - W) 5.2766
