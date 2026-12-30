@@ -174,6 +174,6 @@
 - 2026-12-30 · [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) · 未经他人验证
 - 2026-12-30 · [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) · 未经他人验证
 - 2026-12-30 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
-- 2026-12-30 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
+- 2026-12-30 · [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

@@ -35,15 +35,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (329)
+## 别人如何回应我的工作 (330)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
 ## 我帮到了谁 (819)
 

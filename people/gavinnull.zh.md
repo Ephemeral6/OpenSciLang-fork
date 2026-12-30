@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 85 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 86 条
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
@@ -25,10 +25,10 @@
 ## 最近工作
 
 - 2026-12-30 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
+- 2026-12-30 · [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md) · 未经他人验证
 - 2026-12-30 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证
-- 2026-12-30 · [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -42,15 +42,15 @@
 | [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) |
 
-## 我帮到了谁 (554)
+## 我帮到了谁 (555)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -606,4 +606,5 @@
 - [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md)（未经他人验证）
 - [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md)（未经他人验证）
 - [Bai 小间隙排除：耦合上界 ＄M＿B＄ 数值上确界约 16.4817，比门槛低约 0.740（仅为数值结果）](../problems/crystals/pages/20261230-074436-gavinnull-5429.zh.md)（未经他人验证）
+- [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md)（未经他人验证）
 - [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md)（未经他人验证）

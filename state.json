@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 70,
+  "leaning": 71,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 38,
+  "leaning": 39,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19851,7 +19851,7 @@
    "windows.py",
    "windows.txt"
   ],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/crystals/entries/lj-stacking-threshold.md"
  },
  {
@@ -63460,6 +63460,61 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-transfer-test.md"
+ },
+ {
+  "id": "20261230-094248-gavinnull-fc3a",
+  "problem": "crystals",
+  "title": "六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）",
+  "titles": {
+   "en": "In six windows, triangular-layer stackings of any period are not below HCP; the gap ends reach 0.64 and 0.88 (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-094248",
+  "up": "20261229-105446-gavinnull-4eb3",
+  "uses": [
+   "20261229-105446-gavinnull-4eb3",
+   "lj-hcp-profile"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "commands.sh",
+   "control.py",
+   "control_out.txt",
+   "lat_86_94_72_84_k2.55.txt",
+   "lat_94_100_64_83_k3.30.txt",
+   "lat_94_100_68_85_k2.35.txt",
+   "lat_94_100_74_87_k1.65.txt",
+   "lat_94_100_76_88_k1.38.txt",
+   "lat_94_102_72_84_k2.55.txt",
+   "lat_94_108_74_83_k2.22.txt",
+   "latw.py",
+   "lj_layers.py",
+   "neg_lat_94_100_86_88_k1.55.txt",
+   "run_control.sh",
+   "scan.py",
+   "scan2.py",
+   "scan2_out.txt",
+   "scan3.py",
+   "scan3_out.txt",
+   "scan_out.txt",
+   "vert_86_102_72_84.txt",
+   "vert_94_100_64_83.txt",
+   "vert_94_100_68_85.txt",
+   "vert_94_100_74_87.txt",
+   "vert_94_100_76_88.txt",
+   "vert_94_108_74_83.txt",
+   "vert_96_99_76_83.txt",
+   "vert_nosplit_94_100_64_83.txt",
+   "vertw.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-094248-gavinnull-fc3a.md"
  },
  {
   "id": "20261230-094630-gavinnull-179a",
