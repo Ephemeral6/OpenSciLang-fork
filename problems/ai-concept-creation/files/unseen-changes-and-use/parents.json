@@ -1,0 +1,40 @@
+{
+ "teaching-across-unseen-questions": {
+  "prepare.py": "05f43e9e8094cdccbae57a71688f212dbe278aa8a024215b964b5728489d45b7",
+  "panels.json": "7bd9af116a1cc937ff1ca010881c39b2e6d94a026b4cc39433feb3b43737ad41",
+  "airfoil_self_noise.dat": "74c75fd71783f1e6b71f8a622b993dc592897a97cd689c5090a07147a1b097b3",
+  "programs.txt": "9ee487f49f1989b916065e9d8e734fe5138772869f83ed2e5ccd9f710bc91d17",
+  "reviewed.json": "c182713a28477d613f75b2efb6dae9f9ccddd9c4bb50ef41eae8459f9a8943e6",
+  "assemble.py": "c88f2ef84cc1c27cd8e30516351576aae7f66f859991d464b15f01de933fa3a2",
+  "unpack.py": "208c83f84301735aed6b911b43ae8f9ec32f7b461ba7dff92d46cf6c23b970de",
+  "experiment.py": "0aea9696f82ad35f81bfc761d353a00038455857a8e7324bc2dd1c80179767d9",
+  "assess.py": "07b226dd0a17fd1d39dee6496c65b0492c4003061ea50565224b17661827c19b",
+  "random.json": "2dabb8ab7cebdc70ebd1c75fec2f1f93b80bc122a98067d5b8c0ad79857f77ed",
+  "exchanges.json": "ce105ec5f724e0114573306ab30e96e93a2526120e956e56112350594a0873a1",
+  "notes.json": "a7512d32559b931725d20c3cc309b488a14cf26d5bc2468b35fc757a1ec0644a",
+  "response.py": "14faf2ee244a56f6bfaa2952c1725868e082a8c6b38e26e71b14ecf19253091c",
+  "teaching-plan.zh.md": "171868b15c1ddf40413a227b4ec16c2a4ef90dd6de93974161977b0940d78aa9",
+  "students-lock.json": "df7c848f892ec9d18ff916adda3170e51b433ec40ddbe3e6746ab074140f6fa6",
+  "recipient-materials.json": "063c7bdaeed5cd58c5de1adcd5c40f791c38ff82aec6bc7bb2424edc7129ba81"
+ },
+ "curvature-without-response": {
+  "snap-plan.zh.md": "97417a0e26c3c72e0aee44f5a965439ecdcf19103e3a81fb6d61aacf46ec049a",
+  "snap-lock.json": "921e080ba92e031633d3bb83c3b6ad5ef6e81575c98b95a590b41c71fe93e038",
+  "grab.py": "b888571ae10bd4981074cfd30eb5cb971fc9b8a2cfea64e918f4d682dc9142af",
+  "candidate-initial.txt": "a1cffae52ed878f2d4999ff566a3a05958a19074df01e0946bff6a5e6c9b97d4",
+  "before_submission.py": "4327fa5a595f4e0376139bc03db7c07e9efcb5a4463fb0ed04a677e34bce964f",
+  "candidate-early.json": "b49b731fbafe73757a6ff0507c542e2b22e1cb893b2624bd384ea49e7bc59f02",
+  "sampling.py": "88b9dc3c003b51ed32686c82e8e3546d49f3b8b010e9fbde6ec0dbe8f723b8ae",
+  "later.zh.md": "d9966707a8e5b0680e7c76bfcb5768b6829ecfdd4c1b157136fcfeb8bfc04b0c",
+  "extension.json": "77d3a3176e8ccaf5fb7a2408e9e8beaa04fc5ed338775c1f3dcf348f25d52f26",
+  "evaluate_B.py": "f1233e5248a22cc85d4a9284f8d2d87ea4c098e58fb449227bb38b897032e8aa"
+ },
+ "five-new-directions": {
+  "plan.zh.md": "a5d441467820877d813c2f0386aa07184247b5a6302f004987a843e6c4583d4b",
+  "lens-lock.json": "f80fe280b79eac3ba724a34ccf291091774a367c1f84d1b76865516c2ca8d8c6",
+  "probe-L21.json": "7035817bfda195cb4ceca8593d728aa41dce514d00f584300edf027397448394",
+  "directions.py": "22cb81778dc43daf03054be4825deb6c4fd9f38b14227b21d98536731e383afa",
+  "probe.py": "62407a276b46f9f093602030058e4f90dbbe4376c5e40d62f5eee3b651f53b3b",
+  "later.py": "7273f3a3003fad1047542c51052f47beb158554bbbea8a5621a05d5ca8bc506a"
+ }
+}

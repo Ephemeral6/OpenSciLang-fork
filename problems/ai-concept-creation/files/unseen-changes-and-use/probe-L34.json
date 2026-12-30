@@ -1,0 +1,53 @@
+{
+ "controls": {
+  "one_gain": true,
+  "no_gain": true,
+  "full_rank": true,
+  "gain_and_loss_equal_rank": true,
+  "plateau_rejected": true,
+  "training_only_rejected": true
+ },
+ "tag": "L34",
+ "second_method": 0,
+ "step": 0.0001,
+ "gain": {
+  "null": 7,
+  "active": 0,
+  "tie": false,
+  "smallest_visible": 5.4109634376937726e-05,
+  "largest_ignored": 7.840279455073953e-10,
+  "active_values": [],
+  "largest_remainder": 1.3331640009359063e-08,
+  "sensitivity": {
+   "1e-07": [
+    7,
+    0
+   ],
+   "1e-05": [
+    7,
+    0
+   ]
+  },
+  "passes": false
+ },
+ "loss": {
+  "null": 7,
+  "active": 0,
+  "tie": false,
+  "smallest_visible": 5.410964485113741e-05,
+  "largest_ignored": 7.13397910453243e-10,
+  "active_values": [],
+  "largest_remainder": 1.3463712189609576e-08,
+  "sensitivity": {
+   "1e-07": [
+    7,
+    0
+   ],
+   "1e-05": [
+    7,
+    0
+   ]
+  },
+  "passes": false
+ }
+}
