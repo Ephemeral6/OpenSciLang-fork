@@ -169,6 +169,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 27.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [On actual future data a new method reversed 16 of 60 peer errors and fell short of the stated threshold](questions-and-real-future-blocks.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 01:17 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

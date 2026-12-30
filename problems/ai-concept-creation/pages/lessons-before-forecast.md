@@ -191,6 +191,7 @@ Results cited directly or indirectly still awaiting complete verification: 24.
 
 - [Six first programs aced the original tasks. Five handled later questions from peers, one failed all 60 transfers](first-program-later-questions.md)
 - [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-reversal test](hidden-error-direction.md)
+- [On actual future data a new method reversed 16 of 60 peer errors and fell short of the stated threshold](questions-and-real-future-blocks.md)
 
 ## Participate
 

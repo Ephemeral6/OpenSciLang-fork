@@ -216,6 +216,7 @@
 - [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](clock-and-turn-before-instruction.zh.md)
 - [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](lessons-after-autonomous-turns.zh.md)
 - [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](an-untaught-question-after-instruction.zh.md)
+- [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](questions-and-real-future-blocks.zh.md)
 
 ## 参与
 

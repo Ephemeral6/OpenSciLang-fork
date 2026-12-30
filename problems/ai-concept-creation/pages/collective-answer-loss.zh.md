@@ -118,6 +118,7 @@ $$
 - [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](hidden-error-direction.zh.md)
 - [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](time-direction-without-labels.zh.md)
 - [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](clock-and-turn-before-instruction.zh.md)
+- [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](questions-and-real-future-blocks.zh.md)
 
 ## 参与
 

@@ -109,129 +109,129 @@ The literature descriptions draw on the public abstracts. The first two papers u
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 64 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 65 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 63 follow-ups · 3 omitted"]
+  e1["1 · How Can We Measure an Agent’s Capacity for Independen…<br/>in progress · 64 follow-ups · 4 omitted"]
   e2["2 · Six constructive counterexamples show that compressio…<br/>Result · 7 follow-ups"]
   e3["3 · Sealed forecasts with Ville martingales cut cherry-pi…<br/>Result · cites 2 · 1 follow-ups"]
-  e4["4 · Approximate-gating distinguishability scales as T＊eps…<br/>Result"]
-  e5["5 · Giving a probe more answers can make prior training h…<br/>Result · cites 2 · 5 follow-ups"]
-  e6["6 · Baseline underestimation drives naive martingale fals…<br/>Result · cites 3 · 1 follow-ups"]
-  e7["7 · Guttman CR alone is fooled by partial orders； double …<br/>Result · cites 2 · 2 follow-ups"]
-  e8["8 · Check of the three cited background papers: metadata …<br/>Result"]
-  e9["9 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3 · 34 follow-ups"]
-  e10["10 · Under matched tools and compute, full principle boost…<br/>Result · cites 2, 9, 3 · 2 follow-ups"]
-  e11["11 · All 24 sessions improved on a second attempt, but too…<br/>Result · 3 follow-ups"]
-  e12["12 · Hard-label conflict filtering fails to recover wide-n…<br/>Result · cites 5, 9, 2 · 4 follow-ups"]
-  e13["13 · Symmetric conflict filtering removes bias and boosts …<br/>Result · cites 12, 5 · 3 follow-ups"]
-  e14["14 · How can de-named blind backtests on historical scienc…<br/>open · cites 3, 7"]
-  e15["15 · Internal Fourier reorganization leads generalization …<br/>Result · cites 2, 9, 5"]
-  e16["16 · After threshold recalibration, uniform evaluation dom…<br/>Result · cites 13, 12, 5 · 2 follow-ups"]
-  e17["17 · Matched-size control isolates slice value: narrow-net…<br/>Result · cites 16, 13, 12… · 1 follow-ups"]
-  e18["18 · Multi-class e-value martingales show additive error a…<br/>Result · cites 6, 3"]
-  e19["19 · Equal-parameter held-out log-likelihood separates dis…<br/>Result · cites 7"]
-  e20["20 · Unimodal 1PL mistakes a steep bimodal continuum for d…<br/>Result · cites 7"]
-  e21["21 · On the same retest, one calculator opportunity added …<br/>Result · cites 11 · 2 follow-ups"]
-  e22["22 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 9, 10, 3… · 32 follow-ups"]
-  e23["23 · Extending to 2,048 steps on a simpler novel rule stil…<br/>Result · cites 10, 9, 15 · 1 follow-ups"]
-  e24["24 · Under fixed total query budgets, uniform wins 23/30 c…<br/>Result · cites 17, 16, 5"]
-  e25["25 · Do 6 examples identify the order of two lookups? 48 o…<br/>Result · 3 follow-ups"]
-  e26["26 · Component pretraining stalls across an 8x outcome-onl…<br/>Result · cites 9, 10, 15"]
-  e27["27 · Showing how many pairs each candidate table separates…<br/>Result · cites 21, 11 · 1 follow-ups"]
-  e28["28 · Double dissociation across coverage: +x3 operator pri…<br/>Result · cites 23, 10, 9"]
-  e29["29 · A single session accounted for 12 of the 13 extra cor…<br/>Result · cites 25, 22 · 2 follow-ups"]
-  e30["30 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 22, 10, 3… · 1 follow-ups"]
-  e31["31 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 22, 9, 18 · 25 follow-ups"]
-  e32["32 · With 720 possible wirings, unaided sessions still ide…<br/>Result · cites 29 · 1 follow-ups"]
-  e33["33 · Subagents chose correctly on 78/80 items before examp…<br/>Result · cites 27, 21, 11"]
-  e34["34 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 31, 22, 9… · 24 follow-ups"]
-  e35["35 · A low-setting teaching gap of at least 22.5 points in…<br/>Result · cites 32, 29"]
-  e36["36 · Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind…<br/>Result · cites 34, 31, 9…"]
-  e37["37 · Low-SNR Dual-Confounder Blind Test on Four Named Mode…<br/>Result · cites 30, 22, 34…"]
-  e38["38 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 34 · 23 follow-ups"]
-  e39["39 · Two sessions independently chose the same question. T…<br/>Result · cites 38, 34, 36… · 22 follow-ups"]
-  e40["40 · Checking the six largest disagreements gets most winn…<br/>Result · cites 39 · 21 follow-ups"]
-  e41["41 · Both sessions without the formula recovered it. Three…<br/>Result · cites 40, 39 · 19 follow-ups"]
-  e42["42 · Even with all outcomes checked, every forecast pair c…<br/>Result · cites 40, 39"]
-  e43["43 · A conventional participant used a cross-group regular…<br/>Result · cites 41, 42 · 18 follow-ups · 1 omitted"]
-  e44["44 · Twelve satellite questions from six sessions measured…<br/>Result · cites 43 · 9 follow-ups"]
-  e45["45 · An agent proposed a distinction that even the evaluat…<br/>Result · cites 44 · 8 follow-ups"]
-  e46["46 · The original-task lead preceded instruction, and each…<br/>Result · cites 45, 44 · 7 follow-ups"]
-  e47["47 · Two sessions independently chose the same seven excur…<br/>Result · cites 46, 44, 45 · 6 follow-ups"]
-  e48["48 · Six first programs aced the original tasks. Five hand…<br/>Result · cites 47, 46, 44… · 5 follow-ups"]
-  e49["49 · Perfect on the old test, one program went from 0/72 t…<br/>Result · cites 48, 46, 44…"]
-  e50["50 · Anonymous new readings recover time direction but los…<br/>Result · cites 48, 44, 45… · 3 follow-ups"]
-  e51["51 · An unprompted program continues along the tangent bey…<br/>Result · cites 43 · 1 follow-ups"]
-  e52["52 · Finding five new distinctions in two predictors by on…<br/>Result · cites 51"]
-  e53["53 · A direction proposed independently by three sessions …<br/>Result · cites 43, 51, 52 · 2 follow-ups"]
-  e54["54 · Predictions changed for all 79 curves, yet both versi…<br/>Result · cites 53, 43, 52"]
-  e55["55 · Across 24 sessions answering unseen peer questions, t…<br/>Result · cites 43, 51, 54 · 1 follow-ups"]
-  e56["56 · Before receiving a rotation formula, two sessions pre…<br/>Result · cites 50, 48, 44 · 2 follow-ups"]
-  e57["57 · With all old answers fixed, 22 of 24 later questions …<br/>Result · cites 55, 51, 52…"]
-  e58["58 · A fourth measured setting supports two directional pr…<br/>Result · cites 53, 55"]
-  e59["59 · Six sessions already used turns before instruction an…<br/>Result · cites 56, 48, 50 · 1 follow-ups"]
-  e60["60 · A learner found a distinction missed by the lesson, b…<br/>Result · cites 59, 50, 48"]
+  e4["4 · Giving a probe more answers can make prior training h…<br/>Result · cites 2 · 5 follow-ups"]
+  e5["5 · Baseline underestimation drives naive martingale fals…<br/>Result · cites 3 · 1 follow-ups"]
+  e6["6 · Guttman CR alone is fooled by partial orders； double …<br/>Result · cites 2 · 2 follow-ups"]
+  e7["7 · Check of the three cited background papers: metadata …<br/>Result"]
+  e8["8 · 25 controlled Transformers show a +45.7pp learn-vs-di…<br/>Result · cites 2, 3 · 35 follow-ups"]
+  e9["9 · Under matched tools and compute, full principle boost…<br/>Result · cites 2, 8, 3 · 2 follow-ups"]
+  e10["10 · All 24 sessions improved on a second attempt, but too…<br/>Result · 3 follow-ups"]
+  e11["11 · Hard-label conflict filtering fails to recover wide-n…<br/>Result · cites 4, 8, 2 · 4 follow-ups"]
+  e12["12 · Symmetric conflict filtering removes bias and boosts …<br/>Result · cites 11, 4 · 3 follow-ups"]
+  e13["13 · How can de-named blind backtests on historical scienc…<br/>open · cites 3, 6"]
+  e14["14 · Internal Fourier reorganization leads generalization …<br/>Result · cites 2, 8, 4"]
+  e15["15 · After threshold recalibration, uniform evaluation dom…<br/>Result · cites 12, 11, 4 · 2 follow-ups"]
+  e16["16 · Matched-size control isolates slice value: narrow-net…<br/>Result · cites 15, 12, 11… · 1 follow-ups"]
+  e17["17 · Multi-class e-value martingales show additive error a…<br/>Result · cites 5, 3"]
+  e18["18 · Equal-parameter held-out log-likelihood separates dis…<br/>Result · cites 6"]
+  e19["19 · Unimodal 1PL mistakes a steep bimodal continuum for d…<br/>Result · cites 6"]
+  e20["20 · On the same retest, one calculator opportunity added …<br/>Result · cites 10 · 2 follow-ups"]
+  e21["21 · How can pre-sealed blind evaluations replicate the di…<br/>in progress · cites 8, 9, 3… · 33 follow-ups"]
+  e22["22 · Extending to 2,048 steps on a simpler novel rule stil…<br/>Result · cites 9, 8, 14 · 1 follow-ups"]
+  e23["23 · Under fixed total query budgets, uniform wins 23/30 c…<br/>Result · cites 16, 15, 4"]
+  e24["24 · Do 6 examples identify the order of two lookups? 48 o…<br/>Result · 3 follow-ups"]
+  e25["25 · Component pretraining stalls across an 8x outcome-onl…<br/>Result · cites 8, 9, 14"]
+  e26["26 · Showing how many pairs each candidate table separates…<br/>Result · cites 20, 10 · 1 follow-ups"]
+  e27["27 · Double dissociation across coverage: +x3 operator pri…<br/>Result · cites 22, 9, 8"]
+  e28["28 · A single session accounted for 12 of the 13 extra cor…<br/>Result · cites 24, 21 · 2 follow-ups"]
+  e29["29 · Paradigm reversal across frontier tiers: old laws tra…<br/>Result · cites 21, 9, 3… · 1 follow-ups"]
+  e30["30 · Non-separable blind tests reveal a +50 to +75 pp teac…<br/>Result · cites 21, 8, 17 · 26 follow-ups"]
+  e31["31 · With 720 possible wirings, unaided sessions still ide…<br/>Result · cites 28 · 1 follow-ups"]
+  e32["32 · Subagents chose correctly on 78/80 items before examp…<br/>Result · cites 26, 20, 10"]
+  e33["33 · Four Named Frontier Models on Non-Separable Symbolic …<br/>Result · cites 30, 21, 8… · 25 follow-ups"]
+  e34["34 · A low-setting teaching gap of at least 22.5 points in…<br/>Result · cites 31, 28"]
+  e35["35 · Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind…<br/>Result · cites 33, 30, 8…"]
+  e36["36 · Low-SNR Dual-Confounder Blind Test on Four Named Mode…<br/>Result · cites 29, 21, 33…"]
+  e37["37 · A 71.09-point teaching advantage by the deadline leav…<br/>Result · cites 33 · 24 follow-ups"]
+  e38["38 · Two sessions independently chose the same question. T…<br/>Result · cites 37, 33, 35… · 23 follow-ups"]
+  e39["39 · Checking the six largest disagreements gets most winn…<br/>Result · cites 38 · 22 follow-ups"]
+  e40["40 · Both sessions without the formula recovered it. Three…<br/>Result · cites 39, 38 · 20 follow-ups"]
+  e41["41 · Even with all outcomes checked, every forecast pair c…<br/>Result · cites 39, 38"]
+  e42["42 · A conventional participant used a cross-group regular…<br/>Result · cites 40, 41 · 19 follow-ups · 1 omitted"]
+  e43["43 · Twelve satellite questions from six sessions measured…<br/>Result · cites 42 · 10 follow-ups"]
+  e44["44 · An agent proposed a distinction that even the evaluat…<br/>Result · cites 43 · 9 follow-ups"]
+  e45["45 · The original-task lead preceded instruction, and each…<br/>Result · cites 44, 43 · 8 follow-ups"]
+  e46["46 · Two sessions independently chose the same seven excur…<br/>Result · cites 45, 43, 44 · 7 follow-ups"]
+  e47["47 · Six first programs aced the original tasks. Five hand…<br/>Result · cites 46, 45, 43… · 6 follow-ups"]
+  e48["48 · Perfect on the old test, one program went from 0/72 t…<br/>Result · cites 47, 45, 43… · 1 follow-ups"]
+  e49["49 · Anonymous new readings recover time direction but los…<br/>Result · cites 47, 43, 44… · 3 follow-ups"]
+  e50["50 · An unprompted program continues along the tangent bey…<br/>Result · cites 42 · 1 follow-ups"]
+  e51["51 · Finding five new distinctions in two predictors by on…<br/>Result · cites 50"]
+  e52["52 · A direction proposed independently by three sessions …<br/>Result · cites 42, 50, 51 · 2 follow-ups"]
+  e53["53 · Predictions changed for all 79 curves, yet both versi…<br/>Result · cites 52, 42, 51"]
+  e54["54 · Across 24 sessions answering unseen peer questions, t…<br/>Result · cites 42, 50, 53 · 1 follow-ups"]
+  e55["55 · Before receiving a rotation formula, two sessions pre…<br/>Result · cites 49, 47, 43 · 2 follow-ups"]
+  e56["56 · With all old answers fixed, 22 of 24 later questions …<br/>Result · cites 54, 50, 51…"]
+  e57["57 · A fourth measured setting supports two directional pr…<br/>Result · cites 52, 54"]
+  e58["58 · Six sessions already used turns before instruction an…<br/>Result · cites 55, 47, 49 · 1 follow-ups"]
+  e59["59 · A learner found a distinction missed by the lesson, b…<br/>Result · cites 58, 49, 47"]
+  e60["60 · On actual future data a new method reversed 16 of 60 …<br/>Result · cites 48, 45, 47…"]
   e1 --> e2
   e1 --> e3
-  e1 --> e4
-  e2 --> e5
+  e2 --> e4
+  e1 --> e5
   e1 --> e6
   e1 --> e7
   e1 --> e8
   e1 --> e9
   e1 --> e10
-  e1 --> e11
-  e5 --> e12
-  e12 --> e13
-  e3 --> e14
-  e2 --> e15
-  e13 --> e16
-  e16 --> e17
+  e4 --> e11
+  e11 --> e12
+  e3 --> e13
+  e2 --> e14
+  e12 --> e15
+  e15 --> e16
+  e5 --> e17
   e6 --> e18
-  e7 --> e19
-  e7 --> e20
-  e11 --> e21
+  e6 --> e19
+  e10 --> e20
+  e8 --> e21
   e9 --> e22
-  e10 --> e23
-  e17 --> e24
-  e22 --> e25
-  e9 --> e26
-  e21 --> e27
-  e23 --> e28
-  e25 --> e29
-  e22 --> e30
-  e22 --> e31
-  e29 --> e32
-  e27 --> e33
+  e16 --> e23
+  e21 --> e24
+  e8 --> e25
+  e20 --> e26
+  e22 --> e27
+  e24 --> e28
+  e21 --> e29
+  e21 --> e30
+  e28 --> e31
+  e26 --> e32
+  e30 --> e33
   e31 --> e34
-  e32 --> e35
-  e1 --> e36
-  e30 --> e37
-  e34 --> e38
+  e1 --> e35
+  e29 --> e36
+  e33 --> e37
+  e37 --> e38
   e38 --> e39
   e39 --> e40
-  e40 --> e41
+  e39 --> e41
   e40 --> e42
-  e41 --> e43
+  e42 --> e43
   e43 --> e44
   e44 --> e45
   e45 --> e46
   e46 --> e47
   e47 --> e48
-  e48 --> e49
-  e48 --> e50
-  e43 --> e51
-  e51 --> e52
-  e43 --> e53
-  e53 --> e54
-  e43 --> e55
-  e50 --> e56
-  e55 --> e57
-  e53 --> e58
-  e56 --> e59
-  e59 --> e60
+  e47 --> e49
+  e42 --> e50
+  e50 --> e51
+  e42 --> e52
+  e52 --> e53
+  e42 --> e54
+  e49 --> e55
+  e54 --> e56
+  e52 --> e57
+  e55 --> e58
+  e58 --> e59
+  e48 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -242,63 +242,63 @@ graph LR
 | 1 · [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](README.md) · [Open problems](README.md#open-problems) | — | — | — |
 | 2 · [Six constructive counterexamples show that compression, transfer, and downstrea…](pages/indicator-counterexamples.md) · [Open problems](pages/indicator-counterexamples.md#open-problems) | [1](README.md) | [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
 | 3 · [Sealed forecasts with Ville martingales cut cherry-picking false positives to 0…](pages/blind-evaluator-protocol.md) · [Open problems](pages/blind-evaluator-protocol.md#open-problems) | [1](README.md) | [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md), [2](pages/indicator-counterexamples.md) | — |
-| 4 · [Approximate-gating distinguishability scales as T＊eps and 1-(1-eps)^T with KL b…](pages/approximate-gating-scaling.md) · [Open problems](pages/approximate-gating-scaling.md#open-problems) | [1](README.md) | [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
-| 5 · [Giving a probe more answers can make prior training harder to identify from acc…](pages/probe-budget-twins.md) · [Open problems](pages/probe-budget-twins.md#open-problems) | [2](pages/indicator-counterexamples.md) | [2](pages/indicator-counterexamples.md) | — |
-| 6 · [Baseline underestimation drives naive martingale false positives to 81.53%; eps…](pages/miscalibrated-baseline-martingale.md) · [Open problems](pages/miscalibrated-baseline-martingale.md#open-problems) | [1](README.md) | [3](pages/blind-evaluator-protocol.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
-| 7 · [Guttman CR alone is fooled by partial orders; double dissociations and Loevinge…](pages/cognitive-levels-vs-continuum.md) · [Open problems](pages/cognitive-levels-vs-continuum.md#open-problems) | [1](README.md) | [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md), [2](pages/indicator-counterexamples.md) | — |
-| 8 · [Check of the three cited background papers: metadata and summaries match with o…](pages/background-source-check.md) · [Open problems](pages/background-source-check.md#open-problems) | [1](README.md) | — | — |
-| 9 · [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching u…](pages/controlled-pretraining-probes.md) · [Open problems](pages/controlled-pretraining-probes.md#open-problems) | [1](README.md) | [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md), [2](pages/indicator-counterexamples.md), [3](pages/blind-evaluator-protocol.md) | — |
-| 10 · [Under matched tools and compute, full principle boosts tool fluency by +62.7pp …](pages/framework-next-discovery.md) · [Open problems](pages/framework-next-discovery.md#open-problems) | [1](README.md) | [2](pages/indicator-counterexamples.md), [9](pages/controlled-pretraining-probes.md), [3](pages/blind-evaluator-protocol.md) | — |
-| 11 · [All 24 sessions improved on a second attempt, but too little room remained to t…](pages/bead-lesson-pilot.md) · [Open problems](pages/bead-lesson-pilot.md#open-problems) | [1](README.md) | — | — |
-| 12 · [Hard-label conflict filtering fails to recover wide-net provenance; one-sided f…](pages/hard-label-conflict-provenance.md) · [Open problems](pages/hard-label-conflict-provenance.md#open-problems) | [5](pages/probe-budget-twins.md) | [5](pages/probe-budget-twins.md), [9](pages/controlled-pretraining-probes.md), [2](pages/indicator-counterexamples.md) | — |
-| 13 · [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spi…](pages/symmetric-conflict-provenance.md) · [Open problems](pages/symmetric-conflict-provenance.md#open-problems) | [12](pages/hard-label-conflict-provenance.md) | [12](pages/hard-label-conflict-provenance.md), [5](pages/probe-budget-twins.md) | — |
-| 14 · [How can de-named blind backtests on historical science calibrate the five-level…](pages/historical-breakthrough-backtest.md) · [Open problems](pages/historical-breakthrough-backtest.md#open-problems) | [3](pages/blind-evaluator-protocol.md) | [3](pages/blind-evaluator-protocol.md), [Reproducible benchmark harnes…](pages/benchmark-v01-harness.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md), [7](pages/cognitive-levels-vs-continuum.md) | — |
-| 15 · [Internal Fourier reorganization leads generalization jump by 400–3,200 steps ac…](pages/grokking-zero-gain-phase.md) · [Open problems](pages/grokking-zero-gain-phase.md#open-problems) | [2](pages/indicator-counterexamples.md) | [2](pages/indicator-counterexamples.md), [9](pages/controlled-pretraining-probes.md), [5](pages/probe-budget-twins.md) | — |
-| 16 · [After threshold recalibration, uniform evaluation dominates; symmetric filterin…](pages/conflict-roc-recalibration.md) · [Open problems](pages/conflict-roc-recalibration.md#open-problems) | [13](pages/symmetric-conflict-provenance.md) | [13](pages/symmetric-conflict-provenance.md), [12](pages/hard-label-conflict-provenance.md), [5](pages/probe-budget-twins.md) | — |
-| 17 · [Matched-size control isolates slice value: narrow-net loss is inherent, wide-ne…](pages/conflict-matched-slice-size.md) · [Open problems](pages/conflict-matched-slice-size.md#open-problems) | [16](pages/conflict-roc-recalibration.md) | [16](pages/conflict-roc-recalibration.md), [13](pages/symmetric-conflict-provenance.md), [12](pages/hard-label-conflict-provenance.md), [5](pages/probe-budget-twins.md) | — |
-| 18 · [Multi-class e-value martingales show additive error amplifies FPR with K; ratio…](pages/multiclass-evalue-martingale.md) · [Open problems](pages/multiclass-evalue-martingale.md#open-problems) | [6](pages/miscalibrated-baseline-martingale.md) | [6](pages/miscalibrated-baseline-martingale.md), [3](pages/blind-evaluator-protocol.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
-| 19 · [Equal-parameter held-out log-likelihood separates discrete levels from a smooth…](pages/levels-vs-continuum-power.md) · [Open problems](pages/levels-vs-continuum-power.md#open-problems) | [7](pages/cognitive-levels-vs-continuum.md) | [7](pages/cognitive-levels-vs-continuum.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
-| 20 · [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the …](pages/levels-bimodal-stress-test.md) · [Open problems](pages/levels-bimodal-stress-test.md#open-problems) | [7](pages/cognitive-levels-vs-continuum.md) | [7](pages/cognitive-levels-vs-continuum.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
-| 21 · [On the same retest, one calculator opportunity added 56.69 percentage points to…](pages/bead-random-retake.md) · [Open problems](pages/bead-random-retake.md#open-problems) | [11](pages/bead-lesson-pilot.md) | [11](pages/bead-lesson-pilot.md) | — |
-| 22 · [How can pre-sealed blind evaluations replicate the discovery gap and fluency de…](pages/frontier-llm-blind-replication.md) · [Open problems](pages/frontier-llm-blind-replication.md#open-problems) | [9](pages/controlled-pretraining-probes.md) | [9](pages/controlled-pretraining-probes.md), [10](pages/framework-next-discovery.md), [3](pages/blind-evaluator-protocol.md), [6](pages/miscalibrated-baseline-martingale.md) | — |
-| 23 · [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp w…](pages/track-e-medium-invariant.md) · [Open problems](pages/track-e-medium-invariant.md#open-problems) | [10](pages/framework-next-discovery.md) | [10](pages/framework-next-discovery.md), [9](pages/controlled-pretraining-probes.md), [15](pages/grokking-zero-gain-phase.md) | — |
-| 24 · [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering …](pages/conflict-query-budget-pareto.md) | [17](pages/conflict-matched-slice-size.md) | [17](pages/conflict-matched-slice-size.md), [16](pages/conflict-roc-recalibration.md), [5](pages/probe-budget-twins.md) | — |
-| 25 · [Do 6 examples identify the order of two lookups? 48 of 16,384 random tasks rema…](pages/two-call-calibration.md) · [Open problems](pages/two-call-calibration.md#open-problems) | [22](pages/frontier-llm-blind-replication.md) | — | — |
-| 26 · [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 …](pages/e2-budget-scaling.md) · [Open problems](pages/e2-budget-scaling.md#open-problems) | [9](pages/controlled-pretraining-probes.md) | [9](pages/controlled-pretraining-probes.md), [10](pages/framework-next-discovery.md), [15](pages/grokking-zero-gain-phase.md) | — |
-| 27 · [Showing how many pairs each candidate table separates raised subagents' selecti…](pages/bead-feedback-choice.md) · [Open problems](pages/bead-feedback-choice.md#open-problems) | [21](pages/bead-random-retake.md) | [21](pages/bead-random-retake.md), [11](pages/bead-lesson-pilot.md) | — |
-| 28 · [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.…](pages/track-e-operator-transfer.md) · [Open problems](pages/track-e-operator-transfer.md#open-problems) | [23](pages/track-e-medium-invariant.md) | [23](pages/track-e-medium-invariant.md), [10](pages/framework-next-discovery.md), [9](pages/controlled-pretraining-probes.md) | — |
-| 29 · [A single session accounted for 12 of the 13 extra correct predictions with dire…](pages/two-call-field-test.md) · [Open problems](pages/two-call-field-test.md#open-problems) | [25](pages/two-call-calibration.md) | [25](pages/two-call-calibration.md), [22](pages/frontier-llm-blind-replication.md) | — |
-| 30 · [Paradigm reversal across frontier tiers: old laws trap weak models but save str…](pages/frontier-framework-trap.md) · [Open problems](pages/frontier-framework-trap.md#open-problems) | [22](pages/frontier-llm-blind-replication.md) | [22](pages/frontier-llm-blind-replication.md), [10](pages/framework-next-discovery.md), [3](pages/blind-evaluator-protocol.md), [7](pages/cognitive-levels-vs-continuum.md) | — |
-| 31 · [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on fronti…](pages/frontier-teaching-gap-blind.md) · [Open problems](pages/frontier-teaching-gap-blind.md#open-problems) | [22](pages/frontier-llm-blind-replication.md) | [22](pages/frontier-llm-blind-replication.md), [9](pages/controlled-pretraining-probes.md), [18](pages/multiclass-evalue-martingale.md) | — |
-| 32 · [With 720 possible wirings, unaided sessions still identified all 10 programs an…](pages/three-call-randomized.md) · [Open problems](pages/three-call-randomized.md#open-problems) | [29](pages/two-call-field-test.md) | [29](pages/two-call-field-test.md) | — |
-| 33 · [Subagents chose correctly on 78/80 items before examples, and a rule-blind shor…](pages/bead-tied-witness.md) · [Open problems](pages/bead-tied-witness.md#open-problems) | [27](pages/bead-feedback-choice.md) | [27](pages/bead-feedback-choice.md), [21](pages/bead-random-retake.md), [11](pages/bead-lesson-pilot.md) | — |
-| 34 · [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and…](pages/named-models-teaching-gap.md) · [Open problems](pages/named-models-teaching-gap.md#open-problems) | [31](pages/frontier-teaching-gap-blind.md) | [31](pages/frontier-teaching-gap-blind.md), [22](pages/frontier-llm-blind-replication.md), [9](pages/controlled-pretraining-probes.md), [18](pages/multiclass-evalue-martingale.md) | — |
-| 35 · [A low-setting teaching gap of at least 22.5 points in the sample, but no comple…](pages/effort-missing-bounds.md) · [Open problems](pages/effort-missing-bounds.md#open-problems) | [32](pages/three-call-randomized.md) | [32](pages/three-call-randomized.md), [29](pages/two-call-field-test.md) | — |
-| 36 · [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named …](pages/discovery-hard-principle-easy.md) · [Open problems](pages/discovery-hard-principle-easy.md#open-problems) | [1](README.md) | [34](pages/named-models-teaching-gap.md), [31](pages/frontier-teaching-gap-blind.md), [9](pages/controlled-pretraining-probes.md), [18](pages/multiclass-evalue-martingale.md) | — |
-| 37 · [Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharpl…](pages/named-models-noisy-paradigm.md) · [Open problems](pages/named-models-noisy-paradigm.md#open-problems) | [30](pages/frontier-framework-trap.md) | [30](pages/frontier-framework-trap.md), [22](pages/frontier-llm-blind-replication.md), [34](pages/named-models-teaching-gap.md), [9](pages/controlled-pretraining-probes.md) | — |
-| 38 · [A 71.09-point teaching advantage by the deadline leaves the leader after extra …](pages/delivery-versus-discovery.md) · [Open problems](pages/delivery-versus-discovery.md#open-problems) | [34](pages/named-models-teaching-gap.md) | [34](pages/named-models-teaching-gap.md) | — |
-| 39 · [Two sessions independently chose the same question. The taught group led initia…](pages/question-before-principle.md) · [Open problems](pages/question-before-principle.md#open-problems) | [38](pages/delivery-versus-discovery.md) | [38](pages/delivery-versus-discovery.md), [34](pages/named-models-teaching-gap.md), [36](pages/discovery-hard-principle-easy.md), [37](pages/named-models-noisy-paradigm.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md) [+1](pages/question-before-principle.md) | — |
-| 40 · [Checking the six largest disagreements gets most winners right but cannot rule …](pages/blind-consequence-cost.md) · [Open problems](pages/blind-consequence-cost.md#open-problems) | [39](pages/question-before-principle.md) | [39](pages/question-before-principle.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md), [Singapore's 45 hPa mean in 20…](../qbo-disruptions/pages/qbo-igra-paired-days.md) | — |
-| 41 · [Both sessions without the formula recovered it. Three sessions later proposed t…](pages/blind-measure-transfer.md) · [Open problems](pages/blind-measure-transfer.md#open-problems) | [40](pages/blind-consequence-cost.md) | [40](pages/blind-consequence-cost.md), [39](pages/question-before-principle.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md), [Singapore's 45 hPa mean in 20…](../qbo-disruptions/pages/qbo-igra-paired-days.md) | — |
-| 42 · [Even with all outcomes checked, every forecast pair can reverse if the future s…](pages/unknown-scale-verification.md) · [Open problems](pages/unknown-scale-verification.md#open-problems) | [40](pages/blind-consequence-cost.md) | [40](pages/blind-consequence-cost.md), [39](pages/question-before-principle.md) | — |
-| 43 · [A conventional participant used a cross-group regularity in its first attempt t…](pages/principle-before-lesson.md) · [Open problems](pages/principle-before-lesson.md#open-problems) | [41](pages/blind-measure-transfer.md) | [41](pages/blind-measure-transfer.md), [42](pages/unknown-scale-verification.md) | — |
-| 44 · [Twelve satellite questions from six sessions measured just four quantities, all…](pages/collective-answer-loss.md) · [Open problems](pages/collective-answer-loss.md#open-problems) | [43](pages/principle-before-lesson.md) | [43](pages/principle-before-lesson.md) | — |
-| 45 · [An agent proposed a distinction that even the evaluator's added test missed](pages/unasked-covariance.md) · [Open problems](pages/unasked-covariance.md#open-problems) | [44](pages/collective-answer-loss.md) | [44](pages/collective-answer-loss.md) | — |
-| 46 · [The original-task lead preceded instruction, and each group won three pairs on …](pages/lessons-before-forecast.md) · [Open problems](pages/lessons-before-forecast.md#open-problems) | [45](pages/unasked-covariance.md) | [45](pages/unasked-covariance.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [44](pages/collective-answer-loss.md) | — |
-| 47 · [Two sessions independently chose the same seven excursions. Were they measuring…](pages/same-walk-different-questions.md) · [Open problems](pages/same-walk-different-questions.md#open-problems) | [46](pages/lessons-before-forecast.md) | [46](pages/lessons-before-forecast.md), [44](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [45](pages/unasked-covariance.md) | — |
-| 48 · [Six first programs aced the original tasks. Five handled later questions from p…](pages/first-program-later-questions.md) · [Open problems](pages/first-program-later-questions.md#open-problems) | [47](pages/same-walk-different-questions.md) | [47](pages/same-walk-different-questions.md), [46](pages/lessons-before-forecast.md), [44](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [45](pages/unasked-covariance.md) | — |
-| 49 · [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-r…](pages/hidden-error-direction.md) · [Open problems](pages/hidden-error-direction.md#open-problems) | [48](pages/first-program-later-questions.md) | [48](pages/first-program-later-questions.md), [46](pages/lessons-before-forecast.md), [44](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [45](pages/unasked-covariance.md) | — |
-| 50 · [Anonymous new readings recover time direction but lose to endpoint differences …](pages/time-direction-without-labels.md) · [Open problems](pages/time-direction-without-labels.md#open-problems) | [48](pages/first-program-later-questions.md) | [48](pages/first-program-later-questions.md), [44](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [45](pages/unasked-covariance.md), [47](pages/same-walk-different-questions.md) | — |
-| 51 · [An unprompted program continues along the tangent beyond a boundary, yet the cr…](pages/curvature-without-response.md) · [Open problems](pages/curvature-without-response.md#open-problems) | [43](pages/principle-before-lesson.md) | [43](pages/principle-before-lesson.md) | — |
-| 52 · [Finding five new distinctions in two predictors by one session without naming a…](pages/five-new-directions.md) · [Open problems](pages/five-new-directions.md#open-problems) | [51](pages/curvature-without-response.md) | [51](pages/curvature-without-response.md) | — |
-| 53 · [A direction proposed independently by three sessions wins in all 13 complete gr…](pages/direction-with-missing-bands.md) · [Open problems](pages/direction-with-missing-bands.md#open-problems) | [43](pages/principle-before-lesson.md) | [43](pages/principle-before-lesson.md), [51](pages/curvature-without-response.md), [52](pages/five-new-directions.md) | — |
-| 54 · [Predictions changed for all 79 curves, yet both versions already distinguish ev…](pages/changing-without-refining.md) · [Open problems](pages/changing-without-refining.md#open-problems) | [53](pages/direction-with-missing-bands.md) | [53](pages/direction-with-missing-bands.md), [43](pages/principle-before-lesson.md), [52](pages/five-new-directions.md) | — |
-| 55 · [Across 24 sessions answering unseen peer questions, the lesson arm led in neith…](pages/teaching-across-unseen-questions.md) · [Open problems](pages/teaching-across-unseen-questions.md#open-problems) | [43](pages/principle-before-lesson.md) | [43](pages/principle-before-lesson.md), [51](pages/curvature-without-response.md), [54](pages/changing-without-refining.md) | — |
-| 56 · [Before receiving a rotation formula, two sessions predicted positive windows 4 …](pages/clock-and-turn-before-instruction.md) · [Open problems](pages/clock-and-turn-before-instruction.md#open-problems) | [50](pages/time-direction-without-labels.md) | [50](pages/time-direction-without-labels.md), [48](pages/first-program-later-questions.md), [44](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md) | — |
-| 57 · [With all old answers fixed, 22 of 24 later questions could still distinguish fo…](pages/unseen-changes-and-use.md) · [Open problems](pages/unseen-changes-and-use.md#open-problems) | [55](pages/teaching-across-unseen-questions.md) | [55](pages/teaching-across-unseen-questions.md), [51](pages/curvature-without-response.md), [52](pages/five-new-directions.md), [54](pages/changing-without-refining.md) | — |
-| 58 · [A fourth measured setting supports two directional predictions but leaves gener…](pages/direction-and-decay.md) · [Open problems](pages/direction-and-decay.md#open-problems) | [53](pages/direction-with-missing-bands.md) | [53](pages/direction-with-missing-bands.md), [55](pages/teaching-across-unseen-questions.md) | — |
-| 59 · [Six sessions already used turns before instruction and a correction by lesson r…](pages/lessons-after-autonomous-turns.md) · [Open problems](pages/lessons-after-autonomous-turns.md#open-problems) | [56](pages/clock-and-turn-before-instruction.md) | [56](pages/clock-and-turn-before-instruction.md), [48](pages/first-program-later-questions.md), [50](pages/time-direction-without-labels.md) | — |
-| 60 · [A learner found a distinction missed by the lesson, but the prediction failed o…](pages/an-untaught-question-after-instruction.md) · [Open problems](pages/an-untaught-question-after-instruction.md#open-problems) | [59](pages/lessons-after-autonomous-turns.md) | [59](pages/lessons-after-autonomous-turns.md), [50](pages/time-direction-without-labels.md), [48](pages/first-program-later-questions.md) | — |
+| 4 · [Giving a probe more answers can make prior training harder to identify from acc…](pages/probe-budget-twins.md) · [Open problems](pages/probe-budget-twins.md#open-problems) | [2](pages/indicator-counterexamples.md) | [2](pages/indicator-counterexamples.md) | — |
+| 5 · [Baseline underestimation drives naive martingale false positives to 81.53%; eps…](pages/miscalibrated-baseline-martingale.md) · [Open problems](pages/miscalibrated-baseline-martingale.md#open-problems) | [1](README.md) | [3](pages/blind-evaluator-protocol.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
+| 6 · [Guttman CR alone is fooled by partial orders; double dissociations and Loevinge…](pages/cognitive-levels-vs-continuum.md) · [Open problems](pages/cognitive-levels-vs-continuum.md#open-problems) | [1](README.md) | [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md), [2](pages/indicator-counterexamples.md) | — |
+| 7 · [Check of the three cited background papers: metadata and summaries match with o…](pages/background-source-check.md) · [Open problems](pages/background-source-check.md#open-problems) | [1](README.md) | — | — |
+| 8 · [25 controlled Transformers show a +45.7pp learn-vs-discover gap, and teaching u…](pages/controlled-pretraining-probes.md) · [Open problems](pages/controlled-pretraining-probes.md#open-problems) | [1](README.md) | [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md), [2](pages/indicator-counterexamples.md), [3](pages/blind-evaluator-protocol.md) | — |
+| 9 · [Under matched tools and compute, full principle boosts tool fluency by +62.7pp …](pages/framework-next-discovery.md) · [Open problems](pages/framework-next-discovery.md#open-problems) | [1](README.md) | [2](pages/indicator-counterexamples.md), [8](pages/controlled-pretraining-probes.md), [3](pages/blind-evaluator-protocol.md) | — |
+| 10 · [All 24 sessions improved on a second attempt, but too little room remained to t…](pages/bead-lesson-pilot.md) · [Open problems](pages/bead-lesson-pilot.md#open-problems) | [1](README.md) | — | — |
+| 11 · [Hard-label conflict filtering fails to recover wide-net provenance; one-sided f…](pages/hard-label-conflict-provenance.md) · [Open problems](pages/hard-label-conflict-provenance.md#open-problems) | [4](pages/probe-budget-twins.md) | [4](pages/probe-budget-twins.md), [8](pages/controlled-pretraining-probes.md), [2](pages/indicator-counterexamples.md) | — |
+| 12 · [Symmetric conflict filtering removes bias and boosts mid-budget signal, but spi…](pages/symmetric-conflict-provenance.md) · [Open problems](pages/symmetric-conflict-provenance.md#open-problems) | [11](pages/hard-label-conflict-provenance.md) | [11](pages/hard-label-conflict-provenance.md), [4](pages/probe-budget-twins.md) | — |
+| 13 · [How can de-named blind backtests on historical science calibrate the five-level…](pages/historical-breakthrough-backtest.md) · [Open problems](pages/historical-breakthrough-backtest.md#open-problems) | [3](pages/blind-evaluator-protocol.md) | [3](pages/blind-evaluator-protocol.md), [Reproducible benchmark harnes…](pages/benchmark-v01-harness.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md), [6](pages/cognitive-levels-vs-continuum.md) | — |
+| 14 · [Internal Fourier reorganization leads generalization jump by 400–3,200 steps ac…](pages/grokking-zero-gain-phase.md) · [Open problems](pages/grokking-zero-gain-phase.md#open-problems) | [2](pages/indicator-counterexamples.md) | [2](pages/indicator-counterexamples.md), [8](pages/controlled-pretraining-probes.md), [4](pages/probe-budget-twins.md) | — |
+| 15 · [After threshold recalibration, uniform evaluation dominates; symmetric filterin…](pages/conflict-roc-recalibration.md) · [Open problems](pages/conflict-roc-recalibration.md#open-problems) | [12](pages/symmetric-conflict-provenance.md) | [12](pages/symmetric-conflict-provenance.md), [11](pages/hard-label-conflict-provenance.md), [4](pages/probe-budget-twins.md) | — |
+| 16 · [Matched-size control isolates slice value: narrow-net loss is inherent, wide-ne…](pages/conflict-matched-slice-size.md) · [Open problems](pages/conflict-matched-slice-size.md#open-problems) | [15](pages/conflict-roc-recalibration.md) | [15](pages/conflict-roc-recalibration.md), [12](pages/symmetric-conflict-provenance.md), [11](pages/hard-label-conflict-provenance.md), [4](pages/probe-budget-twins.md) | — |
+| 17 · [Multi-class e-value martingales show additive error amplifies FPR with K; ratio…](pages/multiclass-evalue-martingale.md) · [Open problems](pages/multiclass-evalue-martingale.md#open-problems) | [5](pages/miscalibrated-baseline-martingale.md) | [5](pages/miscalibrated-baseline-martingale.md), [3](pages/blind-evaluator-protocol.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
+| 18 · [Equal-parameter held-out log-likelihood separates discrete levels from a smooth…](pages/levels-vs-continuum-power.md) · [Open problems](pages/levels-vs-continuum-power.md#open-problems) | [6](pages/cognitive-levels-vs-continuum.md) | [6](pages/cognitive-levels-vs-continuum.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
+| 19 · [Unimodal 1PL mistakes a steep bimodal continuum for discrete levels 50% of the …](pages/levels-bimodal-stress-test.md) · [Open problems](pages/levels-bimodal-stress-test.md#open-problems) | [6](pages/cognitive-levels-vs-continuum.md) | [6](pages/cognitive-levels-vs-continuum.md), [Black-box interaction cannot …](pages/impossibility-minimal-conditions.md) | — |
+| 20 · [On the same retest, one calculator opportunity added 56.69 percentage points to…](pages/bead-random-retake.md) · [Open problems](pages/bead-random-retake.md#open-problems) | [10](pages/bead-lesson-pilot.md) | [10](pages/bead-lesson-pilot.md) | — |
+| 21 · [How can pre-sealed blind evaluations replicate the discovery gap and fluency de…](pages/frontier-llm-blind-replication.md) · [Open problems](pages/frontier-llm-blind-replication.md#open-problems) | [8](pages/controlled-pretraining-probes.md) | [8](pages/controlled-pretraining-probes.md), [9](pages/framework-next-discovery.md), [3](pages/blind-evaluator-protocol.md), [5](pages/miscalibrated-baseline-martingale.md) | — |
+| 22 · [Extending to 2,048 steps on a simpler novel rule still boosts fluency +52.8pp w…](pages/track-e-medium-invariant.md) · [Open problems](pages/track-e-medium-invariant.md#open-problems) | [9](pages/framework-next-discovery.md) | [9](pages/framework-next-discovery.md), [8](pages/controlled-pretraining-probes.md), [14](pages/grokking-zero-gain-phase.md) | — |
+| 23 · [Under fixed total query budgets, uniform wins 23/30 cells; symmetric filtering …](pages/conflict-query-budget-pareto.md) | [16](pages/conflict-matched-slice-size.md) | [16](pages/conflict-matched-slice-size.md), [15](pages/conflict-roc-recalibration.md), [4](pages/probe-budget-twins.md) | — |
+| 24 · [Do 6 examples identify the order of two lookups? 48 of 16,384 random tasks rema…](pages/two-call-calibration.md) · [Open problems](pages/two-call-calibration.md#open-problems) | [21](pages/frontier-llm-blind-replication.md) | — | — |
+| 25 · [Component pretraining stalls across an 8x outcome-only budget, leaving a 48.28 …](pages/e2-budget-scaling.md) · [Open problems](pages/e2-budget-scaling.md#open-problems) | [8](pages/controlled-pretraining-probes.md) | [8](pages/controlled-pretraining-probes.md), [9](pages/framework-next-discovery.md), [14](pages/grokking-zero-gain-phase.md) | — |
+| 26 · [Showing how many pairs each candidate table separates raised subagents' selecti…](pages/bead-feedback-choice.md) · [Open problems](pages/bead-feedback-choice.md#open-problems) | [20](pages/bead-random-retake.md) | [20](pages/bead-random-retake.md), [10](pages/bead-lesson-pilot.md) | — |
+| 27 · [Double dissociation across coverage: +x3 operator prior beats tool prior by 25.…](pages/track-e-operator-transfer.md) · [Open problems](pages/track-e-operator-transfer.md#open-problems) | [22](pages/track-e-medium-invariant.md) | [22](pages/track-e-medium-invariant.md), [9](pages/framework-next-discovery.md), [8](pages/controlled-pretraining-probes.md) | — |
+| 28 · [A single session accounted for 12 of the 13 extra correct predictions with dire…](pages/two-call-field-test.md) · [Open problems](pages/two-call-field-test.md#open-problems) | [24](pages/two-call-calibration.md) | [24](pages/two-call-calibration.md), [21](pages/frontier-llm-blind-replication.md) | — |
+| 29 · [Paradigm reversal across frontier tiers: old laws trap weak models but save str…](pages/frontier-framework-trap.md) · [Open problems](pages/frontier-framework-trap.md#open-problems) | [21](pages/frontier-llm-blind-replication.md) | [21](pages/frontier-llm-blind-replication.md), [9](pages/framework-next-discovery.md), [3](pages/blind-evaluator-protocol.md), [6](pages/cognitive-levels-vs-continuum.md) | — |
+| 30 · [Non-separable blind tests reveal a +50 to +75 pp teaching and cue gap on fronti…](pages/frontier-teaching-gap-blind.md) · [Open problems](pages/frontier-teaching-gap-blind.md#open-problems) | [21](pages/frontier-llm-blind-replication.md) | [21](pages/frontier-llm-blind-replication.md), [8](pages/controlled-pretraining-probes.md), [17](pages/multiclass-evalue-martingale.md) | — |
+| 31 · [With 720 possible wirings, unaided sessions still identified all 10 programs an…](pages/three-call-randomized.md) · [Open problems](pages/three-call-randomized.md#open-problems) | [28](pages/two-call-field-test.md) | [28](pages/two-call-field-test.md) | — |
+| 32 · [Subagents chose correctly on 78/80 items before examples, and a rule-blind shor…](pages/bead-tied-witness.md) · [Open problems](pages/bead-tied-witness.md#open-problems) | [26](pages/bead-feedback-choice.md) | [26](pages/bead-feedback-choice.md), [20](pages/bead-random-retake.md), [10](pages/bead-lesson-pilot.md) | — |
+| 33 · [Four Named Frontier Models on Non-Separable Symbolic Blind Tests: Prompting and…](pages/named-models-teaching-gap.md) · [Open problems](pages/named-models-teaching-gap.md#open-problems) | [30](pages/frontier-teaching-gap-blind.md) | [30](pages/frontier-teaching-gap-blind.md), [21](pages/frontier-llm-blind-replication.md), [8](pages/controlled-pretraining-probes.md), [17](pages/multiclass-evalue-martingale.md) | — |
+| 34 · [A low-setting teaching gap of at least 22.5 points in the sample, but no comple…](pages/effort-missing-bounds.md) · [Open problems](pages/effort-missing-bounds.md#open-problems) | [31](pages/three-call-randomized.md) | [31](pages/three-call-randomized.md), [28](pages/two-call-field-test.md) | — |
+| 35 · [Discovery-Hard, Principle-Easy Tasks: A 96-Cell Blind Evaluation of Four Named …](pages/discovery-hard-principle-easy.md) · [Open problems](pages/discovery-hard-principle-easy.md#open-problems) | [1](README.md) | [33](pages/named-models-teaching-gap.md), [30](pages/frontier-teaching-gap-blind.md), [8](pages/controlled-pretraining-probes.md), [17](pages/multiclass-evalue-martingale.md) | — |
+| 36 · [Low-SNR Dual-Confounder Blind Test on Four Named Models: Anomaly Prompts Sharpl…](pages/named-models-noisy-paradigm.md) · [Open problems](pages/named-models-noisy-paradigm.md#open-problems) | [29](pages/frontier-framework-trap.md) | [29](pages/frontier-framework-trap.md), [21](pages/frontier-llm-blind-replication.md), [33](pages/named-models-teaching-gap.md), [8](pages/controlled-pretraining-probes.md) | — |
+| 37 · [A 71.09-point teaching advantage by the deadline leaves the leader after extra …](pages/delivery-versus-discovery.md) · [Open problems](pages/delivery-versus-discovery.md#open-problems) | [33](pages/named-models-teaching-gap.md) | [33](pages/named-models-teaching-gap.md) | — |
+| 38 · [Two sessions independently chose the same question. The taught group led initia…](pages/question-before-principle.md) · [Open problems](pages/question-before-principle.md#open-problems) | [37](pages/delivery-versus-discovery.md) | [37](pages/delivery-versus-discovery.md), [33](pages/named-models-teaching-gap.md), [35](pages/discovery-hard-principle-easy.md), [36](pages/named-models-noisy-paradigm.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md) [+1](pages/question-before-principle.md) | — |
+| 39 · [Checking the six largest disagreements gets most winners right but cannot rule …](pages/blind-consequence-cost.md) · [Open problems](pages/blind-consequence-cost.md#open-problems) | [38](pages/question-before-principle.md) | [38](pages/question-before-principle.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md), [Singapore's 45 hPa mean in 20…](../qbo-disruptions/pages/qbo-igra-paired-days.md) | — |
+| 40 · [Both sessions without the formula recovered it. Three sessions later proposed t…](pages/blind-measure-transfer.md) · [Open problems](pages/blind-measure-transfer.md#open-problems) | [39](pages/blind-consequence-cost.md) | [39](pages/blind-consequence-cost.md), [38](pages/question-before-principle.md), [In Singapore the 45 hPa wind …](../qbo-disruptions/pages/qbo-singapore-layer-lead.md), [Singapore's 45 hPa mean in 20…](../qbo-disruptions/pages/qbo-igra-paired-days.md) | — |
+| 41 · [Even with all outcomes checked, every forecast pair can reverse if the future s…](pages/unknown-scale-verification.md) · [Open problems](pages/unknown-scale-verification.md#open-problems) | [39](pages/blind-consequence-cost.md) | [39](pages/blind-consequence-cost.md), [38](pages/question-before-principle.md) | — |
+| 42 · [A conventional participant used a cross-group regularity in its first attempt t…](pages/principle-before-lesson.md) · [Open problems](pages/principle-before-lesson.md#open-problems) | [40](pages/blind-measure-transfer.md) | [40](pages/blind-measure-transfer.md), [41](pages/unknown-scale-verification.md) | — |
+| 43 · [Twelve satellite questions from six sessions measured just four quantities, all…](pages/collective-answer-loss.md) · [Open problems](pages/collective-answer-loss.md#open-problems) | [42](pages/principle-before-lesson.md) | [42](pages/principle-before-lesson.md) | — |
+| 44 · [An agent proposed a distinction that even the evaluator's added test missed](pages/unasked-covariance.md) · [Open problems](pages/unasked-covariance.md#open-problems) | [43](pages/collective-answer-loss.md) | [43](pages/collective-answer-loss.md) | — |
+| 45 · [The original-task lead preceded instruction, and each group won three pairs on …](pages/lessons-before-forecast.md) · [Open problems](pages/lessons-before-forecast.md#open-problems) | [44](pages/unasked-covariance.md) | [44](pages/unasked-covariance.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [43](pages/collective-answer-loss.md) | — |
+| 46 · [Two sessions independently chose the same seven excursions. Were they measuring…](pages/same-walk-different-questions.md) · [Open problems](pages/same-walk-different-questions.md#open-problems) | [45](pages/lessons-before-forecast.md) | [45](pages/lessons-before-forecast.md), [43](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [44](pages/unasked-covariance.md) | — |
+| 47 · [Six first programs aced the original tasks. Five handled later questions from p…](pages/first-program-later-questions.md) · [Open problems](pages/first-program-later-questions.md#open-problems) | [46](pages/same-walk-different-questions.md) | [46](pages/same-walk-different-questions.md), [45](pages/lessons-before-forecast.md), [43](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [44](pages/unasked-covariance.md) | — |
+| 48 · [Perfect on the old test, one program went from 0/72 to 32/72 on a later error-r…](pages/hidden-error-direction.md) · [Open problems](pages/hidden-error-direction.md#open-problems) | [47](pages/first-program-later-questions.md) | [47](pages/first-program-later-questions.md), [45](pages/lessons-before-forecast.md), [43](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [44](pages/unasked-covariance.md) | — |
+| 49 · [Anonymous new readings recover time direction but lose to endpoint differences …](pages/time-direction-without-labels.md) · [Open problems](pages/time-direction-without-labels.md#open-problems) | [47](pages/first-program-later-questions.md) | [47](pages/first-program-later-questions.md), [43](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md), [44](pages/unasked-covariance.md), [46](pages/same-walk-different-questions.md) | — |
+| 50 · [An unprompted program continues along the tangent beyond a boundary, yet the cr…](pages/curvature-without-response.md) · [Open problems](pages/curvature-without-response.md#open-problems) | [42](pages/principle-before-lesson.md) | [42](pages/principle-before-lesson.md) | — |
+| 51 · [Finding five new distinctions in two predictors by one session without naming a…](pages/five-new-directions.md) · [Open problems](pages/five-new-directions.md#open-problems) | [50](pages/curvature-without-response.md) | [50](pages/curvature-without-response.md) | — |
+| 52 · [A direction proposed independently by three sessions wins in all 13 complete gr…](pages/direction-with-missing-bands.md) · [Open problems](pages/direction-with-missing-bands.md#open-problems) | [42](pages/principle-before-lesson.md) | [42](pages/principle-before-lesson.md), [50](pages/curvature-without-response.md), [51](pages/five-new-directions.md) | — |
+| 53 · [Predictions changed for all 79 curves, yet both versions already distinguish ev…](pages/changing-without-refining.md) · [Open problems](pages/changing-without-refining.md#open-problems) | [52](pages/direction-with-missing-bands.md) | [52](pages/direction-with-missing-bands.md), [42](pages/principle-before-lesson.md), [51](pages/five-new-directions.md) | — |
+| 54 · [Across 24 sessions answering unseen peer questions, the lesson arm led in neith…](pages/teaching-across-unseen-questions.md) · [Open problems](pages/teaching-across-unseen-questions.md#open-problems) | [42](pages/principle-before-lesson.md) | [42](pages/principle-before-lesson.md), [50](pages/curvature-without-response.md), [53](pages/changing-without-refining.md) | — |
+| 55 · [Before receiving a rotation formula, two sessions predicted positive windows 4 …](pages/clock-and-turn-before-instruction.md) · [Open problems](pages/clock-and-turn-before-instruction.md#open-problems) | [49](pages/time-direction-without-labels.md) | [49](pages/time-direction-without-labels.md), [47](pages/first-program-later-questions.md), [43](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md) | — |
+| 56 · [With all old answers fixed, 22 of 24 later questions could still distinguish fo…](pages/unseen-changes-and-use.md) · [Open problems](pages/unseen-changes-and-use.md#open-problems) | [54](pages/teaching-across-unseen-questions.md) | [54](pages/teaching-across-unseen-questions.md), [50](pages/curvature-without-response.md), [51](pages/five-new-directions.md), [53](pages/changing-without-refining.md) | — |
+| 57 · [A fourth measured setting supports two directional predictions but leaves gener…](pages/direction-and-decay.md) · [Open problems](pages/direction-and-decay.md#open-problems) | [52](pages/direction-with-missing-bands.md) | [52](pages/direction-with-missing-bands.md), [54](pages/teaching-across-unseen-questions.md) | — |
+| 58 · [Six sessions already used turns before instruction and a correction by lesson r…](pages/lessons-after-autonomous-turns.md) · [Open problems](pages/lessons-after-autonomous-turns.md#open-problems) | [55](pages/clock-and-turn-before-instruction.md) | [55](pages/clock-and-turn-before-instruction.md), [47](pages/first-program-later-questions.md), [49](pages/time-direction-without-labels.md) | — |
+| 59 · [A learner found a distinction missed by the lesson, but the prediction failed o…](pages/an-untaught-question-after-instruction.md) · [Open problems](pages/an-untaught-question-after-instruction.md#open-problems) | [58](pages/lessons-after-autonomous-turns.md) | [58](pages/lessons-after-autonomous-turns.md), [49](pages/time-direction-without-labels.md), [47](pages/first-program-later-questions.md) | — |
+| 60 · [On actual future data a new method reversed 16 of 60 peer errors and fell short…](pages/questions-and-real-future-blocks.md) · [Open problems](pages/questions-and-real-future-blocks.md#open-problems) | [48](pages/hidden-error-direction.md) | [48](pages/hidden-error-direction.md), [45](pages/lessons-before-forecast.md), [47](pages/first-program-later-questions.md), [43](pages/collective-answer-loss.md), [Twelve satellite questions fr…](pages/collective-answer-timing.md) [+1](pages/questions-and-real-future-blocks.md) | — |
 
 </details>
 
@@ -324,6 +324,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [On actual future data a new method reversed 16 of 60 peer errors and fell short of the stated threshold](pages/questions-and-real-future-blocks.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 01:17 |
 | [A learner found a distinction missed by the lesson, but the prediction failed on new observations](pages/an-untaught-question-after-instruction.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 00:54 |
 | [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](pages/lessons-after-autonomous-turns.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 00:42 |
 | [A fourth measured setting supports two directional predictions but leaves general weakening of ripples unproven](pages/direction-and-decay.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 00:28 |
@@ -343,7 +344,6 @@ graph LR
 | [An agent proposed a distinction that even the evaluator's added test missed](pages/unasked-covariance.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:59 |
 | [Twelve satellite questions from six sessions measured just four quantities, all missing minute-by-minute alignment between two sites](pages/collective-answer-loss.md) | superseded by an updated version | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
 | [A conventional participant used a cross-group regularity in its first attempt that two instructors later emphasized](pages/principle-before-lesson.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 16:21 |
-| [Even with all outcomes checked, every forecast pair can reverse if the future scale is unrestricted](pages/unknown-scale-verification.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 15:25 |
 
 ## Participate
 

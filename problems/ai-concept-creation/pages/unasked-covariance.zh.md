@@ -99,6 +99,7 @@ Z3 第二轮另问，在一个窗口内，$Q$ 与 $R$ 的逐分钟增量倾向�
 - [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](first-program-later-questions.zh.md)
 - [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](hidden-error-direction.zh.md)
 - [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](time-direction-without-labels.zh.md)
+- [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](questions-and-real-future-blocks.zh.md)
 
 ## 参与
 

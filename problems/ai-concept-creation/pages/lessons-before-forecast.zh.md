@@ -191,6 +191,7 @@ D 中为 69/95 对 55/95，差 14.74 个百分点。沿用历史协方差符号�
 
 - [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](first-program-later-questions.zh.md)
 - [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](hidden-error-direction.zh.md)
+- [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](questions-and-real-future-blocks.zh.md)
 
 ## 参与
 
