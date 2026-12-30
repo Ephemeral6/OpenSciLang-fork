@@ -173,6 +173,7 @@ Results cited directly or indirectly still awaiting complete verification: 16.
 - [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](color-shared-panels.md)
 - [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](color-panel-overlap.md)
 - [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](color-add-speaker.md)
+- [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](color-ten-recruits.md)
 
 ## Participate
 

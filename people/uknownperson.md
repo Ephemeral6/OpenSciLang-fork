@@ -7,9 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 30 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 17 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 66 records
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 29 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 63 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 100 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](../problems/color-categories/pages/color-ten-recruits.md) · not verified by others
 - 2026-12-30 · [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) · not verified by others
 - 2026-12-30 · [Only 1 of six negative-turn forecasts for GOES-18 was correct](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md) · not verified by others
 - 2026-12-30 · [Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases](../problems/ai-concept-creation/pages/same-scores-different-answers.md) · not verified by others
 - 2026-12-30 · [Nobody submitted the target edits in free review, then all six found every new direction when asked, before method instruction](../problems/ai-concept-creation/pages/questions-before-reviewer-instruction.md) · not verified by others
-- 2026-12-30 · [On actual future data a new method reversed 16 of 60 peer errors and fell short of the stated threshold](../problems/ai-concept-creation/pages/questions-and-real-future-blocks.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1130,3 +1130,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases](../problems/ai-concept-creation/pages/same-scores-different-answers.md) (not verified by others)
 - [Only 1 of six negative-turn forecasts for GOES-18 was correct](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md) (not verified by others)
 - [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) (not verified by others)
+- [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](../problems/color-categories/pages/color-ten-recruits.md) (not verified by others)

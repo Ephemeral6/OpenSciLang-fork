@@ -55,7 +55,7 @@
 
 找出在多种语言里反复出现的分界，也找出能稳定预测某些语言偏离共同模式的条件。
 
-共 25 项研究结果。整项核验一致 0 项，部分核验相符 1 项，尚待核验 24 项，有分歧或需复查 0 项。
+共 26 项研究结果。整项核验一致 0 项，部分核验相符 1 项，尚待核验 25 项，有分歧或需复查 0 项。
 
 研究结果 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../../problems/color-categories/pages/color-switch-counts.zh.md) · 部分核验，已核内容一致
 
@@ -171,9 +171,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [固定十人做颜色预测，单次分组五五分领先，至少五票的奇数次表决中六四分领先](../../problems/color-categories/pages/color-ten-recruits.zh.md) · 未经他人验证
 - 2026-12-30 · [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) · 未经他人验证
 - 2026-12-30 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证
-- 2026-12-29 · [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../../problems/color-categories/pages/color-add-speaker.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致
