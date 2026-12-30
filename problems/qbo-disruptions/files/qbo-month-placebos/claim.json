@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "statement": "若目标月点与对照点在四个有向坐标上的差都不超过 2r，闭区间内的最不利扰动会令对照点不低于该目标月点。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/qbo-disruptions/entries/qbo-monotone-margin.md",
+    "version": "qbo-monotone-margin",
+    "locator": "目标点与对照点的逐坐标最大差判据。本篇将它用于其他月份对。"
+  },
+  "assumptions": [
+    "a,b,c,d 依次为目标月点减对照月点的四维差。坐标单位为 m/s。",
+    "对照点向上、目标点向下各可移动 r，取含端点区间，入选站与月份固定。"
+  ],
+  "falsifier": "若同一组差值下逐点作不利移动后，对照点能否逐坐标支配目标点与判据不同，判据失败。",
+  "limitations": [
+    "只检验一条支配边，不能验证完整投票或月份对搜索。"
+  ],
+  "method": {
+    "name": "四坐标下的闭区间支配",
+    "description": "判断 a、b、c、d 是否各自都不大于 r+r。",
+    "variables": {
+      "a": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第一坐标差"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第二坐标差"
+      },
+      "c": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第三坐标差"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "第四坐标差"
+      },
+      "r": {
+        "type": "rational",
+        "unit": "m/s",
+        "description": "每端扰动幅度"
+      }
+    },
+    "domain": "r >= 0",
+    "expression": "a <= r+r and b <= r+r and c <= r+r and d <= r+r",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "contact",
+      "kind": "positive",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1,
+        "r": "1/2"
+      },
+      "expected": true
+    },
+    {
+      "name": "one out",
+      "kind": "negative",
+      "inputs": {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 2,
+        "r": "1/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "zero contact",
+      "kind": "boundary",
+      "inputs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "r": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "first out",
+      "kind": "example",
+      "inputs": {
+        "a": 2,
+        "b": 0,
+        "c": -3,
+        "d": 0,
+        "r": "1/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "second out",
+      "kind": "example",
+      "inputs": {
+        "a": -1,
+        "b": 2,
+        "c": -1,
+        "d": -2,
+        "r": "1/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "third out",
+      "kind": "example",
+      "inputs": {
+        "a": -1,
+        "b": 0,
+        "c": 2,
+        "d": -1,
+        "r": "1/2"
+      },
+      "expected": false
+    },
+    {
+      "name": "strictly inside",
+      "kind": "example",
+      "inputs": {
+        "a": -1,
+        "b": "1/3",
+        "c": 0,
+        "d": "-3/2",
+        "r": "1/4"
+      },
+      "expected": true
+    },
+    {
+      "name": "below zero",
+      "kind": "invalid",
+      "inputs": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "r": -1
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "仅看一个坐标",
+      "expression": "a <= r+r"
+    },
+    {
+      "name": "只移动一端",
+      "expression": "a <= r and b <= r and c <= r and d <= r"
+    }
+  ]
+}
