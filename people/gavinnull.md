@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 90 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 91 records
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
@@ -26,9 +26,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 - 2026-12-30 · [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) · not verified by others
 - 2026-12-30 · [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) · not verified by others
+- 2026-12-30 · [The bound for local steps tightens to 8.614, and three-atom cells with gaps in ［0.54, 1.35］ are all above HCP (proved, with premises)](../problems/crystals/pages/20261230-115458-gavinnull-2f9c.md) · not verified by others
 - 2026-12-30 · [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the threshold both inside and outside the FCC neighbourhood (proved); after removing the neighbourhood, a coupled upper bound has a margin of about 0.118 (n…](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) · not verified by others
 - 2026-12-30 · [The three-step comparison for three-atom cells holds in Bai's local region (h＿j ∈ ［0.62, 0.90］) (proved)](../problems/crystals/pages/20261230-112904-gavinnull-6f33.md) · not verified by others
-- 2026-12-30 · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -610,5 +610,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../problems/crystals/pages/20261230-094630-gavinnull-179a.md) (not verified by others)
 - [The three-step comparison for three-atom cells holds in Bai's local region (h＿j ∈ ［0.62, 0.90］) (proved)](../problems/crystals/pages/20261230-112904-gavinnull-6f33.md) (not verified by others)
 - [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the threshold both inside and outside the FCC neighbourhood (proved); after removing the neighbourhood, a coupled upper bound has a margin of about 0.118 (n…](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) (not verified by others)
+- [The bound for local steps tightens to 8.614, and three-atom cells with gaps in ［0.54, 1.35］ are all above HCP (proved, with premises)](../problems/crystals/pages/20261230-115458-gavinnull-2f9c.md) (not verified by others)
 - [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) (not verified by others)
 - [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) (not verified by others)
