@@ -1,0 +1,16 @@
+$ python3 problems/crystals/tools/crystal.py energy cells/fcc.json
+energy per atom = -8.610200157 at scale 0.971233691 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy cells/fcc_b.json
+energy per atom = -8.610200157 at scale 0.971233691 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy cells/bcc.json
+energy per atom = -8.237291910 at scale 0.951864592 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy cells/sc.json
+energy per atom = -5.690956954 at scale 0.950664424 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy cells/rand4.json
+energy per atom = -5.365417596 at scale 0.893420731 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy cells/rand5.json
+energy per atom = -2.336988488 at scale 0.936409777 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy cells/rand6.json
+energy per atom = -2.360575384 at scale 0.933986035 (floating point, not a proof)
+$ python3 problems/crystals/tools/crystal.py energy cells/rand7.json
+energy per atom = -3.920420982 at scale 0.904748458 (floating point, not a proof)

@@ -1,0 +1,19 @@
+progress 20 367 137231 0 75s
+progress 40 367 232559 0 90s
+progress 60 367 256853 0 94s
+progress 80 367 298063 0 97s
+progress 100 367 306017 0 100s
+progress 120 367 319194 0 101s
+progress 140 367 329568 0 105s
+progress 160 367 340719 0 108s
+progress 180 367 363713 0 112s
+progress 200 367 393913 0 116s
+progress 220 367 401135 0 118s
+progress 240 367 415326 0 119s
+progress 260 367 419294 0 119s
+progress 280 367 422325 0 120s
+progress 300 367 425297 0 120s
+progress 320 367 427849 0 121s
+progress 340 367 430478 0 121s
+progress 360 367 453582 0 132s
+{"nev": 1325847, "nacc": 579874, "ndisc": 174907, "fails": [], "maxub_acc": 17.22199997382283, "minhalf": 0.001953125, "initial_boxes": 8808, "seconds": 364.7184045314789, "nfails": 0, "nsplit": 745973, "count_check": true, "verdict": "PROVED on this shard: every box certified R < 17.221999973822829"}
