@@ -1,0 +1,2 @@
+300 random feasible points with 2<=b<=3: min(bound-B) = 5.005e-05, median = 1.749e-03, max = 1.208e-02
+largest direct B = 7.588701 (bound 7.600211) at [0.9883, 2.1168, 2.7668, 0.3896, 0.4872, 0.5406]
