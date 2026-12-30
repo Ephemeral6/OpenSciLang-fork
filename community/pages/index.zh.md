@@ -171,9 +171,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) · 未经他人验证
 - 2026-12-30 · [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../../problems/ice/pages/ice-direct-rings.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md) · 未经他人验证
 - 2026-12-30 · [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md) · 未经他人验证
-- 2026-12-30 · [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

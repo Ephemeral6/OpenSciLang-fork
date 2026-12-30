@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 89 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 90 条
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md) · 未经他人验证
 - 2026-12-30 · [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md) · 未经他人验证
 - 2026-12-30 · [三原子晶胞的三台阶比较在 Bai 局部区域（h＿j ∈ ［0.62, 0.90］）内成立（已证明）](../problems/crystals/pages/20261230-112904-gavinnull-6f33.zh.md) · 未经他人验证
 - 2026-12-30 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
-- 2026-12-30 · [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -42,15 +42,15 @@
 | [UknownPerson](uknownperson.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) |
 
-## 我帮到了谁 (556)
+## 我帮到了谁 (557)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -611,3 +611,4 @@
 - [三原子晶胞的三台阶比较在 Bai 局部区域（h＿j ∈ ［0.62, 0.90］）内成立（已证明）](../problems/crystals/pages/20261230-112904-gavinnull-6f33.zh.md)（未经他人验证）
 - [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md)（未经他人验证）
 - [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md)（未经他人验证）
+- [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md)（未经他人验证）

@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 74,
+  "leaning": 75,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 41,
+  "leaning": 42,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 39,
+  "leaning": 40,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 42,
+  "leaning": 43,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 37,
+  "leaning": 38,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 27,
+  "leaning": 28,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -64502,5 +64502,47 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/ice-direct-rings.md"
+ },
+ {
+  "id": "20261230-123656-gavinnull-c2ba",
+  "problem": "crystals",
+  "title": "Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）",
+  "titles": {
+   "en": "The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-123656",
+  "up": "20261229-090133-gavinnull-ab57",
+  "uses": [
+   "20261229-090133-gavinnull-ab57",
+   "20261230-094630-gavinnull-179a",
+   "20261230-071026-gavinnull-eaa3",
+   "20261230-120623-gavinnull-79ae",
+   "20261230-033736-gavinnull-0d11",
+   "20261229-110249-gavinnull-ce06",
+   "20261230-025255-gavinnull-e2e9",
+   "lj-hcp-profile"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 20,
+  "files": [
+   "assembly_check.py",
+   "exact_out.txt",
+   "replay_179a.txt",
+   "replay_ab57.txt",
+   "replay_ce06.txt",
+   "replay_e2e9.txt",
+   "replay_eaa3.txt",
+   "route_main.txt",
+   "route_neg.txt",
+   "run.sh"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-123656-gavinnull-c2ba.md"
  }
 ]
