@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "statement": "固定其余各站，加入一站能使一个原本不过半的月变成严格过半，当且仅当原来平票且新增站触发。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/qbo-disruptions/entries/qbo-month-placebos.md",
+    "version": "qbo-month-placebos",
+    "locator": "研究过程中的严格过半定义，本篇评估单站变化。"
+  },
+  "assumptions": [
+    "原来有 n 个站，其中 v 个触发。新增站触发记 h=1，否则记 h=0。",
+    "原有票数固定，不重新选择门槛，月份可评分。"
+  ],
+  "falsifier": "给出一组有效的 n,v,h 使多数状态从假变真与原来平票且新增站触发不等价。",
+  "limitations": [
+    "只检验固定投票时的单站效应，不能证明重新拟合后无解。"
+  ],
+  "method": {
+    "name": "补入一站后的严格多数翻转",
+    "description": "检验 2v 不超过 n 且 2(v+h) 大于 n+1，预期由原来的平票和新增票决定。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "原站数"
+      },
+      "v": {
+        "type": "integer",
+        "unit": "1",
+        "description": "原触发数"
+      },
+      "h": {
+        "type": "integer",
+        "unit": "1",
+        "description": "新增站是否触发"
+      }
+    },
+    "domain": "n >= 5 and v >= 0 and v <= n and h >= 0 and h <= 1",
+    "expression": "v*2 <= n and (v+h)*2 > n+1",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "September",
+      "kind": "positive",
+      "inputs": {
+        "n": 8,
+        "v": 4,
+        "h": 1
+      },
+      "expected": true
+    },
+    {
+      "name": "silent arrival",
+      "kind": "negative",
+      "inputs": {
+        "n": 8,
+        "v": 4,
+        "h": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "already above",
+      "kind": "example",
+      "inputs": {
+        "n": 8,
+        "v": 5,
+        "h": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "old minority",
+      "kind": "boundary",
+      "inputs": {
+        "n": 7,
+        "v": 3,
+        "h": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "too few",
+      "kind": "invalid",
+      "inputs": {
+        "n": 4,
+        "v": 2,
+        "h": 1
+      }
+    },
+    {
+      "name": "deep minority",
+      "kind": "example",
+      "inputs": {
+        "n": 10,
+        "v": 0,
+        "h": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "seven station majority",
+      "kind": "example",
+      "inputs": {
+        "n": 7,
+        "v": 4,
+        "h": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "twenty tied",
+      "kind": "example",
+      "inputs": {
+        "n": 20,
+        "v": 10,
+        "h": 1
+      },
+      "expected": true
+    },
+    {
+      "name": "new tie",
+      "kind": "example",
+      "inputs": {
+        "n": 5,
+        "v": 2,
+        "h": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "large old majority",
+      "kind": "example",
+      "inputs": {
+        "n": 8,
+        "v": 8,
+        "h": 1
+      },
+      "expected": false
+    }
+  ],
+  "mutations": [
+    {
+      "name": "把新平票也算过半",
+      "expression": "2*v <= n and 2*(v+h) >= n+1"
+    },
+    {
+      "name": "忽略原有多数",
+      "expression": "2*(v+h) > n+1"
+    }
+  ]
+}
