@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "kind": "freeze",
+  "question": "ice-speed",
+  "task": "shortlist",
+  "target": "MB-pol single-point energy",
+  "unit": "kJ/mol-cluster",
+  "domain": "TIP4P starts. N=140,155,160,175. Six pools. Stage within size before size average.",
+  "reference": "MBX 0e01b75, nonperiodic, repository mbpol.py. Fixed coordinates, 4 decimal places.",
+  "dictionary_sha256": "b28407a6248fd2d8c72a52b857a4a3058ef73eb1aa92f48b032f7c21da3971c8",
+  "search": "1257 subsets, 114 training labels at N=90,150. Size-centred ridge, no fitting on the test sizes.",
+  "execution": "O(N^2) pair sums. Shared dictionary excluded. Actual runtime depends on force-field and descriptor costs.",
+  "exposure": "Retrospective archive. Outcomes already known at Git publication. Original local locks by a single analyst. No public blind test.",
+  "models": [
+    {
+      "id": "tip",
+      "hex": "01000000000005f5e100"
+    },
+    {
+      "id": "ice",
+      "hex": "01010000000005f5e100"
+    },
+    {
+      "id": "v05",
+      "hex": "01020000000005f5e100"
+    },
+    {
+      "id": "hybrid",
+      "hex": "0400000000000a2194dc0800000000896cd19d0a0000000019fa2c8a0c00000000053010ae"
+    },
+    {
+      "id": "oxygen",
+      "hex": "0304fffe752fef13a41d05fffffffecad05443060000000019f4d67b"
+    },
+    {
+      "id": "local",
+      "hex": "0404fffe288fc7d7d89906fffffffffdde596d08ffffffff44e363e80c000000000ae722a3"
+    }
+  ],
+  "candidate": "hybrid",
+  "baseline": "tip",
+  "analyses": [
+    {
+      "role": "primary",
+      "budget": "1/5",
+      "max_pool": "5",
+      "near": "5"
+    },
+    {
+      "role": "secondary",
+      "budget": "1/10",
+      "max_pool": "5",
+      "near": "5"
+    }
+  ],
+  "n": 132,
+  "forecast_sha256": "7c4ee60b1008e47975dc8dccd5654b4d7ab67d90ebefeb784ce1b2694de853d0"
+}

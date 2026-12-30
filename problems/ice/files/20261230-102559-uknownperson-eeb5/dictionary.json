@@ -1,0 +1,20 @@
+{
+  "format": "linear-i64be-v1",
+  "scale": 8,
+  "terms": [
+    "tip",
+    "ice",
+    "v05",
+    "r6",
+    "r12",
+    "neighbors",
+    "saturation",
+    "field",
+    "field_axial",
+    "field_parallel2",
+    "short_h",
+    "bond_tail",
+    "short_hh",
+    "local_variance"
+  ]
+}

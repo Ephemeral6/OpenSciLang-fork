@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-12-30T08:50:24.595399+00:00",
+  "protocol": "ice-shortlist-v1",
+  "type": "conditional ranking",
+  "analyst": "GPT-6 (Codex), local single analyst freeze",
+  "inputs": {
+    "common.py": "f29ea61343de6d66a51f4c04835c60754ec2123e4fb7556f90b019c1809923f9",
+    "features.py": "d84e98b182685c4b154197f8ff8ab9ee087de1ddfbe0696cca1cda3faaae9f53",
+    "freeze.py": "ff3481e54bb91d1af862c74db7eb05dd9ff3b663f079c32a9072593decc343e8",
+    "reference.py": "9f3b2d946def71f7fa9f0842e5f82c7899ed562fea08d01b844d51ee603b142b",
+    "relax.py": "78304f33000d1cce4314def4aae58a2c96afe687839ac8e732c9ae4c749aa0ad",
+    "input/mbpol.py": "7764ee105e0890e05e706a96f05f08b90743f9dd838ba0fb1235e9b7b93da419",
+    "input/water.py": "12f523c0821e236e628a3742a85b6b488f106409edd53e0f86b4f83fe3b1c318",
+    "laws.json": "c66c02e08eac85ef27d23a78973a730e61429dd34dba7ae2738c4ff2cf27dd43",
+    "train_labels.csv": "64557722baa8c444ce27c04469098aef83cf6514026fca89105741f1ce57aaa5",
+    "catalog.csv": "7c5f80dc316389cfe657d69307d474c0d1e23a6a6ba2a2073603cca37216c4e1",
+    "catalog_full.csv": "1aa4eb72c9b253ffcccab1359c11019240bb24eb4484c870244be6d4fd67a6de",
+    "search.csv": "a01bfcf39cb62d0cb7dc7910af6fdb16855bc3fb2c3cd1fa9aac6789ed9ec306",
+    "controls.csv": "214f1f255901a8f36544413adaf0a04d56c0b00fb0b0977c0e62bdf0e21cb375",
+    "build.py": "a27fb1536c476f91fd5b0e7968b2ca7d5ff23e91d11cd65e9c7132dabd47e90c"
+  },
+  "laws": {
+    "tip": {
+      "terms": {
+        "tip": 1.0
+      },
+      "bytes": 10,
+      "law_sha256": "aacd59cf6b91cc4df97c41705a1bc89b67079401a0aab738ee60d77e0a51f662"
+    },
+    "ice": {
+      "terms": {
+        "ice": 1.0
+      },
+      "bytes": 10,
+      "law_sha256": "4e56a06f6c218adb94b68644b3814fd97faf7e5b52c94bd96288d2e4460becfd"
+    },
+    "v05": {
+      "terms": {
+        "v05": 1.0
+      },
+      "bytes": 10,
+      "law_sha256": "bb6af7563644f7c09ab7166d50d95bc1dae67fdd02739310f91f5f297938a8d5"
+    },
+    "hybrid": {
+      "terms": {
+        "tip": 1.69972956,
+        "field_axial": 23.05610141,
+        "short_h": 4.35825802,
+        "short_hh": 0.87036078
+      },
+      "bytes": 37,
+      "law_sha256": "78388176abfca74421be43a4fb7b4fb3915f1fb26a1e0ec42eeb43ffd391f228"
+    },
+    "oxygen": {
+      "terms": {
+        "r12": -4341012.18466787,
+        "neighbors": -51.87283901,
+        "saturation": 4.35476091
+      },
+      "bytes": 28,
+      "law_sha256": "58ccae32533cc71b81b0a7e24fa31868f61f865ea9ce6268e48626799337d243"
+    },
+    "local": {
+      "terms": {
+        "r12": -5183519.55175271,
+        "saturation": -0.35759763,
+        "field_axial": -31.3921436,
+        "short_hh": 1.82919843
+      },
+      "bytes": 37,
+      "law_sha256": "459df87e7259636e850937466d185e88aa16b939d44d6794373085171137356f"
+    }
+  },
+  "exclude_from_new_scores_as_legacy": [
+    "w037747969eb7",
+    "wd504bb017f4a"
+  ],
+  "grammar": "feature opcode byte then signed big-endian int64, units 1e-8. One length byte. Fixed dictionary in features.py. Ranking only, not absolute energies.",
+  "exposure": "Previously read community summaries and some public controls including old relaxed labels. Test single points and new relaxation labels not computed before freeze. Coordinates are public. Group overlap by scientific ancestry possible. No independent analyst or trusted timestamp.",
+  "train": "114 deduplicated S90/S150 training frames. Size-centered ridge. Leave training size out for feature selection. Unseen N + record test: N=140,155,160 and N=175 at three stages. N=150 independent source is a secondary test. No pooling trajectories as independent replications.",
+  "primary": "Minimize same-size regret to MB-pol fixed-coordinate minimum in kJ/mol of clusters; lower scores first. Six test pools, k=ceil(n/5). Report aggregate across four sizes, stages within N=175 equally weighted. hybrid vs TIP4P primary, also TIP4P/Ice, TIP4P/2005, equal-budget random expectation, local and O-only. Success requires lower mean regret than TIP4P AND no group regret above 5. Tie by coordinate ID, report ties. Also show exact min hits, fraction of states within 5 recovered, and budgets 1 and ceil(n/10),ceil(n/2). No probability claim.",
+  "relaxation": "Prospective secondary outcome: fully relax all 22 candidates for N=140,155,160 using MBX 0e01b75 and repo descend, 2000 iterations, max force <0.05 kJ/mol/angstrom, no replacements; confirm final energy within 0.0002 by check. If incomplete, report denominators and withhold full result. Legacy 150,175 from first 45 transferred inputs in efbc log separate retrospective test.",
+  "control": "Verify three rigid baselines to 0.0002 vs water.py. Probe rigid translation, proper rotation, molecule order, H swap. Equal O point stress test: for first sorted ID per transfer size rotate nearest-to-center molecule 30 degrees around its O-H1 axis. No fitting to generated labels.",
+  "reference": "MB-pol/MBX commit 0e01b75b47611d7d51f27a34b112bdc5e2090a50, non-periodic, repository MB-pol settings. All archived rigid coordinates stripped of comments for prediction. For fixed-point labels use actual XYZ, no geometry optimization. Predictions frozen before any heldout MB-pol evaluation."
+}

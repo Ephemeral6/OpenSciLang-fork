@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "kind": "freeze",
+  "question": "crystal-cells",
+  "task": "scalar",
+  "target": "Lennard-Jones energy per atom",
+  "unit": "LJ-well-depth/atom",
+  "domain": "Primitive Hagg periods 17 and 18, 5940 symmetry classes, near-ideal triangular layers only.",
+  "reference": "Planar Poisson layer sums and interval enclosure. V(r)=r^-12-2r^-6. Report per-period maxima.",
+  "dictionary_sha256": "624455322968206d031fbc92e05fd9def3c1c1c2e64ab6ad412b13fc38187d94",
+  "search": "2561 calibration classes, four feature sets with minimax and least squares fits. Seven workers, 17820 original 3D starts.",
+  "execution": "One pass over the period, O(N) time. Shared descriptors and interpreter excluded from payload.",
+  "exposure": "Retrospective archive. Outcomes already known at Git publication. Original local locks by a single analyst. No public blind test.",
+  "models": [
+    {
+      "id": "E_old",
+      "hex": "0500fffff82b2e29f9ca010000000019efe09002fffffffffffb41ab04fffffffffffeefd805fffffffffffff8a8"
+    },
+    {
+      "id": "E",
+      "hex": "0500fffff82b2e29f911010000000019efe0a702fffffffffffb411504fffffffffffef17905fffffffffffff85c"
+    },
+    {
+      "id": "G",
+      "hex": "0600fffff82b2e29f95d010000000019efe0aa02fffffffffffb40ae03000000000000011104fffffffffffef19105fffffffffffff7ad"
+    },
+    {
+      "id": "H",
+      "hex": "0600fffff82b2e29f987010000000019efe0b602fffffffffffb414c04fffffffffffef34605fffffffffffff70106fffffffffffffee1"
+    },
+    {
+      "id": "J",
+      "hex": "0700fffff82b2e29f931010000000019efe08b02fffffffffffb407503000000000000011704fffffffffffef3c205fffffffffffff79206ffffffffffffff01"
+    },
+    {
+      "id": "J_ls",
+      "hex": "0700fffff82b2e29f92e010000000019efe05102fffffffffffb406e03000000000000010e04fffffffffffef3c805fffffffffffff79d06fffffffffffffefc"
+    }
+  ],
+  "candidate": "J",
+  "baseline": "G",
+  "analyses": [
+    {
+      "role": "primary"
+    }
+  ],
+  "n": 5940,
+  "forecast_sha256": "ad44634320a4e3e99a343908ae5b17153a47b183bf3df310a4f492c32714ab3f"
+}

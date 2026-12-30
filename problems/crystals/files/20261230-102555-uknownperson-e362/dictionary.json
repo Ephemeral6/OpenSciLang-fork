@@ -1,0 +1,13 @@
+{
+  "format": "linear-i64be-v1",
+  "scale": 12,
+  "terms": [
+    "one",
+    "c1",
+    "c2",
+    "c3",
+    "c1_sq",
+    "q4",
+    "q23"
+  ]
+}
