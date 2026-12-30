@@ -1,0 +1,6 @@
+rep (1, 1, 0.5, 0.5, 0.5) h0 0.015625 pieces 0 ok False 0.6s
+rep (1, 1, 0, 0.5, 0.5) h0 0.015625 pieces 0 ok False 0.4s
+rep (1, 1, -0.5, 0, 0.5) h0 0.015625 pieces 0 ok False 0.4s
+rep (1, 1, -0.5, 0.5, 0) h0 0.015625 pieces 0 ok False 0.4s
+rep (1, 1, 0.5, 0, 0.5) h0 0.015625 pieces 0 ok False 0.4s
+rep (1, 1, 0.5, 0.5, 0) h0 0.015625 pieces 0 ok False 0.4s

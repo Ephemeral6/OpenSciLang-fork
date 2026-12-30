@@ -1,0 +1,6 @@
+excluded half-width 0.25 min width 0.0009765625
+roots 60 work boxes 194
+0 194 {'done': 0, 'pruned': 3, 'concave': 0, 'fail': 0, 'vdone': 0.0, 'vfail': 0.0, 'vexcl': 0.0} worst U -inf 0s
+50 194 {'done': 13557, 'pruned': 3273, 'concave': 0, 'fail': 0, 'vdone': 1.8114606738090515, 'vfail': 0.0, 'vexcl': 0.0} worst U 17.219470747 725s
+100 194 {'done': 21099, 'pruned': 3982, 'concave': 0, 'fail': 0, 'vdone': 4.248724162578583, 'vfail': 0.0, 'vexcl': 0.0} worst U 17.219589747 874s
+150 194 {'done': 21466, 'pruned': 4035, 'concave': 0, 'fail': 0, 'vdone': 7.26988810300827, 'vfail': 0.0, 'vexcl': 0.0} worst U 17.219831808 898s
