@@ -22472,7 +22472,7 @@
    "search.json",
    "search.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-151825-ephemeral6-278c.md"
  },
  {
@@ -41180,7 +41180,7 @@
    "indep_verify_p3cert.py",
    "p3cert_verify_out.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261228-122610-uknownperson-a8f5.md"
  },
  {
@@ -55611,7 +55611,7 @@
    "indep_verify_crystals_89dc.py",
    "verify_out.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261229-085033-uknownperson-0e97.md"
  },
  {
@@ -59086,6 +59086,56 @@
   ],
   "leaning": 0,
   "path": "problems/pool/entries/20261229-101822-uknownperson-db4f.md"
+ },
+ {
+  "id": "20261229-102050-gavinnull-587b",
+  "problem": "crystals",
+  "title": "三层三角层堆垛：某对相邻层离空心位 ≥ 0.1 即高于 HCP，正对时高于 −8.2（已证明，层距 ≥ 0.625）",
+  "titles": {
+   "en": "Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hollow site, above −8.2 if eclipsed (proved, spacings ≥ 0.625)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261229-102050",
+  "up": "20261229-034535-gavinnull-89dc",
+  "uses": [
+   "20261229-034535-gavinnull-89dc",
+   "20261229-085033-uknownperson-0e97",
+   "20261227-014946-gavinnull-156d",
+   "20261228-122610-uknownperson-a8f5"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "control.py",
+   "control_out.txt",
+   "ctl/ctl_9R.json",
+   "ctl/ctl_AAB-eclipsed.json",
+   "ctl/ctl_FCC.json",
+   "log_on82.txt",
+   "log_out10.txt",
+   "lp_cert.py",
+   "lp_cert2.py",
+   "preview/num_all_0_0.4.txt",
+   "preview/num_all_0_0.625.txt",
+   "preview/num_on_0.1_0.625.txt",
+   "preview/num_on_0_0.2.txt",
+   "preview/num_on_0_0.3.txt",
+   "preview/num_on_0_0.625.txt",
+   "preview/num_out_0.05_0.625.txt",
+   "preview/num_out_0.1_0.4.txt",
+   "preview/num_out_0.1_0.625.txt",
+   "relax_num.py",
+   "run_all.sh",
+   "run_on82.json",
+   "run_out10.json"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261229-102050-gavinnull-587b.md"
  },
  {
   "id": "quantum-advantage-claims",
@@ -62638,5 +62688,42 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/six-signed-turns-in-real-time.md"
+ },
+ {
+  "id": "20261230-015929-gavinnull-4003",
+  "problem": "crystals",
+  "title": "每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明",
+  "titles": {
+   "en": "One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-015929",
+  "up": "20261229-101456-gavinnull-4d1d",
+  "uses": [
+   "20261229-101456-gavinnull-4d1d"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "bnb_c2_out.txt",
+   "bnb_r4_out.txt",
+   "concave_out.txt",
+   "fccbnb.py",
+   "proto.py",
+   "proto_out.txt",
+   "sample_c.py",
+   "sample_c_out.txt",
+   "selftest_out.txt",
+   "tinyconcave_out.txt",
+   "xcheck.py",
+   "xcheck_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-015929-gavinnull-4003.md"
  }
 ]

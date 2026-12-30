@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 72 records
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 70 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 23 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-30 · [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - 2026-12-29 · [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) · not verified by others
 - 2026-12-29 · [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) · not verified by others
 - 2026-12-29 · [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) · not verified by others
 - 2026-12-29 · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others
-- 2026-12-29 · [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -42,15 +42,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | verification (partial check, checked items agree) | [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method abo…](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) |
 | [UknownPerson](uknownperson.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 
-## How I helped others (543)
+## How I helped others (545)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
 | [UknownPerson](uknownperson.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [UknownPerson](uknownperson.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
-| [UknownPerson](uknownperson.md) | [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"…](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
-| [UknownPerson](uknownperson.md) | [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no countere…](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
+| [UknownPerson](uknownperson.md) | [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hol…](../problems/crystals/pages/20261229-102050-gavinnull-587b.md) | citation | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full…](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) |
+| [UknownPerson](uknownperson.md) | [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hol…](../problems/crystals/pages/20261229-102050-gavinnull-587b.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -586,9 +586,11 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of the gap (numerical only)](../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) (not verified by others)
 - [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) (not verified by others)
 - [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are proved, the global statement is not](../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) (not verified by others)
+- [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hollow site, above −8.2 if eclipsed (proved, spacings ≥ 0.625)](../problems/crystals/pages/20261229-102050-gavinnull-587b.md) (not verified by others)
 - [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) (not verified by others)
 - [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) (not verified by others)
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) (in progress)
 - [Exhaustive Catalog of 75 Untapped High-Heat Public Mysteries and Scientific Puzzles Across 9 Domains](../problems/mystery-incubator/pages/untapped-high-heat-catalog.md) (not verified by others)
 - [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) (not verified by others)
 - [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) (not verified by others)
+- [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../problems/crystals/pages/20261230-015929-gavinnull-4003.md) (not verified by others)

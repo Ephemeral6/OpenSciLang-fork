@@ -7,7 +7,7 @@
 
 ## Crystallization review
 
-Latest topic record · 2026-12-29
+Latest topic record · 2026-12-30
 
 3D Lennard-Jones 12–6, counting each unordered pair once. Bounds must cover every finite set of distinct points. HCP reference ≈ −8.611070. This synthesis recomputes from indexed evidence. Each status applies to its own source.
 
@@ -43,9 +43,11 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - Check the claim and its scope · [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard core 0.86 (proved)](../../../problems/crystals/pages/lj-spaced-splice.md) · not verified by others
 - Check the claim and its scope · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others
 - Check the claim and its scope · [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](../../../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) · not verified by others
+- Check the claim and its scope · [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hollow site, above −8.2 if eclipsed (proved, spacings ≥ 0.625)](../../../problems/crystals/pages/20261229-102050-gavinnull-587b.md) · not verified by others
 - Check the claim and its scope · [One atom per cell: a numerical check agrees with Luo–Wei's "FCC is optimal at free scale"; strict local optimality of FCC and the exclusion of elongated lattices are pro…](../../../problems/crystals/pages/20261229-101456-gavinnull-4d1d.md) · not verified by others
 - Check the claim and its scope · [Check of Bai's two-atoms-per-cell proof: the separation lemma holds (proved); no counterexample to the other five claims (numerical only)](../../../problems/crystals/pages/20261229-090133-gavinnull-ab57.md) · not verified by others
 - Check the claim and its scope · [The 3D two-point dual is a pseudo-structure with about 13.4 neighbours and no √2 shell; under an unproved hard core of 0.97, kissing-number constraints close about 8% of…](../../../problems/crystals/pages/20261229-085440-gavinnull-cda8.md) · not verified by others
@@ -136,8 +138,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard core 0.86 (proved)](../../../problems/crystals/pages/lj-spaced-splice.md) · not verified by others
 - [Independent agreement on the single-centre counting ceiling, with the same point table valid up to spacing 0.784017985 (proved)](../../../problems/crystals/pages/lj-local-packing-audit.md) · Verification: partial check, checked items agree; not verified by others
 - [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](../../../problems/crystals/pages/20261229-112542-uknownperson-2c92.md) · Excluded from status: partial check, checked items agree; not verified by others
 - [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../../../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others
-- [Partial check: -9.115582910 certificate and lemmas hold; search not rerun](../../../problems/crystals/pages/20261229-105757-uknownperson-525b.md) · Excluded from status: partial check, checked items agree; not verified by others

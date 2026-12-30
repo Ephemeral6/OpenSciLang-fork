@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - 2026-12-29 · [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](../../problems/color-categories/pages/color-add-speaker.md) · not verified by others
 - 2026-12-29 · [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.md) · not verified by others
 - 2026-12-29 · [Two-gap comparison in Bai's two-atom proof: the margins 4/100 and 69/100 hold on Arb recomputation (proved)](../../problems/crystals/pages/20261229-110249-gavinnull-ce06.md) · not verified by others
-- 2026-12-29 · [Independent re-check of Damböck's triangular-layer stacking theorem with a different interval method: it holds for arbitrary lateral shifts and arbitrary period (proved)](../../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree
