@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "statement": "四阶方程的最高阶系数有简单零点时，除去 0、1、2 后的指标根等于 3 减去三阶系数和最高阶系数斜率之比。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/lswt-convergence.md",
+    "version": "lswt-convergence",
+    "locator": "开圆盘与边界问题。本篇从原积分导出方程并检验简单零点的指标。"
+  },
+  "assumptions": [
+    "所有方程系数在考察点解析。最高阶系数在该点为零、斜率 d 非零，三阶系数的值为 c。",
+    "根按重数计算。"
+  ],
+  "falsifier": "把最低次幂项的系数除以三个显然的因子，若剩余一次因子在给出的根不为零，则此式有误。",
+  "limitations": [
+    "只检验指标算式，不能检验证书、对数项是否出现或实际解的系数。"
+  ],
+  "method": {
+    "name": "四阶方程简单零点的第四个指标根",
+    "description": "从 3 减去 c 除以 d。",
+    "variables": {
+      "c": {
+        "type": "rational",
+        "unit": "1",
+        "description": "三阶系数在考察点的值"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "1",
+        "description": "四阶系数在考察点的导数"
+      }
+    },
+    "domain": "d != 0",
+    "expression": "3-c/d",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "positive edge",
+      "kind": "positive",
+      "inputs": {
+        "c": "5/8",
+        "d": "1/4"
+      },
+      "expected": "1/2"
+    },
+    {
+      "name": "negative edge",
+      "kind": "example",
+      "inputs": {
+        "c": "27/8",
+        "d": "9/4"
+      },
+      "expected": "3/2"
+    },
+    {
+      "name": "unit root",
+      "kind": "negative",
+      "inputs": {
+        "c": -27,
+        "d": -9
+      },
+      "expected": 0
+    },
+    {
+      "name": "apparent ratio",
+      "kind": "example",
+      "inputs": {
+        "c": -1,
+        "d": 1
+      },
+      "expected": 4
+    },
+    {
+      "name": "vanishing third",
+      "kind": "boundary",
+      "inputs": {
+        "c": 0,
+        "d": 2
+      },
+      "expected": 3
+    },
+    {
+      "name": "not simple",
+      "kind": "invalid",
+      "inputs": {
+        "c": 1,
+        "d": 0
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "错记阶数",
+      "expression": "4-c/d"
+    },
+    {
+      "name": "漏掉斜率",
+      "expression": "3-c"
+    }
+  ]
+}
