@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "statement": "在 0 < e = h/k ≤ 1/2 下，非负权重之和为 w，t 与 s 的加权和为 a、b 时，ts 的加权和等于 h²(w−a−b)/(k²−h²)。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/lswt-half-expansion.md",
+    "version": "lswt-half-expansion",
+    "locator": "Néel 侧的 F、t、s 定义。本篇将 t 与 s 的点态关系用于混合矩。"
+  },
+  "assumptions": [
+    "t=e/(e+X)，s=eX/(1+eX)，每项的 X 非负。三个和使用相同权重。",
+    "整数例子取缩放后的有限点质量。用例只演示代数递推。"
+  ],
+  "falsifier": "若同一组非负权重逐项相乘再求和，结果不同于表达式，则公式失败。",
+  "limitations": [
+    "不验证输入一定来自共同测度，不检查积分、极点求和与物理模型。"
+  ],
+  "method": {
+    "name": "两种辅助变量的混合矩",
+    "description": "用 h² 乘权重和与两项加权和之差，再除以 k²−h²。",
+    "variables": {
+      "h": {
+        "type": "integer",
+        "unit": "1",
+        "description": "e 的分子"
+      },
+      "k": {
+        "type": "integer",
+        "unit": "1",
+        "description": "e 的分母"
+      },
+      "w": {
+        "type": "integer",
+        "unit": "1",
+        "description": "总权重"
+      },
+      "a": {
+        "type": "integer",
+        "unit": "1",
+        "description": "t 的加权和"
+      },
+      "b": {
+        "type": "integer",
+        "unit": "1",
+        "description": "s 的加权和"
+      }
+    },
+    "domain": "h > 0 and k >= 2*h and w >= 0 and a >= 0 and b >= 0 and a+b <= w",
+    "expression": "(w-a-b)*h*h/((k+h)*(k-h))",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "X=e at two sevenths",
+      "kind": "positive",
+      "inputs": {
+        "h": 2,
+        "k": 7,
+        "w": 106,
+        "a": 53,
+        "b": 8
+      },
+      "expected": 4
+    },
+    {
+      "name": "X=1 at half",
+      "kind": "positive",
+      "inputs": {
+        "h": 1,
+        "k": 2,
+        "w": 9,
+        "a": 3,
+        "b": 3
+      },
+      "expected": 1
+    },
+    {
+      "name": "X=0",
+      "kind": "negative",
+      "inputs": {
+        "h": 1,
+        "k": 2,
+        "w": 3,
+        "a": 3,
+        "b": 0
+      },
+      "expected": 0
+    },
+    {
+      "name": "X=e",
+      "kind": "example",
+      "inputs": {
+        "h": 1,
+        "k": 4,
+        "w": 34,
+        "a": 17,
+        "b": 2
+      },
+      "expected": 1
+    },
+    {
+      "name": "X=1 at third",
+      "kind": "example",
+      "inputs": {
+        "h": 1,
+        "k": 3,
+        "w": 16,
+        "a": 4,
+        "b": 4
+      },
+      "expected": 1
+    },
+    {
+      "name": "X=1 at two fifths",
+      "kind": "example",
+      "inputs": {
+        "h": 2,
+        "k": 5,
+        "w": 7,
+        "a": 2,
+        "b": 2
+      },
+      "expected": "4/7"
+    },
+    {
+      "name": "two points, X=1 and X=e",
+      "kind": "example",
+      "inputs": {
+        "h": 1,
+        "k": 2,
+        "w": 19,
+        "a": 8,
+        "b": 5
+      },
+      "expected": 2
+    },
+    {
+      "name": "degenerate",
+      "kind": "invalid",
+      "inputs": {
+        "h": 0,
+        "k": 2,
+        "w": 3,
+        "a": 1,
+        "b": 1
+      }
+    },
+    {
+      "name": "out of range",
+      "kind": "invalid",
+      "inputs": {
+        "h": 2,
+        "k": 3,
+        "w": 5,
+        "a": 2,
+        "b": 2
+      }
+    },
+    {
+      "name": "negative complement",
+      "kind": "invalid",
+      "inputs": {
+        "h": 1,
+        "k": 3,
+        "w": 5,
+        "a": 4,
+        "b": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "分母换为平方和",
+      "expression": "h*h*(w-a-b)/(k*k+h*h)"
+    },
+    {
+      "name": "漏掉 s",
+      "expression": "h*h*(w-a)/(k*k-h*h)"
+    },
+    {
+      "name": "用 e 替换 e²",
+      "expression": "h*(w-a-b)/(k-h)"
+    }
+  ]
+}
