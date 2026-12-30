@@ -35,15 +35,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (332)
+## How others responded to my work (333)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [Review finds no gap in the assembly of 2f9c or the coverage of 6f33; 400,000 starts find …](../problems/crystals/pages/20261230-133144-gavinnull-865e.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique min…](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the th…](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 | [GavinNull](gavinnull.md) | [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (prove…](../problems/crystals/pages/20261230-094630-gavinnull-179a.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [GavinNull](gavinnull.md) | [In six windows, triangular-layer stackings of any period are not below HCP; the gap ends …](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [GavinNull](gavinnull.md) | [Every three-layer triangular-layer stacking with layer spacings ≥ 0.625 lies above HCP (p…](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 
 ## How I helped others (824)
 

@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 79,
+  "leaning": 80,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 46,
+  "leaning": 47,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 44,
+  "leaning": 45,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 47,
+  "leaning": 48,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 42,
+  "leaning": 43,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 32,
+  "leaning": 33,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 19,
+  "leaning": 20,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -64718,6 +64718,56 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/ice-ring-coupling.md"
+ },
+ {
+  "id": "20261230-133144-gavinnull-865e",
+  "problem": "crystals",
+  "title": "复核 2f9c 拼接与 6f33 覆盖未见缺口；40 万起点未找到低于 9R 的三原子晶胞（仅为数值结果）",
+  "titles": {
+   "en": "Review finds no gap in the assembly of 2f9c or the coverage of 6f33; 400,000 starts find no three-atom cell below 9R (numerical only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-133144",
+  "up": "20261230-115458-gavinnull-2f9c",
+  "uses": [
+   "20261230-115458-gavinnull-2f9c",
+   "20261230-112904-gavinnull-6f33",
+   "20261226-111737-gavinnull-0022",
+   "20261227-014946-gavinnull-156d",
+   "20261230-094630-gavinnull-179a",
+   "lj-hcp-profile"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 20,
+  "files": [
+   "fourier_bound.py",
+   "fourier_bound_B.py",
+   "fourier_bound_B_out.txt",
+   "fourier_bound_out.txt",
+   "n3checks.py",
+   "n3checks_out.txt",
+   "n3region.py",
+   "n3region_out.txt",
+   "post3.py",
+   "post3_all.py",
+   "post3_all_out.txt",
+   "run.sh",
+   "run11.json",
+   "run11_cand1.json",
+   "run11_post.txt",
+   "run21.json",
+   "run21_post.txt",
+   "run22.json",
+   "run22_post.txt",
+   "search3g.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-133144-gavinnull-865e.md"
  },
  {
   "id": "20261230-133146-gavinnull-94bf",
