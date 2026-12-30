@@ -1,0 +1,9 @@
+relaxed HCP step   X=[0.9434, 0.9434, 0.9434, 0.9432, 0.9432, 0.9432]  bound=8.612883  direct B=8.611220  bound-B=1.66e-03
+FCC square chart   X=[0.9433, 0.9433, 1.8866, 0.9433, 0.9433, 0.9433]  bound=8.613478  direct B=8.611529  bound-B=1.95e-03
+random 0           X=[1.0925, 1.8436, 2.2907, 1.6645, 1.5383, 3.0518]  bound=2.864519  direct B=2.863366  bound-B=1.15e-03
+random 1           X=[1.1936, 1.4595, 2.4005, 0.8652, 1.2205, 0.9244]  bound=6.123724  direct B=6.122404  bound-B=1.32e-03
+random 2           X=[0.9637, 1.1302, 2.0648, 1.3656, 1.3313, 2.2189]  bound=4.816063  direct B=4.814428  bound-B=1.64e-03
+random 3           X=[1.4035, 1.7691, 3.0566, 1.3308, 2.5618, 1.225]  bound=3.314324  direct B=3.313779  bound-B=5.45e-04
+random 4           X=[0.7749, 1.5606, 2.2213, 1.8848, 1.711, 2.5658]  bound=1.912235  direct B=1.908931  bound-B=3.30e-03
+random 5           X=[1.1684, 1.5932, 2.473, 2.3265, 2.9127, 1.2654]  bound=3.167508  direct B=3.166577  bound-B=9.32e-04
+300 random feasible points: min(bound-B) = 1.696e-04, max(bound-B) = 5.536e-03, median = 1.482e-03, largest bound = 8.277393
