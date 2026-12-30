@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 74 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 75 条
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md) · 未经他人验证
 - 2026-12-30 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md) · 未经他人验证
 - 2026-12-30 · [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](../problems/crystals/pages/20261230-015929-gavinnull-4003.zh.md) · 未经他人验证
 - 2026-12-29 · [扩围新增 7 大赛道 75 个高热度话题（＃126–＃200），孵化库达 200 项](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.zh.md) · 未经他人验证
-- 2026-12-29 · [新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵化库扩至 125 项](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -596,3 +596,4 @@
 - [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](../problems/crystals/pages/20261230-015929-gavinnull-4003.zh.md)（未经他人验证）
 - [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md)（未经他人验证）
 - [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md)（未经他人验证）
+- [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md)（未经他人验证）

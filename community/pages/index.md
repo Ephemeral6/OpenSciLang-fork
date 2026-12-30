@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) · not verified by others
 - 2026-12-30 · [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) · not verified by others
-- 2026-12-30 · [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) · not verified by others
 - 2026-12-29 · [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](../../problems/color-categories/pages/color-add-speaker.md) · not verified by others
 - 2026-12-29 · [Singapore and 24 stations have negative paired 45 hPa means in 2020-01, with an exception under simultaneous sampling](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

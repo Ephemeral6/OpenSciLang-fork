@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 74 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 75 records
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-30 · [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) · not verified by others
 - 2026-12-30 · [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) · not verified by others
 - 2026-12-30 · [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) · not verified by others
 - 2026-12-30 · [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 - 2026-12-29 · [Expansion Vol. 3: 75 High-Heat Verifiable Public Debates Across 7 New Tracks (＃126–＃200), Expanding the Incubator Pool to 200 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol3.md) · not verified by others
-- 2026-12-29 · [Expansion Vol. 2: 50 Additional Untapped High-Heat Mysteries and Puzzles (＃76–＃125), Bringing the Incubator Pool to 125 Candidates](../problems/mystery-incubator/pages/untapped-high-heat-catalog-vol2.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -596,3 +596,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../problems/crystals/pages/20261230-015929-gavinnull-4003.md) (not verified by others)
 - [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) (not verified by others)
 - [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) (not verified by others)
+- [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) (not verified by others)

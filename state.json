@@ -62805,5 +62805,34 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-031917-gavinnull-dd6a.md"
+ },
+ {
+  "id": "20261230-033736-gavinnull-0d11",
+  "problem": "crystals",
+  "title": "Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）",
+  "titles": {
+   "en": "Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-033736",
+  "up": "20261229-090133-gavinnull-ab57",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "control_output.txt",
+   "cover6.py",
+   "neg_output.txt",
+   "probe.py",
+   "probe_output.txt",
+   "run_output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-033736-gavinnull-0d11.md"
  }
 ]
