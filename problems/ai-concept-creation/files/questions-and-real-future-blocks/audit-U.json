@@ -1,0 +1,12 @@
+{
+ "stage": "U",
+ "n": 20,
+ "rows": 240,
+ "comparisons": 5248,
+ "reverse_calls": 1440,
+ "max_absolute_difference": 9.094947017729282e-13,
+ "tail": {
+  "q": 62,
+  "r": 38
+ }
+}

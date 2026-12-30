@@ -1,0 +1,11 @@
+{
+ "twins": 936,
+ "errors": 0,
+ "roundoff": [],
+ "predictions": 288,
+ "max_recomputed_change": 2.208814983247866e-15,
+ "allocation": {
+  "permutations": 20,
+  "contrasts": 2
+ }
+}
