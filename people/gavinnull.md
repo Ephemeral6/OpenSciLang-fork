@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 76 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 77 records
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-30 · [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the small-gap region (proved); no counterexample to the three-step comparison was found for h＿j ∈ ［0.62, 0.90］ (numerical only)](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.md) · not verified by others
 - 2026-12-30 · [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) · not verified by others
 - 2026-12-30 · [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) · not verified by others
 - 2026-12-30 · [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved lower bound](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) · not verified by others
 - 2026-12-30 · [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) · not verified by others
-- 2026-12-30 · [One atom per cell: an interval proof that FCC is globally optimal is blocked near FCC; one region away from it is proved](../problems/crystals/pages/20261230-015929-gavinnull-4003.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -598,3 +598,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved lower bound](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) (not verified by others)
 - [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) (not verified by others)
 - [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) (not verified by others)
+- [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the small-gap region (proved); no counterexample to the three-step comparison was found for h＿j ∈ ［0.62, 0.90］ (numerical only)](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.md) (not verified by others)
