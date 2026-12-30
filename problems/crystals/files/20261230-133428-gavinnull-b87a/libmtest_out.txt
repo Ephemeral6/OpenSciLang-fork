@@ -1,0 +1,1 @@
+max rel diff exp 2.220e-16 erfc 1.067e-15 ; abs diff cos 0.000e+00 sin 0.000e+00
