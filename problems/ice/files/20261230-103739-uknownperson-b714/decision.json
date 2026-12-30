@@ -1,0 +1,29 @@
+{
+  "primary_pass": false,
+  "hybrid": {
+    "split": "test",
+    "budget": "20%",
+    "model": "hybrid",
+    "sizes": 4,
+    "pools": 6,
+    "n": 132,
+    "k": 29,
+    "hits": 6,
+    "mean_regret": 0.0,
+    "worst": 0.0,
+    "near_recall": 0.875
+  },
+  "tip": {
+    "split": "test",
+    "budget": "20%",
+    "model": "tip",
+    "sizes": 4,
+    "pools": 6,
+    "n": 132,
+    "k": 29,
+    "hits": 6,
+    "mean_regret": 0.0,
+    "worst": 0.0,
+    "near_recall": 0.875
+  }
+}
