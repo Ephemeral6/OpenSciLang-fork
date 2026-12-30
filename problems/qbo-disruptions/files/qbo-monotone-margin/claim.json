@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "statement": "两组或三组门槛得到的开扰动半径为整数间隔 g 除以两倍的计量尺度 s。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/qbo-disruptions/entries/qbo-transfer-test.md",
+    "version": "qbo-transfer-test",
+    "locator": "扰动与边界。在本篇中分数改为两侧风速、中层反向分量及减速。"
+  },
+  "assumptions": [
+    "输入间隔由目标和静默对照间的逐坐标最大差确定。",
+    "g 是源表单位整数，s 是每 1 m/s 的整数刻度数。"
+  ],
+  "falsifier": "在两端分别朝对方移动相同距离时，若第一次接触不在 g/(2s)，换算失败。",
+  "limitations": [
+    "只检验间隔到半径的换算，不验证最优间隔、资格筛选或风速观测。"
+  ],
+  "method": {
+    "name": "同幅不利扰动的接触半径",
+    "description": "将整数间隔 g 除以 2s，结果为 m/s。",
+    "variables": {
+      "g": {
+        "type": "integer",
+        "unit": "1",
+        "description": "整数间隔"
+      },
+      "s": {
+        "type": "integer",
+        "unit": "s/m",
+        "description": "每 1 m/s 的刻度数"
+      }
+    },
+    "domain": "g >= 0 and s > 0",
+    "expression": "g/(s*2)",
+    "output": {
+      "type": "rational",
+      "unit": "m/s"
+    }
+  },
+  "cases": [
+    {
+      "name": "two",
+      "kind": "positive",
+      "inputs": {
+        "g": 6307523532,
+        "s": 30000000000
+      },
+      "expected": "525626961/5000000000"
+    },
+    {
+      "name": "no separation",
+      "kind": "negative",
+      "inputs": {
+        "g": 0,
+        "s": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "three",
+      "kind": "example",
+      "inputs": {
+        "g": 10084189155,
+        "s": 30000000000
+      },
+      "expected": "672279277/4000000000"
+    },
+    {
+      "name": "one tick",
+      "kind": "boundary",
+      "inputs": {
+        "g": 1,
+        "s": 10
+      },
+      "expected": "1/20"
+    },
+    {
+      "name": "bad scale",
+      "kind": "invalid",
+      "inputs": {
+        "g": 2,
+        "s": 0
+      }
+    },
+    {
+      "name": "overlap",
+      "kind": "invalid",
+      "inputs": {
+        "g": -3,
+        "s": 2
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "误作单边",
+      "expression": "g/s"
+    },
+    {
+      "name": "除以四",
+      "expression": "g/(4*s)"
+    }
+  ]
+}
