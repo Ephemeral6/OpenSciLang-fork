@@ -1,0 +1,25 @@
+starts 200000, relaxed without error 199999, start kinds (generic, layered, anisotropic) [66603, 66545, 66851]
+relaxation errors (first 20): [{'k': 81094, 'kind': 0, 'err': "ValueError('broadcast dimensions too large.')"}]
+stage-1 (rc=3.0 shifted-force) energy levels, rounded to 1e-5, lowest 25:
+   -7.85522   80381
+   -7.85408  118782
+   -7.72355       1
+   -6.17141      25
+   -6.17087      17
+   -5.82475      79
+   -5.56621     530
+   -4.64425       1
+   -4.37667      28
+   -4.36482      34
+   -3.26759       3
+   -2.91971      20
+   -1.71852       7
+   -0.98995      15
+   -0.32998      12
+   0.00000       4
+   1000000.00000      60
+stage 2 (rc=10.0): 7 records
+e2=-8.590095794  max|grad|=2.1e-08  kind=0  nn-shell fingerprint [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0001, 1.0001, 1.0001, 1.0001, 1.0001, 1.0001]
+   run21_cand1.json -> crystal.py energy: energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+e2=-8.589516001  max|grad|=6.3e-09  kind=2  nn-shell fingerprint [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+   run21_cand2.json -> crystal.py energy: energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)

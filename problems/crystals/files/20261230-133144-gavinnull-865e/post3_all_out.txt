@@ -1,0 +1,22 @@
+run11.json: 6 stage-2 records
+  k=3861   e1=-7.855224480 g1=4.8e-08 e2=-8.590095794 g2=6.3e-08 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=30261  e1=-7.855224480 g1=1.2e-08 e2=-8.590095794 g2=2.7e-07 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=17496  e1=-7.855224480 g1=6.5e-08 e2=-8.590095794 g2=2.7e-07 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=4023   e1=-7.854079315 g1=2.8e-07 e2=-8.589516001 g2=3.3e-09 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+  k=5544   e1=-7.854079315 g1=2.4e-08 e2=-8.589516001 g2=2.6e-09 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+  k=9190   e1=-7.854079315 g1=3.2e-07 e2=-8.589516001 g2=3.3e-09 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+run21.json: 7 stage-2 records
+  k=32090  e1=-7.855224480 g1=3.5e-07 e2=-8.590095794 g2=2.1e-08 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=38104  e1=-7.855224480 g1=2.3e-07 e2=-8.590095794 g2=3.6e-08 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=46623  e1=-7.855224480 g1=3.1e-08 e2=-8.590095794 g2=6.7e-09 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=8274   e1=-7.854079315 g1=2.6e-07 e2=-8.589516001 g2=6.3e-09 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+  k=11977  e1=-7.723554828 g1=2.0e+00 e2=-8.589516001 g2=5.1e-08 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+  k=7318   e1=-7.854079315 g1=2.2e-07 e2=-8.589516001 g2=2.1e-07 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+  k=10785  e1=-7.854079315 g1=4.3e-07 e2=-8.589516001 g2=1.1e-08 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+run22.json: 6 stage-2 records
+  k=176    e1=-8.384596736 g1=2.2e-08 e2=-8.590095794 g2=4.4e-08 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=375    e1=-8.384596736 g1=3.7e-07 e2=-8.590095794 g2=4.8e-08 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=156    e1=-8.384596736 g1=8.9e-09 e2=-8.590095794 g2=9.1e-08 -> energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+  k=13     e1=-8.383964794 g1=8.7e-08 e2=-8.589516001 g2=1.6e-08 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+  k=62     e1=-8.383964794 g1=1.2e-07 e2=-8.589516001 g2=4.7e-08 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
+  k=2      e1=-8.383964794 g1=1.3e-08 e2=-8.589516001 g2=6.5e-08 -> energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)

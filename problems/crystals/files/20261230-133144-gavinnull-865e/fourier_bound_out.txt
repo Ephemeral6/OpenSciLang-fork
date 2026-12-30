@@ -1,0 +1,15 @@
+rectangular a=1, b=2, zero offset, height 3: Fourier correction 3.114994e-06 (direct sum minus continuum, |i|,|j|<=100: 0.027420784622434 - 0.027417679260697 = 3.105362e-06)
+
+bounds at the configurations reported from n3checks.py (|stack part| + |B part|):
+  9R / FCC, triangular a=0.94335, h=0.793          9.34e-10 + 9.15e-10 = 1.85e-09
+  (B) triangular a=0.86, h=0.793                   3.57e-10 + 3.49e-10 = 7.05e-10
+  (B) triangular a=1.03, h=0.793                   2.22e-09 + 2.18e-09 = 4.40e-09
+  (B) triangular a=0.94335, h=(0.62,0.62,0.90)     9.98e-10 + 1.12e-09 = 2.12e-09
+  (A) random-stack minimum, slack 5.6e-5           1.11e-09 + 1.14e-09 = 2.25e-09
+  (A) NM start 3, slack 3e-6                       1.83e-11 + 1.80e-11 = 3.64e-11
+  (A) NM start 4, slack 4e-6                       1.13e-10 + 1.12e-10 = 2.25e-10
+  (A) NM start 5, slack 1e-6                       5.51e-11 + 5.48e-11 = 1.10e-10
+
+grid over the class of n3checks (A): rectangular (m = 0, the worst case for the shortest
+dual vector, |k| >= 1/sqrt(b)), b = 2, a in {0.72, 1.0, 1.4, 2.0}, gaps on a 0.05 grid in [0.54, 1.35]:
+  largest bound 5.64e-06 at a, h = (2.0, 0.94, 1.04, 1.04)

@@ -1,0 +1,24 @@
+starts 100000, relaxed without error 100000, start kinds (generic, layered, anisotropic) [33453, 33193, 33354]
+relaxation errors (first 20): []
+stage-1 (rc=3.0 shifted-force) energy levels, rounded to 1e-5, lowest 25:
+   -7.85522   40004
+   -7.85408   59620
+   -6.17141      10
+   -6.17087       9
+   -5.82475      35
+   -5.56621     227
+   -4.64425       3
+   -4.37667      14
+   -4.36482      17
+   -3.26759       2
+   -2.91971       8
+   -1.71852       3
+   -0.98995       6
+   -0.32998       4
+   0.00000       2
+   1000000.00000      36
+stage 2 (rc=10.0): 6 records
+e2=-8.590095794  max|grad|=6.3e-08  kind=1  nn-shell fingerprint [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0001, 1.0001, 1.0001, 1.0001, 1.0001, 1.0001]
+   run11_cand1.json -> crystal.py energy: energy per atom = -8.610779879 at scale 0.999899820 (floating point, not a proof)
+e2=-8.589516001  max|grad|=3.3e-09  kind=0  nn-shell fingerprint [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+   run11_cand2.json -> crystal.py energy: energy per atom = -8.610200157 at scale 0.999899835 (floating point, not a proof)
