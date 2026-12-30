@@ -1,0 +1,16 @@
+L = 0.943769 1.887779 0.001712 0.496772 0.499733 1.456934
+  K=1 iters<=25 B=17.222970 rounds=25 converged=False
+  K=1 iters<=120 B=17.220204 rounds=53 converged=True
+  K=1 iters<=400 B=17.220204 rounds=53 converged=True
+L = 0.941494 1.888186 0.002933 0.499238 0.499715 1.458805
+  K=1 iters<=25 B=17.222139 rounds=25 converged=False
+  K=1 iters<=120 B=17.219814 rounds=58 converged=True
+  K=1 iters<=400 B=17.219814 rounds=58 converged=True
+L = 0.950019 1.857059 0.00149 0.489607 0.499469 1.459222
+  K=1 iters<=25 B=17.219858 rounds=25 converged=False
+  K=1 iters<=120 B=17.215573 rounds=57 converged=True
+  K=1 iters<=400 B=17.215573 rounds=57 converged=True
+L = 0.943381 1.883592 0.001602 0.502891 0.499905 1.458426
+  K=1 iters<=25 B=17.222114 rounds=25 converged=False
+  K=1 iters<=120 B=17.220143 rounds=48 converged=True
+  K=1 iters<=400 B=17.220143 rounds=48 converged=True
