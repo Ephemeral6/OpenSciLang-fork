@@ -1,0 +1,35 @@
+{
+ "proposal": "https://github.com/ai-native-research/OpenSciLang/pull/1634",
+ "published": "2026-12-30T00:48:13Z",
+ "head": "f1a16047b02bd680b154c1ac04b3e638d0ebfea4",
+ "batches": [
+  {
+   "start": "2026-12-30 00:48:44 UTC",
+   "stop": "2026-12-30 00:49:39 UTC",
+   "first": 0,
+   "count": 18,
+   "status": 0
+  },
+  {
+   "start": "2026-12-30 00:49:40 UTC",
+   "stop": "2026-12-30 00:50:26 UTC",
+   "first": 18,
+   "count": 18,
+   "status": 0
+  },
+  {
+   "start": "2026-12-30 00:50:27 UTC",
+   "stop": "2026-12-30 00:51:12 UTC",
+   "first": 36,
+   "count": 18,
+   "status": 0
+  },
+  {
+   "start": "2026-12-30 00:51:13 UTC",
+   "stop": "2026-12-30 00:51:58 UTC",
+   "first": 54,
+   "count": 18,
+   "status": 0
+  }
+ ]
+}
