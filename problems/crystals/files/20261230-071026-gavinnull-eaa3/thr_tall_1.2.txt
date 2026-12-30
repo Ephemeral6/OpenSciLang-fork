@@ -1,0 +1,2 @@
+TALL h1=6/5: 3484 cells, max bound 17.17761418 at a=[0.843750,0.851562] b=[0.843750,0.875000] (D=0.632812, h0=0.536991, Z=1.736991, chain=0.673422, row1=2.534925, rows=0.295515, layers=0.518130, coset=9.045062, tail=0.044285); cells not below 17.22: 0
+RESULT: ALL CELLS BELOW 17.22

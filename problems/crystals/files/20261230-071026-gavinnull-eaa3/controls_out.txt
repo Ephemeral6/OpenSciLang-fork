@@ -1,0 +1,3 @@
+rows: 2021 admissible random rows, min(P - retained row sum) = 2.171937e-04
+wide: 383 admissible crystals; max direct 2*score 9.335174 (cell bound 16.155452); min(bound - direct) = 5.788028; all below bound: True
+tall: 300 admissible crystals; max direct 2*score 10.397605 (cell bound 16.111735); min(bound - direct) = 3.193881; all below bound: True
