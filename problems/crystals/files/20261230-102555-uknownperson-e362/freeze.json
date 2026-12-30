@@ -1,0 +1,428 @@
+{
+  "timestamp": "2026-12-30T07:56:33.145199+00:00",
+  "name": "Round 3, P17+18; local single analyst GPT-6 (Codex).",
+  "files": {
+    "input/crystal.py": "307f928db9d70dce9a4e972d62ae5413791026db146a8794f57f428aeefb1271",
+    "input/draw.py": "5095ec118aa12b433122c5237812e6540ed38fff6dddca8bb542576192a3c57d",
+    "input/freeze.json": "2d46d198663ce990e0e0dfb14af24d0073f6aa24dcda8b545e6e301bc8ea81dc",
+    "input/layers.csv": "161d23deb7e456a9c064782501157f156210bdf6e0bc32ebb030712b79a10bf4",
+    "input/pilot.py": "ec7d2bccc7952843d2c65720fd9be8a5a2baca0c57bd3a126b01b7873b11d822",
+    "input/PROOF.md": "4dfe59e2d979cc974d50701c4142e69a640f6ef4dd93d43a3df5bcbdf2225aef",
+    "input/refined.csv": "fd0636fb1ec6aebb51a15b3b8b4378fa74326ac8fb9a970000dff36aedc30adb",
+    "lock.py": "0ec79bfb5cfd1627abe0f15c41371533a7be3b71eeb8cda23f4444b5db990558",
+    "models.py": "d3dd1eb6d62f94953938d5398fc9ff33b6ad0bd8de65ffddbffef19de63b4bed",
+    "fit.py": "709591fbd5f9cf6273f963445d5efb10c3ab72174b26a74f8680efee0126f289",
+    "fits.json": "bd8199439e74d3b9c3a59cc76803371b28124297e3a41c790167b70d06359150",
+    "layers.py": "91d973c2b8bba1314d30a1e73da67e5a4d9e45ea8afe88ea46c86214cae05bdb",
+    "geometry.py": "0fad5b24d82677fc8f5ed0e6464972cf206f2c9d2015933eeaf342eb1cb7c28e",
+    "ewald3.py": "0b700639d00010fb5f8fce9d52c56de6f0988bfa5193cdfbb459d496805fe9e5",
+    "runs.py": "9c7f70084e403d525cefe006b5c0da7484f76523f6191ae5fb6a52af28aff9ec",
+    "certify.py": "9c5d86b46da8d44812a6b81067b610e499b0404aa6ee239193d985cd8f53182f",
+    "bound.py": "dacb32a537c1d63af593b78dcb0a4fd091f04a61c13ef7df23668d76dbd00aaf"
+  },
+  "frozen": {
+    "E_old": {
+      "weights": [
+        -8610634925622,
+        435150992,
+        -310869,
+        0,
+        -69672,
+        -1880,
+        0
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925622
+        ],
+        [
+          "c1",
+          435150992
+        ],
+        [
+          "c2",
+          -310869
+        ],
+        [
+          "c1_sq",
+          -69672
+        ],
+        [
+          "q4",
+          -1880
+        ]
+      ],
+      "bytes": 46,
+      "sha256": "1791a7c174438d0bd0dc02a5adefa77c2ff3d9af842282971a7b17e9eb7014ee"
+    },
+    "E": {
+      "weights": [
+        -8610634925807,
+        435151015,
+        -311019,
+        0,
+        -69255,
+        -1956,
+        0
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925807
+        ],
+        [
+          "c1",
+          435151015
+        ],
+        [
+          "c2",
+          -311019
+        ],
+        [
+          "c1_sq",
+          -69255
+        ],
+        [
+          "q4",
+          -1956
+        ]
+      ],
+      "bytes": 46,
+      "sha256": "75c8ee3f5497ac837c24f560ff69436cb60cc032f149f9836abb16c488db15df",
+      "train_max": 3.1935899999999996e-10,
+      "train_rms": 1.2974241695470158e-10
+    },
+    "E_ls": {
+      "weights": [
+        -8610634925750,
+        435150937,
+        -311128,
+        0,
+        -69065,
+        -2090,
+        0
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925750
+        ],
+        [
+          "c1",
+          435150937
+        ],
+        [
+          "c2",
+          -311128
+        ],
+        [
+          "c1_sq",
+          -69065
+        ],
+        [
+          "q4",
+          -2090
+        ]
+      ],
+      "bytes": 46,
+      "sha256": "0c339367a54d7c8ae084cc3aaee659ebb19beea6f4a8858f45771b2a1f641a4e",
+      "train_max": 4.5220444444444446e-10,
+      "train_rms": 9.960854352387967e-11
+    },
+    "G": {
+      "weights": [
+        -8610634925731,
+        435151018,
+        -311122,
+        273,
+        -69231,
+        -2131,
+        0
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925731
+        ],
+        [
+          "c1",
+          435151018
+        ],
+        [
+          "c2",
+          -311122
+        ],
+        [
+          "c3",
+          273
+        ],
+        [
+          "c1_sq",
+          -69231
+        ],
+        [
+          "q4",
+          -2131
+        ]
+      ],
+      "bytes": 55,
+      "sha256": "c2b4d2ed4ab637ae7d4d446bf867202242fab071bbaf6b40d0bdbd54d3318d0e",
+      "train_max": 2.2024700000000002e-10,
+      "train_rms": 7.503093490815589e-11
+    },
+    "G_ls": {
+      "weights": [
+        -8610634925750,
+        435150928,
+        -311130,
+        269,
+        -69063,
+        -2089,
+        0
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925750
+        ],
+        [
+          "c1",
+          435150928
+        ],
+        [
+          "c2",
+          -311130
+        ],
+        [
+          "c3",
+          269
+        ],
+        [
+          "c1_sq",
+          -69063
+        ],
+        [
+          "q4",
+          -2089
+        ]
+      ],
+      "bytes": 55,
+      "sha256": "56dec0588b796013095cee91fd9ae49dca4243dbdc1b117b4bbe5cdaa3e8408e",
+      "train_max": 2.5470266666666666e-10,
+      "train_rms": 6.605630573110641e-11
+    },
+    "H": {
+      "weights": [
+        -8610634925689,
+        435151030,
+        -310964,
+        0,
+        -68794,
+        -2303,
+        -287
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925689
+        ],
+        [
+          "c1",
+          435151030
+        ],
+        [
+          "c2",
+          -310964
+        ],
+        [
+          "c1_sq",
+          -68794
+        ],
+        [
+          "q4",
+          -2303
+        ],
+        [
+          "q23",
+          -287
+        ]
+      ],
+      "bytes": 55,
+      "sha256": "d3612e3f73a7f8e304fd73c273506ab772c390d6afa8d21959904454a1d386b3",
+      "train_max": 3.0453826600000004e-10,
+      "train_rms": 1.3595621046621736e-10
+    },
+    "H_ls": {
+      "weights": [
+        -8610634925777,
+        435150937,
+        -311184,
+        0,
+        -68669,
+        -2148,
+        -259
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925777
+        ],
+        [
+          "c1",
+          435150937
+        ],
+        [
+          "c2",
+          -311184
+        ],
+        [
+          "c1_sq",
+          -68669
+        ],
+        [
+          "q4",
+          -2148
+        ],
+        [
+          "q23",
+          -259
+        ]
+      ],
+      "bytes": 55,
+      "sha256": "d798de10257ebd6bd5269ceca841743f6df2abd22816fb6bada7213b2034d2c5",
+      "train_max": 3.97359e-10,
+      "train_rms": 7.739740031250454e-11
+    },
+    "J": {
+      "weights": [
+        -8610634925775,
+        435150987,
+        -311179,
+        279,
+        -68670,
+        -2158,
+        -255
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925775
+        ],
+        [
+          "c1",
+          435150987
+        ],
+        [
+          "c2",
+          -311179
+        ],
+        [
+          "c3",
+          279
+        ],
+        [
+          "c1_sq",
+          -68670
+        ],
+        [
+          "q4",
+          -2158
+        ],
+        [
+          "q23",
+          -255
+        ]
+      ],
+      "bytes": 64,
+      "sha256": "dd8efa338e1948be99a120d75f2e6e400f2c87da7de280aa20b2a6454ae484ab",
+      "train_max": 6.835899999999998e-11,
+      "train_rms": 2.613224754441803e-11
+    },
+    "J_ls": {
+      "weights": [
+        -8610634925778,
+        435150929,
+        -311186,
+        270,
+        -68664,
+        -2147,
+        -260
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925778
+        ],
+        [
+          "c1",
+          435150929
+        ],
+        [
+          "c2",
+          -311186
+        ],
+        [
+          "c3",
+          270
+        ],
+        [
+          "c1_sq",
+          -68664
+        ],
+        [
+          "q4",
+          -2147
+        ],
+        [
+          "q23",
+          -260
+        ]
+      ],
+      "bytes": 64,
+      "sha256": "bd76653ec2d9adbb0e35666d31749925ca82cabe77e1693870a2d9b3c5156da8",
+      "train_max": 1.3735899999999997e-10,
+      "train_rms": 1.9724059521613278e-11
+    },
+    "drop": {
+      "weights": [
+        -8610634925689,
+        435151030,
+        -310964,
+        0,
+        -68794,
+        -2303,
+        0
+      ],
+      "terms": [
+        [
+          "one",
+          -8610634925689
+        ],
+        [
+          "c1",
+          435151030
+        ],
+        [
+          "c2",
+          -310964
+        ],
+        [
+          "c1_sq",
+          -68794
+        ],
+        [
+          "q4",
+          -2303
+        ]
+      ],
+      "bytes": 46,
+      "sha256": "bf35fae6ace6b398f50d375d4ecfa2a5b8d33d19c6c9c5ebab041ed36d54b718"
+    }
+  },
+  "unit": "1e-12 integer weights; q23=mean(t_i*t_(i+3)), t_i=s_i*s_(i+1); added opcode 6",
+  "training": "P1-14 previous layer labels, P15-16 R2 certified interval midpoints. 2561 orbits. Uniform weights or Chebyshev LP, nearest integer coefficient. No labels for P17 or 18 seen. P17=2055 P18=3885.",
+  "primary": "H vs refit E isolates q23; J vs G isolates q23 with c3 retained. Both predeclared; report each separately, compare also H vs same-size G, J vs H, E_old and H without q23. Primary target: lower worst error on EACH period. Never change weights after freeze. Secondary RMSE, wins, and max <=1e-10, sensitivity 2e-11.",
+  "reference": "One atom per layer. V=r^-12-2 r^-6 per atom, pairs counted once. Same near-ideal branch as R2. All primitive orbits; no sampling. Independent 3D Ewald relaxations with 6+3N-3 DOF, nearest-bond preconditioner. Ideal plus 2 PCG64 perturbations as R2, new one-time seed after law freeze. No exclusions. Grad <1e-8 and split, restart and 2D planar gaps <2e-11. Any failures logged and inspected. Repo recompute first/last 2 per N, worst H,J,E,G and largest reversals.",
+  "proof": "Primary mathematical target is box-minimizing near-ideal branch: u in [1.19080,1.19170], all z_i in [.81630,.81658], same registry; also check transverse stability. Finite P17+18 ball arithmetic; attempt arbitrary-period estimate including global strain mode, local tails and nonlinear response. No claim of global crystallization."
+}

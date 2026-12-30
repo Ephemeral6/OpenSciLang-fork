@@ -1,0 +1,172 @@
+{
+  "timestamp": "2026-12-30T06:02:22.401597+00:00",
+  "protocol": "LJ-HL-R2",
+  "analyst": "GPT-6 (Codex), single analyst, local freeze",
+  "files": {
+    "input/crystal.py": "307f928db9d70dce9a4e972d62ae5413791026db146a8794f57f428aeefb1271",
+    "input/draw.py": "5095ec118aa12b433122c5237812e6540ed38fff6dddca8bb542576192a3c57d",
+    "input/freeze.json": "b940e2decd0665c03fa3234dad1c963df1d2837ff8946319e34297e1e17fcaf9",
+    "input/layers.csv": "161d23deb7e456a9c064782501157f156210bdf6e0bc32ebb030712b79a10bf4",
+    "input/pilot.py": "ec7d2bccc7952843d2c65720fd9be8a5a2baca0c57bd3a126b01b7873b11d822",
+    "input/polytypes.tsv": "d3d52bb39d7da7e771a6471dc5f578c1b86090e73c79c19ad0d17968c37d7428",
+    "input/posthoc.json": "c4fb4ec7c4393737c18b519a4e87478adc0bd194e3ad5bcb98d0263937202214",
+    "lock.py": "da00e854947b82a00b200cd6f938c5efcf34cfbf728c59a169cc63aff2ae2c9c",
+    "ewald3.py": "840768c40036ce1f9d6fa39dc268dae8d780ab04bb0bc4f4b52c3defeb94c274",
+    "run3.py": "7339ab4b04c35bb1dbad6033e5c89ec6cbd58379b1233718f864f89126d27724",
+    "layers.py": "b55fa650cecdca149889decaa6ba21008b0d5034e4df748a1d1966f9eb7fa04b"
+  },
+  "laws": {
+    "C": {
+      "terms": [
+        [
+          "one",
+          -8610634937645
+        ],
+        [
+          "c1",
+          435152915
+        ],
+        [
+          "c2",
+          -336203
+        ],
+        [
+          "c3",
+          1582
+        ]
+      ],
+      "sha256": "d60a7e4dacbb3fecc5bbab04e2b10ab7d058b50f1ce3e4c959d0a82509fcd171",
+      "bytes": 37
+    },
+    "D": {
+      "terms": [
+        [
+          "one",
+          -8610634925058
+        ],
+        [
+          "c1",
+          435150992
+        ],
+        [
+          "c2",
+          -309672
+        ],
+        [
+          "c1_sq",
+          -73290
+        ]
+      ],
+      "sha256": "19ac1ca67b3e2aa27d457b28a125f3c412cc4baaee15a5deeb32b0783a60cff2",
+      "bytes": 37
+    },
+    "E": {
+      "terms": [
+        [
+          "one",
+          -8610634925622
+        ],
+        [
+          "c1",
+          435150992
+        ],
+        [
+          "c2",
+          -310869
+        ],
+        [
+          "c1_sq",
+          -69672
+        ],
+        [
+          "q4",
+          -1880
+        ]
+      ],
+      "sha256": "1791a7c174438d0bd0dc02a5adefa77c2ff3d9af842282971a7b17e9eb7014ee",
+      "bytes": 46
+    },
+    "oldE": {
+      "terms": [
+        [
+          "one",
+          -8610634925169
+        ],
+        [
+          "c1",
+          435150976
+        ],
+        [
+          "c2",
+          -310209
+        ],
+        [
+          "c1_sq",
+          -71035
+        ],
+        [
+          "q4",
+          -1602
+        ]
+      ],
+      "sha256": "028473c8ce9a919358e72156e019d70c4774b237e85f13bd12b182a19db0ece3",
+      "bytes": 46
+    },
+    "F": {
+      "terms": [
+        [
+          "one",
+          -8610634925063
+        ],
+        [
+          "c1",
+          435150967
+        ],
+        [
+          "c2",
+          -309702
+        ],
+        [
+          "c3",
+          330
+        ],
+        [
+          "c1_sq",
+          -73249
+        ]
+      ],
+      "sha256": "0b5368a70bbdc20de597722ef834c5c1ab3feeeee861005762141e06c8d98ee1",
+      "bytes": 46
+    },
+    "E_minus_q4": {
+      "terms": [
+        [
+          "one",
+          -8610634925622
+        ],
+        [
+          "c1",
+          435150992
+        ],
+        [
+          "c2",
+          -310869
+        ],
+        [
+          "c1_sq",
+          -69672
+        ]
+      ],
+      "sha256": "16ee10ec519345fd617c0c3d9300d3762f15584f9e25a96966b64ce2d15bb3c9",
+      "bytes": 37
+    }
+  },
+  "weights": "signed int64 times 1e-12 with one opcode per term; 1 byte number of terms",
+  "exposure": "Previously saw P<=14. No P=15,16 energies used to select coefficients. N is the primitive Hagg sign period.",
+  "test": "All primitive words modulo rotation, reversal, global sign, equal orbit weight. N=15 (607),16 (1144), no sampling, no exclusions.",
+  "primary": "Frozen E max absolute error on each period and pooled vs recalibrated D. Require both period maxima improve by >4e-11. Separately test <=1e-9 and transfer of prior observed 5.706008775510204e-10. RMSE and paired differences secondary. F controls same 46-byte budget; E_minus_q4 holds all other coefficients fixed.",
+  "reference": "As R1: V=r^-12-2r^-6 per pair, energy per atom. Periodic one atom per layer, free 3N-3 displacements plus 6 symmetric strains, min over ideal and two perturbed starts. New 128-bit seed from OS once after freeze. Strain sigma=.01, position sigma=.02. No fitted energy used by the solver.",
+  "quality": "R1 Ewald settings. Gradient <1e-8; second split, restart and independent planar check differences <2e-11. Controls FCC HCP and old stress case. Check repo best on controls and preselected first and last 3 per N, both models worst and largest reversal. On failure retain raw and document, retry same start only; withhold complete verdict if missing.",
+  "mechanism": "Dissect fixed, isotropic, common axial and free gap changes; isolate four-spin term from pair registry and inverse elastic operator. Report aliasing with other statistics. Exploratory after freeze.",
+  "proof": "Attempt a certified bound for this finite set on a precise local relaxation domain of flat equilateral layers with fixed registry. Distinguish unconstrained numerical minima, fixed geometries and boxed minima. No assumed universal bound."
+}

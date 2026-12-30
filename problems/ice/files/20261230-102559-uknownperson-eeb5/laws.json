@@ -1,0 +1,52 @@
+{
+  "tip": {
+    "terms": {
+      "tip": 1.0
+    },
+    "bytes": 10,
+    "law_sha256": "aacd59cf6b91cc4df97c41705a1bc89b67079401a0aab738ee60d77e0a51f662"
+  },
+  "ice": {
+    "terms": {
+      "ice": 1.0
+    },
+    "bytes": 10,
+    "law_sha256": "4e56a06f6c218adb94b68644b3814fd97faf7e5b52c94bd96288d2e4460becfd"
+  },
+  "v05": {
+    "terms": {
+      "v05": 1.0
+    },
+    "bytes": 10,
+    "law_sha256": "bb6af7563644f7c09ab7166d50d95bc1dae67fdd02739310f91f5f297938a8d5"
+  },
+  "hybrid": {
+    "terms": {
+      "tip": 1.69972956,
+      "field_axial": 23.05610141,
+      "short_h": 4.35825802,
+      "short_hh": 0.87036078
+    },
+    "bytes": 37,
+    "law_sha256": "78388176abfca74421be43a4fb7b4fb3915f1fb26a1e0ec42eeb43ffd391f228"
+  },
+  "oxygen": {
+    "terms": {
+      "r12": -4341012.18466787,
+      "neighbors": -51.87283901,
+      "saturation": 4.35476091
+    },
+    "bytes": 28,
+    "law_sha256": "58ccae32533cc71b81b0a7e24fa31868f61f865ea9ce6268e48626799337d243"
+  },
+  "local": {
+    "terms": {
+      "r12": -5183519.55175271,
+      "saturation": -0.35759763,
+      "field_axial": -31.3921436,
+      "short_hh": 1.82919843
+    },
+    "bytes": 37,
+    "law_sha256": "459df87e7259636e850937466d185e88aa16b939d44d6794373085171137356f"
+  }
+}
