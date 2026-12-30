@@ -1,0 +1,2044 @@
+##### {"sha256": "ed94e73d54b6a3df0f903b2aa73bedbcd3776550c0f11d59ba9932bb1b12d333", "n": 48, "end": false, "crlf": []}
+import numpy as np
+
+
+def _matern(r2):
+    r = np.sqrt(5.0 * r2)
+    return (1.0 + r + r * r / 3.0) * np.exp(-r)
+
+
+def _coords(x):
+    v = np.log(x[:, 0] / 0.9)
+    c = np.log(x[:, 2])
+    d = np.log(x[:, 1])
+    return v, d, c, x[:, 3]
+
+
+def _fit(x, y, pooled):
+    v, d, c, a = _coords(x)
+    same = (c[:, None] == c) & (a[:, None] == a)
+    dv = v[:, None] - v
+    dd = d[:, None] - d
+    def features(z):
+        u, l, b, h = _coords(z)
+        w = np.exp(-0.5 * ((b[:, None] - c) / 0.18)**2)
+        e = (0.1 - w @ np.sum(same * dv * dd, axis=1)) / (
+            0.4 + w @ np.sum(same * dv**2, axis=1))
+        return u, l + e * u, b, h
+
+    u, l, b, h = features(x)
+    def kernel(z):
+        t, f, p, q = features(z)
+        du = t[:, None] - u
+        dl = f[:, None] - l
+        db = p[:, None] - b
+        da = q[:, None] - h
+        r = (dl / 1.25)**2 + (db / 0.75)**2 + (da / 0.7)**2
+        base = 3.0 + f[:, None]*l + 0.6*p[:, None]*b
+        if pooled:
+            g = 1.0 + 1.4*_matern((dl/1.05)**2 + (db/1.35)**2 + (da/1.5)**2)
+            return base + 1.5*_matern(r) + t[:, None]*u*g + 0.32*_matern(r + (du/0.6)**2)
+        return base + 1.82*_matern(r + (du/1.15)**2)
+    coef = np.linalg.solve(kernel(x) + 0.0225*np.eye(len(x)), y)
+    def predict(z):
+        return (kernel(z[None, :]) @ coef)[0]
+    return predict
+
+
+def build(x, y):
+    return _fit(x, y, True), _fit(x, y, False)
+##### {"sha256": "0cad0f46a1a169edd8d4528beedf3e8fa34857fa85412c7211417bb070932d23", "n": 32, "end": true, "crlf": [31]}
+import numpy as np
+
+
+def _features(x):
+    v,d,c,b = x.T
+    z = np.log(v / .9)
+    a = np.log(d) + .23*z
+    return z, a, np.log(c), b
+
+
+def _kernel(x, t, curved):
+    z,a,c,b = _features(x)
+    w,r,g,h = _features(t)
+    da,dc,db = a[:,None]-r, c[:,None]-g, b[:,None]-h
+    p = z[:,None]*w
+    dist = (da/1.15)**2 + (dc/.82)**2 + (db/.65)**2
+    s = np.sqrt(3*dist)
+    k = 1.5 + a[:,None]*r + c[:,None]*g + (1+s)*np.exp(-s)
+    k += .3*np.exp(-dist*3)
+    k += p*(1+1.3*np.exp(-dist*.55)+.35*np.exp(-dist*4))
+    if curved:
+        k += 1.8*p*p
+    return k
+
+
+def build(x,y):
+    def fit(curved):
+        coef = np.linalg.solve(_kernel(x,x,curved)+.006*np.eye(len(x)), y)
+        def predict(point):
+            return (_kernel(point[None,:],x,curved)@coef)[0]
+        return predict
+    return fit(True), fit(False)
+##### {"sha256": "9eeaf09312e3415a9eaab69ef2833177357d6e2f7a07c8277f477583366e0bc6", "n": 59, "end": true, "crlf": [58]}
+import numpy as np
+
+_grid = (0.571428571, 0.714285714, 0.892857143, 1.142857143, 1.428571429, 1.785714286, 2.25, 2.857142857)
+
+def _descriptor(x):
+    t = np.log(x[:, 0] / 0.86)
+    ell = np.log(x[:, 1]) + 0.25 * t
+    c = np.log(x[:, 2])
+    a = x[:, 3]
+    return t, np.stack((ell, c, a), axis=1)
+
+def _rbf(d, scale):
+    return np.exp(-0.5 * np.sum((d / scale)**2, axis=-1))
+
+def _prior(z):
+    l, c, a = z.T
+    return 1.05 + 1.05 * np.tanh(1.45 * (l - 0.32))
+
+def _cov(t, z, u, w, speed):
+    d = z[:,None,:] - w[None,:,:]
+    same = np.all(d == 0, axis=2)
+    k = _rbf(d, (1.3, 0.78, 0.65))
+    h = _rbf(d, (0.68, 0.46, 0.5))
+    l = z[:,0,None] * w[:,0]
+    c = z[:,1,None] * w[:,1]
+    f = np.log(np.array(_grid))
+    df = f[:, None] - f
+    def outer(m, r):
+        return m[:,:,None,None] * r
+    b = outer(1.5 + 0.6*l + 0.4*c + k + 0.35*h + 0.09*same, 1.0)
+    b = b + outer(0.42 + 0.17*l + 0.18*c + 0.6*k + 0.15*h + 0.04*same, np.exp(-0.5*(df/0.67)**2))
+    b = b + outer(0.06*h + 0.065*np.isclose(d[:,:,1],0) + 0.025*same,np.exp(-0.5*(df/0.24)**2))
+    r = t[:,None] * u
+    b = b + outer(r * (0.24 + 0.45*k + 0.14*h + 0.16*same),1.0)
+    sk = r * (0.17 + 0.26*k + 0.16*h + 0.22*same)
+    for p in (0.21,0.79):
+        for q in (0.21,0.79):
+            shift = speed * (p*t[:,None] - q*u)
+            b += outer(sk/4, np.exp(-0.5*((df-shift[:,:,None,None])/0.45)**2))
+    return b.transpose(0,2,1,3).reshape(8*len(t),8*len(u))
+
+def _fit(x,y,speed):
+    t,z = _descriptor(x)
+    for group in np.unique(x[:,2:],axis=0):
+        m = np.all(x[:,2:] == group, axis=1)
+        z[m,0] = np.mean(z[m,0])
+    mat = _cov(t,z,t,z,speed)
+    mat += 0.075**2 * np.eye(len(mat))
+    alpha = np.linalg.solve(mat, (y - 1 - (t*_prior(z))[:,None]).ravel())
+    def predict(x0):
+        u,w = _descriptor(x0[None,:])
+        found = np.all(x[:,2:]==x0[2:], axis=1)
+        if np.any(found):
+            w[0] = z[found][0]
+        return 1 + u*_prior(w) + _cov(u,w,t,z,speed) @ alpha
+    return predict
+
+def build(x,y):
+    return _fit(x,y,0.85), _fit(x,y,0.0)
+##### {"sha256": "7440ccff2b3e73a7147cd2e0d0f6d748ff237a8627b072e9370e7d994dc31cbe", "n": 40, "end": true, "crlf": [39]}
+import numpy as np
+
+
+def _coords(x):
+    u, h, c, a = x.T
+    s = np.log(u)
+    return s, np.log(h) + 0.26 * s, np.log(c), a
+
+
+def _kernel(p, q, local):
+    s, h, c, a = _coords(p)
+    t, j, d, b = _coords(q)
+    dh = h[:, None] - j
+    dc = c[:, None] - d
+    da = a[:, None] - b
+    ds = s[:, None] - t
+    r = np.sqrt((dc / 0.72)**2 + (dh / 1.3)**2 + (da / 0.82)**2)
+    z = np.sqrt(3.) * r
+    base = (1. + z) * np.exp(-z)
+    linear = (1. + h[:, None] * j + c[:, None] * d + a[:, None] * b)
+    speed = s[:, None] * t
+    k = 1.1 * linear + base + 2. * speed
+    if local:
+        k = k + 1.4 * speed * np.exp(-0.5 * ((dh / 0.88)**2 + (dc / 0.86)**2))
+        k = k + 0.035 * base * np.exp(-0.5 * (ds / 0.37)**2)
+    else:
+        k = k + 0.48 * base * np.exp(-0.5 * (ds / 0.60)**2)
+    return k
+
+
+def build(x, y):
+    def fit(local):
+        weights = np.linalg.solve(_kernel(x, x, local) + 0.011 * np.eye(len(x)), y)
+
+        def forecast(point):
+            return _kernel(point[None, :], x, local)[0] @ weights
+
+        return forecast
+
+    return fit(True), fit(False)
+##### {"sha256": "ac3ebcabe014b7e68a834df07b9c8d14e5bcbedf843c5a2bcc5b3c5d0890cfc2", "n": 37, "end": true, "crlf": []}
+import numpy as np
+
+
+def _features(x):
+    s = np.log(x[:, 0])
+    z = np.log(x[:, 1]) + 0.25 * s
+    return np.column_stack((s + 0.1, z, np.log(x[:, 2]), x[:, 3]))
+
+
+def _matern(r2):
+    r = np.sqrt(5.0 * r2)
+    return (1 + r + r * r / 3) * np.exp(-r)
+
+
+def _kernel(a, b, share):
+    da = a[:, None, 1:] - b[None, :, 1:]
+    base = _matern(np.sum((da / np.array([1.2, 0.72, 0.95])) ** 2, axis=2))
+    zonly = _matern((da[:, :, 0] / 0.85) ** 2)
+    response = (1 - share) * base + share * zonly
+    ss = a[:, 0, None] * b[None, :, 0]
+    return (1 + 0.4 * (a[:, 1:] @ b[:, 1:].T) + base
+            + ss * (0.6 + response) + 1.5 * ss ** 2 * base)
+
+
+def _fit(x, y, share):
+    a = _features(x)
+    k = _kernel(a, a, share)
+    weight = np.linalg.solve(k + 0.10 ** 2 * np.eye(len(a)), y)
+
+    def estimate(row):
+        return (_kernel(_features(row[None, :]), a, share) @ weight)[0]
+
+    return estimate
+
+
+def build(x, y):
+    return _fit(x, y, 0.8), _fit(x, y, 0.0)
+##### {"sha256": "ad49e6e3728483c44c7dcf1d3037d9194331cbef053d90d4f133eb250b5da8e9", "n": 63, "end": true, "crlf": []}
+import numpy as np
+
+
+def _exponents(x):
+    out = []
+    for chord in np.unique(x[:, 2]):
+        a = x[x[:, 2] == chord]
+        numerator, denom = 0.0, 0.0
+        for angle in np.unique(a[:, 3]):
+            pair = np.log(a[a[:, 3] == angle, :2])
+            v, d = (pair - pair.mean(axis=0)).T
+            numerator -= v @ d
+            denom += v @ v
+        out.append([chord, (numerator + 0.0025) / (denom + 0.01)])
+    return np.array(out)
+
+
+def _features(x, table):
+    u, d, c, b = x.T
+    speed = np.log(u)
+    z = np.log(d) + np.interp(c, table[:, 0], table[:, 1]) * speed
+    return np.column_stack((speed, z, np.log(c), b))
+
+
+def _prior(a):
+    v, z, r, b = a.T
+    return 1.22 - 0.86*z - 0.42*r + 0.95*v
+
+
+def _kernel(a, h, drift, ripple=0.0):
+    t = np.log(np.array([0.571428571, 0.714285714, 0.892857143, 1.142857143,
+                         1.428571429, 1.785714286, 2.25, 2.857142857]))
+    dt = t[None, :, None, None] - t[None, None, None, :]
+    dv, dz, dr, db = (a.T[:, :, None, None, None] - h.T[:, None, None, :, None])
+    vv = a[:, 0, None, None, None] * h[None, None, :, 0, None]
+    dist = (dr/.63)**2 + (dz/1.12)**2 + (db/.85)**2
+    base = np.exp(-0.5 * dist)
+    lin = 0.6**2 + .4**2 * (a[:, 1, None, None, None]*h[None, None, :, 1, None]
+                            + a[:, 2, None, None, None]*h[None, None, :, 2, None])
+    level = lin + .48**2*base + vv*(.85**2*base + .45**2)
+    wide = 1.05**2 * np.exp(-.5*((dr/1.3)**2+(dz/1.9)**2+(db/1.4)**2
+                                 + ((dt+.72*dr+.42*dz-drift*dv)/.81)**2))
+    fixed = .30**2*np.exp(-.5*((dr/.24)**2+(dz/1.45)**2+(db/.78)**2
+                                + ((dt-ripple*dv)/.265)**2))
+    flex = (.23**2 + .54**2*vv)*base*np.exp(-.5*(dt/.57)**2)
+    return (level + wide + fixed + flex).reshape(len(a)*8, len(h)*8)
+
+
+def _fit(x, y, drift, ripple=0.0):
+    table = _exponents(x)
+    a = _features(x, table)
+    k = _kernel(a, a, drift, ripple)
+    k += .085**2 * np.eye(len(k))
+    w = np.linalg.solve(k, (y - _prior(a)[:, None]).ravel())
+
+    def run(xnew):
+        h = _features(np.asarray(xnew).reshape(1, 4), table)
+        return _prior(h)[0] + _kernel(h, a, drift, ripple) @ w
+    return run
+
+
+def build(x, y):
+    return _fit(x, y, .35), _fit(x, y, 0.0)
+##### {"sha256": "7d8bb124406496a7c93b5e5902e01aa16346e299c351068a901d33f9d62e1a9b", "n": 90, "end": false, "crlf": []}
+import numpy as np
+
+
+_GRID = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+         1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _calibration(x):
+    # Estimate the co-movement from contrasts at equal (x3, x4).
+    v, d, c = np.log(x[:, :3]).T
+    a = x[:, 3]
+    match = (c[:, None] == c) & (a[:, None] == a)
+    dv = v[:, None] - v
+    dd = d[:, None] - d
+    num = -np.sum(match * dv * dd, axis=1)
+    den = np.sum(match * dv**2, axis=1)
+
+    def exponent(b):
+        w = np.exp(-0.5 * ((b[:, None] - c) / 0.15)**2)
+        return (0.04 + w @ num) / (0.16 + w @ den)
+
+    return exponent
+
+
+def _features(x, exponent):
+    u = np.log(x[:, 0] / 0.9)
+    c = np.log(x[:, 2])
+    d = np.log(x[:, 1]) + exponent(c) * u
+    u, c, d, a = (np.repeat(i, 8) for i in (u, c, d, x[:, 3]))
+    t = np.tile(np.log(_GRID), len(x))
+    h = 1.0 / (1.0 + np.exp(-40.0 * (a - 0.43)))
+    g = 1.0 / (1.0 + np.exp(-3.0 * (d - 0.1)))
+
+    # A moving broad envelope and a separate frame for fine detail.
+    z = t + 0.55*c + 0.5*d - (0.4 + 0.3*g)*u
+    r = t + c - 0.25*a
+    # Continue the level feature in log scale beyond the dense range.
+    cut = np.log(10.0)
+    size = np.exp(np.minimum(d, cut)) + 10.0*np.maximum(d-cut, 0.0)
+    b = 2.0 * (z + 0.23)
+    envelope = 0.5*np.logaddexp(b, -b) + 0.09*size
+    tilt = t - 0.25
+    basis = np.stack((4.0*np.ones_like(u), 0.8*c, 0.08*size, 0.35*d,
+                      0.8*g, 1.6*envelope, u, 1.6*u*g, 0.55*u*u,
+                      0.4*tilt, 0.5*h, 0.7*u*u*tilt), axis=1)
+    return u, c, d, a, t, z, r, h, basis
+
+
+def _matern(squared_distance):
+    r = np.sqrt(5.0*squared_distance)
+    return (1.0 + r + r*r/3.0) * np.exp(-r)
+
+
+def _kernel(left, right, transfer):
+    u, c, d, a, t, z, r, h, basis = left
+    U, C, D, A, T, Z, R, H, B = right
+    du, dc, dd, da, dt, dz, dr, dh = (
+        (i[:, None] - j)**2 for i, j in zip(left[:8], right[:8]))
+    dist = dc/0.8**2 + dd/1.15**2 + da/0.75**2
+    slope = (t[:, None] - 0.25) * (T - 0.25)
+    base = basis @ B.T
+    base += (0.55**2 + 0.35**2*slope) * _matern(dist)
+    base += 0.25**2 * _matern(dz/0.75**2 + 0.45*dist)
+    base += 0.18**2 * _matern(2.0*dist + dt/0.45**2 + du/0.52**2)
+
+    amp = 0.25*(1.0 + 0.2*h - 0.2*u)
+    other = 0.25*(1.0 + 0.2*H - 0.2*U)
+    fine = (amp[:, None] * other) * _matern(dr/0.25**2)
+    fine *= np.exp(-0.5 * (dist + 3.5*dh + du/0.9**2))
+    if not transfer:
+        # Retain the full within-x3 detail covariance, refit all terms.
+        fine *= (dc == 0.0)
+    return base + fine
+
+
+def build(x, y):
+    exponent = _calibration(x)
+    train = _features(x, exponent)
+
+    def fit(transfer):
+        cov = _kernel(train, train, transfer)
+        weights = np.linalg.solve(cov + 0.06**2*np.eye(y.size), y.reshape(-1))
+
+        def predict(z):
+            test = _features(z.reshape(1, 4), exponent)
+            return _kernel(test, train, transfer) @ weights
+
+        return predict
+
+    return fit(True), fit(False)
+##### {"sha256": "9626e7048b43214831fb63d6ccb5d2c2f1f571f0ce3970c72a328315ef67dc66", "n": 91, "end": true, "crlf": [90]}
+import numpy as np
+
+
+def _features(x):
+    v, d, c, b = x.T
+    z = np.log(v / .9)
+    return np.column_stack((z, np.log(d) + .23*z, np.log(c), b))
+
+
+def _backgrounds(x):
+    f = _features(x)
+    for g in np.unique(x[:, 2:], axis=0):
+        j = np.all(x[:, 2:] == g, axis=1)
+        f[j, 1] = f[j, 1].mean()
+    return f
+
+
+def _query(point, f):
+    q = _features(point[None, :])
+    j = np.all(f[:, 2:] == q[0, 2:], axis=1)
+    if np.any(j):
+        q[0, 1] = f[j, 1].mean()
+    # Keep the log scale for ordinary extrapolation and soften remote tails.
+    end = np.clip(q[0, 0], f[:, 0].min() - .55, f[:, 0].max() + .55)
+    q[0, 0] = end + np.tanh(q[0, 0] - end)
+    return q
+
+
+def _level(f, g):
+    z, a, c, b = f.T[:, :, None]
+    w, e, k, h = g.T[:, None, :]
+    dist = ((a-e)/1.2)**2 + (c-k)**2 + ((b-h)/.7)**2
+    r = np.sqrt(3*dist)
+    bg = a*e + c*k + b*h
+    local = .9*(1+r)*np.exp(-r) + .06*np.exp(-3*dist)
+    slope = (1 + 1.1**2*np.tanh(a)*np.tanh(e)
+             + .2**2*np.exp(-.6*dist) + .32**2*np.exp(-4*dist))
+    return 2 + bg + .32**2*bg**2 + local + z*w*slope
+
+
+def _shape(f, g, direction):
+    u = np.log(np.array([.571428571, .714285714, .892857143, 1.142857143,
+                         1.428571429, 1.785714286, 2.25, 2.857142857]))
+    u = u - u.mean()
+    z, a, c, b = f.T[:, :, None, None, None]
+    w, e, k, h = g.T[:, None, :, None, None]
+    dist = ((a-e)/1.2)**2 + ((c-k)/.9)**2 + ((b-h)/.66)**2
+    r = np.sqrt(3*dist)
+    base = (1+r)*np.exp(-r)
+    near = np.exp(-3*dist)
+    du = u[:, None] - u
+    # Background tilt and fixed-frequency details with variable amplitude.
+    cov = (2 + a*e + c*k + base + .24*near) * np.outer(u, u)
+    fine = .19**2*(1 + 2*base + near)*np.exp(-.5*(du/.32)**2)
+    fine += .165**2*(np.exp(-((c-k)/.18)**2) + .4*near)*np.exp(-.5*(du/.21)**2)
+    cov += np.exp(-.35*(z+w))*fine
+    # A broad component in reduced frequency is common to both fits.
+    lag = du + .55*(a-e) - (z-w)
+    cov += .43**2*np.exp(-.35*dist - .5*(lag/.8)**2)
+    # Integrate a local rate field twice to obtain covariance of changes.
+    # Removing just the cross term preserves both marginal correlations.
+    nodes = (.1127016653792583, .5, .8872983346207417)
+    weights = (5./18, 8./18, 5./18)
+    rate = np.zeros_like(cov)
+    for i in range(3):
+        for j in range(3):
+            dz = nodes[i]*z - nodes[j]*w
+            sq = du**2 + dz**2 - 2*direction*du*dz
+            rate += weights[i]*weights[j]*np.exp(-.5*sq/.45**2)
+    cov += .72**2*(.5*np.exp(-.5*dist) + .5*near)*z*w*rate
+    center = np.eye(8) - 1./8
+    cov = center @ cov @ center
+    return cov.transpose(0, 2, 1, 3).reshape(8*len(f), 8*len(g))
+
+
+def _fit(f, y, level_coef, direction):
+    K = _shape(f, f, direction) + .05**2*np.eye(8*len(f))
+    coef = np.linalg.solve(K, (y - y.mean(axis=1, keepdims=True)).ravel())
+
+    def predict(point):
+        q = _query(point, f)
+        return _level(q, f) @ level_coef + _shape(q, f, direction) @ coef
+
+    return predict
+
+
+def build(x, y):
+    f = _backgrounds(x)
+    K = _level(f, f) + .08**2*np.eye(len(f))
+    level_coef = np.linalg.solve(K, y.mean(axis=1))
+    return _fit(f, y, level_coef, .9), _fit(f, y, level_coef, 0.)
+##### {"sha256": "97061a8d73b481a339a958ff2fb3d3973692b59008002cee8df972c0a3ff8388", "n": 79, "end": true, "crlf": [78]}
+import numpy as np
+
+
+def _features(x):
+    u, h, c, a = x.T
+    s = np.log(u)
+    j = np.log(h)
+    d = np.log(c)
+    beta = np.clip(.24 + .17 * d, .11, .32)
+    return s + .10, j + beta * s, d, a, j + .26 * s
+
+
+def _kernels(p, q, moving):
+    s, h, c, a, g = [v[:, None] for v in _features(p)]
+    t, j, d, b, f = _features(q)
+    ds, dh, dc, da, dg = s - t, h - j, c - d, a - b, g - f
+    same = (dc == 0.) & (da == 0.)
+    slow = np.exp(-.5 * (ds / .4)**2)
+
+    # Level has its own group intercept and local response to log x1.
+    r = np.sqrt(3. * ((dc / .8)**2 + (dh / 1.2)**2 + (da / .9)**2))
+    base = (1. + r) * np.exp(-r)
+    level = 1. + h*j + c*d + a*b + base + .05*same
+    level += .5*h*j*(h*j + c*d + a*b)
+    response = 2. + 1.25*np.tanh(1.35*h)*np.tanh(1.35*j)
+    response += .3*(h*j + .4*c*d + .6*a*b) + .05*np.exp(-.5*(dh/.9)**2)
+    level += s*t*response + .01*base*slow
+
+    # Fine detail can remain tied to a geometry as the broad shape changes.
+    geo = np.exp(-.5*(dc/.23)**2 - np.sqrt((dg/1.3)**2 + (da/.85)**2))
+    fine = .2 + geo*(1. + .16*slow) + (.25 + .1*s*t)*same
+    fine += .07*np.exp(-.5*((dg/.7)**2 + (dc/.6)**2))
+
+    # Common background for the first two nonconstant cosine modes.
+    r = np.sqrt(3. * ((dc/.6)**2 + (dg/1.2)**2 + (da/.8)**2))
+    base = (1. + r)*np.exp(-r)
+    local = np.exp(-.5*((dg/.85)**2 + (dc/.9)**2))
+    wide = .13*(1. + c*d + g*f + a*b) + .30*base + .035*same
+    wide += .05*np.exp(-.5*((dg/1.4)**2 + (dc/.4)**2))
+    wide += s*t*(.12 + .15*local + .045*same) + .022*base*slow
+
+    # g = log x2 + .26 log x1. At fixed g the phase rate is -shift.
+    shift = 1. + .70 * .26
+    z = .70*g + .45*c + .30 + .10*shift
+    w = .70*f + .45*d + .30 + .10*shift
+    if moving:
+        z = z - shift*s
+        w = w - shift*t
+        driver = 1.
+    else:
+        driver = np.exp(-.5*(shift*ds/.80)**2)
+    tz, tw = np.tanh(z/.78), np.tanh(w/.78)
+    ridge = np.exp(-.5*((z-w)/.80)**2)
+    tilt = wide + driver*(.90*tz*tw*(1. + .08*local) + .025*ridge)
+    bend = wide + driver*(.25*tz*tw + (1.-tz**2)*(1.-tw**2) + .35*ridge)
+    return level, tilt, bend, fine
+
+
+def build(x, y):
+    i = np.arange(8)
+    basis = np.cos((i[:, None] + .5)*i*np.pi/8.) / 2.
+    basis[:, 0] = 1./np.sqrt(8.)
+    coeff = y @ basis
+    eye = np.eye(len(x))
+
+    def fit(moving):
+        weights = []
+        blocks = (slice(0, 1), slice(1, 2), slice(2, 3), slice(3, 8))
+        for k, noise, block in zip(_kernels(x, x, moving), (.011, .004, .004, .02), blocks):
+            weights.append(np.linalg.solve(k + noise*eye, coeff[:, block]))
+
+        def forecast(point):
+            kernels = _kernels(point[None, :], x, moving)
+            values = np.concatenate([k[0] @ w for k, w in zip(kernels, weights)])
+            return basis @ values
+
+        return forecast
+
+    return fit(True), fit(False)
+##### {"sha256": "cfa58ae333c27a9338b31b3aaa0e98eafadf1de03af07a3fe8fb7eb8a202f78e", "n": 80, "end": true, "crlf": []}
+import numpy as np
+
+
+_AXIS = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+         1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _features(x):
+    v = np.log(x[:, 0])
+    c = np.log(x[:, 2])
+    z = np.log(x[:, 1]) + v * (0.11 + 0.20 / (1 + np.exp(-6 * c)))
+    t = np.log(_AXIS) - 0.24
+    return np.column_stack([np.repeat(a, 8) for a in (v + 0.1, z, c, x[:, 3])]
+                           + [np.tile(t, len(x))])
+
+
+def _trend(a):
+    s, z, c, h, t = a.T
+    base = -0.8 * z - 0.5 * c - 0.45 * np.logaddexp(0., -3 * (z + 0.9))
+    loss = 2.0 * np.maximum(h * np.exp(0.5 * c) - 0.9, 0.)
+    level = base - loss + (0.35 + 0.25 * z) * s + 0.5 * s**2
+    u = (t + 0.45*z + 0.65*c - 0.35*s + 0.8) / 0.5
+    arch = (-1.5*t - 1.75*np.logaddexp(0., -u)).reshape(-1, 8)
+    return level + 0.5 * (arch - arch.mean(axis=1, keepdims=True)).ravel()
+
+
+def _matern(d2):
+    r = np.sqrt(5 * d2)
+    return (1 + r * (1 + r / 3)) * np.exp(-r)
+
+
+def _kernel(a, b, aligned):
+    s, z, c, h, t = (a[:, None, :] - b[None, :, :]).transpose(2, 0, 1)
+    ss = a[:, 0, None] * b[None, :, 0]
+    tt = a[:, 4, None] * b[None, :, 4]
+    g = (z / 1.35)**2 + (c / 0.85)**2 + h**2
+    common = _matern(g)
+    k = 4. + 0.27**2 * (a[:, 1:4] @ b[:, 1:4].T)
+    k += 0.34**2 * _matern(g / 0.75**2)
+    k += ss * (0.6**2 + 0.48**2 * _matern((z / 0.85)**2) + 0.4**2 * common)
+    k += (0.5**2 * ss**2 + 0.3**2 * tt) * (1 + common)
+
+    # A moving broad profile, plus smooth variation at fixed axis positions.
+    broad = (t + 0.50*c + 0.30*z - 0.72*s) / 1.22
+    k += _matern(0.65**2 * g + broad**2)
+    background = 0.275 if aligned else 0.55
+    k += background**2 * _matern(g + (t / 0.60)**2 + (s * 0.6)**2)
+
+    # The control retains a short-scale process, with its own smoothing.
+    if aligned:
+        fine = (t + c + 0.025*(s - z)) / 0.325
+        decay = 0.85
+    else:
+        fine = (t + 0.025*s) / 0.40
+        decay = 1.50
+    distance = (c / 1.1)**2 + (h / 0.85)**2 + (z / 1.4)**2
+    k += 0.3**2 * _matern(decay**2 * distance + fine**2 + (s * 0.5)**2)
+    k += 0.09**2 * _matern((t / 0.24)**2 + 2*g + (s * 0.9)**2)
+    return k
+
+
+def _fit(a, residual, aligned):
+    k = _kernel(a, a, aligned)
+    noise = 0.055 if aligned else 0.05
+    # One common offset error per observation, plus pointwise noise.
+    k += 0.10**2 * np.kron(np.eye(len(a) // 8), np.ones((8, 8)))
+    k += noise**2 * np.eye(len(a))
+    coef = np.linalg.solve(k, residual)
+
+    def estimate(row):
+        b = _features(row[None, :])
+        return _trend(b) + _kernel(b, a, aligned) @ coef
+
+    return estimate
+
+
+def build(x, y):
+    a = _features(x)
+    residual = y.reshape(-1) - _trend(a)
+    return _fit(a, residual, True), _fit(a, residual, False)
+##### {"sha256": "181c84fe0c31bb760be5c7c4043e12d13509d4ba8054c7bf1aa8f8b7196104f0", "n": 110, "end": true, "crlf": []}
+import numpy as np
+
+
+def _exponents(x):
+    # Within each (x3, x4) group estimate the co-variation in log x1 and log x2.
+    out = []
+    for chord in np.unique(x[:, 2]):
+        a = x[x[:, 2] == chord]
+        numerator, denom = 0.0, 0.0
+        for angle in np.unique(a[:, 3]):
+            pair = np.log(a[a[:, 3] == angle, :2])
+            v, d = (pair - pair.mean(axis=0)).T
+            numerator -= v @ d
+            denom += v @ v
+        out.append([chord, (numerator + 0.0025) / (denom + 0.01)])
+    return np.array(out)
+
+
+def _features(x, table):
+    u, d, c, b = x.T
+    speed = np.log(u)
+    z = np.log(d) + np.interp(c, table[:, 0], table[:, 1]) * speed
+    return np.column_stack((speed, z, np.log(c), b))
+
+
+_GRID = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+         1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _logcosh(x):
+    return np.logaddexp(x, -x) - np.log(2.0)
+
+
+def _level(a, correction=1.7):
+    v, z, r, b = a.T
+    t = np.log(_GRID)
+    t = t - t.mean()
+    # Average a broad envelope on the finite measurement window.
+    p = .62*r + .56*z + .65
+    m = -1.12*_logcosh(1.6*(p[:, None] + t))
+    taper = np.clip(b*np.exp(.5*r) - 1.0, 0., .35)
+    return (2.40 - .09*r - .10*z + m.mean(1) - correction*taper
+            + (1.0 + np.tanh(1.8*(z-.09)))*v)
+
+
+def _level_cov(a, h):
+    dv, dz, dr, db = a.T[:, :, None] - h.T[:, None, :]
+    vv = a[:, 0, None] * h[None, :, 0]
+    dist = (dr/.59)**2 + (dz/1.05)**2 + (db/.72)**2
+    base = np.exp(-.5*dist)
+    level = .16**2 + .08**2*(a[:, 1:3] @ h[:, 1:3].T)
+    level += .21**2*base + vv*(.25**2*base + .15**2)
+    level += .17**2*np.exp(-4*dist) + .30**2*np.exp(-25*dist)
+    level += .052**2*np.exp(-.5*(dist+(dv/.12)**2))
+    return level
+
+
+def _shape(a, drift):
+    v, z, r, b = a.T
+    t = np.log(_GRID)
+    phase = .52*r + .56*z + .51 - drift*v
+    w = -1.04*_logcosh(1.6*(phase[:, None] + t - t.mean()))
+    return w - w.mean(1, keepdims=True)
+
+
+def _shape_cov(a, h, drift, align=.95, skew=.24, ripple=0., rc=.60,
+               rb=.29, damp=.22, flex=.21, slope=.62, wide=.35):
+    t = np.log(_GRID)
+    dt = t[None, :, None, None] - t[None, None, None, :]
+    dv, dz, dr, db = a.T[:, :, None, None, None] - h.T[:, None, None, :, None]
+    va = a[:, 0, None, None, None]
+    vh = h[None, None, :, 0, None]
+    smooth = wide**2 * np.exp(-.5*((dr/1.3)**2 + (dz/1.9)**2 + (db/1.4)**2
+                                   + ((dt+.52*dr+.56*dz-drift*dv)/.71)**2))
+    peaks = .20**2 * np.exp(-.5*((dr/rc)**2 + (dz/1.65)**2 + (db/rb)**2
+                                 + ((dt+align*dr-skew*db-ripple*dv)/.23)**2))
+    local = .09**2 * np.exp(-.5*((dr/.21)**2 + (dz/1.45)**2 + (db/.78)**2
+                                 + ((dt-ripple*dv)/.25)**2))
+    direct = (flex**2 + slope**2*va*vh) * np.exp(-.5*((dr/.62)**2 + (dz/1.18)**2
+                                                    + (db/.30)**2 + (dt/.64)**2))
+    k = smooth + (peaks+local)*np.exp(-damp*(va+vh)) + direct
+    # Center both spectral axes so no shape component can adjust the level.
+    k -= k.mean(axis=1, keepdims=True)
+    k -= k.mean(axis=3, keepdims=True)
+    return k.reshape(len(a)*8, len(h)*8)
+
+
+def _fit(x, y, drift=.75, noise=.055, correction=1.7, **options):
+    table = _exponents(x)
+    a = _features(x, table)
+    mean = y.mean(axis=1)
+    level = _level_cov(a, a) + (.052**2/8)*np.eye(len(x))
+    beta = np.linalg.solve(level, mean - _level(a, correction))
+    k = _shape_cov(a, a, drift, **options)
+    k += noise**2*np.eye(len(k))
+    w = np.linalg.solve(k, (y - mean[:, None] - _shape(a, drift)).ravel())
+
+    def run(xnew):
+        h = _features(np.asarray(xnew).reshape(1, 4), table)
+        level = _level(h, correction) + _level_cov(h, a) @ beta
+        shape = _shape(h, drift)[0] + _shape_cov(h, a, drift, **options) @ w
+        return level[0] + shape
+    return run
+
+
+def build(x, y):
+    # Keep the direct velocity response and refit the same model with drift disabled.
+    predict = _fit(x, y)
+    ablate = _fit(x, y, drift=0.)
+    return predict, ablate
+##### {"sha256": "817c1d069850739292336a63a02be6272780a89bef8cdd33e6af706fc10584a8", "n": 80, "end": true, "crlf": [79]}
+import numpy as np
+
+
+def _features(x):
+    u, h, c, a = x.T
+    s = np.log(u)
+    j = np.log(h)
+    d = np.log(c)
+    beta = np.clip(.24 + .17 * d, .11, .32)
+    return s + .10, j + beta * s, d, a, j + .26 * s
+
+
+def _kernels(p, q, moving):
+    s, h, c, a, g = [v[:, None] for v in _features(p)]
+    t, j, d, b, f = _features(q)
+    ds, dh, dc, da, dg = s - t, h - j, c - d, a - b, g - f
+    same = (dc == 0.) & (da == 0.)
+    slow = np.exp(-.5 * (ds / .4)**2)
+
+    # Level has its own group intercept and local response to log x1.
+    r = np.sqrt(3. * ((dc / .8)**2 + (dh / 1.2)**2 + (da / .9)**2))
+    base = (1. + r) * np.exp(-r)
+    exposure = h + .5*a*np.exp(h)
+    other = j + .5*b*np.exp(j)
+    level = 1. + exposure*other + c*d + .5*h*j*c*d + base + .05*same
+    response = 2. + 1.25*np.tanh(1.35*h)*np.tanh(1.35*j)
+    response += .3*(h*j + .4*c*d + .6*a*b) + .05*np.exp(-.5*(dh/.9)**2)
+    level += s*t*response + .01*base*slow
+
+    # Fine detail can remain tied to a geometry as the broad shape changes.
+    geo = np.exp(-.5*(dc/.23)**2 - np.sqrt((dg/1.3)**2 + (da/.85)**2))
+    fine = .2 + geo*(1. + .16*slow) + (.25 + .1*s*t)*same
+    fine += .07*np.exp(-.5*((dg/.7)**2 + (dc/.6)**2))
+
+    # Common background for the first two nonconstant cosine modes.
+    r = np.sqrt(3. * ((dc/.6)**2 + (dg/1.2)**2 + (da/.8)**2))
+    base = (1. + r)*np.exp(-r)
+    local = np.exp(-.5*((dg/.85)**2 + (dc/.9)**2))
+    wide = .13 + .30*base + .035*same
+    wide += .05*np.exp(-.5*((dg/1.4)**2 + (dc/.4)**2))
+    wide += s*t*(.12 + .15*local + .045*same) + .022*base*slow
+
+    # g = log x2 + .26 log x1. At fixed g the phase rate is -shift.
+    shift = 1. + .70 * .26
+    z = .70*g + .45*c + .30 + .10*shift
+    w = .70*f + .45*d + .30 + .10*shift
+    if moving:
+        z = z - shift*s
+        w = w - shift*t
+        driver = 1.
+    else:
+        driver = np.exp(-.5*(shift*ds/.80)**2)
+    tz, tw = np.tanh(z/.78), np.tanh(w/.78)
+    ridge = np.exp(-.5*((z-w)/.80)**2)
+    tilt = wide + driver*(.90*tz*tw*(1. + .08*local) + .025*ridge)
+    bend = wide + driver*(.25*tz*tw + (1.-tz**2)*(1.-tw**2) + .35*ridge)
+    return level, tilt, bend, fine
+
+
+def build(x, y):
+    i = np.arange(8)
+    basis = np.cos((i[:, None] + .5)*i*np.pi/8.) / 2.
+    basis[:, 0] = 1./np.sqrt(8.)
+    coeff = y @ basis
+    eye = np.eye(len(x))
+
+    def fit(moving):
+        weights = []
+        blocks = (slice(0, 1), slice(1, 2), slice(2, 3), slice(3, 8))
+        for k, noise, block in zip(_kernels(x, x, moving), (.011, .004, .004, .02), blocks):
+            weights.append(np.linalg.solve(k + noise*eye, coeff[:, block]))
+
+        def forecast(point):
+            kernels = _kernels(point[None, :], x, moving)
+            values = np.concatenate([k[0] @ w for k, w in zip(kernels, weights)])
+            return basis @ values
+
+        return forecast
+
+    return fit(True), fit(False)
+##### {"sha256": "2bd3a0851d7d2e0ed5fc18d0b84a160c76a6815aa9d53618380c5c37be8f7fd3", "n": 78, "end": true, "crlf": [77]}
+import numpy as np
+
+
+def _coords(x):
+    u, d, c, a = x.T
+    h = np.log(u / .88)
+    exponent = np.interp(c, [.5, .92, 1.4, 2., 2.8], [.12, .21, .34, .31, .28])
+    return np.column_stack((h, np.log(d) + exponent*h, np.log(c), a))
+
+
+def _kernel(g, z, scale):
+    r = (g[:, None, 1:] - z[None, :, 1:]) / scale
+    return np.exp(-.5 * np.sum(r*r, axis=2))
+
+
+def _base(g, z):
+    same = (g[:, None, 2:] == z[None, :, 2:]).all(axis=2)
+    return (1. + .8*g[:, 1:] @ z[:, 1:].T
+            + _kernel(g, z, [1.25, .8, .75])
+            + .25*_kernel(g, z, [.55, .35, .30]) + .06*same)
+
+
+def _rate(g, z):
+    same = (g[:, None, 2:] == z[None, :, 2:]).all(axis=2)
+    return (.20 + .55*_kernel(g, z, [1.1, .8, .65])
+            + .25*_kernel(g, z, [.60, .4, .30]) + .20*same)
+
+
+def _waves(g, t, shift):
+    w = 1.3*np.arange(1., 9.)
+    h = g[:, 0, None, None]
+    phase = (t[None, :, None] - .5*shift*h)*w
+    width = .43
+    amp = np.exp(-.25*(w*width)**2)
+    amp = amp/np.linalg.norm(amp)*h*np.sinc(.5*shift*h*w/np.pi)
+    return np.concatenate([amp*np.cos(phase), amp*np.sin(phase)], axis=2)
+
+
+def _shape(g, z, t, b, k, shift):
+    bg = b.T @ _waves(g, t, shift)
+    bz = b.T @ _waves(z, t, shift)
+    move = np.einsum('ipk,jqk->ipjq', bg, bz)
+    move *= _rate(g, z)[:, None, :, None]
+    return np.kron(_base(g, z), k) + .68**2*move.reshape(len(g)*7, len(z)*7)
+
+
+def _fit(x, y, shift):
+    z = _coords(x)
+    for pair in np.unique(z[:, 2:], axis=0):
+        i = (z[:, 2:] == pair).all(axis=1)
+        z[i, 1] = z[i, 1].mean()
+    t = np.log([.571428571, .714285714, .892857143, 1.142857143,
+                1.428571429, 1.785714286, 2.25, 2.857142857])
+    b = np.linalg.qr(np.ones((8, 1)), mode='complete')[0][:, 1:]
+    delta = t[:, None] - t
+    k = b.T @ (.53**2*np.exp(-.5*(delta/.62)**2)
+               + .15**2*np.exp(-.5*(delta/.22)**2) + .004*np.eye(8)) @ b
+
+    def mean_cov(g):
+        return .55**2*_base(g, z) + np.outer(g[:, 0], z[:, 0])*_rate(g, z)
+
+    mu = y.mean()
+    alpha = np.linalg.solve(mean_cov(z) + .09**2*np.eye(len(z)), y.mean(axis=1)-mu)
+    beta = np.linalg.solve(_shape(z, z, t, b, k, shift) + .06**2*np.eye(7*len(z)),
+                           (y @ b).ravel())
+
+    def predict(v):
+        g = _coords(np.asarray(v).reshape(1, 4))
+        i = (z[:, 2:] == g[0, 2:]).all(axis=1)
+        if i.any():
+            g[0, 1] = z[i, 1][0]
+        return mu + mean_cov(g) @ alpha + b @ (_shape(g, z, t, b, k, shift) @ beta)
+
+    return predict
+
+
+def build(x, y):
+    return _fit(x, y, .8), _fit(x, y, 0.)
+##### {"sha256": "327da22ffeb25784dca0db8d6eb19d15d9e0650a572cf6f0d057a6003e735494", "n": 46, "end": true, "crlf": []}
+import numpy as np
+
+def _parts(x):
+    v = np.log(x[:,0])
+    d = np.log(x[:,1]) + .24*v
+    c = np.log(x[:,2])
+    a = x[:,3]
+    return v,d,c,a
+
+def _sq(z,w):
+    return (z[:,None]-w[None,:])**2
+
+def _kernel(x, z, quadratic=.8, variable=1., noise=.105):
+    v,d,c,a = _parts(x)
+    w,e,h,b = _parts(z)
+    dd = _sq(d,e)
+    cc = _sq(c,h)
+    aa = _sq(a,b)
+    base = (4 + 1.1*d[:,None]*e + c[:,None]*h + a[:,None]*b
+            + .75*np.exp(-.5*(dd/1.05**2 + cc/.8**2 + aa/.65**2))
+            + .23*np.exp(-.5*(dd/.55**2 + cc/.28**2 + aa/.32**2)))
+    slopes = .8 + variable*(1.0*np.exp(-.5*dd/.85**2)
+              + .34*np.exp(-.5*(cc/.65**2+dd/1.15**2+aa/.65**2)))
+    return base + v[:,None]*w*slopes + quadratic*(v[:,None]*w)**2, base
+
+def _shift(y):
+    t = np.log([.571428571,.714285714,.892857143,1.142857143,1.428571429,1.785714286,2.25,2.857142857])
+    g = -np.gradient(y,t,axis=1)
+    return .5*g+.25*(g[:,[0,0,1,2,3,4,5,6]] + g[:,[1,2,3,4,5,6,7,7]])
+
+def _pair(x,y,shift=.25,quadratic=.8,variable=1.,noise=.105):
+    def cov(z):
+        return _kernel(z,x,quadratic,variable,noise)
+    k,b = cov(x)
+    k = k + noise**2*np.eye(len(x))
+    w = np.linalg.solve(k,y)
+    s = np.linalg.solve(k,y-shift*np.log(x[:,:1])*_shift(b@w))
+    def predict(z):
+        g,f = cov(z[None,:])
+        return (g@s+shift*np.log(z[0])*_shift(f@w))[0]
+    def ablate(z):
+        return (cov(z[None,:])[0]@w)[0]
+    return predict, ablate
+
+def build(x,y):
+    return _pair(x,y)
+##### {"sha256": "6d64c61b9b51fb2db42418cc7be14326b9e6412cad94f0e6ee91fc8244c2243d", "n": 46, "end": false, "crlf": []}
+import numpy as np
+
+
+def _features(x):
+    v, t, c, a = x.T
+    u = np.log(v)
+    l = np.log(c)
+    h = np.log(t) + np.clip(.235 + .135*l, .11, .33)*u
+    return u, l, a, h
+
+
+def _kernel(x, z):
+    u, l, a, h = _features(x)
+    v, k, b, g = _features(z)
+    dc = l[:, None] - k
+    da = a[:, None] - b
+    dh = h[:, None] - g
+    d = (dc/.8)**2 + (da/.65)**2 + (dh/1.15)**2
+    same = (dc == 0) & (da == 0)
+    r = np.sqrt(3*d)
+    level = 1 + .7*np.outer(h,g) + .5*np.outer(l,k) + (1+r)*np.exp(-r)
+    level += .55*np.exp(-.5*(dh/.72)**2) + .09*same
+    rate = .32 + .65*np.exp(-.5*d) + .48*np.exp(-.5*(dh/.6)**2) + .2*same
+    return level + np.outer(u+.12,v+.12)*rate
+
+
+def _trend(x):
+    u, l, a, h = _features(x)
+    gain = 2.15 / (1 + np.exp(-2.6*(h-.22)))
+    tilt = .80*np.exp(-.5*((h+.45)/.8)**2)
+    return (u+.12)[:,None]*(gain[:,None] + tilt[:,None]*np.linspace(-1,1,8))
+
+
+def build(x, y):
+    train = x.copy()
+    k = _kernel(train, train) + .016*np.eye(len(train))
+    coef = np.linalg.solve(k, np.hstack([y-_trend(train), y]))
+
+    def predict(z):
+        a = z.reshape(1, 4)
+        return (_trend(a) + _kernel(a, train) @ coef[:, :8])[0]
+
+    def ablate(z):
+        return (_kernel(z.reshape(1, 4), train) @ coef[:, 8:])[0]
+
+    return predict, ablate
+##### {"sha256": "6fe624537aa6ddfd07d3f752ea5b31f86bc5f983528e779d2db984a2fb4b0af1", "n": 31, "end": true, "crlf": []}
+import numpy as np
+
+
+def _features(x):
+    u, d, c, a = x.T
+    return np.column_stack((np.log(c), np.log(d), a, np.log(u)))
+
+
+def _kernel(l, r):
+    s = (l[:, None, :] - r[None, :, :]) / np.array([0.58, 1.2, 0.68, 0.86])
+    h = np.sqrt(3.0 * np.sum(s*s, axis=2))
+    return (1 + h) * np.exp(-h) + 2 + l @ r.T
+
+
+def build(x, y):
+    f = np.array([0.571428571, 0.714285714, 0.892857143, 1.142857143,
+                  1.428571429, 1.785714286, 2.25, 2.857142857])
+    z = np.log(f)
+    z = (z - z.mean()) / (z[-1] - z[0])
+    w = z*z - np.mean(z*z) - z * (z @ (z*z)) / (z @ z)
+    q = -2*w / (w @ w)
+    p = _features(x)
+    K = _kernel(p, p) + 0.024*np.eye(len(p))
+    def fit(k):
+        b = np.linalg.solve(K, y - np.outer(k * p[:, 3] * (y @ q), z))
+        def infer(x0):
+            r = _features(x0[None, :])
+            a = (_kernel(r, p) @ b)[0]
+            return a + k*r[0, 3]*(a @ q)*z
+        return infer
+    return fit(0.30), fit(0.0)
+##### {"sha256": "229f93ebdf0aa4dccb86fc88464e134570be9daee3e40c364cdcda7eae64e6d3", "n": 40, "end": false, "crlf": []}
+import numpy as np
+
+
+def _coords(x):
+    v,d,c = np.log(x[:,:3]).T
+    a = x[:,3]
+    return np.column_stack((v, d, c, a))
+
+
+def _kernel(z, z0, shift, scales=(.65,1.25,1.,.8), amp=1., width=.68):
+    f = np.log([.571428571,.714285714,.892857143,1.142857143,1.428571429,
+                1.785714286,2.25,2.857142857])
+    r = (z[:,None,:]-z0[None,:,:])/np.array(scales)
+    r = np.sqrt((r*r).sum(axis=2))
+    base = (1.+1.732*r)*np.exp(-1.732*r)
+    trend = 1. + (z * np.array([2.,.6,.6,.7])) @ z0.T
+    k = np.kron(1.3*trend + .6*base, np.ones((8,8)))
+    gap = f[:,None] - f[None,:]
+    k += np.kron(.045*trend + .15*base, np.exp(-.5*(gap/.46)**2))
+    offset = z @ shift
+    offset0 = z0 @ shift
+    dt = (f[None,:]+offset[:,None]).reshape(-1,1) - (f[None,:]+offset0[:,None]).reshape(1,-1)
+    k += amp * np.kron(.45+.55*base,np.ones((8,8))) * np.exp(-.5*(dt/width)**2)
+    return k
+
+
+def _fit(x,y,shift,noise=.15,**kw):
+    z = _coords(x)
+    k = _kernel(z,z,shift,**kw)
+    coef = np.linalg.solve(k+noise**2*np.eye(k.shape[0]),y.ravel())
+
+    def estimate(row):
+        return _kernel(_coords(row[None,:]),z,shift,**kw) @ coef
+
+    return estimate
+
+
+def build(x,y):
+    return (_fit(x,y, np.array([-.55,.55,.2,0.])),
+            _fit(x,y, np.zeros(4)))
+##### {"sha256": "4504f42c16deedf7a2a7ee67d873d9b692291875c6ebe37621fd26ed0777d0f2", "n": 36, "end": true, "crlf": [35]}
+import numpy as np
+
+
+def _features(x):
+    v,h,c,a = x.T
+    s = np.log(v / 0.86)
+    r = np.log(h) + 0.26*s
+    b = np.log(c)
+    return s, np.column_stack((r,b,a)), np.column_stack((np.ones_like(r)*2,r,b,a,s))
+
+
+def _kernel(left,right,local):
+    s,z,f = left
+    t,w,g = right
+    dz = z[:,None,:]-w[None,:,:]
+    dist = np.sqrt(np.sum((dz / np.array([1.35,0.96,1.05]))**2,axis=2)*3)
+    same = np.all(dz[:,:,1:]==0,axis=2)
+    cov = (1+dist)*np.exp(-dist) + 0.075*same
+    slope = 0.42 + 0.24*same
+    if local:
+        slope = slope + 1.35*np.exp(-0.55*dist**2)
+    return cov + f@g.T + s[:,None]*t[None,:]*slope
+
+
+def _fit(x,y,local):
+    train = _features(x)
+    k = _kernel(train, train, local)
+    weights = np.linalg.solve(k + 0.012*np.eye(len(x)),y)
+
+    def predict(z):
+        return (_kernel(_features(z[None,:]),train,local) @ weights)[0]
+    return predict
+
+
+def build(x,y):
+    return _fit(x,y,True), _fit(x,y,False)
+##### {"sha256": "4d8bb906561fb495708ea5882d2274771cf93447f33b249a9888796d868ca2eb", "n": 99, "end": false, "crlf": []}
+import numpy as np
+
+
+def _basis():
+    z = np.log([0.571428571, 0.714285714, 0.892857143, 1.142857143,
+                1.428571429, 1.785714286, 2.25, 2.857142857])
+    q, _ = np.linalg.qr(np.stack([(z-z.mean())**j for j in range(4)], axis=1))
+    return q[:, 1:] * np.sign(q[-1, 1:])
+
+
+def _baseline(r):
+    return np.minimum(-.114*r-.96988, .046*r*r-.36573*r-1.00841)
+
+
+def _features(x):
+    v, t, c, a = x.T
+    u, l = np.log(v), np.log(c)
+    h = np.log(t) + _baseline(l) - _baseline(l+u)
+    return u+.12, l, a, h, a*np.sqrt(c)
+
+
+def _kernel(f, z):
+    u, l, a, h, g = f
+    v, k, b, j, i = z
+    dc = l[:, None] - k
+    da = a[:, None] - b
+    dh = h[:, None] - j
+    dg = g[:, None] - i
+    same = (dc == 0) & (da == 0)
+    r = np.sqrt(3*((dc/.86)**2 + (dg/.42)**2 + (dh/1.65)**2))
+    level = .55*(1+r)*np.exp(-r) + .12*np.exp(-.5*(dc/.35)**2)
+    level += .22*np.exp(-.5*(dg/.27)**2) + .25*np.exp(-.5*(dh/.75)**2) + .037*same
+    level += 1 + .25*np.outer(h, j) + .4*np.outer(l, k) + .5*np.outer(g, i)
+    d = (dc/.8)**2 + (da/.65)**2 + (dh/1.15)**2
+    rate = .05*(1 + np.exp(-.5*d) + np.exp(-.5*(dh/.60)**2)) + .35*same
+    return level + np.outer(u, v)*rate
+
+
+def _frame(f, b):
+    u, l, a, h, g = f
+    w = 1/(1 + np.exp(-3*(h-.13)))
+    mid = np.exp(-.5*((h+.42)/.5)**2)
+    level = 2.15 - 1.27*l.clip(0) - 1.53*g**1.5 - 3.7*(g-.95).clip(0)
+    slope = .7*(-2.35 + 1.81*(-h).clip(0)**1.8)
+    center = .85*w
+    anchor = level[:, None] + (slope+center)[:, None]*b[:, 0]
+    shift = ((2.25*w-.10)*u)[:, None]
+    shift = shift + (mid*u*(1.3+.5*u)-center)[:, None]*b[:, 0]
+    shift = shift + (.30*u*(2*w-1))[:, None]*b[:, 2]
+    return u*(1+.25*u*mid), shift, anchor
+
+
+def _coupling(f, t, z):
+    # For each geometry, average the squared midpoint residuals over its pairs.
+    _, l, a, _, _ = f
+    same = (l[:, None] == l) & (a[:, None] == a)
+    i, j = np.where(np.triu(same, 1))
+    n = same.sum(axis=1)[i]
+    weight = (2/(n*(n-1)))[:, None]
+    design = (t[j]-t[i])[:, None]*(z[i]+z[j])[:, ::-1]*np.array([-.5, .5])
+    delta = z[j]-z[i]
+    ss = (weight*design**2).sum(axis=0)
+    cross = (weight*design*delta).sum(axis=0)
+    penalty = np.array([.35, 1.])
+    rate = (cross + penalty*np.array([1., .5]))/(ss + penalty)
+    return np.clip(rate, 0., [2., 1.])
+
+
+def _turn(y, t, b, rates):
+    p, q = rates
+    omega = np.sqrt(p*q)
+    s = np.sinc(omega*t/np.pi)*t
+    c = np.cos(omega*t)-1
+    m, n = (y@b[:, :2]).T
+    return y + np.stack([m*c-p*n*s, n*c+q*m*s], axis=1)@b[:, :2].T
+
+
+def build(x, y):
+    b = _basis()
+    train = _features(x.copy())
+    t, shift, anchor = _frame(train, b)
+    z = y-shift
+    rates = _coupling(train, t, z@b[:, :2])
+    aligned = _turn(z, -t, b, rates)
+    K = _kernel(train, train) + .018*np.eye(len(x))
+    coef = np.linalg.solve(K, np.hstack([aligned-anchor, z-anchor]))
+
+    def predict(condition):
+        f = _features(condition.reshape(1, 4))
+        tau, trend, base = _frame(f, b)
+        data = base + _kernel(f, train)@coef[:, :8]
+        return (_turn(data, tau, b, rates) + trend)[0]
+
+    def ablate(condition):
+        f = _features(condition.reshape(1, 4))
+        _, trend, base = _frame(f, b)
+        return (base + _kernel(f, train)@coef[:, 8:] + trend)[0]
+
+    return predict, ablate
+##### {"sha256": "66416f58d2e4a26e5d90da925db90f6f7c34f45af8aeff33dd5f91eb67d2b5c3", "n": 168, "end": true, "crlf": []}
+import numpy as np
+
+
+def _basis():
+    f = np.array([0.571428571, 0.714285714, 0.892857143, 1.142857143,
+                  1.428571429, 1.785714286, 2.25, 2.857142857])
+    z = np.log(f)
+    q = np.linalg.qr(np.vander(z-z.mean(), 8, increasing=True))[0]
+    return q*np.sign(q[-1])
+
+
+def _coordinates(x):
+    v, d, c, a = x.T
+    return np.column_stack((np.log(d)+.23*np.log(v), np.log(c), a, a*np.sqrt(c)))
+
+
+def _bell(u):
+    return np.exp(-.5*u*u)
+
+
+def _trend(h):
+    # A shared reference at log(x1) = -0.10, estimated from training trends.
+    d, c, t, p = h.T
+    l = .45*(1+d+c)
+    load = t*np.exp(.4*c)
+    level = (2.2 - 1.81*np.maximum(l, 0.) - 3.1*np.maximum(load-1., 0.)
+             + .8*np.minimum(l+.35, 0.))
+    tilt = -.84*np.tanh(1.75*(l+.02))-.24*_bell((p-.65)/.18)*_bell((l-.73)/.55)
+    quad = .045-.435*_bell(l/.395)-.10*_bell((l-.53)/.52)*np.maximum(-c, 0.)
+    return np.sqrt(8)*np.column_stack((level, tilt, quad))
+
+
+def _distance(a, b):
+    return np.sum((a[:, None, :]-b[None, :, :])**2, axis=2)
+
+
+def _spatial(h):
+    d, c, t, p = h.T
+    return (np.column_stack((d, c/.6, p/.6)),
+            np.column_stack((.45*(d+c+1.)/.4, p/.45)),
+            np.column_stack((c/.075, d/1.1, p/.55)))
+
+
+def _space_kernel(a, b):
+    def matern(x, y):
+        r = np.sqrt(3*_distance(x, y))
+        return (1+r)*np.exp(-r)
+    geom, phase, local = (matern(x, y) for x, y in zip(a, b))
+    return geom, .45*geom+.4*phase+.15*local, local
+
+
+def _spatial_fit(h, reference):
+    features = _spatial(h)
+    residual = reference.copy()
+    residual[:, :3] -= _trend(h)
+    weights = []
+    bands = (slice(0, 1), slice(1, 3), slice(3, 8))
+    for kernel, scale, band in zip(_space_kernel(features, features), (1.55, .48, .36), bands):
+        weights.append(np.linalg.solve(kernel + scale**2*np.eye(len(h)), residual[:, band]))
+
+    def estimate(h0):
+        kernels = _space_kernel(_spatial(h0), features)
+        result = np.column_stack([k@w for k, w in zip(kernels, weights)])
+        result[:, :3] += _trend(h0)
+        return result
+    return estimate
+
+
+def _response_features(h, means, centers):
+    d, c, t, p = h.T
+    l = .45*(d+c+1.)
+    sd = _bell((d+.62)/.57)
+    s = means[:, 1]/np.sqrt(8) - .42*centers*_bell((d+.5)/.85)
+    light = .5*(1-np.tanh(2*(d-.65)))
+    ss = _bell((s+.30)/.40)*(.4+.6*light)
+    sl = _bell((l-.26)/.4)
+    wave = (.25+.75*light)*_bell((s+.74)/.65)
+    unit = np.ones(len(h))
+    def features(*args):
+        return np.column_stack([np.sqrt(weight)*value for weight, value in args])
+    level = features((.25, unit), (.50, np.tanh(d+.05)), (.08, t))
+    tilt = features((.08, unit), (.28, sl), (.25, ss), (.22, sd))
+    quad = features((.13, unit), (.34, np.tanh(3*(l-.15))), (.13, s+.3),
+                    (.22, np.tanh(3*(d+.86))))
+    cubic = features((.15, unit), (.39, np.tanh(5*(l-.68))), (.16, np.tanh(4*(s+.70))))
+    geom = np.column_stack((c/1.1, d/.9))
+    return (level, tilt, quad, cubic), geom, wave
+
+
+def _response_kernels(left, right, same, pooled):
+    fa, ga, _ = left
+    fb, gb, _ = right
+    near = np.exp(-.5*_distance(ga, gb))
+    kernels = [a@b.T + w*near + r*same for a, b, w, r in
+               zip(fa, fb, (.03, .05, .07, 0.), (.14, .12, .11, .30))]
+    if pooled:
+        common = sum(kernels)/4.
+        return (common,)*5
+    return (*kernels, same)
+
+
+def _bend(u):
+    # Linear continuation of the quadratic outside the central interval.
+    return u*u-np.maximum(np.abs(u)-.31, 0.)**2
+
+
+def _fit(x, y, pooled):
+    basis = _basis()
+    keys, ids = np.unique(x[:, 2:], axis=0, return_inverse=True)
+    ids = ids.reshape(-1)
+    eye = np.eye(len(keys))
+    group = eye[ids]
+    average = group.T/group.sum(axis=0)[:, None]
+    h = average@_coordinates(x)
+    u = np.log(x[:, 0])+.1
+    b = _bend(u)
+    uc, bc = average@u, average@b
+    modes = y@basis
+    means = average@modes
+    # Only contrasts enter the response fit. Each constant family offset cancels.
+    design = (u-uc[ids])[:, None]*group
+    delta = modes-means[ids]
+    f = _response_features(h, means, uc)
+    kernels = _response_kernels(f, f, eye, pooled)
+    accel = (b-bc[ids])*f[2][ids]
+    bands = (slice(0, 1), slice(1, 2), slice(2, 3), slice(3, 4), slice(4, 8))
+    weights = []
+    bend = .45*np.sqrt(8)
+    for k, (K, band, noise) in enumerate(zip(kernels, bands, (.08, .10, .08, .13, .16))):
+        V = design@K@design.T + noise**2*np.eye(len(u))
+        target = delta[:, band]
+        if k == 1:
+            V += .55**2*np.outer(accel, accel)
+            target = target-bend*accel[:, None]
+        w = np.linalg.solve(V, target)
+        weights.append(design.T@w)
+        if k == 1:
+            bend += .55**2*(accel@w[:, 0])
+
+    def slopes(ks):
+        return np.column_stack([k@w for k, w in zip(ks, weights)])
+
+    slopes0 = slopes(kernels)
+    curv = bend*f[2]
+    anchor = means-uc[:, None]*slopes0
+    anchor[:, 1] -= curv*bc
+    surface = _spatial_fit(h, anchor)
+
+    def predict(x0):
+        u0 = np.log(x0[0])+.1
+        match = np.flatnonzero(np.all(keys==x0[2:], axis=1))
+        if len(match):
+            j = match[0]
+            result = anchor[j] + u0*slopes0[j]
+            result[1] += _bend(u0)*curv[j]
+        else:
+            h0 = _coordinates(x0[None, :])
+            ref = surface(h0)
+            f0 = _response_features(h0, ref, np.zeros(1))
+            ks = _response_kernels(f0, f, np.zeros((1, len(keys))), pooled)
+            result = ref[0] + u0*slopes(ks)[0]
+            result[1] += _bend(u0)*bend*f0[2][0]
+        return basis@result
+    return predict
+
+
+def build(x, y):
+    return _fit(x, y, False), _fit(x, y, True)
+##### {"sha256": "ef1503bc5bf6aad571cb2e6ad22542a9dbc72846e757b70f28668459e9a5dfa4", "n": 82, "end": false, "crlf": []}
+import numpy as np
+
+
+def _features(x):
+    # Coordinates are relative. No conversion to named physical units.
+    v, d, c = np.log(x[:, :3]).T
+    a = x[:, 3]
+    z = np.column_stack((v, d, c, a))
+    g = .5 + .5 * np.tanh((a - .44) / .07)
+    excess = np.maximum(a * np.exp(.42 * c) - 1., 0.)
+    t = np.log([.571428571, .714285714, .892857143, 1.142857143,
+                1.428571429, 1.785714286, 2.25, 2.857142857])
+    # A soft peak with linear tails on the log axis.
+    shift = -.45 * v + .4 * d + .6 * c + .4 * a + .1
+    u = shift[:, None] + t
+    level = (2.5 - .5*c - .15*(v + .1) + .3*v*v
+             + g*(-.6 + (v + .1) + .2*c) - 3.*excess)
+    mean = level[:, None] - 1.65 * (np.sqrt(.45**2 + u*u) - .45)
+    linear = np.column_stack((.25*np.ones_like(v), .25*v, .25*c, .25*a,
+                              .125*d, .2*g, .25*excess, .26*g*c, .2*g*v))
+    return mean, (z, g, linear, t, u.ravel(), (c[:, None] + t).ravel())
+
+
+def _matern(delta, lengths):
+    h = delta / np.array(lengths)
+    r = np.sqrt(3. * np.sum(h*h, axis=2))
+    return (1. + r) * np.exp(-r)
+
+
+def _gauss(p, q, width):
+    r = (p[:, None] - q[None, :]) / width
+    return np.exp(-.5 * r*r)
+
+
+def _expand(a):
+    return np.repeat(np.repeat(a, 8, axis=0), 8, axis=1)
+
+
+def _cov(left, right, share):
+    z, g, linear, t, u, fine = left
+    z0, g0, linear0, _, u0, fine0 = right
+    delta = z[:, None, :] - z0[None, :, :]
+    sim = _matern(delta, (1.25, 1.3, 1., .5))
+    near = np.exp(-100. * np.sum(delta[:, :, 2:]**2, axis=2))
+    gate = np.outer(g, g0) + np.outer(1.-g, 1.-g0)
+    # Level, tilt and fixed-band residuals.
+    k = _expand(linear @ linear0.T + .24**2 * sim + .16**2 * near)
+    centered = t - t.mean()
+    k += np.kron(sim, .22**2 * np.outer(centered, centered)
+                 + .18**2 * _gauss(t, t, .48))
+    # Broad shared variation, plus a smooth speed-dependent correction.
+    slow_delta = np.stack((delta[:, :, 1] + .2*delta[:, :, 0],
+                           delta[:, :, 2], delta[:, :, 3]), axis=2)
+    slow = _matern(slow_delta, (2., 1., .5))
+    slope = np.outer(z[:, 0]+.1, z0[:, 0]+.1)
+    k += .35**2 * _expand(sim) * _gauss(u, u0, .7)
+    k += .35**2 * _expand(slow * (.8 + .2*gate) * slope) * _gauss(u, u0, .65)
+    # Small-scale variation. Both models borrow within each x3 level.
+    short = _matern(delta, (3., 3., 1., .8)) * (.3 + .7*gate)
+    if not share:
+        short = short * (delta[:, :, 2] == 0.)
+    k += .24**2 * _expand(short) * _gauss(fine, fine0, .23)
+    return k
+
+
+def _fit(basis, target, share):
+    k = _cov(basis, basis, share)
+    # Common error for each curve and separate per-band error.
+    k += np.kron(np.eye(len(target)), .08**2*np.ones((8, 8)) + .07**2*np.eye(8))
+    weights = np.linalg.solve(k, target.ravel())
+
+    def estimate(row):
+        mean, query = _features(row[None, :])
+        return mean[0] + _cov(query, basis, share) @ weights
+
+    return estimate
+
+
+def build(x, y):
+    mean, basis = _features(x)
+    target = y - mean
+    return _fit(basis, target, True), _fit(basis, target, False)
+##### {"sha256": "52cec5f4695a41ff412f3b84cc5879a1797b4cdff2ec71de0000003815726d1c", "n": 117, "end": true, "crlf": [116]}
+import numpy as np
+
+
+_F = (0.571428571, 0.714285714, 0.892857143, 1.142857143,
+      1.428571429, 1.785714286, 2.25, 2.857142857)
+
+
+def _gauss(z):
+    return np.exp(-0.5 * z * z)
+
+
+def _strength(y):
+    peak = np.max(y, axis=-1, keepdims=True)
+    relative = np.exp(1.15 * (y - peak))
+    return peak[..., 0] + np.log(np.mean(relative, axis=-1)) / 1.15
+
+
+def _features(x):
+    v, h, c, a = x.T
+    s = np.log(v / 0.9)
+    b = np.log(c)
+    rate = 0.21 + 0.12 * np.tanh(2.4 * (b + 0.18))
+    r = np.log(h) + rate * s
+    u = r + 0.55 * b
+
+    # Smooth features of the reference curve across conditions.
+    height = (2.35 - 0.475 * np.logaddexp(0, 2 * (u + 0.90))
+              - 0.40 * np.logaddexp(0, -2 * (u + 1.6)) - 0.18 * b
+              - 3.5 * np.maximum(0., a * np.sqrt(c) - 1.035))
+    tilt = -1.66 * np.tanh(1.02 * (u + 0.98))
+    bow = -1.35 * _gauss((u + 1.1) / 0.69)
+    angle = a * c ** 0.44
+    scale = (1.36 + 0.91 * angle - 4.3 * np.maximum(angle - 0.95, 0)
+             - 0.85 * np.maximum(-u - 1.1, 0) - 0.87 * r - 0.60 * b)
+    response = np.tanh((r - 0.17) / 0.5)
+    prior = scale + (0.95 + 1.08 * response) * s
+    return np.array([s, b, a, r, u, height, tilt, bow, angle, scale, response, prior])
+
+
+def _pair(amplitude, frequency):
+    return amplitude[:, None, :, None] * frequency[None, :, None, :]
+
+
+def _kernels(left, right, drift, shift, align):
+    s,b,a,r,u,h,p,q,l,k,w,_ = left[:, :, None]
+    t,d,e,z,j,g,o,m,n,i,y,_ = right[:, None, :]
+    db, da, dr, du = b-d, a-e, r-z, u-j
+    chord = db == 0
+    same = chord & (da == 0)
+    near = np.exp(-0.5*((dr/1.25)**2 + (db/0.8)**2 + (da/0.82)**2))
+
+    # A separate regression for log-mean intensity.
+    power = (1. + 0.2*k*i + 0.055*b*d + 0.04*r*z + 0.14*_gauss((l-n)/0.36)
+             + 0.06*_gauss(db/0.8)*_gauss(dr/1.3) + 0.34**2*same + 0.015*chord
+             + s*t*(0.21 + 0.22*w*y + 0.25**2*_gauss(dr/0.5) + 0.28**2*same))
+
+    freq = np.log(_F)
+    freq = freq - freq.mean()
+    square = freq**2 - np.mean(freq**2)
+    df = freq[:, None] - freq[None, :]
+    sat = np.tanh((r-0.05)/0.86)*np.tanh((z-0.05)/0.86)
+    level = (1. + 1.65*(0.035*b*d + 0.04*r*z + 0.025*a*e + 0.13*near + 0.05*same)
+             + 3*h*g + s*t*(2. + 1.4*sat + 0.15*_gauss(dr/0.58)*_gauss(db/1.15)
+                             + 0.115*same))
+    tilt = 1.4*p*o + 0.075*_gauss(du/0.8) + 0.035*same + 0.042*near
+    bend = 1.6*q*m + 0.3*_gauss(du) + 0.18*near
+    smooth = 0.45*(0.045 + 0.068*_gauss(du/0.85) + 0.07*near + 0.048*same)
+    fine = (0.010 + 0.011*_gauss(dr))*chord + 0.007*same
+    cov = _pair(level, np.ones_like(df))
+    cov += _pair(tilt, np.outer(freq, freq))
+    cov += _pair(bend, np.outer(square, square))
+    cov += _pair(smooth, _gauss(df/0.54)) + _pair(fine, _gauss(df/0.17))
+
+    # Fixed relative to chord, even while the velocity changes.
+    gate = 0.5 + 0.5*np.tanh((a-0.44)/0.16)*np.tanh((e-0.44)/0.16)
+    static = 0.21**2 * gate * _gauss(db) * _gauss(da)
+    diff = df[None, :, None, :]
+    cov += static[:,None,:,None] * _gauss((diff+align*db[:,None,:,None])/0.235)
+
+    # Integrate a moving response over both log-speed intervals.
+    local = _gauss(dr/1.4)*_gauss(db/1.25)*_gauss(da/1.1)
+    amp = 0.55**2 * (0.8 + local + 0.65*same)
+    step = 1. / np.sqrt(12.)
+    nodes = (0.5-step, 0.5+step) if drift else (0.5,)
+    response = 0.
+    for v1 in nodes:
+        for v2 in nodes:
+            delta = shift*(dr+0.20*db) - drift*(s*v1-t*v2)
+            response = response + _gauss((diff+delta[:,None,:,None])/0.40)
+    response = response / len(nodes)**2
+    # Discount the component that only changes level.
+    response = response - 0.65 * response.mean(axis=3,keepdims=True)
+    response = response - 0.65 * response.mean(axis=1,keepdims=True)
+    cov += (s*t*amp)[:,None,:,None] * response
+    return cov.reshape(8*left.shape[1], 8*right.shape[1]), power
+
+
+def _fit(train, y, drift=0.95, shift=0.55, align=1., mix=0.85):
+    size = len(y)
+    mat, power = _kernels(train, train, drift, shift, align)
+    noise = np.kron(np.eye(size), 0.12**2 + 0.045**2*np.eye(8))
+    weights = np.linalg.solve(mat + noise, y.reshape(-1))
+    offset = np.linalg.solve(power + 0.11**2*np.eye(size), _strength(y)-train[-1])
+
+    def predict(condition):
+        point = _features(condition[None, :])
+        cross, amp = _kernels(point, train, drift, shift, align)
+        curve = cross @ weights
+        target = point[-1, 0] + (amp @ offset)[0]
+        return curve + mix * (target - _strength(curve))
+
+    return predict
+
+
+def build(x, y):
+    train = _features(x)
+    return _fit(train, y), _fit(train, y, drift=0., shift=0.)
+##### {"sha256": "5c2916ccece2af7d30a3510f27352b4f57aca90475398bb0db7a91e3b09fc434", "n": 137, "end": true, "crlf": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136]}
+import numpy as np
+
+
+def _coordinates(x):
+    u, d, c, a = x.T
+    h = np.log(u / .88)
+    return np.column_stack((h, np.log(d) + .25*h, np.log(c), a))
+
+
+def _similarity(g, z):
+    diff = g[:, None, 1:] - z[None, :, 1:]
+    same_c = diff[:, :, 1] == 0
+    same = same_c & (diff[:, :, 2] == 0)
+
+    def smooth(scale):
+        return np.exp(-.5 * np.sum((diff / scale)**2, axis=2))
+
+    broad = smooth([1.1, .8, .6])
+    local = smooth([.55, .35, .3])
+    fixed = .3 + .8*broad + .2*local + .15*same
+    rate = .6 + .3*broad + .13*local + .10*same
+    return fixed, rate, same_c, same, broad, local
+
+
+def _level_terms(g):
+    h, d, c, a = g.T
+    # Smooth transition from a plateau to log-linear decay.
+    v = .5*np.logaddexp(0., 2.*(d+c+.7))
+    w = np.maximum(0., d-1.6)
+    l = 2.*np.expm1(.5*h)
+    terms = np.column_stack((np.full_like(d, 2.), v, .6*w, l, l*np.tanh(d)))
+    return terms, l, -.35*w
+
+
+def _level_cov(g, z, sim):
+    _, _, _, same, broad, local = sim
+    f, l, _ = _level_terms(g)
+    p, r, _ = _level_terms(z)
+    k = f @ p.T + .18**2*(same*1.0 + broad + .5*local)
+    return k + .18**2*np.outer(l, r)*(.6*same + .6*local)
+
+
+def _static_terms(g, poly):
+    # Broad tilt and bend have separate loadings, fitted from the training set.
+    s = .5*(g[:, 1:2]+g[:, 2:3])
+    hinge = np.maximum(0., .2-s)
+    bell = np.exp(-((s+.5)/.65)**2)
+    p, q = poly
+    return np.column_stack((np.tile(p, len(g)), (hinge*p).ravel(),
+                            np.tile(.3*q, len(g)), (.5*bell*q).ravel()))
+
+
+def _integrals(g, t, b, speed):
+    # Exact integrals of cos and sin over the signed interval from 0 to h.
+    h = g[:, 0, None, None]
+    origin = .4*(g[:, 1]+g[:, 2])[:, None, None]
+    w = 1.2*np.arange(1., 11.)
+    gain = np.exp(-.25*(.43*w)**2)
+    gain = .65*gain/np.linalg.norm(gain)
+    phase = (t[None, :, None]+origin-.5*speed*h)*w
+    scale = h*gain*np.sinc(.5*speed*h*w/np.pi)
+    return b.T @ np.concatenate((scale*np.cos(phase), scale*np.sin(phase)), axis=2)
+
+
+def _shape_fit(z, y, t, b, poly, base, fine, shared, sim, speed):
+    fixed, rate, same_c, same, broad, _ = sim
+    f = _static_terms(z, poly)
+    wave = _integrals(z, t, b, speed)
+    dynamic = np.einsum('ipk,jqk->ipjq', wave, wave)
+    dynamic *= rate[:, None, :, None]
+    size = len(z)*7
+    k = np.kron(fixed, base) + f @ f.T
+    k += np.kron(.15+.65*same, fine) + np.kron(same_c*(.6+broad), shared)
+    k += dynamic.reshape(size, size)
+    dual = np.linalg.solve(k + .045**2*np.eye(size), (y @ b).ravel())
+    load = f.T @ dual
+    rows = dual.reshape(-1, 7)
+    response = np.einsum('ip,ipk->ik', rows, wave)
+    background = rows @ base.T
+    local = rows @ fine.T
+    by_c = rows @ shared.T
+
+    def shape(g, sims):
+        static, movement, same_class, pair, nearby, _ = sims
+        w = _integrals(g, t, b, speed)[0]
+        ans = (static @ background + (same_class*(.6+nearby)) @ by_c)[0]
+        ans += ((.15+.65*pair) @ local)[0]
+        ans += _static_terms(g, poly) @ load
+        ans += w @ (movement @ response)[0]
+        return b @ ans
+
+    return shape
+
+
+def _fit(x, y, speeds):
+    z = _coordinates(x)
+    for pair in np.unique(z[:, 2:], axis=0):
+        mask = (z[:, 2:] == pair).all(axis=1)
+        z[mask, 1] = z[mask, 1].mean()
+    sim = _similarity(z, z)
+    k = _level_cov(z, z, sim)
+    alpha = np.linalg.solve(k + .075**2*np.eye(len(z)), y.mean(1)-_level_terms(z)[2])
+
+    t = np.log([.571428571, .714285714, .892857143, 1.142857143,
+                1.428571429, 1.785714286, 2.25, 2.857142857])
+    t = t-t.mean()
+    b = np.linalg.qr(np.ones((8, 1)), mode='complete')[0][:, 1:]
+    poly = np.linalg.qr(np.column_stack((np.ones(8), t, t*t)))[0][:, 1:].T @ b
+    poly = poly*np.sqrt(8.)
+    delta = t[:, None]-t
+
+    def smooth(length):
+        return np.exp(-.5*(delta/length)**2)
+
+    base = b.T @ (.42**2*smooth(.62)) @ b
+    fine = b.T @ (.13**2*smooth(.22)+.002*np.eye(8)) @ b
+    shared = b.T @ (.10**2*(smooth(.25)+.1*np.eye(8))) @ b
+
+    def make_predictor(speed):
+        shape = _shape_fit(z, y, t, b, poly, base, fine, shared, sim, speed)
+
+        def predict(v):
+            g = _coordinates(np.asarray(v).reshape(1, 4))
+            mask = (z[:, 2:] == g[0, 2:]).all(axis=1)
+            if mask.any():
+                g[0, 1] = z[mask, 1].mean()
+            sims = _similarity(g, z)
+            level = _level_terms(g)[2] + _level_cov(g, z, sims) @ alpha
+            return level[0] + shape(g, sims)
+
+        return predict
+
+    return tuple(make_predictor(s) for s in speeds)
+
+
+def build(x, y):
+    return _fit(x, y, (1., 0.))
+##### {"sha256": "a428f188a24652c0da5020b64cd2786b137ab63061a248f3019dbfd42d8b0918", "n": 133, "end": true, "crlf": []}
+import numpy as np
+
+
+def _axes():
+    t = np.log([.571428571, .714285714, .892857143, 1.142857143,
+                1.428571429, 1.785714286, 2.25, 2.857142857])
+    t = t - t.mean()
+    p = t / np.linalg.norm(t)
+    r = t*t
+    r = r - r.mean() - (r @ p)*p
+    q = r / np.linalg.norm(r)
+    s = t**3
+    s = s - s.mean() - (s @ p)*p - (s @ q)*q
+    return p, q, s / np.linalg.norm(s)
+
+
+def _coordinates(x):
+    # Estimate the within-group log x2 vs log x1 slope at each x3.
+    same = np.all(x[:, None, 2:] == x[None, :, 2:], axis=2)
+    average = same / same.sum(axis=1, keepdims=True)
+    v = np.log(x[:, 0])
+    d = np.log(x[:, 1])
+    dv = v - average @ v
+    levels = np.unique(x[:, 2])
+    pool = (levels[:, None] == x[:, 2])
+    beta = (.003 - pool @ (dv * (d - average @ d))) / (.012 + pool @ (dv*dv))
+    anchor = d + v * np.interp(x[:, 2], levels, beta)
+
+    def transform(z):
+        w = np.log(z[:, 0])
+        h = z[:, 2]
+        e = np.log(z[:, 1]) + w * np.interp(h, levels, beta)
+        match = np.all(z[:, None, 2:] == x[None, :, 2:], axis=2)
+        count = match.sum(axis=1)
+        ref = (match @ anchor)/np.maximum(count, 1)
+        # Pool small within-group offsets. Keep substantial departures.
+        diff = e - ref
+        e = np.where(count > 0, ref + diff**3/(.16**2 + diff**2), e)
+        return w, e, np.log(h), z[:, 3]
+    return transform
+
+
+def _trend(u):
+    v, d, c, a = u
+    # Use a linear continuation in log x2 beyond the upper range.
+    size = np.exp(np.minimum(d, 2.6)) * (1 + np.maximum(0., d-2.6))
+    level = 1.6 - .65*c - .60*d - .10*size - .325*np.logaddexp(0, -4*(d+1.03)) + .13*a
+    tilt = -2.35 + .525*np.logaddexp(0, 4*(.20-d-.25*c))
+    bend = .20 - 1.3*np.exp(-.5*((d+.7+.65*c)/.75)**2)
+    return level, tilt, bend, np.zeros_like(v)
+
+
+def _covariances(u, z, factor=1.):
+    v, d, c, a = u
+    w, e, h, b = z
+    dd = (d[:, None]-e)**2
+    cc = (c[:, None]-h)**2
+    aa = (a[:, None]-b)**2
+
+    def local(ld, lc, la):
+        return np.exp(-.5*(dd/ld**2 + cc/lc**2 + aa/la**2))
+
+    wide = local(.95, 8., 4.)
+    near = local(.6, .65, .6)
+    vw = v[:, None]*w
+    base0 = (.20 + .1*c[:, None]*h + .09*d[:, None]*e + .03*a[:, None]*b
+             + .085*local(.83, .8, .65) + .055*local(.45, .3, .3))
+    base1 = .4 + .25*local(1.25, 1.05, 1.) + .18*local(.7, .45, .45)
+    base2 = .010 + .023*local(1., .19, .52) + .007*local(.44, .4, .45)
+    k0 = base0 + (.05 + .07*wide + .05*near)*vw + .35*vw**2
+    k1 = base1 + factor*(.11 + .11*wide + .14*near)*vw + .65*vw**2
+    k2 = base2 + (.004 + .008*local(.5, 3., 2.) + .023*local(.34, .34, .35)
+                  + .025*local(1., .18, .8))*vw + .012*vw**2
+    return base1, (k0, k1, k1, k2)
+
+
+def _response(u, tilt, strength):
+    v, d, c, a = u
+    j = d + .5*c
+    vertical = 2*v / (1 + np.exp(-3*d))
+    # Broad tilt changes most at intermediate positions.
+    f = np.exp(-((tilt+.8)/1.75)**2) / (1+np.exp(3*(d-1.)))
+    g = np.exp(-((j+.55)/.95)**2)
+    drift = strength * 2.35*(v + .4*v*v)
+    terms = (np.column_stack([vertical, -strength*.12*v*tilt]),
+             np.column_stack([.3*drift*f, .7*drift*g]),
+             (-strength*.9*v*np.tanh(2*(j+.8)))[:, None],
+             np.zeros((len(v), 1)))
+    cubic = strength*.25*v*np.tanh(2*j)
+    return terms, cubic
+
+
+def _fit(x, y, strength=1., factor=.6, shrink=.05):
+    transform = _coordinates(x)
+    z = transform(x)
+    n = len(x)
+    p, q, s = _axes()
+    level = y.mean(axis=1, keepdims=True)
+    tilt = (y @ p)[:, None]
+    bend = (y @ q)[:, None]
+    targets = (level, tilt, bend, y-level-tilt*p-bend*q)
+    baseline = _trend(z)
+    static, kernel = _covariances(z, z, factor)
+    noise = (.08, .125, .125, .042)
+    eye = np.eye(n)
+    # Estimate the reference tilt without looking at the query response.
+    w = np.linalg.solve(kernel[1]+noise[1]**2*eye, tilt[:, 0]-baseline[1])
+    h, cubic = _response(z, baseline[1] + static @ w, strength)
+    coeff = []
+    for k in range(4):
+        prior = baseline[k][:, None] + h[k].sum(axis=1, keepdims=True)
+        if k == 3:
+            prior = prior + cubic[:, None]*s
+        cov = kernel[k] + shrink*(h[k] @ h[k].T)
+        coeff.append(np.linalg.solve(cov + noise[k]**2*eye, targets[k]-prior))
+
+    def forecast(row):
+        u = transform(row[None, :])
+        mean = _trend(u)
+        static_u, cross = _covariances(u, z, factor)
+        a, cubic_u = _response(u, mean[1] + static_u @ w, strength)
+        parts = []
+        for k in range(4):
+            delta = (cross[k] + shrink*(a[k] @ h[k].T)) @ coeff[k]
+            parts.append(mean[k] + a[k].sum() + delta[0])
+        return parts[0] + parts[1]*p + parts[2]*q + parts[3] + cubic_u*s
+    return forecast
+
+
+def build(x, y):
+    x = x.copy()
+    return _fit(x, y), _fit(x, y, strength=0., factor=4.)
+
+##### {"sha256": "80db2cbf5766fe40502ea03ed99c0b1bc280097fd19906c2358c4c3290f9c095", "n": 197, "end": true, "crlf": []}
+import numpy as np
+
+
+def _grid():
+    return np.array([0.571428571, 0.714285714, 0.892857143, 1.142857143,
+                  1.428571429, 1.785714286, 2.25, 2.857142857])
+
+
+def _basis():
+    z = np.log(_grid())
+    q = np.linalg.qr(np.vander(z-z.mean(), 8, increasing=True))[0]
+    return q*np.sign(q[-1])
+
+
+def _coordinates(x):
+    v, d, c, a = x.T
+    return np.column_stack((np.log(d)+.23*np.log(v), np.log(c), a, a*np.sqrt(c)))
+
+
+def _bell(u):
+    return np.exp(-.5*u*u)
+
+
+def _trend(h):
+    # A shared reference at log(x1) = -0.10, estimated from training trends.
+    d, c, t, p = h.T
+    l = .45*(1+d+c)
+    load = t*np.exp(.4*c)
+    level = (2.2 - 1.81*np.maximum(l, 0.) - 3.1*np.maximum(load-1., 0.)
+             + .8*np.minimum(l+.35, 0.))
+    tilt = -.84*np.tanh(1.75*(l+.02))-.24*_bell((p-.65)/.18)*_bell((l-.73)/.55)
+    quad = .045-.435*_bell(l/.395)-.10*_bell((l-.53)/.52)*np.maximum(-c, 0.)
+    return np.sqrt(8)*np.column_stack((level, tilt, quad))
+
+
+def _distance(a, b):
+    return np.sum((a[:, None, :]-b[None, :, :])**2, axis=2)
+
+
+def _spatial(h):
+    d, c, t, p = h.T
+    return (np.column_stack((d, c/.6, p/.6)),
+            np.column_stack((.45*(d+c+1.)/.4, p/.45)),
+            np.column_stack((c/.075, d/1.1, p/.55)))
+
+
+def _space_kernel(a, b):
+    def matern(x, y):
+        r = np.sqrt(3*_distance(x, y))
+        return (1+r)*np.exp(-r)
+    geom, phase, local = (matern(x, y) for x, y in zip(a, b))
+    return geom, .45*geom+.4*phase+.15*local, local
+
+
+def _wave_kernel(h1, h2, fine, shift):
+    # Keep the covariance in the fine subspace on BOTH sides.
+    lf = np.log(_grid())
+    dc = h1[:, None, 1]-h2[None, :, 1]
+    dp = h1[:, None, 3]-h2[None, :, 3]
+    dist = lf[:, None]-lf[None, :]
+    scale = .24
+    raw = _bell((dist+shift*dc[:, :, None, None])/scale)
+    norm = np.trace(fine.T@_bell(dist/scale)@fine)/5.
+    wave = (fine.T@raw@fine)/norm
+    coupling = _bell(dc/1.2)*_bell(dp/.4)
+    local = _bell(dc/.075)*_bell(dp/.42)
+    blocks = (.72*coupling[:, :, None, None]*wave
+              + .28*local[:, :, None, None]*np.eye(5))
+    return blocks.transpose(0, 2, 1, 3).reshape(len(h1)*5, len(h2)*5)
+
+
+def _spatial_fit(h, reference, fine, shift):
+    features = _spatial(h)
+    residual = reference.copy()
+    residual[:, :3] -= _trend(h)
+    weights = []
+    bands = (slice(0, 1), slice(1, 3))
+    for kernel, scale, band in zip(_space_kernel(features, features), (1.55, .48), bands):
+        weights.append(np.linalg.solve(kernel + scale**2*np.eye(len(h)), residual[:, band]))
+    if shift is None:
+        k = _space_kernel(features, features)[2]
+        w = np.linalg.solve(k+.36**2*np.eye(len(h)), residual[:, 3:])
+    else:
+        k = _wave_kernel(h, h, fine, shift)
+        w = np.linalg.solve(k+.3*np.eye(len(k)), residual[:, 3:].reshape(-1))
+
+    def estimate(h0):
+        kernels = _space_kernel(_spatial(h0), features)
+        broad = _trend(h0)+np.column_stack([k@w0 for k, w0 in zip(kernels, weights)])
+        if shift is None:
+            fine0 = kernels[2]@w
+        else:
+            fine0 = (_wave_kernel(h0, h, fine, shift)@w).reshape(-1, 5)
+        return np.column_stack((broad, fine0))
+    return estimate
+
+
+def _response_features(h, means, centers):
+    d, c, t, p = h.T
+    l = .45*(d+c+1.)
+    sd = _bell((d+.62)/.57)
+    s = means[:, 1]/np.sqrt(8) - .42*centers*_bell((d+.5)/.85)
+    light = .5*(1-np.tanh(2*(d-.65)))
+    ss = _bell((s+.30)/.40)*(.4+.6*light)
+    sl = _bell((l-.26)/.4)
+    wave = (.25+.75*light)*_bell((s+.74)/.65)
+    unit = np.ones(len(h))
+    def features(*args):
+        return np.column_stack([np.sqrt(weight)*value for weight, value in args])
+    level = features((.25, unit), (.50, np.tanh(d+.05)), (.08, t))
+    tilt = features((.08, unit), (.28, sl), (.25, ss), (.22, sd))
+    quad = features((.13, unit), (.34, np.tanh(3*(l-.15))), (.13, s+.3),
+                    (.22, np.tanh(3*(d+.86))))
+    cubic = features((.15, unit), (.39, np.tanh(5*(l-.68))), (.16, np.tanh(4*(s+.70))))
+    geom = np.column_stack((c/1.1, d/.9))
+    return (level, tilt, quad, cubic), geom, wave
+
+
+def _response_kernels(left, right, same, pooled):
+    fa, ga, _ = left
+    fb, gb, _ = right
+    near = np.exp(-.5*_distance(ga, gb))
+    kernels = [a@b.T + w*near + r*same for a, b, w, r in
+               zip(fa, fb, (.03, .05, .07, 0.), (.14, .12, .11, .30))]
+    if pooled:
+        common = sum(kernels)/4.
+        return (common,)*5
+    return (*kernels, same)
+
+
+def _bend(u):
+    # Linear continuation of the quadratic outside the central interval.
+    return u*u-np.maximum(np.abs(u)-.31, 0.)**2
+
+
+def _fit(x, y, pooled, shift=1.):
+    basis = _basis()
+    keys, ids = np.unique(x[:, 2:], axis=0, return_inverse=True)
+    ids = ids.reshape(-1)
+    eye = np.eye(len(keys))
+    group = eye[ids]
+    average = group.T/group.sum(axis=0)[:, None]
+    h = average@_coordinates(x)
+    u = np.log(x[:, 0])+.1
+    b = _bend(u)
+    uc, bc = average@u, average@b
+    modes = y@basis
+    means = average@modes
+    # Only contrasts enter the response fit. Each constant family offset cancels.
+    design = (u-uc[ids])[:, None]*group
+    delta = modes-means[ids]
+    f = _response_features(h, means, uc)
+    kernels = _response_kernels(f, f, eye, pooled)
+    accel = (b-bc[ids])*f[2][ids]
+    bands = (slice(0, 1), slice(1, 2), slice(2, 3), slice(3, 4), slice(4, 8))
+    weights = []
+    bend = .45*np.sqrt(8)
+    for k, (K, band, noise) in enumerate(zip(kernels, bands, (.08, .10, .08, .13, .16))):
+        V = design@K@design.T + noise**2*np.eye(len(u))
+        target = delta[:, band]
+        if k == 1:
+            V += .55**2*np.outer(accel, accel)
+            target = target-bend*accel[:, None]
+        w = np.linalg.solve(V, target)
+        weights.append(design.T@w)
+        if k == 1:
+            bend += .55**2*(accel@w[:, 0])
+
+    def slopes(ks):
+        return np.column_stack([k@w for k, w in zip(ks, weights)])
+
+    slopes0 = slopes(kernels)
+    curv = bend*f[2]
+    anchor = means-uc[:, None]*slopes0
+    anchor[:, 1] -= curv*bc
+    surface = _spatial_fit(h, anchor, basis[:, 3:], shift)
+
+    def predict(x0):
+        u0 = np.log(x0[0])+.1
+        match = np.flatnonzero(np.all(keys==x0[2:], axis=1))
+        if len(match):
+            j = match[0]
+            result = anchor[j] + u0*slopes0[j]
+            result[1] += _bend(u0)*curv[j]
+        else:
+            h0 = _coordinates(x0[None, :])
+            ref = surface(h0)
+            f0 = _response_features(h0, ref, np.zeros(1))
+            ks = _response_kernels(f0, f, np.zeros((1, len(keys))), pooled)
+            result = ref[0] + u0*slopes(ks)[0]
+            result[1] += _bend(u0)*bend*f0[2][0]
+        return basis@result
+    return predict
+
+
+def build(x, y):
+    return _fit(x, y, False), _fit(x, y, True)
