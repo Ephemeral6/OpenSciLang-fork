@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "statement": "对正整数 n，令 0 ≤ 2k ≤ n、u=d_k、v=d_{n−k}。单和推导里的两个内和相加等于 (n−2k)uv/n。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/quantum-spin-liquid/entries/lswt-finite-brackets.md",
+    "version": "lswt-finite-brackets",
+    "locator": "左侧的矩表定义及待解决。本篇单和推导中的系数合并。"
+  },
+  "assumptions": [
+    "d_i 为中心二项式系数除以 4 的 i 次幂。两个内和按正文的范围与符号取值。"
+  ],
+  "falsifier": "按两内和分别直接计算得到的总值若与式子不同，化简失败。",
+  "limitations": [
+    "只检查内和化简的有理算术，未自动检查 u、v 是否由下标给出，不能验证留数论证。"
+  ],
+  "method": {
+    "name": "双重常数项的内和化简",
+    "description": "用 n−2k 乘两个归一化中心二项式系数 u 和 v 的积，再除以 n。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "正阶数"
+      },
+      "k": {
+        "type": "integer",
+        "unit": "1",
+        "description": "较小下标"
+      },
+      "u": {
+        "type": "rational",
+        "unit": "1",
+        "description": "d_k"
+      },
+      "v": {
+        "type": "rational",
+        "unit": "1",
+        "description": "d_{n−k}"
+      }
+    },
+    "domain": "n >= 1 and 0 <= k*2 <= n and u > 0 and v > 0",
+    "expression": "(n-k*2)*u*v/n",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "third order",
+      "kind": "positive",
+      "inputs": {
+        "n": 3,
+        "k": 1,
+        "u": "1/2",
+        "v": "3/8"
+      },
+      "expected": "1/16"
+    },
+    {
+      "name": "middle cancels",
+      "kind": "negative",
+      "inputs": {
+        "n": 2,
+        "k": 1,
+        "u": "1/2",
+        "v": "1/2"
+      },
+      "expected": 0
+    },
+    {
+      "name": "fourth edge",
+      "kind": "boundary",
+      "inputs": {
+        "n": 4,
+        "k": 0,
+        "u": 1,
+        "v": "35/128"
+      },
+      "expected": "35/128"
+    },
+    {
+      "name": "fourth interior",
+      "kind": "example",
+      "inputs": {
+        "n": 4,
+        "k": 1,
+        "u": "1/2",
+        "v": "5/16"
+      },
+      "expected": "5/64"
+    },
+    {
+      "name": "fifth interior",
+      "kind": "example",
+      "inputs": {
+        "n": 5,
+        "k": 2,
+        "u": "3/8",
+        "v": "5/16"
+      },
+      "expected": "3/128"
+    },
+    {
+      "name": "zero order",
+      "kind": "invalid",
+      "inputs": {
+        "n": 0,
+        "k": 0,
+        "u": 1,
+        "v": 1
+      }
+    },
+    {
+      "name": "above half",
+      "kind": "invalid",
+      "inputs": {
+        "n": 5,
+        "k": 3,
+        "u": "5/16",
+        "v": "3/8"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉一侧",
+      "expression": "(n-k)*u*v/n"
+    },
+    {
+      "name": "漏掉归一化",
+      "expression": "(n-k*2)*u*v"
+    },
+    {
+      "name": "对称项符号错",
+      "expression": "(n+k*2)*u*v/n"
+    }
+  ]
+}
