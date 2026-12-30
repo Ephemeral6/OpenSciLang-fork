@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 72,
+  "leaning": 73,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16970,7 +16970,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 40,
+  "leaning": 41,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -17138,7 +17138,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 38,
+  "leaning": 39,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 40,
+  "leaning": 41,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 35,
+  "leaning": 36,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -19480,7 +19480,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -31092,7 +31092,7 @@
    "results.txt",
    "verify513.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/crystals/entries/lj-r36-fft-check.md"
  },
  {
@@ -41180,7 +41180,7 @@
    "indep_verify_p3cert.py",
    "p3cert_verify_out.txt"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261228-122610-uknownperson-a8f5.md"
  },
  {
@@ -64232,6 +64232,110 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/lswt-exact-recurrence.md"
+ },
+ {
+  "id": "20261230-113930-gavinnull-9e3c",
+  "problem": "crystals",
+  "title": "3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）",
+  "titles": {
+   "en": "Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the threshold both inside and outside the FCC neighbourhood (proved); after removing the neighbourhood, a coupled upper bound has a margin of about 0.118 (numerical result only)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-113930",
+  "up": "20261230-052205-gavinnull-1d9a",
+  "uses": [
+   "20261230-052205-gavinnull-1d9a",
+   "20261227-014946-gavinnull-156d",
+   "20261228-122610-uknownperson-a8f5",
+   "20261230-094630-gavinnull-179a"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "bf_box.json",
+   "bf_cert.py",
+   "bf_cert_out.txt",
+   "bf_opt.py",
+   "cert_obs2.py",
+   "control_box.py",
+   "control_box_out.txt",
+   "control_direct.py",
+   "control_direct_out.txt",
+   "lay3.py",
+   "mkspec.py",
+   "mkspec2.py",
+   "mkspec_G3.txt",
+   "obs_G1.txt",
+   "obs_G2.txt",
+   "obs_G3.txt",
+   "obs_GF.txt",
+   "old_box_v1_faces.txt",
+   "out/face_T1_k0.txt",
+   "out/face_T1_k1.txt",
+   "out/face_T1_k10.txt",
+   "out/face_T1_k11.txt",
+   "out/face_T1_k2.txt",
+   "out/face_T1_k3.txt",
+   "out/face_T1_k4.txt",
+   "out/face_T1_k5.txt",
+   "out/face_T1_k6.txt",
+   "out/face_T1_k7.txt",
+   "out/face_T1_k8.txt",
+   "out/face_T1_k9.txt",
+   "out/face_T2_k0.txt",
+   "out/face_T2_k1.txt",
+   "out/face_T2_k10.txt",
+   "out/face_T2_k11.txt",
+   "out/face_T2_k2.txt",
+   "out/face_T2_k3.txt",
+   "out/face_T2_k4.txt",
+   "out/face_T2_k5.txt",
+   "out/face_T2_k6.txt",
+   "out/face_T2_k7.txt",
+   "out/face_T2_k8.txt",
+   "out/face_T2_k9.txt",
+   "out/far_r1_s1.txt",
+   "out/far_r1_s2.txt",
+   "out/far_r1_s3.txt",
+   "out/far_r1_s4.txt",
+   "out/far_r2_s1.txt",
+   "out/far_r2_s2.txt",
+   "out/far_r2_s3.txt",
+   "out/far_r2_s4.txt",
+   "outN/E_W0_s1.txt",
+   "outN/E_W0_s2.txt",
+   "outN/E_W0_s3.txt",
+   "outN/E_W8_s1.txt",
+   "outN/E_W8_s2.txt",
+   "outN/E_W8_s3.txt",
+   "outN/U2_W8_s1.txt",
+   "outN/U2_W8_s2.txt",
+   "outU2/U2_W0_s1.txt",
+   "outU2/U2_W0_s2.txt",
+   "outU2/U2_W0_s3.txt",
+   "outU2/U2_W8_s3.txt",
+   "outU2/local_EW0s1.txt",
+   "outU2/local_U2W8s1.txt",
+   "run_N.sh",
+   "run_U2b.sh",
+   "run_search.sh",
+   "search3.py",
+   "searchN.py",
+   "spec_G1.json",
+   "spec_G2.json",
+   "spec_G3.json",
+   "spec_GF.json",
+   "transfer_bound.py",
+   "transfer_bound_out.txt",
+   "u2local.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-113930-gavinnull-9e3c.md"
  },
  {
   "id": "lswt-circle-asymptotics",

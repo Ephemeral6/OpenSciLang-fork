@@ -43,6 +43,7 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the threshold both inside and outside the FCC neighbourhood (proved); after removing t…](../../../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) · not verified by others
 - Check the claim and its scope · [The three-step comparison for three-atom cells holds in Bai's local region (h＿j ∈ ［0.62, 0.90］) (proved)](../../../problems/crystals/pages/20261230-112904-gavinnull-6f33.md) · not verified by others
 - Check the claim and its scope · [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) · not verified by others
 - Check the claim and its scope · [A 64-byte predictor for 5,940 close-packed stacking classes at periods 17 and 18 (numerical forecast archive)](../../../problems/crystals/pages/20261230-102555-uknownperson-e362.md) · not verified by others
@@ -155,8 +156,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the threshold both inside and outside the FCC neighbourhood (proved); after removing t…](../../../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) · not verified by others
 - [The three-step comparison for three-atom cells holds in Bai's local region (h＿j ∈ ［0.62, 0.90］) (proved)](../../../problems/crystals/pages/20261230-112904-gavinnull-6f33.md) · not verified by others
 - [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical tests and computer-assisted proof on a restricted branch)](../../../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) · not verified by others
 - [A 64-byte predictor for 5,940 close-packed stacking classes at periods 17 and 18 (numerical forecast archive)](../../../problems/crystals/pages/20261230-102555-uknownperson-e362.md) · not verified by others
 - [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
-- [In six windows, triangular-layer stackings of any period are not below HCP; the gap ends reach 0.64 and 0.88 (proved)](../../../problems/crystals/pages/20261230-094248-gavinnull-fc3a.md) · not verified by others
