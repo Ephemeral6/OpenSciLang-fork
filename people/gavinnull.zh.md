@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (467)
+## 别人如何回应我的工作 (468)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) |
 
 ## 我帮到了谁 (557)
 

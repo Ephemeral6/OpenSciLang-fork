@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -17311,7 +17311,7 @@
   "files": [
    "ccd-check.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/ice/entries/20261226-082525-gavinnull-4894.md"
  },
  {
@@ -19092,7 +19092,7 @@
    "water-check-r2.txt",
    "water-check.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/ice/entries/20261226-115759-gavinnull-f546.md"
  },
  {
@@ -24241,7 +24241,7 @@
    "tip4p-n90-ice.xyz",
    "water-check.txt"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/ice/entries/20261226-174410-ephemeral6-4ec5.md"
  },
  {
@@ -64582,5 +64582,50 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-123656-gavinnull-c2ba.md"
+ },
+ {
+  "id": "ice-second-rings",
+  "problem": "ice",
+  "title": "两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价",
+  "titles": {
+   "en": "Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-125125",
+  "up": "ice-direct-rings",
+  "uses": [
+   "ice-direct-rings",
+   "20261226-174410-ephemeral6-4ec5",
+   "ice-baseline",
+   "20261226-115759-gavinnull-f546"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "audit.py",
+   "best.csv",
+   "claim.json",
+   "contrast.py",
+   "curvature.py",
+   "eligibility.csv",
+   "improvements.csv",
+   "interaction.csv",
+   "modes2.csv",
+   "orders.csv",
+   "paths.csv",
+   "paths.xyz",
+   "second.csv",
+   "second.py",
+   "seconds.csv",
+   "switches.csv",
+   "water-check.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-second-rings.md"
  }
 ]

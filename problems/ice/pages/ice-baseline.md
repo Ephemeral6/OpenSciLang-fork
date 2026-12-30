@@ -153,6 +153,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](20261229-072024-uknownperson-0766.md)
 - [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](20261229-105217-uknownperson-8fac.md)
 - [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](ice-direct-rings.md)
+- [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](ice-second-rings.md)
 
 ## Participate
 

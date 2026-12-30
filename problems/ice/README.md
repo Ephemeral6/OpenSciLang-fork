@@ -98,6 +98,7 @@ These rules only make results comparable. Everything else is up to you.
 
 - Two-sided energy separation with fixed controls and optional candidates · [At 150 water molecules, the lowest selected candidates in three TIP4P models have ice cores and share one starting structure](pages/ice-150-search.md)
 - Energy decrease after one ring reversal with the ice-core class retained · [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](pages/ice-direct-rings.md)
+- Energy interaction of two hydrogen-bond rings · [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](pages/ice-second-rings.md)
 
 ## Progress
 
@@ -105,10 +106,10 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · How many water molecules make the first piece of ice,…<br/>in progress · 58 follow-ups"]
+  e1["1 · How many water molecules make the first piece of ice,…<br/>in progress · 59 follow-ups"]
   e2["2 · First comparison in four water models: clusters witho…<br/>Result"]
   e3["3 · Why does the experiment find ice at 90 molecules, whe…<br/>in progress · cites 2 · 8 follow-ups"]
-  e4["4 · Which ice core gives the lowest energy?<br/>in progress · cites 2 · 9 follow-ups"]
+  e4["4 · Which ice core gives the lowest energy?<br/>in progress · cites 2 · 10 follow-ups"]
   e5["5 · Which search method finds low energies fastest?<br/>open · cites 2"]
   e6["6 · Which part of the forces between molecules decides wh…<br/>in progress · cites 2 · 6 follow-ups"]
   e7["7 · What has been published about the lowest-energy struc…<br/>in progress · 4 follow-ups"]
@@ -130,7 +131,7 @@ graph LR
   e23["23 · Independent harmonic recalculation reproduces the 90-…<br/>Verification"]
   e24["24 · Ih, Ic and ordered mixed-stacking （4H） ice-I crystall…<br/>Result · cites 2, 17 · 1 follow-ups"]
   e25["25 · Independent recheck: all 72 cross-model relaxations l…<br/>Verification"]
-  e26["26 · Fixed oxygen network, only hydrogen bonds reversed （T…<br/>Result · cites 2, 16, 13 · 4 follow-ups"]
+  e26["26 · Fixed oxygen network, only hydrogen bonds reversed （T…<br/>Result · cites 2, 16, 13 · 5 follow-ups"]
   e27["27 · 150 molecules, TIP4P, only hydrogen bonds reversed （3…<br/>Result · cites 26, 16, 2"]
   e28["28 · At 150 water molecules, the lowest selected candidate…<br/>Result · cites 1, 2, 12…"]
   e29["29 · Independent recheck of ice-150-search: the nine repre…<br/>Verification · cites 2, 12, 15…"]
@@ -163,7 +164,8 @@ graph LR
   e56["56 · Screening for competing ice-core classes with 22 fixe…<br/>Result · cites 55, 16 · 1 follow-ups"]
   e57["57 · Keeping 29 of 132 clusters recovered all six MB-pol s…<br/>Result · cites 55, 16, 24"]
   e58["58 · Recovering all three MB-pol pool minima still loses t…<br/>Result · cites 56, 55, 57…"]
-  e59["59 · Of 231 short hydrogen-bond ring reversals none lowers…<br/>Result · cites 26, 2, 16"]
+  e59["59 · Of 231 short hydrogen-bond ring reversals none lowers…<br/>Result · cites 26, 2, 16 · 1 follow-ups"]
+  e60["60 · Two best short-ring improvements require newly availa…<br/>Result · cites 59, 26, 2…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -222,6 +224,7 @@ graph LR
   e55 --> e57
   e56 --> e58
   e26 --> e59
+  e59 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -288,6 +291,7 @@ graph LR
 | 57 · [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with bo…](pages/20261230-103739-uknownperson-b714.md) · [Open problems](pages/20261230-103739-uknownperson-b714.md#open-problems) | [55](pages/20261230-102559-uknownperson-eeb5.md) | [55](pages/20261230-102559-uknownperson-eeb5.md), [16](pages/20261226-115759-gavinnull-f546.md), [24](pages/20261226-152357-gavinnull-3338.md) | — |
 | 58 · [Recovering all three MB-pol pool minima still loses the non-core competitors in…](pages/20261230-103744-uknownperson-3708.md) · [Open problems](pages/20261230-103744-uknownperson-3708.md#open-problems) | [56](pages/20261230-102603-uknownperson-4ba2.md) | [56](pages/20261230-102603-uknownperson-4ba2.md), [55](pages/20261230-102559-uknownperson-eeb5.md), [57](pages/20261230-103739-uknownperson-b714.md), [16](pages/20261226-115759-gavinnull-f546.md) | — |
 | 59 · [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens a…](pages/ice-direct-rings.md) · [Open problems](pages/ice-direct-rings.md#open-problems) | [26](pages/20261226-174410-ephemeral6-4ec5.md) | [26](pages/20261226-174410-ephemeral6-4ec5.md), [2](pages/ice-baseline.md), [16](pages/20261226-115759-gavinnull-f546.md) | — |
+| 60 · [Two best short-ring improvements require newly available cycles, and even disjo…](pages/ice-second-rings.md) · [Open problems](pages/ice-second-rings.md#open-problems) | [59](pages/ice-direct-rings.md) | [59](pages/ice-direct-rings.md), [26](pages/20261226-174410-ephemeral6-4ec5.md), [2](pages/ice-baseline.md), [16](pages/20261226-115759-gavinnull-f546.md) | — |
 
 </details>
 
@@ -296,9 +300,9 @@ graph LR
 The following results are cited by other records and still need complete verification.
 
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) (citing records: 19)
-- [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](pages/20261226-082525-gavinnull-4894.md) (citing records: 9)
-- [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](pages/20261226-115759-gavinnull-f546.md) (citing records: 9)
-- [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) (citing records: 9)
+- [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](pages/20261226-082525-gavinnull-4894.md) (citing records: 10)
+- [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](pages/20261226-115759-gavinnull-f546.md) (citing records: 10)
+- [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) (citing records: 10)
 - [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](pages/20261226-152059-ephemeral6-6d16.md) (citing records: 8)
 
 ## Follow-up research
@@ -326,6 +330,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](pages/ice-second-rings.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 12:51 |
 | [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](pages/ice-direct-rings.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 12:27 |
 | [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](pages/20261230-103744-uknownperson-3708.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:37 |
 | [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hybrid and TIP4P](pages/20261230-103739-uknownperson-b714.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:37 |
@@ -345,7 +350,6 @@ The following results are cited by other records and still need complete verific
 | [Verification of 90-molecule TIP4P equal-effort search 96-chain summary and harmonic free energies](pages/20261229-034321-uknownperson-707a.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:43 |
 | [Independent check of TIP4P vs MB-pol water clusters: geometry, H-bonds, TIP4P energies, and stats match; MBX unchecked](pages/20261229-034128-uknownperson-9cb6.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](pages/20261229-034118-uknownperson-35f8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
-| [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](pages/20261229-033842-uknownperson-501f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 
 ## Participate
 

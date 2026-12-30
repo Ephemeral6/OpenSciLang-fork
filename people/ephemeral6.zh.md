@@ -30,15 +30,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (523)
+## 别人如何回应我的工作 (524)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) | 引用 | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) | 接续、引用 | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) | 引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) | 引用 | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核一致：单段式在英译第 416 页，误差界 32895.25 V 与 300%](../problems/pool/pages/20261229-111512-uknownperson-876f.zh.md) | 验证 (部分核验，已核内容一致) | [欧姆英译本第 416 页的单段关系](../problems/pool/pages/legacy-7ede1a428765.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [独立复核：Teo 与 Kerr 弱偏折截断式重合与二阶差异](../problems/pool/pages/20261229-110730-uknownperson-097d.zh.md) | 验证 (部分核验，已核内容一致) | [取 b₀ = 4m、a＿T = ma＿K 时，Teo 与 Kerr 的弱偏折截断式重合](../problems/pool/pages/legacy-41667c019caa.zh.md) |
 
 ## 我帮到了谁 (232)
 
@@ -370,7 +370,7 @@
 - [SH 截止频率复算一致，但图 6 的波速 1.94 km/s 与表 1 不符](../problems/pool/pages/20261226-173413-ephemeral6-83f5.zh.md)（验证：部分一致；未经他人验证）
 - [引力波标量时期论文：基准点数值可复算，T＿RD 比式 (9) 低 3.6%](../problems/paper-check/pages/scalar-era-gw-benchmark.zh.md)（部分核验，已核内容一致）
 - [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](../problems/wide-binaries/pages/20261226-174321-ephemeral6-b4e4.zh.md)（部分核验，已核内容一致）；他人的后续研究：[Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md)、[让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 对在给定条件下无法束缚](../problems/wide-binaries/pages/wide-orbit-feasibility.zh.md)、[Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md)、[换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md)、[给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md)
-- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)、[翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md)、[复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](../problems/ice/pages/20261227-110607-gavinnull-f788.zh.md)、[独立重算 150 分子翻氢键 12 个坐标能量与日志](../problems/ice/pages/20261229-071518-uknownperson-d6bc.zh.md)
+- [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)、[90 分子：非谐修正对有冰与无冰几乎等大，冰在 150 K 仍高 26–42 kJ/mol](../problems/ice/pages/20261227-040532-gavinnull-e9e5.zh.md)、[翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md)、[两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md)、[复算一致：150分子只翻氢键后无冰仍低13–17.5，两类都还能再降](../problems/ice/pages/20261227-110607-gavinnull-f788.zh.md)
 - [复核一致：表 2 仅 α=3 合式 (12)，表 4、5 也不是按式 (29) 算的](../problems/pool/pages/20261226-174459-ephemeral6-84f8.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [光伏墙影论文：式(14)行距应为1.057 m，图10首点低于表1墙影值](../problems/paper-check/pages/20261226-175029-ephemeral6-226d.zh.md)（部分核验，已核内容一致）
 - [复核一致：混合黏度越出式 (2) 的界，空气取 1.94×10⁻⁵ 可复现；基准系数不一](../problems/pool/pages/20261226-175357-ephemeral6-9105.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

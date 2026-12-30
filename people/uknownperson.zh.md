@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 30 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 31 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 23 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 65 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 9 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) · 未经他人验证
 - 2026-12-30 · [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) · 未经他人验证
 - 2026-12-30 · [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md) · 未经他人验证
 - 2026-12-30 · [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.zh.md) · 未经他人验证
 - 2026-12-30 · [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.zh.md) · 未经他人验证
-- 2026-12-30 · [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](../problems/quantum-spin-liquid/pages/lswt-convergence.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [层距 ≥ 0.625 的三层三角层堆垛能量都高于 HCP（已证明，计算机辅助）](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
 
-## 我帮到了谁 (821)
+## 我帮到了谁 (823)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) | 引用 | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [Ephemeral6](ephemeral6.zh.md) | [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) | 接续、引用 | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1149,3 +1149,4 @@
 - [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.zh.md)（未经他人验证）
 - [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md)（未经他人验证）
 - [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md)（未经他人验证）
+- [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md)（未经他人验证）
