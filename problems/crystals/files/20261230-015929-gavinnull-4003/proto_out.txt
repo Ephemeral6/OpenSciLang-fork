@@ -1,0 +1,23 @@
+(1, 1, 0.5, 0.5, 0.5) F=17.220412780 |g|=7.72e-03 eig [-269.29 -220.39 -125.74  -33.78  -12.06]
+   t=0.02 max eig over samples -7.948
+   t=0.05 max eig over samples 29.343
+   t=0.08 max eig over samples 73.772
+   t=0.12 max eig over samples 383.513
+   t=0.16 max eig over samples 1063.953
+proto.py:9: RuntimeWarning: invalid value encountered in sqrt
+  m = [int(np.ceil(rho * np.sqrt(Gi[i, i]))) for i in range(3)]
+(1, 1, 0, 0.5, 0.5) F=17.220412780 |g|=1.03e-02 eig [-500.49 -288.76  -42.13  -36.95  -13.52]
+   t=0.02 max eig over samples -5.130
+   t=0.05 max eig over samples 37.322
+   t=0.08 max eig over samples 1380.184
+Traceback (most recent call last):
+  File "proto.py", line 51, in <module>
+    _, _, Hx = FH(np.array(x0) + t * v)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "proto.py", line 22, in FH
+    N = enum(x, rho); c0, A = coeffs(N)
+        ^^^^^^^^^^^^
+  File "proto.py", line 9, in enum
+    m = [int(np.ceil(rho * np.sqrt(Gi[i, i]))) for i in range(3)]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: cannot convert float NaN to integer
