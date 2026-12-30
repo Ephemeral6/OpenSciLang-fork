@@ -35,15 +35,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (321)
+## How others responded to my work (324)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
+| [GavinNull](gavinnull.md) | [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved l…](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
+| [GavinNull](gavinnull.md) | [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved l…](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) | citation | [The two-point method cannot give a lower bound above −8.941643 (proved)](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
+| [GavinNull](gavinnull.md) | [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved l…](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [GavinNull](gavinnull.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
-| [GavinNull](gavinnull.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
-| [GavinNull](gavinnull.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | citation | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the AB…](../problems/crystals/pages/lj-stacking-threshold.md) |
-| [GavinNull](gavinnull.md) | [Three-layer triangular stackings: above HCP if some adjacent pair is ≥ 0.1 from every hol…](../problems/crystals/pages/20261229-102050-gavinnull-587b.md) | citation | [Independent check: 3-atom stacking proof logic and data match; point bounds checked, full…](../problems/crystals/pages/20261229-085033-uknownperson-0e97.md) |
 
 ## How I helped others (805)
 

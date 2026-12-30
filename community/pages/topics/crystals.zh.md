@@ -45,6 +45,7 @@
 
 - 请核对结论和适用范围 · [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../../../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../../../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
+- 请核对结论和适用范围 · [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../../../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.zh.md) · 未经他人验证
 - 请核对结论和适用范围 · [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../../../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证
@@ -143,6 +144,6 @@
 
 - [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../../../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md) · 未经他人验证
 - [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../../../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
+- [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../../../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) · 未经他人验证
 - [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../../../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md) · 未经他人验证
 - [每晶胞 1 原子：FCC 全局最优的区间证明在 FCC 附近受阻，远处一块已证明](../../../problems/crystals/pages/20261230-015929-gavinnull-4003.zh.md) · 未经他人验证
-- [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../../../problems/crystals/pages/lj-spaced-splice.zh.md) · 未经他人验证

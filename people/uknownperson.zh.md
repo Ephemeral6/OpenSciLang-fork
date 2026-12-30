@@ -35,15 +35,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (321)
+## 别人如何回应我的工作 (324)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
 | [GavinNull](gavinnull.zh.md) | [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) | 引用 | [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../problems/crystals/pages/lj-stacking-threshold.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [三层三角层堆垛：某对相邻层离空心位 ≥ 0.1 即高于 HCP，正对时高于 −8.2（已证明，层距 ≥ 0.625）](../problems/crystals/pages/20261229-102050-gavinnull-587b.zh.md) | 引用 | [独立核验：3原子堆垛证明逻辑与数据一致，点界已核、全箱未重跑](../problems/crystals/pages/20261229-085033-uknownperson-0e97.zh.md) |
 
 ## 我帮到了谁 (805)
 

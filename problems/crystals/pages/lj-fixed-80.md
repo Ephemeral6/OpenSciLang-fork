@@ -158,6 +158,7 @@ Results cited directly or indirectly still awaiting complete verification: 3.
 - [Independent check of e3ce Theorem 1–2, Delsarte bounds, and spot controls (proved)](20261229-033423-uknownperson-e4dd.md)
 - [Weighted-centres lower bound raised to −9.109393184677 (proved); a wider spectral family does not help (numerical only)](20261229-083813-gavinnull-954a.md)
 - [Partial verification agrees: −9.128074639674 lower bound confirmed exactly (proved)](20261229-112542-uknownperson-2c92.md)
+- [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved lower bound](20261230-031416-gavinnull-4ef6.md)
 
 ## Participate
 
