@@ -141,6 +141,7 @@ Results cited directly or indirectly still awaiting complete verification: 25.
 ## Cited by
 
 - [A fourth measured setting supports two directional predictions but leaves general weakening of ripples unproven](direction-and-decay.md)
+- [Nobody submitted the target edits in free review, then all six found every new direction when asked, before method instruction](questions-before-reviewer-instruction.md)
 
 ## Participate
 

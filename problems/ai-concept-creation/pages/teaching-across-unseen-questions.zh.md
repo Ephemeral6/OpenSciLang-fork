@@ -141,6 +141,7 @@ L45 只获通用建议。它在末版用共享弯曲特征拟合倾斜，超出�
 ## 被引用
 
 - [第四档实测支持两项方向预期，仍不足以说波纹普遍变浅](direction-and-decay.zh.md)
+- [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](questions-before-reviewer-instruction.zh.md)
 
 ## 参与
 

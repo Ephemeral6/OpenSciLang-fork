@@ -95,6 +95,12 @@ $$s\le0.0451705+0.64\|g\|,\qquad 1\le0.87275+151\|g\|.$$
 
 直接和间接引用的结果中，有 24 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](questions-before-reviewer-instruction.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 01:25 |
+
 ## 被引用
 
 - [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](teaching-across-unseen-questions.zh.md)

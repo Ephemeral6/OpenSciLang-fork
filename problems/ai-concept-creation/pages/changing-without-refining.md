@@ -95,6 +95,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 24.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Nobody submitted the target edits in free review, then all six found every new direction when asked, before method instruction](questions-before-reviewer-instruction.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 01:25 |
+
 ## Cited by
 
 - [Across 24 sessions answering unseen peer questions, the lesson arm led in neither extrapolation](teaching-across-unseen-questions.md)
