@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "statement": "在四态冻结比较中，给定一对电荷的系数和四个正距离，能量交互贡献是四个倒数的混合差乘以该系数。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/ice/entries/ice-second-rings.md",
+    "version": "ice-second-rings",
+    "locator": "互不相交的检验中的 J。本篇将它用于单个电荷对。"
+  },
+  "assumptions": [
+    "能量为 c/r，四态共用 c，距均为正。",
+    "合成对照，距离单位 Å，能量单位 kJ/mol。"
+  ],
+  "falsifier": "若逐态计算能量再作混合差与倒数先作差后乘系数不符，恒等式即失败。",
+  "limitations": [
+    "只检查单个电荷对的算术，不验证分子几何、约束优化或表中的误差。"
+  ],
+  "method": {
+    "name": "冻结电荷对的混合差",
+    "description": "按距离 d、a、b、e 的次序，将系数 c 除以双翻转距离、两种单翻转距离和起始距离，依次按正、负、负、正相加。",
+    "variables": {
+      "c": {
+        "type": "rational",
+        "unit": "kJ*angstrom/mol",
+        "description": "能量系数"
+      },
+      "d": {
+        "type": "rational",
+        "unit": "angstrom",
+        "description": "双翻转距离"
+      },
+      "a": {
+        "type": "rational",
+        "unit": "angstrom",
+        "description": "仅翻第一环的距离"
+      },
+      "b": {
+        "type": "rational",
+        "unit": "angstrom",
+        "description": "仅翻第二环的距离"
+      },
+      "e": {
+        "type": "rational",
+        "unit": "angstrom",
+        "description": "起始距离"
+      }
+    },
+    "domain": "d > 0 and a > 0 and b > 0 and e > 0",
+    "expression": "c/d-c/a-c/b+c/e",
+    "output": {
+      "type": "rational",
+      "unit": "kJ/mol"
+    }
+  },
+  "cases": [
+    {
+      "name": "approach",
+      "kind": "positive",
+      "inputs": {
+        "c": 2,
+        "d": 1,
+        "a": 2,
+        "b": 2,
+        "e": 2
+      },
+      "expected": 1
+    },
+    {
+      "name": "opposite charges",
+      "kind": "negative",
+      "inputs": {
+        "c": -2,
+        "d": 1,
+        "a": 2,
+        "b": 2,
+        "e": 2
+      },
+      "expected": -1
+    },
+    {
+      "name": "one orientation absent",
+      "kind": "boundary",
+      "inputs": {
+        "c": 4,
+        "d": 1,
+        "a": 1,
+        "b": 3,
+        "e": 3
+      },
+      "expected": 0
+    },
+    {
+      "name": "asymmetric",
+      "kind": "example",
+      "inputs": {
+        "c": 6,
+        "d": 6,
+        "a": 2,
+        "b": 3,
+        "e": 1
+      },
+      "expected": 2
+    },
+    {
+      "name": "distant pair",
+      "kind": "example",
+      "inputs": {
+        "c": 20,
+        "d": 10,
+        "a": 5,
+        "b": 4,
+        "e": 2
+      },
+      "expected": 3
+    },
+    {
+      "name": "zero charge",
+      "kind": "example",
+      "inputs": {
+        "c": 0,
+        "d": 3,
+        "a": 1,
+        "b": 2,
+        "e": 6
+      },
+      "expected": 0
+    }
+  ],
+  "mutations": [
+    {
+      "name": "漏掉初始态",
+      "expression": "c*(1/d-1/a-1/b)"
+    },
+    {
+      "name": "用距离之差",
+      "expression": "c*(d-a-b+e)"
+    }
+  ]
+}
