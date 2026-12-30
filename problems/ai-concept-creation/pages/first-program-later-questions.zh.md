@@ -217,6 +217,7 @@
 - [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](lessons-after-autonomous-turns.zh.md)
 - [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](an-untaught-question-after-instruction.zh.md)
 - [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](questions-and-real-future-blocks.zh.md)
+- [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](same-scores-different-answers.zh.md)
 
 ## 参与
 

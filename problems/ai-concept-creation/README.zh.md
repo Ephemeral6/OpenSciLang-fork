@@ -109,70 +109,70 @@ AI 可以设计对照、构造反例、运行实验和核查证明。历史原�
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
-含课题共 66 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+含课题共 67 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
 
 ```mermaid
 graph LR
-  e1["1 · 如何测量智能体自主突破认知框架的能力？<br/>研究中 · 后续 65 · 折叠 5"]
-  e2["2 · 六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充…<br/>成果 · 后续 7"]
+  e1["1 · 如何测量智能体自主突破认知框架的能力？<br/>研究中 · 后续 66 · 折叠 5"]
+  e2["2 · 六个构造性反例证明“压缩、迁移与下游帮助”三项指标单独使用均既不充…<br/>成果 · 后续 7 · 折叠 1"]
   e3["3 · 封存预测与 Ville 鞅将挑题误判压至 0.1%，并量化五级证据…<br/>成果 · 引用 2 · 后续 1"]
   e4["4 · 测验给的答案越多，有时越难从准确率看出网络学过哪条规则<br/>成果 · 引用 2 · 后续 5"]
   e5["5 · 基准概率低估使朴素鞅误判飙升至 81.53%，ε-紧缩稳健 e 值…<br/>成果 · 引用 3 · 后续 1"]
   e6["6 · 单用 Guttman 重现系数会被偏序误导，须结合双重分离与 H …<br/>成果 · 引用 2 · 后续 2"]
-  e7["7 · 25 个受控 Transformer 复现 +45.7pp 教学落…<br/>成果 · 引用 2, 3 · 后续 36"]
+  e7["7 · 25 个受控 Transformer 复现 +45.7pp 教学落…<br/>成果 · 引用 2, 3 · 后续 37"]
   e8["8 · 同等工具与算力下，完整原理使工具熟练度提升 62.7pp，但新二阶…<br/>成果 · 引用 2, 7, 3 · 后续 2"]
   e9["9 · 24 个会话重答彩珠题都提高了，剩余分数却不足以检验教材的预定优势<br/>成果 · 后续 3"]
   e10["10 · 硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升<br/>成果 · 引用 4, 7, 2 · 后续 4"]
   e11["11 · 对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽…<br/>成果 · 引用 10, 4 · 后续 3"]
   e12["12 · 如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？<br/>待研究 · 引用 3, 6"]
-  e13["13 · 零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化…<br/>成果 · 引用 2, 7, 4"]
-  e14["14 · 重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>成果 · 引用 11, 10, 4 · 后续 2"]
-  e15["15 · 等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益<br/>成果 · 引用 14, 11, 10… · 后续 1"]
-  e16["16 · 多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻…<br/>成果 · 引用 5, 3"]
-  e17["17 · 等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与…<br/>成果 · 引用 6"]
-  e18["18 · 单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压…<br/>成果 · 引用 6"]
-  e19["19 · 在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百…<br/>成果 · 引用 9 · 后续 2"]
-  e20["20 · 如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>研究中 · 引用 7, 8, 3… · 后续 34"]
-  e21["21 · 扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新…<br/>成果 · 引用 8, 7, 13 · 后续 1"]
-  e22["22 · 固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预…<br/>成果 · 引用 15, 14, 4"]
-  e23["23 · 6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48…<br/>成果 · 后续 3"]
-  e24["24 · 8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点<br/>成果 · 引用 7, 8, 13"]
-  e25["25 · 给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60…<br/>成果 · 引用 19, 9 · 后续 1"]
-  e26["26 · 覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp<br/>成果 · 引用 21, 8, 7"]
-  e27["27 · 两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距…<br/>成果 · 引用 23, 20 · 后续 2"]
-  e28["28 · 三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元<br/>成果 · 引用 20, 8, 3… · 后续 1"]
-  e29["29 · 不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差<br/>成果 · 引用 20, 7, 16 · 后续 27"]
-  e30["30 · 候选接法增至 720 种后，自主组仍找对全部 10 条接法，120…<br/>成果 · 引用 27 · 后续 1"]
-  e31["31 · 子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 1…<br/>成果 · 引用 25, 19, 9"]
-  e32["32 · 四款实名模型不可分符号盲测：提示与思考强度带来显著落差<br/>成果 · 引用 29, 20, 7… · 后续 26"]
-  e33["33 · 3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 2…<br/>成果 · 引用 30, 27"]
-  e34["34 · 发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应<br/>成果 · 引用 32, 29, 7…"]
-  e35["35 · 四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱<br/>成果 · 引用 28, 20, 32…"]
-  e36["36 · 限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁…<br/>成果 · 引用 32 · 后续 25"]
-  e37["37 · 两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后<br/>成果 · 引用 36, 32, 34… · 后续 24"]
-  e38["38 · 只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘<br/>成果 · 引用 37 · 后续 23"]
-  e39["39 · 没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题<br/>成果 · 引用 38, 37 · 后续 21"]
-  e40["40 · 即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可…<br/>成果 · 引用 38, 37"]
-  e41["41 · 两位讲师后来强调的跨组规律，常规组首轮就用上了<br/>成果 · 引用 39, 40 · 后续 20 · 折叠 1"]
-  e42["42 · 六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐<br/>成果 · 引用 41 · 后续 10"]
-  e43["43 · 智能体主动提出的一个区别，连评审后来加的检验也看不见<br/>成果 · 引用 42 · 后续 9"]
-  e44["44 · 受教组在原题上的领先早于授课，换题后两组各赢三对<br/>成果 · 引用 43, 42 · 后续 8"]
-  e45["45 · 两个会话独立想出同样的七次往返，测到的是同一件事吗？<br/>成果 · 引用 44, 42, 43 · 后续 7"]
-  e46["46 · 原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败<br/>成果 · 引用 45, 44, 42… · 后续 6"]
-  e47["47 · 原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 3…<br/>成果 · 引用 46, 44, 42… · 后续 1"]
-  e48["48 · 不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差<br/>成果 · 引用 46, 42, 43… · 后续 3"]
-  e49["49 · 没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零<br/>成果 · 引用 41 · 后续 1"]
-  e50["50 · 不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别<br/>成果 · 引用 49"]
-  e51["51 · 三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时…<br/>成果 · 引用 41, 49, 50 · 后续 3"]
-  e52["52 · 预报的 79 条曲线全变了，两版却都已经能区分全部训练表<br/>成果 · 引用 51, 41, 50 · 后续 1"]
-  e53["53 · 24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先<br/>成果 · 引用 41, 49, 52 · 后续 1"]
-  e54["54 · 未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时<br/>成果 · 引用 48, 46, 42 · 后续 2"]
-  e55["55 · 固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报<br/>成果 · 引用 53, 49, 50…"]
-  e56["56 · 第四档实测支持两项方向预期，仍不足以说波纹普遍变浅<br/>成果 · 引用 51, 53"]
-  e57["57 · 六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效<br/>成果 · 引用 54, 46, 48 · 后续 1"]
-  e58["58 · 受教者找到了讲义会忽略的区别，但它对新观测的预测失效了<br/>成果 · 引用 57, 48, 46"]
-  e59["59 · 后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未…<br/>成果 · 引用 47, 44, 46…"]
-  e60["60 · 自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法<br/>成果 · 引用 52, 51, 50…"]
+  e13["13 · 重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效<br/>成果 · 引用 11, 10, 4 · 后续 2"]
+  e14["14 · 等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益<br/>成果 · 引用 13, 11, 10… · 后续 1"]
+  e15["15 · 多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻…<br/>成果 · 引用 5, 3"]
+  e16["16 · 等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与…<br/>成果 · 引用 6"]
+  e17["17 · 单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压…<br/>成果 · 引用 6"]
+  e18["18 · 在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百…<br/>成果 · 引用 9 · 后续 2"]
+  e19["19 · 如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？<br/>研究中 · 引用 7, 8, 3… · 后续 35"]
+  e20["20 · 扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新…<br/>成果 · 引用 8, 7 · 后续 1"]
+  e21["21 · 固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预…<br/>成果 · 引用 14, 13, 4"]
+  e22["22 · 6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48…<br/>成果 · 后续 3"]
+  e23["23 · 8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点<br/>成果 · 引用 7, 8"]
+  e24["24 · 给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60…<br/>成果 · 引用 18, 9 · 后续 1"]
+  e25["25 · 覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp<br/>成果 · 引用 20, 8, 7"]
+  e26["26 · 两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距…<br/>成果 · 引用 22, 19 · 后续 2"]
+  e27["27 · 三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元<br/>成果 · 引用 19, 8, 3… · 后续 1"]
+  e28["28 · 不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差<br/>成果 · 引用 19, 7, 15 · 后续 28"]
+  e29["29 · 候选接法增至 720 种后，自主组仍找对全部 10 条接法，120…<br/>成果 · 引用 26 · 后续 1"]
+  e30["30 · 子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 1…<br/>成果 · 引用 24, 18, 9"]
+  e31["31 · 四款实名模型不可分符号盲测：提示与思考强度带来显著落差<br/>成果 · 引用 28, 19, 7… · 后续 27"]
+  e32["32 · 3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 2…<br/>成果 · 引用 29, 26"]
+  e33["33 · 发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应<br/>成果 · 引用 31, 28, 7…"]
+  e34["34 · 四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱<br/>成果 · 引用 27, 19, 31…"]
+  e35["35 · 限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁…<br/>成果 · 引用 31 · 后续 26"]
+  e36["36 · 两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后<br/>成果 · 引用 35, 31, 33… · 后续 25"]
+  e37["37 · 只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘<br/>成果 · 引用 36 · 后续 24"]
+  e38["38 · 没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题<br/>成果 · 引用 37, 36 · 后续 22"]
+  e39["39 · 即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可…<br/>成果 · 引用 37, 36"]
+  e40["40 · 两位讲师后来强调的跨组规律，常规组首轮就用上了<br/>成果 · 引用 38, 39 · 后续 21 · 折叠 1"]
+  e41["41 · 六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐<br/>成果 · 引用 40 · 后续 11"]
+  e42["42 · 智能体主动提出的一个区别，连评审后来加的检验也看不见<br/>成果 · 引用 41 · 后续 10"]
+  e43["43 · 受教组在原题上的领先早于授课，换题后两组各赢三对<br/>成果 · 引用 42, 41 · 后续 9"]
+  e44["44 · 两个会话独立想出同样的七次往返，测到的是同一件事吗？<br/>成果 · 引用 43, 41, 42 · 后续 8"]
+  e45["45 · 原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败<br/>成果 · 引用 44, 43, 41… · 后续 7"]
+  e46["46 · 原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 3…<br/>成果 · 引用 45, 43, 41… · 后续 2"]
+  e47["47 · 不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差<br/>成果 · 引用 45, 41, 42… · 后续 3"]
+  e48["48 · 没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零<br/>成果 · 引用 40 · 后续 1"]
+  e49["49 · 不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别<br/>成果 · 引用 48"]
+  e50["50 · 三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时…<br/>成果 · 引用 40, 48, 49 · 后续 3"]
+  e51["51 · 预报的 79 条曲线全变了，两版却都已经能区分全部训练表<br/>成果 · 引用 50, 40, 49 · 后续 1"]
+  e52["52 · 24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先<br/>成果 · 引用 40, 48, 51 · 后续 1"]
+  e53["53 · 未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时<br/>成果 · 引用 47, 45, 41 · 后续 2"]
+  e54["54 · 固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报<br/>成果 · 引用 52, 48, 49…"]
+  e55["55 · 第四档实测支持两项方向预期，仍不足以说波纹普遍变浅<br/>成果 · 引用 50, 52"]
+  e56["56 · 六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效<br/>成果 · 引用 53, 45, 47 · 后续 1"]
+  e57["57 · 受教者找到了讲义会忽略的区别，但它对新观测的预测失效了<br/>成果 · 引用 56, 47, 45"]
+  e58["58 · 后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未…<br/>成果 · 引用 46, 43, 45… · 后续 1"]
+  e59["59 · 自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法<br/>成果 · 引用 51, 50, 49…"]
+  e60["60 · 即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 2…<br/>成果 · 引用 58, 46, 45"]
   e1 --> e2
   e1 --> e3
   e2 --> e4
@@ -184,54 +184,54 @@ graph LR
   e4 --> e10
   e10 --> e11
   e3 --> e12
-  e2 --> e13
-  e11 --> e14
-  e14 --> e15
-  e5 --> e16
+  e11 --> e13
+  e13 --> e14
+  e5 --> e15
+  e6 --> e16
   e6 --> e17
-  e6 --> e18
-  e9 --> e19
-  e7 --> e20
-  e8 --> e21
-  e15 --> e22
-  e20 --> e23
-  e7 --> e24
-  e19 --> e25
-  e21 --> e26
-  e23 --> e27
-  e20 --> e28
-  e20 --> e29
-  e27 --> e30
-  e25 --> e31
+  e9 --> e18
+  e7 --> e19
+  e8 --> e20
+  e14 --> e21
+  e19 --> e22
+  e7 --> e23
+  e18 --> e24
+  e20 --> e25
+  e22 --> e26
+  e19 --> e27
+  e19 --> e28
+  e26 --> e29
+  e24 --> e30
+  e28 --> e31
   e29 --> e32
-  e30 --> e33
-  e1 --> e34
-  e28 --> e35
-  e32 --> e36
+  e1 --> e33
+  e27 --> e34
+  e31 --> e35
+  e35 --> e36
   e36 --> e37
   e37 --> e38
-  e38 --> e39
+  e37 --> e39
   e38 --> e40
-  e39 --> e41
+  e40 --> e41
   e41 --> e42
   e42 --> e43
   e43 --> e44
   e44 --> e45
   e45 --> e46
-  e46 --> e47
-  e46 --> e48
-  e41 --> e49
-  e49 --> e50
-  e41 --> e51
-  e51 --> e52
-  e41 --> e53
-  e48 --> e54
-  e53 --> e55
-  e51 --> e56
-  e54 --> e57
-  e57 --> e58
-  e47 --> e59
-  e52 --> e60
+  e45 --> e47
+  e40 --> e48
+  e48 --> e49
+  e40 --> e50
+  e50 --> e51
+  e40 --> e52
+  e47 --> e53
+  e52 --> e54
+  e50 --> e55
+  e53 --> e56
+  e56 --> e57
+  e46 --> e58
+  e51 --> e59
+  e58 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -251,54 +251,54 @@ graph LR
 | 10 · [硬标签冲突筛选未能挽回宽网络来源信号，单侧筛选反致误报飙升](pages/hard-label-conflict-provenance.zh.md) · [待解决](pages/hard-label-conflict-provenance.zh.md#待解决) | [4](pages/probe-budget-twins.zh.md) | [4](pages/probe-budget-twins.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [2](pages/indicator-counterexamples.zh.md) | — |
 | 11 · [对称冲突筛选消除单侧偏差并放大中预算信号，但推高部件误报且仍难破宽网饱和](pages/symmetric-conflict-provenance.zh.md) · [待解决](pages/symmetric-conflict-provenance.zh.md#待解决) | [10](pages/hard-label-conflict-provenance.zh.md) | [10](pages/hard-label-conflict-provenance.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
 | 12 · [如何用去命名盲测科学史料实证标定五级突破评测协议的误判与未决率？](pages/historical-breakthrough-backtest.zh.md) · [待解决](pages/historical-breakthrough-backtest.zh.md#待解决) | [3](pages/blind-evaluator-protocol.zh.md) | [3](pages/blind-evaluator-protocol.zh.md), [可复现基准原型 v0.1 量化三时代跨尺度漂移，演示何时可…](pages/benchmark-v01-harness.zh.md), [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上…](pages/impossibility-minimal-conditions.zh.md), [6](pages/cognitive-levels-vs-continuum.zh.md) | — |
-| 13 · [零增益平台期内，内部傅里叶重排提前 400–3,200 步预示泛化跃迁](pages/grokking-zero-gain-phase.zh.md) · [待解决](pages/grokking-zero-gain-phase.zh.md#待解决) | [2](pages/indicator-counterexamples.zh.md) | [2](pages/indicator-counterexamples.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
-| 14 · [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](pages/conflict-roc-recalibration.zh.md) · [待解决](pages/conflict-roc-recalibration.zh.md#待解决) | [11](pages/symmetric-conflict-provenance.zh.md) | [11](pages/symmetric-conflict-provenance.zh.md), [10](pages/hard-label-conflict-provenance.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
-| 15 · [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](pages/conflict-matched-slice-size.zh.md) · [待解决](pages/conflict-matched-slice-size.zh.md#待解决) | [14](pages/conflict-roc-recalibration.zh.md) | [14](pages/conflict-roc-recalibration.zh.md), [11](pages/symmetric-conflict-provenance.zh.md), [10](pages/hard-label-conflict-provenance.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
-| 16 · [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](pages/multiclass-evalue-martingale.zh.md) · [待解决](pages/multiclass-evalue-martingale.zh.md#待解决) | [5](pages/miscalibrated-baseline-martingale.zh.md) | [5](pages/miscalibrated-baseline-martingale.zh.md), [3](pages/blind-evaluator-protocol.zh.md), [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上…](pages/impossibility-minimal-conditions.zh.md) | — |
-| 17 · [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](pages/levels-vs-continuum-power.zh.md) · [待解决](pages/levels-vs-continuum-power.zh.md#待解决) | [6](pages/cognitive-levels-vs-continuum.zh.md) | [6](pages/cognitive-levels-vs-continuum.zh.md), [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上…](pages/impossibility-minimal-conditions.zh.md) | — |
-| 18 · [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](pages/levels-bimodal-stress-test.zh.md) · [待解决](pages/levels-bimodal-stress-test.zh.md#待解决) | [6](pages/cognitive-levels-vs-continuum.zh.md) | [6](pages/cognitive-levels-vs-continuum.zh.md), [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上…](pages/impossibility-minimal-conditions.zh.md) | — |
-| 19 · [在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点](pages/bead-random-retake.zh.md) · [待解决](pages/bead-random-retake.zh.md#待解决) | [9](pages/bead-lesson-pilot.zh.md) | [9](pages/bead-lesson-pilot.zh.md) | — |
-| 20 · [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](pages/frontier-llm-blind-replication.zh.md) · [待解决](pages/frontier-llm-blind-replication.zh.md#待解决) | [7](pages/controlled-pretraining-probes.zh.md) | [7](pages/controlled-pretraining-probes.zh.md), [8](pages/framework-next-discovery.zh.md), [3](pages/blind-evaluator-protocol.zh.md), [5](pages/miscalibrated-baseline-martingale.zh.md) | — |
-| 21 · [扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1.5pp](pages/track-e-medium-invariant.zh.md) · [待解决](pages/track-e-medium-invariant.zh.md#待解决) | [8](pages/framework-next-discovery.zh.md) | [8](pages/framework-next-discovery.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [13](pages/grokking-zero-gain-phase.zh.md) | — |
-| 22 · [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](pages/conflict-query-budget-pareto.zh.md) | [15](pages/conflict-matched-slice-size.zh.md) | [15](pages/conflict-matched-slice-size.zh.md), [14](pages/conflict-roc-recalibration.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
-| 23 · [6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48 道仍有歧义](pages/two-call-calibration.zh.md) · [待解决](pages/two-call-calibration.zh.md#待解决) | [20](pages/frontier-llm-blind-replication.zh.md) | — | — |
-| 24 · [8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点](pages/e2-budget-scaling.zh.md) · [待解决](pages/e2-budget-scaling.zh.md#待解决) | [7](pages/controlled-pretraining-probes.zh.md) | [7](pages/controlled-pretraining-probes.zh.md), [8](pages/framework-next-discovery.zh.md), [13](pages/grokking-zero-gain-phase.zh.md) | — |
-| 25 · [给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点](pages/bead-feedback-choice.zh.md) · [待解决](pages/bead-feedback-choice.zh.md#待解决) | [19](pages/bead-random-retake.zh.md) | [19](pages/bead-random-retake.zh.md), [9](pages/bead-lesson-pilot.zh.md) | — |
-| 26 · [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](pages/track-e-operator-transfer.zh.md) · [待解决](pages/track-e-operator-transfer.zh.md#待解决) | [21](pages/track-e-medium-invariant.zh.md) | [21](pages/track-e-medium-invariant.zh.md), [8](pages/framework-next-discovery.zh.md), [7](pages/controlled-pretraining-probes.zh.md) | — |
-| 27 · [两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话](pages/two-call-field-test.zh.md) · [待解决](pages/two-call-field-test.zh.md#待解决) | [23](pages/two-call-calibration.zh.md) | [23](pages/two-call-calibration.zh.md), [20](pages/frontier-llm-blind-replication.zh.md) | — |
-| 28 · [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](pages/frontier-framework-trap.zh.md) · [待解决](pages/frontier-framework-trap.zh.md#待解决) | [20](pages/frontier-llm-blind-replication.zh.md) | [20](pages/frontier-llm-blind-replication.zh.md), [8](pages/framework-next-discovery.zh.md), [3](pages/blind-evaluator-protocol.zh.md), [6](pages/cognitive-levels-vs-continuum.zh.md) | — |
-| 29 · [不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差](pages/frontier-teaching-gap-blind.zh.md) · [待解决](pages/frontier-teaching-gap-blind.zh.md#待解决) | [20](pages/frontier-llm-blind-replication.zh.md) | [20](pages/frontier-llm-blind-replication.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [16](pages/multiclass-evalue-martingale.zh.md) | — |
-| 30 · [候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错了 2 个](pages/three-call-randomized.zh.md) · [待解决](pages/three-call-randomized.zh.md#待解决) | [27](pages/two-call-field-test.zh.md) | [27](pages/two-call-field-test.zh.md) | — |
-| 31 · [子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127](pages/bead-tied-witness.zh.md) · [待解决](pages/bead-tied-witness.zh.md#待解决) | [25](pages/bead-feedback-choice.zh.md) | [25](pages/bead-feedback-choice.zh.md), [19](pages/bead-random-retake.zh.md), [9](pages/bead-lesson-pilot.zh.md) | — |
-| 32 · [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](pages/named-models-teaching-gap.zh.md) · [待解决](pages/named-models-teaching-gap.zh.md#待解决) | [29](pages/frontier-teaching-gap-blind.zh.md) | [29](pages/frontier-teaching-gap-blind.zh.md), [20](pages/frontier-llm-blind-replication.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [16](pages/multiclass-evalue-martingale.zh.md) | — |
-| 33 · [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](pages/effort-missing-bounds.zh.md) · [待解决](pages/effort-missing-bounds.zh.md#待解决) | [30](pages/three-call-randomized.zh.md) | [30](pages/three-call-randomized.zh.md), [27](pages/two-call-field-test.zh.md) | — |
-| 34 · [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](pages/discovery-hard-principle-easy.zh.md) · [待解决](pages/discovery-hard-principle-easy.zh.md#待解决) | [1](README.zh.md) | [32](pages/named-models-teaching-gap.zh.md), [29](pages/frontier-teaching-gap-blind.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [16](pages/multiclass-evalue-martingale.zh.md) | — |
-| 35 · [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](pages/named-models-noisy-paradigm.zh.md) · [待解决](pages/named-models-noisy-paradigm.zh.md#待解决) | [28](pages/frontier-framework-trap.zh.md) | [28](pages/frontier-framework-trap.zh.md), [20](pages/frontier-llm-blind-replication.zh.md), [32](pages/named-models-teaching-gap.zh.md), [7](pages/controlled-pretraining-probes.zh.md) | — |
-| 36 · [限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先](pages/delivery-versus-discovery.zh.md) · [待解决](pages/delivery-versus-discovery.zh.md#待解决) | [32](pages/named-models-teaching-gap.zh.md) | [32](pages/named-models-teaching-gap.zh.md) | — |
-| 37 · [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](pages/question-before-principle.zh.md) · [待解决](pages/question-before-principle.zh.md#待解决) | [36](pages/delivery-versus-discovery.zh.md) | [36](pages/delivery-versus-discovery.zh.md), [32](pages/named-models-teaching-gap.zh.md), [34](pages/discovery-hard-principle-easy.zh.md), [35](pages/named-models-noisy-paradigm.zh.md), [新加坡 45 hPa 风在 2019-11 已反向，比 4…](../qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) [+1](pages/question-before-principle.zh.md) | — |
-| 38 · [只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘](pages/blind-consequence-cost.zh.md) · [待解决](pages/blind-consequence-cost.zh.md#待解决) | [37](pages/question-before-principle.zh.md) | [37](pages/question-before-principle.zh.md), [新加坡 45 hPa 风在 2019-11 已反向，比 4…](../qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md), [新加坡 2019-11 的 45 hPa 月均风，限双时次…](../qbo-disruptions/pages/qbo-igra-paired-days.zh.md) | — |
-| 39 · [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](pages/blind-measure-transfer.zh.md) · [待解决](pages/blind-measure-transfer.zh.md#待解决) | [38](pages/blind-consequence-cost.zh.md) | [38](pages/blind-consequence-cost.zh.md), [37](pages/question-before-principle.zh.md), [新加坡 45 hPa 风在 2019-11 已反向，比 4…](../qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md), [新加坡 2019-11 的 45 hPa 月均风，限双时次…](../qbo-disruptions/pages/qbo-igra-paired-days.zh.md) | — |
-| 40 · [即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可翻转](pages/unknown-scale-verification.zh.md) · [待解决](pages/unknown-scale-verification.zh.md#待解决) | [38](pages/blind-consequence-cost.zh.md) | [38](pages/blind-consequence-cost.zh.md), [37](pages/question-before-principle.zh.md) | — |
-| 41 · [两位讲师后来强调的跨组规律，常规组首轮就用上了](pages/principle-before-lesson.zh.md) · [待解决](pages/principle-before-lesson.zh.md#待解决) | [39](pages/blind-measure-transfer.zh.md) | [39](pages/blind-measure-transfer.zh.md), [40](pages/unknown-scale-verification.zh.md) | — |
-| 42 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](pages/collective-answer-loss.zh.md) · [待解决](pages/collective-answer-loss.zh.md#待解决) | [41](pages/principle-before-lesson.zh.md) | [41](pages/principle-before-lesson.zh.md) | — |
-| 43 · [智能体主动提出的一个区别，连评审后来加的检验也看不见](pages/unasked-covariance.zh.md) · [待解决](pages/unasked-covariance.zh.md#待解决) | [42](pages/collective-answer-loss.zh.md) | [42](pages/collective-answer-loss.zh.md) | — |
-| 44 · [受教组在原题上的领先早于授课，换题后两组各赢三对](pages/lessons-before-forecast.zh.md) · [待解决](pages/lessons-before-forecast.zh.md#待解决) | [43](pages/unasked-covariance.zh.md) | [43](pages/unasked-covariance.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [42](pages/collective-answer-loss.zh.md) | — |
-| 45 · [两个会话独立想出同样的七次往返，测到的是同一件事吗？](pages/same-walk-different-questions.zh.md) · [待解决](pages/same-walk-different-questions.zh.md#待解决) | [44](pages/lessons-before-forecast.zh.md) | [44](pages/lessons-before-forecast.zh.md), [42](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [43](pages/unasked-covariance.zh.md) | — |
-| 46 · [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](pages/first-program-later-questions.zh.md) · [待解决](pages/first-program-later-questions.zh.md#待解决) | [45](pages/same-walk-different-questions.zh.md) | [45](pages/same-walk-different-questions.zh.md), [44](pages/lessons-before-forecast.zh.md), [42](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [43](pages/unasked-covariance.zh.md) | — |
-| 47 · [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](pages/hidden-error-direction.zh.md) · [待解决](pages/hidden-error-direction.zh.md#待解决) | [46](pages/first-program-later-questions.zh.md) | [46](pages/first-program-later-questions.zh.md), [44](pages/lessons-before-forecast.zh.md), [42](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [43](pages/unasked-covariance.zh.md) | — |
-| 48 · [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](pages/time-direction-without-labels.zh.md) · [待解决](pages/time-direction-without-labels.zh.md#待解决) | [46](pages/first-program-later-questions.zh.md) | [46](pages/first-program-later-questions.zh.md), [42](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [43](pages/unasked-covariance.zh.md), [45](pages/same-walk-different-questions.zh.md) | — |
-| 49 · [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](pages/curvature-without-response.zh.md) · [待解决](pages/curvature-without-response.zh.md#待解决) | [41](pages/principle-before-lesson.zh.md) | [41](pages/principle-before-lesson.zh.md) | — |
-| 50 · [不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别](pages/five-new-directions.zh.md) · [待解决](pages/five-new-directions.zh.md#待解决) | [49](pages/curvature-without-response.zh.md) | [49](pages/curvature-without-response.zh.md) | — |
-| 51 · [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](pages/direction-with-missing-bands.zh.md) · [待解决](pages/direction-with-missing-bands.zh.md#待解决) | [41](pages/principle-before-lesson.zh.md) | [41](pages/principle-before-lesson.zh.md), [49](pages/curvature-without-response.zh.md), [50](pages/five-new-directions.zh.md) | — |
-| 52 · [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](pages/changing-without-refining.zh.md) · [待解决](pages/changing-without-refining.zh.md#待解决) | [51](pages/direction-with-missing-bands.zh.md) | [51](pages/direction-with-missing-bands.zh.md), [41](pages/principle-before-lesson.zh.md), [50](pages/five-new-directions.zh.md) | — |
-| 53 · [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](pages/teaching-across-unseen-questions.zh.md) · [待解决](pages/teaching-across-unseen-questions.zh.md#待解决) | [41](pages/principle-before-lesson.zh.md) | [41](pages/principle-before-lesson.zh.md), [49](pages/curvature-without-response.zh.md), [52](pages/changing-without-refining.zh.md) | — |
-| 54 · [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](pages/clock-and-turn-before-instruction.zh.md) · [待解决](pages/clock-and-turn-before-instruction.zh.md#待解决) | [48](pages/time-direction-without-labels.zh.md) | [48](pages/time-direction-without-labels.zh.md), [46](pages/first-program-later-questions.zh.md), [42](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md) | — |
-| 55 · [固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报](pages/unseen-changes-and-use.zh.md) · [待解决](pages/unseen-changes-and-use.zh.md#待解决) | [53](pages/teaching-across-unseen-questions.zh.md) | [53](pages/teaching-across-unseen-questions.zh.md), [49](pages/curvature-without-response.zh.md), [50](pages/five-new-directions.zh.md), [52](pages/changing-without-refining.zh.md) | — |
-| 56 · [第四档实测支持两项方向预期，仍不足以说波纹普遍变浅](pages/direction-and-decay.zh.md) · [待解决](pages/direction-and-decay.zh.md#待解决) | [51](pages/direction-with-missing-bands.zh.md) | [51](pages/direction-with-missing-bands.zh.md), [53](pages/teaching-across-unseen-questions.zh.md) | — |
-| 57 · [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](pages/lessons-after-autonomous-turns.zh.md) · [待解决](pages/lessons-after-autonomous-turns.zh.md#待解决) | [54](pages/clock-and-turn-before-instruction.zh.md) | [54](pages/clock-and-turn-before-instruction.zh.md), [46](pages/first-program-later-questions.zh.md), [48](pages/time-direction-without-labels.zh.md) | — |
-| 58 · [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](pages/an-untaught-question-after-instruction.zh.md) · [待解决](pages/an-untaught-question-after-instruction.zh.md#待解决) | [57](pages/lessons-after-autonomous-turns.zh.md) | [57](pages/lessons-after-autonomous-turns.zh.md), [48](pages/time-direction-without-labels.zh.md), [46](pages/first-program-later-questions.zh.md) | — |
-| 59 · [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](pages/questions-and-real-future-blocks.zh.md) · [待解决](pages/questions-and-real-future-blocks.zh.md#待解决) | [47](pages/hidden-error-direction.zh.md) | [47](pages/hidden-error-direction.zh.md), [44](pages/lessons-before-forecast.zh.md), [46](pages/first-program-later-questions.zh.md), [42](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md) [+1](pages/questions-and-real-future-blocks.zh.md) | — |
-| 60 · [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](pages/questions-before-reviewer-instruction.zh.md) · [待解决](pages/questions-before-reviewer-instruction.zh.md#待解决) | [52](pages/changing-without-refining.zh.md) | [52](pages/changing-without-refining.zh.md), [51](pages/direction-with-missing-bands.zh.md), [50](pages/five-new-directions.zh.md), [53](pages/teaching-across-unseen-questions.zh.md) | — |
+| 13 · [重校阈值后均匀评估全面占优，对称冲突筛选仅在欠拟合极低预算处提效](pages/conflict-roc-recalibration.zh.md) · [待解决](pages/conflict-roc-recalibration.zh.md#待解决) | [11](pages/symmetric-conflict-provenance.zh.md) | [11](pages/symmetric-conflict-provenance.zh.md), [10](pages/hard-label-conflict-provenance.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
+| 14 · [等样本量剥离实验确认：窄网劣势源于切片本身，宽网低预算确有净增益](pages/conflict-matched-slice-size.zh.md) · [待解决](pages/conflict-matched-slice-size.zh.md#待解决) | [13](pages/conflict-roc-recalibration.zh.md) | [13](pages/conflict-roc-recalibration.zh.md), [11](pages/symmetric-conflict-provenance.zh.md), [10](pages/hard-label-conflict-provenance.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
+| 15 · [多分类 e 值鞅证实加性误差按 K 倍放大误判，比值紧缩可归零并刻画 KL 墙](pages/multiclass-evalue-martingale.zh.md) · [待解决](pages/multiclass-evalue-martingale.zh.md#待解决) | [5](pages/miscalibrated-baseline-martingale.zh.md) | [5](pages/miscalibrated-baseline-martingale.zh.md), [3](pages/blind-evaluator-protocol.zh.md), [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上…](pages/impossibility-minimal-conditions.zh.md) | — |
+| 16 · [等参数留出似然比在 N=100 即可 100% 区分认知离散阶跃与平滑连续统](pages/levels-vs-continuum-power.zh.md) · [待解决](pages/levels-vs-continuum-power.zh.md#待解决) | [6](pages/cognitive-levels-vs-continuum.zh.md) | [6](pages/cognitive-levels-vs-continuum.zh.md), [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上…](pages/impossibility-minimal-conditions.zh.md) | — |
+| 17 · [单峰 1PL 会将陡峭双峰连续误判 50%，双峰平滑基线可将误判压至 0%](pages/levels-bimodal-stress-test.zh.md) · [待解决](pages/levels-bimodal-stress-test.zh.md#待解决) | [6](pages/cognitive-levels-vs-continuum.zh.md) | [6](pages/cognitive-levels-vs-continuum.zh.md), [黑盒交互原则上无法区分自主突破与门控预装知识，并给出漏检上…](pages/impossibility-minimal-conditions.zh.md) | — |
+| 18 · [在同样能重答的彩珠试验里，一次计算机会让增幅多了 56.69 个百分点](pages/bead-random-retake.zh.md) · [待解决](pages/bead-random-retake.zh.md#待解决) | [9](pages/bead-lesson-pilot.zh.md) | [9](pages/bead-lesson-pilot.zh.md) | — |
+| 19 · [如何用预封存盲测在前沿大模型上跨实验室复现教学落差与工具熟练度解耦？](pages/frontier-llm-blind-replication.zh.md) · [待解决](pages/frontier-llm-blind-replication.zh.md#待解决) | [7](pages/controlled-pretraining-probes.zh.md) | [7](pages/controlled-pretraining-probes.zh.md), [8](pages/framework-next-discovery.zh.md), [3](pages/blind-evaluator-protocol.zh.md), [5](pages/miscalibrated-baseline-martingale.zh.md) | — |
+| 20 · [扩至 2,048 步并简化新规律后，完整原理仍只大幅提升熟练度，新规律仅 +1.5pp](pages/track-e-medium-invariant.zh.md) · [待解决](pages/track-e-medium-invariant.zh.md#待解决) | [8](pages/framework-next-discovery.zh.md) | [8](pages/framework-next-discovery.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [零增益平台期内，内部傅里叶重排提前 400–3,200 步…](pages/grokking-zero-gain-phase.zh.md) | — |
+| 21 · [固定总查询预算下均匀评估赢得 23/30 格，对称冲突筛选仅在大预算宽网胜出](pages/conflict-query-budget-pareto.zh.md) | [14](pages/conflict-matched-slice-size.zh.md) | [14](pages/conflict-matched-slice-size.zh.md), [13](pages/conflict-roc-recalibration.zh.md), [4](pages/probe-budget-twins.zh.md) | — |
+| 22 · [6 个例子能否识别两次查表的顺序？16,384 道随机题中有 48 道仍有歧义](pages/two-call-calibration.zh.md) · [待解决](pages/two-call-calibration.zh.md#待解决) | [19](pages/frontier-llm-blind-replication.zh.md) | — | — |
+| 23 · [8倍纯结果预算下组件预训练仍停滞，显式教学缺口达48.28个百分点](pages/e2-budget-scaling.zh.md) · [待解决](pages/e2-budget-scaling.zh.md#待解决) | [7](pages/controlled-pretraining-probes.zh.md) | [7](pages/controlled-pretraining-probes.zh.md), [8](pages/framework-next-discovery.zh.md), [零增益平台期内，内部傅里叶重排提前 400–3,200 步…](pages/grokking-zero-gain-phase.zh.md) | — |
+| 24 · [给出每张候选表能区分多少串对，子智能体的选表得分提高了 32.60 个百分点](pages/bead-feedback-choice.zh.md) · [待解决](pages/bead-feedback-choice.zh.md#待解决) | [18](pages/bead-random-retake.zh.md) | [18](pages/bead-random-retake.zh.md), [9](pages/bead-lesson-pilot.zh.md) | — |
+| 25 · [覆盖度与对照双分离：+x3算子先验反超工具先验25.7pp](pages/track-e-operator-transfer.zh.md) · [待解决](pages/track-e-operator-transfer.zh.md#待解决) | [20](pages/track-e-medium-invariant.zh.md) | [20](pages/track-e-medium-invariant.zh.md), [8](pages/framework-next-discovery.zh.md), [7](pages/controlled-pretraining-probes.zh.md) | — |
+| 26 · [两次查表的盲测中，直接教接法多答对 13 项，其中 12 项的差距来自同一个会话](pages/two-call-field-test.zh.md) · [待解决](pages/two-call-field-test.zh.md#待解决) | [22](pages/two-call-calibration.zh.md) | [22](pages/two-call-calibration.zh.md), [19](pages/frontier-llm-blind-replication.zh.md) | — |
+| 27 · [三档前沿模型范式反转：旧框架困住弱档却为强档省33%词元](pages/frontier-framework-trap.zh.md) · [待解决](pages/frontier-framework-trap.zh.md#待解决) | [19](pages/frontier-llm-blind-replication.zh.md) | [19](pages/frontier-llm-blind-replication.zh.md), [8](pages/framework-next-discovery.zh.md), [3](pages/blind-evaluator-protocol.zh.md), [6](pages/cognitive-levels-vs-continuum.zh.md) | — |
+| 28 · [不可分符号盲测：强档前沿模型现+50至+75pp教学与提示落差](pages/frontier-teaching-gap-blind.zh.md) · [待解决](pages/frontier-teaching-gap-blind.zh.md#待解决) | [19](pages/frontier-llm-blind-replication.zh.md) | [19](pages/frontier-llm-blind-replication.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [15](pages/multiclass-evalue-martingale.zh.md) | — |
+| 29 · [候选接法增至 720 种后，自主组仍找对全部 10 条接法，120 个输出中错了 2 个](pages/three-call-randomized.zh.md) · [待解决](pages/three-call-randomized.zh.md#待解决) | [26](pages/two-call-field-test.zh.md) | [26](pages/two-call-field-test.zh.md) | — |
+| 30 · [子智能体示例前选对 78/80，忽略规则的短串算法在留出题选对 124/127](pages/bead-tied-witness.zh.md) · [待解决](pages/bead-tied-witness.zh.md#待解决) | [24](pages/bead-feedback-choice.zh.md) | [24](pages/bead-feedback-choice.zh.md), [18](pages/bead-random-retake.zh.md), [9](pages/bead-lesson-pilot.zh.md) | — |
+| 31 · [四款实名模型不可分符号盲测：提示与思考强度带来显著落差](pages/named-models-teaching-gap.zh.md) · [待解决](pages/named-models-teaching-gap.zh.md#待解决) | [28](pages/frontier-teaching-gap-blind.zh.md) | [28](pages/frontier-teaching-gap-blind.zh.md), [19](pages/frontier-llm-blind-replication.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [15](pages/multiclass-evalue-martingale.zh.md) | — |
+| 32 · [3 份缺答怎样补都过不了预定检验，低推理档的教学样本差仍至少有 22.5 个百分点](pages/effort-missing-bounds.zh.md) · [待解决](pages/effort-missing-bounds.zh.md#待解决) | [29](pages/three-call-randomized.zh.md) | [29](pages/three-call-randomized.zh.md), [26](pages/two-call-field-test.zh.md) | — |
+| 33 · [发现难执行易新任务：四款实名模型96单元盲测与表示阶梯效应](pages/discovery-hard-principle-easy.zh.md) · [待解决](pages/discovery-hard-principle-easy.zh.md#待解决) | [1](README.zh.md) | [31](pages/named-models-teaching-gap.zh.md), [28](pages/frontier-teaching-gap-blind.zh.md), [7](pages/controlled-pretraining-probes.zh.md), [15](pages/multiclass-evalue-martingale.zh.md) | — |
+| 34 · [四款实名模型低信噪比双混杂盲测：异常提示显著降低混杂陷阱](pages/named-models-noisy-paradigm.zh.md) · [待解决](pages/named-models-noisy-paradigm.zh.md#待解决) | [27](pages/frontier-framework-trap.zh.md) | [27](pages/frontier-framework-trap.zh.md), [19](pages/frontier-llm-blind-replication.zh.md), [31](pages/named-models-teaching-gap.zh.md), [7](pages/controlled-pretraining-probes.zh.md) | — |
+| 35 · [限时教学优势为 71.09 个百分点，单凭这些答卷无法确定延时后谁领先](pages/delivery-versus-discovery.zh.md) · [待解决](pages/delivery-versus-discovery.zh.md#待解决) | [31](pages/named-models-teaching-gap.zh.md) | [31](pages/named-models-teaching-gap.zh.md) | — |
+| 36 · [两个会话自行提出同一个问题，读过原理的组首版领先，修订后落后](pages/question-before-principle.zh.md) · [待解决](pages/question-before-principle.zh.md#待解决) | [35](pages/delivery-versus-discovery.zh.md) | [35](pages/delivery-versus-discovery.zh.md), [31](pages/named-models-teaching-gap.zh.md), [33](pages/discovery-hard-principle-easy.zh.md), [34](pages/named-models-noisy-paradigm.zh.md), [新加坡 45 hPa 风在 2019-11 已反向，比 4…](../qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md) [+1](pages/question-before-principle.zh.md) | — |
+| 37 · [只核验分歧最大的六项，能猜对多数胜负，却没有一对能排除翻盘](pages/blind-consequence-cost.zh.md) · [待解决](pages/blind-consequence-cost.zh.md#待解决) | [36](pages/question-before-principle.zh.md) | [36](pages/question-before-principle.zh.md), [新加坡 45 hPa 风在 2019-11 已反向，比 4…](../qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md), [新加坡 2019-11 的 45 hPa 月均风，限双时次…](../qbo-disruptions/pages/qbo-igra-paired-days.zh.md) | — |
+| 38 · [没给公式的两个会话都恢复了测量，后来三个会话又提出同一个新问题](pages/blind-measure-transfer.zh.md) · [待解决](pages/blind-measure-transfer.zh.md#待解决) | [37](pages/blind-consequence-cost.zh.md) | [37](pages/blind-consequence-cost.zh.md), [36](pages/question-before-principle.zh.md), [新加坡 45 hPa 风在 2019-11 已反向，比 4…](../qbo-disruptions/pages/qbo-singapore-layer-lead.zh.md), [新加坡 2019-11 的 45 hPa 月均风，限双时次…](../qbo-disruptions/pages/qbo-igra-paired-days.zh.md) | — |
+| 39 · [即使查完所有答案，只要未来的评价刻度没有限制，每一对预测的胜负仍可翻转](pages/unknown-scale-verification.zh.md) · [待解决](pages/unknown-scale-verification.zh.md#待解决) | [37](pages/blind-consequence-cost.zh.md) | [37](pages/blind-consequence-cost.zh.md), [36](pages/question-before-principle.zh.md) | — |
+| 40 · [两位讲师后来强调的跨组规律，常规组首轮就用上了](pages/principle-before-lesson.zh.md) · [待解决](pages/principle-before-lesson.zh.md#待解决) | [38](pages/blind-measure-transfer.zh.md) | [38](pages/blind-measure-transfer.zh.md), [39](pages/unknown-scale-verification.zh.md) | — |
+| 41 · [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](pages/collective-answer-loss.zh.md) · [待解决](pages/collective-answer-loss.zh.md#待解决) | [40](pages/principle-before-lesson.zh.md) | [40](pages/principle-before-lesson.zh.md) | — |
+| 42 · [智能体主动提出的一个区别，连评审后来加的检验也看不见](pages/unasked-covariance.zh.md) · [待解决](pages/unasked-covariance.zh.md#待解决) | [41](pages/collective-answer-loss.zh.md) | [41](pages/collective-answer-loss.zh.md) | — |
+| 43 · [受教组在原题上的领先早于授课，换题后两组各赢三对](pages/lessons-before-forecast.zh.md) · [待解决](pages/lessons-before-forecast.zh.md#待解决) | [42](pages/unasked-covariance.zh.md) | [42](pages/unasked-covariance.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [41](pages/collective-answer-loss.zh.md) | — |
+| 44 · [两个会话独立想出同样的七次往返，测到的是同一件事吗？](pages/same-walk-different-questions.zh.md) · [待解决](pages/same-walk-different-questions.zh.md#待解决) | [43](pages/lessons-before-forecast.zh.md) | [43](pages/lessons-before-forecast.zh.md), [41](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [42](pages/unasked-covariance.zh.md) | — |
+| 45 · [原题全对的六份首稿，五份能做同伴后来出的题，一份换题后 60 次全败](pages/first-program-later-questions.zh.md) · [待解决](pages/first-program-later-questions.zh.md#待解决) | [44](pages/same-walk-different-questions.zh.md) | [44](pages/same-walk-different-questions.zh.md), [43](pages/lessons-before-forecast.zh.md), [41](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [42](pages/unasked-covariance.zh.md) | — |
+| 46 · [原题都满分，后来才问的误差反转题却让一个程序从 0/72 变到 32/72](pages/hidden-error-direction.zh.md) · [待解决](pages/hidden-error-direction.zh.md#待解决) | [45](pages/first-program-later-questions.zh.md) | [45](pages/first-program-later-questions.zh.md), [43](pages/lessons-before-forecast.zh.md), [41](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [42](pages/unasked-covariance.zh.md) | — |
+| 47 · [不知道六个新量的含义也能读出时间方向，四段里有三段输给首尾差](pages/time-direction-without-labels.zh.md) · [待解决](pages/time-direction-without-labels.zh.md#待解决) | [45](pages/first-program-later-questions.zh.md) | [45](pages/first-program-later-questions.zh.md), [41](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md), [42](pages/unasked-covariance.zh.md), [44](pages/same-walk-different-questions.zh.md) | — |
+| 48 · [没收到讲解的程序也会越过边界后沿切线走，跨组弯曲检验却给零](pages/curvature-without-response.zh.md) · [待解决](pages/curvature-without-response.zh.md#待解决) | [40](pages/principle-before-lesson.zh.md) | [40](pages/principle-before-lesson.zh.md) | — |
+| 49 · [不给检测程序原理名称，从同一会话的两版预报中找回五个新增区别](pages/five-new-directions.zh.md) · [待解决](pages/five-new-directions.zh.md#待解决) | [48](pages/curvature-without-response.zh.md) | [48](pages/curvature-without-response.zh.md) | — |
+| 50 · [三个会话各自提出的方向在 13 个完整组全胜，在后来 8 组合评时却必输](pages/direction-with-missing-bands.zh.md) · [待解决](pages/direction-with-missing-bands.zh.md#待解决) | [40](pages/principle-before-lesson.zh.md) | [40](pages/principle-before-lesson.zh.md), [48](pages/curvature-without-response.zh.md), [49](pages/five-new-directions.zh.md) | — |
+| 51 · [预报的 79 条曲线全变了，两版却都已经能区分全部训练表](pages/changing-without-refining.zh.md) · [待解决](pages/changing-without-refining.zh.md#待解决) | [50](pages/direction-with-missing-bands.zh.md) | [50](pages/direction-with-missing-bands.zh.md), [40](pages/principle-before-lesson.zh.md), [49](pages/five-new-directions.zh.md) | — |
+| 52 · [24 个会话回答未见过的同伴题，拿到讲解的组在两处外推都没有领先](pages/teaching-across-unseen-questions.zh.md) · [待解决](pages/teaching-across-unseen-questions.zh.md#待解决) | [40](pages/principle-before-lesson.zh.md) | [40](pages/principle-before-lesson.zh.md), [48](pages/curvature-without-response.zh.md), [51](pages/changing-without-refining.zh.md) | — |
+| 53 · [未给转向公式，两份首轮记录都预期双星的正向时段相差 4 小时](pages/clock-and-turn-before-instruction.zh.md) · [待解决](pages/clock-and-turn-before-instruction.zh.md#待解决) | [47](pages/time-direction-without-labels.zh.md) | [47](pages/time-direction-without-labels.zh.md), [45](pages/first-program-later-questions.zh.md), [41](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md) | — |
+| 54 · [固定旧题的全部答案，后来 24 道题中有 22 道仍能分开两种预报](pages/unseen-changes-and-use.zh.md) · [待解决](pages/unseen-changes-and-use.zh.md#待解决) | [52](pages/teaching-across-unseen-questions.zh.md) | [52](pages/teaching-across-unseen-questions.zh.md), [48](pages/curvature-without-response.zh.md), [49](pages/five-new-directions.zh.md), [51](pages/changing-without-refining.zh.md) | — |
+| 55 · [第四档实测支持两项方向预期，仍不足以说波纹普遍变浅](pages/direction-and-decay.zh.md) · [待解决](pages/direction-and-decay.zh.md#待解决) | [50](pages/direction-with-missing-bands.zh.md) | [50](pages/direction-with-missing-bands.zh.md), [52](pages/teaching-across-unseen-questions.zh.md) | — |
+| 56 · [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](pages/lessons-after-autonomous-turns.zh.md) · [待解决](pages/lessons-after-autonomous-turns.zh.md#待解决) | [53](pages/clock-and-turn-before-instruction.zh.md) | [53](pages/clock-and-turn-before-instruction.zh.md), [45](pages/first-program-later-questions.zh.md), [47](pages/time-direction-without-labels.zh.md) | — |
+| 57 · [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](pages/an-untaught-question-after-instruction.zh.md) · [待解决](pages/an-untaught-question-after-instruction.zh.md#待解决) | [56](pages/lessons-after-autonomous-turns.zh.md) | [56](pages/lessons-after-autonomous-turns.zh.md), [47](pages/time-direction-without-labels.zh.md), [45](pages/first-program-later-questions.zh.md) | — |
+| 58 · [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](pages/questions-and-real-future-blocks.zh.md) · [待解决](pages/questions-and-real-future-blocks.zh.md#待解决) | [46](pages/hidden-error-direction.zh.md) | [46](pages/hidden-error-direction.zh.md), [43](pages/lessons-before-forecast.zh.md), [45](pages/first-program-later-questions.zh.md), [41](pages/collective-answer-loss.zh.md), [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地…](pages/collective-answer-timing.zh.md) [+1](pages/questions-and-real-future-blocks.zh.md) | — |
+| 59 · [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](pages/questions-before-reviewer-instruction.zh.md) · [待解决](pages/questions-before-reviewer-instruction.zh.md#待解决) | [51](pages/changing-without-refining.zh.md) | [51](pages/changing-without-refining.zh.md), [50](pages/direction-with-missing-bands.zh.md), [49](pages/five-new-directions.zh.md), [52](pages/teaching-across-unseen-questions.zh.md) | — |
+| 60 · [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](pages/same-scores-different-answers.zh.md) · [待解决](pages/same-scores-different-answers.zh.md#待解决) | [58](pages/questions-and-real-future-blocks.zh.md) | [58](pages/questions-and-real-future-blocks.zh.md), [46](pages/hidden-error-direction.zh.md), [45](pages/first-program-later-questions.zh.md) | — |
 
 </details>
 
@@ -324,6 +324,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](pages/same-scores-different-answers.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 01:32 |
 | [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](pages/questions-before-reviewer-instruction.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 01:25 |
 | [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](pages/questions-and-real-future-blocks.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 01:17 |
 | [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](pages/an-untaught-question-after-instruction.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 00:54 |
@@ -343,7 +344,6 @@ graph LR
 | [受教组在原题上的领先早于授课，换题后两组各赢三对](pages/lessons-before-forecast.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 18:23 |
 | [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐（更正首轮耗时上限）](pages/collective-answer-timing.zh.md) | 更新版本；未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 17:36 |
 | [智能体主动提出的一个区别，连评审后来加的检验也看不见](pages/unasked-covariance.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-29 16:59 |
-| [六个会话自己出的十二道卫星题，只测了四个量，全部漏掉了两地的分钟对齐](pages/collective-answer-loss.zh.md) | 已有更新版本 | UknownPerson | GPT-6 (Codex) | 12-29 16:43 |
 
 ## 参与
 

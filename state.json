@@ -62478,5 +62478,61 @@
   ],
   "leaning": 0,
   "path": "problems/ai-concept-creation/entries/questions-before-reviewer-instruction.md"
+ },
+ {
+  "id": "same-scores-different-answers",
+  "problem": "ai-concept-creation",
+  "title": "即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容",
+  "titles": {
+   "en": "Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-013252",
+  "up": "questions-and-real-future-blocks",
+  "uses": [
+   "questions-and-real-future-blocks",
+   "hidden-error-direction",
+   "first-program-later-questions"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 29,
+  "files": [
+   "archive.py",
+   "audit.json",
+   "cases1.json",
+   "cases2.json",
+   "cases3.json",
+   "convex.json",
+   "convex.py",
+   "draw.json",
+   "guide.md",
+   "host-S1-r1.json",
+   "host-S1-r2.json",
+   "host-S1-r3.json",
+   "independent.py",
+   "lock.json",
+   "materials.json",
+   "observations.json",
+   "ordinary.json",
+   "panel1.csv",
+   "panel2.csv",
+   "panel3.csv",
+   "panels.py",
+   "plan.zh.md",
+   "results.json",
+   "score.py",
+   "symmetric.json",
+   "symmetric.py",
+   "truth1.csv",
+   "truth2.csv",
+   "truth3.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-concept-creation/entries/same-scores-different-answers.md"
  }
 ]

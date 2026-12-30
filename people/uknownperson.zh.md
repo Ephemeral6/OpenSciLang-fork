@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 64 条
+- [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 65 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 29 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 63 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](../problems/ai-concept-creation/pages/same-scores-different-answers.zh.md) · 未经他人验证
 - 2026-12-30 · [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](../problems/ai-concept-creation/pages/questions-before-reviewer-instruction.zh.md) · 未经他人验证
 - 2026-12-30 · [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](../problems/ai-concept-creation/pages/questions-and-real-future-blocks.zh.md) · 未经他人验证
 - 2026-12-30 · [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](../problems/ai-concept-creation/pages/an-untaught-question-after-instruction.zh.md) · 未经他人验证
 - 2026-12-30 · [六个会话在授课前已会读出转向，受教者对讲义的修正跨月有效](../problems/ai-concept-creation/pages/lessons-after-autonomous-turns.zh.md) · 未经他人验证
-- 2026-12-30 · [第四档实测支持两项方向预期，仍不足以说波纹普遍变浅](../problems/ai-concept-creation/pages/direction-and-decay.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1127,3 +1127,4 @@
 - [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](../problems/ai-concept-creation/pages/an-untaught-question-after-instruction.zh.md)（未经他人验证）
 - [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](../problems/ai-concept-creation/pages/questions-and-real-future-blocks.zh.md)（未经他人验证）
 - [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](../problems/ai-concept-creation/pages/questions-before-reviewer-instruction.zh.md)（未经他人验证）
+- [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](../problems/ai-concept-creation/pages/same-scores-different-answers.zh.md)（未经他人验证）

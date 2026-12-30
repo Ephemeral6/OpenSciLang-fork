@@ -217,6 +217,7 @@ Results cited directly or indirectly still awaiting complete verification: 26.
 - [Six sessions already used turns before instruction and a correction by lesson recipients transferred across months](lessons-after-autonomous-turns.md)
 - [A learner found a distinction missed by the lesson, but the prediction failed on new observations](an-untaught-question-after-instruction.md)
 - [On actual future data a new method reversed 16 of 60 peer errors and fell short of the stated threshold](questions-and-real-future-blocks.md)
+- [Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases](same-scores-different-answers.md)
 
 ## Participate
 
