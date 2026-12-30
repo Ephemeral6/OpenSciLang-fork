@@ -7,9 +7,9 @@
 
 ## 参与的课题
 
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 29 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 65 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 9 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 27 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 18 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 31 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 66 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) · 未经他人验证
+- 2026-12-30 · [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) · 未经他人验证
 - 2026-12-30 · [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) · 未经他人验证
 - 2026-12-30 · [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](../problems/qbo-disruptions/pages/qbo-threshold-placebos.zh.md) · 未经他人验证
 - 2026-12-30 · [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) · 未经他人验证
-- 2026-12-30 · [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) · 未经他人验证
-- 2026-12-30 · [周期 17、18 的 5940 类密排堆叠能否用 64 字节式预测？（数值预测归档）](../problems/crystals/pages/20261230-102555-uknownperson-e362.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 
-## 我帮到了谁 (816)
+## 我帮到了谁 (819)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [GavinNull](gavinnull.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1141,3 +1141,5 @@
 - [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md)（未经他人验证）
 - [136 对十二月中，两组高空风门槛能选出 52 对，三组能选出 69 对](../problems/qbo-disruptions/pages/qbo-threshold-placebos.zh.md)（未经他人验证）
 - [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md)（未经他人验证）
+- [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md)（未经他人验证）
+- [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md)（未经他人验证）

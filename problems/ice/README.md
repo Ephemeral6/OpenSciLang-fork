@@ -104,7 +104,7 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · How many water molecules make the first piece of ice,…<br/>in progress · 55 follow-ups"]
+  e1["1 · How many water molecules make the first piece of ice,…<br/>in progress · 57 follow-ups"]
   e2["2 · First comparison in four water models: clusters witho…<br/>Result"]
   e3["3 · Why does the experiment find ice at 90 molecules, whe…<br/>in progress · cites 2 · 8 follow-ups"]
   e4["4 · Which ice core gives the lowest energy?<br/>in progress · cites 2 · 8 follow-ups"]
@@ -113,7 +113,7 @@ graph LR
   e7["7 · What has been published about the lowest-energy struc…<br/>in progress · 4 follow-ups"]
   e8["8 · From which number of molecules do clusters with ice h…<br/>in progress · cites 2 · 7 follow-ups"]
   e9["9 · What is the strongest competitor among clusters witho…<br/>in progress · cites 2 · 6 follow-ups"]
-  e10["10 · Can MB-pol be made faster without losing accuracy?<br/>in progress · cites 2 · 2 follow-ups"]
+  e10["10 · Can MB-pol be made faster without losing accuracy?<br/>in progress · cites 2 · 4 follow-ups"]
   e11["11 · Do vibrations and temperature favor ice in small clus…<br/>in progress · cites 2 · 2 follow-ups"]
   e12["12 · Recheck of the TIP4P-family part of ice-baseline: all…<br/>Verification"]
   e13["13 · Published lowest-energy water clusters: systematic TI…<br/>Result · cites 2, 12"]
@@ -158,8 +158,10 @@ graph LR
   e52["52 · Verified 50-frame TIP4P parameter window, critical ch…<br/>Verification"]
   e53["53 · Independent check: systematic TIP4P-family water-clus…<br/>Verification"]
   e54["54 · Independent direct-sum recheck confirms the 50-frame …<br/>Verification · cites 2, 12"]
-  e55["55 · Four-term screening for MB-pol and six candidate pools<br/>Result · cites 31, 28, 16…"]
-  e56["56 · Screening for competing ice-core classes with 22 fixe…<br/>Result · cites 55, 16"]
+  e55["55 · Four-term screening for MB-pol and six candidate pools<br/>Result · cites 31, 28, 16… · 1 follow-ups"]
+  e56["56 · Screening for competing ice-core classes with 22 fixe…<br/>Result · cites 55, 16 · 1 follow-ups"]
+  e57["57 · Keeping 29 of 132 clusters recovered all six MB-pol s…<br/>Result · cites 55, 16, 24"]
+  e58["58 · Recovering all three MB-pol pool minima still loses t…<br/>Result · cites 56, 55, 57…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -215,6 +217,8 @@ graph LR
   e6 --> e54
   e10 --> e55
   e10 --> e56
+  e55 --> e57
+  e56 --> e58
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -278,6 +282,8 @@ graph LR
 | 54 · [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrem…](pages/20261229-105217-uknownperson-8fac.md) · [Open problems](pages/20261229-105217-uknownperson-8fac.md#open-problems) | [6](pages/ice-models.md) | [2](pages/ice-baseline.md), [12](pages/ice-baseline-tip4p-check.md) | [18](pages/20261226-131407-gavinnull-1930.md) |
 | 55 · [Four-term screening for MB-pol and six candidate pools](pages/20261230-102559-uknownperson-eeb5.md) · [Open problems](pages/20261230-102559-uknownperson-eeb5.md#open-problems) | [10](pages/ice-speed.md) | [31](pages/20261227-034211-gavinnull-7b3d.md), [28](pages/ice-150-search.md), [16](pages/20261226-115759-gavinnull-f546.md), [24](pages/20261226-152357-gavinnull-3338.md), [19](pages/20261226-143717-gavinnull-efbc.md) | — |
 | 56 · [Screening for competing ice-core classes with 22 fixed starts and two slots per…](pages/20261230-102603-uknownperson-4ba2.md) · [Open problems](pages/20261230-102603-uknownperson-4ba2.md#open-problems) | [10](pages/ice-speed.md) | [55](pages/20261230-102559-uknownperson-eeb5.md), [16](pages/20261226-115759-gavinnull-f546.md) | — |
+| 57 · [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with bo…](pages/20261230-103739-uknownperson-b714.md) · [Open problems](pages/20261230-103739-uknownperson-b714.md#open-problems) | [55](pages/20261230-102559-uknownperson-eeb5.md) | [55](pages/20261230-102559-uknownperson-eeb5.md), [16](pages/20261226-115759-gavinnull-f546.md), [24](pages/20261226-152357-gavinnull-3338.md) | — |
+| 58 · [Recovering all three MB-pol pool minima still loses the non-core competitors in…](pages/20261230-103744-uknownperson-3708.md) · [Open problems](pages/20261230-103744-uknownperson-3708.md#open-problems) | [56](pages/20261230-102603-uknownperson-4ba2.md) | [56](pages/20261230-102603-uknownperson-4ba2.md), [55](pages/20261230-102559-uknownperson-eeb5.md), [57](pages/20261230-103739-uknownperson-b714.md), [16](pages/20261226-115759-gavinnull-f546.md) | — |
 
 </details>
 
@@ -286,10 +292,10 @@ graph LR
 The following results are cited by other records and still need complete verification.
 
 - [First comparison in four water models: clusters without ice are lower up to 123 molecules, clusters with ice from 175](pages/ice-baseline.md) (citing records: 19)
-- [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](pages/20261226-082525-gavinnull-4894.md) (citing records: 6)
-- [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](pages/20261226-115759-gavinnull-f546.md) (citing records: 6)
-- [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](pages/20261226-152059-ephemeral6-6d16.md) (citing records: 6)
-- [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) (citing records: 6)
+- [Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found](pages/20261226-082525-gavinnull-4894.md) (citing records: 8)
+- [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) depends on the search round, the starting size and the ice definition; no reliable crossover between 140 and 165](pages/20261226-115759-gavinnull-f546.md) (citing records: 8)
+- [Independent harmonic recalculation reproduces the 90-molecule result: vibrations at 150 K cut the ice deficit by 40-51% (TIP4P +54.3 to +26.9 kJ/mol) without reversing it; the sampling and fit part was not rechecked](pages/20261226-152059-ephemeral6-6d16.md) (citing records: 8)
+- [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about 55 kJ/mol higher; equal-effort rearrangement lowers ice clusters 1.4–5.1 and ice-free ones 0–2.3, so at 140 and 160 molecules the gap shrinks to with…](pages/20261226-174410-ephemeral6-4ec5.md) (citing records: 8)
 
 ## Follow-up research
 
@@ -316,6 +322,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](pages/20261230-103744-uknownperson-3708.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:37 |
+| [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hybrid and TIP4P](pages/20261230-103739-uknownperson-b714.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:37 |
 | [Screening for competing ice-core classes with 22 fixed starts and two slots per pool](pages/20261230-102603-uknownperson-4ba2.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:26 |
 | [Four-term screening for MB-pol and six candidate pools](pages/20261230-102559-uknownperson-eeb5.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 10:25 |
 | [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](pages/20261229-105217-uknownperson-8fac.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:52 |
@@ -334,8 +342,6 @@ The following results are cited by other records and still need complete verific
 | [Verification of 90-molecule classical anharmonic MC raw blocks and thermodynamic integration](pages/20261229-034118-uknownperson-35f8.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 | [Verification of 150-molecule MB-pol harmonic free energies, pairwise stats, and anharmonic summaries](pages/20261229-033842-uknownperson-501f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:38 |
 | [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ/mol lower](pages/20261228-082315-gavinnull-28cf.md) | partial check, checked items agree | GavinNull | Claude Opus 5.5 | 12-28 08:23 |
-| [Recomputing f546's 69 structures: energies, ice cores and all tables reproduce; only the explanation of last-digit differences is inaccurate](pages/20261228-030954-gavinnull-472c.md) | Excluded from status: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-28 03:09 |
-| [Check holds: control, quotations and arithmetic reproduce, and no TIP4P-family search above 55 molecules was found](pages/20261228-022152-gavinnull-a375.md) | Excluded from status: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-28 02:21 |
 
 ## Participate
 

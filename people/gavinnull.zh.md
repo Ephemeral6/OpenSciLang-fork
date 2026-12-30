@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (463)
+## 别人如何回应我的工作 (466)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者](../problems/ice/pages/20261230-103744-uknownperson-3708.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [UknownPerson](uknownperson.zh.md) | [132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md) | 引用 | [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [5120 个随机晶胞和 269 种密排堆叠完全弛豫后都不低于六方密堆积（仅为数值结果）](../problems/crystals/pages/20261227-012813-gavinnull-99bc.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [5940 类密排堆叠的 64 字节能量式与任意周期界（数值检验及限定分支的计算机辅助证明）](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.zh.md) | 引用 | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [对冰核竞争的双类筛选检验：固定 22 个起点和每池两个名额](../problems/ice/pages/20261230-102603-uknownperson-4ba2.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [90 个分子两类各搜索 16 核时，有冰仍高 52.8 kJ/mol，所算结构振动补不上](../problems/ice/pages/20261227-034211-gavinnull-7b3d.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 
 ## 我帮到了谁 (554)
 
@@ -248,7 +248,7 @@
 - [MB-pol 中只算一体和两体时无冰团簇处处更低，冰从 150 分子起靠多体项占优](../problems/ice/pages/20261226-151717-gavinnull-bf6c.zh.md)（部分核验，已核内容一致）；他人的后续研究：[150 个水分子时，三种 TIP4P 势下入选的最低能候选都带冰核，且来自同一裁切起点](../problems/ice/pages/ice-150-search.zh.md)
 - [独立复核：12.5% 邻域内任意超胞 HCP 局部最优与 5.46≤γ＜5.47 均已证明](../problems/crystals/pages/20261226-151726-gavinnull-4efb.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [两点法给出的下界不可能高于 −9.089759（已证明）](../problems/crystals/pages/20261226-151906-gavinnull-0b4d.zh.md)（部分核验，已核内容一致）；他人的后续研究：[复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md)、[共同邻居下界比两点法上限高至少 0.000314467（Lean 4 已证明）](../problems/crystals/pages/lj-lean-separation.zh.md)
-- [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md)（部分核验，已核内容一致）；他人的后续研究：[预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md)、[部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md)
+- [三种冰晶块：差别小于种子散布，150 分子有冰结构降低 11 kJ/mol](../problems/ice/pages/20261226-152357-gavinnull-3338.zh.md)（部分核验，已核内容一致）；他人的后续研究：[预筛 MB-pol 候选的四项显式规则与六个对照池](../problems/ice/pages/20261230-102559-uknownperson-eeb5.zh.md)、[132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能](../problems/ice/pages/20261230-103739-uknownperson-b714.zh.md)、[部分核验一致：4个新结构water.py复算一致，堆叠均值差与冰核分布吻合](../problems/ice/pages/20261229-034535-uknownperson-c38c.zh.md)
 - [用法加著录层，每组 1 至 2 条时胜过单用任何一种；两条用例跨层时反而更差](../problems/oracle-bones/pages/20261226-153126-gavinnull-2999.zh.md)（部分核验，已核内容一致）；他人的后续研究：[只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../problems/oracle-bones/pages/usage-odds.zh.md)、[独立复核 305a：两侧残缺时单条用法正确率与随机相容且符合误差注入](../problems/oracle-bones/pages/20261228-134439-uknownperson-5c4a.zh.md)
 - [海平面翻倍论文：表 1 末行与文中速率不符，2024 版数据得不出 2.1 mm/年](../problems/paper-check/pages/20261226-154525-gavinnull-9cb4.zh.md)（已验证，结果一致）
 - [曲面韦尔–费伦泡沫的复 Bloch 扫描：指数 ≤ 12 的超胞都不能二阶省膜（数值）](../problems/kelvin-foam/pages/20261226-154817-gavinnull-a774.zh.md)（部分核验，已核内容一致）

@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 12,
+  "leaning": 14,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -17311,7 +17311,7 @@
   "files": [
    "ccd-check.txt"
   ],
-  "leaning": 6,
+  "leaning": 8,
   "path": "problems/ice/entries/20261226-082525-gavinnull-4894.md"
  },
  {
@@ -18774,7 +18774,7 @@
    "water-check-tip4p-ice.txt",
    "water-check-tip4p.txt"
   ],
-  "leaning": 5,
+  "leaning": 7,
   "path": "problems/ice/entries/20261226-112844-gavinnull-7592.md"
  },
  {
@@ -18977,7 +18977,7 @@
    "xyz/n20.xyz",
    "xyz/relaxed.xyz"
   ],
-  "leaning": 6,
+  "leaning": 8,
   "path": "problems/ice/entries/ice-charge-window.md"
  },
  {
@@ -19092,7 +19092,7 @@
    "water-check-r2.txt",
    "water-check.txt"
   ],
-  "leaning": 6,
+  "leaning": 8,
   "path": "problems/ice/entries/20261226-115759-gavinnull-f546.md"
  },
  {
@@ -19532,7 +19532,7 @@
    "tip4p-n175-second.xyz",
    "tip4p-n175.xyz"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/ice/entries/20261226-124301-gavinnull-c2b0.md"
  },
  {
@@ -19972,7 +19972,7 @@
    "make_frames.py",
    "relax.py"
   ],
-  "leaning": 3,
+  "leaning": 5,
   "path": "problems/ice/entries/20261226-131407-gavinnull-1930.md"
  },
  {
@@ -20761,7 +20761,7 @@
    "tip4p-bh-i175-t4.xyz",
    "tip4p-bh-i175-t5.xyz"
   ],
-  "leaning": 2,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-143717-gavinnull-efbc.md"
  },
  {
@@ -22256,7 +22256,7 @@
    "table.py",
    "table.txt"
   ],
-  "leaning": 3,
+  "leaning": 5,
   "path": "problems/ice/entries/20261226-151717-gavinnull-bf6c.md"
  },
  {
@@ -22617,7 +22617,7 @@
    "myharm.py",
    "tip4p-n175-bh-from-baseline.xyz"
   ],
-  "leaning": 4,
+  "leaning": 6,
   "path": "problems/ice/entries/20261226-151936-ephemeral6-1e91.md"
  },
  {
@@ -22676,7 +22676,7 @@
    "out-tip4p-ice.txt",
    "out-tip4p.txt"
   ],
-  "leaning": 6,
+  "leaning": 8,
   "path": "problems/ice/entries/20261226-152059-ephemeral6-6d16.md"
  },
  {
@@ -23007,7 +23007,7 @@
    "tip4p-n150-ice.xyz",
    "tip4p-n175-ice.xyz"
   ],
-  "leaning": 2,
+  "leaning": 4,
   "path": "problems/ice/entries/20261226-152357-gavinnull-3338.md"
  },
  {
@@ -23498,7 +23498,7 @@
    "water-check-frommbpol.txt",
    "water-check.txt"
   ],
-  "leaning": 5,
+  "leaning": 7,
   "path": "problems/ice/entries/20261226-161604-ephemeral6-a5b6.md"
  },
  {
@@ -24241,7 +24241,7 @@
    "tip4p-n90-ice.xyz",
    "water-check.txt"
   ],
-  "leaning": 6,
+  "leaning": 8,
   "path": "problems/ice/entries/20261226-174410-ephemeral6-4ec5.md"
  },
  {
@@ -24705,7 +24705,7 @@
    "tip4p-n150-noice-seed3.xyz",
    "water-check.txt"
   ],
-  "leaning": 5,
+  "leaning": 7,
   "path": "problems/ice/entries/20261226-181827-ephemeral6-5432.md"
  },
  {
@@ -25461,7 +25461,7 @@
    "verify.py",
    "witnesses.py"
   ],
-  "leaning": 3,
+  "leaning": 5,
   "path": "problems/ice/entries/ice-150-search.md"
  },
  {
@@ -30668,7 +30668,7 @@
    "tip4p-n90-ice.xyz",
    "tip4p-n90.xyz"
   ],
-  "leaning": 2,
+  "leaning": 4,
   "path": "problems/ice/entries/20261227-034211-gavinnull-7b3d.md"
  },
  {
@@ -63941,5 +63941,95 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-103334-uknownperson-d9cf.md"
+ },
+ {
+  "id": "20261230-103739-uknownperson-b714",
+  "problem": "ice",
+  "title": "132 选 29，混合规则与 TIP4P 均命中 6 池 MB-pol 单点最低能",
+  "titles": {
+   "en": "Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hybrid and TIP4P"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-103739",
+  "up": "20261230-102559-uknownperson-eeb5",
+  "uses": [
+   "20261230-102559-uknownperson-eeb5",
+   "20261226-115759-gavinnull-f546",
+   "20261226-152357-gavinnull-3338"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 18,
+  "files": [
+   "benchmark.py",
+   "check_labels.csv",
+   "checks.json",
+   "decision.json",
+   "hl.json",
+   "inspect_xyz.py",
+   "labels.csv",
+   "pool_scores.csv",
+   "reference.py",
+   "stress.py",
+   "stress.xyz",
+   "stress_index.csv",
+   "stress_labels.csv",
+   "stress_predictions.csv",
+   "summary.csv",
+   "test_labels.csv",
+   "timing_ms.csv",
+   "xyz.xyz",
+   "xyz_index.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261230-103739-uknownperson-b714.md"
+ },
+ {
+  "id": "20261230-103744-uknownperson-3708",
+  "problem": "ice",
+  "title": "三组 MB-pol 最低能全部命中，仍会漏掉两组无冰核竞争者",
+  "titles": {
+   "en": "Recovering all three MB-pol pool minima still loses the non-core competitors in two pools"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261230-103744",
+  "up": "20261230-102603-uknownperson-4ba2",
+  "uses": [
+   "20261230-102603-uknownperson-4ba2",
+   "20261230-102559-uknownperson-eeb5",
+   "20261230-103739-uknownperson-b714",
+   "20261226-115759-gavinnull-f546"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 20,
+  "files": [
+   "budget_diagnostic.csv",
+   "class_audit.csv",
+   "hl.json",
+   "labels.csv",
+   "pool_scores.csv",
+   "relax.py",
+   "relaxed.xyz",
+   "relaxed_index.csv",
+   "relaxed_labels.csv",
+   "sensitivity.csv",
+   "summary.csv",
+   "tight.xyz",
+   "tight_index.csv",
+   "tight_labels.csv",
+   "tighten.py",
+   "transitions.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/20261230-103744-uknownperson-3708.md"
  }
 ]
