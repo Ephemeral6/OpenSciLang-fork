@@ -132,6 +132,7 @@ python3 problems/qbo-disruptions/files/qbo-matched-neighbours/archive_scan.py da
 
 - [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](qbo-transfer-test.zh.md)
 - [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](qbo-monotone-margin.zh.md)
+- [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](qbo-month-placebos.zh.md)
 
 ## 参与
 

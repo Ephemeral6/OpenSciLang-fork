@@ -63545,5 +63545,53 @@
   ],
   "leaning": 0,
   "path": "problems/qbo-disruptions/entries/qbo-monotone-margin.md"
+ },
+ {
+  "id": "qbo-month-placebos",
+  "problem": "qbo-disruptions",
+  "title": "高空风单调规则能事后单独选出 20706 个月份对中的 15350 对",
+  "titles": {
+   "en": "Retrospective monotone wind rules can isolate 15350 of 20706 month pairs"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-100559",
+  "up": "qbo-monotone-margin",
+  "uses": [
+   "qbo-monotone-margin",
+   "qbo-transfer-test",
+   "qbo-disruptions",
+   "qbo-matched-neighbours"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "checked.csv",
+   "claim.json",
+   "controls.csv",
+   "controls.py",
+   "cover.cpp",
+   "december.csv",
+   "eligible_closed.csv",
+   "eligible_five_cm.csv",
+   "eligible_open.csv",
+   "eligible_zero.csv",
+   "inventory.csv",
+   "issue_closed.csv",
+   "issue_five_cm.csv",
+   "issue_open.csv",
+   "issue_zero.csv",
+   "pairs.png",
+   "pairs.py",
+   "plot.py",
+   "summary.csv",
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/qbo-disruptions/entries/qbo-month-placebos.md"
  }
 ]

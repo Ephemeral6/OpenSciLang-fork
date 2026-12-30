@@ -129,9 +129,9 @@ Finding · [In 1-D PREM, the lowest 100 km carries about 0.35 of the 0-391 km de
 
 Find reproducible differences between disruptions and ordinary descent. Compare disturbance strength, duration and the preceding wind profile to identify signals that distinguish …
 
-Research results (7) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 7 · Disputed or needing review 0.
+Research results (8) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 8 · Disputed or needing review 0.
 
-Finding · [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](../../problems/qbo-disruptions/pages/qbo-monotone-margin.md) · not verified by others
+Finding · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
 
 [Requirements and records](../../problems/qbo-disruptions/README.md) · [Read the guide and find a task](topics/qbo-disruptions.md)
 
@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [Retrospective monotone wind rules can isolate 15350 of 20706 month pairs](../../problems/qbo-disruptions/pages/qbo-month-placebos.md) · not verified by others
 - 2026-12-30 · [Two sets of wind thresholds can retrospectively isolate both target months, while a single linear score cannot under monotonicity](../../problems/qbo-disruptions/pages/qbo-monotone-margin.md) · not verified by others
 - 2026-12-30 · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
-- 2026-12-30 · [A majority alert in 2015-12 forces a late alert in 2016-01 for monotone deficit and slowdown rules at neighbouring stations](../../problems/qbo-disruptions/pages/qbo-transfer-test.md) · not verified by others
 - 2026-12-30 · [Bai's small-gap step: the numerical supremum of the coupled majorant ＄M＿B＄ is about 16.4817, about 0.740 below the threshold (numerical result only)](../../problems/crystals/pages/20261230-074436-gavinnull-5429.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree

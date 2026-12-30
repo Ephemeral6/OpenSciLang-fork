@@ -165,6 +165,10 @@ python -B plot.py out dominance.png
 |---|---|---|---|---|
 | [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](qbo-monotone-margin.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 09:51 |
 
+## 被引用
+
+- [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](qbo-month-placebos.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

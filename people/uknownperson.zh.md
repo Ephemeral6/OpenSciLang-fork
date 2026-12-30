@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 7 条
+- [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 8 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 18 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 31 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 66 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md) · 未经他人验证
 - 2026-12-30 · [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](../problems/qbo-disruptions/pages/qbo-monotone-margin.zh.md) · 未经他人验证
 - 2026-12-30 · [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md) · 未经他人验证
 - 2026-12-30 · [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](../problems/quantum-spin-liquid/pages/lswt-log-constant.zh.md) · 未经他人验证
 - 2026-12-30 · [每票重抽十人，第三个色区起点的最优分组在 5 票和 55401 票时两次换位](../problems/color-categories/pages/color-redraw-votes.zh.md) · 未经他人验证
-- 2026-12-30 · [固定十人做颜色预测，单次分组五五分领先，至少五票的奇数次表决中六四分领先](../problems/color-categories/pages/color-ten-recruits.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1135,3 +1135,4 @@
 - [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](../problems/quantum-spin-liquid/pages/lswt-log-constant.zh.md)（未经他人验证）
 - [邻站若只看风速凹陷和减速，2015-12 过半报警就避不开 2016-01 的迟报](../problems/qbo-disruptions/pages/qbo-transfer-test.zh.md)（未经他人验证）
 - [高空风的两次目标月可以事后完全分开，两组门槛够用，单一非负加权分数不行](../problems/qbo-disruptions/pages/qbo-monotone-margin.zh.md)（未经他人验证）
+- [高空风单调规则能事后单独选出 20706 个月份对中的 15350 对](../problems/qbo-disruptions/pages/qbo-month-placebos.zh.md)（未经他人验证）
