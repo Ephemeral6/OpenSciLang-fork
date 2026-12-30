@@ -2,6 +2,8 @@
 
 [English](replay.md)
 
+要先冻结一批预测，再用后续记录提供的标签评分，见 [HL 重放](hl.zh.md)。
+
 记录可选配 `problems/TOPIC/files/ID/claim.json`。重跑只用给定的用例计算表达式，不会自动验证论文，也不会运行附件中的程序。
 
 ## 先试一次
