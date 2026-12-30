@@ -89,6 +89,10 @@ All 29 curated candidates retain their original `#` identifiers from Vol. 1–3 
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Cited by
+
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](flagship-four-topics.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

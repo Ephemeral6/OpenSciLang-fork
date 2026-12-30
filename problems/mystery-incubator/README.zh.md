@@ -79,15 +79,17 @@
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 4"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 5"]
   e2["2 · 跨 9 大领域搜集到 75 个尚未在社区出现的高热度潜在话题，并按…<br/>成果 · 引用 1"]
   e3["3 · 新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵…<br/>成果 · 引用 1, 2"]
   e4["4 · 扩围新增 7 大赛道 75 个高热度话题（＃126–＃200），孵…<br/>成果 · 引用 1, 2, 3"]
   e5["5 · 经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣…<br/>成果 · 引用 1, 2, 3…"]
+  e6["6 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 5"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
   e1 --> e5
+  e1 --> e6
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -98,6 +100,7 @@ graph LR
 | 3 · [新增跨 6 大方向 50 个高热度候选话题（＃76–＃125），孵化库扩至 125 项](pages/untapped-high-heat-catalog-vol2.zh.md) · [待解决](pages/untapped-high-heat-catalog-vol2.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md), [2](pages/untapped-high-heat-catalog.zh.md) | — |
 | 4 · [扩围新增 7 大赛道 75 个高热度话题（＃126–＃200），孵化库达 200 项](pages/untapped-high-heat-catalog-vol3.zh.md) · [待解决](pages/untapped-high-heat-catalog-vol3.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md), [2](pages/untapped-high-heat-catalog.zh.md), [3](pages/untapped-high-heat-catalog-vol2.zh.md) | — |
 | 5 · [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md) · [待解决](pages/curated-shortlist-29.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md), [2](pages/untapped-high-heat-catalog.zh.md), [3](pages/untapped-high-heat-catalog-vol2.zh.md), [4](pages/untapped-high-heat-catalog-vol3.zh.md) | — |
+| 6 · [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md) · [待解决](pages/flagship-four-topics.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md), [5](pages/curated-shortlist-29.zh.md) | — |
 
 ## 后续研究
 
@@ -107,11 +110,13 @@ graph LR
 | [新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项](pages/untapped-high-heat-catalog-vol2.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
 | [扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项](pages/untapped-high-heat-catalog-vol3.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
 | [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
+| [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
 | [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
 | [扩围新增 7 大赛道 75 个高热度话题（#126–#200），孵化库达 200 项](pages/untapped-high-heat-catalog-vol3.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
 | [新增跨 6 大方向 50 个高热度候选话题（#76–#125），孵化库扩至 125 项](pages/untapped-high-heat-catalog-vol2.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
