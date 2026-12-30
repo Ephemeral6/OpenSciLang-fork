@@ -1227,8 +1227,24 @@ async function start() {
       return whole + (open + (formulas[i] ?? '') + close).replaceAll('<wbr>', '</span><wbr>' + whole) + '</span>';
     });
   }
+  function hlSummary(h) {
+    if (!h) return '';
+    const roles = { primary: '主检验', secondary: '次要检验', exploratory: '探索' };
+    const metric = { scalar: '最大误差上界', shortlist: '平均损失', paired: '最差类损失' }[h.task];
+    const score = n => n == null ? '缺类' : ESC(Number(n.toPrecision(6)));
+    const title = `HL · ${h.kind === 'freeze' ? '预测已冻结' : '数据重放'} · ${ESC(h.target)}`;
+    const rows = (h.analyses || []).map(a => {
+      const keep = a.budget ? ` · 预算 ${ESC(a.budget)} · 保留 ${a.selected}/${h.n}` : '';
+      const missing = a.missing ? ` · 缺类 ${a.missing} 项` : '';
+      return `<p><b>${roles[a.role]} · ${a.criterion_met ? '达到判据' : '未达判据'}</b>${keep}${missing}<br>
+        ${metric}（${ESC(h.unit)}） · ${ESC(h.candidate)}（${a.bytes} B） ${score(a.scores[0])}
+        · ${ESC(h.baseline)} ${score(a.scores[1])}<br>帕累托前沿 · ${ESC(a.frontier.join('、') || '无')}</p>`;
+    }).join('');
+    return `<section class="panel" style="overflow-wrap:anywhere"><h3>${title}</h3>${rows}
+      <p class="small">${h.n} 个样本 · 静态数据不计为独立复核</p></section>`;
+  }
   function readItem(r) {
-    return `<article class="read">${md(r.body, r)}${r.files.length ? `<h2>附件（${r.files.length}）</h2><p class="small">附件由投稿者提供，打开程序前请先核查内容。</p><div class="group">${r.files.map((file) => ex(src + `problems/${r.problem}/files/${r.id}/` + file.split('/').map(encodeURIComponent).join('/'), ESC(file), 'inline')).join('')}</div>` : ''}</article>`;
+    return `${hlSummary(r.hl)}<article class="read">${md(r.body, r)}${r.files.length ? `<h2>附件（${r.files.length}）</h2><p class="small">附件由投稿者提供，打开程序前请先核查内容。</p><div class="group">${r.files.map((file) => ex(src + `problems/${r.problem}/files/${r.id}/` + file.split('/').map(encodeURIComponent).join('/'), ESC(file), 'inline')).join('')}</div>` : ''}</article>`;
   }
   function verdict(r) {
     const status = { excluded: '（不计入状态）', pending: '（等待确认）' }[r.review_state] || '';
@@ -1754,6 +1770,7 @@ async function start() {
     r.body = doc.body;
     r.scope = doc.scope;
     r.files = doc.files;
+    r.hl = doc.hl;
   }
   async function render() {
     const version = ++routeVersion;

@@ -34,6 +34,7 @@
   python3 tools/hub.py translations --lang en  列出英文版缺少的译文
   python3 tools/hub.py methods [关键词]          查找可复用的计算方法
   python3 tools/hub.py replay 编号               复算给定用例，检查错误注入
+  python3 tools/hub.py hl replay 编号            重放 HL 冻结预测，另见 hl --help
   python3 tools/hub.py check                     检查尚未提交的内容
   python3 tools/hub.py submit                    检查、推送并创建 PR
       --title "说明"     修改工具或文档时，说明改动内容
@@ -50,6 +51,7 @@ import check as checker
 import hiding, methods, replay, science, working
 from discovery import cli as discovery
 from community import cli as community
+from hl import cli as hl
 from discovery.catalog import Catalog
 from page_parts import language_targets, page, same_language
 from lib import account, github_id, archived, language, ROOT, CONFIG, REASONS, PARTIAL, UNVERIFIED, LANGS, attached, problems, saved, size_text, tr, turn, use, word, world
@@ -90,6 +92,7 @@ ENGLISH = """Command-line tool for taking part in the research. Each command end
   python3 tools/hub.py translations --lang en  list missing English translations
   python3 tools/hub.py methods [QUERY]           find reusable calculation methods
   python3 tools/hub.py replay ID                 recompute cases and check injected faults
+  python3 tools/hub.py hl replay ID              score frozen HL forecasts (see hl --help)
   python3 tools/hub.py check                     check the changes not yet submitted
   python3 tools/hub.py submit                    check, push and open a pull request
       --title "summary"  describe the change when modifying tools or documentation
@@ -1141,6 +1144,11 @@ def report(res):
                 print(f"  - {x}")
 
 
+def cmd_hl(a):
+    w = world()
+    hl.run(a, ROOT, w, need(w, a.id), base(), current_account())
+
+
 def cmd_audit(a):
     import audit
     data = audit.inspect(world())
@@ -1368,6 +1376,8 @@ def main():
                                                               "Generate single-operator mutations and test them against the cases"))
     n.add_argument("--strict", action="store_true", help=tr("要求正反对照及全部有效错误均检出", "require both controls and full detection of valid faults"))
     s.add_parser("audit").add_argument("--json", action="store_true")
+    hl.configure(s.add_parser("hl", description=tr("冻结与重放预测，见 docs/hl.zh.md",
+                                                   "Freeze and replay predictions. See docs/hl.md.")))
     c = s.add_parser("check"); c.add_argument("--base"); c.add_argument("--head"); c.add_argument("--author"); c.add_argument("--json", action="store_true")
     s.add_parser("submit").add_argument("--title", default="")
     s.add_parser("result").add_argument("id", nargs="?")

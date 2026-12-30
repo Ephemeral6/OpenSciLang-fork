@@ -1,6 +1,6 @@
 """提交前和提交后使用的检查程序。提交的内容只作为文字读取，不会运行。"""
 import importlib.util, re, subprocess, time, unicodedata
-import claims, methods, similar
+import claims, hl, methods, similar
 from datetime import datetime, timedelta, timezone
 from pathlib import PurePosixPath
 from lib import code_lines, account, github_id, archived, CONFIG, ROOT, RESULTS, REASONS, DECIDED, KINDS, ENTRY_PATH, FILE_PATH, TRANSLATION_PATH, STAMPED, Entry, World, attached, hidden_file, hide, language, parse, parse_translation, prose_language, read_files, tr, word
@@ -272,7 +272,7 @@ def committed_claim(x, base):
     return None
 
 
-def attachments(sizes, read, records, human=None, base=None):
+def attachments(sizes, read, records, human=None, base=None, *, hl_base=None):
     """检查附件。sizes 为 {路径: 字节数}，read 按路径读取内容，records 为本次新增记录的路径。返回 (errors, warns)。"""
     errors, warns, names, docs = [], [], {}, {}
     for problem, xid in dict.fromkeys(FILE_PATH.fullmatch(p).groups()[:2] for p in sizes):
@@ -283,6 +283,7 @@ def attachments(sizes, read, records, human=None, base=None):
     total = sum(sizes.values())
     if total > ATTACHED_BYTES:
         return errors + [tr(f"附件合计 {total / 1_000_000:.1f} MB，上限为 {CONFIG['files_mb']} MB。较大的数据请存放在 Zenodo 等公开平台，并在记录中填写链接", f"The attachments total {total / 1_000_000:.1f} MB; the limit is {CONFIG['files_mb']} MB. Store larger data on a public platform such as Zenodo and link to it in the record")], warns
+    hl_docs = {}
     for path in sizes:
         why = bad_name(path)
         if why:
@@ -296,6 +297,11 @@ def attachments(sizes, read, records, human=None, base=None):
                 break
         data = read(path)
         m = FILE_PATH.fullmatch(path)
+        if m[3].casefold() == "hl.json":
+            if m[3] != "hl.json":
+                errors.append(at(path, tr("请使用小写文件名 hl.json", "Use the lowercase filename hl.json")))
+            else:
+                hl_docs[m[2]] = path
         if m[3].casefold() == "claim.json":
             if m[3] != "claim.json":
                 errors.append(at(path, tr("请使用小写文件名 claim.json", "Use the lowercase filename claim.json")))
@@ -313,8 +319,16 @@ def attachments(sizes, read, records, human=None, base=None):
             if m:
                 out.append(at(path, tr(f"包含{tr(*what)}（{m[0][:4]}…），请" + ("删除" if out is errors else "确认是否可以公开"), f"contains {tr(*what)} ({m[0][:4]}…); " + ("delete it" if out is errors else "confirm that it can be made public"))))
     # PR 文件来自提交对象，不能从当前工作目录读取。允许在同一批中定义并引用方法。
-    if docs and not errors:
+    if (docs or hl_docs) and not errors:
         w = World({**read_files(), **records})
+        for xid, path in hl_docs.items():
+            try:
+                x = w.entries.get(xid)
+                if not x or hl.folder(x) + "/hl.json" != path:
+                    raise ValueError("HL: missing record")
+                hl.check(w, x, sizes, read, ROOT, hl_base or base or "HEAD", base)
+            except (ValueError, OSError) as exc:
+                errors.append(at(path, str(exc)))
 
         def load(x):
             if x.path in records:
@@ -480,7 +494,7 @@ def run(base, head=None, author=None, mine=False, *, author_id=None, can_review=
         if h.get("moved_by"):
             moved.setdefault(account(str(h.get("by")), h.get("by_id")), set()).add(ENTRY_PATH.fullmatch(path)[2])
     e, warned = attachments(sizes, lambda p: git("cat-file", "blob", f"{head}:{p}", binary=True) if head else (ROOT / p).read_bytes(),
-                            new, human=human, base=base if head else None)
+                            new, human=human, base=base if head else None, hl_base=mb)
     errors += e
     if not head:
         for path in git("ls-files", "--others", "--ignored", "--exclude-standard", "-z", "--", "problems/*/files/*").split("\0"):

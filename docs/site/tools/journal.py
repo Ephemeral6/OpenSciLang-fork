@@ -17,6 +17,7 @@ SITE = ROOT / "docs/site"
 SOURCE = SITE / "journal"
 sys.path.insert(0, str(ROOT / "tools"))
 import lib  # noqa: E402
+import hl  # noqa: E402
 from community.frontier import Frontier  # noqa: E402
 from discovery.catalog import Catalog  # noqa: E402
 from discovery.reviews import excerpt, original_result, review  # noqa: E402
@@ -81,12 +82,19 @@ def records(root, w=None, catalog=None):
                 extra["retry"] = excerpt(catalog.excerpt(x, "待解决"))
             if kind in ("result", "check", "attempt") and w.withdrawn_evidence(x.id):
                 extra["withdrawnEvidence"] = True
+        files = [name for name, _ in lib.attached(x, root) if not name.endswith(".hidden")]
+        if "hl.json" in files:
+            try:
+                extra["hl"] = hl.summary(root, w, x)
+            except (OSError, ValueError):
+                # A withdrawal or hidden file must not expose stale scores or break the journal.
+                pass
         yield dict(
             id=x.id, problem=x.problem, title=x.name(), at=x.at, by=x.get("by"),
             by_id=x.by_id, ai=x.get("ai"), status=w.status(x.id),
             up=x.get("from") or None, uses=x.list("uses"), about=x.get("about") or None,
             **w.response_data(x), scope=x.scope(),
-            files=[name for name, _ in lib.attached(x, root) if not name.endswith(".hidden")],
+            files=files,
             body=re.sub(r"^# .+\n?", "", body).strip(), **extra,
         )
 
@@ -221,6 +229,8 @@ def build(out):
     # The web edition loads only the requested bodies, keeping the first page small.
     for r in items:
         doc = {key: r.pop(key) for key in ("body", "scope", "files")}
+        if "hl" in r:
+            doc["hl"] = r.pop("hl")
         (site / "records" / f"r-{r['id']}.json").write_text(dump(doc), encoding="utf-8")
     data["covers"] = sorted(images)
     for name, text in (("index.html", html), ("journal.css", css), ("journal.js", js),

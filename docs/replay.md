@@ -2,6 +2,8 @@
 
 [中文](replay.zh.md)
 
+For a fixed batch of predictions scored against labels supplied in a later record, see [HL replay](hl.md).
+
 The optional attachment `problems/TOPIC/files/ID/claim.json` describes one claim. Replay evaluates expressions on your cases. It does not verify the paper or run programs in attachments.
 
 ## Try it

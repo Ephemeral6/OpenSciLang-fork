@@ -19,7 +19,14 @@ const data = {
   records: [
     entry('ice', 'Ada', 'Original question'),
     entry('branch', 'Bo', 'A branch', { up: 'ice' }),
-    entry('study', 'Bo', '<img onerror=oops>', { up: 'branch', publication: 'result' }),
+    entry('study', 'Bo', '<img onerror=oops>', { up: 'branch', publication: 'result',
+      hl: { kind: 'evaluation', target: '<img onerror=oops>', unit: 'u', n: 8, task: 'paired',
+        candidate: 'M', baseline: 'B', analyses: [
+          { role: 'primary', budget: '1/4', selected: 2, missing: 1, scores: [null, 2],
+            bytes: 3, criterion_met: false, frontier: [] },
+          { role: 'secondary', budget: '1/2', selected: 4, scores: [1, 2],
+            bytes: 3, criterion_met: true, frontier: ['M'] },
+        ] } }),
     entry('back', 'Ada', 'Back to the question', { up: 'ice', uses: ['study'] }),
     entry('check', 'Bo', 'Partial verification', { up: 'ice', about: 'back', result: 'holds', coverage: 'partial' }),
   ],
@@ -104,3 +111,8 @@ assert.match(branches[2], /直接后续 1/);
 assert.match(branches[3], /margin-left:12px.*上级.*#record\/branch.*#record\/study/s);
 assert.doesNotMatch(el('.results').innerHTML, /<img onerror/);
 assert.match(open('#record/back'), /上级记录.*#topic\/ice.*引用依据.*#record\/study/s);
+assert.doesNotMatch(open('#record/back'), /HL ·/);
+const hlView = open('#record/study');
+assert.match(hlView, /主检验 · 未达判据.*缺类 1 项.*前沿 · 无.*次要检验 · 达到判据/s);
+assert.match(hlView, /静态数据不计为独立复核/);
+assert.doesNotMatch(hlView, /<img onerror/);
