@@ -1,0 +1,22 @@
+{
+ "utc": "2026-12-30T00:26:12.677091+00:00",
+ "sampling": "secrets.randbelow(20) with lexicographic triples, zero-based",
+ "k": 8,
+ "T": [
+  "Y1",
+  "Y4",
+  "Y6"
+ ],
+ "G": [
+  "Y2",
+  "Y3",
+  "Y5"
+ ],
+ "before": {
+  "pre-draw.zh.md": "c16a911c017274c2e9ab3d142cf71e4ab8eb1b6442c9b879d3add6446100e23d",
+  "host-Y1-r2.json": "202d6331c221f117d1a8ddc34ca9896902296a8702161eb2e98c60b61ca8e1b9",
+  "before-teaching.json": "b2222d9fe4f5d66d2f60240475e73211f6ae57e99b660116e8bd9960e0531f40",
+  "arrow-inputs.json": "50ca426d90c0757066db00e6cd0687c8d088825c330a9f6bcf73d91209d9440f",
+  "trials.py": "f45ce963ea2df944247c2ed577ece27a7b72ce89815ab78186c7c4a89750b23c"
+ }
+}

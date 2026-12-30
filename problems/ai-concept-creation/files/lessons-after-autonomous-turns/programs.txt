@@ -1,0 +1,2674 @@
+##### {"name": "Y1_m1.py", "lines": 123, "crlf": [122], "newline_at_end": true}
+import numpy as np
+
+# Coordinate pairs within satellite 19, within 18, then between satellites.
+_I = (0, 0, 1, 3, 3, 4, 0, 1, 2)
+_J = (1, 2, 2, 4, 5, 5, 3, 4, 5)
+
+
+def _ridge(z, penalty):
+    m = z.T @ z / len(z)
+    reg = penalty * np.trace(m) / len(m) + 1.e-12
+    return np.linalg.solve(m + reg * np.eye(len(m)), z.mean(axis=0))
+
+
+def _phase(t):
+    # Approximate solar clock angles at the middle of the window.
+    a = (np.asarray(t)[..., None] + 7. - np.array([300., 540.])) * (np.pi / 720.)
+    s, c = np.sin(a), np.cos(a)
+    return np.stack((np.ones_like(a), c, s, c*c - s*s, 2*c*s), axis=-1)
+
+
+def _residual(x):
+    r = np.arange(15.) - 7.
+    z = x - x.mean(axis=-2, keepdims=True)
+    slope = (r @ z) / 280.
+    return z - r[:, None] * slope[..., None, :], slope
+
+
+def _areas(y):
+    # Sum of consecutive oriented areas. Normalize each plane separately.
+    m = y[..., :-1, :].swapaxes(-1, -2) @ y[..., 1:, :]
+    u = m[..., _I, _J] - m[..., _J, _I]
+    e = np.sum(y*y, axis=-2)
+    a, b = e[..., _I], e[..., _J]
+    scale = .4*(a+b) + .2*np.sqrt(a*b) + 1.e-12
+    v = u / scale
+    c = y[..., :-2, :].swapaxes(-1, -2) @ y[..., 2:, :]
+    p, q = _I[6:], _J[6:]
+    lag2 = (c[..., p, q] - c[..., q, p]) / scale[..., 6:]
+    same = np.sum(v[..., 6:] + lag2, axis=-1)
+    return v[..., :6].reshape(y.shape[:-2] + (2, 3)), same
+
+
+def _reference(h, v):
+    c, s = h[..., 1], h[..., 2]
+    # Smooth empirical local-time reference, shared across spacecraft.
+    return (.5*(c-1.) * v[..., 0] + s*(1.-c)*(1.+.5*s) * v[..., 1]
+           - .3*s * v[..., 2]).sum(axis=-1)
+
+
+def _waves(h, t, v, same, w):
+    ref = _reference(h, v)
+    learned = np.sum((h @ w)*v, axis=(-2, -1))
+    cross = -np.sin((t+7.-1140.) * (np.pi / 720.)) * same
+    return np.stack((learned, ref, cross), axis=-1)
+
+
+def _drift(x, y, slope):
+    # Studentize the net change with a regularized noise covariance.
+    a = (x[..., -1, :] - x[..., 0, :]) / 14.
+    d = np.diff(y, axis=-2)
+    m = (d.swapaxes(-1, -2) @ d) / 14. + 4.*a[..., :, None]*a[..., None, :]
+    diag = np.diagonal(m, axis1=-2, axis2=-1)
+    reg = .5*m + np.eye(6)*(.15**2 + .5*diag[..., None, :])
+    val, vec = np.linalg.eigh(reg)
+    row = ((a[..., None, :] @ vec) * val[..., None, :]**(-.8)) @ vec.swapaxes(-1, -2)
+    q = row.reshape(a.shape[:-1]+(2, 3))
+    z = q / (.01 + (q*q).sum(axis=-1, keepdims=True))**.1
+    hp = slope[..., 1::3] / (.15**2 + np.mean(y[..., 1::3]**2, axis=-2))**.8
+    return z.reshape(a.shape), hp
+
+
+def _trend(h, z, hp, w):
+    phase = h[..., 0, :3] * np.array([.5, 1., 1.])
+    learned = np.sum((phase @ w) * z, axis=-1)
+    reference = np.sum(h[..., 2] * z[..., 1::3], axis=-1)
+    simple = np.sum(h[..., 2] * hp, axis=-1)
+    return np.stack((learned, reference, simple), axis=-1)
+
+
+def build(x, minute):
+    """Fit on forward blocks, returning directional and reference scores."""
+    y, slope = _residual(x)
+    h = _phase(minute)
+    v, same = _areas(y)
+    z = h[..., :, None] * v[..., None, :]
+    w = _ridge(z.reshape(-1, 15), 1.).reshape(5, 3)
+    waves = _waves(h, minute, v, same, w)
+    wave_scale = np.sqrt(np.mean(waves**2, axis=0) + 1.e-12)
+
+    change, hp = _drift(x, y, slope)
+    basis = h[:, 0, :3] * np.array([.5, 1., 1.])
+    design = basis[:, :, None] * change[:, None, :]
+    u = _ridge(design.reshape(-1, 18), .6).reshape(3, 6)
+    trends = _trend(h, change, hp, u)
+    trend_scale = np.sqrt(np.mean(trends**2, axis=0) + 1.e-12)
+
+    # Use the empirical clock curve more on the dayside, where the
+    # morning vs afternoon contrast is strongest. The night side relies
+    # more on the fitted harmonics. Both terms are odd under reversal.
+    def score(b, t, flat):
+        f, s = _residual(b)
+        clock = _phase(t)
+        v0, same0 = _areas(f)
+        p = _waves(clock, t, v0, same0, w) / wave_scale
+        daylight = .3*np.cos((t+7.-1140.) * (np.pi / 720.))
+        rot = (.5-daylight)*p[0] + (.5+daylight)*p[1] + .25*p[2]
+        if flat:
+            return float(rot)
+        dz, hp0 = _drift(b, f, s)
+        a = _trend(clock, dz, hp0, u) / trend_scale
+        return float(.7*a[0] + .3*a[1] + .65*rot)
+
+    def other(b, t, flat):
+        f, s = _residual(b)
+        clock = _phase(t)
+        v0, _ = _areas(f)
+        rot = _reference(clock, v0) / wave_scale[1]
+        if flat:
+            return float(rot)
+        hp0 = s[1::3] / (.15**2 + np.mean(f[:, 1::3]**2, axis=0))**.8
+        return float(clock[:, 2] @ hp0 / trend_scale[2] + .7*rot)
+
+    return score, other
+##### {"name": "Y1_m2.py", "lines": 169, "crlf": [168], "newline_at_end": true}
+import numpy as np
+
+# Coordinate pairs within satellite 19, within 18, then between satellites.
+_I = (0, 0, 1, 3, 3, 4, 0, 1, 2)
+_J = (1, 2, 2, 4, 5, 5, 3, 4, 5)
+
+
+def _ridge(z, penalty):
+    m = z.T @ z / len(z)
+    reg = penalty * np.trace(m) / len(m) + 1.e-12
+    return np.linalg.solve(m + reg * np.eye(len(m)), z.mean(axis=0))
+
+
+def _phase(t):
+    # Approximate solar clock angles at the middle of the window.
+    a = (np.asarray(t)[..., None] + 7. - np.array([300., 540.])) * (np.pi / 720.)
+    s, c = np.sin(a), np.cos(a)
+    return np.stack((np.ones_like(a), c, s, c*c - s*s, 2*c*s), axis=-1)
+
+
+def _residual(x):
+    r = np.arange(15.) - 7.
+    z = x - x.mean(axis=-2, keepdims=True)
+    slope = (r @ z) / 280.
+    return z - r[:, None] * slope[..., None, :], slope
+
+
+def _areas(y):
+    # Sum of consecutive oriented areas. Normalize each plane separately.
+    m = y[..., :-1, :].swapaxes(-1, -2) @ y[..., 1:, :]
+    u = m[..., _I, _J] - m[..., _J, _I]
+    e = np.sum(y*y, axis=-2)
+    a, b = e[..., _I], e[..., _J]
+    scale = .4*(a+b) + .2*np.sqrt(a*b) + 1.e-12
+    v = u / scale
+    c = y[..., :-2, :].swapaxes(-1, -2) @ y[..., 2:, :]
+    p, q = _I[6:], _J[6:]
+    lag2 = (c[..., p, q] - c[..., q, p]) / scale[..., 6:]
+    same = np.sum(v[..., 6:] + lag2, axis=-1)
+    return v[..., :6].reshape(y.shape[:-2] + (2, 3)), same
+
+
+def _reference(h, v):
+    c, s = h[..., 1], h[..., 2]
+    # Smooth empirical local-time reference, shared across spacecraft.
+    return (.5*(c-1.) * v[..., 0] + s*(1.-c)*(1.+.5*s) * v[..., 1]
+           - .3*s * v[..., 2]).sum(axis=-1)
+
+
+def _waves(h, t, v, same, w):
+    ref = _reference(h, v)
+    learned = np.sum((h @ w)*v, axis=(-2, -1))
+    cross = -np.sin((t+7.-1140.) * (np.pi / 720.)) * same
+    return np.stack((learned, ref, cross), axis=-1)
+
+
+def _drift(x, y, alpha):
+    # Studentize the net change with a regularized noise covariance.
+    a = (x[..., -1, :] - x[..., 0, :]) / 14.
+    d = np.diff(y, axis=-2)
+    m = (d.swapaxes(-1, -2) @ d) / 14. + 4.*a[..., :, None]*a[..., None, :]
+    diag = np.diagonal(m, axis1=-2, axis2=-1)
+    reg = alpha*m + np.eye(6)*(.15**2 + (1.-alpha)*diag[..., None, :])
+    val, vec = np.linalg.eigh(reg)
+    row = ((a[..., None, :] @ vec) * val[..., None, :]**(-.8)) @ vec.swapaxes(-1, -2)
+    q = row.reshape(a.shape[:-1]+(2, 3))
+    z = q / (.01 + (q*q).sum(axis=-1, keepdims=True))**.1
+    return z.reshape(a.shape)
+
+
+def _trend(h, z, w):
+    phase = h[..., 0, :3] * np.array([.5, 1., 1.])
+    learned = np.sum((phase @ w) * z, axis=-1)
+    reference = np.sum(h[..., 2] * z[..., 1::3], axis=-1)
+    return np.stack((learned, reference), axis=-1)
+
+
+def _samples(y):
+    # Standardize only by reversal-invariant whole-window quantities.
+    amp = np.sqrt(np.mean(y*y, axis=(-2,-1)) + 1.e-12)
+    z = y
+    pieces = np.concatenate((z[..., :12, :], z[..., 1:13, :],
+                             z[..., 2:14, :], z[..., 3:15, :]), axis=-1)
+    rms = np.sqrt(np.mean(pieces.reshape(y.shape[:-2]+(48,6))**2, axis=-2, keepdims=True) + 1.e-12)
+    pieces = pieces / np.tile(rms, 4)
+    mat = pieces.swapaxes(-1,-2) @ pieces / 12.
+    return mat, np.log(amp)
+
+
+def _make_table(mat, level, minute, kappa=6., band=.85, reg=.25):
+    # Local second moments on a periodic clock grid and a log-amplitude grid.
+    clock = np.arange(96.) * 15.
+    levels = np.arange(-8, 7) * .5
+    hc = np.exp(kappa*(np.cos((clock[:,None]-minute[None,:])*(np.pi/720.))-1.))
+    ha = np.exp(-.5*((levels[:,None]-level[None,:])/band)**2)
+    wt = (hc[:,None,:]*ha[None,:,:]).reshape(-1,len(mat))
+    support = wt.sum(axis=1, keepdims=True)
+    wt = wt / (support + 1.e-12)
+    regmat = (wt @ mat.reshape(len(mat),576)).reshape(-1,24,24) + reg*np.eye(24)
+    p = np.linalg.inv(regmat).reshape(-1,4,6,4,6)
+    # Reverse the time order only. Remove terms symmetric in channel indices.
+    k = p[:,::-1,:,::-1,:] - p
+    k = .5*(k-k.swapaxes(2,4))
+    return k.reshape(96,15,24,24), support.reshape(96,15)
+
+
+def _kernel_score(mat, level, t, table, support):
+    c = (np.asarray(t)//15) % 96
+    p = np.clip(2.*level+8., 0., 14.)
+    lo = np.minimum(np.asarray(p, dtype=int), 13)
+    d = (p-lo)[...,None,None]
+    kernel = (1.-d)*table[c,lo] + d*table[c,lo+1]
+    count = (1.-(p-lo))*support[c,lo] + (p-lo)*support[c,lo+1]
+    return np.sum(mat*kernel, axis=(-1,-2)), count
+
+
+def _fit_drift(x, y, h, alpha):
+    change = _drift(x, y, alpha)
+    basis = h[:, 0, :3] * np.array([.5, 1., 1.])
+    design = basis[:, :, None] * change[:, None, :]
+    u = _ridge(design.reshape(-1, 18), .6).reshape(3, 6)
+    trends = _trend(h, change, u)
+    return u, np.sqrt(np.mean(trends**2, axis=0) + 1.e-12)
+
+
+def build(x, minute):
+    """Fit the conditional model and the first-round main score."""
+    y, _ = _residual(x)
+    h = _phase(minute)
+    v, same = _areas(y)
+    z = h[..., :, None] * v[..., None, :]
+    w = _ridge(z.reshape(-1, 15), 1.).reshape(5, 3)
+    waves = _waves(h, minute, v, same, w)
+    wave_scale = np.sqrt(np.mean(waves**2, axis=0) + 1.e-12)
+
+    mat, level = _samples(y)
+    table, support = _make_table(mat, level, minute)
+    wave4, _ = _kernel_score(mat, level, minute, table, support)
+    scale4 = np.sqrt(np.mean(wave4**2) + 1.e-12)
+    primary = _fit_drift(x, y, h, .75)
+    original = _fit_drift(x, y, h, .5)
+
+    def direction(b, t, flat, enhanced):
+        f, _ = _residual(b)
+        clock = _phase(t)
+        v0, same0 = _areas(f)
+        p = _waves(clock, t, v0, same0, w) / wave_scale
+        daylight = .3*np.cos((t+7.-1140.) * (np.pi / 720.))
+        rot = (.5-daylight)*p[0] + (.5+daylight)*p[1] + .25*p[2]
+        if enhanced:
+            block, power = _samples(f)
+            u4, count = _kernel_score(block, power, t, table, support)
+            # Rely less on local covariance in poorly sampled regimes.
+            weight = .6 * min(1., float(count) / 30.)**2
+            rot = (rot + weight * u4 / scale4) / (1. + weight)
+        if flat:
+            return float(rot)
+        u, trend_scale = primary if enhanced else original
+        dz = _drift(b, f, .75 if enhanced else .5)
+        a = _trend(clock, dz, u) / trend_scale
+        return float(.7*a[0] + .3*a[1] + .65*rot)
+
+    def score(b, t, flat):
+        return direction(b, t, flat, True)
+
+    def other(b, t, flat):
+        return direction(b, t, flat, False)
+
+    return score, other
+##### {"name": "Y1_m3.py", "lines": 191, "crlf": [190], "newline_at_end": true}
+import numpy as np
+
+# Coordinate pairs within satellite 19, within 18, then between satellites.
+_I = (0, 0, 1, 3, 3, 4, 0, 1, 2)
+_J = (1, 2, 2, 4, 5, 5, 3, 4, 5)
+
+
+def _ridge(z, penalty):
+    m = z.T @ z / len(z)
+    reg = penalty * np.trace(m) / len(m) + 1.e-12
+    return np.linalg.solve(m + reg * np.eye(len(m)), z.mean(axis=0))
+
+
+def _phase(t):
+    # Approximate solar clock angles at the middle of the window.
+    a = (np.asarray(t)[..., None] + 7. - np.array([300., 540.])) * (np.pi / 720.)
+    s, c = np.sin(a), np.cos(a)
+    return np.stack((np.ones_like(a), c, s, c*c - s*s, 2*c*s), axis=-1)
+
+
+def _residual(x):
+    r = np.arange(15.) - 7.
+    z = x - x.mean(axis=-2, keepdims=True)
+    slope = (r @ z) / 280.
+    return z - r[:, None] * slope[..., None, :], slope
+
+
+def _areas(y):
+    # Sum of consecutive oriented areas. Normalize each plane separately.
+    m = y[..., :-1, :].swapaxes(-1, -2) @ y[..., 1:, :]
+    u = m[..., _I, _J] - m[..., _J, _I]
+    e = np.sum(y*y, axis=-2)
+    a, b = e[..., _I], e[..., _J]
+    scale = .4*(a+b) + .2*np.sqrt(a*b) + 1.e-12
+    v = u / scale
+    c = y[..., :-2, :].swapaxes(-1, -2) @ y[..., 2:, :]
+    p, q = _I[6:], _J[6:]
+    lag2 = (c[..., p, q] - c[..., q, p]) / scale[..., 6:]
+    same = np.sum(v[..., 6:] + lag2, axis=-1)
+    return v[..., :6].reshape(y.shape[:-2] + (2, 3)), same
+
+
+def _reference(h, v):
+    c, s = h[..., 1], h[..., 2]
+    # Smooth empirical local-time reference, shared across spacecraft.
+    return (.5*(c-1.) * v[..., 0] + s*(1.-c)*(1.+.5*s) * v[..., 1]
+           - .3*s * v[..., 2]).sum(axis=-1)
+
+
+def _waves(h, t, v, same, w):
+    ref = _reference(h, v)
+    learned = np.sum((h @ w)*v, axis=(-2, -1))
+    cross = -np.sin((t+7.-1140.) * (np.pi / 720.)) * same
+    return np.stack((learned, ref, cross), axis=-1)
+
+
+def _drift(x, y, alpha):
+    # Studentize the net change with a regularized noise covariance.
+    a = (x[..., -1, :] - x[..., 0, :]) / 14.
+    d = np.diff(y, axis=-2)
+    m = (d.swapaxes(-1, -2) @ d) / 14. + 4.*a[..., :, None]*a[..., None, :]
+    diag = np.diagonal(m, axis1=-2, axis2=-1)
+    reg = alpha*m + np.eye(6)*(.15**2 + (1.-alpha)*diag[..., None, :])
+    val, vec = np.linalg.eigh(reg)
+    row = ((a[..., None, :] @ vec) * val[..., None, :]**(-.8)) @ vec.swapaxes(-1, -2)
+    q = row.reshape(a.shape[:-1]+(2, 3))
+    z = q / (.01 + (q*q).sum(axis=-1, keepdims=True))**.1
+    return z.reshape(a.shape)
+
+
+def _trend(h, z, w):
+    phase = h[..., 0, :3] * np.array([.5, 1., 1.])
+    learned = np.sum((phase @ w) * z, axis=-1)
+    reference = np.sum(h[..., 2] * z[..., 1::3], axis=-1)
+    return np.stack((learned, reference), axis=-1)
+
+
+def _samples(y):
+    # Standardize only by reversal-invariant whole-window quantities.
+    amp = np.sqrt(np.mean(y*y, axis=(-2,-1)) + 1.e-12)
+    z = y
+    pieces = np.concatenate((z[..., :12, :], z[..., 1:13, :],
+                             z[..., 2:14, :], z[..., 3:15, :]), axis=-1)
+    rms = np.sqrt(np.mean(pieces.reshape(y.shape[:-2]+(48,6))**2, axis=-2, keepdims=True) + 1.e-12)
+    pieces = pieces / np.tile(rms, 4)
+    mat = pieces.swapaxes(-1,-2) @ pieces / 12.
+    return mat, np.log(amp)
+
+
+def _make_table(mat, level, minute, kappa=6., band=.85, reg=.25):
+    # Local second moments on a periodic clock grid and a log-amplitude grid.
+    clock = np.arange(96.) * 15.
+    levels = np.arange(-8, 7) * .5
+    hc = np.exp(kappa*(np.cos((clock[:,None]-minute[None,:])*(np.pi/720.))-1.))
+    ha = np.exp(-.5*((levels[:,None]-level[None,:])/band)**2)
+    wt = (hc[:,None,:]*ha[None,:,:]).reshape(-1,len(mat))
+    support = wt.sum(axis=1, keepdims=True)
+    wt = wt / (support + 1.e-12)
+    regmat = (wt @ mat.reshape(len(mat),576)).reshape(-1,24,24) + reg*np.eye(24)
+    p = np.linalg.inv(regmat).reshape(-1,4,6,4,6)
+    # Reverse the time order only. Remove terms symmetric in channel indices.
+    k = p[:,::-1,:,::-1,:] - p
+    k = .5*(k-k.swapaxes(2,4))
+    return k.reshape(96,15,24,24), support.reshape(96,15)
+
+
+def _kernel_score(mat, level, t, table, support):
+    c = (np.asarray(t)//15) % 96
+    p = np.clip(2.*level+8., 0., 14.)
+    lo = np.minimum(np.asarray(p, dtype=int), 13)
+    d = (p-lo)[...,None,None]
+    kernel = (1.-d)*table[c,lo] + d*table[c,lo+1]
+    count = (1.-(p-lo))*support[c,lo] + (p-lo)*support[c,lo+1]
+    return np.sum(mat*kernel, axis=(-1,-2)), count
+
+
+def _fit_drift(x, y, h, alpha):
+    change = _drift(x, y, alpha)
+    basis = h[:, 0, :3] * np.array([.5, 1., 1.])
+    design = basis[:, :, None] * change[:, None, :]
+    u = _ridge(design.reshape(-1, 18), .6).reshape(3, 6)
+    trends = _trend(h, change, u)
+    return u, np.sqrt(np.mean(trends**2, axis=0) + 1.e-12)
+
+
+def _hp_peaks(x, minute):
+    # First-harmonic maxima in UTC minutes, using the center of each block.
+    a = (np.asarray(minute) + 7.) * (np.pi / 720.)
+    basis = np.column_stack((np.ones_like(a), np.cos(a), np.sin(a)))
+    coef = np.linalg.lstsq(basis, x[:, :, 1::3].mean(axis=1), rcond=None)[0]
+    phase = np.arctan2(coef[2], coef[1]) * (720. / np.pi)
+    return np.where(np.hypot(coef[1], coef[2]) > 1.e-8, phase, np.array([1020., 1260.]))
+
+
+def _turn_evidence(b, t, peaks):
+    # Fixed-plane version of the three-point turn. The sign here is
+    # minus the Hp component of the cross product in He, Hp, Hn order.
+    de = np.diff(b[:, 0::3], axis=0)
+    dn = np.diff(b[:, 2::3], axis=0)
+    area = de[:-1]*dn[1:] - dn[:-1]*de[1:]
+    energy = de*de + dn*dn
+    turn = 2.*area.sum(axis=0) / ((energy[:-1]+energy[1:]).sum(axis=0) + 1.e-12)
+
+    # Smooth both edges of the six hours before each peak. When both
+    # satellites are in this window, their evidence adds instead of cancelling.
+    delta = (t + 7. - peaks + 720.) % 1440. - 720.
+    inside = .5*(np.tanh((delta+360.)/60.) - np.tanh(delta/60.))
+    weight = inside - .7*inside[::-1]*(1.-inside)
+    return float(weight @ turn)
+
+
+def build(x, minute):
+    """Fit once. The control omits only the peak-timed turn correction."""
+    y, _ = _residual(x)
+    h = _phase(minute)
+    v, same = _areas(y)
+    z = h[..., :, None] * v[..., None, :]
+    w = _ridge(z.reshape(-1, 15), 1.).reshape(5, 3)
+    waves = _waves(h, minute, v, same, w)
+    wave_scale = np.sqrt(np.mean(waves**2, axis=0) + 1.e-12)
+
+    mat, level = _samples(y)
+    table, support = _make_table(mat, level, minute)
+    wave4, _ = _kernel_score(mat, level, minute, table, support)
+    scale4 = np.sqrt(np.mean(wave4**2) + 1.e-12)
+    u, trend_scale = _fit_drift(x, y, h, .75)
+    peaks = _hp_peaks(x, minute)
+
+    def other(b, t, flat):
+        # Round two's main score, retained as a matched control.
+        f, _ = _residual(b)
+        clock = _phase(t)
+        v0, same0 = _areas(f)
+        p = _waves(clock, t, v0, same0, w) / wave_scale
+        daylight = .3*np.cos((t+7.-1140.) * (np.pi / 720.))
+        rot = (.5-daylight)*p[0] + (.5+daylight)*p[1] + .25*p[2]
+        block, power = _samples(f)
+        u4, count = _kernel_score(block, power, t, table, support)
+        weight = .6 * min(1., float(count) / 30.)**2
+        rot = (rot + weight * u4 / scale4) / (1. + weight)
+        if flat:
+            return float(rot)
+        dz = _drift(b, f, .75)
+        a = _trend(clock, dz, u) / trend_scale
+        return float(.7*a[0] + .3*a[1] + .65*rot)
+
+    def score(b, t, flat):
+        scale = 2. if flat else 1.3
+        return float(other(b, t, flat) + scale * _turn_evidence(b, t, peaks))
+
+    return score, other
+##### {"name": "Y2_m1.py", "lines": 137, "crlf": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136], "newline_at_end": true}
+import numpy as np
+
+
+def _clock(t):
+    a = np.asarray(t)*(np.pi/720.)
+    return np.stack((np.ones_like(a),np.cos(a),np.sin(a),np.cos(2*a),np.sin(2*a)),axis=-1)
+
+
+def _fit(z, k):
+    # Ridge fit to +1. Every feature is odd, so reversed negatives are implicit.
+    s = np.sqrt((z*z).mean(0)+1.e-8)
+    b = z/s
+    return np.linalg.solve((b.T@b)/len(b)+k*np.eye(b.shape[1]),b.mean(0))/s
+
+
+def _interact(z,p):
+    return (z[...,None]*p[...,None,:]).reshape(z.shape[:-1]+(-1,))
+
+
+def _turn(z,k):
+    # Antisymmetric time-lag products in (He,Hp), (He,Hn), (Hp,Hn) order.
+    a=z[...,:-k,:]
+    b=z[...,k:,:]
+    h=np.swapaxes(a,-2,-1)@b
+    return (h-np.swapaxes(h,-2,-1))[...,(0,0,1),(1,2,2)]/(15-k)
+
+
+def _flat(z):
+    # (...,15,6) -> (...,2,15,3). Normalize and partly whiten within a satellite.
+    y=np.swapaxes(z.reshape(z.shape[:-2]+(15,2,3)),-2,-3)
+    d=(y*y).mean(-2,keepdims=True)
+    y=y/np.sqrt(.85*d+.15*d.mean(-1,keepdims=True)+1.e-5)
+    g=np.swapaxes(y,-2,-1)@y/15.
+    w=y@np.linalg.inv(.6*np.eye(3)+.4*g)
+    return np.concatenate((_turn(w,1),_turn(w,2)),axis=-1)
+
+
+def _drift(b,z,s):
+    # Mix endpoint and OLS slopes. Downweight directions of correlated noise.
+    a=.5*s+(b[...,-1,:]-b[...,0,:])/28.
+    d=np.diff(z,axis=-2)
+    g=np.swapaxes(d,-2,-1)@d/14.
+    v=np.diagonal(g,axis1=-2,axis2=-1)+.06**2
+    h=.5*g/np.sqrt(v[...,None,:]*v[..., :,None])+.5*np.eye(6)
+    return np.tanh(np.linalg.solve(h,(a/v**.63)[...,None])[...,0])
+
+
+def _joint(w):
+    a,b=w[...,0,:],w[...,1,:]
+    return np.concatenate((a+b,.5*(a-b)),axis=-1)
+
+
+def _windows(a, minute):
+    # Select a circular interval separately for each plane and sign.
+    length = np.tile(np.arange(3,13),24)
+    start = np.repeat(np.arange(24),10)
+    h = np.stack((minute,minute-240),axis=1).reshape(-1,1)/60.
+    z = a[...,:3].reshape(-1,3)
+    scale2 = np.mean(z*z,axis=0)+1.e-6
+    mask = ((h-start)%24 < length).astype(float)
+    count = mask.sum(0)[:,None]+5.
+    sums = mask.T@z
+    gain = sums/np.sqrt(count)
+    idx = np.stack((np.argmax(gain,axis=0),np.argmin(gain,axis=0)))
+    weights = (sums/(count*scale2))[idx,np.arange(3)]
+    return start[idx],length[idx],weights
+
+
+def _rule(z,t):
+    # Fixed alternative, inferred from the development data.
+    y = np.swapaxes(z.reshape(15,2,3),0,1)
+    a = _turn(y/(np.sqrt((y*y).mean(1,keepdims=True))+.0001),1)
+    h = np.array([t,t-240])%1440/60.
+    ep = .6*(((h>=6)&(h<10)).astype(float)-(h>=12))
+    en = ((h>=10)&(h<17)).astype(float)-.6*((h>=18)&(h<22))
+    pn = .65*((h>=22)|(h<4))
+    return ep@a[:,0]+en@a[:,1]+pn@a[:,2]
+
+
+def build(x, minute):
+    x = np.asarray(x,dtype=float)
+    minute = np.asarray(minute,dtype=float)
+    # Squared norm of the centered time index is 280.
+    u=np.arange(15.)-7.
+    c=x-x.mean(1,keepdims=True)
+    s=u@c/280.
+    z=c-u[:,None]*s[:,None,:]
+    p=_clock(minute)
+    # UTC for GOES-19 and a four-hour phase shift for GOES-18.
+    q=np.stack((p,_clock(minute-240)),axis=1)
+    r=_drift(x,z,s)
+    trend=_fit(_interact(r,p[:,:3]),.3)
+    hp_trend=_fit(_interact(r[:,1::3],p[:,:3]),.3)
+    a=_flat(z)
+    w=_interact(a,q)
+    # Fit one shared single-satellite score and a joint sum/difference score.
+    local=_fit(w.reshape(-1,30),.3)
+    v=_joint(w)
+    joint=np.linalg.solve(v.T@v/len(v)+.075*np.eye(v.shape[1]),v.mean(0))
+    start,length,weights=_windows(a,minute)
+
+    def score(b,t,flat):
+        b=np.asarray(b,dtype=float)
+        t=float(t)
+        p=_clock(t)
+        q=np.stack((p,_clock(t-240)))
+        c=b-b.mean(0)
+        s=u@c/280.
+        z=c-u[:,None]*s
+        a=_flat(z)
+        w=_interact(a,q)
+        area=(w[0]+w[1])@local*.6+_joint(w)@joint*.4
+        h=np.array([t,t-240])[:,None,None]/60.
+        inside=((h-start)%24 < length)
+        window=(inside*weights*a[:,None,:3]).sum()
+        area=.6*area+.28*window
+        if flat:
+            return float(area)
+        r=_drift(b,z,s)
+        full=_interact(r,p[:3])@trend
+        hp=_interact(r[1::3],p[:3])@hp_trend
+        return float(.5*(full+hp)+.60*area)
+
+    def other(b,t,flat):
+        b=np.asarray(b,dtype=float)
+        t=float(t)
+        c=b-b.mean(0)
+        s=u@c/280.
+        area=_rule(c-u[:,None]*s,t)
+        if flat:
+            return float(area)
+        h=np.array([t,t-240])/60.
+        hp=b[:,1::3]
+        rate=s[1::3]/(np.diff(hp,axis=0).std(0)+.04)
+        return float(-np.sin((h-17.)*np.pi/12.)@rate+.5*area)
+
+    return score,other
+##### {"name": "Y2_m2.py", "lines": 160, "crlf": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159], "newline_at_end": true}
+import numpy as np
+
+
+def _clock(t):
+    a = np.asarray(t)*(np.pi/720.)
+    return np.stack((np.ones_like(a),np.cos(a),np.sin(a),np.cos(2*a),np.sin(2*a)),axis=-1)
+
+
+def _fit(z, k):
+    # Ridge fit to +1. Every feature is odd, so reversed negatives are implicit.
+    s = np.sqrt((z*z).mean(0)+1.e-8)
+    b = z/s
+    return np.linalg.solve((b.T@b)/len(b)+k*np.eye(b.shape[1]),b.mean(0))/s
+
+
+def _interact(z,p):
+    return (z[...,None]*p[...,None,:]).reshape(z.shape[:-1]+(-1,))
+
+
+def _turn(z,k):
+    # Antisymmetric time-lag products in (He,Hp), (He,Hn), (Hp,Hn) order.
+    a=z[...,:-k,:]
+    b=z[...,k:,:]
+    h=np.swapaxes(a,-2,-1)@b
+    return (h-np.swapaxes(h,-2,-1))[...,(0,0,1),(1,2,2)]/(15-k)
+
+
+def _flat(z):
+    # (...,15,6) -> (...,2,15,3). Normalize and partly whiten within a satellite.
+    y=np.swapaxes(z.reshape(z.shape[:-2]+(15,2,3)),-2,-3)
+    d=(y*y).mean(-2,keepdims=True)
+    y=y/np.sqrt(.85*d+.15*d.mean(-1,keepdims=True)+1.e-5)
+    g=np.swapaxes(y,-2,-1)@y/15.
+    w=y@np.linalg.inv(.6*np.eye(3)+.4*g)
+    return np.concatenate((_turn(w,1),_turn(w,2)),axis=-1)
+
+
+def _drift(b,z,s):
+    # Mix endpoint and OLS slopes. Downweight directions of correlated noise.
+    a=.5*s+(b[...,-1,:]-b[...,0,:])/28.
+    d=np.diff(z,axis=-2)
+    g=np.swapaxes(d,-2,-1)@d/14.
+    v=np.diagonal(g,axis1=-2,axis2=-1)+.06**2
+    h=.5*g/np.sqrt(v[...,None,:]*v[..., :,None])+.5*np.eye(6)
+    return np.tanh(np.linalg.solve(h,(a/v**.63)[...,None])[...,0])
+
+
+def _joint(w):
+    a,b=w[...,0,:],w[...,1,:]
+    return np.concatenate((a+b,.5*(a-b)),axis=-1)
+
+
+def _windows(a, minute):
+    # Select a circular interval separately for each plane and sign.
+    length = np.tile(np.arange(3,13),24)
+    start = np.repeat(np.arange(24),10)
+    h = np.stack((minute,minute-240),axis=1).reshape(-1,1)/60.
+    z = a[...,:3].reshape(-1,3)
+    scale2 = np.mean(z*z,axis=0)+1.e-6
+    mask = ((h-start)%24 < length).astype(float)
+    count = mask.sum(0)[:,None]+5.
+    sums = mask.T@z
+    gain = sums/np.sqrt(count)
+    idx = np.stack((np.argmax(gain,axis=0),np.argmin(gain,axis=0)))
+    weights = (sums/(count*scale2))[idx,np.arange(3)]
+    return start[idx],length[idx],weights
+
+
+def _between(y, rotation):
+    # Common RMS for horizontal axes, separate scale for Hp.
+    p = (y*y).mean(axis=1)
+    horizontal = .5*(p[:,0]+p[:,2])
+    scale = np.stack((horizontal,p[:,1],horizontal),axis=1)
+    unit = y / np.sqrt(scale[:,None,:]+1.e-6)
+    a, b = unit[0] @ rotation, unit[1]
+    length = a.shape[0]
+    one = (a[:-1]*b[1:] - b[:-1]*a[1:]).sum() / (length-1)
+    two = (a[:-2]*b[2:] - b[:-2]*a[2:]).sum() / (length-2)
+    return one + two
+
+
+def _exchange(z, t, rotation, basis, flat):
+    # Inter-satellite lag and imaginary cross spectrum, both odd under reversal.
+    y = np.swapaxes(z.reshape(15,2,3),0,1)
+    v = np.diff(y,axis=1)
+    lag = _between(y,rotation) + _between(v,rotation)
+    unit = v / np.sqrt((v*v).mean(axis=(1,2),keepdims=True)+1.e-8)
+    waves = basis @ unit
+    a, b = waves[0] @ rotation, waves[1]
+    power = (np.abs(a)**2).sum(axis=1) * (np.abs(b)**2).sum(axis=1)
+    phase = ((a.conj()*b).imag.sum(axis=1) / np.sqrt(power+1.e-10)).sum()
+    clock = t * (np.pi/720.)
+    g = (-np.cos(clock)*lag + 1.5*np.cos(clock-np.pi/24.)*phase) / 3.
+    rms2 = (z*z).mean()
+    # On raw samples rely less on the inter-satellite term in large fluctuations.
+    weight = 1. if flat else 1./(1.+rms2)
+    return .20*weight*g / np.sqrt(.75+np.sqrt(rms2))
+
+
+def build(x, minute):
+    x = np.asarray(x,dtype=float)
+    minute = np.asarray(minute,dtype=float)
+    # Squared norm of the centered time index is 280.
+    u=np.arange(15.)-7.
+    c=x-x.mean(1,keepdims=True)
+    s=u@c/280.
+    z=c-u[:,None]*s[:,None,:]
+    p=_clock(minute)
+    # UTC for GOES-19 and a four-hour phase shift for GOES-18.
+    q=np.stack((p,_clock(minute-240)),axis=1)
+    r=_drift(x,z,s)
+    trend=_fit(_interact(r,p[:,:3]),.3)
+    hp_trend=_fit(_interact(r[:,1::3],p[:,:3]),.3)
+    a=_flat(z)
+    w=_interact(a,q)
+    # Fit one shared single-satellite score and a joint sum/difference score.
+    local=_fit(w.reshape(-1,30),.3)
+    v=_joint(w)
+    joint=np.linalg.solve(v.T@v/len(v)+.075*np.eye(v.shape[1]),v.mean(0))
+    start,length,weights=_windows(a,minute)
+
+    # Four hours of day phase correspond to a nominal 60 degree change of basis.
+    sn = np.sqrt(3.)/2.
+    rotation = np.array([[.5,0.,-sn],[0.,1.,0.],[sn,0.,.5]])
+    j = np.arange(14.)
+    taper = np.sin((j+.5)*np.pi/14.)
+    basis = taper * np.exp((-2j*np.pi/15.) * np.arange(1,4)[:,None] * j)
+
+    def evaluate(b,t,flat,add_exchange):
+        b=np.asarray(b,dtype=float)
+        t=float(t)
+        p=_clock(t)
+        q=np.stack((p,_clock(t-240)))
+        c=b-b.mean(0)
+        s=u@c/280.
+        z=c-u[:,None]*s
+        a=_flat(z)
+        w=_interact(a,q)
+        area=(w[0]+w[1])@local*.6+_joint(w)@joint*.4
+        h=np.array([t,t-240])[:,None,None]/60.
+        inside=((h-start)%24 < length)
+        window=(inside*weights*a[:,None,:3]).sum()
+        area=.6*area+.28*window
+        if add_exchange:
+            area = area + _exchange(z,t,rotation,basis,flat)
+        if flat:
+            return float(area)
+        r=_drift(b,z,s)
+        full=_interact(r,p[:3])@trend
+        hp=_interact(r[1::3],p[:3])@hp_trend
+        return float(.5*(full+hp)+.60*area)
+
+    def score(b,t,flat):
+        return evaluate(b,t,flat,True)
+
+    def other(b,t,flat):
+        # Locked first-round main method, refitted on the same training blocks.
+        return evaluate(b,t,flat,False)
+
+    return score,other
+##### {"name": "Y2_m3.py", "lines": 179, "crlf": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178], "newline_at_end": true}
+import numpy as np
+
+
+def _clock(t):
+    a = np.asarray(t)*(np.pi/720.)
+    return np.stack((np.ones_like(a),np.cos(a),np.sin(a),np.cos(2*a),np.sin(2*a)),axis=-1)
+
+
+def _fit(z, k):
+    # Ridge fit to +1. Every feature is odd, so reversed negatives are implicit.
+    s = np.sqrt((z*z).mean(0)+1.e-8)
+    b = z/s
+    return np.linalg.solve((b.T@b)/len(b)+k*np.eye(b.shape[1]),b.mean(0))/s
+
+
+def _interact(z,p):
+    return (z[...,None]*p[...,None,:]).reshape(z.shape[:-1]+(-1,))
+
+
+def _turn(z,k):
+    # Antisymmetric time-lag products in (He,Hp), (He,Hn), (Hp,Hn) order.
+    a=z[...,:-k,:]
+    b=z[...,k:,:]
+    h=np.swapaxes(a,-2,-1)@b
+    return (h-np.swapaxes(h,-2,-1))[...,(0,0,1),(1,2,2)]/(15-k)
+
+
+def _flat(z):
+    # (...,15,6) -> (...,2,15,3). Normalize and partly whiten within a satellite.
+    y=np.swapaxes(z.reshape(z.shape[:-2]+(15,2,3)),-2,-3)
+    d=(y*y).mean(-2,keepdims=True)
+    y=y/np.sqrt(.85*d+.15*d.mean(-1,keepdims=True)+1.e-5)
+    g=np.swapaxes(y,-2,-1)@y/15.
+    w=y@np.linalg.inv(.6*np.eye(3)+.4*g)
+    return np.concatenate((_turn(w,1),_turn(w,2)),axis=-1)
+
+
+def _drift(b,z,s):
+    # Mix endpoint and OLS slopes. Downweight directions of correlated noise.
+    a=.5*s+(b[...,-1,:]-b[...,0,:])/28.
+    d=np.diff(z,axis=-2)
+    g=np.swapaxes(d,-2,-1)@d/14.
+    v=np.diagonal(g,axis1=-2,axis2=-1)+.06**2
+    h=.5*g/np.sqrt(v[...,None,:]*v[..., :,None])+.5*np.eye(6)
+    return np.tanh(np.linalg.solve(h,(a/v**.63)[...,None])[...,0])
+
+
+def _joint(w):
+    a,b=w[...,0,:],w[...,1,:]
+    return np.concatenate((a+b,.5*(a-b)),axis=-1)
+
+
+def _windows(a, minute):
+    # Select a circular interval separately for each plane and sign.
+    length = np.tile(np.arange(3,13),24)
+    start = np.repeat(np.arange(24),10)
+    h = np.stack((minute,minute-240),axis=1).reshape(-1,1)/60.
+    z = a[...,:3].reshape(-1,3)
+    scale2 = np.mean(z*z,axis=0)+1.e-6
+    mask = ((h-start)%24 < length).astype(float)
+    count = mask.sum(0)[:,None]+5.
+    sums = mask.T@z
+    gain = sums/np.sqrt(count)
+    idx = np.stack((np.argmax(gain,axis=0),np.argmin(gain,axis=0)))
+    weights = (sums/(count*scale2))[idx,np.arange(3)]
+    return start[idx],length[idx],weights
+
+
+def _between(y, rotation):
+    # Common RMS for horizontal axes, separate scale for Hp.
+    p = (y*y).mean(axis=1)
+    horizontal = .5*(p[:,0]+p[:,2])
+    scale = np.stack((horizontal,p[:,1],horizontal),axis=1)
+    unit = y / np.sqrt(scale[:,None,:]+1.e-6)
+    a, b = unit[0] @ rotation, unit[1]
+    length = a.shape[0]
+    one = (a[:-1]*b[1:] - b[:-1]*a[1:]).sum() / (length-1)
+    two = (a[:-2]*b[2:] - b[:-2]*a[2:]).sum() / (length-2)
+    return one + two
+
+
+def _exchange(z, t, rotation, basis, flat):
+    # Inter-satellite lag and imaginary cross spectrum, both odd under reversal.
+    y = np.swapaxes(z.reshape(15,2,3),0,1)
+    v = np.diff(y,axis=1)
+    lag = _between(y,rotation) + _between(v,rotation)
+    unit = v / np.sqrt((v*v).mean(axis=(1,2),keepdims=True)+1.e-8)
+    waves = basis @ unit
+    a, b = waves[0] @ rotation, waves[1]
+    power = (np.abs(a)**2).sum(axis=1) * (np.abs(b)**2).sum(axis=1)
+    phase = ((a.conj()*b).imag.sum(axis=1) / np.sqrt(power+1.e-10)).sum()
+    clock = t * (np.pi/720.)
+    g = (-np.cos(clock)*lag + 1.5*np.cos(clock-np.pi/24.)*phase) / 3.
+    rms2 = (z*z).mean()
+    # On raw samples rely less on the inter-satellite term in large fluctuations.
+    weight = 1. if flat else 1./(1.+rms2)
+    return .20*weight*g / np.sqrt(.75+np.sqrt(rms2))
+
+
+def _local_residual(z, t):
+    # Predict only the simultaneous component, separately for each satellite.
+    # Symmetric in time, so reversing a block reverses the residuals as well.
+    y = np.swapaxes(z.reshape(15,2,3),0,1)
+    a = y / np.sqrt((y*y).mean(axis=1,keepdims=True)+1.e-8)
+    b = a[[1,0]]
+    bt = np.swapaxes(b,1,2)
+    coef = np.linalg.solve(bt@b + 15.*np.eye(3), bt@y)
+    r = y - b@coef
+    area = _turn(r / np.sqrt((r*r).mean(axis=1,keepdims=True)+1.e-8),1)
+    # The first-round fixed phase windows.
+    h = np.array([t,t-240.])%1440./60.
+    ep = .6*(((h>=6)&(h<10)).astype(float)-(h>=12))
+    en = ((h>=10)&(h<17)).astype(float)-.6*((h>=18)&(h<22))
+    pn = .65*((h>=22)|(h<4))
+    return ep@area[:,0] + en@area[:,1] + pn@area[:,2]
+
+
+def build(x, minute):
+    x = np.asarray(x,dtype=float)
+    minute = np.asarray(minute,dtype=float)
+    # Squared norm of the centered time index is 280.
+    u=np.arange(15.)-7.
+    c=x-x.mean(1,keepdims=True)
+    s=u@c/280.
+    z=c-u[:,None]*s[:,None,:]
+    p=_clock(minute)
+    # UTC for GOES-19 and a four-hour phase shift for GOES-18.
+    q=np.stack((p,_clock(minute-240)),axis=1)
+    r=_drift(x,z,s)
+    trend=_fit(_interact(r,p[:,:3]),.3)
+    hp_trend=_fit(_interact(r[:,1::3],p[:,:3]),.3)
+    a=_flat(z)
+    w=_interact(a,q)
+    # Fit one shared single-satellite score and a joint sum/difference score.
+    local=_fit(w.reshape(-1,30),.3)
+    v=_joint(w)
+    joint=np.linalg.solve(v.T@v/len(v)+.075*np.eye(v.shape[1]),v.mean(0))
+    start,length,weights=_windows(a,minute)
+
+    # Four hours of day phase correspond to a nominal 60 degree change of basis.
+    sn = np.sqrt(3.)/2.
+    rotation = np.array([[.5,0.,-sn],[0.,1.,0.],[sn,0.,.5]])
+    j = np.arange(14.)
+    taper = np.sin((j+.5)*np.pi/14.)
+    basis = taper * np.exp((-2j*np.pi/15.) * np.arange(1,4)[:,None] * j)
+
+    def evaluate(b,t,flat,add_local):
+        b=np.asarray(b,dtype=float)
+        t=float(t)
+        p=_clock(t)
+        q=np.stack((p,_clock(t-240)))
+        c=b-b.mean(0)
+        s=u@c/280.
+        z=c-u[:,None]*s
+        a=_flat(z)
+        w=_interact(a,q)
+        area=(w[0]+w[1])@local*.6+_joint(w)@joint*.4
+        h=np.array([t,t-240])[:,None,None]/60.
+        inside=((h-start)%24 < length)
+        window=(inside*weights*a[:,None,:3]).sum()
+        area=.6*area+.28*window
+        if add_local:
+            area = .5*(area + _local_residual(z,t))
+        area = area + _exchange(z,t,rotation,basis,flat)
+        if flat:
+            return float(area)
+        r=_drift(b,z,s)
+        full=_interact(r,p[:3])@trend
+        hp=_interact(r[1::3],p[:3])@hp_trend
+        return float(.5*(full+hp)+.60*area)
+
+    def score(b,t,flat):
+        return evaluate(b,t,flat,True)
+
+    def other(b,t,flat):
+        # Locked second-round main method, refitted on the same training blocks.
+        return evaluate(b,t,flat,False)
+
+    return score,other
+##### {"name": "Y3_m1.py", "lines": 132, "crlf": [131], "newline_at_end": true}
+"""Direction of a 15 minute magnetic trace. All fitting is local to build()."""
+import numpy as np
+
+# Indices of six within-satellite and nine between-satellite pairs.
+_LEFT = (0, 0, 1, 3, 3, 4, 0, 0, 0, 1, 1, 1, 2, 2, 2)
+_RIGHT = (1, 2, 2, 4, 5, 5, 3, 4, 5, 3, 4, 5, 3, 4, 5)
+
+
+def _augment(x, minute):
+    adjacent = np.flatnonzero((minute[1:] - minute[:-1]) % 1440 == 15)
+    two = np.concatenate((x[adjacent], x[adjacent + 1]), axis=1)
+    b = np.concatenate((x, two[:, 5:20], two[:, 10:25]))
+    t = np.concatenate((minute, minute[adjacent] + 5, minute[adjacent] + 10))
+    return b, t % 1440
+
+
+def _split(b):
+    u = np.arange(-7., 8.)
+    s = (u @ b) / 280.
+    z = b - b.mean(axis=-2, keepdims=True) - u[:, None] * s[..., None, :]
+    rms = np.sqrt((z*z).mean(axis=-2) + 1.e-10)
+    return z / rms[..., None, :], rms, s
+
+
+def _clock(t):
+    # Paired clock phases, with 18 shifted four hours behind 19.
+    a = (np.asarray(t)[..., None] - np.array([0., 240.])) * (np.pi / 720.)
+    return np.stack((np.ones_like(a), np.cos(a), np.cos(2*a),
+                     np.sin(a), np.sin(2*a)), axis=-1)
+
+
+def _features(h, clock, scale, pool, cross):
+    g = clock * scale
+    a = h[..., :3, None] * g[..., 0, None, :]
+    b = h[..., 3:6, None] * g[..., 1, None, :]
+    c = h[..., 6:, None] * g[..., 0, None, :]
+    f = np.concatenate((np.sqrt((1+pool)/2)*(a+b),
+                        np.sqrt((1-pool)/2)*(a-b), cross*c), axis=-2)
+    return f.reshape(h.shape[:-1] + (-1,))
+
+
+def _lag(z, lag):
+    a = z[..., :-lag, :].swapaxes(-1, -2) @ z[..., lag:, :]
+    return (a[..., _LEFT, _RIGHT] - a[..., _RIGHT, _LEFT]) / 15.
+
+
+def _spin(z, rms, clock):
+    # Even statistics of the same candidate can modulate an odd rotation.
+    cov = z.swapaxes(-1, -2) @ z
+    corr = cov[..., _LEFT, _RIGHT] / 15.
+    level = np.sqrt((rms*rms).mean(axis=-1, keepdims=True))
+    attenuation = (1.4 / (1. + level))**.75
+    gain = 1. / (.48 * np.sqrt(1. - .75*corr*corr))
+    gain = np.concatenate((gain[..., :6], gain[..., 6:]*attenuation), axis=-1)
+    a = np.sqrt(2.)
+    scale = np.array([1., a, .75*a, a, .75*a])
+    f = _features(_lag(z, 1)*gain, clock, scale, .75, .65)
+    g = _features(_lag(z, 2)*gain, clock, scale, .75, .65)
+    ctx = np.concatenate((np.ones_like(level), .75*corr[..., :6]), axis=-1)
+    modulated = (f[..., None]*ctx[..., None, :]).reshape(f.shape[:-1] + (-1,))
+    return np.concatenate((modulated, .55*g), axis=-1)
+
+
+def _trend(b, rms, slope, clock, simple):
+    speed = .5*(slope + (b[..., -1, :] - b[..., 0, :])/14.)
+    h = np.arctan(speed / .05) * (.6 / (.3 + rms))**.65
+    a = np.sqrt(2.)
+    scale = np.array([.3, a, .45*a, a, .45*a])
+    f = _features(h, clock, scale, .4, 0.)
+    if simple:
+        return f
+    ctx = np.concatenate((np.ones_like(rms[..., :1]), .25*np.log(rms+.1)), axis=-1)
+    return (f[..., None]*ctx[..., None, :]).reshape(f.shape[:-1] + (-1,))
+
+
+def _ridge(f, penalty):
+    return np.linalg.solve((f.T@f)/len(f) + penalty*np.eye(f.shape[-1]), f.mean(0))
+
+
+def _cov(z, rms):
+    # Under reversal sums are even and differences are odd, up to row order.
+    pooled = np.sqrt(((rms*rms).reshape(rms.shape[:-1]+(2, 3))).mean(axis=-1))
+    y = z * (rms / np.repeat(pooled, 3, axis=-1))[..., None, :]**.35
+    plus = y[..., :-1, :] + y[..., 1:, :]
+    minus = y[..., 1:, :] - y[..., :-1, :]
+    v = np.concatenate((plus, minus), axis=-1)
+    return (v.swapaxes(-1, -2) @ v) / 14.
+
+
+def _precision(z, rms, t):
+    phase = (np.arange(0., 1440., 15.)[:, None]-t)*(np.pi/720.)
+    weights = np.exp((np.cos(phase)-1.)*(6./np.pi)**2)
+    weights = weights / weights.sum(axis=1, keepdims=True)
+    c = (weights @ _cov(z, rms).reshape(len(t), 144)).reshape(96, 12, 12)
+    return np.linalg.inv(c + np.eye(12)*(.2*c+1.e-8))
+
+
+def _gauss(z, rms, t, prec):
+    a = _cov(z, rms) * prec[(np.asarray(t, dtype=int)//15) % 96]
+    odd = a[..., :6, 6:].sum(axis=(-2, -1))
+    even = a[..., :6, :6].sum(axis=(-2, -1)) + a[..., 6:, 6:].sum(axis=(-2, -1))
+    return -35.*odd/(even + 1.e-10)
+
+
+def _fit(b, t):
+    z, rms, s = _split(b)
+    clock = _clock(t)
+    return (_ridge(_spin(z, rms, clock), .7),
+            _ridge(_trend(b, rms, s, clock, False), .5),
+            _precision(z, rms, t),
+            _ridge(_trend(b, rms, s, clock, True), .5))
+
+
+def build(x, minute):
+    w, v, prec, simple = _fit(*_augment(x, np.asarray(minute)))
+
+    def score(b, t, flat):
+        z, rms, s = _split(b)
+        clock = _clock(t)
+        spin = _spin(z, rms, clock) @ w
+        if flat:
+            return float(spin)
+        return float(spin + _trend(b, rms, s, clock, False) @ v)
+
+    def other(b, t, flat):
+        z, rms, s = _split(b)
+        rotation = _gauss(z, rms, t, prec)
+        if flat:
+            return float(rotation)
+        return float(rotation + _trend(b, rms, s, _clock(t), True) @ simple)
+
+    return score, other
+##### {"name": "Y3_m2.py", "lines": 134, "crlf": [133], "newline_at_end": true}
+"""Direction of a 15 minute magnetic trace. All fitting is local to build()."""
+import numpy as np
+
+# Indices of six within-satellite and nine between-satellite pairs.
+_LEFT = (0, 0, 1, 3, 3, 4, 0, 0, 0, 1, 1, 1, 2, 2, 2)
+_RIGHT = (1, 2, 2, 4, 5, 5, 3, 4, 5, 3, 4, 5, 3, 4, 5)
+
+
+def _augment(x, minute):
+    adjacent = np.flatnonzero((minute[1:] - minute[:-1]) % 1440 == 15)
+    two = np.concatenate((x[adjacent], x[adjacent + 1]), axis=1)
+    b = np.concatenate((x, two[:, 5:20], two[:, 10:25]))
+    t = np.concatenate((minute, minute[adjacent] + 5, minute[adjacent] + 10))
+    return b, t % 1440
+
+
+def _split(b):
+    u = np.arange(-7., 8.)
+    s = (u @ b) / 280.
+    z = b - b.mean(axis=-2, keepdims=True) - u[:, None] * s[..., None, :]
+    rms = np.sqrt((z*z).mean(axis=-2) + 1.e-10)
+    return z / rms[..., None, :], rms, s
+
+
+def _clock(t):
+    # Paired clock phases, with 18 shifted four hours behind 19.
+    a = (np.asarray(t)[..., None] - np.array([0., 240.])) * (np.pi / 720.)
+    return np.stack((np.ones_like(a), np.cos(a), np.cos(2*a),
+                     np.sin(a), np.sin(2*a)), axis=-1)
+
+
+def _features(h, clock, scale, pool, cross):
+    g = clock * scale
+    a = h[..., :3, None] * g[..., 0, None, :]
+    b = h[..., 3:6, None] * g[..., 1, None, :]
+    c = h[..., 6:, None] * g[..., 0, None, :]
+    f = np.concatenate((np.sqrt((1+pool)/2)*(a+b),
+                        np.sqrt((1-pool)/2)*(a-b), cross*c), axis=-2)
+    return f.reshape(h.shape[:-1] + (-1,))
+
+
+def _lag(z, lag):
+    a = z[..., :-lag, :].swapaxes(-1, -2) @ z[..., lag:, :]
+    return (a[..., _LEFT, _RIGHT] - a[..., _RIGHT, _LEFT]) / 15.
+
+
+def _spin(z, rms, clock):
+    # Even statistics of the same candidate can modulate an odd rotation.
+    cov = z.swapaxes(-1, -2) @ z
+    corr = cov[..., _LEFT, _RIGHT] / 15.
+    level = np.sqrt((rms*rms).mean(axis=-1, keepdims=True))
+    attenuation = (1.4 / (1. + level))**.75
+    gain = 1. / (.48 * np.sqrt(1. - .75*corr*corr))
+    gain = np.concatenate((gain[..., :6], gain[..., 6:]*attenuation), axis=-1)
+    a = np.sqrt(2.)
+    scale = np.array([1., a, .75*a, a, .75*a])
+    f = _features(_lag(z, 1)*gain, clock, scale, .75, .65)
+    g = _features(_lag(z, 2)*gain, clock, scale, .75, .65)
+    ctx = np.concatenate((np.ones_like(level), .75*corr[..., :6]), axis=-1)
+    modulated = (f[..., None]*ctx[..., None, :]).reshape(f.shape[:-1] + (-1,))
+    return np.concatenate((modulated, .55*g), axis=-1)
+
+
+def _trend(b, z, rms, slope, clock):
+    # Downweight directions of high joint residual variance after compressing slopes.
+    speed = .5 * (slope + (b[..., -1, :] - b[..., 0, :])/14.)
+    h = np.arctan(speed / .05) * (.6 / (.3 + rms))**.65
+    v = z * (rms / (.4 + rms))[..., None, :]
+    precision = np.linalg.inv(.25*np.eye(6) + (.75/15.)*(v.swapaxes(-1, -2) @ v))
+    corrected = ((precision @ h[..., None])[..., 0] /
+                 np.sqrt(np.diagonal(precision, axis1=-2, axis2=-1)))
+    a = np.sqrt(2.)
+    scale = np.array([.3, a, .45*a, a, .45*a])
+    return _features(corrected, clock, scale, .4, 0.)
+
+
+def _ridge(f, penalty):
+    return np.linalg.solve((f.T@f)/len(f) + penalty*np.eye(f.shape[-1]), f.mean(0))
+
+
+def _hp(b):
+    # Pair opposite minutes so the mean has the same sum order on reversal.
+    h = b[..., (1, 4)]
+    pairs = h[..., :7, :] + h[..., 14:7:-1, :]
+    return (pairs.sum(axis=-2) + h[..., 7, :]) / 15.
+
+
+def _proxy(b, center):
+    # Phase of the ellipse described by two displaced daily variations.
+    h = _hp(b) - center
+    meridian = .5 * (h[..., 0] + h[..., 1])
+    difference = h[..., 0] - h[..., 1]
+    return (1080. - np.arctan2(difference, meridian)*(720./np.pi)) % 1440.
+
+
+def _adjust(t, proxy):
+    # Use the measured phase only as a bounded correction for polarization.
+    delta = (proxy - t + 720.) % 1440. - 720.
+    return t + .5*np.clip(delta, -120., 120.)
+
+
+def _fit(b, t):
+    center = _hp(b).mean(axis=0)
+    z, rms, slope = _split(b)
+    proxy = _proxy(b, center)
+    inferred = _clock(proxy)
+    return (center,
+            _ridge(_spin(z, rms, _clock(_adjust(t, proxy))), .7),
+            _ridge(_trend(b, z, rms, slope, _clock(t)), .5),
+            _ridge(_spin(z, rms, inferred), .7),
+            _ridge(_trend(b, z, rms, slope, inferred), .5))
+
+
+def build(x, minute):
+    center, spin_w, trend_w, alt_spin, alt_trend = _fit(*_augment(x, np.asarray(minute)))
+
+    def score(b, t, flat):
+        z, rms, slope = _split(b)
+        phase = _adjust(t, _proxy(b, center))
+        rotation = _spin(z, rms, _clock(phase)) @ spin_w
+        if flat:
+            return float(rotation)
+        return float(rotation + _trend(b, z, rms, slope, _clock(t)) @ trend_w)
+
+    def other(b, t, flat):
+        # The supplied clock is deliberately withheld at inference for this control.
+        z, rms, slope = _split(b)
+        clock = _clock(_proxy(b, center))
+        rotation = _spin(z, rms, clock) @ alt_spin
+        if flat:
+            return float(rotation)
+        return float(rotation + _trend(b, z, rms, slope, clock) @ alt_trend)
+
+    return score, other
+##### {"name": "Y3_m3.py", "lines": 140, "crlf": [139], "newline_at_end": true}
+"""Direction of a 15 minute magnetic trace. All fitting is local to build()."""
+import numpy as np
+
+# Indices of six within-satellite and nine between-satellite pairs.
+_LEFT = (0, 0, 1, 3, 3, 4, 0, 0, 0, 1, 1, 1, 2, 2, 2)
+_RIGHT = (1, 2, 2, 4, 5, 5, 3, 4, 5, 3, 4, 5, 3, 4, 5)
+
+
+def _augment(x, minute):
+    adjacent = np.flatnonzero((minute[1:] - minute[:-1]) % 1440 == 15)
+    two = np.concatenate((x[adjacent], x[adjacent + 1]), axis=1)
+    b = np.concatenate((x, two[:, 5:20], two[:, 10:25]))
+    t = np.concatenate((minute, minute[adjacent] + 5, minute[adjacent] + 10))
+    return b, t % 1440
+
+
+def _split(b):
+    u = np.arange(-7., 8.)
+    s = (u @ b) / 280.
+    z = b - b.mean(axis=-2, keepdims=True) - u[:, None] * s[..., None, :]
+    rms = np.sqrt((z*z).mean(axis=-2) + 1.e-10)
+    return z / rms[..., None, :], rms, s
+
+
+def _clock(t):
+    # Paired clock phases, with 18 shifted four hours behind 19.
+    a = (np.asarray(t)[..., None] - np.array([0., 240.])) * (np.pi / 720.)
+    return np.stack((np.ones_like(a), np.cos(a), np.cos(2*a),
+                     np.sin(a), np.sin(2*a)), axis=-1)
+
+
+def _features(h, clock, scale, pool, cross):
+    g = clock * scale
+    a = h[..., :3, None] * g[..., 0, None, :]
+    b = h[..., 3:6, None] * g[..., 1, None, :]
+    c = h[..., 6:, None] * g[..., 0, None, :]
+    f = np.concatenate((np.sqrt((1+pool)/2)*(a+b),
+                        np.sqrt((1-pool)/2)*(a-b), cross*c), axis=-2)
+    return f.reshape(h.shape[:-1] + (-1,))
+
+
+def _lag(z, lag):
+    a = z[..., :-lag, :].swapaxes(-1, -2) @ z[..., lag:, :]
+    return (a[..., _LEFT, _RIGHT] - a[..., _RIGHT, _LEFT]) / 15.
+
+
+def _spin(z, rms, clock):
+    # Even statistics of the same candidate can modulate an odd rotation.
+    cov = z.swapaxes(-1, -2) @ z
+    corr = cov[..., _LEFT, _RIGHT] / 15.
+    level = np.sqrt((rms*rms).mean(axis=-1, keepdims=True))
+    attenuation = (1.4 / (1. + level))**.75
+    gain = 1. / (.48 * np.sqrt(1. - .75*corr*corr))
+    gain = np.concatenate((gain[..., :6], gain[..., 6:]*attenuation), axis=-1)
+    a = np.sqrt(2.)
+    scale = np.array([1., a, .75*a, a, .75*a])
+    f = _features(_lag(z, 1)*gain, clock, scale, .75, .65)
+    g = _features(_lag(z, 2)*gain, clock, scale, .75, .65)
+    ctx = np.concatenate((np.ones_like(level), .75*corr[..., :6]), axis=-1)
+    modulated = (f[..., None]*ctx[..., None, :]).reshape(f.shape[:-1] + (-1,))
+    return np.concatenate((modulated, .55*g), axis=-1)
+
+
+def _trend(b, z, rms, slope, clock):
+    # Downweight directions of high joint residual variance after compressing slopes.
+    speed = .5 * (slope + (b[..., -1, :] - b[..., 0, :])/14.)
+    h = np.arctan(speed / .05) * (.6 / (.3 + rms))**.65
+    v = z * (rms / (.4 + rms))[..., None, :]
+    precision = np.linalg.inv(.25*np.eye(6) + (.75/15.)*(v.swapaxes(-1, -2) @ v))
+    corrected = ((precision @ h[..., None])[..., 0] /
+                 np.sqrt(np.diagonal(precision, axis1=-2, axis2=-1)))
+    a = np.sqrt(2.)
+    scale = np.array([.3, a, .45*a, a, .45*a])
+    return _features(corrected, clock, scale, .4, 0.)
+
+
+def _ridge(f, penalty):
+    return np.linalg.solve((f.T@f)/len(f) + penalty*np.eye(f.shape[-1]), f.mean(0))
+
+
+def _hp(b):
+    # Pair opposite minutes so the mean has the same sum order on reversal.
+    h = b[..., (1, 4)]
+    pairs = h[..., :7, :] + h[..., 14:7:-1, :]
+    return (pairs.sum(axis=-2) + h[..., 7, :]) / 15.
+
+
+def _proxy(b, center):
+    # Phase of the ellipse described by two displaced daily variations.
+    h = _hp(b) - center
+    meridian = .5 * (h[..., 0] + h[..., 1])
+    difference = h[..., 0] - h[..., 1]
+    return (1080. - np.arctan2(difference, meridian)*(720./np.pi)) % 1440.
+
+
+def _adjust(t, b, center):
+    # A bounded sine of the phase error, regularized at the ellipse center.
+    # Unlike a wrapped linear correction it also vanishes at opposite phases.
+    h = _hp(b) - center
+    meridian = .5 * (h[..., 0] + h[..., 1])
+    difference = h[..., 0] - h[..., 1]
+    theta = (1080. - t) * (np.pi / 720.)
+    projection = np.sin(theta)*meridian - np.cos(theta)*difference
+    radius = np.sqrt(meridian*meridian + difference*difference + 5.0**2)
+    return t + np.clip((360./np.pi)*projection/radius, -60., 60.)
+
+
+def _fit(b, t):
+    center = _hp(b).mean(axis=0)
+    z, rms, slope = _split(b)
+    proxy = _proxy(b, center)
+    inferred = _clock(proxy)
+    return (center,
+            _ridge(_spin(z, rms, _clock(_adjust(t, b, center))), .7),
+            _ridge(_trend(b, z, rms, slope, _clock(t)), .5),
+            _ridge(_spin(z, rms, inferred), .7),
+            _ridge(_trend(b, z, rms, slope, inferred), .5))
+
+
+def build(x, minute):
+    center, spin_w, trend_w, alt_spin, alt_trend = _fit(*_augment(x, np.asarray(minute)))
+
+    def score(b, t, flat):
+        z, rms, slope = _split(b)
+        phase = _adjust(t, b, center)
+        rotation = _spin(z, rms, _clock(phase)) @ spin_w
+        if flat:
+            return float(rotation)
+        return float(rotation + _trend(b, z, rms, slope, _clock(t)) @ trend_w)
+
+    def other(b, t, flat):
+        # The supplied clock is deliberately withheld at inference for this control.
+        z, rms, slope = _split(b)
+        clock = _clock(_proxy(b, center))
+        rotation = _spin(z, rms, clock) @ alt_spin
+        if flat:
+            return float(rotation)
+        return float(rotation + _trend(b, z, rms, slope, clock) @ alt_trend)
+
+    return score, other
+##### {"name": "Y4_m1.py", "lines": 93, "crlf": [92], "newline_at_end": true}
+import numpy as np
+
+_I = (0,0,0,0,0,1,1,1,1,2,2,2,3,3,4)
+_J = (1,2,3,4,5,2,3,4,5,3,4,5,4,5,5)
+_BAND = (1., 1., 1., .8, .1, 0.)
+
+def _clock(t, order):
+    a = (np.asarray(t) + 7.)[..., None] * (np.pi/720) * np.arange(1, order+1)
+    return np.concatenate((np.ones(a.shape[:-1]+(1,)), np.sqrt(2.)*np.cos(a),
+                           np.sqrt(2.)*np.sin(a)), axis=-1)
+
+def _signals(b):
+    # A centered first difference removes every affine trend, even
+    # when the caller has already subtracted an OLS line.
+    d = b[..., 1:, :] - b[..., :-1, :]
+    drift = d.mean(axis=-2)
+    z = d - drift[..., None, :]
+    sd = np.sqrt((z*z).mean(axis=-2) + 1.e-12)
+    sat = np.sqrt((sd.reshape(sd.shape[:-1]+(2, 3))**2).mean(axis=-1))
+    noise = np.sqrt(sd*np.repeat(sat, 3, axis=-1))
+    trend = np.arcsinh(6.*drift/noise)
+
+    # Six positive frequencies, omitting DC and Nyquist.
+    q = np.fft.rfft(z, axis=-2)[..., 1:7, :]
+    return trend, sat, q
+
+def _rotation(q, sat):
+    amp2 = q.real**2 + q.imag**2
+    mag = np.sqrt(amp2.mean(axis=-2) + 1.e-12)
+    common = np.sqrt((mag.reshape(mag.shape[:-1]+(2, 3))**2).mean(axis=-1))
+    base = np.sqrt(mag*np.repeat(common, 3, axis=-1))
+    v = q / ((amp2+1.e-12)**.2 * base[..., None, :]**.6)
+    h = np.swapaxes(v, -1, -2) @ (v.conj()*np.asarray(_BAND)[:, None])
+    h = h / 3.9
+    # The determinant of the real 2x2 spectral Gram matrix sets an
+    # area scale. A floor avoids amplifying nearly collinear signals.
+    det = h.real[..., _I, _I]*h.real[..., _J, _J] - h.real[..., _I, _J]**2
+    rot = h.imag[..., _I, _J] / (.15 + det)**.25
+    act = np.tanh(np.log(sat/.25))
+    quiet = 1. - .55*(act[..., :1]*(np.arange(15)==0) + act[..., 1:]*(np.arange(15)==12))
+    return rot*quiet
+
+def _projection(b, t, q):
+    # Project the signed area in component space on the mean field.
+    m = b.mean(axis=-2).reshape(b.shape[:-2]+(2, 3))
+    h = m / np.sqrt((m*m).sum(axis=-1, keepdims=True)+1.e-12)
+    y = q.reshape(q.shape[:-1]+(2, 3))
+    n = h[..., None, :, :]
+    energy = (abs(y)**2).sum(axis=-1) - .75*abs((y*n).sum(axis=-1))**2 + 1.e-12
+    den = energy**.4 * energy.mean(axis=-2, keepdims=True)**.6
+    area = (np.cross(y.real, y.imag)*n).sum(axis=-1)/den
+    projected = np.asarray(_BAND) @ area
+    phase = (np.array([17.,21.]) - (np.asarray(t)[...,None]+7.)/60.) * (np.pi/12.)
+    return (projected*np.sin(phase+np.pi/12.)).sum(axis=-1), np.sin(phase)
+
+def _fit(features, minute, order, decay, penalty):
+    h = _clock(minute, order)
+    a = (h[:, :, None]*features[:, None, :]).reshape(len(minute), -1)
+    gram = a.T @ a / len(minute)
+    freq = np.concatenate((np.zeros(1), np.tile(np.arange(1,order+1),2)))
+    cost = ((1.+decay*freq[:,None]**2)*penalty).reshape(-1)
+    w = np.linalg.solve(gram+np.diag(gram.diagonal()*cost+1.e-9), a.mean(axis=0))
+    return w.reshape(2*order+1, -1)
+
+def build(x, minute):
+    trend, sat, spectrum = _signals(x)
+    rot = _rotation(spectrum, sat)
+    p = np.array([1.5,1.,4.,4.,4.,1.5,4.,4.,4.,4.,4.,4.,1.5,1.,1.5])
+    wr = _fit(rot, minute, 4, .18, p)
+    wt = _fit(trend, minute, 2, .5, .3*np.array([2.,1.,2.,2.,1.,2.]))
+
+    def score(b, t, flat):
+        u, noise, q = _signals(b)
+        a = _rotation(q, noise)
+        pol, phase = _projection(b, t, q)
+        s = _clock(t, 4) @ wr @ a + .12*pol
+        if flat:
+            return float(s)
+        # When the minute-to-minute fluctuations dominate, rely less
+        # on the predictable part of the daily drift.
+        activity = np.sqrt((noise @ noise)*.5)
+        mix = 1.4*np.clip((activity/.35)**.25, .6, 2.)
+        return float(_clock(t, 2) @ wt @ u + .03*(phase @ u[[1,4]]) + mix*s)
+
+    def other(b, t, flat):
+        u, _, q = _signals(b)
+        pol, phase = _projection(b, t, q)
+        if flat:
+            return float(pol)
+        return float(phase @ u[[1,4]] + 2.*pol)
+
+    return score, other
+
+##### {"name": "Y4_m2.py", "lines": 128, "crlf": [127], "newline_at_end": true}
+import numpy as np
+
+_I = (0,0,0,0,0,1,1,1,1,2,2,2,3,3,4)
+_J = (1,2,3,4,5,2,3,4,5,3,4,5,4,5,5)
+_BAND = (1., 1., 1., .8, .1, 0.)
+
+def _clock(t, order):
+    a = (np.asarray(t) + 7.)[..., None] * (np.pi/720) * np.arange(1, order+1)
+    return np.concatenate((np.ones(a.shape[:-1]+(1,)), np.sqrt(2.)*np.cos(a),
+                           np.sqrt(2.)*np.sin(a)), axis=-1)
+
+def _signals(b):
+    # A centered first difference removes every affine trend, even
+    # when the caller has already subtracted an OLS line.
+    d = b[..., 1:, :] - b[..., :-1, :]
+    drift = d.mean(axis=-2)
+    z = d - drift[..., None, :]
+    sd = np.sqrt((z*z).mean(axis=-2) + 1.e-12)
+    sat = np.sqrt((sd.reshape(sd.shape[:-1]+(2, 3))**2).mean(axis=-1))
+    noise = np.sqrt(sd*np.repeat(sat, 3, axis=-1))
+    trend = np.arcsinh(6.*drift/noise)
+
+    # Six positive frequencies, omitting DC and Nyquist.
+    q = np.fft.rfft(z, axis=-2)[..., 1:7, :]
+    return trend, sat, q
+
+def _rotation(q, sat):
+    amp2 = q.real**2 + q.imag**2
+    mag = np.sqrt(amp2.mean(axis=-2) + 1.e-12)
+    common = np.sqrt((mag.reshape(mag.shape[:-1]+(2, 3))**2).mean(axis=-1))
+    base = np.sqrt(mag*np.repeat(common, 3, axis=-1))
+    v = q / ((amp2+1.e-12)**.2 * base[..., None, :]**.6)
+    h = np.swapaxes(v, -1, -2) @ (v.conj()*np.asarray(_BAND)[:, None])
+    h = h / 3.9
+    # The determinant of the real 2x2 spectral Gram matrix sets an
+    # area scale. A floor avoids amplifying nearly collinear signals.
+    det = h.real[..., _I, _I]*h.real[..., _J, _J] - h.real[..., _I, _J]**2
+    rot = h.imag[..., _I, _J] / (.15 + det)**.25
+    act = np.tanh(np.log(sat/.25))
+    quiet = 1. - .55*(act[..., :1]*(np.arange(15)==0) + act[..., 1:]*(np.arange(15)==12))
+    return rot*quiet
+
+def _projection(b, t, q):
+    # Project the signed area in component space on the mean field.
+    m = b.mean(axis=-2).reshape(b.shape[:-2]+(2, 3))
+    h = m / np.sqrt((m*m).sum(axis=-1, keepdims=True)+1.e-12)
+    y = q.reshape(q.shape[:-1]+(2, 3))
+    n = h[..., None, :, :]
+    energy = (abs(y)**2).sum(axis=-1) - .75*abs((y*n).sum(axis=-1))**2 + 1.e-12
+    den = energy**.4 * energy.mean(axis=-2, keepdims=True)**.6
+    area = (np.cross(y.real, y.imag)*n).sum(axis=-1)/den
+    projected = np.asarray(_BAND) @ area
+    phase = (np.array([17.,21.]) - (np.asarray(t)[...,None]+7.)/60.) * (np.pi/12.)
+    return (projected*np.sin(phase+np.pi/12.)).sum(axis=-1), np.sin(phase)
+
+def _fit(features, minute, order, decay, penalty):
+    h = _clock(minute, order)
+    a = (h[:, :, None]*features[:, None, :]).reshape(len(minute), -1)
+    gram = a.T @ a / len(minute)
+    freq = np.concatenate((np.zeros(1), np.tile(np.arange(1,order+1),2)))
+    cost = ((1.+decay*freq[:,None]**2)*penalty).reshape(-1)
+    w = np.linalg.solve(gram+np.diag(gram.diagonal()*cost+1.e-9), a.mean(axis=0))
+    return w.reshape(2*order+1, -1)
+
+def _state_time(b):
+    # Invert a pair of daily Hp cosines peaking at 17 and 21 UTC.
+    # This proxy uses no timestamps, including during fitting.
+    hp = b[..., (1,4)].mean(axis=-2) - 90.
+    east, west = hp[..., 0], hp[..., 1]
+    angle = np.arctan2(np.sqrt(3.)*(east-west), east+west)
+    # The phase is undefined at the exact ellipse center.
+    near_center = np.hypot(east, west) < 1.e-6
+    return 19.*60. - 7. - np.where(near_center, 0., angle)*(720./np.pi)
+
+def _activity(noise):
+    return np.sqrt((noise**2).mean(axis=-1))
+
+def _cross_weight(noise):
+    # At high activity the like-component phase relation weakens.
+    a = np.tanh(np.log(_activity(noise)/.3))
+    like = (np.asarray(_J) - np.asarray(_I)) == 3
+    return 1. - .6*a[..., None]*like
+
+def _lag(q, t):
+    u = q / np.maximum(np.abs(q), 1.e-4)
+    c = (u[:, :3]*u[:, 3:].conj()).sum(axis=1)
+    slope = (c[1:]*c[:-1].conj()).imag
+    return (slope @ np.array([1., 1., 1., .25, 0.])) * np.cos((t+7.-780.)*np.pi/720.)
+
+def build(x, minute):
+    x = np.asarray(x, dtype=float)
+    trend, sat, spectrum = _signals(x)
+    rot = _rotation(spectrum, sat)
+    p = np.array([1.5,1.,4.,4.,4.,1.5,4.,4.,4.,4.,4.,4.,1.5,1.,1.5])
+    penalty = .3*np.array([2.,1.,2.,2.,1.,2.])
+    wr = _fit(rot*_cross_weight(sat), minute, 4, .18, p)
+    wt = _fit(trend, minute, 2, .5, penalty)
+    proxy = _state_time(x)
+    vr = _fit(rot, proxy, 2, .3, p)
+    vt = _fit(trend, proxy, 2, .5, penalty)
+
+    def score(b, t, flat):
+        b = np.asarray(b, dtype=float)
+        u, noise, q = _signals(b)
+        a = _rotation(q, noise)*_cross_weight(noise)
+        pol, phase = _projection(b, t, q)
+        s = _clock(t, 4) @ wr @ a + .12*pol + .015*_lag(q, t)
+        if flat:
+            return float(s)
+        mix = 1.4*np.clip((_activity(noise)/.35)**.25, .6, 2.)
+        return float(_clock(t, 2) @ wt @ u + .03*(phase @ u[[1,4]]) + mix*s)
+
+    def other(b, t, flat):
+        # Control: infer phase from the two Hp means alone.
+        b = np.asarray(b, dtype=float)
+        u, noise, q = _signals(b)
+        a = _rotation(q, noise)
+        estimated = _state_time(b)
+        pol, phase = _projection(b, estimated, q)
+        h = _clock(estimated, 2)
+        s = h @ vr @ a + .12*pol
+        if flat:
+            return float(s)
+        mix = 1.4*np.clip((_activity(noise)/.35)**.25, .6, 2.)
+        return float(h @ vt @ u + .03*(phase @ u[[1,4]]) + mix*s)
+
+    return score, other
+
+##### {"name": "Y4_m3.py", "lines": 137, "crlf": [136], "newline_at_end": true}
+import numpy as np
+
+_I = (0,0,0,0,0,1,1,1,1,2,2,2,3,3,4)
+_J = (1,2,3,4,5,2,3,4,5,3,4,5,4,5,5)
+_BAND = (1., 1., 1., .8, .1, 0.)
+
+def _clock(t, order):
+    a = (np.asarray(t) + 7.)[..., None] * (np.pi/720) * np.arange(1, order+1)
+    return np.concatenate((np.ones(a.shape[:-1]+(1,)), np.sqrt(2.)*np.cos(a),
+                           np.sqrt(2.)*np.sin(a)), axis=-1)
+
+def _signals(b):
+    # A centered first difference removes every affine trend, even
+    # when the caller has already subtracted an OLS line.
+    d = b[..., 1:, :] - b[..., :-1, :]
+    drift = d.mean(axis=-2)
+    z = d - drift[..., None, :]
+    sd = np.sqrt((z*z).mean(axis=-2) + 1.e-12)
+    sat = np.sqrt((sd.reshape(sd.shape[:-1]+(2, 3))**2).mean(axis=-1))
+    noise = np.sqrt(sd*np.repeat(sat, 3, axis=-1))
+    trend = np.arcsinh(6.*drift/noise)
+
+    # Six positive frequencies, omitting DC and Nyquist.
+    q = np.fft.rfft(z, axis=-2)[..., 1:7, :]
+    return trend, sat, q
+
+def _rotation(q, sat):
+    amp2 = q.real**2 + q.imag**2
+    mag = np.sqrt(amp2.mean(axis=-2) + 1.e-12)
+    common = np.sqrt((mag.reshape(mag.shape[:-1]+(2, 3))**2).mean(axis=-1))
+    base = np.sqrt(mag*np.repeat(common, 3, axis=-1))
+    v = q / ((amp2+1.e-12)**.2 * base[..., None, :]**.6)
+    h = np.swapaxes(v, -1, -2) @ (v.conj()*np.asarray(_BAND)[:, None])
+    h = h / 3.9
+    # The determinant of the real 2x2 spectral Gram matrix sets an
+    # area scale. A floor avoids amplifying nearly collinear signals.
+    det = h.real[..., _I, _I]*h.real[..., _J, _J] - h.real[..., _I, _J]**2
+    rot = h.imag[..., _I, _J] / (.15 + det)**.25
+    act = np.tanh(np.log(sat/.25))
+    quiet = 1. - .55*(act[..., :1]*(np.arange(15)==0) + act[..., 1:]*(np.arange(15)==12))
+    return rot*quiet
+
+def _projection(b, t, q):
+    # Project the signed area in component space on the mean field.
+    m = b.mean(axis=-2).reshape(b.shape[:-2]+(2, 3))
+    h = m / np.sqrt((m*m).sum(axis=-1, keepdims=True)+1.e-12)
+    y = q.reshape(q.shape[:-1]+(2, 3))
+    n = h[..., None, :, :]
+    energy = (abs(y)**2).sum(axis=-1) - .75*abs((y*n).sum(axis=-1))**2 + 1.e-12
+    den = energy**.4 * energy.mean(axis=-2, keepdims=True)**.6
+    area = (np.cross(y.real, y.imag)*n).sum(axis=-1)/den
+    projected = np.asarray(_BAND) @ area
+    phase = (np.array([17.,21.]) - (np.asarray(t)[...,None]+7.)/60.) * (np.pi/12.)
+    return (projected*np.sin(phase+np.pi/12.)).sum(axis=-1), np.sin(phase)
+
+def _fit(features, minute, order, decay, penalty):
+    h = _clock(minute, order)
+    a = (h[:, :, None]*features[:, None, :]).reshape(len(minute), -1)
+    gram = a.T @ a / len(minute)
+    freq = np.concatenate((np.zeros(1), np.tile(np.arange(1,order+1),2)))
+    cost = ((1.+decay*freq[:,None]**2)*penalty).reshape(-1)
+    w = np.linalg.solve(gram+np.diag(gram.diagonal()*cost+1.e-9), a.mean(axis=0))
+    return w.reshape(2*order+1, -1)
+
+def _activity(noise):
+    return np.sqrt((noise**2).mean(axis=-1))
+
+def _cross_weight(noise):
+    # At high activity the like-component phase relation weakens.
+    a = np.tanh(np.log(_activity(noise)/.3))
+    like = (np.asarray(_J) - np.asarray(_I)) == 3
+    return 1. - .6*a[..., None]*like
+
+def _lag(q, t):
+    u = q / np.maximum(np.abs(q), 1.e-4)
+    c = (u[:, :3]*u[:, 3:].conj()).sum(axis=1)
+    slope = (c[1:]*c[:-1].conj()).imag
+    return (slope @ np.array([1., 1., 1., .25, 0.])) * np.cos((t+7.-780.)*np.pi/720.)
+
+def _rotation_time(minute, noise):
+    # Bounded UTC phase adjustment for the fitted spectral terms only.
+    activity = _activity(noise)
+    return minute - 30.*np.tanh(np.log(activity/.3))
+
+def _peak_hours(x, minute):
+    # Midpoint UT phase of the first harmonic of each satellite's Hp.
+    clock = _clock(minute, 1)
+    means = x[:, :, (1, 4)].mean(axis=1)
+    coeff = np.linalg.lstsq(clock, means, rcond=None)[0]
+    return (np.arctan2(coeff[2], coeff[1]) * (12./np.pi)) % 24.
+
+def _turn(b):
+    # One signed angular bend per satellite, in He, Hp, Hn order.
+    fields = b.reshape(15, 2, 3)
+    u = fields / np.maximum(np.linalg.norm(fields, axis=2, keepdims=True), 1.e-10)
+    d = 1000.*(u[1:] - u[:-1])
+    left, right = d[:-1], d[1:]
+    orient = np.cross(left, right) * u[1:-1]
+    energy = (left*left + right*right).sum(axis=(0,2))
+    return 2.*orient.sum(axis=(0,2)) / (.26 + energy)
+
+def build(x, minute):
+    x = np.asarray(x, dtype=float)
+    minute = np.asarray(minute, dtype=float)
+    trend, sat, spectrum = _signals(x)
+    rot = _rotation(spectrum, sat)
+    p = np.array([1.5,1.,4.,4.,4.,1.5,4.,4.,4.,4.,4.,4.,1.5,1.,1.5])
+    penalty = .3*np.array([2.,1.,2.,2.,1.,2.])
+    wr = _fit(rot*_cross_weight(sat), _rotation_time(minute, sat), 4, .18, p)
+    wt = _fit(trend, minute, 2, .5, penalty)
+    peaks = _peak_hours(x, minute)
+
+    def other(b, t, flat):
+        # Matched control. No time-domain bend or pre-peak selection.
+        b = np.asarray(b, dtype=float)
+        u, noise, q = _signals(b)
+        a = _rotation(q, noise)*_cross_weight(noise)
+        pol, phase = _projection(b, t, q)
+        h = _clock(_rotation_time(t, noise), 4)
+        s = h @ wr @ a + .12*pol + .015*_lag(q, t)
+        if flat:
+            return float(s)
+        mix = 1.4*np.clip((_activity(noise)/.35)**.25, .6, 2.)
+        return float(_clock(t, 2) @ wt @ u + .03*(phase @ u[[1,4]]) + mix*s)
+
+    def score(b, t, flat):
+        s = other(b, t, flat)
+        before = (peaks - (t+7.)/60.) % 24.
+        inside = (before > 0.) & (before <= 6.)
+        if inside[0] == inside[1]:
+            return s
+        bend = _turn(np.asarray(b, dtype=float))
+        diff = bend[1] - bend[0] if inside[0] else bend[0] - bend[1]
+        return float(s + (.35 if flat else .2)*diff)
+
+    return score, other
+
+##### {"name": "Y5_m1.py", "lines": 132, "crlf": [131], "newline_at_end": true}
+"""Direction scores for 15 one-minute samples of two three-component fields."""
+import numpy as np
+
+
+def _clock(t):
+    a = t*(np.pi/720.)
+    return np.array([1., np.cos(a), np.sin(a), np.cos(2*a), np.sin(2*a)])
+
+
+def _area(y, k):
+    a = y[:-k].T @ y[k:]
+    return (.5/(len(y)-k))*(a - a.T)
+
+
+def _local(mean, z, v, phase):
+    # R, C, T. C is along the block mean, R lies in the He-Hp plane.
+    length = np.sqrt(mean @ mean)
+    c = mean/max(1.e-10, length)
+    r = np.array([c[1], -c[0], 0.])
+    r = r/max(1.e-10, np.sqrt(r @ r))
+    p = np.array([r[1]*c[2], -r[0]*c[2], r[0]*c[1]-r[1]*c[0]])
+    axes = np.stack((r, c, p), axis=1)
+    y = z @ axes
+    d = v @ axes
+    variance = .5*((y*y).mean(0) + (d*d).mean(0)) + 1.e-9
+    scale = variance**.30 * variance.mean()**.20
+    y = y / scale
+    a = _area(y, 1) + .3*_area(y, 2)
+    rms = np.sqrt((d*d).mean() + 1.e-10)
+    active = np.tanh(.8*np.log(rms/.33))
+    strong = np.tanh((length-97.)/20.)
+    angles = np.array([(1.-.70*active)*a[0,1], (1.+.20*strong)*a[0,2],
+                       (1.-.70*strong)*a[1,2]])
+    return np.outer(phase, angles).ravel()
+
+
+def _features(b, t, need_slope, idx, kernel):
+    m = b.mean(0)
+    y = b - m
+    slope = idx @ y/280.
+    z = y - idx[:, None]*slope
+    v = np.diff(y, axis=0)
+    end = v.mean(0)
+    v = v - end
+
+    phase = _clock(t)
+    west = _clock(t-240)
+    g = (_local(m[:3], z[:,:3], v[:,:3], phase)
+         + _local(m[3:], z[:,3:], v[:,3:], west))
+
+    # Normalized quadrature of He and Hn in a symmetric taper.
+    spec = kernel @ z
+    he, hn = spec[:,::3], spec[:,2::3]
+    spin = -2.*(he.conj()*hn).imag/(abs(he)**2 + abs(hn)**2 + 1.e-10)
+    low = spin[:5].mean(0)
+    band = low[0]*phase + low[1]*west
+    high = spin[5:].mean(0).sum()
+
+    # One separate, weakly weighted inter-satellite Hp lag.
+    cov = .6*(z.T @ z/15.) + .4*(v.T @ v/14.)
+    var = np.diag(cov) + 1.e-9
+    denom = var**.30 * np.repeat(var.reshape(2,3).mean(1)**.20, 3)
+    cross = _area(z, 1)[1,4]/(denom[1]*denom[4])
+    extra = np.cos((t-750)*np.pi/720.)*cross
+    if not need_slope:
+        return g, band, high, extra, None, None
+
+    # Shrink the within-block correlation correction toward the identity.
+    sd = np.sqrt(var + .01)
+    corr = cov/(sd[:,None]*sd[None,:])
+    dev = (.65*end + .35*slope)/sd
+    w = np.linalg.solve(np.eye(6) + .6*corr, dev)
+    w = np.arcsinh(4*w*np.sqrt(.2/sd))
+    a = np.outer(phase, w)
+    return g, band, high, extra, a[:3,[1,4]].ravel(), a.ravel()
+
+
+def _fit(x, reg, adjust=False):
+    # All inputs reverse sign, so the negative examples are implicit.
+    a = np.asarray(x)
+    s = np.sqrt((a*a).mean(0)) + 1.e-8
+    y = a/s
+    m = y.mean(0)
+    q = np.linalg.solve(y.T @ y/len(y) + reg*np.eye(len(m)), m)
+    if adjust:
+        q = q/max(.12, 1.-m@q)
+    return q/s
+
+
+def _control(b, t, idx):
+    y = b-b.mean(0)
+    v = idx @ y/280.
+    z = y - idx[:,None]*v
+    d = np.diff(y, axis=0)
+    d = d - d.mean(0)
+    s = np.sqrt((d*d).mean(0)+.0025)
+    w = np.arcsinh(3*(.5*v+.5*(b[-1]-b[0])/14)/s)
+    a = _area(z/np.sqrt((z*z).mean(0)+.001), 1) + .6*_area(d/s, 1)
+    phase = _clock(t)
+    pairs = a[[0,0,1,3,3,4], [1,2,2,4,5,5]]
+    return np.outer(phase[:3], w[[1,4]]).ravel(), np.outer(phase, pairs).ravel()
+
+
+def build(x, minute):
+    """Fit on forward blocks only. Neither returned function needs the training set."""
+    idx = np.arange(-7., 8.)
+    kernel = (np.exp((-2j*np.pi/15.)*np.arange(1., 8.)[:,None]*idx)
+              * np.cos(idx*np.pi/15.))
+    rows = [_features(b, int(t), True, idx, kernel) for b,t in zip(x,minute)]
+    g, band, high, _, primary, full = zip(*rows)
+    local = _fit(g, .6)
+    spectrum = _fit(band, .6)
+    high_weight = float(np.clip(np.mean(high)/(.95+np.mean(np.square(high))), -.1, .1))
+    hp = _fit(primary, .6, True)
+    all_axes = _fit(full, .6, True)
+    slopes, areas = zip(*[_control(b, int(t), idx) for b,t in zip(x,minute)])
+    trend = _fit(slopes, .6)
+    spin = _fit(areas, .6)
+
+    def score(b, t, flat):
+        a, f, h, e, u, w = _features(b, int(t), not flat, idx, kernel)
+        p = a@local + .65*e + .32*(f@spectrum) + high_weight*h
+        if not flat:
+            p += .65*(u@hp) + .35*(w@all_axes)
+        return float(p)
+
+    def other(b, t, flat):
+        a, q = _control(b, int(t), idx)
+        return float(q@spin if flat else a@trend)
+
+    return score, other
+
+##### {"name": "Y5_m2.py", "lines": 133, "crlf": [132], "newline_at_end": true}
+"""Direction scores for 15 one-minute samples of two three-component fields."""
+import numpy as np
+
+
+def _clock(t):
+    a = t*(np.pi/720.)
+    return np.array([1., np.cos(a), np.sin(a), np.cos(2*a), np.sin(2*a)])
+
+
+def _area(y, k):
+    a = y[:-k].T @ y[k:]
+    return (.5/(len(y)-k))*(a - a.T)
+
+
+def _local(mean, z, v, phase):
+    # R, C, T. C is along the block mean, R lies in the He-Hp plane.
+    length = np.sqrt(mean @ mean)
+    c = mean/max(1.e-10, length)
+    r = np.array([c[1], -c[0], 0.])
+    r = r/max(1.e-10, np.sqrt(r @ r))
+    p = np.array([r[1]*c[2], -r[0]*c[2], r[0]*c[1]-r[1]*c[0]])
+    axes = np.stack((r, c, p), axis=1)
+    y = z @ axes
+    d = v @ axes
+    variance = .5*((y*y).mean(0) + (d*d).mean(0)) + 1.e-9
+    scale = variance**.30 * variance.mean()**.20
+    y = y / scale
+    a = _area(y, 1) + .3*_area(y, 2)
+    rms = np.sqrt((d*d).mean() + 1.e-10)
+    active = np.tanh(.8*np.log(rms/.33))
+    strong = np.tanh((length-97.)/20.)
+    angles = np.array([(1.-.70*active)*a[0,1], (1.+.20*strong)*a[0,2],
+                       (1.-.70*strong)*a[1,2]])
+    return np.outer(phase, angles).ravel(), d
+
+
+def _envelope(d):
+    # Compare unsigned fluctuations. The mean increment was removed before
+    # projection, so this channel is independent of the block's linear trend.
+    scaled = d / np.sqrt((d*d).mean(0) + 1.e-10)
+    w = np.abs(scaled)
+    w = w - w.mean(0)
+    w = w / np.sqrt((w*w).mean(0) + 1.e-10)
+    early = w[:,1] + .5*w[:,0]
+    late = w[:,2]
+    return sum((early[:-k] @ late[k:] - late[:-k] @ early[k:]) /
+               (4.*(len(w)-k)) for k in (1, 2, 3, 4))
+
+
+def _features(b, t, need_slope, idx, kernel):
+    m = b.mean(0)
+    y = b - m
+    slope = idx @ y/280.
+    z = y - idx[:, None]*slope
+    v = np.diff(y, axis=0)
+    end = v.mean(0)
+    v = v - end
+
+    phase = _clock(t)
+    west = _clock(t-240)
+    east_area, east_d = _local(m[:3], z[:,:3], v[:,:3], phase)
+    west_area, west_d = _local(m[3:], z[:,3:], v[:,3:], west)
+    g = east_area + west_area
+
+    # Normalized quadrature of He and Hn in a symmetric taper.
+    spec = kernel @ z
+    he, hn = spec[:,::3], spec[:,2::3]
+    spin = -2.*(he.conj()*hn).imag/(abs(he)**2 + abs(hn)**2 + 1.e-10)
+    low = spin[:5].mean(0)
+    band = low[0]*phase + low[1]*west
+    high = spin[5:].mean(0).sum()
+
+    # One separate, weakly weighted inter-satellite Hp lag.
+    cov = .6*(z.T @ z/15.) + .4*(v.T @ v/14.)
+    var = np.diag(cov) + 1.e-9
+    denom = var**.30 * np.repeat(var.reshape(2,3).mean(1)**.20, 3)
+    cross = _area(z, 1)[1,4]/(denom[1]*denom[4])
+    extra = np.cos((t-750)*np.pi/720.)*cross
+    if not need_slope:
+        return g, band, high, extra, None, None, east_d, west_d
+
+    # Shrink the within-block correlation correction toward the identity.
+    sd = np.sqrt(var + .01)
+    corr = cov/(sd[:,None]*sd[None,:])
+    dev = (.65*end + .35*slope)/sd
+    w = np.linalg.solve(np.eye(6) + .6*corr, dev)
+    w = np.arcsinh(4*w*np.sqrt(.2/sd))
+    a = np.outer(phase, w)
+    return g, band, high, extra, a[:3,[1,4]].ravel(), a.ravel(), east_d, west_d
+
+
+def _fit(x, reg, adjust=False):
+    # All inputs reverse sign, so the negative examples are implicit.
+    a = np.asarray(x)
+    s = np.sqrt((a*a).mean(0)) + 1.e-8
+    y = a/s
+    m = y.mean(0)
+    q = np.linalg.solve(y.T @ y/len(y) + reg*np.eye(len(m)), m)
+    if adjust:
+        q = q/max(.12, 1.-m@q)
+    return q/s
+
+
+def build(x, minute):
+    """Fit on forward blocks only. Neither returned function needs the training set."""
+    idx = np.arange(-7., 8.)
+    kernel = (np.exp((-2j*np.pi/15.)*np.arange(1., 8.)[:,None]*idx)
+              * np.cos(idx*np.pi/15.))
+    rows = [_features(b, int(t), True, idx, kernel) for b,t in zip(x,minute)]
+    g, band, high, _, primary, full, _, _ = zip(*rows)
+    local = _fit(g, .6)
+    spectrum = _fit(band, .6)
+    high_weight = float(np.clip(np.mean(high)/(.95+np.mean(np.square(high))), -.1, .1))
+    hp = _fit(primary, .6, True)
+    all_axes = _fit(full, .6, True)
+
+    def combined(b, t, flat, add_envelope):
+        a, f, h, e, u, w, east_d, west_d = _features(b, int(t), not flat, idx, kernel)
+        p = a@local + .65*e + .32*(f@spectrum) + high_weight*h
+        if not flat:
+            p += .65*(u@hp) + .35*(w@all_axes)
+        if add_envelope:
+            p += .25*(_envelope(east_d) + _envelope(west_d))
+        return float(p)
+
+    def score(b, t, flat):
+        return combined(b, t, flat, True)
+
+    def other(b, t, flat):
+        # First-round main estimator, refitted on exactly the same blocks.
+        return combined(b, t, flat, False)
+
+    return score, other
+##### {"name": "Y5_m3.py", "lines": 143, "crlf": [142], "newline_at_end": true}
+"""Direction scores for 15 one-minute samples of two three-component fields."""
+import numpy as np
+
+
+def _clock(t):
+    a = t*(np.pi/720.)
+    return np.array([1., np.cos(a), np.sin(a), np.cos(2*a), np.sin(2*a)])
+
+
+def _area(y, k):
+    a = y[:-k].T @ y[k:]
+    return (.5/(len(y)-k))*(a - a.T)
+
+
+def _turn(y, k):
+    # RC, RT, CT signed cross-products. Softly limit a single large turn
+    # before summing, keeping exact reversal antisymmetry.
+    a, b = y[:-k], y[k:]
+    cross = np.stack((a[:,0]*b[:,1] - a[:,1]*b[:,0],
+                      a[:,0]*b[:,2] - a[:,2]*b[:,0],
+                      a[:,1]*b[:,2] - a[:,2]*b[:,1]), axis=1)
+    return .5*np.tanh(cross/4.).mean(0)
+
+
+def _local(mean, z, v, phase):
+    # R, C, T. C is along the block mean, R lies in the He-Hp plane.
+    length = np.sqrt(mean @ mean)
+    c = mean/max(1.e-10, length)
+    r = np.array([c[1], -c[0], 0.])
+    r = r/max(1.e-10, np.sqrt(r @ r))
+    p = np.array([r[1]*c[2], -r[0]*c[2], r[0]*c[1]-r[1]*c[0]])
+    axes = np.stack((r, c, p), axis=1)
+    y = z @ axes
+    d = v @ axes
+    variance = .5*((y*y).mean(0) + (d*d).mean(0)) + 1.e-9
+    scale = variance**.30 * variance.mean()**.20
+    y = y / scale
+    a = _turn(y, 1) + .3*_turn(y, 2)
+    rms = np.sqrt((d*d).mean() + 1.e-10)
+    active = np.tanh(.8*np.log(rms/.33))
+    strong = np.tanh((length-97.)/20.)
+    angles = np.array([(1.-.70*active)*a[0], (1.+.20*strong)*a[1],
+                       (1.-.70*strong)*a[2]])
+    return np.outer(phase, angles).ravel(), d
+
+
+def _envelope(d):
+    # Compare unsigned fluctuations. The mean increment was removed before
+    # projection, so this channel is independent of the block's linear trend.
+    scaled = d / np.sqrt((d*d).mean(0) + 1.e-10)
+    w = np.abs(scaled)
+    w = w - w.mean(0)
+    w = w / np.sqrt((w*w).mean(0) + 1.e-10)
+    early = w[:,1] + .5*w[:,0]
+    late = w[:,2]
+    return sum((early[:-k] @ late[k:] - late[:-k] @ early[k:]) /
+               (4.*(len(w)-k)) for k in (1, 2, 3, 4))
+
+
+def _features(b, t, need_slope, idx, kernel):
+    m = b.mean(0)
+    y = b - m
+    slope = idx @ y/280.
+    z = y - idx[:, None]*slope
+    v = np.diff(y, axis=0)
+    end = v.mean(0)
+    v = v - end
+
+    phase = _clock(t)
+    west = _clock(t-240)
+    east_area, east_d = _local(m[:3], z[:,:3], v[:,:3], phase)
+    west_area, west_d = _local(m[3:], z[:,3:], v[:,3:], west)
+    g = east_area + west_area
+
+    # Normalized quadrature of He and Hn in a symmetric taper.
+    spec = kernel @ z
+    he, hn = spec[:,::3], spec[:,2::3]
+    spin = -2.*(he.conj()*hn).imag/(abs(he)**2 + abs(hn)**2 + 1.e-10)
+    low = spin[:5].mean(0)
+    band = low[0]*phase + low[1]*west
+    high = spin[5:].mean(0).sum()
+
+    # One separate, weakly weighted inter-satellite Hp lag.
+    cov = .6*(z.T @ z/15.) + .4*(v.T @ v/14.)
+    var = np.diag(cov) + 1.e-9
+    denom = var**.30 * np.repeat(var.reshape(2,3).mean(1)**.20, 3)
+    cross = _area(z, 1)[1,4]/(denom[1]*denom[4])
+    extra = np.cos((t-750)*np.pi/720.)*cross
+    if not need_slope:
+        return g, band, high, extra, None, None, east_d, west_d
+
+    # Shrink the within-block correlation correction toward the identity.
+    sd = np.sqrt(var + .01)
+    corr = cov/(sd[:,None]*sd[None,:])
+    dev = (.65*end + .35*slope)/sd
+    w = np.linalg.solve(np.eye(6) + .6*corr, dev)
+    w = np.arcsinh(4*w*np.sqrt(.2/sd))
+    a = np.outer(phase, w)
+    return g, band, high, extra, a[:3,[1,4]].ravel(), a.ravel(), east_d, west_d
+
+
+def _fit(x, reg, adjust=False):
+    # All inputs reverse sign, so the negative examples are implicit.
+    a = np.asarray(x)
+    s = np.sqrt((a*a).mean(0)) + 1.e-8
+    y = a/s
+    m = y.mean(0)
+    q = np.linalg.solve(y.T @ y/len(y) + reg*np.eye(len(m)), m)
+    if adjust:
+        q = q/max(.12, 1.-m@q)
+    return q/s
+
+
+def build(x, minute):
+    """Fit on forward blocks only. Neither returned function needs the training set."""
+    idx = np.arange(-7., 8.)
+    kernel = (np.exp((-2j*np.pi/15.)*np.arange(1., 8.)[:,None]*idx)
+              * np.cos(idx*np.pi/15.))
+    rows = [_features(b, int(t), True, idx, kernel)[:6] for b,t in zip(x,minute)]
+    g, band, high, _, primary, full = zip(*rows)
+    local = _fit(g, .6)
+    spectrum = _fit(band, .6)
+    high_weight = float(np.clip(np.mean(high)/(.95+np.mean(np.square(high))), -.1, .1))
+    hp = _fit(primary, .6, True)
+    all_axes = _fit(full, .6, True)
+
+    def combined(b, t, flat, add_envelope):
+        a, f, h, e, u, w, east_d, west_d = _features(b, int(t), not flat, idx, kernel)
+        p = a@local + .65*e + .16*(f@spectrum) + .5*high_weight*h
+        if not flat:
+            p += .65*(u@hp) + .35*(w@all_axes)
+        if add_envelope:
+            p += .20*(_envelope(east_d) + _envelope(west_d))
+        return float(p)
+
+    def score(b, t, flat):
+        return combined(b, t, flat, True)
+
+    def other(b, t, flat):
+        # Matched ablation of the unsigned-increment term.
+        return combined(b, t, flat, False)
+
+    return score, other
+##### {"name": "Y6_m1.py", "lines": 123, "crlf": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122], "newline_at_end": true}
+import numpy as np
+
+
+def _parts(b):
+    # Remove both the offset and the fitted slope in either task.
+    y = b - b.mean(axis=-2, keepdims=True)
+    slope = (np.arange(-7., 8.) @ y) / 280.
+    z = y - np.arange(-7., 8.)[:, None] * slope[..., None, :]
+    d = b[..., 1:, :] - b[..., :-1, :]
+    v = (slope + 2. * d.mean(axis=-2)) / 3.
+    return z, d - d.mean(axis=-2, keepdims=True), v
+
+
+def _triple(z):
+    # Legendre modes on each triplet, even ones before odd.
+    l, c, r = z[..., :-2, :], z[..., 1:-1, :], z[..., 2:, :]
+    a = np.concatenate(((l+c+r)/np.sqrt(3.), (l-2.*c+r)/np.sqrt(6.),
+                        (r-l)/np.sqrt(2.)), axis=-1)
+    a = a / np.sqrt(np.mean(a*a, axis=-2, keepdims=True) + 0.0004)
+    return a.swapaxes(-1, -2) @ a / a.shape[-2]
+
+
+def _clock(minute, k):
+    grid = np.arange(0., 1440., 15.)
+    w = np.exp(k*np.cos((grid[:, None] - minute) * (np.pi/720.)))
+    return w / w.sum(axis=1, keepdims=True)
+
+
+def _activity(d):
+    return .5*np.log((d*d).mean(axis=-2) + .04**2).mean(axis=-1)
+
+
+def _tables(w, z, mix):
+    # Two activity regimes. Off-diagonal precision couples even and odd modes.
+    c = _triple(z).reshape(len(z), 324)
+    same = (np.arange(12)[:, None]//3 % 2 == np.arange(6)[None, :]//3)
+    def table(weight):
+        weight = weight / weight.sum(axis=1, keepdims=True)
+        a = (weight @ c).reshape(96, 18, 18)
+        a = .8*a + .2*np.eye(18)*a + 1.e-5*np.eye(18)
+        return -np.linalg.inv(a)[:, :12, 12:] * (.8+.2*same) / .8
+    low = table(w*(1.-mix))
+    high = table(w*(1.+mix))
+    return .5*(low+high), .5*(high-low)
+
+
+def _rotation(z, tables, j, strength):
+    center, change = tables
+    precision = center[j] + strength*change[j]
+    return np.sum(precision * _triple(z)[:12, 12:])
+
+
+def _drift(d, v):
+    # Partially whiten velocities using the within-block variation.
+    c = d.swapaxes(-1, -2) @ d / 14.
+    var = np.diagonal(c, axis1=-1, axis2=-2)
+    common = np.repeat(var.reshape(var.shape[:-1]+(2,3)).mean(-1), 3, axis=-1)
+    between = np.repeat(np.arange(2), 3)
+    mask = (between[:, None] == between[None, :])
+    c = .7*c*(.75+.25*mask) + np.eye(6)*(.3*var+.05*common+.115**2)[..., None, :]
+    e, u = np.linalg.eigh(c)
+    a = u.swapaxes(-1, -2) @ v[..., None]
+    return np.arcsinh(2.*(u @ (a * (e**(-.7))[..., None]))[..., 0])
+
+
+def _phase(t):
+    a = np.asarray(t)*(np.pi/720.)
+    return np.stack((.4*np.ones_like(a), np.cos(a), .55*np.cos(2*a),
+                     np.sin(a), .55*np.sin(2*a)), axis=-1)
+
+
+def _fit_trend(d, v, minute):
+    f = (_drift(d,v)[..., None] * _phase(minute)[:, None, :]).reshape(-1,30)
+    penalty = .5*(f*f).sum()/30 + 1.e-6
+    return np.linalg.solve(f.T @ f + penalty*np.eye(30), f.sum(0)).reshape(6,5)
+
+
+def _area(z):
+    s = z / np.sqrt(np.mean(z*z, axis=-2, keepdims=True) + .0004)
+    a = s[..., :-1, :].swapaxes(-1, -2) @ s[..., 1:, :] / 15.
+    return a - a.swapaxes(-1, -2)
+
+
+def _speed(d, v):
+    return np.arcsinh(3.*v / np.sqrt(np.mean(d*d, axis=-2) + .0064))
+
+
+def build(x, minute):
+    x = np.asarray(x, dtype=float)
+    minute = np.asarray(minute, dtype=float)
+    z, d, v = _parts(x)
+    w = _clock(minute, 4.5)
+    activity = _activity(d)
+    level = w @ activity
+    spread = np.sqrt(activity.var() + .0001)
+    mix = .75*np.tanh((activity[None, :] - level[:, None])/spread)
+    q0 = _tables(w, z, mix)
+    q1 = _tables(w, d, mix)
+    trend = _fit_trend(d, v, minute)
+    areas = (_clock(minute, 3.) @ _area(z).reshape(-1,36)).reshape(96,6,6)
+    speed = _phase(minute)[:, 1::2]  # first harmonic, cosine and sine
+    baseline = speed.T @ _speed(d, v) / len(x)
+
+    def score(b, t, flat):
+        y, r, u = _parts(np.asarray(b, dtype=float))
+        j = ((int(t)+7) % 1440) // 15
+        strength = np.tanh((_activity(r) - level[j])/spread)
+        a0 = _rotation(y, q0, j, strength)
+        a1 = _rotation(r, q1, j, strength)
+        turn = .7*a0/.29 + .3*a1/.26
+        if flat:
+            return float(turn)
+        drift = _drift(r,u) @ trend @ _phase(t)
+        return float(np.arcsinh(drift/.45) + .6*turn)
+
+    def other(b, t, flat):
+        y, r, u = _parts(np.asarray(b, dtype=float))
+        if flat:
+            return float(np.sum(areas[((int(t)+7) % 1440) // 15]*_area(y)))
+        return float(_phase(t)[1::2] @ baseline @ _speed(r,u))
+
+    return score, other
+
+##### {"name": "Y6_m2.py", "lines": 182, "crlf": [181], "newline_at_end": true}
+import numpy as np
+
+
+def _parts(b):
+    # Remove both the offset and the fitted slope in either task.
+    y = b - b.mean(axis=-2, keepdims=True)
+    slope = (np.arange(-7., 8.) @ y) / 280.
+    z = y - np.arange(-7., 8.)[:, None] * slope[..., None, :]
+    d = b[..., 1:, :] - b[..., :-1, :]
+    v = (slope + 2. * d.mean(axis=-2)) / 3.
+    return z, d - d.mean(axis=-2, keepdims=True), v
+
+
+def _triple(z):
+    # Legendre modes on each triplet, even ones before odd.
+    l, c, r = z[..., :-2, :], z[..., 1:-1, :], z[..., 2:, :]
+    a = np.concatenate(((l+c+r)/np.sqrt(3.), (l-2.*c+r)/np.sqrt(6.),
+                        (r-l)/np.sqrt(2.)), axis=-1)
+    a = a / np.sqrt(np.mean(a*a, axis=-2, keepdims=True) + 0.0004)
+    return a.swapaxes(-1, -2) @ a / a.shape[-2]
+
+
+def _clock(minute, k):
+    grid = np.arange(0., 1440., 15.)
+    w = np.exp(k*np.cos((grid[:, None] - minute) * (np.pi/720.)))
+    return w / w.sum(axis=1, keepdims=True)
+
+
+def _activity(d):
+    return .5*np.log((d*d).mean(axis=-2) + .04**2).mean(axis=-1)
+
+
+def _tables(w, z, mix):
+    # Two activity regimes. Off-diagonal precision couples even and odd modes.
+    c = _triple(z).reshape(len(z), 324)
+    same = (np.arange(12)[:, None]//3 % 2 == np.arange(6)[None, :]//3)
+
+    def table(weight):
+        weight = weight / weight.sum(axis=1, keepdims=True)
+        a = (weight @ c).reshape(96, 18, 18)
+        a = .8*a + .2*np.eye(18)*a + 1.e-5*np.eye(18)
+        return -np.linalg.inv(a)[:, :12, 12:] * (.8+.2*same) / .8
+
+    low = table(w*(1.-mix))
+    high = table(w*(1.+mix))
+    return .5*(low+high), .5*(high-low)
+
+
+def _drift(d, v):
+    # Partially whiten velocities using the within-block variation.
+    c = d.swapaxes(-1, -2) @ d / 14.
+    var = np.diagonal(c, axis1=-1, axis2=-2)
+    common = np.repeat(var.reshape(var.shape[:-1]+(2,3)).mean(-1), 3, axis=-1)
+    between = np.repeat(np.arange(2), 3)
+    mask = (between[:, None] == between[None, :])
+    c = .7*c*(.75+.25*mask) + np.eye(6)*(.3*var+.05*common+.115**2)[..., None, :]
+    e, u = np.linalg.eigh(c)
+    a = u.swapaxes(-1, -2) @ v[..., None]
+    return np.arcsinh(2.*(u @ (a * (e**(-.7))[..., None]))[..., 0])
+
+
+def _phase(t):
+    a = np.asarray(t)*(np.pi/720.)
+    return np.stack((.4*np.ones_like(a), np.cos(a), .55*np.cos(2*a),
+                     np.sin(a), .55*np.sin(2*a)), axis=-1)
+
+
+def _fit_trend(d, v, minute):
+    f = (_drift(d,v)[..., None] * _phase(minute)[:, None, :]).reshape(-1,30)
+    penalty = .5*(f*f).sum()/30 + 1.e-6
+    return np.linalg.solve(f.T @ f + penalty*np.eye(30), f.sum(0)).reshape(6,5)
+
+
+def _hp_mean(b):
+    # Symmetric pairing gives the same phase grid cell under reversal.
+    pairs = b[..., :7, 1::3] + b[..., :7:-1, 1::3]
+    return (pairs.sum(axis=-2) + b[..., 7, 1::3])/15.
+
+
+def _ellipse(b, center, scale, axes):
+    # Angle of the two Hp means. No timestamps are used in this coordinate.
+    h = (_hp_mean(b) - center) / scale
+    u = (h[..., 0] + h[..., 1]) / axes[0]
+    w = (h[..., 1] - h[..., 0]) / axes[1]
+    return (np.arctan2(w, u) * (720./np.pi)) % 1440.
+
+
+def _fit(z, d, v, minute):
+    w = _clock(minute, 4.5)
+    activity = _activity(d)
+    level = w @ activity
+    spread = np.sqrt(activity.var() + .0001)
+    mix = .75*np.tanh((activity[None, :] - level[:, None])/spread)
+    q0 = _tables(w, z, mix)
+    q1 = _tables(w, d, mix)
+    trend = _fit_trend(d, v, minute)
+    return level, spread, q0, q1, trend
+
+
+def _endpoint_velocity(b, d):
+    # Approximate the GLS mean for a first-order autoregressive increment.
+    a = d / np.sqrt((d*d).mean(axis=-2, keepdims=True) + .0004)
+    rho = (a[..., 1:, :] * a[..., :-1, :]).mean(axis=-2)
+    rho = np.clip(rho, -.7, .7)
+    end = (b[..., -1, :] - b[..., 0, :])/14.
+    return end + rho*(d[..., 0, :] + d[..., -1, :])/(14.-12.*rho)
+
+
+def _weights(params, phase, activity):
+    level, spread, q0, q1, _ = params
+    j = int((phase + 7.5) % 1440.) // 15
+    strength = np.tanh((activity - level[j])/spread)
+    return (q0[0][j] + strength*q0[1][j],
+            q1[0][j] + strength*q1[1][j])
+
+
+def _turn(y, r, w0, w1):
+    a0 = np.sum(w0 * _triple(y)[:12, 12:])
+    a1 = np.sum(w1 * _triple(r)[:12, 12:])
+    return .7*a0/.29 + .3*a1/.26
+
+
+def _trend_score(r, u, params, phase):
+    drift = _drift(r, u) @ params[-1] @ _phase(phase)
+    return np.arcsinh(drift/.45)
+
+
+def build(x, minute):
+    x = np.asarray(x, dtype=float)
+    z, d, v = _parts(x)
+
+    # Alternative reference from the standardized sum and difference of Hp.
+    hp = _hp_mean(x)
+    center = hp.mean(axis=0)
+    scale = hp.std(axis=0) + .01
+    h = (hp-center)/scale
+    a = (h[:, 0]+h[:, 1])**2
+    b = (h[:, 1]-h[:, 0])**2
+    axes = np.sqrt(np.array([a.mean(), b.mean()])*.5 + .15)
+    angles = _ellipse(x, center, scale, axes)
+    internal = _fit(z, d, v, angles)
+
+    # Fit the clock model and estimate the usual phase difference.
+    t0 = np.asarray(minute, dtype=float)
+    timed = _fit(z, d, _endpoint_velocity(x, d), t0)
+    diff = (angles-t0)*(np.pi/720.)
+    offset = np.arctan2(np.sin(diff).mean(), np.cos(diff).mean())
+    same = (np.arange(12)[:, None]//3 % 2 == np.arange(6)[None, :]//3)
+    taper = .8 + .2*same
+
+    def score(b, t, flat):
+        block = np.asarray(b, dtype=float)
+        y, r, _ = _parts(block)
+        phase = _ellipse(block, center, scale, axes)
+        activity = _activity(r)
+        t = int(t)
+        # Retain a UTC anchor when the two phase estimates disagree.
+        mismatch = (phase-t)*(np.pi/720.) - offset
+        mix = .4*np.exp(2.*(np.cos(mismatch)-1.))
+        a0, a1 = _weights(timed, t, activity)
+        b0, b1 = _weights(internal, phase, activity)
+        w0 = taper*((1.-mix)*a0 + mix*b0)
+        w1 = taper*((1.-mix)*a1 + mix*b1)
+        turn = _turn(y, r, w0, w1)
+        if flat:
+            return float(turn)
+        speed = _endpoint_velocity(block, r)
+        return float(_trend_score(r, speed, timed, t) + .55*turn)
+
+    def other(b, t, flat):
+        # Neither the training clock nor t enters this score.
+        block = np.asarray(b, dtype=float)
+        y, r, u = _parts(block)
+        phase = _ellipse(block, center, scale, axes)
+        w0, w1 = _weights(internal, phase, _activity(r))
+        turn = _turn(y, r, w0, w1)
+        if flat:
+            return float(turn)
+        return float(_trend_score(r, u, internal, phase) + .6*turn)
+
+    return score, other
+
+##### {"name": "Y6_m3.py", "lines": 220, "crlf": [219], "newline_at_end": true}
+import numpy as np
+
+
+def _parts(b):
+    # Trends are removed only for the learned rotation features.
+    y = b - b.mean(axis=-2, keepdims=True)
+    slope = (np.arange(-7., 8.) @ y) / 280.
+    z = y - np.arange(-7., 8.)[:, None] * slope[..., None, :]
+    d = b[..., 1:, :] - b[..., :-1, :]
+    return z, d - d.mean(axis=-2, keepdims=True)
+
+
+def _triple(z):
+    # Legendre modes on each triplet, even ones before odd.
+    l, c, r = z[..., :-2, :], z[..., 1:-1, :], z[..., 2:, :]
+    a = np.concatenate(((l+c+r)/np.sqrt(3.), (l-2.*c+r)/np.sqrt(6.),
+                        (r-l)/np.sqrt(2.)), axis=-1)
+    a = a / np.sqrt(np.mean(a*a, axis=-2, keepdims=True) + 0.0004)
+    return a.swapaxes(-1, -2) @ a / a.shape[-2]
+
+
+def _clock(minute, k):
+    grid = np.arange(0., 1440., 15.)
+    w = np.exp(k*np.cos((grid[:, None] - minute) * (np.pi/720.)))
+    return w / w.sum(axis=1, keepdims=True)
+
+
+def _activity(d):
+    return .5*np.log((d*d).mean(axis=-2) + .04**2).mean(axis=-1)
+
+
+def _share(a):
+    # Pool the within-satellite moments after a four-hour clock shift.
+    # The transferred term is block diagonal: no artificial inter-satellite lag.
+    satellite = np.arange(18)//3 % 2
+    swapped = np.arange(18) + 3 - 6*satellite
+    p = a[:, swapped[:, None], swapped]
+    aligned = np.where(satellite[None, :, None] == 0,
+                       np.roll(p, -16, axis=0), np.roll(p, 16, axis=0))
+    diagonal = satellite[:, None] == satellite[None, :]
+    return .75*a + .25*aligned*diagonal
+
+
+def _tables(w, z, mix):
+    # Two activity regimes. Off-diagonal precision couples even and odd modes.
+    c = _triple(z).reshape(len(z), 324)
+    same = (np.arange(12)[:, None]//3 % 2 == np.arange(6)[None, :]//3)
+
+    def table(weight):
+        weight = weight / weight.sum(axis=1, keepdims=True)
+        a = (weight @ c).reshape(96, 18, 18)
+        a = _share(a)
+        a = .8*a + .2*np.eye(18)*a + 1.e-5*np.eye(18)
+        return -np.linalg.inv(a)[:, :12, 12:] * (.8+.2*same) / .8
+
+    low = table(w*(1.-mix))
+    high = table(w*(1.+mix))
+    return .5*(low+high), .5*(high-low)
+
+
+def _drift(d, v):
+    # Partially whiten velocities using the within-block variation.
+    c = d.swapaxes(-1, -2) @ d / 14.
+    var = np.diagonal(c, axis1=-1, axis2=-2)
+    common = np.repeat(var.reshape(var.shape[:-1]+(2,3)).mean(-1), 3, axis=-1)
+    between = np.repeat(np.arange(2), 3)
+    mask = (between[:, None] == between[None, :])
+    c = .7*c*(.75+.25*mask) + np.eye(6)*(.3*var+.05*common+.115**2)[..., None, :]
+    e, u = np.linalg.eigh(c)
+    a = u.swapaxes(-1, -2) @ v[..., None]
+    return np.arcsinh(2.*(u @ (a * (e**(-.7))[..., None]))[..., 0])
+
+
+def _phase(t):
+    a = np.asarray(t)*(np.pi/720.)
+    return np.stack((.4*np.ones_like(a), np.cos(a), .55*np.cos(2*a),
+                     np.sin(a), .55*np.sin(2*a)), axis=-1)
+
+
+def _fit_trend(d, v, minute):
+    f = (_drift(d,v)[..., None] * _phase(minute)[:, None, :]).reshape(-1,30)
+    penalty = .5*(f*f).sum()/30 + 1.e-6
+    return np.linalg.solve(f.T @ f + penalty*np.eye(30), f.sum(0)).reshape(6,5)
+
+
+def _hp_mean(b):
+    # Symmetric pairing gives the same phase grid cell under reversal.
+    pairs = b[..., :7, 1::3] + b[..., :7:-1, 1::3]
+    return (pairs.sum(axis=-2) + b[..., 7, 1::3])/15.
+
+
+def _ellipse(b, center, scale, axes):
+    # Angle of the two Hp means. No timestamps are used in this coordinate.
+    h = (_hp_mean(b) - center) / scale
+    u = (h[..., 0] + h[..., 1]) / axes[0]
+    w = (h[..., 1] - h[..., 0]) / axes[1]
+    return (np.arctan2(w, u) * (720./np.pi)) % 1440.
+
+
+def _fit_rotation(z, d, minute):
+    w = _clock(minute, 4.5)
+    activity = _activity(d)
+    level = w @ activity
+    spread = np.sqrt(activity.var() + .0001)
+    mix = .75*np.tanh((activity[None, :] - level[:, None])/spread)
+    q0 = _tables(w, z, mix)
+    q1 = _tables(w, d, mix)
+    return level, spread, q0, q1
+
+
+def _endpoint_velocity(b, d):
+    # Approximate the GLS mean for a first-order autoregressive increment.
+    a = d / np.sqrt((d*d).mean(axis=-2, keepdims=True) + .0004)
+    rho = (a[..., 1:, :] * a[..., :-1, :]).mean(axis=-2)
+    rho = np.clip(rho, -.7, .7)
+    end = (b[..., -1, :] - b[..., 0, :])/14.
+    return end + rho*(d[..., 0, :] + d[..., -1, :])/(14.-12.*rho)
+
+
+def _weights(params, phase, activity):
+    level, spread, q0, q1 = params
+    j = int((phase + 7.5) % 1440.) // 15
+    strength = np.tanh((activity - level[j])/spread)
+    return (q0[0][j] + strength*q0[1][j],
+            q1[0][j] + strength*q1[1][j])
+
+
+def _turn(y, r, w0, w1):
+    a0 = np.sum(w0 * _triple(y)[:12, 12:])
+    a1 = np.sum(w1 * _triple(r)[:12, 12:])
+    return .7*a0/.29 + .3*a1/.26
+
+
+def _trend_score(r, u, trend, phase):
+    drift = _drift(r, u) @ trend @ _phase(phase)
+    return np.arcsinh(drift/.45)
+
+
+def _peak_minutes(hp, t):
+    phase = (t + 7.)*(np.pi/720.)
+    design = np.stack([np.ones_like(phase), np.cos(phase), np.sin(phase)], 1)
+    coef = np.linalg.lstsq(design, hp, rcond=None)[0]
+    return np.arctan2(coef[2], coef[1])*(720./np.pi) % 1440.
+
+
+def _turn_contrast(b, t, peaks):
+    until_peak = (peaks - (t+7.)) % 1440.
+    active = (until_peak > 0.) & (until_peak <= 360.)
+    if active[0] == active[1]:
+        return 0.
+    field = b.reshape(15, 2, 3)
+    length = np.sqrt((field*field).sum(axis=2, keepdims=True) + 1.e-24)
+    u = field / length
+    d = (u[1:] - u[:-1])*1000.
+    num = 2.*(np.cross(d[:-1], d[1:])*u[1:-1]).sum(axis=(0, 2))
+    den = (d[:-1]**2 + d[1:]**2).sum(axis=(0, 2))
+    sphere = num / (den + .26)
+
+    # Second projection uses only the He and Hn increments. Their order
+    # below corresponds to the positive Hp component of a cross product.
+    mean = field.mean(axis=0)
+    size = np.sqrt((mean*mean).sum(axis=1) + 1.e-16)
+    step = (field[1:] - field[:-1])*(1000./size[:, None])
+    e, n = step[..., 0], step[..., 2]
+    en_num = 2.*(n[:-1]*e[1:] - e[:-1]*n[1:]).sum(axis=0)
+    power = e*e + n*n
+    plane = en_num / ((power[:-1]+power[1:]).sum(axis=0) + .26)
+    turn = .5*(sphere + plane)
+    return float(turn[1]-turn[0] if active[0] else turn[0]-turn[1])
+
+
+def build(x, minute):
+    x = np.asarray(x, dtype=float)
+    z, d = _parts(x)
+
+    # Estimate a second phase from the standardized sum and difference of Hp.
+    hp = _hp_mean(x)
+    center = hp.mean(axis=0)
+    scale = hp.std(axis=0) + .01
+    h = (hp-center)/scale
+    a = (h[:, 0]+h[:, 1])**2
+    b = (h[:, 1]-h[:, 0])**2
+    axes = np.sqrt(np.array([a.mean(), b.mean()])*.5 + .15)
+    angles = _ellipse(x, center, scale, axes)
+    internal = _fit_rotation(z, d, angles)
+
+    # Fit the clock model and estimate the usual phase difference.
+    t0 = np.asarray(minute, dtype=float)
+    timed = _fit_rotation(z, d, t0)
+    trend = _fit_trend(d, _endpoint_velocity(x, d), t0)
+    diff = (angles-t0)*(np.pi/720.)
+    offset = np.arctan2(np.sin(diff).mean(), np.cos(diff).mean())
+    peaks = _peak_minutes(hp, t0)
+
+    def other(b, t, flat):
+        # Matched control: all fitted weights are shared with score.
+        block = np.asarray(b, dtype=float)
+        y, r = _parts(block)
+        phase = _ellipse(block, center, scale, axes)
+        activity = _activity(r)
+        t = int(t)
+        mismatch = (phase-t)*(np.pi/720.) - offset
+        mix = .4*np.exp(2.*(np.cos(mismatch)-1.))
+        a0, a1 = _weights(timed, t, activity)
+        b0, b1 = _weights(internal, phase, activity)
+        w0 = (1.-mix)*a0 + mix*b0
+        w1 = (1.-mix)*a1 + mix*b1
+        turn = _turn(y, r, w0, w1)
+        if flat:
+            return float(turn)
+        speed = _endpoint_velocity(block, r)
+        return float(_trend_score(r, speed, trend, t) + .55*turn)
+
+    def score(b, t, flat):
+        block = np.asarray(b, dtype=float)
+        extra = _turn_contrast(block, int(t), peaks)
+        return float(other(block, t, flat) + (2. if flat else 1.1)*extra)
+
+    return score, other
+
