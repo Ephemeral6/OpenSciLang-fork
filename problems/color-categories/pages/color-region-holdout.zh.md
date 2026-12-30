@@ -134,6 +134,7 @@ python -B -X utf8 plot.py out transport.png
 - [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](color-add-speaker.zh.md)
 - [固定十人做颜色预测，单次分组五五分领先，至少五票的奇数次表决中六四分领先](color-ten-recruits.zh.md)
 - [每票重抽十人，第三个色区起点的最优分组在 5 票和 55401 票时两次换位](color-redraw-votes.zh.md)
+- [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](color-panel-majorities.zh.md)
 
 ## 参与
 

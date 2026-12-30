@@ -7,11 +7,11 @@
 
 ## 参与的课题
 
+- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 32 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 32 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 23 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 65 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 9 条
-- [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 31 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 66 条
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
 - [论文复核](../problems/paper-check/README.zh.md) · 539 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../problems/color-categories/pages/color-panel-majorities.zh.md) · 未经他人验证
 - 2026-12-30 · [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../problems/ice/pages/ice-ring-coupling.zh.md) · 未经他人验证
 - 2026-12-30 · [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) · 未经他人验证
 - 2026-12-30 · [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) · 未经他人验证
 - 2026-12-30 · [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md) · 未经他人验证
-- 2026-12-30 · [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1151,3 +1151,4 @@
 - [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md)（未经他人验证）
 - [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md)（未经他人验证）
 - [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../problems/ice/pages/ice-ring-coupling.zh.md)（未经他人验证）
+- [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../problems/color-categories/pages/color-panel-majorities.zh.md)（未经他人验证）

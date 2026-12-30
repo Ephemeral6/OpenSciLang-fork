@@ -138,6 +138,12 @@ python -B plot.py ../color-ten-recruits out switch.png
 
 直接和间接引用的结果中，有 23 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](color-panel-majorities.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 13:42 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -55,7 +55,7 @@
 
 找出在多种语言里反复出现的分界，也找出能稳定预测某些语言偏离共同模式的条件。
 
-共 27 项研究结果。整项核验一致 0 项，部分核验相符 1 项，尚待核验 26 项，有分歧或需复查 0 项。
+共 28 项研究结果。整项核验一致 0 项，部分核验相符 1 项，尚待核验 27 项，有分歧或需复查 0 项。
 
 研究结果 · [两张色片的用词比例完全相同，25 人中仍有 11 人换了词](../../problems/color-categories/pages/color-switch-counts.zh.md) · 部分核验，已核内容一致
 
@@ -171,8 +171,8 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../../problems/color-categories/pages/color-panel-majorities.zh.md) · 未经他人验证
 - 2026-12-30 · [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../../problems/ice/pages/ice-ring-coupling.zh.md) · 未经他人验证
-- 2026-12-30 · [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../../problems/ice/pages/ice-second-rings.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的小间隙排除经独立区间覆盖成立，该区能量高于 −8.5（已证明，计算机辅助）](../../problems/crystals/pages/20261230-120623-gavinnull-79ae.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查

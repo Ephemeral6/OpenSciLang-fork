@@ -64724,5 +64724,50 @@
   ],
   "leaning": 0,
   "path": "problems/ice/entries/ice-ring-coupling.md"
+ },
+ {
+  "id": "color-panel-majorities",
+  "problem": "color-categories",
+  "title": "颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人",
+  "titles": {
+   "en": "With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-134205",
+  "up": "color-redraw-votes",
+  "uses": [
+   "color-redraw-votes",
+   "color-ten-recruits",
+   "color-one-split",
+   "color-region-holdout",
+   "color-perimeter",
+   "color-unseen-wcs"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 24,
+  "files": [
+   "audit.py",
+   "boundary.csv",
+   "claim.json",
+   "clipping.csv",
+   "direct.csv",
+   "finite.csv",
+   "later.csv",
+   "limits.csv",
+   "moments.csv",
+   "panels.py",
+   "points.csv",
+   "rates.csv",
+   "redraw.csv",
+   "redraw.py",
+   "tails.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/color-categories/entries/color-panel-majorities.md"
  }
 ]

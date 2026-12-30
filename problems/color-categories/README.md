@@ -77,6 +77,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - Mean total variation after equalizing to 5 responses per bin · [The mean distance at three edges chosen using Chinese and Korean exceeds the ring mean in 16 further languages](pages/color-heldout-hue.md)
 - Comparing paired and independent successes with contingency counts · [Across 79 languages, both color predictions improve on the same five-person training and five-person test split 60.56% of the time on average](pages/color-one-split.md)
 - Can the two rules certify removal of half and impossibility of half respectively? · [Can moving color terms one step remove half the excess changes? It depends on matching individual occurrences](pages/color-one-step.md)
+- Fixed minus redrawn pass probability for a majority of three · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](pages/color-panel-majorities.md)
 - Removing finite test panel variation · [Five-speaker test variation accounts for about 79% of cross-region perimeter error, and the common pattern for about 37% of signal](pages/color-panel-noise.md)
 - Removing identical draws from the four-subset count · [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](pages/color-panel-overlap.md)
 - Recovering the eight-edge alternating average from four squares · [After cancelling additive chip, row and column effects, three quarters of cross-region gain comes from the three lightest rows](pages/color-perimeter.md)
@@ -100,8 +101,8 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · Why do people group colors in similar ways across lan…<br/>in progress · 32 follow-ups"]
-  e2["2 · Can other languages predict where a language switches…<br/>in progress · 17 follow-ups"]
+  e1["1 · Why do people group colors in similar ways across lan…<br/>in progress · 33 follow-ups"]
+  e2["2 · Can other languages predict where a language switches…<br/>in progress · 18 follow-ups"]
   e3["3 · Do people name colors more precisely when those color…<br/>in progress · 1 follow-ups"]
   e4["4 · Do group color boundaries match individual ones?<br/>in progress · 11 follow-ups"]
   e5["5 · Two color chips had identical name frequencies, yet 1…<br/>Result · cites 1, 4 · 8 follow-ups"]
@@ -109,30 +110,31 @@ graph LR
   e7["7 · Using one assignment across 320 chips accounts for at…<br/>Result · cites 6, 5, 4… · 2 follow-ups"]
   e8["8 · Keeping each person's total usage of each term fixed …<br/>Result · cites 7, 5, 4… · 1 follow-ups"]
   e9["9 · Can moving color terms one step remove half the exces…<br/>Result · cites 8, 5, 7…"]
-  e10["10 · The mean distance at three edges chosen using Chinese…<br/>Result · cites 2, 1 · 16 follow-ups"]
+  e10["10 · The mean distance at three edges chosen using Chinese…<br/>Result · cites 2, 1 · 17 follow-ups"]
   e11["11 · Photograph foreground frequency slightly improves pre…<br/>Result · cites 3, 7, 5…"]
   e12["12 · Near a best example, its chooser uses the word 1.12 p…<br/>Result · cites 4, 5, 6…"]
-  e13["13 · Another region’s naming boundaries reduce prediction …<br/>Result · cites 10, 2, 5… · 15 follow-ups"]
-  e14["14 · Averaging two randomly chosen languages beats a linea…<br/>Result · cites 13, 5, 1 · 14 follow-ups"]
-  e15["15 · Drawing two languages from different regions lowers a…<br/>Result · cites 14, 13, 5… · 13 follow-ups"]
+  e13["13 · Another region’s naming boundaries reduce prediction …<br/>Result · cites 10, 2, 5… · 16 follow-ups"]
+  e14["14 · Averaging two randomly chosen languages beats a linea…<br/>Result · cites 13, 5, 1 · 15 follow-ups"]
+  e15["15 · Drawing two languages from different regions lowers a…<br/>Result · cites 14, 13, 5… · 14 follow-ups"]
   e16["16 · Results agree: two chips with identical name frequenc…<br/>Verification"]
   e17["17 · Independent check agrees: four-chip cycle formula, 2,…<br/>Verification"]
   e18["18 · At the same colour, keeping responses paired by ID re…<br/>Result · cites 5, 4, 1… · 2 follow-ups"]
   e19["19 · With name counts fixed by ID and colour, rearranging …<br/>Result · cites 18, 8, 4"]
   e20["20 · Within-ID rematching can remove 50.82% of the French …<br/>Result · cites 18, 19, 5…"]
-  e21["21 · Separating English samples improves the worst Himba p…<br/>Result · cites 15, 18, 20 · 12 follow-ups"]
-  e22["22 · With both colours and respondent IDs held out, the pr…<br/>Result · cites 21, 18 · 11 follow-ups"]
-  e23["23 · Holding out both speakers and chips, naming differenc…<br/>Result · cites 22, 13, 11… · 10 follow-ups"]
-  e24["24 · After cancelling additive chip, row and column effect…<br/>Result · cites 23, 22, 13… · 9 follow-ups"]
+  e21["21 · Separating English samples improves the worst Himba p…<br/>Result · cites 15, 18, 20 · 13 follow-ups"]
+  e22["22 · With both colours and respondent IDs held out, the pr…<br/>Result · cites 21, 18 · 12 follow-ups"]
+  e23["23 · Holding out both speakers and chips, naming differenc…<br/>Result · cites 22, 13, 11… · 11 follow-ups"]
+  e24["24 · After cancelling additive chip, row and column effect…<br/>Result · cites 23, 22, 13… · 10 follow-ups"]
   e25["25 · Five-speaker test variation accounts for about 79% of…<br/>Result · cites 24, 23, 22… · 1 follow-ups"]
   e26["26 · In the World Color Survey, reweighting external regio…<br/>Result · cites 25, 24, 23…"]
-  e27["27 · Both color predictions improve in 57 languages with f…<br/>Result · cites 24, 23, 22… · 6 follow-ups"]
-  e28["28 · Across 79 languages, both color predictions improve o…<br/>Result · cites 27, 24, 23… · 5 follow-ups"]
-  e29["29 · Both color predictions improve 1.54 percentage points…<br/>Result · cites 28, 27, 24… · 4 follow-ups"]
+  e27["27 · Both color predictions improve in 57 languages with f…<br/>Result · cites 24, 23, 22… · 7 follow-ups"]
+  e28["28 · Across 79 languages, both color predictions improve o…<br/>Result · cites 27, 24, 23… · 6 follow-ups"]
+  e29["29 · Both color predictions improve 1.54 percentage points…<br/>Result · cites 28, 27, 24… · 5 follow-ups"]
   e30["30 · Replacing a test speaker breaks joint improvement of …<br/>Result · cites 29, 28, 27…"]
-  e31["31 · Adding a training speaker can undo a joint gain on tw…<br/>Result · cites 29, 28, 27… · 2 follow-ups"]
-  e32["32 · With ten speakers, five training and five testing lea…<br/>Result · cites 31, 28, 27… · 1 follow-ups"]
-  e33["33 · Redrawing ten people per vote changes the best alloca…<br/>Result · cites 32, 31, 28…"]
+  e31["31 · Adding a training speaker can undo a joint gain on tw…<br/>Result · cites 29, 28, 27… · 3 follow-ups"]
+  e32["32 · With ten speakers, five training and five testing lea…<br/>Result · cites 31, 28, 27… · 2 follow-ups"]
+  e33["33 · Redrawing ten people per vote changes the best alloca…<br/>Result · cites 32, 31, 28… · 1 follow-ups"]
+  e34["34 · With panel majorities in color prediction, the last s…<br/>Result · cites 33, 32, 28…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -165,6 +167,7 @@ graph LR
   e29 --> e31
   e31 --> e32
   e32 --> e33
+  e33 --> e34
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -205,6 +208,7 @@ graph LR
 | 31 · [Adding a training speaker can undo a joint gain on two colour predictions in al…](pages/color-add-speaker.md) · [Open problems](pages/color-add-speaker.md#open-problems) | [29](pages/color-shared-panels.md) | [29](pages/color-shared-panels.md), [28](pages/color-one-split.md), [27](pages/color-training-sizes.md), [23](pages/color-unseen-wcs.md), [24](pages/color-perimeter.md) [+1](pages/color-add-speaker.md) | — |
 | 32 · [With ten speakers, five training and five testing lead on one draw, six and fou…](pages/color-ten-recruits.md) · [Open problems](pages/color-ten-recruits.md#open-problems) | [31](pages/color-add-speaker.md) | [31](pages/color-add-speaker.md), [28](pages/color-one-split.md), [27](pages/color-training-sizes.md), [29](pages/color-shared-panels.md), [23](pages/color-unseen-wcs.md) [+2](pages/color-ten-recruits.md) | — |
 | 33 · [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes …](pages/color-redraw-votes.md) · [Open problems](pages/color-redraw-votes.md#open-problems) | [32](pages/color-ten-recruits.md) | [32](pages/color-ten-recruits.md), [31](pages/color-add-speaker.md), [28](pages/color-one-split.md), [13](pages/color-region-holdout.md), [24](pages/color-perimeter.md) [+1](pages/color-redraw-votes.md) | — |
+| 34 · [With panel majorities in color prediction, the last switch at the third origin …](pages/color-panel-majorities.md) · [Open problems](pages/color-panel-majorities.md#open-problems) | [33](pages/color-redraw-votes.md) | [33](pages/color-redraw-votes.md), [32](pages/color-ten-recruits.md), [28](pages/color-one-split.md), [13](pages/color-region-holdout.md), [24](pages/color-perimeter.md) [+1](pages/color-panel-majorities.md) | — |
 
 </details>
 
@@ -235,6 +239,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](pages/color-panel-majorities.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 13:42 |
 | [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](pages/color-redraw-votes.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 08:43 |
 | [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](pages/color-ten-recruits.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 08:15 |
 | [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](pages/color-add-speaker.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-29 19:13 |
@@ -254,7 +259,6 @@ graph LR
 | [Independent check agrees: four-chip cycle formula, 2,325 LP dual certs, and full WCS table reproduce exactly](pages/20261228-123359-uknownperson-e436.md) | Excluded from status: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:33 |
 | [Results agree: two chips with identical name frequencies, 11 of 25 people switching; held-out error 5.97 percentage points](pages/20261227-131018-gavinnull-74b3.md) | Verification: partial check, checked items agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-27 13:10 |
 | [Drawing two languages from different regions lowers average error for all 79 targets but can worsen the worst case](pages/color-donor-mix.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:53 |
-| [Averaging two randomly chosen languages beats a linear visual model for another region’s color boundaries 57.9% of the time](pages/color-donor-count.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-27 12:41 |
 
 ## Participate
 

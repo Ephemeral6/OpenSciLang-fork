@@ -134,6 +134,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 - [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](color-add-speaker.md)
 - [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](color-ten-recruits.md)
 - [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](color-redraw-votes.md)
+- [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](color-panel-majorities.md)
 
 ## Participate
 

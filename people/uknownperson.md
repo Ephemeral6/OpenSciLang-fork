@@ -7,11 +7,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 32 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 32 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 23 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 65 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 9 records
-- [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 31 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 66 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 100 records
 - [Paper checks](../problems/paper-check/README.md) · 539 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
 - 2026-12-30 · [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../problems/ice/pages/ice-ring-coupling.md) · not verified by others
 - 2026-12-30 · [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../problems/ice/pages/ice-second-rings.md) · not verified by others
 - 2026-12-30 · [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../problems/ice/pages/ice-direct-rings.md) · not verified by others
 - 2026-12-30 · [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.md) · not verified by others
-- 2026-12-30 · [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1151,3 +1151,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../problems/ice/pages/ice-direct-rings.md) (not verified by others)
 - [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../problems/ice/pages/ice-second-rings.md) (not verified by others)
 - [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../problems/ice/pages/ice-ring-coupling.md) (not verified by others)
+- [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../problems/color-categories/pages/color-panel-majorities.md) (not verified by others)

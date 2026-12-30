@@ -55,7 +55,7 @@ Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrati
 
 Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (27) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 26 · Disputed or needing review 0.
+Research results (28) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 27 · Disputed or needing review 0.
 
 Finding · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
 - 2026-12-30 · [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../../problems/ice/pages/ice-ring-coupling.md) · not verified by others
-- 2026-12-30 · [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../../problems/ice/pages/ice-second-rings.md) · not verified by others
 - 2026-12-30 · [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique minimum for 2-atom cells (proved, computer-assisted)](../../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) · not verified by others
 - 2026-12-30 · [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

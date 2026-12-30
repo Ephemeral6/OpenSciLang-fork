@@ -11,13 +11,13 @@ Latest topic record · 2026-12-30
 
 **Goal**　Identify boundaries that recur across languages and conditions that predict departures from the shared pattern.
 
-Research results (27) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 26 · Disputed or needing review 0.
+Research results (28) · Full agreement 0 · Partial checks in agreement 1 · Unchecked 27 · Disputed or needing review 0.
 
 - **Finding** · [Two color chips had identical name frequencies, yet 11 of 25 respondents used different names for them](../../../problems/color-categories/pages/color-switch-counts.md) · partial check, checked items agree
   - Chinese original · - 这里的“换词”指对两张色片给出了不同的记录代码。没有同人重复测量，无法分清稳定分类、偶然用词和记录误差。不能由此推断视觉辨别阈值或语言差异的成因。
   - [2026-12-27 · partial check, checked items agree](../../../problems/color-categories/pages/20261227-131018-gavinnull-74b3.md) · Three transcription controls, RMSE values and several Brier scores remain unchecked.
-- **Recent finding** · [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](../../../problems/color-categories/pages/color-redraw-votes.md) · not verified by others
-  - Exact results are conditional on these counts and the stated sampling mechanism. Numerical flags do not cover uncertainty in cleaning, prediction models or sample selection. Redra…
+- **Recent finding** · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../../../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
+  - Results are conditional on the existing histograms, equal language weights, independent whole-panel redraws and nested votes. The numerical flags do not cover all original cleanin…
 - **Open question** · [Do group color boundaries match individual ones?](../../../problems/color-categories/pages/color-speakers.md) · in progress
   - Given only the distribution of names for each chip, how small or large could the fraction of people switching terms be? First assume that the same people each answered once per ch…
 
@@ -31,8 +31,8 @@ Research results (27) · Full agreement 0 · Partial checks in agreement 1 · Un
 
 ## Recent records
 
+- [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../../../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
 - [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](../../../problems/color-categories/pages/color-redraw-votes.md) · not verified by others
 - [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](../../../problems/color-categories/pages/color-ten-recruits.md) · not verified by others
 - [Adding a training speaker can undo a joint gain on two colour predictions in all 79 languages](../../../problems/color-categories/pages/color-add-speaker.md) · not verified by others
 - [Replacing a test speaker breaks joint improvement of two color predictions more often than replacing a training speaker across 70 languages](../../../problems/color-categories/pages/color-panel-overlap.md) · not verified by others
-- [Both color predictions improve 1.54 percentage points more often when sharing test speakers than when sharing training speakers](../../../problems/color-categories/pages/color-shared-panels.md) · not verified by others
