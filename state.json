@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -63184,5 +63184,46 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-074119-gavinnull-cdc2.md"
+ },
+ {
+  "id": "lswt-finite-brackets",
+  "problem": "quantum-spin-liquid",
+  "title": "方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间",
+  "titles": {
+   "en": "How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-075753",
+  "up": "lswt-half-expansion",
+  "uses": [
+   "lswt-half-expansion",
+   "20261226-171302-ephemeral6-3224",
+   "20261226-161039-ephemeral6-e3c4"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "audit.py",
+   "claim.json",
+   "coefficients.csv",
+   "comparison.csv",
+   "mixed.csv",
+   "moments.py",
+   "next.csv",
+   "plot.py",
+   "roots.csv",
+   "roots.py",
+   "series.py",
+   "sums.csv",
+   "symbolic.py",
+   "zeros.png"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-finite-brackets.md"
  }
 ]

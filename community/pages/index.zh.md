@@ -99,7 +99,7 @@
 
 在相同几何和精度下，分别估计交错磁序消失和键强度出现周期性排列的位置。判断两者之间的间隔在尺寸增大时是趋于零、保持非零，还是现有精度无法分辨。
 
-共 14 项研究结果。整项核验一致 2 项，部分核验相符 9 项，尚待核验 3 项，有分歧或需复查 0 项。
+共 15 项研究结果。整项核验一致 2 项，部分核验相符 9 项，尚待核验 4 项，有分歧或需复查 0 项。
 
 研究结果 · [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 已验证，结果一致
 
@@ -171,9 +171,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-30 · [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) · 未经他人验证
 - 2026-12-30 · [Bravais 格中 FCC 的自由尺度能量唯一最低（Luo–Wei (6.17)，已证明）](../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子证明的紧性与凸性成立，门槛可收紧到 h＜1.20、b＜1.84（已证明）](../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.zh.md) · 未经他人验证
 - 2026-12-29 · [训练组加一人，79 种语言都可能失去两项颜色预测的共同改善](../../problems/color-categories/pages/color-add-speaker.zh.md) · 未经他人验证
-- 2026-12-29 · [2020-01 新加坡与 24 站的 45 hPa 风逐对为负，多站同测有例外](../../problems/qbo-disruptions/pages/qbo-matched-neighbours.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

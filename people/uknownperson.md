@@ -7,6 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 17 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 66 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 29 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 5 records
@@ -14,7 +15,6 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Records awaiting independent verification](../problems/pool/README.md) · 100 records
 - [Paper checks](../problems/paper-check/README.md) · 539 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 28 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 16 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 32 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 25 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) · not verified by others
 - 2026-12-30 · [Only 1 of six negative-turn forecasts for GOES-18 was correct](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md) · not verified by others
 - 2026-12-30 · [Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases](../problems/ai-concept-creation/pages/same-scores-different-answers.md) · not verified by others
 - 2026-12-30 · [Nobody submitted the target edits in free review, then all six found every new direction when asked, before method instruction](../problems/ai-concept-creation/pages/questions-before-reviewer-instruction.md) · not verified by others
 - 2026-12-30 · [On actual future data a new method reversed 16 of 60 peer errors and fell short of the stated threshold](../problems/ai-concept-creation/pages/questions-and-real-future-blocks.md) · not verified by others
-- 2026-12-30 · [A learner found a distinction missed by the lesson, but the prediction failed on new observations](../problems/ai-concept-creation/pages/an-untaught-question-after-instruction.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 fro…](../problems/crystals/pages/20261230-053951-gavinnull-570c.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
 | [GavinNull](gavinnull.md) | [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 
-## How I helped others (805)
+## How I helped others (807)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds…](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) | citation | [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel di…](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) |
+| [Ephemeral6](ephemeral6.md) | [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds…](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) | citation | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0…](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) |
 | [GavinNull](gavinnull.md) | [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard…](../problems/crystals/pages/lj-spaced-splice.md) | follow-up, citation | [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method abo…](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) |
 | [GavinNull](gavinnull.md) | [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard…](../problems/crystals/pages/lj-spaced-splice.md) | citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 | [GavinNull](gavinnull.md) | [The two-point bound with single-centre counts still cannot exceed −9.124146198961 at hard…](../problems/crystals/pages/lj-spaced-splice.md) | citation | [The hard core 0.738863 changes neither the proved lower bounds nor the two-point ceiling;…](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.md) |
-| [GavinNull](gavinnull.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | verification (partial check, checked items agree) | [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method abo…](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) |
-| [GavinNull](gavinnull.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1129,3 +1129,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Nobody submitted the target edits in free review, then all six found every new direction when asked, before method instruction](../problems/ai-concept-creation/pages/questions-before-reviewer-instruction.md) (not verified by others)
 - [Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases](../problems/ai-concept-creation/pages/same-scores-different-answers.md) (not verified by others)
 - [Only 1 of six negative-turn forecasts for GOES-18 was correct](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md) (not verified by others)
+- [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) (not verified by others)

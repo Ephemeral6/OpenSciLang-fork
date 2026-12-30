@@ -7,6 +7,7 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 17 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 66 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 29 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 5 条
@@ -14,7 +15,6 @@
 - [待验证题库](../problems/pool/README.zh.md) · 100 条
 - [论文复核](../problems/paper-check/README.zh.md) · 539 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 28 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 16 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 25 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) · 未经他人验证
 - 2026-12-30 · [GOES-18 六段转向都预报为负，只有 1 段命中](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.zh.md) · 未经他人验证
 - 2026-12-30 · [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](../problems/ai-concept-creation/pages/same-scores-different-answers.zh.md) · 未经他人验证
 - 2026-12-30 · [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](../problems/ai-concept-creation/pages/questions-before-reviewer-instruction.zh.md) · 未经他人验证
 - 2026-12-30 · [后来的真实观测中，新分支能反转 60 项同伴误差中的 16 项，未达到事前标准](../problems/ai-concept-creation/pages/questions-and-real-future-blocks.zh.md) · 未经他人验证
-- 2026-12-30 · [受教者找到了讲义会忽略的区别，但它对新观测的预测失效了](../problems/ai-concept-creation/pages/an-untaught-question-after-instruction.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +45,15 @@
 | [GavinNull](gavinnull.zh.md) | [两点法的下界不可能高于 −9.130634（已证明），离已证下界只差 0.00104](../problems/crystals/pages/20261230-053951-gavinnull-570c.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 
-## 我帮到了谁 (805)
+## 我帮到了谁 (807)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.zh.md) | [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) | 引用 | [线性自旋波：共线态磁化在 g=0.5127 归零，Néel 侧发散系数为 1/(2π²)](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.zh.md) |
+| [Ephemeral6](ephemeral6.zh.md) | [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) | 引用 | [线性自旋波下 S=1/2 子格磁化在 g=0.377923 降到零，三种积分一致](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 接续、引用 | [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [硬核 0.86 下单中心计数两点法仍至多 −9.124146198961（已证明）](../problems/crystals/pages/lj-spaced-splice.zh.md) | 引用 | [硬核 0.738863 不改变已证下界和两点上限，加 Blichfeldt 型或单壳计数约束仍 ≤ −9.124146（已证明）](../problems/crystals/pages/20261228-134459-gavinnull-e3ce.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 验证 (部分核验，已核内容一致) | [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1129,3 +1129,4 @@
 - [自选实验时无人交出目标改动，点明问题后六人都找全了五项，无需先教方法](../problems/ai-concept-creation/pages/questions-before-reviewer-instruction.zh.md)（未经他人验证）
 - [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](../problems/ai-concept-creation/pages/same-scores-different-answers.zh.md)（未经他人验证）
 - [GOES-18 六段转向都预报为负，只有 1 段命中](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.zh.md)（未经他人验证）
+- [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md)（未经他人验证）

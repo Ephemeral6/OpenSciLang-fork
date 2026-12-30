@@ -230,6 +230,12 @@ If b_n is the integral of the hyperbolic secant raised to 2n on the positive hal
 
 Results cited directly or indirectly still awaiting complete verification: 4.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](lswt-finite-brackets.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 07:57 |
+
 ## Cited by
 
 - [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](lswt-figure15.md)
