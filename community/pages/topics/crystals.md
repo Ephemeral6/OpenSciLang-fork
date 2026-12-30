@@ -43,6 +43,8 @@ A partial check of the leading bound · [Weighted centres](../../../problems/cry
 
 ### Pending reading, excluded from comparisons
 
+- Check the claim and its scope · [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) · not verified by others
+- Check the claim and its scope · [Every three-layer triangular-layer stacking with layer spacings ≥ 0.625 lies above HCP (proved, computer-assisted)](../../../problems/crystals/pages/20261230-070116-gavinnull-bcf0.md) · not verified by others
 - Check the claim and its scope · [Re-check of Bai's small-gap exclusion not completed; layer-wise bounds without the D-coupling can exceed 17.222 (proved)](../../../problems/crystals/pages/20261230-060412-gavinnull-8303.md) · not verified by others
 - Check the claim and its scope · [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](../../../problems/crystals/pages/20261230-054010-gavinnull-0691.md) · not verified by others
 - Check the claim and its scope · [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 from the proved lower bound](../../../problems/crystals/pages/20261230-053951-gavinnull-570c.md) · not verified by others
@@ -146,8 +148,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) · not verified by others
+- [Every three-layer triangular-layer stacking with layer spacings ≥ 0.625 lies above HCP (proved, computer-assisted)](../../../problems/crystals/pages/20261230-070116-gavinnull-bcf0.md) · not verified by others
 - [Re-check of Bai's small-gap exclusion not completed; layer-wise bounds without the D-coupling can exceed 17.222 (proved)](../../../problems/crystals/pages/20261230-060412-gavinnull-8303.md) · not verified by others
 - [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](../../../problems/crystals/pages/20261230-054010-gavinnull-0691.md) · not verified by others
 - [The two-point method cannot give a lower bound above −9.130634 (proved), only 0.00104 from the proved lower bound](../../../problems/crystals/pages/20261230-053951-gavinnull-570c.md) · not verified by others
-- [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the small-gap region (proved); no counterexample to the three-step comparison was found for h＿j ∈ …](../../../problems/crystals/pages/20261230-052205-gavinnull-1d9a.md) · not verified by others
-- [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../../../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) · not verified by others
