@@ -1,0 +1,18 @@
+spec: a=23641/25000 b=186129/100000 m=0 h=['2537077/5000000', '241621/500000', '241621/500000'] p=[['1/2', '1/2'], ['1/2', '1/2'], ['1/2', '1/2']]; K=20, LMAX=15
+H^2 - b = [0.3110894413 +/- 2.04e-11]
+configuration min inter-layer squared distance (n != 3k, within window) = [0.9340913223 +/- 4.41e-11]
+C0 >= 3.032278722
+  actual i=0 n=1 shift=(0.5, 0.5) L=0.5074154 : C >= 4.428929705
+  actual i=0 n=2 shift=(0.0, 0.0) L=0.9906574 : C >= 1.939259096
+  actual i=0 n=3 shift=(0.5, 0.5) L=1.4738994 : C >= 0.476944414
+  actual i=1 n=1 shift=(0.5, 0.5) L=0.483242 : C >= 4.312383962
+  actual i=1 n=2 shift=(0.0, 0.0) L=0.966484 : C >= 1.944471558
+  actual i=1 n=3 shift=(0.5, 0.5) L=1.4738994 : C >= 0.476944414
+  actual i=2 n=1 shift=(0.5, 0.5) L=0.483242 : C >= 4.312383962
+  actual i=2 n=2 shift=(0.0, 0.0) L=0.9906574 : C >= 1.939259096
+  actual i=2 n=3 shift=(0.5, 0.5) L=1.4738994 : C >= 0.476944414
+true -2E >= 17.177591790
+n=3 layer at exhibited shift ['0', '1']: C >= 0.507662107 (actual C >= 0.476944414); min squared distance [2.172379441 +/- 3.21e-10] >= b: True
+checks: min h = 0.483242 <= 0.54: True; all squared distances >= 0.735: True; same-coset vectors >= b: True
+N_F check: sigma_hat >= 0.011705510 (float sv [1.011706 1.001245 0.993275]), tau_hat = [0.016115600 +/- 1e-14]; outside rows [False, False, False, True, True]; outside N_F: False
+U2 >= 17.239027175 ; U2 - 17.222 >= 0.017027175 ; EXCEEDS 17.222
