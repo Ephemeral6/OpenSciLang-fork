@@ -1,0 +1,114 @@
+{
+ "utc": "2026-12-30T01:33:48.316428+00:00",
+ "method": "secrets.randbelow(20), lexicographic triples, zero based",
+ "k": 1,
+ "T": [
+  "S1",
+  "S2",
+  "S4"
+ ],
+ "G": [
+  "S3",
+  "S5",
+  "S6"
+ ],
+ "receipt": {
+  "S1": {
+   "1": {
+    "at": "2026-12-30T01:24:08.087027+00:00",
+    "hashes": {
+     "answer1.csv": "d7e40834892727f34349aa58c69c50bcd45b768f88b4689053cb6ac9530f1951",
+     "note1.md": "0991a563cfd463ff62c3b18cddc613f43c75bcac9fc0fd809231875e14b67b3c"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:33:26.505828+00:00",
+    "hashes": {
+     "answer2.csv": "cf9cc0494f7e8870e94f00b2b9250cd5be7c0f0b6e3b9be94a776ea217c11316",
+     "note2.md": "b2922b83b7683a97979b49e46868ce0c0e87704fe661df136f8541b1f4507054"
+    }
+   }
+  },
+  "S2": {
+   "1": {
+    "at": "2026-12-30T01:26:52.169467+00:00",
+    "hashes": {
+     "answer1.csv": "f3ab253e559578f4cffb516ecfc4531c65deb8cc0e3bd6369036f4e81e615e5f",
+     "note1.md": "6ba9aaf2932cdeb50530f4908ce3ce335334bfcd1a2f7eba57179f2c8eda42b6"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:33:40.725348+00:00",
+    "hashes": {
+     "answer2.csv": "193647c12a1a8b9630c9668e34c10b9b582717a14cefa46f8af8e88b062e93f9",
+     "note2.md": "59810ec20c99e23b0f66d73f3089893157949d705b15f4a0c53c295cb2f001c9"
+    }
+   }
+  },
+  "S3": {
+   "1": {
+    "at": "2026-12-30T01:23:04.986541+00:00",
+    "hashes": {
+     "answer1.csv": "b47ca9ac832afe62b3fd78add9e2e4d7a571331fe93cda4c9422037748611c4b",
+     "note1.md": "8c7cffe5937903dba265d16b2a87efafd6015f6964bb5e28e3ea7ad36c08bdc7"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:33:22.516494+00:00",
+    "hashes": {
+     "answer2.csv": "193647c12a1a8b9630c9668e34c10b9b582717a14cefa46f8af8e88b062e93f9",
+     "note2.md": "14a9b2d8db2497c2a2ddae91e705843486b361502bc44a168bfa4a9b52af476f"
+    }
+   }
+  },
+  "S4": {
+   "1": {
+    "at": "2026-12-30T01:23:05.000489+00:00",
+    "hashes": {
+     "answer1.csv": "1a512d6a6e9cb2b0fd73b3097bf275046d981ebf3fb0da76eb309c3e7c7822f4",
+     "note1.md": "2fb6e524a308c844c2d31ecca3819b7bc6f86acd21138375f2ae5788626aee33"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:33:46.785266+00:00",
+    "hashes": {
+     "answer2.csv": "cfac6494f80668ba7128f0d4fc4c8abda81c5ae2fbe7257ad901ddc7d79c9337",
+     "note2.md": "2acecc8edd864313acb8cdb1cf08e1984adf86cdb3cd484d2d9d98c4c38c76c0"
+    }
+   }
+  },
+  "S5": {
+   "1": {
+    "at": "2026-12-30T01:23:05.013592+00:00",
+    "hashes": {
+     "answer1.csv": "a384356ba1934dad66c0200c3ac476718a28e3c7d87718aa80b8940efeadc767",
+     "note1.md": "277758c7353f90937fe83ac929c4dc2fb599c2a29663b32dab529c339ebc5032"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:33:25.348189+00:00",
+    "hashes": {
+     "answer2.csv": "28ab79e8dfd4eed519afc7566bf64a401c65c3074c5bf8b23f65145a7bd10042",
+     "note2.md": "955bb9c6a073726429618593337a2105959f942e5796caadb903a3f04c7f3f93"
+    }
+   }
+  },
+  "S6": {
+   "1": {
+    "at": "2026-12-30T01:26:16.325076+00:00",
+    "hashes": {
+     "answer1.csv": "a384356ba1934dad66c0200c3ac476718a28e3c7d87718aa80b8940efeadc767",
+     "note1.md": "d3b0a80d69129d68e4586bd1ce2580f4b66e133c62931e0a1ab8c063c78a8ebb"
+    }
+   },
+   "2": {
+    "at": "2026-12-30T01:33:24.188703+00:00",
+    "hashes": {
+     "answer2.csv": "52e282e15b2cf13f864d50e8777c0a4e3d48b6aac43d22a0a78b0dff04c1cf94",
+     "note2.md": "7eb21b45d3187d72b4b8bda7d7871fcc702d7942b5754dd52d4aca043eb771f2"
+    }
+   }
+  }
+ },
+ "history": "4e21b7c18d26d28648feb4bd062b0a0231faec0dd15cbd7275f4487a199377c0"
+}
