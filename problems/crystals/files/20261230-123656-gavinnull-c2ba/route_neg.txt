@@ -1,0 +1,24 @@
+== NEGATIVE CONTROL (reduction skipped) n = 600 seed = 8
+samples with -E > 8.61: 132  with -E > 8.6110: 40
+violations: 140
+violation types: {'b': 94, 'small': 44, 'gap054': 34, 'window': 34, 'local': 38}
+   hcp:0.0005 E=-8.6109280 r2=0.9412 a=12.2646 b=11.0005 h=0.0186 h'=0.0978 mp=-13.4454 mq=-11.2326 ['b']
+   hcp:0.005 E=-8.5969614 r2=0.9211 a=3.4264 b=0.9253 h=0.1157 h'=0.6277 mp=-2.3944 mq=-2.3944 ['small']
+   hcp:0.0005 E=-8.6109156 r2=0.9410 a=29.2190 b=5.3433 h=0.0518 h'=0.2597 mp=-28.1870 mq=-28.1870 ['b']
+   hcp:0.0002 E=-8.6110544 r2=0.9428 a=5.3456 b=0.9439 h=0.1236 h'=0.6192 mp=-4.3136 mq=-4.3136 ['small', 'gap054', 'window', 'local']
+   hcp:0.005 E=-8.6044913 r2=0.9249 a=27.7967 b=0.9375 h=0.0589 h'=0.2682 mp=-26.7647 mq=-26.7647 ['small']
+   hcp:0.001 E=-8.6107155 r2=0.9409 a=3.4645 b=0.9428 h=0.2799 h'=0.5616 mp=-2.4325 mq=-2.4325 ['small']
+   hcp:0.001 E=-8.6106240 r2=0.9419 a=12.2755 b=29.8800 h=0.0205 h'=0.0960 mp=-28.8480 mq=-28.8480 ['b']
+   hcp:0.0005 E=-8.6109843 r2=0.9423 a=0.9448 b=6.6158 h=0.7930 h'=0.7931 mp=-5.5838 mq=-5.5838 ['b']
+among -E > 8.6110: min E = -8.611066437, min h = 0.0001645943, max h' = 0.7931406469, min max(mp,mq) = -285.5986552615, min min(mp,mq) = -285.5986552615
+cases: {'wide': 425, 'small-gap': 78, 'local-two-gap': 12, 'separation': 76, 'both-nonlocal': 7, 'tall': 1, 'height-outside-window': 1}
+cases with -E > 8.6110: {'local-two-gap': 2, 'small-gap': 4, 'wide': 32, 'both-nonlocal': 2}
+max -E per case: {'both-nonlocal': np.float64(8.61106), 'height-outside-window': np.float64(3.490709), 'local-two-gap': np.float64(8.611061), 'separation': np.float64(6.766714), 'small-gap': np.float64(8.611066), 'tall': np.float64(3.581516), 'wide': np.float64(8.611066)}
+  exact FCC rep fcc:0:0: E=-8.610199627 a=108.4879 b=12.2638 h=0.1923 h'=0.1923 chart margins p -107.4559 q -107.4559
+  exact FCC rep fcc:1:0: E=-8.610199627 a=4.7169 b=0.9434 h=0.3151 h'=0.3151 chart margins p -3.6849 q -3.6849
+  exact FCC rep fcc:2:0: E=-8.610199627 a=3.7735 b=40.5650 h=0.0000 h'=0.1923 chart margins p -39.5330 q -39.5330
+  exact FCC rep fcc:3:0: E=-8.610199627 a=3.7735 b=0.9434 h=0.0000 h'=0.7930 chart margins p -2.7415 q -2.7415
+  exact FCC rep fcc:4:0: E=-8.610199627 a=6.6036 b=0.9434 h=0.0000 h'=0.7930 chart margins p -5.5716 q -5.5716
+  exact FCC rep fcc:5:0: E=-8.610199627 a=11.3205 b=49.9988 h=-0.0000 h'=0.4142 chart margins p -48.9668 q -48.9668
+  exact FCC rep fcc:6:0: E=-8.610199627 a=252.8239 b=6.6036 h=0.0000 h'=0.0984 chart margins p -251.7919 q -251.7919
+RESULT: violations found

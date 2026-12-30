@@ -1,0 +1,13 @@
+(G divided by x^2)
+N = 2, s0 = 19/25, beta = 4, k = 2..30, deg P = 28, deg G2 = 34
+f(0) = 18.309750957298   (two-point bound -f(0)/2 = -9.154875479)
+kappa = N (f(0)/2 - 8.61) = 1.089750957298
+(A) P(0) = 1.000000e-06, lead = 2.093e-29, roots in [0,inf) = 0: True
+(B) G2(0) = 4.096000e-01, G2(1) = 1, roots in [0,1] = 0: True
+(C) x0 = 100/119, G_kappa(x0) = 2.285497e-03, roots in [x0,1] = 0: True;  (V-f-kappa)(s0) = 0.033680680
+VALID : N <= 2 atoms per cell and some squared distance <= 19/25  =>  E > -8.61
+check2: N = 2, s0 = 19/25, f(0) = 18.309750957298, kappa = 1.089750957298
+  (A) Fourier polynomial positive on [0,inf): True
+  (B) V - f > 0 for all s > 0 (G/x^2 positive on [0,1]): True
+  (C) V - f > kappa on (0, s0]: True
+  check2 VALID

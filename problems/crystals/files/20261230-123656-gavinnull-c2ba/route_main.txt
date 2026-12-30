@@ -1,0 +1,18 @@
+== MAIN n = 4000 seed = 7
+samples with -E > 8.61: 944  with -E > 8.6110: 273
+violations: 0
+violation types: {}
+among -E > 8.6110: min E = -8.611068533, min h = 0.7921878171, max h' = 0.7937402785, min max(mp,mq) = 0.0868748546, min min(mp,mq) = 0.0860855677
+two-gap tested: 2262, min E - (E_B+E_B')/2 = -8.882e-15
+local ABAB steps tested: 4125, min E_B - e_HCP = 1.390e-06
+cases: {'local-two-gap': 2147, 'tall': 274, 'both-nonlocal': 259, 'wide': 590, 'separation': 429, 'height-outside-window': 209, 'small-gap': 92}
+cases with -E > 8.6110: {'local-two-gap': 273}
+max -E per case: {'both-nonlocal': np.float64(8.442277), 'height-outside-window': np.float64(7.988208), 'local-two-gap': np.float64(8.611069), 'separation': np.float64(7.07831), 'small-gap': np.float64(6.092776), 'tall': np.float64(4.624121), 'wide': np.float64(5.181502)}
+  exact FCC rep fcc:0:0: E=-8.610199627 a=0.9434 b=0.9434 h=0.7930 h'=0.7930 chart margins p 0.0884 q 0.0884
+  exact FCC rep fcc:1:0: E=-8.610199627 a=0.9434 b=0.9434 h=0.7930 h'=0.7930 chart margins p 0.0884 q 0.0884
+  exact FCC rep fcc:2:0: E=-8.610199627 a=0.9434 b=0.9434 h=0.6868 h'=0.6868 chart margins p 0.0884 q 0.0884
+  exact FCC rep fcc:3:0: E=-8.610199627 a=0.9434 b=0.9434 h=0.7930 h'=0.7930 chart margins p 0.0884 q 0.0884
+  exact FCC rep fcc:4:0: E=-8.610199627 a=0.9434 b=0.9434 h=0.6868 h'=0.6868 chart margins p 0.0884 q 0.0884
+  exact FCC rep fcc:5:0: E=-8.610199627 a=0.9434 b=0.9434 h=0.6868 h'=0.6868 chart margins p 0.0884 q 0.0884
+  exact FCC rep fcc:6:0: E=-8.610199627 a=0.9434 b=0.9434 h=0.7930 h'=0.7930 chart margins p 0.0884 q 0.0884
+RESULT: no violation
