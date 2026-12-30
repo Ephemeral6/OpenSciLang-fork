@@ -1,0 +1,34 @@
+controls: FCC and HCP as layer stacks at the best scale (crystal.py: -8.610200157, -8.611070459)
+  FCC (ppp): -8.610200151 at nn 0.9712337
+  HCP (ABAB): -8.611070453 at nn 0.9712739 h 0.7929301
+  9R (pp-p, equal gaps): -8.610779848 at nn 0.9712605 h 0.7929565   (0022: -8.6107798792 relaxed, -8.6107795330 ideal)
+
+(C) kernel-swap remark of 2f9c: rectangular a=0.75, b=1.6 (c=a+b), height 1.08
+  layer score, offset 0: 1.92046 ; offset u/2: 1.94358  (2f9c: 1.92045, 1.94357 with |i|,|j|<=20)
+
+(A) separable majorant: slack = (1/3) sum_j B(p_j,h_j) - (-E)  (must be >= 0)
+  9R: slack 0.000449
+  FCC: slack 0.001027
+  139 random separated stacks: min slack 0.000056 at (1.1629851782722476, 1.3432099925079357, 2.403869793156196, [[0.24210951225828248, 0.6040257253339357], [0.3812162138112658, 0.2142060323653069], [0.5914085458835384, 0.32428995891351264]], [1.3189762466865798, 1.296316509338629, 1.290303534335849])
+  NM start 0: min slack 0.000129 at a,b,c=[0.72, 0.7201, 0.9887] h=[0.8619, 0.8604, 0.8603]
+  NM start 1: min slack 0.000142 at a,b,c=[0.72, 0.9279, 0.9281] h=[0.8614, 0.8611, 0.8604]
+  NM start 2: min slack 0.000142 at a,b,c=[0.7308, 0.7309, 0.8943] h=[0.8733, 0.8741, 0.8703]
+  NM start 3: min slack 0.000003 at a,b,c=[0.7333, 0.7351, 1.0417] h=[1.1796, 1.1798, 1.1797]
+  NM start 4: min slack 0.000004 at a,b,c=[0.7254, 1.0051, 1.0057] h=[1.1753, 1.1748, 1.1754]
+  NM start 5: min slack 0.000001 at a,b,c=[0.72, 1.2083, 1.209] h=[1.3195, 1.3194, 1.3194]
+  smallest slack found by minimisation: 0.000001
+
+(B) three-step comparison on hollow-site patterns: ratio A*Delta/(cS S + cD Dm)
+  9R pattern (+,+,-) a=0.86000 h=[0.793, 0.793, 0.793]: E=-8.1265327 mean E_B=-8.1267193 A*Delta=1.390e-04 bound=5.876e-06 ratio=23.65
+  9R pattern (+,+,-) a=0.94335 h=[0.793, 0.793, 0.793]: E=-8.6107798 mean E_B=-8.6110704 A*Delta=2.373e-04 bound=7.750e-06 ratio=30.62
+  9R pattern (+,+,-) a=0.94335 h=[0.62, 0.75, 0.9]: E=-5.0094025 mean E_B=-5.1914970 A*Delta=1.488e-01 bound=9.645e-03 ratio=15.42
+  9R pattern (+,+,-) a=0.94335 h=[0.9, 0.62, 0.62]: E=-1.9519750 mean E_B=-2.2012880 A*Delta=2.037e-01 bound=1.278e-02 ratio=15.94
+  9R pattern (+,+,-) a=1.03000 h=[0.793, 0.793, 0.793]: E=-8.3439328 mean E_B=-8.3443630 A*Delta=3.837e-04 bound=3.554e-06 ratio=107.98
+  27 patterns x 2 gap choices at a=0.94335: min ratio 7.088 at ((-1, -1, -1), [0.8932, 0.8572, 0.8341], np.float64(0.0031169111607434624), np.float64(0.0004397407372662897))
+  NM start 0 (a=0.8600, from 9R): min ratio 6.238
+  NM start 1 (a=0.9433, from 9R): min ratio 6.840
+  NM start 2 (a=1.0300, from 9R): min ratio 28.170
+  NM start 3 (a=0.8600, from 9R): min ratio 5.845
+  NM start 4 (a=0.9433, from 9R): min ratio 13.149
+  NM start 5 (a=1.0300, from 9R): min ratio 31.538
+  smallest ratio by minimisation: 5.845 (a value < 1 would contradict 6f33)
