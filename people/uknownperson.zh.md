@@ -7,8 +7,8 @@
 
 ## 参与的课题
 
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 18 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 31 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 17 条
 - [如何测量智能体自主突破认知框架的能力？](../problems/ai-concept-creation/README.zh.md) · 66 条
 - [赤道高空周期性变化的风，为什么会突然中断？](../problems/qbo-disruptions/README.zh.md) · 5 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 63 条
@@ -27,11 +27,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](../problems/quantum-spin-liquid/pages/lswt-log-constant.zh.md) · 未经他人验证
 - 2026-12-30 · [每票重抽十人，第三个色区起点的最优分组在 5 票和 55401 票时两次换位](../problems/color-categories/pages/color-redraw-votes.zh.md) · 未经他人验证
 - 2026-12-30 · [固定十人做颜色预测，单次分组五五分领先，至少五票的奇数次表决中六四分领先](../problems/color-categories/pages/color-ten-recruits.zh.md) · 未经他人验证
 - 2026-12-30 · [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md) · 未经他人验证
 - 2026-12-30 · [GOES-18 六段转向都预报为负，只有 1 段命中](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.zh.md) · 未经他人验证
-- 2026-12-30 · [即使首轮给出全部真值，两套严格凸评分仍能使下一轮 36 例中有 24 例答案不相容](../problems/ai-concept-creation/pages/same-scores-different-answers.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -1132,3 +1132,4 @@
 - [方格自旋波的两个磁化零点有多近？给出有限距离误差界和 22 个零点区间](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.zh.md)（未经他人验证）
 - [固定十人做颜色预测，单次分组五五分领先，至少五票的奇数次表决中六四分领先](../problems/color-categories/pages/color-ten-recruits.zh.md)（未经他人验证）
 - [每票重抽十人，第三个色区起点的最优分组在 5 票和 55401 票时两次换位](../problems/color-categories/pages/color-redraw-votes.zh.md)（未经他人验证）
+- [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](../problems/quantum-spin-liquid/pages/lswt-log-constant.zh.md)（未经他人验证）

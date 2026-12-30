@@ -239,6 +239,7 @@ python -B plot.py out expansion.png
 ## 被引用
 
 - [自旋波图 15 的纵坐标接近公式值的两倍，共线侧图示交点偏离积分零点约 0.0284](lswt-figure15.zh.md)
+- [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](lswt-log-constant.zh.md)
 
 ## 参与
 

@@ -99,7 +99,7 @@ Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻
 
 At matched geometry and accuracy, estimate separately where staggered magnetic order disappears and where bond strengths develop a periodic pattern. Determine whether the interval…
 
-Research results (15) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 4 · Disputed or needing review 0.
+Research results (16) · Full agreement 2 · Partial checks in agreement 9 · Unchecked 5 · Disputed or needing review 0.
 
 Finding · [2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exact diagonalisation gives reference values at g=0.50 and 0.55](../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](../../problems/quantum-spin-liquid/pages/lswt-log-constant.md) · not verified by others
 - 2026-12-30 · [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](../../problems/color-categories/pages/color-redraw-votes.md) · not verified by others
-- 2026-12-30 · [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](../../problems/color-categories/pages/color-ten-recruits.md) · not verified by others
 - 2026-12-30 · [FCC has the unique lowest free-scale energy among all Bravais lattices (Luo–Wei (6.17), proved)](../../problems/crystals/pages/20261230-074119-gavinnull-cdc2.md) · not verified by others
 - 2026-12-30 · [Bai's two-atom proof: compactness and convexity hold, and the thresholds can be tightened to h＜1.20, b＜1.84 (proved)](../../problems/crystals/pages/20261230-071026-gavinnull-eaa3.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review

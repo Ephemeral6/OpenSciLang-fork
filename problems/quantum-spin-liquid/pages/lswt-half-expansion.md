@@ -239,6 +239,7 @@ Results cited directly or indirectly still awaiting complete verification: 4.
 ## Cited by
 
 - [Spin-wave ordinates in figure 15 are close to twice the printed values, with the collinear intercept about 0.0284 from the integral zero](lswt-figure15.md)
+- [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](lswt-log-constant.md)
 
 ## Participate
 

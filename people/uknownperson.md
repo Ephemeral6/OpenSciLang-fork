@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 18 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 31 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 17 records
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../problems/ai-concept-creation/README.md) · 66 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 5 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 63 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](../problems/quantum-spin-liquid/pages/lswt-log-constant.md) · not verified by others
 - 2026-12-30 · [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](../problems/color-categories/pages/color-redraw-votes.md) · not verified by others
 - 2026-12-30 · [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](../problems/color-categories/pages/color-ten-recruits.md) · not verified by others
 - 2026-12-30 · [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) · not verified by others
 - 2026-12-30 · [Only 1 of six negative-turn forecasts for GOES-18 was correct](../problems/ai-concept-creation/pages/six-signed-turns-in-real-time.md) · not verified by others
-- 2026-12-30 · [Even with full feedback on the first panel, two strictly convex scores can force incompatible answers on 24 of the next 36 cases](../problems/ai-concept-creation/pages/same-scores-different-answers.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1132,3 +1132,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds and 22 root brackets](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) (not verified by others)
 - [With ten speakers, five training and five testing lead on one draw, six and four on every odd majority vote from five draws onward](../problems/color-categories/pages/color-ten-recruits.md) (not verified by others)
 - [Redrawing ten people per vote changes the best allocation at 5 and 55401 votes for the third column origin](../problems/color-categories/pages/color-redraw-votes.md) (not verified by others)
+- [Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum](../problems/quantum-spin-liquid/pages/lswt-log-constant.md) (not verified by others)

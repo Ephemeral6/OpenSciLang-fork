@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -63329,5 +63329,39 @@
   ],
   "leaning": 0,
   "path": "problems/color-categories/entries/color-redraw-votes.md"
+ },
+ {
+  "id": "lswt-log-constant",
+  "problem": "quantum-spin-liquid",
+  "title": "方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算",
+  "titles": {
+   "en": "Two spin-wave loss coefficients on the square lattice differ by a factor of four at every positive order and admit one positive sum"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-090343",
+  "up": "lswt-finite-brackets",
+  "uses": [
+   "lswt-finite-brackets",
+   "lswt-half-expansion"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "claim.json",
+   "coefficients.csv",
+   "integer.py",
+   "moments.csv",
+   "poles.csv",
+   "poles.py",
+   "single.csv",
+   "single.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-log-constant.md"
  }
 ]
