@@ -1,0 +1,35 @@
+(1) trigonometric constants: max |Phi|/(C_n Q), max Var/(E_n Q) over random + near-equality points
+   n= 2  C_n=  1  max|Phi|/(C_n Q)=1.000000   E_n=   2.667  max Var/(E_n Q)=0.499738
+   n= 3  C_n=  2  max|Phi|/(C_n Q)=0.999998   E_n=   6.000  max Var/(E_n Q)=0.999866
+   n= 4  C_n=  4  max|Phi|/(C_n Q)=0.999995   E_n=   2.667  max Var/(E_n Q)=0.499891
+   n= 5  C_n=  6  max|Phi|/(C_n Q)=0.999998   E_n=  66.667  max Var/(E_n Q)=0.359967
+   n= 6  C_n=  9  max|Phi|/(C_n Q)=0.999992   E_n=   0.000  max Var/(E_n Q)=0.000000
+   n= 7  C_n= 12  max|Phi|/(C_n Q)=0.999993   E_n= 130.667  max Var/(E_n Q)=0.308659
+   n= 8  C_n= 16  max|Phi|/(C_n Q)=0.999999   E_n=   2.667  max Var/(E_n Q)=0.600042
+   n= 9  C_n= 20  max|Phi|/(C_n Q)=1.000000   E_n=  54.000  max Var/(E_n Q)=0.999903
+   n=10  C_n= 25  max|Phi|/(C_n Q)=0.999998   E_n=   2.667  max Var/(E_n Q)=0.583006
+   n=11  C_n= 30  max|Phi|/(C_n Q)=0.999994   E_n= 322.667  max Var/(E_n Q)=0.297479
+   n=12  C_n= 36  max|Phi|/(C_n Q)=0.999994   E_n=   0.000  max Var/(E_n Q)=0.000000
+   n=13  C_n= 42  max|Phi|/(C_n Q)=0.999994   E_n= 450.667  max Var/(E_n Q)=0.284426
+   n=14  C_n= 49  max|Phi|/(C_n Q)=1.000000   E_n=   2.667  max Var/(E_n Q)=0.645692
+   n=15  C_n= 56  max|Phi|/(C_n Q)=0.999998   E_n= 150.000  max Var/(E_n Q)=0.999530
+(2) n=2 vertical majorization with g(z) = -K z^... model functions: min of LHS - (3k/2)sum D^2
+   min margin over 20000 random concave g: 3.455e-08 (should be >= 0)
+(3) layer formula vs direct sum (cutoff 9, continuum tail); FCC/HCP controls
+   random 0: layer 31.9172214  direct 31.9172096
+   random 1: layer -5.7675335  direct -5.7675100
+   random 2: layer 2.6990392  direct 2.6990375
+   random 3: layer -2.0108834  direct -2.0108642
+   FCC as ppp stack, best scale: -8.6102001 (crystal.py energy fcc: -8.610200157)
+(4) A*Delta vs certified lower bound cS*S + cD*Dm with cS=0.0250 cD=0.3698 (global minima over slabs)
+   300 configurations: min A*Delta/(cS S + cD Dm) = 10.6226 at a,b,c=0.9622,0.9939,1.1265 ADelta=8.741e-06 S=4.060e-08 Dm=2.222e-06
+(5) Nelder-Mead minimization of A*Delta/(cS S + cD Dm) over p_j, h_j (a,b,c fixed per start)
+   start 0: a,b,c=1.0320,1.0320,1.6606  min ratio 12.2055
+   start 1: a,b,c=0.8550,1.0320,1.8870  min ratio 11.2646
+   start 2: a,b,c=0.9400,1.0320,1.9720  min ratio 11.4623
+   start 3: a,b,c=1.0083,1.0320,2.0403  min ratio 11.5089
+   start 4: a,b,c=0.8770,1.0320,1.6854  min ratio 10.6085
+   start 5: a,b,c=0.8550,1.0320,1.8870  min ratio 13.1380
+   start 6: a,b,c=1.0320,1.0320,1.0320  min ratio 10.8235
+   start 7: a,b,c=1.0068,1.0068,1.8814  min ratio 10.9596
+   smallest ratio found: 10.6085 (a value < 1 would contradict the certificate)
