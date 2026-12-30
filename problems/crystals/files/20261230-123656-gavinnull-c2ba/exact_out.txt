@@ -1,0 +1,26 @@
+PASS -E > 8.6110 implies -E > 8.61 (hypotheses of ab57/eaa3/79ae/0d11 apply)
+PASS 179a threshold 19/25 >= 18/25 used downstream
+PASS ab57: 2E >= -17.22 contradiction uses 17.22 = 2*8.61
+PASS eaa3 wide max bound 16.29252652 < 17.22
+PASS eaa3 tall max bound 16.42070087 < 17.22
+PASS eaa3 tall case covers b <= 2, wide covers b >= 1.95: no b gap
+PASS compactness b < 1.95 inside 0d11 domain b <= 2 and 79ae domain b <= 2
+PASS compactness max(h,h') < 1.30 inside 0d11 domain h <= 1.35
+PASS compactness h' < 1.30 inside 79ae domain h' <= 1.30
+PASS 79ae max excluded bound 17.221988847 < 17.222
+PASS 79ae threshold 17.222 = 2*8.611 <= 2*8.6110
+PASS small-gap domain h <= 0.54 meets 0d11 domain h >= 0.54 (closed, no gap)
+PASS 2*0.54 = 1.08
+PASS 1.08^6 > 11/10 (10L^-6 - 11L^-12 > 0 at L = 1.08)
+PASS 0d11 initial box: d,e,f <= 1.35^2 + c <= 1.8225 + 4 < 6
+PASS 0d11 z-range [0.2916, 1.8225] = [0.54^2, 1.35^2]
+PASS 0d11 h-window [0.62,0.90] <-> z in [0.3844, 0.81]
+PASS height outside window: (8.571+8.65)/2 = 8.6105 < 8.6110
+PASS both steps nonlocal: average < 8.611 <= 8.6110
+PASS ce06 slabs b0 = 0.855 + 0.177 j/6 cover [0.855, 1.032]
+PASS ce06 worst slab c_S >= 0.04421 > 0, c_D >= 0.70220 > 0
+PASS e2e9 local box [0.855,1.032]^6 inside X* + [-0.09,0.09]^6 (both charts, centres a*,d*)
+PASS e2e9 ideal-ratio HCP trial upper end -8.61104248 < -8.6110 (so E_* < -8.6110)
+PASS e2e9 square reference lower end -8.6102109 > -8.6104 > -8.6110
+PASS nonlocal step: E_B >= -B > -8.611 > e_HCP
+EXACT PART: ALL PASS
