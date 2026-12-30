@@ -1,0 +1,2 @@
+tall case b <= 2.95, some gap >= 1.5: 20732 boxes, max bound 15.91492796 at a [0.875000,0.890625] b [0.875000,0.906250] m [0.333984,0.445312] (own plane 6.719187, other layers 9.195507, g0 0.577474); boxes not below 17.22: 0
+RESULT: ALL BOXES BELOW 17.22

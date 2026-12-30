@@ -1,0 +1,6 @@
+wide B0=2.95 a in [57/64, 115/128]: bound 16.9060571900  own 3.361689984  coset 6.772183603  below 17.22: True
+
+real	0m9.853s
+user	0m9.827s
+sys	0m0.020s
+wide B0=2.95 a in [6, inf]: bound 4.58432413906  own 0.2203963309  coset 2.181963904  below 17.22: True

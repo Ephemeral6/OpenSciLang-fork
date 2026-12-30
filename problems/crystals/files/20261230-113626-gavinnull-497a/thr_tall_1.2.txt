@@ -1,0 +1,2 @@
+tall case b <= 2.95, some gap >= 1.2: 20732 boxes, max bound 18.67086399 at a [0.890625,0.906250] b [2.312500,2.343750] m [0.339844,0.453125] (own plane 2.671954, other layers 15.998584, g0 0.000000); boxes not below 17.22: 3337
+RESULT: FAILED

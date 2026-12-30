@@ -1,0 +1,2 @@
+Arb wide b >= 2.95: 291 boxes, max bound 16.9060571900 (rounded) at a in [57/64, 115/128], boxes not below 17.22: 0
+RESULT: ALL BOXES BELOW 17.22
