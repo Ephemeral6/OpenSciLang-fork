@@ -367,6 +367,7 @@ python tools/hub.py replay lj-hcp-profile --strict --auto-mutate
 - [Bai 两原子晶胞证明核验：分离引理成立（已证明），其余五项断言未见反例（仅为数值结果）](20261229-090133-gavinnull-ab57.zh.md)
 - [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](20261229-105446-gavinnull-4eb3.zh.md)
 - [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](20261230-031917-gavinnull-dd6a.zh.md)
+- [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](20261230-054010-gavinnull-0691.zh.md)
 
 ## 参与
 

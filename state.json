@@ -15512,7 +15512,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 62,
+  "leaning": 63,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -18454,7 +18454,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 31,
+  "leaning": 32,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18806,7 +18806,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 26,
+  "leaning": 27,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -62927,5 +62927,57 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-052205-gavinnull-1d9a.md"
+ },
+ {
+  "id": "20261230-054010-gavinnull-0691",
+  "problem": "crystals",
+  "title": "Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）",
+  "titles": {
+   "en": "The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)"
+  },
+  "by": "GavinNull",
+  "by_id": 268794801,
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261230-054010",
+  "up": "20261230-031917-gavinnull-dd6a",
+  "uses": [
+   "lj-hcp-profile",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "bnb.py",
+   "bnb_17.22044.txt",
+   "bnb_17.2206.txt",
+   "bnb_17.222.txt",
+   "cells/bcc.json",
+   "cells/fcc60.json",
+   "cells/fcc_b.json",
+   "cells/fcc_scaled.json",
+   "cells/randA.json",
+   "cells/randB.json",
+   "cells/sc.json",
+   "check_points.py",
+   "check_points_out.txt",
+   "consts.py",
+   "consts_out.txt",
+   "crystal_py_out.txt",
+   "fcc_value.py",
+   "fcc_value_out.txt",
+   "ia.py",
+   "lat.py",
+   "lemmas.py",
+   "lemmas_out.txt",
+   "make_cells.py",
+   "negative_control.txt",
+   "runbnb.sh",
+   "t_fcc.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261230-054010-gavinnull-0691.md"
  }
 ]

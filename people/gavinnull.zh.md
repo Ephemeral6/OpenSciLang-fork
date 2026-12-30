@@ -7,7 +7,7 @@
 
 ## 参与的课题
 
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 77 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 78 条
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 3 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
@@ -24,11 +24,11 @@
 
 ## 最近工作
 
+- 2026-12-30 · [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［0.62, 0.90］ 内三台阶比较未见反例（仅为数值结果）](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.zh.md) · 未经他人验证
 - 2026-12-30 · [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md) · 未经他人验证
 - 2026-12-30 · [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) · 未经他人验证
 - 2026-12-30 · [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) · 未经他人验证
-- 2026-12-30 · [Bai 两原子证明的 ABAB 局部二次支撑经独立 Arb 复算成立（已证明）](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -42,15 +42,15 @@
 | [UknownPerson](uknownperson.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 验证 (部分核验，已核内容一致) | [硬核 a ≤ 0.784 下单原子计数引理都不能把两点法抬过 −9.124146（已证明）](../problems/crystals/pages/20261229-084732-gavinnull-fae4.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立复核一致，单中心计数的上限成立，同一点表可用到间距 0.784017985（已证明）](../problems/crystals/pages/lj-local-packing-audit.zh.md) | 引用 | [两点法给出的下界不可能高于 −9.124145（已证明），离下界只差 0.0075](../problems/crystals/pages/20261227-031208-gavinnull-13c8.zh.md) |
 
-## 我帮到了谁 (549)
+## 我帮到了谁 (550)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
+| [UknownPerson](uknownperson.zh.md) | [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) | 引用 | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [两点法的下界不可能高于 −9.128388（已证明），离已证下界只差 0.0033](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.zh.md) | 引用 | [每原子能量不低于 −9.131675567，夹定 80 次固定尺度最优值（已证明）](../problems/crystals/pages/lj-fixed-80.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [用另一种区间方法独立复核 Damböck 三角层堆垛定理：任意横移、周期下成立（已证明）](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.zh.md) | 接续 | [对哪些周期排列可以证明猜想？](../problems/crystals/pages/crystal-cells.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -599,3 +599,4 @@
 - [每个 Bravais 格的最低能量都高于 −8.611，即高于 HCP（已证明）](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.zh.md)（未经他人验证）
 - [Bai 两原子晶胞证明的六坐标覆盖：三条单台阶上界经独立区间计算成立（已证明）](../problems/crystals/pages/20261230-033736-gavinnull-0d11.zh.md)（未经他人验证）
 - [Bai 证明推广到 3 原子晶胞的障碍：FCC 落入小间隙区（已证明），h＿j ∈ ［0.62, 0.90］ 内三台阶比较未见反例（仅为数值结果）](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.zh.md)（未经他人验证）
+- [Bravais 格能量的下确界高于 −8.61022，与 FCC 差不到 2.1×10⁻⁵（已证明）](../problems/crystals/pages/20261230-054010-gavinnull-0691.zh.md)（未经他人验证）

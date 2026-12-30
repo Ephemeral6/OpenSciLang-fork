@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 77 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 78 records
 - [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 233 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 28 records
@@ -24,11 +24,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 ## Recent work
 
+- 2026-12-30 · [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](../problems/crystals/pages/20261230-054010-gavinnull-0691.md) · not verified by others
 - 2026-12-30 · [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the small-gap region (proved); no counterexample to the three-step comparison was found for h＿j ∈ ［0.62, 0.90］ (numerical only)](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.md) · not verified by others
 - 2026-12-30 · [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) · not verified by others
 - 2026-12-30 · [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) · not verified by others
 - 2026-12-30 · [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved lower bound](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) · not verified by others
-- 2026-12-30 · [The ABAB local quadratic support in Bai's two-atom proof holds on independent Arb recomputation (proved)](../problems/crystals/pages/20261230-025255-gavinnull-e2e9.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -42,15 +42,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | verification (partial check, checked items agree) | [No single-atom count lemma under a hard core a ≤ 0.784 can raise the two-point method abo…](../problems/crystals/pages/20261229-084732-gavinnull-fae4.md) |
 | [UknownPerson](uknownperson.md) | [Independent agreement on the single-centre counting ceiling, with the same point table va…](../problems/crystals/pages/lj-local-packing-audit.md) | citation | [The two-point LP method cannot give a lower bound above −9.124145 (proved), 0.0075 from t…](../problems/crystals/pages/20261227-031208-gavinnull-13c8.md) |
 
-## How I helped others (549)
+## How I helped others (550)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC…](../problems/crystals/pages/20261230-054010-gavinnull-0691.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [UknownPerson](uknownperson.md) | [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [UknownPerson](uknownperson.md) | [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved l…](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) | citation | [Independent check agrees and improves the two-point ceiling to −9.124146198961 (computer-…](../problems/crystals/pages/lj-r36-fft-check.md) |
 | [UknownPerson](uknownperson.md) | [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved l…](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) | citation | [The two-point method cannot give a lower bound above −8.941643 (proved)](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
 | [UknownPerson](uknownperson.md) | [The two-point lower bound cannot exceed −9.128388 (proved), only 0.0033 from the proved l…](../problems/crystals/pages/20261230-031416-gavinnull-4ef6.md) | citation | [Energy per atom is at least −9.131675567 and the degree-80 optimum at scale 2 is enclosed…](../problems/crystals/pages/lj-fixed-80.md) |
-| [UknownPerson](uknownperson.md) | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) | follow-up | [For which periodic arrangements can the conjecture be proved?](../problems/crystals/pages/crystal-cells.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -599,3 +599,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [The minimum energy of every Bravais lattice is above −8.611, i.e. above HCP (proved)](../problems/crystals/pages/20261230-031917-gavinnull-dd6a.md) (not verified by others)
 - [Six-coordinate cover in Bai's two-atom-cell proof: the three single-step bounds hold under an independent interval computation (proved)](../problems/crystals/pages/20261230-033736-gavinnull-0d11.md) (not verified by others)
 - [Obstacles to extending Bai's proof to three-atom cells: FCC falls into the small-gap region (proved); no counterexample to the three-step comparison was found for h＿j ∈ ［0.62, 0.90］ (numerical only)](../problems/crystals/pages/20261230-052205-gavinnull-1d9a.md) (not verified by others)
+- [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC (proved)](../problems/crystals/pages/20261230-054010-gavinnull-0691.md) (not verified by others)
