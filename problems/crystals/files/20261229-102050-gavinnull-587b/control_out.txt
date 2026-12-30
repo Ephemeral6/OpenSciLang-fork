@@ -1,0 +1,5 @@
+FCC: direct E*=-8.610206100 (lam 0.971283)  layer E*=-8.610197686 (lam 0.971272)  diff -8.41e-06
+9R: direct E*=-8.610781225 (lam 0.971279)  layer E*=-8.610777877 (lam 0.971268)  diff -3.35e-06
+AAB-eclipsed: direct E*=-7.978451215 (lam 0.968480)  layer E*=-7.978447475 (lam 0.968469)  diff -3.74e-06
+out sig=0.05: 30 random members, min(E_direct - box LB) = 1.816e-02
+on sig=0.0: 30 random members, min(E_direct - box LB) = 1.084e-02
