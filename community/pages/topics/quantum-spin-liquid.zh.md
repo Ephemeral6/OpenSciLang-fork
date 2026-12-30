@@ -11,13 +11,13 @@
 
 **研究目标**　在相同几何和精度下，分别估计交错磁序消失和键强度出现周期性排列的位置。判断两者之间的间隔在尺寸增大时是趋于零、保持非零，还是现有精度无法分辨。
 
-共 20 项研究结果。整项核验一致 2 项，部分核验相符 9 项，尚待核验 9 项，有分歧或需复查 0 项。
+共 21 项研究结果。整项核验一致 2 项，部分核验相符 9 项，尚待核验 10 项，有分歧或需复查 0 项。
 
 - **研究结果** · [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 已验证，结果一致
   - 以上都是 ＄N=16＄、开放边界下的有限系统精确值。数值误差约 ＄10^{-12}＄，由残差和两种构造的一致性给出；没有统计误差，也没有截断误差。这些数不包含任何无限尺寸信息，不能用来定位相变，也不能判断中间相是否存在。
   - [2026-12-29 · 结果一致](../../../problems/quantum-spin-liquid/pages/20261229-074110-uknownperson-634f.zh.md) · 独立复核 2×2 解析谱与开放 4×4 基准：能谱、关联及对照全一致
-- **新报告的结果** · [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](../../../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.zh.md) · 未经他人验证
-  - 振幅推导依赖前文的微分方程与局部解结构。截断误差的渐近式没有给出任意有限阶的显式上界。表中的误差能直接包围，是因为这里有已知的边界值。数值仍依赖 FLINT 和代码实现，没有做形式化验证。负端点属于复解析延拓，不是对另一侧物相的预测。
+- **新报告的结果** · [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../../../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md) · 未经他人验证
+  - 后验界针对本次输出。更换运算顺序或精度时要重算残差。证明控制单列的齐次传播和本次误差，不保证任意组合、任意阶数、上溢或下溢时的相对精度。符号和整数程序未形式化验证。数值算法的改进不改变半经典近似的物理限制，不能由此判定真实物相。
 - **最近一次计入的核验** · [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) · 部分核验，已核内容一致
   - [2026-12-29 · 部分核验，已核内容一致](../../../problems/quantum-spin-liquid/pages/20261229-074426-uknownperson-71b5.zh.md) · 未用 pypdf/Poppler 直接读取整篇 qq.pdf 或核对其绘图流与源包逐字节一致性，也未提取图 2(c) 或补图 5 虚线起点；未独立重跑 Fourier–Motzkin 网格搜索（2b 的 0.07797、all4 的 0.20136、e=0.002 的 0.32478、中心扰动包络 ［6b］）及单个新尺寸 L=16–100 的顶点枚举区间（…
 - **部分核验** · [4×8 圆柱精确交叉 Q₄≈0.2725、T₄≈0.4742：1/L 预测远优于 1/L²](../../../problems/quantum-spin-liquid/pages/20261227-024313-gavinnull-5179.zh.md) · 部分核验，已核内容一致
@@ -36,8 +36,8 @@
 
 ## 最近更新
 
+- [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../../../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md) · 未经他人验证
 - [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](../../../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.zh.md) · 未经他人验证
 - [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](../../../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.zh.md) · 未经他人验证
 - [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](../../../problems/quantum-spin-liquid/pages/lswt-convergence.zh.md) · 未经他人验证
 - [自旋波对数系数的 2 进赋值猜想成立，归一化后的两列还有相同的最小周期](../../../problems/quantum-spin-liquid/pages/lswt-binary-orders.zh.md) · 未经他人验证
-- [方格自旋波损失的两列系数在所有正阶相差四倍，且可用一个正项和计算](../../../problems/quantum-spin-liquid/pages/lswt-log-constant.zh.md) · 未经他人验证

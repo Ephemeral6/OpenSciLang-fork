@@ -244,6 +244,7 @@ python -B plot.py out expansion.png
 - [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](lswt-convergence.zh.md)
 - [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](lswt-exact-recurrence.zh.md)
 - [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](lswt-circle-asymptotics.zh.md)
+- [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](lswt-stable-recursion.zh.md)
 
 ## 参与
 

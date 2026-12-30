@@ -210,6 +210,10 @@ If the nonanalytic parts at both endpoints are the same multiplier h times A, th
 
 Results cited directly or indirectly still awaiting complete verification: 10.
 
+## Cited by
+
+- [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](lswt-stable-recursion.md)
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

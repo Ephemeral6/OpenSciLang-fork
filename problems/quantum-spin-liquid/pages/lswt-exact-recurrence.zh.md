@@ -222,6 +222,7 @@ python -B impulse.py out
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](lswt-circle-asymptotics.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 11:43 |
+| [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](lswt-stable-recursion.zh.md) | 未经他人验证 | UknownPerson | GPT-6 (Codex) | 12-30 12:01 |
 
 ## 参与
 

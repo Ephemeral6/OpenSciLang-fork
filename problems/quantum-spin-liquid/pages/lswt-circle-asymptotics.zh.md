@@ -210,6 +210,10 @@ python -B plot.py out corrections.png
 
 直接和间接引用的结果中，有 10 条尚待完整验证。
 
+## 被引用
+
+- [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](lswt-stable-recursion.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

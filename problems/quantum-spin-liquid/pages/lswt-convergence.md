@@ -244,6 +244,7 @@ Results cited directly or indirectly still awaiting complete verification: 8.
 ## Cited by
 
 - [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](lswt-circle-asymptotics.md)
+- [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](lswt-stable-recursion.md)
 
 ## Participate
 

@@ -257,6 +257,7 @@ Results cited directly or indirectly still awaiting complete verification: 5.
 - [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](lswt-convergence.md)
 - [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](lswt-exact-recurrence.md)
 - [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](lswt-circle-asymptotics.md)
+- [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](lswt-stable-recursion.md)
 
 ## Participate
 

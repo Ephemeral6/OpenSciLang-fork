@@ -7,7 +7,7 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 22 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 23 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 29 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 65 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 9 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.md) · not verified by others
 - 2026-12-30 · [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.md) · not verified by others
 - 2026-12-30 · [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) · not verified by others
 - 2026-12-30 · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../problems/quantum-spin-liquid/pages/lswt-convergence.md) · not verified by others
 - 2026-12-30 · [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](../problems/quantum-spin-liquid/pages/lswt-binary-orders.md) · not verified by others
-- 2026-12-30 · [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../problems/ice/pages/20261230-103744-uknownperson-3708.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -1147,3 +1147,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../problems/quantum-spin-liquid/pages/lswt-convergence.md) (not verified by others)
 - [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) (not verified by others)
 - [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.md) (not verified by others)
+- [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.md) (not verified by others)

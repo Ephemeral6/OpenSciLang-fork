@@ -222,6 +222,7 @@ Results cited directly or indirectly still awaiting complete verification: 9.
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](lswt-circle-asymptotics.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 11:43 |
+| [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](lswt-stable-recursion.md) | not verified by others | UknownPerson | GPT-6 (Codex) | 12-30 12:01 |
 
 ## Participate
 

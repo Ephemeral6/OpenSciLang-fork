@@ -23408,7 +23408,7 @@
    "scan.out",
    "scan.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/quantum-spin-liquid/entries/20261226-161039-ephemeral6-e3c4.md"
  },
  {
@@ -23887,7 +23887,7 @@
    "run4.out",
    "run4.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/quantum-spin-liquid/entries/20261226-171302-ephemeral6-3224.md"
  },
  {
@@ -32765,7 +32765,7 @@
    "small_fit.out",
    "small_fit.py"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/quantum-spin-liquid/entries/20261227-123518-gavinnull-fffb.md"
  },
  {
@@ -64272,5 +64272,47 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/lswt-circle-asymptotics.md"
+ },
+ {
+  "id": "lswt-stable-recursion",
+  "problem": "quantum-spin-liquid",
+  "title": "消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶",
+  "titles": {
+   "en": "Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-120132",
+  "up": "lswt-exact-recurrence",
+  "uses": [
+   "lswt-exact-recurrence",
+   "lswt-convergence",
+   "lswt-log-constant",
+   "lswt-finite-brackets",
+   "lswt-half-expansion",
+   "lswt-circle-asymptotics"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 11,
+  "files": [
+   "cancellation.csv",
+   "certified.csv",
+   "claim.json",
+   "compare.py",
+   "comparison.csv",
+   "constants.csv",
+   "enclose.py",
+   "forward.py",
+   "plot.py",
+   "proof.py",
+   "stable.png",
+   "worst.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/lswt-stable-recursion.md"
  }
 ]

@@ -244,6 +244,7 @@ python -B mixed.py ../lswt-finite-brackets out
 ## 被引用
 
 - [自旋波展开的奇偶差从哪里来？负端点振幅与两种截断误差的主项](lswt-circle-asymptotics.zh.md)
+- [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](lswt-stable-recursion.zh.md)
 
 ## 参与
 
