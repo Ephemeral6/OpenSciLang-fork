@@ -172,8 +172,8 @@
 ## 最近的研究记录
 
 - 2026-12-30 · [四阶方程给出自旋波的精确递推，也解释为何双精度顺推会失败](../../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.zh.md) · 未经他人验证
+- 2026-12-30 · [三原子晶胞的三台阶比较在 Bai 局部区域（h＿j ∈ ［0.62, 0.90］）内成立（已证明）](../../problems/crystals/pages/20261230-112904-gavinnull-6f33.zh.md) · 未经他人验证
 - 2026-12-30 · [方格自旋波的四列系数收敛半径都为 1/2，前 64 阶足以夹住 11 个磁化零点](../../problems/quantum-spin-liquid/pages/lswt-convergence.zh.md) · 未经他人验证
 - 2026-12-30 · [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) · 未经他人验证
-- 2026-12-30 · [六个窗口内任意周期三角层堆垛不低于 HCP，层距两端到 0.64 和 0.88（已证明）](../../problems/crystals/pages/20261230-094248-gavinnull-fc3a.zh.md) · 未经他人验证
 - 2026-12-28 · [CS 峰值律 11.5−19.3 Re＿τ^(−1/4)：槽道 DNS 标定，可直接检验](../../problems/turbulence-limit/pages/cs-peak-reading.zh.md) · 提交解答；部分核验，已核内容一致，依据待复查
 - 2026-12-27 · [只看用法匹配同字，拆分选项训练的模型答对 68.10%，基线为 63.92%](../../problems/oracle-bones/pages/usage-odds.zh.md) · 部分核验，已核内容一致

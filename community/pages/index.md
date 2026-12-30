@@ -172,8 +172,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 ## Recently posted
 
 - 2026-12-30 · [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) · not verified by others
+- 2026-12-30 · [The three-step comparison for three-atom cells holds in Bai's local region (h＿j ∈ ［0.62, 0.90］) (proved)](../../problems/crystals/pages/20261230-112904-gavinnull-6f33.md) · not verified by others
 - 2026-12-30 · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../../problems/quantum-spin-liquid/pages/lswt-convergence.md) · not verified by others
 - 2026-12-30 · [With at most 4 atoms per cell, energy ≤ −8.61 forces every squared distance ＞ 0.72 (proved)](../../problems/crystals/pages/20261230-094630-gavinnull-179a.md) · not verified by others
-- 2026-12-30 · [In six windows, triangular-layer stackings of any period are not below HCP; the gap ends reach 0.64 and 0.88 (proved)](../../problems/crystals/pages/20261230-094248-gavinnull-fc3a.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree
