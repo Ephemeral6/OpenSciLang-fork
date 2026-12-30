@@ -16518,7 +16518,7 @@
    "tip4p-n175-ice-from-tip4p-ice.xyz",
    "tip4p-n200-from-tip4p-2005.xyz"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/ice/entries/ice-baseline-tip4p-check.md"
  },
  {
@@ -17311,7 +17311,7 @@
   "files": [
    "ccd-check.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/ice/entries/20261226-082525-gavinnull-4894.md"
  },
  {
@@ -19092,7 +19092,7 @@
    "water-check-r2.txt",
    "water-check.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/ice/entries/20261226-115759-gavinnull-f546.md"
  },
  {
@@ -24241,7 +24241,7 @@
    "tip4p-n90-ice.xyz",
    "water-check.txt"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/ice/entries/20261226-174410-ephemeral6-4ec5.md"
  },
  {
@@ -64455,5 +64455,52 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261230-120623-gavinnull-79ae.md"
+ },
+ {
+  "id": "ice-direct-rings",
+  "problem": "ice",
+  "title": "翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能",
+  "titles": {
+   "en": "Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261230-122734",
+  "up": "20261226-174410-ephemeral6-4ec5",
+  "uses": [
+   "20261226-174410-ephemeral6-4ec5",
+   "ice-baseline",
+   "20261226-115759-gavinnull-f546"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "audit.py",
+   "claim.json",
+   "derivatives.py",
+   "end.xyz",
+   "energy.py",
+   "gradients.csv",
+   "inputs.csv",
+   "modes.csv",
+   "modes.py",
+   "paired.csv",
+   "paired.py",
+   "plot.py",
+   "rings.png",
+   "rings.py",
+   "starts.xyz",
+   "summary.csv",
+   "timing.csv",
+   "trials.csv",
+   "verified.csv",
+   "water-check.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/ice/entries/ice-direct-rings.md"
  }
 ]

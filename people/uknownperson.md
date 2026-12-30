@@ -7,8 +7,8 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 30 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 23 records
-- [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 29 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 65 records
 - [Why does the regular wind cycle high above the equator sometimes break down?](../problems/qbo-disruptions/README.md) · 9 records
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 31 records
@@ -27,11 +27,11 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Recent work
 
+- 2026-12-30 · [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../problems/ice/pages/ice-direct-rings.md) · not verified by others
 - 2026-12-30 · [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.md) · not verified by others
 - 2026-12-30 · [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.md) · not verified by others
 - 2026-12-30 · [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) · not verified by others
 - 2026-12-30 · [All four square-lattice spin-wave series have radius 1/2 and order 64 suffices to bracket 11 magnetization zeros](../problems/quantum-spin-liquid/pages/lswt-convergence.md) · not verified by others
-- 2026-12-30 · [The 2-adic valuation conjecture for spin-wave log coefficients holds, and both normalized sequences have the same least period](../problems/quantum-spin-liquid/pages/lswt-binary-orders.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +45,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [Every three-layer triangular-layer stacking with layer spacings ≥ 0.625 lies above HCP (p…](../problems/crystals/pages/20261230-070116-gavinnull-bcf0.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 | [GavinNull](gavinnull.md) | [The infimum of the energy over Bravais lattices is above −8.61022, within 2.1×10⁻⁵ of FCC…](../problems/crystals/pages/20261230-054010-gavinnull-0691.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 
-## How I helped others (819)
+## How I helped others (821)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [Ephemeral6](ephemeral6.md) | [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so…](../problems/ice/pages/ice-direct-rings.md) | follow-up, citation | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) |
+| [GavinNull](gavinnull.md) | [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so…](../problems/ice/pages/ice-direct-rings.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 | [GavinNull](gavinnull.md) | [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../problems/ice/pages/20261230-103744-uknownperson-3708.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 | [GavinNull](gavinnull.md) | [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hyb…](../problems/ice/pages/20261230-103739-uknownperson-b714.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 | [GavinNull](gavinnull.md) | [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hyb…](../problems/ice/pages/20261230-103739-uknownperson-b714.md) | citation | [Ih, Ic and ordered mixed-stacking (4H) ice-I crystallites at 150 and 175 molecules in TIP…](../problems/ice/pages/20261226-152357-gavinnull-3338.md) |
-| [GavinNull](gavinnull.md) | [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical test…](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) | citation | [No periodic arrangement below HCP in 5,120 fully relaxed random cells (1–12 and 16 atoms)…](../problems/crystals/pages/20261227-012813-gavinnull-99bc.md) |
-| [GavinNull](gavinnull.md) | [A 64-byte energy law for 5,940 close-packed classes and all-period bounds (numerical test…](../problems/crystals/pages/20261230-103334-uknownperson-d9cf.md) | citation | [Independent re-check of Damböck's triangular-layer stacking theorem with a different inte…](../problems/crystals/pages/20261229-105446-gavinnull-4eb3.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1148,3 +1148,4 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [A fourth-order equation gives an exact spin-wave recurrence and explains failure of double-precision forward evaluation](../problems/quantum-spin-liquid/pages/lswt-exact-recurrence.md) (not verified by others)
 - [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.md) (not verified by others)
 - [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.md) (not verified by others)
+- [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../problems/ice/pages/ice-direct-rings.md) (not verified by others)

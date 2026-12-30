@@ -152,6 +152,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - [Independent recomputation of all 21 c2b0 structures, rings, and O displacements matches; strict ice core added](20261229-071751-uknownperson-9f53.md)
 - [Independent recomputation of all 4ec5 structures and 16 logs matches; strict ice core added](20261229-072024-uknownperson-0766.md)
 - [Independent direct-sum recheck confirms the 50-frame rigid water cluster extrema, critical charges, and expansion control](20261229-105217-uknownperson-8fac.md)
+- [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](ice-direct-rings.md)
 
 ## Participate
 

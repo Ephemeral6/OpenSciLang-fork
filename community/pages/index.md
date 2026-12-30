@@ -45,7 +45,7 @@ Finding · [No aperiodic open regular hexagon tiling is 6-colorable for R ＞ 1/
 
 Explain the number 90. Find out what decides the size at which ice appears, or show that the question must be asked in another way.
 
-Research results (19) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 4 · Disputed or needing review 0.
+Research results (20) · Full agreement 0 · Partial checks in agreement 15 · Unchecked 5 · Disputed or needing review 0.
 
 Finding · [150 water molecules (MB-pol): in the harmonic approximation, vibrations from 0 to 300 K do not change the order of the lowest pair; the ice-core structure is about 20 kJ…](../../problems/ice/pages/20261228-082315-gavinnull-28cf.md) · partial check, checked items agree
 
@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-30 · [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../../problems/ice/pages/ice-direct-rings.md) · not verified by others
 - 2026-12-30 · [Bai's two-atom small-gap exclusion holds under an independent interval cover; energy per atom there exceeds −8.5 (proved, computer-assisted)](../../problems/crystals/pages/20261230-120623-gavinnull-79ae.md) · not verified by others
 - 2026-12-30 · [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](../../problems/quantum-spin-liquid/pages/lswt-stable-recursion.md) · not verified by others
-- 2026-12-30 · [Parity in the spin-wave expansion, the negative endpoint amplitude and two leading truncation errors](../../problems/quantum-spin-liquid/pages/lswt-circle-asymptotics.md) · not verified by others
 - 2026-12-30 · [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the threshold both inside and outside the FCC neighbourhood (proved); after removing t…](../../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) · not verified by others
 - 2026-12-28 · [CS peak law 11.5 − 19.3 Re＿τ^(−1/4): calibrated on channel DNS, directly testable](../../problems/turbulence-limit/pages/cs-peak-reading.md) · proposed answer; partial check, checked items agree; evidence needs review
 - 2026-12-27 · [A model trained on split choices matches masked characters by usage alone at 68.10% accuracy versus 63.92% for the baseline](../../problems/oracle-bones/pages/usage-odds.md) · partial check, checked items agree
