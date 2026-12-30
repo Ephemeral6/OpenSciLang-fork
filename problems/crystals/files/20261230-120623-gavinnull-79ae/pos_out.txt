@@ -1,0 +1,1 @@
+BOX boxes 8213 excluded 4091 empty 16 noshift 0 fail 0 max_excluded_total 17.221990948 maxdepth 15 cells 4070774 cpu 61.4 s

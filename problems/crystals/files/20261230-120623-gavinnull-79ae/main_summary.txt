@@ -1,0 +1,17 @@
+RANK 0/16 init_depth 14 boxes 2532 excluded 798 empty 849 noshift 131 fail 0 max_excluded_total 17.220231230 maxdepth 25 cells 1136972 cpu 13.8 s
+RANK 1/16 init_depth 14 boxes 2506 excluded 766 empty 897 noshift 102 fail 0 max_excluded_total 17.221520203 maxdepth 25 cells 1177994 cpu 14.5 s
+RANK 2/16 init_depth 14 boxes 2654 excluded 862 empty 854 noshift 123 fail 0 max_excluded_total 17.220668913 maxdepth 25 cells 1221866 cpu 15.0 s
+RANK 3/16 init_depth 14 boxes 2530 excluded 809 empty 874 noshift 94 fail 0 max_excluded_total 17.221099981 maxdepth 25 cells 1153954 cpu 14.3 s
+RANK 4/16 init_depth 14 boxes 1690 excluded 408 empty 850 noshift 99 fail 0 max_excluded_total 17.219364870 maxdepth 21 cells 485832 cpu 6.4 s
+RANK 5/16 init_depth 14 boxes 1672 excluded 389 empty 854 noshift 105 fail 0 max_excluded_total 17.212233511 maxdepth 24 cells 488986 cpu 6.3 s
+RANK 6/16 init_depth 14 boxes 1714 excluded 429 empty 834 noshift 106 fail 0 max_excluded_total 17.219864745 maxdepth 22 cells 525918 cpu 6.9 s
+RANK 7/16 init_depth 14 boxes 1636 excluded 406 empty 833 noshift 91 fail 0 max_excluded_total 17.221561577 maxdepth 21 cells 488048 cpu 6.1 s
+RANK 8/16 init_depth 14 boxes 11424 excluded 5158 empty 981 noshift 85 fail 0 max_excluded_total 17.221934212 maxdepth 32 cells 28618132 cpu 234.9 s
+RANK 9/16 init_depth 14 boxes 7452 excluded 3203 empty 929 noshift 106 fail 0 max_excluded_total 17.221982682 maxdepth 31 cells 12573512 cpu 109.1 s
+RANK 10/16 init_depth 14 boxes 10838 excluded 4925 empty 894 noshift 112 fail 0 max_excluded_total 17.221988847 maxdepth 31 cells 24218170 cpu 216.8 s
+RANK 11/16 init_depth 14 boxes 9090 excluded 4000 empty 933 noshift 124 fail 0 max_excluded_total 17.221862770 maxdepth 31 cells 17806880 cpu 157.9 s
+RANK 12/16 init_depth 14 boxes 3520 excluded 1388 empty 809 noshift 75 fail 0 max_excluded_total 17.221952232 maxdepth 26 cells 3162782 cpu 32.7 s
+RANK 13/16 init_depth 14 boxes 3292 excluded 1242 empty 829 noshift 87 fail 0 max_excluded_total 17.221633973 maxdepth 26 cells 2596876 cpu 28.8 s
+RANK 14/16 init_depth 14 boxes 3238 excluded 1253 empty 778 noshift 100 fail 0 max_excluded_total 17.221953335 maxdepth 25 cells 2795358 cpu 28.7 s
+RANK 15/16 init_depth 14 boxes 3122 excluded 1177 empty 785 noshift 111 fail 0 max_excluded_total 17.221789238 maxdepth 25 cells 2520458 cpu 25.9 s
+TOTAL ranks 16 boxes 68910 excluded 27213 empty 13783 noshift 1651 fail 0 max_excluded_total 17.221988847 maxdepth 32 cells 100971738 cpu_sum 918.1 s
