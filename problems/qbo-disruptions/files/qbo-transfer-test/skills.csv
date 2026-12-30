@@ -1,0 +1,161 @@
+mode,cohort,period,field,metric,possible,scored,targets,tp,fp,non_targets,ties,spells,alerts,dec15,dec19
+main,external,all,current,B,428,217,2,1,1,215,0,2,2016-01 2019-12,7/18,11/20
+main,external,all,issue,B,428,208,2,1,1,206,0,2,2016-01 2019-12,7/17,11/20
+main,external,all,issue,T,428,208,2,1,2,206,0,3,2002-07 2016-01 2019-12,8/17,13/20
+main,external,all,eligible,B,428,204,2,1,1,202,0,2,2016-01 2019-12,7/16,11/20
+main,external,all,eligible,T,428,204,2,1,1,202,1,2,2016-01 2019-12,8/16,13/20
+main,external,later,current,B,121,69,2,1,1,67,0,2,2016-01 2019-12,7/18,11/20
+main,external,later,issue,B,121,69,2,1,1,67,0,2,2016-01 2019-12,7/17,11/20
+main,external,later,issue,T,121,69,2,1,1,67,0,2,2016-01 2019-12,8/17,13/20
+main,external,later,eligible,B,121,69,2,1,1,67,0,2,2016-01 2019-12,7/16,11/20
+main,external,later,eligible,T,121,69,2,1,1,67,1,2,2016-01 2019-12,8/16,13/20
+main,both_dec,all,current,B,428,212,2,1,1,210,1,2,2016-01 2019-12,7/14,8/14
+main,both_dec,all,issue,B,428,205,2,1,1,203,1,2,2016-01 2019-12,7/14,8/14
+main,both_dec,all,issue,T,428,205,2,2,1,203,0,2,2015-12 2016-01 2019-12,8/14,10/14
+main,both_dec,all,eligible,B,428,202,2,1,1,200,1,2,2016-01 2019-12,7/14,8/14
+main,both_dec,all,eligible,T,428,202,2,2,1,200,0,2,2015-12 2016-01 2019-12,8/14,10/14
+main,both_dec,later,current,B,121,68,2,1,1,66,1,2,2016-01 2019-12,7/14,8/14
+main,both_dec,later,issue,B,121,68,2,1,1,66,1,2,2016-01 2019-12,7/14,8/14
+main,both_dec,later,issue,T,121,68,2,2,1,66,0,2,2015-12 2016-01 2019-12,8/14,10/14
+main,both_dec,later,eligible,B,121,68,2,1,1,66,1,2,2016-01 2019-12,7/14,8/14
+main,both_dec,later,eligible,T,121,68,2,2,1,66,0,2,2015-12 2016-01 2019-12,8/14,10/14
+middle,external,all,current,B,428,210,2,1,1,208,0,2,2016-01 2019-12,7/18,12/21
+middle,external,all,issue,B,428,198,2,1,1,196,0,2,2016-01 2019-12,7/17,12/21
+middle,external,all,issue,T,428,198,2,2,1,196,0,2,2015-12 2016-01 2019-12,9/17,14/21
+middle,external,all,eligible,B,428,196,2,1,1,194,0,2,2016-01 2019-12,7/16,12/21
+middle,external,all,eligible,T,428,196,2,2,1,194,0,2,2015-12 2016-01 2019-12,9/16,14/21
+middle,external,later,current,B,121,69,2,1,1,67,0,2,2016-01 2019-12,7/18,12/21
+middle,external,later,issue,B,121,69,2,1,1,67,0,2,2016-01 2019-12,7/17,12/21
+middle,external,later,issue,T,121,69,2,2,1,67,0,2,2015-12 2016-01 2019-12,9/17,14/21
+middle,external,later,eligible,B,121,69,2,1,1,67,0,2,2016-01 2019-12,7/16,12/21
+middle,external,later,eligible,T,121,69,2,2,1,67,0,2,2015-12 2016-01 2019-12,9/16,14/21
+middle,both_dec,all,current,B,428,209,2,1,1,207,1,2,2016-01 2019-12,7/14,8/14
+middle,both_dec,all,issue,B,428,190,2,1,1,188,1,2,2016-01 2019-12,7/14,8/14
+middle,both_dec,all,issue,T,428,190,2,2,1,188,0,2,2015-12 2016-01 2019-12,9/14,10/14
+middle,both_dec,all,eligible,B,428,188,2,1,1,186,1,2,2016-01 2019-12,7/14,8/14
+middle,both_dec,all,eligible,T,428,188,2,2,1,186,0,2,2015-12 2016-01 2019-12,9/14,10/14
+middle,both_dec,later,current,B,121,68,2,1,1,66,1,2,2016-01 2019-12,7/14,8/14
+middle,both_dec,later,issue,B,121,68,2,1,1,66,1,2,2016-01 2019-12,7/14,8/14
+middle,both_dec,later,issue,T,121,68,2,2,1,66,0,2,2015-12 2016-01 2019-12,9/14,10/14
+middle,both_dec,later,eligible,B,121,68,2,1,1,66,1,2,2016-01 2019-12,7/14,8/14
+middle,both_dec,later,eligible,T,121,68,2,2,1,66,0,2,2015-12 2016-01 2019-12,9/14,10/14
+tight,external,all,current,B,428,188,2,1,1,186,1,1,2015-12 2016-01,9/15,5/10
+tight,external,all,issue,B,428,145,2,2,0,143,0,2,2015-12 2019-12,9/13,4/7
+tight,external,all,issue,T,428,145,2,2,0,143,0,2,2015-12 2019-12,8/13,4/7
+tight,external,all,eligible,B,428,133,2,2,0,131,0,2,2015-12 2019-12,8/12,4/6
+tight,external,all,eligible,T,428,133,2,2,0,131,0,2,2015-12 2019-12,7/12,4/6
+tight,external,later,current,B,121,67,2,1,1,65,1,1,2015-12 2016-01,9/15,5/10
+tight,external,later,issue,B,121,55,2,2,0,53,0,2,2015-12 2019-12,9/13,4/7
+tight,external,later,issue,T,121,55,2,2,0,53,0,2,2015-12 2019-12,8/13,4/7
+tight,external,later,eligible,B,121,52,2,2,0,50,0,2,2015-12 2019-12,8/12,4/6
+tight,external,later,eligible,T,121,52,2,2,0,50,0,2,2015-12 2019-12,7/12,4/6
+tight,both_dec,all,current,B,428,32,2,2,0,30,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,all,issue,B,428,16,2,2,0,14,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,all,issue,T,428,16,2,2,0,14,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,all,eligible,B,428,13,2,2,0,11,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,all,eligible,T,428,13,2,2,0,11,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,later,current,B,121,18,2,2,0,16,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,later,issue,B,121,9,2,2,0,7,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,later,issue,T,121,9,2,2,0,7,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,later,eligible,B,121,6,2,2,0,4,0,2,2015-12 2019-12,4/5,3/5
+tight,both_dec,later,eligible,T,121,6,2,2,0,4,0,2,2015-12 2019-12,4/5,3/5
+only00,external,all,current,B,428,215,2,0,1,213,0,1,2016-01,7/18,9/19
+only00,external,all,issue,B,428,203,2,0,1,201,0,1,2016-01,7/16,8/18
+only00,external,all,issue,T,428,203,2,1,2,201,0,3,2002-06 2016-01 2019-12,7/16,10/18
+only00,external,all,eligible,B,428,200,2,0,1,198,0,1,2016-01,6/14,8/18
+only00,external,all,eligible,T,428,200,2,1,2,198,0,3,2002-06 2016-01 2019-12,6/14,10/18
+only00,external,later,current,B,121,69,2,0,1,67,0,1,2016-01,7/18,9/19
+only00,external,later,issue,B,121,69,2,0,1,67,0,1,2016-01,7/16,8/18
+only00,external,later,issue,T,121,69,2,1,1,67,0,2,2016-01 2019-12,7/16,10/18
+only00,external,later,eligible,B,121,69,2,0,1,67,0,1,2016-01,6/14,8/18
+only00,external,later,eligible,T,121,69,2,1,1,67,0,2,2016-01 2019-12,6/14,10/18
+only00,both_dec,all,current,B,428,201,2,0,1,199,1,1,2016-01,6/12,5/12
+only00,both_dec,all,issue,B,428,190,2,0,1,188,1,1,2016-01,6/12,5/12
+only00,both_dec,all,issue,T,428,190,2,0,1,188,1,1,2016-01,5/12,6/12
+only00,both_dec,all,eligible,B,428,184,2,0,1,182,1,1,2016-01,6/12,5/12
+only00,both_dec,all,eligible,T,428,184,2,0,1,182,1,1,2016-01,5/12,6/12
+only00,both_dec,later,current,B,121,63,2,0,1,61,1,1,2016-01,6/12,5/12
+only00,both_dec,later,issue,B,121,63,2,0,1,61,1,1,2016-01,6/12,5/12
+only00,both_dec,later,issue,T,121,63,2,0,1,61,1,1,2016-01,5/12,6/12
+only00,both_dec,later,eligible,B,121,63,2,0,1,61,1,1,2016-01,6/12,5/12
+only00,both_dec,later,eligible,T,121,63,2,0,1,61,1,1,2016-01,5/12,6/12
+only12,external,all,current,B,428,171,2,2,1,169,0,2,2015-12 2016-01 2019-12,9/16,7/9
+only12,external,all,issue,B,428,123,2,1,0,121,0,1,2019-12,4/11,7/9
+only12,external,all,issue,T,428,123,2,2,0,121,0,2,2015-12 2019-12,6/11,6/9
+only12,external,all,eligible,B,428,111,2,1,0,109,0,1,2019-12,4/9,7/8
+only12,external,all,eligible,T,428,111,2,2,0,109,0,2,2015-12 2019-12,5/9,6/8
+only12,external,later,current,B,121,65,2,2,1,63,0,2,2015-12 2016-01 2019-12,9/16,7/9
+only12,external,later,issue,B,121,54,2,1,0,52,0,1,2019-12,4/11,7/9
+only12,external,later,issue,T,121,54,2,2,0,52,0,2,2015-12 2019-12,6/11,6/9
+only12,external,later,eligible,B,121,50,2,1,0,48,0,1,2019-12,4/9,7/8
+only12,external,later,eligible,T,121,50,2,2,0,48,0,2,2015-12 2019-12,5/9,6/8
+only12,both_dec,all,current,B,428,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,all,issue,B,428,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,all,issue,T,428,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,all,eligible,B,428,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,all,eligible,T,428,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,later,current,B,121,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,later,issue,B,121,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,later,issue,T,121,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,later,eligible,B,121,0,0,0,0,0,0,0,,0/1,0/1
+only12,both_dec,later,eligible,T,121,0,0,0,0,0,0,0,,0/1,0/1
+days15,external,all,current,B,428,212,2,1,1,210,0,2,2016-01 2019-12,6/17,11/20
+days15,external,all,issue,B,428,196,2,1,1,194,0,2,2016-01 2019-12,6/16,10/19
+days15,external,all,issue,T,428,196,2,1,1,194,0,2,2016-01 2019-12,7/16,13/19
+days15,external,all,eligible,B,428,190,2,1,1,188,0,2,2016-01 2019-12,6/15,10/19
+days15,external,all,eligible,T,428,190,2,1,1,188,0,2,2016-01 2019-12,7/15,13/19
+days15,external,later,current,B,121,69,2,1,1,67,0,2,2016-01 2019-12,6/17,11/20
+days15,external,later,issue,B,121,69,2,1,1,67,0,2,2016-01 2019-12,6/16,10/19
+days15,external,later,issue,T,121,69,2,1,1,67,0,2,2016-01 2019-12,7/16,13/19
+days15,external,later,eligible,B,121,69,2,1,1,67,0,2,2016-01 2019-12,6/15,10/19
+days15,external,later,eligible,T,121,69,2,1,1,67,0,2,2016-01 2019-12,7/15,13/19
+days15,both_dec,all,current,B,428,202,2,1,1,200,0,2,2016-01 2019-12,6/13,7/13
+days15,both_dec,all,issue,B,428,182,2,1,1,180,0,2,2016-01 2019-12,6/13,7/13
+days15,both_dec,all,issue,T,428,182,2,2,1,180,0,2,2015-12 2016-01 2019-12,7/13,9/13
+days15,both_dec,all,eligible,B,428,177,2,1,1,175,0,2,2016-01 2019-12,6/13,7/13
+days15,both_dec,all,eligible,T,428,177,2,2,1,175,0,2,2015-12 2016-01 2019-12,7/13,9/13
+days15,both_dec,later,current,B,121,63,2,1,1,61,0,2,2016-01 2019-12,6/13,7/13
+days15,both_dec,later,issue,B,121,63,2,1,1,61,0,2,2016-01 2019-12,6/13,7/13
+days15,both_dec,later,issue,T,121,63,2,2,1,61,0,2,2015-12 2016-01 2019-12,7/13,9/13
+days15,both_dec,later,eligible,B,121,63,2,1,1,61,0,2,2016-01 2019-12,6/13,7/13
+days15,both_dec,later,eligible,T,121,63,2,2,1,61,0,2,2015-12 2016-01 2019-12,7/13,9/13
+paired,external,all,current,B,428,143,2,1,1,141,0,1,2015-12 2016-01,9/15,5/11
+paired,external,all,issue,B,428,80,2,0,0,78,1,0,,4/8,4/9
+paired,external,all,issue,T,428,80,2,2,0,78,0,2,2015-12 2019-12,5/8,6/9
+paired,external,all,eligible,B,428,66,2,1,0,64,1,1,2015-12,4/7,4/8
+paired,external,all,eligible,T,428,66,2,2,0,64,1,2,2015-12 2019-12,5/7,6/8
+paired,external,later,current,B,121,60,2,1,1,58,0,1,2015-12 2016-01,9/15,5/11
+paired,external,later,issue,B,121,45,2,0,0,43,1,0,,4/8,4/9
+paired,external,later,issue,T,121,45,2,2,0,43,0,2,2015-12 2019-12,5/8,6/9
+paired,external,later,eligible,B,121,41,2,1,0,39,1,1,2015-12,4/7,4/8
+paired,external,later,eligible,T,121,41,2,2,0,39,1,2,2015-12 2019-12,5/7,6/8
+paired,both_dec,all,current,B,428,0,0,0,0,0,0,0,,1/1,0/1
+paired,both_dec,all,issue,B,428,0,0,0,0,0,0,0,,1/1,0/1
+paired,both_dec,all,issue,T,428,0,0,0,0,0,0,0,,1/1,1/1
+paired,both_dec,all,eligible,B,428,0,0,0,0,0,0,0,,1/1,0/1
+paired,both_dec,all,eligible,T,428,0,0,0,0,0,0,0,,1/1,1/1
+paired,both_dec,later,current,B,121,0,0,0,0,0,0,0,,1/1,0/1
+paired,both_dec,later,issue,B,121,0,0,0,0,0,0,0,,1/1,0/1
+paired,both_dec,later,issue,T,121,0,0,0,0,0,0,0,,1/1,1/1
+paired,both_dec,later,eligible,B,121,0,0,0,0,0,0,0,,1/1,0/1
+paired,both_dec,later,eligible,T,121,0,0,0,0,0,0,0,,1/1,1/1
+ends,external,all,current,B,428,188,2,0,0,186,0,0,,0/18,0/21
+ends,external,all,issue,B,428,182,2,0,0,180,0,0,,0/17,0/21
+ends,external,all,issue,T,428,182,2,0,0,180,0,0,,0/17,0/21
+ends,external,all,eligible,B,428,181,2,0,0,179,0,0,,0/16,0/21
+ends,external,all,eligible,T,428,181,2,0,0,179,0,0,,0/16,0/21
+ends,external,later,current,B,121,62,2,0,0,60,0,0,,0/18,0/21
+ends,external,later,issue,B,121,62,2,0,0,60,0,0,,0/17,0/21
+ends,external,later,issue,T,121,62,2,0,0,60,0,0,,0/17,0/21
+ends,external,later,eligible,B,121,62,2,0,0,60,0,0,,0/16,0/21
+ends,external,later,eligible,T,121,62,2,0,0,60,0,0,,0/16,0/21
+ends,both_dec,all,current,B,428,182,2,0,0,180,0,0,,0/14,0/14
+ends,both_dec,all,issue,B,428,180,2,0,0,178,0,0,,0/14,0/14
+ends,both_dec,all,issue,T,428,180,2,0,0,178,0,0,,0/14,0/14
+ends,both_dec,all,eligible,B,428,179,2,0,0,177,0,0,,0/14,0/14
+ends,both_dec,all,eligible,T,428,179,2,0,0,177,0,0,,0/14,0/14
+ends,both_dec,later,current,B,121,60,2,0,0,58,0,0,,0/14,0/14
+ends,both_dec,later,issue,B,121,60,2,0,0,58,0,0,,0/14,0/14
+ends,both_dec,later,issue,T,121,60,2,0,0,58,0,0,,0/14,0/14
+ends,both_dec,later,eligible,B,121,60,2,0,0,58,0,0,,0/14,0/14
+ends,both_dec,later,eligible,T,121,60,2,0,0,58,0,0,,0/14,0/14

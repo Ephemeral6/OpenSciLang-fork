@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "statement": "若一月某站在共同非降打分的每个坐标上都不低于十二月的 d 个站，十二月 n 个站中严格过半必须触发，则单凭这 d 个支配关系强制该一月站触发的判据为 2d ≥ n。",
+  "source": {
+    "url": "https://github.com/ai-native-research/OpenSciLang/blob/main/problems/qbo-disruptions/entries/qbo-singapore-layer-lead.md",
+    "version": "qbo-singapore-layer-lead",
+    "locator": "上一月的剖面和三月趋势分数。本篇将同一规则用于每个站并要求严格过半。"
+  },
+  "assumptions": [
+    "两月使用同一个逐坐标非降的二元判别规则。",
+    "n 是十二月合格站总数，d 为被该一月站支配的十二月站数。其他约束不参与单站判据。"
+  ],
+  "falsifier": "若 2d ≥ n 时存在十二月严格多数通过而该一月站不通过的保序标记，判据错误。",
+  "limitations": [
+    "只检验支配关系与多数票的算术，不复算风场、站点选择或共同未通过的多站组合。"
+  ],
+  "method": {
+    "name": "严格多数下的单站强制触发",
+    "description": "若被支配站数 d 的两倍达到或超过总数 n，则剩余站不能单独构成严格多数。",
+    "variables": {
+      "n": {
+        "type": "integer",
+        "unit": "1",
+        "description": "十二月合格站数"
+      },
+      "d": {
+        "type": "integer",
+        "unit": "1",
+        "description": "被支配的十二月站数"
+      }
+    },
+    "domain": "n > 0 and d >= 0 and d <= n",
+    "expression": "d+d >= n",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "IDM00097180",
+      "kind": "positive",
+      "inputs": {
+        "n": 16,
+        "d": 9
+      },
+      "expected": true
+    },
+    {
+      "name": "RPM00098618",
+      "kind": "negative",
+      "inputs": {
+        "n": 16,
+        "d": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "even boundary",
+      "kind": "boundary",
+      "inputs": {
+        "n": 16,
+        "d": 8
+      },
+      "expected": true
+    },
+    {
+      "name": "odd small",
+      "kind": "example",
+      "inputs": {
+        "n": 17,
+        "d": 8
+      },
+      "expected": false
+    },
+    {
+      "name": "odd trigger",
+      "kind": "example",
+      "inputs": {
+        "n": 17,
+        "d": 9
+      },
+      "expected": true
+    },
+    {
+      "name": "all covered",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "d": 16
+      },
+      "expected": true
+    },
+    {
+      "name": "none",
+      "kind": "example",
+      "inputs": {
+        "n": 16,
+        "d": 0
+      },
+      "expected": false
+    },
+    {
+      "name": "empty",
+      "kind": "invalid",
+      "inputs": {
+        "n": 0,
+        "d": 0
+      }
+    },
+    {
+      "name": "excess",
+      "kind": "invalid",
+      "inputs": {
+        "n": 10,
+        "d": 11
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "忽略恰好一半",
+      "expression": "d+d > n"
+    },
+    {
+      "name": "全部都要覆盖",
+      "expression": "d == n"
+    },
+    {
+      "name": "方向反了",
+      "expression": "d+d <= n"
+    }
+  ]
+}
