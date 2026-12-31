@@ -1,0 +1,1247 @@
+{
+  "seed": 20261231,
+  "sources": {
+    "myers_ovi_2016": {
+      "url": "https://zenodo.org/api/records/4952272/files/oviposition2016.csv/content",
+      "filename": "myers_oviposition2016.csv",
+      "bytes": 266754,
+      "sha256": "eaa344b7145b868c858ff6fbd9c99ad58b625262398ba54eee2a36a8d41c037b",
+      "license": "CC0-1.0"
+    },
+    "myers_ovi_2017": {
+      "url": "https://zenodo.org/api/records/4952272/files/oviposition2017.csv/content",
+      "filename": "myers_oviposition2017.csv",
+      "bytes": 167724,
+      "sha256": "2e2a3b1c2c9f93557ffe66417c90c22ae8072e1da234dfe10b391830d3113966",
+      "license": "CC0-1.0"
+    },
+    "myers_surv_aug16": {
+      "url": "https://zenodo.org/api/records/4952272/files/Aug_2016_survival_manuscript_csv.csv/content",
+      "filename": "myers_Aug_2016_survival.csv",
+      "bytes": 23280,
+      "sha256": "b9d82574b0c09da0f55d9ce5a935779a2b7faedfa21a3d3038fb300ee6464461",
+      "license": "CC0-1.0"
+    },
+    "myers_surv_jul17": {
+      "url": "https://zenodo.org/api/records/4952272/files/July_2017_survival_manuscript_csv.csv/content",
+      "filename": "myers_July_2017_survival.csv",
+      "bytes": 35089,
+      "sha256": "3ebd76dba574bcabc21c5fc041d575c3f6f964bbfdfbb37aa3da07f7fd2ca499",
+      "license": "CC0-1.0"
+    },
+    "myers_surv_aug17": {
+      "url": "https://zenodo.org/api/records/4952272/files/Aug_2017_survival_manuscript_csv.csv/content",
+      "filename": "myers_Aug_2017_survival.csv",
+      "bytes": 30984,
+      "sha256": "adf068a91b075c5ff3d15dcf40b07ec72522f2736ab4495c7e17cf589b5dd991",
+      "license": "CC0-1.0"
+    },
+    "myers_pred_aug16": {
+      "url": "https://zenodo.org/api/records/4952272/files/predator_surveys_Aug_2016.csv/content",
+      "filename": "myers_pred_Aug_2016.csv",
+      "bytes": 22783,
+      "sha256": "f43b48bfd0dc60936f301764f232db65613e068969ed59e1781caf24870f86e7",
+      "license": "CC0-1.0"
+    },
+    "myers_pred_2017": {
+      "url": "https://zenodo.org/api/records/4952272/files/predator_surveys_July_%26_August_2017.csv/content",
+      "filename": "myers_pred_JulAug_2017.csv",
+      "bytes": 73967,
+      "sha256": "12c82c02eeb0b804b104e1e5cb44acff29962a995c80214da83a3d775d12cadd",
+      "license": "CC0-1.0"
+    },
+    "betz_A_sabotage": {
+      "url": "https://zenodo.org/api/records/8179261/files/A_sabotaging_behavior.xlsx/content",
+      "filename": "betz_A_sabotaging_behavior.xlsx",
+      "bytes": 31866,
+      "sha256": "64e42f097303d7ccceb1a9c393d17f2342d28aa1d41399dafd1f0db27d349b56",
+      "license": "CC0-1.0"
+    },
+    "betz_B_artificial": {
+      "url": "https://zenodo.org/api/records/8179261/files/B_Artificial_latex_feeding.xlsx/content",
+      "filename": "betz_B_Artificial_latex_feeding.xlsx",
+      "bytes": 8907,
+      "sha256": "107ed3dd2ba6b447abf0eb3e0519bd160944ec49b11316face4f23e60193577d",
+      "license": "CC0-1.0"
+    },
+    "betz_C_efficiency": {
+      "url": "https://zenodo.org/api/records/8179261/files/C_Efficiency_of_latex_removal.xlsx/content",
+      "filename": "betz_C_Efficiency_of_latex_removal.xlsx",
+      "bytes": 8907,
+      "sha256": "58efaebb002d719e8ba0bad234060791ec445e30dd93f1950e1e1dcd1f888fe3",
+      "license": "CC0-1.0"
+    },
+    "betz_D_regurgitate": {
+      "url": "https://zenodo.org/api/records/8179261/files/D_latex_drinking_during_vein_cutting.xlsx/content",
+      "filename": "betz_D_latex_drinking_during_vein_cutting.xlsx",
+      "bytes": 12125,
+      "sha256": "813d148324a5cba8ef1d0e441ed9ec45d21cd725de5c51d19a99a0318d89e893",
+      "license": "CC0-1.0"
+    },
+    "betz_E_adult_cg": {
+      "url": "https://zenodo.org/api/records/8179261/files/E_Latex_drinking_of_last_instar.xlsx/content",
+      "filename": "betz_E_Latex_drinking_of_last_instar.xlsx",
+      "bytes": 9099,
+      "sha256": "9091c2fcea6cac441ff8c0d55c22355374575e1ee8f5cf2dd44bf564893a3ca8",
+      "license": "CC0-1.0"
+    },
+    "betz_F_drinking": {
+      "url": "https://zenodo.org/api/records/8179261/files/F_Latex_Drinking_of_larval_instars.xlsx/content",
+      "filename": "betz_F_Latex_Drinking_of_larval_instars.xlsx",
+      "bytes": 26055,
+      "sha256": "176365f0e3b71dde9e2db8e8021c6f8dbbf8c5119c54029f973c28da2b76e684",
+      "license": "CC0-1.0"
+    },
+    "betz_F_survival": {
+      "url": "https://zenodo.org/api/records/8179261/files/F_Survival_of_larval_instars.xlsx/content",
+      "filename": "betz_F_Survival_of_larval_instars.xlsx",
+      "bytes": 40972,
+      "sha256": "c6d5b62d31655ad009ea47c7935a2ebae1d4ab1528554baa40291079ff6885c4",
+      "license": "CC0-1.0"
+    },
+    "betz_G_duration": {
+      "url": "https://zenodo.org/api/records/8179261/files/G_petiole_cutting_duration.xlsx/content",
+      "filename": "betz_G_petiole_cutting_duration.xlsx",
+      "bytes": 9409,
+      "sha256": "04423a31da11f9a2d648d2f0d1fb1707b5e90f105167383981e2edf579cd60ce",
+      "license": "CC0-1.0"
+    },
+    "betz_App_outflow": {
+      "url": "https://zenodo.org/api/records/8179261/files/Appendix_data_Determination_of_Latex_outflow.xlsx/content",
+      "filename": "betz_Appendix_Latex_outflow.xlsx",
+      "bytes": 9448,
+      "sha256": "5c5be13b5946463c7760911649202472e024e1b26d9c43d5d18e812f26007b95",
+      "license": "CC0-1.0"
+    },
+    "aging_2026": {
+      "url": "https://zenodo.org/api/records/22775630/files/MonarchAgingData_2026_01_08.csv/content",
+      "filename": "MonarchAgingData_2026_01_08.csv",
+      "bytes": 102647,
+      "sha256": "78b855bfd9ac1dd54fc6f0727c7d0c0c2e9efc001dec9aa3c7e1b496f6ffe250",
+      "license": "CC-BY-4.0"
+    }
+  },
+  "pillar1_habitat_predation_sham_trap": {
+    "n_oviposition_rows_total": 13024,
+    "n_oviposition_rows_valid": 12618,
+    "total_eggs_all": 256,
+    "n_survival_timeseries_rows": 1872,
+    "n_survival_final_plots": 144,
+    "n_predator_survey_rows": 1152,
+    "oviposition_year_reversal_corn_vs_prairie": {
+      "corn_2016": 94,
+      "prairie_2016": 34,
+      "corn_2017": 24,
+      "prairie_2017": 44,
+      "fisher_or": 5.068627450980392,
+      "fisher_p": 2.981889326855563e-07
+    },
+    "soybean_oviposition_avoidance": {
+      "soy_pos": 9,
+      "soy_neg": 3140,
+      "corn_pos": 89,
+      "corn_neg": 3080,
+      "prairie_pos": 54,
+      "prairie_neg": 3069,
+      "fisher_soy_vs_corn_or": 0.09919129750232591,
+      "fisher_soy_vs_corn_p": 6.838869577946542e-18,
+      "fisher_soy_vs_prairie_or": 0.16289808917197451,
+      "fisher_soy_vs_prairie_p": 2.648694548678669e-09,
+      "block_dep_perm_p": 0.000999000999000999
+    },
+    "survival_habitat_kw": {
+      "closed_abiotic_control_H": 3.672595575303143,
+      "closed_abiotic_control_p": 0.2990572430420325,
+      "open_access_H": 6.66812392647005,
+      "open_access_p": 0.08326277287050089,
+      "paired_corn_vs_prairie_open_wilcoxon_p": 0.1181640625,
+      "paired_corn_vs_prairie_open_perm_p": 0.1088911088911089,
+      "paired_corn_vs_soybean_open_wilcoxon_p": 0.0615234375,
+      "paired_corn_vs_soybean_open_perm_p": 0.056943056943056944,
+      "paired_cornbare_vs_prairiesoy_open_wilcoxon_p": 0.0234375,
+      "paired_cornbare_vs_prairiesoy_open_perm_p": 0.03296703296703297
+    },
+    "habitat_summary": [
+      {
+        "habitat": "Corn",
+        "n_pairs": 12,
+        "closed_mean": 0.8831018518518517,
+        "sham_mean": 0.6365740740740741,
+        "open_mean": 0.6574074074074074,
+        "pred_loss_CO": 0.22569444444444442,
+        "pred_loss_CS": 0.2465277777777777,
+        "sham_artifact_SO": -0.020833333333333304,
+        "sham_share_of_CO": -0.09230769230769219,
+        "wilcoxon_CO_p": 0.0234375,
+        "perm_CO_p": 0.017982017982017984,
+        "wilcoxon_CS_p": 0.00390625,
+        "perm_CS_p": 0.004995004995004995,
+        "wilcoxon_SO_p": 0.94921875,
+        "perm_SO_p": 0.8321678321678322,
+        "aug16_closed": 0.8854166666666666,
+        "aug16_open": 0.6458333333333333,
+        "eggs_per_100_plants": 3.72357210476491,
+        "expected_survivors_per_100_plants": 2.447903883688043,
+        "total_no_ants": 0.2569444444444444,
+        "earwigs": 0.04861111111111111,
+        "mw_bug": 0.027777777777777776,
+        "pres_ants": 0.2152777777777778,
+        "harvestman": 0.0763888888888889,
+        "spider": 0.006944444444444444,
+        "coccinellids_ad_&_larvae": 0.027777777777777776,
+        "nabidae": 0.006944444444444444
+      },
+      {
+        "habitat": "Prairie",
+        "n_pairs": 12,
+        "closed_mean": 0.7870370370370371,
+        "sham_mean": 0.47222222222222215,
+        "open_mean": 0.46759259259259256,
+        "pred_loss_CO": 0.3194444444444445,
+        "pred_loss_CS": 0.3148148148148148,
+        "sham_artifact_SO": 0.004629629629629636,
+        "sham_share_of_CO": 0.014492753623188425,
+        "wilcoxon_CO_p": 0.009765625,
+        "perm_CO_p": 0.006993006993006993,
+        "wilcoxon_CS_p": 0.0078125,
+        "perm_CS_p": 0.005994005994005994,
+        "wilcoxon_SO_p": 0.9482421875,
+        "perm_SO_p": 0.974025974025974,
+        "aug16_closed": 0.625,
+        "aug16_open": 0.125,
+        "eggs_per_100_plants": 2.49759846301633,
+        "expected_survivors_per_100_plants": 1.1678585405770803,
+        "total_no_ants": 0.4791666666666667,
+        "earwigs": 0.013888888888888888,
+        "mw_bug": 0.10416666666666667,
+        "pres_ants": 0.09722222222222222,
+        "harvestman": 0.05555555555555555,
+        "spider": 0.08333333333333333,
+        "coccinellids_ad_&_larvae": 0.006944444444444444,
+        "nabidae": 0.08333333333333333
+      },
+      {
+        "habitat": "Bare",
+        "n_pairs": 12,
+        "closed_mean": 0.7291666666666666,
+        "sham_mean": 0.6990740740740741,
+        "open_mean": 0.6574074074074073,
+        "pred_loss_CO": 0.07175925925925926,
+        "pred_loss_CS": 0.030092592592592605,
+        "sham_artifact_SO": 0.04166666666666665,
+        "sham_share_of_CO": 0.5806451612903224,
+        "wilcoxon_CO_p": 0.373046875,
+        "perm_CO_p": 0.4925074925074925,
+        "wilcoxon_CS_p": 0.861328125,
+        "perm_CS_p": 0.7872127872127872,
+        "wilcoxon_SO_p": 0.8935546875,
+        "perm_SO_p": 0.7172827172827173,
+        "aug16_closed": 0.6458333333333333,
+        "aug16_open": 0.7083333333333333,
+        "eggs_per_100_plants": 1.6052880075542966,
+        "expected_survivors_per_100_plants": 1.0553282271884725,
+        "total_no_ants": 0.4583333333333333,
+        "earwigs": 0.05555555555555555,
+        "mw_bug": 0.2152777777777778,
+        "pres_ants": 0.3611111111111111,
+        "harvestman": 0.0625,
+        "spider": 0.034722222222222224,
+        "coccinellids_ad_&_larvae": 0.020833333333333332,
+        "nabidae": 0.027777777777777776
+      },
+      {
+        "habitat": "Soybean",
+        "n_pairs": 12,
+        "closed_mean": 0.8148148148148148,
+        "sham_mean": 0.6458333333333334,
+        "open_mean": 0.45601851851851855,
+        "pred_loss_CO": 0.3587962962962963,
+        "pred_loss_CS": 0.16898148148148148,
+        "sham_artifact_SO": 0.1898148148148148,
+        "sham_share_of_CO": 0.5290322580645161,
+        "wilcoxon_CO_p": 0.001953125,
+        "perm_CO_p": 0.001998001998001998,
+        "wilcoxon_CS_p": 0.142578125,
+        "perm_CS_p": 0.12687312687312688,
+        "wilcoxon_SO_p": 0.044921875,
+        "perm_SO_p": 0.05194805194805195,
+        "aug16_closed": 0.6875,
+        "aug16_open": 0.45833333333333337,
+        "eggs_per_100_plants": 0.2858050174658622,
+        "expected_survivors_per_100_plants": 0.1303323806499418,
+        "total_no_ants": 0.6597222222222222,
+        "earwigs": 0.18055555555555555,
+        "mw_bug": 0.2777777777777778,
+        "pres_ants": 0.1388888888888889,
+        "harvestman": 0.013888888888888888,
+        "spider": 0.020833333333333332,
+        "coccinellids_ad_&_larvae": 0.027777777777777776,
+        "nabidae": 0.027777777777777776
+      }
+    ],
+    "predator_audit": {
+      "open_mean_no_ants": 0.4635416666666667,
+      "closed_mean_no_ants": 0.013888888888888888,
+      "exclosure_exclusion_mw_p": 2.6736208547139353e-46,
+      "open_mean_ants_pres": 0.203125,
+      "closed_mean_ants_pres": 0.0,
+      "exclosure_ants_mw_p": 3.8784667562034075e-30,
+      "earwig_soy_vs_other_open_mw_p": 1.4387401795053958e-06,
+      "total_no_ants_corn_vs_prairiesoy_mw_p": 9.55293149670267e-06,
+      "harvestman_night_mean": 0.10784313725490197,
+      "harvestman_day_mean": 0.021505376344086023,
+      "harvestman_night_vs_day_mw_p": 9.742514095364342e-05,
+      "ants_day_mean": 0.25268817204301075,
+      "ants_night_mean": 0.11274509803921569,
+      "ants_day_vs_night_mw_p": 6.6435495654552e-05,
+      "plot_coupling_open_surv_vs_total_no_ants_ctrl_cohort": {
+        "n": 48,
+        "dof": 44,
+        "beta": -0.17249839004736817,
+        "se": 0.13263085262861074,
+        "t": -1.300590221872383,
+        "p_ols": 0.20016964601577453,
+        "p_perm": 0.18981018981018982,
+        "partial_r": -0.19240777202699233,
+        "r2_full": 0.06965960634892299
+      },
+      "plot_coupling_open_surv_vs_earwigs_ctrl_cohort": {
+        "n": 48,
+        "dof": 44,
+        "beta": -0.8492891879396584,
+        "se": 0.21717035793086056,
+        "t": -3.9107049232291744,
+        "p_ols": 0.00031464600563622887,
+        "p_perm": 0.000999000999000999,
+        "partial_r": -0.5078682823353096,
+        "r2_full": 0.28308162649288626
+      },
+      "negative_control_closed_surv_vs_open_predators_ctrl_cohort": {
+        "n": 48,
+        "dof": 44,
+        "beta": -0.02069541239265609,
+        "se": 0.08356202609169758,
+        "t": -0.2476652776459224,
+        "p_ols": 0.8055455266361162,
+        "p_perm": 0.7722277722277723,
+        "partial_r": -0.03731094787472688,
+        "r2_full": 0.12050173686498189
+      }
+    }
+  },
+  "pillar2_ontogenetic_sabotage_inversion": {
+    "total_rows_all_experiments": 2730,
+    "appendix_latex_outflow": {
+      "A_curassavica_ul_mean": 6.3614999999999995,
+      "A_curassavica_ul_std": 1.6339421484386907,
+      "A_curassavica_n": 10
+    },
+    "expA_sabotage_ontogeny": {
+      "n_rows": 608,
+      "euploea_all_instars_pos": 296,
+      "euploea_all_instars_n": 296,
+      "monarch_syriaca_cat_L1_mean": 0.8928571428571429,
+      "monarch_syriaca_cat_L3_mean": 0.0,
+      "monarch_syriaca_cat_L5_mean": 0.6333333333333333,
+      "monarch_syriaca_L1_vs_L3_mw_p": 3.5899758706562996e-06,
+      "monarch_syriaca_L5_vs_L3_mw_p": 2.0283438865111663e-05,
+      "by_species_plant_instar": [
+        {
+          "species": "euploea",
+          "plant": "A.curassavica",
+          "instar": 1,
+          "n_trials": 20,
+          "trial_rate": 1.0,
+          "n_cats": 20,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.curassavica",
+          "instar": 2,
+          "n_trials": 22,
+          "trial_rate": 1.0,
+          "n_cats": 13,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.curassavica",
+          "instar": 3,
+          "n_trials": 30,
+          "trial_rate": 1.0,
+          "n_cats": 16,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.curassavica",
+          "instar": 4,
+          "n_trials": 25,
+          "trial_rate": 1.0,
+          "n_cats": 12,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.curassavica",
+          "instar": 5,
+          "n_trials": 61,
+          "trial_rate": 1.0,
+          "n_cats": 15,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.syriaca",
+          "instar": 1,
+          "n_trials": 24,
+          "trial_rate": 1.0,
+          "n_cats": 19,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.syriaca",
+          "instar": 2,
+          "n_trials": 47,
+          "trial_rate": 1.0,
+          "n_cats": 17,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.syriaca",
+          "instar": 3,
+          "n_trials": 30,
+          "trial_rate": 1.0,
+          "n_cats": 13,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.syriaca",
+          "instar": 4,
+          "n_trials": 25,
+          "trial_rate": 1.0,
+          "n_cats": 9,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "euploea",
+          "plant": "A.syriaca",
+          "instar": 5,
+          "n_trials": 12,
+          "trial_rate": 1.0,
+          "n_cats": 3,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "monarch",
+          "plant": "A.curassavica",
+          "instar": 1,
+          "n_trials": 20,
+          "trial_rate": 1.0,
+          "n_cats": 20,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "monarch",
+          "plant": "A.curassavica",
+          "instar": 2,
+          "n_trials": 19,
+          "trial_rate": 0.5263157894736842,
+          "n_cats": 16,
+          "cat_mean_rate": 0.5625
+        },
+        {
+          "species": "monarch",
+          "plant": "A.curassavica",
+          "instar": 3,
+          "n_trials": 19,
+          "trial_rate": 0.8947368421052632,
+          "n_cats": 12,
+          "cat_mean_rate": 0.9166666666666666
+        },
+        {
+          "species": "monarch",
+          "plant": "A.curassavica",
+          "instar": 4,
+          "n_trials": 17,
+          "trial_rate": 1.0,
+          "n_cats": 16,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "monarch",
+          "plant": "A.curassavica",
+          "instar": 5,
+          "n_trials": 50,
+          "trial_rate": 1.0,
+          "n_cats": 19,
+          "cat_mean_rate": 1.0
+        },
+        {
+          "species": "monarch",
+          "plant": "A.syriaca",
+          "instar": 1,
+          "n_trials": 24,
+          "trial_rate": 0.9166666666666666,
+          "n_cats": 14,
+          "cat_mean_rate": 0.8928571428571429
+        },
+        {
+          "species": "monarch",
+          "plant": "A.syriaca",
+          "instar": 2,
+          "n_trials": 54,
+          "trial_rate": 0.46296296296296297,
+          "n_cats": 15,
+          "cat_mean_rate": 0.4677777777777778
+        },
+        {
+          "species": "monarch",
+          "plant": "A.syriaca",
+          "instar": 3,
+          "n_trials": 27,
+          "trial_rate": 0.0,
+          "n_cats": 13,
+          "cat_mean_rate": 0.0
+        },
+        {
+          "species": "monarch",
+          "plant": "A.syriaca",
+          "instar": 4,
+          "n_trials": 33,
+          "trial_rate": 0.06060606060606061,
+          "n_cats": 14,
+          "cat_mean_rate": 0.09523809523809523
+        },
+        {
+          "species": "monarch",
+          "plant": "A.syriaca",
+          "instar": 5,
+          "n_trials": 49,
+          "trial_rate": 0.6326530612244898,
+          "n_cats": 12,
+          "cat_mean_rate": 0.6333333333333333
+        }
+      ]
+    },
+    "expB_artificial_latex": {
+      "monarch_pos": 12,
+      "monarch_n": 12,
+      "euploea_pos": 2,
+      "euploea_n": 12,
+      "fisher_or": "inf",
+      "fisher_p": 6.73038093956118e-05
+    },
+    "expC_removal_efficiency": {
+      "monarch_mg_mean": 0.09555555555555555,
+      "control_mg_mean": 0.717,
+      "reduction_pct": 86.6728653339532,
+      "mw_p": 0.000276259150885342
+    },
+    "expD_regurgitate_cardenolides": {
+      "Euploea_A.curassavica": {
+        "n_reg": 8,
+        "n_blank": 7,
+        "reg_mean": 0.171026306,
+        "reg_median": 0.11139611299999999,
+        "blank_mean": 0.22212257057142856,
+        "blank_median": 0.130574706,
+        "fold_mean": 0.7699636536711274,
+        "fold_median": 0.8531216834598884,
+        "mw_p": 0.46340326340326343,
+        "perm_p": 0.5894105894105894
+      },
+      "Monarch_A.curassavica": {
+        "n_reg": 10,
+        "n_blank": 10,
+        "reg_mean": 1.7789430817993768,
+        "reg_median": 1.3761716352175717,
+        "blank_mean": 0.03902473234188781,
+        "blank_median": 0.0128352825,
+        "fold_mean": 45.58501686095923,
+        "fold_median": 107.21786880947667,
+        "mw_p": 0.00017861448837368162,
+        "perm_p": 0.000999000999000999
+      },
+      "Monarch_A.syriaca": {
+        "n_reg": 10,
+        "n_blank": 10,
+        "reg_mean": 0.05301500043919353,
+        "reg_median": 0.02261460606446825,
+        "blank_mean": 0.008355621570940686,
+        "blank_median": 0.0,
+        "fold_mean": 6.344830242620123,
+        "fold_median": Infinity,
+        "mw_p": 0.0464220952173477,
+        "perm_p": 0.03196803196803197
+      }
+    },
+    "expE_adult_cardenolides": {
+      "T1_detached_total_ug_mean": 577.986348157143,
+      "T1_n": 7,
+      "T2_plus_latex_total_ug_mean": 763.4298946166667,
+      "T2_n": 6,
+      "gain_pct": 32.084416362219216,
+      "total_mw_p": 0.07342657342657342,
+      "T1_conc_mean": 4.645860777428571,
+      "T2_conc_mean": 6.082967617833333,
+      "conc_mw_p": 0.05128205128205128
+    },
+    "expG_petiole_cutting_duration": {
+      "monarch_curass_min": 3.163888888888889,
+      "monarch_curass_n": 12,
+      "euploea_curass_min": 19.633333333333333,
+      "euploea_curass_n": 11,
+      "monarch_syriaca_min": 28.03666666666667,
+      "monarch_syriaca_n": 10,
+      "euploea_syriaca_min": 74.725,
+      "euploea_syriaca_n": 2,
+      "monarch_vs_euploea_curass_mw_p": 5.5247120953925195e-05,
+      "monarch_syriaca_vs_curass_mw_p": 8.693824275833165e-05
+    },
+    "expF_drinking_step_function": {
+      "n_trials": 676,
+      "l5_latex_vs_water_cat_mw_p": 1.6248140114617542e-10,
+      "l5_latex_vs_l12_latex_cat_mw_p": 1.3399078378422303e-22,
+      "l5_latex_vs_water_trial_fisher_or": 63.0,
+      "l5_latex_vs_water_trial_fisher_p": 1.3376918030905725e-25,
+      "by_instar": [
+        {
+          "instar": 1,
+          "treatment": "latex",
+          "n_trials": 82,
+          "trial_pos": 0,
+          "trial_rate": 0.0,
+          "n_cats": 39,
+          "cat_mean_rate": 0.0,
+          "cat_any_drink_rate": 0.0
+        },
+        {
+          "instar": 1,
+          "treatment": "water",
+          "n_trials": 87,
+          "trial_pos": 0,
+          "trial_rate": 0.0,
+          "n_cats": 40,
+          "cat_mean_rate": 0.0,
+          "cat_any_drink_rate": 0.0
+        },
+        {
+          "instar": 2,
+          "treatment": "latex",
+          "n_trials": 77,
+          "trial_pos": 0,
+          "trial_rate": 0.0,
+          "n_cats": 36,
+          "cat_mean_rate": 0.0,
+          "cat_any_drink_rate": 0.0
+        },
+        {
+          "instar": 2,
+          "treatment": "water",
+          "n_trials": 62,
+          "trial_pos": 0,
+          "trial_rate": 0.0,
+          "n_cats": 37,
+          "cat_mean_rate": 0.0,
+          "cat_any_drink_rate": 0.0
+        },
+        {
+          "instar": 3,
+          "treatment": "latex",
+          "n_trials": 46,
+          "trial_pos": 14,
+          "trial_rate": 0.30434782608695654,
+          "n_cats": 31,
+          "cat_mean_rate": 0.3225806451612903,
+          "cat_any_drink_rate": 0.3548387096774194
+        },
+        {
+          "instar": 3,
+          "treatment": "water",
+          "n_trials": 49,
+          "trial_pos": 3,
+          "trial_rate": 0.061224489795918366,
+          "n_cats": 34,
+          "cat_mean_rate": 0.04411764705882353,
+          "cat_any_drink_rate": 0.08823529411764706
+        },
+        {
+          "instar": 4,
+          "treatment": "latex",
+          "n_trials": 43,
+          "trial_pos": 32,
+          "trial_rate": 0.7441860465116279,
+          "n_cats": 28,
+          "cat_mean_rate": 0.8035714285714285,
+          "cat_any_drink_rate": 0.9642857142857143
+        },
+        {
+          "instar": 4,
+          "treatment": "water",
+          "n_trials": 56,
+          "trial_pos": 11,
+          "trial_rate": 0.19642857142857142,
+          "n_cats": 32,
+          "cat_mean_rate": 0.18229166666666669,
+          "cat_any_drink_rate": 0.3125
+        },
+        {
+          "instar": 5,
+          "treatment": "latex",
+          "n_trials": 69,
+          "trial_pos": 63,
+          "trial_rate": 0.9130434782608695,
+          "n_cats": 23,
+          "cat_mean_rate": 0.9166666666666666,
+          "cat_any_drink_rate": 1.0
+        },
+        {
+          "instar": 5,
+          "treatment": "water",
+          "n_trials": 105,
+          "trial_pos": 15,
+          "trial_rate": 0.14285714285714285,
+          "n_cats": 31,
+          "cat_mean_rate": 0.13064516129032258,
+          "cat_any_drink_rate": 0.3870967741935484
+        }
+      ]
+    },
+    "expF_survival_inversion": {
+      "n_daily_rows": 1290,
+      "n_independent_caterpillars": 124,
+      "curass_intact_vs_detached_fisher_p": 0.00836173416818578,
+      "curass_intact_vs_detached_logrank": {
+        "O1": 1.0,
+        "E1": 5.428009591167486,
+        "chi2": 8.121405278023936,
+        "p": 0.004374563640294364
+      },
+      "syriaca_latex_vs_detached_fisher_p": 0.010386702198860634,
+      "syriaca_latex_vs_detached_logrank": {
+        "O1": 14.0,
+        "E1": 8.127389878098395,
+        "chi2": 7.6909415087055955,
+        "p": 0.0055498667906761345
+      },
+      "intact_syriaca_vs_curass_fisher_p": 0.0008882961236903381,
+      "intact_syriaca_vs_curass_logrank": {
+        "O1": 13.0,
+        "E1": 7.5169234360410835,
+        "chi2": 10.334753948724481,
+        "p": 0.0013054852606400338
+      },
+      "latex_syriaca_vs_curass_fisher_p": 0.001231857352184285,
+      "latex_syriaca_vs_curass_logrank": {
+        "O1": 14.0,
+        "E1": 8.130525311332935,
+        "chi2": 8.870425830351794,
+        "p": 0.002898275272508
+      },
+      "l1_entrapment_syriaca_intact": {
+        "died_L1": 9,
+        "n": 25,
+        "rate": 0.36
+      },
+      "l1_entrapment_syriaca_detached": {
+        "died_L1": 1,
+        "n": 20,
+        "rate": 0.05
+      },
+      "l1_entrapment_curass_intact": {
+        "died_L1": 0,
+        "n": 20,
+        "rate": 0.0
+      },
+      "l1_syriaca_intact_vs_detached_fisher_p": 0.027052648720260752,
+      "l1_syriaca_intact_vs_curass_intact_fisher_p": 0.0024949525800348265,
+      "summary_table": [
+        {
+          "plant": "A.curassavica",
+          "treatment": "detached",
+          "n_cats": 20,
+          "n_died": 9,
+          "cum_mort_rate": 0.45,
+          "died_L1": 2,
+          "died_L2": 2,
+          "died_L3_L4": 1,
+          "died_L5": 4,
+          "n_daily_rows": 205,
+          "daily_hazard": 0.04390243902439024
+        },
+        {
+          "plant": "A.curassavica",
+          "treatment": "detached_with latex",
+          "n_cats": 20,
+          "n_died": 4,
+          "cum_mort_rate": 0.2,
+          "died_L1": 0,
+          "died_L2": 2,
+          "died_L3_L4": 1,
+          "died_L5": 1,
+          "n_daily_rows": 223,
+          "daily_hazard": 0.017937219730941704
+        },
+        {
+          "plant": "A.curassavica",
+          "treatment": "intact",
+          "n_cats": 20,
+          "n_died": 1,
+          "cum_mort_rate": 0.05,
+          "died_L1": 0,
+          "died_L2": 0,
+          "died_L3_L4": 1,
+          "died_L5": 0,
+          "n_daily_rows": 232,
+          "daily_hazard": 0.004310344827586207
+        },
+        {
+          "plant": "A.syriaca",
+          "treatment": "detached",
+          "n_cats": 20,
+          "n_died": 6,
+          "cum_mort_rate": 0.3,
+          "died_L1": 1,
+          "died_L2": 1,
+          "died_L3_L4": 2,
+          "died_L5": 2,
+          "n_daily_rows": 244,
+          "daily_hazard": 0.02459016393442623
+        },
+        {
+          "plant": "A.syriaca",
+          "treatment": "detached_with latex",
+          "n_cats": 19,
+          "n_died": 14,
+          "cum_mort_rate": 0.7368421052631579,
+          "died_L1": 3,
+          "died_L2": 3,
+          "died_L3_L4": 7,
+          "died_L5": 1,
+          "n_daily_rows": 184,
+          "daily_hazard": 0.07608695652173914
+        },
+        {
+          "plant": "A.syriaca",
+          "treatment": "intact",
+          "n_cats": 25,
+          "n_died": 13,
+          "cum_mort_rate": 0.52,
+          "died_L1": 9,
+          "died_L2": 2,
+          "died_L3_L4": 2,
+          "died_L5": 0,
+          "n_daily_rows": 202,
+          "daily_hazard": 0.06435643564356436
+        }
+      ]
+    }
+  },
+  "pillar3_aging_wear_and_photobatch_forensics": {
+    "n_total_records": 950,
+    "raw_correlations": {
+      "age_vs_discal_fw": {
+        "n": 878,
+        "r": 0.2502308320565161,
+        "p": 5.310043356978774e-14
+      },
+      "age_vs_discal_hw": {
+        "n": 878,
+        "r": 0.21149617161992026,
+        "p": 2.4569500344127907e-10
+      },
+      "age_vs_wing_length": {
+        "n": 726,
+        "r": 0.1435725397319572,
+        "p": 0.00010362780598223053
+      },
+      "attenuation_pct_wl_vs_dc": 42.62396102350389
+    },
+    "control_ladder": {
+      "M1_HighConf_CageSex_DiscalFW": {
+        "n": 634,
+        "dof": 627,
+        "beta": 13.605967275221875,
+        "se": 2.107587665302997,
+        "t": 6.455706445437854,
+        "p_ols": 2.1586255363861697e-10,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.24965246506551955,
+        "r2_full": 0.08762675003378528
+      },
+      "M2_HighConf_CageSexEcl_DiscalFW": {
+        "n": 634,
+        "dof": 625,
+        "beta": 12.321604609328341,
+        "se": 2.1316464472690595,
+        "t": 5.780322822818042,
+        "p_ols": 1.1774630998953586e-08,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.22526990789577198,
+        "r2_full": 0.11717745728611362
+      },
+      "M3_Uncensored_MayJul_CageSexEcl_DiscalFW": {
+        "n": 312,
+        "dof": 303,
+        "beta": 21.961313159416616,
+        "se": 3.0353941918735194,
+        "t": 7.235077809074134,
+        "p_ols": 3.834058160495265e-12,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.3838108750547679,
+        "r2_full": 0.19761548657893024
+      },
+      "M3b_Uncensored_MayJul_CageSexEcl_DiscalHW": {
+        "n": 312,
+        "dof": 303,
+        "beta": 26.27370683398914,
+        "se": 3.7690557174709234,
+        "t": 6.970899027096124,
+        "p_ols": 1.9747314637564983e-11,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.371764926749952,
+        "r2_full": 0.18905081320605444
+      },
+      "M3c_Uncensored_MayJul_SameSubset_WingLength": {
+        "n": 256,
+        "dof": 247,
+        "beta": 0.9052648830769472,
+        "se": 0.22503791922270944,
+        "t": 4.022721531570194,
+        "p_ols": 7.650584609700745e-05,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.2479657168633841,
+        "r2_full": 0.10205208237091812
+      },
+      "M3d_Uncensored_MayJul_SameSubset_DiscalFW": {
+        "n": 256,
+        "dof": 247,
+        "beta": 26.1844754623257,
+        "se": 3.57439010575777,
+        "t": 7.3255785427971905,
+        "p_ols": 3.3624838386610213e-12,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.4224751222358279,
+        "r2_full": 0.21399333260091724
+      },
+      "M4_WithinPhotoBatch_PreOct_DiscalFW": {
+        "n": 542,
+        "dof": 468,
+        "beta": 13.495875143203472,
+        "se": 2.7532550555575126,
+        "t": 4.901788926515079,
+        "p_ols": 1.3115839665055107e-06,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.22098352796680013,
+        "r2_full": 0.25961876668511974
+      },
+      "M4b_WithinPhotoBatch_PreOct_DiscalHW": {
+        "n": 542,
+        "dof": 468,
+        "beta": 14.994220573574914,
+        "se": 3.6875426936246454,
+        "t": 4.066182230106317,
+        "p_ols": 5.6063755271815557e-05,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.18472462013736377,
+        "r2_full": 0.24816818881254266
+      },
+      "M4c_WithinPhotoBatch_PreOct_WingLength": {
+        "n": 457,
+        "dof": 387,
+        "beta": 0.4186502790287171,
+        "se": 0.17268484960485017,
+        "t": 2.424360214498855,
+        "p_ols": 0.015792651021906273,
+        "p_perm": 0.013986013986013986,
+        "partial_r": 0.12231185621481822,
+        "r2_full": 0.2469061593926456
+      }
+    },
+    "head_to_head_horserace": {
+      "pooled_discal_ctrl_wl": {
+        "n": 726,
+        "dof": 723,
+        "beta": 11.713210009336658,
+        "se": 2.3331308473066867,
+        "t": 5.02038281430213,
+        "p_ols": 6.500529565470815e-07,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.18353831940409443,
+        "r2_full": 0.053605010351717164
+      },
+      "pooled_wl_ctrl_discal": {
+        "n": 726,
+        "dof": 723,
+        "beta": 0.12969575265003214,
+        "se": 0.13342744304448392,
+        "t": 0.9720320624505435,
+        "p_ols": 0.3313596775962553,
+        "p_perm": 0.33766233766233766,
+        "partial_r": 0.036126663173781624,
+        "r2_full": 0.053605010351717275
+      },
+      "uncensored_mayjul_discal_ctrl_wl": {
+        "n": 256,
+        "dof": 246,
+        "beta": 24.621767570412153,
+        "se": 4.120732295893875,
+        "t": 5.975095153583901,
+        "p_ols": 8.019593268734222e-09,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.35600003769689886,
+        "r2_full": 0.21585443376065305
+      },
+      "uncensored_mayjul_wl_ctrl_discal": {
+        "n": 256,
+        "dof": 246,
+        "beta": 0.18546838674987937,
+        "se": 0.24272566328265613,
+        "t": 0.7641070344255269,
+        "p_ols": 0.445535734567444,
+        "p_perm": 0.44255744255744256,
+        "partial_r": 0.04865997426074752,
+        "r2_full": 0.21585443376065327
+      }
+    },
+    "cage_replication": [
+      {
+        "cage": "C1",
+        "n_dc": 142,
+        "n_wl": 125,
+        "age_mean": 26.288732394366196,
+        "dc_fw_mean": 2.4368450704225353,
+        "r_age_dc": 0.28663124984253147,
+        "p_age_dc": 0.0005436536575875726,
+        "r_age_wl": 0.14918661726720345,
+        "p_age_wl": 0.09681260112050605
+      },
+      {
+        "cage": "C2",
+        "n_dc": 259,
+        "n_wl": 204,
+        "age_mean": 25.513513513513512,
+        "dc_fw_mean": 2.444513513513513,
+        "r_age_dc": 0.23868100977224455,
+        "p_age_dc": 0.00010495766921445787,
+        "r_age_wl": 0.12092857054660516,
+        "p_age_wl": 0.0849028692873624
+      },
+      {
+        "cage": "C8",
+        "n_dc": 232,
+        "n_wl": 199,
+        "age_mean": 24.987068965517242,
+        "dc_fw_mean": 2.417323275862069,
+        "r_age_dc": 0.2063720429058054,
+        "p_age_dc": 0.0015751060295327727,
+        "r_age_wl": 0.21398376527552881,
+        "p_age_wl": 0.002406734216069557
+      },
+      {
+        "cage": "W",
+        "n_dc": 191,
+        "n_wl": 151,
+        "age_mean": 27.445026178010473,
+        "dc_fw_mean": 2.480130890052356,
+        "r_age_dc": 0.33182700959115474,
+        "p_age_dc": 2.7401893934268762e-06,
+        "r_age_wl": 0.1870937417288754,
+        "p_age_wl": 0.02143166385629047
+      },
+      {
+        "cage": "P1",
+        "n_dc": 46,
+        "n_wl": 41,
+        "age_mean": 25.630434782608695,
+        "dc_fw_mean": 2.447978260869565,
+        "r_age_dc": 0.18069759236563548,
+        "p_age_dc": 0.22946211025292393,
+        "r_age_wl": 0.03376695993437376,
+        "p_age_wl": 0.8339898708755059
+      }
+    ],
+    "sex_comparison_uncensored": {
+      "by_sex": {
+        "Female": {
+          "n": 164,
+          "age_mean": 25.829268292682926,
+          "age_median": 27.0,
+          "dc_fw_mean": 2.408390243902439,
+          "r_age_dc": 0.46036421162097196,
+          "p_age_dc": 5.566444512991058e-10
+        },
+        "Male": {
+          "n": 148,
+          "age_mean": 28.986486486486488,
+          "age_median": 29.0,
+          "dc_fw_mean": 2.536114864864865,
+          "r_age_dc": 0.28847789004425806,
+          "p_age_dc": 0.0003770802086149523
+        }
+      },
+      "male_vs_female_age_mw_p": 0.0019228770220103063
+    },
+    "quartile_survival_uncensored_mayjul": {
+      "Q1_n": 79,
+      "Q1_dc_max": 2.353,
+      "Q1_age_mean": 23.10126582278481,
+      "Q1_age_median": 25.0,
+      "Q4_n": 78,
+      "Q4_dc_min": 2.58925,
+      "Q4_age_mean": 31.564102564102566,
+      "Q4_age_median": 30.0,
+      "delta_mean_days": 8.462836741317755,
+      "logrank": {
+        "O1": 78.0,
+        "E1": 108.88971123019918,
+        "chi2": 34.68715423418555,
+        "p": 3.871780159954326e-09
+      }
+    },
+    "wing_wear_ladder": {
+      "summary": [
+        {
+          "wear_class": "Pristine",
+          "n_total": 547,
+          "n_age": 540,
+          "n_wl": 547,
+          "wl_missing_pct": 0.0,
+          "n_dc_fw": 547,
+          "dc_missing_pct": 0.0,
+          "age_mean": 24.081481481481482,
+          "age_median": 25.0,
+          "wl_mean": 45.48954296160877,
+          "dc_fw_mean": 2.4015063985374767,
+          "ratio_dc_wl_mean": 0.05289622892178493
+        },
+        {
+          "wear_class": "Intact_ButFrayed",
+          "n_total": 193,
+          "n_age": 176,
+          "n_wl": 182,
+          "wl_missing_pct": 5.699481865284974,
+          "n_dc_fw": 193,
+          "dc_missing_pct": 0.0,
+          "age_mean": 27.84659090909091,
+          "age_median": 26.0,
+          "wl_mean": 45.70774175824175,
+          "dc_fw_mean": 2.4979844559585493,
+          "ratio_dc_wl_mean": 0.054795841501944755
+        },
+        {
+          "wear_class": "NotIntact",
+          "n_total": 183,
+          "n_age": 161,
+          "n_wl": 23,
+          "wl_missing_pct": 87.43169398907104,
+          "n_dc_fw": 183,
+          "dc_missing_pct": 0.0,
+          "age_mean": 30.40993788819876,
+          "age_median": 30.0,
+          "wl_mean": 46.422347826086956,
+          "dc_fw_mean": 2.5155901639344265,
+          "ratio_dc_wl_mean": 0.05555790676102724
+        }
+      ],
+      "age_frayed_vs_pristine_mw_p": 0.00013449647894464106,
+      "age_notintact_vs_pristine_mw_p": 1.2616443406703237e-14,
+      "age_notintact_vs_frayed_mw_p": 0.002000942476803614,
+      "ratio_frayed_vs_pristine_mw_p": 3.932929300245818e-09,
+      "ratio_notintact_vs_pristine_mw_p": 0.0002545443399149037,
+      "within_photobatch_frayed_ratio_ols": {
+        "n": 696,
+        "dof": 616,
+        "beta": 0.0018785749452595668,
+        "se": 0.0002611642161723185,
+        "t": 7.193079407249521,
+        "p_ols": 1.8453032867718336e-12,
+        "p_perm": 0.000999000999000999,
+        "partial_r": 0.27836269403492564,
+        "r2_full": 0.5349710295919536
+      }
+    },
+    "photobatch_and_censoring_forensics": {
+      "n_oct3_all": 74,
+      "n_oct3_hc": 49,
+      "n_oct3_mayjul": 0,
+      "r_ecl_doy_age_all_hc": {
+        "r": -0.20731306514899597,
+        "p": 1.3864493763447698e-07
+      },
+      "r_ecl_doy_age_uncensored_mayjul": {
+        "r": -0.11785936511911506,
+        "p": 0.03746022032826873
+      },
+      "n_photobatches_ge5": 67,
+      "ratio_anova_F": 7.698427856428424,
+      "ratio_anova_p": 2.1099277951181778e-46,
+      "ratio_r2_photobatch_FE": 0.46610218489710087,
+      "ratio_r2_eclosion_week_FE": 0.24169270165452916,
+      "r_wl_dc_raw": 0.5211565765149987,
+      "r_wl_dc_within_photobatch": 0.6154947994416399,
+      "monthly_censoring": [
+        {
+          "eclosion_month": 5,
+          "n": 15,
+          "n_oct3_censored": 0,
+          "pct_oct3_censored": 0.0,
+          "age_mean": 27.4,
+          "age_median": 29.0,
+          "dc_fw_mean": 2.4049333333333327,
+          "wl_mean": 45.211214285714284,
+          "ratio_dc_wl_mean": 0.053064746348701224
+        },
+        {
+          "eclosion_month": 6,
+          "n": 46,
+          "n_oct3_censored": 0,
+          "pct_oct3_censored": 0.0,
+          "age_mean": 29.217391304347824,
+          "age_median": 29.0,
+          "dc_fw_mean": 2.427978260869565,
+          "wl_mean": 44.17263888888889,
+          "ratio_dc_wl_mean": 0.05502551693337345
+        },
+        {
+          "eclosion_month": 7,
+          "n": 251,
+          "n_oct3_censored": 0,
+          "pct_oct3_censored": 0.0,
+          "age_mean": 26.97609561752988,
+          "age_median": 27.0,
+          "dc_fw_mean": 2.4803187250996013,
+          "wl_mean": 44.99076699029126,
+          "ratio_dc_wl_mean": 0.054726757327736276
+        },
+        {
+          "eclosion_month": 8,
+          "n": 253,
+          "n_oct3_censored": 10,
+          "pct_oct3_censored": 3.9525691699604746,
+          "age_mean": 25.42292490118577,
+          "age_median": 25.0,
+          "dc_fw_mean": 2.4626837944664035,
+          "wl_mean": 46.73740909090909,
+          "ratio_dc_wl_mean": 0.05242176778607943
+        },
+        {
+          "eclosion_month": 9,
+          "n": 69,
+          "n_oct3_censored": 39,
+          "pct_oct3_censored": 56.52173913043478,
+          "age_mean": 20.782608695652176,
+          "age_median": 23.0,
+          "dc_fw_mean": 2.3588550724637685,
+          "wl_mean": 46.737453124999995,
+          "ratio_dc_wl_mean": 0.05062325375429974
+        }
+      ]
+    }
+  }
+}
