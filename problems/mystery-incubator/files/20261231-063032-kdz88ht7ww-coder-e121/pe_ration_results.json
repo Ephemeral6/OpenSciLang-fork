@@ -1,0 +1,1325 @@
+{
+  "data_sha256": {
+    "proto_elamite.atf": {
+      "bytes": 508015,
+      "sha256": "43510fdb1b7f089788b13ad0b7046fa190840a95a6d2766a6ddebe62e6d715d2"
+    },
+    "uruk3_admin.atf": {
+      "bytes": 1084724,
+      "sha256": "4571598c21b73cfb96f137ca0719df3c709957d58f2f9b2db3d75596cbb7d82b"
+    }
+  },
+  "proto_elamite_rations": {
+    "n_pe_tablets": 1597,
+    "n_blocks_all": 38,
+    "n_blocks_clean": 26,
+    "n_tablets_with_blocks": 20,
+    "n_high_sign_blocks": 19,
+    "ratio_histogram": {
+      "1/2": 25,
+      "2/5": 2,
+      "9/20": 1,
+      "11/21": 1,
+      "1": 1,
+      "26/53": 1,
+      "78": 1,
+      "1/26": 1,
+      "12/85": 1,
+      "23/18": 1,
+      "22/7": 1,
+      "7/5": 1,
+      "4/7": 1
+    },
+    "model_controls": {
+      "True_D_x_C (N14_D=10,N23=100,N51=1000; N14_C=6,N45=60,N34=180)": {
+        "all_exact_half": 25,
+        "all_tol5_half": 27,
+        "all_valid": 38,
+        "clean_exact_half": 19,
+        "clean_valid": 26,
+        "best_any_rate": "1/2",
+        "best_any_rate_exact": 25
+      },
+      "Neg_D_x_SexagS (N14_C=10,N34_C=60,N45_C=3600)": {
+        "all_exact_half": 17,
+        "all_tol5_half": 17,
+        "all_valid": 38,
+        "clean_exact_half": 13,
+        "clean_valid": 26,
+        "best_any_rate": "1/2",
+        "best_any_rate_exact": 17
+      },
+      "Neg_SexagS_x_C (workers N23=60,N51=600)": {
+        "all_exact_half": 19,
+        "all_tol5_half": 21,
+        "all_valid": 38,
+        "clean_exact_half": 14,
+        "clean_valid": 26,
+        "best_any_rate": "1/2",
+        "best_any_rate_exact": 19
+      },
+      "Neg_C_x_C (workers in System C: N14=6)": {
+        "all_exact_half": 17,
+        "all_tol5_half": 17,
+        "all_valid": 32,
+        "clean_exact_half": 13,
+        "clean_valid": 22,
+        "best_any_rate": "1/2",
+        "best_any_rate_exact": 17
+      },
+      "Neg_D_x_DecC (barley N14=10,N45=100,N34=1000)": {
+        "all_exact_half": 17,
+        "all_tol5_half": 17,
+        "all_valid": 38,
+        "clean_exact_half": 13,
+        "clean_valid": 26,
+        "best_any_rate": "1/2",
+        "best_any_rate_exact": 17
+      },
+      "Neg_Octal8 (base-8 both)": {
+        "all_exact_half": 9,
+        "all_tol5_half": 10,
+        "all_valid": 38,
+        "clean_exact_half": 7,
+        "clean_valid": 26,
+        "best_any_rate": "1/2",
+        "best_any_rate_exact": 9
+      },
+      "Neg_Duodec12 (base-12 both)": {
+        "all_exact_half": 8,
+        "all_tol5_half": 9,
+        "all_valid": 38,
+        "clean_exact_half": 6,
+        "clean_valid": 26,
+        "best_any_rate": "1/2",
+        "best_any_rate_exact": 8
+      }
+    },
+    "permutation_control": {
+      "all_obs_half": 25,
+      "all_N": 38,
+      "all_perm_half_mean": 3.238,
+      "all_perm_half_max": 8,
+      "all_perm_half_p": 0.001,
+      "all_perm_best_any_rate_mean": 3.732,
+      "all_perm_best_any_rate_max": 8,
+      "all_perm_best_any_rate_p": 0.001,
+      "clean_obs_half": 19,
+      "clean_N": 26,
+      "clean_perm_half_mean": 2.888,
+      "clean_perm_half_max": 7,
+      "clean_perm_half_p": 0.001
+    },
+    "blind_subunit_top10": [
+      {
+        "N39B": "1/5",
+        "N24": "1/10",
+        "rate": "1/2",
+        "exact": 25,
+        "valid": 38
+      },
+      {
+        "N39B": "1/4",
+        "N24": "1/10",
+        "rate": "1/2",
+        "exact": 15,
+        "valid": 38
+      },
+      {
+        "N39B": "1/4",
+        "N24": "1/12",
+        "rate": "1/2",
+        "exact": 15,
+        "valid": 38
+      },
+      {
+        "N39B": "1/4",
+        "N24": "1/15",
+        "rate": "1/2",
+        "exact": 15,
+        "valid": 38
+      },
+      {
+        "N39B": "1/4",
+        "N24": "1/20",
+        "rate": "1/2",
+        "exact": 15,
+        "valid": 38
+      },
+      {
+        "N39B": "1/4",
+        "N24": "1/5",
+        "rate": "1/2",
+        "exact": 15,
+        "valid": 38
+      },
+      {
+        "N39B": "1/4",
+        "N24": "1/6",
+        "rate": "1/2",
+        "exact": 15,
+        "valid": 38
+      },
+      {
+        "N39B": "1/4",
+        "N24": "1/8",
+        "rate": "1/2",
+        "exact": 15,
+        "valid": 38
+      }
+    ],
+    "blind_6d_radix_top10": [
+      {
+        "D": [
+          10,
+          100,
+          1000
+        ],
+        "C": [
+          6,
+          60,
+          180
+        ],
+        "high_exact": 8,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          600
+        ],
+        "C": [
+          6,
+          60,
+          180
+        ],
+        "high_exact": 6,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          1200
+        ],
+        "C": [
+          6,
+          60,
+          180
+        ],
+        "high_exact": 6,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          600
+        ],
+        "C": [
+          6,
+          60,
+          120
+        ],
+        "high_exact": 5,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          600
+        ],
+        "C": [
+          6,
+          60,
+          240
+        ],
+        "high_exact": 5,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          600
+        ],
+        "C": [
+          6,
+          60,
+          360
+        ],
+        "high_exact": 5,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          600
+        ],
+        "C": [
+          6,
+          60,
+          600
+        ],
+        "high_exact": 5,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          1000
+        ],
+        "C": [
+          6,
+          60,
+          120
+        ],
+        "high_exact": 5,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          1000
+        ],
+        "C": [
+          6,
+          60,
+          240
+        ],
+        "high_exact": 5,
+        "high_total": 19
+      },
+      {
+        "D": [
+          10,
+          100,
+          1000
+        ],
+        "C": [
+          6,
+          60,
+          360
+        ],
+        "high_exact": 5,
+        "high_total": 19
+      }
+    ],
+    "blind_6d_search_space": 3600,
+    "heatmap_N14D_x_N14C": {
+      "D_vals": [
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "C_vals": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "matrix": [
+        [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          18,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          17,
+          17,
+          25,
+          17,
+          17,
+          17
+        ],
+        [
+          17,
+          17,
+          17,
+          18,
+          17,
+          17
+        ]
+      ]
+    },
+    "P008844_double_entry": {
+      "rows": [
+        {
+          "pid": "P008844",
+          "pub": "MDP 26, 156",
+          "side": "obv",
+          "barley_line": "2.",
+          "n_worker_lines": 1,
+          "clean_no_hash": true,
+          "workers_D": "1456",
+          "barley_C": "728",
+          "ratio_exact": "1/2",
+          "ratio_float": 0.5,
+          "exact_half": true,
+          "barley_toks": "4(N34) 1(N14) 2(N01)"
+        },
+        {
+          "pid": "P008844",
+          "pub": "MDP 26, 156",
+          "side": "obv",
+          "barley_line": "4.",
+          "n_worker_lines": 1,
+          "clean_no_hash": true,
+          "workers_D": "973",
+          "barley_C": "973/2",
+          "ratio_exact": "1/2",
+          "ratio_float": 0.5,
+          "exact_half": true,
+          "barley_toks": "2(N34) 2(N45) 1(N14) 2(N39B) 1(N24)"
+        },
+        {
+          "pid": "P008844",
+          "pub": "MDP 26, 156",
+          "side": "obv",
+          "barley_line": "6.",
+          "n_worker_lines": 1,
+          "clean_no_hash": true,
+          "workers_D": "102",
+          "barley_C": "51",
+          "ratio_exact": "1/2",
+          "ratio_float": 0.5,
+          "exact_half": true,
+          "barley_toks": "8(N14) 3(N01)"
+        },
+        {
+          "pid": "P008844",
+          "pub": "MDP 26, 156",
+          "side": "rev",
+          "barley_line": "2.",
+          "n_worker_lines": 1,
+          "clean_no_hash": false,
+          "workers_D": "2531",
+          "barley_C": "2531/2",
+          "ratio_exact": "1/2",
+          "ratio_float": 0.5,
+          "exact_half": true,
+          "barley_toks": "7(N34) 5(N01) 2(N39B) 1(N24)"
+        }
+      ],
+      "obv_workers_sum": "2531",
+      "rev_workers_total": "2531",
+      "vertical_D_exact": true,
+      "obv_barley_sum": "2531/2",
+      "rev_barley_total": "2531/2",
+      "vertical_C_exact": true,
+      "horizontal_all_exact_half": true,
+      "commutative_diagram_closed": true
+    },
+    "per_tablet_top10": [
+      {
+        "pid": "P008490",
+        "total": 6,
+        "exact_half": 6,
+        "ratios": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "pid": "P008844",
+        "total": 4,
+        "exact_half": 4,
+        "ratios": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "pid": "P009185",
+        "total": 4,
+        "exact_half": 4,
+        "ratios": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "pid": "P008185",
+        "total": 5,
+        "exact_half": 2,
+        "ratios": [
+          "11/21",
+          "1/2",
+          "1",
+          "1/2",
+          "26/53"
+        ]
+      },
+      {
+        "pid": "P008908",
+        "total": 2,
+        "exact_half": 2,
+        "ratios": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      {
+        "pid": "P008105",
+        "total": 3,
+        "exact_half": 1,
+        "ratios": [
+          "1/2",
+          "9/20",
+          "2/5"
+        ]
+      },
+      {
+        "pid": "P008043",
+        "total": 1,
+        "exact_half": 1,
+        "ratios": [
+          "1/2"
+        ]
+      },
+      {
+        "pid": "P008772",
+        "total": 1,
+        "exact_half": 1,
+        "ratios": [
+          "1/2"
+        ]
+      },
+      {
+        "pid": "P008787",
+        "total": 1,
+        "exact_half": 1,
+        "ratios": [
+          "1/2"
+        ]
+      },
+      {
+        "pid": "P008845",
+        "total": 1,
+        "exact_half": 1,
+        "ratios": [
+          "1/2"
+        ]
+      }
+    ],
+    "detailed_rows": [
+      {
+        "pid": "P008043",
+        "pub": "MDP 06, 246 + 332 + 302 +269",
+        "side": "obv",
+        "barley_line": "39'.",
+        "n_worker_lines": 2,
+        "clean_no_hash": true,
+        "workers_D": "2",
+        "barley_C": "1",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01)"
+      },
+      {
+        "pid": "P008105",
+        "pub": "MDP 6, 316 + MDP 26S, 0336 + MDP 06, 324 + MDP 06, 322 + MDP 26S, 0335",
+        "side": "obv",
+        "barley_line": "50'.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1",
+        "barley_C": "1/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008105",
+        "pub": "MDP 6, 316 + MDP 26S, 0336 + MDP 06, 324 + MDP 06, 322 + MDP 26S, 0335",
+        "side": "obv",
+        "barley_line": "97'.",
+        "n_worker_lines": 4,
+        "clean_no_hash": true,
+        "workers_D": "4",
+        "barley_C": "9/5",
+        "ratio_exact": "9/20",
+        "ratio_float": 0.45,
+        "exact_half": false,
+        "barley_toks": "1(N01) 4(N39B)"
+      },
+      {
+        "pid": "P008105",
+        "pub": "MDP 6, 316 + MDP 26S, 0336 + MDP 06, 324 + MDP 06, 322 + MDP 26S, 0335",
+        "side": "obv",
+        "barley_line": "111'.",
+        "n_worker_lines": 5,
+        "clean_no_hash": false,
+        "workers_D": "5",
+        "barley_C": "2",
+        "ratio_exact": "2/5",
+        "ratio_float": 0.4,
+        "exact_half": false,
+        "barley_toks": "2(N01)"
+      },
+      {
+        "pid": "P008185",
+        "pub": "MDP 06, 4997",
+        "side": "obv",
+        "barley_line": "13'.",
+        "n_worker_lines": 2,
+        "clean_no_hash": false,
+        "workers_D": "21",
+        "barley_C": "11",
+        "ratio_exact": "11/21",
+        "ratio_float": 0.52381,
+        "exact_half": false,
+        "barley_toks": "1(N14) 5(N01)"
+      },
+      {
+        "pid": "P008185",
+        "pub": "MDP 06, 4997",
+        "side": "obv",
+        "barley_line": "16'.",
+        "n_worker_lines": 2,
+        "clean_no_hash": false,
+        "workers_D": "22",
+        "barley_C": "11",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N14) 5(N01)"
+      },
+      {
+        "pid": "P008185",
+        "pub": "MDP 06, 4997",
+        "side": "rev",
+        "barley_line": "2.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "11",
+        "barley_C": "11",
+        "ratio_exact": "1",
+        "ratio_float": 1.0,
+        "exact_half": false,
+        "barley_toks": "1(N14) 5(N01)"
+      },
+      {
+        "pid": "P008185",
+        "pub": "MDP 06, 4997",
+        "side": "rev",
+        "barley_line": "4.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "8",
+        "barley_C": "4",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "4(N01)"
+      },
+      {
+        "pid": "P008185",
+        "pub": "MDP 06, 4997",
+        "side": "rev",
+        "barley_line": "4.",
+        "n_worker_lines": 1,
+        "clean_no_hash": false,
+        "workers_D": "53",
+        "barley_C": "26",
+        "ratio_exact": "26/53",
+        "ratio_float": 0.49057,
+        "exact_half": false,
+        "barley_toks": "4(N14) 2(N01)"
+      },
+      {
+        "pid": "P008490",
+        "pub": "MDP 17, 292",
+        "side": "obv",
+        "barley_line": "80.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1",
+        "barley_C": "1/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008490",
+        "pub": "MDP 17, 292",
+        "side": "obv",
+        "barley_line": "82.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1",
+        "barley_C": "1/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008490",
+        "pub": "MDP 17, 292",
+        "side": "obv",
+        "barley_line": "112.",
+        "n_worker_lines": 2,
+        "clean_no_hash": true,
+        "workers_D": "2",
+        "barley_C": "1",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01)"
+      },
+      {
+        "pid": "P008490",
+        "pub": "MDP 17, 292",
+        "side": "obv",
+        "barley_line": "122.",
+        "n_worker_lines": 2,
+        "clean_no_hash": true,
+        "workers_D": "2",
+        "barley_C": "1",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01)"
+      },
+      {
+        "pid": "P008490",
+        "pub": "MDP 17, 292",
+        "side": "obv",
+        "barley_line": "144.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1",
+        "barley_C": "1/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008490",
+        "pub": "MDP 17, 292",
+        "side": "obv",
+        "barley_line": "157.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1",
+        "barley_C": "1/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008639",
+        "pub": "MDP 17, 441",
+        "side": "obv",
+        "barley_line": "2.",
+        "n_worker_lines": 1,
+        "clean_no_hash": false,
+        "workers_D": "3",
+        "barley_C": "234",
+        "ratio_exact": "78",
+        "ratio_float": 78.0,
+        "exact_half": false,
+        "barley_toks": "1(N34) 9(N14)"
+      },
+      {
+        "pid": "P008772",
+        "pub": "MDP 26, 084",
+        "side": "obv",
+        "barley_line": "5.",
+        "n_worker_lines": 1,
+        "clean_no_hash": false,
+        "workers_D": "9",
+        "barley_C": "9/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "4(N01) 2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008787",
+        "pub": "MDP 26, 099",
+        "side": "obv",
+        "barley_line": "3.",
+        "n_worker_lines": 1,
+        "clean_no_hash": false,
+        "workers_D": "2",
+        "barley_C": "1",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01)"
+      },
+      {
+        "pid": "P008804",
+        "pub": "MDP 26, 116",
+        "side": "obv",
+        "barley_line": "2.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "42",
+        "barley_C": "84/5",
+        "ratio_exact": "2/5",
+        "ratio_float": 0.4,
+        "exact_half": false,
+        "barley_toks": "2(N14) 4(N01) 4(N39B)"
+      },
+      {
+        "pid": "P008843",
+        "pub": "MDP 26, 155",
+        "side": "obv",
+        "barley_line": "3.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "78",
+        "barley_C": "3",
+        "ratio_exact": "1/26",
+        "ratio_float": 0.03846,
+        "exact_half": false,
+        "barley_toks": "3(N01)"
+      },
+      {
+        "pid": "P008844",
+        "pub": "MDP 26, 156",
+        "side": "obv",
+        "barley_line": "2.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1456",
+        "barley_C": "728",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "4(N34) 1(N14) 2(N01)"
+      },
+      {
+        "pid": "P008844",
+        "pub": "MDP 26, 156",
+        "side": "obv",
+        "barley_line": "4.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "973",
+        "barley_C": "973/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N34) 2(N45) 1(N14) 2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008844",
+        "pub": "MDP 26, 156",
+        "side": "obv",
+        "barley_line": "6.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "102",
+        "barley_C": "51",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "8(N14) 3(N01)"
+      },
+      {
+        "pid": "P008844",
+        "pub": "MDP 26, 156",
+        "side": "rev",
+        "barley_line": "2.",
+        "n_worker_lines": 1,
+        "clean_no_hash": false,
+        "workers_D": "2531",
+        "barley_C": "2531/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "7(N34) 5(N01) 2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008845",
+        "pub": "MDP 26, 157",
+        "side": "obv",
+        "barley_line": "5.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "3",
+        "barley_C": "3/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01) 2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P008849",
+        "pub": "MDP 26, 161",
+        "side": "obv",
+        "barley_line": "3.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "88",
+        "barley_C": "44",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "7(N14) 2(N01)"
+      },
+      {
+        "pid": "P008900",
+        "pub": "MDP 26, 212",
+        "side": "obv",
+        "barley_line": "2.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "2",
+        "barley_C": "1",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01)"
+      },
+      {
+        "pid": "P008908",
+        "pub": "MDP 26, 220",
+        "side": "obv",
+        "barley_line": "5.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "132",
+        "barley_C": "66",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N45) 1(N14)"
+      },
+      {
+        "pid": "P008908",
+        "pub": "MDP 26, 220",
+        "side": "obv",
+        "barley_line": "7.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "118",
+        "barley_C": "59",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "9(N14) 5(N01)"
+      },
+      {
+        "pid": "P008935",
+        "pub": "MDP 26, 247",
+        "side": "obv",
+        "barley_line": "3.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "17",
+        "barley_C": "12/5",
+        "ratio_exact": "12/85",
+        "ratio_float": 0.14118,
+        "exact_half": false,
+        "barley_toks": "2(N01) 2(N39B)"
+      },
+      {
+        "pid": "P009185",
+        "pub": "MDP 26S, 0339",
+        "side": "obv",
+        "barley_line": "12'.",
+        "n_worker_lines": 2,
+        "clean_no_hash": false,
+        "workers_D": "2",
+        "barley_C": "1",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01)"
+      },
+      {
+        "pid": "P009185",
+        "pub": "MDP 26S, 0339",
+        "side": "obv",
+        "barley_line": "20'.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1",
+        "barley_C": "1/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P009185",
+        "pub": "MDP 26S, 0339",
+        "side": "obv",
+        "barley_line": "25'.",
+        "n_worker_lines": 1,
+        "clean_no_hash": false,
+        "workers_D": "1",
+        "barley_C": "1/2",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P009185",
+        "pub": "MDP 26S, 0339",
+        "side": "obv",
+        "barley_line": "28'.",
+        "n_worker_lines": 2,
+        "clean_no_hash": true,
+        "workers_D": "2",
+        "barley_C": "1",
+        "ratio_exact": "1/2",
+        "ratio_float": 0.5,
+        "exact_half": true,
+        "barley_toks": "1(N01)"
+      },
+      {
+        "pid": "P009208",
+        "pub": "MDP 26S, 4770",
+        "side": "rev",
+        "barley_line": "2.",
+        "n_worker_lines": 1,
+        "clean_no_hash": false,
+        "workers_D": "9",
+        "barley_C": "23/2",
+        "ratio_exact": "23/18",
+        "ratio_float": 1.27778,
+        "exact_half": false,
+        "barley_toks": "1(N14) 5(N01) 2(N39B) 1(N24)"
+      },
+      {
+        "pid": "P009343",
+        "pub": "MDP 31, 004",
+        "side": "rev",
+        "barley_line": "10.",
+        "n_worker_lines": 9,
+        "clean_no_hash": false,
+        "workers_D": "14",
+        "barley_C": "44",
+        "ratio_exact": "22/7",
+        "ratio_float": 3.14286,
+        "exact_half": false,
+        "barley_toks": "7(N14) 2(N01)"
+      },
+      {
+        "pid": "P009438",
+        "pub": "SE 121",
+        "side": "obv",
+        "barley_line": "16.",
+        "n_worker_lines": 1,
+        "clean_no_hash": true,
+        "workers_D": "1",
+        "barley_C": "7/5",
+        "ratio_exact": "7/5",
+        "ratio_float": 1.4,
+        "exact_half": false,
+        "barley_toks": "1(N01) 2(N39B)"
+      },
+      {
+        "pid": "P009486",
+        "pub": "RA 50, 202 07",
+        "side": "obv",
+        "barley_line": "3c.",
+        "n_worker_lines": 3,
+        "clean_no_hash": true,
+        "workers_D": "7",
+        "barley_C": "4",
+        "ratio_exact": "4/7",
+        "ratio_float": 0.57143,
+        "exact_half": false,
+        "barley_toks": "4(N01)"
+      }
+    ]
+  },
+  "uruk3_p006140_and_symmetry": {
+    "P006140_N_pairs": 35,
+    "P006140_stats": {
+      "exact_1_per_bur3": {
+        "obs": 9,
+        "N": 35,
+        "pct": 25.7,
+        "perm_mean": 3.39,
+        "perm_max": 9,
+        "p": 0.002
+      },
+      "exact_2_per_bur3": {
+        "obs": 5,
+        "N": 35,
+        "pct": 14.3,
+        "perm_mean": 2.06,
+        "perm_max": 7,
+        "p": 0.025
+      },
+      "int_approx_1_per_bur3": {
+        "obs": 23,
+        "N": 35,
+        "pct": 65.7,
+        "perm_mean": 9.23,
+        "perm_max": 17,
+        "p": 0.001
+      },
+      "int_approx_2_per_bur3": {
+        "obs": 14,
+        "N": 35,
+        "pct": 40.0,
+        "perm_mean": 6.38,
+        "perm_max": 13,
+        "p": 0.001
+      },
+      "dual_exact_1_or_2": {
+        "obs": 14,
+        "N": 35,
+        "pct": 40.0,
+        "perm_mean": 5.46,
+        "perm_max": 10,
+        "p": 0.001
+      },
+      "dual_int_approx_1_or_2": {
+        "obs": 30,
+        "N": 35,
+        "pct": 85.7,
+        "perm_mean": 12.43,
+        "perm_max": 21,
+        "p": 0.001
+      }
+    },
+    "P006140_ratio_dist": {
+      "1.0": 9,
+      "1.5": 6,
+      "2.0": 5,
+      "3.0": 4,
+      "1.2": 3,
+      "4.69": 1,
+      "0.9": 1,
+      "0.82": 1,
+      "0.5": 1,
+      "1.03": 1,
+      "0.88": 1,
+      "0.86": 1
+    },
+    "P006140_sample_pairs": [
+      {
+        "line": "1",
+        "area_iku": 192.0,
+        "area_bur3": "32/3",
+        "area_bur3_float": 10.667,
+        "count_S": 50.0,
+        "ratio_per_bur3": 4.6875,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": false,
+        "floor_1_per_bur3": false,
+        "round_2_per_bur3": false,
+        "label": "SZE~a MUSZEN GAN2"
+      },
+      {
+        "line": "4",
+        "area_iku": 60.0,
+        "area_bur3": "10/3",
+        "area_bur3_float": 3.333,
+        "count_S": 3.0,
+        "ratio_per_bur3": 0.9,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": true,
+        "floor_1_per_bur3": true,
+        "round_2_per_bur3": false,
+        "label": "2(N57)# SZU NI~a SZA3~a1"
+      },
+      {
+        "line": "5",
+        "area_iku": 54.0,
+        "area_bur3": "3",
+        "area_bur3_float": 3.0,
+        "count_S": 3.0,
+        "ratio_per_bur3": 1.0,
+        "exact_1_per_bur3": true,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": true,
+        "floor_1_per_bur3": true,
+        "round_2_per_bur3": false,
+        "label": "KU~b1 ZATU697~c"
+      },
+      {
+        "line": "6",
+        "area_iku": 90.0,
+        "area_bur3": "5",
+        "area_bur3_float": 5.0,
+        "count_S": 5.0,
+        "ratio_per_bur3": 1.0,
+        "exact_1_per_bur3": true,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": true,
+        "floor_1_per_bur3": true,
+        "round_2_per_bur3": false,
+        "label": "SZU NI~a A"
+      },
+      {
+        "line": "7",
+        "area_iku": 30.0,
+        "area_bur3": "5/3",
+        "area_bur3_float": 1.667,
+        "count_S": 2.0,
+        "ratio_per_bur3": 1.2,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": true,
+        "floor_1_per_bur3": false,
+        "round_2_per_bur3": false,
+        "label": "SZUBUR"
+      },
+      {
+        "line": "1",
+        "area_iku": 66.0,
+        "area_bur3": "11/3",
+        "area_bur3_float": 3.667,
+        "count_S": 3.0,
+        "ratio_per_bur3": 0.8182,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": false,
+        "floor_1_per_bur3": true,
+        "round_2_per_bur3": false,
+        "label": "SZU SZU#"
+      },
+      {
+        "line": "2",
+        "area_iku": 54.0,
+        "area_bur3": "3",
+        "area_bur3_float": 3.0,
+        "count_S": 3.0,
+        "ratio_per_bur3": 1.0,
+        "exact_1_per_bur3": true,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": true,
+        "floor_1_per_bur3": true,
+        "round_2_per_bur3": false,
+        "label": "TE SANGA~a"
+      },
+      {
+        "line": "3",
+        "area_iku": 36.0,
+        "area_bur3": "2",
+        "area_bur3_float": 2.0,
+        "count_S": 1.0,
+        "ratio_per_bur3": 0.5,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": false,
+        "floor_1_per_bur3": false,
+        "round_2_per_bur3": false,
+        "label": "SAG EN~a DARA4~c2"
+      },
+      {
+        "line": "4",
+        "area_iku": 35.0,
+        "area_bur3": "35/18",
+        "area_bur3_float": 1.944,
+        "count_S": 2.0,
+        "ratio_per_bur3": 1.0286,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": true,
+        "floor_1_per_bur3": false,
+        "round_2_per_bur3": false,
+        "label": "GIR3~c 1(N02)"
+      },
+      {
+        "line": "5",
+        "area_iku": 41.0,
+        "area_bur3": "41/18",
+        "area_bur3_float": 2.278,
+        "count_S": 2.0,
+        "ratio_per_bur3": 0.878,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": true,
+        "floor_1_per_bur3": true,
+        "round_2_per_bur3": false,
+        "label": "PIRIG~b1 ERIM~a"
+      },
+      {
+        "line": "6",
+        "area_iku": 84.0,
+        "area_bur3": "14/3",
+        "area_bur3_float": 4.667,
+        "count_S": 4.0,
+        "ratio_per_bur3": 0.8571,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": false,
+        "floor_1_per_bur3": true,
+        "round_2_per_bur3": false,
+        "label": "UR~a SANGA~a"
+      },
+      {
+        "line": "7",
+        "area_iku": 120.0,
+        "area_bur3": "20/3",
+        "area_bur3_float": 6.667,
+        "count_S": 8.0,
+        "ratio_per_bur3": 1.2,
+        "exact_1_per_bur3": false,
+        "exact_2_per_bur3": false,
+        "round_1_per_bur3": false,
+        "floor_1_per_bur3": false,
+        "round_2_per_bur3": false,
+        "label": "ISZ~b RAD~a"
+      }
+    ],
+    "symmetry_audit": {
+      "uruk3_tablets": 3712,
+      "uruk3_GAN2_tablets": 122,
+      "uruk3_significant_area_quota_tablets": 5,
+      "uruk3_subcase_SZE_barley_tablets": 39,
+      "pe_tablets": 1597,
+      "pe_GAN2_or_N22_N50_tablets": 0,
+      "pe_M288_ration_block_tablets": 20,
+      "pe_double_entry_commutative_tablets": [
+        "P008844"
+      ]
+    }
+  }
+}
