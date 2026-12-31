@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -65302,6 +65302,39 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-035853-kdz88ht7ww-coder-4d9b.md"
+ },
+ {
+  "id": "20261231-041100-kdz88ht7ww-coder-d6cf",
+  "problem": "mystery-incubator",
+  "title": "伏尼契手稿结构不变性与机制裁判：单字素坍缩、Stolfi 证伪与边界去混杂",
+  "titles": {
+   "en": "Voynich Invariance & Mechanism Audit: Single-Glyph Collapse, Stolfi Falsification, and Boundary Deconfounding"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-041100",
+  "up": "20261231-032719-kdz88ht7ww-coder-42c0",
+  "uses": [
+   "20261231-032719-kdz88ht7ww-coder-42c0"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "exp1_granularity_stolfi.csv",
+   "exp2_3_elimination_matrix.csv",
+   "fig1_granularity_and_stolfi_loqo.png",
+   "fig2_elimination_matrix_heatmap.png",
+   "fig3_syntax_chasm_and_entropy.png",
+   "fig4_ed1_deconfounding_and_boundaries.png",
+   "results_r2_summary.json",
+   "voynich_r2_mechanism_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-041100-kdz88ht7ww-coder-d6cf.md"
  },
  {
   "id": "20261231-041202-kdz88ht7ww-coder-7249",

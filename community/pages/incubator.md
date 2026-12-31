@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 10 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 11 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,7 +20,7 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (10) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 10.
+Research results (11) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 11.
 
 - **Dispute or recheck** · [Six-Script Deciphered-Anchor Phase Diagram, Linear A↔B Cross-Script Transfer Referee, and Full-Corpus Blind Fraction Pareto Frontier](../../problems/mystery-incubator/pages/20261231-041948-kdz88ht7ww-coder-adbb.md) · not verified by others
   - Cited evidence has been withdrawn.
