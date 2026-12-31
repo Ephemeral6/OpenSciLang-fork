@@ -1,0 +1,2747 @@
+{
+  "seed": 20261231,
+  "sources": [
+    {
+      "file": "z4110800_wing_morpho.zip",
+      "url": "https://zenodo.org/api/records/4110800/files/monarch_morphology_primary_analysis.zip/content",
+      "bytes": 357911,
+      "sha256": "904a1748c5c43b50be1657fb9492061d1918db460becce272ff570cb534b5e2b",
+      "license": "CC0-1.0",
+      "description": "Freedman et al. (2020) PNAS global wing morphology & common garden"
+    },
+    {
+      "file": "z6407554_adult_data.csv",
+      "url": "https://zenodo.org/api/records/6407554/files/adult_data.csv/content",
+      "bytes": 172833,
+      "sha256": "e4fb7944b05fed6313411fe883dee9545fef09cbec450277bc75cd200e8858c4",
+      "license": "CC0-1.0",
+      "description": "Freedman et al. common-garden adult metadata"
+    },
+    {
+      "file": "z6407554_concatenated_cardenolides.csv",
+      "url": "https://zenodo.org/api/records/6407554/files/concatenated_cardenolides.csv/content",
+      "bytes": 158891,
+      "sha256": "19c0fd22311fa2739de0236c6aa21552da6629f5fc02c28e7d193011a93c05f9",
+      "license": "CC0-1.0",
+      "description": "Freedman et al. 713 HPLC cardenolide profiles (70 peaks)"
+    },
+    {
+      "file": "z6407554_tissue_mass.csv",
+      "url": "https://zenodo.org/api/records/6407554/files/tissue_mass.csv/content",
+      "bytes": 27462,
+      "sha256": "955435149d05fa527bc1f0c6d7ae6df50f664bd525f4486d805656dbe8cc5d85",
+      "license": "CC0-1.0",
+      "description": "Freedman et al. tissue mass table"
+    },
+    {
+      "file": "z6407554_marianas_leaf_cardenolides.csv",
+      "url": "https://zenodo.org/api/records/6407554/files/marianas_leaf_cardenolides.csv/content",
+      "bytes": 3591,
+      "sha256": "fd221a9b95b79f6b76aa3119e8e6e48f1bf9972d92fcc3d8d4c984fe078e4a51",
+      "license": "CC0-1.0",
+      "description": "Freedman et al. wild Marianas leaf cardenolides"
+    },
+    {
+      "file": "z6407554_marianas_wing_cardenolides.csv",
+      "url": "https://zenodo.org/api/records/6407554/files/marianas_wing_cardenolides.csv/content",
+      "bytes": 7073,
+      "sha256": "48a4d0dd9ad5501a5c64af26f170b18732d47ebcc85547b6edd3a15037d700aa",
+      "license": "CC0-1.0",
+      "description": "Freedman et al. wild Marianas wing cardenolides"
+    },
+    {
+      "file": "z4942233_wing.morpho.csv",
+      "url": "https://zenodo.org/api/records/4942233/files/wing.morpho.csv/content",
+      "bytes": 98274,
+      "sha256": "64eed9409b97e9ded62b9d664c034bfd3df4744d5a31e9d7da5f128183fcd4c0",
+      "license": "CC0-1.0",
+      "description": "Decker et al. (2018) elevated CO2 x milkweed x O.e. x wing morphology"
+    },
+    {
+      "file": "z4936167_survival_1.txt",
+      "url": "https://zenodo.org/api/records/4936167/files/survival%201.txt/content",
+      "bytes": 8391,
+      "sha256": "16b77e043c575cbd8359ac2bb2de6cd689a7be3a144b1d376913d0164605bc82",
+      "license": "CC0-1.0",
+      "description": "Tao et al. (2016) medication fitness cost — survival"
+    },
+    {
+      "file": "z4936167_selection1.txt",
+      "url": "https://zenodo.org/api/records/4936167/files/selection1.txt/content",
+      "bytes": 9334,
+      "sha256": "e1251e8ffbd3441b3e82092363e1f923f2f6d1e3b17462b202ceb02facc41569",
+      "license": "CC0-1.0",
+      "description": "Tao et al. (2016) medication fitness cost — longevity & sporeload"
+    },
+    {
+      "file": "nir1_AcuteEgg_Toxicity.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Monarch-butterfly-life-stage-risks-to-insecticides/master/AcuteEgg_Toxicity.xlsx",
+      "bytes": 33967,
+      "sha256": "5191e1cf12aad792ca0a7f8dc6cf95a56d3a129372afe9721daa40a2a5b9dd63",
+      "license": "Public research deposit (Krishnan et al. 2021, doi:10.1002/etc.5016)",
+      "description": "Acute egg topical bioassays"
+    },
+    {
+      "file": "nir1_AcutePupa_Toxicity.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Monarch-butterfly-life-stage-risks-to-insecticides/master/AcutePupa_Toxicity.xlsx",
+      "bytes": 24261,
+      "sha256": "61302505e981924f756080fee475a48eb3608a9fe2a8137567b9ae75d182691c",
+      "license": "Public research deposit (Krishnan et al. 2021, doi:10.1002/etc.5016)",
+      "description": "Acute pupa topical bioassays"
+    },
+    {
+      "file": "nir1_AcuteAdultTopical_Toxicity.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Monarch-butterfly-life-stage-risks-to-insecticides/master/AcuteAdultTopical_Toxicity.xlsx",
+      "bytes": 29171,
+      "sha256": "c9e34dbed1da49b50f1b50de8f8e9ef636ee99a983341e86a77b704a384bffc6",
+      "license": "Public research deposit (Krishnan et al. 2021, doi:10.1002/etc.5016)",
+      "description": "Acute adult topical bioassays"
+    },
+    {
+      "file": "nir1_AcuteAdultOral_Toxicity.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Monarch-butterfly-life-stage-risks-to-insecticides/master/AcuteAdultOral_Toxicity.xlsx",
+      "bytes": 15489,
+      "sha256": "ac41545c70f136d431e60ec23835e40bf8ffe2626f345f11c48ba61f806c76a4",
+      "license": "Public research deposit (Krishnan et al. 2021, doi:10.1002/etc.5016)",
+      "description": "Acute adult oral bioassays"
+    },
+    {
+      "file": "nir1_ChronicLarva_Toxicity.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Monarch-butterfly-life-stage-risks-to-insecticides/master/ChronicLarva_Toxicity.xlsx",
+      "bytes": 74275,
+      "sha256": "dc96de5246554094752d5bbc1211ba576737a4426db84e95cc56b26dc6154279",
+      "license": "Public research deposit (Krishnan et al. 2021, doi:10.1002/etc.5016)",
+      "description": "Chronic larval dietary bioassays"
+    },
+    {
+      "file": "nir2_Cuticular_Mortality.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Assessing-risk-of-insecticides-to-monarch-butterfly-larvae/master/Cuticular_Mortality.xlsx",
+      "bytes": 33317,
+      "sha256": "6af0f42046f0f0ecfd2aade766b60d49a6c4d800e48ceffda8dea3bd17883fb1",
+      "license": "Public research deposit (Krishnan et al. 2020, doi:10.1002/etc.4672)",
+      "description": "Acute larval cuticular bioassays (1st/3rd/5th instar)"
+    },
+    {
+      "file": "nir2_Dietary_Mortality.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Assessing-risk-of-insecticides-to-monarch-butterfly-larvae/master/Dietary_Mortality.xlsx",
+      "bytes": 43050,
+      "sha256": "8edbf1d81bbb50346a0232099aae6ac145665c595ff4c8d5231f481095de3002",
+      "license": "Public research deposit (Krishnan et al. 2020, doi:10.1002/etc.4672)",
+      "description": "Acute larval dietary bioassays (2nd/3rd/5th instar)"
+    },
+    {
+      "file": "nir2_Cuticular_Risk.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Assessing-risk-of-insecticides-to-monarch-butterfly-larvae/master/Cuticular_Risk.xlsx",
+      "bytes": 22219,
+      "sha256": "eeb21e9e5fe5db6cbfe39343e802648b2bf059bc59504766628c44050a205cfc",
+      "license": "Public research deposit (Krishnan et al. 2020, doi:10.1002/etc.4672)",
+      "description": "AgDRIFT off-field cuticular larval mortality risk"
+    },
+    {
+      "file": "nir2_Dietary_Risk.xlsx",
+      "url": "https://raw.githubusercontent.com/Niranjana296/Assessing-risk-of-insecticides-to-monarch-butterfly-larvae/master/Dietary_Risk.xlsx",
+      "bytes": 22335,
+      "sha256": "9428348e29cb62ec6595aa041c2eb4523d607f6e47bf15926e63a22cfff8803c",
+      "license": "Public research deposit (Krishnan et al. 2020, doi:10.1002/etc.4672)",
+      "description": "AgDRIFT off-field dietary larval mortality risk"
+    },
+    {
+      "file": "z6344548_AdultNeonicMay2019.csv",
+      "url": "https://zenodo.org/api/records/6344548/files/AdultNeonicMay2019.csv/content",
+      "bytes": 87520,
+      "sha256": "72989402d6a3adec0909d01d942ef6c6f30336c75643828d74fd13d285635d66",
+      "license": "CC-BY-4.0",
+      "description": "Adult monarch neonicotinoid tolerance bioassays (n=360)"
+    },
+    {
+      "file": "z6344548_AdultFlightMaster.csv",
+      "url": "https://zenodo.org/api/records/6344548/files/AdultFlightMaster.csv/content",
+      "bytes": 9084,
+      "sha256": "3ee1deaf362dad1e6d76ebdfc913774ba2e39943ecf2afa1b20dd39ec90d1908",
+      "license": "CC-BY-4.0",
+      "description": "Adult monarch tethered flight-mill clothianidin bioassays (n=66)"
+    }
+  ],
+  "pillar1_wing_evolution": {
+    "wild_regions": [
+      {
+        "region": "North_America",
+        "n_wild": 2415,
+        "n_dated_ctrl": 2317,
+        "year_min": 1870,
+        "year_max": 2018,
+        "area_mean_cm2": 8.414862939958592,
+        "area_sd_cm2": 0.9875101952496949,
+        "ar_mean": 1.974786601305165,
+        "ar_sd": 0.0506951422667411,
+        "fa_area_median": 0.016135394216294775,
+        "naive_area_slope_cen": 0.43988715756841995,
+        "naive_area_p": 1.5537974225232227e-10,
+        "ctrl_area_slope_cen": 0.28775886749925456,
+        "ctrl_area_t": 3.2594837825822296,
+        "ctrl_area_p_ols": 0.001132362175602674,
+        "ctrl_area_p_perm": 0.000999000999000999,
+        "ctrl_ar_slope_cen": -0.0028439591485957677,
+        "ctrl_ar_t": -0.6129608489094649,
+        "ctrl_ar_p_ols": 0.53996259437799,
+        "ctrl_ar_p_perm": 0.5434565434565435
+      },
+      {
+        "region": "Pacific_Islands",
+        "n_wild": 2339,
+        "n_dated_ctrl": 2201,
+        "year_min": 1863,
+        "year_max": 2018,
+        "area_mean_cm2": 8.009221034630185,
+        "area_sd_cm2": 0.9258038198695151,
+        "ar_mean": 1.9794852882198064,
+        "ar_sd": 0.06213877265323065,
+        "fa_area_median": 0.014593204215861483,
+        "naive_area_slope_cen": -0.3511469192328509,
+        "naive_area_p": 5.1421317760889204e-14,
+        "ctrl_area_slope_cen": -0.18981673090538795,
+        "ctrl_area_t": -2.8966852188133654,
+        "ctrl_area_p_ols": 0.0038090089907939734,
+        "ctrl_area_p_perm": 0.003996003996003996,
+        "ctrl_ar_slope_cen": -0.027734569606136995,
+        "ctrl_ar_t": -6.286061991660391,
+        "ctrl_ar_p_ols": 3.9237533522638403e-10,
+        "ctrl_ar_p_perm": 0.000999000999000999
+      },
+      {
+        "region": "Atlantic",
+        "n_wild": 171,
+        "n_dated_ctrl": 146,
+        "year_min": 1870,
+        "year_max": 2012,
+        "area_mean_cm2": 8.092874269005847,
+        "area_sd_cm2": 0.8636870026291307,
+        "ar_mean": 1.9845235853378649,
+        "ar_sd": 0.06294384720045842,
+        "fa_area_median": 0.012788173872235584,
+        "naive_area_slope_cen": -0.6746416613210208,
+        "naive_area_p": 0.0001685198894870857,
+        "ctrl_area_slope_cen": 0.1399852662286325,
+        "ctrl_area_t": 0.4176365389621101,
+        "ctrl_area_p_ols": 0.676876354008269,
+        "ctrl_area_p_perm": 0.6673326673326674,
+        "ctrl_ar_slope_cen": -0.005493892143819193,
+        "ctrl_ar_t": -0.21325854302221073,
+        "ctrl_ar_p_ols": 0.8314470239008726,
+        "ctrl_ar_p_perm": 0.8391608391608392
+      },
+      {
+        "region": "Central_America",
+        "n_wild": 401,
+        "n_dated_ctrl": 363,
+        "year_min": 1877,
+        "year_max": 2015,
+        "area_mean_cm2": 7.970985037406483,
+        "area_sd_cm2": 1.1747383367267628,
+        "ar_mean": 1.9445136007993078,
+        "ar_sd": 0.05566577435806661,
+        "fa_area_median": 0.017102594417822702,
+        "naive_area_slope_cen": 1.2469617688961205,
+        "naive_area_p": 5.240208257345377e-06,
+        "ctrl_area_slope_cen": 1.082268428417876,
+        "ctrl_area_t": 3.9750712770741075,
+        "ctrl_area_p_ols": 8.534897642082216e-05,
+        "ctrl_area_p_perm": 0.000999000999000999,
+        "ctrl_ar_slope_cen": -0.0043841309573800225,
+        "ctrl_ar_t": -0.3352892788908339,
+        "ctrl_ar_p_ols": 0.7376060455231782,
+        "ctrl_ar_p_perm": 0.7302697302697303
+      },
+      {
+        "region": "South_America",
+        "n_wild": 483,
+        "n_dated_ctrl": 390,
+        "year_min": 1856,
+        "year_max": 2013,
+        "area_mean_cm2": 7.335116977225673,
+        "area_sd_cm2": 0.9151962378741838,
+        "ar_mean": 1.9140079981735572,
+        "ar_sd": 0.05004084968963599,
+        "fa_area_median": 0.015991877141769303,
+        "naive_area_slope_cen": -0.10564498318797991,
+        "naive_area_p": 0.4151803672887471,
+        "ctrl_area_slope_cen": -0.039191503057548815,
+        "ctrl_area_t": -0.2987721845626948,
+        "ctrl_area_p_ols": 0.7652771932040582,
+        "ctrl_area_p_perm": 0.7862137862137862,
+        "ctrl_ar_slope_cen": -0.009757478227517408,
+        "ctrl_ar_t": -1.3821214219932065,
+        "ctrl_ar_p_ols": 0.16774628972111683,
+        "ctrl_ar_p_perm": 0.12687312687312688
+      },
+      {
+        "region": "Caribbean",
+        "n_wild": 659,
+        "n_dated_ctrl": 588,
+        "year_min": 1868,
+        "year_max": 2018,
+        "area_mean_cm2": 7.13742033383915,
+        "area_sd_cm2": 1.0194364216976843,
+        "ar_mean": 1.8940816868544472,
+        "ar_sd": 0.05367496453521231,
+        "fa_area_median": 0.01936842105263169,
+        "naive_area_slope_cen": -0.21646955094535278,
+        "naive_area_p": 0.13352125492986427,
+        "ctrl_area_slope_cen": -0.4076361492572781,
+        "ctrl_area_t": -2.487280375323497,
+        "ctrl_area_p_ols": 0.013154775517458216,
+        "ctrl_area_p_perm": 0.007992007992007992,
+        "ctrl_ar_slope_cen": 0.024647324628293776,
+        "ctrl_ar_t": 2.92999462757868,
+        "ctrl_ar_p_ols": 0.0035242165540350363,
+        "ctrl_ar_p_perm": 0.004995004995004995
+      }
+    ],
+    "na_confounder_steps": {
+      "naive": {
+        "n": 2317,
+        "dof": 2315,
+        "r2": 0.017541431499039306,
+        "terms": {
+          "int": {
+            "beta": 8.361010141088146,
+            "se": 0.022067640382044132,
+            "t": 378.88102200048917,
+            "p_ols": 0.0
+          },
+          "yr_cen": {
+            "beta": 0.43988715756841995,
+            "se": 0.06842115352488856,
+            "t": 6.429110514899587,
+            "p_ols": 1.5537974225232227e-10,
+            "p_perm": 0.000999000999000999
+          }
+        }
+      },
+      "plus_sex": {
+        "n": 2317,
+        "dof": 2314,
+        "r2": 0.026604314075259206,
+        "terms": {
+          "int": {
+            "beta": 8.26685473494658,
+            "se": 0.029902816458605864,
+            "t": 276.45739478722,
+            "p_ols": 0.0
+          },
+          "yr_cen": {
+            "beta": 0.4107326925392895,
+            "se": 0.06840852115714517,
+            "t": 6.004115943330681,
+            "p_ols": 2.227521256135794e-09,
+            "p_perm": 0.000999000999000999
+          },
+          "is_male": {
+            "beta": 0.1894985540275393,
+            "se": 0.04082589884216687,
+            "t": 4.641626011962202,
+            "p_ols": 3.6500196287987104e-06
+          }
+        }
+      },
+      "plus_sex_img": {
+        "n": 2317,
+        "dof": 2312,
+        "r2": 0.02796843792250414,
+        "terms": {
+          "int": {
+            "beta": 8.26993808960337,
+            "se": 0.030115308234238424,
+            "t": 274.6091132549388,
+            "p_ols": 0.0
+          },
+          "yr_cen": {
+            "beta": 0.32704161124778314,
+            "se": 0.08785907389540754,
+            "t": 3.7223430289865354,
+            "p_ols": 0.0002020956627849258,
+            "p_perm": 0.000999000999000999
+          },
+          "is_male": {
+            "beta": 0.19015002945236337,
+            "se": 0.040942977263351575,
+            "t": 4.644264832752365,
+            "p_ols": 3.6042760569313008e-06
+          },
+          "is_scan": {
+            "beta": 0.09069828810846449,
+            "se": 0.07919348662600204,
+            "t": 1.1452745923006882,
+            "p_ols": 0.2522139640606823,
+            "p_perm": 0.22977022977022976
+          },
+          "is_satscan": {
+            "beta": -0.2746090336063614,
+            "se": 0.18075291240961092,
+            "t": -1.5192509484110532,
+            "p_ols": 0.12883607194028932
+          }
+        }
+      },
+      "plus_sex_img_ow": {
+        "n": 2317,
+        "dof": 2311,
+        "r2": 0.05366560871799253,
+        "terms": {
+          "int": {
+            "beta": 8.23273812564716,
+            "se": 0.03008969122541593,
+            "t": 273.60660047894385,
+            "p_ols": 0.0
+          },
+          "yr_cen": {
+            "beta": 0.2552527981125484,
+            "se": 0.08718098279525004,
+            "t": 2.9278495140623213,
+            "p_ols": 0.0034465160785043035,
+            "p_perm": 0.003996003996003996
+          },
+          "is_male": {
+            "beta": 0.21122799383929497,
+            "se": 0.04049440677606938,
+            "t": 5.216226403991242,
+            "p_ols": 1.988516059116267e-07
+          },
+          "is_scan": {
+            "beta": -0.25102110259990507,
+            "se": 0.08927063342952943,
+            "t": -2.811911296653474,
+            "p_ols": 0.004966374070816573,
+            "p_perm": 0.006993006993006993
+          },
+          "is_satscan": {
+            "beta": -0.2852289999977872,
+            "se": 0.17839128664765394,
+            "t": -1.5988953572668136,
+            "p_ols": 0.10998055443825952
+          },
+          "is_ow": {
+            "beta": 0.6108785742991022,
+            "se": 0.07711423889547822,
+            "t": 7.9217351172602,
+            "p_ols": 3.606865708377227e-15,
+            "p_perm": 0.000999000999000999
+          }
+        }
+      },
+      "plus_sex_img_ow_lat": {
+        "n": 2317,
+        "dof": 2310,
+        "r2": 0.06193437876078989,
+        "terms": {
+          "int": {
+            "beta": 7.665267521657664,
+            "se": 0.1292779540118435,
+            "t": 59.29292105717753,
+            "p_ols": 0.0
+          },
+          "yr_cen": {
+            "beta": 0.28008481273408076,
+            "se": 0.08699228520946159,
+            "t": 3.2196511686029115,
+            "p_ols": 0.0013012680523971194,
+            "p_perm": 0.002997002997002997
+          },
+          "is_male": {
+            "beta": 0.21136467486100013,
+            "se": 0.04032584205488368,
+            "t": 5.24141999498316,
+            "p_ols": 1.7380650091748476e-07
+          },
+          "is_scan": {
+            "beta": -0.26500157765115334,
+            "se": 0.0889529760755366,
+            "t": -2.9791198602070468,
+            "p_ols": 0.0029208978818290455,
+            "p_perm": 0.002997002997002997
+          },
+          "is_satscan": {
+            "beta": -0.30648709718174927,
+            "se": 0.17771110713911153,
+            "t": -1.7246366989421342,
+            "p_ols": 0.08472673450093628
+          },
+          "is_ow": {
+            "beta": 0.6937483039414213,
+            "se": 0.07895862064005453,
+            "t": 8.786226232395618,
+            "p_ols": 2.9547003682113976e-18,
+            "p_perm": 0.000999000999000999
+          },
+          "lat": {
+            "beta": 0.014715498121513959,
+            "se": 0.00326110761491146,
+            "t": 4.512423341758836,
+            "p_ols": 6.730439958349322e-06
+          }
+        }
+      }
+    },
+    "strict_photo_nonOW": {
+      "ENA_photo_nonOW": {
+        "n": 1025,
+        "yr_min": 1878,
+        "yr_max": 2018,
+        "area": {
+          "n": 1025,
+          "dof": 1022,
+          "r2": 0.010359378291502686,
+          "terms": {
+            "int": {
+              "beta": 8.435089498115897,
+              "se": 0.03826725009187004,
+              "t": 220.42580739053287,
+              "p_ols": 0.0
+            },
+            "yr_cen": {
+              "beta": 0.06480793394357057,
+              "se": 0.10226331640047853,
+              "t": 0.6337358910772358,
+              "p_ols": 0.5263949996460234,
+              "p_perm": 0.5184815184815185
+            },
+            "is_male": {
+              "beta": 0.17640794254564585,
+              "se": 0.05543714583170301,
+              "t": 3.1821252681584284,
+              "p_ols": 0.0015060799748702182
+            }
+          }
+        },
+        "ar": {
+          "n": 1025,
+          "dof": 1022,
+          "r2": 0.0037474935939779686,
+          "terms": {
+            "int": {
+              "beta": 1.9839165995109058,
+              "se": 0.002191699224330946,
+              "t": 905.1956479642095,
+              "p_ols": 0.0
+            },
+            "yr_cen": {
+              "beta": 0.002033275763951802,
+              "se": 0.005856977721010997,
+              "t": 0.34715443028880605,
+              "p_ols": 0.7285467766537037,
+              "p_perm": 0.7342657342657343
+            },
+            "is_male": {
+              "beta": -0.006164813878068463,
+              "se": 0.0031750791924366225,
+              "t": -1.9416252333969206,
+              "p_ols": 0.052457038124541805
+            }
+          }
+        }
+      },
+      "WNA_photo_nonOW": {
+        "n": 793,
+        "yr_min": 1870,
+        "yr_max": 2004,
+        "area": {
+          "n": 793,
+          "dof": 790,
+          "r2": 0.02440442814537558,
+          "terms": {
+            "int": {
+              "beta": 7.954179031417331,
+              "se": 0.05442704791831835,
+              "t": 146.1438629439282,
+              "p_ols": 0.0
+            },
+            "yr_cen": {
+              "beta": 0.2479471343221007,
+              "se": 0.1719232312864338,
+              "t": 1.4421968018330622,
+              "p_ols": 0.14964317979369862,
+              "p_perm": 0.14185814185814186
+            },
+            "is_male": {
+              "beta": 0.2953358889665183,
+              "se": 0.07350946926739697,
+              "t": 4.01765775089749,
+              "p_ols": 6.439546985222128e-05
+            }
+          }
+        },
+        "ar": {
+          "n": 793,
+          "dof": 790,
+          "r2": 0.001082775410118475,
+          "terms": {
+            "int": {
+              "beta": 1.974602248915326,
+              "se": 0.0027405183261562686,
+              "t": 720.5214539414583,
+              "p_ols": 0.0
+            },
+            "yr_cen": {
+              "beta": -0.0037842192600393656,
+              "se": 0.008656702578092574,
+              "t": -0.4371432685715747,
+              "p_ols": 0.6621269162387022,
+              "p_perm": 0.6663336663336663
+            },
+            "is_male": {
+              "beta": -0.0028193430409578137,
+              "se": 0.0037013590738129965,
+              "t": -0.7617048183475579,
+              "p_ols": 0.4464635260778199
+            }
+          }
+        }
+      },
+      "Hawaii_photo": {
+        "n": 188,
+        "yr_min": 1873,
+        "yr_max": 2018,
+        "area": {
+          "n": 188,
+          "dof": 185,
+          "r2": 0.09061364234435088,
+          "terms": {
+            "int": {
+              "beta": 7.905076100194051,
+              "se": 0.1101705439485164,
+              "t": 71.75308223846255,
+              "p_ols": 5.496176030028143e-137
+            },
+            "yr_cen": {
+              "beta": -0.8105493261403723,
+              "se": 0.23754326146454322,
+              "t": -3.412217720439772,
+              "p_ols": 0.0007914405891651938,
+              "p_perm": 0.000999000999000999
+            },
+            "is_male": {
+              "beta": 0.27698324564603727,
+              "se": 0.1341811407531084,
+              "t": 2.064248702101012,
+              "p_ols": 0.04038964061704543
+            }
+          }
+        },
+        "ar": {
+          "n": 188,
+          "dof": 185,
+          "r2": 0.14973643459749997,
+          "terms": {
+            "int": {
+              "beta": 1.9942451507223455,
+              "se": 0.006795329114140852,
+              "t": 293.4729307771699,
+              "p_ols": 7.858259114236813e-249
+            },
+            "yr_cen": {
+              "beta": -0.08340155187170964,
+              "se": 0.014651689849623553,
+              "t": -5.6922821004058095,
+              "p_ols": 4.8442176723086584e-08,
+              "p_perm": 0.000999000999000999
+            },
+            "is_male": {
+              "beta": -0.0036231331889318985,
+              "se": 0.008276304896473264,
+              "t": -0.43777183589210256,
+              "p_ols": 0.6620623607445347
+            }
+          }
+        }
+      },
+      "Australia_photo": {
+        "n": 505,
+        "yr_min": 1871,
+        "yr_max": 2018,
+        "area": {
+          "n": 505,
+          "dof": 502,
+          "r2": 0.006493470755398523,
+          "terms": {
+            "int": {
+              "beta": 7.752205365211452,
+              "se": 0.07021367169142248,
+              "t": 110.40877336939617,
+              "p_ols": 0.0
+            },
+            "yr_cen": {
+              "beta": 0.05746474420201239,
+              "se": 0.17086817669689655,
+              "t": 0.3363103961947767,
+              "p_ols": 0.7367773425692711,
+              "p_perm": 0.7282717282717283
+            },
+            "is_male": {
+              "beta": 0.16048041468717555,
+              "se": 0.09017227707058302,
+              "t": 1.7797090181227022,
+              "p_ols": 0.07572845440709174
+            }
+          }
+        },
+        "ar": {
+          "n": 505,
+          "dof": 502,
+          "r2": 0.015184200003882431,
+          "terms": {
+            "int": {
+              "beta": 1.9951096164933202,
+              "se": 0.004231487834018707,
+              "t": 471.4912803136987,
+              "p_ols": 0.0
+            },
+            "yr_cen": {
+              "beta": -0.015372508337815392,
+              "se": 0.010297518894773932,
+              "t": -1.4928361379960229,
+              "p_ols": 0.13610828244030831,
+              "p_perm": 0.12687312687312688
+            },
+            "is_male": {
+              "beta": 0.012761608798179919,
+              "se": 0.005434310501049456,
+              "t": 2.348340014011978,
+              "p_ols": 0.019244339514868963
+            }
+          }
+        }
+      }
+    },
+    "fluctuating_asymmetry": {
+      "NA_med": 0.016135394216294775,
+      "NA_n": 2006,
+      "Caribbean_med": 0.01936842105263169,
+      "Caribbean_n": 505,
+      "Pacific_med": 0.014593204215861483,
+      "Pacific_n": 1968,
+      "mw_CAR_vs_NA_p": 0.04141272276634444,
+      "mw_PAC_vs_NA_p": 0.02501747237508023
+    },
+    "common_garden": {
+      "Area": {
+        "n": 1019,
+        "n_maternal_families": 82,
+        "r2_full": 0.2932058181359096,
+        "delta_r2_population": 0.18173372696540935,
+        "delta_r2_host_species": 0.018028818374953404,
+        "ena_raw_mean": 8.968061452513966,
+        "terms": {
+          "pop_CA": {
+            "beta": -0.04273231137057565,
+            "se": 0.08432683348111898,
+            "t": -0.5067463060870598,
+            "p_ols": 0.6124441034451263,
+            "p_perm": 0.6203796203796204,
+            "boot_mean": -0.03393406304786345,
+            "ci95_lo": -0.3310711414706177,
+            "ci95_hi": 0.298919334477483,
+            "p_boot": 0.776,
+            "n_clusters": 82
+          },
+          "pop_GU": {
+            "beta": -0.36272902540410723,
+            "se": 0.09348327578279139,
+            "t": -3.8801488540785516,
+            "p_ols": 0.00011119925891494901,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.36141040188067997,
+            "ci95_lo": -0.6642349142943792,
+            "ci95_hi": -0.04988372637526301,
+            "p_boot": 0.026,
+            "n_clusters": 82
+          },
+          "pop_HI": {
+            "beta": -0.5609655837266045,
+            "se": 0.0906418680799608,
+            "t": -6.18881313469557,
+            "p_ols": 8.817966951884199e-10,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.558341199144752,
+            "ci95_lo": -0.8677784190171193,
+            "ci95_hi": -0.23903576448691075,
+            "p_boot": 0.002,
+            "n_clusters": 82
+          },
+          "pop_AU": {
+            "beta": -0.7586140942848123,
+            "se": 0.08440301012449833,
+            "t": -8.98799809587148,
+            "p_ols": 1.2238953217756062e-18,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.7749189403656944,
+            "ci95_lo": -1.1057637336712438,
+            "ci95_hi": -0.4227885465981475,
+            "p_boot": 0.000999000999000999,
+            "n_clusters": 82
+          },
+          "pop_PR": {
+            "beta": -1.2302000638124924,
+            "se": 0.09252320514027067,
+            "t": -13.296124598660802,
+            "p_ols": 2.825659605373183e-37,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -1.2259759788632723,
+            "ci95_lo": -1.4933484020799739,
+            "ci95_hi": -0.9068255031204753,
+            "p_boot": 0.000999000999000999,
+            "n_clusters": 82
+          },
+          "is_oe": {
+            "beta": -0.0645642497586638,
+            "se": 0.05846983829479731,
+            "t": -1.1042317140187607,
+            "p_ols": 0.2697572054875412,
+            "p_perm": 0.2837162837162837,
+            "boot_mean": -0.053351494161361195,
+            "ci95_lo": -0.19981490220797893,
+            "ci95_hi": 0.0861225263686838,
+            "p_boot": 0.442,
+            "n_clusters": 82
+          }
+        }
+      },
+      "AR": {
+        "n": 1019,
+        "n_maternal_families": 82,
+        "r2_full": 0.16810097424445958,
+        "delta_r2_population": 0.15113381072106324,
+        "delta_r2_host_species": 0.007469898312311596,
+        "ena_raw_mean": 1.9112816013955711,
+        "terms": {
+          "pop_CA": {
+            "beta": 0.007073474028250688,
+            "se": 0.00488791494289578,
+            "t": 1.44713525314745,
+            "p_ols": 0.1481711917742115,
+            "p_perm": 0.15584415584415584,
+            "boot_mean": 0.006504009566856936,
+            "ci95_lo": -0.014224153819797703,
+            "ci95_hi": 0.028762545216965016,
+            "p_boot": 0.556,
+            "n_clusters": 82
+          },
+          "pop_GU": {
+            "beta": -0.005880310681518546,
+            "se": 0.005418658352822688,
+            "t": -1.0851967957078108,
+            "p_ols": 0.2780950021111905,
+            "p_perm": 0.28771228771228774,
+            "boot_mean": -0.00576119224610974,
+            "ci95_lo": -0.023720292348795392,
+            "ci95_hi": 0.013813787484006508,
+            "p_boot": 0.526,
+            "n_clusters": 82
+          },
+          "pop_HI": {
+            "beta": 0.022738536965722166,
+            "se": 0.005253959186540884,
+            "t": 4.3278861061524205,
+            "p_ols": 1.656097204243474e-05,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": 0.022598356554914996,
+            "ci95_lo": 0.000256171385918252,
+            "ci95_hi": 0.0469435654865794,
+            "p_boot": 0.044,
+            "n_clusters": 82
+          },
+          "pop_AU": {
+            "beta": 0.01884777130844592,
+            "se": 0.004892330440764047,
+            "t": 3.852513957643143,
+            "p_ols": 0.0001243262877926718,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": 0.018845873859667135,
+            "ci95_lo": -0.0010918150423409928,
+            "ci95_hi": 0.039528907602155085,
+            "p_boot": 0.064,
+            "n_clusters": 82
+          },
+          "pop_PR": {
+            "beta": -0.04277609561403847,
+            "se": 0.0053630088822320095,
+            "t": -7.976137379850033,
+            "p_ols": 4.094560236551056e-15,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.04239953962464151,
+            "ci95_lo": -0.06393719752128754,
+            "ci95_hi": -0.017469068439499035,
+            "p_boot": 0.002,
+            "n_clusters": 82
+          },
+          "is_oe": {
+            "beta": 0.00990288169457941,
+            "se": 0.003389141801154317,
+            "t": 2.9219437472951295,
+            "p_ols": 0.003556487668666702,
+            "p_perm": 0.007992007992007992,
+            "boot_mean": 0.008632148493805445,
+            "ci95_lo": 0.0015748475750742934,
+            "ci95_hi": 0.015755285245262308,
+            "p_boot": 0.024,
+            "n_clusters": 82
+          }
+        }
+      },
+      "emergence_weight": {
+        "n": 1019,
+        "n_maternal_families": 82,
+        "r2_full": 0.2434636053783673,
+        "delta_r2_population": 0.09093481051912045,
+        "delta_r2_host_species": 0.02106598119838221,
+        "ena_raw_mean": 0.5993854748603351,
+        "terms": {
+          "pop_CA": {
+            "beta": 0.0005120019027975414,
+            "se": 0.009680173208587939,
+            "t": 0.052891812136513186,
+            "p_ols": 0.9578286299450363,
+            "p_perm": 0.957042957042957,
+            "boot_mean": 0.0008666528778678435,
+            "ci95_lo": -0.03608470110290373,
+            "ci95_hi": 0.045888239681883755,
+            "p_boot": 0.992,
+            "n_clusters": 82
+          },
+          "pop_GU": {
+            "beta": -0.0009035636032711345,
+            "se": 0.010731273360172268,
+            "t": -0.08419910414588765,
+            "p_ols": 0.9329149157069807,
+            "p_perm": 0.9250749250749251,
+            "boot_mean": -0.0014205544878707693,
+            "ci95_lo": -0.04003521400516554,
+            "ci95_hi": 0.04593164915454841,
+            "p_boot": 0.898,
+            "n_clusters": 82
+          },
+          "pop_HI": {
+            "beta": -0.0007195412313765483,
+            "se": 0.010405098196417606,
+            "t": -0.06915275740735255,
+            "p_ols": 0.9448817971962447,
+            "p_perm": 0.954045954045954,
+            "boot_mean": 0.0006525062626128922,
+            "ci95_lo": -0.0417183382028161,
+            "ci95_hi": 0.04927588876462183,
+            "p_boot": 0.974,
+            "n_clusters": 82
+          },
+          "pop_AU": {
+            "beta": -0.04365171900728059,
+            "se": 0.009688917792866989,
+            "t": -4.505324530611367,
+            "p_ols": 7.405593015666549e-06,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.04839353868165831,
+            "ci95_lo": -0.09875383044153313,
+            "ci95_hi": -0.0004501995489976317,
+            "p_boot": 0.05,
+            "n_clusters": 82
+          },
+          "pop_PR": {
+            "beta": -0.09124156001467695,
+            "se": 0.010621063481199856,
+            "t": -8.590623733318411,
+            "p_ols": 3.2652726270812555e-17,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.09236849803527679,
+            "ci95_lo": -0.1325824218979179,
+            "ci95_hi": -0.04635756803590315,
+            "p_boot": 0.000999000999000999,
+            "n_clusters": 82
+          },
+          "is_oe": {
+            "beta": -0.019553288015026135,
+            "se": 0.006711957971225075,
+            "t": -2.91320179578795,
+            "p_ols": 0.0036567185416249122,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.017389400034719196,
+            "ci95_lo": -0.033493642702289925,
+            "ci95_hi": -0.0003168623587269006,
+            "p_boot": 0.046,
+            "n_clusters": 82
+          }
+        }
+      },
+      "wing_loading": {
+        "n": 1019,
+        "n_maternal_families": 82,
+        "r2_full": 0.15419849772314875,
+        "delta_r2_population": 0.04868567792865286,
+        "delta_r2_host_species": 0.014072559595635026,
+        "ena_raw_mean": 0.06651527126059682,
+        "terms": {
+          "pop_CA": {
+            "beta": 0.0004351746908607859,
+            "se": 0.000775222679385325,
+            "t": 0.5613544371609928,
+            "p_ols": 0.574681209011184,
+            "p_perm": 0.5864135864135864,
+            "boot_mean": 0.0005556683465089094,
+            "ci95_lo": -0.002832070424727228,
+            "ci95_hi": 0.004553941749825475,
+            "p_boot": 0.776,
+            "n_clusters": 82
+          },
+          "pop_GU": {
+            "beta": 0.0028739518388471883,
+            "se": 0.0008593985157319958,
+            "t": 3.344143358683008,
+            "p_ols": 0.0008558905141250903,
+            "p_perm": 0.001998001998001998,
+            "boot_mean": 0.0028317842663498193,
+            "ci95_lo": -0.0004977910172842004,
+            "ci95_hi": 0.0068948544963048745,
+            "p_boot": 0.118,
+            "n_clusters": 82
+          },
+          "pop_HI": {
+            "beta": 0.004390283585225161,
+            "se": 0.0008332772492064642,
+            "t": 5.268694890453398,
+            "p_ols": 1.6812862778313705e-07,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": 0.004694111303226454,
+            "ci95_lo": 0.0005530892404670605,
+            "ci95_hi": 0.009659183617121344,
+            "p_boot": 0.024,
+            "n_clusters": 82
+          },
+          "pop_AU": {
+            "beta": 0.00086005543737361,
+            "se": 0.0007759229767776177,
+            "t": 1.1084288816209458,
+            "p_ols": 0.26794208850749607,
+            "p_perm": 0.26873126873126874,
+            "boot_mean": 0.0003878618877344476,
+            "ci95_lo": -0.0038918740702581353,
+            "ci95_hi": 0.004597216737484347,
+            "p_boot": 0.848,
+            "n_clusters": 82
+          },
+          "pop_PR": {
+            "beta": -0.001334816383895283,
+            "se": 0.0008505725168752884,
+            "t": -1.5693152052442751,
+            "p_ols": 0.11688959821905304,
+            "p_perm": 0.12387612387612387,
+            "boot_mean": -0.001470348985351416,
+            "ci95_lo": -0.004807360644810671,
+            "ci95_hi": 0.0023989047589777998,
+            "p_boot": 0.434,
+            "n_clusters": 82
+          },
+          "is_oe": {
+            "beta": -0.00173579364862044,
+            "se": 0.0005375174524520518,
+            "t": -3.229278678677467,
+            "p_ols": 0.001281284944961579,
+            "p_perm": 0.001998001998001998,
+            "boot_mean": -0.001553670071483894,
+            "ci95_lo": -0.002834546066818919,
+            "ci95_hi": -0.00023775658431717038,
+            "p_boot": 0.02,
+            "n_clusters": 82
+          }
+        }
+      },
+      "thorax_ratio": {
+        "n": 725,
+        "n_maternal_families": 61,
+        "r2_full": 0.10462012062101,
+        "delta_r2_population": 0.035699377715805225,
+        "delta_r2_host_species": 0.029834571594912984,
+        "ena_raw_mean": 0.5016899872275722,
+        "terms": {
+          "pop_CA": {
+            "beta": -0.0065032328490513824,
+            "se": 0.006401028220060759,
+            "t": -1.015966908046166,
+            "p_ols": 0.30999122303223586,
+            "p_perm": 0.3156843156843157,
+            "boot_mean": -0.006877840493157437,
+            "ci95_lo": -0.026194216379395147,
+            "ci95_hi": 0.012374684385887609,
+            "p_boot": 0.484,
+            "n_clusters": 61
+          },
+          "pop_GU": {
+            "beta": 0.013347453707254361,
+            "se": 0.0063321770941505914,
+            "t": 2.107877513341217,
+            "p_ols": 0.03539150247388418,
+            "p_perm": 0.023976023976023976,
+            "boot_mean": 0.01344609932098182,
+            "ci95_lo": -0.0026907203338458305,
+            "ci95_hi": 0.030728974637220133,
+            "p_boot": 0.098,
+            "n_clusters": 61
+          },
+          "pop_HI": {
+            "beta": -0.014717668796452449,
+            "se": 0.007253617876631916,
+            "t": -2.029010770455188,
+            "p_ols": 0.04282982006340745,
+            "p_perm": 0.04195804195804196,
+            "boot_mean": -0.01230939458050089,
+            "ci95_lo": -0.03715543587631603,
+            "ci95_hi": 0.024368686055578286,
+            "p_boot": 0.304,
+            "n_clusters": 61
+          },
+          "pop_AU": {
+            "beta": -0.006927232573919809,
+            "se": 0.006394947328911321,
+            "t": -1.0832352821112454,
+            "p_ols": 0.27907172817467407,
+            "p_perm": 0.26873126873126874,
+            "boot_mean": -0.006657549021565428,
+            "ci95_lo": -0.023993734388010727,
+            "ci95_hi": 0.009253191980074566,
+            "p_boot": 0.394,
+            "n_clusters": 61
+          },
+          "pop_PR": {
+            "beta": -0.014550680351242726,
+            "se": 0.00631603013701148,
+            "t": -2.3037699370648648,
+            "p_ols": 0.02152351512564007,
+            "p_perm": 0.01998001998001998,
+            "boot_mean": -0.014240078414437259,
+            "ci95_lo": -0.03096415535268925,
+            "ci95_hi": 0.005120227263312436,
+            "p_boot": 0.11,
+            "n_clusters": 61
+          },
+          "is_oe": {
+            "beta": -0.016999988020607204,
+            "se": 0.00403984709617068,
+            "t": -4.20807709200709,
+            "p_ols": 2.905897113388917e-05,
+            "p_perm": 0.000999000999000999,
+            "boot_mean": -0.016445706180515815,
+            "ci95_lo": -0.02194921198993842,
+            "ci95_hi": -0.010251897077767714,
+            "p_boot": 0.000999000999000999,
+            "n_clusters": 61
+          }
+        }
+      },
+      "FA_area": {
+        "n": 943,
+        "n_maternal_families": 82,
+        "r2_full": 0.07313464757292953,
+        "delta_r2_population": 0.00901221685665965,
+        "delta_r2_host_species": 0.0021692189393996975,
+        "ena_raw_mean": 0.010094006519153506,
+        "terms": {
+          "pop_CA": {
+            "beta": 0.002503719009618114,
+            "se": 0.0011628890942394093,
+            "t": 2.1530161577924836,
+            "p_ols": 0.03157453717448646,
+            "p_perm": 0.028971028971028972,
+            "boot_mean": 0.0025089149503837306,
+            "ci95_lo": -9.716648148167568e-05,
+            "ci95_hi": 0.00523396668082669,
+            "p_boot": 0.066,
+            "n_clusters": 82
+          },
+          "pop_GU": {
+            "beta": 0.0012125539485169712,
+            "se": 0.0013004965759957508,
+            "t": 0.9323776555032876,
+            "p_ols": 0.35138389615542603,
+            "p_perm": 0.3646353646353646,
+            "boot_mean": 0.0012659930869566365,
+            "ci95_lo": -0.001118336996736218,
+            "ci95_hi": 0.004328906806651963,
+            "p_boot": 0.322,
+            "n_clusters": 82
+          },
+          "pop_HI": {
+            "beta": 0.003414933233900236,
+            "se": 0.001246280066047833,
+            "t": 2.7401009828630034,
+            "p_ols": 0.0062599176945064075,
+            "p_perm": 0.003996003996003996,
+            "boot_mean": 0.0033362837787787093,
+            "ci95_lo": -0.00040207416824285605,
+            "ci95_hi": 0.007470304716920525,
+            "p_boot": 0.088,
+            "n_clusters": 82
+          },
+          "pop_AU": {
+            "beta": 0.0015800705317070218,
+            "se": 0.0011635935136728869,
+            "t": 1.3579231176010287,
+            "p_ols": 0.1748181481078329,
+            "p_perm": 0.1848151848151848,
+            "boot_mean": 0.0016246844513880684,
+            "ci95_lo": -0.0005833176056009284,
+            "ci95_hi": 0.0040232827328002116,
+            "p_boot": 0.152,
+            "n_clusters": 82
+          },
+          "pop_PR": {
+            "beta": 0.002202994113784465,
+            "se": 0.0012758665949202587,
+            "t": 1.7266649370361105,
+            "p_ols": 0.08456064821991462,
+            "p_perm": 0.09490509490509491,
+            "boot_mean": 0.002192779220609956,
+            "ci95_lo": -0.0005971455111818654,
+            "ci95_hi": 0.005239937201543803,
+            "p_boot": 0.134,
+            "n_clusters": 82
+          },
+          "is_oe": {
+            "beta": -0.0007496035852148742,
+            "se": 0.0008078609027100222,
+            "t": -0.927886945265305,
+            "p_ols": 0.3537074841886098,
+            "p_perm": 0.34965034965034963,
+            "boot_mean": -0.0007559921055655181,
+            "ci95_lo": -0.0022691183305542113,
+            "ci95_hi": 0.000656450357717132,
+            "p_boot": 0.296,
+            "n_clusters": 82
+          }
+        }
+      }
+    },
+    "cg_pop_means": [
+      {
+        "Mon.Pop": "AU",
+        "n": 198,
+        "Area": 8.131234848484848,
+        "Area_se": 0.05607063627339544,
+        "AR": 1.9333355770737093,
+        "AR_se": 0.0032308218322003096,
+        "mass": 0.5451515151515152,
+        "mass_se": 0.006721863817055205,
+        "loading": 0.06677782700592855,
+        "loading_se": 0.0005604484726214643,
+        "thorax_ratio": 0.48866529041076606,
+        "thorax_se": 0.003024740983451211,
+        "n_ta": 131,
+        "oe_rate": 0.47474747474747475
+      },
+      {
+        "Mon.Pop": "CA",
+        "n": 196,
+        "Area": 8.891653061224488,
+        "Area_se": 0.06479091415057243,
+        "AR": 1.9188226408684375,
+        "AR_se": 0.003235791483991168,
+        "mass": 0.5989433673469388,
+        "mass_se": 0.007149417941818129,
+        "loading": 0.06710272735798063,
+        "loading_se": 0.0005375430270089185,
+        "thorax_ratio": 0.49947611513270723,
+        "thorax_se": 0.0046889399730119675,
+        "n_ta": 124,
+        "oe_rate": 0.15816326530612246
+      },
+      {
+        "Mon.Pop": "ENA",
+        "n": 179,
+        "Area": 8.968061452513966,
+        "Area_se": 0.0614752155898551,
+        "AR": 1.9112816013955714,
+        "AR_se": 0.004311685271356202,
+        "mass": 0.5993854748603352,
+        "mass_se": 0.007590081212846688,
+        "loading": 0.06651527126059682,
+        "loading_se": 0.0005408491801355834,
+        "thorax_ratio": 0.5016899872275722,
+        "thorax_se": 0.006196736625058851,
+        "n_ta": 116,
+        "oe_rate": 0.3016759776536313
+      },
+      {
+        "Mon.Pop": "GU",
+        "n": 143,
+        "Area": 8.58984965034965,
+        "Area_se": 0.06335974513933178,
+        "AR": 1.908967713593644,
+        "AR_se": 0.003258711926836062,
+        "mass": 0.594379020979021,
+        "mass_se": 0.007800891112574769,
+        "loading": 0.06898930451148144,
+        "loading_se": 0.0006449649469539448,
+        "thorax_ratio": 0.5129805570602664,
+        "thorax_se": 0.0051889586798178795,
+        "n_ta": 133,
+        "oe_rate": 0.3706293706293706
+      },
+      {
+        "Mon.Pop": "HI",
+        "n": 148,
+        "Area": 8.369685810810811,
+        "Area_se": 0.07840003833688228,
+        "AR": 1.9337838750884868,
+        "AR_se": 0.0038005232862999496,
+        "mass": 0.5989135135135135,
+        "mass_se": 0.00924141813797087,
+        "loading": 0.07125449488041587,
+        "loading_se": 0.0007495672503389937,
+        "thorax_ratio": 0.49080438958260864,
+        "thorax_se": 0.005602744065997738,
+        "n_ta": 79,
+        "oe_rate": 0.11486486486486487
+      },
+      {
+        "Mon.Pop": "PR",
+        "n": 155,
+        "Area": 7.653877419354839,
+        "Area_se": 0.06286014716021666,
+        "AR": 1.8738881005571142,
+        "AR_se": 0.003603555264835874,
+        "mass": 0.4934290322580645,
+        "mass_se": 0.006921757102109009,
+        "loading": 0.06408691099306142,
+        "loading_se": 0.0005528392134959517,
+        "thorax_ratio": 0.4816968391133913,
+        "thorax_se": 0.002712403196552807,
+        "n_ta": 142,
+        "oe_rate": 0.5225806451612903
+      }
+    ]
+  },
+  "pillar2_chemical_ecology": {
+    "leaf_wing_species": [
+      {
+        "species": "ASCU",
+        "leaf_n": 38,
+        "leaf_card_med_mg_g": 7.217708620175435,
+        "leaf_card_mean_mg_g": 7.862477779405417,
+        "leaf_rt_med": 6.120719671045683,
+        "wing_n": 83,
+        "wing_card_med_mg_g": 11.646070795514897,
+        "wing_card_mean_mg_g": 12.171219231855545,
+        "wing_rt_med": 4.843690822127494,
+        "seq_ratio_med": 1.6135412785937355,
+        "rt_shift_min": -1.2770288489181896,
+        "p_rt_mw": 4.863432582138642e-13,
+        "p_conc_mw": 5.544214593999677e-07,
+        "pr_n": 14,
+        "pr_wing_med_mg_g": 16.14893758050785,
+        "nonpr_n": 69,
+        "nonpr_wing_med_mg_g": 11.148574305837723,
+        "pr_vs_nonpr_ratio": 1.4485204240018197,
+        "pr_vs_nonpr_mw_p": 0.004874279746768062
+      },
+      {
+        "species": "GOPH",
+        "leaf_n": 54,
+        "leaf_card_med_mg_g": 6.313489041731085,
+        "leaf_card_mean_mg_g": 7.31102557688705,
+        "leaf_rt_med": 7.937918579543545,
+        "wing_n": 112,
+        "wing_card_med_mg_g": 5.321558217227263,
+        "wing_card_mean_mg_g": 5.413855915431099,
+        "wing_rt_med": 4.917230170556325,
+        "seq_ratio_med": 0.8428870600792481,
+        "rt_shift_min": -3.020688408987221,
+        "p_rt_mw": 3.2767797010193377e-25,
+        "p_conc_mw": 0.05960267554444564,
+        "pr_n": 14,
+        "pr_wing_med_mg_g": 7.064836074278576,
+        "nonpr_n": 98,
+        "nonpr_wing_med_mg_g": 4.966506905143002,
+        "pr_vs_nonpr_ratio": 1.4224959733696687,
+        "pr_vs_nonpr_mw_p": 0.0004119323925875054
+      },
+      {
+        "species": "ASYR",
+        "leaf_n": 32,
+        "leaf_card_med_mg_g": 0.3634740607640974,
+        "leaf_card_mean_mg_g": 0.4822765570919066,
+        "leaf_rt_med": 7.26121309322498,
+        "wing_n": 74,
+        "wing_card_med_mg_g": 5.365701376673387,
+        "wing_card_mean_mg_g": 6.136088167536744,
+        "wing_rt_med": 2.182873393654062,
+        "seq_ratio_med": 14.762267671573529,
+        "rt_shift_min": -5.078339699570918,
+        "p_rt_mw": 9.515399651212656e-15,
+        "p_conc_mw": 2.7700106047503327e-13,
+        "pr_n": 11,
+        "pr_wing_med_mg_g": 1.054753988813275,
+        "nonpr_n": 63,
+        "nonpr_wing_med_mg_g": 6.585059530975586,
+        "pr_vs_nonpr_ratio": 0.16017379704037568,
+        "pr_vs_nonpr_mw_p": 2.4726688125131423e-06
+      },
+      {
+        "species": "ASPEC",
+        "leaf_n": 19,
+        "leaf_card_med_mg_g": 0.17667394860658103,
+        "leaf_card_mean_mg_g": 0.2759615267135127,
+        "leaf_rt_med": 7.360536989095473,
+        "wing_n": 58,
+        "wing_card_med_mg_g": 2.1364609799564174,
+        "wing_card_mean_mg_g": 3.285813445607942,
+        "wing_rt_med": 2.567183780595843,
+        "seq_ratio_med": 12.092676915904029,
+        "rt_shift_min": -4.79335320849963,
+        "p_rt_mw": 9.017381561779448e-09,
+        "p_conc_mw": 3.0227308181529497e-07,
+        "pr_n": 10,
+        "pr_wing_med_mg_g": 0.29601606159038063,
+        "nonpr_n": 48,
+        "nonpr_wing_med_mg_g": 2.8678280519412374,
+        "pr_vs_nonpr_ratio": 0.10321959902373049,
+        "pr_vs_nonpr_mw_p": 0.00025840802749136206
+      },
+      {
+        "species": "ASFA",
+        "leaf_n": 20,
+        "leaf_card_med_mg_g": 0.10729304637155618,
+        "leaf_card_mean_mg_g": 0.15614973928257442,
+        "leaf_rt_med": 8.810383259911893,
+        "wing_n": 57,
+        "wing_card_med_mg_g": 0.26635212950161746,
+        "wing_card_mean_mg_g": 0.31030848724113874,
+        "wing_rt_med": 6.084447131400227,
+        "seq_ratio_med": 2.4824733615936223,
+        "rt_shift_min": -2.725936128511666,
+        "p_rt_mw": 6.824522283774265e-10,
+        "p_conc_mw": 0.002524257676017747,
+        "pr_n": 8,
+        "pr_wing_med_mg_g": 0.2616894278541,
+        "nonpr_n": 49,
+        "nonpr_wing_med_mg_g": 0.26635212950161746,
+        "pr_vs_nonpr_ratio": 0.9824942205033538,
+        "pr_vs_nonpr_mw_p": 0.8304800981849877
+      },
+      {
+        "species": "AINC",
+        "leaf_n": 20,
+        "leaf_card_med_mg_g": 0.056133596111275115,
+        "leaf_card_mean_mg_g": 0.11213453925932093,
+        "leaf_rt_med": 9.212974300585557,
+        "wing_n": 56,
+        "wing_card_med_mg_g": 0.2825524330548841,
+        "wing_card_mean_mg_g": 0.44860350985023284,
+        "wing_rt_med": 6.115025739490806,
+        "seq_ratio_med": 5.0335708493497,
+        "rt_shift_min": -3.0979485610947517,
+        "p_rt_mw": 3.107037865186212e-10,
+        "p_conc_mw": 4.335374945679478e-06,
+        "pr_n": 10,
+        "pr_wing_med_mg_g": 0.26996022071498416,
+        "nonpr_n": 46,
+        "nonpr_wing_med_mg_g": 0.2825524330548841,
+        "pr_vs_nonpr_ratio": 0.9554340686301789,
+        "pr_vs_nonpr_mw_p": 0.6001807655182736
+      }
+    ],
+    "pr_host_interaction": {
+      "n": 327,
+      "dof": 318,
+      "r2": 0.5545425465257217,
+      "terms": {
+        "int": {
+          "beta": 2.488468851338618,
+          "se": 0.06413583082889518,
+          "t": 38.79997840797418,
+          "p_ols": 1.247221319949192e-122
+        },
+        "is_PR": {
+          "beta": 0.35759928778550537,
+          "se": 0.10038267304904334,
+          "t": 3.5623606836091652,
+          "p_ols": 0.00042379454626841783,
+          "p_perm": 0.000999000999000999
+        },
+        "is_temp": {
+          "beta": -0.5329669499795442,
+          "se": 0.07845958268400595,
+          "t": -6.792885352526734,
+          "p_ols": 5.4160449067889186e-11
+        },
+        "PR_x_temp": {
+          "beta": -1.4034192437706265,
+          "se": 0.14674358624709966,
+          "t": -9.56375184539532,
+          "p_ols": 3.2707856992149332e-19,
+          "p_perm": 0.000999000999000999
+        },
+        "is_GOPH": {
+          "beta": -0.6863517710805125,
+          "se": 0.06786098355613202,
+          "t": -10.114085224137497,
+          "p_ols": 4.942540070861352e-21
+        },
+        "is_ASPEC": {
+          "beta": -0.5276871239445317,
+          "se": 0.08399351085203921,
+          "t": -6.282474903020682,
+          "p_ols": 1.0951278412662098e-09
+        },
+        "is_male": {
+          "beta": -0.02082908924077065,
+          "se": 0.052499948923756166,
+          "t": -0.3967449429526113,
+          "p_ols": 0.6918216731645419
+        },
+        "is_oe": {
+          "beta": -0.09015673373215365,
+          "se": 0.05681826518744219,
+          "t": -1.5867561854401677,
+          "p_ols": 0.11356168866973831
+        },
+        "yr2018": {
+          "beta": 0.007373337095885002,
+          "se": 0.06579359310420292,
+          "t": 0.11206770671738842,
+          "p_ols": 0.910840427990705
+        }
+      },
+      "family_cluster_boot": {
+        "is_PR": {
+          "boot_mean": 0.3625817924961586,
+          "ci95_lo": 0.2351632923674716,
+          "ci95_hi": 0.4944105808763444,
+          "p_boot": 0.000999000999000999,
+          "n_clusters": 71
+        },
+        "PR_x_temp": {
+          "boot_mean": -1.4102052019368099,
+          "ci95_lo": -1.6795324562696992,
+          "ci95_hi": -1.0798870363921653,
+          "p_boot": 0.000999000999000999,
+          "n_clusters": 71
+        }
+      }
+    },
+    "pacific_host_neg_control": {
+      "n": 278,
+      "dof": 269,
+      "r2": 0.39065767427563747,
+      "terms": {
+        "int": {
+          "beta": 2.522296735161131,
+          "se": 0.08027087743737699,
+          "t": 31.422314240041676,
+          "p_ols": 5.120282053675489e-92
+        },
+        "is_PAC": {
+          "beta": -0.08355904890370291,
+          "se": 0.07634905025264756,
+          "t": -1.0944346868388888,
+          "p_ols": 0.2747433762789802,
+          "p_perm": 0.2757242757242757
+        },
+        "is_temp": {
+          "beta": -0.5983168609987015,
+          "se": 0.10685586411605871,
+          "t": -5.5992889669476185,
+          "p_ols": 5.307658978372177e-08
+        },
+        "PAC_x_temp": {
+          "beta": 0.1391947210231831,
+          "se": 0.11873582422229761,
+          "t": 1.1723060157697835,
+          "p_ols": 0.24211137508752684,
+          "p_perm": 0.24375624375624375
+        },
+        "is_GOPH": {
+          "beta": -0.6922857917952883,
+          "se": 0.07567723618288631,
+          "t": -9.147873610530217,
+          "p_ols": 1.4872692316295534e-17
+        },
+        "is_ASPEC": {
+          "beta": -0.5630473620089949,
+          "se": 0.09494821243073062,
+          "t": -5.930046997143474,
+          "p_ols": 9.269537855344808e-09
+        },
+        "is_male": {
+          "beta": 0.044623090883592204,
+          "se": 0.058925120944173945,
+          "t": 0.757284671946086,
+          "p_ols": 0.44954214783032986
+        },
+        "is_oe": {
+          "beta": -0.10920738120653344,
+          "se": 0.06398190845512139,
+          "t": -1.706847823758405,
+          "p_ols": 0.08900431508920727
+        },
+        "yr2018": {
+          "beta": -0.003093558583095374,
+          "se": 0.06820441257486944,
+          "t": -0.04535716189476024,
+          "p_ols": 0.9638562781061762
+        }
+      }
+    },
+    "co2_buffering": [
+      {
+        "species": "CUR",
+        "n_amb": 33,
+        "n_elev": 36,
+        "plant_card_amb": 2.27140629046875,
+        "plant_card_elev": 1.0957311932424243,
+        "plant_card_pct_chg": -51.75978873351195,
+        "plant_card_mw_p": 0.0006007011554643279,
+        "bf_card_amb": 4.087042646333333,
+        "bf_card_elev": 4.111112783027776,
+        "bf_card_pct_chg": 0.5889377424538925,
+        "bf_card_mw_p": 0.7411402492243138,
+        "plant_pol_amb": 3.18449129003125,
+        "bf_pol_amb": 3.295597749757576,
+        "n_paired": 65,
+        "paired_rho": -0.06599650349650349,
+        "paired_p": 0.6014428437078343,
+        "inoc_n_amb": 13,
+        "inoc_n_elev": 16,
+        "inf_rate_amb": 0.5384615384615384,
+        "inf_rate_elev": 0.5625,
+        "spore_med_amb": 4.69897869,
+        "spore_med_elev": 4.6955635275,
+        "spore_mw_p": 0.8004048888330577
+      },
+      {
+        "species": "SYR",
+        "n_amb": 31,
+        "n_elev": 30,
+        "plant_card_amb": 0.11471986154545455,
+        "plant_card_elev": 0.03560012328571428,
+        "plant_card_pct_chg": -68.96777697765201,
+        "plant_card_mw_p": 0.026772247360482657,
+        "bf_card_amb": 1.5662953412580645,
+        "bf_card_elev": 1.6163509796333335,
+        "bf_card_pct_chg": 3.195798203362071,
+        "bf_card_mw_p": 0.9942448108219332,
+        "plant_pol_amb": 4.453026437272727,
+        "bf_pol_amb": 1.1655073715483872,
+        "n_paired": 18,
+        "paired_rho": 0.3126934984520124,
+        "paired_p": 0.2064536417438368,
+        "inoc_n_amb": 12,
+        "inoc_n_elev": 13,
+        "inf_rate_amb": 0.4166666666666667,
+        "inf_rate_elev": 0.38461538461538464,
+        "spore_med_amb": 0.0,
+        "spore_med_elev": 0.0,
+        "spore_mw_p": 0.6672321586409744
+      },
+      {
+        "species": "SPE",
+        "n_amb": 30,
+        "n_elev": 30,
+        "plant_card_amb": 0.03199439569230769,
+        "plant_card_elev": 0.13002294233333334,
+        "plant_card_pct_chg": 306.39286825034276,
+        "plant_card_mw_p": 0.5213769718413681,
+        "bf_card_amb": 2.0605665684,
+        "bf_card_elev": 2.3300248456,
+        "bf_card_pct_chg": 13.076902310864458,
+        "bf_card_mw_p": 0.40353753915408586,
+        "plant_pol_amb": 2.258551799846154,
+        "bf_pol_amb": 0.8216345032666665,
+        "n_paired": 19,
+        "paired_rho": 0.356140350877193,
+        "paired_p": 0.1345057418260472,
+        "inoc_n_amb": 13,
+        "inoc_n_elev": 12,
+        "inf_rate_amb": 0.6923076923076923,
+        "inf_rate_elev": 0.5,
+        "spore_med_amb": 5.419130962,
+        "spore_med_elev": 2.5194610185,
+        "spore_mw_p": 0.3392289690071453
+      },
+      {
+        "species": "INC",
+        "n_amb": 35,
+        "n_elev": 27,
+        "plant_card_amb": 0.05355276471428571,
+        "plant_card_elev": 0.047583165799999994,
+        "plant_card_pct_chg": -11.147134879281534,
+        "plant_card_mw_p": 0.8762626262626263,
+        "bf_card_amb": 0.5709884912571429,
+        "bf_card_elev": 0.3695596931111112,
+        "bf_card_pct_chg": -35.27720807516572,
+        "bf_card_mw_p": 0.03205005307763067,
+        "plant_pol_amb": 1.9886995307142858,
+        "bf_pol_amb": 2.7016179056571428,
+        "n_paired": 12,
+        "paired_rho": 0.18881118881118883,
+        "paired_p": 0.5567370561768314,
+        "inoc_n_amb": 15,
+        "inoc_n_elev": 12,
+        "inf_rate_amb": 0.7333333333333333,
+        "inf_rate_elev": 0.6666666666666666,
+        "spore_med_amb": 5.806604561,
+        "spore_med_elev": 5.5240643335,
+        "spore_mw_p": 0.2659602193642546
+      }
+    ],
+    "decker_wing_replication": {
+      "l.wing.density": {
+        "n": 239,
+        "dof": 231,
+        "r2": 0.10173788677366558,
+        "terms": {
+          "int": {
+            "beta": 100.18047873321551,
+            "se": 1.8608312565437608,
+            "t": 53.83641229204577,
+            "p_ols": 1.0191754198801845e-132
+          },
+          "is_eCO2": {
+            "beta": -0.6686957171981529,
+            "se": 1.6052699242580335,
+            "t": -0.4165627892812036,
+            "p_ols": 0.6773850329697151,
+            "p_perm": 0.6903096903096904
+          },
+          "is_inf": {
+            "beta": 8.173045565988652,
+            "se": 1.9698758203752171,
+            "t": 4.149015629031819,
+            "p_ols": 4.6950744723998164e-05,
+            "p_perm": 0.000999000999000999
+          },
+          "is_clr": {
+            "beta": 3.269364747224512,
+            "se": 2.1538855426301904,
+            "t": 1.5178915882559703,
+            "p_ols": 0.13040909745663645,
+            "p_perm": 0.1258741258741259
+          },
+          "is_male": {
+            "beta": -1.4876988529977098e-14,
+            "se": 1e-15,
+            "t": -14.876988529977096,
+            "p_ols": 1.4642451190499155e-35
+          },
+          "sp_INC": {
+            "beta": -3.9519079517774296,
+            "se": 2.2457790717733968,
+            "t": -1.7597046839771175,
+            "p_ols": 0.07978155708041705
+          },
+          "sp_SPE": {
+            "beta": -5.065345694046033,
+            "se": 2.240299137524287,
+            "t": -2.261013098297066,
+            "p_ols": 0.02468968953706228
+          },
+          "sp_SYR": {
+            "beta": -5.496840051580252,
+            "se": 2.2296126985347793,
+            "t": -2.4653788773236607,
+            "p_ols": 0.014415278251238887
+          }
+        }
+      },
+      "butterfly.mass": {
+        "n": 239,
+        "dof": 231,
+        "r2": 0.07907495393753516,
+        "terms": {
+          "int": {
+            "beta": 0.44736006358679964,
+            "se": 0.012583281659716348,
+            "t": 35.551939127212066,
+            "p_ols": 1.213107294696702e-95
+          },
+          "is_eCO2": {
+            "beta": 0.002887299770942934,
+            "se": 0.010855129139612738,
+            "t": 0.26598483848584964,
+            "p_ols": 0.7904881325036488,
+            "p_perm": 0.7912087912087912
+          },
+          "is_inf": {
+            "beta": -0.031141195222667555,
+            "se": 0.013320660965511487,
+            "t": -2.33781156230124,
+            "p_ols": 0.020251840733283507,
+            "p_perm": 0.02197802197802198
+          },
+          "is_clr": {
+            "beta": -0.005456105448178885,
+            "se": 0.014564968398073171,
+            "t": -0.3746046883905827,
+            "p_ols": 0.7082981504358618,
+            "p_perm": 0.7292707292707292
+          },
+          "is_male": {
+            "beta": 1.682681771697503e-16,
+            "se": 1e-15,
+            "t": 0.1682681771697503,
+            "p_ols": 0.8665195412670924
+          },
+          "sp_INC": {
+            "beta": 0.0021781112045538057,
+            "se": 0.015186369267092336,
+            "t": 0.1434254077617881,
+            "p_ols": 0.8860792526701903
+          },
+          "sp_SPE": {
+            "beta": 0.011526008242003862,
+            "se": 0.015149312948368762,
+            "t": 0.7608271267011454,
+            "p_ols": 0.44753625309589046
+          },
+          "sp_SYR": {
+            "beta": 0.04774825243640973,
+            "se": 0.015077049291322229,
+            "t": 3.1669494152209077,
+            "p_ols": 0.0017481696792172048
+          }
+        }
+      },
+      "l.wing.loading": {
+        "n": 239,
+        "dof": 231,
+        "r2": 0.08347472724260352,
+        "terms": {
+          "int": {
+            "beta": 0.0002908417547539823,
+            "se": 5.45904001997747e-06,
+            "t": 53.27708785604078,
+            "p_ols": 9.510908155813297e-132
+          },
+          "is_eCO2": {
+            "beta": 4.5319082173533654e-06,
+            "se": 4.709310813957044e-06,
+            "t": 0.9623293930657734,
+            "p_ols": 0.3368904332836988,
+            "p_perm": 0.35664335664335667
+          },
+          "is_inf": {
+            "beta": -1.2481171254687267e-05,
+            "se": 5.778939331547804e-06,
+            "t": -2.159768521284055,
+            "p_ols": 0.03182016065140077,
+            "p_perm": 0.03296703296703297
+          },
+          "is_clr": {
+            "beta": 8.800872435142659e-07,
+            "se": 6.318760679841678e-06,
+            "t": 0.13928162310719408,
+            "p_ols": 0.8893489650080063,
+            "p_perm": 0.8921078921078921
+          },
+          "is_male": {
+            "beta": 9.275010772434589e-20,
+            "se": 1e-15,
+            "t": 9.275010772434587e-05,
+            "p_ols": 0.9999260761683451
+          },
+          "sp_INC": {
+            "beta": 2.3756975049047276e-06,
+            "se": 6.588344744170797e-06,
+            "t": 0.36059095222767223,
+            "p_ols": 0.7187347684860241
+          },
+          "sp_SPE": {
+            "beta": 3.790897646495816e-06,
+            "se": 6.5722684985319e-06,
+            "t": 0.5768020048697978,
+            "p_ols": 0.5646348681972598
+          },
+          "sp_SYR": {
+            "beta": 2.1345819726293012e-05,
+            "se": 6.540918155555007e-06,
+            "t": 3.2634286530805534,
+            "p_ols": 0.0012674548759254631
+          }
+        }
+      },
+      "l.wing.aspect.ratio": {
+        "n": 239,
+        "dof": 231,
+        "r2": 0.07143634591737291,
+        "terms": {
+          "int": {
+            "beta": 1.940063932861915,
+            "se": 0.0068659309356646865,
+            "t": 282.5638578425488,
+            "p_ols": 2.315346827527188e-295
+          },
+          "is_eCO2": {
+            "beta": 0.016406811177244008,
+            "se": 0.005922983287332882,
+            "t": 2.7700248981509437,
+            "p_ols": 0.0060609922610085605,
+            "p_perm": 0.004995004995004995
+          },
+          "is_inf": {
+            "beta": -0.010283974341071207,
+            "se": 0.007268273943147834,
+            "t": -1.4149128694807143,
+            "p_ols": 0.15844063845197842,
+            "p_perm": 0.14585414585414586
+          },
+          "is_clr": {
+            "beta": -0.011725080704626085,
+            "se": 0.007947216775847277,
+            "t": -1.4753694325113007,
+            "p_ols": 0.14147494673562158,
+            "p_perm": 0.12787212787212787
+          },
+          "is_male": {
+            "beta": 8.673617379884035e-17,
+            "se": 1e-15,
+            "t": 0.08673617379884035,
+            "p_ols": 0.9309563589408257
+          },
+          "sp_INC": {
+            "beta": 0.020649526172208374,
+            "se": 0.008286277409267429,
+            "t": 2.492014827926688,
+            "p_ols": 0.013404638697396248
+          },
+          "sp_SPE": {
+            "beta": 0.005004510518457266,
+            "se": 0.008266058031527475,
+            "t": 0.6054289117460367,
+            "p_ols": 0.5454883888840741
+          },
+          "sp_SYR": {
+            "beta": 0.014057471095694888,
+            "se": 0.008226628152116253,
+            "t": 1.7087767716933557,
+            "p_ols": 0.08883544870618622
+          }
+        }
+      },
+      "l.wing.area": {
+        "n": 239,
+        "dof": 231,
+        "r2": 0.04323760875876537,
+        "terms": {
+          "int": {
+            "beta": 761.0235960320546,
+            "se": 10.574495335841274,
+            "t": 71.96784072074206,
+            "p_ols": 3.455605377742787e-160
+          },
+          "is_eCO2": {
+            "beta": -6.937820903885081,
+            "se": 9.122223880934502,
+            "t": -0.760540521087754,
+            "p_ols": 0.4477071438381534,
+            "p_perm": 0.43756243756243757
+          },
+          "is_inf": {
+            "beta": -18.0430400347861,
+            "se": 11.19415992261111,
+            "t": -1.6118261807517078,
+            "p_ols": 0.10836518909944723,
+            "p_perm": 0.10989010989010989
+          },
+          "is_clr": {
+            "beta": -8.474470068908214,
+            "se": 12.23982698290584,
+            "t": -0.6923684526540834,
+            "p_ols": 0.48940137135755385,
+            "p_perm": 0.4985014985014985
+          },
+          "is_male": {
+            "beta": 4.3520742565306136e-14,
+            "se": 4.617543910908243e-15,
+            "t": 9.42508472144575,
+            "p_ols": 4.6966466008814105e-18
+          },
+          "sp_INC": {
+            "beta": -0.6889838306748923,
+            "se": 12.762027849804259,
+            "t": -0.05398701826884509,
+            "p_ols": 0.9569921678259854
+          },
+          "sp_SPE": {
+            "beta": 11.19077015020487,
+            "se": 12.730887176003693,
+            "t": 0.8790251610506947,
+            "p_ols": 0.3803010882188689
+          },
+          "sp_SYR": {
+            "beta": 28.17386884183343,
+            "se": 12.67015963885925,
+            "t": 2.223639610303288,
+            "p_ols": 0.027140712663799756
+          }
+        }
+      }
+    },
+    "tao_survival": {
+      "uninfected": {
+        "n": 82,
+        "surv_rate": 0.6219512195121951,
+        "card_r": -0.4241633154086434,
+        "card_p": 7.150836634329867e-05,
+        "nonpol_r": 0.09679288191496557,
+        "nonpol_p": 0.38699785082462707
+      },
+      "infected": {
+        "n": 115,
+        "surv_rate": 0.591304347826087,
+        "card_r": -0.3066272966652024,
+        "card_p": 0.0008592909944290485,
+        "nonpol_r": -0.018313154048388146,
+        "nonpol_p": 0.8459741904191516
+      }
+    },
+    "tao_longevity_interaction": {
+      "n": 117,
+      "dof": 111,
+      "r2": 0.3148551492886832,
+      "terms": {
+        "int": {
+          "beta": 15.217778082381699,
+          "se": 0.5639456233268026,
+          "t": 26.984477674655345,
+          "p_ols": 1.4141884393372658e-50
+        },
+        "Parasite": {
+          "beta": -4.788504100432047,
+          "se": 0.7366641348905612,
+          "t": -6.500254150615636,
+          "p_ols": 2.3641604812742832e-09,
+          "p_perm": 0.000999000999000999
+        },
+        "NP_c": {
+          "beta": -6.534649091806231,
+          "se": 3.490290863903547,
+          "t": -1.8722362538283899,
+          "p_ols": 0.06380576998770084,
+          "p_perm": 0.06893106893106893
+        },
+        "P_x_NP": {
+          "beta": 12.388322195437635,
+          "se": 4.363404677287942,
+          "t": 2.8391412467242323,
+          "p_ols": 0.005381036160950277,
+          "p_perm": 0.01098901098901099
+        },
+        "C_c": {
+          "beta": -0.06521223583730809,
+          "se": 0.11386796485666893,
+          "t": -0.5727004598650187,
+          "p_ols": 0.56800577837307,
+          "p_perm": 0.5674325674325674
+        },
+        "P_x_C": {
+          "beta": 0.1585475985468432,
+          "se": 0.13069455403197353,
+          "t": 1.213115571044036,
+          "p_ols": 0.22766093155294248,
+          "p_perm": 0.2007992007992008
+        }
+      }
+    },
+    "tao_spore_ols": {
+      "n": 68,
+      "dof": 65,
+      "r2": 0.21363325287405655,
+      "terms": {
+        "int": {
+          "beta": 5.807977161609745,
+          "se": 0.20559981383536535,
+          "t": 28.24894173425906,
+          "p_ols": 3.2328046598685817e-38
+        },
+        "Nonpolarity": {
+          "beta": -1.0607237736491841,
+          "se": 0.2872625781203492,
+          "t": -3.692523337323777,
+          "p_ols": 0.0004567682713715737,
+          "p_perm": 0.000999000999000999
+        },
+        "Cardenolide": {
+          "beta": -0.0005764238917171927,
+          "se": 0.00703719505367767,
+          "t": -0.08191102951110484,
+          "p_ols": 0.934969173691279,
+          "p_perm": 0.935064935064935
+        }
+      }
+    },
+    "tao_stratified": {
+      "uninf_n": 49,
+      "uninf_long_mean": 15.040816326530612,
+      "uninf_nonpol_r": -0.2924757717380067,
+      "uninf_nonpol_p": 0.041419198681032304,
+      "inf_n": 68,
+      "inf_long_mean": 10.338235294117647,
+      "inf_nonpol_r": 0.1977453624674078,
+      "inf_nonpol_p": 0.10600273497399981,
+      "inf_spore_nonpol_r": -0.46211695779955464,
+      "inf_spore_nonpol_p": 7.275386814677945e-05,
+      "inf_spore_card_r": 0.22063768637910097,
+      "inf_spore_card_p": 0.07059933537969675
+    }
+  },
+  "pillar3_insecticide_toxicology": {
+    "total_individuals_audited": 9765,
+    "stage_matrix": [
+      {
+        "code": "CTR",
+        "name": "Chlorantraniliprole",
+        "class": "Anthranilic diamide",
+        "cut_I1_ld50_ugg": 0.003399078332680318,
+        "cut_I1_ci_lo": 0.001466447699774326,
+        "cut_I1_ci_hi": 0.007180750134786088,
+        "cut_I1_n": 198,
+        "cut_I3_ld50_ugg": 0.06356354443597778,
+        "cut_I3_ci_lo": 0.037171849779583446,
+        "cut_I3_ci_hi": 0.1174204936285529,
+        "cut_I3_n": 198,
+        "cut_I5_ld50_ugg": 0.1401582448863318,
+        "cut_I5_ci_lo": 0.10036451264882697,
+        "cut_I5_ci_hi": 0.20204203966606035,
+        "cut_I5_n": 197,
+        "diet_I2_lc50_ppm": 0.0036090266682880785,
+        "diet_I2_ci_lo": 0.0017298209069463802,
+        "diet_I2_ci_hi": 0.007483901946113924,
+        "diet_I2_n": 264,
+        "diet_I3_lc50_ppm": 0.041792904933318505,
+        "diet_I3_ci_lo": 0.017445695257236563,
+        "diet_I3_ci_hi": 0.09402823988221332,
+        "diet_I3_n": 198,
+        "diet_I5_lc50_ppm": 0.41141158114923737,
+        "diet_I5_ci_lo": 0.15642756189733353,
+        "diet_I5_ci_hi": 1.0780108687725882,
+        "diet_I5_n": 197,
+        "chronic_larva_lc50_ppm": 0.0006559646221620541,
+        "chronic_larva_ci_lo": 0.0003398916208151566,
+        "chronic_larva_ci_hi": 0.001337591514170517,
+        "chronic_eclosion_ec50_ppm": 0.0005747749641341655,
+        "chronic_n": 190,
+        "chronic_vs_acuteI2_ratio": 5.501861756496495,
+        "egg_ld50_ug_egg": 3.5889384937991216e-07,
+        "egg_mort": 0.725,
+        "egg_n": 80,
+        "pupa_n": 51,
+        "pupa_max_ug": 0.47,
+        "pupa_mort": 0.7450980392156863,
+        "pupa_ld50_ug": 0.004214861579454392,
+        "adult_top_n": 40,
+        "adult_top_max_ugg": 93.3920704845815,
+        "adult_top_mort": 0.375,
+        "adult_top_ld50_ugg": 27.70320075291933,
+        "adult_top_ci_lo": 13.545266160282079,
+        "adult_top_ci_hi": 84.83301503725686,
+        "ontogenetic_adult_vs_I1_ratio": 8150.20956903755,
+        "ontogenetic_is_lower_bound": false
+      },
+      {
+        "code": "BCF",
+        "name": "Beta-cyfluthrin",
+        "class": "Pyrethroid",
+        "cut_I1_ld50_ugg": 0.004040717529846745,
+        "cut_I1_ci_lo": 0.0023181427132878555,
+        "cut_I1_ci_hi": 0.006544986191904798,
+        "cut_I1_n": 252,
+        "cut_I3_ld50_ugg": 0.010270809537326878,
+        "cut_I3_ci_lo": 0.005781988126640526,
+        "cut_I3_ci_hi": 0.017218280328903015,
+        "cut_I3_n": 198,
+        "cut_I5_ld50_ugg": 0.0477640639897768,
+        "cut_I5_ci_lo": 0.03643555189170281,
+        "cut_I5_ci_hi": 0.06397784957570476,
+        "cut_I5_n": 198,
+        "diet_I2_lc50_ppm": 0.13310915590993763,
+        "diet_I2_ci_lo": 0.07863193299807189,
+        "diet_I2_ci_hi": 0.21537936195552174,
+        "diet_I2_n": 264,
+        "diet_I3_lc50_ppm": 0.6771428697704709,
+        "diet_I3_ci_lo": 0.39853823137834055,
+        "diet_I3_ci_hi": 1.100764580441684,
+        "diet_I3_n": 197,
+        "diet_I5_lc50_ppm": 0.2840234196765355,
+        "diet_I5_ci_lo": 0.1412365177793978,
+        "diet_I5_ci_hi": 0.5396437055098852,
+        "diet_I5_n": 197,
+        "chronic_larva_lc50_ppm": null,
+        "chronic_larva_ci_lo": null,
+        "chronic_larva_ci_hi": null,
+        "chronic_eclosion_ec50_ppm": null,
+        "chronic_n": 0,
+        "chronic_vs_acuteI2_ratio": null,
+        "egg_ld50_ug_egg": 4.741575089913359e-07,
+        "egg_mort": 0.7375,
+        "egg_n": 80,
+        "pupa_n": 52,
+        "pupa_max_ug": 0.93,
+        "pupa_mort": 0.5384615384615384,
+        "pupa_ld50_ug": 0.08865918288621713,
+        "adult_top_n": 61,
+        "adult_top_max_ugg": 11.772151898734178,
+        "adult_top_mort": 0.7213114754098361,
+        "adult_top_ld50_ugg": 0.15848352079209782,
+        "adult_top_ci_lo": 0.09990663173257242,
+        "adult_top_ci_hi": 0.2588999557296014,
+        "ontogenetic_adult_vs_I1_ratio": 39.22162824336517,
+        "ontogenetic_is_lower_bound": false
+      },
+      {
+        "code": "CDN",
+        "name": "Clothianidin",
+        "class": "Neonicotinoid",
+        "cut_I1_ld50_ugg": 0.19246502089872877,
+        "cut_I1_ci_lo": 0.10347769264659512,
+        "cut_I1_ci_hi": 0.3244573035560494,
+        "cut_I1_n": 126,
+        "cut_I3_ld50_ugg": 0.9577282095371914,
+        "cut_I3_ci_lo": 0.5114449475395166,
+        "cut_I3_ci_hi": 1.7316271348116037,
+        "cut_I3_n": 110,
+        "cut_I5_ld50_ugg": 0.4582810413128611,
+        "cut_I5_ci_lo": 0.20989109180821075,
+        "cut_I5_ci_hi": 1.1075136922139408,
+        "cut_I5_n": 191,
+        "diet_I2_lc50_ppm": 1.891835055389881,
+        "diet_I2_ci_lo": 1.280705506290163,
+        "diet_I2_ci_hi": 2.820059100206648,
+        "diet_I2_n": 263,
+        "diet_I3_lc50_ppm": 2.6603066646245526,
+        "diet_I3_ci_lo": 1.3363154562569084,
+        "diet_I3_ci_hi": 5.275689406600389,
+        "diet_I3_n": 197,
+        "diet_I5_lc50_ppm": 0.2191715019654006,
+        "diet_I5_ci_lo": 0.09112579987649276,
+        "diet_I5_ci_hi": 0.4894303880178019,
+        "diet_I5_n": 197,
+        "chronic_larva_lc50_ppm": 0.018554764111208127,
+        "chronic_larva_ci_lo": 0.008083569738452097,
+        "chronic_larva_ci_hi": 0.04525120700745735,
+        "chronic_eclosion_ec50_ppm": 0.01045711730094197,
+        "chronic_n": 180,
+        "chronic_vs_acuteI2_ratio": 101.9595314740275,
+        "egg_ld50_ug_egg": 2.966806004249729e-05,
+        "egg_mort": 0.7,
+        "egg_n": 80,
+        "pupa_n": 20,
+        "pupa_max_ug": 7.9,
+        "pupa_mort": 0.0,
+        "pupa_ld50_ug": null,
+        "adult_top_n": 20,
+        "adult_top_max_ugg": 144.954128440367,
+        "adult_top_mort": 0.0,
+        "adult_top_ld50_ugg": null,
+        "adult_top_ci_lo": null,
+        "adult_top_ci_hi": null,
+        "ontogenetic_adult_vs_I1_ratio": 753.1453131768756,
+        "ontogenetic_is_lower_bound": true
+      },
+      {
+        "code": "IMI",
+        "name": "Imidacloprid",
+        "class": "Neonicotinoid",
+        "cut_I1_ld50_ugg": 4.959568005125244,
+        "cut_I1_ci_lo": 3.6812790945688687,
+        "cut_I1_ci_hi": 6.691675882823396,
+        "cut_I1_n": 198,
+        "cut_I3_ld50_ugg": 4.299510612405663,
+        "cut_I3_ci_lo": 2.532888664088704,
+        "cut_I3_ci_hi": 6.604729302173218,
+        "cut_I3_n": 198,
+        "cut_I5_ld50_ugg": 2.3711058383694197,
+        "cut_I5_ci_lo": 1.4749309082239908,
+        "cut_I5_ci_hi": 4.572268925543823,
+        "cut_I5_n": 198,
+        "diet_I2_lc50_ppm": 4.9369062464098885,
+        "diet_I2_ci_lo": 3.3162290716744702,
+        "diet_I2_ci_hi": 7.537325752871131,
+        "diet_I2_n": 197,
+        "diet_I3_lc50_ppm": 11.142672581498285,
+        "diet_I3_ci_lo": 6.828773551993048,
+        "diet_I3_ci_hi": 20.96157967041101,
+        "diet_I3_n": 198,
+        "diet_I5_lc50_ppm": 2.514184497126583,
+        "diet_I5_ci_lo": 0.9637894470134782,
+        "diet_I5_ci_hi": 6.0487909473249815,
+        "diet_I5_n": 197,
+        "chronic_larva_lc50_ppm": 0.0590351069132018,
+        "chronic_larva_ci_lo": 0.032730929195711654,
+        "chronic_larva_ci_hi": 0.10434654436911969,
+        "chronic_eclosion_ec50_ppm": 0.042507200944357705,
+        "chronic_n": 120,
+        "chronic_vs_acuteI2_ratio": 83.62661650919898,
+        "egg_ld50_ug_egg": 0.0005051014857705782,
+        "egg_mort": 0.725,
+        "egg_n": 80,
+        "pupa_n": 20,
+        "pupa_max_ug": 14.0,
+        "pupa_mort": 0.0,
+        "pupa_ld50_ug": null,
+        "adult_top_n": 60,
+        "adult_top_max_ugg": 140.0,
+        "adult_top_mort": 0.3333333333333333,
+        "adult_top_ld50_ugg": 79.37030503537265,
+        "adult_top_ci_lo": 51.82222644942192,
+        "adult_top_ci_hi": 148.09706011551313,
+        "ontogenetic_adult_vs_I1_ratio": 16.003471462302958,
+        "ontogenetic_is_lower_bound": false
+      },
+      {
+        "code": "TMX",
+        "name": "Thiamethoxam",
+        "class": "Neonicotinoid",
+        "cut_I1_ld50_ugg": 3.45250118721113,
+        "cut_I1_ci_lo": 1.8271782665204415,
+        "cut_I1_ci_hi": 6.491732736111953,
+        "cut_I1_n": 198,
+        "cut_I3_ld50_ugg": 6.846873712434166,
+        "cut_I3_ci_lo": 4.635199231263846,
+        "cut_I3_ci_hi": 10.316679837622717,
+        "cut_I3_n": 253,
+        "cut_I5_ld50_ugg": 28.64706604300385,
+        "cut_I5_ci_lo": 21.218011293312667,
+        "cut_I5_ci_hi": 39.68714052499665,
+        "cut_I5_n": 198,
+        "diet_I2_lc50_ppm": 1.416304119650984,
+        "diet_I2_ci_lo": 0.7517138982878744,
+        "diet_I2_ci_hi": 2.572138444529376,
+        "diet_I2_n": 198,
+        "diet_I3_lc50_ppm": 4.580992808276683,
+        "diet_I3_ci_lo": 2.720694748192496,
+        "diet_I3_ci_hi": 7.638254634071398,
+        "diet_I3_n": 197,
+        "diet_I5_lc50_ppm": 14.136386626590024,
+        "diet_I5_ci_lo": 6.736480789014347,
+        "diet_I5_ci_hi": 32.14858165080104,
+        "diet_I5_n": 207,
+        "chronic_larva_lc50_ppm": 0.30870899302216426,
+        "chronic_larva_ci_lo": 0.1729039910066465,
+        "chronic_larva_ci_hi": 0.5526625468480227,
+        "chronic_eclosion_ec50_ppm": 0.1879622702391019,
+        "chronic_n": 180,
+        "chronic_vs_acuteI2_ratio": 4.587829158411651,
+        "egg_ld50_ug_egg": 0.010555741704930408,
+        "egg_mort": 0.625,
+        "egg_n": 80,
+        "pupa_n": 20,
+        "pupa_max_ug": 24.0,
+        "pupa_mort": 0.0,
+        "pupa_ld50_ug": null,
+        "adult_top_n": 20,
+        "adult_top_max_ugg": 44.44444444444444,
+        "adult_top_mort": 0.05,
+        "adult_top_ld50_ugg": null,
+        "adult_top_ci_lo": null,
+        "adult_top_ci_hi": null,
+        "ontogenetic_adult_vs_I1_ratio": 12.873114891046827,
+        "ontogenetic_is_lower_bound": true
+      },
+      {
+        "code": "CFS",
+        "name": "Chlorpyrifos",
+        "class": "Organophosphate",
+        "cut_I1_ld50_ugg": 56.49752828184782,
+        "cut_I1_ci_lo": 41.03746709765818,
+        "cut_I1_ci_hi": 77.75875495189088,
+        "cut_I1_n": 198,
+        "cut_I3_ld50_ugg": 16.676514290961013,
+        "cut_I3_ci_lo": 12.252217970248813,
+        "cut_I3_ci_hi": 22.96352187583146,
+        "cut_I3_n": 198,
+        "cut_I5_ld50_ugg": 18.20147625840541,
+        "cut_I5_ci_lo": 15.573291189888716,
+        "cut_I5_ci_hi": 21.52924771197188,
+        "cut_I5_n": 198,
+        "diet_I2_lc50_ppm": 3.8155082194674743,
+        "diet_I2_ci_lo": 1.9252972758564664,
+        "diet_I2_ci_hi": 8.186420224736207,
+        "diet_I2_n": 263,
+        "diet_I3_lc50_ppm": 3.474771273852931,
+        "diet_I3_ci_lo": 1.567317672403555,
+        "diet_I3_ci_hi": 8.927356864553483,
+        "diet_I3_n": 198,
+        "diet_I5_lc50_ppm": 6.144130274694933,
+        "diet_I5_ci_lo": 2.530367570539314,
+        "diet_I5_ci_hi": 17.427600616366618,
+        "diet_I5_n": 196,
+        "chronic_larva_lc50_ppm": 1.397254254870799,
+        "chronic_larva_ci_lo": 0.6319520214642965,
+        "chronic_larva_ci_hi": 3.028289133720596,
+        "chronic_eclosion_ec50_ppm": 0.5635125842360895,
+        "chronic_n": 160,
+        "chronic_vs_acuteI2_ratio": 2.7307186263106327,
+        "egg_ld50_ug_egg": 0.23242248887281278,
+        "egg_mort": 0.5375,
+        "egg_n": 80,
+        "pupa_n": 20,
+        "pupa_max_ug": 56.0,
+        "pupa_mort": 0.0,
+        "pupa_ld50_ug": null,
+        "adult_top_n": 60,
+        "adult_top_max_ugg": 736.8421052631579,
+        "adult_top_mort": 0.7166666666666667,
+        "adult_top_ld50_ugg": 14.954942978601967,
+        "adult_top_ci_lo": 9.312669028370683,
+        "adult_top_ci_hi": 29.848876000012726,
+        "ontogenetic_adult_vs_I1_ratio": 0.2647008361851976,
+        "ontogenetic_is_lower_bound": false
+      }
+    ],
+    "solvent_controls": {
+      "egg_acetone": {
+        "n": 80,
+        "mort": 0.2125
+      },
+      "pupa_acetone": {
+        "n": 52,
+        "mort": 0.0
+      },
+      "adult_topical_acetone": {
+        "n": 21,
+        "mort": 0.19047619047619047
+      },
+      "adult_topical_dmf": {
+        "n": 20,
+        "mort": 0.05
+      },
+      "adult_oral_acetone": {
+        "n": 22,
+        "mort": 0.18181818181818182
+      },
+      "larva_cuticular_ctrl_mean_mort": 0.08067226890756303,
+      "larva_dietary_ctrl_mean_mort": 0.11829652996845426,
+      "chronic_larva_ctrl_mort": 0.17894736842105263
+    },
+    "pupa_cb_vs_neonic_cfs_fisher_p": 3.278882916243202e-23,
+    "arrested_ecdysis_audit": {
+      "by_chem": {
+        "CDN": {
+          "yes": 28,
+          "n_scored": 69,
+          "rate": 0.4057971014492754
+        },
+        "IMI": {
+          "yes": 27,
+          "n_scored": 43,
+          "rate": 0.627906976744186
+        },
+        "TMX": {
+          "yes": 26,
+          "n_scored": 74,
+          "rate": 0.35135135135135137
+        },
+        "CTR": {
+          "yes": 6,
+          "n_scored": 58,
+          "rate": 0.10344827586206896
+        },
+        "CFS": {
+          "yes": 2,
+          "n_scored": 60,
+          "rate": 0.03333333333333333
+        }
+      },
+      "neonic_yes": 81,
+      "neonic_n": 186,
+      "neonic_rate": 0.43548387096774194,
+      "non_neonic_yes": 8,
+      "non_neonic_n": 118,
+      "non_neonic_rate": 0.06779661016949153,
+      "fisher_or": 10.607142857142858,
+      "fisher_p": 5.54046573595807e-13,
+      "ctrl_yes": 5,
+      "ctrl_n": 34
+    },
+    "agdrift_summary": [
+      {
+        "route": "Dietary",
+        "percentile": "50th percentile",
+        "insecticide": "BCF",
+        "mort_0m": 91.66666666666667,
+        "mort_15m": 26.583333333333332,
+        "mort_30m": 19.083333333333332,
+        "mort_60m": 11.75
+      },
+      {
+        "route": "Dietary",
+        "percentile": "50th percentile",
+        "insecticide": "CFS",
+        "mort_0m": 96.08333333333333,
+        "mort_15m": 45.25,
+        "mort_30m": 35.916666666666664,
+        "mort_60m": 26.25
+      },
+      {
+        "route": "Dietary",
+        "percentile": "50th percentile",
+        "insecticide": "CTR",
+        "mort_0m": 93.16666666666667,
+        "mort_15m": 67.58333333333333,
+        "mort_30m": 62.083333333333336,
+        "mort_60m": 55.75
+      },
+      {
+        "route": "Dietary",
+        "percentile": "50th percentile",
+        "insecticide": "IMI",
+        "mort_0m": 73.25,
+        "mort_15m": 6.916666666666667,
+        "mort_30m": 4.083333333333333,
+        "mort_60m": 2.3333333333333335
+      },
+      {
+        "route": "Dietary",
+        "percentile": "50th percentile",
+        "insecticide": "TMX",
+        "mort_0m": 58.5,
+        "mort_15m": 7.5,
+        "mort_30m": 3.0,
+        "mort_60m": 1.0
+      },
+      {
+        "route": "Dietary",
+        "percentile": "90th percentile",
+        "insecticide": "BCF",
+        "mort_0m": 94.33333333333333,
+        "mort_15m": 18.666666666666668,
+        "mort_30m": 12.88888888888889,
+        "mort_60m": 8.0
+      },
+      {
+        "route": "Dietary",
+        "percentile": "90th percentile",
+        "insecticide": "CFS",
+        "mort_0m": 96.66666666666667,
+        "mort_15m": 36.44444444444444,
+        "mort_30m": 30.555555555555557,
+        "mort_60m": 22.11111111111111
+      },
+      {
+        "route": "Dietary",
+        "percentile": "90th percentile",
+        "insecticide": "CTR",
+        "mort_0m": 93.77777777777777,
+        "mort_15m": 66.22222222222223,
+        "mort_30m": 61.333333333333336,
+        "mort_60m": 56.0
+      },
+      {
+        "route": "Dietary",
+        "percentile": "90th percentile",
+        "insecticide": "IMI",
+        "mort_0m": 78.55555555555556,
+        "mort_15m": 4.222222222222222,
+        "mort_30m": 2.7777777777777777,
+        "mort_60m": 2.0
+      },
+      {
+        "route": "Dietary",
+        "percentile": "90th percentile",
+        "insecticide": "TMX",
+        "mort_0m": 65.66666666666667,
+        "mort_15m": 0.3333333333333333,
+        "mort_30m": 0.3333333333333333,
+        "mort_60m": 0.0
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "50th percentile",
+        "insecticide": "BCF",
+        "mort_0m": 99.91666666666667,
+        "mort_15m": 67.58333333333333,
+        "mort_30m": 60.0,
+        "mort_60m": 50.0
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "50th percentile",
+        "insecticide": "CFS",
+        "mort_0m": 98.41666666666667,
+        "mort_15m": 9.333333333333334,
+        "mort_30m": 2.75,
+        "mort_60m": 0.25
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "50th percentile",
+        "insecticide": "CTR",
+        "mort_0m": 99.58333333333333,
+        "mort_15m": 58.583333333333336,
+        "mort_30m": 50.666666666666664,
+        "mort_60m": 41.666666666666664
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "50th percentile",
+        "insecticide": "IMI",
+        "mort_0m": 74.91666666666667,
+        "mort_15m": 2.75,
+        "mort_30m": 0.9166666666666666,
+        "mort_60m": 0.25
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "50th percentile",
+        "insecticide": "TMX",
+        "mort_0m": 36.0,
+        "mort_15m": 3.5,
+        "mort_30m": 1.5,
+        "mort_60m": 0.3333333333333333
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "90th percentile",
+        "insecticide": "BCF",
+        "mort_0m": 100.0,
+        "mort_15m": 64.55555555555556,
+        "mort_30m": 56.77777777777778,
+        "mort_60m": 48.666666666666664
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "90th percentile",
+        "insecticide": "CFS",
+        "mort_0m": 99.33333333333333,
+        "mort_15m": 0.0,
+        "mort_30m": 0.0,
+        "mort_60m": 0.0
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "90th percentile",
+        "insecticide": "CTR",
+        "mort_0m": 99.66666666666667,
+        "mort_15m": 53.0,
+        "mort_30m": 45.111111111111114,
+        "mort_60m": 38.666666666666664
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "90th percentile",
+        "insecticide": "IMI",
+        "mort_0m": 81.66666666666667,
+        "mort_15m": 0.5555555555555556,
+        "mort_30m": 0.2222222222222222,
+        "mort_60m": 0.1111111111111111
+      },
+      {
+        "route": "Cuticular",
+        "percentile": "90th percentile",
+        "insecticide": "TMX",
+        "mort_0m": 42.333333333333336,
+        "mort_15m": 0.3333333333333333,
+        "mort_30m": 0.0,
+        "mort_60m": 0.0
+      }
+    ],
+    "adult_cage_tolerance": {
+      "CL": {
+        "n_total": 180,
+        "max_conc_ppb": 531.0,
+        "surv_0ppb": 1.0,
+        "surv_max_ppb": 0.9666666666666667,
+        "surv_fisher_p": 0.4761904761904762,
+        "longevity_n": 156,
+        "longevity_rho": -0.05186424912052666,
+        "longevity_p": 0.5202192940348478,
+        "feeding_rho": 0.04651871055756176,
+        "feeding_p": 0.5629041429256667,
+        "cage_flying_rho": -0.04782689823909817,
+        "cage_flying_p": 0.5611123427781968,
+        "eggs_n": 20,
+        "eggs_0ppb_mean": 262.0,
+        "eggs_max_mean": 194.25,
+        "eggs_rho": 0.033735348518340154,
+        "eggs_p": 0.8877165198428937
+      },
+      "IM": {
+        "n_total": 180,
+        "max_conc_ppb": 386.0,
+        "surv_0ppb": 1.0,
+        "surv_max_ppb": 0.9393939393939394,
+        "surv_fisher_p": 0.49230769230769234,
+        "longevity_n": 162,
+        "longevity_rho": 0.001721044838389848,
+        "longevity_p": 0.982658774581916,
+        "feeding_rho": -0.017371698044942974,
+        "feeding_p": 0.8257958057948477,
+        "cage_flying_rho": -0.014962388700618846,
+        "cage_flying_p": 0.8515113644568995,
+        "eggs_n": 20,
+        "eggs_0ppb_mean": 288.25,
+        "eggs_max_mean": 73.75,
+        "eggs_rho": -0.3434871849140088,
+        "eggs_p": 0.13813807175818515
+      }
+    },
+    "adult_flight_mill": {
+      "groups": {
+        "Ctrl": {
+          "n": 25,
+          "conc_ppm": 0.0,
+          "surv_n": 23,
+          "surv_rate": 0.92,
+          "flown_n": 21,
+          "flown_rate": 0.84,
+          "dist_itt_mean_km": 1.8957662366799999,
+          "dist_itt_med_km": 2.243227924,
+          "dist_flyers_mean_km": 2.2568645674761902,
+          "dist_flyers_med_km": 2.347362295,
+          "speed_flyers_mean_ms": 0.8541091225714285,
+          "time_flyers_mean_s": 2640.5004761904765
+        },
+        "CL1": {
+          "n": 19,
+          "conc_ppm": 1.0,
+          "surv_n": 11,
+          "surv_rate": 0.5789473684210527,
+          "flown_n": 10,
+          "flown_rate": 0.5263157894736842,
+          "dist_itt_mean_km": 0.7243733048947368,
+          "dist_itt_med_km": 0.368809233,
+          "dist_flyers_mean_km": 1.3745737064,
+          "dist_flyers_med_km": 1.0261574545,
+          "speed_flyers_mean_ms": 0.9168179849,
+          "time_flyers_mean_s": 1477.0023999999999
+        },
+        "CL5": {
+          "n": 22,
+          "conc_ppm": 5.0,
+          "surv_n": 12,
+          "surv_rate": 0.5454545454545454,
+          "flown_n": 4,
+          "flown_rate": 0.18181818181818182,
+          "dist_itt_mean_km": 0.031358646,
+          "dist_itt_med_km": 0.0,
+          "dist_flyers_mean_km": 0.172472553,
+          "dist_flyers_med_km": 0.15837102349999999,
+          "speed_flyers_mean_ms": 0.39203339574999996,
+          "time_flyers_mean_s": 392.91499999999996
+        }
+      },
+      "tests": {
+        "Ctrl_vs_CL1": {
+          "surv_fisher_p": 0.011423722144085163,
+          "flown_fisher_p": 0.04374864492561599,
+          "dist_itt_mw_p": 0.004229695918219508,
+          "dist_itt_perm_p": 0.003996003996003996,
+          "dist_flyers_mw_p": 0.022514269704440905,
+          "speed_flyers_mw_p": 0.3212465525328585
+        },
+        "Ctrl_vs_CL5": {
+          "surv_fisher_p": 0.006038868640092376,
+          "flown_fisher_p": 7.327826660305935e-06,
+          "dist_itt_mw_p": 6.21302709255964e-07,
+          "dist_itt_perm_p": 0.000999000999000999,
+          "dist_flyers_mw_p": 0.00031620553359683795,
+          "speed_flyers_mw_p": 0.00031620553359683795
+        }
+      }
+    }
+  }
+}
