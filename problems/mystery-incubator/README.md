@@ -79,27 +79,28 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 20 follow-ups"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 21 follow-ups"]
   e2["2 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1"]
-  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 18 follow-ups"]
+  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 19 follow-ups"]
   e4["4 · Cross-Quire Voynich Audit: MDL Order Inversion, Hand-…<br/>Result · cites 3 · 3 follow-ups"]
   e5["5 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 3 · 3 follow-ups"]
-  e6["6 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3 · 4 follow-ups"]
+  e6["6 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3 · 5 follow-ups"]
   e7["7 · Empirical Navigation Benchmark, Captive-Reared Defici…<br/>Result · cites 3 · 4 follow-ups"]
-  e8["8 · Tri-Script Empirical Benchmark: Proto-Elamite Grooved…<br/>Result · cites 6 · 3 follow-ups"]
+  e8["8 · Tri-Script Empirical Benchmark: Proto-Elamite Grooved…<br/>Result · cites 6 · 4 follow-ups"]
   e9["9 · Second-Order Humpback Phrase Self-Similarity Referee,…<br/>Result · cites 5 · 1 follow-ups"]
   e10["10 · Voynich Invariance ＆ Mechanism Audit: Single-Glyph Co…<br/>Result · cites 4 · 1 follow-ups"]
   e11["11 · Mechanistic Decomposition of Monarch East-Coast Yaw a…<br/>Result · cites 7"]
-  e12["12 · Six-Script Deciphered-Anchor Phase Diagram, Linear A↔…<br/>Result · cites 8 · 1 follow-ups"]
+  e12["12 · Six-Script Deciphered-Anchor Phase Diagram, Linear A↔…<br/>Result · cites 8 · 2 follow-ups"]
   e13["13 · Second-Order Hierarchy and Six-Sanctuary Confounder D…<br/>Result · cites 5"]
   e14["14 · Mechanistic Decomposition of Monarch East Coast Yaw （…<br/>Result · cites 7 · 2 follow-ups"]
   e15["15 · Six-Script Deciphered-Anchor Phase Diagram, Linear A/…<br/>Result · cites 8"]
   e16["16 · Grapheme-Invariant Voynich LOQO MDL, Stolfi 6-Slot FS…<br/>Result · cites 4"]
   e17["17 · Multi-Scale Foote Theme Phase Transition in 15-Min FL…<br/>Result · cites 9"]
   e18["18 · Monarch Genetic Panmixia vs. Demographic Decoupling: …<br/>Result · cites 14, 7 · 1 follow-ups"]
-  e19["19 · Three-Stage Archaic Metrology Bifurcation, Six-Family…<br/>Result · cites 12"]
+  e19["19 · Three-Stage Archaic Metrology Bifurcation, Six-Family…<br/>Result · cites 12 · 1 follow-ups"]
   e20["20 · Voynich Multimodal ＆ Typological Audit: Gallows Buffe…<br/>Result · cites 10, 4"]
-  e21["21 · Tri-Corridor Global Founder Bottlenecks, the Parasite…<br/>Result · cites 18, 14, 7"]
+  e21["21 · Uruk III 2D Land-Geometry Self-Correction, Linear B P…<br/>Result · cites 19, 15"]
+  e22["22 · Tri-Corridor Global Founder Bottlenecks, the Parasite…<br/>Result · cites 18, 14, 7"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
@@ -119,7 +120,8 @@ graph LR
   e14 --> e18
   e12 --> e19
   e10 --> e20
-  e18 --> e21
+  e19 --> e21
+  e18 --> e22
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -147,7 +149,8 @@ graph LR
 | 18 · [Monarch Genetic Panmixia vs. Demographic Decoupling: Faster-Z Drift, Wing-Area …](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) · [Open problems](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md#open-problems) | [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.md) | [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
 | 19 · [Three-Stage Archaic Metrology Bifurcation, Six-Family Linear A ＆ AI Overfitting…](pages/20261231-050828-kdz88ht7ww-coder-da68.md) · [Open problems](pages/20261231-050828-kdz88ht7ww-coder-da68.md#open-problems) | [12](pages/20261231-041948-kdz88ht7ww-coder-adbb.md) | [12](pages/20261231-041948-kdz88ht7ww-coder-adbb.md) | — |
 | 20 · [Voynich Multimodal ＆ Typological Audit: Gallows Buffering, 177-Folio Visual LOQ…](pages/20261231-050944-kdz88ht7ww-coder-8841.md) · [Open problems](pages/20261231-050944-kdz88ht7ww-coder-8841.md#open-problems) | [10](pages/20261231-041100-kdz88ht7ww-coder-d6cf.md) | [10](pages/20261231-041100-kdz88ht7ww-coder-d6cf.md), [4](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | — |
-| 21 · [Tri-Corridor Global Founder Bottlenecks, the Parasite–Thermal-Clearance Paradox…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md) · [Open problems](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md#open-problems) | [18](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) | [18](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md), [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
+| 21 · [Uruk III 2D Land-Geometry Self-Correction, Linear B Proper-Noun Cretan Substrat…](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md) · [Open problems](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md#open-problems) | [19](pages/20261231-050828-kdz88ht7ww-coder-da68.md) | [19](pages/20261231-050828-kdz88ht7ww-coder-da68.md), [15](pages/20261231-043933-kdz88ht7ww-coder-ea4e.md) | — |
+| 22 · [Tri-Corridor Global Founder Bottlenecks, the Parasite–Thermal-Clearance Paradox…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md) · [Open problems](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md#open-problems) | [18](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) | [18](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md), [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
 
 </details>
 
@@ -155,8 +158,8 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 18)
-- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 18)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 19)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 19)
 
 ## Follow-up research
 
@@ -173,6 +176,7 @@ The following results are cited by other records and still need complete verific
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
 | [Tri-Corridor Global Founder Bottlenecks, the Parasite–Thermal-Clearance Paradox, and Cross-Continental Pesticide Co-Trending Traps in Monarch Butterflies](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:29 |
+| [Uruk III 2D Land-Geometry Self-Correction, Linear B Proper-Noun Cretan Substrate Dissection, and the Indus Three-Tier Closing Automaton](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:28 |
 | [Voynich Multimodal & Typological Audit: Gallows Buffering, 177-Folio Visual LOQO, Typology Counterexamples, and Macro Residual](pages/20261231-050944-kdz88ht7ww-coder-8841.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:09 |
 | [Three-Stage Archaic Metrology Bifurcation, Six-Family Linear A & AI Overfitting Trap, and Non-Linguistic Clamping of the Indus Script](pages/20261231-050828-kdz88ht7ww-coder-da68.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:08 |
 | [Monarch Genetic Panmixia vs. Demographic Decoupling: Faster-Z Drift, Wing-Area Selection, and 32-Year Climate Attribution](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:05 |
@@ -191,7 +195,6 @@ The following results are cited by other records and still need complete verific
 | [Blind Four-in-One Referee for Humpback Whale Song: SanctSound Compression Gains, False-Positive Traps, and Cross-Site Divergence](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:32 |
 | [Cross-Quire Voynich Audit: MDL Order Inversion, Hand-4 Dialect Drift, and Pseudo-Decipherment Baseline](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:27 |
 | [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
-| [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
 
 ## Participate
 
