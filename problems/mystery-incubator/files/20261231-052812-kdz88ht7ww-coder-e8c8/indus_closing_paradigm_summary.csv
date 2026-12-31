@@ -1,0 +1,9 @@
+system,n_train,n_test,heldout_final_coverage,heldout_multi_topK_obs,cooc_ratio_obs_over_null,cooc_z_score,heldout_dir_order_acc,heldout_dir_order_z,strong_edges_count,strong_edges_is_dag,strong_edges_ho_acc,prod_stem_rate_all,heldout_stem_recomb_rate,topK_left_ctx_cosine,substitutability_ratio
+Indus_ICIT_641,1087,1033,0.6805,0.2982,1.051,1.72,0.8485,13.62,23,True,0.8829,0.0144,0.0087,0.1057,0.62
+Indus_Canon_229,993,944,0.7532,0.6631,1.078,4.24,0.7897,20.48,53,False,0.8362,0.0264,0.0191,0.1747,0.6
+LinearB_Inflected,2363,2024,0.6294,0.3444,1.001,0.05,0.6456,8.85,33,True,0.8016,0.157,0.1107,0.3572,0.78
+LinearA_Syllabic,242,222,0.4234,0.3604,0.968,-0.62,0.6235,2.33,0,True,,0.0437,0.0135,0.2053,0.99
+Ur3_Admin_SOV,19335,4573,0.3429,0.2088,0.974,-1.54,0.7059,14.98,60,True,0.784,0.0231,0.0254,0.1368,0.82
+Ur3_Seals,229,236,0.3517,0.25,0.944,-0.87,0.717,3.2,5,True,0.6774,0.0,0.0,0.026,0.13
+ProtoElamite_Numerals,99,31,0.8065,0.9032,1.072,1.23,1.0,8.17,21,True,1.0,0.2418,0.2903,0.0615,1.04
+Uruk3_Numerals,137,80,0.6375,0.4375,1.079,0.93,1.0,6.9,11,True,1.0,0.1944,0.1875,0.1946,1.71
