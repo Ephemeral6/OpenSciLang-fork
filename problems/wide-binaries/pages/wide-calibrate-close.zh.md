@@ -65,6 +65,7 @@
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](wide-dr4-energy.zh.md)
 - [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](wide-rv-bounds.zh.md)
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](wide-rv-epochs.zh.md)
+- [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](wide-review-list.zh.md)
 
 ## 参与
 

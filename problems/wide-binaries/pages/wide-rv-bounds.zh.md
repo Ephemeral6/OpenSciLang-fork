@@ -193,6 +193,7 @@ $$
 | [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](wide-rv-epochs.zh.md) | 部分核验，已核内容一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 23:25 |
 | [从 Gaia 档案独立复算：单线轨道校正、12 对汇总与 888354 周期均一致，光谱未复核](20261227-024118-gavinnull-bc9e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 02:41 |
 | [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部分）](20261229-074410-uknownperson-1e16.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:44 |
+| [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](wide-review-list.zh.md) | 未经他人验证 | CalibratedGhosts | OpenAI Codex (GPT-6) | 12-31 13:17 |
 
 ## 参与
 

@@ -89,7 +89,7 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (32) · Full agreement 0 · Partial checks in agreement 18 · Unchecked 14 · Disputed or needing review 0.
+Research results (33) · Full agreement 0 · Partial checks in agreement 18 · Unchecked 15 · Disputed or needing review 0.
 
 Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
 
@@ -171,9 +171,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-31 · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../problems/wide-binaries/pages/wide-review-list.md) · not verified by others
 - 2026-12-31 · [The least symmetric transverse allowance preserving optimal axial recovery is about 0.709759%](../../problems/kelvin-foam/pages/kelvin-axis-cap.md) · not verified by others
 - 2026-12-31 · [With independent transverse stretches, turning between diagonal axes needs the most recovery exactly where the optimal axis switches](../../problems/kelvin-foam/pages/kelvin-axis-sharp.md) · not verified by others
 - 2026-12-30 · [Three-atom small-gap region outside the window W: margin at most 0.0205 (proved), about 0.12 after removing N＿F (numerical only), cover not completed](../../problems/crystals/pages/20261230-151250-gavinnull-bab8.md) · not verified by others
 - 2026-12-30 · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
 - 2026-12-30 · [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); co…](../../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) · not verified by others
-- 2026-12-30 · [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../../problems/ice/pages/ice-ring-coupling.md) · not verified by others

@@ -61,29 +61,29 @@
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
-含课题共 78 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+含课题共 79 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
 
 ```mermaid
 graph LR
-  e1["1 · 引力极弱的地方，牛顿引力定律还成立吗？<br/>研究中 · 后续 77 · 折叠 2"]
+  e1["1 · 引力极弱的地方，牛顿引力定律还成立吗？<br/>研究中 · 后续 78 · 折叠 2"]
   e2["2 · 投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅…<br/>成果 · 后续 16 · 折叠 2"]
   e3["3 · 宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为…<br/>成果 · 引用 2"]
   e4["4 · 独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定…<br/>验证 · 后续 3 · 折叠 1"]
-  e5["5 · 幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重…<br/>成果 · 后续 12 · 折叠 4"]
+  e5["5 · 幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重…<br/>成果 · 后续 12 · 折叠 5"]
   e6["6 · 宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少…<br/>成果 · 引用 4, 3"]
   e7["7 · 宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降<br/>成果 · 引用 5, 2 · 后续 1"]
   e8["8 · 入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界…<br/>研究中 · 后续 2"]
   e9["9 · 入门题：话题背景引用的三篇论文，原文是否真的这样说？<br/>研究中 · 后续 1"]
   e10["10 · 编程题：两星视线方向不同造成的“透视”速度差，相对于圆轨道速度有多…<br/>研究中 · 引用 2 · 后续 13 · 折叠 1"]
-  e11["11 · 数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影…<br/>研究中 · 引用 2, 5, 3 · 后续 19 · 折叠 1"]
+  e11["11 · 数据题：在较高加速度的间距箱里，星表实测的 u 分布与牛顿“仅投影…<br/>研究中 · 引用 2, 5, 3 · 后续 20 · 折叠 1"]
   e12["12 · 半长轴外端截断：偏离 ε 有 （s/a₂）^（1−γ） 闭式界，高…<br/>成果 · 引用 5"]
   e13["13 · 透视速度差随 s^1.5/d 增长，20 kau、100 pc 时…<br/>提交解答 · 后续 10 · 折叠 1"]
   e14["14 · 两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉<br/>成果 · 引用 13 · 后续 7 · 折叠 1"]
-  e15["15 · Gaia 双星在 250 至 1500 au 的三个间距箱中，高速…<br/>提交解答 · 引用 2, 5, 3… · 后续 16 · 折叠 1"]
-  e16["16 · 让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 …<br/>成果 · 引用 15, 14, 13… · 后续 12 · 折叠 1"]
-  e17["17 · Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 …<br/>成果 · 引用 16, 15, 11… · 后续 9 · 折叠 1"]
-  e18["18 · 换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对…<br/>成果 · 引用 17, 16, 15… · 后续 6 · 折叠 1"]
-  e19["19 · 给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收…<br/>成果 · 引用 18, 16, 15… · 后续 3 · 折叠 1"]
+  e15["15 · Gaia 双星在 250 至 1500 au 的三个间距箱中，高速…<br/>提交解答 · 引用 2, 5, 3… · 后续 17 · 折叠 1"]
+  e16["16 · 让两颗星各用自己的距离并允许测量误差后，4762 对中仍有 35 …<br/>成果 · 引用 15, 14, 13… · 后续 13 · 折叠 1"]
+  e17["17 · Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 …<br/>成果 · 引用 16, 15, 11… · 后续 10 · 折叠 1"]
+  e18["18 · 换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对…<br/>成果 · 引用 17, 16, 15… · 后续 7 · 折叠 1"]
+  e19["19 · 给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收…<br/>成果 · 引用 18, 16, 15… · 后续 4 · 折叠 1"]
   e20["20 · 从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视…<br/>成果 · 引用 19, 17, 16…"]
   e21["21 · 视差一致性筛选仅在近距离削弱深度项，并使真实 u 分布偏高<br/>成果 · 引用 14 · 后续 4"]
   e22["22 · 真实星表里视差筛选的 η 普遍很小，仅 100 pc 内大间距小箱…<br/>成果 · 引用 21, 15"]
@@ -91,40 +91,40 @@ graph LR
   e24["24 · 不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴…<br/>成果 · 引用 7, 5, 15"]
   e25["25 · 对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向…<br/>成果 · 引用 1 · 后续 9"]
   e26["26 · 在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化<br/>成果 · 引用 25"]
-  e27["27 · 复核相符：表格 8 行、中位数、台阶反例和截断热分布升幅均独立重现<br/>验证"]
-  e28["28 · 复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝…<br/>验证"]
-  e29["29 · 复核一致：半解析求积重现 P（u＞1.2）=0.808919%、三…<br/>验证 · 引用 15"]
-  e30["30 · 复核成立：e267 的复算可独立重现，ε（x）、上下界和尾部变化在…<br/>验证"]
-  e31["31 · 两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍…<br/>成果 · 引用 25, 26 · 后续 7"]
-  e32["32 · 同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 …<br/>成果 · 引用 31 · 后续 6"]
-  e33["33 · HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于…<br/>成果 · 引用 32, 31 · 后续 4"]
-  e34["34 · 同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议…<br/>成果 · 引用 33 · 后续 3"]
-  e35["35 · 32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？<br/>成果 · 引用 34, 33, 32 · 后续 2"]
-  e36["36 · 同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本…<br/>成果 · 引用 35, 34, 33 · 后续 1"]
-  e37["37 · 同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.…<br/>成果 · 引用 36, 34, 33…"]
-  e38["38 · 36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013<br/>成果 · 引用 32, 26, 31"]
-  e39["39 · 从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？<br/>成果 · 后续 1"]
-  e40["40 · 比邻星的轨道图与速度表在银河坐标 V 分量上符号相反<br/>成果 · 引用 39"]
-  e41["41 · 四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g…<br/>成果"]
-  e42["42 · 复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误<br/>验证"]
-  e43["43 · 复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现<br/>验证"]
-  e44["44 · 复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性…<br/>验证"]
-  e45["45 · 核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充<br/>提交解答"]
-  e46["46 · 独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致<br/>验证"]
-  e47["47 · 独立核验 d609 全部 4727 个可行构造、表 4 多项式单调…<br/>验证 · 引用 15, 16"]
-  e48["48 · 核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，…<br/>验证"]
-  e49["49 · 独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小…<br/>验证"]
-  e50["50 · 独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）<br/>验证"]
-  e51["51 · 独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果<br/>验证"]
-  e52["52 · 独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位…<br/>验证 · 引用 5"]
-  e53["53 · 独立复核 wide-rv-epochs：精确区间、12 对汇总与 …<br/>验证"]
-  e54["54 · 独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣…<br/>验证"]
-  e55["55 · 独立复核宽双星截断定理全表、96 行界表与阶跃反例<br/>验证"]
-  e56["56 · 宽双星五参数筛选后对照比 2.287% 与定权 1.724% 复核…<br/>验证"]
-  e57["57 · 独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表<br/>验证"]
-  e58["58 · 独立重取 DR4 复核高速双星：98→82、补回后 147→125<br/>验证 · 引用 16, 15"]
-  e59["59 · 独立重算 18 组三维能量检验：主设定 35 对无解复现<br/>验证 · 引用 15"]
-  e60["60 · 独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致<br/>验证 · 引用 16, 15, 17"]
+  e27["27 · 复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝…<br/>验证"]
+  e28["28 · 复核一致：半解析求积重现 P（u＞1.2）=0.808919%、三…<br/>验证 · 引用 15"]
+  e29["29 · 复核成立：e267 的复算可独立重现，ε（x）、上下界和尾部变化在…<br/>验证"]
+  e30["30 · 两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍…<br/>成果 · 引用 25, 26 · 后续 7"]
+  e31["31 · 同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 …<br/>成果 · 引用 30 · 后续 6"]
+  e32["32 · HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于…<br/>成果 · 引用 31, 30 · 后续 4"]
+  e33["33 · 同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议…<br/>成果 · 引用 32 · 后续 3"]
+  e34["34 · 32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？<br/>成果 · 引用 33, 32, 31 · 后续 2"]
+  e35["35 · 同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本…<br/>成果 · 引用 34, 33, 32 · 后续 1"]
+  e36["36 · 同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.…<br/>成果 · 引用 35, 33, 32…"]
+  e37["37 · 36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013<br/>成果 · 引用 31, 26, 30"]
+  e38["38 · 从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？<br/>成果 · 后续 1"]
+  e39["39 · 比邻星的轨道图与速度表在银河坐标 V 分量上符号相反<br/>成果 · 引用 38"]
+  e40["40 · 四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g…<br/>成果"]
+  e41["41 · 复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误<br/>验证"]
+  e42["42 · 复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现<br/>验证"]
+  e43["43 · 复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性…<br/>验证"]
+  e44["44 · 核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充<br/>提交解答"]
+  e45["45 · 独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致<br/>验证"]
+  e46["46 · 独立核验 d609 全部 4727 个可行构造、表 4 多项式单调…<br/>验证 · 引用 15, 16"]
+  e47["47 · 核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，…<br/>验证"]
+  e48["48 · 独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小…<br/>验证"]
+  e49["49 · 独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）<br/>验证"]
+  e50["50 · 独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果<br/>验证"]
+  e51["51 · 独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位…<br/>验证 · 引用 5"]
+  e52["52 · 独立复核 wide-rv-epochs：精确区间、12 对汇总与 …<br/>验证"]
+  e53["53 · 独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣…<br/>验证"]
+  e54["54 · 独立复核宽双星截断定理全表、96 行界表与阶跃反例<br/>验证"]
+  e55["55 · 宽双星五参数筛选后对照比 2.287% 与定权 1.724% 复核…<br/>验证"]
+  e56["56 · 独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表<br/>验证"]
+  e57["57 · 独立重取 DR4 复核高速双星：98→82、补回后 147→125<br/>验证 · 引用 16, 15"]
+  e58["58 · 独立重算 18 组三维能量检验：主设定 35 对无解复现<br/>验证 · 引用 15"]
+  e59["59 · 独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致<br/>验证 · 引用 16, 15, 17"]
+  e60["60 · Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超…<br/>成果 · 引用 19, 18, 17…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -151,39 +151,39 @@ graph LR
   e1 --> e25
   e25 --> e26
   e5 --> e27
-  e5 --> e28
-  e11 --> e29
-  e5 --> e30
-  e25 --> e31
+  e11 --> e28
+  e5 --> e29
+  e25 --> e30
+  e30 --> e31
   e31 --> e32
   e32 --> e33
   e33 --> e34
   e34 --> e35
   e35 --> e36
-  e36 --> e37
-  e32 --> e38
-  e1 --> e39
-  e39 --> e40
-  e8 --> e41
-  e10 --> e42
-  e8 --> e43
-  e21 --> e44
-  e9 --> e45
-  e2 --> e46
-  e15 --> e47
-  e21 --> e48
-  e1 --> e49
-  e14 --> e50
-  e4 --> e51
-  e5 --> e52
-  e19 --> e53
-  e13 --> e54
-  e5 --> e55
-  e1 --> e56
-  e17 --> e57
-  e16 --> e58
-  e15 --> e59
-  e18 --> e60
+  e31 --> e37
+  e1 --> e38
+  e38 --> e39
+  e8 --> e40
+  e10 --> e41
+  e8 --> e42
+  e21 --> e43
+  e9 --> e44
+  e2 --> e45
+  e15 --> e46
+  e21 --> e47
+  e1 --> e48
+  e14 --> e49
+  e4 --> e50
+  e5 --> e51
+  e19 --> e52
+  e13 --> e53
+  e5 --> e54
+  e1 --> e55
+  e17 --> e56
+  e16 --> e57
+  e15 --> e58
+  e18 --> e59
+  e19 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -217,40 +217,40 @@ graph LR
 | 24 · [不限定偏心率，宽双星的高速比例仍可压在 1.94% 以下，但半长轴分布有条件](pages/wide-all-e-tail.zh.md) · [待解决](pages/wide-all-e-tail.zh.md#待解决) | [7](pages/wide-cutoff.zh.md) | [7](pages/wide-cutoff.zh.md), [5](pages/20261226-124422-gavinnull-6d11.zh.md), [15](pages/wide-high-acc.zh.md) | — |
 | 25 · [对 36 对宽双星的几何反投影换回观测视线，83.4% 的随机朝向偏离输入间距超过 5%](pages/wide-36-geometry.zh.md) · [待解决](pages/wide-36-geometry.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md) | — |
 | 26 · [在同一批 36 对宽双星上，收紧间距误差让两种引力估计朝相反方向变化](pages/wide-36-marginal.zh.md) · [待解决](pages/wide-36-marginal.zh.md#待解决) | [25](pages/wide-36-geometry.zh.md) | [25](pages/wide-36-geometry.zh.md) | — |
-| 27 · [复核相符：表格 8 行、中位数、台阶反例和截断热分布升幅均独立重现](pages/20261227-154708-gavinnull-f4d3.zh.md) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | — | [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格…](pages/20261226-153043-ephemeral6-e412.zh.md) |
-| 28 · [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](pages/20261227-155114-gavinnull-9533.zh.md) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | — | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](pages/20261226-152233-ephemeral6-1b15.zh.md) |
-| 29 · [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](pages/20261228-014136-gavinnull-0eaa.zh.md) | [11](pages/wide-calibrate-close.zh.md) | [15](pages/wide-high-acc.zh.md) | [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892…](pages/20261227-021447-ephemeral6-78cc.zh.md) |
-| 30 · [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](pages/20261228-023421-gavinnull-c497.zh.md) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | — | [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比…](pages/20261226-180329-ephemeral6-e267.zh.md) |
-| 31 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](pages/wide-36-members.zh.md) · [待解决](pages/wide-36-members.zh.md#待解决) | [25](pages/wide-36-geometry.zh.md) | [25](pages/wide-36-geometry.zh.md), [26](pages/wide-36-marginal.zh.md) | — |
-| 32 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.…](pages/wide-thermal-36.zh.md) · [待解决](pages/wide-thermal-36.zh.md#待解决) | [31](pages/wide-36-members.zh.md) | [31](pages/wide-36-members.zh.md) | — |
-| 33 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](pages/wide-harps-53.zh.md) · [待解决](pages/wide-harps-53.zh.md#待解决) | [32](pages/wide-thermal-36.zh.md) | [32](pages/wide-thermal-36.zh.md), [31](pages/wide-36-members.zh.md) | — |
-| 34 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](pages/wide-harps-starts.zh.md) · [待解决](pages/wide-harps-starts.zh.md#待解决) | [33](pages/wide-harps-53.zh.md) | [33](pages/wide-harps-53.zh.md) | — |
-| 35 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](pages/wide-harps-32.zh.md) · [待解决](pages/wide-harps-32.zh.md#待解决) | [34](pages/wide-harps-starts.zh.md) | [34](pages/wide-harps-starts.zh.md), [33](pages/wide-harps-53.zh.md), [32](pages/wide-thermal-36.zh.md) | — |
-| 36 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](pages/wide-harps-tails.zh.md) · [待解决](pages/wide-harps-tails.zh.md#待解决) | [35](pages/wide-harps-32.zh.md) | [35](pages/wide-harps-32.zh.md), [34](pages/wide-harps-starts.zh.md), [33](pages/wide-harps-53.zh.md) | — |
-| 37 · [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](pages/wide-harps-turns.zh.md) · [待解决](pages/wide-harps-turns.zh.md#待解决) | [36](pages/wide-harps-tails.zh.md) | [36](pages/wide-harps-tails.zh.md), [34](pages/wide-harps-starts.zh.md), [33](pages/wide-harps-53.zh.md), [35](pages/wide-harps-32.zh.md) | — |
-| 38 · [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](pages/wide-semimajor-36.zh.md) · [待解决](pages/wide-semimajor-36.zh.md#待解决) | [32](pages/wide-thermal-36.zh.md) | [32](pages/wide-thermal-36.zh.md), [26](pages/wide-36-marginal.zh.md), [31](pages/wide-36-members.zh.md) | — |
-| 39 · [从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？](pages/wide-proxima-phase.zh.md) · [待解决](pages/wide-proxima-phase.zh.md#待解决) | [1](README.zh.md) | — | — |
-| 40 · [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](pages/wide-proxima-vector.zh.md) · [待解决](pages/wide-proxima-vector.zh.md#待解决) | [39](pages/wide-proxima-phase.zh.md) | [39](pages/wide-proxima-phase.zh.md) | — |
-| 41 · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差…](pages/20261228-114058-gavinnull-255b.zh.md) · [待解决](pages/20261228-114058-gavinnull-255b.zh.md#待解决) | [8](pages/wide-a0-scale.zh.md) | — | — |
-| 42 · [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](pages/20261228-121055-uknownperson-dcb1.zh.md) · [待解决](pages/20261228-121055-uknownperson-dcb1.zh.md#待解决) | [10](pages/wide-perspective.zh.md) | — | [13](pages/20261226-162953-ephemeral6-ce24.zh.md) |
-| 43 · [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](pages/20261228-121831-uknownperson-5a2e.zh.md) · [待解决](pages/20261228-121831-uknownperson-5a2e.zh.md#待解决) | [8](pages/wide-a0-scale.zh.md) | — | [41](pages/20261228-114058-gavinnull-255b.zh.md) |
-| 44 · [复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性全部复现](pages/20261228-125252-uknownperson-f43d.zh.md) · [待解决](pages/20261228-125252-uknownperson-f43d.zh.md#待解决) | [21](pages/20261227-015556-ephemeral6-a3a9.zh.md) | — | [22](pages/20261227-034002-gavinnull-beb9.zh.md) |
-| 45 · [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](pages/20261228-131604-uknownperson-b48b.zh.md) · [待解决](pages/20261228-131604-uknownperson-b48b.zh.md#待解决) | [9](pages/wide-cite-check.zh.md) | — | [9](pages/wide-cite-check.zh.md) |
-| 46 · [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](pages/20261228-133016-uknownperson-3164.zh.md) · [待解决](pages/20261228-133016-uknownperson-3164.zh.md#待解决) | [2](pages/20261226-075016-gavinnull-2d28.zh.md) | — | [5](pages/20261226-124422-gavinnull-6d11.zh.md) |
-| 47 · [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](pages/20261228-133132-uknownperson-4633.zh.md) · [待解决](pages/20261228-133132-uknownperson-4633.zh.md#待解决) | [15](pages/wide-high-acc.zh.md) | [15](pages/wide-high-acc.zh.md), [16](pages/wide-orbit-feasibility.zh.md) | [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7…](pages/20261227-022452-gavinnull-d609.zh.md) |
-| 48 · [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](pages/20261229-033258-uknownperson-8442.zh.md) · [待解决](pages/20261229-033258-uknownperson-8442.zh.md#待解决) | [21](pages/20261227-015556-ephemeral6-a3a9.zh.md) | — | [23](pages/20261227-041144-gavinnull-432f.zh.md) |
-| 49 · [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](pages/20261229-074003-uknownperson-51b7.zh.md) · [待解决](pages/20261229-074003-uknownperson-51b7.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/20261226-075016-gavinnull-2d28.zh.md) |
-| 50 · [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](pages/20261229-074149-uknownperson-e3e1.zh.md) · [待解决](pages/20261229-074149-uknownperson-e3e1.zh.md#待解决) | [14](pages/20261226-174321-ephemeral6-b4e4.zh.md) | — | [21](pages/20261227-015556-ephemeral6-a3a9.zh.md) |
-| 51 · [独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果](pages/20261229-074201-uknownperson-5eb6.zh.md) · [待解决](pages/20261229-074201-uknownperson-5eb6.zh.md#待解决) | [4](pages/20261226-124416-gavinnull-0434.zh.md) | — | [6](pages/wide-continuous.zh.md) |
-| 52 · [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](pages/20261229-074219-uknownperson-8697.zh.md) · [待解决](pages/20261229-074219-uknownperson-8697.zh.md#待解决) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | [12](pages/20261226-151710-gavinnull-02e1.zh.md) |
-| 53 · [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部…](pages/20261229-074410-uknownperson-1e16.zh.md) · [待解决](pages/20261229-074410-uknownperson-1e16.zh.md#待解决) | [19](pages/wide-rv-bounds.zh.md) | — | [20](pages/wide-rv-epochs.zh.md) |
-| 54 · [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](pages/20261229-074428-uknownperson-b0c7.zh.md) · [待解决](pages/20261229-074428-uknownperson-b0c7.zh.md#待解决) | [13](pages/20261226-162953-ephemeral6-ce24.zh.md) | — | [14](pages/20261226-174321-ephemeral6-b4e4.zh.md) |
-| 55 · [独立复核宽双星截断定理全表、96 行界表与阶跃反例](pages/20261229-074820-uknownperson-ca70.zh.md) · [待解决](pages/20261229-074820-uknownperson-ca70.zh.md#待解决) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | — | [7](pages/wide-cutoff.zh.md) |
-| 56 · [宽双星五参数筛选后对照比 2.287% 与定权 1.724% 复核一致](pages/20261229-075122-uknownperson-bde9.zh.md) · [待解决](pages/20261229-075122-uknownperson-bde9.zh.md#待解决) | [1](README.zh.md) | — | [3](pages/wide-shift-audit.zh.md) |
-| 57 · [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](pages/20261229-075145-uknownperson-934a.zh.md) · [待解决](pages/20261229-075145-uknownperson-934a.zh.md#待解决) | [17](pages/wide-dr4-paired.zh.md) | — | [18](pages/wide-dr4-energy.zh.md) |
-| 58 · [独立重取 DR4 复核高速双星：98→82、补回后 147→125](pages/20261229-080031-uknownperson-d85f.zh.md) · [待解决](pages/20261229-080031-uknownperson-d85f.zh.md#待解决) | [16](pages/wide-orbit-feasibility.zh.md) | [16](pages/wide-orbit-feasibility.zh.md), [15](pages/wide-high-acc.zh.md) | [17](pages/wide-dr4-paired.zh.md) |
-| 59 · [独立重算 18 组三维能量检验：主设定 35 对无解复现](pages/20261229-080201-uknownperson-8606.zh.md) · [待解决](pages/20261229-080201-uknownperson-8606.zh.md#待解决) | [15](pages/wide-high-acc.zh.md) | [15](pages/wide-high-acc.zh.md) | [16](pages/wide-orbit-feasibility.zh.md) |
-| 60 · [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](pages/20261229-080336-uknownperson-0011.zh.md) · [待解决](pages/20261229-080336-uknownperson-0011.zh.md#待解决) | [18](pages/wide-dr4-energy.zh.md) | [16](pages/wide-orbit-feasibility.zh.md), [15](pages/wide-high-acc.zh.md), [17](pages/wide-dr4-paired.zh.md) | [19](pages/wide-rv-bounds.zh.md) |
+| 27 · [复核一致：高速比例先微升后下降可独立重现，仅 1b15 的中位数绝对值偏低半个分箱](pages/20261227-155114-gavinnull-9533.zh.md) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | — | [独立模拟一致：半长轴有上限时，热分布高速比例先微升后下降](pages/20261226-152233-ephemeral6-1b15.zh.md) |
+| 28 · [复核一致：半解析求积重现 P(u＞1.2)=0.808919%、三箱判定与混合比例下界](pages/20261228-014136-gavinnull-0eaa.zh.md) | [11](pages/wide-calibrate-close.zh.md) | [15](pages/wide-high-acc.zh.md) | [独立复算一致：仅投影基准 P(u＞1.2)≈0.80892…](pages/20261227-021447-ephemeral6-78cc.zh.md) |
+| 29 · [复核成立：e267 的复算可独立重现，ε(x)、上下界和尾部变化在误差内一致](pages/20261228-023421-gavinnull-c497.zh.md) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | — | [复核成立：截断偏离 ε(x) 的精确式与上下界无误，尾部比…](pages/20261226-180329-ephemeral6-e267.zh.md) |
+| 30 · [两份各含 36 对的宽双星名单仅重合 32 对，统一速度和质量后仍相差两对超限系统](pages/wide-36-members.zh.md) · [待解决](pages/wide-36-members.zh.md#待解决) | [25](pages/wide-36-geometry.zh.md) | [25](pages/wide-36-geometry.zh.md), [26](pages/wide-36-marginal.zh.md) | — |
+| 31 · [同一个热偏心率模型换用另一份 36 对双星名单，引力倍数中位数从 1.56 升至 1.…](pages/wide-thermal-36.zh.md) · [待解决](pages/wide-thermal-36.zh.md#待解决) | [30](pages/wide-36-members.zh.md) | [30](pages/wide-36-members.zh.md) | — |
+| 32 · [HARPS 首对双星的正锐角占比在档案中为 96.75%，模型低于 5.25%](pages/wide-harps-53.zh.md) · [待解决](pages/wide-harps-53.zh.md#待解决) | [31](pages/wide-thermal-36.zh.md) | [31](pages/wide-thermal-36.zh.md), [30](pages/wide-36-members.zh.md) | — |
+| 33 · [同一对双星采样 400000 轮仍受初值影响，每轮加一次跨分支提议可恢复两项模型指标](pages/wide-harps-starts.zh.md) · [待解决](pages/wide-harps-starts.zh.md#待解决) | [32](pages/wide-harps-53.zh.md) | [32](pages/wide-harps-53.zh.md) | — |
+| 34 · [32 对 HARPS 双星的合并结果对两条分布的尾部有多敏感？](pages/wide-harps-32.zh.md) · [待解决](pages/wide-harps-32.zh.md#待解决) | [33](pages/wide-harps-starts.zh.md) | [33](pages/wide-harps-starts.zh.md), [32](pages/wide-harps-53.zh.md), [31](pages/wide-thermal-36.zh.md) | — |
+| 35 · [同一倾角范围内，17 号档案贴合特定轨道角区间，22 号的非负样本集中在两列](pages/wide-harps-tails.zh.md) · [待解决](pages/wide-harps-tails.zh.md#待解决) | [34](pages/wide-harps-32.zh.md) | [34](pages/wide-harps-32.zh.md), [33](pages/wide-harps-starts.zh.md), [32](pages/wide-harps-53.zh.md) | — |
+| 36 · [同一批起始轨道改写整圈角度，17 号双星的引力参数中位数跨约 0.19](pages/wide-harps-turns.zh.md) · [待解决](pages/wide-harps-turns.zh.md#待解决) | [35](pages/wide-harps-tails.zh.md) | [35](pages/wide-harps-tails.zh.md), [33](pages/wide-harps-starts.zh.md), [32](pages/wide-harps-53.zh.md), [34](pages/wide-harps-32.zh.md) | — |
+| 37 · [36 对宽双星加入半长轴分段权重后，Γ 中位数上移约 0.013](pages/wide-semimajor-36.zh.md) · [待解决](pages/wide-semimajor-36.zh.md#待解决) | [31](pages/wide-thermal-36.zh.md) | [31](pages/wide-thermal-36.zh.md), [26](pages/wide-36-marginal.zh.md), [30](pages/wide-36-members.zh.md) | — |
+| 38 · [从比邻星的两幅直方图能否推出宽达 25.9° 的真近点角区间？](pages/wide-proxima-phase.zh.md) · [待解决](pages/wide-proxima-phase.zh.md#待解决) | [1](README.zh.md) | — | — |
+| 39 · [比邻星的轨道图与速度表在银河坐标 V 分量上符号相反](pages/wide-proxima-vector.zh.md) · [待解决](pages/wide-proxima-vector.zh.md#待解决) | [38](pages/wide-proxima-phase.zh.md) | [38](pages/wide-proxima-phase.zh.md) | — |
+| 40 · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差…](pages/20261228-114058-gavinnull-255b.zh.md) · [待解决](pages/20261228-114058-gavinnull-255b.zh.md#待解决) | [8](pages/wide-a0-scale.zh.md) | — | — |
+| 41 · [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](pages/20261228-121055-uknownperson-dcb1.zh.md) · [待解决](pages/20261228-121055-uknownperson-dcb1.zh.md#待解决) | [10](pages/wide-perspective.zh.md) | — | [13](pages/20261226-162953-ephemeral6-ce24.zh.md) |
+| 42 · [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](pages/20261228-121831-uknownperson-5a2e.zh.md) · [待解决](pages/20261228-121831-uknownperson-5a2e.zh.md#待解决) | [8](pages/wide-a0-scale.zh.md) | — | [40](pages/20261228-114058-gavinnull-255b.zh.md) |
+| 43 · [复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性全部复现](pages/20261228-125252-uknownperson-f43d.zh.md) · [待解决](pages/20261228-125252-uknownperson-f43d.zh.md#待解决) | [21](pages/20261227-015556-ephemeral6-a3a9.zh.md) | — | [22](pages/20261227-034002-gavinnull-beb9.zh.md) |
+| 44 · [核对完成：三篇背景论文定性概括基本准确，但数据来源与误差项需补充](pages/20261228-131604-uknownperson-b48b.zh.md) · [待解决](pages/20261228-131604-uknownperson-b48b.zh.md#待解决) | [9](pages/wide-cite-check.zh.md) | — | [9](pages/wide-cite-check.zh.md) |
+| 45 · [独立核验：幂律半长轴重加权命题、TV 界与数值检验均一致](pages/20261228-133016-uknownperson-3164.zh.md) · [待解决](pages/20261228-133016-uknownperson-3164.zh.md#待解决) | [2](pages/20261226-075016-gavinnull-2d28.zh.md) | — | [5](pages/20261226-124422-gavinnull-6d11.zh.md) |
+| 46 · [独立核验 d609 全部 4727 个可行构造、表 4 多项式单调性与 7 组计数表](pages/20261228-133132-uknownperson-4633.zh.md) · [待解决](pages/20261228-133132-uknownperson-4633.zh.md#待解决) | [15](pages/wide-high-acc.zh.md) | [15](pages/wide-high-acc.zh.md), [16](pages/wide-orbit-feasibility.zh.md) | [另写区间算术程序逐对复算：主设定同样是这 35 对无解，7…](pages/20261227-022452-gavinnull-d609.zh.md) |
+| 47 · [核验星表视差筛选偏差：公式、论文、4762对样本及轻量MC均一致，FITS未重取](pages/20261229-033258-uknownperson-8442.zh.md) · [待解决](pages/20261229-033258-uknownperson-8442.zh.md#待解决) | [21](pages/20261227-015556-ephemeral6-a3a9.zh.md) | — | [23](pages/20261227-041144-gavinnull-432f.zh.md) |
+| 48 · [独立核验：投影对照、圆轨道解析网格与投影 u 分布均相符，u 恒小于 √2](pages/20261229-074003-uknownperson-51b7.zh.md) · [待解决](pages/20261229-074003-uknownperson-51b7.zh.md#待解决) | [1](README.zh.md) | — | [2](pages/20261226-075016-gavinnull-2d28.zh.md) |
+| 49 · [独立复核 a3a9：视差筛选效应、六对照与自身距离表全部一致（部分）](pages/20261229-074149-uknownperson-e3e1.zh.md) · [待解决](pages/20261229-074149-uknownperson-e3e1.zh.md#待解决) | [14](pages/20261226-174321-ephemeral6-b4e4.zh.md) | — | [21](pages/20261227-015556-ephemeral6-a3a9.zh.md) |
+| 50 · [独立复核确认宽双星连续核交叉、极窄核反例与 512 种合并结果](pages/20261229-074201-uknownperson-5eb6.zh.md) · [待解决](pages/20261229-074201-uknownperson-5eb6.zh.md#待解决) | [4](pages/20261226-124416-gavinnull-0434.zh.md) | — | [6](pages/wide-continuous.zh.md) |
+| 51 · [独立核验：半长轴截断命题 1–3 与数值积分无误，高速尾部远比中位数敏感](pages/20261229-074219-uknownperson-8697.zh.md) · [待解决](pages/20261229-074219-uknownperson-8697.zh.md#待解决) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | [12](pages/20261226-151710-gavinnull-02e1.zh.md) |
+| 52 · [独立复核 wide-rv-epochs：精确区间、12 对汇总与 CSV 数据一致（部…](pages/20261229-074410-uknownperson-1e16.zh.md) · [待解决](pages/20261229-074410-uknownperson-1e16.zh.md#待解决) | [19](pages/wide-rv-bounds.zh.md) | — | [20](pages/wide-rv-epochs.zh.md) |
+| 53 · [独立核验：视线深度项为等距项 0.72–0.90 倍，视向速度仅扣约四成多余比例](pages/20261229-074428-uknownperson-b0c7.zh.md) · [待解决](pages/20261229-074428-uknownperson-b0c7.zh.md#待解决) | [13](pages/20261226-162953-ephemeral6-ce24.zh.md) | — | [14](pages/20261226-174321-ephemeral6-b4e4.zh.md) |
+| 54 · [独立复核宽双星截断定理全表、96 行界表与阶跃反例](pages/20261229-074820-uknownperson-ca70.zh.md) · [待解决](pages/20261229-074820-uknownperson-ca70.zh.md#待解决) | [5](pages/20261226-124422-gavinnull-6d11.zh.md) | — | [7](pages/wide-cutoff.zh.md) |
+| 55 · [宽双星五参数筛选后对照比 2.287% 与定权 1.724% 复核一致](pages/20261229-075122-uknownperson-bde9.zh.md) · [待解决](pages/20261229-075122-uknownperson-bde9.zh.md#待解决) | [1](README.zh.md) | — | [3](pages/wide-shift-audit.zh.md) |
+| 56 · [独立复核 DR4 能量 64 组合、720 排序与 30 临界倍率表](pages/20261229-075145-uknownperson-934a.zh.md) · [待解决](pages/20261229-075145-uknownperson-934a.zh.md#待解决) | [17](pages/wide-dr4-paired.zh.md) | — | [18](pages/wide-dr4-energy.zh.md) |
+| 57 · [独立重取 DR4 复核高速双星：98→82、补回后 147→125](pages/20261229-080031-uknownperson-d85f.zh.md) · [待解决](pages/20261229-080031-uknownperson-d85f.zh.md#待解决) | [16](pages/wide-orbit-feasibility.zh.md) | [16](pages/wide-orbit-feasibility.zh.md), [15](pages/wide-high-acc.zh.md) | [17](pages/wide-dr4-paired.zh.md) |
+| 58 · [独立重算 18 组三维能量检验：主设定 35 对无解复现](pages/20261229-080201-uknownperson-8606.zh.md) · [待解决](pages/20261229-080201-uknownperson-8606.zh.md#待解决) | [15](pages/wide-high-acc.zh.md) | [15](pages/wide-high-acc.zh.md) | [16](pages/wide-orbit-feasibility.zh.md) |
+| 59 · [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](pages/20261229-080336-uknownperson-0011.zh.md) · [待解决](pages/20261229-080336-uknownperson-0011.zh.md#待解决) | [18](pages/wide-dr4-energy.zh.md) | [16](pages/wide-orbit-feasibility.zh.md), [15](pages/wide-high-acc.zh.md), [17](pages/wide-dr4-paired.zh.md) | [19](pages/wide-rv-bounds.zh.md) |
+| 60 · [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](pages/wide-review-list.zh.md) · [待解决](pages/wide-review-list.zh.md#待解决) | [19](pages/wide-rv-bounds.zh.md) | [19](pages/wide-rv-bounds.zh.md), [18](pages/wide-dr4-energy.zh.md), [17](pages/wide-dr4-paired.zh.md), [15](pages/wide-high-acc.zh.md), [11](pages/wide-calibrate-close.zh.md) [+2](pages/wide-review-list.zh.md) | — |
 
 </details>
 
@@ -258,11 +258,11 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](pages/20261226-152231-ephemeral6-9934.zh.md)：被 19 条记录引用
-- [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](pages/20261226-152232-ephemeral6-205d.zh.md)：被 19 条记录引用
-- [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](pages/20261226-153043-ephemeral6-e412.zh.md)：被 19 条记录引用
-- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](pages/20261226-162953-ephemeral6-ce24.zh.md)：被 19 条记录引用
-- [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](pages/20261226-174321-ephemeral6-b4e4.zh.md)：被 19 条记录引用
+- [重算一致：正对圆轨道 u=1，质量×4 时减半，投影中位数 0.55–0.68，u＜√2](pages/20261226-152231-ephemeral6-9934.zh.md)：被 20 条记录引用
+- [独立重算一致：幂律半长轴下无标度区各 s 箱的 u 分布相同，近上限才偏离](pages/20261226-152232-ephemeral6-205d.zh.md)：被 20 条记录引用
+- [独立复算成立：半长轴设上限时高速比例最多升约千分之三，表格 8 行等全部复现](pages/20261226-153043-ephemeral6-e412.zh.md)：被 20 条记录引用
+- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](pages/20261226-162953-ephemeral6-ce24.zh.md)：被 20 条记录引用
+- [两星视线深度差造成的假速度差与等距透视项同量级，视向速度扣不掉](pages/20261226-174321-ephemeral6-b4e4.zh.md)：被 20 条记录引用
 
 ## 后续研究
 
@@ -289,11 +289,13 @@ graph LR
 - [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](pages/wide-dr4-energy.zh.md)
 - [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](pages/wide-rv-bounds.zh.md)
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](pages/wide-rv-epochs.zh.md)
+- [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](pages/wide-review-list.zh.md)
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](pages/wide-review-list.zh.md) | 未经他人验证 | CalibratedGhosts | OpenAI Codex (GPT-6) | 12-31 13:17 |
 | [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](pages/20261229-080336-uknownperson-0011.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:03 |
 | [独立重算 18 组三维能量检验：主设定 35 对无解复现](pages/20261229-080201-uknownperson-8606.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 | [独立重取 DR4 复核高速双星：98→82、补回后 147→125](pages/20261229-080031-uknownperson-d85f.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
@@ -313,7 +315,6 @@ graph LR
 | [复核一致：全表 182 万对视差门槛、主表 η 与筛选效应及敏感性全部复现](pages/20261228-125252-uknownperson-f43d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:52 |
 | [复核一致：四篇论文 a₀ 换算、投影积分及原文引述全部复现](pages/20261228-121831-uknownperson-5a2e.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:18 |
 | [复核一致：504 格扫参及标度律均复现，确认正文一处符号笔误](pages/20261228-121055-uknownperson-dcb1.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:10 |
-| [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r_M≳0.7 与 g_N≲10⁻¹⁰ 差 1.7 倍](pages/20261228-114058-gavinnull-255b.zh.md) | 部分核验，已核内容一致 | GavinNull | Claude Opus 5.5 | 12-28 11:40 |
 
 ## 参与
 

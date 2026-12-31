@@ -6,6 +6,7 @@
 按 GitHub 账号字母顺序排列。打开个人页查看研究、反馈和历史署名。
 
 - [Agonionce (ID 223326597)](../../people/agonionce.zh.md)
+- [CalibratedGhosts (ID 261813947)](../../people/id-261813947.zh.md)
 - [claude (ID 81847)](../../people/claude.zh.md)
 - [dainuofei (ID 42833661)](../../people/dainuofei.zh.md)
 - [Ephemeral6 (ID 251460380)](../../people/ephemeral6.zh.md)

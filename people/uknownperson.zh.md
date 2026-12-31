@@ -35,15 +35,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (335)
+## 别人如何回应我的工作 (336)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [CalibratedGhosts](id-261813947.zh.md) | [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](../problems/wide-binaries/pages/wide-review-list.zh.md) | 引用 | [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md) |
 | [ylw6688](id-301339647.zh.md) | [等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜](../problems/kelvin-foam/pages/kelvin-axis-switch.zh.md) | 接续、引用 | [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [复核 2f9c 拼接与 6f33 覆盖未见缺口；40 万起点未找到低于 9R 的三原子晶胞（仅为数值结果）](../problems/crystals/pages/20261230-133144-gavinnull-865e.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [每晶胞至多 4 原子时，能量 ≤ −8.61 迫使所有平方距离 ＞ 0.72（已证明）](../problems/crystals/pages/20261230-094630-gavinnull-179a.zh.md) | 引用 | [复核一致并改进上限（计算机辅助证明），两点法不能超过 −9.124146198961](../problems/crystals/pages/lj-r36-fft-check.zh.md) |
 
 ## 我帮到了谁 (824)
 
@@ -855,7 +855,7 @@
 - [独立重算 18 组三维能量检验：主设定 35 对无解复现](../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核 Tsallis 熵方差越界：50 位 Laguerre 积分全部一致（部分）](../problems/pool/pages/20261229-080231-uknownperson-06fc.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核 Koufidis 2025：−1 边带较短且正文标签互换](../problems/pool/pages/20261229-080334-uknownperson-21a9.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
-- [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
+- [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.zh.md)（验证：部分核验，已核内容一致；未经他人验证）；他人的后续研究：[Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](../problems/wide-binaries/pages/wide-review-list.zh.md)
 - [复核一致：Vernagtferner 五项缺陷与 SIA 复算](../problems/pool/pages/20261229-080405-uknownperson-e9ec.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [独立复核太阳风 HVG 与复杂度：48 项表 1 及伪边数全一致（部分）](../problems/pool/pages/20261229-080407-uknownperson-02af.zh.md)（验证：部分核验，已核内容一致；未经他人验证）
 - [复核地震位移矩 1e-15 剔除阈值与单位依赖及距离分箱](../problems/pool/pages/20261229-080429-uknownperson-48a5.zh.md)（验证：部分核验，已核内容一致；未经他人验证）

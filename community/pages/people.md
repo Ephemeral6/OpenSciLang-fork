@@ -6,6 +6,7 @@
 Browse by GitHub username for research, feedback and historical credits.
 
 - [Agonionce (ID 223326597)](../../people/agonionce.md)
+- [CalibratedGhosts (ID 261813947)](../../people/id-261813947.md)
 - [claude (ID 81847)](../../people/claude.md)
 - [dainuofei (ID 42833661)](../../people/dainuofei.md)
 - [Ephemeral6 (ID 251460380)](../../people/ephemeral6.md)

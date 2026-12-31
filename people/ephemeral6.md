@@ -30,15 +30,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 75. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (524)
+## How others responded to my work (525)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [CalibratedGhosts](id-261813947.md) | [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../problems/wide-binaries/pages/wide-review-list.md) | citation | [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the obs…](../problems/wide-binaries/pages/wide-calibrate-close.md) |
 | [UknownPerson](uknownperson.md) | [Two best short-ring improvements require newly available cycles, and even disjoint rings …](../problems/ice/pages/ice-second-rings.md) | citation | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) |
 | [UknownPerson](uknownperson.md) | [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so…](../problems/ice/pages/ice-direct-rings.md) | follow-up, citation | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) |
 | [UknownPerson](uknownperson.md) | [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds…](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) | citation | [Linear spin waves: collinear magnetization vanishes at g=0.512705; near g=1/2 the Néel di…](../problems/quantum-spin-liquid/pages/20261226-171302-ephemeral6-3224.md) |
 | [UknownPerson](uknownperson.md) | [How close are the two spin-wave zeros on the square lattice? Finite-distance error bounds…](../problems/quantum-spin-liquid/pages/lswt-finite-brackets.md) | citation | [Linear spin-wave sublattice magnetization of the J1-J2 square lattice vanishes at g＿c = 0…](../problems/quantum-spin-liquid/pages/20261226-161039-ephemeral6-e3c4.md) |
-| [UknownPerson](uknownperson.md) | [Verified consistent: single-segment law is on English p. 416, error bounds 32895.25 V and…](../problems/pool/pages/20261229-111512-uknownperson-876f.md) | verification (partial check, checked items agree) | [The single-segment relation on page 416 of the English translation of Ohm](../problems/pool/pages/legacy-7ede1a428765.md) |
 
 ## How I helped others (232)
 
