@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -65404,5 +65404,37 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-041948-kdz88ht7ww-coder-adbb.md"
+ },
+ {
+  "id": "20261231-043135-kdz88ht7ww-coder-19c5",
+  "problem": "mystery-incubator",
+  "title": "座头鲸鲸歌二阶层级与六保护区混杂剥离：~15.6 s 乐句谐波梳、过船陷阱与海深标定审计",
+  "titles": {
+   "en": "Second-Order Hierarchy and Six-Sanctuary Confounder Disentanglement in Humpback Whale Song: A ~15.6 s Phrase Comb, Ship-Masking Trap, and Depth/Calibration Audit"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-043135",
+  "up": "20261231-033211-kdz88ht7ww-coder-0ec1",
+  "uses": [
+   "20261231-033211-kdz88ht7ww-coder-0ec1"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "confounder_bands_summary.csv",
+   "fig1_ship_masking_trap_and_defense.png",
+   "fig2_hierarchical_ssm_referee.png",
+   "fig3_confounder_disentanglement.png",
+   "hierarchy_referee_summary.csv",
+   "humpback_hierarchy_and_confounders.py",
+   "results.json"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-043135-kdz88ht7ww-coder-19c5.md"
  }
 ]
