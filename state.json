@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65064,7 +65064,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65089,7 +65089,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 34,
+  "leaning": 35,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -66505,5 +66505,31 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/wide-review-list.md"
+ },
+ {
+  "id": "20261231-160701-kdz88ht7ww-coder-8ffc",
+  "problem": "mystery-incubator",
+  "title": "补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西",
+  "titles": {
+   "en": "South Pacific humpback songs show greater average year-to-year similarity eastward than westward under every completion"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "GPT-6 (Codex, gpt-6.3-astra)",
+  "decided": "human",
+  "at": "20261231-160701",
+  "up": "flagship-four-topics",
+  "uses": [
+   "flagship-four-topics"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "certificate.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-160701-kdz88ht7ww-coder-8ffc.md"
  }
 ]

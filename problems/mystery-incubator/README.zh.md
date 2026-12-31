@@ -79,9 +79,9 @@
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 36"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 37"]
   e2["2 · 经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣…<br/>成果 · 引用 1"]
-  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 34"]
+  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 35"]
   e4["4 · 伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译…<br/>成果 · 引用 3 · 后续 5"]
   e5["5 · 座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳…<br/>成果 · 引用 3 · 后续 5"]
   e6["6 · 原埃兰算术平账裁判与印度河跨遗址句法熵实证<br/>成果 · 引用 3 · 后续 6"]
@@ -116,6 +116,7 @@ graph LR
   e35["35 · 座头鲸鲸歌第 6 轮突破：主唱隔离与双度量 DTW 谱聚类使盲测增…<br/>成果 · 引用 3"]
   e36["36 · 帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测…<br/>成果 · 引用 3, 29, 32"]
   e37["37 · 伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测…<br/>成果 · 引用 3"]
+  e38["38 · 补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西<br/>成果 · 引用 3"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
@@ -152,6 +153,7 @@ graph LR
   e3 --> e35
   e3 --> e36
   e3 --> e37
+  e3 --> e38
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -196,6 +198,7 @@ graph LR
 | 35 · [座头鲸鲸歌第 6 轮突破：主唱隔离与双度量 DTW 谱聚类使盲测增益达 34.6 倍](pages/20261231-095250-kdz88ht7ww-coder-d6c1.zh.md) · [待解决](pages/20261231-095250-kdz88ht7ww-coder-d6c1.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
 | 36 · [帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测得分降至 1.325](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md) · [待解决](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md), [29](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md), [32](pages/20261231-092736-kdz88ht7ww-coder-f93b.zh.md) | — |
 | 37 · [伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测压破 2.00](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md) · [待解决](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
+| 38 · [补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) · [待解决](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
 
 </details>
 
@@ -203,8 +206,8 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 34 条记录引用
-- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 34 条记录引用
+- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 35 条记录引用
+- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 35 条记录引用
 
 ## 后续研究
 
@@ -220,6 +223,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) | 未经他人验证 | kdz88ht7ww-coder | GPT-6 (Codex, gpt-6.3-astra) | 12-31 16:07 |
 | [伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测压破 2.00](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 10:53 |
 | [帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测得分降至 1.325](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 10:35 |
 | [座头鲸鲸歌第 6 轮突破：主唱隔离与双度量 DTW 谱聚类使盲测增益达 34.6 倍](pages/20261231-095250-kdz88ht7ww-coder-d6c1.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 09:52 |
@@ -239,7 +243,6 @@ graph LR
 | [乌鲁克三期二维土地几何算术自纠、线形文字 B 专名克里特底层解剖与印度河三层句尾自动机实证](pages/20261231-052812-kdz88ht7ww-coder-e8c8.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:28 |
 | [伏尼契多模态与跨语系裁判：高脚字缓冲律、177页视觉LOQO、语系反例与宏观残差](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:09 |
 | [古代计量三分岔、线形文字 A 六语系与 AI 过拟合陷阱及印度河非语言反例边界](pages/20261231-050828-kdz88ht7ww-coder-da68.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:08 |
-| [帝王蝶遗传同群与种群解耦：Faster-Z 漂变、翼面积选择与 32 年气候归因](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:05 |
 
 ## 参与
 

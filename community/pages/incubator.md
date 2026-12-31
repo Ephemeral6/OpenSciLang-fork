@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 36 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 37 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,12 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (36) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 36.
+Research results (37) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 37.
 
-- **Dispute or recheck** · [Voynich Round 8 Breakthrough: Factorized MoS-2 and SWA Break the 2.00 Blind-Test Barrier](../../problems/mystery-incubator/pages/20261231-105338-kdz88ht7ww-coder-5c2e.md) · not verified by others
+- **Dispute or recheck** · [South Pacific humpback songs show greater average year-to-year similarity eastward than westward under every completion](../../problems/mystery-incubator/pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) · not verified by others
   - Cited evidence has been withdrawn.
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-105338-kdz88ht7ww-coder-5c2e.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-160701-kdz88ht7ww-coder-8ffc.md)
 
 </details>
 
