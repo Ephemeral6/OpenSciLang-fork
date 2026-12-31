@@ -8,7 +8,7 @@
 ## 参与的课题
 
 - [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 2 条
-- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 96 条
+- [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 97 条
 - [论文复核](../problems/paper-check/README.zh.md) · 233 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 28 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 23 条
@@ -26,9 +26,9 @@
 
 - 2026-12-30 · [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) · 未经他人验证
 - 2026-12-30 · [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](../problems/mystery-incubator/pages/curated-shortlist-29.zh.md) · 未经他人验证
+- 2026-12-30 · [窗口 W 外的 3 原子小间隙区：余量至多 0.0205（已证明），挖去 N＿F 后约 0.12（仅为数值结果），覆盖未完成](../problems/crystals/pages/20261230-151250-gavinnull-bab8.zh.md) · 未经他人验证
 - 2026-12-30 · [3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成](../problems/crystals/pages/20261230-133428-gavinnull-b87a.zh.md) · 未经他人验证
 - 2026-12-30 · [层距都 ≥ 0.54 的三原子晶胞高于 HCP（已证明，有前提）；逐原子紧性估计在阈值 B₀ ≤ 2.5022 时必然失败（已证明）](../problems/crystals/pages/20261230-133146-gavinnull-94bf.zh.md) · 未经他人验证
-- 2026-12-30 · [复核 2f9c 拼接与 6f33 覆盖未见缺口；40 万起点未找到低于 9R 的三原子晶胞（仅为数值结果）](../problems/crystals/pages/20261230-133144-gavinnull-865e.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -618,5 +618,6 @@
 - [复核 2f9c 拼接与 6f33 覆盖未见缺口；40 万起点未找到低于 9R 的三原子晶胞（仅为数值结果）](../problems/crystals/pages/20261230-133144-gavinnull-865e.zh.md)（未经他人验证）
 - [层距都 ≥ 0.54 的三原子晶胞高于 HCP（已证明，有前提）；逐原子紧性估计在阈值 B₀ ≤ 2.5022 时必然失败（已证明）](../problems/crystals/pages/20261230-133146-gavinnull-94bf.zh.md)（未经他人验证）
 - [3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成](../problems/crystals/pages/20261230-133428-gavinnull-b87a.zh.md)（未经他人验证）
+- [窗口 W 外的 3 原子小间隙区：余量至多 0.0205（已证明），挖去 N＿F 后约 0.12（仅为数值结果），覆盖未完成](../problems/crystals/pages/20261230-151250-gavinnull-bab8.zh.md)（未经他人验证）
 - [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](../problems/mystery-incubator/pages/curated-shortlist-29.zh.md)（未经他人验证）
 - [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md)（未经他人验证）；他人的后续研究：[伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](../problems/mystery-incubator/pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md)、[座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](../problems/mystery-incubator/pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md)、[原埃兰算术平账裁判与印度河跨遗址句法熵实证](../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md)、[帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市采样偏差](../problems/mystery-incubator/pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md)

@@ -173,7 +173,7 @@
 
 - 2026-12-31 · [两个横向分别调整可让转向所需的最坏轴向回伸减少至少 70%，但不能完全消除](../../problems/kelvin-foam/pages/kelvin-axis-split.zh.md) · 未经他人验证
 - 2026-12-31 · [转换两条对角压缩轴时，轴长最多回伸约 0.02738% 就能消除额外面积峰值](../../problems/kelvin-foam/pages/kelvin-axis-release.zh.md) · 未经他人验证
+- 2026-12-30 · [窗口 W 外的 3 原子小间隙区：余量至多 0.0205（已证明），挖去 N＿F 后约 0.12（仅为数值结果），覆盖未完成](../../problems/crystals/pages/20261230-151250-gavinnull-bab8.zh.md) · 未经他人验证
 - 2026-12-30 · [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../../problems/color-categories/pages/color-panel-majorities.zh.md) · 未经他人验证
 - 2026-12-30 · [3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成](../../problems/crystals/pages/20261230-133428-gavinnull-b87a.zh.md) · 未经他人验证
-- 2026-12-30 · [层距都 ≥ 0.54 的三原子晶胞高于 HCP（已证明，有前提）；逐原子紧性估计在阈值 B₀ ≤ 2.5022 时必然失败（已证明）](../../problems/crystals/pages/20261230-133146-gavinnull-94bf.zh.md) · 未经他人验证
 - 2026-12-30 · [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../../problems/ice/pages/ice-ring-coupling.zh.md) · 未经他人验证
