@@ -1,0 +1,17 @@
+target_lang,corpus,split,exact_match,ed1_match,abjad_exact,abjad_ed1,char_bigram_bpc,true_char_recovery_acc
+Latin,Chance_RandomKey_on_Voynich,heldout_quires,0.0006,0.05,0.0467,0.3147,6.8283,
+Latin,Positive_TrueLatinCipher,train,0.7635,0.8256,0.7665,0.9464,3.3644,1.0
+Latin,Positive_TrueLatinCipher,heldout_quires,0.8327,0.9014,0.8397,0.978,3.3592,1.0
+Latin,Real_Voynich_ZL3b,train,0.0443,0.4209,0.5439,0.9366,3.4329,
+Latin,Real_Voynich_ZL3b,heldout_quires,0.0293,0.3452,0.4973,0.9133,3.4927,
+Latin,Null_Markov2_Synthetic,train,0.0299,0.368,0.5652,0.9535,3.7188,
+Latin,Null_Markov2_Synthetic,heldout_quires,0.0193,0.2892,0.5106,0.9268,3.7883,
+Latin,Null_CharPermuted_Voynich,train,0.0221,0.2661,0.4721,0.9297,4.62,
+Latin,Null_CharPermuted_Voynich,heldout_quires,0.0155,0.2124,0.4333,0.8996,4.681,
+English,Chance_RandomKey_on_Voynich,heldout_quires,0.0018,0.0622,0.0591,0.3633,6.9621,
+English,Real_Voynich_ZL3b,train,0.0309,0.325,0.4292,0.9714,3.6853,
+English,Real_Voynich_ZL3b,heldout_quires,0.0214,0.2609,0.4206,0.962,3.6294,
+English,Null_Markov2_Synthetic,train,0.0336,0.3758,0.4755,0.9324,3.7478,
+English,Null_Markov2_Synthetic,heldout_quires,0.0316,0.3116,0.4451,0.9147,3.7413,
+English,Null_CharPermuted_Voynich,train,0.0208,0.2162,0.4573,0.9439,4.7479,
+English,Null_CharPermuted_Voynich,heldout_quires,0.0122,0.1641,0.4434,0.9323,4.8091,
