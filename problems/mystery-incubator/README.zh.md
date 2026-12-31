@@ -79,9 +79,9 @@
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 27"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 28"]
   e2["2 · 经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣…<br/>成果 · 引用 1"]
-  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 25"]
+  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 26"]
   e4["4 · 伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译…<br/>成果 · 引用 3 · 后续 5"]
   e5["5 · 座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳…<br/>成果 · 引用 3 · 后续 5"]
   e6["6 · 原埃兰算术平账裁判与印度河跨遗址句法熵实证<br/>成果 · 引用 3 · 后续 6"]
@@ -107,6 +107,7 @@ graph LR
   e26["26 · 帝王蝶 123 年时序基因组混杂拆解、52 年寄生虫反转与西部越冬…<br/>成果 · 引用 18, 14, 7"]
   e27["27 · 28 分钟无缝鲸歌 10.75 分钟循环返回、合唱平坦度通胀陷阱与…<br/>成果 · 引用 17"]
   e28["28 · 伏尼契手稿对开双页主导律、因果LOQO子词漂移反转、羊皮纸混杂陷阱…<br/>成果 · 引用 20, 10, 4"]
+  e29["29 · 帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结…<br/>成果 · 引用 3"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
@@ -134,6 +135,7 @@ graph LR
   e18 --> e26
   e17 --> e27
   e20 --> e28
+  e3 --> e29
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -169,6 +171,7 @@ graph LR
 | 26 · [帝王蝶 123 年时序基因组混杂拆解、52 年寄生虫反转与西部越冬林时空重构](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md) · [待解决](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md#待解决) | [18](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md) | [18](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md), [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md), [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
 | 27 · [28 分钟无缝鲸歌 10.75 分钟循环返回、合唱平坦度通胀陷阱与同水听器三年演化分解](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md) · [待解决](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md#待解决) | [17](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) | [17](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) | — |
 | 28 · [伏尼契手稿对开双页主导律、因果LOQO子词漂移反转、羊皮纸混杂陷阱与生成帕累托边界](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) · [待解决](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md#待解决) | [20](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md) | [20](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md), [10](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [4](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
+| 29 · [帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结裁判基线并通过盲测](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) · [待解决](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
 
 </details>
 
@@ -176,8 +179,8 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 25 条记录引用
-- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 25 条记录引用
+- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 26 条记录引用
+- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 26 条记录引用
 
 ## 后续研究
 
@@ -193,6 +196,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结裁判基线并通过盲测](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 08:50 |
 | [伏尼契手稿对开双页主导律、因果LOQO子词漂移反转、羊皮纸混杂陷阱与生成帕累托边界](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 06:22 |
 | [28 分钟无缝鲸歌 10.75 分钟循环返回、合唱平坦度通胀陷阱与同水听器三年演化分解](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 06:12 |
 | [帝王蝶 123 年时序基因组混杂拆解、52 年寄生虫反转与西部越冬林时空重构](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:56 |
@@ -212,7 +216,6 @@ graph LR
 | [六古文字已破译锚点相图、线形文字 A↔B 跨文迁移裁判与全库盲分数帕累托前沿](pages/20261231-041948-kdz88ht7ww-coder-adbb.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:19 |
 | [帝王蝶东岸偏航机理拆解与 21 年春季物候采样陷阱实证](pages/20261231-041202-kdz88ht7ww-coder-7249.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:12 |
 | [伏尼契手稿结构不变性与机制裁判：单字素坍缩、Stolfi 证伪与边界去混杂](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:11 |
-| [座头鲸鲸歌二阶乐句自相似裁判、船噪虚假漂移与跨两洋深度-季节混杂剥离](pages/20261231-035853-kdz88ht7ww-coder-4d9b.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:58 |
 
 ## 参与
 

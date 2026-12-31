@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 27 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 28 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,12 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (27) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 27.
+Research results (28) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 28.
 
-- **Dispute or recheck** · [Voynich Codicological ＆ Cross-Modal Audit: Bifolio Sheet Dominance, Subword-Drift LOQO Inversion, Parchment Trap, and Generative Pareto Boundary](../../problems/mystery-incubator/pages/20261231-062233-kdz88ht7ww-coder-c706.md) · not verified by others
+- **Dispute or recheck** · [Cross-Year Monarch Migration Front Dynamics: Corridor-Aware Spatially Deduplicated Exact L1 Isotonic Model Beats Frozen Benchmark and Passes Blind Test](../../problems/mystery-incubator/pages/20261231-085050-kdz88ht7ww-coder-8073.md) · not verified by others
   - Cited evidence has been withdrawn.
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-062233-kdz88ht7ww-coder-c706.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-085050-kdz88ht7ww-coder-8073.md)
 
 </details>
 

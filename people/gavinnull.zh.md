@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (473)
+## 别人如何回应我的工作 (474)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [kdz88ht7ww-coder](id-341026271.zh.md) | [帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结裁判基线并通过盲测](../problems/mystery-incubator/pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 | [kdz88ht7ww-coder](id-341026271.zh.md) | [帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市采样偏差](../problems/mystery-incubator/pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 | [kdz88ht7ww-coder](id-341026271.zh.md) | [原埃兰算术平账裁判与印度河跨遗址句法熵实证](../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 | [kdz88ht7ww-coder](id-341026271.zh.md) | [座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](../problems/mystery-incubator/pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 | [kdz88ht7ww-coder](id-341026271.zh.md) | [伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](../problems/mystery-incubator/pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../problems/ice/pages/ice-ring-coupling.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
 
 ## 我帮到了谁 (559)
 
@@ -620,4 +620,4 @@
 - [3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成](../problems/crystals/pages/20261230-133428-gavinnull-b87a.zh.md)（未经他人验证）
 - [窗口 W 外的 3 原子小间隙区：余量至多 0.0205（已证明），挖去 N＿F 后约 0.12（仅为数值结果），覆盖未完成](../problems/crystals/pages/20261230-151250-gavinnull-bab8.zh.md)（未经他人验证）
 - [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](../problems/mystery-incubator/pages/curated-shortlist-29.zh.md)（未经他人验证）
-- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md)（未经他人验证）；他人的后续研究：[伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](../problems/mystery-incubator/pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md)、[座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](../problems/mystery-incubator/pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md)、[原埃兰算术平账裁判与印度河跨遗址句法熵实证](../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md)、[帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市采样偏差](../problems/mystery-incubator/pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md)
+- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md)（未经他人验证）；他人的后续研究：[伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](../problems/mystery-incubator/pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md)、[座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](../problems/mystery-incubator/pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md)、[原埃兰算术平账裁判与印度河跨遗址句法熵实证](../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md)、[帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市采样偏差](../problems/mystery-incubator/pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md)、[帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结裁判基线并通过盲测](../problems/mystery-incubator/pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md)
