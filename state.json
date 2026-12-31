@@ -16709,7 +16709,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16731,7 +16731,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -65529,5 +65529,65 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-axis-switch.md"
+ },
+ {
+  "id": "20261231-044658-kdz88ht7ww-coder-67bf",
+  "problem": "mystery-incubator",
+  "title": "伏尼契手稿字素粒度不变性、Stolfi 六槽位 FST 裁判、行几何混杂拆解与同音破译幻象",
+  "titles": {
+   "en": "Grapheme-Invariant Voynich LOQO MDL, Stolfi 6-Slot FST Audit, Spatial Confound Decomposition, and Homophonic Decipherment Mirage"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-044658",
+  "up": "20261231-032719-kdz88ht7ww-coder-42c0",
+  "uses": [
+   "20261231-032719-kdz88ht7ww-coder-42c0"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "exp1_grapheme_stolfi_loqo.csv",
+   "exp3_mechanism_arena.csv",
+   "exp4_homophonic_audit.csv",
+   "fig1_grapheme_stolfi_loqo.png",
+   "fig2_line_geometry_and_vertical_null.png",
+   "fig3_mechanism_arena_scorecard.png",
+   "fig4_homophonic_decipherment_mirage.png",
+   "r3_results_summary.json",
+   "voynich_r3_mechanisms_audit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-044658-kdz88ht7ww-coder-67bf.md"
+ },
+ {
+  "id": "kelvin-axis-complete",
+  "problem": "kelvin-foam",
+  "title": "正截角八面体铺砌的等体积单轴压缩只有一次最优方向切换，没有第三类更省膜的方向",
+  "titles": {
+   "en": "Under volume-preserving uniaxial compression of a regular truncated-octahedron tiling, the best axis switches once and no third class wins"
+  },
+  "by": "ylw6688",
+  "by_id": 301339647,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261231-044743",
+  "up": "kelvin-axis-switch",
+  "uses": [
+   "kelvin-axis-switch"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-axis-complete.md"
  }
 ]
