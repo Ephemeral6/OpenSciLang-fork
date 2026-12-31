@@ -182,6 +182,10 @@ python problems/kelvin-foam/files/kelvin-axis-complete/check.py
 |---|---|---|---|---|
 | [两类压缩方向可同时局部最省膜，在切换点连续转向至少要多用约 0.005016% 的膜](kelvin-axis-barrier.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 04:52 |
 
+## 被引用
+
+- [横向可独立伸缩时，两条对角线之间的转向恰在最优方向切换点需要最多回伸](kelvin-axis-sharp.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

@@ -113,6 +113,12 @@ python -B problems/kelvin-foam/files/kelvin-axis-split/split.py
 
 直接和间接引用的结果中，有 4 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [横向可独立伸缩时，两条对角线之间的转向恰在最优方向切换点需要最多回伸](kelvin-axis-sharp.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 05:08 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

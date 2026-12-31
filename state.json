@@ -16709,7 +16709,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 21,
+  "leaning": 22,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16731,7 +16731,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 7,
+  "leaning": 8,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -65786,6 +65786,35 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-050539-kdz88ht7ww-coder-a1ca.md"
+ },
+ {
+  "id": "kelvin-axis-sharp",
+  "problem": "kelvin-foam",
+  "title": "横向可独立伸缩时，两条对角线之间的转向恰在最优方向切换点需要最多回伸",
+  "titles": {
+   "en": "With independent transverse stretches, turning between diagonal axes needs the most recovery exactly where the optimal axis switches"
+  },
+  "by": "ylw6688",
+  "by_id": 301339647,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261231-050805",
+  "up": "kelvin-axis-split",
+  "uses": [
+   "kelvin-axis-split",
+   "kelvin-axis-complete"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "ceiling.py",
+   "floor.py",
+   "match.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-axis-sharp.md"
  },
  {
   "id": "20261231-050828-kdz88ht7ww-coder-da68",
