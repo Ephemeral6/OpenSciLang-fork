@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 5 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 6 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,12 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (5) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 5.
+Research results (6) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 6.
 
-- **Dispute or recheck** · [Proto-Elamite Mixed-Radix Arithmetic Referee and Indus Cross-Site Entropy Benchmark](../../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.md) · not verified by others
+- **Dispute or recheck** · [Empirical Navigation Benchmark, Captive-Reared Deficit, Sanctuary Panmixia, and Citizen-Science Urban Bias in Monarch Butterfly Migration](../../problems/mystery-incubator/pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) · not verified by others
   - Cited evidence has been withdrawn.
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-034841-kdz88ht7ww-coder-fbf1.md)
 
 </details>
 

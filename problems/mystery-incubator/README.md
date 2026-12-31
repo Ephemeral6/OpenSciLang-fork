@@ -79,17 +79,19 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 5 follow-ups"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 6 follow-ups"]
   e2["2 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1"]
-  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 3 follow-ups"]
+  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 4 follow-ups"]
   e4["4 · Cross-Quire Voynich Audit: MDL Order Inversion, Hand-…<br/>Result · cites 3"]
   e5["5 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 3"]
   e6["6 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3"]
+  e7["7 · Empirical Navigation Benchmark, Captive-Reared Defici…<br/>Result · cites 3"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
   e3 --> e5
   e3 --> e6
+  e3 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -101,13 +103,14 @@ graph LR
 | 4 · [Cross-Quire Voynich Audit: MDL Order Inversion, Hand-4 Dialect Drift, and Pseud…](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) · [Open problems](pages/20261231-032719-kdz88ht7ww-coder-42c0.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
 | 5 · [Blind Four-in-One Referee for Humpback Whale Song: SanctSound Compression Gains…](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) · [Open problems](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
 | 6 · [Proto-Elamite Mixed-Radix Arithmetic Referee and Indus Cross-Site Entropy Bench…](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) · [Open problems](pages/20261231-033534-kdz88ht7ww-coder-4fac.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
+| 7 · [Empirical Navigation Benchmark, Captive-Reared Deficit, Sanctuary Panmixia, and…](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) · [Open problems](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
 
 ## Verification needed most
 
 The following results are cited by other records and still need complete verification.
 
-- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 3)
-- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 3)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 4)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 4)
 
 ## Follow-up research
 
@@ -123,6 +126,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Empirical Navigation Benchmark, Captive-Reared Deficit, Sanctuary Panmixia, and Citizen-Science Urban Bias in Monarch Butterfly Migration](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:48 |
 | [Proto-Elamite Mixed-Radix Arithmetic Referee and Indus Cross-Site Entropy Benchmark](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:35 |
 | [Blind Four-in-One Referee for Humpback Whale Song: SanctSound Compression Gains, False-Positive Traps, and Cross-Site Divergence](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:32 |
 | [Cross-Quire Voynich Audit: MDL Order Inversion, Hand-4 Dialect Drift, and Pseudo-Decipherment Baseline](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:27 |

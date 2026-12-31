@@ -79,17 +79,19 @@
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 5"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 6"]
   e2["2 · 经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣…<br/>成果 · 引用 1"]
-  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 3"]
+  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 4"]
   e4["4 · 伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译…<br/>成果 · 引用 3"]
   e5["5 · 座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳…<br/>成果 · 引用 3"]
   e6["6 · 原埃兰算术平账裁判与印度河跨遗址句法熵实证<br/>成果 · 引用 3"]
+  e7["7 · 帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市…<br/>成果 · 引用 3"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
   e3 --> e5
   e3 --> e6
+  e3 --> e7
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -101,13 +103,14 @@ graph LR
 | 4 · [伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) · [待解决](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
 | 5 · [座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md) · [待解决](pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
 | 6 · [原埃兰算术平账裁判与印度河跨遗址句法熵实证](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) · [待解决](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
+| 7 · [帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市采样偏差](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) · [待解决](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
 
 ## 优先验证
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 3 条记录引用
-- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 3 条记录引用
+- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 4 条记录引用
+- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 4 条记录引用
 
 ## 后续研究
 
@@ -123,6 +126,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市采样偏差](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:48 |
 | [原埃兰算术平账裁判与印度河跨遗址句法熵实证](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:35 |
 | [座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:32 |
 | [伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:27 |
