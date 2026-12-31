@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "wide-high-acc/pairs.csv": "9708adc56dcbadb30f4d3d1a06d060ecb441fc57d0ddda9013fb955fdd032dc3",
+    "wide-dr4-paired/pairs.csv": "146980c73967c147ff176cc3d43b535af6e3307e26a2199bf8195c62ac0a9d5f",
+    "wide-dr4-energy/results.csv": "bcffa0abd57104b8434e90f61e4dd17cbbaaddda9334f0d79847435acec4ebaf",
+    "wide-rv-bounds/decisions.csv": "f3cc76e5b4426578a979285df19d9eed1bdb66fb39f877c9e7521c88aa2179cb",
+    "wide-rv-bounds/agis_rv.csv": "d27d925f2822dca4f964684f2f939eeb89f07f85e6c53fdc7bc543e10914d3b7",
+    "wide-rv-bounds/differential.csv": "a0f64d758f24c1ee1a3d016909a2ba5228fd8c8fba670423043821fe47086500",
+    "wide-rv-bounds/information.csv": "9a2e7de336a16d0f2de5667642aedf8af028267294f5585f674958cc7384f2c1"
+  },
+  "distinct_sources": 9524,
+  "min_distance_to_u_cut": "0.00006126971",
+  "min_abs_gap_kms": "0.128973117",
+  "min_abs_gap_minus_allowance_kms": "0.128973096"
+}
