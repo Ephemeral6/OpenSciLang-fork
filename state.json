@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -65100,6 +65100,39 @@
   "files": [],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261230-152130-gavinnull-dd83.md"
+ },
+ {
+  "id": "20261231-032719-kdz88ht7ww-coder-42c0",
+  "problem": "mystery-incubator",
+  "title": "伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线",
+  "titles": {
+   "en": "Cross-Quire Voynich Audit: MDL Order Inversion, Hand-4 Dialect Drift, and Pseudo-Decipherment Baseline"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-032719",
+  "up": "flagship-four-topics",
+  "uses": [
+   "flagship-four-topics"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "fig1_loqo_mdl_curves.png",
+   "fig2_voynich_fingerprints.png",
+   "fig3_currier_loqo_and_unassigned.png",
+   "fig4_pseudo_decipherment_baseline.png",
+   "hoax_baseline_summary.csv",
+   "loqo_mdl_summary.csv",
+   "results_summary.json",
+   "voynich_loqo_benchmark.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-032719-kdz88ht7ww-coder-42c0.md"
  },
  {
   "id": "20261231-033211-kdz88ht7ww-coder-0ec1",

@@ -81,6 +81,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:27 |
 | [座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](20261231-033211-kdz88ht7ww-coder-0ec1.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:32 |
 | [原埃兰算术平账裁判与印度河跨遗址句法熵实证](20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:35 |
 
