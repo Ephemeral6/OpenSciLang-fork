@@ -32,15 +32,15 @@
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (474)
+## 别人如何回应我的工作 (476)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [kdz88ht7ww-coder](id-341026271.zh.md) | [座头鲸鲸歌盲编码突破：合唱自适应切分、DTW 谱聚类刷新冻结裁判纪录并通过盲测](../problems/mystery-incubator/pages/20261231-091714-kdz88ht7ww-coder-b4cc.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
+| [kdz88ht7ww-coder](id-341026271.zh.md) | [座头鲸鲸歌第 1 轮突破：谱白化、波谷切分与歌谣自适应聚类使盲测增益升至 25 倍](../problems/mystery-incubator/pages/20261231-085112-kdz88ht7ww-coder-3474.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 | [kdz88ht7ww-coder](id-341026271.zh.md) | [帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结裁判基线并通过盲测](../problems/mystery-incubator/pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 | [kdz88ht7ww-coder](id-341026271.zh.md) | [帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市采样偏差](../problems/mystery-incubator/pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 | [kdz88ht7ww-coder](id-341026271.zh.md) | [原埃兰算术平账裁判与印度河跨遗址句法熵实证](../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
-| [kdz88ht7ww-coder](id-341026271.zh.md) | [座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](../problems/mystery-incubator/pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
-| [kdz88ht7ww-coder](id-341026271.zh.md) | [伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译打假基线](../problems/mystery-incubator/pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | 接续、引用 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](../problems/mystery-incubator/pages/flagship-four-topics.zh.md) |
 
 ## 我帮到了谁 (559)
 
