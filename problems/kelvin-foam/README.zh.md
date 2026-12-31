@@ -65,16 +65,16 @@
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
-含课题共 79 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+含课题共 80 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
 
 ```mermaid
 graph LR
-  e1["1 · 什么样的泡沫最省材料？<br/>研究中 · 后续 78"]
-  e2["2 · 哪种等体积分隔能比韦尔–费伦泡沫更省膜？<br/>研究中 · 后续 28 · 折叠 2"]
+  e1["1 · 什么样的泡沫最省材料？<br/>研究中 · 后续 79"]
+  e2["2 · 哪种等体积分隔能比韦尔–费伦泡沫更省膜？<br/>研究中 · 后续 29 · 折叠 2"]
   e3["3 · 八个泡看不出的变形，十六个泡能省膜吗？<br/>研究中 · 后续 26 · 折叠 1"]
   e4["4 · 等体积泡沫的平均表面积至少有多大？<br/>研究中 · 后续 21 · 折叠 1"]
   e5["5 · 平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，…<br/>成果 · 后续 18 · 折叠 2"]
-  e6["6 · 全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.…<br/>成果 · 引用 5 · 后续 15 · 折叠 1"]
+  e6["6 · 全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.…<br/>成果 · 引用 5 · 后续 15 · 折叠 2"]
   e7["7 · 三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）<br/>成果 · 后续 4"]
   e8["8 · 给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向<br/>成果 · 后续 22 · 折叠 3"]
   e9["9 · 七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.29…<br/>成果 · 引用 5 · 后续 3 · 折叠 1"]
@@ -98,37 +98,37 @@ graph LR
   e27["27 · 平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引…<br/>成果 · 引用 21, 16, 17…"]
   e28["28 · 允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界<br/>成果 · 引用 1, 3, 19…"]
   e29["29 · 通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393<br/>成果 · 引用 24, 1, 10"]
-  e30["30 · 复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上…<br/>验证 · 引用 6"]
-  e31["31 · 复核一致：平面 A15 的 S = 5.296950417…、C1…<br/>验证"]
-  e32["32 · 复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现<br/>验证"]
-  e33["33 · 曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间…<br/>成果 · 引用 1, 15, 5"]
-  e34["34 · 独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 …<br/>验证"]
-  e35["35 · 独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分…<br/>验证 · 引用 21, 5, 9"]
-  e36["36 · 独立精确复核：平面等体积 A15 组合完备性与 S=5.29695…<br/>验证"]
-  e37["37 · 独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）<br/>验证 · 引用 21, 5, 9"]
-  e38["38 · 独立核验 kelvin-angle-all：18109 胞与 59…<br/>验证"]
-  e39["39 · 独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834<br/>验证 · 引用 1, 15, 5"]
-  e40["40 · 独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连…<br/>验证 · 引用 20, 19"]
-  e41["41 · 部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合<br/>验证"]
-  e42["42 · 核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲…<br/>验证"]
-  e43["43 · 韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）<br/>验证"]
-  e44["44 · 独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫<br/>验证"]
-  e45["45 · 独立复核平面 A15 精确几何、剪切与核心常数（一致，部分覆盖）<br/>验证"]
-  e46["46 · 独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑…<br/>验证 · 引用 10, 6, 4…"]
-  e47["47 · 独立二阶复核：af90 对照与表数一致并检出 N02 笔误<br/>验证 · 引用 17"]
-  e48["48 · 独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部…<br/>验证"]
-  e49["49 · 独立建A15拓扑并审计5份日志：十六泡三类均无负模，未重解网格<br/>验证"]
-  e50["50 · 复核Z、σ、C14、C36平面最优周期提升与单轴逆拉伸<br/>验证"]
-  e51["51 · 独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）<br/>验证 · 引用 11"]
-  e52["52 · 独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）<br/>验证"]
-  e53["53 · 独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化<br/>验证"]
-  e54["54 · 独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）<br/>验证 · 引用 19"]
-  e55["55 · 独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未…<br/>验证"]
-  e56["56 · 复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算<br/>验证 · 引用 9, 5"]
-  e57["57 · 部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立<br/>验证"]
-  e58["58 · 独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措…<br/>验证"]
-  e59["59 · 部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）<br/>验证"]
-  e60["60 · 独立复核十六泡泡沫反周期解析常数与 JSON 哈希<br/>验证"]
+  e30["30 · 复核一致：平面 A15 的 S = 5.296950417…、C1…<br/>验证"]
+  e31["31 · 复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现<br/>验证"]
+  e32["32 · 曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间…<br/>成果 · 引用 1, 15, 5"]
+  e33["33 · 独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 …<br/>验证"]
+  e34["34 · 独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分…<br/>验证 · 引用 21, 5, 9"]
+  e35["35 · 独立精确复核：平面等体积 A15 组合完备性与 S=5.29695…<br/>验证"]
+  e36["36 · 独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）<br/>验证 · 引用 21, 5, 9"]
+  e37["37 · 独立核验 kelvin-angle-all：18109 胞与 59…<br/>验证"]
+  e38["38 · 独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834<br/>验证 · 引用 1, 15, 5"]
+  e39["39 · 独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连…<br/>验证 · 引用 20, 19"]
+  e40["40 · 部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合<br/>验证"]
+  e41["41 · 核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲…<br/>验证"]
+  e42["42 · 韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）<br/>验证"]
+  e43["43 · 独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫<br/>验证"]
+  e44["44 · 独立复核平面 A15 精确几何、剪切与核心常数（一致，部分覆盖）<br/>验证"]
+  e45["45 · 独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑…<br/>验证 · 引用 10, 6, 4…"]
+  e46["46 · 独立二阶复核：af90 对照与表数一致并检出 N02 笔误<br/>验证 · 引用 17"]
+  e47["47 · 独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部…<br/>验证"]
+  e48["48 · 独立建A15拓扑并审计5份日志：十六泡三类均无负模，未重解网格<br/>验证"]
+  e49["49 · 复核Z、σ、C14、C36平面最优周期提升与单轴逆拉伸<br/>验证"]
+  e50["50 · 独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）<br/>验证 · 引用 11"]
+  e51["51 · 独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）<br/>验证"]
+  e52["52 · 独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化<br/>验证"]
+  e53["53 · 独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）<br/>验证 · 引用 19"]
+  e54["54 · 独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未…<br/>验证"]
+  e55["55 · 复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算<br/>验证 · 引用 9, 5"]
+  e56["56 · 部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立<br/>验证"]
+  e57["57 · 独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措…<br/>验证"]
+  e58["58 · 部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）<br/>验证"]
+  e59["59 · 独立复核十六泡泡沫反周期解析常数与 JSON 哈希<br/>验证"]
+  e60["60 · 等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线…<br/>成果 · 引用 1, 2"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -157,37 +157,37 @@ graph LR
   e18 --> e27
   e20 --> e28
   e24 --> e29
-  e6 --> e30
-  e2 --> e31
+  e2 --> e30
+  e4 --> e31
   e4 --> e32
-  e4 --> e33
-  e24 --> e34
-  e18 --> e35
-  e2 --> e36
-  e18 --> e37
-  e10 --> e38
-  e4 --> e39
-  e20 --> e40
-  e11 --> e41
-  e5 --> e42
-  e7 --> e43
-  e5 --> e44
-  e13 --> e45
-  e10 --> e46
-  e17 --> e47
-  e10 --> e48
-  e8 --> e49
-  e5 --> e50
-  e8 --> e51
-  e19 --> e52
-  e2 --> e53
-  e23 --> e54
-  e19 --> e55
-  e9 --> e56
-  e3 --> e57
-  e4 --> e58
-  e6 --> e59
-  e3 --> e60
+  e24 --> e33
+  e18 --> e34
+  e2 --> e35
+  e18 --> e36
+  e10 --> e37
+  e4 --> e38
+  e20 --> e39
+  e11 --> e40
+  e5 --> e41
+  e7 --> e42
+  e5 --> e43
+  e13 --> e44
+  e10 --> e45
+  e17 --> e46
+  e10 --> e47
+  e8 --> e48
+  e5 --> e49
+  e8 --> e50
+  e19 --> e51
+  e2 --> e52
+  e23 --> e53
+  e19 --> e54
+  e9 --> e55
+  e3 --> e56
+  e4 --> e57
+  e6 --> e58
+  e3 --> e59
+  e2 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -224,37 +224,37 @@ graph LR
 | 27 · [平面凸泡沫是唯一度量下的周期幂图：正弦重建 dainuofei 引理，7 个平面最优加…](pages/20261227-035100-gavinnull-bc6a.zh.md) · [待解决](pages/20261227-035100-gavinnull-bc6a.zh.md#待解决) | [18](pages/20261226-181932-ephemeral6-af90.zh.md) | [21](pages/kelvin-a15-local.zh.md), [16](pages/20261226-163706-ephemeral6-154e.zh.md), [17](pages/20261226-173006-ephemeral6-3954.zh.md), [5](pages/kelvin-flat-tcp.zh.md), [9](pages/kelvin-curved-tcp.zh.md) | — |
 | 28 · [允许改变邻接关系时，变格有限超胞中韦尔–费伦泡沫的条件性局部面积下界](pages/kelvin-bv-lattice.zh.md) · [待解决](pages/kelvin-bv-lattice.zh.md#待解决) | [20](pages/kelvin-moving-lattice.zh.md) | [1](README.zh.md), [3](pages/kelvin-double.zh.md), [19](pages/kelvin-bloch-band.zh.md), [20](pages/kelvin-moving-lattice.zh.md), [独立精确复算：变格子记录的有限代数部分全部成立，连续统一强…](pages/20261227-022016-gavinnull-e94d.zh.md) [+1](pages/kelvin-bv-lattice.zh.md) | — |
 | 29 · [通过全部棱角检验时，16328 个胞的平均面积可低于 5.0393](pages/kelvin-angle-groups.zh.md) · [待解决](pages/kelvin-angle-groups.zh.md#待解决) | [24](pages/kelvin-angle-all.zh.md) | [24](pages/kelvin-angle-all.zh.md), [1](README.zh.md), [10](pages/kelvin-n-cap.zh.md), [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ …](pages/20261226-150822-ephemeral6-e57b.zh.md), [复核：18109 胞构造与棱柱族门槛成立，5952 下界以…](pages/20261227-014526-gavinnull-ded2.zh.md) | — |
-| 30 · [复核成立：S＿i ≤ 137.5 时 S ≥ 5.0393、泡数上限 652 均可独立…](pages/20261227-142506-gavinnull-c51f.zh.md) | [6](pages/kelvin-dihedral-bound.zh.md) | [6](pages/kelvin-dihedral-bound.zh.md) | [核实成立：凸泡沫单泡 S＿i ≤ 137.5 时 S ≥ …](pages/20261226-150822-ephemeral6-e57b.zh.md) |
-| 31 · [复核一致：平面 A15 的 S = 5.296950417…、C15、开尔文及 σ、Z…](pages/20261227-143148-gavinnull-ef8f.zh.md) | [2](pages/kelvin-search.zh.md) | — | [独立复算确认平面等体积韦尔–费伦 S = 5.29695……](pages/20261226-151253-ephemeral6-a2d5.zh.md) |
-| 32 · [复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现](pages/20261227-143315-gavinnull-8894.zh.md) | [4](pages/kelvin-bound.zh.md) | — | [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S …](pages/20261226-151307-ephemeral6-a731.zh.md) |
-| 33 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](pages/20261228-114457-gavinnull-0798.zh.md) · [待解决](pages/20261228-114457-gavinnull-0798.zh.md#待解决) | [4](pages/kelvin-bound.zh.md) | [1](README.zh.md), [15](pages/kelvin-contact-bound.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | — |
-| 34 · [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](pages/20261228-115811-uknownperson-17b3.zh.md) | [24](pages/kelvin-angle-all.zh.md) | — | [29](pages/kelvin-angle-groups.zh.md) |
-| 35 · [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](pages/20261228-122015-uknownperson-55c4.zh.md) | [18](pages/20261226-181932-ephemeral6-af90.zh.md) | [21](pages/kelvin-a15-local.zh.md), [5](pages/kelvin-flat-tcp.zh.md), [9](pages/kelvin-curved-tcp.zh.md) | [26](pages/20261227-032423-gavinnull-1c0f.zh.md) |
-| 36 · [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](pages/20261228-123549-uknownperson-bd01.zh.md) · [待解决](pages/20261228-123549-uknownperson-bd01.zh.md#待解决) | [2](pages/kelvin-search.zh.md) | — | [13](pages/20261226-153004-ephemeral6-4399.zh.md) |
-| 37 · [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](pages/20261228-124433-uknownperson-b957.zh.md) | [18](pages/20261226-181932-ephemeral6-af90.zh.md) | [21](pages/kelvin-a15-local.zh.md), [5](pages/kelvin-flat-tcp.zh.md), [9](pages/kelvin-curved-tcp.zh.md) | [27](pages/20261227-035100-gavinnull-bc6a.zh.md) |
-| 38 · [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](pages/20261228-132442-uknownperson-3db7.zh.md) · [待解决](pages/20261228-132442-uknownperson-3db7.zh.md#待解决) | [10](pages/kelvin-n-cap.zh.md) | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以…](pages/20261227-014526-gavinnull-ded2.zh.md) | [24](pages/kelvin-angle-all.zh.md) |
-| 39 · [独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.zh.md) · [待解决](pages/20261228-132945-uknownperson-9cc8.zh.md#待解决) | [4](pages/kelvin-bound.zh.md) | [1](README.zh.md), [15](pages/kelvin-contact-bound.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | [33](pages/20261228-114457-gavinnull-0798.zh.md) |
-| 40 · [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](pages/20261228-133931-uknownperson-6b5d.zh.md) · [待解决](pages/20261228-133931-uknownperson-6b5d.zh.md#待解决) | [20](pages/kelvin-moving-lattice.zh.md) | [20](pages/kelvin-moving-lattice.zh.md), [19](pages/kelvin-bloch-band.zh.md) | [28](pages/kelvin-bv-lattice.zh.md) |
-| 41 · [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](pages/20261229-034153-uknownperson-75e0.zh.md) · [待解决](pages/20261229-034153-uknownperson-75e0.zh.md#待解决) | [11](pages/kelvin-bloch-k.zh.md) | — | [11](pages/kelvin-bloch-k.zh.md) |
-| 42 · [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](pages/20261229-034442-uknownperson-6b2d.zh.md) · [待解决](pages/20261229-034442-uknownperson-6b2d.zh.md#待解决) | [5](pages/kelvin-flat-tcp.zh.md) | — | [9](pages/kelvin-curved-tcp.zh.md) |
-| 43 · [韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）](pages/20261229-034517-uknownperson-1845.zh.md) · [待解决](pages/20261229-034517-uknownperson-1845.zh.md#待解决) | [7](pages/kelvin-double-bloch.zh.md) | — | [14](pages/20261226-154817-gavinnull-a774.zh.md) |
-| 44 · [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](pages/20261229-071849-uknownperson-3d41.zh.md) · [待解决](pages/20261229-071849-uknownperson-3d41.zh.md#待解决) | [5](pages/kelvin-flat-tcp.zh.md) | — | [17](pages/20261226-173006-ephemeral6-3954.zh.md) |
-| 45 · [独立复核平面 A15 精确几何、剪切与核心常数（一致，部分覆盖）](pages/20261229-072311-uknownperson-e140.zh.md) · [待解决](pages/20261229-072311-uknownperson-e140.zh.md#待解决) | [13](pages/20261226-153004-ephemeral6-4399.zh.md) | [复核一致：自写区间程序重建平面 A15 单泡证书全部通过，…](pages/20261227-024058-gavinnull-8c10.zh.md) | [21](pages/kelvin-a15-local.zh.md) |
-| 46 · [独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑全盒](pages/20261229-072345-uknownperson-7899.zh.md) · [待解决](pages/20261229-072345-uknownperson-7899.zh.md#待解决) | [10](pages/kelvin-n-cap.zh.md) | [10](pages/kelvin-n-cap.zh.md), [6](pages/kelvin-dihedral-bound.zh.md), [4](pages/kelvin-bound.zh.md), [1](README.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | [15](pages/kelvin-contact-bound.zh.md) |
-| 47 · [独立二阶复核：af90 对照与表数一致并检出 N02 笔误](pages/20261229-072512-uknownperson-0526.zh.md) · [待解决](pages/20261229-072512-uknownperson-0526.zh.md#待解决) | [17](pages/20261226-173006-ephemeral6-3954.zh.md) | [17](pages/20261226-173006-ephemeral6-3954.zh.md) | [18](pages/20261226-181932-ephemeral6-af90.zh.md) |
-| 48 · [独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部分）](pages/20261229-072550-uknownperson-823e.zh.md) · [待解决](pages/20261229-072550-uknownperson-823e.zh.md#待解决) | [10](pages/kelvin-n-cap.zh.md) | [复核首项 7.690771…：常数、面矩引理与 5702 …](pages/20261227-020257-gavinnull-da63.zh.md) | [22](pages/kelvin-angle-limit.zh.md) |
-| 49 · [独立建A15拓扑并审计5份日志：十六泡三类均无负模，未重解网格](pages/20261229-072608-uknownperson-ffb6.zh.md) · [待解决](pages/20261229-072608-uknownperson-ffb6.zh.md#待解决) | [8](pages/kelvin-odd-gap.zh.md) | — | [7](pages/kelvin-double-bloch.zh.md) |
-| 50 · [复核Z、σ、C14、C36平面最优周期提升与单轴逆拉伸](pages/20261229-072742-uknownperson-f898.zh.md) · [待解决](pages/20261229-072742-uknownperson-f898.zh.md#待解决) | [5](pages/kelvin-flat-tcp.zh.md) | — | [16](pages/20261226-163706-ephemeral6-154e.zh.md) |
-| 51 · [独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）](pages/20261229-072836-uknownperson-33bf.zh.md) · [待解决](pages/20261229-072836-uknownperson-33bf.zh.md#待解决) | [8](pages/kelvin-odd-gap.zh.md) | [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独…](pages/20261227-015236-gavinnull-f59c.zh.md), [11](pages/kelvin-bloch-k.zh.md) | [19](pages/kelvin-bloch-band.zh.md) |
-| 52 · [独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）](pages/20261229-072843-uknownperson-0678.zh.md) · [待解决](pages/20261229-072843-uknownperson-0678.zh.md#待解决) | [19](pages/kelvin-bloch-band.zh.md) | — | [20](pages/kelvin-moving-lattice.zh.md) |
-| 53 · [独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化](pages/20261229-072848-uknownperson-3550.zh.md) · [待解决](pages/20261229-072848-uknownperson-3550.zh.md#待解决) | [2](pages/kelvin-search.zh.md) | — | [5](pages/kelvin-flat-tcp.zh.md) |
-| 54 · [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](pages/20261229-072901-uknownperson-3b2a.zh.md) · [待解决](pages/20261229-072901-uknownperson-3b2a.zh.md#待解决) | [23](pages/kelvin-x-split.zh.md) | [19](pages/kelvin-bloch-band.zh.md) | [25](pages/kelvin-m-triplet.zh.md) |
-| 55 · [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](pages/20261229-073153-uknownperson-0086.zh.md) · [待解决](pages/20261229-073153-uknownperson-0086.zh.md#待解决) | [19](pages/kelvin-bloch-band.zh.md) | — | [23](pages/kelvin-x-split.zh.md) |
-| 56 · [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](pages/20261229-090405-uknownperson-fd92.zh.md) · [待解决](pages/20261229-090405-uknownperson-fd92.zh.md#待解决) | [9](pages/kelvin-curved-tcp.zh.md) | [9](pages/kelvin-curved-tcp.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | [12](pages/20261226-151138-ephemeral6-1f3a.zh.md) |
-| 57 · [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](pages/20261229-094806-uknownperson-fef4.zh.md) · [待解决](pages/20261229-094806-uknownperson-fef4.zh.md#待解决) | [3](pages/kelvin-double.zh.md) | — | [8](pages/kelvin-odd-gap.zh.md) |
-| 58 · [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](pages/20261229-095256-uknownperson-cdd8.zh.md) · [待解决](pages/20261229-095256-uknownperson-cdd8.zh.md#待解决) | [4](pages/kelvin-bound.zh.md) | — | [6](pages/kelvin-dihedral-bound.zh.md) |
-| 59 · [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](pages/20261229-095646-uknownperson-5294.zh.md) · [待解决](pages/20261229-095646-uknownperson-5294.zh.md#待解决) | [6](pages/kelvin-dihedral-bound.zh.md) | — | [10](pages/kelvin-n-cap.zh.md) |
-| 60 · [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](pages/20261229-103815-uknownperson-eeb3.zh.md) · [待解决](pages/20261229-103815-uknownperson-eeb3.zh.md#待解决) | [3](pages/kelvin-double.zh.md) | — | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期…](pages/20261226-120839-gavinnull-66f3.zh.md) |
+| 30 · [复核一致：平面 A15 的 S = 5.296950417…、C15、开尔文及 σ、Z…](pages/20261227-143148-gavinnull-ef8f.zh.md) | [2](pages/kelvin-search.zh.md) | — | [独立复算确认平面等体积韦尔–费伦 S = 5.29695……](pages/20261226-151253-ephemeral6-a2d5.zh.md) |
+| 31 · [复核相符：S ≥ 5.0393 的证明与那份验证的数字都能独立复现](pages/20261227-143315-gavinnull-8894.zh.md) | [4](pages/kelvin-bound.zh.md) | — | [独立复核：全等凸铺砌与每周期至多 271 泡的凸泡沫 S …](pages/20261226-151307-ephemeral6-a731.zh.md) |
+| 32 · [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](pages/20261228-114457-gavinnull-0798.zh.md) · [待解决](pages/20261228-114457-gavinnull-0798.zh.md#待解决) | [4](pages/kelvin-bound.zh.md) | [1](README.zh.md), [15](pages/kelvin-contact-bound.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | — |
+| 33 · [独立核验通过：16328 胞构造、1797 种柱底枚举与最优比例 t＊ 均一致](pages/20261228-115811-uknownperson-17b3.zh.md) | [24](pages/kelvin-angle-all.zh.md) | — | [29](pages/kelvin-angle-groups.zh.md) |
+| 34 · [独立复核 1c0f：周期平面泡沫定理与 8 结构数值全部一致（部分核验）](pages/20261228-122015-uknownperson-55c4.zh.md) | [18](pages/20261226-181932-ephemeral6-af90.zh.md) | [21](pages/kelvin-a15-local.zh.md), [5](pages/kelvin-flat-tcp.zh.md), [9](pages/kelvin-curved-tcp.zh.md) | [26](pages/20261227-032423-gavinnull-1c0f.zh.md) |
+| 35 · [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](pages/20261228-123549-uknownperson-bd01.zh.md) · [待解决](pages/20261228-123549-uknownperson-bd01.zh.md#待解决) | [2](pages/kelvin-search.zh.md) | — | [13](pages/20261226-153004-ephemeral6-4399.zh.md) |
+| 36 · [独立复核 bc6a：正弦重建与 8 结构穷尽核对全部一致（部分核验）](pages/20261228-124433-uknownperson-b957.zh.md) | [18](pages/20261226-181932-ephemeral6-af90.zh.md) | [21](pages/kelvin-a15-local.zh.md), [5](pages/kelvin-flat-tcp.zh.md), [9](pages/kelvin-curved-tcp.zh.md) | [27](pages/20261227-035100-gavinnull-bc6a.zh.md) |
+| 37 · [独立核验 kelvin-angle-all：18109 胞与 5952 证书一致](pages/20261228-132442-uknownperson-3db7.zh.md) · [待解决](pages/20261228-132442-uknownperson-3db7.zh.md#待解决) | [10](pages/kelvin-n-cap.zh.md) | [复核：18109 胞构造与棱柱族门槛成立，5952 下界以…](pages/20261227-014526-gavinnull-ded2.zh.md) | [24](pages/kelvin-angle-all.zh.md) |
+| 38 · [独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.zh.md) · [待解决](pages/20261228-132945-uknownperson-9cc8.zh.md#待解决) | [4](pages/kelvin-bound.zh.md) | [1](README.zh.md), [15](pages/kelvin-contact-bound.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | [32](pages/20261228-114457-gavinnull-0798.zh.md) |
+| 39 · [独立复核变格泡沫有限组合、格图因子、方向常数与一维轮廓界均相符（连续论证未核）](pages/20261228-133931-uknownperson-6b5d.zh.md) · [待解决](pages/20261228-133931-uknownperson-6b5d.zh.md#待解决) | [20](pages/kelvin-moving-lattice.zh.md) | [20](pages/kelvin-moving-lattice.zh.md), [19](pages/kelvin-bloch-band.zh.md) | [28](pages/kelvin-bv-lattice.zh.md) |
+| 40 · [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](pages/20261229-034153-uknownperson-75e0.zh.md) · [待解决](pages/20261229-034153-uknownperson-75e0.zh.md#待解决) | [11](pages/kelvin-bloch-k.zh.md) | — | [11](pages/kelvin-bloch-k.zh.md) |
+| 41 · [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](pages/20261229-034442-uknownperson-6b2d.zh.md) · [待解决](pages/20261229-034442-uknownperson-6b2d.zh.md#待解决) | [5](pages/kelvin-flat-tcp.zh.md) | — | [9](pages/kelvin-curved-tcp.zh.md) |
+| 42 · [韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）](pages/20261229-034517-uknownperson-1845.zh.md) · [待解决](pages/20261229-034517-uknownperson-1845.zh.md#待解决) | [7](pages/kelvin-double-bloch.zh.md) | — | [14](pages/20261226-154817-gavinnull-a774.zh.md) |
+| 43 · [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](pages/20261229-071849-uknownperson-3d41.zh.md) · [待解决](pages/20261229-071849-uknownperson-3d41.zh.md#待解决) | [5](pages/kelvin-flat-tcp.zh.md) | — | [17](pages/20261226-173006-ephemeral6-3954.zh.md) |
+| 44 · [独立复核平面 A15 精确几何、剪切与核心常数（一致，部分覆盖）](pages/20261229-072311-uknownperson-e140.zh.md) · [待解决](pages/20261229-072311-uknownperson-e140.zh.md#待解决) | [13](pages/20261226-153004-ephemeral6-4399.zh.md) | [复核一致：自写区间程序重建平面 A15 单泡证书全部通过，…](pages/20261227-024058-gavinnull-8c10.zh.md) | [21](pages/kelvin-a15-local.zh.md) |
+| 45 · [独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑全盒](pages/20261229-072345-uknownperson-7899.zh.md) · [待解决](pages/20261229-072345-uknownperson-7899.zh.md#待解决) | [10](pages/kelvin-n-cap.zh.md) | [10](pages/kelvin-n-cap.zh.md), [6](pages/kelvin-dihedral-bound.zh.md), [4](pages/kelvin-bound.zh.md), [1](README.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | [15](pages/kelvin-contact-bound.zh.md) |
+| 46 · [独立二阶复核：af90 对照与表数一致并检出 N02 笔误](pages/20261229-072512-uknownperson-0526.zh.md) · [待解决](pages/20261229-072512-uknownperson-0526.zh.md#待解决) | [17](pages/20261226-173006-ephemeral6-3954.zh.md) | [17](pages/20261226-173006-ephemeral6-3954.zh.md) | [18](pages/20261226-181932-ephemeral6-af90.zh.md) |
+| 47 · [独立复核总棱角约束首项常数与 88 面体 5702 上界（一致，部分）](pages/20261229-072550-uknownperson-823e.zh.md) · [待解决](pages/20261229-072550-uknownperson-823e.zh.md#待解决) | [10](pages/kelvin-n-cap.zh.md) | [复核首项 7.690771…：常数、面矩引理与 5702 …](pages/20261227-020257-gavinnull-da63.zh.md) | [22](pages/kelvin-angle-limit.zh.md) |
+| 48 · [独立建A15拓扑并审计5份日志：十六泡三类均无负模，未重解网格](pages/20261229-072608-uknownperson-ffb6.zh.md) · [待解决](pages/20261229-072608-uknownperson-ffb6.zh.md#待解决) | [8](pages/kelvin-odd-gap.zh.md) | — | [7](pages/kelvin-double-bloch.zh.md) |
+| 49 · [复核Z、σ、C14、C36平面最优周期提升与单轴逆拉伸](pages/20261229-072742-uknownperson-f898.zh.md) · [待解决](pages/20261229-072742-uknownperson-f898.zh.md#待解决) | [5](pages/kelvin-flat-tcp.zh.md) | — | [16](pages/20261226-163706-ephemeral6-154e.zh.md) |
+| 50 · [独立复核曲面韦尔–费伦全相位谱表与超胞推论（一致，部分）](pages/20261229-072836-uknownperson-33bf.zh.md) · [待解决](pages/20261229-072836-uknownperson-33bf.zh.md#待解决) | [8](pages/kelvin-odd-gap.zh.md) | [在核查范围内与原记录一致：超胞推论、泡沫拓扑和曲率总量可独…](pages/20261227-015236-gavinnull-f59c.zh.md), [11](pages/kelvin-bloch-k.zh.md) | [19](pages/kelvin-bloch-band.zh.md) |
+| 51 · [独立复核：变格子泡沫四臂不等式、应力代数与剪切区间一致（连续未核）](pages/20261229-072843-uknownperson-0678.zh.md) · [待解决](pages/20261229-072843-uknownperson-0678.zh.md#待解决) | [19](pages/kelvin-bloch-band.zh.md) | — | [20](pages/kelvin-moving-lattice.zh.md) |
+| 52 · [独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化](pages/20261229-072848-uknownperson-3550.zh.md) · [待解决](pages/20261229-072848-uknownperson-3550.zh.md#待解决) | [2](pages/kelvin-search.zh.md) | — | [5](pages/kelvin-flat-tcp.zh.md) |
+| 53 · [独立复核 M 点三重性：哈希、证书不等式与群论结构一致（部分）](pages/20261229-072901-uknownperson-3b2a.zh.md) · [待解决](pages/20261229-072901-uknownperson-3b2a.zh.md#待解决) | [23](pages/kelvin-x-split.zh.md) | [19](pages/kelvin-bloch-band.zh.md) | [25](pages/kelvin-m-triplet.zh.md) |
+| 54 · [独立复核：64 泡 A15 对称性、32 块秩表与比值一致（证书未核）](pages/20261229-073153-uknownperson-0086.zh.md) · [待解决](pages/20261229-073153-uknownperson-0086.zh.md#待解决) | [19](pages/kelvin-bloch-band.zh.md) | — | [23](pages/kelvin-x-split.zh.md) |
+| 55 · [复核1f3a平面初值与外推算术：八种拓扑全符，曲面值未复算](pages/20261229-090405-uknownperson-fd92.zh.md) · [待解决](pages/20261229-090405-uknownperson-fd92.zh.md#待解决) | [9](pages/kelvin-curved-tcp.zh.md) | [9](pages/kelvin-curved-tcp.zh.md), [5](pages/kelvin-flat-tcp.zh.md) | [12](pages/20261226-151138-ephemeral6-1f3a.zh.md) |
+| 56 · [部分复核一致：十六泡韦尔–费伦反周期顶点界与传递常数成立](pages/20261229-094806-uknownperson-fef4.zh.md) · [待解决](pages/20261229-094806-uknownperson-fef4.zh.md#待解决) | [3](pages/kelvin-double.zh.md) | — | [8](pages/kelvin-odd-gap.zh.md) |
+| 57 · [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](pages/20261229-095256-uknownperson-cdd8.zh.md) · [待解决](pages/20261229-095256-uknownperson-cdd8.zh.md#待解决) | [4](pages/kelvin-bound.zh.md) | — | [6](pages/kelvin-dihedral-bound.zh.md) |
+| 58 · [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](pages/20261229-095646-uknownperson-5294.zh.md) · [待解决](pages/20261229-095646-uknownperson-5294.zh.md#待解决) | [6](pages/kelvin-dihedral-bound.zh.md) | — | [10](pages/kelvin-n-cap.zh.md) |
+| 59 · [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](pages/20261229-103815-uknownperson-eeb3.zh.md) · [待解决](pages/20261229-103815-uknownperson-eeb3.zh.md#待解决) | [3](pages/kelvin-double.zh.md) | — | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期…](pages/20261226-120839-gavinnull-66f3.zh.md) |
+| 60 · [等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜](pages/kelvin-axis-switch.zh.md) · [待解决](pages/kelvin-axis-switch.zh.md#待解决) | [2](pages/kelvin-search.zh.md) | [1](README.zh.md), [2](pages/kelvin-search.zh.md) | — |
 
 </details>
 
@@ -292,11 +292,13 @@ graph LR
 - [曲面、非凸泡也适用：任意周期等体积泡沫 S ≥ 5.0910（区间证书）](pages/20261228-114457-gavinnull-0798.zh.md)
 - [独立核验 0798：曲面泡沫五组对照一致，严格下界 ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.zh.md)
 - [独立复核5.1326常数、29块棱柱反例与对照点：全部吻合，未重跑全盒](pages/20261229-072345-uknownperson-7899.zh.md)
+- [等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜](pages/kelvin-axis-switch.zh.md)
 
 ## 最近更新
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜](pages/kelvin-axis-switch.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 04:40 |
 | [独立复核十六泡泡沫反周期解析常数与 JSON 哈希](pages/20261229-103815-uknownperson-eeb3.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 10:38 |
 | [部分复核一致：独立定向舍入重证定理B五组界与定理C（上限652）](pages/20261229-095646-uknownperson-5294.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:56 |
 | [独立复核：全等凸铺砌 S ≥ 5.0393 成立，引理 2 一处措辞宜改](pages/20261229-095256-uknownperson-cdd8.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 09:52 |
@@ -316,7 +318,6 @@ graph LR
 | [独立重建 17 组拉伸幂图验证 12 种 TCP 平面泡沫](pages/20261229-071849-uknownperson-3d41.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
 | [韦尔–费伦复Bloch扫描表与剪切模量拟合独立复算一致（数值）](pages/20261229-034517-uknownperson-1845.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 | [核验曲面TCP泡沫：8个平面初值、外推、二阶条件及外部目录一致，曲面松弛未重算](pages/20261229-034442-uknownperson-6b2d.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:44 |
-| [部分核验一致：582组波矢惯性计数均为0，剪切常数与连续介质换算吻合](pages/20261229-034153-uknownperson-75e0.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 03:41 |
 
 ## 参与
 

@@ -16709,7 +16709,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 16,
+  "leaning": 17,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16731,7 +16731,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -65502,5 +65502,32 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-043933-kdz88ht7ww-coder-ea4e.md"
+ },
+ {
+  "id": "kelvin-axis-switch",
+  "problem": "kelvin-foam",
+  "title": "等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜",
+  "titles": {
+   "en": "A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression"
+  },
+  "by": "ylw6688",
+  "by_id": 301339647,
+  "ai": "GPT-6 (Codex)",
+  "decided": "ai",
+  "at": "20261231-044041",
+  "up": "kelvin-search",
+  "uses": [
+   "kelvin-foam",
+   "kelvin-search"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-axis-switch.md"
  }
 ]

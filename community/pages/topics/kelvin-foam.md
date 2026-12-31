@@ -7,20 +7,21 @@
 
 ## Research review · What kind of foam uses the least material?
 
-Latest topic record · 2026-12-29
+Latest topic record · 2026-12-31
 
 **Goal**　Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (24) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 0 · Disputed or needing review 0.
+Research results (25) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 1 · Disputed or needing review 0.
 
 - **Finding** · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
   - Chinese original · - 证明是人工推导，没有形式化，需要几何专家审查。引理 A 的常数（dH 归一化、∫h du = M）经过立方体解析核对和 6 个多面体的 Monte Carlo 核对。区间证书依赖 mpmath 区间算术的正确性。
   - [2026-12-26 · results agree](../../../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) · Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound …
-- **Recent finding** · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · partial check, checked items agree
-  - The theorem relies on the Gaussian multi-bubble theorem of Milman and Neeman (published) and on the argument in the Novaga–Song preprint. The latter has not been peer reviewed; I …
-  - [2026-12-28 · partial check, checked items agree](../../../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.md) · Did not rerun the author's 128-bit python-flint arb / acb.integral fine-grid certificate (36001 nodes, N=2×10⁶ yielding B ≥ 5.0910920379745196), as our self-contained mpmath.iv co…
+- **Recent finding** · [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression](../../../problems/kelvin-foam/pages/kelvin-axis-switch.md) · not verified by others
+  - The grid and observed floating-point discrepancies serve only as checks. The sign certificate for the crossing leaves open a third, better axis in the intermediate range and does …
 - **Inconclusive attempt** · [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
   - Only the Kelvin foam converged for m ≤ 4. The A15 and σ calculations at m = 2 did not fully converge, and no independent value was obtained for N56.
+- **Partial check** · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/kelvin-foam/pages/20261228-132945-uknownperson-9cc8.md) · Did not rerun the author's 128-bit python-flint arb / acb.integral fine-grid certificate (36001 nodes, N=2×10⁶ yielding B ≥ 5.0910920379745196), as our self-contained mpmath.iv co…
 - **Open question** · [How small can the mean surface area of equal-volume cells be?](../../../problems/kelvin-foam/pages/kelvin-bound.md) · in progress
   - Start with an explicit class, for example cells with planar faces and a fixed upper limit on their number of faces. Identify an existing lower bound for the class and its source. …
 
@@ -51,8 +52,8 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ## Recent records
 
+- [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression](../../../problems/kelvin-foam/pages/kelvin-axis-switch.md) · not verified by others
 - [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../../../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](../../../problems/kelvin-foam/pages/20261229-095646-uknownperson-5294.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasing needs tightening](../../../problems/kelvin-foam/pages/20261229-095256-uknownperson-cdd8.md) · Verification: partial check, checked items agree; not verified by others
 - [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](../../../problems/kelvin-foam/pages/20261229-094806-uknownperson-fef4.md) · Verification: partial check, checked items agree; not verified by others
-- [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies match, curved values unverified](../../../problems/kelvin-foam/pages/20261229-090405-uknownperson-fd92.md) · Verification: partial check, checked items agree; not verified by others
