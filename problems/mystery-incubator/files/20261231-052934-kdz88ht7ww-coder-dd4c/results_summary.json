@@ -1,0 +1,781 @@
+{
+  "study": "Monarch Round 5: Tri-Corridor Global Founder Bottlenecks, Tropical Milkweed-Parasite-Thermal Paradox, and Cross-Continental Pesticide Co-Trending Trap",
+  "seed": 20261231,
+  "pillar1_global_genetics": {
+    "source": {
+      "url": "https://zenodo.org/records/4975352/files/worldwide%20data.xlsx?download=1",
+      "bytes": 131554,
+      "sha256": "bd7a04539cf6bb0c26d19ce205a5a7e42f613c2cb99ba6f234b5c9fb27e7438b"
+    },
+    "n_populations": 18,
+    "n_individuals": 746,
+    "n_loci": 16,
+    "loci_names": [
+      "locus168",
+      "locus153",
+      "locus320",
+      "locus197",
+      "locus208",
+      "locus203",
+      "locus141",
+      "locus1679",
+      "locus137",
+      "locus122",
+      "locus494",
+      "locus983",
+      "locus854",
+      "locus165",
+      "locus819",
+      "locus519"
+    ],
+    "pcoa_var_pct": [
+      52.83,
+      19.08
+    ],
+    "founder_gradients": {
+      "all_18_pops": {
+        "n": 18,
+        "Ar_slope_per_1000km": -0.1372,
+        "r_Ar": -0.8113,
+        "p_Ar": 4.381715347523491e-05,
+        "rho_Ar": -0.775,
+        "p_rho_Ar": 0.0001583378269319435,
+        "r_He": -0.7607,
+        "p_He": 0.00024668008683994684,
+        "r_Fst": 0.7935,
+        "p_Fst": 8.4888462968847e-05
+      },
+      "trans_pacific_plus_US": {
+        "n": 7,
+        "Ar_slope_per_1000km": -0.1583,
+        "r_Ar": -0.9242,
+        "p_Ar": 0.002911331870712849,
+        "rho_Ar": -0.6071,
+        "p_rho_Ar": 0.14823116148116164,
+        "r_He": -0.8689,
+        "p_He": 0.011121366447481105,
+        "r_Fst": 0.9086,
+        "p_Fst": 0.004614039594734055
+      },
+      "trans_atlantic_plus_US": {
+        "n": 5,
+        "Ar_slope_per_1000km": -0.1534,
+        "r_Ar": -0.8386,
+        "p_Ar": 0.07592295631992393,
+        "rho_Ar": -0.7,
+        "p_rho_Ar": 0.1881204043741873,
+        "r_He": -0.7339,
+        "p_He": 0.15804117508997403,
+        "r_Fst": 0.8631,
+        "p_Fst": 0.05951858889191556
+      },
+      "carib_andes_plus_US": {
+        "n": 7,
+        "Ar_slope_per_1000km": -0.3144,
+        "r_Ar": -0.6917,
+        "p_Ar": 0.08511158921530987,
+        "rho_Ar": -0.6786,
+        "p_rho_Ar": 0.09375025395983135,
+        "r_He": -0.7319,
+        "p_He": 0.06150868921836348,
+        "r_Fst": 0.7564,
+        "p_Fst": 0.04908979651557641
+      }
+    },
+    "key_pairwise_fst": {
+      "unitedstates_vs_mexico": 0.0001,
+      "unitedstates_vs_belize": 0.0041,
+      "unitedstates_vs_costarica": 0.0055,
+      "unitedstates_vs_sflorida": 0.0343,
+      "mexico_vs_sflorida": 0.0269,
+      "sflorida_vs_puertorico": 0.161,
+      "bermuda_vs_portugal": 0.164,
+      "portugal_vs_spain": 0.1506,
+      "spain_vs_morocco": 0.1287,
+      "portugal_vs_morocco": 0.1562,
+      "hawaii_vs_australia": 0.1415,
+      "australia_vs_newzealand": 0.1357,
+      "spain_vs_australia": 0.2895,
+      "morocco_vs_fiji": 0.4241
+    }
+  },
+  "pillar2_parasite_thermal_gbif": {
+    "sources": {
+      "satterfield_prevalence": {
+        "url": "https://zenodo.org/records/4965342/files/Prevalence%20data%2C%20Satterfield%2C%20Maerz%20and%20Altizer%202014%20site%20abbrev.xlsx?download=1",
+        "bytes": 27973,
+        "sha256": "07c41a3713910267c40d2119911af633dbb89829766d82180a44089e9593f60d"
+      },
+      "satterfield_virulence": {
+        "url": "https://zenodo.org/records/4965342/files/Virulence%20data%2C%20Satterfield%2C%20Maerz%2C%20and%20Altizer%202014.xlsx?download=1",
+        "bytes": 81899,
+        "sha256": "2a15eab3debb18773a8de03394076895e25e0e8950beaf873d14478c9af2c6d1"
+      },
+      "ragonese_thermal_oe": {
+        "url": "https://zenodo.org/records/10437448/files/mtemp_comp_Nov1_2021.csv?download=1",
+        "bytes": 95624,
+        "sha256": "0151e4e981dad74889f1fa237ed922fb6680b997c18b4656ec916ce5588a314c"
+      },
+      "gbif_dp_janfeb": {
+        "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5133088&country=US&hasCoordinate=true&hasGeospatialIssue=false&year=2005,2025&month=1,2",
+        "bytes": 1128603,
+        "sha256": "d1c610104b0d9a8eeb52e4e32c118d5ea57ab88ee3f3c7460f4dc757a64b5436",
+        "n_rows": 6914
+      },
+      "gbif_dg_janfeb": {
+        "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5714299&country=US&hasCoordinate=true&hasGeospatialIssue=false&year=2005,2025&month=1,2",
+        "bytes": 284221,
+        "sha256": "3ac10bbdc406a7ae9dace69841a63e99301c42a45597e9f6cb269358c4ef9dea",
+        "n_rows": 1767
+      },
+      "gbif_ac_all": {
+        "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3170241&country=US&hasCoordinate=true&hasGeospatialIssue=false&year=2005,2025",
+        "bytes": 784434,
+        "sha256": "8544f6fd174ad92836e14bb7b70d68e49101f5df1908e81708a2f111a3c481fb",
+        "n_rows": 4846
+      }
+    },
+    "satterfield_field": {
+      "total_wild_monarchs": 5877,
+      "n_site_years": 156,
+      "n_unique_sites": 126,
+      "n_unique_observers": 94,
+      "n_dropped_small_sites_in_orig_prev": 59,
+      "groups": {
+        "Coastal overwintering": {
+          "site_years": 6,
+          "unique_sites": 5,
+          "unique_observers": 3,
+          "infected": 13,
+          "total": 254,
+          "pooled_prevalence": 0.0512,
+          "mean_site_prev_all": 0.0556,
+          "mean_site_prev_n_ge_8": 0.0693,
+          "median_lat": 29.97
+        },
+        "Mexico overwintering": {
+          "site_years": 3,
+          "unique_sites": 2,
+          "unique_observers": 1,
+          "infected": 223,
+          "total": 2390,
+          "pooled_prevalence": 0.0933,
+          "mean_site_prev_all": 0.0936,
+          "mean_site_prev_n_ge_8": 0.0937,
+          "median_lat": 19.38
+        },
+        "Summer-breeding": {
+          "site_years": 106,
+          "unique_sites": 89,
+          "unique_observers": 62,
+          "infected": 363,
+          "total": 2566,
+          "pooled_prevalence": 0.1415,
+          "mean_site_prev_all": 0.1368,
+          "mean_site_prev_n_ge_8": 0.1356,
+          "median_lat": 42.6
+        },
+        "Winter-breeding": {
+          "site_years": 41,
+          "unique_sites": 30,
+          "unique_observers": 29,
+          "infected": 339,
+          "total": 667,
+          "pooled_prevalence": 0.5082,
+          "mean_site_prev_all": 0.5341,
+          "mean_site_prev_n_ge_8": 0.56,
+          "median_lat": 29.57
+        }
+      },
+      "all_pooled_OR": 7.956,
+      "all_pooled_p": 1.411125444332675e-114,
+      "all_site_cluster_boot_OR": {
+        "median_OR": 7.901,
+        "ci95_low": 4.807,
+        "ci95_high": 13.571
+      },
+      "all_observer_cluster_boot_OR": {
+        "median_OR": 7.823,
+        "ci95_low": 4.58,
+        "ci95_high": 14.384
+      },
+      "south_lat_matched_OR": 19.16,
+      "south_lat_matched_p": 1.880406790659115e-44,
+      "south_lat_matched_mw_p": 0.005983188297045243,
+      "south_site_cluster_boot_OR": {
+        "median_OR": 18.637,
+        "ci95_low": 8.497,
+        "ci95_high": 51.105
+      },
+      "weighted_ols_lat_lon_yr": {
+        "beta_winter": 0.406,
+        "t": 11.457,
+        "p": 2.8996476905958582e-22,
+        "p_perm": 0.000999000999000999
+      }
+    },
+    "satterfield_virulence": {
+      "groups": {
+        "Control": {
+          "n_total": 80,
+          "n_scored": 70,
+          "n_infected": 0,
+          "infection_rate": 0.0,
+          "longevity_all_mean": 20.86,
+          "longevity_inf_mean": null,
+          "longevity_inf_sd": null,
+          "spore_load_mean": null,
+          "pupal_weight_mean": 1.304
+        },
+        "Mexico overwintering": {
+          "n_total": 200,
+          "n_scored": 163,
+          "n_infected": 157,
+          "infection_rate": 0.9632,
+          "longevity_all_mean": 8.38,
+          "longevity_inf_mean": 7.89,
+          "longevity_inf_sd": 3.04,
+          "spore_load_mean": 6.198,
+          "pupal_weight_mean": 1.283
+        },
+        "Summer-breeding": {
+          "n_total": 180,
+          "n_scored": 150,
+          "n_infected": 140,
+          "infection_rate": 0.9333,
+          "longevity_all_mean": 8.86,
+          "longevity_inf_mean": 7.96,
+          "longevity_inf_sd": 3.01,
+          "spore_load_mean": 6.157,
+          "pupal_weight_mean": 1.284
+        },
+        "Winter-breeding": {
+          "n_total": 200,
+          "n_scored": 160,
+          "n_infected": 156,
+          "infection_rate": 0.975,
+          "longevity_all_mean": 8.14,
+          "longevity_inf_mean": 7.94,
+          "longevity_inf_sd": 2.88,
+          "spore_load_mean": 6.23,
+          "pupal_weight_mean": 1.307
+        }
+      },
+      "ctrl_vs_inf_longevity_mw_p": 7.734558130912126e-40,
+      "among_3_sources_longevity_kw_H": 1.604,
+      "among_3_sources_longevity_kw_p": 0.4483340914049996,
+      "among_3_sources_spore_kw_H": 7.011,
+      "among_3_sources_spore_kw_p": 0.03003637241247839,
+      "wb_vs_mig_longevity_ols_ctrl_lineage_sex_wt": {
+        "n": 446,
+        "beta_days": -0.018,
+        "t": -0.066,
+        "p": 0.9472801178777838,
+        "p_perm": 0.9500499500499501
+      }
+    },
+    "ragonese_thermal": {
+      "n_individuals": 447,
+      "inf_34_vs_18_30_fisher_p": 2.6915821761965326e-22,
+      "surv_ctrl_34_vs_18_30_fisher_p": 0.0019025260802494038,
+      "surv_oe_34_vs_18_30_fisher_p": 3.361358099851409e-08,
+      "deform_34_vs_18_30_mw_p": 1.4792807074008825e-23,
+      "ctrl_longevity_34_vs_18_30_mw_p": 1.5655945492164952e-06,
+      "oe34_vs_oe26_30_longevity_mw_p": 0.6855948190946638,
+      "area_34_vs_26_30_mw_p": 5.063994514628483e-07,
+      "hemo_34_vs_18_30_mw_p": 0.9124759518866455
+    },
+    "gbif_winter_trap": {
+      "gulf_2015_to_2025_mult_dp": 13.35,
+      "gulf_2015_to_2025_mult_dg": 19.29,
+      "gulf_2015_to_2025_mult_ac": 37.89,
+      "dp_share_trend_2015_2025": {
+        "r": -0.3269,
+        "p": 0.3265186658376909
+      },
+      "cell_share_trend_2015_2025": {
+        "r": -0.0812,
+        "p": 0.8124884025074196
+      },
+      "n_grid_cells_0p25_with_danaus": 268,
+      "naive_fisher_dp_ac_OR": 3.66,
+      "naive_fisher_dp_ac_p": 0.0001979577842691239,
+      "naive_fisher_dg_ac_OR": 1.32,
+      "naive_fisher_dg_ac_p": 0.2698051561912146,
+      "effort_geo_ctrl_unweighted_log_ac": {
+        "beta": 0.0086,
+        "t": 0.305,
+        "p": 0.7609777897864519,
+        "p_perm": 0.7872127872127872
+      },
+      "effort_geo_ctrl_weighted_log_ac": {
+        "beta": -0.002,
+        "t": -0.118,
+        "p": 0.9061046165723081,
+        "p_perm": 0.9110889110889111
+      }
+    }
+  },
+  "pillar3_pesticide_climate_supercolonies": {
+    "sources": {
+      "crone_2019_western_36yr": {
+        "url": "https://zenodo.org/records/4957555/files/Env%20Data%2020190625.csv?download=1",
+        "bytes": 13343,
+        "sha256": "cd58c508ac8b160e46426a9815ded192d717e07a1794f1df740fe27d8b7bdf5b"
+      },
+      "zylstra_eastern_winter_total": {
+        "url": "https://raw.githubusercontent.com/zipkinlab/Zylstra_etal_2021_NEE/master/Data/Monarchs_winter_1994-2018.csv",
+        "bytes": 590,
+        "sha256": "63f45c561b4b42144a734066dd10add42f9155ad23aac8bb017b73987ebef278"
+      },
+      "zylstra_eastern_13_supercolonies": {
+        "url": "https://raw.githubusercontent.com/zipkinlab/Zylstra_etal_2021_NEE/master/Data/Monarchs_winter.csv",
+        "bytes": 8306,
+        "sha256": "03dadd30af9d6fd7de986a7016cb5854af965dffc85ad4ef9ed11064612dbec4"
+      },
+      "zylstra_545_counties_glyphosate": {
+        "url": "https://raw.githubusercontent.com/zipkinlab/Zylstra_etal_2021_NEE/master/Data/Covariates_CountyYear_1994-2018.csv",
+        "bytes": 888237,
+        "sha256": "ce300c46b75ff18b8578d1c207c144cb2824731419708c7ab50305ec338f50f9"
+      }
+    },
+    "western_36yr": {
+      "n_years": 36,
+      "n_transitions": 35,
+      "ricker_baseline_loyo": -0.0533,
+      "ricker_plus_YEAR": {
+        "t": -2.061,
+        "p": 0.04748,
+        "loyo_r2": 0.0035
+      },
+      "joint_Ricker_PDSI_TMIN": {
+        "r2": 0.3458,
+        "loyo_r2": 0.1487
+      },
+      "joint_noRicker_PDSI_TMIN": {
+        "r2": 0.3102,
+        "loyo_r2": 0.1806
+      },
+      "joint_Ricker_YEAR_PDSI_TMIN": {
+        "r2": 0.4193,
+        "loyo_r2": 0.192
+      },
+      "two_epoch_replication": {
+        "1982_1996_pre_Xerces": {
+          "PDSI_Y4": {
+            "n": 15,
+            "t": 2.532,
+            "p": 0.0263,
+            "p_perm": 0.027,
+            "r2": 0.4149
+          },
+          "COASTAL_TMIN": {
+            "n": 15,
+            "t": 2.627,
+            "p": 0.0221,
+            "p_perm": 0.022,
+            "r2": 0.4301
+          },
+          "joint_R2": 0.5086,
+          "joint_LOYO": 0.0812
+        },
+        "1997_2016_Xerces": {
+          "PDSI_Y4": {
+            "n": 20,
+            "t": 2.171,
+            "p": 0.0444,
+            "p_perm": 0.042,
+            "r2": 0.3966
+          },
+          "COASTAL_TMIN": {
+            "n": 20,
+            "t": 2.131,
+            "p": 0.048,
+            "p_perm": 0.0539,
+            "r2": 0.3919
+          },
+          "joint_R2": 0.5274,
+          "joint_LOYO": 0.0991
+        }
+      },
+      "n_pesticides_tested": 15,
+      "n_pesticides_harmful_neg_year_ctrl_p_lt_0p05": 0,
+      "n_pesticides_wrong_sign_pos_year_ctrl_p_lt_0p05": 2,
+      "n_drivers_fdr_lt_0p10": 0,
+      "top_drivers_year_ctrl": [
+        {
+          "driver": "COASTAL_TMIN",
+          "category": "Climate_ENSO",
+          "n": 35,
+          "r_year": 0.2788,
+          "r_level": -0.0723,
+          "r_lambda": 0.5051,
+          "p_lambda": 0.00197,
+          "r_diff": 0.3454,
+          "p_diff": 0.04215,
+          "ricker_t": 2.897,
+          "ricker_p": 0.00674,
+          "ricker_p_perm": 0.007,
+          "ricker_loyo_r2": 0.0837,
+          "year_ctrl_t": 3.167,
+          "year_ctrl_p": 0.00345,
+          "year_ctrl_p_perm": 0.008,
+          "year_ctrl_loyo_r2": 0.1856,
+          "fut_t1_t": 0.728,
+          "fut_t1_p": 0.47237,
+          "fut_t1_loyo_r2": -0.0893,
+          "year_ctrl_fdr_q": 0.1242
+        },
+        {
+          "driver": "NN_5-AG",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": 0.894,
+          "r_level": -0.5375,
+          "r_lambda": 0.1019,
+          "p_lambda": 0.56026,
+          "r_diff": 0.3821,
+          "p_diff": 0.02352,
+          "ricker_t": -0.421,
+          "ricker_p": 0.67671,
+          "ricker_p_perm": 0.6653,
+          "ricker_loyo_r2": -0.0973,
+          "year_ctrl_t": 2.601,
+          "year_ctrl_p": 0.01413,
+          "year_ctrl_p_perm": 0.013,
+          "year_ctrl_loyo_r2": 0.1468,
+          "fut_t1_t": -0.742,
+          "fut_t1_p": 0.46384,
+          "fut_t1_loyo_r2": -0.0832,
+          "year_ctrl_fdr_q": 0.1609
+        },
+        {
+          "driver": "NN_CA_AG",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": 0.8811,
+          "r_level": -0.5209,
+          "r_lambda": 0.0821,
+          "p_lambda": 0.63931,
+          "r_diff": 0.3298,
+          "p_diff": 0.05301,
+          "ricker_t": -0.5,
+          "ricker_p": 0.62022,
+          "ricker_p_perm": 0.6623,
+          "ricker_loyo_r2": -0.0872,
+          "year_ctrl_t": 2.324,
+          "year_ctrl_p": 0.02682,
+          "year_ctrl_p_perm": 0.023,
+          "year_ctrl_loyo_r2": 0.1208,
+          "fut_t1_t": -0.526,
+          "fut_t1_p": 0.60281,
+          "fut_t1_loyo_r2": -0.0841,
+          "year_ctrl_fdr_q": 0.1609
+        },
+        {
+          "driver": "COASTAL_TMEAN",
+          "category": "Climate_ENSO",
+          "n": 35,
+          "r_year": 0.1369,
+          "r_level": 0.0318,
+          "r_lambda": 0.4047,
+          "p_lambda": 0.01589,
+          "r_diff": 0.1948,
+          "p_diff": 0.26214,
+          "ricker_t": 2.281,
+          "ricker_p": 0.02937,
+          "ricker_p_perm": 0.031,
+          "ricker_loyo_r2": 0.0274,
+          "year_ctrl_t": 2.389,
+          "year_ctrl_p": 0.02315,
+          "year_ctrl_p_perm": 0.021,
+          "year_ctrl_loyo_r2": 0.1131,
+          "fut_t1_t": 0.439,
+          "fut_t1_p": 0.6637,
+          "fut_t1_loyo_r2": -0.0878,
+          "year_ctrl_fdr_q": 0.1609
+        },
+        {
+          "driver": "PDSI_Y4",
+          "category": "Climate_ENSO",
+          "n": 35,
+          "r_year": -0.3131,
+          "r_level": 0.4069,
+          "r_lambda": 0.3757,
+          "p_lambda": 0.02613,
+          "r_diff": 0.357,
+          "p_diff": 0.03525,
+          "ricker_t": 2.893,
+          "ricker_p": 0.00681,
+          "ricker_p_perm": 0.011,
+          "ricker_loyo_r2": 0.1047,
+          "year_ctrl_t": 2.477,
+          "year_ctrl_p": 0.0189,
+          "year_ctrl_p_perm": 0.02,
+          "year_ctrl_loyo_r2": 0.1051,
+          "fut_t1_t": 2.022,
+          "fut_t1_p": 0.05184,
+          "fut_t1_loyo_r2": -0.0059,
+          "year_ctrl_fdr_q": 0.1609
+        },
+        {
+          "driver": "PDSI_Y3",
+          "category": "Climate_ENSO",
+          "n": 35,
+          "r_year": -0.3048,
+          "r_level": 0.3968,
+          "r_lambda": 0.3747,
+          "p_lambda": 0.02658,
+          "r_diff": 0.3625,
+          "p_diff": 0.03237,
+          "ricker_t": 2.856,
+          "ricker_p": 0.00748,
+          "ricker_p_perm": 0.008,
+          "ricker_loyo_r2": 0.0912,
+          "year_ctrl_t": 2.444,
+          "year_ctrl_p": 0.02041,
+          "year_ctrl_p_perm": 0.022,
+          "year_ctrl_loyo_r2": 0.0951,
+          "fut_t1_t": 1.874,
+          "fut_t1_p": 0.0704,
+          "fut_t1_loyo_r2": -0.0167,
+          "year_ctrl_fdr_q": 0.1609
+        }
+      ],
+      "key_pesticide_traps": [
+        {
+          "driver": "NN_CA_AG",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": 0.8811,
+          "r_level": -0.5209,
+          "r_lambda": 0.0821,
+          "p_lambda": 0.63931,
+          "r_diff": 0.3298,
+          "p_diff": 0.05301,
+          "ricker_t": -0.5,
+          "ricker_p": 0.62022,
+          "ricker_p_perm": 0.6623,
+          "ricker_loyo_r2": -0.0872,
+          "year_ctrl_t": 2.324,
+          "year_ctrl_p": 0.02682,
+          "year_ctrl_p_perm": 0.023,
+          "year_ctrl_loyo_r2": 0.1208,
+          "fut_t1_t": -0.526,
+          "fut_t1_p": 0.60281,
+          "fut_t1_loyo_r2": -0.0841,
+          "year_ctrl_fdr_q": 0.1609
+        },
+        {
+          "driver": "CYCLODIENE_ORGANOCHLORINES",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": -0.8689,
+          "r_level": 0.7829,
+          "r_lambda": 0.0635,
+          "p_lambda": 0.71721,
+          "r_diff": 0.0716,
+          "p_diff": 0.68272,
+          "ricker_t": 2.585,
+          "ricker_p": 0.0145,
+          "ricker_p_perm": 0.013,
+          "ricker_loyo_r2": 0.0855,
+          "year_ctrl_t": 1.514,
+          "year_ctrl_p": 0.14008,
+          "year_ctrl_p_perm": 0.1289,
+          "year_ctrl_loyo_r2": 0.033,
+          "fut_t1_t": 2.365,
+          "fut_t1_p": 0.0245,
+          "fut_t1_loyo_r2": 0.0544,
+          "year_ctrl_fdr_q": 0.6304
+        },
+        {
+          "driver": "PYRETHROIDS",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": 0.886,
+          "r_level": -0.7016,
+          "r_lambda": 0.001,
+          "p_lambda": 0.99536,
+          "r_diff": 0.2509,
+          "p_diff": 0.14607,
+          "ricker_t": -1.614,
+          "ricker_p": 0.1163,
+          "ricker_p_perm": 0.1209,
+          "ricker_loyo_r2": -0.0325,
+          "year_ctrl_t": -0.126,
+          "year_ctrl_p": 0.90061,
+          "year_ctrl_p_perm": 0.9131,
+          "year_ctrl_loyo_r2": -0.0186,
+          "fut_t1_t": -1.436,
+          "fut_t1_p": 0.16094,
+          "fut_t1_loyo_r2": -0.0496,
+          "year_ctrl_fdr_q": 0.9884
+        },
+        {
+          "driver": "GLY_CA_NON-AG",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": 0.9049,
+          "r_level": -0.7867,
+          "r_lambda": 0.0167,
+          "p_lambda": 0.92417,
+          "r_diff": 0.0904,
+          "p_diff": 0.60574,
+          "ricker_t": -2.046,
+          "ricker_p": 0.04902,
+          "ricker_p_perm": 0.0589,
+          "ricker_loyo_r2": 0.0,
+          "year_ctrl_t": -0.722,
+          "year_ctrl_p": 0.47561,
+          "year_ctrl_p_perm": 0.4755,
+          "year_ctrl_loyo_r2": -0.0209,
+          "fut_t1_t": -2.439,
+          "fut_t1_p": 0.02067,
+          "fut_t1_loyo_r2": 0.0585,
+          "year_ctrl_fdr_q": 0.9012
+        },
+        {
+          "driver": "GLY_CA_AG",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": 0.9704,
+          "r_level": -0.7088,
+          "r_lambda": -0.0194,
+          "p_lambda": 0.91191,
+          "r_diff": -0.1634,
+          "p_diff": 0.3484,
+          "ricker_t": -1.786,
+          "ricker_p": 0.08354,
+          "ricker_p_perm": 0.0779,
+          "ricker_loyo_r2": -0.0079,
+          "year_ctrl_t": 0.386,
+          "year_ctrl_p": 0.70219,
+          "year_ctrl_p_perm": 0.7083,
+          "year_ctrl_loyo_r2": -0.0336,
+          "fut_t1_t": -1.284,
+          "fut_t1_p": 0.20856,
+          "fut_t1_loyo_r2": -0.0611,
+          "year_ctrl_fdr_q": 0.9835
+        },
+        {
+          "driver": "NN_CA_NON-AG",
+          "category": "Pesticide",
+          "n": 35,
+          "r_year": 0.8126,
+          "r_level": -0.6693,
+          "r_lambda": -0.0927,
+          "p_lambda": 0.59627,
+          "r_diff": -0.3014,
+          "p_diff": 0.07847,
+          "ricker_t": -2.064,
+          "ricker_p": 0.04723,
+          "ricker_p_perm": 0.047,
+          "ricker_loyo_r2": -0.0005,
+          "year_ctrl_t": -0.919,
+          "year_ctrl_p": 0.36517,
+          "year_ctrl_p_perm": 0.3826,
+          "year_ctrl_loyo_r2": -0.0558,
+          "fut_t1_t": -1.488,
+          "fut_t1_p": 0.14673,
+          "fut_t1_loyo_r2": -0.0449,
+          "year_ctrl_fdr_q": 0.8553
+        }
+      ]
+    },
+    "eastern_zylstra": {
+      "n_counties": 502,
+      "glyphosate_1994_mean": 0.1246,
+      "glyphosate_2018_mean": 0.7849,
+      "glyphosate_r_year": 0.8605,
+      "glyphosate_r_level": -0.629,
+      "glyphosate_diff_r": -0.1786,
+      "glyphosate_diff_p": 0.4038,
+      "models": {
+        "Ricker_only": {
+          "n": 24,
+          "r2": 0.2224,
+          "loyo_r2": 0.0566,
+          "t": -2.509,
+          "p": 0.01999,
+          "p_perm": 0.018
+        },
+        "Ricker_plus_glyphosate": {
+          "n": 24,
+          "r2": 0.3683,
+          "loyo_r2": 0.1526,
+          "t": -2.202,
+          "p": 0.039,
+          "p_perm": 0.048
+        },
+        "Ricker_plus_glyphosate_t1_placebo": {
+          "n": 23,
+          "r2": 0.3408,
+          "loyo_r2": 0.1275,
+          "t": -2.021,
+          "p": 0.05688,
+          "p_perm": 0.0519
+        },
+        "Ricker_plus_YEAR": {
+          "n": 24,
+          "r2": 0.3645,
+          "loyo_r2": 0.1378,
+          "t": -2.167,
+          "p": 0.04191,
+          "p_perm": 0.035
+        },
+        "Ricker_plus_YEAR_plus_glyphosate": {
+          "n": 24,
+          "r2": 0.3885,
+          "loyo_r2": 0.0779,
+          "t": -0.886,
+          "p": 0.38597,
+          "p_perm": 0.3646
+        },
+        "Ricker_plus_diffPCP": {
+          "n": 24,
+          "r2": 0.2254,
+          "loyo_r2": -0.1513,
+          "t": 0.286,
+          "p": 0.77744,
+          "p_perm": 0.7892
+        },
+        "Ricker_plus_YEAR_plus_diffPCP": {
+          "n": 24,
+          "r2": 0.3704,
+          "loyo_r2": 0.0092,
+          "t": 0.433,
+          "p": 0.66935,
+          "p_perm": 0.6813
+        }
+      },
+      "supercolonies": {
+        "n_supercolonies": 13,
+        "core5_always_occupied": [
+          "E El Rosario",
+          "Cerro Pelon W",
+          "Sierra Chincua",
+          "San Antonio Albarranes",
+          "San Mateo Almomoloa"
+        ],
+        "core5_mean_pairwise_growth_r": 0.416,
+        "core5_min_max_pairwise_growth_r": [
+          0.1717,
+          0.8299
+        ],
+        "in_reserve_mean_area_share_pct": 79.81,
+        "in_reserve_min_max_share_pct": [
+          60.48,
+          93.23
+        ],
+        "reserve_vs_outside_forest_median": [
+          63.91,
+          89.78
+        ],
+        "reserve_vs_outside_forest_mw_p": 1.232321983812667e-20,
+        "forest_vs_area_spearman_rho": -0.2033,
+        "forest_vs_area_spearman_p": 0.5053
+      }
+    }
+  }
+}

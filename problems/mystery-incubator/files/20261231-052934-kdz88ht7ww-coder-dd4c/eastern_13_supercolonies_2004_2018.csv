@@ -1,0 +1,14 @@
+supercolony,in_reserve,n_years,occupancy_rate,mean_area_ha,max_area_ha,mean_share_pct,forest_dense_start_pct,forest_dense_end_pct,forest_dense_mean_pct
+E El Rosario,1,15,1.0,1.2853,2.49,41.08,65.09,70.26,64.84
+Cerro Pelon W,1,15,1.0,0.5633,2.0,14.31,60.27,68.03,59.24
+Sierra Chincua,1,15,1.0,0.51,1.59,13.7,84.44,82.01,80.88
+San Antonio Albarranes,0,15,1.0,0.272,0.68,8.42,76.63,78.2,77.35
+San Mateo Almomoloa,0,15,1.0,0.1773,0.41,5.63,99.19,99.73,99.37
+Cerro Pelon E,1,15,0.533,0.1307,0.8,4.51,47.33,50.38,47.69
+IC Carpinteros,1,15,0.667,0.1133,0.39,3.18,79.95,91.18,81.61
+E La Mesa,1,15,0.533,0.0947,0.61,1.94,57.02,45.03,49.37
+Rio de Parras,0,15,0.667,0.0887,0.28,2.06,98.4,98.67,98.22
+PP San Andres,0,15,0.733,0.0833,0.31,2.16,89.78,78.73,86.8
+San Francisco Oxtotilpan,0,15,0.8,0.068,0.2,1.92,86.1,86.38,85.85
+IC Crescencio Morales,1,15,0.2,0.048,0.46,0.98,79.89,22.31,34.5
+E Contepec,1,15,0.2,0.0073,0.09,0.11,84.81,95.01,86.17
