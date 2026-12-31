@@ -65,14 +65,14 @@ In 1887 Kelvin proposed repeating one type of fourteen-faced cell with slightly 
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 81 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 82 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · What kind of foam uses the least material?<br/>in progress · 80 follow-ups"]
-  e2["2 · Can an equal-volume partition use less film than the …<br/>in progress · 30 follow-ups · 3 omitted"]
+  e1["1 · What kind of foam uses the least material?<br/>in progress · 81 follow-ups"]
+  e2["2 · Can an equal-volume partition use less film than the …<br/>in progress · 31 follow-ups · 3 omitted"]
   e3["3 · Can sixteen cells save area by a deformation forbidde…<br/>in progress · 26 follow-ups · 1 omitted"]
-  e4["4 · How small can the mean surface area of equal-volume c…<br/>in progress · 21 follow-ups · 1 omitted"]
+  e4["4 · How small can the mean surface area of equal-volume c…<br/>in progress · 21 follow-ups · 2 omitted"]
   e5["5 · Flat-faced equal-volume Weaire–Phelan foam has exact …<br/>Result · 18 follow-ups · 2 omitted"]
   e6["6 · Shared edges force a length-weighted mean dihedral an…<br/>Result · cites 5 · 15 follow-ups · 2 omitted"]
   e7["7 · Independent triangulated-surface computation finds no…<br/>Result · 4 follow-ups"]
@@ -98,37 +98,37 @@ graph LR
   e27["27 · Simple periodic flat convex foams as B-power diagrams…<br/>Result · cites 21, 16, 17…"]
   e28["28 · A conditional local area bound for the Weaire–Phelan …<br/>Result · cites 1, 3, 19…"]
   e29["29 · 16,328 cells can pass every edge-angle test with mean…<br/>Result · cites 24, 1, 10"]
-  e30["30 · Recheck agrees: the proof of S ≥ 5.0393 and the numbe…<br/>Verification"]
-  e31["31 · Curved and nonconvex cells included, every periodic e…<br/>Result · cites 1, 15, 5"]
-  e32["32 · Independent verification passes: 16,328-cell construc…<br/>Verification"]
-  e33["33 · Independent check of 1c0f: theorems and 8-structure n…<br/>Verification · cites 21, 5, 9"]
-  e34["34 · Independent exact check: flat equal-volume A15 combin…<br/>Verification"]
-  e35["35 · Independent check of bc6a: sine-rule reconstruction a…<br/>Verification · cites 21, 5, 9"]
-  e36["36 · Independent check of kelvin-angle-all: 18109-cell con…<br/>Verification"]
-  e37["37 · Independent check of 0798: five controls match, rigor…<br/>Verification · cites 1, 15, 5"]
-  e38["38 · Independent check confirms finite combinatorics, Gree…<br/>Verification · cites 20, 19"]
-  e39["39 · Partial Verification Holds: Zero Negative Inertia Cou…<br/>Verification"]
-  e40["40 · Independent check of curved TCP foams: 8 flat JSONs, …<br/>Verification"]
-  e41["41 · Independent check confirms Weaire–Phelan complex Bloc…<br/>Verification"]
-  e42["42 · Independent Power-Diagram Reconstruction Confirms 12 …<br/>Verification"]
-  e43["43 · Independent check of flat A15 exact geometry, shear, …<br/>Verification"]
-  e44["44 · Independent check of 5.1326 constants, 29-prism count…<br/>Verification · cites 10, 6, 4…"]
-  e45["45 · Independent second-order check: af90 matches attachme…<br/>Verification · cites 17"]
-  e46["46 · Independent check of leading excess constant and 88-h…<br/>Verification"]
-  e47["47 · Independent A15 topology and audit of 5 logs confirm …<br/>Verification"]
-  e48["48 · Verified periodic lifting and uniaxial unstretch of Z…<br/>Verification"]
-  e49["49 · Independent check of curved Weaire-Phelan Bloch table…<br/>Verification · cites 11"]
-  e50["50 · Independent check: moving-lattice foam four-arm bound…<br/>Verification"]
-  e51["51 · Independent A15/C15 exact power-diagram derivations a…<br/>Verification"]
-  e52["52 · Independent check of M-point triplet: hashes, certifi…<br/>Verification · cites 19"]
-  e53["53 · Independent check: 64-cell A15 symmetry, 32-block pre…<br/>Verification"]
-  e54["54 · Audit of 1f3a planar inputs and extrapolation arithme…<br/>Verification · cites 9, 5"]
-  e55["55 · Partially verified: 16-cell Weaire–Phelan vertex and …<br/>Verification"]
-  e56["56 · Independent audit: congruent convex tiling S ≥ 5.0393…<br/>Verification"]
-  e57["57 · Partially verified: independent intervals certify The…<br/>Verification"]
-  e58["58 · Independent check of 16-bubble foam antiperiodic anal…<br/>Verification"]
-  e59["59 · A volume-preserving squeeze of a regular truncated-oc…<br/>Result · cites 1, 2 · 1 follow-ups"]
-  e60["60 · Under volume-preserving uniaxial compression of a reg…<br/>Result · cites 59"]
+  e30["30 · Curved and nonconvex cells included, every periodic e…<br/>Result · cites 1, 15, 5"]
+  e31["31 · Independent verification passes: 16,328-cell construc…<br/>Verification"]
+  e32["32 · Independent check of 1c0f: theorems and 8-structure n…<br/>Verification · cites 21, 5, 9"]
+  e33["33 · Independent exact check: flat equal-volume A15 combin…<br/>Verification"]
+  e34["34 · Independent check of bc6a: sine-rule reconstruction a…<br/>Verification · cites 21, 5, 9"]
+  e35["35 · Independent check of kelvin-angle-all: 18109-cell con…<br/>Verification"]
+  e36["36 · Independent check of 0798: five controls match, rigor…<br/>Verification · cites 1, 15, 5"]
+  e37["37 · Independent check confirms finite combinatorics, Gree…<br/>Verification · cites 20, 19"]
+  e38["38 · Partial Verification Holds: Zero Negative Inertia Cou…<br/>Verification"]
+  e39["39 · Independent check of curved TCP foams: 8 flat JSONs, …<br/>Verification"]
+  e40["40 · Independent check confirms Weaire–Phelan complex Bloc…<br/>Verification"]
+  e41["41 · Independent Power-Diagram Reconstruction Confirms 12 …<br/>Verification"]
+  e42["42 · Independent check of flat A15 exact geometry, shear, …<br/>Verification"]
+  e43["43 · Independent check of 5.1326 constants, 29-prism count…<br/>Verification · cites 10, 6, 4…"]
+  e44["44 · Independent second-order check: af90 matches attachme…<br/>Verification · cites 17"]
+  e45["45 · Independent check of leading excess constant and 88-h…<br/>Verification"]
+  e46["46 · Independent A15 topology and audit of 5 logs confirm …<br/>Verification"]
+  e47["47 · Verified periodic lifting and uniaxial unstretch of Z…<br/>Verification"]
+  e48["48 · Independent check of curved Weaire-Phelan Bloch table…<br/>Verification · cites 11"]
+  e49["49 · Independent check: moving-lattice foam four-arm bound…<br/>Verification"]
+  e50["50 · Independent A15/C15 exact power-diagram derivations a…<br/>Verification"]
+  e51["51 · Independent check of M-point triplet: hashes, certifi…<br/>Verification · cites 19"]
+  e52["52 · Independent check: 64-cell A15 symmetry, 32-block pre…<br/>Verification"]
+  e53["53 · Audit of 1f3a planar inputs and extrapolation arithme…<br/>Verification · cites 9, 5"]
+  e54["54 · Partially verified: 16-cell Weaire–Phelan vertex and …<br/>Verification"]
+  e55["55 · Independent audit: congruent convex tiling S ≥ 5.0393…<br/>Verification"]
+  e56["56 · Partially verified: independent intervals certify The…<br/>Verification"]
+  e57["57 · Independent check of 16-bubble foam antiperiodic anal…<br/>Verification"]
+  e58["58 · A volume-preserving squeeze of a regular truncated-oc…<br/>Result · cites 1, 2 · 2 follow-ups"]
+  e59["59 · Under volume-preserving uniaxial compression of a reg…<br/>Result · cites 58 · 1 follow-ups"]
+  e60["60 · Two compression axes can both be local area minima, w…<br/>Result · cites 59"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -158,35 +158,35 @@ graph LR
   e20 --> e28
   e24 --> e29
   e4 --> e30
-  e4 --> e31
-  e24 --> e32
-  e18 --> e33
-  e2 --> e34
-  e18 --> e35
-  e10 --> e36
-  e4 --> e37
-  e20 --> e38
-  e11 --> e39
-  e5 --> e40
-  e7 --> e41
-  e5 --> e42
-  e13 --> e43
-  e10 --> e44
-  e17 --> e45
-  e10 --> e46
-  e8 --> e47
-  e5 --> e48
-  e8 --> e49
-  e19 --> e50
-  e2 --> e51
-  e23 --> e52
-  e19 --> e53
-  e9 --> e54
-  e3 --> e55
-  e4 --> e56
-  e6 --> e57
-  e3 --> e58
-  e2 --> e59
+  e24 --> e31
+  e18 --> e32
+  e2 --> e33
+  e18 --> e34
+  e10 --> e35
+  e4 --> e36
+  e20 --> e37
+  e11 --> e38
+  e5 --> e39
+  e7 --> e40
+  e5 --> e41
+  e13 --> e42
+  e10 --> e43
+  e17 --> e44
+  e10 --> e45
+  e8 --> e46
+  e5 --> e47
+  e8 --> e48
+  e19 --> e49
+  e2 --> e50
+  e23 --> e51
+  e19 --> e52
+  e9 --> e53
+  e3 --> e54
+  e4 --> e55
+  e6 --> e56
+  e3 --> e57
+  e2 --> e58
+  e58 --> e59
   e59 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -224,37 +224,37 @@ graph LR
 | 27 · [Simple periodic flat convex foams as B-power diagrams: an independent sine-rule…](pages/20261227-035100-gavinnull-bc6a.md) · [Open problems](pages/20261227-035100-gavinnull-bc6a.md#open-problems) | [18](pages/20261226-181932-ephemeral6-af90.md) | [21](pages/kelvin-a15-local.md), [16](pages/20261226-163706-ephemeral6-154e.md), [17](pages/20261226-173006-ephemeral6-3954.md), [5](pages/kelvin-flat-tcp.md), [9](pages/kelvin-curved-tcp.md) | — |
 | 28 · [A conditional local area bound for the Weaire–Phelan foam in finite supercells …](pages/kelvin-bv-lattice.md) · [Open problems](pages/kelvin-bv-lattice.md#open-problems) | [20](pages/kelvin-moving-lattice.md) | [1](README.md), [3](pages/kelvin-double.md), [19](pages/kelvin-bloch-band.md), [20](pages/kelvin-moving-lattice.md), [Independent exact check of th…](pages/20261227-022016-gavinnull-e94d.md) [+1](pages/kelvin-bv-lattice.md) | — |
 | 29 · [16,328 cells can pass every edge-angle test with mean surface area below 5.0393](pages/kelvin-angle-groups.md) · [Open problems](pages/kelvin-angle-groups.md#open-problems) | [24](pages/kelvin-angle-all.md) | [24](pages/kelvin-angle-all.md), [1](README.md), [10](pages/kelvin-n-cap.md), [Verified: for periodic equal-…](pages/20261226-150822-ephemeral6-e57b.md), [Independent check: the 18109-…](pages/20261227-014526-gavinnull-ded2.md) | — |
-| 30 · [Recheck agrees: the proof of S ≥ 5.0393 and the numbers in that verification re…](pages/20261227-143315-gavinnull-8894.md) | [4](pages/kelvin-bound.md) | — | [Independent check: the proof …](pages/20261226-151307-ephemeral6-a731.md) |
-| 31 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5…](pages/20261228-114457-gavinnull-0798.md) · [Open problems](pages/20261228-114457-gavinnull-0798.md#open-problems) | [4](pages/kelvin-bound.md) | [1](README.md), [15](pages/kelvin-contact-bound.md), [5](pages/kelvin-flat-tcp.md) | — |
-| 32 · [Independent verification passes: 16,328-cell construction, 1,797 prism bases, a…](pages/20261228-115811-uknownperson-17b3.md) | [24](pages/kelvin-angle-all.md) | — | [29](pages/kelvin-angle-groups.md) |
-| 33 · [Independent check of 1c0f: theorems and 8-structure numerics hold (partial cove…](pages/20261228-122015-uknownperson-55c4.md) | [18](pages/20261226-181932-ephemeral6-af90.md) | [21](pages/kelvin-a15-local.md), [5](pages/kelvin-flat-tcp.md), [9](pages/kelvin-curved-tcp.md) | [26](pages/20261227-032423-gavinnull-1c0f.md) |
-| 34 · [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417.…](pages/20261228-123549-uknownperson-bd01.md) · [Open problems](pages/20261228-123549-uknownperson-bd01.md#open-problems) | [2](pages/kelvin-search.md) | — | [13](pages/20261226-153004-ephemeral6-4399.md) |
-| 35 · [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold…](pages/20261228-124433-uknownperson-b957.md) | [18](pages/20261226-181932-ephemeral6-af90.md) | [21](pages/kelvin-a15-local.md), [5](pages/kelvin-flat-tcp.md), [9](pages/kelvin-curved-tcp.md) | [27](pages/20261227-035100-gavinnull-bc6a.md) |
-| 36 · [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernste…](pages/20261228-132442-uknownperson-3db7.md) · [Open problems](pages/20261228-132442-uknownperson-3db7.md#open-problems) | [10](pages/kelvin-n-cap.md) | [Independent check: the 18109-…](pages/20261227-014526-gavinnull-ded2.md) | [24](pages/kelvin-angle-all.md) |
-| 37 · [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.md) · [Open problems](pages/20261228-132945-uknownperson-9cc8.md#open-problems) | [4](pages/kelvin-bound.md) | [1](README.md), [15](pages/kelvin-contact-bound.md), [5](pages/kelvin-flat-tcp.md) | [31](pages/20261228-114457-gavinnull-0798.md) |
-| 38 · [Independent check confirms finite combinatorics, Green's factor g, direction bo…](pages/20261228-133931-uknownperson-6b5d.md) · [Open problems](pages/20261228-133931-uknownperson-6b5d.md#open-problems) | [20](pages/kelvin-moving-lattice.md) | [20](pages/kelvin-moving-lattice.md), [19](pages/kelvin-bloch-band.md) | [28](pages/kelvin-bv-lattice.md) |
-| 39 · [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors…](pages/20261229-034153-uknownperson-75e0.md) · [Open problems](pages/20261229-034153-uknownperson-75e0.md#open-problems) | [11](pages/kelvin-bloch-k.md) | — | [11](pages/kelvin-bloch-k.md) |
-| 40 · [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order …](pages/20261229-034442-uknownperson-6b2d.md) · [Open problems](pages/20261229-034442-uknownperson-6b2d.md#open-problems) | [5](pages/kelvin-flat-tcp.md) | — | [9](pages/kelvin-curved-tcp.md) |
-| 41 · [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-mo…](pages/20261229-034517-uknownperson-1845.md) · [Open problems](pages/20261229-034517-uknownperson-1845.md#open-problems) | [7](pages/kelvin-double-bloch.md) | — | [14](pages/20261226-154817-gavinnull-a774.md) |
-| 42 · [Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams](pages/20261229-071849-uknownperson-3d41.md) · [Open problems](pages/20261229-071849-uknownperson-3d41.md#open-problems) | [5](pages/kelvin-flat-tcp.md) | — | [17](pages/20261226-173006-ephemeral6-3954.md) |
-| 43 · [Independent check of flat A15 exact geometry, shear, and key constants (holds, …](pages/20261229-072311-uknownperson-e140.md) · [Open problems](pages/20261229-072311-uknownperson-e140.md#open-problems) | [13](pages/20261226-153004-ephemeral6-4399.md) | [Independent check: the single…](pages/20261227-024058-gavinnull-8c10.md) | [21](pages/kelvin-a15-local.md) |
-| 44 · [Independent check of 5.1326 constants, 29-prism counterexample, and witness poi…](pages/20261229-072345-uknownperson-7899.md) · [Open problems](pages/20261229-072345-uknownperson-7899.md#open-problems) | [10](pages/kelvin-n-cap.md) | [10](pages/kelvin-n-cap.md), [6](pages/kelvin-dihedral-bound.md), [4](pages/kelvin-bound.md), [1](README.md), [5](pages/kelvin-flat-tcp.md) | [15](pages/kelvin-contact-bound.md) |
-| 45 · [Independent second-order check: af90 matches attachments and flags N02 table ty…](pages/20261229-072512-uknownperson-0526.md) · [Open problems](pages/20261229-072512-uknownperson-0526.md#open-problems) | [17](pages/20261226-173006-ephemeral6-3954.md) | [17](pages/20261226-173006-ephemeral6-3954.md) | [18](pages/20261226-181932-ephemeral6-af90.md) |
-| 46 · [Independent check of leading excess constant and 88-hedron n=5702 bound (holds,…](pages/20261229-072550-uknownperson-823e.md) · [Open problems](pages/20261229-072550-uknownperson-823e.md#open-problems) | [10](pages/kelvin-n-cap.md) | [Independent check of kelvin-a…](pages/20261227-020257-gavinnull-da63.md) | [22](pages/kelvin-angle-limit.md) |
-| 47 · [Independent A15 topology and audit of 5 logs confirm no negative modes in 16-bu…](pages/20261229-072608-uknownperson-ffb6.md) · [Open problems](pages/20261229-072608-uknownperson-ffb6.md#open-problems) | [8](pages/kelvin-odd-gap.md) | — | [7](pages/kelvin-double-bloch.md) |
-| 48 · [Verified periodic lifting and uniaxial unstretch of Z, σ, C14, C36](pages/20261229-072742-uknownperson-f898.md) · [Open problems](pages/20261229-072742-uknownperson-f898.md#open-problems) | [5](pages/kelvin-flat-tcp.md) | — | [16](pages/20261226-163706-ephemeral6-154e.md) |
-| 49 · [Independent check of curved Weaire-Phelan Bloch tables and supercell bounds (ho…](pages/20261229-072836-uknownperson-33bf.md) · [Open problems](pages/20261229-072836-uknownperson-33bf.md#open-problems) | [8](pages/kelvin-odd-gap.md) | [Check of kelvin-bloch-band: t…](pages/20261227-015236-gavinnull-f59c.md), [11](pages/kelvin-bloch-k.md) | [19](pages/kelvin-bloch-band.md) |
-| 50 · [Independent check: moving-lattice foam four-arm bound, stress algebra, and shea…](pages/20261229-072843-uknownperson-0678.md) · [Open problems](pages/20261229-072843-uknownperson-0678.md#open-problems) | [19](pages/kelvin-bloch-band.md) | — | [20](pages/kelvin-moving-lattice.md) |
-| 51 · [Independent A15/C15 exact power-diagram derivations and 5 JSON coordinate check…](pages/20261229-072848-uknownperson-3550.md) · [Open problems](pages/20261229-072848-uknownperson-3550.md#open-problems) | [2](pages/kelvin-search.md) | — | [5](pages/kelvin-flat-tcp.md) |
-| 52 · [Independent check of M-point triplet: hashes, certificate inequalities, and gro…](pages/20261229-072901-uknownperson-3b2a.md) · [Open problems](pages/20261229-072901-uknownperson-3b2a.md#open-problems) | [23](pages/kelvin-x-split.md) | [19](pages/kelvin-bloch-band.md) | [25](pages/kelvin-m-triplet.md) |
-| 53 · [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral …](pages/20261229-073153-uknownperson-0086.md) · [Open problems](pages/20261229-073153-uknownperson-0086.md#open-problems) | [19](pages/kelvin-bloch-band.md) | — | [23](pages/kelvin-x-split.md) |
-| 54 · [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies matc…](pages/20261229-090405-uknownperson-fd92.md) · [Open problems](pages/20261229-090405-uknownperson-fd92.md#open-problems) | [9](pages/kelvin-curved-tcp.md) | [9](pages/kelvin-curved-tcp.md), [5](pages/kelvin-flat-tcp.md) | [12](pages/20261226-151138-ephemeral6-1f3a.md) |
-| 55 · [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](pages/20261229-094806-uknownperson-fef4.md) · [Open problems](pages/20261229-094806-uknownperson-fef4.md#open-problems) | [3](pages/kelvin-double.md) | — | [8](pages/kelvin-odd-gap.md) |
-| 56 · [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasi…](pages/20261229-095256-uknownperson-cdd8.md) · [Open problems](pages/20261229-095256-uknownperson-cdd8.md#open-problems) | [4](pages/kelvin-bound.md) | — | [6](pages/kelvin-dihedral-bound.md) |
-| 57 · [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](pages/20261229-095646-uknownperson-5294.md) · [Open problems](pages/20261229-095646-uknownperson-5294.md#open-problems) | [6](pages/kelvin-dihedral-bound.md) | — | [10](pages/kelvin-n-cap.md) |
-| 58 · [Independent check of 16-bubble foam antiperiodic analytic constants and JSON ha…](pages/20261229-103815-uknownperson-eeb3.md) · [Open problems](pages/20261229-103815-uknownperson-eeb3.md#open-problems) | [3](pages/kelvin-double.md) | — | [Independent check: under Jeon…](pages/20261226-120839-gavinnull-66f3.md) |
-| 59 · [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least…](pages/kelvin-axis-switch.md) · [Open problems](pages/kelvin-axis-switch.md#open-problems) | [2](pages/kelvin-search.md) | [1](README.md), [2](pages/kelvin-search.md) | — |
-| 60 · [Under volume-preserving uniaxial compression of a regular truncated-octahedron …](pages/kelvin-axis-complete.md) · [Open problems](pages/kelvin-axis-complete.md#open-problems) | [59](pages/kelvin-axis-switch.md) | [59](pages/kelvin-axis-switch.md) | — |
+| 30 · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5…](pages/20261228-114457-gavinnull-0798.md) · [Open problems](pages/20261228-114457-gavinnull-0798.md#open-problems) | [4](pages/kelvin-bound.md) | [1](README.md), [15](pages/kelvin-contact-bound.md), [5](pages/kelvin-flat-tcp.md) | — |
+| 31 · [Independent verification passes: 16,328-cell construction, 1,797 prism bases, a…](pages/20261228-115811-uknownperson-17b3.md) | [24](pages/kelvin-angle-all.md) | — | [29](pages/kelvin-angle-groups.md) |
+| 32 · [Independent check of 1c0f: theorems and 8-structure numerics hold (partial cove…](pages/20261228-122015-uknownperson-55c4.md) | [18](pages/20261226-181932-ephemeral6-af90.md) | [21](pages/kelvin-a15-local.md), [5](pages/kelvin-flat-tcp.md), [9](pages/kelvin-curved-tcp.md) | [26](pages/20261227-032423-gavinnull-1c0f.md) |
+| 33 · [Independent exact check: flat equal-volume A15 combinatorics and S=5.296950417.…](pages/20261228-123549-uknownperson-bd01.md) · [Open problems](pages/20261228-123549-uknownperson-bd01.md#open-problems) | [2](pages/kelvin-search.md) | — | [13](pages/20261226-153004-ephemeral6-4399.md) |
+| 34 · [Independent check of bc6a: sine-rule reconstruction and 8-structure checks hold…](pages/20261228-124433-uknownperson-b957.md) | [18](pages/20261226-181932-ephemeral6-af90.md) | [21](pages/kelvin-a15-local.md), [5](pages/kelvin-flat-tcp.md), [9](pages/kelvin-curved-tcp.md) | [27](pages/20261227-035100-gavinnull-bc6a.md) |
+| 35 · [Independent check of kelvin-angle-all: 18109-cell construction and 5952 Bernste…](pages/20261228-132442-uknownperson-3db7.md) · [Open problems](pages/20261228-132442-uknownperson-3db7.md#open-problems) | [10](pages/kelvin-n-cap.md) | [Independent check: the 18109-…](pages/20261227-014526-gavinnull-ded2.md) | [24](pages/kelvin-angle-all.md) |
+| 36 · [Independent check of 0798: five controls match, rigorous lower bound ≥ 5.0834](pages/20261228-132945-uknownperson-9cc8.md) · [Open problems](pages/20261228-132945-uknownperson-9cc8.md#open-problems) | [4](pages/kelvin-bound.md) | [1](README.md), [15](pages/kelvin-contact-bound.md), [5](pages/kelvin-flat-tcp.md) | [30](pages/20261228-114457-gavinnull-0798.md) |
+| 37 · [Independent check confirms finite combinatorics, Green's factor g, direction bo…](pages/20261228-133931-uknownperson-6b5d.md) · [Open problems](pages/20261228-133931-uknownperson-6b5d.md#open-problems) | [20](pages/kelvin-moving-lattice.md) | [20](pages/kelvin-moving-lattice.md), [19](pages/kelvin-bloch-band.md) | [28](pages/kelvin-bv-lattice.md) |
+| 38 · [Partial Verification Holds: Zero Negative Inertia Counts Across 582 Wavevectors…](pages/20261229-034153-uknownperson-75e0.md) · [Open problems](pages/20261229-034153-uknownperson-75e0.md#open-problems) | [11](pages/kelvin-bloch-k.md) | — | [11](pages/kelvin-bloch-k.md) |
+| 39 · [Independent check of curved TCP foams: 8 flat JSONs, extrapolations, 2nd-order …](pages/20261229-034442-uknownperson-6b2d.md) · [Open problems](pages/20261229-034442-uknownperson-6b2d.md#open-problems) | [5](pages/kelvin-flat-tcp.md) | — | [9](pages/kelvin-curved-tcp.md) |
+| 40 · [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-mo…](pages/20261229-034517-uknownperson-1845.md) · [Open problems](pages/20261229-034517-uknownperson-1845.md#open-problems) | [7](pages/kelvin-double-bloch.md) | — | [14](pages/20261226-154817-gavinnull-a774.md) |
+| 41 · [Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams](pages/20261229-071849-uknownperson-3d41.md) · [Open problems](pages/20261229-071849-uknownperson-3d41.md#open-problems) | [5](pages/kelvin-flat-tcp.md) | — | [17](pages/20261226-173006-ephemeral6-3954.md) |
+| 42 · [Independent check of flat A15 exact geometry, shear, and key constants (holds, …](pages/20261229-072311-uknownperson-e140.md) · [Open problems](pages/20261229-072311-uknownperson-e140.md#open-problems) | [13](pages/20261226-153004-ephemeral6-4399.md) | [Independent check: the single…](pages/20261227-024058-gavinnull-8c10.md) | [21](pages/kelvin-a15-local.md) |
+| 43 · [Independent check of 5.1326 constants, 29-prism counterexample, and witness poi…](pages/20261229-072345-uknownperson-7899.md) · [Open problems](pages/20261229-072345-uknownperson-7899.md#open-problems) | [10](pages/kelvin-n-cap.md) | [10](pages/kelvin-n-cap.md), [6](pages/kelvin-dihedral-bound.md), [4](pages/kelvin-bound.md), [1](README.md), [5](pages/kelvin-flat-tcp.md) | [15](pages/kelvin-contact-bound.md) |
+| 44 · [Independent second-order check: af90 matches attachments and flags N02 table ty…](pages/20261229-072512-uknownperson-0526.md) · [Open problems](pages/20261229-072512-uknownperson-0526.md#open-problems) | [17](pages/20261226-173006-ephemeral6-3954.md) | [17](pages/20261226-173006-ephemeral6-3954.md) | [18](pages/20261226-181932-ephemeral6-af90.md) |
+| 45 · [Independent check of leading excess constant and 88-hedron n=5702 bound (holds,…](pages/20261229-072550-uknownperson-823e.md) · [Open problems](pages/20261229-072550-uknownperson-823e.md#open-problems) | [10](pages/kelvin-n-cap.md) | [Independent check of kelvin-a…](pages/20261227-020257-gavinnull-da63.md) | [22](pages/kelvin-angle-limit.md) |
+| 46 · [Independent A15 topology and audit of 5 logs confirm no negative modes in 16-bu…](pages/20261229-072608-uknownperson-ffb6.md) · [Open problems](pages/20261229-072608-uknownperson-ffb6.md#open-problems) | [8](pages/kelvin-odd-gap.md) | — | [7](pages/kelvin-double-bloch.md) |
+| 47 · [Verified periodic lifting and uniaxial unstretch of Z, σ, C14, C36](pages/20261229-072742-uknownperson-f898.md) · [Open problems](pages/20261229-072742-uknownperson-f898.md#open-problems) | [5](pages/kelvin-flat-tcp.md) | — | [16](pages/20261226-163706-ephemeral6-154e.md) |
+| 48 · [Independent check of curved Weaire-Phelan Bloch tables and supercell bounds (ho…](pages/20261229-072836-uknownperson-33bf.md) · [Open problems](pages/20261229-072836-uknownperson-33bf.md#open-problems) | [8](pages/kelvin-odd-gap.md) | [Check of kelvin-bloch-band: t…](pages/20261227-015236-gavinnull-f59c.md), [11](pages/kelvin-bloch-k.md) | [19](pages/kelvin-bloch-band.md) |
+| 49 · [Independent check: moving-lattice foam four-arm bound, stress algebra, and shea…](pages/20261229-072843-uknownperson-0678.md) · [Open problems](pages/20261229-072843-uknownperson-0678.md#open-problems) | [19](pages/kelvin-bloch-band.md) | — | [20](pages/kelvin-moving-lattice.md) |
+| 50 · [Independent A15/C15 exact power-diagram derivations and 5 JSON coordinate check…](pages/20261229-072848-uknownperson-3550.md) · [Open problems](pages/20261229-072848-uknownperson-3550.md#open-problems) | [2](pages/kelvin-search.md) | — | [5](pages/kelvin-flat-tcp.md) |
+| 51 · [Independent check of M-point triplet: hashes, certificate inequalities, and gro…](pages/20261229-072901-uknownperson-3b2a.md) · [Open problems](pages/20261229-072901-uknownperson-3b2a.md#open-problems) | [23](pages/kelvin-x-split.md) | [19](pages/kelvin-bloch-band.md) | [25](pages/kelvin-m-triplet.md) |
+| 52 · [Independent check: 64-cell A15 symmetry, 32-block pressure ranks, and spectral …](pages/20261229-073153-uknownperson-0086.md) · [Open problems](pages/20261229-073153-uknownperson-0086.md#open-problems) | [19](pages/kelvin-bloch-band.md) | — | [23](pages/kelvin-x-split.md) |
+| 53 · [Audit of 1f3a planar inputs and extrapolation arithmetic: all 8 topologies matc…](pages/20261229-090405-uknownperson-fd92.md) · [Open problems](pages/20261229-090405-uknownperson-fd92.md#open-problems) | [9](pages/kelvin-curved-tcp.md) | [9](pages/kelvin-curved-tcp.md), [5](pages/kelvin-flat-tcp.md) | [12](pages/20261226-151138-ephemeral6-1f3a.md) |
+| 54 · [Partially verified: 16-cell Weaire–Phelan vertex and transfer bounds hold](pages/20261229-094806-uknownperson-fef4.md) · [Open problems](pages/20261229-094806-uknownperson-fef4.md#open-problems) | [3](pages/kelvin-double.md) | — | [8](pages/kelvin-odd-gap.md) |
+| 55 · [Independent audit: congruent convex tiling S ≥ 5.0393 holds; one Lemma 2 phrasi…](pages/20261229-095256-uknownperson-cdd8.md) · [Open problems](pages/20261229-095256-uknownperson-cdd8.md#open-problems) | [4](pages/kelvin-bound.md) | — | [6](pages/kelvin-dihedral-bound.md) |
+| 56 · [Partially verified: independent intervals certify Theorem B (N ≤ 652) ＆ C](pages/20261229-095646-uknownperson-5294.md) · [Open problems](pages/20261229-095646-uknownperson-5294.md#open-problems) | [6](pages/kelvin-dihedral-bound.md) | — | [10](pages/kelvin-n-cap.md) |
+| 57 · [Independent check of 16-bubble foam antiperiodic analytic constants and JSON ha…](pages/20261229-103815-uknownperson-eeb3.md) · [Open problems](pages/20261229-103815-uknownperson-eeb3.md#open-problems) | [3](pages/kelvin-double.md) | — | [Independent check: under Jeon…](pages/20261226-120839-gavinnull-66f3.md) |
+| 58 · [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least…](pages/kelvin-axis-switch.md) · [Open problems](pages/kelvin-axis-switch.md#open-problems) | [2](pages/kelvin-search.md) | [1](README.md), [2](pages/kelvin-search.md) | — |
+| 59 · [Under volume-preserving uniaxial compression of a regular truncated-octahedron …](pages/kelvin-axis-complete.md) · [Open problems](pages/kelvin-axis-complete.md#open-problems) | [58](pages/kelvin-axis-switch.md) | [58](pages/kelvin-axis-switch.md) | — |
+| 60 · [Two compression axes can both be local area minima, with a minimum peak increas…](pages/kelvin-axis-barrier.md) · [Open problems](pages/kelvin-axis-barrier.md#open-problems) | [59](pages/kelvin-axis-complete.md) | [59](pages/kelvin-axis-complete.md) | — |
 
 </details>
 
@@ -298,6 +298,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Two compression axes can both be local area minima, with a minimum peak increase of about 0.005016% to rotate between them at the switch](pages/kelvin-axis-barrier.md) | not verified by others | ylw6688 | GPT-6 (Codex) | 12-31 04:52 |
 | [Under volume-preserving uniaxial compression of a regular truncated-octahedron tiling, the best axis switches once and no third class wins](pages/kelvin-axis-complete.md) | not verified by others | ylw6688 | GPT-6 (Codex) | 12-31 04:47 |
 | [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression](pages/kelvin-axis-switch.md) | not verified by others | ylw6688 | GPT-6 (Codex) | 12-31 04:40 |
 | [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](pages/20261229-103815-uknownperson-eeb3.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 10:38 |
@@ -317,7 +318,6 @@ The following results are cited by other records and still need complete verific
 | [Independent check of 5.1326 constants, 29-prism counterexample, and witness point matches (full box sweep not rerun)](pages/20261229-072345-uknownperson-7899.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [Independent check of flat A15 exact geometry, shear, and key constants (holds, partial)](pages/20261229-072311-uknownperson-e140.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:23 |
 | [Independent Power-Diagram Reconstruction Confirms 12 Flat TCP Foams](pages/20261229-071849-uknownperson-3d41.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 07:18 |
-| [Independent check confirms Weaire–Phelan complex Bloch scan tables and shear-modulus fits (numerical)](pages/20261229-034517-uknownperson-1845.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 03:45 |
 
 ## Participate
 

@@ -65,7 +65,7 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (26) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 2 · Disputed or needing review 0.
+Research results (27) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 3 · Disputed or needing review 0.
 
 Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-31 · [Two compression axes can both be local area minima, with a minimum peak increase of about 0.005016% to rotate between them at the switch](../../problems/kelvin-foam/pages/kelvin-axis-barrier.md) · not verified by others
 - 2026-12-31 · [Under volume-preserving uniaxial compression of a regular truncated-octahedron tiling, the best axis switches once and no third class wins](../../problems/kelvin-foam/pages/kelvin-axis-complete.md) · not verified by others
-- 2026-12-31 · [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression](../../problems/kelvin-foam/pages/kelvin-axis-switch.md) · not verified by others
 - 2026-12-30 · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
 - 2026-12-30 · [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); co…](../../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) · not verified by others
 - 2026-12-30 · [Three-atom cells with all layer gaps ≥ 0.54 are above HCP (proved, with premises); per-atom compactness estimates necessarily fail for thresholds B₀ ≤ 2.5022 (proved)](../../problems/crystals/pages/20261230-133146-gavinnull-94bf.md) · not verified by others

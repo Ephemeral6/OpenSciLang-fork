@@ -16709,7 +16709,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 18,
+  "leaning": 19,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16731,7 +16731,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -65589,5 +65589,31 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-axis-complete.md"
+ },
+ {
+  "id": "kelvin-axis-barrier",
+  "problem": "kelvin-foam",
+  "title": "两类压缩方向可同时局部最省膜，在切换点连续转向至少要多用约 0.005016% 的膜",
+  "titles": {
+   "en": "Two compression axes can both be local area minima, with a minimum peak increase of about 0.005016% to rotate between them at the switch"
+  },
+  "by": "ylw6688",
+  "by_id": 301339647,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261231-045248",
+  "up": "kelvin-axis-complete",
+  "uses": [
+   "kelvin-axis-complete"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "intervals.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-axis-barrier.md"
  }
 ]

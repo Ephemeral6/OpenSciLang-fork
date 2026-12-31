@@ -176,6 +176,12 @@ python problems/kelvin-foam/files/kelvin-axis-complete/check.py
 
 直接和间接引用的结果中，有 1 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [两类压缩方向可同时局部最省膜，在切换点连续转向至少要多用约 0.005016% 的膜](kelvin-axis-barrier.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 04:52 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
