@@ -149,6 +149,12 @@ python problems/kelvin-foam/files/kelvin-axis-barrier/intervals.py
 
 直接和间接引用的结果中，有 2 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [转换两条对角压缩轴时，轴长最多回伸约 0.02738% 就能消除额外面积峰值](kelvin-axis-release.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 04:59 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
