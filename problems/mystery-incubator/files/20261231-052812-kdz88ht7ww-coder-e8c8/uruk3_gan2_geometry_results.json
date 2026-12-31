@@ -1,0 +1,1374 @@
+{
+  "corpora_bifurcation_axis4": {
+    "uruk4": {
+      "file": "uruk4_admin.atf",
+      "bytes": 357682,
+      "sha256": "f0ed2dcfc9f875c80b9b5e1d98dad990554ecb32e2c4c64bc7916c6e0998696d",
+      "admin_tablets": 1826,
+      "gan2_tablets": 6,
+      "n22_tablets": 3,
+      "n50_tablets": 3,
+      "n08_tablets": 48,
+      "n57_n58_tablets": 12
+    },
+    "uruk3": {
+      "file": "uruk3_admin.atf",
+      "bytes": 1337209,
+      "sha256": "220c3c64f34b2282734eb5c743da0b6cd3e5d6b520039851ac454a865241a600",
+      "admin_tablets": 3063,
+      "gan2_tablets": 96,
+      "n22_tablets": 32,
+      "n50_tablets": 61,
+      "n08_tablets": 138,
+      "n57_n58_tablets": 23
+    },
+    "proto_elamite": {
+      "file": "proto_elamite.atf",
+      "bytes": 508015,
+      "sha256": "43510fdb1b7f089788b13ad0b7046fa190840a95a6d2766a6ddebe62e6d715d2",
+      "admin_tablets": 1597,
+      "gan2_tablets": 0,
+      "n22_tablets": 0,
+      "n50_tablets": 0,
+      "n08_tablets": 61,
+      "n57_n58_tablets": 0
+    }
+  },
+  "survey_2d_all": {
+    "n_blocks": 35,
+    "valid": 34,
+    "archaic_gan2_exact": 18,
+    "archaic_gan2_within_0p1_iku": 27,
+    "da68_old_valid": 14,
+    "da68_old_within_0p1_iku": 0,
+    "mismatch_null": {
+      "n": 34,
+      "exact_mean": 0.511,
+      "exact_max": 3,
+      "tol_mean": 0.579,
+      "tol_max": 4,
+      "emp_p_tol": 0.001
+    }
+  },
+  "survey_2d_unbracketed_clean": {
+    "n_blocks": 24,
+    "valid": 23,
+    "archaic_gan2_exact": 10,
+    "archaic_gan2_within_0p1_iku": 17,
+    "mismatch_null": {
+      "n": 23,
+      "exact_mean": 0.291,
+      "exact_max": 2,
+      "tol_mean": 0.291,
+      "tol_max": 2,
+      "emp_p_tol": 0.001
+    }
+  },
+  "blind_scale_scan": {
+    "36": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "50": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "60": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "80": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "90": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "100": {
+      "clean_valid": 23,
+      "clean_exact": 10,
+      "clean_within_0p1": 17,
+      "all_valid": 34,
+      "all_exact": 18,
+      "all_within_0p1": 27
+    },
+    "120": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "144": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "180": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "200": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    },
+    "360": {
+      "clean_valid": 23,
+      "clean_exact": 0,
+      "clean_within_0p1": 0,
+      "all_valid": 34,
+      "all_exact": 0,
+      "all_within_0p1": 0
+    }
+  },
+  "blind_radix_scan_N22_N14": {
+    "N22=3,N14=18": {
+      "clean_exact": 4,
+      "clean_within_0p1": 6,
+      "all_exact": 7,
+      "all_within_0p1": 10
+    },
+    "N22=4,N14=18": {
+      "clean_exact": 4,
+      "clean_within_0p1": 6,
+      "all_exact": 7,
+      "all_within_0p1": 10
+    },
+    "N22=5,N14=18": {
+      "clean_exact": 4,
+      "clean_within_0p1": 6,
+      "all_exact": 7,
+      "all_within_0p1": 10
+    },
+    "N22=6,N14=10": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=6,N14=12": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=6,N14=15": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=6,N14=18": {
+      "clean_exact": 10,
+      "clean_within_0p1": 17,
+      "all_exact": 18,
+      "all_within_0p1": 27
+    },
+    "N22=6,N14=20": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=6,N14=24": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=6,N14=30": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=6,N14=36": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=6,N14=60": {
+      "clean_exact": 2,
+      "clean_within_0p1": 6,
+      "all_exact": 4,
+      "all_within_0p1": 9
+    },
+    "N22=8,N14=18": {
+      "clean_exact": 4,
+      "clean_within_0p1": 6,
+      "all_exact": 7,
+      "all_within_0p1": 10
+    },
+    "N22=10,N14=18": {
+      "clean_exact": 4,
+      "clean_within_0p1": 6,
+      "all_exact": 7,
+      "all_within_0p1": 10
+    },
+    "N22=12,N14=18": {
+      "clean_exact": 4,
+      "clean_within_0p1": 6,
+      "all_exact": 7,
+      "all_within_0p1": 10
+    }
+  },
+  "rev_multicol_gan2": {
+    "n_candidates": 4,
+    "archaic_gan2_exact": 4,
+    "da68_old_exact": 1,
+    "n_with_2to1_partition": 3,
+    "mismatch_null_mean": 0.0,
+    "mismatch_null_max": 0,
+    "details": [
+      {
+        "pid": "P005069",
+        "title": "P005069 = MSVO 1, 002",
+        "col1_iku": [
+          2772.0,
+          1386.0,
+          35.0
+        ],
+        "col1_sum_iku": 4193.0,
+        "col2_iku": 4193.0,
+        "archaic_gan2_exact": true,
+        "da68_old_exact": false,
+        "has_2to1_partition": true
+      },
+      {
+        "pid": "P005070",
+        "title": "P005070 = MSVO 1, 003",
+        "col1_iku": [
+          888.0,
+          444.0,
+          0.4
+        ],
+        "col1_sum_iku": 1332.4,
+        "col2_iku": 1332.4,
+        "archaic_gan2_exact": true,
+        "da68_old_exact": false,
+        "has_2to1_partition": true
+      },
+      {
+        "pid": "P005071",
+        "title": "P005071 = MSVO 1, 004",
+        "col1_iku": [
+          1080.0,
+          540.0,
+          38.1
+        ],
+        "col1_sum_iku": 1658.1,
+        "col2_iku": 1658.1,
+        "archaic_gan2_exact": true,
+        "da68_old_exact": true,
+        "has_2to1_partition": true
+      },
+      {
+        "pid": "P006075",
+        "title": "P006075 = MS 2507",
+        "col1_iku": [
+          774.0,
+          414.0
+        ],
+        "col1_sum_iku": 1188.0,
+        "col2_iku": 1188.0,
+        "archaic_gan2_exact": true,
+        "da68_old_exact": false,
+        "has_2to1_partition": false
+      }
+    ]
+  },
+  "area_to_count_proportionality": {
+    "P005068": {
+      "title": "P005068 = MSVO 1, 001",
+      "n_entries": 2,
+      "n_distinct_areas": 2,
+      "mode_rate_per_bur3": "90/109",
+      "mode_matches": 1,
+      "match_pct": 50.0,
+      "perm_mean_matches": 1.0,
+      "perm_max_matches": 1,
+      "empirical_p": 1.0,
+      "distinct_area_count_pairs": [
+        [
+          "218/9",
+          "20"
+        ],
+        [
+          "278/9",
+          "20"
+        ]
+      ]
+    },
+    "P006075": {
+      "title": "P006075 = MS 2507",
+      "n_entries": 15,
+      "n_distinct_areas": 6,
+      "mode_rate_per_bur3": "2",
+      "mode_matches": 15,
+      "match_pct": 100.0,
+      "perm_mean_matches": 4.78,
+      "perm_max_matches": 10,
+      "empirical_p": 0.001,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "10",
+          "20"
+        ],
+        [
+          "2",
+          "4"
+        ],
+        [
+          "3",
+          "6"
+        ],
+        [
+          "4",
+          "8"
+        ]
+      ]
+    },
+    "P006108": {
+      "title": "P006108 = MS 2687",
+      "n_entries": 3,
+      "n_distinct_areas": 2,
+      "mode_rate_per_bur3": "2",
+      "mode_matches": 2,
+      "match_pct": 66.7,
+      "perm_mean_matches": 2.0,
+      "perm_max_matches": 2,
+      "empirical_p": 1.0,
+      "distinct_area_count_pairs": [
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1/3",
+          "1"
+        ]
+      ]
+    },
+    "P006109": {
+      "title": "P006109 = MS 2688",
+      "n_entries": 3,
+      "n_distinct_areas": 2,
+      "mode_rate_per_bur3": "2",
+      "mode_matches": 3,
+      "match_pct": 100.0,
+      "perm_mean_matches": 1.65,
+      "perm_max_matches": 3,
+      "empirical_p": 0.3237,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1/2",
+          "1"
+        ]
+      ]
+    },
+    "P006140": {
+      "title": "P006140 = MS 2840",
+      "n_entries": 53,
+      "n_distinct_areas": 20,
+      "mode_rate_per_bur3": "2",
+      "mode_matches": 15,
+      "match_pct": 28.3,
+      "perm_mean_matches": 5.5,
+      "perm_max_matches": 11,
+      "empirical_p": 0.001,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1/3",
+          "1"
+        ],
+        [
+          "10/3",
+          "3"
+        ],
+        [
+          "10/3",
+          "4"
+        ],
+        [
+          "11/3",
+          "3"
+        ],
+        [
+          "14/3",
+          "4"
+        ],
+        [
+          "2",
+          "1"
+        ],
+        [
+          "2",
+          "2"
+        ],
+        [
+          "2",
+          "4"
+        ],
+        [
+          "2/3",
+          "1"
+        ],
+        [
+          "2/3",
+          "2"
+        ],
+        [
+          "20/3",
+          "8"
+        ],
+        [
+          "22",
+          "22"
+        ],
+        [
+          "25/18",
+          "1"
+        ],
+        [
+          "3",
+          "3"
+        ],
+        [
+          "32/3",
+          "50"
+        ],
+        [
+          "35/18",
+          "2"
+        ],
+        [
+          "4",
+          "4"
+        ],
+        [
+          "4",
+          "8"
+        ],
+        [
+          "41/18",
+          "2"
+        ],
+        [
+          "5",
+          "10"
+        ],
+        [
+          "5",
+          "20"
+        ],
+        [
+          "5",
+          "5"
+        ],
+        [
+          "5/3",
+          "2"
+        ],
+        [
+          "7",
+          "10"
+        ],
+        [
+          "7",
+          "14"
+        ],
+        [
+          "7",
+          "21"
+        ],
+        [
+          "7/3",
+          "7"
+        ]
+      ]
+    },
+    "P006157": {
+      "title": "P006157 = MS 2862/10",
+      "n_entries": 8,
+      "n_distinct_areas": 4,
+      "mode_rate_per_bur3": "3",
+      "mode_matches": 8,
+      "match_pct": 100.0,
+      "perm_mean_matches": 3.01,
+      "perm_max_matches": 8,
+      "empirical_p": 0.002,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "1/3",
+          "1"
+        ],
+        [
+          "2",
+          "6"
+        ],
+        [
+          "4/3",
+          "4"
+        ]
+      ]
+    },
+    "P006159": {
+      "title": "P006159 = MS 2862/12",
+      "n_entries": 4,
+      "n_distinct_areas": 4,
+      "mode_rate_per_bur3": "1",
+      "mode_matches": 1,
+      "match_pct": 25.0,
+      "perm_mean_matches": 1.35,
+      "perm_max_matches": 2,
+      "empirical_p": 1.0,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1/18",
+          "1"
+        ],
+        [
+          "2",
+          "2"
+        ],
+        [
+          "4/3",
+          "1"
+        ]
+      ]
+    },
+    "P006271": {
+      "title": "P006271 = MS 3879",
+      "n_entries": 21,
+      "n_distinct_areas": 6,
+      "mode_rate_per_bur3": "3",
+      "mode_matches": 21,
+      "match_pct": 100.0,
+      "perm_mean_matches": 6.82,
+      "perm_max_matches": 13,
+      "empirical_p": 0.001,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "1/3",
+          "1"
+        ],
+        [
+          "2/3",
+          "2"
+        ],
+        [
+          "3",
+          "9"
+        ],
+        [
+          "7",
+          "21"
+        ],
+        [
+          "8/3",
+          "8"
+        ]
+      ]
+    },
+    "P006272": {
+      "title": "P006272 = MS 3880",
+      "n_entries": 11,
+      "n_distinct_areas": 3,
+      "mode_rate_per_bur3": "2",
+      "mode_matches": 5,
+      "match_pct": 45.5,
+      "perm_mean_matches": 4.62,
+      "perm_max_matches": 6,
+      "empirical_p": 0.5564,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1/3",
+          "1"
+        ],
+        [
+          "2/3",
+          "1"
+        ]
+      ]
+    },
+    "P006350": {
+      "title": "P006350 = CUSAS 01, 217",
+      "n_entries": 8,
+      "n_distinct_areas": 5,
+      "mode_rate_per_bur3": "3",
+      "mode_matches": 5,
+      "match_pct": 62.5,
+      "perm_mean_matches": 2.14,
+      "perm_max_matches": 5,
+      "empirical_p": 0.006,
+      "distinct_area_count_pairs": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "2",
+          "5"
+        ],
+        [
+          "2",
+          "6"
+        ],
+        [
+          "2/3",
+          "2"
+        ],
+        [
+          "4",
+          "12"
+        ]
+      ]
+    },
+    "P006367": {
+      "title": "P006367 = CUSAS 31, 037",
+      "n_entries": 5,
+      "n_distinct_areas": 3,
+      "mode_rate_per_bur3": "225/28",
+      "mode_matches": 2,
+      "match_pct": 40.0,
+      "perm_mean_matches": 1.6,
+      "perm_max_matches": 2,
+      "empirical_p": 0.5984,
+      "distinct_area_count_pairs": [
+        [
+          "28/9",
+          "25"
+        ],
+        [
+          "31/9",
+          "25"
+        ],
+        [
+          "31/9",
+          "33"
+        ],
+        [
+          "37/9",
+          "33"
+        ]
+      ]
+    },
+    "P006389": {
+      "title": "P006389 = CUSAS 31, 038",
+      "n_entries": 5,
+      "n_distinct_areas": 5,
+      "mode_rate_per_bur3": "60",
+      "mode_matches": 1,
+      "match_pct": 20.0,
+      "perm_mean_matches": 1.0,
+      "perm_max_matches": 1,
+      "empirical_p": 1.0,
+      "distinct_area_count_pairs": [
+        [
+          "13/3",
+          "180"
+        ],
+        [
+          "19/9",
+          "100"
+        ],
+        [
+          "31/9",
+          "180"
+        ],
+        [
+          "4",
+          "240"
+        ],
+        [
+          "47/9",
+          "180"
+        ]
+      ]
+    }
+  },
+  "special_cross_system_identities": {
+    "P006075_rev_total": {
+      "rev_area_bur3": 43,
+      "rev_count": 86,
+      "ratio_per_bur3": 2.0,
+      "proof": "1(N50)->20, 4(N14)->8, 1(N14)->2, 1(N22)+3(N01)->1 => N22=6, N14=18, N50=180"
+    },
+    "P006350_rev_total": {
+      "rev_area_bur3": "184/3 (1 N45 + 1 N14 + 1 N22 = 61 1/3 bur3)",
+      "rev_count_UDU": "184 (3 N34 + [4 N01])",
+      "ratio_per_bur3": 3.0
+    },
+    "P005077_seed_rate": {
+      "obv_barley_N01_in_C": 150,
+      "rev_area_bur3_in_GAN2": 10,
+      "seed_rate_N01_per_bur3": 15.0
+    }
+  },
+  "blocks_2d_details": [
+    {
+      "pid": "P005069",
+      "title": "P005069 = MSVO 1, 002",
+      "face": "obverse",
+      "col": 0,
+      "entry": 1,
+      "layout": "MSVO_a1a2b",
+      "any_restored": true,
+      "L": 290.0,
+      "W": 100.0,
+      "pred_iku": 290.0,
+      "obs_iku": 300.0,
+      "abs_diff_iku": 10.0,
+      "rel_err_pct": 3.333,
+      "exact": false,
+      "within_0p1_iku": false
+    },
+    {
+      "pid": "P005069",
+      "title": "P005069 = MSVO 1, 002",
+      "face": "obverse",
+      "col": 0,
+      "entry": 2,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 312.0,
+      "W": 90.0,
+      "pred_iku": 280.8,
+      "obs_iku": 280.7,
+      "abs_diff_iku": 0.1,
+      "rel_err_pct": 0.036,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005069",
+      "title": "P005069 = MSVO 1, 002",
+      "face": "obverse",
+      "col": 0,
+      "entry": 3,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 290.0,
+      "W": 93.0,
+      "pred_iku": 269.7,
+      "obs_iku": 270.0,
+      "abs_diff_iku": 0.3,
+      "rel_err_pct": 0.111,
+      "exact": false,
+      "within_0p1_iku": false
+    },
+    {
+      "pid": "P005069",
+      "title": "P005069 = MSVO 1, 002",
+      "face": "obverse",
+      "col": 0,
+      "entry": 4,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 290.0,
+      "W": 62.0,
+      "pred_iku": 179.8,
+      "obs_iku": 180.2,
+      "abs_diff_iku": 0.4,
+      "rel_err_pct": 0.222,
+      "exact": false,
+      "within_0p1_iku": false
+    },
+    {
+      "pid": "P005069",
+      "title": "P005069 = MSVO 1, 002",
+      "face": "obverse",
+      "col": 0,
+      "entry": 5,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 300.0,
+      "W": 110.0,
+      "pred_iku": 330.0,
+      "obs_iku": 354.0,
+      "abs_diff_iku": 24.0,
+      "rel_err_pct": 6.78,
+      "exact": false,
+      "within_0p1_iku": false
+    },
+    {
+      "pid": "P005070",
+      "title": "P005070 = MSVO 1, 003",
+      "face": "obverse",
+      "col": 0,
+      "entry": 1,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 102.0,
+      "W": 100.0,
+      "pred_iku": 102.0,
+      "obs_iku": 102.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005070",
+      "title": "P005070 = MSVO 1, 003",
+      "face": "obverse",
+      "col": 0,
+      "entry": 2,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 102.0,
+      "W": 100.0,
+      "pred_iku": 102.0,
+      "obs_iku": 102.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005070",
+      "title": "P005070 = MSVO 1, 003",
+      "face": "obverse",
+      "col": 0,
+      "entry": 3,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 102.0,
+      "W": 100.0,
+      "pred_iku": 102.0,
+      "obs_iku": 102.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005070",
+      "title": "P005070 = MSVO 1, 003",
+      "face": "obverse",
+      "col": 0,
+      "entry": 4,
+      "layout": "MSVO_a1a2b",
+      "any_restored": true,
+      "L": 36.4,
+      "W": 100.0,
+      "pred_iku": 36.4,
+      "obs_iku": 36.4,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005070",
+      "title": "P005070 = MSVO 1, 003",
+      "face": "obverse",
+      "col": 0,
+      "entry": 5,
+      "layout": "MSVO_a1a2b",
+      "any_restored": true,
+      "L": 102.0,
+      "W": 100.0,
+      "pred_iku": 102.0,
+      "obs_iku": 102.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005071",
+      "title": "P005071 = MSVO 1, 004",
+      "face": "obverse",
+      "col": 0,
+      "entry": 1,
+      "layout": "MSVO_a1a2b",
+      "any_restored": true,
+      "L": 320.0,
+      "W": 42.0,
+      "pred_iku": 134.4,
+      "obs_iku": 134.4,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005071",
+      "title": "P005071 = MSVO 1, 004",
+      "face": "obverse",
+      "col": 0,
+      "entry": 2,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 320.0,
+      "W": 45.0,
+      "pred_iku": 144.0,
+      "obs_iku": 144.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005071",
+      "title": "P005071 = MSVO 1, 004",
+      "face": "obverse",
+      "col": 0,
+      "entry": 3,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 354.0,
+      "W": 37.0,
+      "pred_iku": 130.98,
+      "obs_iku": 131.0,
+      "abs_diff_iku": 0.02,
+      "rel_err_pct": 0.015,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005071",
+      "title": "P005071 = MSVO 1, 004",
+      "face": "obverse",
+      "col": 0,
+      "entry": 4,
+      "layout": "MSVO_a1a2b",
+      "any_restored": true,
+      "L": 354.0,
+      "W": 37.0,
+      "pred_iku": 130.98,
+      "obs_iku": 131.0,
+      "abs_diff_iku": 0.02,
+      "rel_err_pct": 0.015,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005072",
+      "title": "P005072 = MSVO 1, 005 + 006",
+      "face": "obverse",
+      "col": 0,
+      "entry": 4,
+      "layout": "MSVO_a1a2b",
+      "any_restored": true,
+      "L": 300.0,
+      "W": 240.0,
+      "pred_iku": 720.0,
+      "obs_iku": 720.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P005072",
+      "title": "P005072 = MSVO 1, 005 + 006",
+      "face": "obverse",
+      "col": 0,
+      "entry": 5,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 300.0,
+      "W": 240.0,
+      "pred_iku": 720.0,
+      "obs_iku": 720.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006317",
+      "title": "P006317 = MS 4537",
+      "face": "reverse",
+      "col": 1,
+      "entry": 1,
+      "layout": "MSVO_a1a2b",
+      "any_restored": true,
+      "L": 200.0,
+      "W": 90.0,
+      "pred_iku": 180.0,
+      "obs_iku": 180.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006317",
+      "title": "P006317 = MS 4537",
+      "face": "reverse",
+      "col": 1,
+      "entry": 3,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 180.0,
+      "W": 70.0,
+      "pred_iku": 126.0,
+      "obs_iku": 144.0,
+      "abs_diff_iku": 18.0,
+      "rel_err_pct": 12.5,
+      "exact": false,
+      "within_0p1_iku": false
+    },
+    {
+      "pid": "P006317",
+      "title": "P006317 = MS 4537",
+      "face": "reverse",
+      "col": 1,
+      "entry": 5,
+      "layout": "MSVO_a1a2b",
+      "any_restored": false,
+      "L": 195.0,
+      "W": 45.0,
+      "pred_iku": 87.75,
+      "obs_iku": 90.0,
+      "abs_diff_iku": 2.25,
+      "rel_err_pct": 2.5,
+      "exact": false,
+      "within_0p1_iku": false
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 1,
+      "entry": 1,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 91.0,
+      "W": 12.0,
+      "pred_iku": 10.92,
+      "obs_iku": 10.9,
+      "abs_diff_iku": 0.02,
+      "rel_err_pct": 0.183,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 1,
+      "entry": 2,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 90.0,
+      "W": 16.0,
+      "pred_iku": 14.4,
+      "obs_iku": 14.4,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 1,
+      "entry": 3,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 103.0,
+      "W": 11.0,
+      "pred_iku": 11.33,
+      "obs_iku": 11.3,
+      "abs_diff_iku": 0.03,
+      "rel_err_pct": 0.265,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 1,
+      "entry": 4,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 76.0,
+      "W": 28.0,
+      "pred_iku": 21.28,
+      "obs_iku": 21.3,
+      "abs_diff_iku": 0.02,
+      "rel_err_pct": 0.094,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 1,
+      "entry": 5,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 42.0,
+      "W": 33.0,
+      "pred_iku": 13.86,
+      "obs_iku": 13.9,
+      "abs_diff_iku": 0.04,
+      "rel_err_pct": 0.288,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 1,
+      "entry": 6,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 38.0,
+      "W": 33.0,
+      "pred_iku": 12.54,
+      "obs_iku": 12.6,
+      "abs_diff_iku": 0.06,
+      "rel_err_pct": 0.476,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 1,
+      "entry": 7,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 82.0,
+      "W": 24.0,
+      "pred_iku": 19.68,
+      "obs_iku": 7.6,
+      "abs_diff_iku": 12.08,
+      "rel_err_pct": 158.947,
+      "exact": false,
+      "within_0p1_iku": false
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 2,
+      "entry": 1,
+      "layout": "CUSAS_abc",
+      "any_restored": true,
+      "L": 38.0,
+      "W": 25.0,
+      "pred_iku": 9.5,
+      "obs_iku": 9.5,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 2,
+      "entry": 3,
+      "layout": "CUSAS_abc",
+      "any_restored": true,
+      "L": 64.0,
+      "W": 26.0,
+      "pred_iku": 16.64,
+      "obs_iku": 16.6,
+      "abs_diff_iku": 0.04,
+      "rel_err_pct": 0.241,
+      "exact": false,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 2,
+      "entry": 4,
+      "layout": "CUSAS_abc",
+      "any_restored": true,
+      "L": 32.0,
+      "W": 25.0,
+      "pred_iku": 8.0,
+      "obs_iku": 8.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006367",
+      "title": "P006367 = CUSAS 31, 037",
+      "face": "obverse",
+      "col": 2,
+      "entry": 5,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 32.0,
+      "W": 25.0,
+      "pred_iku": 8.0,
+      "obs_iku": 8.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006389",
+      "title": "P006389 = CUSAS 31, 038",
+      "face": "reverse",
+      "col": 0,
+      "entry": 3,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 46.0,
+      "W": 180.0,
+      "pred_iku": 82.8,
+      "obs_iku": 82.8,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006389",
+      "title": "P006389 = CUSAS 31, 038",
+      "face": "reverse",
+      "col": 0,
+      "entry": 4,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 22.0,
+      "W": 100.0,
+      "pred_iku": 22.0,
+      "obs_iku": 22.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006397",
+      "title": "P006397 = CUSAS 31, 007",
+      "face": "obverse",
+      "col": 1,
+      "entry": 1,
+      "layout": "CUSAS_abc",
+      "any_restored": false,
+      "L": 320.0,
+      "W": 305.0,
+      "pred_iku": 976.0,
+      "obs_iku": 976.0,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    },
+    {
+      "pid": "P006413",
+      "title": "P006413 = CUSAS 31, 008",
+      "face": "obverse",
+      "col": 1,
+      "entry": 2,
+      "layout": "CUSAS_abc",
+      "any_restored": true,
+      "L": 238.0,
+      "W": 125.0,
+      "pred_iku": 297.5,
+      "obs_iku": 297.5,
+      "abs_diff_iku": 0.0,
+      "rel_err_pct": 0.0,
+      "exact": true,
+      "within_0p1_iku": true
+    }
+  ]
+}
