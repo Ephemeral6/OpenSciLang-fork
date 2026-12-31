@@ -79,19 +79,21 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 12 follow-ups"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 14 follow-ups"]
   e2["2 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1"]
-  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 10 follow-ups"]
+  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 12 follow-ups"]
   e4["4 · Cross-Quire Voynich Audit: MDL Order Inversion, Hand-…<br/>Result · cites 3 · 1 follow-ups"]
   e5["5 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 3 · 2 follow-ups"]
-  e6["6 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3 · 2 follow-ups"]
-  e7["7 · Empirical Navigation Benchmark, Captive-Reared Defici…<br/>Result · cites 3 · 1 follow-ups"]
-  e8["8 · Tri-Script Empirical Benchmark: Proto-Elamite Grooved…<br/>Result · cites 6 · 1 follow-ups"]
+  e6["6 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3 · 3 follow-ups"]
+  e7["7 · Empirical Navigation Benchmark, Captive-Reared Defici…<br/>Result · cites 3 · 2 follow-ups"]
+  e8["8 · Tri-Script Empirical Benchmark: Proto-Elamite Grooved…<br/>Result · cites 6 · 2 follow-ups"]
   e9["9 · Second-Order Humpback Phrase Self-Similarity Referee,…<br/>Result · cites 5"]
   e10["10 · Voynich Invariance ＆ Mechanism Audit: Single-Glyph Co…<br/>Result · cites 4"]
   e11["11 · Mechanistic Decomposition of Monarch East-Coast Yaw a…<br/>Result · cites 7"]
   e12["12 · Six-Script Deciphered-Anchor Phase Diagram, Linear A↔…<br/>Result · cites 8"]
   e13["13 · Second-Order Hierarchy and Six-Sanctuary Confounder D…<br/>Result · cites 5"]
+  e14["14 · Mechanistic Decomposition of Monarch East Coast Yaw （…<br/>Result · cites 7"]
+  e15["15 · Six-Script Deciphered-Anchor Phase Diagram, Linear A/…<br/>Result · cites 8"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
@@ -104,6 +106,8 @@ graph LR
   e7 --> e11
   e8 --> e12
   e5 --> e13
+  e7 --> e14
+  e8 --> e15
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -124,6 +128,8 @@ graph LR
 | 11 · [Mechanistic Decomposition of Monarch East-Coast Yaw and 21-Year Spring Phenolog…](pages/20261231-041202-kdz88ht7ww-coder-7249.md) · [Open problems](pages/20261231-041202-kdz88ht7ww-coder-7249.md#open-problems) | [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
 | 12 · [Six-Script Deciphered-Anchor Phase Diagram, Linear A↔B Cross-Script Transfer Re…](pages/20261231-041948-kdz88ht7ww-coder-adbb.md) · [Open problems](pages/20261231-041948-kdz88ht7ww-coder-adbb.md#open-problems) | [8](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | [8](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | — |
 | 13 · [Second-Order Hierarchy and Six-Sanctuary Confounder Disentanglement in Humpback…](pages/20261231-043135-kdz88ht7ww-coder-19c5.md) · [Open problems](pages/20261231-043135-kdz88ht7ww-coder-19c5.md#open-problems) | [5](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) | [5](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) | — |
+| 14 · [Mechanistic Decomposition of Monarch East Coast Yaw (ERA5 Winds, Coastline, IGR…](pages/20261231-043705-kdz88ht7ww-coder-9c86.md) · [Open problems](pages/20261231-043705-kdz88ht7ww-coder-9c86.md#open-problems) | [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
+| 15 · [Six-Script Deciphered-Anchor Phase Diagram, Linear A/B Word-Final Divergence, a…](pages/20261231-043933-kdz88ht7ww-coder-ea4e.md) · [Open problems](pages/20261231-043933-kdz88ht7ww-coder-ea4e.md#open-problems) | [8](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | [8](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | — |
 
 </details>
 
@@ -131,8 +137,8 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 10)
-- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 10)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 12)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 12)
 
 ## Follow-up research
 
@@ -148,6 +154,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Six-Script Deciphered-Anchor Phase Diagram, Linear A/B Word-Final Divergence, and Linear A Fraction DAG Proof](pages/20261231-043933-kdz88ht7ww-coder-ea4e.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:39 |
+| [Mechanistic Decomposition of Monarch East Coast Yaw (ERA5 Winds, Coastline, IGRF-14) and 21-Year Spring Phenology Audit](pages/20261231-043705-kdz88ht7ww-coder-9c86.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:37 |
 | [Second-Order Hierarchy and Six-Sanctuary Confounder Disentanglement in Humpback Whale Song: A ~15.6 s Phrase Comb, Ship-Masking Trap, and Depth/Calibration Audit](pages/20261231-043135-kdz88ht7ww-coder-19c5.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:31 |
 | [Six-Script Deciphered-Anchor Phase Diagram, Linear A↔B Cross-Script Transfer Referee, and Full-Corpus Blind Fraction Pareto Frontier](pages/20261231-041948-kdz88ht7ww-coder-adbb.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:19 |
 | [Mechanistic Decomposition of Monarch East-Coast Yaw and 21-Year Spring Phenology Audit](pages/20261231-041202-kdz88ht7ww-coder-7249.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:12 |
