@@ -1,0 +1,1550 @@
+{
+  "seed": 20261231,
+  "sources": {
+    "nursery_data_zip": {
+      "url": "https://zenodo.org/api/records/7392273/files/data_share.zip/content",
+      "bytes": 217465,
+      "sha256": "c0e72cf90f18e6dd5ada93bada30412b711db929a064fe9499e509b12117d1ca",
+      "license": "CC0-1.0",
+      "citation": "Halsch et al. (2022) Biol. Conserv., Zenodo 7392273"
+    },
+    "orient_fig1": {
+      "url": "https://zenodo.org/api/records/15538252/files/Fig1.csv/content",
+      "bytes": 5656,
+      "sha256": "86a3cc016efed5158405b91030abfcca74909b24a2ad0315904af024a132dde7",
+      "license": "CC BY 4.0",
+      "citation": "Monarch Migration Behavior (2025), Zenodo 15538252"
+    },
+    "orient_fig2": {
+      "url": "https://zenodo.org/api/records/15538252/files/Fig2.csv/content",
+      "bytes": 6463,
+      "sha256": "559f7874e216a4462c969d6a26fab5572d807163057d0afbb3746d05e21d73c4",
+      "license": "CC BY 4.0",
+      "citation": "Monarch Migration Behavior (2025), Zenodo 15538252"
+    },
+    "orient_fig3": {
+      "url": "https://zenodo.org/api/records/15538252/files/Fig3.csv/content",
+      "bytes": 4880,
+      "sha256": "0d3988585bb451f3781ed64eb5218cd284873a1562bafcd5e87298f8478fb4bf",
+      "license": "CC BY 4.0",
+      "citation": "Monarch Migration Behavior (2025), Zenodo 15538252"
+    },
+    "orient_fig3c": {
+      "url": "https://zenodo.org/api/records/15538252/files/Fig3C.csv/content",
+      "bytes": 7753,
+      "sha256": "2ed541fcf5642db2d7e2bf1eaa2b2b1269ffb2573eb5b1505ba7a9c1caf4f780",
+      "license": "CC BY 4.0",
+      "citation": "Monarch Migration Behavior (2025), Zenodo 15538252"
+    },
+    "orient_fig4": {
+      "url": "https://zenodo.org/api/records/15538252/files/Fig4.csv/content",
+      "bytes": 5041,
+      "sha256": "97419d66d74d985ad403d7df698e0a2d28eb07b5f8274ca8b3b3301d5292f926",
+      "license": "CC BY 4.0",
+      "citation": "Monarch Migration Behavior (2025), Zenodo 15538252"
+    },
+    "orient_sup2": {
+      "url": "https://zenodo.org/api/records/15538252/files/Sup2.csv/content",
+      "bytes": 3879,
+      "sha256": "5e7adfba196105fc6da6df2b29ec48bb10fba4a25e1917e1f76eefb593c89473",
+      "license": "CC BY 4.0",
+      "citation": "Monarch Migration Behavior (2025), Zenodo 15538252"
+    },
+    "orient_sup3": {
+      "url": "https://zenodo.org/api/records/15538252/files/Sup3.csv/content",
+      "bytes": 10410,
+      "sha256": "b7ad22a233ed87d686f88214d62fef7444f91194dcfb9e8e491e8b7a60ac19f7",
+      "license": "CC BY 4.0",
+      "citation": "Monarch Migration Behavior (2025), Zenodo 15538252"
+    },
+    "satterfield_2018_xlsx": {
+      "url": "https://zenodo.org/api/records/4931859/files/Satterfield_et_al_2018_Dryad_DATA.xlsx/content",
+      "bytes": 60736,
+      "sha256": "aaa96684f79fbcce462aaa65917321db21df0ce4ee05e97852b2ec362dfefd48",
+      "license": "CC0-1.0",
+      "citation": "Satterfield et al. (2018) Ecol. Lett., Zenodo 4931859"
+    },
+    "green_kronforst_2019_xlsx": {
+      "url": "https://zenodo.org/api/records/5000054/files/monarch_overwinter_traitData_dryad.xlsx/content",
+      "bytes": 15221,
+      "sha256": "72fc3f32178bda83a3215a09eda06c70cbff6c8711eddb9b809b2736f31466ca",
+      "license": "CC0-1.0",
+      "citation": "Green & Kronforst (2019) Mol. Ecol., Zenodo 5000054"
+    },
+    "niitepold_2022_xlsx": {
+      "url": "https://zenodo.org/api/records/6654734/files/Niitepold_et_al_JEB_Data.xlsx/content",
+      "bytes": 23240,
+      "sha256": "e584925cee1bd2c8542d758f437418cd151ad1a20e75137f6ed007a43626eb77",
+      "license": "CC0-1.0",
+      "citation": "Niitepold et al. (2022) J. Exp. Biol., Zenodo 6654734"
+    }
+  },
+  "pillar1_nursery_pesticides": {
+    "n_total_samples": 245,
+    "n_retail_samples": 235,
+    "n_stores": 33,
+    "n_states": 15,
+    "n_growers": 25,
+    "pct_contaminated": 100.0,
+    "richness_mean_med_min_max": [
+      12.19,
+      12.0,
+      2,
+      28
+    ],
+    "pct_with_insecticide": 89.79,
+    "pct_with_fungicide": 98.72,
+    "tot_ppb_med_mean_max": [
+      41.41,
+      478.53,
+      6734.32
+    ],
+    "halsch_3ins_lethal_exceed_n": 0,
+    "ctr_gt_066_r7_n": 1,
+    "halsch_2fun_sublethal_exceed_n": 85,
+    "halsch_2fun_sublethal_exceed_pct": 36.17,
+    "any_ins_gt_10ppb": [
+      124,
+      52.77
+    ],
+    "any_ins_gt_100ppb": [
+      50,
+      21.28
+    ],
+    "any_ins_gt_500ppb": [
+      30,
+      12.77
+    ],
+    "variance_decomposition": {
+      "store_city": {
+        "eta2_n_chems": 0.7083,
+        "eta2_log_ins": 0.7578,
+        "eta2_log_tot": 0.7141
+      },
+      "GrowerID": {
+        "eta2_n_chems": 0.5042,
+        "eta2_log_ins": 0.7493,
+        "eta2_log_tot": 0.6467
+      },
+      "RetailID": {
+        "eta2_n_chems": 0.5872,
+        "eta2_log_ins": 0.6515,
+        "eta2_log_tot": 0.5922
+      },
+      "State.Bought": {
+        "eta2_n_chems": 0.5078,
+        "eta2_log_ins": 0.4568,
+        "eta2_log_tot": 0.4396
+      },
+      "Species": {
+        "eta2_n_chems": 0.0373,
+        "eta2_log_ins": 0.1282,
+        "eta2_log_tot": 0.0449
+      },
+      "store_cat": {
+        "eta2_n_chems": 0.1306,
+        "eta2_log_ins": 0.0609,
+        "eta2_log_tot": 0.0252
+      },
+      "tag_bin": {
+        "eta2_n_chems": 0.0568,
+        "eta2_log_ins": 0.0399,
+        "eta2_log_tot": 0.1581
+      },
+      "is_west": {
+        "eta2_n_chems": 0.0008,
+        "eta2_log_ins": 0.0058,
+        "eta2_log_tot": 0.0235
+      }
+    },
+    "tag_raw_medians": {
+      "untagged_n": 113,
+      "tagged_n": 122,
+      "tot_ppb_med_untagged_vs_tagged": [
+        21.03,
+        108.23
+      ],
+      "ins_ppb_med_untagged_vs_tagged": [
+        13.52,
+        34.33
+      ],
+      "fun_ppb_med_untagged_vs_tagged": [
+        3.61,
+        13.71
+      ],
+      "any_ins_100_untagged_vs_tagged_pct": [
+        7.96,
+        33.61
+      ],
+      "any_ins_100_fisher_or": 5.849,
+      "any_ins_100_fisher_p": 1.0869626080482284e-06
+    },
+    "tag_audit": {
+      "n_chems": {
+        "untagged_mean": 10.9646,
+        "tagged_mean": 13.3279,
+        "mw_p": 0.0013603423991687047,
+        "multivar_fl": {
+          "beta": 1.6655443387344713,
+          "se": 0.6008027583873667,
+          "t": 2.772198222266839,
+          "p_ols": 0.006032220403220034,
+          "p_fl": 0.001998001998001998,
+          "dof": 226,
+          "n": 235
+        },
+        "store_fe_fl": {
+          "beta": 1.0557377049180308,
+          "se": 1.0713936666133757,
+          "t": 0.9853872930340977,
+          "p_ols": 0.32561852416626275,
+          "p_fl": 0.2887112887112887,
+          "dof": 201,
+          "n": 235
+        },
+        "store_cluster_boot": {
+          "diff": 2.3632670825475106,
+          "ci_lo": -0.7019047430896432,
+          "ci_hi": 5.442819258058665,
+          "p_boot": 0.12,
+          "n_clusters": 33,
+          "n_valid_boot": 2000
+        }
+      },
+      "log_tot": {
+        "untagged_mean": 3.1276,
+        "tagged_mean": 4.8636,
+        "mw_p": 9.607753179118581e-09,
+        "multivar_fl": {
+          "beta": 1.623204103470608,
+          "se": 0.26017830704041706,
+          "t": 6.238814149937771,
+          "p_ols": 2.1487937150811035e-09,
+          "p_fl": 0.000999000999000999,
+          "dof": 226,
+          "n": 235
+        },
+        "store_fe_fl": {
+          "beta": 2.4262631208797076,
+          "se": 0.43557935090907424,
+          "t": 5.570197751146798,
+          "p_ols": 8.097624366890274e-08,
+          "p_fl": 0.000999000999000999,
+          "dof": 201,
+          "n": 235
+        },
+        "store_cluster_boot": {
+          "diff": 1.7360100375257566,
+          "ci_lo": 0.4238297117122071,
+          "ci_hi": 2.961888707387109,
+          "p_boot": 0.011,
+          "n_clusters": 33,
+          "n_valid_boot": 2000
+        }
+      },
+      "log_ins": {
+        "untagged_mean": 2.4448,
+        "tagged_mean": 3.4165,
+        "mw_p": 0.026455839690284474,
+        "multivar_fl": {
+          "beta": 0.9891982238109964,
+          "se": 0.294519484083504,
+          "t": 3.3586851711669197,
+          "p_ols": 0.0009190038795419371,
+          "p_fl": 0.001998001998001998,
+          "dof": 226,
+          "n": 235
+        },
+        "store_fe_fl": {
+          "beta": 0.4603923917740289,
+          "se": 0.4786454087204948,
+          "t": 0.9618652626476466,
+          "p_ols": 0.33727298375362624,
+          "p_fl": 0.34065934065934067,
+          "dof": 201,
+          "n": 235
+        },
+        "store_cluster_boot": {
+          "diff": 0.9717355353969488,
+          "ci_lo": -0.4300002914282295,
+          "ci_hi": 2.5354224309401427,
+          "p_boot": 0.17,
+          "n_clusters": 33,
+          "n_valid_boot": 2000
+        }
+      },
+      "log_fun": {
+        "untagged_mean": 1.8202,
+        "tagged_mean": 3.3322,
+        "mw_p": 1.314576595505525e-05,
+        "multivar_fl": {
+          "beta": 1.171214284316175,
+          "se": 0.2615403836667576,
+          "t": 4.478139352309283,
+          "p_ols": 1.195018196914917e-05,
+          "p_fl": 0.000999000999000999,
+          "dof": 226,
+          "n": 235
+        },
+        "store_fe_fl": {
+          "beta": 1.8591992217559712,
+          "se": 0.5144325768690269,
+          "t": 3.614077539707051,
+          "p_ols": 0.00038094245082498775,
+          "p_fl": 0.000999000999000999,
+          "dof": 201,
+          "n": 235
+        },
+        "store_cluster_boot": {
+          "diff": 1.511952764167312,
+          "ci_lo": 0.23340076500994597,
+          "ci_hi": 2.6795656357676156,
+          "p_boot": 0.021,
+          "n_clusters": 33,
+          "n_valid_boot": 2000
+        }
+      },
+      "any_ins_100": {
+        "untagged_mean": 0.0796,
+        "tagged_mean": 0.3361,
+        "mw_p": 1.6909736142806512e-06,
+        "multivar_fl": {
+          "beta": 0.26730117815633875,
+          "se": 0.048792917358304475,
+          "t": 5.478278254883739,
+          "p_ols": 1.1415428364168703e-07,
+          "p_fl": 0.000999000999000999,
+          "dof": 226,
+          "n": 235
+        },
+        "store_fe_fl": {
+          "beta": 0.32131147540983696,
+          "se": 0.08042293750595846,
+          "t": 3.9952715652301474,
+          "p_ols": 9.064774397591061e-05,
+          "p_fl": 0.000999000999000999,
+          "dof": 201,
+          "n": 235
+        },
+        "store_cluster_boot": {
+          "diff": 0.25641955607137673,
+          "ci_lo": 0.026412630498715207,
+          "ci_hi": 0.47231526169026156,
+          "p_boot": 0.027,
+          "n_clusters": 33,
+          "n_valid_boot": 2000
+        }
+      },
+      "halsch_2fun_sublethal": {
+        "untagged_mean": 0.2389,
+        "tagged_mean": 0.4754,
+        "mw_p": 0.00016973576486995127,
+        "multivar_fl": {
+          "beta": 0.2158363814219089,
+          "se": 0.06079924806993685,
+          "t": 3.5499843875311448,
+          "p_ols": 0.00046861711764743466,
+          "p_fl": 0.000999000999000999,
+          "dof": 226,
+          "n": 235
+        },
+        "store_fe_fl": {
+          "beta": 0.5377049180327885,
+          "se": 0.11004639703659572,
+          "t": 4.886165585720865,
+          "p_ols": 2.096707166296913e-06,
+          "p_fl": 0.000999000999000999,
+          "dof": 201,
+          "n": 235
+        },
+        "store_cluster_boot": {
+          "diff": 0.2364717829682286,
+          "ci_lo": -0.04660678509446755,
+          "ci_hi": 0.500176126291338,
+          "p_boot": 0.107,
+          "n_clusters": 33,
+          "n_valid_boot": 2000
+        }
+      }
+    },
+    "mixed_store_summary": {
+      "n_mixed_stores": 3,
+      "untagged_n": 15,
+      "tagged_n": 17,
+      "untagged_med_ins_ppb": 9.38,
+      "tagged_med_ins_ppb": 72.12,
+      "untagged_med_fun_ppb": 9.04,
+      "tagged_med_fun_ppb": 368.26,
+      "untagged_med_tot_ppb": 21.86,
+      "tagged_med_tot_ppb": 371.38
+    },
+    "chain_audit": {
+      "chain_n": 35,
+      "chain_stores": 7,
+      "chain_mean_chems": 16.429,
+      "single_n": 134,
+      "single_stores": 17,
+      "single_mean_chems": 11.254,
+      "store_size_csv_bug": {
+        "csv_StoreSize1_NumStores_min_max": [
+          1977,
+          2312
+        ],
+        "csv_StoreSize3_NumStores_min_max": [
+          1,
+          2
+        ]
+      },
+      "n_chems_cluster_boot": {
+        "diff": 5.174840085287846,
+        "ci_lo": 1.33946449704142,
+        "ci_hi": 9.582638706858889,
+        "p_boot": 0.007003501750875438,
+        "n_clusters": 24,
+        "n_valid_boot": 1999
+      },
+      "log_tot_cluster_boot": {
+        "diff": 1.00717507714947,
+        "ci_lo": -0.7371092851629146,
+        "ci_hi": 2.806128002604196,
+        "p_boot": 0.256,
+        "n_clusters": 24,
+        "n_valid_boot": 2000
+      }
+    },
+    "paired_decay": {
+      "n_paired_plants": 10,
+      "richness_p1_mean": 22.8,
+      "richness_p2_mean": 14.8,
+      "richness_wilcoxon_p": 0.001953125,
+      "tot_ppb_p1_med": 761.64,
+      "tot_ppb_p2_med": 314.72,
+      "tot_ppb_wilcoxon_p": 0.005859375,
+      "ins_ppb_p1_med": 585.89,
+      "ins_ppb_p2_med": 172.09,
+      "ins_ppb_wilcoxon_p": 0.001953125,
+      "compounds": [
+        {
+          "compound": "Cyromazine",
+          "class": "insecticide",
+          "period1_mean_ppb": 2.42,
+          "period2_mean_ppb": 1.8,
+          "retention_ratio": 0.744,
+          "wilcoxon_p": 0.3125
+        },
+        {
+          "compound": "Acephate",
+          "class": "insecticide",
+          "period1_mean_ppb": 289.13,
+          "period2_mean_ppb": 76.87,
+          "retention_ratio": 0.266,
+          "wilcoxon_p": 0.0039
+        },
+        {
+          "compound": "Dinotefuran",
+          "class": "insecticide",
+          "period1_mean_ppb": 11.26,
+          "period2_mean_ppb": 8.33,
+          "retention_ratio": 0.74,
+          "wilcoxon_p": 0.3125
+        },
+        {
+          "compound": "Fludioxonil",
+          "class": "fungicide",
+          "period1_mean_ppb": 1.58,
+          "period2_mean_ppb": 0.68,
+          "retention_ratio": 0.428,
+          "wilcoxon_p": 0.0156
+        },
+        {
+          "compound": "Boscalid",
+          "class": "fungicide",
+          "period1_mean_ppb": 102.3,
+          "period2_mean_ppb": 101.09,
+          "retention_ratio": 0.988,
+          "wilcoxon_p": 0.25
+        },
+        {
+          "compound": "Spinosad",
+          "class": "insecticide",
+          "period1_mean_ppb": 447.49,
+          "period2_mean_ppb": 130.23,
+          "retention_ratio": 0.291,
+          "wilcoxon_p": 0.002
+        },
+        {
+          "compound": "Difenoconazole",
+          "class": "fungicide",
+          "period1_mean_ppb": 3.41,
+          "period2_mean_ppb": 1.12,
+          "retention_ratio": 0.33,
+          "wilcoxon_p": 0.0098
+        },
+        {
+          "compound": "Pyraclostrobin",
+          "class": "fungicide",
+          "period1_mean_ppb": 246.22,
+          "period2_mean_ppb": 71.09,
+          "retention_ratio": 0.289,
+          "wilcoxon_p": 0.0547
+        },
+        {
+          "compound": "Trifloxystrobin",
+          "class": "fungicide",
+          "period1_mean_ppb": 1.77,
+          "period2_mean_ppb": 0.6,
+          "retention_ratio": 0.339,
+          "wilcoxon_p": 0.0742
+        },
+        {
+          "compound": "Avermectin.B1a",
+          "class": "insecticide",
+          "period1_mean_ppb": 8.36,
+          "period2_mean_ppb": 1.99,
+          "retention_ratio": 0.238,
+          "wilcoxon_p": 0.125
+        }
+      ]
+    }
+  },
+  "pillar2_compass_syndrome_diapause": {
+    "n_orientation_trials": 205,
+    "n_unique_individuals": 160,
+    "pooled_autumn_by_method": {
+      "Balloon": {
+        "n": 64,
+        "mean_deg": 211.26618027765764,
+        "R": 0.37615264568989304,
+        "Z": 9.055412023008397,
+        "p_rayleigh": 8.907233950767415e-05,
+        "p_v210_ssw": 1.046917517988355e-05,
+        "p_v30_nne": 0.9999895308248201
+      },
+      "Ground_WindBlock": {
+        "n": 58,
+        "mean_deg": 38.63548535532442,
+        "R": 0.344755158793428,
+        "Z": 6.893654931851541,
+        "p_rayleigh": 0.0008683321673797616,
+        "p_v210_ssw": 0.9998792139884173,
+        "p_v30_nne": 0.00012078601158271862
+      },
+      "Ground_open": {
+        "n": 36,
+        "mean_deg": 155.61850860973087,
+        "R": 0.2241015288812959,
+        "Z": 1.8079738288896348,
+        "p_rayleigh": 0.1643968498604752,
+        "p_v210_ssw": 0.1340510487659463,
+        "p_v30_nne": 0.8659489512340539
+      }
+    },
+    "assay_180_flip_tests": {
+      "Autumn field": {
+        "balloon": {
+          "n": 20,
+          "mean_deg": 241.10509093217104,
+          "R": 0.37610682497255243,
+          "Z": 2.829126875818684,
+          "p_rayleigh": 0.05725269246425596,
+          "p_v210_ssw": 0.020840030000207954,
+          "p_v30_nne": 0.979159969999792
+        },
+        "ground_windblock": {
+          "n": 20,
+          "mean_deg": 48.320754011653705,
+          "R": 0.4587270839509917,
+          "Z": 4.208610751003604,
+          "p_rayleigh": 0.013061562128967847,
+          "p_v210_ssw": 0.9970580803743934,
+          "p_v30_nne": 0.002941919625606637
+        },
+        "perm_test": {
+          "ang_diff_deg": 167.21566307948268,
+          "vec_diff": 0.8296948587021865,
+          "p_perm": 0.001999000499750125
+        }
+      },
+      "Autumn growth chamber": {
+        "balloon": {
+          "n": 23,
+          "mean_deg": 209.53365999442906,
+          "R": 0.3669644284634613,
+          "Z": 3.09724651042284,
+          "p_rayleigh": 0.043434178743653774,
+          "p_v210_ssw": 0.0064089072539930125,
+          "p_v30_nne": 0.993591092746007
+        },
+        "ground_windblock": {
+          "n": 21,
+          "mean_deg": 53.44882536171621,
+          "R": 0.277502878209591,
+          "Z": 1.6171647957067492,
+          "p_rayleigh": 0.19999600393721556,
+          "p_v210_ssw": 0.9505185988773691,
+          "p_v30_nne": 0.049481401122630886
+        },
+        "perm_test": {
+          "ang_diff_deg": 156.08483463271284,
+          "vec_diff": 0.630755571601787,
+          "p_perm": 0.011494252873563218
+        }
+      },
+      "Autumn lab line": {
+        "balloon": {
+          "n": 21,
+          "mean_deg": 190.32326966701078,
+          "R": 0.4646247672032458,
+          "Z": 4.533399660272078,
+          "p_rayleigh": 0.009217959762828102,
+          "p_v210_ssw": 0.002289234889818803,
+          "p_v30_nne": 0.9977107651101812
+        },
+        "ground_windblock": {
+          "n": 17,
+          "mean_deg": 8.935436073469253,
+          "R": 0.3601440572631013,
+          "Z": 2.2049636136927755,
+          "p_rayleigh": 0.10950434919353967,
+          "p_v210_ssw": 0.974981844864869,
+          "p_v30_nne": 0.02501815513513095
+        },
+        "perm_test": {
+          "ang_diff_deg": 178.61216640645847,
+          "vec_diff": 0.8247093075612593,
+          "p_perm": 0.0024987506246876563
+        }
+      },
+      "Summer field": {
+        "balloon": {
+          "n": 18,
+          "mean_deg": 225.5861692912004,
+          "R": 0.3214149447226342,
+          "Z": 1.8595362004389722,
+          "p_rayleigh": 0.15636115674397616,
+          "p_v210_ssw": 0.03161475309612771,
+          "p_v30_nne": 0.9683852469038723
+        },
+        "ground_windblock": {
+          "n": 19,
+          "mean_deg": 143.0550933177863,
+          "R": 0.20463348721854072,
+          "Z": 0.7956224177331926,
+          "p_rayleigh": 0.4571196962577951,
+          "p_v210_ssw": 0.3106522633533615,
+          "p_v30_nne": 0.6893477366466388
+        },
+        "perm_test": {
+          "ang_diff_deg": 82.53107597341409,
+          "vec_diff": 0.35788708306436035,
+          "p_perm": 0.3118440779610195
+        }
+      },
+      "POOLED_AUTUMN": {
+        "balloon": {
+          "n": 64,
+          "mean_deg": 211.26618027765764,
+          "R": 0.37615264568989304,
+          "Z": 9.055412023008397,
+          "p_rayleigh": 8.907233950767415e-05,
+          "p_v210_ssw": 1.046917517988355e-05,
+          "p_v30_nne": 0.9999895308248201
+        },
+        "ground_windblock": {
+          "n": 58,
+          "mean_deg": 38.63548535532442,
+          "R": 0.344755158793428,
+          "Z": 6.893654931851541,
+          "p_rayleigh": 0.0008683321673797616,
+          "p_v210_ssw": 0.9998792139884173,
+          "p_v30_nne": 0.00012078601158271862
+        },
+        "perm_test": {
+          "ang_diff_deg": 172.6306949223332,
+          "vec_diff": 0.7194204227459443,
+          "p_perm": 0.0004997501249375312
+        }
+      }
+    },
+    "within_individual_paired_balloon_vs_gwb": {
+      "Autumn field": {
+        "n": 6,
+        "mean_deg": 235.82769455051096,
+        "R": 0.6956488591175551,
+        "Z": 2.9035640111493364,
+        "p_rayleigh": 0.04789508131368278,
+        "p_v210_ssw": 0.015038325682820153,
+        "p_v30_nne": 0.9849616743171798,
+        "med_abs_diff_deg": 125.1
+      },
+      "Autumn growth chamber": {
+        "n": 7,
+        "mean_deg": 253.21801911787384,
+        "R": 0.14962530487972425,
+        "Z": 0.15671412302245305,
+        "p_rayleigh": 0.8637198675436445,
+        "p_v210_ssw": 0.3416404787100653,
+        "p_v30_nne": 0.6583595212899347,
+        "med_abs_diff_deg": 107.0
+      },
+      "Autumn lab line": {
+        "n": 1,
+        "mean_deg": 270.57069690000003,
+        "R": 1.0,
+        "Z": 1.0,
+        "p_rayleigh": 0.5122210274644041,
+        "p_v210_ssw": 0.24356751435066393,
+        "p_v30_nne": 0.7564324856493361,
+        "med_abs_diff_deg": 89.4
+      },
+      "Summer field": {
+        "n": 9,
+        "mean_deg": 9.282690072048126,
+        "R": 0.2859961802634661,
+        "Z": 0.7361443361276372,
+        "p_rayleigh": 0.4918728765292353,
+        "p_v210_ssw": 0.8717952750583665,
+        "p_v30_nne": 0.12820472494163349,
+        "med_abs_diff_deg": 57.3
+      }
+    },
+    "wind_vector_coupling": {
+      "Autumn field | Balloon": {
+        "n": 20,
+        "bug": {
+          "n": 20,
+          "mean_deg": 221.21294550822074,
+          "R": 0.5228720935079789,
+          "Z": 5.4679045233883325,
+          "p_rayleigh": 0.003199130658900569,
+          "p_v210_ssw": 0.0005897156062923958,
+          "p_v30_nne": 0.9994102843937076
+        },
+        "wind": {
+          "n": 20,
+          "mean_deg": 14.95059300555283,
+          "R": 0.21744244975007687,
+          "Z": 0.9456243790662942,
+          "p_rayleigh": 0.39340711751429897,
+          "p_v210_ssw": 0.9079208013000071,
+          "p_v30_nne": 0.09207919869999293
+        },
+        "med_abs_diff_deg": 111.0,
+        "n_gt_90": 13,
+        "mean_cos_bw": -0.2367,
+        "t_cos_bw": -1.509,
+        "p_cos_bw": 0.14764032104919214,
+        "r_circ_circ": 0.1888,
+        "diff_rayleigh": {
+          "n": 20,
+          "mean_deg": 169.7949653343001,
+          "R": 0.2404553955949702,
+          "Z": 1.1563759454146723,
+          "p_rayleigh": 0.31859023413698134,
+          "p_v210_ssw": 0.12272450101777732,
+          "p_v30_nne": 0.8772754989822227
+        }
+      },
+      "Autumn growth chamber | Balloon": {
+        "n": 23,
+        "bug": {
+          "n": 23,
+          "mean_deg": 209.53365999442906,
+          "R": 0.3669644284634613,
+          "Z": 3.09724651042284,
+          "p_rayleigh": 0.043434178743653774,
+          "p_v210_ssw": 0.0064089072539930125,
+          "p_v30_nne": 0.993591092746007
+        },
+        "wind": {
+          "n": 23,
+          "mean_deg": 359.1660110408643,
+          "R": 0.49972262349715885,
+          "Z": 5.743622110002313,
+          "p_rayleigh": 0.002446337973404901,
+          "p_v210_ssw": 0.9981941786422646,
+          "p_v30_nne": 0.0018058213577354376
+        },
+        "med_abs_diff_deg": 153.3,
+        "n_gt_90": 21,
+        "mean_cos_bw": -0.6833,
+        "t_cos_bw": -6.887,
+        "p_cos_bw": 6.457582908381903e-07,
+        "r_circ_circ": 0.6187,
+        "diff_rayleigh": {
+          "n": 23,
+          "mean_deg": 184.9189439193514,
+          "R": 0.6858478516988634,
+          "Z": 10.818907340638761,
+          "p_rayleigh": 4.809394782905119e-06,
+          "p_v210_ssw": 1.2597928645607936e-05,
+          "p_v30_nne": 0.9999874020713544
+        }
+      },
+      "Autumn growth chamber | ground-open": {
+        "n": 8,
+        "bug": {
+          "n": 8,
+          "mean_deg": 58.97055647860372,
+          "R": 0.4341141344134893,
+          "Z": 1.5076406535805844,
+          "p_rayleigh": 0.22716789978090945,
+          "p_v210_ssw": 0.9356403364221558,
+          "p_v30_nne": 0.06435966357784428
+        },
+        "wind": {
+          "n": 8,
+          "mean_deg": 0.4732173360176458,
+          "R": 0.8842656972484736,
+          "Z": 6.255406586642633,
+          "p_rayleigh": 0.00034291828936877503,
+          "p_v210_ssw": 0.9989569348311795,
+          "p_v30_nne": 0.0010430651688204673
+        },
+        "med_abs_diff_deg": 84.3,
+        "n_gt_90": 4,
+        "mean_cos_bw": 0.1168,
+        "t_cos_bw": 0.398,
+        "p_cos_bw": 0.7023882858552459,
+        "r_circ_circ": 0.0932,
+        "diff_rayleigh": {
+          "n": 8,
+          "mean_deg": 73.54925632896737,
+          "R": 0.41234147634353363,
+          "Z": 1.3602039449053192,
+          "p_rayleigh": 0.26429873176647356,
+          "p_v210_ssw": 0.884040713166198,
+          "p_v30_nne": 0.11595928683380197
+        }
+      },
+      "Autumn lab line | Balloon": {
+        "n": 21,
+        "bug": {
+          "n": 21,
+          "mean_deg": 185.2408283378386,
+          "R": 0.36825812395783714,
+          "Z": 2.847894963079861,
+          "p_rayleigh": 0.05622631970326241,
+          "p_v210_ssw": 0.015109754918632312,
+          "p_v30_nne": 0.9848902450813678
+        },
+        "wind": {
+          "n": 21,
+          "mean_deg": 333.3846067038821,
+          "R": 0.5538421234235587,
+          "Z": 6.441563051244644,
+          "p_rayleigh": 0.001057354133093919,
+          "p_v210_ssw": 0.975868158643407,
+          "p_v30_nne": 0.024131841356592965
+        },
+        "med_abs_diff_deg": 155.4,
+        "n_gt_90": 18,
+        "mean_cos_bw": -0.6058,
+        "t_cos_bw": -4.588,
+        "p_cos_bw": 0.00017816630522426172,
+        "r_circ_circ": 0.1567,
+        "diff_rayleigh": {
+          "n": 21,
+          "mean_deg": 188.76140789733,
+          "R": 0.6129357088928693,
+          "Z": 7.889493847956089,
+          "p_rayleigh": 0.00018385728826781172,
+          "p_v210_ssw": 0.00010675094233325577,
+          "p_v30_nne": 0.9998932490576667
+        }
+      }
+    },
+    "diapause_fig3": {
+      "groups": {
+        "Autumn field": {
+          "n": 41,
+          "mature_n": 5,
+          "mature_pct": 12.2,
+          "mean_eggs": 1.44,
+          "med_eggs": 0.0
+        },
+        "Autumn growth chamber": {
+          "n": 39,
+          "mature_n": 33,
+          "mature_pct": 84.62,
+          "mean_eggs": 31.31,
+          "med_eggs": 23.0
+        },
+        "Autumn lab line": {
+          "n": 64,
+          "mature_n": 11,
+          "mature_pct": 17.19,
+          "mean_eggs": 5.56,
+          "med_eggs": 0.0
+        },
+        "Summer field": {
+          "n": 28,
+          "mature_n": 28,
+          "mature_pct": 100.0,
+          "mean_eggs": 93.43,
+          "med_eggs": 89.5
+        },
+        "Summer lab line": {
+          "n": 7,
+          "mature_n": 7,
+          "mature_pct": 100.0,
+          "mean_eggs": 148.0,
+          "med_eggs": 126.0
+        }
+      },
+      "contrasts": {
+        "Autumn growth chamber vs Autumn field": {
+          "fisher_or": 39.6,
+          "fisher_p": 4.512639604832806e-11,
+          "egg_mw_p": 4.601209330798227e-11
+        },
+        "Autumn lab line vs Autumn field": {
+          "fisher_or": 1.4943396226415093,
+          "fisher_p": 0.5847075425487769,
+          "egg_mw_p": 0.43388915687877605
+        },
+        "Autumn growth chamber vs Autumn lab line": {
+          "fisher_or": 26.5,
+          "fisher_p": 1.5406192458848056e-11,
+          "egg_mw_p": 7.076920175443896e-11
+        },
+        "Summer field vs Autumn field": {
+          "fisher_or": "inf",
+          "fisher_p": 1.4145762757025236e-14,
+          "egg_mw_p": 1.0532606642172434e-13
+        }
+      }
+    },
+    "wing_area_fig3c": {
+      "groups": {
+        "Autumn field": {
+          "n": 72,
+          "mean_cm2": 8.2655,
+          "sd_cm2": 0.9767,
+          "med_cm2": 8.231
+        },
+        "Autumn growth chamber": {
+          "n": 26,
+          "mean_cm2": 8.9675,
+          "sd_cm2": 0.7161,
+          "med_cm2": 9.0505
+        },
+        "Autumn lab line": {
+          "n": 114,
+          "mean_cm2": 7.0374,
+          "sd_cm2": 0.6014,
+          "med_cm2": 7.003
+        },
+        "Summer field": {
+          "n": 49,
+          "mean_cm2": 7.5797,
+          "sd_cm2": 0.8171,
+          "med_cm2": 7.521
+        },
+        "Summer lab line": {
+          "n": 7,
+          "mean_cm2": 6.8989,
+          "sd_cm2": 0.7814,
+          "med_cm2": 7.018
+        }
+      },
+      "contrasts": {
+        "Autumn lab line vs Autumn field": {
+          "pct_diff": -14.86,
+          "mw_p": 6.149326085054853e-16
+        },
+        "Autumn growth chamber vs Autumn field": {
+          "pct_diff": 8.49,
+          "mw_p": 0.0012344514394722807
+        },
+        "Summer field vs Autumn field": {
+          "pct_diff": -8.3,
+          "mw_p": 0.00012638250143127413
+        },
+        "Summer lab line vs Autumn lab line": {
+          "pct_diff": -1.97,
+          "mw_p": 0.8416046286327659
+        }
+      }
+    },
+    "satterfield_2018_resident_encounter": {
+      "n_total": 395,
+      "n_migrants_stopover": 206,
+      "n_migrants_yearround": 84,
+      "n_residents_yearround": 85,
+      "residents_oe_pct": 87.06,
+      "covariate_imbalance": {
+        "stopover_male_pct": 49.51,
+        "yearround_male_pct": 80.95,
+        "stopover_dH_med": -123.63,
+        "yearround_dH_med": -110.56,
+        "dH_mw_p": 2.638845091054836e-09,
+        "stopover_fw_med": 52.75,
+        "yearround_fw_med": 51.54,
+        "fw_mw_p": 0.001047142630499785
+      },
+      "outcomes": {
+        "oe_infection": {
+          "all_stopover_pct": 2.43,
+          "all_yearround_pct": 27.38,
+          "all_n": [
+            206,
+            84
+          ],
+          "all_fisher_or": 15.157,
+          "all_fisher_p": 1.0493618437265646e-09,
+          "autumn_multivar_fl": {
+            "beta": 0.17676805111922117,
+            "se": 0.04669072598547503,
+            "t": 3.7859349450726416,
+            "p_ols": 0.0001900500449383971,
+            "p_fl": 0.000999000999000999,
+            "dof": 261,
+            "n": 267
+          },
+          "autumn_site_boot": {
+            "diff": 0.24719747053751076,
+            "ci_lo": 0.1853146853146853,
+            "ci_hi": 0.386013986013986,
+            "p_boot": 0.0,
+            "n_clusters": 7,
+            "n_valid_boot": 1954
+          },
+          "northern_dH_lt_m105_stopover_pct": 1.72,
+          "northern_dH_lt_m105_yearround_pct": 8.16,
+          "northern_n": [
+            174,
+            49
+          ],
+          "northern_fisher_or": 5.067,
+          "northern_fisher_p": 0.04326310327002989
+        },
+        "reproductive_active": {
+          "all_stopover_pct": 11.31,
+          "all_yearround_pct": 34.78,
+          "all_n": [
+            168,
+            69
+          ],
+          "all_fisher_or": 4.182,
+          "all_fisher_p": 6.0801209639555664e-05,
+          "autumn_multivar_fl": {
+            "beta": 0.29755845555341215,
+            "se": 0.06790463843812938,
+            "t": 4.3820048585418725,
+            "p_ols": 1.803973469922981e-05,
+            "p_fl": 0.000999000999000999,
+            "dof": 225,
+            "n": 231
+          },
+          "autumn_site_boot": {
+            "diff": 0.2607970342910102,
+            "ci_lo": 0.14757687165775402,
+            "ci_hi": 0.34413299356874166,
+            "p_boot": 0.0,
+            "n_clusters": 7,
+            "n_valid_boot": 1952
+          },
+          "northern_dH_lt_m105_stopover_pct": 11.56,
+          "northern_dH_lt_m105_yearround_pct": 28.26,
+          "northern_n": [
+            147,
+            46
+          ],
+          "northern_fisher_or": 3.012,
+          "northern_fisher_p": 0.009953671771716795
+        }
+      }
+    },
+    "green_kronforst_2019_timer": {
+      "n_total": 88,
+      "fall_mature_n_of_tot": [
+        0,
+        50
+      ],
+      "summer_mature_n_of_tot": [
+        38,
+        38
+      ],
+      "binary_fisher_p": 8.576144075065755e-26,
+      "summer_month_slope_fl": {
+        "beta": 23.25562523295653,
+        "se": 8.04080912209707,
+        "t": 2.892199638099528,
+        "p_ols": 0.006626864422333361,
+        "p_fl": 0.006993006993006993,
+        "dof": 34,
+        "n": 38
+      },
+      "cells": {
+        "artificial_fall_dec": {
+          "n": 10,
+          "mean_oocytes": 0.0,
+          "frac_mature": 0.0
+        },
+        "artificial_fall_jan": {
+          "n": 8,
+          "mean_oocytes": 0.0,
+          "frac_mature": 0.0
+        },
+        "artificial_fall_nov": {
+          "n": 10,
+          "mean_oocytes": 0.0,
+          "frac_mature": 0.0
+        },
+        "artificial_summer_dec": {
+          "n": 8,
+          "mean_oocytes": 45.62,
+          "frac_mature": 1.0
+        },
+        "artificial_summer_jan": {
+          "n": 6,
+          "mean_oocytes": 106.33,
+          "frac_mature": 1.0
+        },
+        "artificial_summer_nov": {
+          "n": 10,
+          "mean_oocytes": 55.5,
+          "frac_mature": 1.0
+        },
+        "natural_fall_dec": {
+          "n": 10,
+          "mean_oocytes": 0.0,
+          "frac_mature": 0.0
+        },
+        "natural_fall_jan": {
+          "n": 10,
+          "mean_oocytes": 0.0,
+          "frac_mature": 0.0
+        },
+        "natural_summer_dec": {
+          "n": 4,
+          "mean_oocytes": 89.75,
+          "frac_mature": 1.0
+        },
+        "natural_summer_jan": {
+          "n": 10,
+          "mean_oocytes": 117.7,
+          "frac_mature": 1.0
+        }
+      }
+    }
+  },
+  "pillar3_mitochondrial_bioenergetics": {
+    "n_total": 31,
+    "cells_2x2": {
+      "Fed_Uninf": {
+        "n": 9,
+        "State3Corr": 851.66,
+        "RCR": 14.15,
+        "PeakCO2mlh": 10.867,
+        "resPeakm": 1.163,
+        "RQ_Peak": 0.732,
+        "ThoraxMg": 213.06,
+        "AbdomenMg": 232.44,
+        "Complex3": 0.0718,
+        "Complex4": 0.3498
+      },
+      "Fed_Inf": {
+        "n": 6,
+        "State3Corr": 962.34,
+        "RCR": 14.68,
+        "PeakCO2mlh": 11.195,
+        "resPeakm": 2.343,
+        "RQ_Peak": 0.737,
+        "ThoraxMg": 198.8,
+        "AbdomenMg": 200.95,
+        "Complex3": 0.0711,
+        "Complex4": 0.3497
+      },
+      "Starved_Uninf": {
+        "n": 9,
+        "State3Corr": 584.78,
+        "RCR": 9.16,
+        "PeakCO2mlh": 6.063,
+        "resPeakm": -1.266,
+        "RQ_Peak": 0.643,
+        "ThoraxMg": 185.91,
+        "AbdomenMg": 122.49,
+        "Complex3": 0.0609,
+        "Complex4": 0.3914
+      },
+      "Starved_Inf": {
+        "n": 7,
+        "State3Corr": 521.86,
+        "RCR": 8.09,
+        "PeakCO2mlh": 4.679,
+        "resPeakm": -1.876,
+        "RQ_Peak": 0.637,
+        "ThoraxMg": 163.47,
+        "AbdomenMg": 110.96,
+        "Complex3": 0.0534,
+        "Complex4": 0.4002
+      }
+    },
+    "traits": {
+      "PupMass": {
+        "trait": "PupMass",
+        "role": "neg_ctrl_pretreat",
+        "n": 31,
+        "fed_mean": 1.3213,
+        "starved_mean": 1.365,
+        "pct_change": 3.3,
+        "mw_p": 0.36259017795725157,
+        "fl_starved_t": 0.445,
+        "fl_starved_p_ols": 0.6599247838764861,
+        "fl_starved_p_perm": 0.6571714142928535,
+        "fl_parasite_t": -0.757,
+        "fl_parasite_p_perm": 0.4435564435564436,
+        "fl_interaction_t": -0.487,
+        "fl_interaction_p_perm": 0.6083916083916084
+      },
+      "State4Corr": {
+        "trait": "State4Corr",
+        "role": "neg_ctrl_proton_leak",
+        "n": 31,
+        "fed_mean": 62.7345,
+        "starved_mean": 65.6089,
+        "pct_change": 4.58,
+        "mw_p": 0.3328209099640991,
+        "fl_starved_t": 0.748,
+        "fl_starved_p_ols": 0.4609647585025912,
+        "fl_starved_p_perm": 0.4497751124437781,
+        "fl_parasite_t": 0.746,
+        "fl_parasite_p_perm": 0.4645354645354645,
+        "fl_interaction_t": -1.247,
+        "fl_interaction_p_perm": 0.23776223776223776
+      },
+      "Complex4": {
+        "trait": "Complex4",
+        "role": "etc_upregulated",
+        "n": 31,
+        "fed_mean": 0.3498,
+        "starved_mean": 0.3953,
+        "pct_change": 13.01,
+        "mw_p": 0.016780941932908817,
+        "fl_starved_t": 1.992,
+        "fl_starved_p_ols": 0.056622833268362406,
+        "fl_starved_p_perm": 0.05547226386806597,
+        "fl_parasite_t": 0.167,
+        "fl_parasite_p_perm": 0.8681318681318682,
+        "fl_interaction_t": 0.216,
+        "fl_interaction_p_perm": 0.8101898101898102
+      },
+      "Complex3": {
+        "trait": "Complex3",
+        "role": "etc_downregulated",
+        "n": 28,
+        "fed_mean": 0.0716,
+        "starved_mean": 0.0572,
+        "pct_change": -20.13,
+        "mw_p": 0.0016472037920134588,
+        "fl_starved_t": -3.69,
+        "fl_starved_p_ols": 0.0011489187952761395,
+        "fl_starved_p_perm": 0.001999000499750125,
+        "fl_parasite_t": -1.197,
+        "fl_parasite_p_perm": 0.24575424575424576,
+        "fl_interaction_t": -0.844,
+        "fl_interaction_p_perm": 0.4065934065934066
+      },
+      "c3_c4_ratio": {
+        "trait": "c3_c4_ratio",
+        "role": "etc_stoichiometry",
+        "n": 28,
+        "fed_mean": 0.2026,
+        "starved_mean": 0.1471,
+        "pct_change": -27.39,
+        "mw_p": 0.0006191080355573777,
+        "fl_starved_t": -3.635,
+        "fl_starved_p_ols": 0.0013170708963204717,
+        "fl_starved_p_perm": 0.001999000499750125,
+        "fl_parasite_t": -1.169,
+        "fl_parasite_p_perm": 0.25274725274725274,
+        "fl_interaction_t": -0.458,
+        "fl_interaction_p_perm": 0.6533466533466533
+      },
+      "State3Corr": {
+        "trait": "State3Corr",
+        "role": "mito_atp_capacity",
+        "n": 31,
+        "fed_mean": 895.9314,
+        "starved_mean": 557.2535,
+        "pct_change": -37.8,
+        "mw_p": 2.1442941922080876e-05,
+        "fl_starved_t": -5.637,
+        "fl_starved_p_ols": 5.52836678754854e-06,
+        "fl_starved_p_perm": 0.0004997501249375312,
+        "fl_parasite_t": 0.358,
+        "fl_parasite_p_perm": 0.7162837162837162,
+        "fl_interaction_t": -1.535,
+        "fl_interaction_p_perm": 0.13586413586413587
+      },
+      "RCR": {
+        "trait": "RCR",
+        "role": "mito_coupling",
+        "n": 31,
+        "fed_mean": 14.3621,
+        "starved_mean": 8.6919,
+        "pct_change": -39.48,
+        "mw_p": 3.616206586069999e-05,
+        "fl_starved_t": -5.424,
+        "fl_starved_p_ols": 9.75980150973691e-06,
+        "fl_starved_p_perm": 0.0004997501249375312,
+        "fl_parasite_t": -0.259,
+        "fl_parasite_p_perm": 0.8021978021978022,
+        "fl_interaction_t": -0.802,
+        "fl_interaction_p_perm": 0.40559440559440557
+      },
+      "ThoraxMg": {
+        "trait": "ThoraxMg",
+        "role": "flight_muscle_mass",
+        "n": 31,
+        "fed_mean": 207.3533,
+        "starved_mean": 176.0938,
+        "pct_change": -15.08,
+        "mw_p": 0.005323835341541511,
+        "fl_starved_t": -3.104,
+        "fl_starved_p_ols": 0.004443101694954967,
+        "fl_starved_p_perm": 0.0069965017491254375,
+        "fl_parasite_t": -1.832,
+        "fl_parasite_p_perm": 0.07292707292707293,
+        "fl_interaction_t": -0.389,
+        "fl_interaction_p_perm": 0.7322677322677322
+      },
+      "AbdomenMg": {
+        "trait": "AbdomenMg",
+        "role": "fuel_reserve_mass",
+        "n": 31,
+        "fed_mean": 219.8467,
+        "starved_mean": 117.4437,
+        "pct_change": -46.58,
+        "mw_p": 4.123333971014565e-06,
+        "fl_starved_t": -6.579,
+        "fl_starved_p_ols": 4.6753681200137065e-07,
+        "fl_starved_p_perm": 0.0004997501249375312,
+        "fl_parasite_t": -1.383,
+        "fl_parasite_p_perm": 0.1888111888111888,
+        "fl_interaction_t": 0.64,
+        "fl_interaction_p_perm": 0.5124875124875125
+      },
+      "ab_th_ratio": {
+        "trait": "ab_th_ratio",
+        "role": "fuel_to_muscle",
+        "n": 31,
+        "fed_mean": 1.0621,
+        "starved_mean": 0.6647,
+        "pct_change": -37.42,
+        "mw_p": 2.1442941922080876e-05,
+        "fl_starved_t": -5.593,
+        "fl_starved_p_ols": 6.226349538750545e-06,
+        "fl_starved_p_perm": 0.0004997501249375312,
+        "fl_parasite_t": -0.434,
+        "fl_parasite_p_perm": 0.6753246753246753,
+        "fl_interaction_t": 0.846,
+        "fl_interaction_p_perm": 0.4155844155844156
+      },
+      "CO2RMRmlh": {
+        "trait": "CO2RMRmlh",
+        "role": "resting_mr",
+        "n": 29,
+        "fed_mean": 0.391,
+        "starved_mean": 0.2173,
+        "pct_change": -44.42,
+        "mw_p": 5.097028889963147e-06,
+        "fl_starved_t": -8.388,
+        "fl_starved_p_ols": 9.797078001137491e-09,
+        "fl_starved_p_perm": 0.0004997501249375312,
+        "fl_parasite_t": -0.23,
+        "fl_parasite_p_perm": 0.8311688311688312,
+        "fl_interaction_t": -0.624,
+        "fl_interaction_p_perm": 0.5324675324675324
+      },
+      "PeakCO2mlh": {
+        "trait": "PeakCO2mlh",
+        "role": "peak_flight_co2",
+        "n": 31,
+        "fed_mean": 10.9979,
+        "starved_mean": 5.4572,
+        "pct_change": -50.38,
+        "mw_p": 1.0460705175140342e-05,
+        "fl_starved_t": -6.673,
+        "fl_starved_p_ols": 3.665160825917358e-07,
+        "fl_starved_p_perm": 0.0004997501249375312,
+        "fl_parasite_t": -0.663,
+        "fl_parasite_p_perm": 0.5304695304695305,
+        "fl_interaction_t": -1.083,
+        "fl_interaction_p_perm": 0.2897102897102897
+      },
+      "Peak02mlh": {
+        "trait": "Peak02mlh",
+        "role": "peak_flight_o2",
+        "n": 31,
+        "fed_mean": 15.0776,
+        "starved_mean": 8.6235,
+        "pct_change": -42.81,
+        "mw_p": 0.00034712634019378255,
+        "fl_starved_t": -4.948,
+        "fl_starved_p_ols": 3.4997753443928786e-05,
+        "fl_starved_p_perm": 0.0004997501249375312,
+        "fl_parasite_t": -0.696,
+        "fl_parasite_p_perm": 0.4885114885114885,
+        "fl_interaction_t": -0.907,
+        "fl_interaction_p_perm": 0.36863136863136864
+      },
+      "resPeakm": {
+        "trait": "resPeakm",
+        "role": "mass_indep_flight_mr",
+        "n": 31,
+        "fed_mean": 1.6349,
+        "starved_mean": -1.5327,
+        "pct_change": -193.75,
+        "mw_p": 0.0016750403172276155,
+        "fl_starved_t": -3.608,
+        "fl_starved_p_ols": 0.0012350938857862677,
+        "fl_starved_p_perm": 0.0009995002498750624,
+        "fl_parasite_t": 0.415,
+        "fl_parasite_p_perm": 0.6843156843156843,
+        "fl_interaction_t": -1.098,
+        "fl_interaction_p_perm": 0.26873126873126874
+      },
+      "RQ_Peak": {
+        "trait": "RQ_Peak",
+        "role": "flight_substrate_rq",
+        "n": 31,
+        "fed_mean": 0.7343,
+        "starved_mean": 0.6407,
+        "pct_change": -12.74,
+        "mw_p": 0.0016750403172276155,
+        "fl_starved_t": -3.413,
+        "fl_starved_p_ols": 0.0020427919739309883,
+        "fl_starved_p_perm": 0.0014992503748125937,
+        "fl_parasite_t": -0.034,
+        "fl_parasite_p_perm": 0.977022977022977,
+        "fl_interaction_t": -0.204,
+        "fl_interaction_p_perm": 0.8361638361638362
+      },
+      "scope_co2": {
+        "trait": "scope_co2",
+        "role": "aerobic_factorial_scope",
+        "n": 29,
+        "fed_mean": 28.765,
+        "starved_mean": 24.5915,
+        "pct_change": -14.51,
+        "mw_p": 0.21355772865776912,
+        "fl_starved_t": -0.983,
+        "fl_starved_p_ols": 0.3349629900811802,
+        "fl_starved_p_perm": 0.3233383308345827,
+        "fl_parasite_t": -0.87,
+        "fl_parasite_p_perm": 0.3946053946053946,
+        "fl_interaction_t": -0.66,
+        "fl_interaction_p_perm": 0.5384615384615384
+      }
+    },
+    "pooled_vs_within_decoupling": {
+      "State3Corr -> PeakCO2mlh": {
+        "n": 31,
+        "r_pooled": 0.6517,
+        "p_pooled": 7.148263169916383e-05,
+        "r_within_treat": 0.1399,
+        "p_within_treat": 0.45273015777309644,
+        "fl_within_t": 0.748,
+        "fl_within_p_perm": 0.46476761619190404
+      },
+      "RCR -> PeakCO2mlh": {
+        "n": 31,
+        "r_pooled": 0.6215,
+        "p_pooled": 0.00019009418129143716,
+        "r_within_treat": 0.0798,
+        "p_within_treat": 0.6695005321345966,
+        "fl_within_t": 0.424,
+        "fl_within_p_perm": 0.6816591704147926
+      },
+      "State3Corr -> resPeakm": {
+        "n": 31,
+        "r_pooled": 0.4633,
+        "p_pooled": 0.008669895293301935,
+        "r_within_treat": 0.036,
+        "p_within_treat": 0.8473360856171456,
+        "fl_within_t": 0.191,
+        "fl_within_p_perm": 0.8505747126436781
+      },
+      "ThoraxMg -> PeakCO2mlh": {
+        "n": 31,
+        "r_pooled": 0.6548,
+        "p_pooled": 6.43183359765313e-05,
+        "r_within_treat": 0.513,
+        "p_within_treat": 0.0031640808647428677,
+        "fl_within_t": 3.163,
+        "fl_within_p_perm": 0.0034982508745627187
+      },
+      "AbdomenMg -> PeakCO2mlh": {
+        "n": 31,
+        "r_pooled": 0.7011,
+        "p_pooled": 1.1165769479081516e-05,
+        "r_within_treat": 0.2138,
+        "p_within_treat": 0.24817232368361272,
+        "fl_within_t": 1.158,
+        "fl_within_p_perm": 0.2703648175912044
+      },
+      "AbdomenMg -> resPeakm": {
+        "n": 31,
+        "r_pooled": 0.214,
+        "p_pooled": 0.24779392139033815,
+        "r_within_treat": -0.4902,
+        "p_within_treat": 0.005117293822464972,
+        "fl_within_t": -2.976,
+        "fl_within_p_perm": 0.00399800099950025
+      },
+      "Complex3 -> resPeakm": {
+        "n": 28,
+        "r_pooled": -0.0183,
+        "p_pooled": 0.926209808781999,
+        "r_within_treat": -0.5373,
+        "p_within_treat": 0.003191878766118334,
+        "fl_within_t": -3.186,
+        "fl_within_p_perm": 0.001999000499750125
+      },
+      "Complex4 -> RQ_Peak": {
+        "n": 31,
+        "r_pooled": -0.4571,
+        "p_pooled": 0.009725449854620462,
+        "r_within_treat": -0.3117,
+        "p_within_treat": 0.0877876204444579,
+        "fl_within_t": -1.736,
+        "fl_within_p_perm": 0.09195402298850575
+      }
+    },
+    "infected_logspores_corr": {
+      "State3Corr": {
+        "n": 13,
+        "r": -0.217,
+        "p": 0.4754
+      },
+      "RCR": {
+        "n": 13,
+        "r": -0.201,
+        "p": 0.5099
+      },
+      "PeakCO2mlh": {
+        "n": 13,
+        "r": -0.172,
+        "p": 0.5748
+      },
+      "ThoraxMg": {
+        "n": 13,
+        "r": -0.188,
+        "p": 0.5382
+      },
+      "AbdomenMg": {
+        "n": 13,
+        "r": -0.399,
+        "p": 0.177
+      },
+      "RQ_Peak": {
+        "n": 13,
+        "r": 0.232,
+        "p": 0.4459
+      }
+    }
+  }
+}

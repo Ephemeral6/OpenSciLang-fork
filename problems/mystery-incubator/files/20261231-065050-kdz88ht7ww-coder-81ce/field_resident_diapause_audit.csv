@@ -1,0 +1,15 @@
+dataset,outcome,stratum,stopover_pct,yearround_pct,n_stop,n_yr,fisher_or,fisher_p,fl_beta_aut,fl_p_aut
+Satterfield2018,oe_infection,all_migrants,2.43,27.38,206,84,15.157,1.0493618437265646e-09,0.1768,0.000999000999000999
+Satterfield2018,oe_infection,northern_autumn_dH_lt_-105,1.72,8.16,174,49,5.067,0.04326310327002989,,
+Satterfield2018,reproductive_active,all_migrants,11.31,34.78,168,69,4.182,6.0801209639555664e-05,0.2976,0.000999000999000999
+Satterfield2018,reproductive_active,northern_autumn_dH_lt_-105,11.56,28.26,147,46,3.012,0.009953671771716795,,
+GreenKronforst2019,artificial_fall_dec,overwinter_timer,0.0,0.0,10,0,,,,
+GreenKronforst2019,artificial_fall_jan,overwinter_timer,0.0,0.0,8,0,,,,
+GreenKronforst2019,artificial_fall_nov,overwinter_timer,0.0,0.0,10,0,,,,
+GreenKronforst2019,artificial_summer_dec,overwinter_timer,100.0,45.62,8,0,,,,
+GreenKronforst2019,artificial_summer_jan,overwinter_timer,100.0,106.33,6,0,,,,
+GreenKronforst2019,artificial_summer_nov,overwinter_timer,100.0,55.5,10,0,,,,
+GreenKronforst2019,natural_fall_dec,overwinter_timer,0.0,0.0,10,0,,,,
+GreenKronforst2019,natural_fall_jan,overwinter_timer,0.0,0.0,10,0,,,,
+GreenKronforst2019,natural_summer_dec,overwinter_timer,100.0,89.75,4,0,,,,
+GreenKronforst2019,natural_summer_jan,overwinter_timer,100.0,117.7,10,0,,,,
