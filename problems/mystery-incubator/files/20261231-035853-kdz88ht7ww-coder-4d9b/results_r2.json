@@ -1,0 +1,2397 @@
+{
+  "total_wav_bytes": 77960166,
+  "corpus": [
+    {
+      "id": "MB02_02_whale",
+      "site": "MB02",
+      "sanctuary": "MBNMS",
+      "basin": "North_Pacific",
+      "deployment": "MB02_02",
+      "category": "real_whale",
+      "date": "2019-04-19",
+      "timestamp_utc": "2019-04-19T04:05:41Z",
+      "gcs_object": "sanctsound/products/sound_clips/mb02/sanctsound_mb02_02_sound_clips/data/SanctSound_MB02_02_humpbackwhale_20190419T040541Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/mb02/sanctsound_mb02_02_sound_clips/data/SanctSound_MB02_02_humpbackwhale_20190419T040541Z.wav",
+      "det_note": "Daily Presence=1 (clean 300 s song)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 300.0,
+      "bytes": 28800232,
+      "sha256": "403c5fd72d7eea33fbfaaeb8fe19a6e60398e89d6c1f008f126ab0cf79d0002b",
+      "lat": 36.6495,
+      "lon": -121.9084,
+      "sensor_depth_m": 64.5,
+      "bottom_depth_m": 68.0,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "9d75f3f2f4ec42c8508d8b2d2a20653f4d2d45af619a6e96968af6e11d96bcad",
+      "n_units": 269,
+      "rate_per_min": 53.8,
+      "med_f_cent_hz": 835.3,
+      "med_f_peak_hz": 375.0,
+      "med_dur_s": 0.544
+    },
+    {
+      "id": "MB02_03_ship_whale",
+      "site": "MB02",
+      "sanctuary": "MBNMS",
+      "basin": "North_Pacific",
+      "deployment": "MB02_03",
+      "category": "real_whale_ship",
+      "date": "2019-10-26",
+      "timestamp_utc": "2019-10-26T22:15:08Z",
+      "gcs_object": "sanctsound/products/sound_clips/mb02/sanctsound_mb02_03_sound_clips/data/SanctSound_MB02_03_humpbackmaskedbyship_20191026T221508Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/mb02/sanctsound_mb02_03_sound_clips/data/SanctSound_MB02_03_humpbackmaskedbyship_20191026T221508Z.wav",
+      "det_note": "Daily Presence=1 (180 s song masked by ship, same mooring)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 180.0,
+      "bytes": 17280232,
+      "sha256": "44f27ff3471d3d5dab0a31ce3c652ac6e3b287fff9321674b612a1c47bd5a251",
+      "lat": 36.6495,
+      "lon": -121.9084,
+      "sensor_depth_m": 64.5,
+      "bottom_depth_m": 68.0,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "2e88e51fa45784e354fcc9c1fe04240176de1b9104c901e0d29b1703a6d537e5",
+      "n_units": 136,
+      "rate_per_min": 45.33,
+      "med_f_cent_hz": 1626.6,
+      "med_f_peak_hz": 687.5,
+      "med_dur_s": 0.728
+    },
+    {
+      "id": "HI03_01_song",
+      "site": "HI03",
+      "sanctuary": "HIHWNMS",
+      "basin": "North_Pacific",
+      "deployment": "HI03_01",
+      "category": "real_whale",
+      "date": "2019-01-30",
+      "timestamp_utc": "2019-01-30T14:44:09Z",
+      "gcs_object": "sanctsound/products/sound_clips/hi03/sanctsound_hi03_01_sound_clips/data/SanctSound_HI03_01_humpbackwhalesong_20190130T144409Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/hi03/sanctsound_hi03_01_sound_clips/data/SanctSound_HI03_01_humpbackwhalesong_20190130T144409Z.wav",
+      "det_note": "Official humpbackwhalesong clip (Hawaii breeding ground)",
+      "sr_orig": 44100,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 59.74,
+      "bytes": 5268852,
+      "sha256": "5097c9715ddde439a9d45e1611dd9c85a8d7e7eea5aebac22074400360231188",
+      "lat": 21.2852,
+      "lon": -157.59998,
+      "sensor_depth_m": 77.0,
+      "bottom_depth_m": 80.0,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "ce658db5cd55ba97620281fdd222e5d379f6d9dd31f9836b41e1351d59a224cf",
+      "n_units": 56,
+      "rate_per_min": 56.24,
+      "med_f_cent_hz": 1564.8,
+      "med_f_peak_hz": 750.0,
+      "med_dur_s": 0.416
+    },
+    {
+      "id": "OC02_02_whale",
+      "site": "OC02",
+      "sanctuary": "OCNMS",
+      "basin": "North_Pacific",
+      "deployment": "OC02_02",
+      "category": "real_whale",
+      "date": "2019-10-24",
+      "timestamp_utc": "2019-10-24T07:43:35Z",
+      "gcs_object": "sanctsound/products/sound_clips/oc02/sanctsound_oc02_02_sound_clips/data/SanctSound_OC02_02_humpbackwhale_20191024T074335Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/oc02/sanctsound_oc02_02_sound_clips/data/SanctSound_OC02_02_humpbackwhale_20191024T074335Z.wav",
+      "det_note": "Daily Presence=1 (Olympic Coast WA)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 60.0,
+      "bytes": 5760236,
+      "sha256": "d80e225f34ef9d124805df2e51aacfca91aa6c20270808339704daa500e78f7f",
+      "lat": 48.4905,
+      "lon": -125.0039,
+      "sensor_depth_m": 90.5,
+      "bottom_depth_m": 94.0,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "b07438973eb05506efa3544c1bee6c57037daf6d71b163e82f7de325f890608d",
+      "n_units": 44,
+      "rate_per_min": 44.0,
+      "med_f_cent_hz": 728.2,
+      "med_f_peak_hz": 328.1,
+      "med_dur_s": 0.584
+    },
+    {
+      "id": "CI05_04_whale",
+      "site": "CI05",
+      "sanctuary": "CINMS",
+      "basin": "North_Pacific",
+      "deployment": "CI05_04",
+      "category": "real_whale",
+      "date": "2019-12-27",
+      "timestamp_utc": "2019-12-27T12:42:23Z",
+      "gcs_object": "sanctsound/products/sound_clips/ci05/sanctsound_ci05_04_sound_clips/data/SanctSound_CI05_04_humpbackwhale_20191227T124223Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci05/sanctsound_ci05_04_sound_clips/data/SanctSound_CI05_04_humpbackwhale_20191227T124223Z.wav",
+      "det_note": "Daily Presence=1 (Channel Islands deep -138.5 m)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 60.0,
+      "bytes": 5760338,
+      "sha256": "f19acaa7830c1735d66dc97e4574ac4fbdcc8338c9df612d07d02c0d1bd58823",
+      "lat": 34.0178,
+      "lon": -119.317,
+      "sensor_depth_m": 138.5,
+      "bottom_depth_m": 142.0,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "13717bf7c366309bff5626a46eb0d45433e703a25e2ca1d26ec0e57e46960575",
+      "n_units": 19,
+      "rate_per_min": 19.0,
+      "med_f_cent_hz": 911.0,
+      "med_f_peak_hz": 281.2,
+      "med_dur_s": 0.896
+    },
+    {
+      "id": "CI02_04_song",
+      "site": "CI02",
+      "sanctuary": "CINMS",
+      "basin": "North_Pacific",
+      "deployment": "CI02_04",
+      "category": "real_whale",
+      "date": "2020-02-25",
+      "timestamp_utc": "2020-02-25T12:31:54Z",
+      "gcs_object": "sanctsound/products/sound_clips/ci02/sanctsound_ci02_04_sound_clips/data/SanctSound_CI02_04_humpbackwhalesong_20200225T123154Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci02/sanctsound_ci02_04_sound_clips/data/SanctSound_CI02_04_humpbackwhalesong_20200225T123154Z.wav",
+      "det_note": "Daily Presence=1 (Channel Islands shallow -74.0 m)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 35.33,
+      "bytes": 3392148,
+      "sha256": "f5eb549f196b57b34be0578474735d90b70e2ee89e9d81b94af83a38444a8d25",
+      "lat": 34.08532,
+      "lon": -120.523,
+      "sensor_depth_m": 74.0,
+      "bottom_depth_m": 77.5,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "105a9d57ca81a273757db20539ecc4ba5cf75d513fd02546df6b4154797e95f9",
+      "n_units": 18,
+      "rate_per_min": 30.57,
+      "med_f_cent_hz": 1016.6,
+      "med_f_peak_hz": 312.5,
+      "med_dur_s": 0.488
+    },
+    {
+      "id": "CI04_04_song",
+      "site": "CI04",
+      "sanctuary": "CINMS",
+      "basin": "North_Pacific",
+      "deployment": "CI04_04",
+      "category": "real_whale",
+      "date": "2020-02-13",
+      "timestamp_utc": "2020-02-13T12:28:10Z",
+      "gcs_object": "sanctsound/products/sound_clips/ci04/sanctsound_ci04_04_sound_clips/data/SanctSound_CI04_04_humpbackwhalesong_20200213T122810Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci04/sanctsound_ci04_04_sound_clips/data/SanctSound_CI04_04_humpbackwhalesong_20200213T122810Z.wav",
+      "det_note": "Daily Presence=1 (Channel Islands deep -151.5 m, 12 d from CI02_04)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 22.44,
+      "bytes": 2154608,
+      "sha256": "ef10052dc6cdaf1832a6ee3a0a4c50d9b58f018fadce8048a2b775bb8a16d931",
+      "lat": 33.84888,
+      "lon": -120.117,
+      "sensor_depth_m": 151.5,
+      "bottom_depth_m": 155.0,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "c0a3329e36eef564fdd0f2a65d500c044f0570ced9344a92130b725e7bd1792b",
+      "n_units": 11,
+      "rate_per_min": 29.41,
+      "med_f_cent_hz": 930.6,
+      "med_f_peak_hz": 453.1,
+      "med_dur_s": 0.88
+    },
+    {
+      "id": "SB03_05_whale",
+      "site": "SB03",
+      "sanctuary": "SBNMS",
+      "basin": "North_Atlantic",
+      "deployment": "SB03_05",
+      "category": "real_whale",
+      "date": "2019-09-09",
+      "timestamp_utc": "2019-09-09T21:31:08Z",
+      "gcs_object": "sanctsound/products/sound_clips/sb03/sanctsound_sb03_05_sound_clips/data/SanctSound_SB03_05_humpbackwhale_20190909T213108Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/sb03/sanctsound_sb03_05_sound_clips/data/SanctSound_SB03_05_humpbackwhale_20190909T213108Z.wav",
+      "det_note": "Daily Presence=1 (North Atlantic Ocean, Stellwagen Bank)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 30.0,
+      "bytes": 2880228,
+      "sha256": "dc46394b27f3eb3bb3396b38d8b3cd791867aee86affe0a5dd15986b033e6d62",
+      "lat": 42.25551,
+      "lon": -70.17906,
+      "sensor_depth_m": 41.3,
+      "bottom_depth_m": 45.3,
+      "instrument": "SoundTrap 300",
+      "meta_sha256": "12bed4c3a7a7a09a2267135db7afdcaf2fde1fa2a78a29c57fd3a20c849101e8",
+      "n_units": 18,
+      "rate_per_min": 36.0,
+      "med_f_cent_hz": 1189.4,
+      "med_f_peak_hz": 929.7,
+      "med_dur_s": 0.664
+    },
+    {
+      "id": "CI02_05_ambient",
+      "site": "CI02",
+      "sanctuary": "CINMS",
+      "basin": "North_Pacific",
+      "deployment": "CI02_05",
+      "category": "real_ambient",
+      "date": "2020-07-15",
+      "timestamp_utc": "2020-07-15T13:11:40Z",
+      "gcs_object": "sanctsound/products/sound_clips/ci02/sanctsound_ci02_05_sound_clips/data/SanctSound_CI02_05_soundscape_20200715T131140Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci02/sanctsound_ci02_05_sound_clips/data/SanctSound_CI02_05_soundscape_20200715T131140Z.wav",
+      "det_note": "Daily Presence=0 (Channel Islands soundscape w/ non-whale coastal pulses)",
+      "sr_orig": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 60.0,
+      "bytes": 5760306,
+      "sha256": "291cec150dbedf4e13f8b77827d6095873784d0d1047678c979a72bee88bd2ba",
+      "lat": 34.08532,
+      "lon": -120.523,
+      "sensor_depth_m": 74.0,
+      "bottom_depth_m": 77.5,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "32264e5ec28971927143d3464a8d1879eb2235aa00ee0cb9721548ec2b516aa3",
+      "n_units": 93,
+      "rate_per_min": 93.0,
+      "med_f_cent_hz": 1507.2,
+      "med_f_peak_hz": 1484.4,
+      "med_dur_s": 0.208
+    },
+    {
+      "id": "HI06_01_shrimp",
+      "site": "HI06",
+      "sanctuary": "HIHWNMS",
+      "basin": "North_Pacific",
+      "deployment": "HI06_01",
+      "category": "real_bio_control",
+      "date": "2020-06-30",
+      "timestamp_utc": "2020-06-30T15:15:47Z",
+      "gcs_object": "sanctsound/products/sound_clips/hi06/sanctsound_hi06_01_sound_clips/data/SanctSound_HI06_01_snappingshrimp_20200630T151547Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/hi06/sanctsound_hi06_01_sound_clips/data/SanctSound_HI06_01_snappingshrimp_20200630T151547Z.wav",
+      "det_note": "GoogleAI 1h=0.000 (Hawaii summer snapping shrimp)",
+      "sr_orig": 44100,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 5.1,
+      "bytes": 449878,
+      "sha256": "ca6c32fc3bbcd3263e2fcbf6db23c315ac4c0b07489244606292bf791861fbc2",
+      "lat": 19.95072,
+      "lon": -155.9005,
+      "sensor_depth_m": 48.8,
+      "bottom_depth_m": 51.8,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "c6f2c403b958e1efcb5c77a22586bb0e7eb8109400496ebc71e393e79c63eb1a",
+      "n_units": 0,
+      "rate_per_min": 0.0,
+      "med_f_cent_hz": null,
+      "med_f_peak_hz": null,
+      "med_dur_s": null
+    },
+    {
+      "id": "HI06_01_fish",
+      "site": "HI06",
+      "sanctuary": "HIHWNMS",
+      "basin": "North_Pacific",
+      "deployment": "HI06_01",
+      "category": "real_bio_control",
+      "date": "2020-06-15",
+      "timestamp_utc": "2020-06-15T03:17:58Z",
+      "gcs_object": "sanctsound/products/sound_clips/hi06/sanctsound_hi06_01_sound_clips/data/SanctSound_HI06_01_fishchorus_20200615T031758Z.wav",
+      "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/hi06/sanctsound_hi06_01_sound_clips/data/SanctSound_HI06_01_fishchorus_20200615T031758Z.wav",
+      "det_note": "GoogleAI 1h=0.000 (Hawaii summer fish chorus)",
+      "sr_orig": 44100,
+      "channels": 1,
+      "bit_depth": 16,
+      "dur_s": 5.13,
+      "bytes": 453108,
+      "sha256": "476ee44abb3e7503f0bd794d22d052047fc3ada996ea7766bf41b350aacf0d82",
+      "lat": 19.95072,
+      "lon": -155.9005,
+      "sensor_depth_m": 48.8,
+      "bottom_depth_m": 51.8,
+      "instrument": "SoundTrap 500",
+      "meta_sha256": "c6f2c403b958e1efcb5c77a22586bb0e7eb8109400496ebc71e393e79c63eb1a",
+      "n_units": 0,
+      "rate_per_min": 0.0,
+      "med_f_cent_hz": null,
+      "med_f_peak_hz": null,
+      "med_dur_s": null
+    }
+  ],
+  "ci02_05_ambient_pulse_diagnostic": {
+    "n_units": 93,
+    "med_dur_s": 0.208,
+    "med_f_peak_hz": 1484.4,
+    "med_f_cent_hz": 1507.2,
+    "med_snr_db": 22.8,
+    "med_ioi_s": 0.728
+  },
+  "exp1_hierarchy_referee": {
+    "SYN_white_noise": {
+      "name": "SYN_white_noise",
+      "n_units": 0,
+      "rate_per_min": 0.0,
+      "status": "rejected_low_units"
+    },
+    "SYN_iid_syllables": {
+      "name": "SYN_iid_syllables",
+      "n_units": 324,
+      "n_rle": 270,
+      "self_rep": 0.167,
+      "order1_dh2": 0.003,
+      "order1_zh2": 0.12,
+      "order1_ph2": 0.4251,
+      "best_lag_units": 20,
+      "best_lag_sec": 18.45,
+      "p_max_vs_iid": {
+        "obs": 0.0645,
+        "null_mean": 0.0753,
+        "null_sd": 0.0197,
+        "delta": -0.0107,
+        "z": -0.55,
+        "p": 0.6727
+      },
+      "p_max_vs_bout": {
+        "obs": 0.0645,
+        "null_mean": 0.0746,
+        "null_sd": 0.0217,
+        "delta": -0.01,
+        "z": -0.46,
+        "p": 0.6687
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.0645,
+        "null_mean": 0.0776,
+        "null_sd": 0.0194,
+        "delta": -0.0131,
+        "z": -0.67,
+        "p": 0.7345
+      },
+      "m_local_vs_iid": {
+        "obs": 0.7923,
+        "null_mean": 0.792,
+        "null_sd": 0.009,
+        "delta": 0.0003,
+        "z": 0.04,
+        "p": 0.479
+      },
+      "m_local_vs_bout": {
+        "obs": 0.7923,
+        "null_mean": 0.7931,
+        "null_sd": 0.01,
+        "delta": -0.0008,
+        "z": -0.08,
+        "p": 0.5569
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.7923,
+        "null_mean": 0.7979,
+        "null_sd": 0.0131,
+        "delta": -0.0056,
+        "z": -0.42,
+        "p": 0.6766
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.091,
+        "null_mean": 0.0844,
+        "null_sd": 0.0082,
+        "delta": 0.0066,
+        "z": 0.81,
+        "p": 0.2036
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.091,
+        "null_mean": 0.1074,
+        "null_sd": 0.0105,
+        "delta": -0.0164,
+        "z": -1.56,
+        "p": 0.9621
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.091,
+        "null_mean": 0.0915,
+        "null_sd": 0.0094,
+        "delta": -0.0005,
+        "z": -0.05,
+        "p": 0.507
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.7721,
+        "null_mean": 0.7654,
+        "null_sd": 0.0113,
+        "delta": 0.0067,
+        "z": 0.59,
+        "p": 0.2655
+      },
+      "rate_per_min": 64.8,
+      "segfree_timelag": {
+        "obs": 0.7775,
+        "null_mean": 0.7789,
+        "null_sd": 0.0017,
+        "delta": -0.0015,
+        "z": -0.85,
+        "p": 0.8106,
+        "best_lag_s": 28.0,
+        "active_frac": 0.777
+      }
+    },
+    "SYN_markov1_bout": {
+      "name": "SYN_markov1_bout",
+      "n_units": 334,
+      "n_rle": 199,
+      "self_rep": 0.405,
+      "order1_dh2": 0.6831,
+      "order1_zh2": 28.18,
+      "order1_ph2": 0.002,
+      "best_lag_units": 25,
+      "best_lag_sec": 22.3,
+      "p_max_vs_iid": {
+        "obs": 0.1558,
+        "null_mean": 0.0774,
+        "null_sd": 0.0179,
+        "delta": 0.0785,
+        "z": 4.39,
+        "p": 0.002
+      },
+      "p_max_vs_bout": {
+        "obs": 0.1558,
+        "null_mean": 0.1039,
+        "null_sd": 0.0295,
+        "delta": 0.0519,
+        "z": 1.76,
+        "p": 0.0639
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.1558,
+        "null_mean": 0.1109,
+        "null_sd": 0.0341,
+        "delta": 0.0449,
+        "z": 1.32,
+        "p": 0.0938
+      },
+      "m_local_vs_iid": {
+        "obs": 0.7933,
+        "null_mean": 0.7613,
+        "null_sd": 0.0108,
+        "delta": 0.032,
+        "z": 2.96,
+        "p": 0.008
+      },
+      "m_local_vs_bout": {
+        "obs": 0.7933,
+        "null_mean": 0.7815,
+        "null_sd": 0.0129,
+        "delta": 0.0118,
+        "z": 0.91,
+        "p": 0.1657
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.7933,
+        "null_mean": 0.8061,
+        "null_sd": 0.0165,
+        "delta": -0.0129,
+        "z": -0.78,
+        "p": 0.7864
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.1544,
+        "null_mean": 0.0809,
+        "null_sd": 0.0076,
+        "delta": 0.0735,
+        "z": 9.72,
+        "p": 0.002
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.1544,
+        "null_mean": 0.1504,
+        "null_sd": 0.012,
+        "delta": 0.0039,
+        "z": 0.33,
+        "p": 0.3593
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.1544,
+        "null_mean": 0.1387,
+        "null_sd": 0.0136,
+        "delta": 0.0157,
+        "z": 1.15,
+        "p": 0.1118
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.7812,
+        "null_mean": 0.7206,
+        "null_sd": 0.0145,
+        "delta": 0.0606,
+        "z": 4.18,
+        "p": 0.002
+      },
+      "rate_per_min": 66.8,
+      "segfree_timelag": {
+        "obs": 0.7758,
+        "null_mean": 0.772,
+        "null_sd": 0.0021,
+        "delta": 0.0038,
+        "z": 1.8,
+        "p": 0.0498,
+        "best_lag_s": 20.75,
+        "active_frac": 0.796
+      }
+    },
+    "SYN_hier_song": {
+      "name": "SYN_hier_song",
+      "n_units": 324,
+      "n_rle": 315,
+      "self_rep": 0.028,
+      "order1_dh2": 1.6924,
+      "order1_zh2": 72.08,
+      "order1_ph2": 0.002,
+      "best_lag_units": 4,
+      "best_lag_sec": 3.63,
+      "p_max_vs_iid": {
+        "obs": 0.6771,
+        "null_mean": 0.074,
+        "null_sd": 0.0183,
+        "delta": 0.603,
+        "z": 32.92,
+        "p": 0.002
+      },
+      "p_max_vs_bout": {
+        "obs": 0.6771,
+        "null_mean": 0.0742,
+        "null_sd": 0.0173,
+        "delta": 0.6029,
+        "z": 34.75,
+        "p": 0.002
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.6771,
+        "null_mean": 0.2975,
+        "null_sd": 0.0619,
+        "delta": 0.3796,
+        "z": 6.13,
+        "p": 0.002
+      },
+      "m_local_vs_iid": {
+        "obs": 0.9465,
+        "null_mean": 0.7839,
+        "null_sd": 0.0097,
+        "delta": 0.1626,
+        "z": 16.8,
+        "p": 0.002
+      },
+      "m_local_vs_bout": {
+        "obs": 0.9465,
+        "null_mean": 0.7834,
+        "null_sd": 0.0095,
+        "delta": 0.1631,
+        "z": 17.18,
+        "p": 0.002
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.9465,
+        "null_mean": 0.9241,
+        "null_sd": 0.012,
+        "delta": 0.0224,
+        "z": 1.86,
+        "p": 0.0419
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.1337,
+        "null_mean": 0.0837,
+        "null_sd": 0.008,
+        "delta": 0.05,
+        "z": 6.22,
+        "p": 0.002
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.1337,
+        "null_mean": 0.0866,
+        "null_sd": 0.0085,
+        "delta": 0.0471,
+        "z": 5.55,
+        "p": 0.002
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.1337,
+        "null_mean": 0.1206,
+        "null_sd": 0.0154,
+        "delta": 0.0131,
+        "z": 0.85,
+        "p": 0.2096
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.9443,
+        "null_mean": 0.7623,
+        "null_sd": 0.0106,
+        "delta": 0.182,
+        "z": 17.13,
+        "p": 0.002
+      },
+      "rate_per_min": 64.8,
+      "segfree_timelag": {
+        "obs": 0.8199,
+        "null_mean": 0.7814,
+        "null_sd": 0.0023,
+        "delta": 0.0384,
+        "z": 16.39,
+        "p": 0.0033,
+        "best_lag_s": 4.0,
+        "active_frac": 0.777
+      }
+    },
+    "HI06_01_shrimp": {
+      "name": "HI06_01_shrimp",
+      "n_units": 0,
+      "rate_per_min": 0.0,
+      "status": "rejected_low_units"
+    },
+    "HI06_01_fish": {
+      "name": "HI06_01_fish",
+      "n_units": 0,
+      "rate_per_min": 0.0,
+      "status": "rejected_low_units"
+    },
+    "CI02_05_ambient": {
+      "name": "CI02_05_ambient",
+      "n_units": 93,
+      "n_rle": 73,
+      "self_rep": 0.217,
+      "order1_dh2": 0.1431,
+      "order1_zh2": 1.82,
+      "order1_ph2": 0.0479,
+      "best_lag_units": 12,
+      "best_lag_sec": 7.36,
+      "p_max_vs_iid": {
+        "obs": 0.2141,
+        "null_mean": 0.1084,
+        "null_sd": 0.0242,
+        "delta": 0.1057,
+        "z": 4.36,
+        "p": 0.004
+      },
+      "p_max_vs_bout": {
+        "obs": 0.2141,
+        "null_mean": 0.1065,
+        "null_sd": 0.0281,
+        "delta": 0.1076,
+        "z": 3.83,
+        "p": 0.006
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.2141,
+        "null_mean": 0.1254,
+        "null_sd": 0.0332,
+        "delta": 0.0888,
+        "z": 2.68,
+        "p": 0.01
+      },
+      "m_local_vs_iid": {
+        "obs": 0.6079,
+        "null_mean": 0.5387,
+        "null_sd": 0.0152,
+        "delta": 0.0692,
+        "z": 4.57,
+        "p": 0.002
+      },
+      "m_local_vs_bout": {
+        "obs": 0.6079,
+        "null_mean": 0.5366,
+        "null_sd": 0.0157,
+        "delta": 0.0713,
+        "z": 4.54,
+        "p": 0.002
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.6079,
+        "null_mean": 0.5876,
+        "null_sd": 0.027,
+        "delta": 0.0203,
+        "z": 0.75,
+        "p": 0.2196
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.0915,
+        "null_mean": 0.0724,
+        "null_sd": 0.0087,
+        "delta": 0.0191,
+        "z": 2.2,
+        "p": 0.024
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.0915,
+        "null_mean": 0.1026,
+        "null_sd": 0.0145,
+        "delta": -0.0111,
+        "z": -0.77,
+        "p": 0.7665
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.0915,
+        "null_mean": 0.0962,
+        "null_sd": 0.0147,
+        "delta": -0.0048,
+        "z": -0.32,
+        "p": 0.5948
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.5977,
+        "null_mean": 0.5094,
+        "null_sd": 0.0181,
+        "delta": 0.0883,
+        "z": 4.88,
+        "p": 0.002
+      },
+      "rate_per_min": 93.0,
+      "segfree_timelag": {
+        "obs": 0.9172,
+        "null_mean": 0.9048,
+        "null_sd": 0.0017,
+        "delta": 0.0123,
+        "z": 7.31,
+        "p": 0.0033,
+        "best_lag_s": 4.0,
+        "active_frac": 0.803
+      }
+    },
+    "MB02_02_whale": {
+      "name": "MB02_02_whale",
+      "n_units": 269,
+      "n_rle": 167,
+      "self_rep": 0.381,
+      "order1_dh2": 0.5345,
+      "order1_zh2": 17.99,
+      "order1_ph2": 0.002,
+      "best_lag_units": 18,
+      "best_lag_sec": 19.03,
+      "p_max_vs_iid": {
+        "obs": 0.1843,
+        "null_mean": 0.0611,
+        "null_sd": 0.0149,
+        "delta": 0.1233,
+        "z": 8.26,
+        "p": 0.002
+      },
+      "p_max_vs_bout": {
+        "obs": 0.1843,
+        "null_mean": 0.0682,
+        "null_sd": 0.0217,
+        "delta": 0.1161,
+        "z": 5.34,
+        "p": 0.002
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.1843,
+        "null_mean": 0.0885,
+        "null_sd": 0.026,
+        "delta": 0.0959,
+        "z": 3.69,
+        "p": 0.006
+      },
+      "m_local_vs_iid": {
+        "obs": 0.7547,
+        "null_mean": 0.6085,
+        "null_sd": 0.0103,
+        "delta": 0.1463,
+        "z": 14.15,
+        "p": 0.002
+      },
+      "m_local_vs_bout": {
+        "obs": 0.7547,
+        "null_mean": 0.6309,
+        "null_sd": 0.0124,
+        "delta": 0.1238,
+        "z": 10.02,
+        "p": 0.002
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.7547,
+        "null_mean": 0.6549,
+        "null_sd": 0.0179,
+        "delta": 0.0998,
+        "z": 5.59,
+        "p": 0.002
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.1173,
+        "null_mean": 0.0759,
+        "null_sd": 0.0063,
+        "delta": 0.0414,
+        "z": 6.61,
+        "p": 0.002
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.1173,
+        "null_mean": 0.1258,
+        "null_sd": 0.009,
+        "delta": -0.0085,
+        "z": -0.94,
+        "p": 0.8263
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.1173,
+        "null_mean": 0.1199,
+        "null_sd": 0.01,
+        "delta": -0.0026,
+        "z": -0.26,
+        "p": 0.5948
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.7408,
+        "null_mean": 0.5871,
+        "null_sd": 0.0134,
+        "delta": 0.1537,
+        "z": 11.43,
+        "p": 0.002
+      },
+      "rate_per_min": 53.8,
+      "segfree_timelag": {
+        "obs": 0.8192,
+        "null_mean": 0.7854,
+        "null_sd": 0.0028,
+        "delta": 0.0338,
+        "z": 11.92,
+        "p": 0.0033,
+        "best_lag_s": 4.0,
+        "active_frac": 0.732
+      }
+    },
+    "MB02_03_ship_whale": {
+      "name": "MB02_03_ship_whale",
+      "n_units": 136,
+      "n_rle": 49,
+      "self_rep": 0.644,
+      "order1_dh2": 1.1922,
+      "order1_zh2": 22.66,
+      "order1_ph2": 0.002,
+      "best_lag_units": 3,
+      "best_lag_sec": 2.73,
+      "p_max_vs_iid": {
+        "obs": 0.5377,
+        "null_mean": 0.1035,
+        "null_sd": 0.0219,
+        "delta": 0.4341,
+        "z": 19.81,
+        "p": 0.002
+      },
+      "p_max_vs_bout": {
+        "obs": 0.5377,
+        "null_mean": 0.3432,
+        "null_sd": 0.0318,
+        "delta": 0.1945,
+        "z": 6.11,
+        "p": 0.002
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.5377,
+        "null_mean": 0.3092,
+        "null_sd": 0.0898,
+        "delta": 0.2285,
+        "z": 2.54,
+        "p": 0.02
+      },
+      "m_local_vs_iid": {
+        "obs": 0.7941,
+        "null_mean": 0.5909,
+        "null_sd": 0.0141,
+        "delta": 0.2032,
+        "z": 14.44,
+        "p": 0.002
+      },
+      "m_local_vs_bout": {
+        "obs": 0.7941,
+        "null_mean": 0.6996,
+        "null_sd": 0.0144,
+        "delta": 0.0945,
+        "z": 6.55,
+        "p": 0.002
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.7941,
+        "null_mean": 0.7161,
+        "null_sd": 0.0367,
+        "delta": 0.078,
+        "z": 2.13,
+        "p": 0.0359
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.0731,
+        "null_mean": 0.0732,
+        "null_sd": 0.0078,
+        "delta": -0.0001,
+        "z": -0.02,
+        "p": 0.4711
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.0731,
+        "null_mean": 0.1685,
+        "null_sd": 0.016,
+        "delta": -0.0954,
+        "z": -5.95,
+        "p": 1.0
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.0731,
+        "null_mean": 0.1244,
+        "null_sd": 0.0181,
+        "delta": -0.0513,
+        "z": -2.84,
+        "p": 0.994
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.7414,
+        "null_mean": 0.6142,
+        "null_sd": 0.0243,
+        "delta": 0.1272,
+        "z": 5.24,
+        "p": 0.002
+      },
+      "rate_per_min": 45.33,
+      "segfree_timelag": {
+        "obs": 0.9212,
+        "null_mean": 0.868,
+        "null_sd": 0.0041,
+        "delta": 0.0531,
+        "z": 13.01,
+        "p": 0.0033,
+        "best_lag_s": 4.0,
+        "active_frac": 0.671
+      }
+    },
+    "HI03_01_song": {
+      "name": "HI03_01_song",
+      "n_units": 56,
+      "n_rle": 46,
+      "self_rep": 0.182,
+      "order1_dh2": 0.0626,
+      "order1_zh2": 0.65,
+      "order1_ph2": 0.2515,
+      "best_lag_units": 6,
+      "best_lag_sec": 5.71,
+      "p_max_vs_iid": {
+        "obs": 0.1911,
+        "null_mean": 0.1486,
+        "null_sd": 0.0458,
+        "delta": 0.0424,
+        "z": 0.93,
+        "p": 0.1697
+      },
+      "p_max_vs_bout": {
+        "obs": 0.1911,
+        "null_mean": 0.1424,
+        "null_sd": 0.0453,
+        "delta": 0.0487,
+        "z": 1.07,
+        "p": 0.1397
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.1911,
+        "null_mean": 0.1735,
+        "null_sd": 0.053,
+        "delta": 0.0176,
+        "z": 0.33,
+        "p": 0.3353
+      },
+      "m_local_vs_iid": {
+        "obs": 0.6894,
+        "null_mean": 0.6133,
+        "null_sd": 0.0243,
+        "delta": 0.0761,
+        "z": 3.13,
+        "p": 0.002
+      },
+      "m_local_vs_bout": {
+        "obs": 0.6894,
+        "null_mean": 0.6098,
+        "null_sd": 0.0245,
+        "delta": 0.0796,
+        "z": 3.25,
+        "p": 0.002
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.6894,
+        "null_mean": 0.6686,
+        "null_sd": 0.0353,
+        "delta": 0.0208,
+        "z": 0.59,
+        "p": 0.2814
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.0831,
+        "null_mean": 0.0764,
+        "null_sd": 0.0157,
+        "delta": 0.0067,
+        "z": 0.42,
+        "p": 0.2914
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.0831,
+        "null_mean": 0.0968,
+        "null_sd": 0.0197,
+        "delta": -0.0137,
+        "z": -0.69,
+        "p": 0.7565
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.0831,
+        "null_mean": 0.0914,
+        "null_sd": 0.0204,
+        "delta": -0.0083,
+        "z": -0.41,
+        "p": 0.6307
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.6214,
+        "null_mean": 0.5813,
+        "null_sd": 0.0297,
+        "delta": 0.0401,
+        "z": 1.35,
+        "p": 0.0918
+      },
+      "rate_per_min": 56.24,
+      "segfree_timelag": {
+        "obs": 0.8085,
+        "null_mean": 0.8052,
+        "null_sd": 0.0055,
+        "delta": 0.0033,
+        "z": 0.6,
+        "p": 0.2525,
+        "best_lag_s": 5.25,
+        "active_frac": 0.811
+      }
+    },
+    "OC02_02_whale": {
+      "name": "OC02_02_whale",
+      "n_units": 44,
+      "n_rle": 31,
+      "self_rep": 0.302,
+      "order1_dh2": 0.1253,
+      "order1_zh2": 1.37,
+      "order1_ph2": 0.0938,
+      "best_lag_units": 5,
+      "best_lag_sec": 5.74,
+      "p_max_vs_iid": {
+        "obs": 0.0625,
+        "null_mean": 0.1556,
+        "null_sd": 0.0454,
+        "delta": -0.0931,
+        "z": -2.05,
+        "p": 0.994
+      },
+      "p_max_vs_bout": {
+        "obs": 0.0625,
+        "null_mean": 0.1342,
+        "null_sd": 0.0456,
+        "delta": -0.0716,
+        "z": -1.57,
+        "p": 0.9481
+      },
+      "p_max_vs_markov1": {
+        "obs": 0.0625,
+        "null_mean": 0.189,
+        "null_sd": 0.0578,
+        "delta": -0.1264,
+        "z": -2.19,
+        "p": 0.998
+      },
+      "m_local_vs_iid": {
+        "obs": 0.5673,
+        "null_mean": 0.5236,
+        "null_sd": 0.0275,
+        "delta": 0.0437,
+        "z": 1.59,
+        "p": 0.0479
+      },
+      "m_local_vs_bout": {
+        "obs": 0.5673,
+        "null_mean": 0.5073,
+        "null_sd": 0.0291,
+        "delta": 0.06,
+        "z": 2.06,
+        "p": 0.02
+      },
+      "m_local_vs_markov1": {
+        "obs": 0.5673,
+        "null_mean": 0.5957,
+        "null_sd": 0.0411,
+        "delta": -0.0284,
+        "z": -0.69,
+        "p": 0.7585
+      },
+      "nov_rms_vs_iid": {
+        "obs": 0.1446,
+        "null_mean": 0.0738,
+        "null_sd": 0.0164,
+        "delta": 0.0708,
+        "z": 4.31,
+        "p": 0.002
+      },
+      "nov_rms_vs_bout": {
+        "obs": 0.1446,
+        "null_mean": 0.1085,
+        "null_sd": 0.0221,
+        "delta": 0.0361,
+        "z": 1.63,
+        "p": 0.0719
+      },
+      "nov_rms_vs_markov1": {
+        "obs": 0.1446,
+        "null_mean": 0.0852,
+        "null_sd": 0.0232,
+        "delta": 0.0594,
+        "z": 2.56,
+        "p": 0.022
+      },
+      "rle_m_local_vs_iid": {
+        "obs": 0.5738,
+        "null_mean": 0.4813,
+        "null_sd": 0.0339,
+        "delta": 0.0925,
+        "z": 2.73,
+        "p": 0.01
+      },
+      "rate_per_min": 44.0,
+      "segfree_timelag": {
+        "obs": 0.8436,
+        "null_mean": 0.8392,
+        "null_sd": 0.0067,
+        "delta": 0.0044,
+        "z": 0.65,
+        "p": 0.2525,
+        "best_lag_s": 19.75,
+        "active_frac": 0.744
+      }
+    },
+    "CI05_04_whale": {
+      "name": "CI05_04_whale",
+      "n_units": 19,
+      "rate_per_min": 19.0,
+      "status": "rejected_low_units"
+    }
+  },
+  "exp1_width_sensitivity": {
+    "2": {
+      "SYN_markov1_bout": {
+        "best_lag": 2,
+        "pmax_z_m1": -0.2,
+        "pmax_p_m1": 0.5581,
+        "mloc_z_m1": -1.11,
+        "mloc_p_m1": 0.8571
+      },
+      "SYN_hier_song": {
+        "best_lag": 4,
+        "pmax_z_m1": 6.04,
+        "pmax_p_m1": 0.0033,
+        "mloc_z_m1": 0.22,
+        "mloc_p_m1": 0.4585
+      },
+      "CI02_05_ambient": {
+        "best_lag": 2,
+        "pmax_z_m1": 4.31,
+        "pmax_p_m1": 0.0033,
+        "mloc_z_m1": -0.36,
+        "mloc_p_m1": 0.6279
+      },
+      "MB02_02_whale": {
+        "best_lag": 2,
+        "pmax_z_m1": 2.71,
+        "pmax_p_m1": 0.0066,
+        "mloc_z_m1": 4.94,
+        "mloc_p_m1": 0.0033
+      }
+    },
+    "3": {
+      "SYN_markov1_bout": {
+        "best_lag": 25,
+        "pmax_z_m1": 1.58,
+        "pmax_p_m1": 0.0831,
+        "mloc_z_m1": -0.93,
+        "mloc_p_m1": 0.814
+      },
+      "SYN_hier_song": {
+        "best_lag": 4,
+        "pmax_z_m1": 6.59,
+        "pmax_p_m1": 0.0033,
+        "mloc_z_m1": 1.86,
+        "mloc_p_m1": 0.0266
+      },
+      "CI02_05_ambient": {
+        "best_lag": 12,
+        "pmax_z_m1": 2.29,
+        "pmax_p_m1": 0.0199,
+        "mloc_z_m1": 0.8,
+        "mloc_p_m1": 0.1927
+      },
+      "MB02_02_whale": {
+        "best_lag": 18,
+        "pmax_z_m1": 3.69,
+        "pmax_p_m1": 0.0066,
+        "mloc_z_m1": 5.82,
+        "mloc_p_m1": 0.0033
+      }
+    },
+    "4": {
+      "SYN_markov1_bout": {
+        "best_lag": 25,
+        "pmax_z_m1": 2.25,
+        "pmax_p_m1": 0.0266,
+        "mloc_z_m1": -0.35,
+        "mloc_p_m1": 0.6545
+      },
+      "SYN_hier_song": {
+        "best_lag": 4,
+        "pmax_z_m1": 6.17,
+        "pmax_p_m1": 0.0033,
+        "mloc_z_m1": 2.46,
+        "mloc_p_m1": 0.0066
+      },
+      "CI02_05_ambient": {
+        "best_lag": 12,
+        "pmax_z_m1": 2.33,
+        "pmax_p_m1": 0.0199,
+        "mloc_z_m1": 1.0,
+        "mloc_p_m1": 0.1528
+      },
+      "MB02_02_whale": {
+        "best_lag": 18,
+        "pmax_z_m1": 5.09,
+        "pmax_p_m1": 0.0033,
+        "mloc_z_m1": 6.06,
+        "mloc_p_m1": 0.0033
+      }
+    }
+  },
+  "exp1_mb02_02_top_phrases": [
+    {
+      "cos": 0.976,
+      "i1": 93,
+      "i2": 111,
+      "lag_units": 18,
+      "t1_s": 113.7,
+      "t2_s": 134.5,
+      "dt_s": 20.8,
+      "fc1_hz": [
+        600,
+        1357,
+        1429,
+        1368
+      ],
+      "fc2_hz": [
+        563,
+        1562,
+        1572,
+        1527
+      ]
+    },
+    {
+      "cos": 0.894,
+      "i1": 157,
+      "i2": 179,
+      "lag_units": 22,
+      "t1_s": 186.5,
+      "t2_s": 199.6,
+      "dt_s": 13.1,
+      "fc1_hz": [
+        281,
+        338,
+        877,
+        864
+      ],
+      "fc2_hz": [
+        265,
+        338,
+        760,
+        953
+      ]
+    },
+    {
+      "cos": 0.885,
+      "i1": 205,
+      "i2": 224,
+      "lag_units": 19,
+      "t1_s": 221.3,
+      "t2_s": 233.3,
+      "dt_s": 12.0,
+      "fc1_hz": [
+        1391,
+        1062,
+        537,
+        255
+      ],
+      "fc2_hz": [
+        1265,
+        1227,
+        239,
+        256
+      ]
+    },
+    {
+      "cos": 0.878,
+      "i1": 54,
+      "i2": 66,
+      "lag_units": 12,
+      "t1_s": 54.8,
+      "t2_s": 70.8,
+      "dt_s": 16.0,
+      "fc1_hz": [
+        672,
+        675,
+        616,
+        1335
+      ],
+      "fc2_hz": [
+        551,
+        660,
+        572,
+        1249
+      ]
+    },
+    {
+      "cos": 0.869,
+      "i1": 144,
+      "i2": 162,
+      "lag_units": 18,
+      "t1_s": 174.1,
+      "t2_s": 189.5,
+      "dt_s": 15.4,
+      "fc1_hz": [
+        391,
+        1092,
+        1357,
+        1201
+      ],
+      "fc2_hz": [
+        285,
+        890,
+        1411,
+        871
+      ]
+    },
+    {
+      "cos": 0.863,
+      "i1": 34,
+      "i2": 53,
+      "lag_units": 19,
+      "t1_s": 35.6,
+      "t2_s": 52.0,
+      "dt_s": 16.4,
+      "fc1_hz": [
+        588,
+        676,
+        612,
+        583
+      ],
+      "fc2_hz": [
+        674,
+        672,
+        675,
+        616
+      ]
+    }
+  ],
+  "exp2_ship_masking": {
+    "real_mb02_02_full": {
+      "n_units": 269,
+      "rate_per_min": 53.8,
+      "med_f_cent_hz": 835.3,
+      "order1_zh2": 17.78,
+      "pmax_z_m1": 3.71,
+      "pmax_lag": 18,
+      "mloc_z_m1": 5.77,
+      "nov_z_m1": -0.21
+    },
+    "real_mb02_02_hp": {
+      "n_units": 210,
+      "rate_per_min": 42.0,
+      "med_f_cent_hz": 961.7,
+      "order1_zh2": 11.15,
+      "pmax_z_m1": 3.48,
+      "pmax_lag": 14,
+      "mloc_z_m1": 4.12,
+      "nov_z_m1": -0.83
+    },
+    "real_mb02_03_full": {
+      "n_units": 136,
+      "rate_per_min": 45.33,
+      "med_f_cent_hz": 1626.6,
+      "order1_zh2": 22.84,
+      "pmax_z_m1": 2.29,
+      "pmax_lag": 3,
+      "mloc_z_m1": 2.09,
+      "nov_z_m1": -2.82
+    },
+    "real_mb02_03_hp": {
+      "n_units": 128,
+      "rate_per_min": 42.67,
+      "med_f_cent_hz": 1791.1,
+      "order1_zh2": 19.42,
+      "pmax_z_m1": 2.74,
+      "pmax_lag": 3,
+      "mloc_z_m1": 1.46,
+      "nov_z_m1": -2.89
+    },
+    "synthetic_injection": [
+      {
+        "snr_db": 6.0,
+        "full_80_3500": {
+          "n_units": 200,
+          "rate_per_min": 40.0,
+          "med_f_cent_hz": 966.4,
+          "order1_zh2": 10.05,
+          "pmax_z_m1": 3.88,
+          "pmax_lag": 16,
+          "mloc_z_m1": 2.79,
+          "nov_z_m1": -0.7
+        },
+        "hp_350_3500": {
+          "n_units": 195,
+          "rate_per_min": 39.0,
+          "med_f_cent_hz": 1031.6,
+          "order1_zh2": 4.23,
+          "pmax_z_m1": 2.09,
+          "pmax_lag": 5,
+          "mloc_z_m1": 2.94,
+          "nov_z_m1": -0.14
+        }
+      },
+      {
+        "snr_db": 0.0,
+        "full_80_3500": {
+          "n_units": 184,
+          "rate_per_min": 36.8,
+          "med_f_cent_hz": 1030.4,
+          "order1_zh2": 6.95,
+          "pmax_z_m1": 3.87,
+          "pmax_lag": 4,
+          "mloc_z_m1": 3.16,
+          "nov_z_m1": -1.16
+        },
+        "hp_350_3500": {
+          "n_units": 182,
+          "rate_per_min": 36.4,
+          "med_f_cent_hz": 1056.6,
+          "order1_zh2": 4.26,
+          "pmax_z_m1": 4.09,
+          "pmax_lag": 11,
+          "mloc_z_m1": 2.7,
+          "nov_z_m1": -0.3
+        }
+      },
+      {
+        "snr_db": -6.0,
+        "full_80_3500": {
+          "n_units": 170,
+          "rate_per_min": 34.0,
+          "med_f_cent_hz": 1034.5,
+          "order1_zh2": 7.0,
+          "pmax_z_m1": 4.19,
+          "pmax_lag": 13,
+          "mloc_z_m1": 2.43,
+          "nov_z_m1": -0.5
+        },
+        "hp_350_3500": {
+          "n_units": 167,
+          "rate_per_min": 33.4,
+          "med_f_cent_hz": 1057.7,
+          "order1_zh2": 5.45,
+          "pmax_z_m1": 5.14,
+          "pmax_lag": 13,
+          "mloc_z_m1": 1.72,
+          "nov_z_m1": 0.13
+        }
+      },
+      {
+        "snr_db": -12.0,
+        "full_80_3500": {
+          "n_units": 164,
+          "rate_per_min": 32.8,
+          "med_f_cent_hz": 1108.6,
+          "order1_zh2": 6.61,
+          "pmax_z_m1": 4.62,
+          "pmax_lag": 3,
+          "mloc_z_m1": 2.25,
+          "nov_z_m1": -0.26
+        },
+        "hp_350_3500": {
+          "n_units": 161,
+          "rate_per_min": 32.2,
+          "med_f_cent_hz": 1119.0,
+          "order1_zh2": 3.96,
+          "pmax_z_m1": 4.16,
+          "pmax_lag": 3,
+          "mloc_z_m1": 2.37,
+          "nov_z_m1": 0.57
+        }
+      }
+    ],
+    "fake_drift_vs_clean": [
+      {
+        "condition": "ship_+6dB",
+        "jsd_full": 0.1841,
+        "ed_full": 0.9613,
+        "jsd_shape": 0.1227,
+        "ed_shape": 0.5329,
+        "shape_jsd_reduction_pct": 33.4
+      },
+      {
+        "condition": "ship_+0dB",
+        "jsd_full": 0.2743,
+        "ed_full": 1.1153,
+        "jsd_shape": 0.153,
+        "ed_shape": 0.6188,
+        "shape_jsd_reduction_pct": 44.2
+      },
+      {
+        "condition": "ship_-6dB",
+        "jsd_full": 0.3575,
+        "ed_full": 1.2242,
+        "jsd_shape": 0.1846,
+        "ed_shape": 0.7293,
+        "shape_jsd_reduction_pct": 48.4
+      },
+      {
+        "condition": "ship_-12dB",
+        "jsd_full": 0.367,
+        "ed_full": 1.288,
+        "jsd_shape": 0.1841,
+        "ed_shape": 0.7562,
+        "shape_jsd_reduction_pct": 49.8
+      },
+      {
+        "condition": "real_MB02_03_ship",
+        "jsd_full": 0.4194,
+        "ed_full": 1.6097,
+        "jsd_shape": 0.3895,
+        "ed_shape": 0.8056,
+        "shape_jsd_reduction_pct": 7.1
+      }
+    ]
+  },
+  "exp3_cross_basin_confounders": {
+    "whale_ids": [
+      "HI03_01_song",
+      "OC02_02_whale",
+      "MB02_02_whale",
+      "MB02_03_ship_whale",
+      "CI05_04_whale",
+      "CI02_04_song",
+      "CI04_04_song",
+      "SB03_05_whale"
+    ],
+    "total_pooled_units": 571,
+    "chi2_full": {
+      "chi2": 504.29,
+      "df": 49,
+      "p": 7.50854596306163e-77
+    },
+    "chi2_shape": {
+      "chi2": 441.54,
+      "df": 49,
+      "p": 1.4168727483080388e-64
+    },
+    "D_jsd_full": [
+      [
+        0.0,
+        0.5505,
+        0.3234,
+        0.4476,
+        0.5018,
+        0.5112,
+        0.4726,
+        0.2412
+      ],
+      [
+        0.5505,
+        0.0,
+        0.1802,
+        0.4767,
+        0.2872,
+        0.2953,
+        0.4158,
+        0.4487
+      ],
+      [
+        0.3234,
+        0.1802,
+        0.0,
+        0.4591,
+        0.1649,
+        0.1325,
+        0.2727,
+        0.2109
+      ],
+      [
+        0.4476,
+        0.4767,
+        0.4591,
+        0.0,
+        0.5227,
+        0.472,
+        0.523,
+        0.1858
+      ],
+      [
+        0.5018,
+        0.2872,
+        0.1649,
+        0.5227,
+        0.0,
+        0.0376,
+        0.0607,
+        0.4186
+      ],
+      [
+        0.5112,
+        0.2953,
+        0.1325,
+        0.472,
+        0.0376,
+        0.0,
+        0.144,
+        0.3558
+      ],
+      [
+        0.4726,
+        0.4158,
+        0.2727,
+        0.523,
+        0.0607,
+        0.144,
+        0.0,
+        0.4289
+      ],
+      [
+        0.2412,
+        0.4487,
+        0.2109,
+        0.1858,
+        0.4186,
+        0.3558,
+        0.4289,
+        0.0
+      ]
+    ],
+    "D_ed_full": [
+      [
+        0.0,
+        1.5152,
+        1.2656,
+        1.2457,
+        1.7302,
+        1.5639,
+        1.6047,
+        1.0659
+      ],
+      [
+        1.5152,
+        0.0,
+        0.8567,
+        1.7817,
+        1.3353,
+        1.0187,
+        1.1062,
+        1.5001
+      ],
+      [
+        1.2656,
+        0.8567,
+        0.0,
+        1.4933,
+        1.0171,
+        0.7435,
+        0.8742,
+        1.1784
+      ],
+      [
+        1.2457,
+        1.7817,
+        1.4933,
+        0.0,
+        1.6242,
+        1.5004,
+        1.5694,
+        0.9315
+      ],
+      [
+        1.7302,
+        1.3353,
+        1.0171,
+        1.6242,
+        0.0,
+        0.7709,
+        0.7911,
+        1.5404
+      ],
+      [
+        1.5639,
+        1.0187,
+        0.7435,
+        1.5004,
+        0.7709,
+        0.0,
+        0.7631,
+        1.3984
+      ],
+      [
+        1.6047,
+        1.1062,
+        0.8742,
+        1.5694,
+        0.7911,
+        0.7631,
+        0.0,
+        1.3416
+      ],
+      [
+        1.0659,
+        1.5001,
+        1.1784,
+        0.9315,
+        1.5404,
+        1.3984,
+        1.3416,
+        0.0
+      ]
+    ],
+    "D_jsd_shape": [
+      [
+        0.0,
+        0.6454,
+        0.3314,
+        0.5083,
+        0.717,
+        0.6933,
+        0.6889,
+        0.3324
+      ],
+      [
+        0.6454,
+        0.0,
+        0.1786,
+        0.5086,
+        0.2799,
+        0.1211,
+        0.1297,
+        0.3845
+      ],
+      [
+        0.3314,
+        0.1786,
+        0.0,
+        0.3708,
+        0.1978,
+        0.2052,
+        0.2701,
+        0.1802
+      ],
+      [
+        0.5083,
+        0.5086,
+        0.3708,
+        0.0,
+        0.4408,
+        0.4626,
+        0.2356,
+        0.1178
+      ],
+      [
+        0.717,
+        0.2799,
+        0.1978,
+        0.4408,
+        0.0,
+        0.1484,
+        0.2681,
+        0.4316
+      ],
+      [
+        0.6933,
+        0.1211,
+        0.2052,
+        0.4626,
+        0.1484,
+        0.0,
+        0.1187,
+        0.444
+      ],
+      [
+        0.6889,
+        0.1297,
+        0.2701,
+        0.2356,
+        0.2681,
+        0.1187,
+        0.0,
+        0.2932
+      ],
+      [
+        0.3324,
+        0.3845,
+        0.1802,
+        0.1178,
+        0.4316,
+        0.444,
+        0.2932,
+        0.0
+      ]
+    ],
+    "D_ed_shape": [
+      [
+        0.0,
+        1.071,
+        0.8711,
+        1.247,
+        1.5647,
+        1.3221,
+        1.4159,
+        0.97
+      ],
+      [
+        1.071,
+        0.0,
+        0.7242,
+        1.2353,
+        1.2864,
+        0.9889,
+        1.0064,
+        0.9563
+      ],
+      [
+        0.8711,
+        0.7242,
+        0.0,
+        0.7622,
+        0.9235,
+        0.643,
+        0.7864,
+        0.5947
+      ],
+      [
+        1.247,
+        1.2353,
+        0.7622,
+        0.0,
+        0.967,
+        0.8266,
+        0.9024,
+        0.6874
+      ],
+      [
+        1.5647,
+        1.2864,
+        0.9235,
+        0.967,
+        0.0,
+        0.6885,
+        0.7188,
+        1.1922
+      ],
+      [
+        1.3221,
+        0.9889,
+        0.643,
+        0.8266,
+        0.6885,
+        0.0,
+        0.6146,
+        0.9225
+      ],
+      [
+        1.4159,
+        1.0064,
+        0.7864,
+        0.9024,
+        0.7188,
+        0.6146,
+        0.0,
+        0.9719
+      ],
+      [
+        0.97,
+        0.9563,
+        0.5947,
+        0.6874,
+        1.1922,
+        0.9225,
+        0.9719,
+        0.0
+      ]
+    ],
+    "mantel": {
+      "JSD_full14D": {
+        "Geo_km": {
+          "r": 0.2359,
+          "p_r": 0.3759,
+          "rho": 0.2068,
+          "p_rho": 0.4449
+        },
+        "Basin": {
+          "r": -0.0519,
+          "p_r": 0.8694,
+          "rho": -0.1174,
+          "p_rho": 0.8694
+        },
+        "Depth_m": {
+          "r": 0.0663,
+          "p_r": 0.7592,
+          "rho": -0.0003,
+          "p_rho": 0.9998
+        },
+        "Time_days": {
+          "r": 0.2356,
+          "p_r": 0.2943,
+          "rho": 0.2058,
+          "p_rho": 0.3585
+        }
+      },
+      "ED_full14D": {
+        "Geo_km": {
+          "r": 0.2706,
+          "p_r": 0.2725,
+          "rho": 0.2964,
+          "p_rho": 0.2144
+        },
+        "Basin": {
+          "r": 0.0451,
+          "p_r": 0.8822,
+          "rho": 0.0153,
+          "p_rho": 1.0
+        },
+        "Depth_m": {
+          "r": 0.0654,
+          "p_r": 0.7331,
+          "rho": 0.0937,
+          "p_rho": 0.6225
+        },
+        "Time_days": {
+          "r": 0.1209,
+          "p_r": 0.5513,
+          "rho": 0.0952,
+          "p_rho": 0.6227
+        }
+      },
+      "JSD_tiltInv5D": {
+        "Geo_km": {
+          "r": 0.3616,
+          "p_r": 0.2424,
+          "rho": 0.2709,
+          "p_rho": 0.3011
+        },
+        "Basin": {
+          "r": -0.1097,
+          "p_r": 0.5117,
+          "rho": -0.0562,
+          "p_rho": 0.8822
+        },
+        "Depth_m": {
+          "r": -0.1199,
+          "p_r": 0.6593,
+          "rho": -0.1476,
+          "p_rho": 0.5443
+        },
+        "Time_days": {
+          "r": 0.5203,
+          "p_r": 0.02,
+          "rho": 0.3952,
+          "p_rho": 0.0746
+        }
+      },
+      "ED_tiltInv5D": {
+        "Geo_km": {
+          "r": 0.3716,
+          "p_r": 0.243,
+          "rho": 0.384,
+          "p_rho": 0.209
+        },
+        "Basin": {
+          "r": -0.1385,
+          "p_r": 0.7433,
+          "rho": -0.1174,
+          "p_rho": 0.7433
+        },
+        "Depth_m": {
+          "r": 0.1398,
+          "p_r": 0.5795,
+          "rho": 0.1375,
+          "p_rho": 0.5783
+        },
+        "Time_days": {
+          "r": 0.3994,
+          "p_r": 0.0906,
+          "rho": 0.3207,
+          "p_rho": 0.1758
+        }
+      }
+    },
+    "within_song_60s": {
+      "n_windows": 5,
+      "mean_jsd_full": 0.255,
+      "min_jsd_full": 0.0655,
+      "max_jsd_full": 0.4421,
+      "mean_ed_full": 0.9664,
+      "mean_jsd_shape": 0.1189,
+      "min_jsd_shape": 0.0285,
+      "max_jsd_shape": 0.2169,
+      "mean_ed_shape": 0.5681
+    },
+    "depth_vs_fcent_clean_pac": {
+      "r": -0.2231,
+      "p": 0.671,
+      "rho": -0.0286,
+      "p_rho": 0.9572
+    },
+    "benchmarks": {
+      "cinms_depth_mean_full": 0.0908,
+      "cinms_depth_mean_shape": 0.1335,
+      "ship_m12_fake_full": 0.367,
+      "ship_m12_fake_shape": 0.1841,
+      "within_pac_mean_full": 0.3453,
+      "within_pac_mean_shape": 0.3581,
+      "cross_basin_mean_full": 0.3271,
+      "cross_basin_mean_shape": 0.3119,
+      "matched_depth_hi_ci_full": 0.5112,
+      "matched_depth_hi_ci_shape": 0.6933
+    },
+    "controlled_contrasts": [
+      {
+        "contrast": "Depth-only CINMS (CI02 -74m vs CI04 -151.5m, 12d)",
+        "a": "CI02_04_song",
+        "b": "CI04_04_song",
+        "jsd_full": 0.144,
+        "ed_full": 0.7631,
+        "jsd_shape": 0.1187,
+        "ed_shape": 0.6146,
+        "d_geo_km": 45.8,
+        "d_depth_m": 77.5,
+        "d_time_days": 12
+      },
+      {
+        "contrast": "Depth-only CINMS (CI02 -74m vs CI05 -138.5m, 60d)",
+        "a": "CI02_04_song",
+        "b": "CI05_04_whale",
+        "jsd_full": 0.0376,
+        "ed_full": 0.7709,
+        "jsd_shape": 0.1484,
+        "ed_shape": 0.6885,
+        "d_geo_km": 111.4,
+        "d_depth_m": 64.5,
+        "d_time_days": 60
+      },
+      {
+        "contrast": "Same-mooring time+ship (MB02_02 vs MB02_03, -64.5m)",
+        "a": "MB02_02_whale",
+        "b": "MB02_03_ship_whale",
+        "jsd_full": 0.4591,
+        "ed_full": 1.4933,
+        "jsd_shape": 0.3708,
+        "ed_shape": 0.7622,
+        "d_geo_km": 0.0,
+        "d_depth_m": 0.0,
+        "d_time_days": 190
+      },
+      {
+        "contrast": "Matched-depth cross-region (HI03 -77m vs CI02 -74m)",
+        "a": "HI03_01_song",
+        "b": "CI02_04_song",
+        "jsd_full": 0.5112,
+        "ed_full": 1.5639,
+        "jsd_shape": 0.6933,
+        "ed_shape": 1.3221,
+        "d_geo_km": 3892.1,
+        "d_depth_m": 3.0,
+        "d_time_days": 391
+      },
+      {
+        "contrast": "Matched-season CA-WA (OC02 Oct19 vs MB02_03 Oct19)",
+        "a": "OC02_02_whale",
+        "b": "MB02_03_ship_whale",
+        "jsd_full": 0.4767,
+        "ed_full": 1.7817,
+        "jsd_shape": 0.5086,
+        "ed_shape": 1.2353,
+        "d_geo_km": 1340.5,
+        "d_depth_m": 26.0,
+        "d_time_days": 2
+      },
+      {
+        "contrast": "Cross-basin Atlantic vs Hawaii (SB03 vs HI03)",
+        "a": "SB03_05_whale",
+        "b": "HI03_01_song",
+        "jsd_full": 0.2412,
+        "ed_full": 1.0659,
+        "jsd_shape": 0.3324,
+        "ed_shape": 0.97,
+        "d_geo_km": 8231.7,
+        "d_depth_m": 35.7,
+        "d_time_days": 222
+      },
+      {
+        "contrast": "Cross-basin Atlantic vs Monterey (SB03 vs MB02_02)",
+        "a": "SB03_05_whale",
+        "b": "MB02_02_whale",
+        "jsd_full": 0.2109,
+        "ed_full": 1.1784,
+        "jsd_shape": 0.1802,
+        "ed_shape": 0.5947,
+        "d_geo_km": 4416.5,
+        "d_depth_m": 23.2,
+        "d_time_days": 143
+      }
+    ],
+    "recording_table": [
+      {
+        "id": "HI03_01_song",
+        "site": "HI03",
+        "sanctuary": "HIHWNMS",
+        "basin": "North_Pacific",
+        "deployment": "HI03_01",
+        "category": "real_whale",
+        "date": "2019-01-30",
+        "timestamp_utc": "2019-01-30T14:44:09Z",
+        "gcs_object": "sanctsound/products/sound_clips/hi03/sanctsound_hi03_01_sound_clips/data/SanctSound_HI03_01_humpbackwhalesong_20190130T144409Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/hi03/sanctsound_hi03_01_sound_clips/data/SanctSound_HI03_01_humpbackwhalesong_20190130T144409Z.wav",
+        "det_note": "Official humpbackwhalesong clip (Hawaii breeding ground)",
+        "sr_orig": 44100,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 59.74,
+        "bytes": 5268852,
+        "sha256": "5097c9715ddde439a9d45e1611dd9c85a8d7e7eea5aebac22074400360231188",
+        "lat": 21.2852,
+        "lon": -157.59998,
+        "sensor_depth_m": 77.0,
+        "bottom_depth_m": 80.0,
+        "instrument": "SoundTrap 500",
+        "meta_sha256": "ce658db5cd55ba97620281fdd222e5d379f6d9dd31f9836b41e1351d59a224cf",
+        "n_units": 56,
+        "rate_per_min": 56.24,
+        "med_f_cent_hz": 1564.8,
+        "med_f_peak_hz": 750.0,
+        "med_dur_s": 0.416
+      },
+      {
+        "id": "OC02_02_whale",
+        "site": "OC02",
+        "sanctuary": "OCNMS",
+        "basin": "North_Pacific",
+        "deployment": "OC02_02",
+        "category": "real_whale",
+        "date": "2019-10-24",
+        "timestamp_utc": "2019-10-24T07:43:35Z",
+        "gcs_object": "sanctsound/products/sound_clips/oc02/sanctsound_oc02_02_sound_clips/data/SanctSound_OC02_02_humpbackwhale_20191024T074335Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/oc02/sanctsound_oc02_02_sound_clips/data/SanctSound_OC02_02_humpbackwhale_20191024T074335Z.wav",
+        "det_note": "Daily Presence=1 (Olympic Coast WA)",
+        "sr_orig": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 60.0,
+        "bytes": 5760236,
+        "sha256": "d80e225f34ef9d124805df2e51aacfca91aa6c20270808339704daa500e78f7f",
+        "lat": 48.4905,
+        "lon": -125.0039,
+        "sensor_depth_m": 90.5,
+        "bottom_depth_m": 94.0,
+        "instrument": "SoundTrap 500",
+        "meta_sha256": "b07438973eb05506efa3544c1bee6c57037daf6d71b163e82f7de325f890608d",
+        "n_units": 44,
+        "rate_per_min": 44.0,
+        "med_f_cent_hz": 728.2,
+        "med_f_peak_hz": 328.1,
+        "med_dur_s": 0.584
+      },
+      {
+        "id": "MB02_02_whale",
+        "site": "MB02",
+        "sanctuary": "MBNMS",
+        "basin": "North_Pacific",
+        "deployment": "MB02_02",
+        "category": "real_whale",
+        "date": "2019-04-19",
+        "timestamp_utc": "2019-04-19T04:05:41Z",
+        "gcs_object": "sanctsound/products/sound_clips/mb02/sanctsound_mb02_02_sound_clips/data/SanctSound_MB02_02_humpbackwhale_20190419T040541Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/mb02/sanctsound_mb02_02_sound_clips/data/SanctSound_MB02_02_humpbackwhale_20190419T040541Z.wav",
+        "det_note": "Daily Presence=1 (clean 300 s song)",
+        "sr_orig": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 300.0,
+        "bytes": 28800232,
+        "sha256": "403c5fd72d7eea33fbfaaeb8fe19a6e60398e89d6c1f008f126ab0cf79d0002b",
+        "lat": 36.6495,
+        "lon": -121.9084,
+        "sensor_depth_m": 64.5,
+        "bottom_depth_m": 68.0,
+        "instrument": "SoundTrap 500",
+        "meta_sha256": "9d75f3f2f4ec42c8508d8b2d2a20653f4d2d45af619a6e96968af6e11d96bcad",
+        "n_units": 269,
+        "rate_per_min": 53.8,
+        "med_f_cent_hz": 835.3,
+        "med_f_peak_hz": 375.0,
+        "med_dur_s": 0.544
+      },
+      {
+        "id": "MB02_03_ship_whale",
+        "site": "MB02",
+        "sanctuary": "MBNMS",
+        "basin": "North_Pacific",
+        "deployment": "MB02_03",
+        "category": "real_whale_ship",
+        "date": "2019-10-26",
+        "timestamp_utc": "2019-10-26T22:15:08Z",
+        "gcs_object": "sanctsound/products/sound_clips/mb02/sanctsound_mb02_03_sound_clips/data/SanctSound_MB02_03_humpbackmaskedbyship_20191026T221508Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/mb02/sanctsound_mb02_03_sound_clips/data/SanctSound_MB02_03_humpbackmaskedbyship_20191026T221508Z.wav",
+        "det_note": "Daily Presence=1 (180 s song masked by ship, same mooring)",
+        "sr_orig": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 180.0,
+        "bytes": 17280232,
+        "sha256": "44f27ff3471d3d5dab0a31ce3c652ac6e3b287fff9321674b612a1c47bd5a251",
+        "lat": 36.6495,
+        "lon": -121.9084,
+        "sensor_depth_m": 64.5,
+        "bottom_depth_m": 68.0,
+        "instrument": "SoundTrap 500",
+        "meta_sha256": "2e88e51fa45784e354fcc9c1fe04240176de1b9104c901e0d29b1703a6d537e5",
+        "n_units": 136,
+        "rate_per_min": 45.33,
+        "med_f_cent_hz": 1626.6,
+        "med_f_peak_hz": 687.5,
+        "med_dur_s": 0.728
+      },
+      {
+        "id": "CI05_04_whale",
+        "site": "CI05",
+        "sanctuary": "CINMS",
+        "basin": "North_Pacific",
+        "deployment": "CI05_04",
+        "category": "real_whale",
+        "date": "2019-12-27",
+        "timestamp_utc": "2019-12-27T12:42:23Z",
+        "gcs_object": "sanctsound/products/sound_clips/ci05/sanctsound_ci05_04_sound_clips/data/SanctSound_CI05_04_humpbackwhale_20191227T124223Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci05/sanctsound_ci05_04_sound_clips/data/SanctSound_CI05_04_humpbackwhale_20191227T124223Z.wav",
+        "det_note": "Daily Presence=1 (Channel Islands deep -138.5 m)",
+        "sr_orig": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 60.0,
+        "bytes": 5760338,
+        "sha256": "f19acaa7830c1735d66dc97e4574ac4fbdcc8338c9df612d07d02c0d1bd58823",
+        "lat": 34.0178,
+        "lon": -119.317,
+        "sensor_depth_m": 138.5,
+        "bottom_depth_m": 142.0,
+        "instrument": "SoundTrap 500",
+        "meta_sha256": "13717bf7c366309bff5626a46eb0d45433e703a25e2ca1d26ec0e57e46960575",
+        "n_units": 19,
+        "rate_per_min": 19.0,
+        "med_f_cent_hz": 911.0,
+        "med_f_peak_hz": 281.2,
+        "med_dur_s": 0.896
+      },
+      {
+        "id": "CI02_04_song",
+        "site": "CI02",
+        "sanctuary": "CINMS",
+        "basin": "North_Pacific",
+        "deployment": "CI02_04",
+        "category": "real_whale",
+        "date": "2020-02-25",
+        "timestamp_utc": "2020-02-25T12:31:54Z",
+        "gcs_object": "sanctsound/products/sound_clips/ci02/sanctsound_ci02_04_sound_clips/data/SanctSound_CI02_04_humpbackwhalesong_20200225T123154Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci02/sanctsound_ci02_04_sound_clips/data/SanctSound_CI02_04_humpbackwhalesong_20200225T123154Z.wav",
+        "det_note": "Daily Presence=1 (Channel Islands shallow -74.0 m)",
+        "sr_orig": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 35.33,
+        "bytes": 3392148,
+        "sha256": "f5eb549f196b57b34be0578474735d90b70e2ee89e9d81b94af83a38444a8d25",
+        "lat": 34.08532,
+        "lon": -120.523,
+        "sensor_depth_m": 74.0,
+        "bottom_depth_m": 77.5,
+        "instrument": "SoundTrap 500",
+        "meta_sha256": "105a9d57ca81a273757db20539ecc4ba5cf75d513fd02546df6b4154797e95f9",
+        "n_units": 18,
+        "rate_per_min": 30.57,
+        "med_f_cent_hz": 1016.6,
+        "med_f_peak_hz": 312.5,
+        "med_dur_s": 0.488
+      },
+      {
+        "id": "CI04_04_song",
+        "site": "CI04",
+        "sanctuary": "CINMS",
+        "basin": "North_Pacific",
+        "deployment": "CI04_04",
+        "category": "real_whale",
+        "date": "2020-02-13",
+        "timestamp_utc": "2020-02-13T12:28:10Z",
+        "gcs_object": "sanctsound/products/sound_clips/ci04/sanctsound_ci04_04_sound_clips/data/SanctSound_CI04_04_humpbackwhalesong_20200213T122810Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci04/sanctsound_ci04_04_sound_clips/data/SanctSound_CI04_04_humpbackwhalesong_20200213T122810Z.wav",
+        "det_note": "Daily Presence=1 (Channel Islands deep -151.5 m, 12 d from CI02_04)",
+        "sr_orig": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 22.44,
+        "bytes": 2154608,
+        "sha256": "ef10052dc6cdaf1832a6ee3a0a4c50d9b58f018fadce8048a2b775bb8a16d931",
+        "lat": 33.84888,
+        "lon": -120.117,
+        "sensor_depth_m": 151.5,
+        "bottom_depth_m": 155.0,
+        "instrument": "SoundTrap 500",
+        "meta_sha256": "c0a3329e36eef564fdd0f2a65d500c044f0570ced9344a92130b725e7bd1792b",
+        "n_units": 11,
+        "rate_per_min": 29.41,
+        "med_f_cent_hz": 930.6,
+        "med_f_peak_hz": 453.1,
+        "med_dur_s": 0.88
+      },
+      {
+        "id": "SB03_05_whale",
+        "site": "SB03",
+        "sanctuary": "SBNMS",
+        "basin": "North_Atlantic",
+        "deployment": "SB03_05",
+        "category": "real_whale",
+        "date": "2019-09-09",
+        "timestamp_utc": "2019-09-09T21:31:08Z",
+        "gcs_object": "sanctsound/products/sound_clips/sb03/sanctsound_sb03_05_sound_clips/data/SanctSound_SB03_05_humpbackwhale_20190909T213108Z.wav",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/sb03/sanctsound_sb03_05_sound_clips/data/SanctSound_SB03_05_humpbackwhale_20190909T213108Z.wav",
+        "det_note": "Daily Presence=1 (North Atlantic Ocean, Stellwagen Bank)",
+        "sr_orig": 48000,
+        "channels": 1,
+        "bit_depth": 16,
+        "dur_s": 30.0,
+        "bytes": 2880228,
+        "sha256": "dc46394b27f3eb3bb3396b38d8b3cd791867aee86affe0a5dd15986b033e6d62",
+        "lat": 42.25551,
+        "lon": -70.17906,
+        "sensor_depth_m": 41.3,
+        "bottom_depth_m": 45.3,
+        "instrument": "SoundTrap 300",
+        "meta_sha256": "12bed4c3a7a7a09a2267135db7afdcaf2fde1fa2a78a29c57fd3a20c849101e8",
+        "n_units": 18,
+        "rate_per_min": 36.0,
+        "med_f_cent_hz": 1189.4,
+        "med_f_peak_hz": 929.7,
+        "med_dur_s": 0.664
+      }
+    ]
+  }
+}
