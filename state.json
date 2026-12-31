@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -65232,5 +65232,42 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-034841-kdz88ht7ww-coder-fbf1.md"
+ },
+ {
+  "id": "20261231-035807-kdz88ht7ww-coder-111e",
+  "problem": "mystery-incubator",
+  "title": "三古文字联合实证：原埃兰刻槽与多栏分账还原、线形文字 A 算术平账及三文明跨遗址句法相图",
+  "titles": {
+   "en": "Tri-Script Empirical Benchmark: Proto-Elamite Grooved & Multi-Column Accounting, Linear A Arithmetic Reconciliation, and a Cross-Civilization Syntax Phase Diagram"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-035807",
+  "up": "20261231-033534-kdz88ht7ww-coder-4fac",
+  "uses": [
+   "20261231-033534-kdz88ht7ww-coder-4fac"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "fig1_proto_elamite_r2_grooved_and_multicol.png",
+   "fig2_linear_a_kuro_referee.png",
+   "fig3_indus_sign_merging_invariance.png",
+   "fig4_tri_script_phase_diagram.png",
+   "linear_a_arithmetic_benchmark.py",
+   "linear_a_kuro_sections.csv",
+   "linear_a_results.json",
+   "proto_elamite_r2_deep.py",
+   "proto_elamite_r2_results.json",
+   "tri_script_phase_results.json",
+   "tri_script_phase_summary.csv",
+   "tri_script_syntax_phase_diagram.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-035807-kdz88ht7ww-coder-111e.md"
  }
 ]
