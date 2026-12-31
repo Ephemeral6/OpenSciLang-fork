@@ -1,0 +1,1803 @@
+{
+  "seed": 20261231,
+  "data_manifest": {
+    "hruska_het_txt": {
+      "url": "https://raw.githubusercontent.com/jphruska/monarch_temporal_genomics/main/figures/het.txt",
+      "bytes": 8382,
+      "sha256": "02f5fa38ef69320d4b6f5f484d46723ddf3eb7b421551899d1342956facb4182"
+    },
+    "hruska_output_het_txt": {
+      "url": "https://raw.githubusercontent.com/jphruska/monarch_temporal_genomics/main/heterozygosity/output.final.het.txt",
+      "bytes": 47553,
+      "sha256": "cb6971451fc6be3e08641343041d145992099851b040d5950403543d03cbe3ee"
+    },
+    "hruska_roh_txt": {
+      "url": "https://raw.githubusercontent.com/jphruska/monarch_temporal_genomics/main/figures/6x_downsampled_roh_no_trans.txt",
+      "bytes": 65470,
+      "sha256": "6b659fc99ebdb77330de4be55c1730c6c0622833eeb464a15a1d97119bdebbca"
+    },
+    "hruska_fst_csv": {
+      "url": "https://raw.githubusercontent.com/jphruska/monarch_temporal_genomics/main/figures/pairwise_fst_no_transitions.csv",
+      "bytes": 365,
+      "sha256": "3f3c334fa9ae7b509b392ee3a780ff84f06feb9a3ee7a6bc4f103b3542785d47"
+    },
+    "ncbi_mex_daplex_assembly_report": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/135/715/GCF_018135715.1_MEX_DaPlex/GCF_018135715.1_MEX_DaPlex_assembly_report.txt",
+      "bytes": 7694,
+      "sha256": "65416637bb893a81c877e122575f131da4e2f1f18fe729fcc140f339892c299a"
+    },
+    "figshare_17929721_oe_csv": {
+      "url": "https://ndownloader.figshare.com/files/33820292",
+      "bytes": 14810,
+      "sha256": "ffddc2de1a04c1fe2e2e47ca06e883545e8801d608732e65b82f7e383d4d95a2"
+    },
+    "zylstra_winter_1994_2018": {
+      "url": "https://raw.githubusercontent.com/zipkinlab/Zylstra_etal_2021_NEE/master/Data/Monarchs_winter_1994-2018.csv",
+      "bytes": 590,
+      "sha256": "63f45c561b4b42144a734066dd10add42f9155ad23aac8bb017b73987ebef278"
+    },
+    "zylstra_county_year_1994_2018": {
+      "url": "https://raw.githubusercontent.com/zipkinlab/Zylstra_etal_2021_NEE/master/Data/Covariates_CountyYear_1994-2018.csv",
+      "bytes": 888237,
+      "sha256": "ce300c46b75ff18b8578d1c207c144cb2824731419708c7ab50305ec338f50f9"
+    },
+    "zylstra_supercolonies_2004_2018": {
+      "url": "https://raw.githubusercontent.com/zipkinlab/Zylstra_etal_2021_NEE/master/Data/Monarchs_winter.csv",
+      "bytes": 8306,
+      "sha256": "03dadd30af9d6fd7de986a7016cb5854af965dffc85ad4ef9ed11064612dbec4"
+    },
+    "xerces_wmc_2025_xlsx": {
+      "url": "https://westernmonarchcount.org/wp-content/uploads/2026/12/XercesSociety_WMC_2025Data_ES-MS-LS_7.xlsx",
+      "bytes": 738848,
+      "sha256": "fe27e00bc405f9e6052349227985d1eb975b807480e7ccea8c9fbf4969c926ea"
+    },
+    "calfire_historic_annual_1997_2025": {
+      "url": "https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/arcgis/rest/services/California_Historic_Fire_Perimeters/FeatureServer/0/query?where=YEAR_%3E%3D1997&outStatistics=%5B%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22GIS_ACRES%22%2C%22outStatisticFieldName%22%3A%22total_acres%22%7D%2C%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n_fires%22%7D%5D&groupByFieldsForStatistics=YEAR_&orderByFields=YEAR_&f=json",
+      "bytes": 3073,
+      "sha256": "405b26e9ad13eed79f57c50e154d7dbc54c556b8417af03045dc3e40664053fc"
+    },
+    "nasa_power_fresno": {
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,WS50M,RH2M&community=AG&longitude=-119.78&latitude=36.74&start=19970101&end=20251231&format=JSON",
+      "bytes": 1041813,
+      "sha256": "d20154f9bde5c2da23d81b15123745bfa275387a87f389fbe179cc04f540d28d"
+    },
+    "nasa_power_sacramento": {
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,WS50M,RH2M&community=AG&longitude=-121.49&latitude=38.58&start=19970101&end=20251231&format=JSON",
+      "bytes": 1041941,
+      "sha256": "1d36cb5799600a278e6f1f19d911a6573a7edbaa29d015bda0c6e5665cdc5c26"
+    },
+    "nasa_power_monterey": {
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,WS50M,RH2M&community=AG&longitude=-121.89&latitude=36.6&start=19970101&end=20251231&format=JSON",
+      "bytes": 1046416,
+      "sha256": "4da353faf5e657d8ab6e5f820d443a0f0e30c229238ec481aa9f4c3fdb86057e"
+    },
+    "nasa_power_santabarbara": {
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,WS50M,RH2M&community=AG&longitude=-119.7&latitude=34.42&start=19970101&end=20251231&format=JSON",
+      "bytes": 1046117,
+      "sha256": "e1fb8c290766d895eba837746f3474c614e5524cc1504068bb42d39d1c9b9f27"
+    }
+  },
+  "pillar1_temporal_genomics_1901_2024": {
+    "n_het_all": 171,
+    "n_6x_samples": 55,
+    "n_autosomes": 22,
+    "autosome_total_bp": 167201495,
+    "period_summary_het_txt": [
+      {
+        "time_period": "1901-1929",
+        "n": 9,
+        "n_east": 9,
+        "n_west": 0,
+        "mean_het": 0.005508866666666667,
+        "sd_het": 0.0005778249850517023,
+        "median_het": 0.00572718
+      },
+      {
+        "time_period": "1931-1946",
+        "n": 23,
+        "n_east": 19,
+        "n_west": 4,
+        "mean_het": 0.005574544347826088,
+        "sd_het": 0.0003979700821878459,
+        "median_het": 0.00557361
+      },
+      {
+        "time_period": "1953-1959",
+        "n": 24,
+        "n_east": 14,
+        "n_west": 10,
+        "mean_het": 0.005703719583333333,
+        "sd_het": 0.0004612246258978389,
+        "median_het": 0.0056481
+      },
+      {
+        "time_period": "1969-1973",
+        "n": 23,
+        "n_east": 14,
+        "n_west": 9,
+        "mean_het": 0.005748008695652174,
+        "sd_het": 0.0005214471930058459,
+        "median_het": 0.00557775
+      },
+      {
+        "time_period": "1982-1988",
+        "n": 20,
+        "n_east": 19,
+        "n_west": 1,
+        "mean_het": 0.005697639499999999,
+        "sd_het": 0.00038281618611595876,
+        "median_het": 0.005600040000000001
+      },
+      {
+        "time_period": "1996-2003",
+        "n": 26,
+        "n_east": 24,
+        "n_west": 2,
+        "mean_het": 0.005549618461538462,
+        "sd_het": 0.0003942641068897072,
+        "median_het": 0.005514955
+      },
+      {
+        "time_period": "2023-2024",
+        "n": 46,
+        "n_east": 36,
+        "n_west": 10,
+        "mean_het": 0.0045672186956521735,
+        "sd_het": 0.00020388457465066626,
+        "median_het": 0.00453938
+      }
+    ],
+    "het_txt_overall_corr": {
+      "n": 171,
+      "r": -0.5879478625929828,
+      "p": 2.801905831530468e-17,
+      "p_perm": 0.000999000999000999,
+      "rho": -0.5809702808922899,
+      "p_spearman": 8.074029146335736e-17
+    },
+    "het_txt_pre2010_corr": {
+      "n": 125,
+      "r": 0.017783231909989886,
+      "p": 0.8439521973194393,
+      "p_perm": 0.8471528471528471,
+      "rho": -0.008599629396805138,
+      "p_spearman": 0.924169779969027
+    },
+    "het_txt_pre_vs_mod": {
+      "pre_mean": 0.00564104528,
+      "mod_mean": 0.0045672186956521735,
+      "pct_change": -19.03595044973343,
+      "mw_p": 2.2319670398684557e-22
+    },
+    "by_region_het_txt": {
+      "East": {
+        "n_total": 135,
+        "n_pre": 99,
+        "n_mod": 36,
+        "mean_pre": 0.00565503888888889,
+        "mean_mod": 0.004603242500000001,
+        "pct_change": -18.599277733623985,
+        "mw_p": 1.4533787116703738e-17,
+        "overall_corr": {
+          "n": 135,
+          "r": -0.5442697021337968,
+          "p": 8.916850060866626e-12,
+          "p_perm": 0.000999000999000999,
+          "rho": -0.578558261600574,
+          "p_spearman": 1.9954971989801919e-13
+        },
+        "pre2010_corr": {
+          "n": 99,
+          "r": 0.045568205767307954,
+          "p": 0.654245259270919,
+          "p_perm": 0.6353646353646354,
+          "rho": -0.020773752160195242,
+          "p_spearman": 0.838280710016523
+        }
+      },
+      "West": {
+        "n_total": 36,
+        "n_pre": 26,
+        "n_mod": 10,
+        "mean_pre": 0.005587761923076922,
+        "mean_mod": 0.0044375330000000004,
+        "pct_change": -20.58478759316116,
+        "mw_p": 4.790610006155035e-06,
+        "overall_corr": {
+          "n": 36,
+          "r": -0.7911649176376003,
+          "p": 9.284462138326797e-09,
+          "p_perm": 0.000999000999000999,
+          "rho": -0.5916589746923121,
+          "p_spearman": 0.00014441520058666794
+        },
+        "pre2010_corr": {
+          "n": 26,
+          "r": -0.21281096221709245,
+          "p": 0.29658896477682317,
+          "p_perm": 0.3076923076923077,
+          "rho": 0.05021587090934363,
+          "p_spearman": 0.8075311640184027
+        }
+      }
+    },
+    "stage1_deamination_audit_6x": {
+      "hist_mean_het_all": 0.005515908947368421,
+      "mod_mean_het_all": 0.004549259444444445,
+      "raw_all6_pct_drop": -17.524754526362397,
+      "raw_all6_mw_p": 2.585093503972697e-09,
+      "hist_mean_notrans_het": 0.0041337610508396985,
+      "mod_mean_notrans_het": 0.003794300285988605,
+      "raw_notrans_pct_drop": -8.211910671085787,
+      "raw_notrans_mw_p": 7.515157338599027e-09,
+      "hist_ratio_nt_to_all": 0.7512917974141298,
+      "hist_ratio_sd": 0.02953754975355518,
+      "mod_ratio_nt_to_all": 0.8346581868258126,
+      "mod_ratio_sd": 0.016645276236835906,
+      "ratio_mw_p": 2.585093503972697e-09
+    },
+    "stage2_callable_sites_audit_6x": {
+      "hist_mean_tot_M": 94.5032242631579,
+      "mod_mean_tot_M": 87.11524255555554,
+      "tot_M_pct_drop": -7.817703327274272,
+      "within_hist_corr_tot_vs_notrans": {
+        "n": 19,
+        "r": -0.1127711759790535,
+        "p": 0.6457618156058362,
+        "p_perm": 0.6533466533466533,
+        "rho": 0.15438596491228068,
+        "p_spearman": 0.5279958428489308
+      },
+      "within_mod_corr_tot_vs_notrans": {
+        "n": 36,
+        "r": 0.9472481666241015,
+        "p": 2.2561796559581595e-18,
+        "p_perm": 0.000999000999000999,
+        "rho": 0.8844272844272845,
+        "p_spearman": 8.504240275126922e-13
+      },
+      "within_mod_corr_tot_vs_het_all": {
+        "n": 36,
+        "r": 0.8733116700020858,
+        "p": 3.707240839350498e-12,
+        "p_perm": 0.000999000999000999,
+        "rho": 0.8558558558558559,
+        "p_spearman": 2.8913640963481435e-11
+      },
+      "all6_corr_tot_vs_notrans": {
+        "n": 55,
+        "r": 0.8504125982862102,
+        "p": 2.1012895138968044e-16,
+        "p_perm": 0.000999000999000999,
+        "rho": 0.917676767676768,
+        "p_spearman": 6.737330326663509e-23
+      },
+      "ols_fl_is_modern_ctrl_tot_west": {
+        "beta": -0.00014044790966024728,
+        "se": 4.773369565287927e-05,
+        "t": -2.942322142446047,
+        "p_ols": 0.004890972165807068,
+        "p_perm": 0.00999000999000999,
+        "r2_full": 0.7783971920538861,
+        "r2_ctrl": 0.7407800737353247,
+        "dof": 51
+      },
+      "ols_fl_tot_M_ctrl_modern_west": {
+        "beta": 2.582666699039467e-05,
+        "se": 5.112451624596498e-06,
+        "t": 5.051718605246079,
+        "p_ols": 5.972646650802168e-06,
+        "p_perm": 0.000999000999000999,
+        "r2_full": 0.7783971920538862,
+        "r2_ctrl": 0.6675094895748497,
+        "dof": 51
+      },
+      "residual_modern_pct_drop": -3.3975817163335518,
+      "share_of_notrans_drop_explained_by_sites": 0.5862617297705799,
+      "overlap_tot_M_range": [
+        90.538577,
+        96.117094
+      ],
+      "overlap_n_hist": 15,
+      "overlap_n_mod": 4,
+      "overlap_hist_notrans": 0.004132984076305475,
+      "overlap_mod_notrans": 0.00399541955810249,
+      "overlap_pct_drop": -3.3284550741835006,
+      "overlap_mw_p_notrans": 0.12435500515995872,
+      "overlap_mw_p_het_all": 0.006191950464396285
+    },
+    "stage3_roh_audit": {
+      "all": {
+        "n_segments": 887,
+        "hist_mean_n": 13.68421052631579,
+        "mod_mean_n": 17.416666666666668,
+        "hist_mean_froh": 0.001322898332621777,
+        "mod_mean_froh": 0.0021902673311756113,
+        "pct_change_unadj": 65.56580921673603,
+        "mw_p_unadj": 0.0013157819651568956,
+        "corr_with_tot_M": {
+          "r": -0.2963861447234959,
+          "p": 0.02800617672842131
+        },
+        "ctrl_tot_M_is_modern": {
+          "beta": 0.0006387157961027072,
+          "se": 0.0006657148047713797,
+          "t": 0.9594435808319682,
+          "p_ols": 0.34186199794566924,
+          "p_perm": 0.3226773226773227,
+          "r2_full": 0.11285219752655962,
+          "r2_ctrl": 0.09683949306731254,
+          "dof": 51
+        }
+      },
+      "qual_ge_30": {
+        "n_segments": 580,
+        "hist_mean_n": 8.0,
+        "mod_mean_n": 11.88888888888889,
+        "hist_mean_froh": 0.0010078589686999477,
+        "mod_mean_froh": 0.0018138587151322353,
+        "pct_change_unadj": 79.97148109643197,
+        "mw_p_unadj": 0.0021340267001528704,
+        "corr_with_tot_M": {
+          "r": -0.28660639146547034,
+          "p": 0.033885127785993105
+        },
+        "ctrl_tot_M_is_modern": {
+          "beta": 0.0005981329237292506,
+          "se": 0.0006396470689260432,
+          "t": 0.9350983578076982,
+          "p_ols": 0.35414431248887823,
+          "p_perm": 0.33766233766233766,
+          "r2_full": 0.10536181069827877,
+          "r2_ctrl": 0.09002299442975648,
+          "dof": 51
+        }
+      },
+      "len_ge_50kb": {
+        "n_segments": 49,
+        "hist_mean_n": 0.5789473684210527,
+        "mod_mean_n": 1.0555555555555556,
+        "hist_mean_froh": 0.00029217599494487013,
+        "mod_mean_froh": 0.0007984282011885654,
+        "pct_change_unadj": 173.2696088213963,
+        "mw_p_unadj": 0.09415294884987638,
+        "corr_with_tot_M": {
+          "r": -0.21275875869377342,
+          "p": 0.11886995893212622
+        },
+        "ctrl_tot_M_is_modern": {
+          "beta": 0.00036562361049627195,
+          "se": 0.0006059527131514877,
+          "t": 0.6033863741523776,
+          "p_ols": 0.5489259652178343,
+          "p_perm": 0.5284715284715285,
+          "r2_full": 0.0807000790676129,
+          "r2_ctrl": 0.07413744718871773,
+          "dof": 51
+        }
+      },
+      "len_ge_100kb": {
+        "n_segments": 16,
+        "hist_mean_n": 0.10526315789473684,
+        "mod_mean_n": 0.3888888888888889,
+        "hist_mean_froh": 0.00010117795455810903,
+        "mod_mean_froh": 0.0005195501126084762,
+        "pct_change_unadj": 413.5012955565065,
+        "mw_p_unadj": 0.19633248524286462,
+        "corr_with_tot_M": {
+          "r": -0.1720425745778117,
+          "p": 0.20912126341030465
+        },
+        "ctrl_tot_M_is_modern": {
+          "beta": 0.000370067273910301,
+          "se": 0.0006142294933920486,
+          "t": 0.6024902384068613,
+          "p_ols": 0.549517502628333,
+          "p_perm": 0.5254745254745254,
+          "r2_full": 0.07193142095585037,
+          "r2_ctrl": 0.06532585667938917,
+          "dof": 51
+        }
+      }
+    },
+    "positive_control_chr_length_law": {
+      "len_vs_hist_het": {
+        "n": 22,
+        "r": -0.8657434540355549,
+        "p": 1.950287130173372e-07,
+        "p_perm": 0.000999000999000999,
+        "rho": -0.7323546019198194,
+        "p_spearman": 0.00010653335832204863
+      },
+      "len_vs_mod_het": {
+        "n": 22,
+        "r": -0.8621888941949307,
+        "p": 2.493946290271063e-07,
+        "p_perm": 0.000999000999000999,
+        "rho": -0.7086391869000566,
+        "p_spearman": 0.00022310384900430644
+      },
+      "hist_vs_mod_chr_repro": {
+        "n": 22,
+        "r": 0.9991276873904446,
+        "p": 4.5863797288166864e-29,
+        "p_perm": 0.000999000999000999,
+        "rho": 0.9954827780914738,
+        "p_spearman": 6.26584416722014e-22
+      },
+      "len_vs_sites_pct_drop": {
+        "n": 22,
+        "r": 0.904615512781686,
+        "p": 7.552633499192348e-09,
+        "p_perm": 0.000999000999000999,
+        "rho": 0.7967250141163186,
+        "p_spearman": 9.111567923168132e-06
+      }
+    },
+    "temporal_fst_audit": {
+      "mantel_all_21_pairs": {
+        "n_nodes": 7,
+        "n_pairs": 21,
+        "r": 0.5842896458479991,
+        "p_param": 0.005412405385935465,
+        "p_mantel": 0.000999000999000999
+      },
+      "mantel_hist_15_pairs": {
+        "n_nodes": 6,
+        "n_pairs": 15,
+        "r": 0.6669509393807441,
+        "p_param": 0.006609856273654877,
+        "p_mantel": 0.016983016983016984
+      },
+      "hist_mean_fst": 0.026757066666666662,
+      "mod_pairs_mean_fst": 0.030212,
+      "step_jump": 0.003454933333333337,
+      "mw_U": 0.0,
+      "mw_p": 3.685684800235884e-05,
+      "hist_slope_per_yr": 6.944912657833682e-06,
+      "expected_24yr_drift": 0.00016667790378800836,
+      "step_to_expected_ratio": 20.728202448043398,
+      "within_2023_row_corr": {
+        "n": 6,
+        "r": 0.9424140699639985,
+        "p": 0.004878727523209844,
+        "p_perm": 0.004995004995004995,
+        "rho": 0.942857142857143,
+        "p_spearman": 0.004804664723032055
+      }
+    }
+  },
+  "pillar2_oe_parasite_and_eastern_threats": {
+    "total_monarchs_screened": 63835,
+    "total_main_screened": 58926,
+    "phase_trends": {
+      "Eastern_Migrating": {
+        "n_years": 30,
+        "year_range": [
+          1968,
+          2019
+        ],
+        "total_screened": 11697,
+        "total_infected": 822,
+        "pooled_pre2000": 0.008079847908745247,
+        "pooled_post2000": 0.08391535494631502,
+        "n_pre2000": 2104,
+        "n_post2000": 9593,
+        "fold_change": 10.38575922394393,
+        "fisher_or_post_vs_pre": 11.245515274840022,
+        "fisher_p": 8.139184994713435e-50,
+        "trend": {
+          "n": 30,
+          "r": 0.6683534270169297,
+          "p": 5.4262852031242214e-05,
+          "p_perm": 0.000999000999000999,
+          "rho": 0.7227302549595389,
+          "p_spearman": 6.4680828341185255e-06
+        }
+      },
+      "Eastern_Overwintering": {
+        "n_years": 20,
+        "year_range": [
+          1977,
+          2018
+        ],
+        "total_screened": 24358,
+        "total_infected": 1176,
+        "pooled_pre2000": 0.011304265222760521,
+        "pooled_post2000": 0.0764225291012942,
+        "n_pre2000": 10527,
+        "n_post2000": 13831,
+        "fold_change": 6.760503897893479,
+        "fisher_or_post_vs_pre": 7.237163724108713,
+        "fisher_p": 1.6252638673765798e-143,
+        "trend": {
+          "n": 20,
+          "r": 0.4417951599137906,
+          "p": 0.051146690102807806,
+          "p_perm": 0.056943056943056944,
+          "rho": 0.35966902582067695,
+          "p_spearman": 0.11933406962856737
+        }
+      },
+      "Eastern_Summer breeding": {
+        "n_years": 19,
+        "year_range": [
+          1994,
+          2019
+        ],
+        "total_screened": 4487,
+        "total_infected": 252,
+        "pooled_pre2000": 0.00425531914893617,
+        "pooled_post2000": 0.0799480012999675,
+        "n_pre2000": 1410,
+        "n_post2000": 3077,
+        "fold_change": 18.787780305492362,
+        "fisher_or_post_vs_pre": 20.333451077357825,
+        "fisher_p": 1.9451825430812114e-33,
+        "trend": {
+          "n": 19,
+          "r": 0.5744921464405304,
+          "p": 0.010092031465044393,
+          "p_perm": 0.016983016983016984,
+          "rho": 0.7011847976463691,
+          "p_spearman": 0.0008232688978432982
+        }
+      },
+      "Western_Migrating": {
+        "n_years": 7,
+        "year_range": [
+          2002,
+          2014
+        ],
+        "total_screened": 2564,
+        "total_infected": 499,
+        "pooled_pre2000": NaN,
+        "pooled_post2000": 0.19461778471138846,
+        "n_pre2000": 0,
+        "n_post2000": 2564,
+        "fold_change": NaN,
+        "fisher_or_post_vs_pre": NaN,
+        "fisher_p": NaN,
+        "trend": {
+          "n": 7,
+          "r": -0.9565945354414225,
+          "p": 0.000736445713068093,
+          "p_perm": 0.04095904095904096,
+          "rho": -0.7572401854185359,
+          "p_spearman": 0.04869070616419473
+        }
+      },
+      "Western_Overwintering": {
+        "n_years": 17,
+        "year_range": [
+          1979,
+          2019
+        ],
+        "total_screened": 15114,
+        "total_infected": 2909,
+        "pooled_pre2000": 0.3070615034168565,
+        "pooled_post2000": 0.17300100626983514,
+        "n_pre2000": 2195,
+        "n_post2000": 12919,
+        "fold_change": 0.5634083216057687,
+        "fisher_or_post_vs_pre": 0.47207713467099643,
+        "fisher_p": 1.2009059787630246e-44,
+        "trend": {
+          "n": 17,
+          "r": -0.7765112020773204,
+          "p": 0.0002466683368975935,
+          "p_perm": 0.000999000999000999,
+          "rho": -0.7279411764705883,
+          "p_spearman": 0.0009236465346141359
+        }
+      },
+      "Western_Summer breeding": {
+        "n_years": 8,
+        "year_range": [
+          1990,
+          2014
+        ],
+        "total_screened": 706,
+        "total_infected": 234,
+        "pooled_pre2000": 0.43014705882352944,
+        "pooled_post2000": 0.0,
+        "n_pre2000": 544,
+        "n_post2000": 162,
+        "fold_change": 0.0,
+        "fisher_or_post_vs_pre": 0.0,
+        "fisher_p": 5.922609856482271e-34,
+        "trend": {
+          "n": 8,
+          "r": -0.9820859819817113,
+          "p": 1.4179656052505506e-05,
+          "p_perm": 0.004995004995004995,
+          "rho": -0.8728715609439694,
+          "p_spearman": 0.004659214943993945
+        }
+      }
+    },
+    "western_boom_bust_resolves_a1ca": {
+      "early_1979_2003": {
+        "n_screened": 9607,
+        "prevalence": 0.2462787550744249
+      },
+      "trough_2008_2011": {
+        "n_screened": 1899,
+        "prevalence": 0.04476040021063718,
+        "yr_2009_prev": 0.027818448,
+        "yr_2011_prev": 0.015
+      },
+      "rebound_2015_2016": {
+        "n_screened": 1647,
+        "prevalence": 0.16029143897996356
+      }
+    },
+    "detrended_transmission": {
+      "East_Migrating": {
+        "NABA": {
+          "n": 25,
+          "r": 0.5372275051740649,
+          "p": 0.005618251026798104,
+          "p_perm": 0.006993006993006993,
+          "rho": 0.5553846153846154,
+          "p_spearman": 0.003950971932277814
+        },
+        "NABA_future_t1_ctrl": {
+          "n": 18,
+          "r": 0.19580585379127513,
+          "p": 0.43616958473315826,
+          "p_perm": 0.41358641358641357,
+          "rho": 0.18059855521155832,
+          "p_spearman": 0.47328926682499955
+        },
+        "SummerTEMP": {
+          "n": 30,
+          "r": 0.3838457350285507,
+          "p": 0.03625546288475817,
+          "p_perm": 0.04295704295704296,
+          "rho": 0.2956618464961067,
+          "p_spearman": 0.11267267277169841
+        },
+        "SummerTEMP_future_t1_ctrl": {
+          "n": 21,
+          "r": -0.061678813772577064,
+          "p": 0.7905526874476176,
+          "p_perm": 0.7892107892107892,
+          "rho": -0.11168831168831168,
+          "p_spearman": 0.6298112160877903
+        },
+        "BreedLength": {
+          "n": 24,
+          "r": 0.16311478429118678,
+          "p": 0.4463229616865063,
+          "p_perm": 0.46053946053946054,
+          "rho": 0.24608695652173912,
+          "p_spearman": 0.24639464844484835
+        },
+        "BreedLength_future_t1_ctrl": {
+          "n": 18,
+          "r": -0.542494354460584,
+          "p": 0.020014751448355225,
+          "p_perm": 0.01998001998001998,
+          "rho": -0.5314757481940144,
+          "p_spearman": 0.023216334307843877
+        },
+        "OverwintPopEst": {
+          "n": 21,
+          "r": -0.01201066604775327,
+          "p": 0.9587907513581809,
+          "p_perm": 0.9600399600399601,
+          "rho": 0.04155844155844156,
+          "p_spearman": 0.858047776266044
+        },
+        "OverwintPopEst_future_t1_ctrl": {
+          "n": 18,
+          "r": -0.15081311246290732,
+          "p": 0.5502779886690454,
+          "p_perm": 0.5404595404595405,
+          "rho": -0.1331269349845201,
+          "p_spearman": 0.5984607651208831
+        }
+      },
+      "East_Overwintering": {
+        "NABA": {
+          "n": 20,
+          "r": 0.6311352764014846,
+          "p": 0.0028436296119487125,
+          "p_perm": 0.005994005994005994,
+          "rho": 0.58796992481203,
+          "p_spearman": 0.006400170876195395
+        },
+        "NABA_future_t1_ctrl": {
+          "n": 13,
+          "r": 0.0991842860108402,
+          "p": 0.747167514244496,
+          "p_perm": 0.7742257742257742,
+          "rho": 0.19780219780219782,
+          "p_spearman": 0.5171309114848299
+        },
+        "SummerTEMP": {
+          "n": 20,
+          "r": 0.3279489663001863,
+          "p": 0.1580699382127193,
+          "p_perm": 0.14585414585414586,
+          "rho": 0.35187969924812035,
+          "p_spearman": 0.12814195208704127
+        },
+        "SummerTEMP_future_t1_ctrl": {
+          "n": 13,
+          "r": -0.17153770467146945,
+          "p": 0.5752407540371998,
+          "p_perm": 0.5644355644355644,
+          "rho": -0.12637362637362637,
+          "p_spearman": 0.6807854750709491
+        },
+        "BreedLength": {
+          "n": 17,
+          "r": 0.16008098334760723,
+          "p": 0.5393902695907582,
+          "p_perm": 0.5374625374625375,
+          "rho": 0.07598039215686275,
+          "p_spearman": 0.7719448512425435
+        },
+        "BreedLength_future_t1_ctrl": {
+          "n": 11,
+          "r": -0.21182014556638978,
+          "p": 0.5317984112385917,
+          "p_perm": 0.5574425574425574,
+          "rho": -0.1272727272727273,
+          "p_spearman": 0.709214625773305
+        },
+        "OverwintPopEst": {
+          "n": 15,
+          "r": -0.09193348676000875,
+          "p": 0.7445315720179453,
+          "p_perm": 0.7552447552447552,
+          "rho": -0.028571428571428564,
+          "p_spearman": 0.9194899083821858
+        },
+        "OverwintPopEst_future_t1_ctrl": {
+          "n": 11,
+          "r": -0.15867725136635522,
+          "p": 0.6412151090631268,
+          "p_perm": 0.5904095904095904,
+          "rho": -0.4000000000000001,
+          "p_spearman": 0.22286835013352
+        }
+      },
+      "West_Overwintering": {
+        "NABA": {
+          "n": 17,
+          "r": 0.6117859942350113,
+          "p": 0.009057035901824896,
+          "p_perm": 0.005994005994005994,
+          "rho": 0.5171568627450981,
+          "p_spearman": 0.03351135213888932
+        },
+        "NABA_future_t1_ctrl": {
+          "n": 9,
+          "r": 0.5263361130285438,
+          "p": 0.1454813930271542,
+          "p_perm": 0.15584415584415584,
+          "rho": 0.5,
+          "p_spearman": 0.1704706607870538
+        },
+        "SummerTEMP": {
+          "n": 17,
+          "r": 0.23427865559927244,
+          "p": 0.3654298828001995,
+          "p_perm": 0.3856143856143856,
+          "rho": 0.19607843137254904,
+          "p_spearman": 0.4507049808818775
+        },
+        "SummerTEMP_future_t1_ctrl": {
+          "n": 9,
+          "r": 0.18629976287983283,
+          "p": 0.6312795591378544,
+          "p_perm": 0.5984015984015985,
+          "rho": 0.35,
+          "p_spearman": 0.35581957250178897
+        },
+        "BreedLength": {
+          "n": 16,
+          "r": 0.21136303695753034,
+          "p": 0.4319782009563975,
+          "p_perm": 0.4145854145854146,
+          "rho": 0.2352941176470588,
+          "p_spearman": 0.3803558011886571
+        },
+        "BreedLength_future_t1_ctrl": {
+          "n": 9,
+          "r": 0.08949352381898767,
+          "p": 0.818897721597118,
+          "p_perm": 0.8161838161838162,
+          "rho": -0.049999999999999996,
+          "p_spearman": 0.8983528043506303
+        },
+        "OverwintPopEst": {
+          "n": 14,
+          "r": 0.19725532240259602,
+          "p": 0.4990791629464751,
+          "p_perm": 0.4955044955044955,
+          "rho": 0.3186813186813187,
+          "p_spearman": 0.26678496081136144
+        },
+        "OverwintPopEst_future_t1_ctrl": {
+          "n": 8,
+          "r": 0.4302139652335384,
+          "p": 0.2873544511858356,
+          "p_perm": 0.30569430569430567,
+          "rho": 0.28571428571428575,
+          "p_spearman": 0.49272624501695717
+        }
+      }
+    },
+    "migratory_culling_audit": {
+      "n_matched_years": 14,
+      "med_migrating": 0.0795171905,
+      "med_overwintering": 0.056451613,
+      "med_diff_ow_minus_mig": -0.009028918,
+      "wilcoxon_p": 0.3258056640625,
+      "stmarks_2006_2019_n": 4909,
+      "stmarks_pooled_prev": 0.0765940110002037
+    },
+    "eastern_threat_confounding_audit": {
+      "PropInfected": {
+        "n": 19,
+        "no_year_ctrl": {
+          "beta": -6.6105642105536795,
+          "se": 4.801209164828636,
+          "t": -1.3768540348084632,
+          "p_ols": 0.18751844651286445,
+          "p_perm": 0.18081918081918083,
+          "r2_full": 0.2411867145365829,
+          "r2_ctrl": 0.15128028588781506,
+          "dof": 16,
+          "loyo_base": -0.11031720144786994,
+          "loyo_full": -0.09092442710309445
+        },
+        "with_year_ctrl": {
+          "beta": -1.4966737559329344,
+          "se": 4.354346744351091,
+          "t": -0.3437194701764563,
+          "p_ols": 0.7358278718249699,
+          "p_perm": 0.7622377622377622,
+          "r2_full": 0.5118882585382356,
+          "r2_ctrl": 0.5080437904263118,
+          "dof": 15,
+          "loyo_base": 0.24908775616110046,
+          "loyo_full": 0.16860181900699045
+        },
+        "future_t1_ctrl_with_year": {
+          "beta": 4.836684247394586,
+          "se": 3.950584017791901,
+          "t": 1.2242960093019242,
+          "p_ols": 0.24433326557542331,
+          "p_perm": 0.25774225774225773,
+          "r2_full": 0.5474679338238804,
+          "r2_ctrl": 0.49094288056662383,
+          "dof": 12
+        }
+      },
+      "PropCont": {
+        "n": 19,
+        "no_year_ctrl": {
+          "beta": -4.532873155387069,
+          "se": 1.6486205771900115,
+          "t": -2.7494944671339216,
+          "p_ols": 0.01424886808142782,
+          "p_perm": 0.02097902097902098,
+          "r2_full": 0.4236130341626333,
+          "r2_ctrl": 0.15128028588781506,
+          "dof": 16,
+          "loyo_base": -0.11031720144786994,
+          "loyo_full": 0.05472769650581266
+        },
+        "with_year_ctrl": {
+          "beta": -2.8097450810846762,
+          "se": 1.588468056099189,
+          "t": -1.7688395245319473,
+          "p_ols": 0.09724451372300233,
+          "p_perm": 0.0969030969030969,
+          "r2_full": 0.5929490156168425,
+          "r2_ctrl": 0.5080437904263118,
+          "dof": 15,
+          "loyo_base": 0.24908775616110046,
+          "loyo_full": 0.22298920833194014
+        },
+        "future_t1_ctrl_with_year": {
+          "beta": -1.7610919071165292,
+          "se": 1.6210155687643537,
+          "t": -1.086412703894603,
+          "p_ols": 0.2986381271990292,
+          "p_perm": 0.3176823176823177,
+          "r2_full": 0.5365288438085309,
+          "r2_ctrl": 0.49094288056662383,
+          "dof": 12
+        }
+      },
+      "glyph": {
+        "n": 19,
+        "no_year_ctrl": {
+          "beta": -2.2387036621094603,
+          "se": 0.5904733459548107,
+          "t": -3.7913712404569564,
+          "p_ols": 0.001601627854035809,
+          "p_perm": 0.002997002997002997,
+          "r2_full": 0.5529303439926003,
+          "r2_ctrl": 0.15128028588781506,
+          "dof": 16,
+          "loyo_base": -0.11031720144786994,
+          "loyo_full": 0.317392713047682
+        },
+        "with_year_ctrl": {
+          "beta": -1.5340875879041584,
+          "se": 1.0009129548148408,
+          "t": -1.532688312729402,
+          "p_ols": 0.14617019765054198,
+          "p_perm": 0.16983016983016982,
+          "r2_full": 0.5746563850622652,
+          "r2_ctrl": 0.5080437904263118,
+          "dof": 15,
+          "loyo_base": 0.24908775616110046,
+          "loyo_full": 0.27423586811388667
+        },
+        "future_t1_ctrl_with_year": {
+          "beta": -0.5108134982539181,
+          "se": 1.1442403357473976,
+          "t": -0.4464215097960725,
+          "p_ols": 0.6621201470557123,
+          "p_perm": 0.6273726273726273,
+          "r2_full": 0.5820387667172382,
+          "r2_ctrl": 0.5760890239443945,
+          "dof": 14
+        }
+      },
+      "dense": {
+        "n": 19,
+        "no_year_ctrl": {
+          "beta": 0.14490897050415513,
+          "se": 0.028632580677685194,
+          "t": 5.060981828197203,
+          "p_ols": 0.00011574684617688126,
+          "p_perm": 0.000999000999000999,
+          "r2_full": 0.673675530045137,
+          "r2_ctrl": 0.15128028588781506,
+          "dof": 16,
+          "loyo_base": -0.11031720144786994,
+          "loyo_full": 0.5057878571456031
+        },
+        "with_year_ctrl": {
+          "beta": 0.19841656646764344,
+          "se": 0.06689356621104052,
+          "t": 2.9661532148198666,
+          "p_ols": 0.009612520738884597,
+          "p_perm": 0.011988011988011988,
+          "r2_full": 0.6899183535914228,
+          "r2_ctrl": 0.5080437904263118,
+          "dof": 15,
+          "loyo_base": 0.24908775616110046,
+          "loyo_full": 0.508811376799744
+        },
+        "future_t1_ctrl_with_year": {
+          "beta": 0.17746899021157525,
+          "se": 0.06939357170185398,
+          "t": 2.557426946894475,
+          "p_ols": 0.022786714645930177,
+          "p_perm": 0.029970029970029972,
+          "r2_full": 0.7110696846744069,
+          "r2_ctrl": 0.5760890239443945,
+          "dof": 14
+        }
+      },
+      "diffPCP": {
+        "n": 19,
+        "no_year_ctrl": {
+          "beta": -0.0016368128574193175,
+          "se": 0.0032663562691417724,
+          "t": -0.50111277599531,
+          "p_ols": 0.6231155952401023,
+          "p_perm": 0.6003996003996004,
+          "r2_full": 0.16439479694287784,
+          "r2_ctrl": 0.15128028588781506,
+          "dof": 16,
+          "loyo_base": -0.11031720144786994,
+          "loyo_full": -0.3663917555210019
+        },
+        "with_year_ctrl": {
+          "beta": 0.001949298024692181,
+          "se": 0.002760450412388559,
+          "t": 0.7061521612357076,
+          "p_ols": 0.49091693341942094,
+          "p_perm": 0.5074925074925075,
+          "r2_full": 0.5238719032251218,
+          "r2_ctrl": 0.5080437904263118,
+          "dof": 15,
+          "loyo_base": 0.24908775616110046,
+          "loyo_full": 0.09387099856636072
+        },
+        "future_t1_ctrl_with_year": {
+          "beta": -0.002012786410663936,
+          "se": 0.0025288505435410737,
+          "t": -0.7959293663300052,
+          "p_ols": 0.43936109535732093,
+          "p_perm": 0.4355644355644356,
+          "r2_full": 0.59444068592381,
+          "r2_ctrl": 0.5760890239443945,
+          "dof": 14
+        }
+      },
+      "SummerTEMP": {
+        "n": 19,
+        "no_year_ctrl": {
+          "beta": -0.18685998295247092,
+          "se": 0.3690913328453519,
+          "t": -0.5062703085221583,
+          "p_ols": 0.6195713409709526,
+          "p_perm": 0.6373626373626373,
+          "r2_full": 0.16466186122167503,
+          "r2_ctrl": 0.15128028588781506,
+          "dof": 16,
+          "loyo_base": -0.11031720144786994,
+          "loyo_full": -0.1886842821203245
+        },
+        "with_year_ctrl": {
+          "beta": 0.28489938521401864,
+          "se": 0.31617509325709026,
+          "t": 0.9010810506264625,
+          "p_ols": 0.3817854422081261,
+          "p_perm": 0.3726273726273726,
+          "r2_full": 0.5333058531186257,
+          "r2_ctrl": 0.5080437904263118,
+          "dof": 15,
+          "loyo_base": 0.24908775616110046,
+          "loyo_full": 0.22266604156820036
+        },
+        "future_t1_ctrl_with_year": {
+          "beta": 0.03211880522894117,
+          "se": 0.29700514646329856,
+          "t": 0.10814225144381512,
+          "p_ols": 0.915670007881458,
+          "p_perm": 0.9040959040959041,
+          "r2_full": 0.4914385053818979,
+          "r2_ctrl": 0.49094288056662383,
+          "dof": 12
+        }
+      }
+    },
+    "mexican_supercolony_audit": {
+      "n_supercolonies": 13,
+      "between_colony_spearman_rho": -0.20329670329670327,
+      "between_colony_spearman_p": 0.5053147342962485,
+      "reserve_mean_dense_1994_2003": 80.76451511399999,
+      "reserve_mean_dense_2004_2018": 73.221511116,
+      "worst_deforestation": [
+        {
+          "supercolony": "IC Crescencio Morales",
+          "forest_chg": -57.57575757000001,
+          "mean_ha": 0.048
+        },
+        {
+          "supercolony": "E La Mesa",
+          "forest_chg": -11.997169079999999,
+          "mean_ha": 0.09466666666666666
+        },
+        {
+          "supercolony": "PP San Andres",
+          "forest_chg": -11.049723749999998,
+          "mean_ha": 0.08333333333333333
+        }
+      ],
+      "top_reforestation": [
+        {
+          "supercolony": "IC Carpinteros",
+          "forest_chg": 11.239518050000001,
+          "mean_ha": 0.11333333333333333
+        },
+        {
+          "supercolony": "E Contepec",
+          "forest_chg": 10.207220589999991,
+          "mean_ha": 0.007333333333333333
+        },
+        {
+          "supercolony": "Cerro Pelon W",
+          "forest_chg": 7.754793169999999,
+          "mean_ha": 0.5633333333333334
+        }
+      ]
+    }
+  },
+  "pillar3_western_metapopulation_and_extremes": {
+    "n_coastal_sites": 376,
+    "n_core25_sites": 48,
+    "n_core20_sites": 94,
+    "latitudinal_shift_29yr": {
+      "eff_lat": {
+        "slope_per_decade": 0.14310543432370793,
+        "early_1997_2001": 34.822975156148814,
+        "late_2021_2025": 35.31249202250514,
+        "val_2025": 35.399462809917345,
+        "n": 29,
+        "r": 0.4520009499054862,
+        "p": 0.01383138927997894,
+        "p_perm": 0.013986013986013986,
+        "rho": 0.4266009852216748,
+        "p_spearman": 0.021010598780096822
+      },
+      "wlat_all": {
+        "slope_per_decade": 0.1334593659941574,
+        "early_1997_2001": 35.393863035699965,
+        "late_2021_2025": 35.67138092633889,
+        "val_2025": 36.66068103306464,
+        "n": 29,
+        "r": 0.29316540741345887,
+        "p": 0.12272479353668969,
+        "p_perm": 0.12287712287712288,
+        "rho": 0.2162561576354679,
+        "p_spearman": 0.2598501118653223
+      },
+      "wlat_core25": {
+        "slope_per_decade": 0.18479834947637735,
+        "early_1997_2001": 35.701467789829486,
+        "late_2021_2025": 36.06679856910656,
+        "val_2025": 36.74766018907563,
+        "n": 29,
+        "r": 0.4451528491289214,
+        "p": 0.015528188492398915,
+        "p_perm": 0.014985014985014986,
+        "rho": 0.3763546798029556,
+        "p_spearman": 0.04419311286238027
+      },
+      "n_share_all": {
+        "slope_per_decade": 0.04147876644676532,
+        "early_1997_2001": 0.3014614428740588,
+        "late_2021_2025": 0.390350437233128,
+        "val_2025": 0.7811317650929429,
+        "n": 29,
+        "r": 0.24259080582506065,
+        "p": 0.20480903946755863,
+        "p_perm": 0.2047952047952048,
+        "rho": 0.17093596059113297,
+        "p_spearman": 0.3753062580203266
+      },
+      "n_share_core25": {
+        "slope_per_decade": 0.07882375858669913,
+        "early_1997_2001": 0.39346677237377137,
+        "late_2021_2025": 0.5668780547074036,
+        "val_2025": 0.882484243697479,
+        "n": 29,
+        "r": 0.4505385125267254,
+        "p": 0.014180146340004123,
+        "p_perm": 0.011988011988011988,
+        "rho": 0.3576354679802955,
+        "p_spearman": 0.05681246012861612
+      }
+    },
+    "zone_declines_core20": [
+      {
+        "zone": "South (<34.8N)",
+        "n": 37,
+        "mean_pct_yr": -12.575608616322494,
+        "med_pct_yr": -11.431926836882278
+      },
+      {
+        "zone": "Central (34.8-36N)",
+        "n": 22,
+        "mean_pct_yr": -10.908539382169467,
+        "med_pct_yr": -11.563560426313764
+      },
+      {
+        "zone": "North (>=36N)",
+        "n": 35,
+        "mean_pct_yr": -8.914484364425839,
+        "med_pct_yr": -9.657655896080641
+      }
+    ],
+    "north_south_synchrony": {
+      "n": 28,
+      "r": 0.8904981454120102,
+      "p": 2.2113141606989966e-10,
+      "p_perm": 0.000999000999000999,
+      "rho": 0.7449370552818828,
+      "p_spearman": 5.445094764913237e-06
+    },
+    "county_spatial_synchrony_mantel": {
+      "counties": [
+        "Marin",
+        "Alameda",
+        "Santa Cruz",
+        "Monterey",
+        "San Luis Obispo",
+        "Santa Barbara",
+        "Ventura",
+        "Los Angeles",
+        "Orange",
+        "San Diego"
+      ],
+      "mean_pairwise_r": 0.36291811700773735,
+      "min_r": -0.47233037522821486,
+      "max_r": 0.9275762199837128,
+      "n_nodes": 10,
+      "n_pairs": 45,
+      "r": -0.5618451387952828,
+      "p_param": 5.9202741786268566e-05,
+      "p_mantel": 0.000999000999000999
+    },
+    "site_level_winter_survival": {
+      "n_site_winters": 543,
+      "median_hist_cap_split": 7.759614150696903,
+      "spearman_ret_vs_pre2016_cap": {
+        "rho": 0.19330140633177242,
+        "p": 5.709874237396688e-06
+      },
+      "small_groves_n": 270,
+      "large_groves_n": 273,
+      "small_med_ret": 0.14226032228310997,
+      "large_med_ret": 0.33214667141331433,
+      "ret_ratio_fold": 2.3347808164831414,
+      "mw_p_ret_ratio": 0.007007720634697358,
+      "small_extirpation_rate": 0.24074074074074073,
+      "large_extirpation_rate": 0.1684981684981685,
+      "extirpation_fisher_or": 0.6391053880040665,
+      "extirpation_fisher_p": 0.04305408934606389,
+      "small_ge25pct_rate": 0.4111111111111111,
+      "large_ge25pct_rate": 0.5421245421245421,
+      "ge25pct_fisher_or": 1.696,
+      "ge25pct_fisher_p": 0.002621824444319497,
+      "within_yr_rank_ols_fl_ctrl_lat_yr": {
+        "beta": 0.02079363361775586,
+        "se": 0.005712367443812081,
+        "t": 3.6401078576064907,
+        "p_ols": 0.0002991881788701025,
+        "p_perm": 0.001998001998001998,
+        "r2_full": 0.028781694931796498,
+        "r2_ctrl": 0.004546258641737078,
+        "dof": 531
+      },
+      "pseudocount_log_pitfall_ols_fl": {
+        "beta": 0.033004996649755286,
+        "se": 0.04307665885006766,
+        "t": 0.7661921219245964,
+        "p_ols": 0.4439024592471359,
+        "p_perm": 0.43756243756243757,
+        "r2_full": 0.08966887725911221,
+        "r2_ctrl": 0.08866245499859782,
+        "dof": 531
+      },
+      "storm_2022_23": {
+        "n_sites": 83,
+        "small_med_ret": 0.04861778506416417,
+        "large_med_ret": 0.05945945945945946,
+        "small_extirpation": 0.391304347826087,
+        "large_extirpation": 0.2702702702702703,
+        "mw_p": 0.3477720188784963
+      },
+      "by_season": [
+        {
+          "year": 2016,
+          "n_sites": 38,
+          "med_site_ret": 0.339672904679877,
+          "total_sum_ret": 0.5739465383491643,
+          "extirpation_rate": 0.13157894736842105,
+          "small_med_ret": 0.16919615773508595,
+          "large_med_ret": 0.5880027825631671
+        },
+        {
+          "year": 2017,
+          "n_sites": 69,
+          "med_site_ret": 0.01,
+          "total_sum_ret": 0.501100768060029,
+          "extirpation_rate": 0.37681159420289856,
+          "small_med_ret": 0.003652073732718894,
+          "large_med_ret": 0.031725725981834464
+        },
+        {
+          "year": 2018,
+          "n_sites": 50,
+          "med_site_ret": 0.203812893081761,
+          "total_sum_ret": 0.6287770372490493,
+          "extirpation_rate": 0.2,
+          "small_med_ret": 0.06854219948849105,
+          "large_med_ret": 0.645190173527038
+        },
+        {
+          "year": 2019,
+          "n_sites": 37,
+          "med_site_ret": 0.10619469026548672,
+          "total_sum_ret": 0.5467764456642111,
+          "extirpation_rate": 0.21621621621621623,
+          "small_med_ret": 0.19245858761987794,
+          "large_med_ret": 0.10619469026548672
+        },
+        {
+          "year": 2020,
+          "n_sites": 15,
+          "med_site_ret": 0.53,
+          "total_sum_ret": 0.6715953307392996,
+          "extirpation_rate": 0.13333333333333333,
+          "small_med_ret": 0.4,
+          "large_med_ret": 0.565
+        },
+        {
+          "year": 2021,
+          "n_sites": 85,
+          "med_site_ret": 0.46174142480211083,
+          "total_sum_ret": 0.6154192489008952,
+          "extirpation_rate": 0.09411764705882353,
+          "small_med_ret": 0.46174142480211083,
+          "large_med_ret": 0.47072504655588554
+        },
+        {
+          "year": 2022,
+          "n_sites": 83,
+          "med_site_ret": 0.05945945945945946,
+          "total_sum_ret": 0.46759457669380916,
+          "extirpation_rate": 0.3373493975903614,
+          "small_med_ret": 0.04861778506416417,
+          "large_med_ret": 0.05945945945945946
+        },
+        {
+          "year": 2023,
+          "n_sites": 92,
+          "med_site_ret": 0.23203551912568304,
+          "total_sum_ret": 0.7900349366265843,
+          "extirpation_rate": 0.16304347826086957,
+          "small_med_ret": 0.175,
+          "large_med_ret": 0.4155614500442087
+        },
+        {
+          "year": 2024,
+          "n_sites": 36,
+          "med_site_ret": 0.31666666666666665,
+          "total_sum_ret": 0.5411383488306565,
+          "extirpation_rate": 0.16666666666666666,
+          "small_med_ret": 0.24973794549266248,
+          "large_med_ret": 0.4298780487804878
+        },
+        {
+          "year": 2025,
+          "n_sites": 38,
+          "med_site_ret": 0.37764705882352945,
+          "total_sum_ret": 0.591391623238757,
+          "extirpation_rate": 0.07894736842105263,
+          "small_med_ret": 0.21875,
+          "large_med_ret": 0.4
+        }
+      ]
+    },
+    "nonlinear_extreme_event_audit": {
+      "n_transitions": 28,
+      "ricker_base_r2": 0.2350304293703318,
+      "ricker_base_loyo_r2": -0.2004017016577868,
+      "ricker_beta": -0.48111922734851253,
+      "ricker_p": 0.008932678112237774,
+      "candidates": {
+        "log10_fire_acres": {
+          "bivariate": {
+            "n": 28,
+            "r": -0.14275317120120318,
+            "p": 0.46865843791373263,
+            "p_perm": 0.47352647352647353,
+            "rho": -0.3234811165845649,
+            "p_spearman": 0.09312246891180387
+          },
+          "ricker_ctrl": {
+            "beta": -1.2110098049289366,
+            "se": 0.5968123073708125,
+            "t": -2.02913007988039,
+            "p_ols": 0.053220208826822595,
+            "p_perm": 0.055944055944055944,
+            "r2_full": 0.34320166963399446,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.2840434882068239,
+          "loyo_delta": -0.08364178654903709,
+          "future_t1_ctrl": {
+            "beta": -0.8698151885788779,
+            "se": 0.6113676009092553,
+            "t": -1.4227368072584266,
+            "p_ols": 0.16768131302931896,
+            "p_perm": 0.16883116883116883,
+            "r2_full": 0.3089026596559533,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.348717191243185
+          }
+        },
+        "cv_days_38C": {
+          "bivariate": {
+            "n": 28,
+            "r": -0.02861547632018907,
+            "p": 0.8850704071849025,
+            "p_perm": 0.8901098901098901,
+            "rho": -0.015618589760650057,
+            "p_spearman": 0.937126152238176
+          },
+          "ricker_ctrl": {
+            "beta": -0.037179297964058944,
+            "se": 0.026543717470222366,
+            "t": -1.4006816492741805,
+            "p_ols": 0.17359976452037632,
+            "p_perm": 0.1978021978021978,
+            "r2_full": 0.29069417127906194,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.27074769732370907,
+          "loyo_delta": -0.07034599566592226,
+          "future_t1_ctrl": {
+            "beta": -0.024277475685992922,
+            "se": 0.030416555603904008,
+            "t": -0.7981664986050186,
+            "p_ols": 0.4326012322210339,
+            "p_perm": 0.4075924075924076,
+            "r2_full": 0.2699926665828344,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.3765779195549883
+          }
+        },
+        "cv_days_40C": {
+          "bivariate": {
+            "n": 28,
+            "r": 0.010127820410140598,
+            "p": 0.9592066207412888,
+            "p_perm": 0.9590409590409591,
+            "rho": -0.10487405734769187,
+            "p_spearman": 0.5953434288928751
+          },
+          "ricker_ctrl": {
+            "beta": -0.027245577509273256,
+            "se": 0.028961842201515767,
+            "t": -0.9407404860401909,
+            "p_ols": 0.3558397175450347,
+            "p_perm": 0.3936063936063936,
+            "r2_full": 0.26118428869554255,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.44641820724149084,
+          "loyo_delta": -0.24601650558370403,
+          "future_t1_ctrl": {
+            "beta": -0.026402007957135765,
+            "se": 0.030862484488754675,
+            "t": -0.8554725387308281,
+            "p_ols": 0.4007497063315837,
+            "p_perm": 0.3756243756243756,
+            "r2_full": 0.27278979257306135,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.4174414689436441
+          }
+        },
+        "cv_fall_days_35C": {
+          "bivariate": {
+            "n": 28,
+            "r": -0.22850681745380771,
+            "p": 0.24217372349374244,
+            "p_perm": 0.23676323676323677,
+            "rho": -0.1572388066904703,
+            "p_spearman": 0.4242412565628686
+          },
+          "ricker_ctrl": {
+            "beta": -0.06833513211829917,
+            "se": 0.046529700943214396,
+            "t": -1.4686346727587283,
+            "p_ols": 0.15440322563449194,
+            "p_perm": 0.16883116883116883,
+            "r2_full": 0.295786785100141,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.22323936353919072,
+          "loyo_delta": -0.022837661881403903,
+          "future_t1_ctrl": {
+            "beta": 0.03997824329691957,
+            "se": 0.05088959485346431,
+            "t": 0.7855877692097218,
+            "p_ols": 0.4397962964851932,
+            "p_perm": 0.4405594405594406,
+            "r2_full": 0.26940190253679974,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.39297006345093943
+          }
+        },
+        "cv_fall_tmax": {
+          "bivariate": {
+            "n": 28,
+            "r": -0.32007208415639393,
+            "p": 0.09682297912190949,
+            "p_perm": 0.0899100899100899,
+            "rho": -0.17898193760262726,
+            "p_spearman": 0.3621410708595082
+          },
+          "ricker_ctrl": {
+            "beta": -0.28327946748885147,
+            "se": 0.14727962509312273,
+            "t": -1.9234124700530575,
+            "p_ols": 0.06588786843315868,
+            "p_perm": 0.07492507492507493,
+            "r2_full": 0.33363895129934995,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.1765889762479158,
+          "loyo_delta": 0.023812725409871005,
+          "future_t1_ctrl": {
+            "beta": 0.1921245527826167,
+            "se": 0.16421815237261295,
+            "t": 1.1699349311072738,
+            "p_ols": 0.2535146199247029,
+            "p_perm": 0.24975024975024976,
+            "r2_full": 0.29104732403329536,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.3538306131992639
+          }
+        },
+        "cv_fall_vpd": {
+          "bivariate": {
+            "n": 28,
+            "r": -0.28253104806972756,
+            "p": 0.1451927503387399,
+            "p_perm": 0.14985014985014986,
+            "rho": -0.24247400109469072,
+            "p_spearman": 0.21379096244194176
+          },
+          "ricker_ctrl": {
+            "beta": -0.946356803373195,
+            "se": 0.5551803510106957,
+            "t": -1.70459347426538,
+            "p_ols": 0.10066910710919784,
+            "p_perm": 0.11388611388611389,
+            "r2_full": 0.3146819062017715,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.2776905828191729,
+          "loyo_delta": -0.0772888811613861,
+          "future_t1_ctrl": {
+            "beta": 0.6482506286169586,
+            "se": 0.6115648836091426,
+            "t": 1.0599866767877768,
+            "p_ols": 0.2997022776376612,
+            "p_perm": 0.2837162837162837,
+            "r2_full": 0.2841287945140296,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.3826680727193472
+          }
+        },
+        "cv_sf_rh": {
+          "bivariate": {
+            "n": 28,
+            "r": 0.2005699054277192,
+            "p": 0.3061304930997554,
+            "p_perm": 0.3016983016983017,
+            "rho": 0.2660098522167488,
+            "p_spearman": 0.17124417696534847
+          },
+          "ricker_ctrl": {
+            "beta": 0.13574567951502214,
+            "se": 0.06648966020327844,
+            "t": 2.0416058542036115,
+            "p_ols": 0.05187743841954722,
+            "p_perm": 0.060939060939060936,
+            "r2_full": 0.3443452416779166,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.20862878500481208,
+          "loyo_delta": -0.008227083347025266,
+          "future_t1_ctrl": {
+            "beta": 0.010006843382494357,
+            "se": 0.08069445207500903,
+            "t": 0.12400906289310396,
+            "p_ols": 0.9023408684612696,
+            "p_perm": 0.8901098901098901,
+            "r2_full": 0.2510948021366409,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.4299544528448449
+          }
+        },
+        "cv_sf_vpd": {
+          "bivariate": {
+            "n": 28,
+            "r": -0.16239963856337902,
+            "p": 0.40899640986266084,
+            "p_perm": 0.3986013986013986,
+            "rho": -0.13793103448275862,
+            "p_spearman": 0.48396280674000086
+          },
+          "ricker_ctrl": {
+            "beta": -1.357777775323609,
+            "se": 0.6730747351561379,
+            "t": -2.017276395033065,
+            "p_ols": 0.05452445529567545,
+            "p_perm": 0.056943056943056944,
+            "r2_full": 0.3421179453750113,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.22210708029478043,
+          "loyo_delta": -0.021705378636993622,
+          "future_t1_ctrl": {
+            "beta": -0.20602285181582555,
+            "se": 0.8182381901775176,
+            "t": -0.2517883597820442,
+            "p_ols": 0.8033482595567097,
+            "p_perm": 0.7932067932067932,
+            "r2_full": 0.2525892617850388,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.40381619924630163
+          }
+        },
+        "cst_win_rain_ge25": {
+          "bivariate": {
+            "n": 28,
+            "r": 0.054063050148303385,
+            "p": 0.7846751047113607,
+            "p_perm": 0.7612387612387612,
+            "rho": 0.29912395779938844,
+            "p_spearman": 0.12203212093485595
+          },
+          "ricker_ctrl": {
+            "beta": 0.114039748693151,
+            "se": 0.10969514191962915,
+            "t": 1.0396061912815158,
+            "p_ols": 0.30847349003164415,
+            "p_perm": 0.3166833166833167,
+            "r2_full": 0.2667305767576572,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.17584667881136085,
+          "loyo_delta": 0.024555022846425967,
+          "future_t1_ctrl": {
+            "beta": 0.05973207569117846,
+            "se": 0.12669374711664413,
+            "t": 0.4714682219966582,
+            "p_ols": 0.6415642527984359,
+            "p_perm": 0.6663336663336663,
+            "r2_full": 0.25749186690140347,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.3853888797592495
+          }
+        },
+        "cst_win_max_rain": {
+          "bivariate": {
+            "n": 28,
+            "r": 0.2324121146977292,
+            "p": 0.23399861865956448,
+            "p_perm": 0.22477522477522477,
+            "rho": 0.16420361247947454,
+            "p_spearman": 0.4037408782351271
+          },
+          "ricker_ctrl": {
+            "beta": 0.014520400177957138,
+            "se": 0.009652819442608112,
+            "t": 1.5042651801672824,
+            "p_ols": 0.14504283170263896,
+            "p_perm": 0.13786213786213786,
+            "r2_full": 0.2985229091335695,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.15569558198495947,
+          "loyo_delta": 0.04470611967282734,
+          "future_t1_ctrl": {
+            "beta": -0.000318938541996161,
+            "se": 0.010752017197310613,
+            "t": -0.02966313540457661,
+            "p_ols": 0.9765810088335029,
+            "p_perm": 0.974025974025974,
+            "r2_full": 0.2506424067752019,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.43597008962857253
+          }
+        },
+        "cst_win_wind_ge12": {
+          "bivariate": {
+            "n": 28,
+            "r": 0.06693218804522096,
+            "p": 0.7350586246138651,
+            "p_perm": 0.6913086913086913,
+            "rho": 0.06585796266555176,
+            "p_spearman": 0.7391637080233167
+          },
+          "ricker_ctrl": {
+            "beta": 0.08450700440318994,
+            "se": 0.30119338148123237,
+            "t": 0.2805739089869597,
+            "p_ols": 0.7813460498292875,
+            "p_perm": 0.7582417582417582,
+            "r2_full": 0.2374316569848448,
+            "r2_ctrl": 0.2350304293703318,
+            "dof": 25
+          },
+          "loyo_r2": -0.23435399073179486,
+          "loyo_delta": -0.033952289074008046,
+          "future_t1_ctrl": {
+            "beta": -0.6820431892249824,
+            "se": 0.37368042204268587,
+            "t": -1.8252045036147813,
+            "p_ols": 0.08044166709783099,
+            "p_perm": 0.07292707292707293,
+            "r2_full": 0.34195612497921124,
+            "r2_ctrl": 0.2506149334024199,
+            "dof": 24,
+            "loyo_r2": -0.30415989043907876
+          }
+        }
+      },
+      "recent_2020_2025": [
+        {
+          "year": 2020,
+          "tot_core25": 1131.0,
+          "r_core25": -2.873529671662843,
+          "total_acres": 4182275.2801179886,
+          "cv_days_40C": 30.5,
+          "cv_fall_tmax": 33.26344262295082,
+          "cv_fall_vpd": 3.5866752344042783,
+          "cst_win_rain_ge25": 0.5
+        },
+        {
+          "year": 2021,
+          "tot_core25": 100990.0,
+          "r_core25": 4.491919304904482,
+          "total_acres": 2512593.913954735,
+          "cv_days_40C": 44.5,
+          "cv_fall_tmax": 30.02180327868852,
+          "cv_fall_vpd": 2.8641270982858416,
+          "cst_win_rain_ge25": 1.5
+        },
+        {
+          "year": 2022,
+          "tot_core25": 115051.0,
+          "r_core25": 0.13035400627823357,
+          "total_acres": 322672.8634901494,
+          "cv_days_40C": 40.5,
+          "cv_fall_tmax": 32.8494262295082,
+          "cv_fall_vpd": 3.4131214916051174,
+          "cst_win_rain_ge25": 2.0
+        },
+        {
+          "year": 2023,
+          "tot_core25": 94431.0,
+          "r_core25": -0.19750609924287588,
+          "total_acres": 343564.4082663059,
+          "cv_days_40C": 24.5,
+          "cv_fall_tmax": 30.550081967213117,
+          "cv_fall_vpd": 2.532750317185091,
+          "cst_win_rain_ge25": 6.0
+        },
+        {
+          "year": 2024,
+          "tot_core25": 5300.0,
+          "r_core25": -2.8801625885157485,
+          "total_acres": 1011222.0826378762,
+          "cv_days_40C": 49.5,
+          "cv_fall_tmax": 33.364754098360656,
+          "cv_fall_vpd": 3.5923404354284645,
+          "cst_win_rain_ge25": 4.0
+        },
+        {
+          "year": 2025,
+          "tot_core25": 7616.0,
+          "r_core25": 0.3625444769309887,
+          "total_acres": 508348.4927064486,
+          "cv_days_40C": 24.0,
+          "cv_fall_tmax": 29.66622950819672,
+          "cv_fall_vpd": 2.159772536895542,
+          "cst_win_rain_ge25": 1.0
+        }
+      ]
+    }
+  }
+}
