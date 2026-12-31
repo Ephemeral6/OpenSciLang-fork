@@ -1,0 +1,10 @@
+model,H2,d34,c5lt4,JSD_ini,JSD_fin,PF_rev,Sub|W,W|Sub,H_Iex,H_KW%,H_CF,S_Iex,S_KW%,S_r50,S_CF,score_12,missed
+REAL_ZL3b,2.089,-0.038,0/15,0.169,0.076,0.5,0.165,0.092,0.117,4.1,0.0241,0.172,13.3,1.41,0.0262,12/12,NONE
+REAL_IT2a,2.112,-0.031,0/15,0.175,0.084,0.42,0.167,0.098,0.121,5.6,0.0257,0.18,12.7,1.59,0.0268,12/12,NONE
+M1_FlatPosMk2,2.129,0.149,0/15,0.163,0.068,0.2,0.062,-0.031,0.005,2.4,0.0043,0.012,10.6,0.86,0.0009,4/12,"d34_tight,PF_rev_pos,Causal_SubW,Causal_WSub,H_Iex_match,H_CF_pos,S_Iex_match,S_r50_and_CF"
+M2_RawMk2_ZeroCache,2.185,0.165,0/15,0.159,0.079,0.46,0.298,0.032,0.163,4.6,0.0979,0.267,18.8,1.56,0.1169,7/12,"d34_tight,Causal_WSub,H_Iex_match,S_Iex_match,S_KW_bound"
+M3_RawMk2_Cache5,2.218,0.146,0/15,0.151,0.075,0.56,0.315,0.168,0.217,12.8,0.131,0.27,23.1,1.45,0.0933,7/12,"d34_tight,Causal_WSub,H_Iex_match,S_Iex_match,S_KW_bound"
+M4_RawMk3_ZeroCache,2.152,0.115,0/15,0.166,0.078,0.3,0.09,0.029,0.103,3.1,0.0753,0.164,13.9,1.31,0.0585,8/12,"d34_tight,PF_rev_pos,Causal_SubW,Causal_WSub"
+M5_MergedMk3_ZeroCache,2.124,-0.023,0/15,0.17,0.076,0.34,0.061,0.041,0.086,3.9,0.0506,0.18,12.9,1.49,0.0493,10/12,"PF_rev_pos,Causal_SubW"
+M6_MergedMk3_Cache2,2.122,-0.016,0/15,0.168,0.077,0.53,0.051,0.064,0.084,5.0,0.0348,0.144,14.4,0.99,0.0324,10/12,"Causal_SubW,S_r50_and_CF"
+M7_OverCache20,2.168,0.179,0/15,0.148,0.077,0.5,0.171,0.529,0.253,34.3,0.0722,0.386,44.7,1.64,0.0962,7/12,"d34_tight,Causal_WSub,H_Iex_match,S_Iex_match,S_KW_bound"
