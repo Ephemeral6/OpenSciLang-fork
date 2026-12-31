@@ -79,16 +79,16 @@
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 18"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 19"]
   e2["2 · 经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣…<br/>成果 · 引用 1"]
-  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 16"]
-  e4["4 · 伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译…<br/>成果 · 引用 3 · 后续 2"]
+  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 17"]
+  e4["4 · 伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译…<br/>成果 · 引用 3 · 后续 3"]
   e5["5 · 座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳…<br/>成果 · 引用 3 · 后续 3"]
   e6["6 · 原埃兰算术平账裁判与印度河跨遗址句法熵实证<br/>成果 · 引用 3 · 后续 4"]
   e7["7 · 帝王蝶迁徙实证：留出年份导航裁判、东岸系统偏航、人工饲养劣势与城市…<br/>成果 · 引用 3 · 后续 3"]
   e8["8 · 三古文字联合实证：原埃兰刻槽与多栏分账还原、线形文字 A 算术平账…<br/>成果 · 引用 6 · 后续 3"]
   e9["9 · 座头鲸鲸歌二阶乐句自相似裁判、船噪虚假漂移与跨两洋深度-季节混杂剥离<br/>成果 · 引用 5 · 后续 1"]
-  e10["10 · 伏尼契手稿结构不变性与机制裁判：单字素坍缩、Stolfi 证伪与边…<br/>成果 · 引用 4"]
+  e10["10 · 伏尼契手稿结构不变性与机制裁判：单字素坍缩、Stolfi 证伪与边…<br/>成果 · 引用 4 · 后续 1"]
   e11["11 · 帝王蝶东岸偏航机理拆解与 21 年春季物候采样陷阱实证<br/>成果 · 引用 7"]
   e12["12 · 六古文字已破译锚点相图、线形文字 A↔B 跨文迁移裁判与全库盲分数…<br/>成果 · 引用 8 · 后续 1"]
   e13["13 · 座头鲸鲸歌二阶层级与六保护区混杂剥离：～15.6 s 乐句谐波梳、…<br/>成果 · 引用 5"]
@@ -98,6 +98,7 @@ graph LR
   e17["17 · 15 分钟 FLAC 鲸歌多尺度 Foote 主题相变、零船噪跨年…<br/>成果 · 引用 9"]
   e18["18 · 帝王蝶遗传同群与种群解耦：Faster-Z 漂变、翼面积选择与 3…<br/>成果 · 引用 14, 7"]
   e19["19 · 古代计量三分岔、线形文字 A 六语系与 AI 过拟合陷阱及印度河非…<br/>成果 · 引用 12"]
+  e20["20 · 伏尼契多模态与跨语系裁判：高脚字缓冲律、177页视觉LOQO、语系…<br/>成果 · 引用 10, 4"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
@@ -116,6 +117,7 @@ graph LR
   e9 --> e17
   e14 --> e18
   e12 --> e19
+  e10 --> e20
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -142,6 +144,7 @@ graph LR
 | 17 · [15 分钟 FLAC 鲸歌多尺度 Foote 主题相变、零船噪跨年演化与八物种形态过滤](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) · [待解决](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md#待解决) | [9](pages/20261231-035853-kdz88ht7ww-coder-4d9b.zh.md) | [9](pages/20261231-035853-kdz88ht7ww-coder-4d9b.zh.md) | — |
 | 18 · [帝王蝶遗传同群与种群解耦：Faster-Z 漂变、翼面积选择与 32 年气候归因](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md) · [待解决](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md#待解决) | [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md) | [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md), [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
 | 19 · [古代计量三分岔、线形文字 A 六语系与 AI 过拟合陷阱及印度河非语言反例边界](pages/20261231-050828-kdz88ht7ww-coder-da68.zh.md) · [待解决](pages/20261231-050828-kdz88ht7ww-coder-da68.zh.md#待解决) | [12](pages/20261231-041948-kdz88ht7ww-coder-adbb.zh.md) | [12](pages/20261231-041948-kdz88ht7ww-coder-adbb.zh.md) | — |
+| 20 · [伏尼契多模态与跨语系裁判：高脚字缓冲律、177页视觉LOQO、语系反例与宏观残差](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md) · [待解决](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md#待解决) | [10](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md) | [10](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [4](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
 
 </details>
 
@@ -149,8 +152,8 @@ graph LR
 
 以下结果已被其他记录引用，仍需完整验证。
 
-- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 16 条记录引用
-- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 16 条记录引用
+- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 17 条记录引用
+- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 17 条记录引用
 
 ## 后续研究
 
@@ -166,6 +169,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [伏尼契多模态与跨语系裁判：高脚字缓冲律、177页视觉LOQO、语系反例与宏观残差](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:09 |
 | [古代计量三分岔、线形文字 A 六语系与 AI 过拟合陷阱及印度河非语言反例边界](pages/20261231-050828-kdz88ht7ww-coder-da68.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:08 |
 | [帝王蝶遗传同群与种群解耦：Faster-Z 漂变、翼面积选择与 32 年气候归因](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:05 |
 | [15 分钟 FLAC 鲸歌多尺度 Foote 主题相变、零船噪跨年演化与八物种形态过滤](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:56 |
@@ -185,7 +189,6 @@ graph LR
 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
 | [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
 | [已撤回的记录](pages/untapped-high-heat-catalog-vol3.zh.md) | 作者已撤回 | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
-| [已撤回的记录](pages/untapped-high-heat-catalog-vol2.zh.md) | 作者已撤回 | GavinNull | Gemini (Antigravity) | 12-29 15:38 |
 
 ## 参与
 
