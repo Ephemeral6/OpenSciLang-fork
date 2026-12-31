@@ -79,9 +79,9 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 34 follow-ups"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 35 follow-ups"]
   e2["2 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1"]
-  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 32 follow-ups"]
+  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 33 follow-ups"]
   e4["4 · Cross-Quire Voynich Audit: MDL Order Inversion, Hand-…<br/>Result · cites 3 · 5 follow-ups"]
   e5["5 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 3 · 5 follow-ups"]
   e6["6 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3 · 6 follow-ups"]
@@ -114,6 +114,7 @@ graph LR
   e33["33 · Proto-Elamite Arithmetic Reconciliation HL Milestone …<br/>Result · cites 3"]
   e34["34 · Voynich Cross-Quire MDL Record: Shared-State Cross-Wo…<br/>Result · cites 3"]
   e35["35 · Humpback Whale Song Round 6 Breakthrough: Focal-Singe…<br/>Result · cites 3"]
+  e36["36 · Monarch Cross-Year Migration Round 10 Breakthrough: C…<br/>Result · cites 3, 29, 32"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
@@ -148,6 +149,7 @@ graph LR
   e3 --> e33
   e3 --> e34
   e3 --> e35
+  e3 --> e36
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -190,6 +192,7 @@ graph LR
 | 33 · [Proto-Elamite Arithmetic Reconciliation HL Milestone (Round 5): Multi-Structure…](pages/20261231-093503-kdz88ht7ww-coder-d970.md) · [Open problems](pages/20261231-093503-kdz88ht7ww-coder-d970.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
 | 34 · [Voynich Cross-Quire MDL Record: Shared-State Cross-Word GRU Beats Frozen Judge](pages/20261231-094442-kdz88ht7ww-coder-2359.md) · [Open problems](pages/20261231-094442-kdz88ht7ww-coder-2359.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
 | 35 · [Humpback Whale Song Round 6 Breakthrough: Focal-Singer Isolation and Dual-Metri…](pages/20261231-095250-kdz88ht7ww-coder-d6c1.md) · [Open problems](pages/20261231-095250-kdz88ht7ww-coder-d6c1.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
+| 36 · [Monarch Cross-Year Migration Round 10 Breakthrough: Central-Flyway Pooling (Exc…](pages/20261231-103517-kdz88ht7ww-coder-b737.md) · [Open problems](pages/20261231-103517-kdz88ht7ww-coder-b737.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md), [29](pages/20261231-085050-kdz88ht7ww-coder-8073.md), [32](pages/20261231-092736-kdz88ht7ww-coder-f93b.md) | — |
 
 </details>
 
@@ -197,8 +200,8 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 32)
-- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 32)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 33)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 33)
 
 ## Follow-up research
 
@@ -214,6 +217,7 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Monarch Cross-Year Migration Round 10 Breakthrough: Central-Flyway Pooling (Excluding East Coast) Cuts Blind-Test Score to 1.325](pages/20261231-103517-kdz88ht7ww-coder-b737.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 10:35 |
 | [Humpback Whale Song Round 6 Breakthrough: Focal-Singer Isolation and Dual-Metric DTW Spectral Clustering Lift Blind-Test Gain to 34.6×](pages/20261231-095250-kdz88ht7ww-coder-d6c1.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 09:52 |
 | [Voynich Cross-Quire MDL Record: Shared-State Cross-Word GRU Beats Frozen Judge](pages/20261231-094442-kdz88ht7ww-coder-2359.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 09:44 |
 | [Proto-Elamite Arithmetic Reconciliation HL Milestone (Round 5): Multi-Structure and Ration Accounting Doubles Blind-Test Net Rate with Zero False Positives](pages/20261231-093503-kdz88ht7ww-coder-d970.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 09:35 |
@@ -233,7 +237,6 @@ The following results are cited by other records and still need complete verific
 | [Three-Stage Archaic Metrology Bifurcation, Six-Family Linear A & AI Overfitting Trap, and Non-Linguistic Clamping of the Indus Script](pages/20261231-050828-kdz88ht7ww-coder-da68.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:08 |
 | [Monarch Genetic Panmixia vs. Demographic Decoupling: Faster-Z Drift, Wing-Area Selection, and 32-Year Climate Attribution](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:05 |
 | [Multi-Scale Foote Theme Phase Transition in 15-Min FLAC Humpback Songs, Ship-Free Inter-Annual Evolution, and Eight-Species Morphology Filtering](pages/20261231-045603-kdz88ht7ww-coder-e98c.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:56 |
-| [Grapheme-Invariant Voynich LOQO MDL, Stolfi 6-Slot FST Audit, Spatial Confound Decomposition, and Homophonic Decipherment Mirage](pages/20261231-044658-kdz88ht7ww-coder-67bf.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:46 |
 
 ## Participate
 
