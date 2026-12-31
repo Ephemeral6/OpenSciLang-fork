@@ -1,0 +1,1915 @@
+{
+  "sources": {
+    "mw_live_mexico_csv": {
+      "url": "https://docs.google.com/spreadsheets/d/1UdJfooBJrm0Y1zlpwIhGz7ToZfP9h8OeucJbXrWwZEY/export?format=csv",
+      "landing_url": "https://monarchwatch.org/tagging/index.html#recoveries",
+      "license": "Copyright Monarch Watch (educational use only; https://monarchwatch.org/about/terms.htm)",
+      "local_rel": "monarch_watch_mexico_recoveries.csv",
+      "bytes": 533041,
+      "sha256": "42baa3ee015126e4c3ba990789d4970470c9d8fc3ae75af45cada860ceb52a67"
+    },
+    "mw_live_domestic_csv": {
+      "url": "https://docs.google.com/spreadsheets/d/1ji_jObNssnoQfN27NXknwIuvDy1g3Cjl--5m1EBHrV4/export?format=csv",
+      "landing_url": "https://monarchwatch.org/tagging/index.html#recoveries",
+      "license": "Copyright Monarch Watch (educational use only; https://monarchwatch.org/about/terms.htm)",
+      "local_rel": "monarch_watch_domestic_recoveries.csv",
+      "bytes": 932894,
+      "sha256": "3862f4dcaa9c26637fe55088cbab3ba96114bb74558313183d37953015a42fec"
+    },
+    "mw_1997_matched_pdf": {
+      "url": "https://web.archive.org/web/20040724201824id_/http://www.monarchwatch.org/download/pdf/97rec.pdf",
+      "license": "Copyright Monarch Watch (archived public seasonal report; educational use only)",
+      "local_rel": "mw_matched/97rec.pdf",
+      "bytes": 30112,
+      "sha256": "02add9fb0d78a4a20f4bf3d6a081ee10732b6e1251e18a2b6f9cf06dc17e4c45"
+    },
+    "mw_1998_matched_pdf": {
+      "url": "https://web.archive.org/web/20040724214403id_/http://www.monarchwatch.org/download/pdf/98rec.pdf",
+      "license": "Copyright Monarch Watch (archived public seasonal report; educational use only)",
+      "local_rel": "mw_matched/98rec.pdf",
+      "bytes": 80547,
+      "sha256": "bd8d19f9649aacb1457cf727af5e05aa50a10ba80e660511babee5dcd2fdbc1d"
+    },
+    "mw_1999_matched_pdf": {
+      "url": "https://web.archive.org/web/20140106164758id_/http://monarchwatch.org/download/pdf/99rec.pdf",
+      "license": "Copyright Monarch Watch (archived public seasonal report; educational use only)",
+      "local_rel": "mw_matched/99rec.pdf",
+      "bytes": 110756,
+      "sha256": "62acae306a2225ff807803cf88cc6e8778c2d12b122148fcc91094a9fac25f32"
+    },
+    "mw_2002_matched_pdf": {
+      "url": "https://web.archive.org/web/20040724210256id_/http://www.monarchwatch.org:80/tagmig/2002_recoveries.pdf",
+      "license": "Copyright Monarch Watch (archived public seasonal report; educational use only)",
+      "local_rel": "mw_matched/2002_recoveries.pdf",
+      "bytes": 156567,
+      "sha256": "3113876b5dae87693551f9a6d74c541d6902ceeaf54c3a7147f182831a2f61f1"
+    },
+    "geonames_cities1000": {
+      "url": "https://download.geonames.org/export/dump/cities1000.zip",
+      "license": "CC BY 4.0 (GeoNames)",
+      "local_rel": "geonames/cities1000.zip",
+      "bytes": 11135454,
+      "sha256": "5e8fe4be869eab8ad0636e3fdbbd01a423125d3635d3041e3942214f483cc28e"
+    },
+    "ncbi_genomes_json": {
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/taxon/13037/dataset_report",
+      "license": "Public Domain (US Government / NCBI)",
+      "local_rel": "ncbi_danaus_plexippus_genomes.json",
+      "bytes": 16729,
+      "sha256": "d7a96c764ff0457b486ccbb3ebe321eb05e30c652b85e146265a789a69d76e75"
+    },
+    "ncbi_genes_json": {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gene&term=txid13037[Organism:exp]",
+      "license": "Public Domain (US Government / NCBI)",
+      "local_rel": "ncbi_migration_genes.json",
+      "bytes": 20396,
+      "sha256": "abdd000b8bcc8e1f8cb1b550478eb3a93d30a392ae900b2b164ffa0c6e1595e0"
+    },
+    "gbif_stratified_csv": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5133088&hasCoordinate=true&hasGeospatialIssue=false",
+      "license": "Mixed per-record CC0 1.0 / CC BY 4.0 / CC BY-NC 4.0 (recorded in dataset)",
+      "local_rel": "gbif_monarch_stratified_2020_2024.csv",
+      "bytes": 4498162,
+      "sha256": "b607a5394daec10742401c75f49648cee2f4ad8862e93314118abf786708ee40"
+    },
+    "mw_2001_matched_html_21pages": {
+      "url": "https://web.archive.org/web/20020920011746id_/http://www.monarchwatch.org/tagmig/2001_recoveries.html",
+      "license": "Copyright Monarch Watch (archived 21-page public seasonal report; educational use only)",
+      "pages": 21,
+      "bytes": 655131,
+      "sha256_concat": "4d001bc633679e10ee541be6c5f1aa09d5d3bdd72ad468303ad665a15d9850c2"
+    }
+  },
+  "monarch_watch_live_sheets": {
+    "mexico_1993_2025_rows": 21766,
+    "mexico_top5_sanctuaries": {
+      "El Rosario": 17111,
+      "Cerro Pelon": 2712,
+      "Sierra Chincua": 1601,
+      "Piedra Herrada": 187,
+      "Angangueo": 69
+    },
+    "domestic_2017_2025_rows": 8782,
+    "domestic_unique_tags": 8195,
+    "live_dom_mx_overlap_tags": 15
+  },
+  "navigation_analysis": {
+    "dataset_summary": {
+      "total_fall_eastern": 3878,
+      "mexico_total": 3365,
+      "domestic_total": 513,
+      "domestic_ge50km": 122,
+      "domestic_ge100km": 104,
+      "live_2017_2025_dom_to_mx_pairs": 13
+    },
+    "benchmarks": {
+      "domestic_ge50km_unbiased": {
+        "cohort": "domestic_ge50km_unbiased",
+        "train_years": [
+          1997,
+          1998,
+          1999
+        ],
+        "test_years": [
+          2000,
+          2001,
+          2002
+        ],
+        "n_train": 82,
+        "n_test": 40,
+        "train_const_heading_deg": 193.4,
+        "train_band_means_deg": {
+          "East (> -82W)": 204.9,
+          "Midwest (-92W..-82W)": 188.6,
+          "Plains/TX (< -92W)": 168.9
+        },
+        "train_band_yaw_vs_mx_deg": {
+          "East (> -82W)": -28.1,
+          "Midwest (-92W..-82W)": -19.2,
+          "Plains/TX (< -92W)": -24.7
+        },
+        "models": [
+          {
+            "model": "M1_ConstTrain(193.4deg)",
+            "n": 40,
+            "median_land_err_km": 120.3,
+            "mean_land_err_km": 288.8,
+            "iqr_land_err_km": [
+              43.5,
+              337.8
+            ],
+            "median_abs_bearing_err_deg": 22.44,
+            "mean_abs_bearing_err_deg": 32.32,
+            "signed_bias_deg_median": 5.78,
+            "signed_bias_deg_mean": 1.95
+          },
+          {
+            "model": "M1b_FixedSW(225deg)",
+            "n": 40,
+            "median_land_err_km": 158.1,
+            "mean_land_err_km": 260.1,
+            "iqr_land_err_km": [
+              76.7,
+              306.0
+            ],
+            "median_abs_bearing_err_deg": 26.43,
+            "mean_abs_bearing_err_deg": 38.27,
+            "signed_bias_deg_median": -25.82,
+            "signed_bias_deg_mean": -29.65
+          },
+          {
+            "model": "M2_GreatCircle_to_MX",
+            "n": 40,
+            "median_land_err_km": 124.8,
+            "mean_land_err_km": 215.3,
+            "iqr_land_err_km": [
+              35.7,
+              263.1
+            ],
+            "median_abs_bearing_err_deg": 27.26,
+            "mean_abs_bearing_err_deg": 33.24,
+            "signed_bias_deg_median": -17.11,
+            "signed_bias_deg_mean": -25.71
+          },
+          {
+            "model": "M3a_LonBand_Compass",
+            "n": 40,
+            "median_land_err_km": 123.2,
+            "mean_land_err_km": 286.6,
+            "iqr_land_err_km": [
+              46.4,
+              558.4
+            ],
+            "median_abs_bearing_err_deg": 27.81,
+            "mean_abs_bearing_err_deg": 30.95,
+            "signed_bias_deg_median": 9.74,
+            "signed_bias_deg_mean": 0.29
+          },
+          {
+            "model": "M3b_SunCompass_LonLatDOY",
+            "n": 40,
+            "median_land_err_km": 117.5,
+            "mean_land_err_km": 289.3,
+            "iqr_land_err_km": [
+              43.7,
+              415.0
+            ],
+            "median_abs_bearing_err_deg": 19.98,
+            "mean_abs_bearing_err_deg": 31.05,
+            "signed_bias_deg_median": 1.06,
+            "signed_bias_deg_mean": -6.85
+          },
+          {
+            "model": "M3c_MX_plus_YawBias",
+            "n": 40,
+            "median_land_err_km": 124.5,
+            "mean_land_err_km": 277.4,
+            "iqr_land_err_km": [
+              53.9,
+              455.9
+            ],
+            "median_abs_bearing_err_deg": 26.99,
+            "mean_abs_bearing_err_deg": 30.82,
+            "signed_bias_deg_median": 11.0,
+            "signed_bias_deg_mean": 1.1
+          },
+          {
+            "model": "M4_RandomAzimuth_Null",
+            "n": 40,
+            "median_land_err_km": 387.6,
+            "mean_land_err_km": 722.6,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 88.91,
+            "mean_abs_bearing_err_deg": 89.08,
+            "signed_bias_deg_median": 0.0,
+            "signed_bias_deg_mean": 0.0
+          },
+          {
+            "model": "M4b_OriginPerm_Null",
+            "n": 40,
+            "median_land_err_km": 202.7,
+            "mean_land_err_km": null,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 37.47,
+            "mean_abs_bearing_err_deg": null,
+            "signed_bias_deg_median": null,
+            "signed_bias_deg_mean": null
+          }
+        ],
+        "heldout_by_lon_band": {
+          "East (> -82W)": {
+            "n": 28,
+            "obs_circ_mean_deg": 210.3,
+            "obs_R": 0.886,
+            "to_mx_circ_mean_deg": 231.9,
+            "median_yaw_vs_mx_deg": -27.3,
+            "mean_yaw_vs_mx_deg": -21.6,
+            "wilcoxon_p_yaw": 0.000526,
+            "med_land_km": {
+              "M1_ConstTrain": 100.7,
+              "M1b_FixedSW": 110.2,
+              "M2_GC_MX": 112.3,
+              "M3a_LonBand": 83.5,
+              "M3b_SunCompass": 108.1,
+              "M3c_MX_plus_Yaw": 89.8
+            }
+          },
+          "Midwest (-92W..-82W)": {
+            "n": 2,
+            "obs_circ_mean_deg": 190.5,
+            "obs_R": 0.699,
+            "to_mx_circ_mean_deg": 211.8,
+            "median_yaw_vs_mx_deg": -21.3,
+            "mean_yaw_vs_mx_deg": -21.3,
+            "wilcoxon_p_yaw": null,
+            "med_land_km": {
+              "M1_ConstTrain": 621.6,
+              "M1b_FixedSW": 249.8,
+              "M2_GC_MX": 306.1,
+              "M3a_LonBand": 674.3,
+              "M3b_SunCompass": 311.0,
+              "M3c_MX_plus_Yaw": 530.6
+            }
+          },
+          "Plains/TX (< -92W)": {
+            "n": 10,
+            "obs_circ_mean_deg": 170.4,
+            "obs_R": 0.555,
+            "to_mx_circ_mean_deg": 192.6,
+            "median_yaw_vs_mx_deg": -6.8,
+            "mean_yaw_vs_mx_deg": -38.0,
+            "wilcoxon_p_yaw": 0.193359,
+            "med_land_km": {
+              "M1_ConstTrain": 121.7,
+              "M1b_FixedSW": 435.8,
+              "M2_GC_MX": 149.7,
+              "M3a_LonBand": 409.1,
+              "M3b_SunCompass": 351.3,
+              "M3c_MX_plus_Yaw": 395.6
+            }
+          }
+        }
+      },
+      "domestic_ge100km_unbiased": {
+        "cohort": "domestic_ge100km_unbiased",
+        "train_years": [
+          1997,
+          1998,
+          1999
+        ],
+        "test_years": [
+          2000,
+          2001,
+          2002
+        ],
+        "n_train": 68,
+        "n_test": 36,
+        "train_const_heading_deg": 195.71,
+        "train_band_means_deg": {
+          "East (> -82W)": 202.9,
+          "Midwest (-92W..-82W)": 205.2,
+          "Plains/TX (< -92W)": 175.8
+        },
+        "train_band_yaw_vs_mx_deg": {
+          "East (> -82W)": -29.7,
+          "Midwest (-92W..-82W)": -2.6,
+          "Plains/TX (< -92W)": -17.5
+        },
+        "models": [
+          {
+            "model": "M1_ConstTrain(195.7deg)",
+            "n": 36,
+            "median_land_err_km": 167.3,
+            "mean_land_err_km": 308.0,
+            "iqr_land_err_km": [
+              59.3,
+              410.1
+            ],
+            "median_abs_bearing_err_deg": 22.44,
+            "mean_abs_bearing_err_deg": 32.27,
+            "signed_bias_deg_median": 5.48,
+            "signed_bias_deg_mean": -1.24
+          },
+          {
+            "model": "M1b_FixedSW(225deg)",
+            "n": 36,
+            "median_land_err_km": 184.7,
+            "mean_land_err_km": 283.6,
+            "iqr_land_err_km": [
+              101.7,
+              334.4
+            ],
+            "median_abs_bearing_err_deg": 25.82,
+            "mean_abs_bearing_err_deg": 38.02,
+            "signed_bias_deg_median": -23.81,
+            "signed_bias_deg_mean": -30.53
+          },
+          {
+            "model": "M2_GreatCircle_to_MX",
+            "n": 36,
+            "median_land_err_km": 141.9,
+            "mean_land_err_km": 233.4,
+            "iqr_land_err_km": [
+              57.0,
+              319.2
+            ],
+            "median_abs_bearing_err_deg": 22.54,
+            "mean_abs_bearing_err_deg": 32.29,
+            "signed_bias_deg_median": -12.49,
+            "signed_bias_deg_mean": -25.4
+          },
+          {
+            "model": "M3a_LonBand_Compass",
+            "n": 36,
+            "median_land_err_km": 159.7,
+            "mean_land_err_km": 295.7,
+            "iqr_land_err_km": [
+              62.1,
+              550.1
+            ],
+            "median_abs_bearing_err_deg": 26.0,
+            "mean_abs_bearing_err_deg": 30.48,
+            "signed_bias_deg_median": 8.29,
+            "signed_bias_deg_mean": -1.03
+          },
+          {
+            "model": "M3b_SunCompass_LonLatDOY",
+            "n": 36,
+            "median_land_err_km": 145.2,
+            "mean_land_err_km": 306.1,
+            "iqr_land_err_km": [
+              55.6,
+              480.3
+            ],
+            "median_abs_bearing_err_deg": 21.32,
+            "mean_abs_bearing_err_deg": 30.57,
+            "signed_bias_deg_median": 0.75,
+            "signed_bias_deg_mean": -7.85
+          },
+          {
+            "model": "M3c_MX_plus_YawBias",
+            "n": 36,
+            "median_land_err_km": 148.8,
+            "mean_land_err_km": 283.4,
+            "iqr_land_err_km": [
+              63.1,
+              489.3
+            ],
+            "median_abs_bearing_err_deg": 23.86,
+            "mean_abs_bearing_err_deg": 30.55,
+            "signed_bias_deg_median": 10.4,
+            "signed_bias_deg_mean": -0.56
+          },
+          {
+            "model": "M4_RandomAzimuth_Null",
+            "n": 36,
+            "median_land_err_km": 474.9,
+            "mean_land_err_km": 799.0,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 90.42,
+            "mean_abs_bearing_err_deg": 89.8,
+            "signed_bias_deg_median": 0.0,
+            "signed_bias_deg_mean": 0.0
+          },
+          {
+            "model": "M4b_OriginPerm_Null",
+            "n": 36,
+            "median_land_err_km": 230.3,
+            "mean_land_err_km": null,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 34.38,
+            "mean_abs_bearing_err_deg": null,
+            "signed_bias_deg_median": null,
+            "signed_bias_deg_mean": null
+          }
+        ],
+        "heldout_by_lon_band": {
+          "East (> -82W)": {
+            "n": 24,
+            "obs_circ_mean_deg": 211.6,
+            "obs_R": 0.902,
+            "to_mx_circ_mean_deg": 231.9,
+            "median_yaw_vs_mx_deg": -22.5,
+            "mean_yaw_vs_mx_deg": -20.5,
+            "wilcoxon_p_yaw": 0.00158,
+            "med_land_km": {
+              "M1_ConstTrain": 167.3,
+              "M1b_FixedSW": 125.7,
+              "M2_GC_MX": 133.3,
+              "M3a_LonBand": 109.6,
+              "M3b_SunCompass": 130.1,
+              "M3c_MX_plus_Yaw": 135.9
+            }
+          },
+          "Midwest (-92W..-82W)": {
+            "n": 2,
+            "obs_circ_mean_deg": 190.5,
+            "obs_R": 0.699,
+            "to_mx_circ_mean_deg": 211.8,
+            "median_yaw_vs_mx_deg": -21.3,
+            "mean_yaw_vs_mx_deg": -21.3,
+            "wilcoxon_p_yaw": null,
+            "med_land_km": {
+              "M1_ConstTrain": 595.6,
+              "M1b_FixedSW": 249.8,
+              "M2_GC_MX": 306.1,
+              "M3a_LonBand": 486.6,
+              "M3b_SunCompass": 307.6,
+              "M3c_MX_plus_Yaw": 337.7
+            }
+          },
+          "Plains/TX (< -92W)": {
+            "n": 10,
+            "obs_circ_mean_deg": 170.4,
+            "obs_R": 0.555,
+            "to_mx_circ_mean_deg": 192.6,
+            "median_yaw_vs_mx_deg": -6.8,
+            "mean_yaw_vs_mx_deg": -38.0,
+            "wilcoxon_p_yaw": 0.193359,
+            "med_land_km": {
+              "M1_ConstTrain": 151.3,
+              "M1b_FixedSW": 435.8,
+              "M2_GC_MX": 149.7,
+              "M3a_LonBand": 325.9,
+              "M3b_SunCompass": 256.0,
+              "M3c_MX_plus_Yaw": 268.8
+            }
+          }
+        }
+      },
+      "combined_all_ge50km": {
+        "cohort": "combined_all_ge50km",
+        "train_years": [
+          1997,
+          1998,
+          1999
+        ],
+        "test_years": [
+          2000,
+          2001,
+          2002
+        ],
+        "n_train": 1173,
+        "n_test": 2298,
+        "train_const_heading_deg": 195.39,
+        "train_band_means_deg": {
+          "East (> -82W)": 222.1,
+          "Midwest (-92W..-82W)": 206.9,
+          "Plains/TX (< -92W)": 189.4
+        },
+        "train_band_yaw_vs_mx_deg": {
+          "East (> -82W)": -8.3,
+          "Midwest (-92W..-82W)": -1.1,
+          "Plains/TX (< -92W)": -0.7
+        },
+        "models": [
+          {
+            "model": "M1_ConstTrain(195.4deg)",
+            "n": 2298,
+            "median_land_err_km": 175.9,
+            "mean_land_err_km": 344.6,
+            "iqr_land_err_km": [
+              48.8,
+              333.0
+            ],
+            "median_abs_bearing_err_deg": 4.9,
+            "mean_abs_bearing_err_deg": 8.83,
+            "signed_bias_deg_median": -0.1,
+            "signed_bias_deg_mean": 1.99
+          },
+          {
+            "model": "M1b_FixedSW(225deg)",
+            "n": 2298,
+            "median_land_err_km": 1146.1,
+            "mean_land_err_km": 1047.4,
+            "iqr_land_err_km": [
+              872.4,
+              1299.1
+            ],
+            "median_abs_bearing_err_deg": 29.71,
+            "mean_abs_bearing_err_deg": 28.58,
+            "signed_bias_deg_median": -29.71,
+            "signed_bias_deg_mean": -27.62
+          },
+          {
+            "model": "M2_GreatCircle_to_MX",
+            "n": 2298,
+            "median_land_err_km": 0.0,
+            "mean_land_err_km": 4.6,
+            "iqr_land_err_km": [
+              0.0,
+              0.5
+            ],
+            "median_abs_bearing_err_deg": 0.0,
+            "mean_abs_bearing_err_deg": 0.6,
+            "signed_bias_deg_median": 0.0,
+            "signed_bias_deg_mean": -0.44
+          },
+          {
+            "model": "M3a_LonBand_Compass",
+            "n": 2298,
+            "median_land_err_km": 189.3,
+            "mean_land_err_km": 220.0,
+            "iqr_land_err_km": [
+              84.1,
+              326.5
+            ],
+            "median_abs_bearing_err_deg": 5.87,
+            "mean_abs_bearing_err_deg": 6.05,
+            "signed_bias_deg_median": 4.15,
+            "signed_bias_deg_mean": 2.21
+          },
+          {
+            "model": "M3b_SunCompass_LonLatDOY",
+            "n": 2298,
+            "median_land_err_km": 86.7,
+            "mean_land_err_km": 115.8,
+            "iqr_land_err_km": [
+              30.7,
+              175.5
+            ],
+            "median_abs_bearing_err_deg": 2.18,
+            "mean_abs_bearing_err_deg": 3.59,
+            "signed_bias_deg_median": 0.21,
+            "signed_bias_deg_mean": -0.33
+          },
+          {
+            "model": "M3c_MX_plus_YawBias",
+            "n": 2298,
+            "median_land_err_km": 32.8,
+            "mean_land_err_km": 68.4,
+            "iqr_land_err_km": [
+              27.9,
+              38.1
+            ],
+            "median_abs_bearing_err_deg": 0.74,
+            "mean_abs_bearing_err_deg": 1.95,
+            "signed_bias_deg_median": 0.74,
+            "signed_bias_deg_mean": 1.06
+          },
+          {
+            "model": "M4_RandomAzimuth_Null",
+            "n": 2298,
+            "median_land_err_km": 2915.8,
+            "mean_land_err_km": 2956.5,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 90.0,
+            "mean_abs_bearing_err_deg": 89.99,
+            "signed_bias_deg_median": 0.0,
+            "signed_bias_deg_mean": 0.0
+          },
+          {
+            "model": "M4b_OriginPerm_Null",
+            "n": 2298,
+            "median_land_err_km": 369.6,
+            "mean_land_err_km": null,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 9.98,
+            "mean_abs_bearing_err_deg": null,
+            "signed_bias_deg_median": null,
+            "signed_bias_deg_mean": null
+          }
+        ],
+        "heldout_by_lon_band": {
+          "East (> -82W)": {
+            "n": 215,
+            "obs_circ_mean_deg": 225.5,
+            "obs_R": 0.976,
+            "to_mx_circ_mean_deg": 228.1,
+            "median_yaw_vs_mx_deg": 0.0,
+            "mean_yaw_vs_mx_deg": -2.8,
+            "wilcoxon_p_yaw": 0.003324,
+            "med_land_km": {
+              "M1_ConstTrain": 1491.8,
+              "M1b_FixedSW": 173.1,
+              "M2_GC_MX": 0.0,
+              "M3a_LonBand": 176.7,
+              "M3b_SunCompass": 247.1,
+              "M3c_MX_plus_Yaw": 427.3
+            }
+          },
+          "Midwest (-92W..-82W)": {
+            "n": 353,
+            "obs_circ_mean_deg": 208.6,
+            "obs_R": 0.989,
+            "to_mx_circ_mean_deg": 208.7,
+            "median_yaw_vs_mx_deg": -0.0,
+            "mean_yaw_vs_mx_deg": -0.1,
+            "wilcoxon_p_yaw": 0.807059,
+            "med_land_km": {
+              "M1_ConstTrain": 555.8,
+              "M1b_FixedSW": 792.8,
+              "M2_GC_MX": 0.0,
+              "M3a_LonBand": 277.4,
+              "M3b_SunCompass": 132.1,
+              "M3c_MX_plus_Yaw": 51.9
+            }
+          },
+          "Plains/TX (< -92W)": {
+            "n": 1730,
+            "obs_circ_mean_deg": 191.7,
+            "obs_R": 0.991,
+            "to_mx_circ_mean_deg": 191.8,
+            "median_yaw_vs_mx_deg": 0.0,
+            "mean_yaw_vs_mx_deg": -0.2,
+            "wilcoxon_p_yaw": 0.0,
+            "med_land_km": {
+              "M1_ConstTrain": 105.0,
+              "M1b_FixedSW": 1188.6,
+              "M2_GC_MX": 0.0,
+              "M3a_LonBand": 178.7,
+              "M3b_SunCompass": 65.1,
+              "M3c_MX_plus_Yaw": 29.0
+            }
+          }
+        }
+      },
+      "mexico_only_selection_tautology": {
+        "cohort": "mexico_only_selection_tautology",
+        "train_years": [
+          1997,
+          1998,
+          1999
+        ],
+        "test_years": [
+          2000,
+          2001,
+          2002
+        ],
+        "n_train": 1091,
+        "n_test": 2258,
+        "train_const_heading_deg": 195.5,
+        "train_band_means_deg": {
+          "East (> -82W)": 229.2,
+          "Midwest (-92W..-82W)": 208.0,
+          "Plains/TX (< -92W)": 189.8
+        },
+        "train_band_yaw_vs_mx_deg": {
+          "East (> -82W)": -0.1,
+          "Midwest (-92W..-82W)": -0.1,
+          "Plains/TX (< -92W)": -0.3
+        },
+        "models": [
+          {
+            "model": "M1_ConstTrain(195.5deg)",
+            "n": 2258,
+            "median_land_err_km": 180.6,
+            "mean_land_err_km": 345.3,
+            "iqr_land_err_km": [
+              53.0,
+              335.6
+            ],
+            "median_abs_bearing_err_deg": 4.53,
+            "mean_abs_bearing_err_deg": 8.43,
+            "signed_bias_deg_median": -0.21,
+            "signed_bias_deg_mean": 1.92
+          },
+          {
+            "model": "M1b_FixedSW(225deg)",
+            "n": 2258,
+            "median_land_err_km": 1148.2,
+            "mean_land_err_km": 1061.3,
+            "iqr_land_err_km": [
+              887.3,
+              1303.6
+            ],
+            "median_abs_bearing_err_deg": 29.71,
+            "mean_abs_bearing_err_deg": 28.41,
+            "signed_bias_deg_median": -29.71,
+            "signed_bias_deg_mean": -27.58
+          },
+          {
+            "model": "M2_GreatCircle_to_MX",
+            "n": 2258,
+            "median_land_err_km": 0.0,
+            "mean_land_err_km": 0.9,
+            "iqr_land_err_km": [
+              0.0,
+              0.0
+            ],
+            "median_abs_bearing_err_deg": 0.0,
+            "mean_abs_bearing_err_deg": 0.02,
+            "signed_bias_deg_median": 0.0,
+            "signed_bias_deg_mean": 0.0
+          },
+          {
+            "model": "M3a_LonBand_Compass",
+            "n": 2258,
+            "median_land_err_km": 198.1,
+            "mean_land_err_km": 212.6,
+            "iqr_land_err_km": [
+              111.5,
+              310.3
+            ],
+            "median_abs_bearing_err_deg": 5.49,
+            "mean_abs_bearing_err_deg": 5.46,
+            "signed_bias_deg_median": 3.37,
+            "signed_bias_deg_mean": 1.53
+          },
+          {
+            "model": "M3b_SunCompass_LonLatDOY",
+            "n": 2258,
+            "median_land_err_km": 44.5,
+            "mean_land_err_km": 56.3,
+            "iqr_land_err_km": [
+              22.4,
+              64.0
+            ],
+            "median_abs_bearing_err_deg": 1.09,
+            "mean_abs_bearing_err_deg": 1.67,
+            "signed_bias_deg_median": 0.12,
+            "signed_bias_deg_mean": 0.29
+          },
+          {
+            "model": "M3c_MX_plus_YawBias",
+            "n": 2258,
+            "median_land_err_km": 11.7,
+            "mean_land_err_km": 10.2,
+            "iqr_land_err_km": [
+              6.2,
+              14.2
+            ],
+            "median_abs_bearing_err_deg": 0.31,
+            "mean_abs_bearing_err_deg": 0.26,
+            "signed_bias_deg_median": 0.31,
+            "signed_bias_deg_mean": 0.26
+          },
+          {
+            "model": "M4_RandomAzimuth_Null",
+            "n": 2258,
+            "median_land_err_km": 2962.5,
+            "mean_land_err_km": 2994.8,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 89.89,
+            "mean_abs_bearing_err_deg": 89.93,
+            "signed_bias_deg_median": 0.0,
+            "signed_bias_deg_mean": 0.0
+          },
+          {
+            "model": "M4b_OriginPerm_Null",
+            "n": 2258,
+            "median_land_err_km": 351.5,
+            "mean_land_err_km": null,
+            "iqr_land_err_km": null,
+            "median_abs_bearing_err_deg": 9.25,
+            "mean_abs_bearing_err_deg": null,
+            "signed_bias_deg_median": null,
+            "signed_bias_deg_mean": null
+          }
+        ],
+        "heldout_by_lon_band": {
+          "East (> -82W)": {
+            "n": 187,
+            "obs_circ_mean_deg": 227.5,
+            "obs_R": 0.995,
+            "to_mx_circ_mean_deg": 227.5,
+            "median_yaw_vs_mx_deg": 0.0,
+            "mean_yaw_vs_mx_deg": 0.0,
+            "wilcoxon_p_yaw": 0.0,
+            "med_land_km": {
+              "M1_ConstTrain": 1531.3,
+              "M1b_FixedSW": 182.1,
+              "M2_GC_MX": 0.0,
+              "M3a_LonBand": 338.1,
+              "M3b_SunCompass": 77.3,
+              "M3c_MX_plus_Yaw": 5.3
+            }
+          },
+          "Midwest (-92W..-82W)": {
+            "n": 351,
+            "obs_circ_mean_deg": 208.6,
+            "obs_R": 0.991,
+            "to_mx_circ_mean_deg": 208.6,
+            "median_yaw_vs_mx_deg": -0.0,
+            "mean_yaw_vs_mx_deg": 0.0,
+            "wilcoxon_p_yaw": 0.805645,
+            "med_land_km": {
+              "M1_ConstTrain": 550.5,
+              "M1b_FixedSW": 792.8,
+              "M2_GC_MX": 0.0,
+              "M3a_LonBand": 262.3,
+              "M3b_SunCompass": 37.1,
+              "M3c_MX_plus_Yaw": 2.7
+            }
+          },
+          "Plains/TX (< -92W)": {
+            "n": 1720,
+            "obs_circ_mean_deg": 191.8,
+            "obs_R": 0.994,
+            "to_mx_circ_mean_deg": 191.8,
+            "median_yaw_vs_mx_deg": 0.0,
+            "mean_yaw_vs_mx_deg": 0.0,
+            "wilcoxon_p_yaw": 0.0,
+            "med_land_km": {
+              "M1_ConstTrain": 101.0,
+              "M1b_FixedSW": 1188.6,
+              "M2_GC_MX": 0.0,
+              "M3a_LonBand": 185.7,
+              "M3b_SunCompass": 44.6,
+              "M3c_MX_plus_Yaw": 12.0
+            }
+          }
+        }
+      }
+    },
+    "all_years_domestic_yaw_by_band": {
+      "ge50km": {
+        "East (> -82W)": {
+          "n": 74,
+          "obs_circ_mean_deg": 207.1,
+          "obs_R": 0.831,
+          "to_mx_circ_mean_deg": 232.6,
+          "median_yaw_vs_mx_deg": -27.4,
+          "mean_yaw_vs_mx_deg": -24.7,
+          "wilcoxon_p": 8.433183363160644e-08
+        },
+        "Midwest (-92W..-82W)": {
+          "n": 15,
+          "obs_circ_mean_deg": 188.9,
+          "obs_R": 0.718,
+          "to_mx_circ_mean_deg": 209.3,
+          "median_yaw_vs_mx_deg": -26.4,
+          "mean_yaw_vs_mx_deg": -16.7,
+          "wilcoxon_p": 0.1353759765625
+        },
+        "Plains/TX (< -92W)": {
+          "n": 33,
+          "obs_circ_mean_deg": 169.3,
+          "obs_R": 0.645,
+          "to_mx_circ_mean_deg": 193.0,
+          "median_yaw_vs_mx_deg": -8.0,
+          "mean_yaw_vs_mx_deg": -33.3,
+          "wilcoxon_p": 0.012285702163353562
+        }
+      },
+      "ge100km": {
+        "East (> -82W)": {
+          "n": 63,
+          "obs_circ_mean_deg": 206.3,
+          "obs_R": 0.878,
+          "to_mx_circ_mean_deg": 232.3,
+          "median_yaw_vs_mx_deg": -27.5,
+          "mean_yaw_vs_mx_deg": -26.3,
+          "wilcoxon_p": 3.29849860408983e-08
+        },
+        "Midwest (-92W..-82W)": {
+          "n": 10,
+          "obs_circ_mean_deg": 202.3,
+          "obs_R": 0.705,
+          "to_mx_circ_mean_deg": 209.6,
+          "median_yaw_vs_mx_deg": -13.9,
+          "mean_yaw_vs_mx_deg": -2.9,
+          "wilcoxon_p": 0.76953125
+        },
+        "Plains/TX (< -92W)": {
+          "n": 31,
+          "obs_circ_mean_deg": 174.4,
+          "obs_R": 0.668,
+          "to_mx_circ_mean_deg": 192.8,
+          "median_yaw_vs_mx_deg": -7.9,
+          "mean_yaw_vs_mx_deg": -29.2,
+          "wilcoxon_p": 0.03742977511137724
+        }
+      }
+    }
+  },
+  "reared_vs_wild_audit": [
+    {
+      "min_domestic_dist_km": 0,
+      "n_wild": 1062,
+      "n_reared": 187,
+      "wild_mexico_pct": 85.7,
+      "reared_mexico_pct": 47.6,
+      "crude_fisher_or": 0.152,
+      "crude_fisher_p": 8.88047866684612e-28,
+      "adjusted_or": 0.185,
+      "adjusted_or_ci95": [
+        0.121,
+        0.281
+      ],
+      "adjusted_z": -7.91,
+      "adjusted_p": 2.6645352591003757e-15
+    },
+    {
+      "min_domestic_dist_km": 50,
+      "n_wild": 950,
+      "n_reared": 112,
+      "wild_mexico_pct": 95.8,
+      "reared_mexico_pct": 79.5,
+      "crude_fisher_or": 0.17,
+      "crude_fisher_p": 1.104443844508068e-08,
+      "adjusted_or": 0.296,
+      "adjusted_or_ci95": [
+        0.141,
+        0.618
+      ],
+      "adjusted_z": -3.24,
+      "adjusted_p": 0.0012077258809832792
+    },
+    {
+      "min_domestic_dist_km": 100,
+      "n_wild": 943,
+      "n_reared": 107,
+      "wild_mexico_pct": 96.5,
+      "reared_mexico_pct": 83.2,
+      "crude_fisher_or": 0.179,
+      "crude_fisher_p": 5.808422145932577e-07,
+      "adjusted_or": 0.318,
+      "adjusted_or_ci95": [
+        0.143,
+        0.707
+      ],
+      "adjusted_z": -2.81,
+      "adjusted_p": 0.0049150916119737875
+    }
+  ],
+  "individual_enroute_speed": {
+    "n": 94,
+    "median_km_day": 31.6,
+    "iqr_km_day": [
+      19.3,
+      57.9
+    ],
+    "mean_km_day": 41.6,
+    "max_km_day": 248.0
+  },
+  "michoacan_sanctuary_panmixia": {
+    "sanctuaries": {
+      "Cerro Pelon/Capulin": {
+        "n": 154,
+        "median_tag_lon": -94.9,
+        "median_tag_lat": 41.26,
+        "median_tag_doy": 258.0
+      },
+      "El Rosario": {
+        "n": 1695,
+        "median_tag_lon": -94.68,
+        "median_tag_lat": 41.26,
+        "median_tag_doy": 255.0
+      },
+      "Sierra Chincua": {
+        "n": 400,
+        "median_tag_lon": -94.58,
+        "median_tag_lat": 40.77,
+        "median_tag_doy": 257.0
+      }
+    },
+    "kruskal_lon_H": 3.34,
+    "kruskal_lon_p": 0.1884,
+    "kruskal_lat_H": 1.91,
+    "kruskal_lat_p": 0.3849
+  },
+  "gbif_spatial_concentration_eastern_us": {
+    "total_stratified_rows": 25705,
+    "eastern_us_rows": 12872,
+    "western_na_rows": 4787,
+    "grid_1deg_cells": 474,
+    "grid_1deg_gini": 0.721,
+    "grid_1deg_top10_share_pct": 24.7,
+    "grid_2deg_cells": 158,
+    "grid_2deg_gini": 0.676
+  },
+  "gbif_wave_speeds": [
+    {
+      "population": "Eastern_US",
+      "season": "Spring_DOY70_175",
+      "metric": "median",
+      "grid": "raw",
+      "n": 3882,
+      "speed_km_day": 14.24,
+      "ci95_lo": 13.27,
+      "ci95_hi": 15.38,
+      "r2": 0.82,
+      "perm_mean_km_day": -0.009,
+      "perm_sd_km_day": 0.86,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Spring_DOY70_175",
+      "metric": "median",
+      "grid": "1deg_wk",
+      "n": 2045,
+      "speed_km_day": 13.37,
+      "ci95_lo": 11.68,
+      "ci95_hi": 15.28,
+      "r2": 0.89,
+      "perm_mean_km_day": 0.055,
+      "perm_sd_km_day": 1.32,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Spring_DOY70_175",
+      "metric": "median",
+      "grid": "2deg_wk",
+      "n": 1548,
+      "speed_km_day": 12.67,
+      "ci95_lo": 9.84,
+      "ci95_hi": 14.86,
+      "r2": 0.905,
+      "perm_mean_km_day": 0.008,
+      "perm_sd_km_day": 1.55,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Spring_DOY70_175",
+      "metric": "q90",
+      "grid": "raw",
+      "n": 3882,
+      "speed_km_day": 16.75,
+      "ci95_lo": 16.29,
+      "ci95_hi": 17.77,
+      "r2": 0.935,
+      "perm_mean_km_day": -0.002,
+      "perm_sd_km_day": 0.89,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Spring_DOY70_175",
+      "metric": "q90",
+      "grid": "1deg_wk",
+      "n": 2045,
+      "speed_km_day": 15.6,
+      "ci95_lo": 14.97,
+      "ci95_hi": 16.64,
+      "r2": 0.943,
+      "perm_mean_km_day": 0.019,
+      "perm_sd_km_day": 1.19,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Spring_DOY70_175",
+      "metric": "q90",
+      "grid": "2deg_wk",
+      "n": 1548,
+      "speed_km_day": 15.51,
+      "ci95_lo": 14.3,
+      "ci95_hi": 16.77,
+      "r2": 0.939,
+      "perm_mean_km_day": 0.046,
+      "perm_sd_km_day": 1.4,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "median",
+      "grid": "raw",
+      "n": 4015,
+      "speed_km_day": -16.23,
+      "ci95_lo": -17.01,
+      "ci95_hi": -15.1,
+      "r2": 0.939,
+      "perm_mean_km_day": 0.068,
+      "perm_sd_km_day": 1.55,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "median",
+      "grid": "1deg_wk",
+      "n": 2075,
+      "speed_km_day": -14.41,
+      "ci95_lo": -15.65,
+      "ci95_hi": -12.39,
+      "r2": 0.917,
+      "perm_mean_km_day": -0.001,
+      "perm_sd_km_day": 1.55,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "median",
+      "grid": "2deg_wk",
+      "n": 1460,
+      "speed_km_day": -13.75,
+      "ci95_lo": -15.12,
+      "ci95_hi": -11.56,
+      "r2": 0.926,
+      "perm_mean_km_day": 0.036,
+      "perm_sd_km_day": 1.73,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "q10",
+      "grid": "raw",
+      "n": 4015,
+      "speed_km_day": -11.78,
+      "ci95_lo": -13.55,
+      "ci95_hi": -9.57,
+      "r2": 0.911,
+      "perm_mean_km_day": -0.057,
+      "perm_sd_km_day": 0.49,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "q10",
+      "grid": "1deg_wk",
+      "n": 2075,
+      "speed_km_day": -11.04,
+      "ci95_lo": -13.14,
+      "ci95_hi": -8.7,
+      "r2": 0.963,
+      "perm_mean_km_day": -0.108,
+      "perm_sd_km_day": 1.1,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "q10",
+      "grid": "2deg_wk",
+      "n": 1460,
+      "speed_km_day": -9.95,
+      "ci95_lo": -12.1,
+      "ci95_hi": -5.72,
+      "r2": 0.925,
+      "perm_mean_km_day": -0.122,
+      "perm_sd_km_day": 1.22,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "q90",
+      "grid": "raw",
+      "n": 4015,
+      "speed_km_day": -11.25,
+      "ci95_lo": -12.75,
+      "ci95_hi": -8.82,
+      "r2": 0.688,
+      "perm_mean_km_day": 0.131,
+      "perm_sd_km_day": 0.71,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "q90",
+      "grid": "1deg_wk",
+      "n": 2075,
+      "speed_km_day": -8.02,
+      "ci95_lo": -10.23,
+      "ci95_hi": -3.96,
+      "r2": 0.582,
+      "perm_mean_km_day": 0.076,
+      "perm_sd_km_day": 0.87,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US",
+      "season": "Autumn_DOY230_320",
+      "metric": "q90",
+      "grid": "2deg_wk",
+      "n": 1460,
+      "speed_km_day": -7.08,
+      "ci95_lo": -10.29,
+      "ci95_hi": -3.3,
+      "r2": 0.59,
+      "perm_mean_km_day": 0.176,
+      "perm_sd_km_day": 1.03,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Spring_DOY70_175",
+      "metric": "median",
+      "grid": "raw",
+      "n": 3609,
+      "speed_km_day": 14.21,
+      "ci95_lo": 13.32,
+      "ci95_hi": 15.42,
+      "r2": 0.829,
+      "perm_mean_km_day": 0.002,
+      "perm_sd_km_day": 0.8,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Spring_DOY70_175",
+      "metric": "median",
+      "grid": "1deg_wk",
+      "n": 1905,
+      "speed_km_day": 13.55,
+      "ci95_lo": 11.37,
+      "ci95_hi": 14.94,
+      "r2": 0.886,
+      "perm_mean_km_day": 0.06,
+      "perm_sd_km_day": 1.26,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Spring_DOY70_175",
+      "metric": "median",
+      "grid": "2deg_wk",
+      "n": 1439,
+      "speed_km_day": 13.01,
+      "ci95_lo": 9.82,
+      "ci95_hi": 14.82,
+      "r2": 0.922,
+      "perm_mean_km_day": -0.017,
+      "perm_sd_km_day": 1.36,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Spring_DOY70_175",
+      "metric": "q90",
+      "grid": "raw",
+      "n": 3609,
+      "speed_km_day": 16.66,
+      "ci95_lo": 15.88,
+      "ci95_hi": 17.41,
+      "r2": 0.937,
+      "perm_mean_km_day": 0.048,
+      "perm_sd_km_day": 0.9,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Spring_DOY70_175",
+      "metric": "q90",
+      "grid": "1deg_wk",
+      "n": 1905,
+      "speed_km_day": 15.55,
+      "ci95_lo": 14.86,
+      "ci95_hi": 16.67,
+      "r2": 0.945,
+      "perm_mean_km_day": 0.001,
+      "perm_sd_km_day": 1.2,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Spring_DOY70_175",
+      "metric": "q90",
+      "grid": "2deg_wk",
+      "n": 1439,
+      "speed_km_day": 15.36,
+      "ci95_lo": 14.06,
+      "ci95_hi": 16.91,
+      "r2": 0.943,
+      "perm_mean_km_day": 0.053,
+      "perm_sd_km_day": 1.44,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "median",
+      "grid": "raw",
+      "n": 3953,
+      "speed_km_day": -15.99,
+      "ci95_lo": -16.87,
+      "ci95_hi": -15.1,
+      "r2": 0.931,
+      "perm_mean_km_day": 0.054,
+      "perm_sd_km_day": 1.56,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "median",
+      "grid": "1deg_wk",
+      "n": 2024,
+      "speed_km_day": -13.58,
+      "ci95_lo": -15.14,
+      "ci95_hi": -11.93,
+      "r2": 0.926,
+      "perm_mean_km_day": 0.029,
+      "perm_sd_km_day": 1.6,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "median",
+      "grid": "2deg_wk",
+      "n": 1419,
+      "speed_km_day": -12.79,
+      "ci95_lo": -14.62,
+      "ci95_hi": -10.87,
+      "r2": 0.939,
+      "perm_mean_km_day": 0.038,
+      "perm_sd_km_day": 1.65,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "q10",
+      "grid": "raw",
+      "n": 3953,
+      "speed_km_day": -11.15,
+      "ci95_lo": -12.64,
+      "ci95_hi": -9.18,
+      "r2": 0.906,
+      "perm_mean_km_day": -0.104,
+      "perm_sd_km_day": 0.5,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "q10",
+      "grid": "1deg_wk",
+      "n": 2024,
+      "speed_km_day": -10.26,
+      "ci95_lo": -12.11,
+      "ci95_hi": -7.53,
+      "r2": 0.956,
+      "perm_mean_km_day": -0.094,
+      "perm_sd_km_day": 1.01,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "q10",
+      "grid": "2deg_wk",
+      "n": 1419,
+      "speed_km_day": -8.94,
+      "ci95_lo": -11.32,
+      "ci95_hi": -4.83,
+      "r2": 0.929,
+      "perm_mean_km_day": -0.106,
+      "perm_sd_km_day": 1.09,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "q90",
+      "grid": "raw",
+      "n": 3953,
+      "speed_km_day": -11.0,
+      "ci95_lo": -12.77,
+      "ci95_hi": -7.92,
+      "r2": 0.684,
+      "perm_mean_km_day": 0.096,
+      "perm_sd_km_day": 0.7,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "q90",
+      "grid": "1deg_wk",
+      "n": 2024,
+      "speed_km_day": -7.32,
+      "ci95_lo": -9.67,
+      "ci95_hi": -3.45,
+      "r2": 0.608,
+      "perm_mean_km_day": 0.064,
+      "perm_sd_km_day": 0.86,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Eastern_US_excl_SFL",
+      "season": "Autumn_DOY230_320",
+      "metric": "q90",
+      "grid": "2deg_wk",
+      "n": 1419,
+      "speed_km_day": -6.89,
+      "ci95_lo": -9.98,
+      "ci95_hi": -2.64,
+      "r2": 0.588,
+      "perm_mean_km_day": 0.115,
+      "perm_sd_km_day": 1.02,
+      "perm_p": 0.001
+    },
+    {
+      "population": "Western_NA",
+      "season": "Spring_DOY60_180",
+      "metric": "median",
+      "grid": "raw",
+      "n": 1846,
+      "speed_km_day": -0.11,
+      "ci95_lo": -1.05,
+      "ci95_hi": 0.92,
+      "r2": 0.006,
+      "perm_mean_km_day": 0.04,
+      "perm_sd_km_day": 0.2,
+      "perm_p": 0.1379
+    },
+    {
+      "population": "Western_NA",
+      "season": "Spring_DOY60_180",
+      "metric": "median",
+      "grid": "1deg_wk",
+      "n": 639,
+      "speed_km_day": 1.24,
+      "ci95_lo": -0.15,
+      "ci95_hi": 3.07,
+      "r2": 0.424,
+      "perm_mean_km_day": 0.058,
+      "perm_sd_km_day": 0.41,
+      "perm_p": 0.009
+    },
+    {
+      "population": "Western_NA",
+      "season": "Spring_DOY60_180",
+      "metric": "median",
+      "grid": "2deg_wk",
+      "n": 476,
+      "speed_km_day": 1.58,
+      "ci95_lo": 0.13,
+      "ci95_hi": 4.55,
+      "r2": 0.279,
+      "perm_mean_km_day": 0.077,
+      "perm_sd_km_day": 0.74,
+      "perm_p": 0.039
+    },
+    {
+      "population": "Western_NA",
+      "season": "Autumn_DOY225_325",
+      "metric": "median",
+      "grid": "raw",
+      "n": 771,
+      "speed_km_day": 1.28,
+      "ci95_lo": -1.2,
+      "ci95_hi": 2.48,
+      "r2": 0.056,
+      "perm_mean_km_day": 0.308,
+      "perm_sd_km_day": 1.0,
+      "perm_p": 0.2288
+    },
+    {
+      "population": "Western_NA",
+      "season": "Autumn_DOY225_325",
+      "metric": "median",
+      "grid": "1deg_wk",
+      "n": 370,
+      "speed_km_day": -1.53,
+      "ci95_lo": -4.04,
+      "ci95_hi": 0.29,
+      "r2": 0.13,
+      "perm_mean_km_day": -0.092,
+      "perm_sd_km_day": 1.17,
+      "perm_p": 0.1878
+    },
+    {
+      "population": "Western_NA",
+      "season": "Autumn_DOY225_325",
+      "metric": "median",
+      "grid": "2deg_wk",
+      "n": 296,
+      "speed_km_day": -2.17,
+      "ci95_lo": -4.3,
+      "ci95_hi": 0.06,
+      "r2": 0.205,
+      "perm_mean_km_day": -0.08,
+      "perm_sd_km_day": 1.27,
+      "perm_p": 0.0929
+    }
+  ],
+  "ncbi_genome_audit": {
+    "assemblies": [
+      {
+        "accession": "GCA_018135715.1",
+        "assembly_name": "MEX_DaPlex",
+        "assembly_level": "Chromosome",
+        "release_date": "2021-04-26",
+        "total_length_bp": 245173502,
+        "protein_coding_genes": null,
+        "total_genes": null
+      },
+      {
+        "accession": "GCF_018135715.1",
+        "assembly_name": "MEX_DaPlex",
+        "assembly_level": "Chromosome",
+        "release_date": "2021-04-26",
+        "total_length_bp": 245173502,
+        "protein_coding_genes": 12804,
+        "total_genes": 14790
+      },
+      {
+        "accession": "GCA_000235995.2",
+        "assembly_name": "Dpv3",
+        "assembly_level": "Scaffold",
+        "release_date": "2017-06-23",
+        "total_length_bp": 248577651,
+        "protein_coding_genes": 15232,
+        "total_genes": 15232
+      },
+      {
+        "accession": "GCA_009731565.1",
+        "assembly_name": "Dplex_v4",
+        "assembly_level": "Chromosome",
+        "release_date": "2019-12-11",
+        "total_length_bp": 248676414,
+        "protein_coding_genes": null,
+        "total_genes": null
+      },
+      {
+        "accession": "GCF_009731565.1",
+        "assembly_name": "Dplex_v4",
+        "assembly_level": "Chromosome",
+        "release_date": "2019-12-11",
+        "total_length_bp": 248676414,
+        "protein_coding_genes": 13105,
+        "total_genes": 14669
+      }
+    ],
+    "key_compass_clock_genes": {
+      "cryptochrome": [
+        {
+          "gene_id": "116774075",
+          "name": "cry",
+          "description": "circadian regulator cryptochrome",
+          "chromosome": "8",
+          "genomicinfo": [
+            {
+              "chrloc": "8",
+              "chraccver": "NC_083542.1",
+              "chrstart": 8604390,
+              "chrstop": 8616237,
+              "exoncount": 14
+            }
+          ]
+        },
+        {
+          "gene_id": "116765947",
+          "name": "cry2",
+          "description": "cryptochrome 2",
+          "chromosome": "3",
+          "genomicinfo": [
+            {
+              "chrloc": "",
+              "chraccver": "NW_026869845.1",
+              "chrstart": 1118815,
+              "chrstop": 1126389,
+              "exoncount": 10
+            }
+          ]
+        },
+        {
+          "gene_id": "116765816",
+          "name": "phr6-4",
+          "description": "(6-4)-photolyase",
+          "chromosome": "11",
+          "genomicinfo": [
+            {
+              "chrloc": "11",
+              "chraccver": "NC_083544.1",
+              "chrstart": 7900173,
+              "chrstop": 7898343,
+              "exoncount": 2
+            }
+          ]
+        }
+      ],
+      "timeless": [
+        {
+          "gene_id": "116766764",
+          "name": "timeout",
+          "description": "circadian regulator timeout",
+          "chromosome": "10",
+          "genomicinfo": [
+            {
+              "chrloc": "10",
+              "chraccver": "NC_083543.1",
+              "chrstart": 6448892,
+              "chrstop": 6435157,
+              "exoncount": 22
+            }
+          ]
+        },
+        {
+          "gene_id": "116765334",
+          "name": "tim",
+          "description": "timeless",
+          "chromosome": "2",
+          "genomicinfo": [
+            {
+              "chrloc": "2",
+              "chraccver": "NC_083537.1",
+              "chrstart": 5595838,
+              "chrstop": 5583752,
+              "exoncount": 17
+            }
+          ]
+        },
+        {
+          "gene_id": "116773656",
+          "name": "LOC116773656",
+          "description": "TIMELESS-interacting protein",
+          "chromosome": "22",
+          "genomicinfo": [
+            {
+              "chrloc": "",
+              "chraccver": "NW_026869856.1",
+              "chrstart": 925456,
+              "chrstop": 921818,
+              "exoncount": 5
+            }
+          ]
+        }
+      ],
+      "period": [
+        {
+          "gene_id": "116777810",
+          "name": "per",
+          "description": "period circadian regulator",
+          "chromosome": "Z",
+          "genomicinfo": [
+            {
+              "chrloc": "Z",
+              "chraccver": "NC_083559.1",
+              "chrstart": 6592573,
+              "chrstop": 6614935,
+              "exoncount": 27
+            }
+          ]
+        }
+      ],
+      "clock": [
+        {
+          "gene_id": "116777810",
+          "name": "per",
+          "description": "period circadian regulator",
+          "chromosome": "Z",
+          "genomicinfo": [
+            {
+              "chrloc": "Z",
+              "chraccver": "NC_083559.1",
+              "chrstart": 6592573,
+              "chrstop": 6614935,
+              "exoncount": 27
+            }
+          ]
+        },
+        {
+          "gene_id": "116777439",
+          "name": "Clk",
+          "description": "circadian locomoter output cycles kaput protein Clock",
+          "chromosome": "Z",
+          "genomicinfo": [
+            {
+              "chrloc": "Z",
+              "chraccver": "NC_083559.1",
+              "chrstart": 3291658,
+              "chrstop": 3278865,
+              "exoncount": 13
+            }
+          ]
+        },
+        {
+          "gene_id": "116774075",
+          "name": "cry",
+          "description": "circadian regulator cryptochrome",
+          "chromosome": "8",
+          "genomicinfo": [
+            {
+              "chrloc": "8",
+              "chraccver": "NC_083542.1",
+              "chrstart": 8604390,
+              "chrstop": 8616237,
+              "exoncount": 14
+            }
+          ]
+        }
+      ],
+      "collagen": [
+        {
+          "gene_id": "116779465",
+          "name": "vkg",
+          "description": "Collagen alpha-1(IV) chain viking",
+          "chromosome": "2",
+          "genomicinfo": [
+            {
+              "chrloc": "2",
+              "chraccver": "NC_083537.1",
+              "chrstart": 5274994,
+              "chrstop": 5297237,
+              "exoncount": 15
+            }
+          ]
+        },
+        {
+          "gene_id": "116777657",
+          "name": "Tkz",
+          "description": "tyrosine kinase-like protein",
+          "chromosome": "Z",
+          "genomicinfo": [
+            {
+              "chrloc": "Z",
+              "chraccver": "NC_083559.1",
+              "chrstart": 10093230,
+              "chrstop": 10054200,
+              "exoncount": 16
+            }
+          ]
+        },
+        {
+          "gene_id": "116768964",
+          "name": "SPARC",
+          "description": "secreted protein, acidic, cysteine-rich",
+          "chromosome": "5",
+          "genomicinfo": [
+            {
+              "chrloc": "5",
+              "chraccver": "NC_083539.1",
+              "chrstart": 8886216,
+              "chrstop": 8892514,
+              "exoncount": 8
+            }
+          ]
+        }
+      ],
+      "opsin": [
+        {
+          "gene_id": "116772435",
+          "name": "Rh5",
+          "description": "Rhodopsin 5",
+          "chromosome": "12",
+          "genomicinfo": [
+            {
+              "chrloc": "12",
+              "chraccver": "NC_083545.1",
+              "chrstart": 1603193,
+              "chrstop": 1595491,
+              "exoncount": 8
+            }
+          ]
+        },
+        {
+          "gene_id": "116779044",
+          "name": "LOC116779044",
+          "description": "opsin-1-like",
+          "chromosome": "3",
+          "genomicinfo": [
+            {
+              "chrloc": "",
+              "chraccver": "NW_026869845.1",
+              "chrstart": 1104408,
+              "chrstop": 1107016,
+              "exoncount": 9
+            }
+          ]
+        },
+        {
+          "gene_id": "116772765",
+          "name": "LOC116772765",
+          "description": "opsin-2",
+          "chromosome": "12",
+          "genomicinfo": [
+            {
+              "chrloc": "12",
+              "chraccver": "NC_083545.1",
+              "chrstart": 4776324,
+              "chrstop": 4779682,
+              "exoncount": 8
+            }
+          ]
+        }
+      ],
+      "rhodopsin": [
+        {
+          "gene_id": "116772435",
+          "name": "Rh5",
+          "description": "Rhodopsin 5",
+          "chromosome": "12",
+          "genomicinfo": [
+            {
+              "chrloc": "12",
+              "chraccver": "NC_083545.1",
+              "chrstart": 1603193,
+              "chrstop": 1595491,
+              "exoncount": 8
+            }
+          ]
+        },
+        {
+          "gene_id": "116779625",
+          "name": "ninaA",
+          "description": "neither inactivation nor afterpotential A",
+          "chromosome": "2",
+          "genomicinfo": [
+            {
+              "chrloc": "2",
+              "chraccver": "NC_083537.1",
+              "chrstart": 4782532,
+              "chrstop": 4783863,
+              "exoncount": 6
+            }
+          ]
+        },
+        {
+          "gene_id": "116779217",
+          "name": "NGR-A17",
+          "description": "neuropeptide receptor A17",
+          "chromosome": "6",
+          "genomicinfo": [
+            {
+              "chrloc": "6",
+              "chraccver": "NC_083540.1",
+              "chrstart": 976988,
+              "chrstop": 1018793,
+              "exoncount": 5
+            }
+          ]
+        }
+      ],
+      "juvenile hormone": [
+        {
+          "gene_id": "116779723",
+          "name": "JhI-21",
+          "description": "Juvenile hormone Inducible-21",
+          "chromosome": "2",
+          "genomicinfo": [
+            {
+              "chrloc": "2",
+              "chraccver": "NC_083537.1",
+              "chrstart": 3384717,
+              "chrstop": 3367624,
+              "exoncount": 7
+            }
+          ]
+        },
+        {
+          "gene_id": "116777566",
+          "name": "BmMET2",
+          "description": "juvenile hormone resistence protein II",
+          "chromosome": "Z",
+          "genomicinfo": [
+            {
+              "chrloc": "Z",
+              "chraccver": "NC_083559.1",
+              "chrstart": 8511639,
+              "chrstop": 8470049,
+              "exoncount": 11
+            }
+          ]
+        },
+        {
+          "gene_id": "116773593",
+          "name": "Jheh-lp3",
+          "description": "juvenile hormone epoxide hydrolase-like protein 3",
+          "chromosome": "22",
+          "genomicinfo": [
+            {
+              "chrloc": "",
+              "chraccver": "NW_026869855.1",
+              "chrstart": 1069618,
+              "chrstop": 1063147,
+              "exoncount": 9
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
