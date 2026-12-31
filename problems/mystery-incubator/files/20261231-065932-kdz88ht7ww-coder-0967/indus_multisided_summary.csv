@@ -1,0 +1,13 @@
+module,metric,group,value,null_or_ref,z_or_stat,p_value
+3A_Bipartition,700_both_sides,TAB:B/I_all(435),3,64.39,-12.14,0.001
+3A_Bipartition,400_vs_700_opposite,TAB:B/I_all,147/149,0.982,0.37,0.2867
+3A_Bipartition,400_vs_700_opposite,TAB:B/I_dedup,109/111,0.976,0.35,0.3187
+3A_MoldReversal,700-NUM_reversed_rate,TAB:B_vs_TAB:I,39/162,12/129,Fisher,1.0264e-03
+3B_Multimodal,Repeated_Text_Animal_Purity,SEAL:S,0.9204,0.9138,1.39,0.2248
+3B_Multimodal,Repeated_Text_Animal_Purity,TAB:C,0.9062,0.467,22.84,0.001
+3B_Multimodal,Dedup_SignBag_MI,SEAL:S,0.5365,0.5188,0.83,0.2048
+3B_Multimodal,Dedup_SignBag_MI,TAB:C,8.4301,7.0312,2.69,0.012
+3B_Multimodal,Dedup_SameAnimal_Jaccard,SEAL:S,0.0621,0.0599,0.84,0.2116
+3B_Multimodal,Dedup_SameAnimal_Jaccard,TAB:C,0.1256,0.0818,2.89,0.011
+3C_Stratigraphy,Harappa_TAB:I_Turnover,VI+V_vs_III+II+I,-0.771,Spearman_rho,Fisher,9.543e-13
+3C_Stratigraphy,Mohenjo_SEAL:S_Int_to_Late_CE,Cross_vs_Within,6.69,6.732,MatchN_120_80,0.122
