@@ -1,0 +1,21 @@
+section,id,metric_or_sys,value_1,value_2,detail
+col2_cont_exact,P008310,D/S/B,25.0,17.0,col2=42.0
+col2_cont_exact,P008689,D/S/B,77.0,16.0,col2=93.0
+col2_cont_exact,P009376,D/S/B/C,7.0,2.0,col2=9.0
+col2_cont_soft_dmg,P008790,C,214.8,,obv_c1:2(N01)#->5(N01)
+col2_commodity_audit,P008310,5/5,,,"[{""comm"": ""M317"", ""status"": ""EXACT"", ""sys"": ""D"", ""n_items"": 12, ""total"": 12.0}, {""comm"": ""M054"", ""status"": ""EXACT"", ""sys"": ""C"", ""n_items"": 9, ""total"": 13.0}, {""comm"": ""M373"", ""status"": ""EXACT"", ""sys"": ""D"", ""n_items"": 3, ""total"": 3.0}, {""comm"": ""M072"", ""status"": ""EXACT"", ""sys"": ""D"", ""n_items"": 8, ""total"": 9.0}, {""comm"": ""M046"", ""status"": ""EXACT"", ""sys"": ""D"", ""n_items"": 1, ""total"": 1.0}]"
+col2_commodity_audit,P008689,3/5,,,"[{""comm"": ""M269"", ""status"": ""EXACT"", ""sys"": ""D"", ""n_items"": 1, ""total"": 1.0}, {""comm"": ""M263"", ""status"": ""GAP_RESTORED"", ""sys"": ""D"", ""n_items"": 1, ""known_sum"": 0.0, ""total"": 7.0, ""restored_val"": 7.0, ""restored_str"": ""7(N01)""}, {""comm"": ""M206"", ""status"": ""GAP_RESTORED"", ""sys"": ""D"", ""n_items"": 11, ""known_sum"": 48.0, ""total"": 54.0, ""restored_val"": 6.0, ""restored_str"": ""6(N01)""}]"
+multirow_exact_part,P008223,D,3,2,"totals=[10.0, 6.0];dmg=True;comm_b=2;reg=False"
+multirow_exact_part,P008844,D+C,6,2,"totals=[2531.0, 1265.5];dmg=True;comm_b=0;reg=False"
+multirow_exact_part,P008881,C,9,3,"totals=[17.0, 2.0, 12.0];dmg=True;comm_b=0;reg=False"
+multirow_exact_part,P009307,C,2,2,"totals=[0.2, 0.2];dmg=True;comm_b=0;reg=False"
+repeated_seal,PES0329,n=10,"[66.0, 45.0, 16.0]",0.6,"hdrs=[('M157', 9), ('M153', 1)]"
+repeated_seal,PES0334,n=6,"[57.0, 48.5, 16.5]",0.667,"hdrs=[('M157', 6)]"
+repeated_seal,PES0330,n=5,"[39.0, 43.0, 18.0]",0.2,"hdrs=[('M005', 1), ('M327', 1)]"
+repeated_seal,PES0198,n=3,"[68.0, 64.0, 17.0]",0.0,"hdrs=[('M327', 1), ('M157', 1)]"
+repeated_seal,PES0333,n=3,"[65.0, 58.0, 16.0]",0.0,"hdrs=[('M203', 1), ('M157', 1)]"
+repeated_seal,PES0182,n=2,"[61.0, 46.0, 16.0]",0.0,"hdrs=[('M157', 2)]"
+repeated_seal,PES0924,n=3,"[114.0, 96.0, 29.0]",0.0,"hdrs=[('M362', 1)]"
+repeated_seal,PES0222,n=3,"[63.0, 59.0, 17.0]",0.0,"hdrs=[('M384', 1)]"
+repeated_seal,PES0110,n=2,"[43.5, 37.0, 16.0]",0.0,"hdrs=[('M195', 1)]"
+repeated_seal,PES0821,n=2,"[56.0, 31.0, 19.5]",0.0,"hdrs=[('M252', 1), ('M059', 1)]"

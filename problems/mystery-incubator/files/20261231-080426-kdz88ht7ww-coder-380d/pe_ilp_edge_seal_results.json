@@ -1,0 +1,1208 @@
+{
+  "data_sha256": {
+    "proto_elamite.atf": {
+      "bytes": 508015,
+      "sha256": "43510fdb1b7f089788b13ad0b7046fa190840a95a6d2766a6ddebe62e6d715d2"
+    },
+    "proto_elamite_catalog.csv": {
+      "bytes": 458918,
+      "sha256": "7e552f56d60d53b589711abdb476095499e4f02b1aefb670032949713aafa873"
+    }
+  },
+  "n_tablets": 1597,
+  "exp1a_generalized_ilp": {
+    "topology_I_col2_continuation": {
+      "total_col2_tablets": 22,
+      "complete_col2_tablets": 13,
+      "exact_hits": 3,
+      "exact_list": [
+        {
+          "pid": "P008310",
+          "desig": "MDP 17, 112",
+          "topology": "obv+rev_col1=rev_col2",
+          "systems": [
+            "D",
+            "S",
+            "B"
+          ],
+          "obv_sum": 25.0,
+          "col1_sum": 17.0,
+          "col2_sum": 42.0,
+          "n_obv": 20,
+          "n_c1": 17,
+          "n_c2": 5
+        },
+        {
+          "pid": "P008689",
+          "desig": "MDP 26, 001",
+          "topology": "obv+rev_col1=rev_col2",
+          "systems": [
+            "D",
+            "S",
+            "B"
+          ],
+          "obv_sum": 77.0,
+          "col1_sum": 16.0,
+          "col2_sum": 93.0,
+          "n_obv": 19,
+          "n_c1": 5,
+          "n_c2": 5
+        },
+        {
+          "pid": "P009376",
+          "desig": "MDP 31, 037",
+          "topology": "obv+rev_col1=rev_col2",
+          "systems": [
+            "D",
+            "S",
+            "B",
+            "C"
+          ],
+          "obv_sum": 7.0,
+          "col1_sum": 2.0,
+          "col2_sum": 9.0,
+          "n_obv": 6,
+          "n_c1": 2,
+          "n_c2": 1
+        }
+      ],
+      "soft_dmg_repairs": [
+        {
+          "pid": "P008790",
+          "desig": "MDP 26, 102",
+          "sys": "C",
+          "fix": "obv_c1:2(N01)#->5(N01)",
+          "total": 214.8
+        }
+      ],
+      "soft_clean_repairs": [
+        {
+          "pid": "P008740",
+          "desig": "MDP 26, 052",
+          "sys": "C",
+          "fix": "obv_c1:1(N14)->0(N14)",
+          "total": 9.0
+        }
+      ],
+      "wrong_radix_exact": {
+        "Octal_8": 1,
+        "Duodec_12": 1
+      },
+      "null_1000x_mean": 0.399,
+      "null_1000x_max": 3,
+      "p_value": 0.006993006993006993,
+      "multi_commodity_gap_audits": [
+        {
+          "pid": "P008310",
+          "desig": "MDP 17, 112",
+          "n_c2_rows": 5,
+          "n_matched_commodities": 5,
+          "commodities": [
+            {
+              "comm": "M317",
+              "status": "EXACT",
+              "sys": "D",
+              "n_items": 12,
+              "total": 12.0
+            },
+            {
+              "comm": "M054",
+              "status": "EXACT",
+              "sys": "C",
+              "n_items": 9,
+              "total": 13.0
+            },
+            {
+              "comm": "M373",
+              "status": "EXACT",
+              "sys": "D",
+              "n_items": 3,
+              "total": 3.0
+            },
+            {
+              "comm": "M072",
+              "status": "EXACT",
+              "sys": "D",
+              "n_items": 8,
+              "total": 9.0
+            },
+            {
+              "comm": "M046",
+              "status": "EXACT",
+              "sys": "D",
+              "n_items": 1,
+              "total": 1.0
+            }
+          ]
+        },
+        {
+          "pid": "P008689",
+          "desig": "MDP 26, 001",
+          "n_c2_rows": 5,
+          "n_matched_commodities": 3,
+          "commodities": [
+            {
+              "comm": "M269",
+              "status": "EXACT",
+              "sys": "D",
+              "n_items": 1,
+              "total": 1.0
+            },
+            {
+              "comm": "M263",
+              "status": "GAP_RESTORED",
+              "sys": "D",
+              "n_items": 1,
+              "known_sum": 0.0,
+              "total": 7.0,
+              "restored_val": 7.0,
+              "restored_str": "7(N01)"
+            },
+            {
+              "comm": "M206",
+              "status": "GAP_RESTORED",
+              "sys": "D",
+              "n_items": 11,
+              "known_sum": 48.0,
+              "total": 54.0,
+              "restored_val": 6.0,
+              "restored_str": "6(N01)"
+            }
+          ]
+        }
+      ]
+    },
+    "topology_II_multirow_partition": {
+      "total_multirow_no_gap_tablets": 67,
+      "exact_partition_total": 4,
+      "exact_partition_single_sys": 3,
+      "exact_partition_mixed_sys": 1,
+      "sum_conservation_only": 1,
+      "exact_partition_list": [
+        {
+          "pid": "P008223",
+          "desig": "MDP 17, 025",
+          "sys": "D",
+          "n_obv": 3,
+          "n_rev": 2,
+          "rev_totals": [
+            10.0,
+            6.0
+          ],
+          "grand_sum": 16.0,
+          "has_dmg": true,
+          "comm_aligned_buckets": 2,
+          "has_grooved_register_split": false,
+          "assignment": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "pid": "P008844",
+          "desig": "MDP 26, 156",
+          "sys": "D+C",
+          "n_obv": 6,
+          "n_rev": 2,
+          "rev_totals": [
+            2531.0,
+            1265.5
+          ],
+          "grand_sum": 3796.5,
+          "has_dmg": true,
+          "comm_aligned_buckets": 0,
+          "has_grooved_register_split": false,
+          "assignment": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "pid": "P008881",
+          "desig": "MDP 26, 193",
+          "sys": "C",
+          "n_obv": 9,
+          "n_rev": 3,
+          "rev_totals": [
+            17.0,
+            2.0,
+            12.0
+          ],
+          "grand_sum": 31.0,
+          "has_dmg": true,
+          "comm_aligned_buckets": 0,
+          "has_grooved_register_split": false,
+          "assignment": [
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "pid": "P009307",
+          "desig": "MDP 26S, 5207",
+          "sys": "C",
+          "n_obv": 2,
+          "n_rev": 2,
+          "rev_totals": [
+            0.2,
+            0.2
+          ],
+          "grand_sum": 0.4,
+          "has_dmg": true,
+          "comm_aligned_buckets": 0,
+          "has_grooved_register_split": false,
+          "assignment": [
+            0,
+            1
+          ]
+        }
+      ],
+      "sum_only_list": [
+        {
+          "pid": "P009051",
+          "desig": "MDP 26, 363",
+          "sys": "C",
+          "rev_totals": [
+            0.5333333333333333,
+            0.13333333333333333,
+            0.03333333333333333
+          ],
+          "grand_sum": 0.7
+        }
+      ],
+      "wrong_radix_partition": {
+        "Octal_8": 2,
+        "Duodec_12": 1
+      },
+      "null_1000x_part_mean": 0.254,
+      "null_1000x_part_max": 3,
+      "p_value_part": 0.002997002997002997,
+      "null_1000x_sum_mean": 0.378,
+      "p_value_sum": 0.000999000999000999
+    }
+  },
+  "exp1b_top_edge_marks": {
+    "arithmetic_exclusion_test": {
+      "reconciled_tier1_with_top_outside_sum": 5,
+      "unreconciled_fixed_by_adding_top": 1,
+      "reconciled_examples": [
+        {
+          "pid": "P008135",
+          "top_mark": "1(N34)",
+          "hdr": "M157",
+          "sys": "D",
+          "sum": 13.0
+        },
+        {
+          "pid": "P008140",
+          "top_mark": "2(N01)",
+          "hdr": "M157",
+          "sys": "C",
+          "sum": 535.5
+        },
+        {
+          "pid": "P008160",
+          "top_mark": "1(N34)",
+          "hdr": "M327",
+          "sys": "D",
+          "sum": 3.0
+        },
+        {
+          "pid": "P008229",
+          "top_mark": "2(N01)",
+          "hdr": "M157",
+          "sys": "C",
+          "sum": 14.0
+        },
+        {
+          "pid": "P008641",
+          "top_mark": "2(N01)",
+          "hdr": "M009",
+          "sys": "D",
+          "sum": 103.0
+        }
+      ],
+      "fixed_examples": [
+        {
+          "pid": "P008714",
+          "top_mark": "2(N01)",
+          "hdr": "M157",
+          "match": [
+            "C",
+            11.0,
+            13.0,
+            2.0
+          ]
+        }
+      ]
+    },
+    "groups": {
+      "1(N34)": {
+        "n": 92,
+        "m157_n": 53,
+        "m157_rate": 0.5760869565217391,
+        "n39_n": 47,
+        "n39_rate": 0.5108695652173914,
+        "n23_n": 0,
+        "n23_rate": 0.0,
+        "seal_n": 15,
+        "seal_rate": 0.16304347826086957,
+        "susa_rate": 0.9565217391304348,
+        "median_lines": 4.0,
+        "mean_lines": 5.358695652173913,
+        "n_dims": 86,
+        "median_dims_mm": [
+          51.0,
+          43.0,
+          16.0
+        ],
+        "top_headers": [
+          [
+            "M157",
+            53
+          ],
+          [
+            "M305",
+            6
+          ],
+          [
+            "M327",
+            5
+          ],
+          [
+            "M153",
+            3
+          ],
+          [
+            "M175",
+            2
+          ],
+          [
+            "M005",
+            2
+          ]
+        ]
+      },
+      "2(N01)": {
+        "n": 19,
+        "m157_n": 8,
+        "m157_rate": 0.42105263157894735,
+        "n39_n": 10,
+        "n39_rate": 0.5263157894736842,
+        "n23_n": 1,
+        "n23_rate": 0.05263157894736842,
+        "seal_n": 4,
+        "seal_rate": 0.21052631578947367,
+        "susa_rate": 1.0,
+        "median_lines": 3.0,
+        "mean_lines": 3.789473684210526,
+        "n_dims": 16,
+        "median_dims_mm": [
+          54.0,
+          40.0,
+          16.0
+        ],
+        "top_headers": [
+          [
+            "M157",
+            8
+          ],
+          [
+            "M327",
+            2
+          ],
+          [
+            "M175",
+            1
+          ],
+          [
+            "M328",
+            1
+          ],
+          [
+            "M009",
+            1
+          ],
+          [
+            "M136",
+            1
+          ]
+        ]
+      },
+      "NONE": {
+        "n": 1481,
+        "m157_n": 225,
+        "m157_rate": 0.15192437542201215,
+        "n39_n": 460,
+        "n39_rate": 0.3106009453072249,
+        "n23_n": 51,
+        "n23_rate": 0.03443619176232275,
+        "seal_n": 155,
+        "seal_rate": 0.10465901417960838,
+        "susa_rate": 0.9459824442943957,
+        "median_lines": 2.0,
+        "mean_lines": 4.443619176232276,
+        "n_dims": 1315,
+        "median_dims_mm": [
+          51.0,
+          39.0,
+          17.0
+        ],
+        "top_headers": [
+          [
+            "M157",
+            225
+          ],
+          [
+            "M327",
+            71
+          ],
+          [
+            "M288",
+            34
+          ],
+          [
+            "M136",
+            33
+          ],
+          [
+            "M305",
+            24
+          ],
+          [
+            "M388",
+            22
+          ]
+        ]
+      }
+    },
+    "tests_1N34_vs_NONE": {
+      "M157_header": {
+        "odds_ratio": 7.586096866096866,
+        "p_value": 4.496631465548956e-19
+      },
+      "N39_capacity": {
+        "odds_ratio": 2.3182125603864736,
+        "p_value": 0.00012490425618128336
+      },
+      "N23_decimal": {
+        "odds_ratio": 0.0,
+        "p_value": 0.0699282054346648
+      },
+      "cylinder_seal": {
+        "odds_ratio": 1.666527021365731,
+        "p_value": 0.08424241736504533
+      },
+      "line_count_mwu_p": 2.7456454414566157e-07
+    },
+    "tests_1N34_vs_2N01": {
+      "M157_header": {
+        "odds_ratio": 1.8685897435897436,
+        "p_value": 0.31120950605066766
+      },
+      "N39_capacity": {
+        "odds_ratio": 0.94,
+        "p_value": 1.0
+      },
+      "N23_decimal": {
+        "odds_ratio": 0.0,
+        "p_value": 0.1711711711711712
+      }
+    }
+  },
+  "exp1c_cylinder_seal_fingerprints": {
+    "n_sealed_tablets": 93,
+    "n_unique_seals": 66,
+    "n_repeated_seals": 10,
+    "n_tablets_in_repeated_seals": 37,
+    "all_sealed_tests": {
+      "header_match": {
+        "n_items": 70,
+        "n_same_pairs": 65,
+        "n_diff_pairs": 2350,
+        "same_mean": 0.8,
+        "diff_mean": 0.18425531914893617,
+        "null_same_mean": 0.19855384615384616,
+        "null_same_sd": 0.09129594766018696,
+        "z_same": 6.58787349559916,
+        "z_gap": 6.587873495599159,
+        "p_value": 0.000999000999000999
+      },
+      "body_M_jaccard_excl_hdr": {
+        "n_items": 93,
+        "n_same_pairs": 81,
+        "n_diff_pairs": 4182,
+        "same_mean": 0.2767080136044533,
+        "diff_mean": 0.054484000868517665,
+        "null_same_mean": 0.05929817828617698,
+        "null_same_sd": 0.01672516861862704,
+        "z_same": 12.998962239229332,
+        "z_gap": 12.99986057008491,
+        "p_value": 0.000999000999000999
+      },
+      "geom_3d_raw": {
+        "n_items": 74,
+        "n_same_pairs": 52,
+        "n_diff_pairs": 2649,
+        "same_mean": 1.8023836503642383,
+        "diff_mean": 2.478268200810694,
+        "null_same_mean": 2.4699160885571003,
+        "null_same_sd": 0.39427815276074124,
+        "z_same": -1.6930495223201953,
+        "z_gap": 1.6930495223201953,
+        "p_value": 0.027972027972027972
+      },
+      "geom_3d_line_resid": {
+        "n_items": 74,
+        "n_same_pairs": 52,
+        "n_diff_pairs": 2649,
+        "same_mean": 1.8033513498052909,
+        "diff_mean": 2.471116582244506,
+        "null_same_mean": 2.460133313648739,
+        "null_same_sd": 0.3896854414262805,
+        "z_same": -1.685415707190837,
+        "z_gap": 1.6854157071908369,
+        "p_value": 0.02197802197802198
+      },
+      "geom_shape_scale_inv": {
+        "n_items": 74,
+        "n_same_pairs": 52,
+        "n_diff_pairs": 2649,
+        "same_mean": 1.472440379200866,
+        "diff_mean": 1.6916184987269196,
+        "null_same_mean": 1.679757473974793,
+        "null_same_sd": 0.2926023526788075,
+        "z_same": -0.7085284614970301,
+        "z_gap": 0.70852846149703,
+        "p_value": 0.25874125874125875
+      }
+    },
+    "within_M157_tests": {
+      "n_m157_sealed": 31,
+      "n_m157_dims": 21,
+      "seal_breakdown": [
+        [
+          "PES0329",
+          9
+        ],
+        [
+          "PES0334",
+          6
+        ],
+        [
+          "PES0182",
+          2
+        ],
+        [
+          "PES0094",
+          1
+        ],
+        [
+          "PES0265",
+          1
+        ],
+        [
+          "PES0198",
+          1
+        ],
+        [
+          "PES0173",
+          1
+        ],
+        [
+          "PES0093",
+          1
+        ],
+        [
+          "PES0104",
+          1
+        ],
+        [
+          "PES0125",
+          1
+        ]
+      ],
+      "body_M_jaccard_excl_M157": {
+        "n_items": 31,
+        "n_same_pairs": 52,
+        "n_diff_pairs": 413,
+        "same_mean": 0.37082031216646605,
+        "diff_mean": 0.1387818682868544,
+        "null_same_mean": 0.16443698883666674,
+        "null_same_sd": 0.04294536947747051,
+        "z_same": 4.805717725587846,
+        "z_gap": 4.805717725587847,
+        "p_value": 0.000999000999000999
+      },
+      "geom_3d_raw": {
+        "n_items": 21,
+        "n_same_pairs": 29,
+        "n_diff_pairs": 181,
+        "same_mean": 1.8271798611990435,
+        "diff_mean": 2.698776357958705,
+        "null_same_mean": 2.5825234602315756,
+        "null_same_sd": 0.4520062621290545,
+        "z_same": -1.6710910054092798,
+        "z_gap": 1.6710910054092798,
+        "p_value": 0.04795204795204795
+      },
+      "geom_3d_line_resid": {
+        "n_items": 21,
+        "n_same_pairs": 29,
+        "n_diff_pairs": 181,
+        "same_mean": 2.1309687404836968,
+        "diff_mean": 2.707076859463136,
+        "null_same_mean": 2.619692185803102,
+        "null_same_sd": 0.40560675266910856,
+        "z_same": -1.2049194006345911,
+        "z_gap": 1.2049194006345896,
+        "p_value": 0.12987012987012986
+      },
+      "geom_shape_scale_inv": {
+        "n_items": 21,
+        "n_same_pairs": 29,
+        "n_diff_pairs": 181,
+        "same_mean": 1.304402915778911,
+        "diff_mean": 1.8376758018173043,
+        "null_same_mean": 1.7638708273768708,
+        "null_same_sd": 0.34611403127947266,
+        "z_same": -1.3275044351696874,
+        "z_gap": 1.327504435169687,
+        "p_value": 0.1018981018981019
+      },
+      "loo_3class_body_acc": 0.5806451612903226,
+      "loo_3class_null_mean": 0.34432258064516125,
+      "loo_3class_null_sd": 0.10945767360077435,
+      "loo_3class_p": 0.017982017982017984
+    },
+    "repeated_seal_profiles": [
+      {
+        "seal": "PES0329",
+        "n": 10,
+        "n_dims": 9,
+        "median_dims_mm": [
+          66.0,
+          45.0,
+          16.0
+        ],
+        "aspect_hw_mean": 1.43,
+        "top_mark_rate": 0.6,
+        "headers": [
+          [
+            "M157",
+            9
+          ],
+          [
+            "M153",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M388",
+            8
+          ],
+          [
+            "M153",
+            8
+          ],
+          [
+            "M342",
+            8
+          ],
+          [
+            "M288",
+            8
+          ],
+          [
+            "M340",
+            6
+          ],
+          [
+            "M054",
+            6
+          ]
+        ],
+        "tablets": [
+          "P009175",
+          "P009190",
+          "P009191",
+          "P009211",
+          "P009220",
+          "P009232",
+          "P009237",
+          "P009238",
+          "P009309",
+          "P368498"
+        ]
+      },
+      {
+        "seal": "PES0334",
+        "n": 6,
+        "n_dims": 2,
+        "median_dims_mm": [
+          57.0,
+          48.5,
+          16.5
+        ],
+        "aspect_hw_mean": 1.17,
+        "top_mark_rate": 0.667,
+        "headers": [
+          [
+            "M157",
+            6
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M153",
+            6
+          ],
+          [
+            "M288",
+            6
+          ],
+          [
+            "M054",
+            6
+          ],
+          [
+            "M388",
+            4
+          ],
+          [
+            "M387",
+            3
+          ],
+          [
+            "M342",
+            3
+          ]
+        ],
+        "tablets": [
+          "P008022",
+          "P008029",
+          "P008033",
+          "P008195",
+          "P009180",
+          "P009286"
+        ]
+      },
+      {
+        "seal": "PES0330",
+        "n": 5,
+        "n_dims": 4,
+        "median_dims_mm": [
+          39.0,
+          43.0,
+          18.0
+        ],
+        "aspect_hw_mean": 0.97,
+        "top_mark_rate": 0.2,
+        "headers": [
+          [
+            "M005",
+            1
+          ],
+          [
+            "M327",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M288",
+            4
+          ],
+          [
+            "M391",
+            2
+          ],
+          [
+            "M263",
+            2
+          ],
+          [
+            "M218",
+            2
+          ],
+          [
+            "M001",
+            2
+          ],
+          [
+            "M056",
+            1
+          ]
+        ],
+        "tablets": [
+          "P008020",
+          "P008312",
+          "P272825",
+          "P368509",
+          "P368581"
+        ]
+      },
+      {
+        "seal": "PES0198",
+        "n": 3,
+        "n_dims": 3,
+        "median_dims_mm": [
+          68.0,
+          64.0,
+          17.0
+        ],
+        "aspect_hw_mean": 1.44,
+        "top_mark_rate": 0.0,
+        "headers": [
+          [
+            "M327",
+            1
+          ],
+          [
+            "M157",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M057",
+            3
+          ],
+          [
+            "M388",
+            2
+          ],
+          [
+            "M096",
+            2
+          ],
+          [
+            "M386",
+            2
+          ],
+          [
+            "M332",
+            2
+          ],
+          [
+            "M222",
+            2
+          ]
+        ],
+        "tablets": [
+          "P008031",
+          "P008084",
+          "P009258"
+        ]
+      },
+      {
+        "seal": "PES0333",
+        "n": 3,
+        "n_dims": 3,
+        "median_dims_mm": [
+          65.0,
+          58.0,
+          16.0
+        ],
+        "aspect_hw_mean": 1.08,
+        "top_mark_rate": 0.0,
+        "headers": [
+          [
+            "M203",
+            1
+          ],
+          [
+            "M157",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M288",
+            3
+          ],
+          [
+            "M388",
+            2
+          ],
+          [
+            "M057",
+            1
+          ],
+          [
+            "M387",
+            1
+          ],
+          [
+            "M096",
+            1
+          ],
+          [
+            "M004",
+            1
+          ]
+        ],
+        "tablets": [
+          "P008126",
+          "P368497",
+          "P368499"
+        ]
+      },
+      {
+        "seal": "PES0182",
+        "n": 2,
+        "n_dims": 1,
+        "median_dims_mm": [
+          61.0,
+          46.0,
+          16.0
+        ],
+        "aspect_hw_mean": 1.33,
+        "top_mark_rate": 0.0,
+        "headers": [
+          [
+            "M157",
+            2
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M388",
+            2
+          ],
+          [
+            "M153",
+            2
+          ],
+          [
+            "M149",
+            1
+          ],
+          [
+            "M096",
+            1
+          ],
+          [
+            "M038",
+            1
+          ],
+          [
+            "M246",
+            1
+          ]
+        ],
+        "tablets": [
+          "P008013",
+          "P008629"
+        ]
+      },
+      {
+        "seal": "PES0924",
+        "n": 3,
+        "n_dims": 2,
+        "median_dims_mm": [
+          114.0,
+          96.0,
+          29.0
+        ],
+        "aspect_hw_mean": 1.13,
+        "top_mark_rate": 0.0,
+        "headers": [
+          [
+            "M362",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M059",
+            2
+          ],
+          [
+            "M269",
+            2
+          ],
+          [
+            "M102",
+            2
+          ],
+          [
+            "M260",
+            2
+          ],
+          [
+            "M383",
+            2
+          ],
+          [
+            "M207",
+            2
+          ]
+        ],
+        "tablets": [
+          "P008295",
+          "P008303",
+          "P008642"
+        ]
+      },
+      {
+        "seal": "PES0222",
+        "n": 3,
+        "n_dims": 3,
+        "median_dims_mm": [
+          63.0,
+          59.0,
+          17.0
+        ],
+        "aspect_hw_mean": 1.11,
+        "top_mark_rate": 0.0,
+        "headers": [
+          [
+            "M384",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M362",
+            1
+          ],
+          [
+            "M006",
+            1
+          ],
+          [
+            "M367",
+            1
+          ],
+          [
+            "M346",
+            1
+          ],
+          [
+            "M046",
+            1
+          ],
+          [
+            "M246",
+            1
+          ]
+        ],
+        "tablets": [
+          "P008389",
+          "P008440",
+          "P008642"
+        ]
+      },
+      {
+        "seal": "PES0110",
+        "n": 2,
+        "n_dims": 2,
+        "median_dims_mm": [
+          43.5,
+          37.0,
+          16.0
+        ],
+        "aspect_hw_mean": 1.2,
+        "top_mark_rate": 0.0,
+        "headers": [
+          [
+            "M195",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M288",
+            2
+          ],
+          [
+            "M077",
+            1
+          ],
+          [
+            "M136",
+            1
+          ],
+          [
+            "M387",
+            1
+          ],
+          [
+            "M243",
+            1
+          ],
+          [
+            "M388",
+            1
+          ]
+        ],
+        "tablets": [
+          "P008604",
+          "P008663"
+        ]
+      },
+      {
+        "seal": "PES0821",
+        "n": 2,
+        "n_dims": 2,
+        "median_dims_mm": [
+          56.0,
+          31.0,
+          19.5
+        ],
+        "aspect_hw_mean": 1.79,
+        "top_mark_rate": 0.0,
+        "headers": [
+          [
+            "M252",
+            1
+          ],
+          [
+            "M059",
+            1
+          ]
+        ],
+        "top_body_M": [
+          [
+            "M326",
+            1
+          ],
+          [
+            "M147",
+            1
+          ],
+          [
+            "M210",
+            1
+          ],
+          [
+            "M136",
+            1
+          ],
+          [
+            "M252",
+            1
+          ]
+        ],
+        "tablets": [
+          "P009358",
+          "P009359"
+        ]
+      }
+    ]
+  }
+}
