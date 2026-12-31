@@ -1,0 +1,1066 @@
+{
+  "sources": {
+    "noaa_igrf14_coeffs": {
+      "url": "https://www.ngdc.noaa.gov/IAGA/vmod/coeffs/igrf14coeffs.txt",
+      "license": "Public Domain (IAGA / NOAA NCEI)",
+      "local_rel": "igrf14coeffs.txt",
+      "bytes": 42411,
+      "sha256": "8f8d88403028fc4ee92c4f38d97b46e0a87e2cfc496045b43c9e26c1d6b0903c"
+    },
+    "natural_earth_50m_coastline": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_coastline.geojson",
+      "license": "Public Domain (Natural Earth)",
+      "local_rel": "ne_50m_coastline.geojson",
+      "bytes": 1640858,
+      "sha256": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283"
+    },
+    "open_meteo_era5_trajectory_winds": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?hourly=wind_speed_10m,wind_direction_10m,wind_speed_100m,wind_direction_100m,temperature_2m",
+      "license": "CC BY 4.0 (Open-Meteo / Copernicus ERA5 Reanalysis)",
+      "local_rel": "era5_trajectory_winds.json",
+      "bytes": 176324,
+      "sha256": "62496f5f296f9bd48721337309d33016718aee4f667520cb484289fd851cebc4"
+    },
+    "open_meteo_era5_flyway_temps_2005_2025": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?daily=temperature_2m_mean,temperature_2m_max&start_date=2005-01-01&end_date=2025-12-31",
+      "license": "CC BY 4.0 (Open-Meteo / Copernicus ERA5 Reanalysis)",
+      "local_rel": "era5_flyway_temps_2005_2025.json",
+      "bytes": 29073,
+      "sha256": "855e551ebf925a412c78373d8012a3d78fa18299f10a7d595b0935956c0ff33e"
+    },
+    "gbif_eastern_us_spring_2005_2025_census": {
+      "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5133088&country=US&hasCoordinate=true&hasGeospatialIssue=false&year=2005,2025&month=3,6",
+      "license": "Per-record CC0 1.0 / CC BY 4.0 / CC BY-NC 4.0 (GBIF)",
+      "local_rel": "gbif_eastern_us_spring_2005_2025_census.csv",
+      "bytes": 5797090,
+      "sha256": "7bf7d43f066bf67a54dc6b25efc2f651fe6ecec4da9a99d2c0dea09976123d2c"
+    },
+    "mw_1997_matched_pdf": {
+      "url": "https://web.archive.org/web/20040724201824id_/http://www.monarchwatch.org/download/pdf/97rec.pdf",
+      "license": "Copyright Monarch Watch (educational use only; not redistributed)",
+      "local_rel": "mw_matched/97rec.pdf",
+      "bytes": 30112,
+      "sha256": "02add9fb0d78a4a20f4bf3d6a081ee10732b6e1251e18a2b6f9cf06dc17e4c45"
+    },
+    "mw_1998_matched_pdf": {
+      "url": "https://web.archive.org/web/20040724214403id_/http://www.monarchwatch.org/download/pdf/98rec.pdf",
+      "license": "Copyright Monarch Watch (educational use only; not redistributed)",
+      "local_rel": "mw_matched/98rec.pdf",
+      "bytes": 80547,
+      "sha256": "bd8d19f9649aacb1457cf727af5e05aa50a10ba80e660511babee5dcd2fdbc1d"
+    },
+    "mw_1999_matched_pdf": {
+      "url": "https://web.archive.org/web/20140106164758id_/http://monarchwatch.org/download/pdf/99rec.pdf",
+      "license": "Copyright Monarch Watch (educational use only; not redistributed)",
+      "local_rel": "mw_matched/99rec.pdf",
+      "bytes": 110756,
+      "sha256": "62acae306a2225ff807803cf88cc6e8778c2d12b122148fcc91094a9fac25f32"
+    },
+    "mw_2002_matched_pdf": {
+      "url": "https://web.archive.org/web/20040724210256id_/http://www.monarchwatch.org:80/tagmig/2002_recoveries.pdf",
+      "license": "Copyright Monarch Watch (educational use only; not redistributed)",
+      "local_rel": "mw_matched/2002_recoveries.pdf",
+      "bytes": 156567,
+      "sha256": "3113876b5dae87693551f9a6d74c541d6902ceeaf54c3a7147f182831a2f61f1"
+    },
+    "mw_live_domestic_csv": {
+      "url": "https://docs.google.com/spreadsheets/d/1ji_jObNssnoQfN27NXknwIuvDy1g3Cjl--5m1EBHrV4/export?format=csv",
+      "license": "Copyright Monarch Watch (educational use only; not redistributed)",
+      "local_rel": "monarch_watch_domestic_recoveries.csv",
+      "bytes": 932894,
+      "sha256": "3862f4dcaa9c26637fe55088cbab3ba96114bb74558313183d37953015a42fec"
+    },
+    "geonames_cities1000": {
+      "url": "https://download.geonames.org/export/dump/cities1000.zip",
+      "license": "CC BY 4.0 (GeoNames)",
+      "local_rel": "geonames/cities1000.zip",
+      "bytes": 11135454,
+      "sha256": "5e8fe4be869eab8ad0636e3fdbbd01a423125d3635d3041e3942214f483cc28e"
+    },
+    "mw_2001_matched_html_21pages": {
+      "url": "https://web.archive.org/web/20020920011746id_/http://www.monarchwatch.org/tagmig/2001_recoveries.html",
+      "license": "Copyright Monarch Watch (archived 21-page public seasonal report; not redistributed)",
+      "pages": 21,
+      "bytes": 655131,
+      "sha256_concat": "4d001bc633679e10ee541be6c5f1aa09d5d3bdd72ad468303ad665a15d9850c2"
+    }
+  },
+  "dataset_overview": {
+    "domestic_ge50km_exact_dates_n": 117,
+    "domestic_ge100km_exact_dates_n": 98,
+    "lon_band_counts": {
+      "East (> -82W)": 73,
+      "Plains/TX (< -92W)": 31,
+      "Midwest (-92W..-82W)": 13
+    },
+    "live_2017_2025_multi_loc_candidates_audited_and_excluded": 11
+  },
+  "coastline_stratification": {
+    "d_atl_30km": {
+      "n_coastal": 38,
+      "coastal_obs_circ_mean_deg": 218.4,
+      "coastal_med_yaw_deg": -18.6,
+      "coastal_wilcoxon_p": 0.0021590347168967128,
+      "n_inland": 35,
+      "inland_obs_circ_mean_deg": 196.7,
+      "inland_med_yaw_deg": -36.2,
+      "inland_wilcoxon_p": 2.5834888219833374e-06,
+      "mannwhitney_p": 0.0232599795870505
+    },
+    "d_atl_50km": {
+      "n_coastal": 43,
+      "coastal_obs_circ_mean_deg": 216.2,
+      "coastal_med_yaw_deg": -19.9,
+      "coastal_wilcoxon_p": 0.0003912290594598744,
+      "n_inland": 30,
+      "inland_obs_circ_mean_deg": 196.2,
+      "inland_med_yaw_deg": -34.5,
+      "inland_wilcoxon_p": 2.366676926612854e-05,
+      "mannwhitney_p": 0.050408675128352946
+    },
+    "d_atl_80km": {
+      "n_coastal": 46,
+      "coastal_obs_circ_mean_deg": 216.5,
+      "coastal_med_yaw_deg": -19.3,
+      "coastal_wilcoxon_p": 0.00032495066341198253,
+      "n_inland": 27,
+      "inland_obs_circ_mean_deg": 193.6,
+      "inland_med_yaw_deg": -36.2,
+      "inland_wilcoxon_p": 4.093348979949951e-05,
+      "mannwhitney_p": 0.02331920535908578
+    },
+    "d_atl_100km": {
+      "n_coastal": 51,
+      "coastal_obs_circ_mean_deg": 214.9,
+      "coastal_med_yaw_deg": -20.9,
+      "coastal_wilcoxon_p": 0.00022149681729507657,
+      "n_inland": 22,
+      "inland_obs_circ_mean_deg": 192.7,
+      "inland_med_yaw_deg": -36.4,
+      "inland_wilcoxon_p": 2.6226043701171875e-05,
+      "mannwhitney_p": 0.035918682388041245
+    }
+  },
+  "inland_to_coast_drift": {
+    "spearman_dist_atl_vs_yaw_east": {
+      "rho": -0.31,
+      "p": 0.007696973502970287
+    },
+    "inland_gt50km_n": 30,
+    "inland_med_d_atl_tag_km": 172.3,
+    "inland_med_d_atl_rec_km": 90.8,
+    "inland_med_delta_d_atl_km": -75.9,
+    "inland_frac_closer_to_coast_pct": 66.7,
+    "inland_frac_recaptured_on_coast_le50km_pct": 40.0,
+    "counterfactual_if_straight_to_mx_med_d_atl_km": 215.2,
+    "counterfactual_med_delta_km": 61.5,
+    "obs_vs_counterfactual_wilcoxon_p": 0.00020912662148475647,
+    "coastal_le50km_n": 43,
+    "coastal_med_d_atl_tag_km": 2.9,
+    "coastal_med_d_atl_rec_km": 4.6,
+    "coastal_frac_staying_le50km_pct": 72.1
+  },
+  "igrf14_geomagnetic_audit": {
+    "bgs_validation_max_err": {
+      "declination_deg": 0.0006,
+      "inclination_deg": 0.0006,
+      "total_intensity_nT": 0.6
+    },
+    "global_R_geographic": 0.7377,
+    "global_R_magnetic": 0.7074,
+    "east_mean_declination_deg": -12.75,
+    "plains_mean_declination_deg": 3.43,
+    "east_vs_plains_gap_geographic_deg": 37.8,
+    "east_vs_plains_gap_magnetic_deg": 53.9,
+    "east_spearman_D_vs_yaw": {
+      "rho": 0.0083,
+      "p": 0.9441327739745187
+    },
+    "east_mag_south_circ_mean_deg": 167.2,
+    "east_obs_circ_mean_deg": 207.9
+  },
+  "era5_wind_diagnostics": {
+    "w10_day": {
+      "all_act_drift5_med_deg": -3.2,
+      "east_act_cw_mean_ms": -0.27,
+      "east_act_tail_mean_ms": -0.67,
+      "east_act_drift5_med_deg": -1.2,
+      "plains_act_drift5_med_deg": -3.8,
+      "east_spearman_act_cw_yaw": {
+        "rho": 0.314,
+        "p": 0.006895753831103571
+      },
+      "east_spearman_ctl_cw_yaw": {
+        "rho": 0.052,
+        "p": 0.6613112322920215
+      },
+      "within_band_partial_rho": 0.366,
+      "within_band_perm_null_mean": -0.0006,
+      "within_band_perm_null_sd": 0.093,
+      "within_band_perm_p": 0.001
+    },
+    "w100_day": {
+      "all_act_drift5_med_deg": -5.3,
+      "east_act_cw_mean_ms": -0.4,
+      "east_act_tail_mean_ms": -1.07,
+      "east_act_drift5_med_deg": -3.5,
+      "plains_act_drift5_med_deg": -7.5,
+      "east_spearman_act_cw_yaw": {
+        "rho": 0.312,
+        "p": 0.007203654386049646
+      },
+      "east_spearman_ctl_cw_yaw": {
+        "rho": 0.053,
+        "p": 0.6564259925445973
+      },
+      "within_band_partial_rho": 0.365,
+      "within_band_perm_null_mean": -0.0023,
+      "within_band_perm_null_sd": 0.095,
+      "within_band_perm_p": 0.001
+    },
+    "w100_therm": {
+      "all_act_drift5_med_deg": -2.7,
+      "east_act_cw_mean_ms": -0.13,
+      "east_act_tail_mean_ms": -1.3,
+      "east_act_drift5_med_deg": 1.8,
+      "plains_act_drift5_med_deg": -4.2,
+      "east_spearman_act_cw_yaw": {
+        "rho": 0.254,
+        "p": 0.030327239461794622
+      },
+      "east_spearman_ctl_cw_yaw": {
+        "rho": -0.008,
+        "p": 0.9442363051267106
+      },
+      "within_band_partial_rho": 0.233,
+      "within_band_perm_null_mean": -0.0071,
+      "within_band_perm_null_sd": 0.09,
+      "within_band_perm_p": 0.005
+    },
+    "w100_north_therm": {
+      "all_act_drift5_med_deg": -24.0,
+      "east_act_cw_mean_ms": -2.96,
+      "east_act_tail_mean_ms": 0.57,
+      "east_act_drift5_med_deg": -28.5,
+      "plains_act_drift5_med_deg": -6.1,
+      "east_spearman_act_cw_yaw": {
+        "rho": 0.374,
+        "p": 0.0011209333048310221
+      },
+      "east_spearman_ctl_cw_yaw": {
+        "rho": -0.036,
+        "p": 0.759963572523922
+      },
+      "within_band_partial_rho": 0.365,
+      "within_band_perm_null_mean": 0.006,
+      "within_band_perm_null_sd": 0.0975,
+      "within_band_perm_p": 0.001
+    }
+  },
+  "standardized_ols_yaw_all_n117": {
+    "r2": 0.107,
+    "dof": 111,
+    "terms": {
+      "Intercept": {
+        "beta_deg_per_sd": -25.79,
+        "se": 3.79,
+        "t": -6.81,
+        "p": 5.293412375095841e-10
+      },
+      "act_w100_north_therm_cw_mx": {
+        "beta_deg_per_sd": 11.58,
+        "se": 4.04,
+        "t": 2.87,
+        "p": 0.004926312826462498
+      },
+      "ctl_w100_north_therm_cw_mx": {
+        "beta_deg_per_sd": 2.21,
+        "se": 4.12,
+        "t": 0.54,
+        "p": 0.5927951861251479
+      },
+      "igrf_decl_deg": {
+        "beta_deg_per_sd": 28.0,
+        "se": 44.37,
+        "t": 0.63,
+        "p": 0.5293367174117694
+      },
+      "dist_atl_tag_km": {
+        "beta_deg_per_sd": -15.63,
+        "se": 19.36,
+        "t": -0.81,
+        "p": 0.42129563977310114
+      },
+      "tag_lon": {
+        "beta_deg_per_sd": 19.32,
+        "se": 56.73,
+        "t": 0.34,
+        "p": 0.7340558252332556
+      }
+    }
+  },
+  "loyo_cv_ge50km_n117": {
+    "M0_GreatCircle_to_MX": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 130.7,
+        "mean_km": 212.1,
+        "med_deg": 29.48,
+        "mean_deg": 37.63,
+        "med_signed_deg": -27.09
+      },
+      "east": {
+        "med_km": 106.2,
+        "mean_km": 175.1,
+        "med_deg": 29.45,
+        "mean_deg": 34.41,
+        "med_signed_deg": -27.49
+      },
+      "p_all_vs_M0": 1.0,
+      "p_east_vs_M0": 1.0
+    },
+    "M1a_ConstGeo": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 118.9,
+        "mean_km": 238.0,
+        "med_deg": 24.77,
+        "mean_deg": 34.82,
+        "med_signed_deg": 1.04
+      },
+      "east": {
+        "med_km": 118.2,
+        "mean_km": 200.4,
+        "med_deg": 22.48,
+        "mean_deg": 29.12,
+        "med_signed_deg": 8.3
+      },
+      "p_all_vs_M0": 0.406029895806869,
+      "p_east_vs_M0": 0.2562725463421003
+    },
+    "M1b_ConstMag(theta_m+D)": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 136.5,
+        "mean_km": 264.0,
+        "med_deg": 27.94,
+        "mean_deg": 37.99,
+        "med_signed_deg": -1.28
+      },
+      "east": {
+        "med_km": 108.7,
+        "mean_km": 219.5,
+        "med_deg": 22.61,
+        "mean_deg": 30.82,
+        "med_signed_deg": 15.22
+      },
+      "p_all_vs_M0": 0.427880875868883,
+      "p_east_vs_M0": 0.4301708713357496
+    },
+    "M1c_MagSouth(180+D)": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 143.5,
+        "mean_km": 338.8,
+        "med_deg": 33.78,
+        "mean_deg": 43.02,
+        "med_signed_deg": 24.56
+      },
+      "east": {
+        "med_km": 143.5,
+        "mean_km": 348.9,
+        "med_deg": 41.27,
+        "mean_deg": 45.38,
+        "med_signed_deg": 38.9
+      },
+      "p_all_vs_M0": 0.04972300038258319,
+      "p_east_vs_M0": 0.020792991305456664
+    },
+    "M1d_MX_plus_IGRF_D": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 108.3,
+        "mean_km": 202.1,
+        "med_deg": 24.05,
+        "mean_deg": 34.28,
+        "med_signed_deg": -16.74
+      },
+      "east": {
+        "med_km": 100.4,
+        "mean_km": 158.0,
+        "med_deg": 23.96,
+        "mean_deg": 29.06,
+        "med_signed_deg": -12.74
+      },
+      "p_all_vs_M0": 0.005240282645984057,
+      "p_east_vs_M0": 0.007858995582023921
+    },
+    "M2a_MX_ERA5_w100day_ACT": {
+      "mean_wind_gain_g": 0.1804,
+      "implied_airspeed_ms": 5.54,
+      "all": {
+        "med_km": 94.1,
+        "mean_km": 181.2,
+        "med_deg": 19.56,
+        "mean_deg": 31.64,
+        "med_signed_deg": -15.91
+      },
+      "east": {
+        "med_km": 94.1,
+        "mean_km": 148.3,
+        "med_deg": 24.39,
+        "mean_deg": 30.69,
+        "med_signed_deg": -19.37
+      },
+      "p_all_vs_M0": 0.0016277155161359442,
+      "p_east_vs_M0": 0.05399291803700133
+    },
+    "NC1a_MX_ERA5_w100day_WrongYr": {
+      "mean_wind_gain_g": 0.1452,
+      "implied_airspeed_ms": 6.89,
+      "all": {
+        "med_km": 105.7,
+        "mean_km": 197.7,
+        "med_deg": 25.39,
+        "mean_deg": 34.87,
+        "med_signed_deg": -13.82
+      },
+      "east": {
+        "med_km": 104.2,
+        "mean_km": 162.4,
+        "med_deg": 26.98,
+        "mean_deg": 31.83,
+        "med_signed_deg": -19.93
+      },
+      "p_all_vs_M0": 0.03091498963746045,
+      "p_east_vs_M0": 0.3157142194204582
+    },
+    "M2b_MX_ERA5_ColdFront_ACT": {
+      "mean_wind_gain_g": 0.1606,
+      "implied_airspeed_ms": 6.23,
+      "all": {
+        "med_km": 85.7,
+        "mean_km": 191.1,
+        "med_deg": 20.78,
+        "mean_deg": 30.27,
+        "med_signed_deg": -2.31
+      },
+      "east": {
+        "med_km": 77.5,
+        "mean_km": 147.0,
+        "med_deg": 21.53,
+        "mean_deg": 24.65,
+        "med_signed_deg": -1.82
+      },
+      "p_all_vs_M0": 0.0028359139511553947,
+      "p_east_vs_M0": 0.0058330008657266385
+    },
+    "NC1b_MX_ERA5_ColdFront_WrongYr": {
+      "mean_wind_gain_g": 0.1188,
+      "implied_airspeed_ms": 8.42,
+      "all": {
+        "med_km": 112.0,
+        "mean_km": 204.7,
+        "med_deg": 20.22,
+        "mean_deg": 32.7,
+        "med_signed_deg": -5.73
+      },
+      "east": {
+        "med_km": 100.0,
+        "mean_km": 164.0,
+        "med_deg": 19.65,
+        "mean_deg": 28.56,
+        "med_signed_deg": -4.12
+      },
+      "p_all_vs_M0": 0.02406573527318466,
+      "p_east_vs_M0": 0.016409266284760905
+    },
+    "M3_MX_Coastline_Funnel": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 128.3,
+        "mean_km": 206.6,
+        "med_deg": 27.48,
+        "mean_deg": 36.85,
+        "med_signed_deg": -22.59
+      },
+      "east": {
+        "med_km": 103.3,
+        "mean_km": 167.1,
+        "med_deg": 27.44,
+        "mean_deg": 33.22,
+        "med_signed_deg": -23.03
+      },
+      "p_all_vs_M0": 0.033091848120462494,
+      "p_east_vs_M0": 0.20904652940178214
+    },
+    "M4_Full_ColdFront_Decl_Coast": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 92.0,
+        "mean_km": 189.6,
+        "med_deg": 20.85,
+        "mean_deg": 31.52,
+        "med_signed_deg": -4.55
+      },
+      "east": {
+        "med_km": 85.9,
+        "mean_km": 144.1,
+        "med_deg": 21.39,
+        "mean_deg": 25.49,
+        "med_signed_deg": -3.22
+      },
+      "p_all_vs_M0": 0.001553533855371083,
+      "p_east_vs_M0": 0.00677826070925418
+    },
+    "M2b_vs_NC1b_paired_p_all_km": 0.01052831983235967,
+    "M2b_vs_NC1b_paired_p_all_deg": 0.026927905395136294,
+    "M2b_vs_NC1b_paired_p_east_km": 0.034064459021433395,
+    "M2a_vs_NC1a_paired_p_all_km": 0.034692580649831224
+  },
+  "loyo_cv_ge100km_n98": {
+    "M0_GreatCircle_to_MX": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 156.2,
+        "mean_km": 240.6,
+        "med_deg": 29.35,
+        "mean_deg": 34.4,
+        "med_signed_deg": -26.84
+      },
+      "east": {
+        "med_km": 130.7,
+        "mean_km": 196.0,
+        "med_deg": 29.25,
+        "mean_deg": 31.08,
+        "med_signed_deg": -27.49
+      },
+      "p_all_vs_M0": 1.0,
+      "p_east_vs_M0": 1.0
+    },
+    "M1a_ConstGeo": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 149.4,
+        "mean_km": 269.8,
+        "med_deg": 21.1,
+        "mean_deg": 31.91,
+        "med_signed_deg": 0.56
+      },
+      "east": {
+        "med_km": 123.1,
+        "mean_km": 222.5,
+        "med_deg": 19.14,
+        "mean_deg": 25.19,
+        "med_signed_deg": 5.44
+      },
+      "p_all_vs_M0": 0.6111004270331281,
+      "p_east_vs_M0": 0.35976975873384254
+    },
+    "M1b_ConstMag(theta_m+D)": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 170.8,
+        "mean_km": 303.0,
+        "med_deg": 26.14,
+        "mean_deg": 35.06,
+        "med_signed_deg": -2.17
+      },
+      "east": {
+        "med_km": 128.2,
+        "mean_km": 245.4,
+        "med_deg": 19.31,
+        "mean_deg": 26.93,
+        "med_signed_deg": 12.64
+      },
+      "p_all_vs_M0": 0.2605527231309698,
+      "p_east_vs_M0": 0.6380179725904476
+    },
+    "M1c_MagSouth(180+D)": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 211.7,
+        "mean_km": 393.4,
+        "med_deg": 33.01,
+        "mean_deg": 41.41,
+        "med_signed_deg": 25.1
+      },
+      "east": {
+        "med_km": 213.9,
+        "mean_km": 404.4,
+        "med_deg": 40.76,
+        "mean_deg": 42.99,
+        "med_signed_deg": 38.9
+      },
+      "p_all_vs_M0": 0.019074275155745803,
+      "p_east_vs_M0": 0.013077602516880182
+    },
+    "M1d_MX_plus_IGRF_D": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 134.6,
+        "mean_km": 229.8,
+        "med_deg": 23.71,
+        "mean_deg": 31.12,
+        "med_signed_deg": -13.11
+      },
+      "east": {
+        "med_km": 126.1,
+        "mean_km": 177.2,
+        "med_deg": 22.19,
+        "mean_deg": 25.7,
+        "med_signed_deg": -12.74
+      },
+      "p_all_vs_M0": 0.0155850185083127,
+      "p_east_vs_M0": 0.030894874533908826
+    },
+    "M2a_MX_ERA5_w100day_ACT": {
+      "mean_wind_gain_g": 0.1657,
+      "implied_airspeed_ms": 6.04,
+      "all": {
+        "med_km": 132.8,
+        "mean_km": 206.4,
+        "med_deg": 18.94,
+        "mean_deg": 29.9,
+        "med_signed_deg": -15.97
+      },
+      "east": {
+        "med_km": 130.7,
+        "mean_km": 168.5,
+        "med_deg": 20.78,
+        "mean_deg": 28.37,
+        "med_signed_deg": -19.54
+      },
+      "p_all_vs_M0": 0.001435345126015141,
+      "p_east_vs_M0": 0.03440204977546624
+    },
+    "NC1a_MX_ERA5_w100day_WrongYr": {
+      "mean_wind_gain_g": 0.1264,
+      "implied_airspeed_ms": 7.91,
+      "all": {
+        "med_km": 129.8,
+        "mean_km": 224.7,
+        "med_deg": 25.25,
+        "mean_deg": 32.7,
+        "med_signed_deg": -16.06
+      },
+      "east": {
+        "med_km": 116.9,
+        "mean_km": 180.7,
+        "med_deg": 27.34,
+        "mean_deg": 29.28,
+        "med_signed_deg": -21.03
+      },
+      "p_all_vs_M0": 0.030513981868114003,
+      "p_east_vs_M0": 0.24897791235558242
+    },
+    "M2b_MX_ERA5_ColdFront_ACT": {
+      "mean_wind_gain_g": 0.0976,
+      "implied_airspeed_ms": 10.25,
+      "all": {
+        "med_km": 105.4,
+        "mean_km": 212.8,
+        "med_deg": 18.6,
+        "mean_deg": 28.94,
+        "med_signed_deg": -9.01
+      },
+      "east": {
+        "med_km": 92.9,
+        "mean_km": 157.7,
+        "med_deg": 18.61,
+        "mean_deg": 22.32,
+        "med_signed_deg": -10.42
+      },
+      "p_all_vs_M0": 0.0003425640524092516,
+      "p_east_vs_M0": 0.0005578440563551401
+    },
+    "NC1b_MX_ERA5_ColdFront_WrongYr": {
+      "mean_wind_gain_g": 0.1114,
+      "implied_airspeed_ms": 8.98,
+      "all": {
+        "med_km": 139.5,
+        "mean_km": 236.7,
+        "med_deg": 19.96,
+        "mean_deg": 31.17,
+        "med_signed_deg": -6.8
+      },
+      "east": {
+        "med_km": 111.6,
+        "mean_km": 188.3,
+        "med_deg": 19.3,
+        "mean_deg": 26.64,
+        "med_signed_deg": -6.69
+      },
+      "p_all_vs_M0": 0.07155974004276874,
+      "p_east_vs_M0": 0.04783236813015511
+    },
+    "M3_MX_Coastline_Funnel": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 151.4,
+        "mean_km": 233.3,
+        "med_deg": 27.25,
+        "mean_deg": 33.74,
+        "med_signed_deg": -21.83
+      },
+      "east": {
+        "med_km": 115.9,
+        "mean_km": 184.6,
+        "med_deg": 27.06,
+        "mean_deg": 30.1,
+        "med_signed_deg": -22.8
+      },
+      "p_all_vs_M0": 0.24153760713710393,
+      "p_east_vs_M0": 0.35601415009015913
+    },
+    "M4_Full_ColdFront_Decl_Coast": {
+      "mean_wind_gain_g": null,
+      "implied_airspeed_ms": null,
+      "all": {
+        "med_km": 113.5,
+        "mean_km": 215.8,
+        "med_deg": 20.25,
+        "mean_deg": 28.61,
+        "med_signed_deg": -4.01
+      },
+      "east": {
+        "med_km": 101.9,
+        "mean_km": 163.1,
+        "med_deg": 20.74,
+        "mean_deg": 21.83,
+        "med_signed_deg": -4.92
+      },
+      "p_all_vs_M0": 0.006126056142870192,
+      "p_east_vs_M0": 0.020145444206046016
+    },
+    "M2b_vs_NC1b_paired_p_all_km": 0.0006737054582295546,
+    "M2b_vs_NC1b_paired_p_all_deg": 0.0032511069909050283,
+    "M2b_vs_NC1b_paired_p_east_km": 0.005262534316659964,
+    "M2a_vs_NC1a_paired_p_all_km": 0.03703345516117924
+  },
+  "strict_heldout_2001_2002_n41": {
+    "n_train": 76,
+    "n_test_all": 41,
+    "n_test_east": 29,
+    "fitted_va_act_ms": 6.49,
+    "fitted_va_ctl_ms": 6.61,
+    "models": {
+      "M0_GreatCircle_to_MX": {
+        "all": {
+          "med_km": 106.2,
+          "mean_km": 210.6,
+          "med_deg": 27.93,
+          "mean_deg": 32.6,
+          "med_signed_deg": -18.5
+        },
+        "east": {
+          "med_km": 104.4,
+          "mean_km": 171.2,
+          "med_deg": 29.44,
+          "mean_deg": 30.09,
+          "med_signed_deg": -27.93
+        }
+      },
+      "M1c_MagSouth(180+D)": {
+        "all": {
+          "med_km": 182.3,
+          "mean_km": 410.2,
+          "med_deg": 33.78,
+          "mean_deg": 43.15,
+          "med_signed_deg": 25.54
+        },
+        "east": {
+          "med_km": 143.5,
+          "mean_km": 401.8,
+          "med_deg": 38.23,
+          "mean_deg": 43.91,
+          "med_signed_deg": 38.23
+        }
+      },
+      "M1d_MX_plus_IGRF_D": {
+        "all": {
+          "med_km": 110.5,
+          "mean_km": 220.7,
+          "med_deg": 23.73,
+          "mean_deg": 30.65,
+          "med_signed_deg": -11.78
+        },
+        "east": {
+          "med_km": 79.7,
+          "mean_km": 177.7,
+          "med_deg": 25.24,
+          "mean_deg": 26.83,
+          "med_signed_deg": -11.93
+        }
+      },
+      "M2b_MX_ERA5_ColdFront_ACT": {
+        "all": {
+          "med_km": 88.1,
+          "mean_km": 234.6,
+          "med_deg": 22.63,
+          "mean_deg": 29.03,
+          "med_signed_deg": -5.23
+        },
+        "east": {
+          "med_km": 74.1,
+          "mean_km": 178.7,
+          "med_deg": 24.35,
+          "mean_deg": 24.71,
+          "med_signed_deg": -6.5
+        }
+      },
+      "NC1b_MX_ERA5_ColdFront_WrongYr": {
+        "all": {
+          "med_km": 126.7,
+          "mean_km": 235.1,
+          "med_deg": 20.73,
+          "mean_deg": 32.74,
+          "med_signed_deg": -0.21
+        },
+        "east": {
+          "med_km": 99.1,
+          "mean_km": 199.1,
+          "med_deg": 20.73,
+          "mean_deg": 28.29,
+          "med_signed_deg": -0.21
+        }
+      }
+    }
+  },
+  "gbif_21yr_effort_trap": {
+    "n_raw_total_2005_2025": 33575,
+    "n_excl_sfl_2005_2025": 31287,
+    "n_north38_raw": 11071,
+    "sample_growth_factor_2005_to_2025": 162.2,
+    "first_arrival_obs_days_per_dec": -24.08,
+    "first_arrival_obs_p": 0.00676465290336762,
+    "first_arrival_stationary_null_mean": -33.56,
+    "first_arrival_stationary_null_sd": 4.58,
+    "first_arrival_stationary_null_ci95": [
+      -42.05,
+      -24.61
+    ],
+    "first_arrival_p_obs_vs_null": 0.0379,
+    "median_arrival_obs_days_per_dec": -1.03,
+    "median_arrival_obs_p": 0.5962461037036909,
+    "median_arrival_stationary_null_mean": 0.2,
+    "median_arrival_stationary_null_sd": 0.99,
+    "era5_flyway_t_mar_may_trend_C_per_dec": 0.1,
+    "era5_flyway_t_mar_may_trend_p": 0.8127060507997177
+  },
+  "gbif_era5_thermal_coupling": {
+    "all_2005_2025_n21": {
+      "q25_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -4.66,
+        "r": -0.656,
+        "p_lin": 0.0012503464802784406,
+        "p_perm_1000": 0.002,
+        "spearman_rho": -0.525,
+        "spearman_p": 0.014495489441381258
+      },
+      "q25_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -3.66,
+        "r": -0.625,
+        "p_lin": 0.0024634364823864783,
+        "p_perm_1000": 0.006,
+        "spearman_rho": -0.399,
+        "spearman_p": 0.07310208743267713
+      },
+      "q25_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.39,
+        "r": -0.08,
+        "p_lin": 0.7315789771120458,
+        "p_perm_1000": 0.7293,
+        "spearman_rho": -0.13,
+        "spearman_p": 0.5743649548668879
+      },
+      "q50_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -3.05,
+        "r": -0.517,
+        "p_lin": 0.016448729199038545,
+        "p_perm_1000": 0.017,
+        "spearman_rho": -0.271,
+        "spearman_p": 0.23408605307612512
+      },
+      "q50_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -2.41,
+        "r": -0.495,
+        "p_lin": 0.02262581884531773,
+        "p_perm_1000": 0.024,
+        "spearman_rho": -0.134,
+        "spearman_p": 0.5633373950995528
+      },
+      "q50_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.23,
+        "r": -0.057,
+        "p_lin": 0.8051330269908782,
+        "p_perm_1000": 0.8222,
+        "spearman_rho": -0.104,
+        "spearman_p": 0.6545809972363266
+      }
+    },
+    "excl_2012_n20": {
+      "q25_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -2.69,
+        "r": -0.45,
+        "p_lin": 0.04658883832511725,
+        "p_perm_1000": 0.0549,
+        "spearman_rho": -0.45,
+        "spearman_p": 0.0464241325389562
+      },
+      "q25_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -1.7,
+        "r": -0.32,
+        "p_lin": 0.1690892088342793,
+        "p_perm_1000": 0.1848,
+        "spearman_rho": -0.304,
+        "spearman_p": 0.1923865648214561
+      },
+      "q25_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.78,
+        "r": -0.226,
+        "p_lin": 0.3386264343754513,
+        "p_perm_1000": 0.3247,
+        "spearman_rho": -0.188,
+        "spearman_p": 0.42688977712085335
+      },
+      "q50_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -0.98,
+        "r": -0.202,
+        "p_lin": 0.3930402994510311,
+        "p_perm_1000": 0.4056,
+        "spearman_rho": -0.156,
+        "spearman_p": 0.5121261820284634
+      },
+      "q50_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -0.27,
+        "r": -0.062,
+        "p_lin": 0.7935454631120534,
+        "p_perm_1000": 0.7772,
+        "spearman_rho": 0.004,
+        "spearman_p": 0.9873832576253989
+      },
+      "q50_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.57,
+        "r": -0.201,
+        "p_lin": 0.3944902826094634,
+        "p_perm_1000": 0.3946,
+        "spearman_rho": -0.163,
+        "spearman_p": 0.4915926277540984
+      }
+    },
+    "recent_2012_2025_n14": {
+      "q25_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -5.05,
+        "r": -0.73,
+        "p_lin": 0.0030618308639707606,
+        "p_perm_1000": 0.006,
+        "spearman_rho": -0.487,
+        "spearman_p": 0.07752336855125323
+      },
+      "q25_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -4.28,
+        "r": -0.829,
+        "p_lin": 0.00024898216659462706,
+        "p_perm_1000": 0.001,
+        "spearman_rho": -0.696,
+        "spearman_p": 0.0056940702246206475
+      },
+      "q25_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.45,
+        "r": -0.106,
+        "p_lin": 0.7177408349293265,
+        "p_perm_1000": 0.7293,
+        "spearman_rho": -0.205,
+        "spearman_p": 0.4823610538502715
+      },
+      "q50_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -4.23,
+        "r": -0.777,
+        "p_lin": 0.0010731926921770645,
+        "p_perm_1000": 0.003,
+        "spearman_rho": -0.453,
+        "spearman_p": 0.10350429612497133
+      },
+      "q50_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -3.22,
+        "r": -0.791,
+        "p_lin": 0.0007466799012946103,
+        "p_perm_1000": 0.006,
+        "spearman_rho": -0.476,
+        "spearman_p": 0.08564938334689477
+      },
+      "q50_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.32,
+        "r": -0.098,
+        "p_lin": 0.7384411715201751,
+        "p_perm_1000": 0.7682,
+        "spearman_rho": -0.264,
+        "spearman_p": 0.3608830704379907
+      }
+    },
+    "high_density_2016_2025_n10": {
+      "q25_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -1.8,
+        "r": -0.444,
+        "p_lin": 0.19863376346558215,
+        "p_perm_1000": 0.2138,
+        "spearman_rho": -0.378,
+        "spearman_p": 0.2814111157974274
+      },
+      "q25_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -1.53,
+        "r": -0.392,
+        "p_lin": 0.2629540446229888,
+        "p_perm_1000": 0.2338,
+        "spearman_rho": -0.262,
+        "spearman_p": 0.4642693548570455
+      },
+      "q25_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.54,
+        "r": -0.296,
+        "p_lin": 0.40549484086728466,
+        "p_perm_1000": 0.3886,
+        "spearman_rho": -0.128,
+        "spearman_p": 0.7244360974087536
+      },
+      "q50_doy_1d_vs_t_apr_may": {
+        "slope_days_per_C": -1.87,
+        "r": -0.571,
+        "p_lin": 0.08438262800231551,
+        "p_perm_1000": 0.0919,
+        "spearman_rho": -0.377,
+        "spearman_p": 0.2830033650057079
+      },
+      "q50_doy_1d_vs_t_mar_may": {
+        "slope_days_per_C": -1.12,
+        "r": -0.356,
+        "p_lin": 0.312258976795937,
+        "p_perm_1000": 0.3047,
+        "spearman_rho": -0.116,
+        "spearman_p": 0.750683041040583
+      },
+      "q50_doy_1d_vs_t_oct_nov_ctrl": {
+        "slope_days_per_C": -0.47,
+        "r": -0.321,
+        "p_lin": 0.3655495217491684,
+        "p_perm_1000": 0.3776,
+        "spearman_rho": -0.225,
+        "spearman_p": 0.5321220586935935
+      }
+    }
+  }
+}
