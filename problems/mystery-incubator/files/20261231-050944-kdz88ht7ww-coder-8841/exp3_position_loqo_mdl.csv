@@ -1,0 +1,5 @@
+corpus,n_quires,n_para_tokens,global_bpt,pos_bpt,gain_bpt,total_bits_saved,wins,wilcoxon_p,gain_ParaFirst_Init,gain_Line_Init,gain_Line_Mid,gain_Pre_Obs,gain_Post_Obs,gain_Line_Final,gain_ParaFinal_Final
+Voynich_ZL3b,16,35023,11.8119,11.5414,0.2705,9595.3,16,3.0517578125e-05,3.2159,0.839,0.0427,0.4996,0.3554,0.7518,0.2702
+Voynich_IT2a,16,34486,11.917,11.6493,0.2677,9267.7,16,3.0517578125e-05,3.0922,0.8226,0.0336,0.5413,0.2709,0.7526,0.2721
+Italian_Dante_Homogeneous,16,35023,13.2821,13.2818,0.0003,30.6,8,0.668548583984375,0.0,0.0018,0.0009,0.0,-0.0038,0.0034,-0.0097
+Null_WordShuffle_InLine,16,35023,11.8119,11.799,0.0129,237.2,14,0.000579833984375,0.1405,0.0178,-0.0025,0.1035,0.0361,0.0111,0.0024
