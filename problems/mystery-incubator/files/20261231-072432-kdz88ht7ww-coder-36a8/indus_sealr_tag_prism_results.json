@@ -1,0 +1,879 @@
+{
+  "data_hashes": {
+    "inscriptions.csv": {
+      "bytes": 1204682,
+      "sha256": "c22d39c3c2bda869c67fb01e7f2b4cdc64cc424405eafe89550d1702216b3429"
+    },
+    "xlits.csv": {
+      "bytes": 9624,
+      "sha256": "6514f6a2f8e9c837e7457d515be681524bc4a73c625c1276b9075359a2462cca"
+    }
+  },
+  "exp3a_sealr": {
+    "n_unique_SEAL_S": 1173,
+    "n_unique_SEAL_R": 240,
+    "n_unique_TAB_C": 59,
+    "aniconic_pct_SEAL_S": 7.65,
+    "aniconic_pct_SEAL_R": 96.91,
+    "global_hub_table": {
+      "740": {
+        "SEAL_S_n": 444,
+        "SEAL_S_pct": 37.85,
+        "SEAL_R_n": 83,
+        "SEAL_R_pct": 34.58,
+        "TAB_C_n": 25,
+        "TAB_C_pct": 42.37,
+        "R_over_S_ratio": 0.91,
+        "fisher_p": 0.3794
+      },
+      "520": {
+        "SEAL_S_n": 116,
+        "SEAL_S_pct": 9.89,
+        "SEAL_R_n": 11,
+        "SEAL_R_pct": 4.58,
+        "TAB_C_n": 0,
+        "TAB_C_pct": 0.0,
+        "R_over_S_ratio": 0.46,
+        "fisher_p": 0.008778
+      },
+      "407": {
+        "SEAL_S_n": 6,
+        "SEAL_S_pct": 0.51,
+        "SEAL_R_n": 14,
+        "SEAL_R_pct": 5.83,
+        "TAB_C_n": 11,
+        "TAB_C_pct": 18.64,
+        "R_over_S_ratio": 11.4,
+        "fisher_p": 1.753e-07
+      },
+      "154": {
+        "SEAL_S_n": 7,
+        "SEAL_S_pct": 0.6,
+        "SEAL_R_n": 14,
+        "SEAL_R_pct": 5.83,
+        "TAB_C_n": 0,
+        "TAB_C_pct": 0.0,
+        "R_over_S_ratio": 9.78,
+        "fisher_p": 4.468e-07
+      },
+      "405": {
+        "SEAL_S_n": 11,
+        "SEAL_S_pct": 0.94,
+        "SEAL_R_n": 11,
+        "SEAL_R_pct": 4.58,
+        "TAB_C_n": 1,
+        "TAB_C_pct": 1.69,
+        "R_over_S_ratio": 4.89,
+        "fisher_p": 0.0003336
+      },
+      "390": {
+        "SEAL_S_n": 58,
+        "SEAL_S_pct": 4.94,
+        "SEAL_R_n": 6,
+        "SEAL_R_pct": 2.5,
+        "TAB_C_n": 0,
+        "TAB_C_pct": 0.0,
+        "R_over_S_ratio": 0.51,
+        "fisher_p": 0.1235
+      },
+      "090": {
+        "SEAL_S_n": 49,
+        "SEAL_S_pct": 4.18,
+        "SEAL_R_n": 3,
+        "SEAL_R_pct": 1.25,
+        "TAB_C_n": 0,
+        "TAB_C_pct": 0.0,
+        "R_over_S_ratio": 0.3,
+        "fisher_p": 0.02378
+      },
+      "151": {
+        "SEAL_S_n": 45,
+        "SEAL_S_pct": 3.84,
+        "SEAL_R_n": 0,
+        "SEAL_R_pct": 0.0,
+        "TAB_C_n": 0,
+        "TAB_C_pct": 0.0,
+        "R_over_S_ratio": 0.0,
+        "fisher_p": 0.0003648
+      },
+      "400": {
+        "SEAL_S_n": 38,
+        "SEAL_S_pct": 3.24,
+        "SEAL_R_n": 10,
+        "SEAL_R_pct": 4.17,
+        "TAB_C_n": 0,
+        "TAB_C_pct": 0.0,
+        "R_over_S_ratio": 1.29,
+        "fisher_p": 0.4377
+      },
+      "700": {
+        "SEAL_S_n": 1,
+        "SEAL_S_pct": 0.09,
+        "SEAL_R_n": 2,
+        "SEAL_R_pct": 0.83,
+        "TAB_C_n": 0,
+        "TAB_C_pct": 0.0,
+        "R_over_S_ratio": 9.78,
+        "fisher_p": 0.07655
+      }
+    },
+    "site_breakdown": {
+      "Dholavira": {
+        "n_S": 44,
+        "n_R": 19,
+        "triadR_S": 0,
+        "triadR_S_pct": 0.0,
+        "triadR_R": 3,
+        "triadR_R_pct": 15.79,
+        "triadR_p": 0.0244,
+        "triadS_S": 12,
+        "triadS_S_pct": 27.27,
+        "triadS_R": 2,
+        "triadS_R_pct": 10.53,
+        "triadS_p": 0.1949,
+        "407_S_vs_R": [
+          0,
+          0
+        ],
+        "154_S_vs_R": [
+          0,
+          2
+        ],
+        "151_S_vs_R": [
+          4,
+          0
+        ]
+      },
+      "Harappa": {
+        "n_S": 195,
+        "n_R": 61,
+        "triadR_S": 10,
+        "triadR_S_pct": 5.13,
+        "triadR_R": 15,
+        "triadR_R_pct": 24.59,
+        "triadR_p": 4.66e-05,
+        "triadS_S": 29,
+        "triadS_S_pct": 14.87,
+        "triadS_R": 5,
+        "triadS_R_pct": 8.2,
+        "triadS_p": 0.2027,
+        "407_S_vs_R": [
+          2,
+          4
+        ],
+        "154_S_vs_R": [
+          2,
+          7
+        ],
+        "151_S_vs_R": [
+          4,
+          0
+        ]
+      },
+      "Lothal": {
+        "n_S": 32,
+        "n_R": 18,
+        "triadR_S": 1,
+        "triadR_S_pct": 3.12,
+        "triadR_R": 2,
+        "triadR_R_pct": 11.11,
+        "triadR_p": 0.2914,
+        "triadS_S": 5,
+        "triadS_S_pct": 15.62,
+        "triadS_R": 2,
+        "triadS_R_pct": 11.11,
+        "triadS_p": 1.0,
+        "407_S_vs_R": [
+          0,
+          0
+        ],
+        "154_S_vs_R": [
+          1,
+          1
+        ],
+        "151_S_vs_R": [
+          2,
+          0
+        ]
+      },
+      "Mohenjo-daro": {
+        "n_S": 791,
+        "n_R": 130,
+        "triadR_S": 13,
+        "triadR_S_pct": 1.64,
+        "triadR_R": 19,
+        "triadR_R_pct": 14.62,
+        "triadR_p": 1.447e-09,
+        "triadS_S": 140,
+        "triadS_S_pct": 17.7,
+        "triadS_R": 5,
+        "triadS_R_pct": 3.85,
+        "triadS_p": 1.191e-05,
+        "407_S_vs_R": [
+          4,
+          9
+        ],
+        "154_S_vs_R": [
+          4,
+          5
+        ],
+        "151_S_vs_R": [
+          28,
+          0
+        ]
+      }
+    },
+    "stratified_perm_triadR_407_154_405": {
+      "obs_R_cnt": 40,
+      "tot_R": 238,
+      "obs_R_pct": 16.81,
+      "obs_S_cnt": 25,
+      "tot_S": 1131,
+      "obs_S_pct": 2.21,
+      "obs_diff": 14.6,
+      "z": 9.23,
+      "p": 0.001
+    },
+    "stratified_perm_triadS_520_151_090": {
+      "obs_S_cnt": 203,
+      "tot_S": 1131,
+      "obs_S_pct": 17.95,
+      "obs_R_cnt": 14,
+      "tot_R": 238,
+      "obs_R_pct": 5.88,
+      "obs_diff": 12.07,
+      "z": 4.73,
+      "p": 0.001
+    }
+  },
+  "exp3b_tag_bias": {
+    "lothal_elephant_counterexample": {
+      "raw_TAG_elep": 10,
+      "raw_TAG_tot": 42,
+      "raw_SEAL_S_elep": 0,
+      "raw_SEAL_S_tot": 44,
+      "raw_fisher_p": 0.0004156,
+      "unique_stamps": {
+        "+740-048-002-817+": 10
+      },
+      "cisi_ids": [
+        "L-161",
+        "L-162",
+        "L-163",
+        "L-164",
+        "L-165",
+        "L-166",
+        "L-167",
+        "L-168",
+        "L-169",
+        "L-170"
+      ],
+      "dedup_TAG_elep": 1,
+      "dedup_TAG_tot": 30,
+      "dedup_fisher_p": 0.4054
+    },
+    "animal_selection": {
+      "raw": {
+        "Gaur_plus_Zebu": {
+          "SEAL_S_n": 145,
+          "SEAL_S_tot": 1641,
+          "SEAL_S_pct": 8.84,
+          "TAG_n": 1,
+          "TAG_tot": 124,
+          "TAG_pct": 0.81,
+          "TAG_over_S_ratio": 0.09,
+          "global_fisher_p": 0.0003013,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 137,
+            "shared_SEAL_S_tot": 1536,
+            "shared_TAG_pos": 1,
+            "shared_TAG_tot": 119,
+            "cmh_expected_TAG_pos": 6.16,
+            "cmh_z": -2.48,
+            "mh_odds_ratio": 0.146,
+            "perm_p_depletion": 0.009,
+            "perm_p_enrichment": 1.0
+          }
+        },
+        "Gaur_only": {
+          "SEAL_S_n": 87,
+          "SEAL_S_tot": 1641,
+          "SEAL_S_pct": 5.3,
+          "TAG_n": 0,
+          "TAG_tot": 124,
+          "TAG_pct": 0.0,
+          "TAG_over_S_ratio": 0.0,
+          "global_fisher_p": 0.002232,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 81,
+            "shared_SEAL_S_tot": 1536,
+            "shared_TAG_pos": 0,
+            "shared_TAG_tot": 119,
+            "cmh_expected_TAG_pos": 4.47,
+            "cmh_z": -2.56,
+            "mh_odds_ratio": 0.0,
+            "perm_p_depletion": 0.007,
+            "perm_p_enrichment": 1.0
+          }
+        },
+        "Zebu_only": {
+          "SEAL_S_n": 58,
+          "SEAL_S_tot": 1641,
+          "SEAL_S_pct": 3.53,
+          "TAG_n": 1,
+          "TAG_tot": 124,
+          "TAG_pct": 0.81,
+          "TAG_over_S_ratio": 0.23,
+          "global_fisher_p": 0.1213,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 56,
+            "shared_SEAL_S_tot": 1536,
+            "shared_TAG_pos": 1,
+            "shared_TAG_tot": 119,
+            "cmh_expected_TAG_pos": 1.69,
+            "cmh_z": -0.58,
+            "mh_odds_ratio": 0.576,
+            "perm_p_depletion": 0.4825,
+            "perm_p_enrichment": 0.8432
+          }
+        },
+        "Bull_short_horn": {
+          "SEAL_S_n": 33,
+          "SEAL_S_tot": 1641,
+          "SEAL_S_pct": 2.01,
+          "TAG_n": 11,
+          "TAG_tot": 124,
+          "TAG_pct": 8.87,
+          "TAG_over_S_ratio": 4.41,
+          "global_fisher_p": 0.0001382,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 32,
+            "shared_SEAL_S_tot": 1536,
+            "shared_TAG_pos": 11,
+            "shared_TAG_tot": 119,
+            "cmh_expected_TAG_pos": 4.8,
+            "cmh_z": 3.67,
+            "mh_odds_ratio": 7.902,
+            "perm_p_depletion": 1.0,
+            "perm_p_enrichment": 0.001
+          }
+        },
+        "Unicorn": {
+          "SEAL_S_n": 1267,
+          "SEAL_S_tot": 1641,
+          "SEAL_S_pct": 77.21,
+          "TAG_n": 90,
+          "TAG_tot": 124,
+          "TAG_pct": 72.58,
+          "TAG_over_S_ratio": 0.94,
+          "global_fisher_p": 0.2688,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 1194,
+            "shared_SEAL_S_tot": 1536,
+            "shared_TAG_pos": 85,
+            "shared_TAG_tot": 119,
+            "cmh_expected_TAG_pos": 89.62,
+            "cmh_z": -1.22,
+            "mh_odds_ratio": 0.73,
+            "perm_p_depletion": 0.1409,
+            "perm_p_enrichment": 0.9161
+          }
+        },
+        "Elephant": {
+          "SEAL_S_n": 41,
+          "SEAL_S_tot": 1641,
+          "SEAL_S_pct": 2.5,
+          "TAG_n": 13,
+          "TAG_tot": 124,
+          "TAG_pct": 10.48,
+          "TAG_over_S_ratio": 4.2,
+          "global_fisher_p": 5.063e-05,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 38,
+            "shared_SEAL_S_tot": 1536,
+            "shared_TAG_pos": 13,
+            "shared_TAG_tot": 119,
+            "cmh_expected_TAG_pos": 7.55,
+            "cmh_z": 2.7,
+            "mh_odds_ratio": 5.04,
+            "perm_p_depletion": 0.998,
+            "perm_p_enrichment": 0.012
+          }
+        }
+      },
+      "dedup": {
+        "Gaur_plus_Zebu": {
+          "SEAL_S_n": 145,
+          "SEAL_S_tot": 1595,
+          "SEAL_S_pct": 9.09,
+          "TAG_n": 1,
+          "TAG_tot": 92,
+          "TAG_pct": 1.09,
+          "TAG_over_S_ratio": 0.12,
+          "global_fisher_p": 0.003545,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 137,
+            "shared_SEAL_S_tot": 1491,
+            "shared_TAG_pos": 1,
+            "shared_TAG_tot": 87,
+            "cmh_expected_TAG_pos": 5.2,
+            "cmh_z": -2.14,
+            "mh_odds_ratio": 0.173,
+            "perm_p_depletion": 0.016,
+            "perm_p_enrichment": 0.998
+          }
+        },
+        "Gaur_only": {
+          "SEAL_S_n": 87,
+          "SEAL_S_tot": 1595,
+          "SEAL_S_pct": 5.45,
+          "TAG_n": 0,
+          "TAG_tot": 92,
+          "TAG_pct": 0.0,
+          "TAG_over_S_ratio": 0.0,
+          "global_fisher_p": 0.01283,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 81,
+            "shared_SEAL_S_tot": 1491,
+            "shared_TAG_pos": 0,
+            "shared_TAG_tot": 87,
+            "cmh_expected_TAG_pos": 3.73,
+            "cmh_z": -2.27,
+            "mh_odds_ratio": 0.0,
+            "perm_p_depletion": 0.017,
+            "perm_p_enrichment": 1.0
+          }
+        },
+        "Zebu_only": {
+          "SEAL_S_n": 58,
+          "SEAL_S_tot": 1595,
+          "SEAL_S_pct": 3.64,
+          "TAG_n": 1,
+          "TAG_tot": 92,
+          "TAG_pct": 1.09,
+          "TAG_over_S_ratio": 0.3,
+          "global_fisher_p": 0.3718,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 56,
+            "shared_SEAL_S_tot": 1491,
+            "shared_TAG_pos": 1,
+            "shared_TAG_tot": 87,
+            "cmh_expected_TAG_pos": 1.47,
+            "cmh_z": -0.42,
+            "mh_odds_ratio": 0.665,
+            "perm_p_depletion": 0.5574,
+            "perm_p_enrichment": 0.8162
+          }
+        },
+        "Bull_short_horn": {
+          "SEAL_S_n": 32,
+          "SEAL_S_tot": 1595,
+          "SEAL_S_pct": 2.01,
+          "TAG_n": 9,
+          "TAG_tot": 92,
+          "TAG_pct": 9.78,
+          "TAG_over_S_ratio": 4.88,
+          "global_fisher_p": 0.0002373,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 31,
+            "shared_SEAL_S_tot": 1491,
+            "shared_TAG_pos": 9,
+            "shared_TAG_tot": 87,
+            "cmh_expected_TAG_pos": 3.33,
+            "cmh_z": 3.82,
+            "mh_odds_ratio": 8.677,
+            "perm_p_depletion": 1.0,
+            "perm_p_enrichment": 0.001
+          }
+        },
+        "Unicorn": {
+          "SEAL_S_n": 1223,
+          "SEAL_S_tot": 1595,
+          "SEAL_S_pct": 76.68,
+          "TAG_n": 70,
+          "TAG_tot": 92,
+          "TAG_pct": 76.09,
+          "TAG_over_S_ratio": 0.99,
+          "global_fisher_p": 0.8993,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 1151,
+            "shared_SEAL_S_tot": 1491,
+            "shared_TAG_pos": 65,
+            "shared_TAG_tot": 87,
+            "cmh_expected_TAG_pos": 66.88,
+            "cmh_z": -0.57,
+            "mh_odds_ratio": 0.847,
+            "perm_p_depletion": 0.3357,
+            "perm_p_enrichment": 0.7542
+          }
+        },
+        "Elephant": {
+          "SEAL_S_n": 41,
+          "SEAL_S_tot": 1595,
+          "SEAL_S_pct": 2.57,
+          "TAG_n": 4,
+          "TAG_tot": 92,
+          "TAG_pct": 4.35,
+          "TAG_over_S_ratio": 1.69,
+          "global_fisher_p": 0.305,
+          "site_stratified_cmh": {
+            "n_shared_sites": 13,
+            "shared_SEAL_S_pos": 38,
+            "shared_SEAL_S_tot": 1491,
+            "shared_TAG_pos": 4,
+            "shared_TAG_tot": 87,
+            "cmh_expected_TAG_pos": 2.62,
+            "cmh_z": 1.01,
+            "mh_odds_ratio": 2.281,
+            "perm_p_depletion": 0.8981,
+            "perm_p_enrichment": 0.2478
+          }
+        }
+      }
+    },
+    "tag_complete_unique_n": 41,
+    "tag_complete_top_finals": [
+      [
+        "740",
+        17
+      ],
+      [
+        "520",
+        4
+      ],
+      [
+        "390",
+        4
+      ],
+      [
+        "090",
+        2
+      ],
+      [
+        "394",
+        1
+      ],
+      [
+        "317",
+        1
+      ]
+    ]
+  },
+  "exp3c_prisms": {
+    "total_multisided_ge3_artifacts": 64,
+    "by_type": {
+      "TAB:I": 35,
+      "TAB:B": 15,
+      "TAG:L": 3,
+      "SEAL:S": 5,
+      "TAG": 5,
+      "TAG:PC": 1
+    },
+    "tab_prisms_total": 50,
+    "tab_prisms_complete_raw": 37,
+    "tab_prisms_complete_unique": 17,
+    "raw_summary": {
+      "n": 37,
+      "has_voucher_700_400": 31,
+      "pct_has_voucher": 83.8,
+      "exactly_one_voucher": 27,
+      "pct_exact_one_voucher": 73.0,
+      "has_seal_740": 6,
+      "pct_has_740": 16.2,
+      "role_signatures": {
+        "PHRASE_OTHER + PHRASE_OTHER + VOUCHER_700_400": 23,
+        "PHRASE_OTHER + SEAL_740 + VOUCHER_700_400": 4,
+        "PHRASE_OTHER + PHRASE_OTHER + PHRASE_OTHER": 4,
+        "PHRASE_OTHER + VOUCHER_700_400 + VOUCHER_700_400": 3,
+        "VOUCHER_700_400 + VOUCHER_700_400 + VOUCHER_700_400": 1,
+        "PHRASE_OTHER + PHRASE_OTHER + SEAL_740": 1,
+        "SEAL_740 + SEAL_740 + SEAL_740": 1
+      }
+    },
+    "unique_summary": {
+      "n": 17,
+      "has_voucher_700_400": 12,
+      "pct_has_voucher": 70.6,
+      "exactly_one_voucher": 8,
+      "pct_exact_one_voucher": 47.1,
+      "has_seal_740": 6,
+      "pct_has_740": 35.3,
+      "role_signatures": {
+        "PHRASE_OTHER + SEAL_740 + VOUCHER_700_400": 4,
+        "PHRASE_OTHER + PHRASE_OTHER + VOUCHER_700_400": 4,
+        "PHRASE_OTHER + VOUCHER_700_400 + VOUCHER_700_400": 3,
+        "PHRASE_OTHER + PHRASE_OTHER + PHRASE_OTHER": 3,
+        "VOUCHER_700_400 + VOUCHER_700_400 + VOUCHER_700_400": 1,
+        "PHRASE_OTHER + PHRASE_OTHER + SEAL_740": 1,
+        "SEAL_740 + SEAL_740 + SEAL_740": 1
+      }
+    },
+    "voucher_exclusivity_null_unique": {
+      "obs_exact1_voucher": 8,
+      "null_exact1_mean": 7.74,
+      "p_exact1_enrichment": 0.5205,
+      "obs_ge2_voucher": 4,
+      "null_ge2_mean": 4.35,
+      "p_ge2_depletion": 0.5564
+    },
+    "top_mold_families": [
+      {
+        "count": 20,
+        "faces": [
+          "003-156",
+          "003-861",
+          "034-700"
+        ]
+      },
+      {
+        "count": 2,
+        "faces": [
+          "742",
+          "742",
+          "742"
+        ]
+      },
+      {
+        "count": 1,
+        "faces": [
+          "034-700",
+          "415-578-032-824",
+          "799-840-714-740"
+        ]
+      },
+      {
+        "count": 1,
+        "faces": [
+          "033-700",
+          "415-578-032-824",
+          "799-840-760-740"
+        ]
+      },
+      {
+        "count": 1,
+        "faces": [
+          "034-700",
+          "415-578-032-824",
+          "799-840-760-740"
+        ]
+      },
+      {
+        "count": 1,
+        "faces": [
+          "014-700",
+          "125-700",
+          "144"
+        ]
+      },
+      {
+        "count": 1,
+        "faces": [
+          "033-700",
+          "415-578-032-876",
+          "799-840-760-740"
+        ]
+      },
+      {
+        "count": 1,
+        "faces": [
+          "032-700",
+          "032-854-400",
+          "360-257"
+        ]
+      }
+    ],
+    "n_minimal_pair_edges": 9,
+    "minimal_pairs_sample": [
+      {
+        "art1": "222",
+        "art2": "407",
+        "n_shared_faces": 1,
+        "shared_faces": [
+          "415-578-032-824"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "034-700",
+            "face2": "033-700",
+            "pos": 0,
+            "len": 2,
+            "sub": "034<->033"
+          },
+          {
+            "face1": "799-840-714-740",
+            "face2": "799-840-760-740",
+            "pos": 2,
+            "len": 4,
+            "sub": "714<->760"
+          }
+        ]
+      },
+      {
+        "art1": "222",
+        "art2": "484",
+        "n_shared_faces": 2,
+        "shared_faces": [
+          "034-700",
+          "415-578-032-824"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "799-840-714-740",
+            "face2": "799-840-760-740",
+            "pos": 2,
+            "len": 4,
+            "sub": "714<->760"
+          }
+        ]
+      },
+      {
+        "art1": "407",
+        "art2": "484",
+        "n_shared_faces": 2,
+        "shared_faces": [
+          "415-578-032-824",
+          "799-840-760-740"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "033-700",
+            "face2": "034-700",
+            "pos": 0,
+            "len": 2,
+            "sub": "033<->034"
+          }
+        ]
+      },
+      {
+        "art1": "407",
+        "art2": "672",
+        "n_shared_faces": 2,
+        "shared_faces": [
+          "033-700",
+          "799-840-760-740"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "415-578-032-824",
+            "face2": "415-578-032-876",
+            "pos": 3,
+            "len": 4,
+            "sub": "824<->876"
+          }
+        ]
+      },
+      {
+        "art1": "484",
+        "art2": "672",
+        "n_shared_faces": 1,
+        "shared_faces": [
+          "799-840-760-740"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "034-700",
+            "face2": "033-700",
+            "pos": 0,
+            "len": 2,
+            "sub": "034<->033"
+          },
+          {
+            "face1": "415-578-032-824",
+            "face2": "415-578-032-876",
+            "pos": 3,
+            "len": 4,
+            "sub": "824<->876"
+          }
+        ]
+      },
+      {
+        "art1": "693",
+        "art2": "769",
+        "n_shared_faces": 2,
+        "shared_faces": [
+          "003-156",
+          "003-861"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "033-700",
+            "face2": "034-700",
+            "pos": 0,
+            "len": 2,
+            "sub": "033<->034"
+          }
+        ]
+      },
+      {
+        "art1": "693",
+        "art2": "794",
+        "n_shared_faces": 1,
+        "shared_faces": [
+          "003-861"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "003-156",
+            "face2": "003-154",
+            "pos": 1,
+            "len": 2,
+            "sub": "156<->154"
+          },
+          {
+            "face1": "033-700",
+            "face2": "034-700",
+            "pos": 0,
+            "len": 2,
+            "sub": "033<->034"
+          }
+        ]
+      },
+      {
+        "art1": "769",
+        "art2": "794",
+        "n_shared_faces": 2,
+        "shared_faces": [
+          "003-861",
+          "034-700"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "003-156",
+            "face2": "003-154",
+            "pos": 1,
+            "len": 2,
+            "sub": "156<->154"
+          }
+        ]
+      },
+      {
+        "art1": "2975",
+        "art2": "2976",
+        "n_shared_faces": 1,
+        "shared_faces": [
+          "838-798-176-740-151-697-390"
+        ],
+        "single_sign_subs": [
+          {
+            "face1": "741-904-740-820-032-017-904-415-100-921",
+            "face2": "741-904-740-820-032-017-904-415-100-740",
+            "pos": 9,
+            "len": 10,
+            "sub": "921<->740"
+          }
+        ]
+      }
+    ]
+  }
+}

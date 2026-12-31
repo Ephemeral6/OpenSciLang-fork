@@ -1,0 +1,19 @@
+section,metric,SEAL_S_or_obs,compare_or_null,ratio_or_z,p_value
+Exp3A_SEALR_hub,740,444 (37.85%),83 (34.58%),0.91,0.3794
+Exp3A_SEALR_hub,520,116 (9.89%),11 (4.58%),0.46,0.008778
+Exp3A_SEALR_hub,407,6 (0.51%),14 (5.83%),11.4,1.753e-07
+Exp3A_SEALR_hub,154,7 (0.6%),14 (5.83%),9.78,4.468e-07
+Exp3A_SEALR_hub,405,11 (0.94%),11 (4.58%),4.89,0.0003336
+Exp3A_SEALR_hub,390,58 (4.94%),6 (2.5%),0.51,0.1235
+Exp3A_SEALR_hub,090,49 (4.18%),3 (1.25%),0.3,0.02378
+Exp3A_SEALR_hub,151,45 (3.84%),0 (0.0%),0.0,0.0003648
+Exp3A_SEALR_hub,400,38 (3.24%),10 (4.17%),1.29,0.4377
+Exp3A_SEALR_hub,700,1 (0.09%),2 (0.83%),9.78,0.07655
+Exp3B_TAG_dedup,Gaur_plus_Zebu,145/1595 (9.09%),1/92 (1.09%),-2.14,0.003545
+Exp3B_TAG_dedup,Gaur_only,87/1595 (5.45%),0/92 (0.0%),-2.27,0.01283
+Exp3B_TAG_dedup,Zebu_only,58/1595 (3.64%),1/92 (1.09%),-0.42,0.3718
+Exp3B_TAG_dedup,Bull_short_horn,32/1595 (2.01%),9/92 (9.78%),3.82,0.0002373
+Exp3B_TAG_dedup,Unicorn,1223/1595 (76.68%),70/92 (76.09%),-0.57,0.8993
+Exp3B_TAG_dedup,Elephant,41/1595 (2.57%),4/92 (4.35%),1.01,0.305
+Exp3C_Prism_unique,exact_1_voucher,8,7.74,,0.5205
+Exp3C_Prism_unique,ge2_voucher_collision,4,4.35,,0.5564
