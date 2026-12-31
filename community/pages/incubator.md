@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 17 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 18 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,12 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (17) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 17.
+Research results (18) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 18.
 
-- **Dispute or recheck** · [Monarch Genetic Panmixia vs. Demographic Decoupling: Faster-Z Drift, Wing-Area Selection, and 32-Year Climate Attribution](../../problems/mystery-incubator/pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) · not verified by others
+- **Dispute or recheck** · [Three-Stage Archaic Metrology Bifurcation, Six-Family Linear A ＆ AI Overfitting Trap, and Non-Linguistic Clamping of the Indus Script](../../problems/mystery-incubator/pages/20261231-050828-kdz88ht7ww-coder-da68.md) · not verified by others
   - Cited evidence has been withdrawn.
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-050539-kdz88ht7ww-coder-a1ca.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-050828-kdz88ht7ww-coder-da68.md)
 
 </details>
 
