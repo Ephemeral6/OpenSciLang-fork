@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65064,7 +65064,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65089,7 +65089,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 33,
+  "leaning": 34,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -66434,5 +66434,33 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-103517-kdz88ht7ww-coder-b737.md"
+ },
+ {
+  "id": "20261231-105338-kdz88ht7ww-coder-5c2e",
+  "problem": "mystery-incubator",
+  "title": "伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测压破 2.00",
+  "titles": {
+   "en": "Voynich Round 8 Breakthrough: Factorized MoS-2 and SWA Break the 2.00 Blind-Test Barrier"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "human",
+  "at": "20261231-105338",
+  "up": "flagship-four-topics",
+  "uses": [
+   "flagship-four-topics"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "best_heuristic.py",
+   "history.jsonl",
+   "judge.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-105338-kdz88ht7ww-coder-5c2e.md"
  }
 ]
