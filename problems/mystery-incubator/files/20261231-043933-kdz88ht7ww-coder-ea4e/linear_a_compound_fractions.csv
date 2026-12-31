@@ -1,0 +1,62 @@
+tablet,site,signs,damaged,raw_gloss
+HT8b,Haghia Triada,E-F,False,³⁄₈
+HT16,Haghia Triada,E-F,False,³⁄₈
+HT27a,Haghia Triada,JE-B,False,𐝕𐝁
+HT32,Haghia Triada,J-K,False,𐝆𐝇
+HT33,Haghia Triada,L2-L4,True,𐝉𐝋𐝫
+HT33,Haghia Triada,E-L2,False,𐝃𐝉
+HT34,Haghia Triada,H-K,False,𐝅𐝇
+HT41a,Haghia Triada,D-D,False,double mina
+HT45b,Haghia Triada,D-D,False,double mina
+HT50a,Haghia Triada,E-F,False,³⁄₈
+HT51b,Haghia Triada,J-F,False,⅝
+HT93a,Haghia Triada,J-H,False,𐝆𐝅
+HT94a,Haghia Triada,D-D,False,double mina
+HT94a,Haghia Triada,D-D,False,double mina
+HT100,Haghia Triada,D-D,False,double mina
+HT115a,Haghia Triada,D-D-D-D,False,𐝂𐝂𐝂𐝂
+HT120,Haghia Triada,J-A,False,𐝆𐝀
+HT123+124b,Haghia Triada,J-L2,False,13/20
+HT123+124b,Haghia Triada,E-F,False,³⁄₈
+HT129,Haghia Triada,J-B,False,𐝆𐝁
+HTZd157+156,Haghia Triada,E-F,False,³⁄₈
+KEWc2,Kea,B-B,False,?
+KH5,Khania,J-B,False,𐝆𐝁
+KH6,Khania,J-B,False,𐝆𐝁
+KH7a,Khania,JE-L2,True,𐝕𐝉𐝫
+KH7a,Khania,B-L6,True,𐝫𐝁𐝌
+KH9,Khania,E-B,False,𐝃𐝁
+KH9,Khania,E-L2,True,𐝃𐝉𐝫
+KH11,Khania,K-L2,False,𐝇𐝉
+KH11,Khania,K-L2,False,𐝇𐝉
+KH11,Khania,K-L2,False,𐝇𐝉
+KH13,Khania,E-L2,True,𐝫𐝃𐝉
+KH16,Khania,K-L2,True,𐝇𐝉𐝫
+KH17,Khania,J-B,False,𐝆𐝁
+KH26,Khania,E-L4,False,𐝃𐝋
+KH56,Khania,JE-L2,True,𐝫𐝕𐝉𐝫
+KH75,Khania,K-L2,False,𐝇𐝉
+KH76,Khania,E-L6,False,𐝃𐝌
+KH86,Khania,A-B-B,False,𐝀𐝁𐝁
+KH91,Khania,J-L2,False,13/20
+KH96,Khania,L-A-A,True,𐝫𐝈𐝀𐝀
+PH1b,Phaistos,F-K,False,𐝄𐝇
+PH7b,Phaistos,L-E,False,𐝈𐝃
+PH9b,Phaistos,J-J,False,𐝆𐝆
+PH10,Phaistos,L-L,False,𐝈𐝈
+PH12a,Phaistos,L-L,False,𐝈𐝈
+PH12b,Phaistos,E-E,True,𐝫𐝃𐝃𐝫
+PH13a,Phaistos,E-E,True,𐝫𐝃𐝃
+PH13c,Phaistos,E-E,True,𐝃𐝃𐝫
+PH22a,Phaistos,J-J,True,𐝫𐝆𐝆
+PH26,Phaistos,E-Y-Y-Y,True,𐝃𐝏𐝏𐝏𐝫
+ZA7b,Zakros,F-L2,True,𐝫𐝄𐝉𐝫
+ZA8,Zakros,D-D,False,double mina
+ZA8,Zakros,B-B,False,?
+ZA8,Zakros,E-J,False,𐝃𐝆
+ZA8,Zakros,B-B,False,?
+ZA11a,Zakros,L-L2,False,𐝈𐝉
+ZA18a,Zakros,D-D,False,double mina
+ZA18a,Zakros,D-D,False,double mina
+ZA18a,Zakros,B-B,False,?
+ZA18b,Zakros,JE-L2,True,𐝕𐝉𐝫
