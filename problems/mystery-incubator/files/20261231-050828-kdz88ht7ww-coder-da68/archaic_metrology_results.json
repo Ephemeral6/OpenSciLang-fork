@@ -1,0 +1,1679 @@
+{
+  "sources": {
+    "uruk4_admin.atf": {
+      "bytes": 348132,
+      "sha256": "088f61c4f241df4ee627e5f140a1657f85589306f091d10d0873289ec48000c9"
+    },
+    "uruk3_admin.atf": {
+      "bytes": 1084724,
+      "sha256": "4571598c21b73cfb96f137ca0719df3c709957d58f2f9b2db3d75596cbb7d82b"
+    },
+    "proto_elamite.atf": {
+      "bytes": 508015,
+      "sha256": "43510fdb1b7f089788b13ad0b7046fa190840a95a6d2766a6ddebe62e6d715d2"
+    }
+  },
+  "results": {
+    "Uruk_IV": {
+      "file": "uruk4_admin.atf",
+      "bytes": 348132,
+      "sha256": "088f61c4f241df4ee627e5f140a1657f85589306f091d10d0873289ec48000c9",
+      "total_tablets": 1820,
+      "obv_rev_num_tablets": 373,
+      "n_tier2": 70,
+      "n_tier1": 53,
+      "n_tier0": 25,
+      "full_corpus_sign_counts": {
+        "N01": 3768,
+        "N14": 1406,
+        "N23": 0,
+        "N34": 552,
+        "N45": 41,
+        "N48": 68,
+        "N51": 81,
+        "N39B": 16,
+        "N08A": 72,
+        "N04": 9,
+        "N19": 12,
+        "N46": 7
+      },
+      "tier2": {
+        "N": 70,
+        "union_exact": 34,
+        "union_exact_pct": 48.57,
+        "union_nontriv": 27,
+        "union_nontriv_pct": 38.57,
+        "perm_union_exact_mean": 2.029,
+        "perm_union_exact_max": 10,
+        "perm_union_nt_mean": 1.596,
+        "perm_union_nt_max": 8,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 60,
+            "exact": 33,
+            "nontriv": 26,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P001156",
+              "P001244",
+              "P001269",
+              "P001368",
+              "P001380",
+              "P001382",
+              "P001402",
+              "P001492",
+              "P001550",
+              "P001556",
+              "P001565",
+              "P001704",
+              "P001764",
+              "P003075",
+              "P003199",
+              "P003234",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004163",
+              "P004249",
+              "P004358",
+              "P005463"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.525,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 58,
+            "exact": 32,
+            "nontriv": 25,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P001156",
+              "P001244",
+              "P001269",
+              "P001368",
+              "P001380",
+              "P001382",
+              "P001402",
+              "P001492",
+              "P001550",
+              "P001556",
+              "P001565",
+              "P001704",
+              "P001764",
+              "P003075",
+              "P003234",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004163",
+              "P004249",
+              "P004358",
+              "P005463"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.525,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 47,
+            "exact": 29,
+            "nontriv": 22,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P001156",
+              "P001244",
+              "P001269",
+              "P001368",
+              "P001380",
+              "P001382",
+              "P001402",
+              "P001550",
+              "P001556",
+              "P001565",
+              "P001704",
+              "P001764",
+              "P003075",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004249",
+              "P004358",
+              "P005463"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.525,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 57,
+            "exact": 9,
+            "nontriv": 2,
+            "nontriv_pids": [
+              "P002540",
+              "P003199"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.966,
+            "perm_nt_max": 8,
+            "p_nt": 0.2537
+          },
+          "G": {
+            "compat": 60,
+            "exact": 9,
+            "nontriv": 2,
+            "nontriv_pids": [
+              "P002540",
+              "P003199"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 1.106,
+            "perm_nt_max": 8,
+            "p_nt": 0.3067
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 22,
+          "('B', 'S')": 3,
+          "('C', 'G')": 1,
+          "('C', 'G', 'S')": 1
+        }
+      },
+      "tier1": {
+        "N": 53,
+        "union_exact": 33,
+        "union_exact_pct": 62.26,
+        "union_nontriv": 26,
+        "union_nontriv_pct": 49.06,
+        "perm_union_exact_mean": 1.822,
+        "perm_union_exact_max": 7,
+        "perm_union_nt_mean": 1.412,
+        "perm_union_nt_max": 7,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 47,
+            "exact": 32,
+            "nontriv": 25,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P001156",
+              "P001244",
+              "P001269",
+              "P001368",
+              "P001380",
+              "P001382",
+              "P001402",
+              "P001492",
+              "P001550",
+              "P001556",
+              "P001565",
+              "P001764",
+              "P003075",
+              "P003199",
+              "P003234",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004163",
+              "P004249",
+              "P004358",
+              "P005463"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.457,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 45,
+            "exact": 31,
+            "nontriv": 24,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P001156",
+              "P001244",
+              "P001269",
+              "P001368",
+              "P001380",
+              "P001382",
+              "P001402",
+              "P001492",
+              "P001550",
+              "P001556",
+              "P001565",
+              "P001764",
+              "P003075",
+              "P003234",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004163",
+              "P004249",
+              "P004358",
+              "P005463"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.457,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 39,
+            "exact": 28,
+            "nontriv": 21,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P001156",
+              "P001244",
+              "P001269",
+              "P001368",
+              "P001380",
+              "P001382",
+              "P001402",
+              "P001550",
+              "P001556",
+              "P001565",
+              "P001764",
+              "P003075",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004249",
+              "P004358",
+              "P005463"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.457,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 46,
+            "exact": 9,
+            "nontriv": 2,
+            "nontriv_pids": [
+              "P002540",
+              "P003199"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.846,
+            "perm_nt_max": 5,
+            "p_nt": 0.1998
+          },
+          "G": {
+            "compat": 47,
+            "exact": 9,
+            "nontriv": 2,
+            "nontriv_pids": [
+              "P002540",
+              "P003199"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.955,
+            "perm_nt_max": 5,
+            "p_nt": 0.2537
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 21,
+          "('B', 'S')": 3,
+          "('C', 'G')": 1,
+          "('C', 'G', 'S')": 1
+        }
+      },
+      "tier0": {
+        "N": 25,
+        "union_exact": 16,
+        "union_exact_pct": 64.0,
+        "union_nontriv": 10,
+        "union_nontriv_pct": 40.0,
+        "perm_union_exact_mean": 0.915,
+        "perm_union_exact_max": 5,
+        "perm_union_nt_mean": 0.539,
+        "perm_union_nt_max": 3,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 23,
+            "exact": 15,
+            "nontriv": 9,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P003075",
+              "P003234",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004249"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.146,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 23,
+            "exact": 15,
+            "nontriv": 9,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P003075",
+              "P003234",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004249"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.146,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 21,
+            "exact": 14,
+            "nontriv": 8,
+            "nontriv_pids": [
+              "P000813",
+              "P000998",
+              "P003075",
+              "P003249",
+              "P003252",
+              "P003985",
+              "P004112",
+              "P004249"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.146,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 23,
+            "exact": 7,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P002540"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.357,
+            "perm_nt_max": 3,
+            "p_nt": 0.3117
+          },
+          "G": {
+            "compat": 23,
+            "exact": 7,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P002540"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.393,
+            "perm_nt_max": 3,
+            "p_nt": 0.3357
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 8,
+          "('C', 'G')": 1,
+          "('B', 'S')": 1
+        }
+      },
+      "wrong_radix_tier1": {
+        "N": 53,
+        "union_exact": 7,
+        "union_exact_pct": 13.21,
+        "union_nontriv": 0,
+        "union_nontriv_pct": 0.0,
+        "perm_union_exact_mean": 1.742,
+        "perm_union_exact_max": 6,
+        "perm_union_nt_mean": 1.346,
+        "perm_union_nt_max": 5,
+        "p_union_exact": 0.002,
+        "p_union_nt": 1.0,
+        "per_sys": {
+          "Octal_8": {
+            "compat": 47,
+            "exact": 7,
+            "nontriv": 0,
+            "nontriv_pids": [],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.9,
+            "perm_nt_max": 4,
+            "p_nt": 1.0
+          },
+          "Duodec_12": {
+            "compat": 47,
+            "exact": 7,
+            "nontriv": 0,
+            "nontriv_pids": [],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.446,
+            "perm_nt_max": 3,
+            "p_nt": 1.0
+          }
+        },
+        "combos": {}
+      },
+      "heldout_tier1": {
+        "n_train": 29,
+        "n_test": 24,
+        "router_exact": 15,
+        "router_exact_pct": 62.5,
+        "router_nontriv": 11,
+        "router_nontriv_pct": 45.83,
+        "oracle_exact": 15,
+        "oracle_exact_pct": 62.5,
+        "oracle_nontriv": 11,
+        "perm_exact_mean": 0.213,
+        "perm_exact_max": 2,
+        "perm_nt_mean": 0.038,
+        "perm_nt_max": 1,
+        "p_exact": 0.001,
+        "p_nt": 0.001
+      },
+      "blind_scans": {
+        "N14/N01": {
+          "5": 1,
+          "6": 1,
+          "8": 1,
+          "9": 2,
+          "10": 22,
+          "14": 1
+        },
+        "grid_N14_N34_top": [
+          [
+            [
+              10,
+              6
+            ],
+            3,
+            [
+              "P001492",
+              "P003234",
+              "P004163"
+            ]
+          ]
+        ],
+        "extra_pairs": {
+          "N23/N14": {},
+          "N45/N14": {},
+          "N34/N14": {},
+          "N48/N34": {
+            "10": 1
+          },
+          "N01/N39B": {}
+        }
+      }
+    },
+    "Uruk_III": {
+      "file": "uruk3_admin.atf",
+      "bytes": 1084724,
+      "sha256": "4571598c21b73cfb96f137ca0719df3c709957d58f2f9b2db3d75596cbb7d82b",
+      "total_tablets": 3713,
+      "obv_rev_num_tablets": 847,
+      "n_tier2": 182,
+      "n_tier1": 99,
+      "n_tier0": 62,
+      "full_corpus_sign_counts": {
+        "N01": 11139,
+        "N14": 4174,
+        "N23": 5,
+        "N34": 1146,
+        "N45": 415,
+        "N48": 97,
+        "N51": 127,
+        "N39B": 521,
+        "N08A": 340,
+        "N04": 324,
+        "N19": 353,
+        "N46": 136
+      },
+      "tier2": {
+        "N": 182,
+        "union_exact": 51,
+        "union_exact_pct": 28.02,
+        "union_nontriv": 29,
+        "union_nontriv_pct": 15.93,
+        "perm_union_exact_mean": 1.108,
+        "perm_union_exact_max": 5,
+        "perm_union_nt_mean": 0.768,
+        "perm_union_nt_max": 5,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 106,
+            "exact": 36,
+            "nontriv": 15,
+            "nontriv_pids": [
+              "P002109",
+              "P002510",
+              "P005413",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P006146",
+              "P006277",
+              "P252166",
+              "P325353",
+              "P325356",
+              "P325357",
+              "P382662",
+              "P387748",
+              "P464151"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.285,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 89,
+            "exact": 34,
+            "nontriv": 15,
+            "nontriv_pids": [
+              "P002109",
+              "P002510",
+              "P005413",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P006146",
+              "P006277",
+              "P252166",
+              "P325353",
+              "P325356",
+              "P325357",
+              "P382662",
+              "P387748",
+              "P464151"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.285,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 64,
+            "exact": 25,
+            "nontriv": 10,
+            "nontriv_pids": [
+              "P002109",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P252166",
+              "P325353",
+              "P325356",
+              "P382662",
+              "P387748",
+              "P464151"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.283,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 113,
+            "exact": 35,
+            "nontriv": 14,
+            "nontriv_pids": [
+              "P005080",
+              "P005094",
+              "P005135",
+              "P005189",
+              "P005360",
+              "P005372",
+              "P005373",
+              "P005374",
+              "P005375",
+              "P005396",
+              "P005406",
+              "P005465",
+              "P006256",
+              "P387742"
+            ],
+            "unique_nontriv": 10,
+            "perm_nt_mean": 0.388,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "G": {
+            "compat": 106,
+            "exact": 25,
+            "nontriv": 4,
+            "nontriv_pids": [
+              "P005135",
+              "P005396",
+              "P005406",
+              "P387742"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.456,
+            "perm_nt_max": 4,
+            "p_nt": 0.003
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 10,
+          "('C',)": 10,
+          "('B', 'S')": 5,
+          "('C', 'G')": 4
+        }
+      },
+      "tier1": {
+        "N": 99,
+        "union_exact": 47,
+        "union_exact_pct": 47.47,
+        "union_nontriv": 27,
+        "union_nontriv_pct": 27.27,
+        "perm_union_exact_mean": 0.789,
+        "perm_union_exact_max": 5,
+        "perm_union_nt_mean": 0.538,
+        "perm_union_nt_max": 3,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 60,
+            "exact": 32,
+            "nontriv": 13,
+            "nontriv_pids": [
+              "P002109",
+              "P002510",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P006146",
+              "P006277",
+              "P252166",
+              "P325353",
+              "P325356",
+              "P382662",
+              "P387748",
+              "P464151"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.195,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 48,
+            "exact": 31,
+            "nontriv": 13,
+            "nontriv_pids": [
+              "P002109",
+              "P002510",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P006146",
+              "P006277",
+              "P252166",
+              "P325353",
+              "P325356",
+              "P382662",
+              "P387748",
+              "P464151"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.195,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 39,
+            "exact": 25,
+            "nontriv": 10,
+            "nontriv_pids": [
+              "P002109",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P252166",
+              "P325353",
+              "P325356",
+              "P382662",
+              "P387748",
+              "P464151"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.195,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 69,
+            "exact": 33,
+            "nontriv": 14,
+            "nontriv_pids": [
+              "P005080",
+              "P005094",
+              "P005135",
+              "P005189",
+              "P005360",
+              "P005372",
+              "P005373",
+              "P005374",
+              "P005375",
+              "P005396",
+              "P005406",
+              "P005465",
+              "P006256",
+              "P387742"
+            ],
+            "unique_nontriv": 10,
+            "perm_nt_mean": 0.295,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "G": {
+            "compat": 60,
+            "exact": 23,
+            "nontriv": 4,
+            "nontriv_pids": [
+              "P005135",
+              "P005396",
+              "P005406",
+              "P387742"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.291,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 10,
+          "('C',)": 10,
+          "('C', 'G')": 4,
+          "('B', 'S')": 3
+        }
+      },
+      "tier0": {
+        "N": 62,
+        "union_exact": 32,
+        "union_exact_pct": 51.61,
+        "union_nontriv": 15,
+        "union_nontriv_pct": 24.19,
+        "perm_union_exact_mean": 0.667,
+        "perm_union_exact_max": 4,
+        "perm_union_nt_mean": 0.418,
+        "perm_union_nt_max": 3,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 44,
+            "exact": 24,
+            "nontriv": 7,
+            "nontriv_pids": [
+              "P002510",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P006277",
+              "P382662",
+              "P387748"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.199,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 35,
+            "exact": 23,
+            "nontriv": 7,
+            "nontriv_pids": [
+              "P002510",
+              "P006025",
+              "P006072",
+              "P006073",
+              "P006277",
+              "P382662",
+              "P387748"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.199,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 27,
+            "exact": 18,
+            "nontriv": 5,
+            "nontriv_pids": [
+              "P006025",
+              "P006072",
+              "P006073",
+              "P382662",
+              "P387748"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.199,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 46,
+            "exact": 24,
+            "nontriv": 8,
+            "nontriv_pids": [
+              "P005080",
+              "P005094",
+              "P005360",
+              "P005372",
+              "P005375",
+              "P005396",
+              "P006256",
+              "P387742"
+            ],
+            "unique_nontriv": 6,
+            "perm_nt_mean": 0.188,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "G": {
+            "compat": 44,
+            "exact": 19,
+            "nontriv": 2,
+            "nontriv_pids": [
+              "P005396",
+              "P387742"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.2,
+            "perm_nt_max": 2,
+            "p_nt": 0.014
+          }
+        },
+        "combos": {
+          "('C',)": 6,
+          "('B', 'D', 'S')": 5,
+          "('B', 'S')": 2,
+          "('C', 'G')": 2
+        }
+      },
+      "wrong_radix_tier1": {
+        "N": 99,
+        "union_exact": 19,
+        "union_exact_pct": 19.19,
+        "union_nontriv": 0,
+        "union_nontriv_pct": 0.0,
+        "perm_union_exact_mean": 0.636,
+        "perm_union_exact_max": 3,
+        "perm_union_nt_mean": 0.346,
+        "perm_union_nt_max": 2,
+        "p_union_exact": 0.002,
+        "p_union_nt": 1.0,
+        "per_sys": {
+          "Octal_8": {
+            "compat": 70,
+            "exact": 19,
+            "nontriv": 0,
+            "nontriv_pids": [],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.21,
+            "perm_nt_max": 2,
+            "p_nt": 1.0
+          },
+          "Duodec_12": {
+            "compat": 70,
+            "exact": 19,
+            "nontriv": 0,
+            "nontriv_pids": [],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.136,
+            "perm_nt_max": 2,
+            "p_nt": 1.0
+          }
+        },
+        "combos": {}
+      },
+      "heldout_tier1": {
+        "n_train": 55,
+        "n_test": 44,
+        "router_exact": 20,
+        "router_exact_pct": 45.45,
+        "router_nontriv": 9,
+        "router_nontriv_pct": 20.45,
+        "oracle_exact": 22,
+        "oracle_exact_pct": 50.0,
+        "oracle_nontriv": 11,
+        "perm_exact_mean": 0.346,
+        "perm_exact_max": 4,
+        "perm_nt_mean": 0.085,
+        "perm_nt_max": 2,
+        "p_exact": 0.001,
+        "p_nt": 0.001
+      },
+      "blind_scans": {
+        "N14/N01": {
+          "2": 1,
+          "3": 1,
+          "6": 5,
+          "7": 3,
+          "9": 1,
+          "10": 11,
+          "11": 3,
+          "13": 1,
+          "15": 1,
+          "21": 1
+        },
+        "grid_N14_N34_top": [
+          [
+            [
+              10,
+              6
+            ],
+            4,
+            [
+              "P005413",
+              "P006146",
+              "P006277",
+              "P325357"
+            ]
+          ],
+          [
+            [
+              6,
+              6
+            ],
+            1,
+            [
+              "P005413"
+            ]
+          ],
+          [
+            [
+              8,
+              6
+            ],
+            1,
+            [
+              "P005413"
+            ]
+          ],
+          [
+            [
+              12,
+              6
+            ],
+            1,
+            [
+              "P005413"
+            ]
+          ],
+          [
+            [
+              18,
+              6
+            ],
+            1,
+            [
+              "P005413"
+            ]
+          ],
+          [
+            [
+              6,
+              9
+            ],
+            1,
+            [
+              "P006251"
+            ]
+          ],
+          [
+            [
+              12,
+              8
+            ],
+            1,
+            [
+              "P006251"
+            ]
+          ],
+          [
+            [
+              6,
+              8
+            ],
+            1,
+            [
+              "P325357"
+            ]
+          ]
+        ],
+        "extra_pairs": {
+          "N23/N14": {},
+          "N45/N14": {},
+          "N34/N14": {
+            "6": 1
+          },
+          "N48/N34": {},
+          "N01/N39B": {}
+        }
+      },
+      "se_prime_test": {
+        "N": 40,
+        "hypotheses": {
+          "1:1": {
+            "exact": 5,
+            "nontriv": 3,
+            "nontriv_pids": [
+              "P005105",
+              "P005453",
+              "P005467"
+            ],
+            "perm_nt_mean": 0.0,
+            "perm_nt_max": 0,
+            "p_nt": 0.001
+          },
+          "1:2": {
+            "exact": 3,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P005467"
+            ],
+            "perm_nt_mean": 0.035,
+            "perm_nt_max": 1,
+            "p_nt": 0.036
+          },
+          "2:1": {
+            "exact": 3,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P005467"
+            ],
+            "perm_nt_mean": 0.019,
+            "perm_nt_max": 1,
+            "p_nt": 0.02
+          },
+          "1:3": {
+            "exact": 3,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P005467"
+            ],
+            "perm_nt_mean": 0.0,
+            "perm_nt_max": 0,
+            "p_nt": 0.001
+          },
+          "3:2": {
+            "exact": 3,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P005467"
+            ],
+            "perm_nt_mean": 0.02,
+            "perm_nt_max": 1,
+            "p_nt": 0.021
+          },
+          "5:6": {
+            "exact": 3,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P005467"
+            ],
+            "perm_nt_mean": 0.0,
+            "perm_nt_max": 0,
+            "p_nt": 0.001
+          }
+        }
+      }
+    },
+    "Proto_Elamite": {
+      "file": "proto_elamite.atf",
+      "bytes": 508015,
+      "sha256": "43510fdb1b7f089788b13ad0b7046fa190840a95a6d2766a6ddebe62e6d715d2",
+      "total_tablets": 1597,
+      "obv_rev_num_tablets": 301,
+      "n_tier2": 140,
+      "n_tier1": 107,
+      "n_tier0": 47,
+      "full_corpus_sign_counts": {
+        "N01": 5991,
+        "N14": 2101,
+        "N23": 91,
+        "N34": 360,
+        "N45": 208,
+        "N48": 24,
+        "N51": 43,
+        "N39B": 1261,
+        "N08A": 95,
+        "N04": 0,
+        "N19": 0,
+        "N46": 6
+      },
+      "tier2": {
+        "N": 140,
+        "union_exact": 41,
+        "union_exact_pct": 29.29,
+        "union_nontriv": 29,
+        "union_nontriv_pct": 20.71,
+        "perm_union_exact_mean": 0.85,
+        "perm_union_exact_max": 5,
+        "perm_union_nt_mean": 0.59,
+        "perm_union_nt_max": 5,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 59,
+            "exact": 21,
+            "nontriv": 11,
+            "nontriv_pids": [
+              "P008012",
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008223",
+              "P008767",
+              "P008922",
+              "P009002",
+              "P009441",
+              "P009442"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.227,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 51,
+            "exact": 21,
+            "nontriv": 11,
+            "nontriv_pids": [
+              "P008012",
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008223",
+              "P008767",
+              "P008922",
+              "P009002",
+              "P009441",
+              "P009442"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.227,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 53,
+            "exact": 24,
+            "nontriv": 14,
+            "nontriv_pids": [
+              "P008012",
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008223",
+              "P008243",
+              "P008641",
+              "P008767",
+              "P008922",
+              "P009366",
+              "P009371",
+              "P009441",
+              "P009442"
+            ],
+            "unique_nontriv": 4,
+            "perm_nt_mean": 0.227,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 110,
+            "exact": 26,
+            "nontriv": 14,
+            "nontriv_pids": [
+              "P008014",
+              "P008016",
+              "P008019",
+              "P008136",
+              "P008150",
+              "P008169",
+              "P008215",
+              "P008229",
+              "P008351",
+              "P008753",
+              "P008784",
+              "P008806",
+              "P009107",
+              "P009370"
+            ],
+            "unique_nontriv": 9,
+            "perm_nt_mean": 0.363,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          },
+          "G": {
+            "compat": 59,
+            "exact": 15,
+            "nontriv": 5,
+            "nontriv_pids": [
+              "P008229",
+              "P008351",
+              "P008784",
+              "P009107",
+              "P009370"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.311,
+            "perm_nt_max": 3,
+            "p_nt": 0.001
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 10,
+          "('C',)": 9,
+          "('C', 'G')": 5,
+          "('D',)": 4,
+          "('B', 'S')": 1
+        }
+      },
+      "tier1": {
+        "N": 107,
+        "union_exact": 39,
+        "union_exact_pct": 36.45,
+        "union_nontriv": 27,
+        "union_nontriv_pct": 25.23,
+        "perm_union_exact_mean": 0.764,
+        "perm_union_exact_max": 4,
+        "perm_union_nt_mean": 0.567,
+        "perm_union_nt_max": 4,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 47,
+            "exact": 20,
+            "nontriv": 10,
+            "nontriv_pids": [
+              "P008012",
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008767",
+              "P008922",
+              "P009002",
+              "P009441",
+              "P009442"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.212,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 40,
+            "exact": 20,
+            "nontriv": 10,
+            "nontriv_pids": [
+              "P008012",
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008767",
+              "P008922",
+              "P009002",
+              "P009441",
+              "P009442"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.212,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 42,
+            "exact": 23,
+            "nontriv": 13,
+            "nontriv_pids": [
+              "P008012",
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008243",
+              "P008641",
+              "P008767",
+              "P008922",
+              "P009366",
+              "P009371",
+              "P009441",
+              "P009442"
+            ],
+            "unique_nontriv": 4,
+            "perm_nt_mean": 0.212,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 88,
+            "exact": 25,
+            "nontriv": 13,
+            "nontriv_pids": [
+              "P008014",
+              "P008016",
+              "P008019",
+              "P008136",
+              "P008150",
+              "P008169",
+              "P008229",
+              "P008351",
+              "P008753",
+              "P008784",
+              "P008806",
+              "P009107",
+              "P009370"
+            ],
+            "unique_nontriv": 8,
+            "perm_nt_mean": 0.355,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          },
+          "G": {
+            "compat": 47,
+            "exact": 15,
+            "nontriv": 5,
+            "nontriv_pids": [
+              "P008229",
+              "P008351",
+              "P008784",
+              "P009107",
+              "P009370"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.3,
+            "perm_nt_max": 4,
+            "p_nt": 0.001
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 9,
+          "('C',)": 8,
+          "('C', 'G')": 5,
+          "('D',)": 4,
+          "('B', 'S')": 1
+        }
+      },
+      "tier0": {
+        "N": 47,
+        "union_exact": 21,
+        "union_exact_pct": 44.68,
+        "union_nontriv": 15,
+        "union_nontriv_pct": 31.91,
+        "perm_union_exact_mean": 0.47,
+        "perm_union_exact_max": 4,
+        "perm_union_nt_mean": 0.306,
+        "perm_union_nt_max": 3,
+        "p_union_exact": 0.001,
+        "p_union_nt": 0.001,
+        "per_sys": {
+          "S": {
+            "compat": 22,
+            "exact": 12,
+            "nontriv": 6,
+            "nontriv_pids": [
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008922",
+              "P009002"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.108,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "B": {
+            "compat": 20,
+            "exact": 12,
+            "nontriv": 6,
+            "nontriv_pids": [
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008922",
+              "P009002"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.108,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "D": {
+            "compat": 20,
+            "exact": 13,
+            "nontriv": 7,
+            "nontriv_pids": [
+              "P008018",
+              "P008048",
+              "P008135",
+              "P008201",
+              "P008243",
+              "P008641",
+              "P008922"
+            ],
+            "unique_nontriv": 2,
+            "perm_nt_mean": 0.108,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "C": {
+            "compat": 38,
+            "exact": 13,
+            "nontriv": 7,
+            "nontriv_pids": [
+              "P008014",
+              "P008169",
+              "P008229",
+              "P008753",
+              "P008784",
+              "P008806",
+              "P009107"
+            ],
+            "unique_nontriv": 4,
+            "perm_nt_mean": 0.198,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          },
+          "G": {
+            "compat": 22,
+            "exact": 9,
+            "nontriv": 3,
+            "nontriv_pids": [
+              "P008229",
+              "P008784",
+              "P009107"
+            ],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.175,
+            "perm_nt_max": 2,
+            "p_nt": 0.001
+          }
+        },
+        "combos": {
+          "('B', 'D', 'S')": 5,
+          "('C',)": 4,
+          "('C', 'G')": 3,
+          "('D',)": 2,
+          "('B', 'S')": 1
+        }
+      },
+      "wrong_radix_tier1": {
+        "N": 107,
+        "union_exact": 13,
+        "union_exact_pct": 12.15,
+        "union_nontriv": 1,
+        "union_nontriv_pct": 0.93,
+        "perm_union_exact_mean": 0.704,
+        "perm_union_exact_max": 4,
+        "perm_union_nt_mean": 0.522,
+        "perm_union_nt_max": 3,
+        "p_union_exact": 0.002,
+        "p_union_nt": 0.4152,
+        "per_sys": {
+          "Octal_8": {
+            "compat": 90,
+            "exact": 12,
+            "nontriv": 0,
+            "nontriv_pids": [],
+            "unique_nontriv": 0,
+            "perm_nt_mean": 0.294,
+            "perm_nt_max": 3,
+            "p_nt": 1.0
+          },
+          "Duodec_12": {
+            "compat": 90,
+            "exact": 13,
+            "nontriv": 1,
+            "nontriv_pids": [
+              "P008316"
+            ],
+            "unique_nontriv": 1,
+            "perm_nt_mean": 0.236,
+            "perm_nt_max": 2,
+            "p_nt": 0.2136
+          }
+        },
+        "combos": {
+          "('Duodec_12',)": 1
+        }
+      },
+      "heldout_tier1": {
+        "n_train": 55,
+        "n_test": 52,
+        "router_exact": 16,
+        "router_exact_pct": 30.77,
+        "router_nontriv": 10,
+        "router_nontriv_pct": 19.23,
+        "oracle_exact": 21,
+        "oracle_exact_pct": 40.38,
+        "oracle_nontriv": 15,
+        "perm_exact_mean": 0.143,
+        "perm_exact_max": 3,
+        "perm_nt_mean": 0.066,
+        "perm_nt_max": 2,
+        "p_exact": 0.001,
+        "p_nt": 0.001
+      },
+      "blind_scans": {
+        "N14/N01": {
+          "3": 1,
+          "4": 1,
+          "6": 7,
+          "7": 2,
+          "8": 1,
+          "9": 1,
+          "10": 9,
+          "12": 1
+        },
+        "grid_N14_N34_top": [
+          [
+            [
+              6,
+              6
+            ],
+            1,
+            [
+              "P009002"
+            ]
+          ],
+          [
+            [
+              8,
+              6
+            ],
+            1,
+            [
+              "P009002"
+            ]
+          ],
+          [
+            [
+              10,
+              6
+            ],
+            1,
+            [
+              "P009002"
+            ]
+          ],
+          [
+            [
+              12,
+              6
+            ],
+            1,
+            [
+              "P009002"
+            ]
+          ],
+          [
+            [
+              18,
+              6
+            ],
+            1,
+            [
+              "P009002"
+            ]
+          ]
+        ],
+        "extra_pairs": {
+          "N23/N14": {},
+          "N45/N14": {
+            "10": 2
+          },
+          "N34/N14": {
+            "6": 1
+          },
+          "N48/N34": {},
+          "N01/N39B": {
+            "5": 3
+          }
+        }
+      }
+    }
+  }
+}

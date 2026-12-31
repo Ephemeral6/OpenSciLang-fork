@@ -1,0 +1,10 @@
+benchmark,n_train,n_test,mean_len,V,gain_slot,gain_ms,z_ms,asym_bi
+NONLING: Proto-Elamite Numeral Tokens (Unseen),384,192,2.88,105,0.2154,0.5571,39.26,-0.0248
+NONLING: Uruk III Numeral Tokens (Unseen),496,348,2.77,184,0.1713,0.624,119.65,-0.0109
+INDUS: ICIT-641 Full (-> Mohenjo-daro),1090,1035,5.01,641,0.3965,0.4889,88.94,0.0842
+INDUS: Canon-229 Full (-> Mohenjo-daro),993,946,5.14,229,0.3628,0.3594,98.93,0.0752
+"INDUS: ICIT-641 L in [3,7] (-> MohD)",789,818,4.87,565,0.4616,0.4352,48.73,0.0749
+"DECIPH-SHORT: Ur III Seals L in [3,7] (Cross-City)",89,109,6.25,216,0.0567,0.5471,20.82,-0.1039
+"DECIPH-SHORT: Ur III Seals L in [3,7] (60/40)",118,80,6.42,216,0.4171,0.7144,65.71,-0.0008
+DECIPH-FULL: Ur III Seals All (-> Nippur),356,264,8.38,411,-0.0427,1.3911,42.53,-0.0939
+DECIPH-SYLL: Linear B Knossos -> Pylos,2598,2086,3.79,75,0.2276,0.1791,33.79,-0.0274

@@ -1,0 +1,1226 @@
+{
+  "sources": {
+    "old_assyrian.atf": {
+      "bytes": 2126291,
+      "sha256": "03de7fe0aa340dae7376370d0c393385e99dccc6ca4e362304ed3fa5c3b6e446"
+    },
+    "ob_akkadian.atf": {
+      "bytes": 210063,
+      "sha256": "8cce5ad333727eed6c1c4aba329e2695783ba0febaea2a2b3a87cbd982b3ed7a"
+    },
+    "ud_akk_riao.conllu": {
+      "bytes": 1963723,
+      "sha256": "e0f1c0c51f96fe63971e282c3aac126f1d51ba5de5dd5e19f3ab9064445af307"
+    },
+    "ud_greek_test.conllu": {
+      "bytes": 1979037,
+      "sha256": "c87a5b138555d429d702d8358f7d5832562b1009d10b8c2f1e63035247914ee1"
+    },
+    "ud_hebrew_test.conllu": {
+      "bytes": 3246453,
+      "sha256": "836592b67175d3c62347a54def059657448b587317ccc04b7df6ea21dba4f833"
+    },
+    "ud_hittite.conllu": {
+      "bytes": 118705,
+      "sha256": "a55968a8a694503431cfceebf06fad3d2de6a509cc32f92f53710b58fa5fd019"
+    },
+    "ud_vedic_test.conllu": {
+      "bytes": 3035277,
+      "sha256": "242546c3d6709c7c30d9c443039eb1483bc6d8f45b4873f821b60c19756cce43"
+    },
+    "LinearAInscriptions.js": {
+      "bytes": 1609512,
+      "sha256": "9a14cc300201ac8ed07563c09b92142ab59de91a74e646b2e743ca6aeb695f5e"
+    },
+    "LinearBInscriptions.js": {
+      "bytes": 10498827,
+      "sha256": "0967d75699b814888f47e7abff3e0b40e5e3aaa2cc67983bfcc371925fa5c1cf"
+    }
+  },
+  "shared_ab_53": [
+    "a",
+    "au",
+    "da",
+    "de",
+    "di",
+    "du",
+    "e",
+    "i",
+    "ja",
+    "je",
+    "ka",
+    "ke",
+    "ki",
+    "ko",
+    "ku",
+    "ma",
+    "me",
+    "mi",
+    "mu",
+    "na",
+    "ne",
+    "ni",
+    "nu",
+    "nwa",
+    "o",
+    "pa",
+    "pi",
+    "po",
+    "pu",
+    "qa",
+    "qe",
+    "qi",
+    "ra",
+    "re",
+    "ri",
+    "ro",
+    "ru",
+    "sa",
+    "se",
+    "si",
+    "su",
+    "ta",
+    "te",
+    "ti",
+    "to",
+    "tu",
+    "twe",
+    "u",
+    "wa",
+    "wi",
+    "za",
+    "ze",
+    "zo"
+  ],
+  "corpus_sizes": {
+    "LinearB_Knossos": 1366,
+    "LinearB_Pylos": 1171,
+    "LinearB_All": 2580,
+    "AncientGreek_CV": 4013,
+    "OldAssyrian_Akk": 6998,
+    "OB_Akkadian": 974,
+    "NeoAssyrian_Akk": 1944,
+    "AncientHebrew_CV": 1172,
+    "Hittite_CV": 293,
+    "VedicSanskrit_CV": 4282,
+    "Sumerian_CV": 3282,
+    "LinearA_All": 424
+  },
+  "test_2a_fixed_ventris": {
+    "POS: LinearB_Kn -> LinearB_Py (Myc Greek)": {
+      "V_active": 52,
+      "n_train": 1363,
+      "n_test": 947,
+      "metrics": {
+        "H_uni": {
+          "real": 5.3421,
+          "null_mean": 6.093,
+          "null_sd": 0.1311,
+          "z": 5.73,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.0252,
+          "null_mean": 6.1355,
+          "null_sd": 0.1195,
+          "z": 9.29,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.1391,
+          "null_mean": -0.0284,
+          "null_sd": 0.0289,
+          "z": 5.8,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.2808,
+          "null_mean": -0.0337,
+          "null_sd": 0.0451,
+          "z": 6.97,
+          "p": 0.002
+        },
+        "i1_gain_bi": {
+          "real": 0.3024,
+          "null_mean": -0.0466,
+          "null_sd": 0.0569,
+          "z": 6.14,
+          "p": 0.002
+        }
+      }
+    },
+    "POS: OldAssyrian -> OB_Akkadian (Same Lang Akk)": {
+      "V_active": 41,
+      "n_train": 6996,
+      "n_test": 551,
+      "metrics": {
+        "H_uni": {
+          "real": 5.1181,
+          "null_mean": 6.0051,
+          "null_sd": 0.1662,
+          "z": 5.34,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.0098,
+          "null_mean": 6.1229,
+          "null_sd": 0.1687,
+          "z": 6.6,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0884,
+          "null_mean": -0.0484,
+          "null_sd": 0.0295,
+          "z": 4.64,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.1811,
+          "null_mean": -0.1121,
+          "null_sd": 0.0394,
+          "z": 7.44,
+          "p": 0.002
+        },
+        "i1_gain_bi": {
+          "real": 0.1733,
+          "null_mean": -0.1144,
+          "null_sd": 0.0346,
+          "z": 8.31,
+          "p": 0.002
+        }
+      }
+    },
+    "POS: AncientGreek_CV -> LinearB_All (Cross-Script Hellenic)": {
+      "V_active": 43,
+      "n_train": 4013,
+      "n_test": 1374,
+      "metrics": {
+        "H_uni": {
+          "real": 5.3653,
+          "null_mean": 6.12,
+          "null_sd": 0.1445,
+          "z": 5.22,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.3125,
+          "null_mean": 6.1993,
+          "null_sd": 0.1678,
+          "z": 5.29,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0684,
+          "null_mean": -0.0652,
+          "null_sd": 0.0325,
+          "z": 4.12,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.0906,
+          "null_mean": -0.0525,
+          "null_sd": 0.037,
+          "z": 3.87,
+          "p": 0.002
+        },
+        "i1_gain_bi": {
+          "real": 0.0617,
+          "null_mean": -0.0815,
+          "null_sd": 0.0407,
+          "z": 3.52,
+          "p": 0.004
+        }
+      }
+    },
+    "POS: OldAssyrian -> NeoAssyrian (Akk 1200yr span)": {
+      "V_active": 40,
+      "n_train": 6741,
+      "n_test": 1219,
+      "metrics": {
+        "H_uni": {
+          "real": 5.2199,
+          "null_mean": 6.0569,
+          "null_sd": 0.1799,
+          "z": 4.65,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.267,
+          "null_mean": 6.1118,
+          "null_sd": 0.1761,
+          "z": 4.8,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0326,
+          "null_mean": -0.045,
+          "null_sd": 0.0273,
+          "z": 2.84,
+          "p": 0.008
+        },
+        "gain_bi": {
+          "real": 0.0512,
+          "null_mean": -0.0664,
+          "null_sd": 0.0436,
+          "z": 2.7,
+          "p": 0.01
+        },
+        "i1_gain_bi": {
+          "real": 0.0195,
+          "null_mean": -0.0498,
+          "null_sd": 0.0548,
+          "z": 1.26,
+          "p": 0.1098
+        }
+      }
+    },
+    "POS: AncientHebrew -> OldAssyrian (Cross-Semitic)": {
+      "V_active": 39,
+      "n_train": 795,
+      "n_test": 6199,
+      "metrics": {
+        "H_uni": {
+          "real": 5.3383,
+          "null_mean": 5.7125,
+          "null_sd": 0.153,
+          "z": 2.45,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.4411,
+          "null_mean": 5.6541,
+          "null_sd": 0.114,
+          "z": 1.87,
+          "p": 0.0379
+        },
+        "gain_slot": {
+          "real": -0.009,
+          "null_mean": -0.0393,
+          "null_sd": 0.0323,
+          "z": 0.94,
+          "p": 0.1816
+        },
+        "gain_bi": {
+          "real": -0.0021,
+          "null_mean": 0.0046,
+          "null_sd": 0.0418,
+          "z": -0.16,
+          "p": 0.5589
+        },
+        "i1_gain_bi": {
+          "real": 0.0143,
+          "null_mean": 0.0584,
+          "null_sd": 0.0568,
+          "z": -0.78,
+          "p": 0.7804
+        }
+      }
+    },
+    "NEG: OldAssyrian -> LinearB_All (Semitic vs Greek)": {
+      "V_active": 42,
+      "n_train": 6998,
+      "n_test": 844,
+      "metrics": {
+        "H_uni": {
+          "real": 5.9697,
+          "null_mean": 6.1948,
+          "null_sd": 0.2232,
+          "z": 1.01,
+          "p": 0.1597
+        },
+        "i1_H_bi": {
+          "real": 6.1075,
+          "null_mean": 6.2443,
+          "null_sd": 0.2247,
+          "z": 0.61,
+          "p": 0.2934
+        },
+        "gain_slot": {
+          "real": -0.0632,
+          "null_mean": -0.0505,
+          "null_sd": 0.0296,
+          "z": -0.43,
+          "p": 0.6507
+        },
+        "gain_bi": {
+          "real": -0.0061,
+          "null_mean": -0.0646,
+          "null_sd": 0.0567,
+          "z": 1.03,
+          "p": 0.1337
+        },
+        "i1_gain_bi": {
+          "real": -0.0443,
+          "null_mean": -0.0418,
+          "null_sd": 0.0756,
+          "z": -0.03,
+          "p": 0.4311
+        }
+      }
+    },
+    "NEG: AncientHebrew -> LinearB_All (Hebrew vs Greek)": {
+      "V_active": 47,
+      "n_train": 1172,
+      "n_test": 2084,
+      "metrics": {
+        "H_uni": {
+          "real": 5.5135,
+          "null_mean": 5.9305,
+          "null_sd": 0.0978,
+          "z": 4.27,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.5888,
+          "null_mean": 5.9002,
+          "null_sd": 0.0911,
+          "z": 3.42,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": -0.0443,
+          "null_mean": -0.0469,
+          "null_sd": 0.0287,
+          "z": 0.09,
+          "p": 0.475
+        },
+        "gain_bi": {
+          "real": -0.0616,
+          "null_mean": -0.0245,
+          "null_sd": 0.0356,
+          "z": -1.04,
+          "p": 0.8583
+        },
+        "i1_gain_bi": {
+          "real": -0.0417,
+          "null_mean": 0.0317,
+          "null_sd": 0.0443,
+          "z": -1.66,
+          "p": 0.9501
+        }
+      }
+    },
+    "NEG: Hittite -> LinearB_All (Anatolian vs Greek)": {
+      "V_active": 38,
+      "n_train": 293,
+      "n_test": 1084,
+      "metrics": {
+        "H_uni": {
+          "real": 5.3897,
+          "null_mean": 5.8022,
+          "null_sd": 0.1398,
+          "z": 2.95,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.3045,
+          "null_mean": 5.6521,
+          "null_sd": 0.1141,
+          "z": 3.05,
+          "p": 0.004
+        },
+        "gain_slot": {
+          "real": 0.0503,
+          "null_mean": -0.0089,
+          "null_sd": 0.0347,
+          "z": 1.7,
+          "p": 0.0339
+        },
+        "gain_bi": {
+          "real": 0.1097,
+          "null_mean": 0.0748,
+          "null_sd": 0.0589,
+          "z": 0.59,
+          "p": 0.2675
+        },
+        "i1_gain_bi": {
+          "real": 0.1412,
+          "null_mean": 0.1542,
+          "null_sd": 0.0785,
+          "z": -0.17,
+          "p": 0.5689
+        }
+      }
+    },
+    "NEG: Vedic -> LinearB_All (Vedic vs Greek)": {
+      "V_active": 45,
+      "n_train": 4282,
+      "n_test": 1981,
+      "metrics": {
+        "H_uni": {
+          "real": 6.0116,
+          "null_mean": 6.2991,
+          "null_sd": 0.1404,
+          "z": 2.05,
+          "p": 0.02
+        },
+        "i1_H_bi": {
+          "real": 5.9824,
+          "null_mean": 6.338,
+          "null_sd": 0.1622,
+          "z": 2.19,
+          "p": 0.02
+        },
+        "gain_slot": {
+          "real": 0.0131,
+          "null_mean": -0.0487,
+          "null_sd": 0.0329,
+          "z": 1.88,
+          "p": 0.0299
+        },
+        "gain_bi": {
+          "real": 0.025,
+          "null_mean": -0.04,
+          "null_sd": 0.0351,
+          "z": 1.85,
+          "p": 0.0379
+        },
+        "i1_gain_bi": {
+          "real": -0.0168,
+          "null_mean": -0.0345,
+          "null_sd": 0.0402,
+          "z": 0.44,
+          "p": 0.3194
+        }
+      }
+    },
+    "NEG: Sumerian -> LinearB_All (Sumerian vs Greek)": {
+      "V_active": 40,
+      "n_train": 3282,
+      "n_test": 802,
+      "metrics": {
+        "H_uni": {
+          "real": 5.8085,
+          "null_mean": 6.1057,
+          "null_sd": 0.2451,
+          "z": 1.21,
+          "p": 0.1118
+        },
+        "i1_H_bi": {
+          "real": 5.8994,
+          "null_mean": 6.0173,
+          "null_sd": 0.2068,
+          "z": 0.57,
+          "p": 0.2914
+        },
+        "gain_slot": {
+          "real": 0.0313,
+          "null_mean": -0.0355,
+          "null_sd": 0.0339,
+          "z": 1.97,
+          "p": 0.0279
+        },
+        "gain_bi": {
+          "real": 0.0115,
+          "null_mean": 0.024,
+          "null_sd": 0.0759,
+          "z": -0.16,
+          "p": 0.513
+        },
+        "i1_gain_bi": {
+          "real": 0.0323,
+          "null_mean": 0.0875,
+          "null_sd": 0.1058,
+          "z": -0.52,
+          "p": 0.6567
+        }
+      }
+    },
+    "LA: LinearB_All -> LinearA (Mycenaean Greek)": {
+      "V_active": 49,
+      "n_train": 2479,
+      "n_test": 369,
+      "metrics": {
+        "H_uni": {
+          "real": 5.7046,
+          "null_mean": 6.0162,
+          "null_sd": 0.1166,
+          "z": 2.67,
+          "p": 0.006
+        },
+        "i1_H_bi": {
+          "real": 5.7905,
+          "null_mean": 6.1186,
+          "null_sd": 0.1148,
+          "z": 2.86,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0453,
+          "null_mean": -0.0412,
+          "null_sd": 0.0262,
+          "z": 3.3,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.0218,
+          "null_mean": -0.0765,
+          "null_sd": 0.0335,
+          "z": 2.94,
+          "p": 0.004
+        },
+        "i1_gain_bi": {
+          "real": -0.022,
+          "null_mean": -0.1097,
+          "null_sd": 0.037,
+          "z": 2.37,
+          "p": 0.01
+        }
+      }
+    },
+    "LA: AncientGreek_CV -> LinearA (Classical Greek)": {
+      "V_active": 41,
+      "n_train": 3899,
+      "n_test": 290,
+      "metrics": {
+        "H_uni": {
+          "real": 5.8978,
+          "null_mean": 6.0017,
+          "null_sd": 0.155,
+          "z": 0.67,
+          "p": 0.2675
+        },
+        "i1_H_bi": {
+          "real": 6.0823,
+          "null_mean": 6.1049,
+          "null_sd": 0.1473,
+          "z": 0.15,
+          "p": 0.4291
+        },
+        "gain_slot": {
+          "real": -0.0131,
+          "null_mean": -0.0695,
+          "null_sd": 0.0362,
+          "z": 1.56,
+          "p": 0.0758
+        },
+        "gain_bi": {
+          "real": -0.0097,
+          "null_mean": -0.0612,
+          "null_sd": 0.0455,
+          "z": 1.13,
+          "p": 0.1277
+        },
+        "i1_gain_bi": {
+          "real": -0.0441,
+          "null_mean": -0.0971,
+          "null_sd": 0.0423,
+          "z": 1.25,
+          "p": 0.0998
+        }
+      }
+    },
+    "LA: OldAssyrian -> LinearA (East Semitic OA)": {
+      "V_active": 40,
+      "n_train": 6847,
+      "n_test": 238,
+      "metrics": {
+        "H_uni": {
+          "real": 5.6246,
+          "null_mean": 5.9516,
+          "null_sd": 0.1379,
+          "z": 2.37,
+          "p": 0.014
+        },
+        "i1_H_bi": {
+          "real": 5.8237,
+          "null_mean": 6.0749,
+          "null_sd": 0.1568,
+          "z": 1.6,
+          "p": 0.0639
+        },
+        "gain_slot": {
+          "real": -0.0234,
+          "null_mean": -0.0523,
+          "null_sd": 0.0262,
+          "z": 1.1,
+          "p": 0.1277
+        },
+        "gain_bi": {
+          "real": -0.06,
+          "null_mean": -0.1114,
+          "null_sd": 0.034,
+          "z": 1.51,
+          "p": 0.0758
+        },
+        "i1_gain_bi": {
+          "real": -0.0772,
+          "null_mean": -0.1174,
+          "null_sd": 0.035,
+          "z": 1.15,
+          "p": 0.1178
+        }
+      }
+    },
+    "LA: NeoAssyrian -> LinearA (East Semitic NA)": {
+      "V_active": 39,
+      "n_train": 1899,
+      "n_test": 286,
+      "metrics": {
+        "H_uni": {
+          "real": 5.4453,
+          "null_mean": 5.7241,
+          "null_sd": 0.1116,
+          "z": 2.5,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.4966,
+          "null_mean": 5.7245,
+          "null_sd": 0.104,
+          "z": 2.19,
+          "p": 0.01
+        },
+        "gain_slot": {
+          "real": 0.0329,
+          "null_mean": -0.0454,
+          "null_sd": 0.0275,
+          "z": 2.84,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": -0.0109,
+          "null_mean": -0.0171,
+          "null_sd": 0.0361,
+          "z": 0.17,
+          "p": 0.4232
+        },
+        "i1_gain_bi": {
+          "real": -0.0122,
+          "null_mean": -0.0016,
+          "null_sd": 0.0439,
+          "z": -0.24,
+          "p": 0.5868
+        }
+      }
+    },
+    "LA: AncientHebrew -> LinearA (West Semitic)": {
+      "V_active": 45,
+      "n_train": 1117,
+      "n_test": 335,
+      "metrics": {
+        "H_uni": {
+          "real": 5.5299,
+          "null_mean": 5.8519,
+          "null_sd": 0.1015,
+          "z": 3.17,
+          "p": 0.004
+        },
+        "i1_H_bi": {
+          "real": 5.6521,
+          "null_mean": 5.8326,
+          "null_sd": 0.0795,
+          "z": 2.27,
+          "p": 0.018
+        },
+        "gain_slot": {
+          "real": -0.0203,
+          "null_mean": -0.0448,
+          "null_sd": 0.0288,
+          "z": 0.85,
+          "p": 0.2036
+        },
+        "gain_bi": {
+          "real": -0.06,
+          "null_mean": -0.0331,
+          "null_sd": 0.035,
+          "z": -0.77,
+          "p": 0.8004
+        },
+        "i1_gain_bi": {
+          "real": -0.052,
+          "null_mean": 0.0186,
+          "null_sd": 0.0454,
+          "z": -1.56,
+          "p": 0.9341
+        }
+      }
+    },
+    "LA: Hittite -> LinearA (Anatolian IE)": {
+      "V_active": 38,
+      "n_train": 293,
+      "n_test": 317,
+      "metrics": {
+        "H_uni": {
+          "real": 5.4538,
+          "null_mean": 5.802,
+          "null_sd": 0.1217,
+          "z": 2.86,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.5421,
+          "null_mean": 5.651,
+          "null_sd": 0.0827,
+          "z": 1.32,
+          "p": 0.1078
+        },
+        "gain_slot": {
+          "real": 0.0249,
+          "null_mean": -0.0089,
+          "null_sd": 0.0285,
+          "z": 1.19,
+          "p": 0.1397
+        },
+        "gain_bi": {
+          "real": 0.0764,
+          "null_mean": 0.0746,
+          "null_sd": 0.0493,
+          "z": 0.04,
+          "p": 0.485
+        },
+        "i1_gain_bi": {
+          "real": 0.1071,
+          "null_mean": 0.1522,
+          "null_sd": 0.0635,
+          "z": -0.71,
+          "p": 0.7445
+        }
+      }
+    },
+    "LA: Vedic -> LinearA (Indo-Aryan IE)": {
+      "V_active": 45,
+      "n_train": 4282,
+      "n_test": 321,
+      "metrics": {
+        "H_uni": {
+          "real": 5.7077,
+          "null_mean": 6.2797,
+          "null_sd": 0.1475,
+          "z": 3.88,
+          "p": 0.002
+        },
+        "i1_H_bi": {
+          "real": 5.8537,
+          "null_mean": 6.3142,
+          "null_sd": 0.1397,
+          "z": 3.3,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0648,
+          "null_mean": -0.0495,
+          "null_sd": 0.029,
+          "z": 3.94,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.0074,
+          "null_mean": -0.0421,
+          "null_sd": 0.0374,
+          "z": 1.32,
+          "p": 0.0978
+        },
+        "i1_gain_bi": {
+          "real": -0.0113,
+          "null_mean": -0.0358,
+          "null_sd": 0.042,
+          "z": 0.58,
+          "p": 0.2994
+        }
+      }
+    },
+    "LA: Sumerian -> LinearA (Isolate)": {
+      "V_active": 38,
+      "n_train": 3264,
+      "n_test": 234,
+      "metrics": {
+        "H_uni": {
+          "real": 5.6435,
+          "null_mean": 5.8588,
+          "null_sd": 0.1668,
+          "z": 1.29,
+          "p": 0.1018
+        },
+        "i1_H_bi": {
+          "real": 5.6779,
+          "null_mean": 5.8451,
+          "null_sd": 0.1473,
+          "z": 1.13,
+          "p": 0.1357
+        },
+        "gain_slot": {
+          "real": 0.0043,
+          "null_mean": -0.0369,
+          "null_sd": 0.0324,
+          "z": 1.27,
+          "p": 0.1218
+        },
+        "gain_bi": {
+          "real": -0.0237,
+          "null_mean": -0.0269,
+          "null_sd": 0.0535,
+          "z": 0.06,
+          "p": 0.4611
+        },
+        "i1_gain_bi": {
+          "real": 0.0011,
+          "null_mean": 0.0177,
+          "null_sd": 0.065,
+          "z": -0.26,
+          "p": 0.5709
+        }
+      }
+    }
+  },
+  "test_2b_ai_overfitting_trap": [
+    {
+      "name": "POS-FULL: Scrambled LinearB_Py -> LinearB_Kn",
+      "V_active": 52,
+      "n_tgt_tr": 568,
+      "n_tgt_te": 379,
+      "in_i1_bi": 0.2917,
+      "out_i1_bi": 0.2746,
+      "true_out_i1_bi": 0.3159,
+      "gap_i1": 0.0171,
+      "in_H_bi": 5.0699,
+      "out_H_bi": 5.0958,
+      "acc_tok": 0.8615,
+      "acc_type": 0.6538
+    },
+    {
+      "name": "POS-FULL: Scrambled OB_Akk -> OldAssyrian",
+      "V_active": 41,
+      "n_tgt_tr": 330,
+      "n_tgt_te": 221,
+      "in_i1_bi": 0.158,
+      "out_i1_bi": 0.0157,
+      "true_out_i1_bi": 0.145,
+      "gap_i1": 0.1423,
+      "in_H_bi": 4.8833,
+      "out_H_bi": 5.0528,
+      "acc_tok": 0.4004,
+      "acc_type": 0.2683
+    },
+    {
+      "name": "POS-369: Scrambled LinearB_Py(369) -> LinearB_Kn",
+      "V_active": 52,
+      "n_tgt_tr": 221,
+      "n_tgt_te": 148,
+      "in_i1_bi": 0.2497,
+      "out_i1_bi": 0.0754,
+      "true_out_i1_bi": 0.2806,
+      "gap_i1": 0.1743,
+      "in_H_bi": 5.0788,
+      "out_H_bi": 5.234,
+      "acc_tok": 0.4891,
+      "acc_type": 0.3269
+    },
+    {
+      "name": "POS-369: Scrambled OB_Akk(369) -> OldAssyrian",
+      "V_active": 41,
+      "n_tgt_tr": 221,
+      "n_tgt_te": 148,
+      "in_i1_bi": 0.2009,
+      "out_i1_bi": 0.0105,
+      "true_out_i1_bi": 0.1693,
+      "gap_i1": 0.1904,
+      "in_H_bi": 4.8685,
+      "out_H_bi": 5.0341,
+      "acc_tok": 0.2888,
+      "acc_type": 0.2683
+    },
+    {
+      "name": "POS-XSCR: Scrambled LinearB(369) -> AncientGreek_CV",
+      "V_active": 43,
+      "n_tgt_tr": 221,
+      "n_tgt_te": 148,
+      "in_i1_bi": 0.1813,
+      "out_i1_bi": 0.0893,
+      "true_out_i1_bi": 0.0607,
+      "gap_i1": 0.092,
+      "in_H_bi": 5.0174,
+      "out_H_bi": 5.1842,
+      "acc_tok": 0.0465,
+      "acc_type": 0.0698
+    },
+    {
+      "name": "NEG-UNREL: Scrambled LinearB(369) -> OldAssyrian",
+      "V_active": 42,
+      "n_tgt_tr": 221,
+      "n_tgt_te": 148,
+      "in_i1_bi": 0.1997,
+      "out_i1_bi": 0.0066,
+      "true_out_i1_bi": -0.0654,
+      "gap_i1": 0.1931,
+      "in_H_bi": 4.8767,
+      "out_H_bi": 5.1486,
+      "acc_tok": 0.0,
+      "acc_type": 0.0
+    },
+    {
+      "name": "NEG-UNREL: Scrambled LinearB(369) -> AncientHebrew",
+      "V_active": 47,
+      "n_tgt_tr": 221,
+      "n_tgt_te": 148,
+      "in_i1_bi": 0.2012,
+      "out_i1_bi": 0.0222,
+      "true_out_i1_bi": -0.0437,
+      "gap_i1": 0.179,
+      "in_H_bi": 5.1367,
+      "out_H_bi": 5.3737,
+      "acc_tok": 0.0,
+      "acc_type": 0.0
+    },
+    {
+      "name": "NEG-UNREL: Scrambled LinearB(369) -> VedicSanskrit",
+      "V_active": 45,
+      "n_tgt_tr": 221,
+      "n_tgt_te": 148,
+      "in_i1_bi": 0.1923,
+      "out_i1_bi": -0.0105,
+      "true_out_i1_bi": -0.0465,
+      "gap_i1": 0.2028,
+      "in_H_bi": 5.1584,
+      "out_H_bi": 5.4614,
+      "acc_tok": 0.0699,
+      "acc_type": 0.0444
+    },
+    {
+      "name": "REAL-LA: Unsupervised LinearA -> LinearB_All",
+      "V_active": 49,
+      "n_tgt_tr": 221,
+      "n_tgt_te": 148,
+      "in_i1_bi": 0.2083,
+      "out_i1_bi": -0.0557,
+      "true_out_i1_bi": 0.0028,
+      "gap_i1": 0.264,
+      "in_H_bi": 5.1239,
+      "out_H_bi": 5.3705,
+      "acc_tok": 0.1047,
+      "acc_type": 0.0612
+    },
+    {
+      "name": "REAL-LA: Unsupervised LinearA -> AncientGreek_CV",
+      "V_active": 41,
+      "n_tgt_tr": 174,
+      "n_tgt_te": 116,
+      "in_i1_bi": 0.1799,
+      "out_i1_bi": -0.017,
+      "true_out_i1_bi": -0.0332,
+      "gap_i1": 0.1969,
+      "in_H_bi": 4.9497,
+      "out_H_bi": 5.253,
+      "acc_tok": 0.0282,
+      "acc_type": 0.0244
+    },
+    {
+      "name": "REAL-LA: Unsupervised LinearA -> OldAssyrian",
+      "V_active": 40,
+      "n_tgt_tr": 142,
+      "n_tgt_te": 96,
+      "in_i1_bi": 0.215,
+      "out_i1_bi": -0.0776,
+      "true_out_i1_bi": -0.0786,
+      "gap_i1": 0.2926,
+      "in_H_bi": 5.0062,
+      "out_H_bi": 5.4066,
+      "acc_tok": 0.0392,
+      "acc_type": 0.025
+    },
+    {
+      "name": "REAL-LA: Unsupervised LinearA -> AncientHebrew",
+      "V_active": 45,
+      "n_tgt_tr": 201,
+      "n_tgt_te": 134,
+      "in_i1_bi": 0.1926,
+      "out_i1_bi": 0.0441,
+      "true_out_i1_bi": -0.0125,
+      "gap_i1": 0.1485,
+      "in_H_bi": 5.0965,
+      "out_H_bi": 5.2864,
+      "acc_tok": 0.0232,
+      "acc_type": 0.0222
+    },
+    {
+      "name": "REAL-LA: Unsupervised LinearA -> Hittite_CV",
+      "V_active": 38,
+      "n_tgt_tr": 190,
+      "n_tgt_te": 127,
+      "in_i1_bi": 0.2386,
+      "out_i1_bi": -0.0003,
+      "true_out_i1_bi": 0.0951,
+      "gap_i1": 0.2388,
+      "in_H_bi": 4.8822,
+      "out_H_bi": 5.1889,
+      "acc_tok": 0.0839,
+      "acc_type": 0.0526
+    },
+    {
+      "name": "REAL-LA: Unsupervised LinearA -> VedicSanskrit",
+      "V_active": 45,
+      "n_tgt_tr": 192,
+      "n_tgt_te": 129,
+      "in_i1_bi": 0.1788,
+      "out_i1_bi": -0.0796,
+      "true_out_i1_bi": -0.0122,
+      "gap_i1": 0.2584,
+      "in_H_bi": 5.1401,
+      "out_H_bi": 5.5815,
+      "acc_tok": 0.0978,
+      "acc_type": 0.0667
+    },
+    {
+      "name": "REAL-LA: Unsupervised LinearA -> Sumerian_CV",
+      "V_active": 38,
+      "n_tgt_tr": 140,
+      "n_tgt_te": 94,
+      "in_i1_bi": 0.1905,
+      "out_i1_bi": -0.0031,
+      "true_out_i1_bi": 0.0107,
+      "gap_i1": 0.1935,
+      "in_H_bi": 4.861,
+      "out_H_bi": 5.1135,
+      "acc_tok": 0.0,
+      "acc_type": 0.0
+    }
+  ],
+  "test_2b_null_replicates": {
+    "LinearB_All": {
+      "in_mean": 0.1251,
+      "in_sd": 0.0139,
+      "out_mean": -0.1599,
+      "out_sd": 0.0281,
+      "out_max": -0.108
+    },
+    "OldAssyrian": {
+      "in_mean": 0.1709,
+      "in_sd": 0.0212,
+      "out_mean": -0.0968,
+      "out_sd": 0.038,
+      "out_max": -0.0101
+    },
+    "AncientHebrew": {
+      "in_mean": 0.1464,
+      "in_sd": 0.0201,
+      "out_mean": -0.0952,
+      "out_sd": 0.0454,
+      "out_max": -0.0127
+    },
+    "Hittite_CV": {
+      "in_mean": 0.1649,
+      "in_sd": 0.0234,
+      "out_mean": -0.0833,
+      "out_sd": 0.0245,
+      "out_max": -0.0388
+    },
+    "VedicSanskrit": {
+      "in_mean": 0.1471,
+      "in_sd": 0.0171,
+      "out_mean": -0.0943,
+      "out_sd": 0.0361,
+      "out_max": -0.037
+    }
+  },
+  "test_2b_5split_cv": {
+    "POS-FULL: LinearB_Py -> LinearB_Kn": {
+      "in_mean": 0.2003,
+      "in_sd": 0.046,
+      "out_mean": 0.1078,
+      "out_sd": 0.0844,
+      "gap_mean": 0.0925,
+      "acc_tok_mean": 0.4469,
+      "acc_tok_sd": 0.2176
+    },
+    "POS-369: LinearB_Py(369) -> LinearB_Kn": {
+      "in_mean": 0.248,
+      "in_sd": 0.0376,
+      "out_mean": 0.0698,
+      "out_sd": 0.0408,
+      "gap_mean": 0.1782,
+      "acc_tok_mean": 0.3059,
+      "acc_tok_sd": 0.1251
+    },
+    "POS-369: OB_Akk(369) -> OldAssyrian": {
+      "in_mean": 0.1708,
+      "in_sd": 0.0158,
+      "out_mean": 0.0103,
+      "out_sd": 0.0318,
+      "gap_mean": 0.1604,
+      "acc_tok_mean": 0.2663,
+      "acc_tok_sd": 0.0869
+    },
+    "NEG-UNREL: LinearB(369) -> OldAssyrian": {
+      "in_mean": 0.1973,
+      "in_sd": 0.0058,
+      "out_mean": 0.0094,
+      "out_sd": 0.0488,
+      "gap_mean": 0.1879,
+      "acc_tok_mean": 0.0147,
+      "acc_tok_sd": 0.0167
+    },
+    "NEG-UNREL: LinearB(369) -> AncientHebrew": {
+      "in_mean": 0.2012,
+      "in_sd": 0.0128,
+      "out_mean": 0.0332,
+      "out_sd": 0.0211,
+      "gap_mean": 0.1679,
+      "acc_tok_mean": 0.0285,
+      "acc_tok_sd": 0.0236
+    },
+    "REAL-LA: LinearA -> LinearB_All": {
+      "in_mean": 0.2097,
+      "in_sd": 0.0067,
+      "out_mean": -0.0624,
+      "out_sd": 0.0112,
+      "gap_mean": 0.2721,
+      "acc_tok_mean": 0.0614,
+      "acc_tok_sd": 0.0553
+    },
+    "REAL-LA: LinearA -> AncientGreek_CV": {
+      "in_mean": 0.1788,
+      "in_sd": 0.0068,
+      "out_mean": -0.0567,
+      "out_sd": 0.032,
+      "gap_mean": 0.2355,
+      "acc_tok_mean": 0.0267,
+      "acc_tok_sd": 0.0138
+    },
+    "REAL-LA: LinearA -> OldAssyrian": {
+      "in_mean": 0.1967,
+      "in_sd": 0.0161,
+      "out_mean": -0.0609,
+      "out_sd": 0.0269,
+      "gap_mean": 0.2577,
+      "acc_tok_mean": 0.0294,
+      "acc_tok_sd": 0.0283
+    },
+    "REAL-LA: LinearA -> AncientHebrew": {
+      "in_mean": 0.1967,
+      "in_sd": 0.0214,
+      "out_mean": 0.002,
+      "out_sd": 0.0355,
+      "gap_mean": 0.1947,
+      "acc_tok_mean": 0.0409,
+      "acc_tok_sd": 0.01
+    },
+    "REAL-LA: LinearA -> Hittite_CV": {
+      "in_mean": 0.2686,
+      "in_sd": 0.0208,
+      "out_mean": 0.0355,
+      "out_sd": 0.0511,
+      "gap_mean": 0.2331,
+      "acc_tok_mean": 0.0819,
+      "acc_tok_sd": 0.0322
+    },
+    "REAL-LA: LinearA -> VedicSanskrit": {
+      "in_mean": 0.1973,
+      "in_sd": 0.0216,
+      "out_mean": -0.0387,
+      "out_sd": 0.0232,
+      "gap_mean": 0.236,
+      "acc_tok_mean": 0.1022,
+      "acc_tok_sd": 0.0464
+    },
+    "REAL-LA: LinearA -> Sumerian_CV": {
+      "in_mean": 0.1919,
+      "in_sd": 0.0088,
+      "out_mean": -0.0511,
+      "out_sd": 0.0486,
+      "gap_mean": 0.243,
+      "acc_tok_mean": 0.011,
+      "acc_tok_sd": 0.0219
+    }
+  }
+}
