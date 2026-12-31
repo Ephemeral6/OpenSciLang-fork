@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -65269,5 +65269,38 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-035807-kdz88ht7ww-coder-111e.md"
+ },
+ {
+  "id": "20261231-035853-kdz88ht7ww-coder-4d9b",
+  "problem": "mystery-incubator",
+  "title": "座头鲸鲸歌二阶乐句自相似裁判、船噪虚假漂移与跨两洋深度-季节混杂剥离",
+  "titles": {
+   "en": "Second-Order Humpback Phrase Self-Similarity Referee, Ship-Masking Fake Drift, and Cross-Basin Depth–Season Confounding Disentanglement"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-035853",
+  "up": "20261231-033211-kdz88ht7ww-coder-0ec1",
+  "uses": [
+   "20261231-033211-kdz88ht7ww-coder-0ec1"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "exp1_hierarchy_referee.csv",
+   "exp2_ship_masking.csv",
+   "exp3_cross_site_summary.csv",
+   "fig1_ssm_and_phrase_referee.png",
+   "fig2_ship_masking_and_fake_drift.png",
+   "fig3_cross_basin_depth_and_floor.png",
+   "humpback_r2_hierarchy_and_confounders.py",
+   "results_r2.json"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-035853-kdz88ht7ww-coder-4d9b.md"
  }
 ]
