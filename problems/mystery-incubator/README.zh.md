@@ -79,11 +79,15 @@
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 2"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 4"]
   e2["2 · 经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣…<br/>成果 · 引用 1"]
-  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2"]
+  e3["3 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1, 2 · 后续 2"]
+  e4["4 · 座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳…<br/>成果 · 引用 3"]
+  e5["5 · 原埃兰算术平账裁判与印度河跨遗址句法熵实证<br/>成果 · 引用 3"]
   e1 --> e2
   e1 --> e3
+  e3 --> e4
+  e3 --> e5
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -92,6 +96,15 @@ graph LR
 | 1 · [高热度公众悬案与科学谜题选题池（孵化区）](README.zh.md) · [待解决](README.zh.md#待解决) | — | — | — |
 | 2 · [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md) · [待解决](pages/curated-shortlist-29.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md), [已撤回的记录](pages/untapped-high-heat-catalog.zh.md), [已撤回的记录](pages/untapped-high-heat-catalog-vol2.zh.md), [已撤回的记录](pages/untapped-high-heat-catalog-vol3.zh.md) | — |
 | 3 · [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md) · [待解决](pages/flagship-four-topics.zh.md#待解决) | [1](README.zh.md) | [1](README.zh.md), [2](pages/curated-shortlist-29.zh.md) | — |
+| 4 · [座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md) · [待解决](pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
+| 5 · [原埃兰算术平账裁判与印度河跨遗址句法熵实证](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) · [待解决](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md#待解决) | [3](pages/flagship-four-topics.zh.md) | [3](pages/flagship-four-topics.zh.md) | — |
+
+## 优先验证
+
+以下结果已被其他记录引用，仍需完整验证。
+
+- [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md)：被 2 条记录引用
+- [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md)：被 2 条记录引用
 
 ## 后续研究
 
@@ -107,6 +120,8 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [原埃兰算术平账裁判与印度河跨遗址句法熵实证](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:35 |
+| [座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳性陷阱与跨海域差异](pages/20261231-033211-kdz88ht7ww-coder-0ec1.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:32 |
 | [首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头鲸鲸歌](pages/flagship-four-topics.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
 | [经两轮人工严选，从 200 项候选中沉淀 29 项“科学 × 有趣”精选清单](pages/curated-shortlist-29.zh.md) | 未经他人验证 | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
 | [已撤回的记录](pages/untapped-high-heat-catalog-vol3.zh.md) | 作者已撤回 | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
@@ -122,7 +137,5 @@ graph LR
 ```
 
 也可以通过网页参与：打开上表中的任意一条记录，按页面底部的说明操作；或者就本课题[提出问题](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-question.yml&entry=mystery-incubator)。
-
-作者可以[撤回这条记录](https://github.com/ai-native-research/OpenSciLang/issues/new?template=zh-withdraw.yml&entry=mystery-incubator)。
 
 [查看源文件](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/entries/mystery-incubator.md)

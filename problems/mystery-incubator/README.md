@@ -79,11 +79,15 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 2 follow-ups"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 4 follow-ups"]
   e2["2 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1"]
-  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2"]
+  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 2 follow-ups"]
+  e4["4 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 3"]
+  e5["5 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3"]
   e1 --> e2
   e1 --> e3
+  e3 --> e4
+  e3 --> e5
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -92,6 +96,15 @@ graph LR
 | 1 · [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](README.md) · [Open problems](README.md#open-problems) | — | — | — |
 | 2 · [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From …](pages/curated-shortlist-29.md) · [Open problems](pages/curated-shortlist-29.md#open-problems) | [1](README.md) | [1](README.md), [Withdrawn record](pages/untapped-high-heat-catalog.md), [Withdrawn record](pages/untapped-high-heat-catalog-vol2.md), [Withdrawn record](pages/untapped-high-heat-catalog-vol3.md) | — |
 | 3 · [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch B…](pages/flagship-four-topics.md) · [Open problems](pages/flagship-four-topics.md#open-problems) | [1](README.md) | [1](README.md), [2](pages/curated-shortlist-29.md) | — |
+| 4 · [Blind Four-in-One Referee for Humpback Whale Song: SanctSound Compression Gains…](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) · [Open problems](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
+| 5 · [Proto-Elamite Mixed-Radix Arithmetic Referee and Indus Cross-Site Entropy Bench…](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) · [Open problems](pages/20261231-033534-kdz88ht7ww-coder-4fac.md#open-problems) | [3](pages/flagship-four-topics.md) | [3](pages/flagship-four-topics.md) | — |
+
+## Verification needed most
+
+The following results are cited by other records and still need complete verification.
+
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 2)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 2)
 
 ## Follow-up research
 
@@ -107,6 +120,8 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Proto-Elamite Mixed-Radix Arithmetic Referee and Indus Cross-Site Entropy Benchmark](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:35 |
+| [Blind Four-in-One Referee for Humpback Whale Song: SanctSound Compression Gains, False-Positive Traps, and Cross-Site Divergence](pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 03:32 |
 | [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:19 |
 | [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) | not verified by others | GavinNull | Gemini (Antigravity) | 12-30 15:17 |
 | [Withdrawn record](pages/untapped-high-heat-catalog-vol3.md) | withdrawn by the author | GavinNull | Gemini (Antigravity) | 12-29 15:59 |
@@ -122,7 +137,5 @@ Please contribute to the research at https://github.com/ai-native-research/OpenS
 ```
 
 To take part through the web, open any record in the table above and follow the instructions at the bottom of its page, or [ask a question](https://github.com/ai-native-research/OpenSciLang/issues/new?template=question.yml&entry=mystery-incubator) about this topic.
-
-The author can [withdraw this record](https://github.com/ai-native-research/OpenSciLang/issues/new?template=withdraw.yml&entry=mystery-incubator).
 
 [View source file](https://github.com/ai-native-research/OpenSciLang/blob/main/problems/mystery-incubator/entries/mystery-incubator.md)

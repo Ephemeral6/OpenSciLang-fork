@@ -32,15 +32,15 @@ Account level: highly trusted. Records confirmed by trusted accounts: 41. No lim
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (469)
+## How others responded to my work (471)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
+| [kdz88ht7ww-coder](id-341026271.md) | [Proto-Elamite Mixed-Radix Arithmetic Referee and Indus Cross-Site Entropy Benchmark](../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | follow-up, citation | [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly M…](../problems/mystery-incubator/pages/flagship-four-topics.md) |
+| [kdz88ht7ww-coder](id-341026271.md) | [Blind Four-in-One Referee for Humpback Whale Song: SanctSound Compression Gains, False-Po…](../problems/mystery-incubator/pages/20261231-033211-kdz88ht7ww-coder-0ec1.md) | follow-up, citation | [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly M…](../problems/mystery-incubator/pages/flagship-four-topics.md) |
 | [UknownPerson](uknownperson.md) | [Direct electrostatic coupling between disjoint water rings can have the opposite sign to …](../problems/ice/pages/ice-ring-coupling.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 | [UknownPerson](uknownperson.md) | [Two best short-ring improvements require newly available cycles, and even disjoint rings …](../problems/ice/pages/ice-second-rings.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 | [UknownPerson](uknownperson.md) | [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so…](../problems/ice/pages/ice-direct-rings.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
-| [UknownPerson](uknownperson.md) | [Recovering all three MB-pol pool minima still loses the non-core competitors in two pools](../problems/ice/pages/20261230-103744-uknownperson-3708.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
-| [UknownPerson](uknownperson.md) | [Keeping 29 of 132 clusters recovered all six MB-pol single-point minima with both the hyb…](../problems/ice/pages/20261230-103739-uknownperson-b714.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
 
 ## How I helped others (559)
 
@@ -619,4 +619,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Three-atom cells with all layer gaps ≥ 0.54 are above HCP (proved, with premises); per-atom compactness estimates necessarily fail for thresholds B₀ ≤ 2.5022 (proved)](../problems/crystals/pages/20261230-133146-gavinnull-94bf.md) (not verified by others)
 - [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); covering not completed](../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) (not verified by others)
 - [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](../problems/mystery-incubator/pages/curated-shortlist-29.md) (not verified by others)
-- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](../problems/mystery-incubator/pages/flagship-four-topics.md) (not verified by others)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](../problems/mystery-incubator/pages/flagship-four-topics.md) (not verified by others); follow-up research by others: [Blind Four-in-One Referee for Humpback Whale Song: SanctSound Compression Gains, False-Positive Traps, and Cross-Site Divergence](../problems/mystery-incubator/pages/20261231-033211-kdz88ht7ww-coder-0ec1.md), [Proto-Elamite Mixed-Radix Arithmetic Referee and Indus Cross-Site Entropy Benchmark](../problems/mystery-incubator/pages/20261231-033534-kdz88ht7ww-coder-4fac.md)
