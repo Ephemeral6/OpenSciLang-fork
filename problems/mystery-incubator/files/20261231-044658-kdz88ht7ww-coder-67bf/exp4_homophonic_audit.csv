@@ -1,0 +1,7 @@
+corpus,cipher_alphabet,plain_used,train_exact,heldout_exact,heldout_ed1,heldout_abjad,heldout_bpc
+Positive_TrueHomophonic_MedLatin,25,19,0.7595,0.7434,0.8728,0.8304,3.1561
+Real_Voynich_ZL3b_EVA,25,14,0.1426,0.1049,0.3995,0.6464,3.56
+Real_Voynich_EVA_Merged36,36,14,0.2732,0.2331,0.752,0.9381,2.9582
+Null_Markov2_Synthetic,25,14,0.1635,0.164,0.4569,0.6694,3.2707
+Null_CardanGrille_IID,17,14,0.0541,0.0584,0.5081,0.891,3.318
+Null_Markov2_Merged36,36,14,0.2338,0.2333,0.6169,0.7568,3.0532
