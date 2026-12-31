@@ -1,0 +1,65 @@
+fig4_row,fig4_id,fig4_treatment,fig4_butterfly_dir,fig4_wind_dir,exact_id_match,matched_fig12_id,matched_fig12_treatment
+0,GES63,Autumn growth chamber,207.7347888,8.022687699,True,GES63,Autumn growth chamber
+1,GES106,Autumn growth chamber,270.3777386,132.3349028,True,GES106,Autumn growth chamber
+2,GES110,Autumn growth chamber,0.694937741,108.5767081,True,GES110,Autumn growth chamber
+3,GES113,Autumn growth chamber,282.8040675,137.9881238,True,GES113,Autumn growth chamber
+4,GES82,Autumn growth chamber,331.8661771,161.503683,True,GES82,Autumn growth chamber
+5,GES101,Autumn growth chamber,84.46820149,237.7841641,True,GES101,Autumn growth chamber
+6,GES36,Autumn growth chamber,145.9346554,337.9981652,True,GES36,Autumn growth chamber
+7,GES5,Autumn growth chamber,289.0874655,148.7933699,True,GES5,Autumn growth chamber
+8,GES89,Autumn growth chamber,352.4228629,285.4394361,True,GES89,Autumn growth chamber
+9,GES77,Autumn growth chamber,94.98527128,3.04205622,True,GES77,Autumn growth chamber
+10,GES94,Autumn growth chamber,152.1358938,344.5095367,True,GES94,Autumn growth chamber
+11,GES103,Autumn growth chamber,210.1458803,14.23442109,True,GES103,Autumn growth chamber
+12,GES12,Autumn growth chamber,223.8789407,24.25337014,True,GES12,Autumn growth chamber
+13,GES34,Autumn growth chamber,245.5588137,4.130187674,True,GES34,Autumn growth chamber
+14,EA3,Autumn lab line,216.6595948,8.981053288,True,EA3,Autumn lab line
+15,GES105,Autumn growth chamber,193.6696217,345.8440479,True,GES105,Autumn growth chamber
+16,GES107,Autumn growth chamber,238.1206787,7.467234148,True,GES107,Autumn growth chamber
+17,GES109,Autumn growth chamber,204.659607,352.9942879,True,GES109,Autumn growth chamber
+18,GES65,Autumn growth chamber,213.913681,11.04045194,True,GES65,Autumn growth chamber
+19,GES94,Autumn growth chamber,20.78441446,345.5198447,True,GES94,Autumn growth chamber
+20,GES96,Autumn growth chamber,172.3323286,350.2023281,True,GES96,Autumn growth chamber
+21,EA10,Autumn lab line,145.5520147,345.6387446,True,EA10,Autumn lab line
+22,EA12,Autumn lab line,86.90881126,324.7339909,True,EA12,Autumn lab line
+23,EA13,Autumn lab line,192.4370139,350.5952167,True,EA13,Autumn lab line
+24,EA14,Autumn lab line,226.6939462,327.3189114,True,EA14,Autumn lab line
+25,EA15,Autumn lab line,135.8916282,317.0966675,True,EA15,Autumn lab line
+26,EA19,Autumn lab line,171.2760971,326.6445581,True,EA19,Autumn lab line
+27,GES112,Autumn growth chamber,155.1800674,332.4086194,True,GES112,Autumn growth chamber
+28,GES79,Autumn growth chamber,170.9006348,325.1013224,True,GES79,Autumn growth chamber
+29,GES84,Autumn growth chamber,185.8871491,340.8440338,True,GES84,Autumn growth chamber
+30,EA120,Autumn lab line,354.9730938,161.9935052,True,EA120,Autumn lab line
+31,EA125,Autumn lab line,126.8790222,297.8813324,True,EA125,Autumn lab line
+32,EA157,Autumn lab line,210.0242321,14.12807321,True,EA157,Autumn lab line
+33,EA169,Autumn lab line,320.7818215,137.029944,True,EA169,Autumn lab line
+34,EA35,Autumn lab line,177.9590787,329.3183192,True,EA35,Autumn lab line
+35,EA96,Autumn lab line,232.303942,7.287834466,True,EA96,Autumn lab line
+36,EA98,Autumn lab line,126.5106448,329.4961986,True,EA98,Autumn lab line
+37,MA12,Autumn field,214.3704023,349.8008778,True,MA12,Autumn field
+38,MA36,Autumn field,192.8749679,0.903253108,True,MA36,Autumn field
+39,MA64,Autumn field,321.4986595,162.3717009,True,MA64,Autumn field
+40,MA73,Autumn field,200.8253448,0.033370518,True,MA73,Autumn field
+41,EA161,Autumn lab line,182.655228,355.043026,False,MA11,Autumn field
+42,EA27,Autumn lab line,187.0775852,204.0949109,False,MA13,Autumn field
+43,EA43,Autumn lab line,314.9140733,253.3495158,False,MA30,Autumn field
+44,MA11,Autumn field,312.086631,4.674515379,False,MA62,Autumn field
+45,MA13,Autumn field,11.05665209,347.0942281,False,MA63,Autumn field
+46,MA30,Autumn field,258.3623332,181.7760344,False,MA2,Autumn field
+47,MA62,Autumn field,279.9606057,167.5437485,False,MA39,Autumn field
+48,MA63,Autumn field,53.32320666,162.8070241,False,MA79,Autumn field
+49,EA113,Autumn lab line,302.2916588,346.5990095,False,MA80,Autumn field
+50,EA193,Autumn lab line,349.9912882,187.5341971,False,MA86,Autumn field
+51,MA2,Autumn field,190.3439428,20.07100414,False,MA15,Autumn field
+52,MA39,Autumn field,195.9068016,142.0880908,False,MA20,Autumn field
+53,MA79,Autumn field,252.5681153,174.8203427,False,MA29,Autumn field
+54,MA80,Autumn field,188.5501825,157.1502221,False,MA67,Autumn field
+55,MA86,Autumn field,220.147782,184.5970658,False,MA69,Autumn field
+56,EA130,Autumn lab line,97.93702266,354.8616188,False,MA99,Autumn field
+57,EA184,Autumn lab line,197.4255468,350.6767426,True,EA184,Autumn lab line
+58,MA15,Autumn field,190.3439428,357.6710337,True,MA15,Autumn field
+59,MA20,Autumn field,195.9068016,353.0228873,True,MA20,Autumn field
+60,MA29,Autumn field,252.5681153,359.5242514,True,MA29,Autumn field
+61,MA67,Autumn field,188.5501825,341.488957,True,MA67,Autumn field
+62,MA69,Autumn field,220.147782,343.0403364,True,MA69,Autumn field
+63,MA99,Autumn field,97.93702266,3.721302403,True,MA99,Autumn field
