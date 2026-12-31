@@ -65,7 +65,7 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (30) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 6 · Disputed or needing review 0.
+Research results (31) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 7 · Disputed or needing review 0.
 
 Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
 
@@ -171,8 +171,8 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
+- 2026-12-31 · [The least symmetric transverse allowance preserving optimal axial recovery is about 0.709759%](../../problems/kelvin-foam/pages/kelvin-axis-cap.md) · not verified by others
 - 2026-12-31 · [With independent transverse stretches, turning between diagonal axes needs the most recovery exactly where the optimal axis switches](../../problems/kelvin-foam/pages/kelvin-axis-sharp.md) · not verified by others
-- 2026-12-31 · [Independent transverse adjustments cut worst-case axial recovery for a turn by at least 70% but cannot eliminate it](../../problems/kelvin-foam/pages/kelvin-axis-split.md) · not verified by others
 - 2026-12-30 · [Three-atom small-gap region outside the window W: margin at most 0.0205 (proved), about 0.12 after removing N＿F (numerical only), cover not completed](../../problems/crystals/pages/20261230-151250-gavinnull-bab8.md) · not verified by others
 - 2026-12-30 · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
 - 2026-12-30 · [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); co…](../../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) · not verified by others

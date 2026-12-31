@@ -16709,7 +16709,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 22,
+  "leaning": 23,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16731,7 +16731,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -66181,5 +66181,31 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-062233-kdz88ht7ww-coder-c706.md"
+ },
+ {
+  "id": "kelvin-axis-cap",
+  "problem": "kelvin-foam",
+  "title": "保持最优轴向回伸所需的最小横向余量约为 0.709759%",
+  "titles": {
+   "en": "The least symmetric transverse allowance preserving optimal axial recovery is about 0.709759%"
+  },
+  "by": "ylw6688",
+  "by_id": 301339647,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261231-080302",
+  "up": "kelvin-axis-sharp",
+  "uses": [
+   "kelvin-axis-sharp"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 6,
+  "files": [
+   "cap.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-axis-cap.md"
  }
 ]
