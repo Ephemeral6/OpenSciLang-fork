@@ -1,0 +1,30 @@
+section,stratum,n,metric_1,metric_2,z_or_stat,p_value
+hub_exclusivity,ALL (7 hubs),2120,obs=36,null=166.26 (0.217x),-12.03s,0.0010
+hub_exclusivity,"ALL (6 hubs, no 700)",2120,obs=26,null=137.53 (0.189x),-11.47s,0.0010
+hub_exclusivity,ALL SEAL:S (6 hubs),1173,obs=14,null=103.64 (0.135x),-10.61s,0.0010
+hub_exclusivity,Mohenjo-daro SEAL:S (6 hubs),791,obs=10,null=71.30 (0.140x),-8.79s,0.0010
+hub_exclusivity,Harappa SEAL:S (6 hubs),195,obs=2,null=15.02 (0.133x),-4.12s,0.0010
+hub_exclusivity,Gujarat/East SEAL:S (6 hubs),155,obs=2,null=16.07 (0.124x),-4.11s,0.0010
+hub_exclusivity,Harappa TAB:B (7 hubs),268,obs=8,null=24.83 (0.322x),-4.00s,0.0010
+hub_exclusivity,Harappa TAB:I (7 hubs),180,obs=1,null=11.89 (0.084x),-3.90s,0.0010
+hub_exclusivity,ALL SEAL:R (6 hubs),240,obs=6,null=16.05 (0.374x),-3.05s,0.0020
+hub_exclusivity,ALL TAB:C (6 hubs),59,obs=0,null=1.22 (0.000x),-1.45s,0.2028
+mi_all,ALL: Carrier -> FinalHub,3090,MI=0.2393,null=0.0086,+116.26s,0.0020
+mi_all,ALL: Site -> FinalHub,3102,MI=0.1548,null=0.0070,+87.29s,0.0020
+mi_all,SEAL:S: Site -> FinalHub,1140,MI=0.0209,null=0.0172,+0.85s,0.1856
+mi_all,SEAL:S: Animal -> FinalHub,1146,MI=0.0214,null=0.0235,-0.44s,0.6627
+mi_all,SEAL:S Mohenjo: Animal -> FinalHub,767,MI=0.0233,null=0.0340,-1.56s,0.9461
+mi_all,SEAL:S Harappa: Animal -> FinalHub,188,MI=0.0868,null=0.0734,+0.62s,0.2495
+mi_all,SEAL:S: Animal -> InitialSign,1146,MI=0.3835,null=0.3893,-0.31s,0.6168
+mi_all,SEAL:S Unicorn: Cult -> FinalHub,778,MI=0.0280,null=0.0248,+0.50s,0.2814
+mi_all,SEAL:S Unicorn: Cult -> InitialSign,778,MI=0.4908,null=0.4928,-0.09s,0.5589
+mi_bag,SEAL:S: Animal -> Top20 Bag-of-Signs (sum MI),1146,sumMI=0.0760,null=0.0841,-0.74s,0.7725
+foreign_eval,Held-out Core SEAL:S (Gujarat/East/Chanhu),183,H_bi=5.914,anyHub=63.9%,finHub=52.5%,091=0.5%
+foreign_eval,Foreign Exported SEAL:S (Kish/Gonur/Iran/CA),9,H_bi=5.962,anyHub=55.6%,finHub=44.4%,091=0.0%
+foreign_eval,Foreign Circular SEAL:C (Gulf/Ur/Luristan),8,H_bi=8.440,anyHub=0.0%,finHub=0.0%,091=50.0%
+foreign_eval,ALL Circular SEAL:C (Core + Foreign),13,H_bi=8.177,anyHub=15.4%,finHub=7.7%,091=30.8%
+foreign_eval,Core Rectangular SEAL:R,227,H_bi=5.918,anyHub=62.6%,finHub=48.0%,091=0.0%
+foreign_eval,Core Moulded TAB:B,301,H_bi=5.934,anyHub=67.4%,finHub=38.2%,091=1.0%
+foreign_eval,Core Incised TAB:I,180,H_bi=6.155,anyHub=58.3%,finHub=30.6%,091=0.0%
+foreign_eval,Core Copper TAB:C,58,H_bi=5.816,anyHub=62.1%,finHub=41.4%,091=0.0%
+foreign_eval,Core Pottery Graffiti POT:T:g,77,H_bi=6.941,anyHub=23.4%,finHub=18.2%,091=0.0%
