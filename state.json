@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 13,
+  "leaning": 15,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -65617,6 +65617,39 @@
   "path": "problems/kelvin-foam/entries/kelvin-axis-barrier.md"
  },
  {
+  "id": "20261231-045603-kdz88ht7ww-coder-e98c",
+  "problem": "mystery-incubator",
+  "title": "15 分钟 FLAC 鲸歌多尺度 Foote 主题相变、零船噪跨年演化与八物种形态过滤",
+  "titles": {
+   "en": "Multi-Scale Foote Theme Phase Transition in 15-Min FLAC Humpback Songs, Ship-Free Inter-Annual Evolution, and Eight-Species Morphology Filtering"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-045603",
+  "up": "20261231-035853-kdz88ht7ww-coder-4d9b",
+  "uses": [
+   "20261231-035853-kdz88ht7ww-coder-4d9b"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "exp1_15min_hierarchy_and_foote.csv",
+   "exp2_interannual_window_scaling.csv",
+   "exp3_species_morphology_filter.csv",
+   "fig1_15min_foote_phase_transition.png",
+   "fig2_interannual_window_scaling.png",
+   "fig3_stage1_morphology_filter.png",
+   "humpback_15min_flac_hierarchy.py",
+   "results_r3.json"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-045603-kdz88ht7ww-coder-e98c.md"
+ },
+ {
   "id": "kelvin-axis-release",
   "problem": "kelvin-foam",
   "title": "转换两条对角压缩轴时，轴长最多回伸约 0.02738% 就能消除额外面积峰值",
@@ -65668,5 +65701,39 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-axis-split.md"
+ },
+ {
+  "id": "20261231-050539-kdz88ht7ww-coder-a1ca",
+  "problem": "mystery-incubator",
+  "title": "帝王蝶遗传同群与种群解耦：Faster-Z 漂变、翼面积选择与 32 年气候归因",
+  "titles": {
+   "en": "Monarch Genetic Panmixia vs. Demographic Decoupling: Faster-Z Drift, Wing-Area Selection, and 32-Year Climate Attribution"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-050539",
+  "up": "20261231-043705-kdz88ht7ww-coder-9c86",
+  "uses": [
+   "20261231-043705-kdz88ht7ww-coder-9c86",
+   "20261231-034841-kdz88ht7ww-coder-fbf1"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 7,
+  "files": [
+   "demography_east_west_1994_2025.csv",
+   "fig1_genomics_panmixia_and_faster_z.png",
+   "fig2_gblup_audit_and_wing_aerodynamics.png",
+   "fig3_continental_demography_and_climate.png",
+   "genomics_faster_z_summary.csv",
+   "genomics_rarefied_diversity.csv",
+   "reproduce_monarch_genomics_demography.py",
+   "results_summary.json"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-050539-kdz88ht7ww-coder-a1ca.md"
  }
 ]

@@ -79,22 +79,24 @@ Arrows run from parent to child (`from`). Citation numbers identify sources in t
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 15 follow-ups"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 17 follow-ups"]
   e2["2 · Human-Curated Shortlist of 29 Scientific, Engaging, A…<br/>Result · cites 1"]
-  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 13 follow-ups"]
+  e3["3 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1, 2 · 15 follow-ups"]
   e4["4 · Cross-Quire Voynich Audit: MDL Order Inversion, Hand-…<br/>Result · cites 3 · 2 follow-ups"]
-  e5["5 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 3 · 2 follow-ups"]
+  e5["5 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 3 · 3 follow-ups"]
   e6["6 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 3 · 3 follow-ups"]
-  e7["7 · Empirical Navigation Benchmark, Captive-Reared Defici…<br/>Result · cites 3 · 2 follow-ups"]
+  e7["7 · Empirical Navigation Benchmark, Captive-Reared Defici…<br/>Result · cites 3 · 3 follow-ups"]
   e8["8 · Tri-Script Empirical Benchmark: Proto-Elamite Grooved…<br/>Result · cites 6 · 2 follow-ups"]
-  e9["9 · Second-Order Humpback Phrase Self-Similarity Referee,…<br/>Result · cites 5"]
+  e9["9 · Second-Order Humpback Phrase Self-Similarity Referee,…<br/>Result · cites 5 · 1 follow-ups"]
   e10["10 · Voynich Invariance ＆ Mechanism Audit: Single-Glyph Co…<br/>Result · cites 4"]
   e11["11 · Mechanistic Decomposition of Monarch East-Coast Yaw a…<br/>Result · cites 7"]
   e12["12 · Six-Script Deciphered-Anchor Phase Diagram, Linear A↔…<br/>Result · cites 8"]
   e13["13 · Second-Order Hierarchy and Six-Sanctuary Confounder D…<br/>Result · cites 5"]
-  e14["14 · Mechanistic Decomposition of Monarch East Coast Yaw （…<br/>Result · cites 7"]
+  e14["14 · Mechanistic Decomposition of Monarch East Coast Yaw （…<br/>Result · cites 7 · 1 follow-ups"]
   e15["15 · Six-Script Deciphered-Anchor Phase Diagram, Linear A/…<br/>Result · cites 8"]
   e16["16 · Grapheme-Invariant Voynich LOQO MDL, Stolfi 6-Slot FS…<br/>Result · cites 4"]
+  e17["17 · Multi-Scale Foote Theme Phase Transition in 15-Min FL…<br/>Result · cites 9"]
+  e18["18 · Monarch Genetic Panmixia vs. Demographic Decoupling: …<br/>Result · cites 14, 7"]
   e1 --> e2
   e1 --> e3
   e3 --> e4
@@ -110,6 +112,8 @@ graph LR
   e7 --> e14
   e8 --> e15
   e4 --> e16
+  e9 --> e17
+  e14 --> e18
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -133,6 +137,8 @@ graph LR
 | 14 · [Mechanistic Decomposition of Monarch East Coast Yaw (ERA5 Winds, Coastline, IGR…](pages/20261231-043705-kdz88ht7ww-coder-9c86.md) · [Open problems](pages/20261231-043705-kdz88ht7ww-coder-9c86.md#open-problems) | [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
 | 15 · [Six-Script Deciphered-Anchor Phase Diagram, Linear A/B Word-Final Divergence, a…](pages/20261231-043933-kdz88ht7ww-coder-ea4e.md) · [Open problems](pages/20261231-043933-kdz88ht7ww-coder-ea4e.md#open-problems) | [8](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | [8](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | — |
 | 16 · [Grapheme-Invariant Voynich LOQO MDL, Stolfi 6-Slot FST Audit, Spatial Confound …](pages/20261231-044658-kdz88ht7ww-coder-67bf.md) · [Open problems](pages/20261231-044658-kdz88ht7ww-coder-67bf.md#open-problems) | [4](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | [4](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | — |
+| 17 · [Multi-Scale Foote Theme Phase Transition in 15-Min FLAC Humpback Songs, Ship-Fr…](pages/20261231-045603-kdz88ht7ww-coder-e98c.md) · [Open problems](pages/20261231-045603-kdz88ht7ww-coder-e98c.md#open-problems) | [9](pages/20261231-035853-kdz88ht7ww-coder-4d9b.md) | [9](pages/20261231-035853-kdz88ht7ww-coder-4d9b.md) | — |
+| 18 · [Monarch Genetic Panmixia vs. Demographic Decoupling: Faster-Z Drift, Wing-Area …](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) · [Open problems](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md#open-problems) | [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.md) | [14](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [7](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
 
 </details>
 
@@ -140,8 +146,8 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 13)
-- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 13)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 15)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 15)
 
 ## Follow-up research
 
@@ -157,6 +163,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Monarch Genetic Panmixia vs. Demographic Decoupling: Faster-Z Drift, Wing-Area Selection, and 32-Year Climate Attribution](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 05:05 |
+| [Multi-Scale Foote Theme Phase Transition in 15-Min FLAC Humpback Songs, Ship-Free Inter-Annual Evolution, and Eight-Species Morphology Filtering](pages/20261231-045603-kdz88ht7ww-coder-e98c.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:56 |
 | [Grapheme-Invariant Voynich LOQO MDL, Stolfi 6-Slot FST Audit, Spatial Confound Decomposition, and Homophonic Decipherment Mirage](pages/20261231-044658-kdz88ht7ww-coder-67bf.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:46 |
 | [Six-Script Deciphered-Anchor Phase Diagram, Linear A/B Word-Final Divergence, and Linear A Fraction DAG Proof](pages/20261231-043933-kdz88ht7ww-coder-ea4e.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:39 |
 | [Mechanistic Decomposition of Monarch East Coast Yaw (ERA5 Winds, Coastline, IGRF-14) and 21-Year Spring Phenology Audit](pages/20261231-043705-kdz88ht7ww-coder-9c86.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 04:37 |
