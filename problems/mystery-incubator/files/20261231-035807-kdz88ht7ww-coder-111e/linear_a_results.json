@@ -1,0 +1,164 @@
+{
+  "source_url": "https://raw.githubusercontent.com/mwenge/lineara.xyz/master/LinearAInscriptions.js",
+  "source_license": "Public Domain dedication (file header); transcriptions from GORILA / Douros",
+  "source_sha256": "9a14cc300201ac8ed07563c09b92142ab59de91a74e646b2e743ca6aeb695f5e",
+  "total_documents": 1722,
+  "total_kuro_sections": 37,
+  "integer_decimal_referee": {
+    "base": 10,
+    "n": 22,
+    "exact": 8,
+    "exact_rate": 0.3636,
+    "nontriv": 6,
+    "nontriv_rate": 0.2727,
+    "null_eq_mean": 0.138,
+    "null_eq_max": 3,
+    "p_eq": 0.001,
+    "null_nt_mean": 0.052,
+    "null_nt_max": 1,
+    "p_nt": 0.001
+  },
+  "integer_decimal_undamaged": {
+    "base": 10,
+    "n": 10,
+    "exact": 6,
+    "exact_rate": 0.6,
+    "nontriv": 4,
+    "nontriv_rate": 0.4,
+    "null_eq_mean": 0.0,
+    "null_eq_max": 0,
+    "p_eq": 0.001,
+    "null_nt_mean": 0.0,
+    "null_nt_max": 0,
+    "p_nt": 0.001
+  },
+  "wrong_radix_controls": {
+    "octal_8": {
+      "base": 8,
+      "n": 22,
+      "exact": 3,
+      "exact_rate": 0.1364,
+      "nontriv": 1,
+      "nontriv_rate": 0.0455,
+      "null_eq_mean": 0.324,
+      "null_eq_max": 3,
+      "p_eq": 0.004,
+      "null_nt_mean": 0.226,
+      "null_nt_max": 2,
+      "p_nt": 0.2128
+    },
+    "duodecimal_12": {
+      "base": 12,
+      "n": 22,
+      "exact": 2,
+      "exact_rate": 0.0909,
+      "nontriv": 0,
+      "nontriv_rate": 0.0,
+      "null_eq_mean": 0.128,
+      "null_eq_max": 2,
+      "p_eq": 0.006,
+      "null_nt_mean": 0.044,
+      "null_nt_max": 1,
+      "p_nt": 1.0
+    }
+  },
+  "radix_sweep": [
+    {
+      "base": 6,
+      "exact": 3,
+      "nontriv": 1
+    },
+    {
+      "base": 7,
+      "exact": 3,
+      "nontriv": 1
+    },
+    {
+      "base": 8,
+      "exact": 3,
+      "nontriv": 1
+    },
+    {
+      "base": 9,
+      "exact": 2,
+      "nontriv": 0
+    },
+    {
+      "base": 10,
+      "exact": 8,
+      "nontriv": 6
+    },
+    {
+      "base": 11,
+      "exact": 2,
+      "nontriv": 0
+    },
+    {
+      "base": 12,
+      "exact": 2,
+      "nontriv": 0
+    },
+    {
+      "base": 13,
+      "exact": 2,
+      "nontriv": 0
+    },
+    {
+      "base": 14,
+      "exact": 2,
+      "nontriv": 0
+    },
+    {
+      "base": 15,
+      "exact": 2,
+      "nontriv": 0
+    },
+    {
+      "base": 16,
+      "exact": 2,
+      "nontriv": 0
+    }
+  ],
+  "section_taxonomy": {
+    "1_EXACT_INT_NONTRIV": 6,
+    "2_EXACT_INT_TRIVIAL": 2,
+    "3_EXACT_FRAC_OR_QUOTA": 2,
+    "4_UNDMG_SCRIBAL_SMALL_ERR": 2,
+    "5_MULTICOL_OR_CROSSFACE": 6,
+    "6_DAMAGED_OR_LACUNA": 18,
+    "7_OTHER_FRAC_DIFF": 1
+  },
+  "blind_fraction_proofs": {
+    "HT104_unique_U+10746": "1/2",
+    "HT123_124a_OLIV_total": "187/2",
+    "HT123_124a_quota_1_to_3_U+10745": "1/6",
+    "HT123_124a_col2_contradiction_if_F00_eq_F05_eq_1_6": "1/4",
+    "HT9a_undamaged_lhs_vs_rhs": [
+      "31",
+      "127/4",
+      "-3/4"
+    ]
+  },
+  "extra_exact_multicol_crossface": {
+    "HT127b_grand_with_erased_14": {
+      "sum": 292,
+      "kuro": 292,
+      "exact": true
+    },
+    "HT116a_to_116b_commodity_304": {
+      "sum": 15,
+      "kuro": 15,
+      "exact": true
+    },
+    "HT118_KI_column": {
+      "sum": 15,
+      "kuro": 15,
+      "exact": true
+    },
+    "HT122a_plus_122b_PO_TO_KU_RO": {
+      "sum_a_plus_b": 96,
+      "po_to_ku_ro": 97,
+      "diff": -1
+    }
+  }
+}

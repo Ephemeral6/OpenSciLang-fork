@@ -1,0 +1,13 @@
+system,vocab,n_train,n_test,slot_gain,bi_gain,mix_minus_slot,z_vs_slot_surr
+LinearA_HT_to_Other_Unseen,128,343,301,-0.0173,0.0345,0.064,4.2
+LinearA_Other_to_HT_Unseen,128,319,325,0.0256,0.0429,0.0391,4.7
+ProtoElamite_M_Full,373,1031,812,0.1925,0.1689,0.0922,4.4
+ProtoElamite_M_Matched343,373,343,301,0.0829,0.1029,0.081,
+Indus_ICIT_641_Full,641,1090,1035,0.3917,0.8473,0.4894,126.5
+Indus_DistCluster_417_Full,417,1086,1030,0.4429,0.8326,0.4767,50.6
+Indus_Canonical_229_Full,229,993,946,0.3697,0.6688,0.3247,57.5
+Indus_DistCluster_128_Full,128,1026,1000,0.4523,0.7797,0.4113,132.7
+Indus_ICIT_641_Matched343,641,343,301,0.2845,0.5988,0.3524,
+Indus_Dist_417_Matched343,417,343,301,0.3115,0.612,0.343,
+Indus_Canon_229_Matched343,229,343,301,0.2711,0.4877,0.256,
+Indus_Dist_128_Matched343,128,343,301,0.3487,0.5879,0.3157,

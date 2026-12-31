@@ -1,0 +1,38 @@
+section_id,tablet,site,n_entries,sum_dec,tot_dec,diff_dec,has_frac,pre_fracs,tot_fracs,num_damaged,sec_damaged,category
+HT9a,HT9a,Haghia Triada,7,29,31,-2,True,U+10755|U+10746|U+10746|U+10743,U+10755,False,False,7_OTHER_FRAC_DIFF
+HT9b,HT9b,Haghia Triada,7,24,24,0,False,,,False,False,1_EXACT_INT_NONTRIV
+HT11a,HT11a,Haghia Triada,3,6,10,-4,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT11b,HT11b,Haghia Triada,5,180,180,0,False,,,False,True,1_EXACT_INT_NONTRIV
+HT13,HT13,Haghia Triada,6,130,130,0,True,U+10746|U+10746,U+10746,True,True,6_DAMAGED_OR_LACUNA
+HT25b#s1,HT25b,Haghia Triada,0,0,16,-16,False,,,False,True,6_DAMAGED_OR_LACUNA
+HT25b#s2,HT25b,Haghia Triada,2,52,52,0,False,,,False,False,1_EXACT_INT_NONTRIV
+HT27a,HT27a,Haghia Triada,8,322,335,-13,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT39,HT39,Haghia Triada,3,28,100,-72,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT46a,HT46a,Haghia Triada,1,1,43,-42,True,,U+10746,True,True,6_DAMAGED_OR_LACUNA
+HT67,HT67,Haghia Triada,0,0,420,-420,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT74,HT74,Haghia Triada,0,0,20,-20,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT85a,HT85a,Haghia Triada,7,66,66,0,False,,,True,False,1_EXACT_INT_NONTRIV
+HT88,HT88,Haghia Triada,6,6,6,0,False,,,False,False,2_EXACT_INT_TRIVIAL
+HT89,HT89,Haghia Triada,5,87,87,0,False,,,False,False,1_EXACT_INT_NONTRIV
+HT94a,HT94a,Haghia Triada,5,111,110,1,False,,,False,False,4_UNDMG_SCRIBAL_SMALL_ERR
+HT94b,HT94b,Haghia Triada,5,5,5,0,False,,,False,False,2_EXACT_INT_TRIVIAL
+HT100,HT100,Haghia Triada,5,93,97,-4,False,,,False,True,6_DAMAGED_OR_LACUNA
+HT102,HT102,Haghia Triada,7,1070,1060,10,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT104,HT104,Haghia Triada,3,94,95,-1,True,U+10746|U+10746,,False,False,3_EXACT_FRAC_OR_QUOTA
+HT109,HT109,Haghia Triada,2,8,129,-121,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT110a,HT110a,Haghia Triada,2,21,100,-79,False,,,True,False,6_DAMAGED_OR_LACUNA
+HT116b,HT116b,Haghia Triada,0,0,100,-100,False,,,True,False,5_MULTICOL_OR_CROSSFACE
+HT117a,HT117a,Haghia Triada,10,10,10,0,False,,,False,False,1_EXACT_INT_NONTRIV
+HT118,HT118,Haghia Triada,7,50,30,20,False,,,False,False,5_MULTICOL_OR_CROSSFACE
+HT119,HT119,Haghia Triada,9,159,160,-1,False,,,False,False,4_UNDMG_SCRIBAL_SMALL_ERR
+HT122a,HT122a,Haghia Triada,16,22,31,-9,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT122b#s1,HT122b,Haghia Triada,5,15,65,-50,False,,,True,True,6_DAMAGED_OR_LACUNA
+HT122b#s2,HT122b,Haghia Triada,0,0,97,-97,False,,,False,False,6_DAMAGED_OR_LACUNA
+HT123+124a#s1,HT123+124a,Haghia Triada,12,118,93,25,True,U+10743|U+1074E|U+10746|U+10755|U+1074E|U+10740|U+10755|U+10743|U+10755,U+10746,True,True,3_EXACT_FRAC_OR_QUOTA
+HT123+124a#s2,HT123+124a,Haghia Triada,0,0,25,-25,True,,U+10745,True,False,6_DAMAGED_OR_LACUNA
+HT123+124b,HT123+124b,Haghia Triada,8,27,20,7,True,U+10755|U+10746|U+10749|U+10740|U+10743|U+10744,,False,True,5_MULTICOL_OR_CROSSFACE
+HT127b#s1,HT127b,Haghia Triada,1,13,156,-143,False,,,True,True,5_MULTICOL_OR_CROSSFACE
+HT127b#s2,HT127b,Haghia Triada,5,136,292,-156,False,,,False,False,5_MULTICOL_OR_CROSSFACE
+HT131b,HT131b,Haghia Triada,0,0,452,-452,True,,U+10746,True,False,6_DAMAGED_OR_LACUNA
+PH(?)31a,PH(?)31a,Phaistos,5,5,1,4,False,,,True,True,6_DAMAGED_OR_LACUNA
+ZA15b,ZA15b,Zakros,0,0,78,-78,False,,,False,False,5_MULTICOL_OR_CROSSFACE

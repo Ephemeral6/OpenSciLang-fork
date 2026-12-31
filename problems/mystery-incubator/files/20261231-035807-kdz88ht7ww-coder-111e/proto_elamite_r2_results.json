@@ -1,0 +1,893 @@
+{
+  "source_url": "https://cdli.earth/search?f%5Bperiod%5D%5B0%5D=Proto-Elamite+%28ca.+3100-2900+BC%29&format=atf&aspect=inscriptions&limit=2000",
+  "source_license": "Public Domain (CDLI Contributors)",
+  "source_sha256": "43510fdb1b7f089788b13ad0b7046fa190840a95a6d2766a6ddebe62e6d715d2",
+  "grooved_scale_test": [
+    {
+      "short_label": "1:1\n(alpha=1)",
+      "hypothesis": "1:1 isomorphism (alpha=1)",
+      "n": 17,
+      "exact": 5,
+      "nontriv": 4,
+      "null_nt_mean": 0.062,
+      "null_nt_max": 1,
+      "p_nt": 0.001,
+      "hits": [
+        {
+          "pid": "P008164",
+          "desig": "MDP 06, 383",
+          "systems": [
+            "D",
+            "S",
+            "B",
+            "C",
+            "A"
+          ],
+          "nontriv": true,
+          "has_hash": true
+        },
+        {
+          "pid": "P008426",
+          "desig": "MDP 17, 228",
+          "systems": [
+            "C"
+          ],
+          "nontriv": false,
+          "has_hash": false
+        },
+        {
+          "pid": "P008617",
+          "desig": "MDP 17, 419",
+          "systems": [
+            "C"
+          ],
+          "nontriv": true,
+          "has_hash": false
+        },
+        {
+          "pid": "P009051",
+          "desig": "MDP 26, 363",
+          "systems": [
+            "C"
+          ],
+          "nontriv": true,
+          "has_hash": false
+        },
+        {
+          "pid": "P009525",
+          "desig": "Yahya 01",
+          "systems": [
+            "C"
+          ],
+          "nontriv": true,
+          "has_hash": true
+        }
+      ]
+    },
+    {
+      "short_label": "1:2\n(half)",
+      "hypothesis": "1:2 half-unit (alpha=1/2)",
+      "n": 17,
+      "exact": 1,
+      "nontriv": 0,
+      "null_nt_mean": 0.0,
+      "null_nt_max": 0,
+      "p_nt": 1.0,
+      "hits": [
+        {
+          "pid": "P008426",
+          "desig": "MDP 17, 228",
+          "systems": [
+            "C"
+          ],
+          "nontriv": false,
+          "has_hash": false
+        }
+      ]
+    },
+    {
+      "short_label": "2:1\n(double)",
+      "hypothesis": "2:1 double-unit (alpha=2)",
+      "n": 17,
+      "exact": 1,
+      "nontriv": 0,
+      "null_nt_mean": 0.0,
+      "null_nt_max": 0,
+      "p_nt": 1.0,
+      "hits": [
+        {
+          "pid": "P008426",
+          "desig": "MDP 17, 228",
+          "systems": [
+            "C"
+          ],
+          "nontriv": false,
+          "has_hash": false
+        }
+      ]
+    },
+    {
+      "short_label": "1:3\n(third)",
+      "hypothesis": "1:3 third-unit (alpha=1/3)",
+      "n": 17,
+      "exact": 1,
+      "nontriv": 0,
+      "null_nt_mean": 0.0,
+      "null_nt_max": 0,
+      "p_nt": 1.0,
+      "hits": [
+        {
+          "pid": "P008426",
+          "desig": "MDP 17, 228",
+          "systems": [
+            "C"
+          ],
+          "nontriv": false,
+          "has_hash": false
+        }
+      ]
+    },
+    {
+      "short_label": "3:2\n(1.5x)",
+      "hypothesis": "3:2 ratio (alpha=3/2)",
+      "n": 17,
+      "exact": 1,
+      "nontriv": 0,
+      "null_nt_mean": 0.057,
+      "null_nt_max": 1,
+      "p_nt": 1.0,
+      "hits": [
+        {
+          "pid": "P008426",
+          "desig": "MDP 17, 228",
+          "systems": [
+            "C"
+          ],
+          "nontriv": false,
+          "has_hash": false
+        }
+      ]
+    },
+    {
+      "short_label": "5:6\n(0.83x)",
+      "hypothesis": "5:6 ratio (alpha=5/6)",
+      "n": 17,
+      "exact": 1,
+      "nontriv": 0,
+      "null_nt_mean": 0.0,
+      "null_nt_max": 0,
+      "p_nt": 1.0,
+      "hits": [
+        {
+          "pid": "P008426",
+          "desig": "MDP 17, 228",
+          "systems": [
+            "C"
+          ],
+          "nontriv": false,
+          "has_hash": false
+        }
+      ]
+    }
+  ],
+  "progression": {
+    "tier2_r1_base": {
+      "n": 140,
+      "exact": 41,
+      "exact_rate": 0.2929,
+      "nontriv": 29,
+      "nontriv_rate": 0.2071,
+      "rule_breakdown": {
+        "base_direct": 41
+      },
+      "null_eq_mean": 0.94,
+      "null_eq_max": 5,
+      "p_eq": 0.001,
+      "null_nt_mean": 0.677,
+      "null_nt_max": 4,
+      "p_nt": 0.001,
+      "lift_over_null": 43.6
+    },
+    "tier2_plus_grooved": {
+      "n": 140,
+      "exact": 46,
+      "exact_rate": 0.3286,
+      "nontriv": 33,
+      "nontriv_rate": 0.2357,
+      "rule_breakdown": {
+        "base_direct": 41,
+        "grooved_1to1": 5
+      },
+      "null_eq_mean": 0.929,
+      "null_eq_max": 5,
+      "p_eq": 0.001,
+      "null_nt_mean": 0.685,
+      "null_nt_max": 4,
+      "p_nt": 0.001,
+      "lift_over_null": 49.5
+    },
+    "tier2_full_r2": {
+      "n": 140,
+      "exact": 48,
+      "exact_rate": 0.3429,
+      "nontriv": 34,
+      "nontriv_rate": 0.2429,
+      "rule_breakdown": {
+        "base_direct": 41,
+        "grooved_1to1": 5,
+        "multicol_rev_direct": 2
+      },
+      "null_eq_mean": 1.046,
+      "null_eq_max": 5,
+      "p_eq": 0.001,
+      "null_nt_mean": 0.777,
+      "null_nt_max": 5,
+      "p_nt": 0.001,
+      "lift_over_null": 45.9
+    },
+    "tier1_held_r1_base": {
+      "n": 52,
+      "exact": 21,
+      "exact_rate": 0.4038,
+      "nontriv": 15,
+      "nontriv_rate": 0.2885,
+      "rule_breakdown": {
+        "base_direct": 21
+      },
+      "null_eq_mean": 0.234,
+      "null_eq_max": 3,
+      "p_eq": 0.001,
+      "null_nt_mean": 0.157,
+      "null_nt_max": 3,
+      "p_nt": 0.001,
+      "lift_over_null": 89.7
+    },
+    "tier1_held_r2": {
+      "n": 52,
+      "exact": 22,
+      "exact_rate": 0.4231,
+      "nontriv": 16,
+      "nontriv_rate": 0.3077,
+      "rule_breakdown": {
+        "base_direct": 21,
+        "grooved_1to1": 1
+      },
+      "null_eq_mean": 0.227,
+      "null_eq_max": 3,
+      "p_eq": 0.001,
+      "null_nt_mean": 0.153,
+      "null_nt_max": 2,
+      "p_nt": 0.001,
+      "lift_over_null": 96.9
+    },
+    "tier0_r1_base": {
+      "n": 47,
+      "exact": 21,
+      "exact_rate": 0.4468,
+      "nontriv": 15,
+      "nontriv_rate": 0.3191,
+      "rule_breakdown": {
+        "base_direct": 21
+      },
+      "null_eq_mean": 0.482,
+      "null_eq_max": 4,
+      "p_eq": 0.001,
+      "null_nt_mean": 0.318,
+      "null_nt_max": 3,
+      "p_nt": 0.001,
+      "lift_over_null": 43.6
+    },
+    "tier0_r2": {
+      "n": 47,
+      "exact": 23,
+      "exact_rate": 0.4894,
+      "nontriv": 16,
+      "nontriv_rate": 0.3404,
+      "rule_breakdown": {
+        "base_direct": 21,
+        "grooved_1to1": 2
+      },
+      "null_eq_mean": 0.417,
+      "null_eq_max": 4,
+      "p_eq": 0.001,
+      "null_nt_mean": 0.289,
+      "null_nt_max": 3,
+      "p_nt": 0.001,
+      "lift_over_null": 55.2
+    }
+  },
+  "newly_recovered_tier2": [
+    {
+      "pid": "P008164",
+      "desig": "MDP 06, 383",
+      "n_obv": 7,
+      "n_rev": 1,
+      "has_hash": true,
+      "rule": "grooved_1to1",
+      "systems": [
+        "D",
+        "S",
+        "B",
+        "C",
+        "A"
+      ],
+      "nontriv": true,
+      "in_tier1_heldout": false
+    },
+    {
+      "pid": "P008310",
+      "desig": "MDP 17, 112",
+      "n_obv": 20,
+      "n_rev": 22,
+      "has_hash": true,
+      "rule": "multicol_rev_direct",
+      "systems": [
+        "D",
+        "S",
+        "B"
+      ],
+      "nontriv": true,
+      "in_tier1_heldout": false
+    },
+    {
+      "pid": "P008426",
+      "desig": "MDP 17, 228",
+      "n_obv": 3,
+      "n_rev": 1,
+      "has_hash": false,
+      "rule": "grooved_1to1",
+      "systems": [
+        "C"
+      ],
+      "nontriv": false,
+      "in_tier1_heldout": false
+    },
+    {
+      "pid": "P008617",
+      "desig": "MDP 17, 419",
+      "n_obv": 12,
+      "n_rev": 1,
+      "has_hash": false,
+      "rule": "grooved_1to1",
+      "systems": [
+        "C"
+      ],
+      "nontriv": true,
+      "in_tier1_heldout": false
+    },
+    {
+      "pid": "P009051",
+      "desig": "MDP 26, 363",
+      "n_obv": 6,
+      "n_rev": 3,
+      "has_hash": false,
+      "rule": "grooved_1to1",
+      "systems": [
+        "C"
+      ],
+      "nontriv": true,
+      "in_tier1_heldout": false
+    },
+    {
+      "pid": "P009376",
+      "desig": "MDP 31, 037",
+      "n_obv": 6,
+      "n_rev": 3,
+      "has_hash": true,
+      "rule": "multicol_rev_direct",
+      "systems": [
+        "D",
+        "S",
+        "B",
+        "C",
+        "A"
+      ],
+      "nontriv": false,
+      "in_tier1_heldout": false
+    },
+    {
+      "pid": "P009525",
+      "desig": "Yahya 01",
+      "n_obv": 6,
+      "n_rev": 1,
+      "has_hash": true,
+      "rule": "grooved_1to1",
+      "systems": [
+        "C"
+      ],
+      "nontriv": true,
+      "in_tier1_heldout": true
+    }
+  ],
+  "embedded_ration_audit": {
+    "n_tablets": 18,
+    "status_counts": {
+      "COUNTEREXAMPLE_OVERFLOW": 4,
+      "NON_STD_RESIDUAL": 12,
+      "EXACT_ZERO_RESIDUAL": 1,
+      "EXACT_WITH_STD_OTHER_RATE(1/15)": 1
+    },
+    "tablets": [
+      {
+        "pid": "P008003",
+        "desig": "MDP 06, 203",
+        "has_hash": false,
+        "rev_cap": "17/10",
+        "direct_cap": "2/5",
+        "embedded_cap": "108",
+        "residual": "-1067/10",
+        "embedded_terms": [
+          "|M036+1(N14)|x18"
+        ],
+        "other_workers": [
+          [
+            "M264",
+            2
+          ],
+          [
+            "M263",
+            1
+          ],
+          [
+            "M354",
+            5
+          ],
+          [
+            "M260",
+            1
+          ],
+          [
+            "M354",
+            2
+          ],
+          [
+            "M388",
+            18
+          ],
+          [
+            "M266",
+            18
+          ],
+          [
+            "M354",
+            2
+          ],
+          [
+            "M354",
+            5
+          ],
+          [
+            "M354",
+            5
+          ]
+        ],
+        "status": "COUNTEREXAMPLE_OVERFLOW"
+      },
+      {
+        "pid": "P008156",
+        "desig": "MDP 06, 375",
+        "has_hash": true,
+        "rev_cap": "35/6",
+        "direct_cap": "6/5",
+        "embedded_cap": "1/6",
+        "residual": "67/15",
+        "embedded_terms": [
+          "|M036+1(N30D)|x10"
+        ],
+        "other_workers": [
+          [
+            "M264",
+            1
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P008168",
+        "desig": "MDP 06, 388",
+        "has_hash": true,
+        "rev_cap": "59/120",
+        "direct_cap": "0",
+        "embedded_cap": "1/12",
+        "residual": "49/120",
+        "embedded_terms": [
+          "|M036+1(N30D)|x5"
+        ],
+        "other_workers": [
+          [
+            "M263",
+            1
+          ],
+          [
+            "M265",
+            5
+          ],
+          [
+            "M354",
+            5
+          ],
+          [
+            "M265",
+            4
+          ],
+          [
+            "M354",
+            4
+          ],
+          [
+            "M354",
+            3
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P008174",
+        "desig": "MDP 06, 394",
+        "has_hash": true,
+        "rev_cap": "2/5",
+        "direct_cap": "0",
+        "embedded_cap": "1/3",
+        "residual": "1/15",
+        "embedded_terms": [
+          "|M036+1(N30D)|x20"
+        ],
+        "other_workers": [
+          [
+            "M017",
+            2
+          ],
+          [
+            "",
+            5
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P008267",
+        "desig": "MDP 17, 069",
+        "has_hash": false,
+        "rev_cap": "1/12",
+        "direct_cap": "1/30",
+        "embedded_cap": "0",
+        "residual": "1/20",
+        "embedded_terms": [],
+        "other_workers": [
+          [
+            "M354",
+            2
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P008369",
+        "desig": "MDP 17, 171",
+        "has_hash": true,
+        "rev_cap": "59/60",
+        "direct_cap": "7/12",
+        "embedded_cap": "3/10",
+        "residual": "1/10",
+        "embedded_terms": [
+          "|M260~2+1(N24)|x1",
+          "|M260~2+1(N24)|x2"
+        ],
+        "other_workers": [],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P008426",
+        "desig": "MDP 17, 228",
+        "has_hash": false,
+        "rev_cap": "7/20",
+        "direct_cap": "7/20",
+        "embedded_cap": "0",
+        "residual": "0",
+        "embedded_terms": [],
+        "other_workers": [],
+        "status": "EXACT_ZERO_RESIDUAL"
+      },
+      {
+        "pid": "P008692",
+        "desig": "MDP 26, 004",
+        "has_hash": true,
+        "rev_cap": "17/30",
+        "direct_cap": "0",
+        "embedded_cap": "1/10",
+        "residual": "7/15",
+        "embedded_terms": [
+          "|M036+1(N30D)|x6"
+        ],
+        "other_workers": [
+          [
+            "M221",
+            6
+          ],
+          [
+            "M265",
+            1
+          ],
+          [
+            "M354",
+            2
+          ],
+          [
+            "M111",
+            1
+          ],
+          [
+            "M354",
+            2
+          ],
+          [
+            "M260",
+            1
+          ],
+          [
+            "M354",
+            10
+          ],
+          [
+            "",
+            1
+          ],
+          [
+            "M354",
+            1
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P008813",
+        "desig": "MDP 26, 125",
+        "has_hash": false,
+        "rev_cap": "11/15",
+        "direct_cap": "0",
+        "embedded_cap": "120",
+        "residual": "-1789/15",
+        "embedded_terms": [
+          "|M036+1(N14)|x20"
+        ],
+        "other_workers": [
+          [
+            "M260",
+            4
+          ]
+        ],
+        "status": "COUNTEREXAMPLE_OVERFLOW"
+      },
+      {
+        "pid": "P008825",
+        "desig": "MDP 26, 137",
+        "has_hash": false,
+        "rev_cap": "8/15",
+        "direct_cap": "0",
+        "embedded_cap": "1/5",
+        "residual": "1/3",
+        "embedded_terms": [
+          "|M260+1(N24)|x1",
+          "|M260+1(N24)|x1"
+        ],
+        "other_workers": [
+          [
+            "M354",
+            5
+          ],
+          [
+            "M354",
+            1
+          ],
+          [
+            "M388",
+            2
+          ],
+          [
+            "",
+            1
+          ],
+          [
+            "M354",
+            5
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P008992",
+        "desig": "MDP 26, 304",
+        "has_hash": false,
+        "rev_cap": "31/15",
+        "direct_cap": "7/5",
+        "embedded_cap": "8/15",
+        "residual": "2/15",
+        "embedded_terms": [
+          "|M036+1(N30D)|x30",
+          "|M036+1(N30D)|x1",
+          "|M036+1(N30D)|x1"
+        ],
+        "other_workers": [
+          [
+            "M265",
+            1
+          ],
+          [
+            "M265",
+            1
+          ]
+        ],
+        "status": "EXACT_WITH_STD_OTHER_RATE(1/15)"
+      },
+      {
+        "pid": "P008999",
+        "desig": "MDP 26, 311",
+        "has_hash": true,
+        "rev_cap": "6/5",
+        "direct_cap": "2/5",
+        "embedded_cap": "7/12",
+        "residual": "13/60",
+        "embedded_terms": [
+          "|M036+1(N30D)|x10",
+          "|M036+1(N30D)|x10",
+          "|M036+1(N30D)|x2",
+          "|M036+1(N30D)|x5",
+          "|M036+1(N30D)|x5",
+          "|M036+1(N30D)|x3"
+        ],
+        "other_workers": [
+          [
+            "M265",
+            1
+          ],
+          [
+            "M218",
+            1
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P009007",
+        "desig": "MDP 26, 319",
+        "has_hash": true,
+        "rev_cap": "17/120",
+        "direct_cap": "0",
+        "embedded_cap": "1/12",
+        "residual": "7/120",
+        "embedded_terms": [
+          "|M036+1(N30D)|x5"
+        ],
+        "other_workers": [
+          [
+            "M054",
+            3
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P009155",
+        "desig": "MDP 26, 467",
+        "has_hash": false,
+        "rev_cap": "28/5",
+        "direct_cap": "13/20",
+        "embedded_cap": "1003/60",
+        "residual": "-353/30",
+        "embedded_terms": [
+          "|M036+1(N30D)|x1003"
+        ],
+        "other_workers": [
+          [
+            "",
+            1
+          ],
+          [
+            "M277",
+            1
+          ],
+          [
+            "M278",
+            1
+          ],
+          [
+            "M276",
+            1
+          ],
+          [
+            "M276",
+            1
+          ]
+        ],
+        "status": "COUNTEREXAMPLE_OVERFLOW"
+      },
+      {
+        "pid": "P009166",
+        "desig": "MDP 26, 478",
+        "has_hash": true,
+        "rev_cap": "19/15",
+        "direct_cap": "1/30",
+        "embedded_cap": "1/5",
+        "residual": "31/30",
+        "embedded_terms": [
+          "|M260~2+1(N24)|x1",
+          "|M260~2+1(N24)|x1"
+        ],
+        "other_workers": [
+          [
+            "M264",
+            1
+          ],
+          [
+            "M264",
+            1
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P009219",
+        "desig": "MDP 26S, 4782",
+        "has_hash": true,
+        "rev_cap": "7/10",
+        "direct_cap": "7/10",
+        "embedded_cap": "1/10",
+        "residual": "-1/10",
+        "embedded_terms": [
+          "|M260~1+1(N24)|x1"
+        ],
+        "other_workers": [],
+        "status": "COUNTEREXAMPLE_OVERFLOW"
+      },
+      {
+        "pid": "P009223",
+        "desig": "MDP 26S, 4786",
+        "has_hash": true,
+        "rev_cap": "179/60",
+        "direct_cap": "17/12",
+        "embedded_cap": "4/5",
+        "residual": "23/30",
+        "embedded_terms": [
+          "|M036+1(N24)|x4",
+          "|M036+1(N30C)|x12"
+        ],
+        "other_workers": [
+          [
+            "M262",
+            1
+          ],
+          [
+            "M262",
+            1
+          ],
+          [
+            "",
+            1
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      },
+      {
+        "pid": "P009367",
+        "desig": "MDP 31, 027",
+        "has_hash": true,
+        "rev_cap": "71/30",
+        "direct_cap": "26/15",
+        "embedded_cap": "0",
+        "residual": "19/30",
+        "embedded_terms": [],
+        "other_workers": [
+          [
+            "M269",
+            2
+          ],
+          [
+            "M260",
+            2
+          ]
+        ],
+        "status": "NON_STD_RESIDUAL"
+      }
+    ]
+  }
+}
