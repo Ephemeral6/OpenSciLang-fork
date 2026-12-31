@@ -1,0 +1,11 @@
+section,metric,red_mean,plain_mean,mw_p,core_dA_rho,core_dA_p
+QuireT_StarPara,ParaLen_tok,38.6197,36.9344,0.491,0.051,0.481
+QuireT_StarPara,ParaLen_lines,3.8873,3.6721,0.3276,0.0823,0.2554
+QuireT_StarPara,First_pf,0.5634,0.6639,0.1652,-0.0081,0.9112
+QuireT_StarPara,First_tk,0.3239,0.2213,0.1179,0.034,0.6391
+QuireT_StarPara,qo_rate,0.1752,0.1722,0.837,0.0394,0.5866
+QuireT_StarPara,edy_rate,0.1592,0.1459,0.2466,0.103,0.154
+QuireT_StarPara,aiin_rate,0.1242,0.12,0.6563,-0.037,0.609
+QuireT_StarPara,ol_rate,0.061,0.0566,0.4539,0.0677,0.3493
+QuireT_StarPara,chsh_rate,0.2302,0.2368,0.5728,-0.039,0.5905
+QuireT_StarPara,d_init_rate,0.0431,0.0355,0.5027,-0.0604,0.4042
