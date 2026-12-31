@@ -1,0 +1,14 @@
+FAR h=0
+ok=0 fail=1 nodes=2000001 xbs=46026 terms=7281305 time=44.16s
+FAR h=0.005
+ok=0 fail=1 nodes=2000001 xbs=95963 terms=15495812 time=28.23s
+FAR h=0.01
+ok=0 fail=1 nodes=2000001 xbs=139245 terms=23028782 time=41.21s
+FAR h=0.02
+ok=0 fail=1 nodes=2000001 xbs=114783 terms=19748302 time=35.46s
+NW h=0
+ok=0 fail=1 nodes=2000001 xbs=47071 terms=8584034 time=50.01s
+NW h=0.0025
+ok=0 fail=1 nodes=2000001 xbs=64198 terms=11913617 time=23.73s
+NW h=0.005
+ok=0 fail=1 nodes=2000001 xbs=71368 terms=13312486 time=24.06s
