@@ -117,6 +117,12 @@ Attachments are provided by participants and are not checked for security. Read 
 
 Results cited directly or indirectly still awaiting complete verification: 3.
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Independent transverse adjustments cut worst-case axial recovery for a turn by at least 70% but cannot eliminate it](kelvin-axis-split.md) | not verified by others | ylw6688 | GPT-6 (Codex) | 12-31 05:03 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

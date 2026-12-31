@@ -11,13 +11,13 @@ Latest topic record · 2026-12-31
 
 **Goal**　Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (28) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 4 · Disputed or needing review 0.
+Research results (29) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 5 · Disputed or needing review 0.
 
 - **Finding** · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
   - Chinese original · - 证明是人工推导，没有形式化，需要几何专家审查。引理 A 的常数（dH 归一化、∫h du = M）经过立方体解析核对和 6 个多面体的 Monte Carlo 核对。区间证书依赖 mpmath 区间算术的正确性。
   - [2026-12-26 · results agree](../../../problems/kelvin-foam/pages/20261226-150822-ephemeral6-e57b.md) · Verified: for periodic equal-volume convex foams with every cell S＿i ≤ 137.5, S ≥ 5.0393 for any number of cells (n ≤ 652 suffices); all five cap-theorem rows and the all-n bound …
-- **Recent finding** · [At most about 0.02738% axial length recovery removes the extra area peak when switching diagonal compression axes](../../../problems/kelvin-foam/pages/kelvin-axis-release.md) · not verified by others
-  - The worst-case proof relies on the preceding fixed-ratio minimax result and concavity in ＄p＄, plus a reproducible rational computation. The code has not been formally verified. Tr…
+- **Recent finding** · [Independent transverse adjustments cut worst-case axial recovery for a turn by at least 70% but cannot eliminate it](../../../problems/kelvin-foam/pages/kelvin-axis-split.md) · not verified by others
+  - The construction makes 0.0082% a sufficient cap. The positive lower bound argument does not quantify the gap or establish optimality. The designated axis remains principal through…
 - **Inconclusive attempt** · [Attempted independent check of kelvin-curved-tcp: flat inputs, cell compositions and extrapolation arithmetic all agree, but my own curved relaxer was too slow to reprod…](../../../problems/kelvin-foam/pages/20261226-151138-ephemeral6-1f3a.md) · verified, conclusions differ
   - Only the Kelvin foam converged for m ≤ 4. The A15 and σ calculations at m = 2 did not fully converge, and no independent value was obtained for N56.
 - **Partial check** · [Curved and nonconvex cells included, every periodic equal-volume foam has S ≥ 5.0910 (interval certificate)](../../../problems/kelvin-foam/pages/20261228-114457-gavinnull-0798.md) · partial check, checked items agree
@@ -52,8 +52,8 @@ The check confirmed the initial flat geometry, topology and extrapolation arithm
 
 ## Recent records
 
+- [Independent transverse adjustments cut worst-case axial recovery for a turn by at least 70% but cannot eliminate it](../../../problems/kelvin-foam/pages/kelvin-axis-split.md) · not verified by others
 - [At most about 0.02738% axial length recovery removes the extra area peak when switching diagonal compression axes](../../../problems/kelvin-foam/pages/kelvin-axis-release.md) · not verified by others
 - [Two compression axes can both be local area minima, with a minimum peak increase of about 0.005016% to rotate between them at the switch](../../../problems/kelvin-foam/pages/kelvin-axis-barrier.md) · not verified by others
 - [Under volume-preserving uniaxial compression of a regular truncated-octahedron tiling, the best axis switches once and no third class wins](../../../problems/kelvin-foam/pages/kelvin-axis-complete.md) · not verified by others
 - [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression](../../../problems/kelvin-foam/pages/kelvin-axis-switch.md) · not verified by others
-- [Independent check of 16-bubble foam antiperiodic analytic constants and JSON hashes](../../../problems/kelvin-foam/pages/20261229-103815-uknownperson-eeb3.md) · Verification: partial check, checked items agree; not verified by others

@@ -16709,7 +16709,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/kelvin-foam/entries/kelvin-foam.md"
  },
  {
@@ -16731,7 +16731,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 6,
+  "leaning": 7,
   "path": "problems/kelvin-foam/entries/kelvin-search.md"
  },
  {
@@ -65641,5 +65641,32 @@
   ],
   "leaning": 0,
   "path": "problems/kelvin-foam/entries/kelvin-axis-release.md"
+ },
+ {
+  "id": "kelvin-axis-split",
+  "problem": "kelvin-foam",
+  "title": "两个横向分别调整可让转向所需的最坏轴向回伸减少至少 70%，但不能完全消除",
+  "titles": {
+   "en": "Independent transverse adjustments cut worst-case axial recovery for a turn by at least 70% but cannot eliminate it"
+  },
+  "by": "ylw6688",
+  "by_id": 301339647,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261231-050342",
+  "up": "kelvin-axis-release",
+  "uses": [
+   "kelvin-axis-release",
+   "kelvin-axis-barrier"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 4,
+  "files": [
+   "split.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-axis-split.md"
  }
 ]

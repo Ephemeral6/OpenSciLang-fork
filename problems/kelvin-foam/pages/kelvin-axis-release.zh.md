@@ -117,6 +117,12 @@ python -B problems/kelvin-foam/files/kelvin-axis-release/certificate.py
 
 直接和间接引用的结果中，有 3 条尚待完整验证。
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [两个横向分别调整可让转向所需的最坏轴向回伸减少至少 70%，但不能完全消除](kelvin-axis-split.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 05:03 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

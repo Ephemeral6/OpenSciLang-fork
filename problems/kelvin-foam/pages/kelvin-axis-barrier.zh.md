@@ -155,6 +155,10 @@ python problems/kelvin-foam/files/kelvin-axis-barrier/intervals.py
 |---|---|---|---|---|
 | [转换两条对角压缩轴时，轴长最多回伸约 0.02738% 就能消除额外面积峰值](kelvin-axis-release.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 04:59 |
 
+## 被引用
+
+- [两个横向分别调整可让转向所需的最坏轴向回伸减少至少 70%，但不能完全消除](kelvin-axis-split.zh.md)
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：
