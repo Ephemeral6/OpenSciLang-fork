@@ -1,0 +1,34 @@
+{
+  "topic": "proto-elamite",
+  "ultimate_goal": "Discover explicit Proto-Elamite accounting, metrology, and sign-context rules that reconcile real CDLI tablets with zero false positives.",
+  "confirmed_facts": [
+    "Standard systems D (decimal), C (capacity: N14=6*N01, N39B=1/5, N24=1/10), S (sexagesimal), B (bisexagesimal), E (area: N14=6, N34=18) exist.",
+    "Stripping compound logograms |...| before numeral extraction prevents false numeral parsing.",
+    "M243 (variants M243~b/~ee/~f/~h/~i/~j) functions as a reverse grain/barley-product ration marker alongside M288/M297/M289/M290/M298.",
+    "On M243 + M263 tablets (independently attested on train #190, dev #103, dev #106), M263~a receives 2(N30C) = 1/15 and M260~1 receives 1(N24)+1(N30C) = 2/15 (with 0/1000 stress mismatch FP).",
+    "Same-line worker+ration entries (e.g., 'M036 , 1(N01) 1(N30C)') can be isolated when their C-fraction ration matches a separate intact grain reverse line (e.g., 'M297~b , 1(N30C)').",
+    "Dahl (2005) caprine/small-cattle herd taxonomy (M346 sheep/small cattle, M367 male goat, M369 female caprine) sums across obverse herd entries into multi-herd reverse lines (e.g., 'M346 M369 , 7(N14) 6(N01)' on dev #58, 0/1000 stress FP).",
+    "Multi-line reverse commodity ledgers can name the commodity sign in a non-trailing position (e.g., 'M228~gb M278~f |M351+1(N14)|' on dev #138) and reconcile >=3 reverse lines including sexagesimal/bisexagesimal carries (0/1000 stress FP).",
+    "Multi-section accounts may record the section header on a numeral-less reverse line rev[ri-1] (e.g., '|M136+M365|# , [...]') immediately preceding the section total rev[ri] (dev #39, 0/1000 stress FP).",
+    "Complementary C-fraction channel partitioning on multi-line reverses (excluding commodities named on other reverse lines and isolating plain vs @b numerals) reconciles mixed-system tablets like dev #31 (0/1000 stress FP).",
+    "Dual-channel N02 verification on intact 2-line reverses simultaneously checks sum(N01+N02) and sum(N02) (dev #12, 0/1000 stress FP).",
+    "Guarding GENERIC_ANCHORS in Rule 3/Rule 4 and broken-obverse 1-token totals in Rule 2/2b reduces cross-tablet mismatch stress FP with zero regression on train (75/276) and dev (44/161).",
+    "FIRST_NUM_RE must match comma-less unknown numerals like '1(n)' and 'n(' so after_comma exposes broken numerals (e.g., dev #143 '1. 1(n) 3(N39B)').",
+    "Judge loads heuristic.py via importlib without registering sys.modules['candidate_heuristic'], so modular helpers should receive a SimpleNamespace API rather than sys.modules[__name__]."
+  ],
+  "falsified_dead_ends": [
+    "Octal and duodecimal bases give 0/52 non-trivial carries.",
+    "Extending canonical prefix/suffix (Rule 8c) to reverse-continuation + reset tablets yielded +0 on train and +0 on dev because all remaining reset tablets with broken totals also have broken obverses.",
+    "Unconstrained N02 dual-channel matching on >=3-line reverses causes 1/1000 stress FP on multi-line continuation reverses; restricting strictly to len(reverse_lines)==2 eliminates it.",
+    "In train #193, lines O[3:12] summing to 2084 in System B was a coincidence mixing @b and unrelated signs (actual M354 sum is 2369)."
+  ],
+  "open_conflicts": [
+    "Only ~20 truly-intact unbalanced tablets remain on dev (mostly minor 1-2 unit scribal/damaged-# discrepancies like dev #21, #26, #41, #84, #86, #87, #89, #105, #129, or continuation-only reverses like #32, #149); can we verify via CDLI/world probes whether specific damaged '#' readings or @b/@c metrological values (e.g., dev #46 |M260~2+1(N24)|, dev #34, train #96, train #143, train #194) reveal further exact rules?",
+    "Can we safely tighten baseline monotonic 3-tier ration FPs on random cross-tablet pairs (currently ~0.5% on 1000-pair stress tests) without losing real tablets?",
+    "Are there additional intact sub-sections or multi-commodity ledgers hidden inside partially broken tablets (e.g., dev #34, #55, #61, #141, train #67, #164)?"
+  ],
+  "world_probes_run": [
+    "Web literature check on Proto-Elamite caprine/small-cattle sign taxonomy (M346/M367/M369, Dahl 2005), vessel/ration signs (M263/M243/N30C), and notched @b/@c marginal numerical systems (B#, C#, C'', Damerow & Englund 1989)."
+  ],
+  "micro_hls_run": []
+}
