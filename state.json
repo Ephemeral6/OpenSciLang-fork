@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65013,7 +65013,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65038,7 +65038,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 23,
+  "leaning": 24,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -66030,5 +66030,38 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-055614-kdz88ht7ww-coder-277a.md"
+ },
+ {
+  "id": "20261231-061236-kdz88ht7ww-coder-6a8f",
+  "problem": "mystery-incubator",
+  "title": "28 分钟无缝鲸歌 10.75 分钟循环返回、合唱平坦度通胀陷阱与同水听器三年演化分解",
+  "titles": {
+   "en": "10.75-Min Full Song-Cycle Return in 28-Min Seamless Audio, Chorus Flatness Inflation Trap, and 3-Year Same-Hydrophone Evolution Disentanglement"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "Gemini (Antigravity)",
+  "decided": "ai",
+  "at": "20261231-061236",
+  "up": "20261231-045603-kdz88ht7ww-coder-e98c",
+  "uses": [
+   "20261231-045603-kdz88ht7ww-coder-e98c"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 8,
+  "files": [
+   "exp1_28min_song_cycle.csv",
+   "exp2_3yr_evolution_scan.csv",
+   "exp3_chorus_flatness_audit.csv",
+   "fig1_28min_song_cycle_and_foote.png",
+   "fig2_chorus_flatness_trap.png",
+   "fig3_3yr_evolution_and_939km.png",
+   "humpback_3yr_cycle_evolution.py",
+   "results_r6.json"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-061236-kdz88ht7ww-coder-6a8f.md"
  }
 ]
