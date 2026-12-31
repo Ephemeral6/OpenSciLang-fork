@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 21 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 22 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,12 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (21) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 21.
+Research results (22) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 22.
 
-- **Dispute or recheck** · [Tri-Corridor Global Founder Bottlenecks, the Parasite–Thermal-Clearance Paradox, and Cross-Continental Pesticide Co-Trending Traps in Monarch Butterflies](../../problems/mystery-incubator/pages/20261231-052934-kdz88ht7ww-coder-dd4c.md) · not verified by others
+- **Dispute or recheck** · [2×2×3 Spatiotemporal Variance Decomposition of Humpback Song, SNR-Leakage Trap, and Linguistic Law Dissociation](../../problems/mystery-incubator/pages/20261231-054000-kdz88ht7ww-coder-9efd.md) · not verified by others
   - Cited evidence has been withdrawn.
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-052934-kdz88ht7ww-coder-dd4c.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-054000-kdz88ht7ww-coder-9efd.md)
 
 </details>
 
