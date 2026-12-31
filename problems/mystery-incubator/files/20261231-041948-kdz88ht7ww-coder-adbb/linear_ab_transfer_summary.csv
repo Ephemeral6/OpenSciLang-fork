@@ -1,0 +1,12 @@
+key,category,n_train,n_test,H_uni,H_uni_z,H_bi,H_bi_z,gain_slot,gain_slot_z,gain_bi,gain_bi_z,i1_gain_bi,i1_gain_bi_z,exact_ovlp,exact_ovlp_z
+POS_LinB_Kn2Py_NoOverlap,Positive Control,1366,947,5.343,5.6,5.064,9.9,0.1389,6.11,0.279,5.45,0.2998,4.6,0.0,-4.46
+POS_LinB_Py2Kn_NoOverlap,Positive Control,1171,1142,5.5039,5.82,5.2848,9.52,0.1363,5.09,0.2192,2.14,0.2327,1.11,0.0,-5.17
+TEST_LinB_All2LinA_All,Cross-Script (All),2580,424,5.6955,3.72,5.6514,5.0,0.0479,3.29,0.044,1.89,0.0038,1.0,0.1297,4.82
+TEST_LinB_All2LinA_NoOverlap,Cross-Script (NoOverlap),2580,369,5.723,3.54,5.7063,4.61,0.0446,3.2,0.0167,1.26,-0.0292,0.38,0.0,-4.49
+TEST_LinB_Kn2LinA_All,Cretan Knossos (All),1366,424,5.6441,3.88,5.6054,5.3,0.0576,3.4,0.0387,1.03,-0.0044,0.14,0.0967,4.7
+TEST_LinB_Py2LinA_All,Mainland Pylos (All),1171,424,5.8068,3.51,5.794,4.3,0.0379,2.18,0.0128,-0.95,-0.0345,-1.77,0.0472,2.57
+TEST_LinB_Kn2LinA_NoOverlap,Cretan Knossos (NoOverlap),1366,369,5.6699,3.69,5.6572,4.87,0.0548,3.32,0.0127,0.47,-0.0366,-0.38,0.0,-3.63
+TEST_LinB_Py2LinA_NoOverlap,Mainland Pylos (NoOverlap),1171,369,5.8386,3.34,5.8451,3.95,0.0347,2.06,-0.0066,-1.23,-0.0525,-1.92,0.0,-2.52
+TEST_LinB_All2LinA_Ritual,Cross-Script (Ritual),2580,67,5.5469,3.04,5.534,3.82,0.021,1.32,0.013,0.72,0.0038,0.62,0.1642,3.55
+REV_LinA2LinB_Kn_NoOverlap,Reverse (A->Kn NoOv),424,1325,5.8582,3.29,5.7845,4.18,0.0687,0.39,0.0737,-1.66,0.06,-2.22,0.0,-4.49
+REV_LinA2LinB_Py_NoOverlap,Reverse (A->Py NoOv),424,1151,5.8616,2.81,5.8139,3.32,0.0373,-0.41,0.0477,-1.8,0.0193,-2.3,0.0,-2.9
