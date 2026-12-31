@@ -1,0 +1,15 @@
+key,status,label,n_train,n_test,mean_len,vocab,gain_slot,gain_bi_fwd,gain_bi_bwd,gain_mix_over_slot,i1_gain_mix_over_slot,asym_bi_B_minus_F,slot_null_ms_mean,z_ms_vs_slot_null
+LinearB_Words_Kn2Py,Deciphered,Linear B Words (Kn->Py),2683,2112,3.78,87,0.2477,0.3306,0.3018,0.1558,0.2244,-0.0288,-0.0087,25.7
+LinearB_Words_Py2Kn,Deciphered,Linear B Words (Py->Kn),2513,2282,3.23,87,0.2174,0.1947,0.1855,0.0666,0.1038,-0.0092,-0.0059,38.16
+LinearB_Lines_Kn2Py,Deciphered,Linear B Unseg. Lines (Kn->Py),363,992,8.23,83,0.008,0.1112,0.0997,0.1689,0.1886,-0.0115,0.0081,25.52
+LinearB_Lines_Py2Kn,Deciphered,Linear B Unseg. Lines (Py->Kn),992,363,6.7,83,-0.0095,0.118,0.0935,0.2559,0.2879,-0.0245,0.0242,115.85
+UrIII_Seals_2Nippur,Deciphered,Ur III Sumerian Seals (->Nippur),353,263,8.99,384,0.0262,1.3819,1.3099,1.4194,1.5807,-0.072,0.075,38.41
+UrIII_Seals_2Umma,Deciphered,Ur III Sumerian Seals (->Umma),462,154,9.66,384,0.4349,1.8889,1.8843,1.4473,1.621,-0.0046,0.0019,78.55
+UrIII_Seals_L10_2Nippur,Deciphered,Ur III Seals L<=10 (->Nippur),256,201,7.78,327,0.0402,0.9458,0.9233,1.0352,1.1705,-0.0225,0.0283,39.18
+UrukIII_ProtoCuneiform,Semi-Deciph.,Uruk III Proto-Cuneiform,656,615,2.76,459,-0.0619,0.0649,0.0728,0.1302,0.1854,0.0079,0.0004,15.64
+LinearA_Words_HT2Oth,Undeciphered,Linear A Words (HT->Other),341,298,3.61,128,-0.0196,0.0328,0.0221,0.0427,0.0552,-0.0107,0.0219,1.72
+LinearA_Words_Oth2HT,Undeciphered,Linear A Words (Other->HT),316,323,2.91,128,-0.0006,-0.0323,-0.0333,0.0536,0.0647,-0.001,0.0073,6.91
+ProtoElamite_M,Undeciphered,Proto-Elamite M-Signs,1267,966,3.03,389,0.176,0.1689,0.1896,0.1012,0.1485,0.0207,-0.0025,7.2
+Indus_ICIT641,Undeciphered,Indus ICIT-641 (->MohD),1090,1035,5.01,641,0.3965,0.8473,0.9315,0.4889,0.6195,0.0842,-0.0305,140.38
+Indus_Canon229,Undeciphered,Indus Canonical-229 (->MohD),993,946,5.14,229,0.3628,0.6812,0.7564,0.3594,0.4514,0.0752,-0.0202,80.77
+Indus_Pottery,Undeciphered,Indus Pottery Graffiti (50/50),44,43,2.47,99,-0.8724,-0.98,-1.0039,0.1004,0.1975,-0.0239,,

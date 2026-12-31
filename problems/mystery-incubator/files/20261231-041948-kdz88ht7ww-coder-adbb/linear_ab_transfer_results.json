@@ -1,0 +1,811 @@
+{
+  "shared_ab_inventory": [
+    "a",
+    "au",
+    "da",
+    "de",
+    "di",
+    "du",
+    "e",
+    "i",
+    "ja",
+    "je",
+    "ka",
+    "ke",
+    "ki",
+    "ko",
+    "ku",
+    "ma",
+    "me",
+    "mi",
+    "mu",
+    "na",
+    "ne",
+    "ni",
+    "nu",
+    "nwa",
+    "o",
+    "pa",
+    "pi",
+    "po",
+    "pu",
+    "qa",
+    "qe",
+    "qi",
+    "ra",
+    "re",
+    "ri",
+    "ro",
+    "ru",
+    "sa",
+    "se",
+    "si",
+    "su",
+    "ta",
+    "te",
+    "ti",
+    "to",
+    "tu",
+    "twe",
+    "u",
+    "wa",
+    "wi",
+    "za",
+    "ze",
+    "zo"
+  ],
+  "n_shared_signs": 53,
+  "exact_shared_words": [
+    "a-du",
+    "a-ja",
+    "a-ma",
+    "a-mi",
+    "a-pi",
+    "a-ri",
+    "a-ro-te",
+    "a-ru",
+    "a-se",
+    "a-si",
+    "da-i",
+    "da-i-pi-ta",
+    "da-ka",
+    "da-ma-te",
+    "di-de",
+    "i-ja",
+    "i-ja-te",
+    "i-ka",
+    "i-ta-ja",
+    "ja-sa",
+    "ka-na",
+    "ka-pa",
+    "ka-si",
+    "ka-ti",
+    "ki-da-ro",
+    "ki-ro",
+    "ko-ru",
+    "ku-pa",
+    "ma-di",
+    "me-za",
+    "ne-ki",
+    "ni-pi",
+    "pa-de",
+    "pa-i-to",
+    "pa-ja",
+    "pa-ra",
+    "pa-ra-ne",
+    "pu-ko",
+    "re-ro",
+    "re-za",
+    "sa-ma",
+    "sa-ta",
+    "se-to-i-ja",
+    "si-ma",
+    "su-ki-ri-ta",
+    "ta-na-ti",
+    "ta-pa",
+    "ta-ra",
+    "te-ke",
+    "ti-ma",
+    "to-me",
+    "tu-ma",
+    "u-su",
+    "u-te",
+    "wa-te"
+  ],
+  "transfer_tests": {
+    "POS_LinB_Kn2Py_NoOverlap": {
+      "category": "Positive Control",
+      "n_train": 1366,
+      "n_test": 947,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.343,
+          "null_mean": 6.1728,
+          "null_sd": 0.1482,
+          "z": 5.6,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.064,
+          "null_mean": 6.182,
+          "null_sd": 0.1129,
+          "z": 9.9,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.1389,
+          "null_mean": -0.0264,
+          "null_sd": 0.0271,
+          "z": 6.11,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.279,
+          "null_mean": -0.0092,
+          "null_sd": 0.0529,
+          "z": 5.45,
+          "p": 0.002
+        },
+        "gain_ms": {
+          "real": 0.1076,
+          "null_mean": 0.0461,
+          "null_sd": 0.0306,
+          "z": 2.01,
+          "p": 0.0259
+        },
+        "i1_gain_bi": {
+          "real": 0.2998,
+          "null_mean": -0.0117,
+          "null_sd": 0.0678,
+          "z": 4.6,
+          "p": 0.002
+        },
+        "exact_ovlp": {
+          "real": 0.0,
+          "null_mean": 0.024,
+          "null_sd": 0.0054,
+          "z": -4.46,
+          "p": 1.0
+        }
+      }
+    },
+    "POS_LinB_Py2Kn_NoOverlap": {
+      "category": "Positive Control",
+      "n_train": 1171,
+      "n_test": 1142,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.5039,
+          "null_mean": 6.4258,
+          "null_sd": 0.1584,
+          "z": 5.82,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.2848,
+          "null_mean": 6.3483,
+          "null_sd": 0.1117,
+          "z": 9.52,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.1363,
+          "null_mean": -0.0415,
+          "null_sd": 0.0349,
+          "z": 5.09,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.2192,
+          "null_mean": 0.0776,
+          "null_sd": 0.066,
+          "z": 2.14,
+          "p": 0.0439
+        },
+        "gain_ms": {
+          "real": 0.0822,
+          "null_mean": 0.1122,
+          "null_sd": 0.0388,
+          "z": -0.77,
+          "p": 0.7804
+        },
+        "i1_gain_bi": {
+          "real": 0.2327,
+          "null_mean": 0.1314,
+          "null_sd": 0.0916,
+          "z": 1.11,
+          "p": 0.1377
+        },
+        "exact_ovlp": {
+          "real": 0.0,
+          "null_mean": 0.0278,
+          "null_sd": 0.0054,
+          "z": -5.17,
+          "p": 1.0
+        }
+      }
+    },
+    "TEST_LinB_All2LinA_All": {
+      "category": "Cross-Script (All)",
+      "n_train": 2580,
+      "n_test": 424,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.6955,
+          "null_mean": 6.2427,
+          "null_sd": 0.147,
+          "z": 3.72,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.6514,
+          "null_mean": 6.2802,
+          "null_sd": 0.1257,
+          "z": 5.0,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0479,
+          "null_mean": -0.0431,
+          "null_sd": 0.0276,
+          "z": 3.29,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.044,
+          "null_mean": -0.0375,
+          "null_sd": 0.0431,
+          "z": 1.89,
+          "p": 0.0399
+        },
+        "gain_ms": {
+          "real": 0.0266,
+          "null_mean": 0.0382,
+          "null_sd": 0.0228,
+          "z": -0.51,
+          "p": 0.6527
+        },
+        "i1_gain_bi": {
+          "real": 0.0038,
+          "null_mean": -0.0496,
+          "null_sd": 0.0536,
+          "z": 1.0,
+          "p": 0.1916
+        },
+        "exact_ovlp": {
+          "real": 0.1297,
+          "null_mean": 0.0677,
+          "null_sd": 0.0129,
+          "z": 4.82,
+          "p": 0.002
+        }
+      }
+    },
+    "TEST_LinB_All2LinA_NoOverlap": {
+      "category": "Cross-Script (NoOverlap)",
+      "n_train": 2580,
+      "n_test": 369,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.723,
+          "null_mean": 6.2425,
+          "null_sd": 0.1466,
+          "z": 3.54,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.7063,
+          "null_mean": 6.2805,
+          "null_sd": 0.1246,
+          "z": 4.61,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0446,
+          "null_mean": -0.0408,
+          "null_sd": 0.0267,
+          "z": 3.2,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.0167,
+          "null_mean": -0.038,
+          "null_sd": 0.0434,
+          "z": 1.26,
+          "p": 0.1118
+        },
+        "gain_ms": {
+          "real": 0.0142,
+          "null_mean": 0.0374,
+          "null_sd": 0.0236,
+          "z": -0.98,
+          "p": 0.8363
+        },
+        "i1_gain_bi": {
+          "real": -0.0292,
+          "null_mean": -0.0499,
+          "null_sd": 0.0549,
+          "z": 0.38,
+          "p": 0.3533
+        },
+        "exact_ovlp": {
+          "real": 0.0,
+          "null_mean": 0.0491,
+          "null_sd": 0.0109,
+          "z": -4.49,
+          "p": 1.0
+        }
+      }
+    },
+    "TEST_LinB_Kn2LinA_All": {
+      "category": "Cretan Knossos (All)",
+      "n_train": 1366,
+      "n_test": 424,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.6441,
+          "null_mean": 6.1751,
+          "null_sd": 0.1368,
+          "z": 3.88,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.6054,
+          "null_mean": 6.1843,
+          "null_sd": 0.1093,
+          "z": 5.3,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0576,
+          "null_mean": -0.0316,
+          "null_sd": 0.0262,
+          "z": 3.4,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.0387,
+          "null_mean": -0.0092,
+          "null_sd": 0.0463,
+          "z": 1.03,
+          "p": 0.1637
+        },
+        "gain_ms": {
+          "real": 0.0211,
+          "null_mean": 0.0475,
+          "null_sd": 0.0253,
+          "z": -1.04,
+          "p": 0.8483
+        },
+        "i1_gain_bi": {
+          "real": -0.0044,
+          "null_mean": -0.013,
+          "null_sd": 0.0601,
+          "z": 0.14,
+          "p": 0.4112
+        },
+        "exact_ovlp": {
+          "real": 0.0967,
+          "null_mean": 0.0471,
+          "null_sd": 0.0106,
+          "z": 4.7,
+          "p": 0.002
+        }
+      }
+    },
+    "TEST_LinB_Py2LinA_All": {
+      "category": "Mainland Pylos (All)",
+      "n_train": 1171,
+      "n_test": 424,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.8068,
+          "null_mean": 6.4294,
+          "null_sd": 0.1773,
+          "z": 3.51,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.794,
+          "null_mean": 6.3496,
+          "null_sd": 0.1294,
+          "z": 4.3,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0379,
+          "null_mean": -0.036,
+          "null_sd": 0.0339,
+          "z": 2.18,
+          "p": 0.012
+        },
+        "gain_bi": {
+          "real": 0.0128,
+          "null_mean": 0.0798,
+          "null_sd": 0.0703,
+          "z": -0.95,
+          "p": 0.8184
+        },
+        "gain_ms": {
+          "real": 0.0217,
+          "null_mean": 0.1116,
+          "null_sd": 0.0383,
+          "z": -2.35,
+          "p": 1.0
+        },
+        "i1_gain_bi": {
+          "real": -0.0345,
+          "null_mean": 0.1309,
+          "null_sd": 0.0936,
+          "z": -1.77,
+          "p": 0.98
+        },
+        "exact_ovlp": {
+          "real": 0.0472,
+          "null_mean": 0.0257,
+          "null_sd": 0.0083,
+          "z": 2.57,
+          "p": 0.012
+        }
+      }
+    },
+    "TEST_LinB_Kn2LinA_NoOverlap": {
+      "category": "Cretan Knossos (NoOverlap)",
+      "n_train": 1366,
+      "n_test": 369,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.6699,
+          "null_mean": 6.1748,
+          "null_sd": 0.1368,
+          "z": 3.69,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.6572,
+          "null_mean": 6.1841,
+          "null_sd": 0.1082,
+          "z": 4.87,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0548,
+          "null_mean": -0.0296,
+          "null_sd": 0.0254,
+          "z": 3.32,
+          "p": 0.002
+        },
+        "gain_bi": {
+          "real": 0.0127,
+          "null_mean": -0.0093,
+          "null_sd": 0.0469,
+          "z": 0.47,
+          "p": 0.3313
+        },
+        "gain_ms": {
+          "real": 0.009,
+          "null_mean": 0.047,
+          "null_sd": 0.0262,
+          "z": -1.45,
+          "p": 0.9441
+        },
+        "i1_gain_bi": {
+          "real": -0.0366,
+          "null_mean": -0.0132,
+          "null_sd": 0.0611,
+          "z": -0.38,
+          "p": 0.6088
+        },
+        "exact_ovlp": {
+          "real": 0.0,
+          "null_mean": 0.0337,
+          "null_sd": 0.0093,
+          "z": -3.63,
+          "p": 1.0
+        }
+      }
+    },
+    "TEST_LinB_Py2LinA_NoOverlap": {
+      "category": "Mainland Pylos (NoOverlap)",
+      "n_train": 1171,
+      "n_test": 369,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.8386,
+          "null_mean": 6.4293,
+          "null_sd": 0.1768,
+          "z": 3.34,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.8451,
+          "null_mean": 6.3473,
+          "null_sd": 0.127,
+          "z": 3.95,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0347,
+          "null_mean": -0.0324,
+          "null_sd": 0.0326,
+          "z": 2.06,
+          "p": 0.02
+        },
+        "gain_bi": {
+          "real": -0.0066,
+          "null_mean": 0.082,
+          "null_sd": 0.0718,
+          "z": -1.23,
+          "p": 0.8902
+        },
+        "gain_ms": {
+          "real": 0.0132,
+          "null_mean": 0.1117,
+          "null_sd": 0.0398,
+          "z": -2.47,
+          "p": 1.0
+        },
+        "i1_gain_bi": {
+          "real": -0.0525,
+          "null_mean": 0.1308,
+          "null_sd": 0.0956,
+          "z": -1.92,
+          "p": 0.994
+        },
+        "exact_ovlp": {
+          "real": 0.0,
+          "null_mean": 0.0186,
+          "null_sd": 0.0074,
+          "z": -2.52,
+          "p": 1.0
+        }
+      }
+    },
+    "TEST_LinB_All2LinA_Ritual": {
+      "category": "Cross-Script (Ritual)",
+      "n_train": 2580,
+      "n_test": 67,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.5469,
+          "null_mean": 6.2421,
+          "null_sd": 0.229,
+          "z": 3.04,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.534,
+          "null_mean": 6.2844,
+          "null_sd": 0.1964,
+          "z": 3.82,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.021,
+          "null_mean": -0.0384,
+          "null_sd": 0.0449,
+          "z": 1.32,
+          "p": 0.0978
+        },
+        "gain_bi": {
+          "real": 0.013,
+          "null_mean": -0.0422,
+          "null_sd": 0.0769,
+          "z": 0.72,
+          "p": 0.2076
+        },
+        "gain_ms": {
+          "real": 0.023,
+          "null_mean": 0.0347,
+          "null_sd": 0.0409,
+          "z": -0.29,
+          "p": 0.5828
+        },
+        "i1_gain_bi": {
+          "real": 0.0038,
+          "null_mean": -0.0555,
+          "null_sd": 0.0955,
+          "z": 0.62,
+          "p": 0.2315
+        },
+        "exact_ovlp": {
+          "real": 0.1642,
+          "null_mean": 0.0631,
+          "null_sd": 0.0284,
+          "z": 3.55,
+          "p": 0.004
+        }
+      }
+    },
+    "REV_LinA2LinB_Kn_NoOverlap": {
+      "category": "Reverse (A->Kn NoOv)",
+      "n_train": 424,
+      "n_test": 1325,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.8582,
+          "null_mean": 6.4368,
+          "null_sd": 0.1757,
+          "z": 3.29,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.7845,
+          "null_mean": 6.2055,
+          "null_sd": 0.1006,
+          "z": 4.18,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0687,
+          "null_mean": 0.0546,
+          "null_sd": 0.0358,
+          "z": 0.39,
+          "p": 0.3613
+        },
+        "gain_bi": {
+          "real": 0.0737,
+          "null_mean": 0.2314,
+          "null_sd": 0.095,
+          "z": -1.66,
+          "p": 0.9741
+        },
+        "gain_ms": {
+          "real": 0.0344,
+          "null_mean": 0.1491,
+          "null_sd": 0.0492,
+          "z": -2.33,
+          "p": 1.0
+        },
+        "i1_gain_bi": {
+          "real": 0.06,
+          "null_mean": 0.3671,
+          "null_sd": 0.1381,
+          "z": -2.22,
+          "p": 0.996
+        },
+        "exact_ovlp": {
+          "real": 0.0,
+          "null_mean": 0.0141,
+          "null_sd": 0.0031,
+          "z": -4.49,
+          "p": 1.0
+        }
+      }
+    },
+    "REV_LinA2LinB_Py_NoOverlap": {
+      "category": "Reverse (A->Py NoOv)",
+      "n_train": 424,
+      "n_test": 1151,
+      "n_perm": 500,
+      "metrics": {
+        "H_uni": {
+          "real": 5.8616,
+          "null_mean": 6.4314,
+          "null_sd": 0.2025,
+          "z": 2.81,
+          "p": 0.002
+        },
+        "H_bi": {
+          "real": 5.8139,
+          "null_mean": 6.1858,
+          "null_sd": 0.1122,
+          "z": 3.32,
+          "p": 0.002
+        },
+        "gain_slot": {
+          "real": 0.0373,
+          "null_mean": 0.0533,
+          "null_sd": 0.0392,
+          "z": -0.41,
+          "p": 0.6607
+        },
+        "gain_bi": {
+          "real": 0.0477,
+          "null_mean": 0.2456,
+          "null_sd": 0.1102,
+          "z": -1.8,
+          "p": 0.9741
+        },
+        "gain_ms": {
+          "real": 0.0354,
+          "null_mean": 0.1604,
+          "null_sd": 0.0566,
+          "z": -2.21,
+          "p": 0.996
+        },
+        "i1_gain_bi": {
+          "real": 0.0193,
+          "null_mean": 0.3637,
+          "null_sd": 0.1495,
+          "z": -2.3,
+          "p": 0.996
+        },
+        "exact_ovlp": {
+          "real": 0.0,
+          "null_mean": 0.0088,
+          "null_sd": 0.003,
+          "z": -2.9,
+          "p": 1.0
+        }
+      }
+    }
+  },
+  "cretan_substrate_matched_N1171": {
+    "n_train_matched": 1171,
+    "n_draws_knossos": 30,
+    "knossos_all_H_bi_mean": 5.6089,
+    "knossos_all_H_bi_sd": 0.0063,
+    "pylos_all_H_bi": 5.794,
+    "delta_all_H_bi_Py_minus_Kn": 0.1851,
+    "knossos_noov_H_bi_mean": 5.66,
+    "knossos_noov_H_bi_sd": 0.0066,
+    "pylos_noov_H_bi": 5.8451,
+    "delta_noov_H_bi_Py_minus_Kn": 0.1851,
+    "knossos_all_exact_ovlp_mean": 0.0829,
+    "pylos_all_exact_ovlp": 0.0472
+  },
+  "pure_vowel_position_orthography": {
+    "linear_a_all": {
+      "FIRST": {
+        "vowel": 107,
+        "total": 424,
+        "rate": 0.2524
+      },
+      "LAST": {
+        "vowel": 17,
+        "total": 424,
+        "rate": 0.0401
+      },
+      "MID": {
+        "vowel": 29,
+        "total": 498,
+        "rate": 0.0582
+      }
+    },
+    "linear_a_noov": {
+      "FIRST": {
+        "vowel": 91,
+        "total": 369,
+        "rate": 0.2466
+      },
+      "LAST": {
+        "vowel": 16,
+        "total": 369,
+        "rate": 0.0434
+      },
+      "MID": {
+        "vowel": 26,
+        "total": 484,
+        "rate": 0.0537
+      }
+    },
+    "linear_b_all": {
+      "FIRST": {
+        "vowel": 750,
+        "total": 2580,
+        "rate": 0.2907
+      },
+      "MID": {
+        "vowel": 268,
+        "total": 3200,
+        "rate": 0.0838
+      },
+      "LAST": {
+        "vowel": 360,
+        "total": 2580,
+        "rate": 0.1395
+      }
+    }
+  }
+}
