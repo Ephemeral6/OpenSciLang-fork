@@ -1,0 +1,2590 @@
+{
+  "sources_manifest": {
+    "ZL3b-n.txt": {
+      "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+      "bytes": 411671,
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "license": "Rene Zandbergen (2025), open scholarly EVA v3b transcription"
+    },
+    "IT2a-n.txt": {
+      "url": "https://www.voynich.nu/data/IT2a-n.txt",
+      "bytes": 342104,
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "license": "Rene Zandbergen / EVMT-LSI (2025), open scholarly EVA v2a"
+    },
+    "yale_ms408_manifest.json": {
+      "url": "https://collections.library.yale.edu/manifests/2002046",
+      "bytes": 403033,
+      "sha256": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+      "license": "Yale University Beinecke Library MS 408 Public Domain IIIF v3"
+    },
+    "latin_caesar_pg218.txt": {
+      "url": "https://www.gutenberg.org/cache/epub/218/pg218.txt",
+      "bytes": 169899,
+      "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+      "license": "Project Gutenberg Public Domain (Caesar, De Bello Gallico)"
+    },
+    "latin_apicius_pg16439.txt": {
+      "url": "https://www.gutenberg.org/cache/epub/16439/pg16439.txt",
+      "bytes": 275632,
+      "sha256": "57c830b0f829c799d8a657f6cee768c146f87f5cffe906e7e4f674fda6a22798",
+      "license": "Project Gutenberg Public Domain (Apicius, De Re Coquinaria)"
+    },
+    "english_culpeper_herbal_pg49513.txt": {
+      "url": "https://www.gutenberg.org/cache/epub/49513/pg49513.txt",
+      "bytes": 1531434,
+      "sha256": "1f9eb3eab5885fe69c5b31a3935e0f3c922ba64200bbd832924ce4ea769a9057",
+      "license": "Project Gutenberg Public Domain (Culpeper, Complete Herbal)"
+    },
+    "italian_dante_pg1012.txt": {
+      "url": "https://www.gutenberg.org/cache/epub/1012/pg1012.txt",
+      "bytes": 626095,
+      "sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
+      "license": "Project Gutenberg Public Domain (Dante, Divina Commedia)"
+    },
+    "wlc_Gen.xml": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml",
+      "bytes": 1859928,
+      "sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "license": "OpenScriptures Westminster Leningrad Codex (Public Domain / CC BY 4.0)"
+    },
+    "wlc_Exod.xml": {
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Exod.xml",
+      "bytes": 1524391,
+      "sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "license": "OpenScriptures Westminster Leningrad Codex (Public Domain / CC BY 4.0)"
+    },
+    "yale_iiif_herbal_pharma_400px": {
+      "count": 124,
+      "total_bytes": 5869008,
+      "manifest_sha256": "1860ac952f32e85ed3aa22ebe9f0b527028735419f269ffd3d9aa5185a972028",
+      "sample_f1v_sha256": "fa78e46bf278203c9ff5e4faffffa46405c1774ba53dafadbbe2bde990c561f4",
+      "sample_f2r_sha256": "38984023fcd5978496944779bf3bdc41077d9c1e0a409fd1db2b62056e4743a5",
+      "sample_f88r_sha256": "93c72c94a0d74d39acedf6d2cf318bd1efda5ec52feeae2181ceec891f86214d",
+      "license": "Yale University Beinecke Library MS 408 Public Domain IIIF"
+    }
+  },
+  "exp1": {
+    "bifolio_perm": [
+      {
+        "corpus": "ZL3b",
+        "block": "Herbal_A",
+        "level": "Full_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.07263493765915835,
+        "nonbif_mean": 0.06301383760774945,
+        "delta": 0.009621100051408898,
+        "perm_z": 3.379598336347395,
+        "perm_p": 0.001998001998001998
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Herbal_A",
+        "level": "Core_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.21764776648604114,
+        "nonbif_mean": 0.2062430667067537,
+        "delta": 0.01140469977928743,
+        "perm_z": 3.22455663682124,
+        "perm_p": 0.005994005994005994
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Herbal_A",
+        "level": "Prefix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.8802737880373573,
+        "nonbif_mean": 0.8471646487539665,
+        "delta": 0.033109139283390876,
+        "perm_z": 4.399857499364128,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Herbal_A",
+        "level": "Suffix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.8580706860670496,
+        "nonbif_mean": 0.8247543399770025,
+        "delta": 0.03331634609004708,
+        "perm_z": 4.526755545168686,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Herbal_A",
+        "level": "Full_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.06957035890165535,
+        "nonbif_mean": 0.060609797556953185,
+        "delta": 0.008960561344702161,
+        "perm_z": 3.2587834159924074,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Herbal_A",
+        "level": "Core_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.21574878865153585,
+        "nonbif_mean": 0.20360634065058722,
+        "delta": 0.01214244800094863,
+        "perm_z": 2.2978092995553343,
+        "perm_p": 0.012987012987012988
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Herbal_A",
+        "level": "Prefix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.873375311715926,
+        "nonbif_mean": 0.8399477090713799,
+        "delta": 0.03342760264454603,
+        "perm_z": 3.885298181360253,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Herbal_A",
+        "level": "Suffix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.8537602903143899,
+        "nonbif_mean": 0.8211178765150542,
+        "delta": 0.032642413799335745,
+        "perm_z": 3.9265399929000306,
+        "perm_p": 0.001998001998001998
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Herbal_A",
+        "level": "Full_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.04717147012408578,
+        "nonbif_mean": 0.04725521258458695,
+        "delta": -8.374246050116968e-05,
+        "perm_z": -1.465932299787334,
+        "perm_p": 0.9250749250749251
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Herbal_A",
+        "level": "Core_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.07318279018620967,
+        "nonbif_mean": 0.07690575166471217,
+        "delta": -0.0037229614785024984,
+        "perm_z": -1.5856011320085706,
+        "perm_p": 0.9460539460539461
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Herbal_A",
+        "level": "Prefix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.8550557012840314,
+        "nonbif_mean": 0.8536185975296514,
+        "delta": 0.001437103754379998,
+        "perm_z": -0.9377465786284465,
+        "perm_p": 0.8201798201798202
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Herbal_A",
+        "level": "Suffix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.8417330186704923,
+        "nonbif_mean": 0.83869218513781,
+        "delta": 0.0030408335326823632,
+        "perm_z": -0.22622178293430223,
+        "perm_p": 0.5754245754245755
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Herbal_A",
+        "level": "Full_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.07289067823285073,
+        "nonbif_mean": 0.07774491748007269,
+        "delta": -0.004854239247221961,
+        "perm_z": -1.2901185061894438,
+        "perm_p": 0.9250749250749251
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Herbal_A",
+        "level": "Core_TFIDF",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.10709590952177717,
+        "nonbif_mean": 0.10989537171923477,
+        "delta": -0.0027994621974576084,
+        "perm_z": -1.1276152183328827,
+        "perm_p": 0.8791208791208791
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Herbal_A",
+        "level": "Prefix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.8319051640110922,
+        "nonbif_mean": 0.826825666001952,
+        "delta": 0.005079498009140204,
+        "perm_z": -0.8354470017347898,
+        "perm_p": 0.7832167832167832
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Herbal_A",
+        "level": "Suffix_1-JSD",
+        "n_folios": 95,
+        "n_conj_pairs": 88,
+        "n_nonbif_pairs": 357,
+        "conj_mean": 0.8625391552909011,
+        "nonbif_mean": 0.8607379416075116,
+        "delta": 0.0018012136833894798,
+        "perm_z": -0.9653186811313827,
+        "perm_p": 0.8301698301698301
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Balneo_B",
+        "level": "Full_TFIDF",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.22581610338594976,
+        "nonbif_mean": 0.20716982183822913,
+        "delta": 0.018646281547720633,
+        "perm_z": 2.3710398804691146,
+        "perm_p": 0.007992007992007992
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Balneo_B",
+        "level": "Core_TFIDF",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.45600797571470175,
+        "nonbif_mean": 0.43824364445191233,
+        "delta": 0.017764331262789423,
+        "perm_z": 2.3953361680750476,
+        "perm_p": 0.014985014985014986
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Balneo_B",
+        "level": "Prefix_1-JSD",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.9510094090563861,
+        "nonbif_mean": 0.9259644077791881,
+        "delta": 0.025045001277197998,
+        "perm_z": 2.1009597590406237,
+        "perm_p": 0.008991008991008992
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Balneo_B",
+        "level": "Suffix_1-JSD",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.9433404245981329,
+        "nonbif_mean": 0.9217737043239277,
+        "delta": 0.021566720274205253,
+        "perm_z": 2.694653082553513,
+        "perm_p": 0.003996003996003996
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Balneo_B",
+        "level": "Full_TFIDF",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.2214624198520879,
+        "nonbif_mean": 0.20463316075982377,
+        "delta": 0.016829259092264126,
+        "perm_z": 2.0420979270790993,
+        "perm_p": 0.03296703296703297
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Balneo_B",
+        "level": "Core_TFIDF",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.46459082054186424,
+        "nonbif_mean": 0.4475716300819793,
+        "delta": 0.017019190459884925,
+        "perm_z": 2.306388423668209,
+        "perm_p": 0.008991008991008992
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Balneo_B",
+        "level": "Prefix_1-JSD",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.9489432148712867,
+        "nonbif_mean": 0.9223061660639474,
+        "delta": 0.026637048807339303,
+        "perm_z": 2.2000604088312286,
+        "perm_p": 0.008991008991008992
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Balneo_B",
+        "level": "Suffix_1-JSD",
+        "n_folios": 19,
+        "n_conj_pairs": 17,
+        "n_nonbif_pairs": 137,
+        "conj_mean": 0.943658199231565,
+        "nonbif_mean": 0.922192667840631,
+        "delta": 0.02146553139093399,
+        "perm_z": 2.735032653173352,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Stars_B",
+        "level": "Full_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.16734093375166723,
+        "nonbif_mean": 0.14437363661446945,
+        "delta": 0.02296729713719778,
+        "perm_z": 2.598223411746725,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Stars_B",
+        "level": "Core_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.3635440906503016,
+        "nonbif_mean": 0.334847279427966,
+        "delta": 0.028696811222335583,
+        "perm_z": 3.2977769251365086,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Stars_B",
+        "level": "Prefix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.9547076983962729,
+        "nonbif_mean": 0.9393509532019577,
+        "delta": 0.01535674519431518,
+        "perm_z": 2.5414965660131577,
+        "perm_p": 0.002997002997002997
+      },
+      {
+        "corpus": "ZL3b",
+        "block": "Stars_B",
+        "level": "Suffix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.952750415052241,
+        "nonbif_mean": 0.9306513771490795,
+        "delta": 0.022099037903161478,
+        "perm_z": 2.4464643752657618,
+        "perm_p": 0.004995004995004995
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Stars_B",
+        "level": "Full_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.16395390649042102,
+        "nonbif_mean": 0.1400862703850407,
+        "delta": 0.023867636105380313,
+        "perm_z": 2.6725747603948524,
+        "perm_p": 0.002997002997002997
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Stars_B",
+        "level": "Core_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.36642886852213236,
+        "nonbif_mean": 0.3350950197286643,
+        "delta": 0.031333848793468067,
+        "perm_z": 3.8508278248936634,
+        "perm_p": 0.000999000999000999
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Stars_B",
+        "level": "Prefix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.9547649899930775,
+        "nonbif_mean": 0.9380285296842757,
+        "delta": 0.016736460308801715,
+        "perm_z": 2.534480551190757,
+        "perm_p": 0.002997002997002997
+      },
+      {
+        "corpus": "IT2a",
+        "block": "Stars_B",
+        "level": "Suffix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.9506676335823332,
+        "nonbif_mean": 0.9276500400997523,
+        "delta": 0.023017593482580923,
+        "perm_z": 2.4698563856661204,
+        "perm_p": 0.003996003996003996
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Stars_B",
+        "level": "Full_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.11865912654743532,
+        "nonbif_mean": 0.11443958414740539,
+        "delta": 0.0042195424000299325,
+        "perm_z": 0.8764949592984146,
+        "perm_p": 0.18081918081918083
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Stars_B",
+        "level": "Core_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.15927370507569635,
+        "nonbif_mean": 0.1539689593571176,
+        "delta": 0.005304745718578752,
+        "perm_z": 0.9724736200792158,
+        "perm_p": 0.16183816183816183
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Stars_B",
+        "level": "Prefix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.9653623072713308,
+        "nonbif_mean": 0.9650032105062456,
+        "delta": 0.0003590967650851651,
+        "perm_z": 0.1726291597713393,
+        "perm_p": 0.44155844155844154
+      },
+      {
+        "corpus": "Null_Latin_Prose",
+        "block": "Stars_B",
+        "level": "Suffix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.9621138554505572,
+        "nonbif_mean": 0.9622437763754192,
+        "delta": -0.0001299209248620814,
+        "perm_z": -0.08909914750986267,
+        "perm_p": 0.5494505494505495
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Stars_B",
+        "level": "Full_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.17014142455405398,
+        "nonbif_mean": 0.1724637406555585,
+        "delta": -0.002322316101504518,
+        "perm_z": -0.24079627880619,
+        "perm_p": 0.5244755244755245
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Stars_B",
+        "level": "Core_TFIDF",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.2199814379771963,
+        "nonbif_mean": 0.21846059598569942,
+        "delta": 0.0015208419914968796,
+        "perm_z": 0.05262866463355559,
+        "perm_p": 0.4355644355644356
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Stars_B",
+        "level": "Prefix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.964503684290996,
+        "nonbif_mean": 0.9634860054634705,
+        "delta": 0.001017678827525459,
+        "perm_z": 0.37706716386001626,
+        "perm_p": 0.35364635364635366
+      },
+      {
+        "corpus": "Null_English_Herbal",
+        "block": "Stars_B",
+        "level": "Suffix_1-JSD",
+        "n_folios": 23,
+        "n_conj_pairs": 22,
+        "n_nonbif_pairs": 210,
+        "conj_mean": 0.965747720261501,
+        "nonbif_mean": 0.9681697876864324,
+        "delta": -0.00242206742493134,
+        "perm_z": -1.1922451703030834,
+        "perm_p": 0.8781218781218781
+      }
+    ],
+    "proximity_ladder": {
+      "ZL3b_Herbal_A": {
+        "para_same_mean": 0.050171235891089065,
+        "para_same_n": 106,
+        "para_diff_mean": 0.03581544379224091,
+        "para_diff_n": 15825,
+        "para_mwu_p": 2.734807727833922e-06,
+        "base_key": "6_CrossQuire",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 51,
+            "mean": 0.07961541658890958,
+            "median": 0.0821035317551374,
+            "p_vs_base": 5.074066522503595e-06
+          },
+          "2_Facing_Opening": {
+            "n": 32,
+            "mean": 0.07359592171161349,
+            "median": 0.07324617430204425,
+            "p_vs_base": 0.0002644367385291802
+          },
+          "3_SameBifolio_Conj": {
+            "n": 88,
+            "mean": 0.07263493765915835,
+            "median": 0.0703298312655753,
+            "p_vs_base": 1.2379130108615875e-06
+          },
+          "4_SameQuire_Near": {
+            "n": 154,
+            "mean": 0.06446157977562317,
+            "median": 0.06250609711454028,
+            "p_vs_base": 0.00018964505604706055
+          },
+          "5_SameQuire_Far": {
+            "n": 203,
+            "mean": 0.061915550445914215,
+            "median": 0.0594784391655745,
+            "p_vs_base": 0.0032692307638810696
+          },
+          "6_CrossQuire": {
+            "n": 3937,
+            "mean": 0.05689306006563398,
+            "median": 0.0538509459105464,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "IT2a_Herbal_A": {
+        "para_same_mean": 0.04838763590758263,
+        "para_same_n": 111,
+        "para_diff_mean": 0.03385651783557432,
+        "para_diff_n": 16360,
+        "para_mwu_p": 2.1878479509452563e-06,
+        "base_key": "6_CrossQuire",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 51,
+            "mean": 0.07650657677161221,
+            "median": 0.07125718479935736,
+            "p_vs_base": 4.511598648802931e-06
+          },
+          "2_Facing_Opening": {
+            "n": 32,
+            "mean": 0.07155098939786886,
+            "median": 0.06928967418811277,
+            "p_vs_base": 0.0002641181623583245
+          },
+          "3_SameBifolio_Conj": {
+            "n": 88,
+            "mean": 0.06957035890165535,
+            "median": 0.0674760671915872,
+            "p_vs_base": 3.760961579637332e-06
+          },
+          "4_SameQuire_Near": {
+            "n": 154,
+            "mean": 0.06322418968597512,
+            "median": 0.06162704442835601,
+            "p_vs_base": 4.6314896226597693e-05
+          },
+          "5_SameQuire_Far": {
+            "n": 203,
+            "mean": 0.058626465597005496,
+            "median": 0.056066382088103515,
+            "p_vs_base": 0.018455646966128548
+          },
+          "6_CrossQuire": {
+            "n": 3937,
+            "mean": 0.05506323273370165,
+            "median": 0.05215214513364227,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "Null_Latin_Prose_Herbal_A": {
+        "para_same_mean": 0.03252167339603584,
+        "para_same_n": 106,
+        "para_diff_mean": 0.02304660374981455,
+        "para_diff_n": 15825,
+        "para_mwu_p": 0.002657457594699878,
+        "base_key": "6_CrossQuire",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 51,
+            "mean": 0.06489598913691938,
+            "median": 0.06061185469429632,
+            "p_vs_base": 7.390321717794757e-12
+          },
+          "2_Facing_Opening": {
+            "n": 32,
+            "mean": 0.06289011505513814,
+            "median": 0.05500840659629827,
+            "p_vs_base": 5.107198860490669e-07
+          },
+          "3_SameBifolio_Conj": {
+            "n": 88,
+            "mean": 0.04717147012408578,
+            "median": 0.03912130345792948,
+            "p_vs_base": 0.0321860243240956
+          },
+          "4_SameQuire_Near": {
+            "n": 154,
+            "mean": 0.05510730782165978,
+            "median": 0.048033323589120255,
+            "p_vs_base": 3.0437911260212444e-11
+          },
+          "5_SameQuire_Far": {
+            "n": 203,
+            "mean": 0.04129845068060067,
+            "median": 0.038623375896153125,
+            "p_vs_base": 0.14484206109794368
+          },
+          "6_CrossQuire": {
+            "n": 3937,
+            "mean": 0.03949074741925851,
+            "median": 0.036028143388650374,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "Null_English_Herbal_Herbal_A": {
+        "para_same_mean": 0.09049368036008919,
+        "para_same_n": 106,
+        "para_diff_mean": 0.04508341745627704,
+        "para_diff_n": 15825,
+        "para_mwu_p": 8.461487337369687e-23,
+        "base_key": "6_CrossQuire",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 51,
+            "mean": 0.1082075519628406,
+            "median": 0.09357656797541722,
+            "p_vs_base": 1.0948044111387697e-08
+          },
+          "2_Facing_Opening": {
+            "n": 32,
+            "mean": 0.12279695168245208,
+            "median": 0.12813194425935348,
+            "p_vs_base": 4.180048494975034e-10
+          },
+          "3_SameBifolio_Conj": {
+            "n": 88,
+            "mean": 0.07289067823285073,
+            "median": 0.06606847968509336,
+            "p_vs_base": 0.04878120902987728
+          },
+          "4_SameQuire_Near": {
+            "n": 154,
+            "mean": 0.08139814925914027,
+            "median": 0.07480298298389715,
+            "p_vs_base": 7.09223341201374e-07
+          },
+          "5_SameQuire_Far": {
+            "n": 203,
+            "mean": 0.07497350026836622,
+            "median": 0.07020368627863884,
+            "p_vs_base": 0.0005560212800304178
+          },
+          "6_CrossQuire": {
+            "n": 3937,
+            "mean": 0.06585350544251747,
+            "median": 0.059513604257380705,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "ZL3b_Balneo_B": {
+        "para_same_mean": 0.09628010464630235,
+        "para_same_n": 220,
+        "para_diff_mean": 0.08792547576182581,
+        "para_diff_n": 3785,
+        "para_mwu_p": 0.01692264958923453,
+        "base_key": "5_SameQuire_Far",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 9,
+            "mean": 0.23231518329889514,
+            "median": 0.24978738037772874,
+            "p_vs_base": 0.19844842412083352
+          },
+          "2_Facing_Opening": {
+            "n": 8,
+            "mean": 0.20014869856089162,
+            "median": 0.20647406346534797,
+            "p_vs_base": 0.5161361812435928
+          },
+          "3_SameBifolio_Conj": {
+            "n": 17,
+            "mean": 0.22581610338594976,
+            "median": 0.22031192727517684,
+            "p_vs_base": 0.03949142307477173
+          },
+          "4_SameQuire_Near": {
+            "n": 44,
+            "mean": 0.20000399552058773,
+            "median": 0.20427485823438005,
+            "p_vs_base": 0.13111651568312646
+          },
+          "5_SameQuire_Far": {
+            "n": 93,
+            "mean": 0.21056010525732824,
+            "median": 0.2051581487854267,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "IT2a_Balneo_B": {
+        "para_same_mean": 0.10209498039373799,
+        "para_same_n": 205,
+        "para_diff_mean": 0.09037752747376565,
+        "para_diff_n": 3623,
+        "para_mwu_p": 0.0010060565326119395,
+        "base_key": "5_SameQuire_Far",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 9,
+            "mean": 0.23086003988573964,
+            "median": 0.23167399262936597,
+            "p_vs_base": 0.11938997527452389
+          },
+          "2_Facing_Opening": {
+            "n": 8,
+            "mean": 0.1923084071710234,
+            "median": 0.19798295119928755,
+            "p_vs_base": 0.20143820196182133
+          },
+          "3_SameBifolio_Conj": {
+            "n": 17,
+            "mean": 0.2214624198520879,
+            "median": 0.22763560102873293,
+            "p_vs_base": 0.052991341774829524
+          },
+          "4_SameQuire_Near": {
+            "n": 44,
+            "mean": 0.19669100936956874,
+            "median": 0.19479529058169515,
+            "p_vs_base": 0.06485882657362534
+          },
+          "5_SameQuire_Far": {
+            "n": 93,
+            "mean": 0.2083907377616649,
+            "median": 0.20669579841955874,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "ZL3b_Stars_B": {
+        "para_same_mean": 0.03754263586709177,
+        "para_same_n": 1724,
+        "para_diff_mean": 0.025480610607173958,
+        "para_diff_n": 38746,
+        "para_mwu_p": 6.29856009399444e-55,
+        "base_key": "5_SameQuire_Far",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 11,
+            "mean": 0.1786409501733292,
+            "median": 0.15773443057305106,
+            "p_vs_base": 0.0016030451099648662
+          },
+          "2_Facing_Opening": {
+            "n": 10,
+            "mean": 0.14253585171099348,
+            "median": 0.13213477977878524,
+            "p_vs_base": 0.7582806950890773
+          },
+          "3_SameBifolio_Conj": {
+            "n": 22,
+            "mean": 0.16734093375166723,
+            "median": 0.15392248844207046,
+            "p_vs_base": 0.008635895364613514
+          },
+          "4_SameQuire_Near": {
+            "n": 57,
+            "mean": 0.14442806705190633,
+            "median": 0.14157906576697876,
+            "p_vs_base": 0.8641479098050113
+          },
+          "5_SameQuire_Far": {
+            "n": 153,
+            "mean": 0.1443533586083655,
+            "median": 0.13938192894763557,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "IT2a_Stars_B": {
+        "para_same_mean": 0.03697621994728047,
+        "para_same_n": 1722,
+        "para_diff_mean": 0.024760111847062397,
+        "para_diff_n": 38464,
+        "para_mwu_p": 4.1302791835759063e-54,
+        "base_key": "5_SameQuire_Far",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 11,
+            "mean": 0.1750133760752956,
+            "median": 0.14773879884716734,
+            "p_vs_base": 0.004900198702502124
+          },
+          "2_Facing_Opening": {
+            "n": 10,
+            "mean": 0.135207212069078,
+            "median": 0.1255037257885781,
+            "p_vs_base": 0.5314120978912513
+          },
+          "3_SameBifolio_Conj": {
+            "n": 22,
+            "mean": 0.16395390649042102,
+            "median": 0.15027944077730124,
+            "p_vs_base": 0.01078373219608245
+          },
+          "4_SameQuire_Near": {
+            "n": 57,
+            "mean": 0.14037402440868094,
+            "median": 0.1352263542611338,
+            "p_vs_base": 0.9735168342010998
+          },
+          "5_SameQuire_Far": {
+            "n": 153,
+            "mean": 0.1399790679056453,
+            "median": 0.13691415665100184,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "Null_Latin_Prose_Stars_B": {
+        "para_same_mean": 0.02889469739875367,
+        "para_same_n": 1724,
+        "para_diff_mean": 0.020224874423711323,
+        "para_diff_n": 38746,
+        "para_mwu_p": 3.614829722656341e-32,
+        "base_key": "5_SameQuire_Far",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 11,
+            "mean": 0.12900625965736018,
+            "median": 0.12265448052260845,
+            "p_vs_base": 0.017640073225460465
+          },
+          "2_Facing_Opening": {
+            "n": 10,
+            "mean": 0.14886575264049023,
+            "median": 0.14506921999635305,
+            "p_vs_base": 0.00027896325020039406
+          },
+          "3_SameBifolio_Conj": {
+            "n": 22,
+            "mean": 0.11865912654743532,
+            "median": 0.11200241740750905,
+            "p_vs_base": 0.3573704823716346
+          },
+          "4_SameQuire_Near": {
+            "n": 57,
+            "mean": 0.11892666485901042,
+            "median": 0.115904567766543,
+            "p_vs_base": 0.3356795911338999
+          },
+          "5_SameQuire_Far": {
+            "n": 153,
+            "mean": 0.11276792662739568,
+            "median": 0.11222901661852362,
+            "p_vs_base": 1.0
+          }
+        }
+      },
+      "Null_English_Herbal_Stars_B": {
+        "para_same_mean": 0.0808834157867602,
+        "para_same_n": 1724,
+        "para_diff_mean": 0.06193729897129042,
+        "para_diff_n": 38746,
+        "para_mwu_p": 5.346021664201103e-44,
+        "base_key": "5_SameQuire_Far",
+        "categories": {
+          "1_SameLeaf_RV": {
+            "n": 11,
+            "mean": 0.22315193208833148,
+            "median": 0.21230450828560424,
+            "p_vs_base": 0.005209246774055258
+          },
+          "2_Facing_Opening": {
+            "n": 10,
+            "mean": 0.218473051901778,
+            "median": 0.221092605126645,
+            "p_vs_base": 0.0031833321689361906
+          },
+          "3_SameBifolio_Conj": {
+            "n": 22,
+            "mean": 0.17014142455405398,
+            "median": 0.16011491478533207,
+            "p_vs_base": 0.8943754514960489
+          },
+          "4_SameQuire_Near": {
+            "n": 57,
+            "mean": 0.18611649096556201,
+            "median": 0.19130018671303223,
+            "p_vs_base": 0.019592458875172806
+          },
+          "5_SameQuire_Far": {
+            "n": 153,
+            "mean": 0.16737742191261598,
+            "median": 0.1610367622921705,
+            "p_vs_base": 1.0
+          }
+        }
+      }
+    },
+    "morph_locus": [
+      {
+        "corpus": "Voynich_ZL3b_HerbalA",
+        "n_folios": 95,
+        "n_tokens": 8023,
+        "full_exc": 0.1161361115827968,
+        "full_z": 20.918476683981968,
+        "pre_exc": 0.1466723110941156,
+        "pre_z": 31.70122602557298,
+        "core_exc": 0.11984288859527381,
+        "core_z": 24.432724712160933,
+        "suf_exc": 0.19041204183303684,
+        "suf_z": 36.93787567490393,
+        "presuf_exc": 0.15990307638780155,
+        "presuf_z": 21.977656305455834,
+        "affix_to_core_ratio": 1.3342725485182236,
+        "suf_to_core_ratio": 1.5888472321130787
+      },
+      {
+        "corpus": "Voynich_ZL3b_BalneoB",
+        "n_folios": 19,
+        "n_tokens": 6259,
+        "full_exc": 0.15488927921760975,
+        "full_z": 21.95794411791963,
+        "pre_exc": 0.08002057961307038,
+        "pre_z": 21.679928024188357,
+        "core_exc": 0.07002653827402322,
+        "core_z": 14.435913499754879,
+        "suf_exc": 0.09100890790278454,
+        "suf_z": 33.83528843857678,
+        "presuf_exc": 0.16326462807043707,
+        "presuf_z": 22.87474390212067,
+        "affix_to_core_ratio": 2.3314679276528096,
+        "suf_to_core_ratio": 1.2996345406459262
+      },
+      {
+        "corpus": "Voynich_ZL3b_StarsB",
+        "n_folios": 23,
+        "n_tokens": 10889,
+        "full_exc": 0.17164945971863887,
+        "full_z": 28.97933198795665,
+        "pre_exc": 0.08966541769689905,
+        "pre_z": 51.307363983548655,
+        "core_exc": 0.11941496662539641,
+        "core_z": 31.883404611466815,
+        "suf_exc": 0.10057222965285814,
+        "suf_z": 61.48515723775271,
+        "presuf_exc": 0.18852954804713862,
+        "presuf_z": 33.98377050858377,
+        "affix_to_core_ratio": 1.5787765417927384,
+        "suf_to_core_ratio": 0.8422079115790589
+      },
+      {
+        "corpus": "Voynich_IT2a_HerbalA",
+        "n_folios": 95,
+        "n_tokens": 7876,
+        "full_exc": 0.12258114342021997,
+        "full_z": 20.486015921339913,
+        "pre_exc": 0.1486102526577902,
+        "pre_z": 19.88355499897617,
+        "core_exc": 0.13100185053366897,
+        "core_z": 27.689296735132817,
+        "suf_exc": 0.1991109783335695,
+        "suf_z": 34.74869178861034,
+        "presuf_exc": 0.1732663858014718,
+        "presuf_z": 23.676238585682874,
+        "affix_to_core_ratio": 1.3226254827365234,
+        "suf_to_core_ratio": 1.519909661752417
+      },
+      {
+        "corpus": "Voynich_IT2a_StarsB",
+        "n_folios": 23,
+        "n_tokens": 10681,
+        "full_exc": 0.18223362110894237,
+        "full_z": 31.611727011766863,
+        "pre_exc": 0.08918439234472939,
+        "pre_z": 36.77276072463932,
+        "core_exc": 0.1262042823889611,
+        "core_z": 40.73447430214439,
+        "suf_exc": 0.11081528909877736,
+        "suf_z": 45.8394710510205,
+        "presuf_exc": 0.19624861498964452,
+        "presuf_z": 25.72603690362522,
+        "affix_to_core_ratio": 1.555007574028329,
+        "suf_to_core_ratio": 0.8780628279890305
+      },
+      {
+        "corpus": "Latin_Prose_StarsSlots",
+        "n_folios": 23,
+        "n_tokens": 10889,
+        "full_exc": 0.12485987003733223,
+        "full_z": 29.539532520223382,
+        "pre_exc": 0.02616127402197932,
+        "pre_z": 10.917840000148233,
+        "core_exc": 0.13454109293341165,
+        "core_z": 46.6330632969432,
+        "suf_exc": 0.03290252829797402,
+        "suf_z": 15.841869912480199,
+        "presuf_exc": 0.10771240425992534,
+        "presuf_z": 14.399804373554183,
+        "affix_to_core_ratio": 0.8005911198687481,
+        "suf_to_core_ratio": 0.24455374622427403
+      },
+      {
+        "corpus": "English_Herbal_StarsSlots",
+        "n_folios": 23,
+        "n_tokens": 10889,
+        "full_exc": 0.17715128063077779,
+        "full_z": 32.08591155139896,
+        "pre_exc": 0.031109880410727625,
+        "pre_z": 13.433813004479482,
+        "core_exc": 0.13923600733317842,
+        "core_z": 28.269797292883542,
+        "suf_exc": 0.023885728615390192,
+        "suf_z": 11.915850925283262,
+        "presuf_exc": 0.12266395312291278,
+        "presuf_z": 19.116183200938476,
+        "affix_to_core_ratio": 0.8809786740680497,
+        "suf_to_core_ratio": 0.17154850295465549
+      },
+      {
+        "corpus": "Hebrew_WLC_StarsSlots",
+        "n_folios": 23,
+        "n_tokens": 10889,
+        "full_exc": 0.5158387119376857,
+        "full_z": 104.6736975551545,
+        "pre_exc": 0.08722122945849209,
+        "pre_z": 35.28296735286701,
+        "core_exc": 0.29978718994423337,
+        "core_z": 67.9373110956868,
+        "suf_exc": 0.09313020074606601,
+        "suf_z": 48.74717066967941,
+        "presuf_exc": 0.3732800725426352,
+        "presuf_z": 78.24858271755906,
+        "affix_to_core_ratio": 1.2451501767372817,
+        "suf_to_core_ratio": 0.31065437039984983
+      },
+      {
+        "corpus": "Italian_Dante_StarsSlots",
+        "n_folios": 23,
+        "n_tokens": 10889,
+        "full_exc": 0.05860930746172577,
+        "full_z": 10.74101991165975,
+        "pre_exc": 0.011060596643186135,
+        "pre_z": 3.9939938437498177,
+        "core_exc": 0.03943731415925167,
+        "core_z": 9.053611317532111,
+        "suf_exc": 0.02561961364313243,
+        "suf_z": 12.523302510039546,
+        "presuf_exc": 0.04642273359570315,
+        "presuf_z": 8.620129275368566,
+        "affix_to_core_ratio": 1.17712715952825,
+        "suf_to_core_ratio": 0.6496287637560196
+      },
+      {
+        "corpus": "Latin_Prose_HerbASlots",
+        "n_folios": 95,
+        "n_tokens": 8023,
+        "full_exc": 0.07530395784348975,
+        "full_z": 12.864251267416154,
+        "pre_exc": 0.035745878348054344,
+        "pre_z": 6.741743848384012,
+        "core_exc": 0.0934296377194137,
+        "core_z": 16.346852180989256,
+        "suf_exc": 0.06955598315869144,
+        "suf_z": 11.652398187629107,
+        "presuf_exc": 0.08648804865315851,
+        "presuf_z": 14.800121862829332,
+        "affix_to_core_ratio": 0.9257024940297632,
+        "suf_to_core_ratio": 0.74447450355722
+      },
+      {
+        "corpus": "English_Herbal_HerbASlots",
+        "n_folios": 95,
+        "n_tokens": 8023,
+        "full_exc": 0.16932683272977522,
+        "full_z": 29.796416729425783,
+        "pre_exc": 0.09326931738073085,
+        "pre_z": 11.783909381313165,
+        "core_exc": 0.14192469533898633,
+        "core_z": 32.33422975644557,
+        "suf_exc": 0.05883753683090584,
+        "suf_z": 14.566990178394393,
+        "presuf_exc": 0.1595412020040663,
+        "presuf_z": 24.86788758477476,
+        "affix_to_core_ratio": 1.124125731769253,
+        "suf_to_core_ratio": 0.4145687027220507
+      }
+    ],
+    "causal_adaptation": [
+      {
+        "corpus": "Voynich_ZL3b_HerbalA",
+        "n_folios": 95,
+        "n_bif_pairs": 83,
+        "kraft_max_err": 3.3306690738754696e-16,
+        "samef_subword_gain_bpt": 0.08193063586054013,
+        "samef_wordcache_gain_bpt": -0.04892506635824809,
+        "sub_to_wc_samef_ratio": 81930.63586054013,
+        "conj_vs_ctrl_subword_bpt": 0.10899872403235374,
+        "conj_vs_ctrl_subword_wins": "67/83",
+        "conj_vs_ctrl_subword_p": 1.0039981021399764e-10,
+        "conj_vs_ctrl_wordcache_bpt": 0.05614368314924276,
+        "conj_vs_ctrl_wordcache_wins": "62/83",
+        "conj_vs_ctrl_wordcache_p": 2.8176934919428126e-08
+      },
+      {
+        "corpus": "Voynich_ZL3b_BalneoB",
+        "n_folios": 19,
+        "n_bif_pairs": 19,
+        "kraft_max_err": 1.1102230246251565e-16,
+        "samef_subword_gain_bpt": 0.13138357470065765,
+        "samef_wordcache_gain_bpt": 0.02429312511275901,
+        "sub_to_wc_samef_ratio": 5.408261559220044,
+        "conj_vs_ctrl_subword_bpt": 0.09690428255283236,
+        "conj_vs_ctrl_subword_wins": "19/19",
+        "conj_vs_ctrl_subword_p": 1.9073486328125e-06,
+        "conj_vs_ctrl_wordcache_bpt": 0.04242306063303571,
+        "conj_vs_ctrl_wordcache_wins": "16/19",
+        "conj_vs_ctrl_wordcache_p": 8.20159912109375e-05
+      },
+      {
+        "corpus": "Voynich_ZL3b_StarsB",
+        "n_folios": 23,
+        "n_bif_pairs": 23,
+        "kraft_max_err": 0.0,
+        "samef_subword_gain_bpt": 0.1661779834179389,
+        "samef_wordcache_gain_bpt": 0.026163411304691554,
+        "sub_to_wc_samef_ratio": 6.351541145865039,
+        "conj_vs_ctrl_subword_bpt": 0.1667899573853395,
+        "conj_vs_ctrl_subword_wins": "21/23",
+        "conj_vs_ctrl_subword_p": 5.960464477539062e-07,
+        "conj_vs_ctrl_wordcache_bpt": 0.07766381191999032,
+        "conj_vs_ctrl_wordcache_wins": "19/23",
+        "conj_vs_ctrl_wordcache_p": 3.0159950256347656e-05
+      },
+      {
+        "corpus": "Voynich_IT2a_StarsB",
+        "n_folios": 23,
+        "n_bif_pairs": 23,
+        "kraft_max_err": 2.220446049250313e-16,
+        "samef_subword_gain_bpt": 0.18578003264209772,
+        "samef_wordcache_gain_bpt": 0.03292414490055321,
+        "sub_to_wc_samef_ratio": 5.642668418670947,
+        "conj_vs_ctrl_subword_bpt": 0.17741339896490918,
+        "conj_vs_ctrl_subword_wins": "22/23",
+        "conj_vs_ctrl_subword_p": 8.344650268554688e-07,
+        "conj_vs_ctrl_wordcache_bpt": 0.08379169836812835,
+        "conj_vs_ctrl_wordcache_wins": "19/23",
+        "conj_vs_ctrl_wordcache_p": 1.3113021850585938e-05
+      },
+      {
+        "corpus": "Latin_StarsSlots",
+        "n_folios": 23,
+        "n_bif_pairs": 23,
+        "kraft_max_err": 2.220446049250313e-16,
+        "samef_subword_gain_bpt": 0.13604961376918914,
+        "samef_wordcache_gain_bpt": 0.7244135024513854,
+        "sub_to_wc_samef_ratio": 0.18780656808411614,
+        "conj_vs_ctrl_subword_bpt": 0.047196267512038446,
+        "conj_vs_ctrl_subword_wins": "14/23",
+        "conj_vs_ctrl_subword_p": 0.12972617149353027,
+        "conj_vs_ctrl_wordcache_bpt": 0.12892973810860653,
+        "conj_vs_ctrl_wordcache_wins": "13/23",
+        "conj_vs_ctrl_wordcache_p": 0.13629150390625
+      },
+      {
+        "corpus": "English_Herbal_Stars",
+        "n_folios": 23,
+        "n_bif_pairs": 23,
+        "kraft_max_err": 2.220446049250313e-16,
+        "samef_subword_gain_bpt": 0.20665772840754232,
+        "samef_wordcache_gain_bpt": 0.822780367527691,
+        "sub_to_wc_samef_ratio": 0.2511699799407126,
+        "conj_vs_ctrl_subword_bpt": 0.04296124038218313,
+        "conj_vs_ctrl_subword_wins": "18/23",
+        "conj_vs_ctrl_subword_p": 0.03490853309631348,
+        "conj_vs_ctrl_wordcache_bpt": 0.21945548690055516,
+        "conj_vs_ctrl_wordcache_wins": "14/23",
+        "conj_vs_ctrl_wordcache_p": 0.045876502990722656
+      },
+      {
+        "corpus": "Hebrew_WLC_Stars",
+        "n_folios": 23,
+        "n_bif_pairs": 23,
+        "kraft_max_err": 2.220446049250313e-16,
+        "samef_subword_gain_bpt": 0.46203464023653795,
+        "samef_wordcache_gain_bpt": 0.60212290723291,
+        "sub_to_wc_samef_ratio": 0.7673427379799324,
+        "conj_vs_ctrl_subword_bpt": 0.044788781701254485,
+        "conj_vs_ctrl_subword_wins": "18/23",
+        "conj_vs_ctrl_subword_p": 0.0177156925201416,
+        "conj_vs_ctrl_wordcache_bpt": 0.006609121216160791,
+        "conj_vs_ctrl_wordcache_wins": "15/23",
+        "conj_vs_ctrl_wordcache_p": 0.18019556999206543
+      }
+    ]
+  },
+  "exp2": {
+    "alignment": [
+      {
+        "corpus": "ZL3b",
+        "section": "Pharma_A",
+        "n_folios": 15,
+        "lbl_tokens": 250,
+        "par_tokens": 2112,
+        "same_ov_pct": 5.664622414622414,
+        "diff_ov_pct": 5.5873861240402585,
+        "same_rare_pct": 0.7316017316017316,
+        "diff_rare_pct": 0.7768695729222044,
+        "idf_diag": 0.013962162476772866,
+        "idf_null": 0.0122013655125338,
+        "perm_z": 0.44359074654957203,
+        "perm_p": 0.2997002997002997,
+        "top1": "1/15",
+        "mrr": 0.24770322270322268
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "PosCtrl_Pharma15%",
+        "n_folios": 15,
+        "lbl_tokens": 250,
+        "par_tokens": 2112,
+        "same_ov_pct": 20.583054859370648,
+        "diff_ov_pct": 5.589239603337348,
+        "same_rare_pct": 15.739981266297054,
+        "diff_rare_pct": 1.0145507166183858,
+        "idf_diag": 0.13707299752495128,
+        "idf_null": 0.021407438707701565,
+        "perm_z": 12.385827407771458,
+        "perm_p": 0.000999000999000999,
+        "top1": "14/15",
+        "mrr": 0.9666666666666667
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Balneo_B",
+        "n_folios": 11,
+        "lbl_tokens": 127,
+        "par_tokens": 3480,
+        "same_ov_pct": 23.259808373444734,
+        "diff_ov_pct": 17.775548315321043,
+        "same_rare_pct": 4.740259740259741,
+        "diff_rare_pct": 2.9429150395059493,
+        "idf_diag": 0.04914829795843669,
+        "idf_null": 0.035125326994516044,
+        "perm_z": 1.6487223507624265,
+        "perm_p": 0.04995004995004995,
+        "top1": "2/11",
+        "mrr": 0.3494260789715335
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Astro",
+        "n_folios": 5,
+        "lbl_tokens": 327,
+        "par_tokens": 279,
+        "same_ov_pct": 6.556489262371616,
+        "diff_ov_pct": 4.712107065048241,
+        "same_rare_pct": 6.556489262371616,
+        "diff_rare_pct": 4.712107065048241,
+        "idf_diag": 0.044630148355638555,
+        "idf_null": 0.03503437389770723,
+        "perm_z": 1.0768569840291118,
+        "perm_p": 0.19480519480519481,
+        "top1": "1/5",
+        "mrr": 0.5
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Cosmo",
+        "n_folios": 6,
+        "lbl_tokens": 599,
+        "par_tokens": 383,
+        "same_ov_pct": 10.806668355213713,
+        "diff_ov_pct": 8.305320436733847,
+        "same_rare_pct": 7.897431028890728,
+        "diff_rare_pct": 5.888636542609997,
+        "idf_diag": 0.05640406620411759,
+        "idf_null": 0.043630259857817835,
+        "perm_z": 1.5041150212797274,
+        "perm_p": 0.08091908091908091,
+        "top1": "1/6",
+        "mrr": 0.4444444444444444
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Pharma_A",
+        "n_folios": 15,
+        "lbl_tokens": 256,
+        "par_tokens": 2102,
+        "same_ov_pct": 7.104014877800044,
+        "diff_ov_pct": 6.864414490110122,
+        "same_rare_pct": 0.7353535353535353,
+        "diff_rare_pct": 0.8905179183292946,
+        "idf_diag": 0.014636070431179128,
+        "idf_null": 0.013635403989867786,
+        "perm_z": 0.235686664441618,
+        "perm_p": 0.3726273726273726,
+        "top1": "2/15",
+        "mrr": 0.2578891478891479
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Balneo_B",
+        "n_folios": 11,
+        "lbl_tokens": 129,
+        "par_tokens": 3450,
+        "same_ov_pct": 18.87052341597796,
+        "diff_ov_pct": 17.25285320739865,
+        "same_rare_pct": 5.303030303030303,
+        "diff_rare_pct": 5.252853207398662,
+        "idf_diag": 0.04322671818539587,
+        "idf_null": 0.03695587402955171,
+        "perm_z": 0.6392750301948112,
+        "perm_p": 0.26873126873126874,
+        "top1": "2/11",
+        "mrr": 0.3476584022038568
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Astro",
+        "n_folios": 5,
+        "lbl_tokens": 310,
+        "par_tokens": 267,
+        "same_ov_pct": 4.345924228277169,
+        "diff_ov_pct": 3.850649350649351,
+        "same_rare_pct": 4.345924228277169,
+        "diff_rare_pct": 3.850649350649351,
+        "idf_diag": 0.03544747191806015,
+        "idf_null": 0.031074200548906434,
+        "perm_z": 0.5425483765871819,
+        "perm_p": 0.2757242757242757,
+        "top1": "1/5",
+        "mrr": 0.5166666666666667
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Cosmo",
+        "n_folios": 6,
+        "lbl_tokens": 600,
+        "par_tokens": 378,
+        "same_ov_pct": 11.540054988343172,
+        "diff_ov_pct": 7.103893631514293,
+        "same_rare_pct": 9.223754691549775,
+        "diff_rare_pct": 5.044068064416648,
+        "idf_diag": 0.0700061477899838,
+        "idf_null": 0.04147329621102543,
+        "perm_z": 2.6922475315371397,
+        "perm_p": 0.007992007992007992,
+        "top1": "2/6",
+        "mrr": 0.5888888888888889
+      }
+    ],
+    "pharma_herbal_xref": {
+      "ZL3b": {
+        "pharma_label_tokens": 250,
+        "pharma_label_types": 235,
+        "herbalA_first_matches": 0,
+        "herbalA_first_total": 179,
+        "herbalA_first_pct": 0.0,
+        "herbalA_other_matches": 1316,
+        "herbalA_other_total": 7844,
+        "herbalA_other_pct": 16.77715451300357,
+        "anti_enrichment_ratio": 167771545.1300357,
+        "fisher_p": 1.1396094467357416e-14
+      },
+      "IT2a": {
+        "pharma_label_tokens": 256,
+        "pharma_label_types": 235,
+        "herbalA_first_matches": 2,
+        "herbalA_first_total": 193,
+        "herbalA_first_pct": 1.0362694300518134,
+        "herbalA_other_matches": 1736,
+        "herbalA_other_total": 7683,
+        "herbalA_other_pct": 22.595340361837824,
+        "anti_enrichment_ratio": 21.8045034491735,
+        "fisher_p": 1.8099727174316428e-18
+      }
+    },
+    "morphology": [
+      {
+        "corpus": "ZL3b",
+        "section": "Pharma_A",
+        "group": "Label_Single",
+        "n": 220,
+        "mean_len": 6.0590909090909095,
+        "o_init_pct": 52.27272727272727,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 5.909090909090909,
+        "g0_pct": 5.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 9.545454545454545
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Pharma_A",
+        "group": "Label_Multi_W1",
+        "n": 14,
+        "mean_len": 3.857142857142857,
+        "o_init_pct": 57.142857142857146,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 0.0,
+        "g0_pct": 0.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Pharma_A",
+        "group": "Label_Multi_W2+",
+        "n": 16,
+        "mean_len": 4.25,
+        "o_init_pct": 12.5,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 6.25,
+        "g0_pct": 0.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 6.25
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Pharma_A",
+        "group": "Para_Body",
+        "n": 2339,
+        "mean_len": 4.943565626336041,
+        "o_init_pct": 21.71868319794784,
+        "qo_init_pct": 12.013681060282172,
+        "y_init_pct": 4.9593843522873025,
+        "g0_pct": 5.515177426250534,
+        "edy_end_pct": 0.5130397605814451,
+        "mg_end_pct": 2.7362120564343737
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Balneo_B",
+        "group": "Label_Single",
+        "n": 106,
+        "mean_len": 5.311320754716981,
+        "o_init_pct": 60.37735849056604,
+        "qo_init_pct": 2.830188679245283,
+        "y_init_pct": 2.830188679245283,
+        "g0_pct": 0.9433962264150944,
+        "edy_end_pct": 12.264150943396226,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Balneo_B",
+        "group": "Label_Multi_W1",
+        "n": 10,
+        "mean_len": 4.8,
+        "o_init_pct": 80.0,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 0.0,
+        "g0_pct": 0.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Balneo_B",
+        "group": "Label_Multi_W2+",
+        "n": 11,
+        "mean_len": 3.909090909090909,
+        "o_init_pct": 36.36363636363637,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 9.090909090909092,
+        "g0_pct": 9.090909090909092,
+        "edy_end_pct": 9.090909090909092,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Balneo_B",
+        "group": "Para_Body",
+        "n": 6259,
+        "mean_len": 4.9966448314427225,
+        "o_init_pct": 21.24940086275763,
+        "qo_init_pct": 24.269052564307398,
+        "y_init_pct": 2.444479948873622,
+        "g0_pct": 5.687809554241892,
+        "edy_end_pct": 25.94663684294616,
+        "mg_end_pct": 1.054481546572935
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Zodiac",
+        "group": "Label_Single",
+        "n": 258,
+        "mean_len": 6.065891472868217,
+        "o_init_pct": 76.35658914728683,
+        "qo_init_pct": 0.3875968992248062,
+        "y_init_pct": 9.30232558139535,
+        "g0_pct": 0.3875968992248062,
+        "edy_end_pct": 4.263565891472868,
+        "mg_end_pct": 9.689922480620154
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Zodiac",
+        "group": "Label_Multi_W1",
+        "n": 77,
+        "mean_len": 5.51948051948052,
+        "o_init_pct": 80.51948051948052,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 6.4935064935064934,
+        "g0_pct": 0.0,
+        "edy_end_pct": 1.2987012987012987,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Zodiac",
+        "group": "Label_Multi_W2+",
+        "n": 979,
+        "mean_len": 5.078651685393258,
+        "o_init_pct": 37.69152196118488,
+        "qo_init_pct": 1.4300306435137895,
+        "y_init_pct": 4.59652706843718,
+        "g0_pct": 4.290091930541369,
+        "edy_end_pct": 4.085801838610827,
+        "mg_end_pct": 2.7579162410623086
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Astro",
+        "group": "Label_Single",
+        "n": 97,
+        "mean_len": 6.587628865979381,
+        "o_init_pct": 60.824742268041234,
+        "qo_init_pct": 1.0309278350515463,
+        "y_init_pct": 9.278350515463918,
+        "g0_pct": 2.0618556701030926,
+        "edy_end_pct": 2.0618556701030926,
+        "mg_end_pct": 4.123711340206185
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Astro",
+        "group": "Label_Multi_W1",
+        "n": 87,
+        "mean_len": 5.275862068965517,
+        "o_init_pct": 41.37931034482759,
+        "qo_init_pct": 1.1494252873563218,
+        "y_init_pct": 17.24137931034483,
+        "g0_pct": 8.045977011494253,
+        "edy_end_pct": 1.1494252873563218,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Astro",
+        "group": "Label_Multi_W2+",
+        "n": 419,
+        "mean_len": 4.978520286396181,
+        "o_init_pct": 28.639618138424822,
+        "qo_init_pct": 3.579952267303103,
+        "y_init_pct": 4.77326968973747,
+        "g0_pct": 4.2959427207637235,
+        "edy_end_pct": 2.863961813842482,
+        "mg_end_pct": 2.6252983293556085
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Astro",
+        "group": "Para_Body",
+        "n": 279,
+        "mean_len": 5.043010752688172,
+        "o_init_pct": 22.22222222222222,
+        "qo_init_pct": 6.093189964157706,
+        "y_init_pct": 11.11111111111111,
+        "g0_pct": 4.301075268817204,
+        "edy_end_pct": 0.7168458781362007,
+        "mg_end_pct": 4.301075268817204
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Cosmo",
+        "group": "Label_Single",
+        "n": 50,
+        "mean_len": 5.56,
+        "o_init_pct": 58.0,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 20.0,
+        "g0_pct": 0.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 4.0
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Cosmo",
+        "group": "Label_Multi_W1",
+        "n": 95,
+        "mean_len": 4.957894736842105,
+        "o_init_pct": 49.473684210526315,
+        "qo_init_pct": 2.1052631578947367,
+        "y_init_pct": 12.631578947368421,
+        "g0_pct": 3.1578947368421053,
+        "edy_end_pct": 1.0526315789473684,
+        "mg_end_pct": 1.0526315789473684
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Cosmo",
+        "group": "Label_Multi_W2+",
+        "n": 888,
+        "mean_len": 4.296171171171171,
+        "o_init_pct": 29.954954954954953,
+        "qo_init_pct": 2.59009009009009,
+        "y_init_pct": 5.968468468468468,
+        "g0_pct": 4.954954954954955,
+        "edy_end_pct": 4.166666666666667,
+        "mg_end_pct": 3.9414414414414414
+      },
+      {
+        "corpus": "ZL3b",
+        "section": "Cosmo",
+        "group": "Para_Body",
+        "n": 664,
+        "mean_len": 4.9593373493975905,
+        "o_init_pct": 20.33132530120482,
+        "qo_init_pct": 12.048192771084338,
+        "y_init_pct": 10.542168674698795,
+        "g0_pct": 6.927710843373494,
+        "edy_end_pct": 8.433734939759036,
+        "mg_end_pct": 5.72289156626506
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Pharma_A",
+        "group": "Label_Single",
+        "n": 210,
+        "mean_len": 5.904761904761905,
+        "o_init_pct": 52.857142857142854,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 6.666666666666667,
+        "g0_pct": 3.8095238095238093,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 7.619047619047619
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Pharma_A",
+        "group": "Label_Multi_W1",
+        "n": 22,
+        "mean_len": 4.2272727272727275,
+        "o_init_pct": 50.0,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 0.0,
+        "g0_pct": 9.090909090909092,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Pharma_A",
+        "group": "Label_Multi_W2+",
+        "n": 24,
+        "mean_len": 3.9166666666666665,
+        "o_init_pct": 12.5,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 4.166666666666667,
+        "g0_pct": 0.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 8.333333333333334
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Pharma_A",
+        "group": "Para_Body",
+        "n": 2311,
+        "mean_len": 4.980095196884466,
+        "o_init_pct": 21.852012115967113,
+        "qo_init_pct": 12.202509736045002,
+        "y_init_pct": 4.716572912159238,
+        "g0_pct": 5.53872782345305,
+        "edy_end_pct": 0.5192557334487234,
+        "mg_end_pct": 2.899177845088706
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Balneo_B",
+        "group": "Label_Single",
+        "n": 103,
+        "mean_len": 5.339805825242719,
+        "o_init_pct": 60.19417475728155,
+        "qo_init_pct": 2.912621359223301,
+        "y_init_pct": 3.883495145631068,
+        "g0_pct": 0.0,
+        "edy_end_pct": 12.62135922330097,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Balneo_B",
+        "group": "Label_Multi_W1",
+        "n": 13,
+        "mean_len": 4.3076923076923075,
+        "o_init_pct": 76.92307692307692,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 0.0,
+        "g0_pct": 0.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Balneo_B",
+        "group": "Label_Multi_W2+",
+        "n": 13,
+        "mean_len": 3.769230769230769,
+        "o_init_pct": 30.76923076923077,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 7.6923076923076925,
+        "g0_pct": 7.6923076923076925,
+        "edy_end_pct": 7.6923076923076925,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Balneo_B",
+        "group": "Para_Body",
+        "n": 6230,
+        "mean_len": 5.024237560192616,
+        "o_init_pct": 21.219903691813805,
+        "qo_init_pct": 24.398073836276083,
+        "y_init_pct": 2.1990369181380416,
+        "g0_pct": 5.971107544141252,
+        "edy_end_pct": 26.115569823434992,
+        "mg_end_pct": 1.0754414125200642
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Zodiac",
+        "group": "Label_Single",
+        "n": 244,
+        "mean_len": 5.954918032786885,
+        "o_init_pct": 76.63934426229508,
+        "qo_init_pct": 0.4098360655737705,
+        "y_init_pct": 9.01639344262295,
+        "g0_pct": 0.4098360655737705,
+        "edy_end_pct": 3.278688524590164,
+        "mg_end_pct": 8.60655737704918
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Zodiac",
+        "group": "Label_Multi_W1",
+        "n": 91,
+        "mean_len": 5.318681318681318,
+        "o_init_pct": 79.12087912087912,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 6.593406593406593,
+        "g0_pct": 0.0,
+        "edy_end_pct": 1.098901098901099,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Zodiac",
+        "group": "Label_Multi_W2+",
+        "n": 994,
+        "mean_len": 5.022132796780684,
+        "o_init_pct": 37.32394366197183,
+        "qo_init_pct": 1.408450704225352,
+        "y_init_pct": 4.627766599597585,
+        "g0_pct": 3.2193158953722336,
+        "edy_end_pct": 3.5211267605633805,
+        "mg_end_pct": 2.816901408450704
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Astro",
+        "group": "Label_Single",
+        "n": 102,
+        "mean_len": 6.637254901960785,
+        "o_init_pct": 57.84313725490196,
+        "qo_init_pct": 0.9803921568627451,
+        "y_init_pct": 9.803921568627452,
+        "g0_pct": 2.9411764705882355,
+        "edy_end_pct": 1.9607843137254901,
+        "mg_end_pct": 4.901960784313726
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Astro",
+        "group": "Label_Multi_W1",
+        "n": 82,
+        "mean_len": 5.548780487804878,
+        "o_init_pct": 40.24390243902439,
+        "qo_init_pct": 1.2195121951219512,
+        "y_init_pct": 15.853658536585366,
+        "g0_pct": 8.536585365853659,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 0.0
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Astro",
+        "group": "Label_Multi_W2+",
+        "n": 395,
+        "mean_len": 5.189873417721519,
+        "o_init_pct": 29.620253164556964,
+        "qo_init_pct": 3.7974683544303796,
+        "y_init_pct": 5.3164556962025316,
+        "g0_pct": 2.0253164556962027,
+        "edy_end_pct": 2.5316455696202533,
+        "mg_end_pct": 1.518987341772152
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Astro",
+        "group": "Para_Body",
+        "n": 267,
+        "mean_len": 5.258426966292135,
+        "o_init_pct": 23.220973782771537,
+        "qo_init_pct": 6.367041198501872,
+        "y_init_pct": 11.985018726591761,
+        "g0_pct": 4.49438202247191,
+        "edy_end_pct": 0.7490636704119851,
+        "mg_end_pct": 4.868913857677903
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Cosmo",
+        "group": "Label_Single",
+        "n": 50,
+        "mean_len": 5.86,
+        "o_init_pct": 58.0,
+        "qo_init_pct": 0.0,
+        "y_init_pct": 22.0,
+        "g0_pct": 0.0,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 6.0
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Cosmo",
+        "group": "Label_Multi_W1",
+        "n": 93,
+        "mean_len": 4.946236559139785,
+        "o_init_pct": 49.46236559139785,
+        "qo_init_pct": 2.150537634408602,
+        "y_init_pct": 11.827956989247312,
+        "g0_pct": 3.225806451612903,
+        "edy_end_pct": 0.0,
+        "mg_end_pct": 2.150537634408602
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Cosmo",
+        "group": "Label_Multi_W2+",
+        "n": 881,
+        "mean_len": 4.329171396140749,
+        "o_init_pct": 29.85244040862656,
+        "qo_init_pct": 2.724177071509648,
+        "y_init_pct": 5.2213393870601585,
+        "g0_pct": 5.334846765039727,
+        "edy_end_pct": 4.0862656072644725,
+        "mg_end_pct": 3.6322360953461974
+      },
+      {
+        "corpus": "IT2a",
+        "section": "Cosmo",
+        "group": "Para_Body",
+        "n": 657,
+        "mean_len": 5.007610350076104,
+        "o_init_pct": 20.700152207001523,
+        "qo_init_pct": 12.32876712328767,
+        "y_init_pct": 10.350076103500761,
+        "g0_pct": 7.001522070015221,
+        "edy_end_pct": 8.67579908675799,
+        "mg_end_pct": 5.783866057838661
+      }
+    ],
+    "role_bpt_on_labels": {
+      "ParaFirst_Init": {
+        "train_n": 745,
+        "bpt_single_labels": 20.60883592386965,
+        "bpt_pharma_labels": 21.543965446346103,
+        "bpt_balneo_labels": 17.734687322936708
+      },
+      "Line_Init": {
+        "train_n": 3351,
+        "bpt_single_labels": 20.3761440526889,
+        "bpt_pharma_labels": 21.973435466951006,
+        "bpt_balneo_labels": 16.505106846591328
+      },
+      "Line_Mid": {
+        "train_n": 25508,
+        "bpt_single_labels": 18.323708028838023,
+        "bpt_pharma_labels": 20.058547184739716,
+        "bpt_balneo_labels": 14.844003888501607
+      },
+      "Pre_Obs": {
+        "train_n": 737,
+        "bpt_single_labels": 18.30304555185534,
+        "bpt_pharma_labels": 19.263638494330465,
+        "bpt_balneo_labels": 15.264422008707797
+      },
+      "Post_Obs": {
+        "train_n": 566,
+        "bpt_single_labels": 19.657816113008842,
+        "bpt_pharma_labels": 21.49175866815311,
+        "bpt_balneo_labels": 16.328806713313266
+      },
+      "Line_Final": {
+        "train_n": 3358,
+        "bpt_single_labels": 17.197696512912085,
+        "bpt_pharma_labels": 18.037919497145964,
+        "bpt_balneo_labels": 14.355541087675384
+      },
+      "ParaFinal_Final": {
+        "train_n": 758,
+        "bpt_single_labels": 18.60395375506717,
+        "bpt_pharma_labels": 19.95017739079663,
+        "bpt_balneo_labels": 15.085823076170406
+      },
+      "Label_LOQO_Self": {
+        "train_n": 809,
+        "bpt_single_labels": 15.974872383227567
+      }
+    }
+  },
+  "exp3": {
+    "mantel": [
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Full_TFIDF",
+        "vis_rep": "V_shape",
+        "all_r": -0.008030248569534316,
+        "all_z": -0.4867310572722224,
+        "all_p": 0.6211894052973513,
+        "sameQ_r": 0.0719997208278822,
+        "sameQ_z": 1.6518273369878445,
+        "sameQ_p": 0.11694152923538231,
+        "crossQ_r": -0.0214703918619003,
+        "crossQ_z": -1.202836592163411,
+        "crossQ_p": 0.22438780609695153,
+        "vis_sim_bifolio": 0.07311369977525004,
+        "vis_sim_sameQ": 0.022464797174504506,
+        "vis_sim_crossQ": -0.005461544238267987,
+        "vis_bif_vs_crossQ_p": 0.005136358365832644
+      },
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Full_TFIDF",
+        "vis_rep": "V_pigment",
+        "all_r": -0.009976987510030972,
+        "all_z": -0.5600524805785669,
+        "all_p": 0.55872063968016,
+        "sameQ_r": -0.0035179987816522144,
+        "sameQ_z": -0.07043507426845165,
+        "sameQ_p": 0.9365317341329336,
+        "crossQ_r": -0.01281089558474931,
+        "crossQ_z": -0.6882034548099497,
+        "crossQ_p": 0.49525237381309345,
+        "vis_sim_bifolio": 0.07441093398123015,
+        "vis_sim_sameQ": 0.042647524884988276,
+        "vis_sim_crossQ": 0.0020587234197371467,
+        "vis_bif_vs_crossQ_p": 0.035318785566201896
+      },
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Full_TFIDF",
+        "vis_rep": "V_both",
+        "all_r": -0.012510404848325772,
+        "all_z": -0.7920853201039015,
+        "all_p": 0.43428285857071464,
+        "sameQ_r": 0.061967314966362506,
+        "sameQ_z": 1.3713361976670488,
+        "sameQ_p": 0.16941529235382308,
+        "crossQ_r": -0.025858441350897123,
+        "crossQ_z": -1.5550270960772805,
+        "crossQ_p": 0.12343828085957022,
+        "vis_sim_bifolio": 0.06810039109054417,
+        "vis_sim_sameQ": 0.028441192332749044,
+        "vis_sim_crossQ": -0.0077775335465924186,
+        "vis_bif_vs_crossQ_p": 0.0027901979673518175
+      },
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Full_TFIDF",
+        "vis_rep": "V_ctrl",
+        "all_r": 0.016125263216616316,
+        "all_z": 1.3495544636608463,
+        "all_p": 0.19740129935032483,
+        "sameQ_r": -0.05044765288192427,
+        "sameQ_z": -1.1112339548965098,
+        "sameQ_p": 0.25837081459270367,
+        "crossQ_r": 0.011280695387975277,
+        "crossQ_z": 0.8173623509977782,
+        "crossQ_p": 0.4122938530734633,
+        "vis_sim_bifolio": 0.19879535489260225,
+        "vis_sim_sameQ": 0.1624630923495201,
+        "vis_sim_crossQ": -0.034960717721136826,
+        "vis_bif_vs_crossQ_p": 1.818129269027119e-08
+      },
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Core_TFIDF",
+        "vis_rep": "V_shape",
+        "all_r": -0.014674612617585797,
+        "all_z": -0.8588424856197392,
+        "all_p": 0.3893053473263368,
+        "sameQ_r": -0.0010676183021174073,
+        "sameQ_z": -0.02507912882373966,
+        "sameQ_p": 0.9870064967516242,
+        "crossQ_r": -0.01932254537144377,
+        "crossQ_z": -1.1055741038626663,
+        "crossQ_p": 0.27886056971514245,
+        "vis_sim_bifolio": 0.07311369977525004,
+        "vis_sim_sameQ": 0.022464797174504506,
+        "vis_sim_crossQ": -0.005461544238267987,
+        "vis_bif_vs_crossQ_p": 0.005136358365832644
+      },
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Core_TFIDF",
+        "vis_rep": "V_pigment",
+        "all_r": 0.00854265844252774,
+        "all_z": 0.4898436894384685,
+        "all_p": 0.6301849075462269,
+        "sameQ_r": -0.04888786664800306,
+        "sameQ_z": -1.1101802832054661,
+        "sameQ_p": 0.27636181909045476,
+        "crossQ_r": 0.012659658149089847,
+        "crossQ_z": 0.626664233754269,
+        "crossQ_p": 0.5197401299350325,
+        "vis_sim_bifolio": 0.07441093398123015,
+        "vis_sim_sameQ": 0.042647524884988276,
+        "vis_sim_crossQ": 0.0020587234197371467,
+        "vis_bif_vs_crossQ_p": 0.035318785566201896
+      },
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Core_TFIDF",
+        "vis_rep": "V_both",
+        "all_r": -0.005546313723934933,
+        "all_z": -0.35919864353943387,
+        "all_p": 0.7236381809095452,
+        "sameQ_r": -0.01161418569716003,
+        "sameQ_z": -0.2342037802597181,
+        "sameQ_p": 0.7966016991504248,
+        "crossQ_r": -0.009311511282672885,
+        "crossQ_z": -0.5473164046884683,
+        "crossQ_p": 0.5762118940529735,
+        "vis_sim_bifolio": 0.06810039109054417,
+        "vis_sim_sameQ": 0.028441192332749044,
+        "vis_sim_crossQ": -0.0077775335465924186,
+        "vis_bif_vs_crossQ_p": 0.0027901979673518175
+      },
+      {
+        "scope": "Herbal_A_Pure",
+        "n_folios": 90,
+        "lex_rep": "Core_TFIDF",
+        "vis_rep": "V_ctrl",
+        "all_r": 0.002728652179195465,
+        "all_z": 0.23126052356929191,
+        "all_p": 0.8095952023988006,
+        "sameQ_r": -0.07309226521194795,
+        "sameQ_z": -1.6619936919598712,
+        "sameQ_p": 0.08995502248875563,
+        "crossQ_r": -4.5207573859766444e-05,
+        "crossQ_z": -0.016206838094165697,
+        "crossQ_p": 0.9955022488755623,
+        "vis_sim_bifolio": 0.19879535489260225,
+        "vis_sim_sameQ": 0.1624630923495201,
+        "vis_sim_crossQ": -0.034960717721136826,
+        "vis_bif_vs_crossQ_p": 1.818129269027119e-08
+      },
+      {
+        "scope": "Herbal_AB_Pooled_Confound",
+        "n_folios": 117,
+        "lex_rep": "Full_TFIDF",
+        "vis_rep": "V_both",
+        "all_r": 0.025647608183114894,
+        "all_z": 1.9975277329229666,
+        "all_p": 0.04447776111944028,
+        "sameQ_r": 0.10566571132694573,
+        "sameQ_z": 3.007779543771912,
+        "sameQ_p": 0.0024987506246876563,
+        "crossQ_r": 0.013462616906457942,
+        "crossQ_z": 1.037993354646282,
+        "crossQ_p": 0.31584207896051975,
+        "vis_sim_bifolio": 0.08823476276244101,
+        "vis_sim_sameQ": 0.019895986819460577,
+        "vis_sim_crossQ": -0.0038317734664626455,
+        "vis_bif_vs_crossQ_p": 5.5595949172604886e-05
+      },
+      {
+        "scope": "Herbal_AB_Pooled_Confound",
+        "n_folios": 117,
+        "lex_rep": "Full_TFIDF",
+        "vis_rep": "V_ctrl",
+        "all_r": 0.09542951950321374,
+        "all_z": 8.622741491321342,
+        "all_p": 0.0004997501249375312,
+        "sameQ_r": 0.05054941972716092,
+        "sameQ_z": 1.4644187049106643,
+        "sameQ_p": 0.13243378310844578,
+        "crossQ_r": 0.08807091967950804,
+        "crossQ_z": 7.777380908293736,
+        "crossQ_p": 0.0004997501249375312,
+        "vis_sim_bifolio": 0.2561343863542499,
+        "vis_sim_sameQ": 0.17782058558234579,
+        "vis_sim_crossQ": -0.031424739605797454,
+        "vis_bif_vs_crossQ_p": 1.3883448489230763e-14
+      }
+    ],
+    "power_curve": [
+      {
+        "semantic_frac": 0.0,
+        "crossQ_r": -0.0214703918619003,
+        "crossQ_z": -1.2546930423887204,
+        "crossQ_p": 0.19480519480519481
+      },
+      {
+        "semantic_frac": 0.02,
+        "crossQ_r": 0.0328174121480693,
+        "crossQ_z": 1.790901855427438,
+        "crossQ_p": 0.061938061938061936
+      },
+      {
+        "semantic_frac": 0.05,
+        "crossQ_r": 0.10555280846785711,
+        "crossQ_z": 5.8395240976942775,
+        "crossQ_p": 0.000999000999000999
+      },
+      {
+        "semantic_frac": 0.1,
+        "crossQ_r": 0.2421314751111822,
+        "crossQ_z": 14.410998844322917,
+        "crossQ_p": 0.000999000999000999
+      },
+      {
+        "semantic_frac": 0.2,
+        "crossQ_r": 0.3234649804404602,
+        "crossQ_z": 19.100615388965196,
+        "crossQ_p": 0.000999000999000999
+      }
+    ],
+    "loqo_traits": [
+      {
+        "trait": "green_frac",
+        "loqo_auc": 0.36296296296296293,
+        "null_auc_mean": 0.4859423868312758,
+        "null_auc_sd": 0.07683803391623656
+      },
+      {
+        "trait": "red_brown_frac",
+        "loqo_auc": 0.322962962962963,
+        "null_auc_mean": 0.4839341563786009,
+        "null_auc_sd": 0.05952020507445517
+      },
+      {
+        "trait": "aspect",
+        "loqo_auc": 0.4454320987654321,
+        "null_auc_mean": 0.48719341563786006,
+        "null_auc_sd": 0.07961352396115831
+      },
+      {
+        "trait": "root_mass",
+        "loqo_auc": 0.5323456790123458,
+        "null_auc_mean": 0.46949794238683135,
+        "null_auc_sd": 0.08122547970559976
+      },
+      {
+        "trait": "crown_mass",
+        "loqo_auc": 0.5274074074074074,
+        "null_auc_mean": 0.4879670781893005,
+        "null_auc_sd": 0.0823641660464827
+      }
+    ]
+  },
+  "exp4": {
+    "scorecard": [
+      {
+        "model": "Voynich_ZL3b_Real",
+        "local_score": 9,
+        "macro_score": 5,
+        "total_14": 14,
+        "c3_lt_pss": "18/18",
+        "c5_lt_c4": "0/18",
+        "d34_bpt": -0.028039011980819595,
+        "H2": 2.1460160861977875,
+        "dH_word": 0.0149323810730152,
+        "JSD_ini": 0.17560162922533312,
+        "JSD_fin": 0.08444922290011472,
+        "pf_len_rev": 0.5376872042410126,
+        "ex_z": 0.33699862921340495,
+        "cross_ed1_ratio": 2.0021022971415134,
+        "stars_I_exc": 0.17252739958396113,
+        "stars_I_z": 28.73157281356669,
+        "stars_KW50_pct": 13.35559265442404,
+        "stars_Rec50": 1.5522674845820605,
+        "stars_affix_core": 1.3463616641580072,
+        "stars_bif_delta": 0.02296729713719778,
+        "herba_I_exc": 0.1168270665727289,
+        "herba_KW50_pct": 4.883720930232558,
+        "herba_bif_delta": 0.009621100051408898,
+        "checks_local": {
+          "c3_lt_pss": true,
+          "c5_lt_c4": true,
+          "d34_flat": true,
+          "low_H2": true,
+          "low_dH_word": true,
+          "high_JSD": true,
+          "pf_len_rev": true,
+          "no_strong_ex": true,
+          "cross_line_ed1": true
+        },
+        "checks_macro": {
+          "macro_I_exc": true,
+          "macro_KW50": true,
+          "macro_Rec50": true,
+          "macro_affix_dom": true,
+          "macro_bifolio": true
+        }
+      },
+      {
+        "model": "Voynich_IT2a_Real",
+        "local_score": 9,
+        "macro_score": 5,
+        "total_14": 14,
+        "c3_lt_pss": "18/18",
+        "c5_lt_c4": "0/18",
+        "d34_bpt": -0.015423955287817037,
+        "H2": 2.1511138825566944,
+        "dH_word": 0.006739230196069368,
+        "JSD_ini": 0.17555831843683967,
+        "JSD_fin": 0.08357206329399983,
+        "pf_len_rev": 0.4268919517778462,
+        "ex_z": 1.538400526868955,
+        "cross_ed1_ratio": 2.0942643028279786,
+        "stars_I_exc": 0.18201295745523183,
+        "stars_I_z": 31.053598123919866,
+        "stars_KW50_pct": 12.807881773399014,
+        "stars_Rec50": 1.5895975334571761,
+        "stars_affix_core": 1.38994451897129,
+        "stars_bif_delta": 0.023867636105380313,
+        "herba_I_exc": 0.12293687007552645,
+        "herba_KW50_pct": 5.381165919282512,
+        "herba_bif_delta": 0.008960561344702161,
+        "checks_local": {
+          "c3_lt_pss": true,
+          "c5_lt_c4": true,
+          "d34_flat": true,
+          "low_H2": true,
+          "low_dH_word": true,
+          "high_JSD": true,
+          "pf_len_rev": true,
+          "no_strong_ex": true,
+          "cross_line_ed1": true
+        },
+        "checks_macro": {
+          "macro_I_exc": true,
+          "macro_KW50": true,
+          "macro_Rec50": true,
+          "macro_affix_dom": true,
+          "macro_bifolio": true
+        }
+      },
+      {
+        "model": "Gen_PosMk2_Stationary",
+        "local_score": 8,
+        "macro_score": 2,
+        "total_14": 10,
+        "c3_lt_pss": "18/18",
+        "c5_lt_c4": "0/18",
+        "d34_bpt": 0.15646081730814743,
+        "H2": 2.1280926285048185,
+        "dH_word": 0.0,
+        "JSD_ini": 0.1821371083693406,
+        "JSD_fin": 0.08678633174461484,
+        "pf_len_rev": -0.06130840087265366,
+        "ex_z": 1.1905657430419485,
+        "cross_ed1_ratio": 1.4701012262284388,
+        "stars_I_exc": -5.506906423979885e-05,
+        "stars_I_z": -0.013860553273775103,
+        "stars_KW50_pct": 9.271523178807946,
+        "stars_Rec50": 0.8169260746756383,
+        "stars_affix_core": 4.289496335640479,
+        "stars_bif_delta": -0.0013114672543365902,
+        "herba_I_exc": -0.009793089037172908,
+        "herba_KW50_pct": 2.4390243902439024,
+        "herba_bif_delta": -0.0007288922897121172,
+        "checks_local": {
+          "c3_lt_pss": true,
+          "c5_lt_c4": true,
+          "d34_flat": true,
+          "low_H2": true,
+          "low_dH_word": true,
+          "high_JSD": true,
+          "pf_len_rev": false,
+          "no_strong_ex": true,
+          "cross_line_ed1": true
+        },
+        "checks_macro": {
+          "macro_I_exc": false,
+          "macro_KW50": true,
+          "macro_Rec50": false,
+          "macro_affix_dom": true,
+          "macro_bifolio": false
+        }
+      },
+      {
+        "model": "Gen_BifDir_PosMk2",
+        "local_score": 8,
+        "macro_score": 5,
+        "total_14": 13,
+        "c3_lt_pss": "18/18",
+        "c5_lt_c4": "0/18",
+        "d34_bpt": 0.17379435935079357,
+        "H2": 2.163645024806392,
+        "dH_word": 0.0,
+        "JSD_ini": 0.1695652951099226,
+        "JSD_fin": 0.08157623765589975,
+        "pf_len_rev": 0.026111983530594074,
+        "ex_z": 2.076268107856754,
+        "cross_ed1_ratio": 1.5036026311535815,
+        "stars_I_exc": 0.18802071374414897,
+        "stars_I_z": 59.76209042495185,
+        "stars_KW50_pct": 15.203426124197001,
+        "stars_Rec50": 1.4005695362052577,
+        "stars_affix_core": 1.7846122231642616,
+        "stars_bif_delta": 0.033253569585858914,
+        "herba_I_exc": 0.12256033165953317,
+        "herba_KW50_pct": 4.318936877076412,
+        "herba_bif_delta": 0.017091087914421252,
+        "checks_local": {
+          "c3_lt_pss": true,
+          "c5_lt_c4": true,
+          "d34_flat": true,
+          "low_H2": true,
+          "low_dH_word": true,
+          "high_JSD": true,
+          "pf_len_rev": false,
+          "no_strong_ex": true,
+          "cross_line_ed1": true
+        },
+        "checks_macro": {
+          "macro_I_exc": true,
+          "macro_KW50": true,
+          "macro_Rec50": true,
+          "macro_affix_dom": true,
+          "macro_bifolio": true
+        }
+      },
+      {
+        "model": "Gen_HierCache_PosMk2",
+        "local_score": 8,
+        "macro_score": 2,
+        "total_14": 10,
+        "c3_lt_pss": "18/18",
+        "c5_lt_c4": "0/18",
+        "d34_bpt": 0.1720355079702589,
+        "H2": 2.127763556808171,
+        "dH_word": 0.0,
+        "JSD_ini": 0.16900736496270513,
+        "JSD_fin": 0.08577000310788305,
+        "pf_len_rev": 0.20379792305611488,
+        "ex_z": 4.316172730827981,
+        "cross_ed1_ratio": 1.222171018878368,
+        "stars_I_exc": 0.145391624117722,
+        "stars_I_z": 43.383550180175305,
+        "stars_KW50_pct": 35.714285714285715,
+        "stars_Rec50": 0.97889511009782,
+        "stars_affix_core": 1.0253461909815276,
+        "stars_bif_delta": 0.015055667410280027,
+        "herba_I_exc": 0.14120585728082302,
+        "herba_KW50_pct": 26.37075718015666,
+        "herba_bif_delta": 0.01022188613750736,
+        "checks_local": {
+          "c3_lt_pss": true,
+          "c5_lt_c4": true,
+          "d34_flat": true,
+          "low_H2": true,
+          "low_dH_word": true,
+          "high_JSD": true,
+          "pf_len_rev": true,
+          "no_strong_ex": true,
+          "cross_line_ed1": false
+        },
+        "checks_macro": {
+          "macro_I_exc": true,
+          "macro_KW50": false,
+          "macro_Rec50": false,
+          "macro_affix_dom": false,
+          "macro_bifolio": true
+        }
+      }
+    ],
+    "pareto_curve": [
+      {
+        "family": "BifDir_SubWord",
+        "param": "(0.20,0.15)",
+        "I_exc": 0.02536300605890318,
+        "KW50_pct": 9.492273730684326,
+        "Rec50": 1.0711113265305423
+      },
+      {
+        "family": "BifDir_SubWord",
+        "param": "(0.32,0.22)",
+        "I_exc": 0.1173118873882133,
+        "KW50_pct": 14.012738853503185,
+        "Rec50": 1.2143883996655631
+      },
+      {
+        "family": "BifDir_SubWord",
+        "param": "(0.42,0.28)",
+        "I_exc": 0.14813204116584977,
+        "KW50_pct": 16.666666666666668,
+        "Rec50": 1.241386758497893
+      },
+      {
+        "family": "BifDir_SubWord",
+        "param": "(0.55,0.35)",
+        "I_exc": 0.2524641977590698,
+        "KW50_pct": 17.796610169491526,
+        "Rec50": 1.5541543828822755
+      },
+      {
+        "family": "BifDir_SubWord",
+        "param": "(0.70,0.45)",
+        "I_exc": 0.4088825019936828,
+        "KW50_pct": 25.06024096385542,
+        "Rec50": 2.3927874265014872
+      },
+      {
+        "family": "HierCache_WholeWord",
+        "param": "(0.03,0.02)",
+        "I_exc": 0.03551066419309801,
+        "KW50_pct": 13.562753036437247,
+        "Rec50": 0.9828525540859989
+      },
+      {
+        "family": "HierCache_WholeWord",
+        "param": "(0.06,0.03)",
+        "I_exc": 0.050942898508850254,
+        "KW50_pct": 17.057569296375267,
+        "Rec50": 0.9925872908337012
+      },
+      {
+        "family": "HierCache_WholeWord",
+        "param": "(0.10,0.05)",
+        "I_exc": 0.1285303919680929,
+        "KW50_pct": 29.750479846449135,
+        "Rec50": 1.064200955699003
+      },
+      {
+        "family": "HierCache_WholeWord",
+        "param": "(0.15,0.08)",
+        "I_exc": 0.18539388940370793,
+        "KW50_pct": 38.3128295254833,
+        "Rec50": 1.28298850297678
+      },
+      {
+        "family": "HierCache_WholeWord",
+        "param": "(0.22,0.10)",
+        "I_exc": 0.2693118604230271,
+        "KW50_pct": 46.47160068846816,
+        "Rec50": 1.111083989147617
+      }
+    ]
+  },
+  "elapsed_seconds": 210.16
+}
