@@ -1,0 +1,1381 @@
+{
+  "data_hashes": {
+    "indus_inscriptions.csv": {
+      "bytes": 1204682,
+      "sha256": "c22d39c3c2bda869c67fb01e7f2b4cdc64cc424405eafe89550d1702216b3429"
+    },
+    "indus_xlits.csv": {
+      "bytes": 9624,
+      "sha256": "6514f6a2f8e9c837e7457d515be681524bc4a73c625c1276b9075359a2462cca"
+    }
+  },
+  "corpus_counts": {
+    "L>=2": 3234,
+    "L>=3": 2261,
+    "uniq_L>=3": 1703,
+    "L>=4": 1662,
+    "uniq_L>=4": 1294
+  },
+  "exp3a_minimal_pairs": {
+    "tot_frame_pairs_l4": 345,
+    "distinct_pairs_l4": 293,
+    "same_exact_fp": 66,
+    "same_exact_pct": 19.13,
+    "same_base_fp": 77,
+    "same_base_pct": 22.32,
+    "by_threshold": {
+      "k>=1": {
+        "n_pairs": 293,
+        "same_exact": 48,
+        "pct_exact": 16.38,
+        "same_base": 54,
+        "pct_base": 18.43
+      },
+      "k>=2": {
+        "n_pairs": 27,
+        "same_exact": 7,
+        "pct_exact": 25.93,
+        "same_base": 10,
+        "pct_base": 37.04
+      },
+      "k>=3": {
+        "n_pairs": 9,
+        "same_exact": 3,
+        "pct_exact": 33.33,
+        "same_base": 4,
+        "pct_base": 44.44
+      },
+      "k>=4": {
+        "n_pairs": 5,
+        "same_exact": 2,
+        "pct_exact": 40.0,
+        "same_base": 3,
+        "pct_base": 60.0
+      }
+    },
+    "null1_freq_weighted": {
+      "null_mean_pct": 1.47,
+      "null_sd_pct": 0.66,
+      "enrichment": 13.03,
+      "z": 26.9,
+      "p": 0.001
+    },
+    "null2_pos_shuffled": {
+      "null_frames_mean": 27.9,
+      "null_frames_sd": 7.1,
+      "frames_z": 44.57,
+      "null_canon_pct": 1.57,
+      "canon_z": 7.49
+    },
+    "auc_active_freq10": {
+      "n_signs": 117,
+      "n_pairs": 6786,
+      "n_pos": 75,
+      "base_rate_pct": 1.11,
+      "roc_mp": 0.6549,
+      "pr_mp": 0.0839,
+      "roc_cos": 0.7146,
+      "pr_cos": 0.0848,
+      "roc_comb": 0.7439,
+      "pr_comb": 0.113
+    }
+  },
+  "exp3b_regional_carrier_allographs": {
+    "n_hc_pairs": 27,
+    "n_regional_fdr05": 3,
+    "n_carrier_fdr05": 1,
+    "hc_pairs": [
+      {
+        "a": "817",
+        "b": "861",
+        "mp_l4": 10,
+        "mp_l3": 10,
+        "ctx_cos": 0.99,
+        "canon_a": "861",
+        "canon_b": "861",
+        "same_canon": true,
+        "same_base": true,
+        "mohd_a": 70,
+        "har_a": 40,
+        "mohd_b": 95,
+        "har_b": 35,
+        "or_city": 0.64,
+        "p_city": 0.12597,
+        "seals_a": 86,
+        "tab_a": 22,
+        "seals_b": 111,
+        "tab_b": 16,
+        "or_carrier": 0.56,
+        "p_carrier": 0.11353,
+        "examples": [
+          " [817/861] 002-003-390",
+          " [817/861] 002-004-390",
+          " [817/861] 002-061-142-740"
+        ],
+        "q_city": 0.47999,
+        "q_carrier": 0.34058,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "817",
+        "b": "820",
+        "mp_l4": 8,
+        "mp_l3": 8,
+        "ctx_cos": 0.96,
+        "canon_a": "861",
+        "canon_b": "820",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 70,
+        "har_a": 40,
+        "mohd_b": 98,
+        "har_b": 30,
+        "or_city": 0.54,
+        "p_city": 0.03287,
+        "seals_a": 86,
+        "tab_a": 22,
+        "seals_b": 103,
+        "tab_b": 17,
+        "or_carrier": 0.65,
+        "p_carrier": 0.22346,
+        "examples": [
+          " [817/820] 002-003-390",
+          " [817/820] 002-004-390",
+          " [817/820] 002-017-585-740"
+        ],
+        "q_city": 0.22189,
+        "q_carrier": 0.43066,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "820",
+        "b": "861",
+        "mp_l4": 5,
+        "mp_l3": 6,
+        "ctx_cos": 0.935,
+        "canon_a": "820",
+        "canon_b": "861",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 98,
+        "har_a": 30,
+        "mohd_b": 95,
+        "har_b": 35,
+        "or_city": 1.2,
+        "p_city": 0.56743,
+        "seals_a": 103,
+        "tab_a": 17,
+        "seals_b": 111,
+        "tab_b": 16,
+        "or_carrier": 0.87,
+        "p_carrier": 0.85188,
+        "examples": [
+          " [820/861] 002-003-390",
+          " [820/861] 002-004-390",
+          " [820/861] 002-415-100-740"
+        ],
+        "q_city": 0.80759,
+        "q_carrier": 0.92003,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "390",
+        "b": "405",
+        "mp_l4": 4,
+        "mp_l3": 6,
+        "ctx_cos": 0.956,
+        "canon_a": "390",
+        "canon_b": "390",
+        "same_canon": true,
+        "same_base": true,
+        "mohd_a": 93,
+        "har_a": 33,
+        "mohd_b": 20,
+        "har_b": 23,
+        "or_city": 3.24,
+        "p_city": 0.00144,
+        "seals_a": 128,
+        "tab_a": 19,
+        "seals_b": 20,
+        "tab_b": 6,
+        "or_carrier": 2.02,
+        "p_carrier": 0.22209,
+        "examples": [
+          "003-220-590 [390/405] 740",
+          "235-590 [390/405] 740",
+          "861-002-004 [390/405] "
+        ],
+        "q_city": 0.01294,
+        "q_carrier": 0.43066,
+        "class": "REGIONAL_VARIANT"
+      },
+      {
+        "a": "235",
+        "b": "240",
+        "mp_l4": 4,
+        "mp_l3": 6,
+        "ctx_cos": 0.757,
+        "canon_a": "220-900",
+        "canon_b": "220",
+        "same_canon": false,
+        "same_base": true,
+        "mohd_a": 87,
+        "har_a": 35,
+        "mohd_b": 105,
+        "har_b": 66,
+        "or_city": 1.56,
+        "p_city": 0.0825,
+        "seals_a": 91,
+        "tab_a": 18,
+        "seals_b": 113,
+        "tab_b": 41,
+        "or_carrier": 1.83,
+        "p_carrier": 0.07121,
+        "examples": [
+          " [235/240] 176-740-400",
+          " [235/240] 415-220-520",
+          " [235/240] 590-390-740"
+        ],
+        "q_city": 0.44552,
+        "q_carrier": 0.24758,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "705",
+        "b": "706",
+        "mp_l4": 3,
+        "mp_l3": 5,
+        "ctx_cos": 0.96,
+        "canon_a": "705",
+        "canon_b": "705",
+        "same_canon": true,
+        "same_base": true,
+        "mohd_a": 65,
+        "har_a": 21,
+        "mohd_b": 30,
+        "har_b": 16,
+        "or_city": 1.65,
+        "p_city": 0.22692,
+        "seals_a": 58,
+        "tab_a": 16,
+        "seals_b": 30,
+        "tab_b": 3,
+        "or_carrier": 0.36,
+        "p_carrier": 0.17115,
+        "examples": [
+          "031 [705/706] 033-520",
+          " [705/706] 033-923-740-001",
+          " [705/706] 717-388-154"
+        ],
+        "q_city": 0.55872,
+        "q_carrier": 0.43066,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "061",
+        "b": "176",
+        "mp_l4": 3,
+        "mp_l3": 3,
+        "ctx_cos": 0.655,
+        "canon_a": "063",
+        "canon_b": "176",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 27,
+        "har_a": 13,
+        "mohd_b": 43,
+        "har_b": 35,
+        "or_city": 1.69,
+        "p_city": 0.23695,
+        "seals_a": 29,
+        "tab_a": 6,
+        "seals_b": 40,
+        "tab_b": 27,
+        "or_carrier": 3.26,
+        "p_carrier": 0.02506,
+        "examples": [
+          "140 [061/176] 740-400",
+          "817-002 [061/176] 740",
+          "861-002 [061/176] 151"
+        ],
+        "q_city": 0.55872,
+        "q_carrier": 0.14978,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "176",
+        "b": "904",
+        "mp_l4": 3,
+        "mp_l3": 3,
+        "ctx_cos": 0.879,
+        "canon_a": "176",
+        "canon_b": "900",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 43,
+        "har_a": 35,
+        "mohd_b": 20,
+        "har_b": 10,
+        "or_city": 0.61,
+        "p_city": 0.3837,
+        "seals_a": 40,
+        "tab_a": 27,
+        "seals_b": 12,
+        "tab_b": 10,
+        "or_carrier": 1.23,
+        "p_carrier": 0.80383,
+        "examples": [
+          "235-705-033 [176/904] 740",
+          "240 [176/904] 740-400",
+          "817-002-240 [176/904] 740"
+        ],
+        "q_city": 0.68131,
+        "q_carrier": 0.90431,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "003",
+        "b": "004",
+        "mp_l4": 3,
+        "mp_l3": 4,
+        "ctx_cos": 0.732,
+        "canon_a": "033",
+        "canon_b": "034",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 56,
+        "har_a": 30,
+        "mohd_b": 23,
+        "har_b": 19,
+        "or_city": 1.54,
+        "p_city": 0.33305,
+        "seals_a": 62,
+        "tab_a": 12,
+        "seals_b": 21,
+        "tab_b": 14,
+        "or_carrier": 3.44,
+        "p_carrier": 0.00878,
+        "examples": [
+          "817-002 [003/004] 390",
+          "820-002 [003/004] 390",
+          "861-002 [003/004] 390"
+        ],
+        "q_city": 0.68131,
+        "q_carrier": 0.07905,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "803",
+        "b": "820",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.55,
+        "canon_a": "803",
+        "canon_b": "820",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 60,
+        "har_a": 15,
+        "mohd_b": 98,
+        "har_b": 30,
+        "or_city": 1.22,
+        "p_city": 0.60406,
+        "seals_a": 59,
+        "tab_a": 16,
+        "seals_b": 103,
+        "tab_b": 17,
+        "or_carrier": 0.61,
+        "p_carrier": 0.23926,
+        "examples": [
+          " [803/820] 840-032-740",
+          " [803/820] 002-003-390"
+        ],
+        "q_city": 0.80759,
+        "q_carrier": 0.43066,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "220",
+        "b": "235",
+        "mp_l4": 2,
+        "mp_l3": 3,
+        "ctx_cos": 0.43,
+        "canon_a": "220",
+        "canon_b": "220-900",
+        "same_canon": false,
+        "same_base": true,
+        "mohd_a": 133,
+        "har_a": 58,
+        "mohd_b": 87,
+        "har_b": 35,
+        "or_city": 0.92,
+        "p_city": 0.80043,
+        "seals_a": 137,
+        "tab_a": 39,
+        "seals_b": 91,
+        "tab_b": 18,
+        "or_carrier": 0.69,
+        "p_carrier": 0.28739,
+        "examples": [
+          " [220/235] 240-740-090",
+          "861-002 [220/235] 840-032-740"
+        ],
+        "q_city": 0.98235,
+        "q_carrier": 0.47252,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "176",
+        "b": "923",
+        "mp_l4": 2,
+        "mp_l3": 4,
+        "ctx_cos": 0.897,
+        "canon_a": "176",
+        "canon_b": "900",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 43,
+        "har_a": 35,
+        "mohd_b": 23,
+        "har_b": 1,
+        "or_city": 0.05,
+        "p_city": 0.00015,
+        "seals_a": 40,
+        "tab_a": 27,
+        "seals_b": 15,
+        "tab_b": 1,
+        "or_carrier": 0.1,
+        "p_carrier": 0.00869,
+        "examples": [
+          "032-220 [176/923] 740",
+          "817-002-240 [176/923] 740"
+        ],
+        "q_city": 0.0041,
+        "q_carrier": 0.07905,
+        "class": "REGIONAL_VARIANT"
+      },
+      {
+        "a": "231",
+        "b": "233",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.864,
+        "canon_a": "220",
+        "canon_b": "220",
+        "same_canon": true,
+        "same_base": true,
+        "mohd_a": 29,
+        "har_a": 17,
+        "mohd_b": 76,
+        "har_b": 28,
+        "or_city": 0.63,
+        "p_city": 0.24832,
+        "seals_a": 36,
+        "tab_a": 5,
+        "seals_b": 79,
+        "tab_b": 11,
+        "or_carrier": 1.0,
+        "p_carrier": 1.0,
+        "examples": [
+          " [231/233] 255-435-690-740",
+          "806 [231/233] 176-740"
+        ],
+        "q_city": 0.55872,
+        "q_carrier": 1.0,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "235",
+        "b": "519",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.667,
+        "canon_a": "220-900",
+        "canon_b": "480-480",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 87,
+        "har_a": 35,
+        "mohd_b": 3,
+        "har_b": 2,
+        "or_city": 1.66,
+        "p_city": 0.62813,
+        "seals_a": 91,
+        "tab_a": 18,
+        "seals_b": 3,
+        "tab_b": 3,
+        "or_carrier": 5.06,
+        "p_carrier": 0.07336,
+        "examples": [
+          " [235/519] 176-740-400",
+          " [235/519] 415-220-520"
+        ],
+        "q_city": 0.80759,
+        "q_carrier": 0.24758,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "240",
+        "b": "519",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.653,
+        "canon_a": "220",
+        "canon_b": "480-480",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 105,
+        "har_a": 66,
+        "mohd_b": 3,
+        "har_b": 2,
+        "or_city": 1.06,
+        "p_city": 1.0,
+        "seals_a": 113,
+        "tab_a": 41,
+        "seals_b": 3,
+        "tab_b": 3,
+        "or_carrier": 2.76,
+        "p_carrier": 0.3474,
+        "examples": [
+          " [240/519] 176-740-400",
+          " [240/519] 415-220-520"
+        ],
+        "q_city": 1.0,
+        "q_carrier": 0.5211,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "220",
+        "b": "231",
+        "mp_l4": 2,
+        "mp_l3": 3,
+        "ctx_cos": 0.463,
+        "canon_a": "220",
+        "canon_b": "220",
+        "same_canon": true,
+        "same_base": true,
+        "mohd_a": 133,
+        "har_a": 58,
+        "mohd_b": 29,
+        "har_b": 17,
+        "or_city": 1.34,
+        "p_city": 0.38381,
+        "seals_a": 137,
+        "tab_a": 39,
+        "seals_b": 36,
+        "tab_b": 5,
+        "or_carrier": 0.49,
+        "p_carrier": 0.19695,
+        "examples": [
+          " [220/231] 017-585-095-520-032-407",
+          "820-060 [220/231] 798-740"
+        ],
+        "q_city": 0.68131,
+        "q_carrier": 0.43066,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "233",
+        "b": "235",
+        "mp_l4": 2,
+        "mp_l3": 7,
+        "ctx_cos": 0.697,
+        "canon_a": "220",
+        "canon_b": "220-900",
+        "same_canon": false,
+        "same_base": true,
+        "mohd_a": 76,
+        "har_a": 28,
+        "mohd_b": 87,
+        "har_b": 35,
+        "or_city": 1.09,
+        "p_city": 0.88178,
+        "seals_a": 79,
+        "tab_a": 11,
+        "seals_b": 91,
+        "tab_b": 18,
+        "or_carrier": 1.42,
+        "p_carrier": 0.42617,
+        "examples": [
+          " [233/235] 032-877-740",
+          "817-002-803 [233/235] 520"
+        ],
+        "q_city": 1.0,
+        "q_carrier": 0.57533,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "176",
+        "b": "222",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.937,
+        "canon_a": "176",
+        "canon_b": "031-220-368",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 43,
+        "har_a": 35,
+        "mohd_b": 5,
+        "har_b": 1,
+        "or_city": 0.25,
+        "p_city": 0.23115,
+        "seals_a": 40,
+        "tab_a": 27,
+        "seals_b": 5,
+        "tab_b": 1,
+        "or_carrier": 0.3,
+        "p_carrier": 0.39607,
+        "examples": [
+          "235-220 [176/222] 740",
+          "817-002 [176/222] 740"
+        ],
+        "q_city": 0.55872,
+        "q_carrier": 0.56284,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "240",
+        "b": "415",
+        "mp_l4": 2,
+        "mp_l3": 3,
+        "ctx_cos": 0.499,
+        "canon_a": "220",
+        "canon_b": "415",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 105,
+        "har_a": 66,
+        "mohd_b": 51,
+        "har_b": 27,
+        "or_city": 0.84,
+        "p_city": 0.57484,
+        "seals_a": 113,
+        "tab_a": 41,
+        "seals_b": 45,
+        "tab_b": 25,
+        "or_carrier": 1.53,
+        "p_carrier": 0.20577,
+        "examples": [
+          "235 [240/415] 220-520",
+          " [240/415] 100-740-400"
+        ],
+        "q_city": 0.80759,
+        "q_carrier": 0.43066,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "636",
+        "b": "642",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.994,
+        "canon_a": "630",
+        "canon_b": "630",
+        "same_canon": true,
+        "same_base": true,
+        "mohd_a": 3,
+        "har_a": 6,
+        "mohd_b": 0,
+        "har_b": 4,
+        "or_city": 4.85,
+        "p_city": 0.4965,
+        "seals_a": 3,
+        "tab_a": 6,
+        "seals_b": 0,
+        "tab_b": 4,
+        "or_carrier": 4.85,
+        "p_carrier": 0.4965,
+        "examples": [
+          "240 [636/642] 690-740",
+          "692-060-240 [636/642] 740"
+        ],
+        "q_city": 0.78856,
+        "q_carrier": 0.61364,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "740",
+        "b": "820",
+        "mp_l4": 2,
+        "mp_l3": 3,
+        "ctx_cos": 0.084,
+        "canon_a": "740",
+        "canon_b": "820",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 497,
+        "har_a": 313,
+        "mohd_b": 98,
+        "har_b": 30,
+        "or_city": 0.49,
+        "p_city": 0.00076,
+        "seals_a": 519,
+        "tab_a": 231,
+        "seals_b": 103,
+        "tab_b": 17,
+        "or_carrier": 0.37,
+        "p_carrier": 0.00012,
+        "examples": [
+          "415-100 [740/820] 400",
+          "861-002-590-390 [740/820] "
+        ],
+        "q_city": 0.01033,
+        "q_carrier": 0.00323,
+        "class": "REGIONAL+CARRIER"
+      },
+      {
+        "a": "003",
+        "b": "016",
+        "mp_l4": 2,
+        "mp_l3": 3,
+        "ctx_cos": 0.8,
+        "canon_a": "033",
+        "canon_b": "016",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 56,
+        "har_a": 30,
+        "mohd_b": 13,
+        "har_b": 6,
+        "or_city": 0.86,
+        "p_city": 1.0,
+        "seals_a": 62,
+        "tab_a": 12,
+        "seals_b": 12,
+        "tab_b": 5,
+        "or_carrier": 2.15,
+        "p_carrier": 0.29751,
+        "examples": [
+          "550-060 [003/016] 390",
+          "861-002 [003/016] 390"
+        ],
+        "q_city": 1.0,
+        "q_carrier": 0.47252,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "440",
+        "b": "927",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.573,
+        "canon_a": "440",
+        "canon_b": "927",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 16,
+        "har_a": 10,
+        "mohd_b": 6,
+        "har_b": 0,
+        "or_city": 0.12,
+        "p_city": 0.14222,
+        "seals_a": 21,
+        "tab_a": 5,
+        "seals_b": 6,
+        "tab_b": 1,
+        "or_carrier": 0.7,
+        "p_carrier": 1.0,
+        "examples": [
+          "692-060-231 [440/927] 740",
+          "920-060-741 [440/927] 740"
+        ],
+        "q_city": 0.47999,
+        "q_carrier": 1.0,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "176",
+        "b": "772",
+        "mp_l4": 2,
+        "mp_l3": 3,
+        "ctx_cos": 0.849,
+        "canon_a": "176",
+        "canon_b": "760-415",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 43,
+        "har_a": 35,
+        "mohd_b": 7,
+        "har_b": 1,
+        "or_city": 0.18,
+        "p_city": 0.13129,
+        "seals_a": 40,
+        "tab_a": 27,
+        "seals_b": 7,
+        "tab_b": 0,
+        "or_carrier": 0.1,
+        "p_carrier": 0.04317,
+        "examples": [
+          "817-002 [176/772] 740",
+          "861-002 [176/772] 740"
+        ],
+        "q_city": 0.47999,
+        "q_carrier": 0.19428,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "222",
+        "b": "540",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.734,
+        "canon_a": "031-220-368",
+        "canon_b": "540",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 5,
+        "har_a": 1,
+        "mohd_b": 4,
+        "har_b": 2,
+        "or_city": 2.5,
+        "p_city": 1.0,
+        "seals_a": 5,
+        "tab_a": 1,
+        "seals_b": 2,
+        "tab_b": 2,
+        "or_carrier": 5.0,
+        "p_carrier": 0.5,
+        "examples": [
+          "817-002 [222/540] 740",
+          "820-002 [222/540] 740"
+        ],
+        "q_city": 1.0,
+        "q_carrier": 0.61364,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "390",
+        "b": "407",
+        "mp_l4": 2,
+        "mp_l3": 3,
+        "ctx_cos": 0.824,
+        "canon_a": "390",
+        "canon_b": "390",
+        "same_canon": true,
+        "same_base": true,
+        "mohd_a": 93,
+        "har_a": 33,
+        "mohd_b": 32,
+        "har_b": 11,
+        "or_city": 0.97,
+        "p_city": 1.0,
+        "seals_a": 128,
+        "tab_a": 19,
+        "seals_b": 5,
+        "tab_b": 4,
+        "or_carrier": 5.39,
+        "p_carrier": 0.02774,
+        "examples": [
+          "820-002-004 [390/407] ",
+          "861-002-004 [390/407] "
+        ],
+        "q_city": 1.0,
+        "q_carrier": 0.14978,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      },
+      {
+        "a": "004",
+        "b": "016",
+        "mp_l4": 2,
+        "mp_l3": 2,
+        "ctx_cos": 0.822,
+        "canon_a": "034",
+        "canon_b": "016",
+        "same_canon": false,
+        "same_base": false,
+        "mohd_a": 23,
+        "har_a": 19,
+        "mohd_b": 13,
+        "har_b": 6,
+        "or_city": 0.56,
+        "p_city": 0.40374,
+        "seals_a": 21,
+        "tab_a": 14,
+        "seals_b": 12,
+        "tab_b": 5,
+        "or_carrier": 0.62,
+        "p_carrier": 0.5482,
+        "examples": [
+          "861-002 [004/016] 390",
+          "861-002 [004/016] 405"
+        ],
+        "q_city": 0.68131,
+        "q_carrier": 0.64354,
+        "class": "LOCAL_PARADIGM/FREE_ALLO"
+      }
+    ],
+    "official_allograph_audit": {
+      "n_pairs": 37,
+      "n_regional_fdr05": 0,
+      "n_carrier_fdr05": 3,
+      "top_regional": []
+    }
+  },
+  "exp3c_logistics_network": {
+    "carrier_dup_stats": {
+      "TAB:B": {
+        "n_rows": 458,
+        "n_uniq": 264,
+        "dup_row_pct": 59.83,
+        "mean_mult": 1.735,
+        "max_mult": 29,
+        "cross_site_seqs": 5
+      },
+      "TAB:C": {
+        "n_rows": 160,
+        "n_uniq": 50,
+        "dup_row_pct": 85.0,
+        "mean_mult": 3.2,
+        "max_mult": 29,
+        "cross_site_seqs": 0
+      },
+      "TAB:I": {
+        "n_rows": 254,
+        "n_uniq": 130,
+        "dup_row_pct": 64.57,
+        "mean_mult": 1.954,
+        "max_mult": 33,
+        "cross_site_seqs": 0
+      },
+      "TAG*": {
+        "n_rows": 62,
+        "n_uniq": 33,
+        "dup_row_pct": 56.45,
+        "mean_mult": 1.879,
+        "max_mult": 11,
+        "cross_site_seqs": 0
+      },
+      "SEAL:S": {
+        "n_rows": 990,
+        "n_uniq": 959,
+        "dup_row_pct": 5.35,
+        "mean_mult": 1.032,
+        "max_mult": 4,
+        "cross_site_seqs": 12
+      },
+      "SEAL:R": {
+        "n_rows": 219,
+        "n_uniq": 213,
+        "dup_row_pct": 4.57,
+        "mean_mult": 1.028,
+        "max_mult": 4,
+        "cross_site_seqs": 1
+      },
+      "POT*": {
+        "n_rows": 43,
+        "n_uniq": 40,
+        "dup_row_pct": 13.95,
+        "mean_mult": 1.075,
+        "max_mult": 2,
+        "cross_site_seqs": 2
+      }
+    },
+    "site_permutation_nulls": {
+      "L>=3_global": {
+        "obs": 37,
+        "null_mean": 148.48,
+        "null_sd": 5.58,
+        "z": -19.98,
+        "p_suppressed": 0.001
+      },
+      "L>=3_carrier_strat": {
+        "obs": 37,
+        "null_mean": 78.73,
+        "null_sd": 4.61,
+        "z": -9.05,
+        "p_suppressed": 0.001
+      },
+      "L>=4_global": {
+        "obs": 15,
+        "null_mean": 94.88,
+        "null_sd": 4.32,
+        "z": -18.5,
+        "p_suppressed": 0.001
+      },
+      "L>=4_carrier_strat": {
+        "obs": 15,
+        "null_mean": 43.28,
+        "null_sd": 3.79,
+        "z": -7.45,
+        "p_suppressed": 0.001
+      }
+    },
+    "bigram_collision_nulls": {
+      "L=3": {
+        "obs_all_dups": 73,
+        "obs_cross_site": 22,
+        "gen_bigram_null_mean": 40.12,
+        "gen_bigram_null_sd": 4.78,
+        "excess_ratio": 1.82,
+        "z": 6.88
+      },
+      "L=4": {
+        "obs_all_dups": 66,
+        "obs_cross_site": 10,
+        "gen_bigram_null_mean": 6.83,
+        "gen_bigram_null_sd": 2.67,
+        "excess_ratio": 9.67,
+        "z": 22.14
+      },
+      "L=5": {
+        "obs_all_dups": 31,
+        "obs_cross_site": 4,
+        "gen_bigram_null_mean": 1.05,
+        "gen_bigram_null_sd": 1.04,
+        "excess_ratio": 29.52,
+        "z": 28.85
+      },
+      "L>=6": {
+        "obs_all_dups": 26,
+        "obs_cross_site": 1,
+        "gen_bigram_null_mean": 0.07,
+        "gen_bigram_null_sd": 0.27,
+        "excess_ratio": 400.0,
+        "z": 97.49
+      }
+    },
+    "cross_site_l4_table": [
+      {
+        "seq_rtl": "806-235-590-405-740-400",
+        "len": 6,
+        "n_artifacts": 8,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Harappa|TAB:B": 7,
+          "Mohenjo-daro|TAB:B": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 23.65,
+        "expected_chance_pairs": 2.15e-10
+      },
+      {
+        "seq_rtl": "798-415-220-740-400",
+        "len": 5,
+        "n_artifacts": 5,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Harappa|TAB:B": 3,
+          "Mohenjo-daro|TAB:B": 2
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 18.42,
+        "expected_chance_pairs": 8.85e-07
+      },
+      {
+        "seq_rtl": "817-002-803-233-520",
+        "len": 5,
+        "n_artifacts": 2,
+        "n_sites": 2,
+        "sites": [
+          "Chanhu-daro",
+          "Harappa"
+        ],
+        "site_carrier": {
+          "Chanhu-daro|SEAL:S": 1,
+          "Harappa|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 17.36,
+        "expected_chance_pairs": 3.83e-06
+      },
+      {
+        "seq_rtl": "061-171-035-740-090",
+        "len": 5,
+        "n_artifacts": 2,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Harappa|SEAL:S": 1,
+          "Mohenjo-daro|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 23.19,
+        "expected_chance_pairs": 1.18e-09
+      },
+      {
+        "seq_rtl": "255-436-690-740-400",
+        "len": 5,
+        "n_artifacts": 2,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Rajanpur"
+        ],
+        "site_carrier": {
+          "Harappa|TAB:B": 1,
+          "Rajanpur|TAB:B": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 21.23,
+        "expected_chance_pairs": 1.79e-08
+      },
+      {
+        "seq_rtl": "817-002-048-740",
+        "len": 4,
+        "n_artifacts": 11,
+        "n_sites": 2,
+        "sites": [
+          "Lothal",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Lothal|TAG*": 10,
+          "Mohenjo-daro|SEAL:S": 1
+        },
+        "has_seal_to_tag": true,
+        "surprisal_bits": 16.98,
+        "expected_chance_pairs": 9.05e-06
+      },
+      {
+        "seq_rtl": "255-435-690-740",
+        "len": 4,
+        "n_artifacts": 5,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Harappa|TAB:B": 2,
+          "Mohenjo-daro|SEAL:S": 2,
+          "Mohenjo-daro|TAB:B": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 13.53,
+        "expected_chance_pairs": 0.00109
+      },
+      {
+        "seq_rtl": "817-002-004-390",
+        "len": 4,
+        "n_artifacts": 4,
+        "n_sites": 3,
+        "sites": [
+          "Dholavira",
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Mohenjo-daro|SEAL:S": 2,
+          "Harappa|TAB:B": 1,
+          "Dholavira|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 13.57,
+        "expected_chance_pairs": 0.00102
+      },
+      {
+        "seq_rtl": "820-002-003-390",
+        "len": 4,
+        "n_artifacts": 4,
+        "n_sites": 3,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro",
+          "Nausharo"
+        ],
+        "site_carrier": {
+          "Mohenjo-daro|SEAL:S": 2,
+          "Harappa|SEAL:S": 1,
+          "Nausharo|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 14.72,
+        "expected_chance_pairs": 0.00021
+      },
+      {
+        "seq_rtl": "061-142-400-740",
+        "len": 4,
+        "n_artifacts": 4,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Harappa|SEAL:S": 2,
+          "Harappa|TAB:B": 1,
+          "Mohenjo-daro|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 19.92,
+        "expected_chance_pairs": 1.54e-07
+      },
+      {
+        "seq_rtl": "817-002-003-390",
+        "len": 4,
+        "n_artifacts": 3,
+        "n_sites": 3,
+        "sites": [
+          "Chanhu-daro",
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Chanhu-daro|SEAL:S": 1,
+          "Harappa|SEAL:S": 1,
+          "Mohenjo-daro|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 14.15,
+        "expected_chance_pairs": 0.000459
+      },
+      {
+        "seq_rtl": "003-140-100-740",
+        "len": 4,
+        "n_artifacts": 3,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Harappa|SEAL:S": 2,
+          "Mohenjo-daro|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 17.87,
+        "expected_chance_pairs": 2.63e-06
+      },
+      {
+        "seq_rtl": "861-002-003-390",
+        "len": 4,
+        "n_artifacts": 3,
+        "n_sites": 2,
+        "sites": [
+          "Kalibangan",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Mohenjo-daro|SEAL:S": 2,
+          "Kalibangan|TAG*": 1
+        },
+        "has_seal_to_tag": true,
+        "surprisal_bits": 14.09,
+        "expected_chance_pairs": 0.0005
+      },
+      {
+        "seq_rtl": "861-002-004-407",
+        "len": 4,
+        "n_artifacts": 2,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Mohenjo-daro"
+        ],
+        "site_carrier": {
+          "Harappa|TAB:B": 1,
+          "Mohenjo-daro|SEAL:S": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 14.36,
+        "expected_chance_pairs": 0.000346
+      },
+      {
+        "seq_rtl": "495-776-740-400",
+        "len": 4,
+        "n_artifacts": 2,
+        "n_sites": 2,
+        "sites": [
+          "Harappa",
+          "Kalibangan"
+        ],
+        "site_carrier": {
+          "Harappa|TAB:I": 1,
+          "Kalibangan|SEAL:R": 1
+        },
+        "has_seal_to_tag": false,
+        "surprisal_bits": 20.9,
+        "expected_chance_pairs": 3.95e-08
+      }
+    ],
+    "city_pair_edges_l3": [
+      {
+        "city1": "Harappa",
+        "city2": "Mohenjo-daro",
+        "shared_seqs": 21
+      },
+      {
+        "city1": "Lothal",
+        "city2": "Mohenjo-daro",
+        "shared_seqs": 5
+      },
+      {
+        "city1": "Chanhu-daro",
+        "city2": "Mohenjo-daro",
+        "shared_seqs": 3
+      },
+      {
+        "city1": "Dholavira",
+        "city2": "Harappa",
+        "shared_seqs": 3
+      },
+      {
+        "city1": "Harappa",
+        "city2": "Lothal",
+        "shared_seqs": 3
+      },
+      {
+        "city1": "Harappa",
+        "city2": "Kalibangan",
+        "shared_seqs": 3
+      },
+      {
+        "city1": "Chanhu-daro",
+        "city2": "Harappa",
+        "shared_seqs": 2
+      },
+      {
+        "city1": "Harappa",
+        "city2": "Nausharo",
+        "shared_seqs": 2
+      },
+      {
+        "city1": "Kalibangan",
+        "city2": "Mohenjo-daro",
+        "shared_seqs": 2
+      },
+      {
+        "city1": "Allahdino",
+        "city2": "Chanhu-daro",
+        "shared_seqs": 1
+      },
+      {
+        "city1": "Chanhu-daro",
+        "city2": "Lothal",
+        "shared_seqs": 1
+      },
+      {
+        "city1": "Dholavira",
+        "city2": "Mohenjo-daro",
+        "shared_seqs": 1
+      },
+      {
+        "city1": "Mohenjo-daro",
+        "city2": "Nausharo",
+        "shared_seqs": 1
+      },
+      {
+        "city1": "Kalibangan",
+        "city2": "Lothal",
+        "shared_seqs": 1
+      },
+      {
+        "city1": "Harappa",
+        "city2": "Rajanpur",
+        "shared_seqs": 1
+      }
+    ]
+  }
+}
