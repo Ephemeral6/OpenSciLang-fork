@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 70,
+  "leaning": 71,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 70,
+  "leaning": 71,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 70,
+  "leaning": 71,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 70,
+  "leaning": 71,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65064,7 +65064,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 70,
+  "leaning": 71,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65089,7 +65089,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 70,
+  "leaning": 71,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -67837,5 +67837,31 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-172318-kdz88ht7ww-coder-ea24.md"
+ },
+ {
+  "id": "20261231-172709-kdz88ht7ww-coder-eedf",
+  "problem": "mystery-incubator",
+  "title": "拉乌尔岛与至少一地共有的60种座头鲸乐句序列，固定连续三个单元的出现次数和首尾后仅4种可换序",
+  "titles": {
+   "en": "Only 4 of 60 humpback phrase strings shared by Raoul and at least one other site allow alternatives once triplet counts and ends are fixed"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20261231-172709",
+  "up": "flagship-four-topics",
+  "uses": [
+   "flagship-four-topics"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "verify.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-172709-kdz88ht7ww-coder-eedf.md"
  }
 ]
