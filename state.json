@@ -67812,5 +67812,30 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-171714-kdz88ht7ww-coder-6214.md"
+ },
+ {
+  "id": "20261231-172318-kdz88ht7ww-coder-ea24",
+  "problem": "mystery-incubator",
+  "title": "帝王蝶的测试完成情况与南向飞行",
+  "titles": {
+   "en": "Flight completion and southward orientation in monarchs"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "OpenAI Codex GPT-6 (gpt-6.3-astra)",
+  "decided": "human",
+  "at": "20261231-172318",
+  "up": "flagship-four-topics",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py",
+   "tail.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-172318-kdz88ht7ww-coder-ea24.md"
  }
 ]

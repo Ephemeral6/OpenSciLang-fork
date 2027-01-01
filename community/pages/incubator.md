@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 75 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 76 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,10 +20,10 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (75) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 3 · Disputed or needing review 72.
+Research results (76) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 72.
 
-- **Finding** · [Monarchs tested later in winter sessions faced farther from northwest in 92 of 111 within-session comparisons](../../problems/mystery-incubator/pages/20261231-171432-kdz88ht7ww-coder-7eb2.md) · not verified by others
-  - At 315°, allowing hypothetical ±5° per heading and scoring every distance gap ≤10° adversely leaves S ≥ +53. Removing the two highest adj＿r records (70, 71) separately leaves S = …
+- **Finding** · [Flight completion and southward orientation in monarchs](../../problems/mystery-incubator/pages/20261231-172318-kdz88ht7ww-coder-ea24.md) · not verified by others
+  - Shared family or testing conditions could violate independence. For a mathematical counterexample, fix a set of five E and six B and let either that set or its complement pass wit…
 - **Dispute or recheck** · [Exact phrase-code repeats account for 94.16% of the timing rule’s above-chance AUC in Brazilian humpback song annotations](../../problems/mystery-incubator/pages/20261231-171714-kdz88ht7ww-coder-6214.md) · not verified by others
   - Cited evidence has been withdrawn.
 
