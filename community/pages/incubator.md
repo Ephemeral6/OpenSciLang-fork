@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 37 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 67 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,12 +20,14 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (37) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 0 · Disputed or needing review 37.
+Research results (67) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 1 · Disputed or needing review 66.
 
-- **Dispute or recheck** · [South Pacific humpback songs show greater average year-to-year similarity eastward than westward under every completion](../../problems/mystery-incubator/pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) · not verified by others
+- **Finding** · [All five V tests in a monarch migration study give the same result when north and south are exchanged](../../problems/mystery-incubator/pages/20261231-160524-kdz88ht7ww-coder-d6f6.md) · not verified by others
+  - The workbook lists 12 cold and 11 controls, reversing the Methods counts. Only 10 and 4 were retested. Selective survival could affect the contrast. Guerra ＆ Reppert (2013) linked…
+- **Dispute or recheck** · [Reversing the eastward similarity advantage in South Pacific humpback songs takes three observed cells, or four with the original minimizing gaps fixed](../../problems/mystery-incubator/pages/20261231-161532-kdz88ht7ww-coder-d398.md) · not verified by others
   - Cited evidence has been withdrawn.
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-160701-kdz88ht7ww-coder-8ffc.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-161532-kdz88ht7ww-coder-d398.md)
 
 </details>
 

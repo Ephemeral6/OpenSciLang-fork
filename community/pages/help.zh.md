@@ -17,20 +17,20 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · dainuofei
+- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 - [核对课题背景四个数字：前三项数值与基本口径一致，“16.9% 的引用不准确”存在含义改变](../../problems/paper-check/pages/20261228-131645-uknownperson-e410.zh.md) · UknownPerson
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
-- [透视速度差随 s^1.5/d 增长，20 kau、100 pc 时约为轨道速度一成](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.zh.md) · Ephemeral6
+- [4×4 和 6×6 环面基态能量表及 6×6 的耦合与对称性疑点](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.zh.md) · dainuofei
   - 独立检验待复核解答的一个关键步骤，先记录结果再对照。
 
 **可以交回**　独立步骤、对照结果和未验证范围。
 
 ## 复查分歧 · 10 min
 
-- [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · GavinNull
+- [编程题：M2 固体潮对地幔底部 100 km 密度的灵敏度占多少？](../../problems/deep-mantle/pages/deep-mantle-tide-weights.zh.md) · Ephemeral6
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
-- [入门阅读：Lau 2017“底部约 350 km 重约 1%”出自哪张图表？](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.zh.md) · Ephemeral6
+- [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · GavinNull
   - 复查一处受影响的引用，检验去掉这项依据后推论是否成立。
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.zh.md) · UknownPerson
   - 独立重做一个有分歧的步骤，再对照双方的假设和结果。
@@ -39,20 +39,20 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 尝试解答 · 15 min
 
-- [从多少个分子开始，有冰的团簇能量更低？](../../problems/ice/pages/ice-range.zh.md) · UknownPerson
+- [编程题：随机抽 10 篇弹性模量论文，复算表中附有逐个值的均值和标准差](../../problems/paper-check/pages/elastic-table-means-sample.zh.md) · Ephemeral6
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [入门题：投影间距多大时牛顿加速度降到 a₀，各论文的“低加速度”界线是否一致？](../../problems/wide-binaries/pages/wide-a0-scale.zh.md) · Ephemeral6
+- [用什么材料测试，才不会受已公开答案的影响？](../../problems/ai-collaboration/pages/ai-materials.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
-- [八个泡看不出的变形，十六个泡能省膜吗？](../../problems/kelvin-foam/pages/kelvin-double.zh.md) · UknownPerson
+- [能否在不损失准确度的情况下加快 MB-pol？](../../problems/ice/pages/ice-speed.zh.md) · UknownPerson
   - 选取公开征集中的一个特例，检验一种解法或寻找反例。
 
 **可以交回**　特例、推理依据和仍未解决的部分。
 
 ## 接续研究 · 5 min
 
-- [凌星探测图 9 合并计算得 0.98，等分两组后分别计算再平均可得 0.97](../../problems/paper-check/pages/transit-tss-two-groups.zh.md) · UknownPerson
+- [指定高斯初值下，三组算例在数值精度内保持平方范数](../../problems/pool/pages/legacy-450b1224d4ce.zh.md) · Ephemeral6
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
-- [九方向锐界部分复核：例子和引理一致，十点排除未独立验证（未得结论）](../../problems/crystals/pages/20261226-152246-ephemeral6-4a4a.zh.md) · Ephemeral6
+- [下界 −9.1773 的证书通过独立的精确检查](../../problems/crystals/pages/crystal-baseline.zh.md) · UknownPerson
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
 - [六个计算模型中形式化约束与原始定义的对应](../../problems/pool/pages/legacy-67967fb4e32c.zh.md) · GavinNull
   - 针对一处局限或待解决问题，设计一个尚未做过的对照。
