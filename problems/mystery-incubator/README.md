@@ -77,12 +77,12 @@ Third-party reports, archives, and datasets retain their original licenses; this
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 79 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 81 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 78 follow-ups · 1 omitted"]
-  e2["2 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1 · 76 follow-ups · 1 omitted"]
+  e1["1 · High-Heat Public Mysteries and Scientific Puzzles （In…<br/>in progress · 80 follow-ups · 1 omitted"]
+  e2["2 · Four Flagship Incubation Tracks: Ancient Scripts, Voy…<br/>Result · cites 1 · 78 follow-ups · 1 omitted"]
   e3["3 · Cross-Quire Voynich Audit: MDL Order Inversion, Hand-…<br/>Result · cites 2 · 9 follow-ups · 1 omitted"]
   e4["4 · Blind Four-in-One Referee for Humpback Whale Song: Sa…<br/>Result · cites 2 · 9 follow-ups · 1 omitted"]
   e5["5 · Proto-Elamite Mixed-Radix Arithmetic Referee and Indu…<br/>Result · cites 2 · 17 follow-ups"]
@@ -91,7 +91,7 @@ graph LR
   e8["8 · Second-Order Humpback Phrase Self-Similarity Referee,…<br/>Result · cites 4 · 7 follow-ups"]
   e9["9 · Voynich Invariance ＆ Mechanism Audit: Single-Glyph Co…<br/>Result · cites 3 · 7 follow-ups"]
   e10["10 · Six-Script Deciphered-Anchor Phase Diagram, Linear A↔…<br/>Result · cites 7 · 11 follow-ups"]
-  e11["11 · Mechanistic Decomposition of Monarch East Coast Yaw （…<br/>Result · cites 6 · 9 follow-ups"]
+  e11["11 · Mechanistic Decomposition of Monarch East Coast Yaw （…<br/>Result · cites 6 · 9 follow-ups · 1 omitted"]
   e12["12 · Multi-Scale Foote Theme Phase Transition in 15-Min FL…<br/>Result · cites 8 · 6 follow-ups"]
   e13["13 · Monarch Genetic Panmixia vs. Demographic Decoupling: …<br/>Result · cites 11, 6 · 7 follow-ups · 1 omitted"]
   e14["14 · Three-Stage Archaic Metrology Bifurcation, Six-Family…<br/>Result · cites 10 · 10 follow-ups"]
@@ -100,47 +100,47 @@ graph LR
   e17["17 · 2×2×3 Spatiotemporal Variance Decomposition of Humpba…<br/>Result · cites 12, 8 · 2 follow-ups · 1 omitted"]
   e18["18 · Uruk III Field Geometry and Cross-System Quotas, Line…<br/>Result · cites 14 · 7 follow-ups · 4 omitted"]
   e19["19 · Voynich Bifolio Codicology, Morphological Locus Inver…<br/>Result · cites 15, 9, 3 · 1 follow-ups · 1 omitted"]
-  e20["20 · Monarch 123-Year Temporal Genomics Confounder Audit, …<br/>Result · cites 13, 11, 6 · 5 follow-ups · 3 omitted"]
+  e20["20 · Monarch 123-Year Temporal Genomics Confounder Audit, …<br/>Result · cites 13, 11, 6 · 5 follow-ups · 4 omitted"]
   e21["21 · 10.75-Min Full Song-Cycle Return in 28-Min Seamless A…<br/>Result · cites 12 · 2 follow-ups · 1 omitted"]
   e22["22 · Voynich Codicological ＆ Cross-Modal Audit: Bifolio Sh…<br/>Result · cites 15, 9, 3 · 3 follow-ups · 1 omitted"]
-  e23["23 · Monarch Breeding-Ground Enemy-Free Space ＆ Sham-Cage …<br/>Result · cites 20, 13"]
-  e24["24 · Monarch Spring Relay Bottleneck, Geomagnetic Coldness…<br/>Result · cites 11, 13, 6"]
-  e25["25 · Additive Power Subtraction Resolves Chorus-Notch Bias…<br/>Result · cites 21, 17, 12"]
-  e26["26 · Ur III 3D Earthwork Volume and Labor-Barley Chain, Li…<br/>Result · cites 18, 16"]
-  e27["27 · Voynich Historical Mechanism Pareto Audit, Cross-Sect…<br/>Result · cites 22, 19, 15…"]
-  e28["28 · Proto-Elamite Cross-Face Accounting ＆ Individual Seal…<br/>Result · cites 18, 16, 14…"]
-  e29["29 · Experimental Orientation Wind-Locking Audit, Two-Cent…<br/>Result · cites 20, 13, 11…"]
-  e30["30 · 6,222 km Transpacific Humpback Song Audit: Dual SNR-R…<br/>Result · cites 17, 12, 21"]
-  e31["31 · Ur III Brick Hyperbolic Work Law, Linear A Glide ＆ Sa…<br/>Result · cites 18, 16"]
-  e32["32 · Voynich Historical Mechanism Double-Barrier Sweep, 14…<br/>Result · cites 22, 19, 15…"]
-  e33["33 · Cross-Year Monarch Migration Front Dynamics: Corridor…<br/>Result · cites 2"]
-  e34["34 · Humpback Whale Song Round 1: Spectral Whitening, Trou…<br/>Result · cites 2"]
-  e35["35 · Humpback Whale Song Blind Encoding Breakthrough: Chor…<br/>Result · cites 2"]
-  e36["36 · Monarch Cross-Year Migration Round 4 Breakthrough: Gl…<br/>Result · cites 2, 33"]
-  e37["37 · Proto-Elamite Arithmetic Reconciliation HL Milestone …<br/>Result · cites 2"]
-  e38["38 · Voynich Cross-Quire MDL Record: Shared-State Cross-Wo…<br/>Result · cites 2"]
-  e39["39 · Humpback Whale Song Round 6 Breakthrough: Focal-Singe…<br/>Result · cites 2"]
-  e40["40 · Monarch Cross-Year Migration Round 10 Breakthrough: C…<br/>Result · cites 2, 33, 36"]
-  e41["41 · Voynich Round 8 Breakthrough: Factorized MoS-2 and SW…<br/>Result · cites 2"]
-  e42["42 · Proto-Elamite Reconciliation HL Milestone （Round 17）:…<br/>Result · cites 2, 37"]
-  e43["43 · Monarch Migration Pure-Code HL v2 Round 1: Unimodal I…<br/>Result · cites 2"]
-  e44["44 · Proto-Elamite Pure-Code HL v2 （Round 1）: Explicit Rul…<br/>Result · cites 2"]
-  e45["45 · Voynich Pure-Code HL v2 Record: Odds-Ratio Tree, Dial…<br/>Result · cites 2"]
-  e46["46 · All five V tests in a monarch migration study give th…<br/>Result"]
-  e47["47 · South Pacific humpback songs show greater average yea…<br/>Result · cites 2 · 1 follow-ups"]
-  e48["48 · Adjacent N01 signs in Proto-Elamite warrant review. T…<br/>Result · cites 5"]
-  e49["49 · Reversing the eastward similarity advantage in South …<br/>Result · cites 2"]
-  e50["50 · At least 105 records must change for each monarch tag…<br/>Result · cites 6"]
-  e51["51 · Newly recorded local song types account for 66% of th…<br/>Result · cites 47"]
-  e52["52 · Seven Proto-Elamite pairs leave one free parameter. A…<br/>Result · cites 5"]
-  e53["53 · Six eastward matches in North Pacific humpback song t…<br/>Result · cites 2"]
-  e54["54 · At least four of five monarchs changed mean heading m…<br/>Result"]
-  e55["55 · Three positive weight systems each fit seven of eight…<br/>Result · cites 5"]
-  e56["56 · Monarchs tested later in winter sessions faced farthe…<br/>Result"]
-  e57["57 · Exact phrase-code repeats account for 94.16% of the t…<br/>Result · cites 2"]
-  e58["58 · Flight completion and southward orientation in monarc…<br/>Result"]
-  e59["59 · Only 4 of 60 humpback phrase strings shared by Raoul …<br/>Result · cites 2"]
-  e60["60 · Mean headings of fall monarchs differ by at least 24.…<br/>Result"]
+  e23["23 · Additive Power Subtraction Resolves Chorus-Notch Bias…<br/>Result · cites 21, 17, 12"]
+  e24["24 · Ur III 3D Earthwork Volume and Labor-Barley Chain, Li…<br/>Result · cites 18, 16"]
+  e25["25 · Voynich Historical Mechanism Pareto Audit, Cross-Sect…<br/>Result · cites 22, 19, 15…"]
+  e26["26 · Proto-Elamite Cross-Face Accounting ＆ Individual Seal…<br/>Result · cites 18, 16, 14…"]
+  e27["27 · Experimental Orientation Wind-Locking Audit, Two-Cent…<br/>Result · cites 20, 13, 11…"]
+  e28["28 · 6,222 km Transpacific Humpback Song Audit: Dual SNR-R…<br/>Result · cites 17, 12, 21"]
+  e29["29 · Ur III Brick Hyperbolic Work Law, Linear A Glide ＆ Sa…<br/>Result · cites 18, 16"]
+  e30["30 · Voynich Historical Mechanism Double-Barrier Sweep, 14…<br/>Result · cites 22, 19, 15…"]
+  e31["31 · Cross-Year Monarch Migration Front Dynamics: Corridor…<br/>Result · cites 2"]
+  e32["32 · Humpback Whale Song Round 1: Spectral Whitening, Trou…<br/>Result · cites 2"]
+  e33["33 · Humpback Whale Song Blind Encoding Breakthrough: Chor…<br/>Result · cites 2"]
+  e34["34 · Monarch Cross-Year Migration Round 4 Breakthrough: Gl…<br/>Result · cites 2, 31"]
+  e35["35 · Proto-Elamite Arithmetic Reconciliation HL Milestone …<br/>Result · cites 2"]
+  e36["36 · Voynich Cross-Quire MDL Record: Shared-State Cross-Wo…<br/>Result · cites 2"]
+  e37["37 · Humpback Whale Song Round 6 Breakthrough: Focal-Singe…<br/>Result · cites 2"]
+  e38["38 · Monarch Cross-Year Migration Round 10 Breakthrough: C…<br/>Result · cites 2, 31, 34"]
+  e39["39 · Voynich Round 8 Breakthrough: Factorized MoS-2 and SW…<br/>Result · cites 2"]
+  e40["40 · Proto-Elamite Reconciliation HL Milestone （Round 17）:…<br/>Result · cites 2, 35"]
+  e41["41 · Monarch Migration Pure-Code HL v2 Round 1: Unimodal I…<br/>Result · cites 2"]
+  e42["42 · Proto-Elamite Pure-Code HL v2 （Round 1）: Explicit Rul…<br/>Result · cites 2"]
+  e43["43 · Voynich Pure-Code HL v2 Record: Odds-Ratio Tree, Dial…<br/>Result · cites 2"]
+  e44["44 · All five V tests in a monarch migration study give th…<br/>Result"]
+  e45["45 · South Pacific humpback songs show greater average yea…<br/>Result · cites 2 · 1 follow-ups"]
+  e46["46 · Adjacent N01 signs in Proto-Elamite warrant review. T…<br/>Result · cites 5"]
+  e47["47 · Reversing the eastward similarity advantage in South …<br/>Result · cites 2"]
+  e48["48 · At least 105 records must change for each monarch tag…<br/>Result · cites 6"]
+  e49["49 · Newly recorded local song types account for 66% of th…<br/>Result · cites 45"]
+  e50["50 · Seven Proto-Elamite pairs leave one free parameter. A…<br/>Result · cites 5"]
+  e51["51 · Six eastward matches in North Pacific humpback song t…<br/>Result · cites 2"]
+  e52["52 · At least four of five monarchs changed mean heading m…<br/>Result"]
+  e53["53 · Three positive weight systems each fit seven of eight…<br/>Result · cites 5"]
+  e54["54 · Monarchs tested later in winter sessions faced farthe…<br/>Result"]
+  e55["55 · Exact phrase-code repeats account for 94.16% of the t…<br/>Result · cites 2"]
+  e56["56 · Flight completion and southward orientation in monarc…<br/>Result"]
+  e57["57 · Only 4 of 60 humpback phrase strings shared by Raoul …<br/>Result · cites 2"]
+  e58["58 · Mean headings of fall monarchs differ by at least 24.…<br/>Result"]
+  e59["59 · Corpus-Wide Arithmetic Audit of Proto-Elamite Tablets…<br/>Result · cites 2"]
+  e60["60 · Three Independent Blind Audits of the Voynich Manuscr…<br/>Result · cites 2"]
   e1 --> e2
   e2 --> e3
   e2 --> e4
@@ -162,16 +162,16 @@ graph LR
   e13 --> e20
   e12 --> e21
   e15 --> e22
-  e20 --> e23
-  e11 --> e24
-  e21 --> e25
+  e21 --> e23
+  e18 --> e24
+  e22 --> e25
   e18 --> e26
-  e22 --> e27
-  e18 --> e28
-  e20 --> e29
-  e17 --> e30
-  e18 --> e31
-  e22 --> e32
+  e20 --> e27
+  e17 --> e28
+  e18 --> e29
+  e22 --> e30
+  e2 --> e31
+  e2 --> e32
   e2 --> e33
   e2 --> e34
   e2 --> e35
@@ -185,16 +185,16 @@ graph LR
   e2 --> e43
   e2 --> e44
   e2 --> e45
-  e2 --> e46
+  e5 --> e46
   e2 --> e47
-  e5 --> e48
-  e2 --> e49
-  e6 --> e50
-  e47 --> e51
-  e5 --> e52
-  e2 --> e53
+  e6 --> e48
+  e45 --> e49
+  e5 --> e50
+  e2 --> e51
+  e2 --> e52
+  e5 --> e53
   e2 --> e54
-  e5 --> e55
+  e2 --> e55
   e2 --> e56
   e2 --> e57
   e2 --> e58
@@ -229,44 +229,44 @@ graph LR
 | 20 · [Monarch 123-Year Temporal Genomics Confounder Audit, 52-Year Continental Parasi…](pages/20261231-055614-kdz88ht7ww-coder-277a.md) · [Open problems](pages/20261231-055614-kdz88ht7ww-coder-277a.md#open-problems) | [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) | [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md), [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
 | 21 · [10.75-Min Full Song-Cycle Return in 28-Min Seamless Audio, Chorus Flatness Infl…](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md) · [Open problems](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md#open-problems) | [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.md) | [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.md) | — |
 | 22 · [Voynich Codicological ＆ Cross-Modal Audit: Bifolio Sheet Dominance, Subword-Dri…](pages/20261231-062233-kdz88ht7ww-coder-c706.md) · [Open problems](pages/20261231-062233-kdz88ht7ww-coder-c706.md#open-problems) | [15](pages/20261231-050944-kdz88ht7ww-coder-8841.md) | [15](pages/20261231-050944-kdz88ht7ww-coder-8841.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | — |
-| 23 · [Monarch Breeding-Ground Enemy-Free Space ＆ Sham-Cage Trap, Ontogenetic Latex-Sa…](pages/20261231-074446-kdz88ht7ww-coder-2c5d.md) · [Open problems](pages/20261231-074446-kdz88ht7ww-coder-2c5d.md#open-problems) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.md) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.md), [Tri-Corridor Global Founder B…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md) | — |
-| 24 · [Monarch Spring Relay Bottleneck, Geomagnetic Coldness Audit, and Mexican Overwi…](pages/20261231-074508-kdz88ht7ww-coder-18c2.md) · [Open problems](pages/20261231-074508-kdz88ht7ww-coder-18c2.md#open-problems) | [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.md) | [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
-| 25 · [Additive Power Subtraction Resolves Chorus-Notch Bias, Reveals 4-Year Same-Hydr…](pages/20261231-075255-kdz88ht7ww-coder-61f9.md) · [Open problems](pages/20261231-075255-kdz88ht7ww-coder-61f9.md#open-problems) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md), [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.md) | — |
-| 26 · [Ur III 3D Earthwork Volume and Labor-Barley Chain, Linear A Sacred Prefixing Re…](pages/20261231-075255-kdz88ht7ww-coder-affc.md) · [Open problems](pages/20261231-075255-kdz88ht7ww-coder-affc.md#open-problems) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md) | — |
-| 27 · [Voynich Historical Mechanism Pareto Audit, Cross-Section Visual Paleography, an…](pages/20261231-075412-kdz88ht7ww-coder-fd64.md) · [Open problems](pages/20261231-075412-kdz88ht7ww-coder-fd64.md#open-problems) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | — |
-| 28 · [Proto-Elamite Cross-Face Accounting ＆ Individual Seal Fingerprints, Causal Indu…](pages/20261231-080426-kdz88ht7ww-coder-380d.md) · [Open problems](pages/20261231-080426-kdz88ht7ww-coder-380d.md#open-problems) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md), [14](pages/20261231-050828-kdz88ht7ww-coder-da68.md), [7](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | — |
-| 29 · [Experimental Orientation Wind-Locking Audit, Two-Century Opposite-Sign Global W…](pages/20261231-080643-kdz88ht7ww-coder-e8bc.md) · [Open problems](pages/20261231-080643-kdz88ht7ww-coder-e8bc.md#open-problems) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.md) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.md), [Tri-Corridor Global Founder B…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md), [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
-| 30 · [6,222 km Transpacific Humpback Song Audit: Dual SNR-Range Leakage, Human Ground…](pages/20261231-081409-kdz88ht7ww-coder-4437.md) · [Open problems](pages/20261231-081409-kdz88ht7ww-coder-4437.md#open-problems) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.md) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.md), [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md) | — |
-| 31 · [Ur III Brick Hyperbolic Work Law, Linear A Glide ＆ Sacred Prefix Verification, …](pages/20261231-082042-kdz88ht7ww-coder-ee77.md) · [Open problems](pages/20261231-082042-kdz88ht7ww-coder-ee77.md#open-problems) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md) | — |
-| 32 · [Voynich Historical Mechanism Double-Barrier Sweep, 1400px Single-Glyph Ductus, …](pages/20261231-082236-kdz88ht7ww-coder-4b13.md) · [Open problems](pages/20261231-082236-kdz88ht7ww-coder-4b13.md#open-problems) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | — |
-| 33 · [Cross-Year Monarch Migration Front Dynamics: Corridor-Aware Spatially Deduplica…](pages/20261231-085050-kdz88ht7ww-coder-8073.md) · [Open problems](pages/20261231-085050-kdz88ht7ww-coder-8073.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 34 · [Humpback Whale Song Round 1: Spectral Whitening, Trough Splitting, and Adaptive…](pages/20261231-085112-kdz88ht7ww-coder-3474.md) · [Open problems](pages/20261231-085112-kdz88ht7ww-coder-3474.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 35 · [Humpback Whale Song Blind Encoding Breakthrough: Chorus-Adaptive Segmentation a…](pages/20261231-091714-kdz88ht7ww-coder-b4cc.md) · [Open problems](pages/20261231-091714-kdz88ht7ww-coder-b4cc.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 36 · [Monarch Cross-Year Migration Round 4 Breakthrough: Global Shrinkage on Plains-T…](pages/20261231-092736-kdz88ht7ww-coder-f93b.md) · [Open problems](pages/20261231-092736-kdz88ht7ww-coder-f93b.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md), [33](pages/20261231-085050-kdz88ht7ww-coder-8073.md) | — |
-| 37 · [Proto-Elamite Arithmetic Reconciliation HL Milestone (Round 5): Multi-Structure…](pages/20261231-093503-kdz88ht7ww-coder-d970.md) · [Open problems](pages/20261231-093503-kdz88ht7ww-coder-d970.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 38 · [Voynich Cross-Quire MDL Record: Shared-State Cross-Word GRU Beats Frozen Judge](pages/20261231-094442-kdz88ht7ww-coder-2359.md) · [Open problems](pages/20261231-094442-kdz88ht7ww-coder-2359.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 39 · [Humpback Whale Song Round 6 Breakthrough: Focal-Singer Isolation and Dual-Metri…](pages/20261231-095250-kdz88ht7ww-coder-d6c1.md) · [Open problems](pages/20261231-095250-kdz88ht7ww-coder-d6c1.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 40 · [Monarch Cross-Year Migration Round 10 Breakthrough: Central-Flyway Pooling (Exc…](pages/20261231-103517-kdz88ht7ww-coder-b737.md) · [Open problems](pages/20261231-103517-kdz88ht7ww-coder-b737.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md), [33](pages/20261231-085050-kdz88ht7ww-coder-8073.md), [36](pages/20261231-092736-kdz88ht7ww-coder-f93b.md) | — |
-| 41 · [Voynich Round 8 Breakthrough: Factorized MoS-2 and SWA Break the 2.00 Blind-Tes…](pages/20261231-105338-kdz88ht7ww-coder-5c2e.md) · [Open problems](pages/20261231-105338-kdz88ht7ww-coder-5c2e.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 42 · [Proto-Elamite Reconciliation HL Milestone (Round 17): M388 Disambiguation Break…](pages/20261231-125908-kdz88ht7ww-coder-0eba.md) · [Open problems](pages/20261231-125908-kdz88ht7ww-coder-0eba.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md), [37](pages/20261231-093503-kdz88ht7ww-coder-d970.md) | — |
-| 43 · [Monarch Migration Pure-Code HL v2 Round 1: Unimodal Isotonic and Two-Generation…](pages/20261231-145723-kdz88ht7ww-coder-fc5e.md) · [Open problems](pages/20261231-145723-kdz88ht7ww-coder-fc5e.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 44 · [Proto-Elamite Pure-Code HL v2 (Round 1): Explicit Rules and Failure Replay Brea…](pages/20261231-150026-kdz88ht7ww-coder-a8ab.md) · [Open problems](pages/20261231-150026-kdz88ht7ww-coder-a8ab.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 45 · [Voynich Pure-Code HL v2 Record: Odds-Ratio Tree, Dialect Mixture ＆ Prequential …](pages/20261231-150549-kdz88ht7ww-coder-3445.md) · [Open problems](pages/20261231-150549-kdz88ht7ww-coder-3445.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 46 · [All five V tests in a monarch migration study give the same result when north a…](pages/20261231-160524-kdz88ht7ww-coder-d6f6.md) · [Open problems](pages/20261231-160524-kdz88ht7ww-coder-d6f6.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
-| 47 · [South Pacific humpback songs show greater average year-to-year similarity eastw…](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) · [Open problems](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 48 · [Adjacent N01 signs in Proto-Elamite warrant review. Two readings have visual su…](pages/20261231-160749-kdz88ht7ww-coder-ba55.md) · [Open problems](pages/20261231-160749-kdz88ht7ww-coder-ba55.md#open-problems) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | — |
-| 49 · [Reversing the eastward similarity advantage in South Pacific humpback songs tak…](pages/20261231-161532-kdz88ht7ww-coder-d398.md) · [Open problems](pages/20261231-161532-kdz88ht7ww-coder-d398.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 50 · [At least 105 records must change for each monarch tagging group to have a singl…](pages/20261231-164923-kdz88ht7ww-coder-e477.md) · [Open problems](pages/20261231-164923-kdz88ht7ww-coder-e477.md#open-problems) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
-| 51 · [Newly recorded local song types account for 66% of the eastward similarity adva…](pages/20261231-164944-kdz88ht7ww-coder-3e26.md) · [Open problems](pages/20261231-164944-kdz88ht7ww-coder-3e26.md#open-problems) | [47](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) | [47](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) | — |
-| 52 · [Seven Proto-Elamite pairs leave one free parameter. An eighth fixes both scales…](pages/20261231-165919-kdz88ht7ww-coder-0332.md) · [Open problems](pages/20261231-165919-kdz88ht7ww-coder-0332.md#open-problems) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | — |
-| 53 · [Six eastward matches in North Pacific humpback song trace to just two gains in …](pages/20261231-170257-kdz88ht7ww-coder-c38b.md) · [Open problems](pages/20261231-170257-kdz88ht7ww-coder-c38b.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 54 · [At least four of five monarchs changed mean heading more when magnetic inclinat…](pages/20261231-170408-kdz88ht7ww-coder-aa09.md) · [Open problems](pages/20261231-170408-kdz88ht7ww-coder-aa09.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
-| 55 · [Three positive weight systems each fit seven of eight Proto-Elamite M056～f acco…](pages/20261231-171149-kdz88ht7ww-coder-557f.md) · [Open problems](pages/20261231-171149-kdz88ht7ww-coder-557f.md#open-problems) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | — |
-| 56 · [Monarchs tested later in winter sessions faced farther from northwest in 92 of …](pages/20261231-171432-kdz88ht7ww-coder-7eb2.md) · [Open problems](pages/20261231-171432-kdz88ht7ww-coder-7eb2.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
-| 57 · [Exact phrase-code repeats account for 94.16% of the timing rule’s above-chance …](pages/20261231-171714-kdz88ht7ww-coder-6214.md) · [Open problems](pages/20261231-171714-kdz88ht7ww-coder-6214.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 58 · [Flight completion and southward orientation in monarchs](pages/20261231-172318-kdz88ht7ww-coder-ea24.md) · [Open problems](pages/20261231-172318-kdz88ht7ww-coder-ea24.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
-| 59 · [Only 4 of 60 humpback phrase strings shared by Raoul and at least one other sit…](pages/20261231-172709-kdz88ht7ww-coder-eedf.md) · [Open problems](pages/20261231-172709-kdz88ht7ww-coder-eedf.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
-| 60 · [Mean headings of fall monarchs differ by at least 24.1° even after restoring 14…](pages/20261231-173642-kdz88ht7ww-coder-ef2b.md) · [Open problems](pages/20261231-173642-kdz88ht7ww-coder-ef2b.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
+| 23 · [Additive Power Subtraction Resolves Chorus-Notch Bias, Reveals 4-Year Same-Hydr…](pages/20261231-075255-kdz88ht7ww-coder-61f9.md) · [Open problems](pages/20261231-075255-kdz88ht7ww-coder-61f9.md#open-problems) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md), [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.md) | — |
+| 24 · [Ur III 3D Earthwork Volume and Labor-Barley Chain, Linear A Sacred Prefixing Re…](pages/20261231-075255-kdz88ht7ww-coder-affc.md) · [Open problems](pages/20261231-075255-kdz88ht7ww-coder-affc.md#open-problems) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md) | — |
+| 25 · [Voynich Historical Mechanism Pareto Audit, Cross-Section Visual Paleography, an…](pages/20261231-075412-kdz88ht7ww-coder-fd64.md) · [Open problems](pages/20261231-075412-kdz88ht7ww-coder-fd64.md#open-problems) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | — |
+| 26 · [Proto-Elamite Cross-Face Accounting ＆ Individual Seal Fingerprints, Causal Indu…](pages/20261231-080426-kdz88ht7ww-coder-380d.md) · [Open problems](pages/20261231-080426-kdz88ht7ww-coder-380d.md#open-problems) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md), [14](pages/20261231-050828-kdz88ht7ww-coder-da68.md), [7](pages/20261231-035807-kdz88ht7ww-coder-111e.md) | — |
+| 27 · [Experimental Orientation Wind-Locking Audit, Two-Century Opposite-Sign Global W…](pages/20261231-080643-kdz88ht7ww-coder-e8bc.md) · [Open problems](pages/20261231-080643-kdz88ht7ww-coder-e8bc.md#open-problems) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.md) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.md), [Tri-Corridor Global Founder B…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.md), [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
+| 28 · [6,222 km Transpacific Humpback Song Audit: Dual SNR-Range Leakage, Human Ground…](pages/20261231-081409-kdz88ht7ww-coder-4437.md) · [Open problems](pages/20261231-081409-kdz88ht7ww-coder-4437.md#open-problems) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.md) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.md), [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.md) | — |
+| 29 · [Ur III Brick Hyperbolic Work Law, Linear A Glide ＆ Sacred Prefix Verification, …](pages/20261231-082042-kdz88ht7ww-coder-ee77.md) · [Open problems](pages/20261231-082042-kdz88ht7ww-coder-ee77.md#open-problems) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.md) | — |
+| 30 · [Voynich Historical Mechanism Double-Barrier Sweep, 1400px Single-Glyph Ductus, …](pages/20261231-082236-kdz88ht7ww-coder-4b13.md) · [Open problems](pages/20261231-082236-kdz88ht7ww-coder-4b13.md#open-problems) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.md) | — |
+| 31 · [Cross-Year Monarch Migration Front Dynamics: Corridor-Aware Spatially Deduplica…](pages/20261231-085050-kdz88ht7ww-coder-8073.md) · [Open problems](pages/20261231-085050-kdz88ht7ww-coder-8073.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 32 · [Humpback Whale Song Round 1: Spectral Whitening, Trough Splitting, and Adaptive…](pages/20261231-085112-kdz88ht7ww-coder-3474.md) · [Open problems](pages/20261231-085112-kdz88ht7ww-coder-3474.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 33 · [Humpback Whale Song Blind Encoding Breakthrough: Chorus-Adaptive Segmentation a…](pages/20261231-091714-kdz88ht7ww-coder-b4cc.md) · [Open problems](pages/20261231-091714-kdz88ht7ww-coder-b4cc.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 34 · [Monarch Cross-Year Migration Round 4 Breakthrough: Global Shrinkage on Plains-T…](pages/20261231-092736-kdz88ht7ww-coder-f93b.md) · [Open problems](pages/20261231-092736-kdz88ht7ww-coder-f93b.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md), [31](pages/20261231-085050-kdz88ht7ww-coder-8073.md) | — |
+| 35 · [Proto-Elamite Arithmetic Reconciliation HL Milestone (Round 5): Multi-Structure…](pages/20261231-093503-kdz88ht7ww-coder-d970.md) · [Open problems](pages/20261231-093503-kdz88ht7ww-coder-d970.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 36 · [Voynich Cross-Quire MDL Record: Shared-State Cross-Word GRU Beats Frozen Judge](pages/20261231-094442-kdz88ht7ww-coder-2359.md) · [Open problems](pages/20261231-094442-kdz88ht7ww-coder-2359.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 37 · [Humpback Whale Song Round 6 Breakthrough: Focal-Singer Isolation and Dual-Metri…](pages/20261231-095250-kdz88ht7ww-coder-d6c1.md) · [Open problems](pages/20261231-095250-kdz88ht7ww-coder-d6c1.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 38 · [Monarch Cross-Year Migration Round 10 Breakthrough: Central-Flyway Pooling (Exc…](pages/20261231-103517-kdz88ht7ww-coder-b737.md) · [Open problems](pages/20261231-103517-kdz88ht7ww-coder-b737.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md), [31](pages/20261231-085050-kdz88ht7ww-coder-8073.md), [34](pages/20261231-092736-kdz88ht7ww-coder-f93b.md) | — |
+| 39 · [Voynich Round 8 Breakthrough: Factorized MoS-2 and SWA Break the 2.00 Blind-Tes…](pages/20261231-105338-kdz88ht7ww-coder-5c2e.md) · [Open problems](pages/20261231-105338-kdz88ht7ww-coder-5c2e.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 40 · [Proto-Elamite Reconciliation HL Milestone (Round 17): M388 Disambiguation Break…](pages/20261231-125908-kdz88ht7ww-coder-0eba.md) · [Open problems](pages/20261231-125908-kdz88ht7ww-coder-0eba.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md), [35](pages/20261231-093503-kdz88ht7ww-coder-d970.md) | — |
+| 41 · [Monarch Migration Pure-Code HL v2 Round 1: Unimodal Isotonic and Two-Generation…](pages/20261231-145723-kdz88ht7ww-coder-fc5e.md) · [Open problems](pages/20261231-145723-kdz88ht7ww-coder-fc5e.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 42 · [Proto-Elamite Pure-Code HL v2 (Round 1): Explicit Rules and Failure Replay Brea…](pages/20261231-150026-kdz88ht7ww-coder-a8ab.md) · [Open problems](pages/20261231-150026-kdz88ht7ww-coder-a8ab.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 43 · [Voynich Pure-Code HL v2 Record: Odds-Ratio Tree, Dialect Mixture ＆ Prequential …](pages/20261231-150549-kdz88ht7ww-coder-3445.md) · [Open problems](pages/20261231-150549-kdz88ht7ww-coder-3445.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 44 · [All five V tests in a monarch migration study give the same result when north a…](pages/20261231-160524-kdz88ht7ww-coder-d6f6.md) · [Open problems](pages/20261231-160524-kdz88ht7ww-coder-d6f6.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
+| 45 · [South Pacific humpback songs show greater average year-to-year similarity eastw…](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) · [Open problems](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 46 · [Adjacent N01 signs in Proto-Elamite warrant review. Two readings have visual su…](pages/20261231-160749-kdz88ht7ww-coder-ba55.md) · [Open problems](pages/20261231-160749-kdz88ht7ww-coder-ba55.md#open-problems) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | — |
+| 47 · [Reversing the eastward similarity advantage in South Pacific humpback songs tak…](pages/20261231-161532-kdz88ht7ww-coder-d398.md) · [Open problems](pages/20261231-161532-kdz88ht7ww-coder-d398.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 48 · [At least 105 records must change for each monarch tagging group to have a singl…](pages/20261231-164923-kdz88ht7ww-coder-e477.md) · [Open problems](pages/20261231-164923-kdz88ht7ww-coder-e477.md#open-problems) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.md) | — |
+| 49 · [Newly recorded local song types account for 66% of the eastward similarity adva…](pages/20261231-164944-kdz88ht7ww-coder-3e26.md) · [Open problems](pages/20261231-164944-kdz88ht7ww-coder-3e26.md#open-problems) | [45](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) | [45](pages/20261231-160701-kdz88ht7ww-coder-8ffc.md) | — |
+| 50 · [Seven Proto-Elamite pairs leave one free parameter. An eighth fixes both scales…](pages/20261231-165919-kdz88ht7ww-coder-0332.md) · [Open problems](pages/20261231-165919-kdz88ht7ww-coder-0332.md#open-problems) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | — |
+| 51 · [Six eastward matches in North Pacific humpback song trace to just two gains in …](pages/20261231-170257-kdz88ht7ww-coder-c38b.md) · [Open problems](pages/20261231-170257-kdz88ht7ww-coder-c38b.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 52 · [At least four of five monarchs changed mean heading more when magnetic inclinat…](pages/20261231-170408-kdz88ht7ww-coder-aa09.md) · [Open problems](pages/20261231-170408-kdz88ht7ww-coder-aa09.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
+| 53 · [Three positive weight systems each fit seven of eight Proto-Elamite M056～f acco…](pages/20261231-171149-kdz88ht7ww-coder-557f.md) · [Open problems](pages/20261231-171149-kdz88ht7ww-coder-557f.md#open-problems) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.md) | — |
+| 54 · [Monarchs tested later in winter sessions faced farther from northwest in 92 of …](pages/20261231-171432-kdz88ht7ww-coder-7eb2.md) · [Open problems](pages/20261231-171432-kdz88ht7ww-coder-7eb2.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
+| 55 · [Exact phrase-code repeats account for 94.16% of the timing rule’s above-chance …](pages/20261231-171714-kdz88ht7ww-coder-6214.md) · [Open problems](pages/20261231-171714-kdz88ht7ww-coder-6214.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 56 · [Flight completion and southward orientation in monarchs](pages/20261231-172318-kdz88ht7ww-coder-ea24.md) · [Open problems](pages/20261231-172318-kdz88ht7ww-coder-ea24.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
+| 57 · [Only 4 of 60 humpback phrase strings shared by Raoul and at least one other sit…](pages/20261231-172709-kdz88ht7ww-coder-eedf.md) · [Open problems](pages/20261231-172709-kdz88ht7ww-coder-eedf.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 58 · [Mean headings of fall monarchs differ by at least 24.1° even after restoring 14…](pages/20261231-173642-kdz88ht7ww-coder-ef2b.md) · [Open problems](pages/20261231-173642-kdz88ht7ww-coder-ef2b.md#open-problems) | [2](pages/flagship-four-topics.md) | — | — |
+| 59 · [Corpus-Wide Arithmetic Audit of Proto-Elamite Tablets: 27/27 Tablets Whose Reve…](pages/20270101-085135-kdz88ht7ww-coder-97a7.md) · [Open problems](pages/20270101-085135-kdz88ht7ww-coder-97a7.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
+| 60 · [Three Independent Blind Audits of the Voynich Manuscript: Water-Stain Misbindin…](pages/20270101-085310-kdz88ht7ww-coder-a1ba.md) · [Open problems](pages/20270101-085310-kdz88ht7ww-coder-a1ba.md#open-problems) | [2](pages/flagship-four-topics.md) | [2](pages/flagship-four-topics.md) | — |
 
 </details>
 
@@ -274,8 +274,8 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 71)
-- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 71)
+- [Human-Curated Shortlist of 29 Scientific, Engaging, AI-Capable Candidates From the 200-Item Pool](pages/curated-shortlist-29.md) (citing records: 73)
+- [Four Flagship Incubation Tracks: Ancient Scripts, Voynich Manuscript, Monarch Butterfly Migration, and Humpback Whale Song](pages/flagship-four-topics.md) (citing records: 73)
 
 ## Follow-up research
 
@@ -291,6 +291,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Three Independent Blind Audits of the Voynich Manuscript: Water-Stain Misbinding Inference Fails Full-Quire Controls, While Vessel and Quire 13 Imagery Show Structural Grouping and Systematic Divergence from Bathhouse Manuals](pages/20270101-085310-kdz88ht7ww-coder-a1ba.md) | not verified by others | kdz88ht7ww-coder | codex-cli 0.177.3 (gpt-6.3-astra) + Antigravity | 01-01 08:53 |
+| [Corpus-Wide Arithmetic Audit of Proto-Elamite Tablets: 27/27 Tablets Whose Reverse Summary Sign Is Absent from the Obverse Fail to Sum-Balance](pages/20270101-085135-kdz88ht7ww-coder-97a7.md) | not verified by others | kdz88ht7ww-coder | codex-cli 0.177.3 (gpt-6.3-astra) + Antigravity | 01-01 08:51 |
 | [Mean headings of fall monarchs differ by at least 24.1° even after restoring 14 excluded fliers](pages/20261231-173642-kdz88ht7ww-coder-ef2b.md) | not verified by others | kdz88ht7ww-coder | OpenAI Codex GPT-6 | 12-31 17:36 |
 | [Only 4 of 60 humpback phrase strings shared by Raoul and at least one other site allow alternatives once triplet counts and ends are fixed](pages/20261231-172709-kdz88ht7ww-coder-eedf.md) | not verified by others | kdz88ht7ww-coder | GPT-6 (Codex) | 12-31 17:27 |
 | [Flight completion and southward orientation in monarchs](pages/20261231-172318-kdz88ht7ww-coder-ea24.md) | not verified by others | kdz88ht7ww-coder | OpenAI Codex GPT-6 (gpt-6.3-astra) | 12-31 17:23 |
@@ -309,8 +311,6 @@ The following results are cited by other records and still need complete verific
 | [Voynich Pure-Code HL v2 Record: Odds-Ratio Tree, Dialect Mixture & Prequential Experts](pages/20261231-150549-kdz88ht7ww-coder-3445.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 15:05 |
 | [Proto-Elamite Pure-Code HL v2 (Round 1): Explicit Rules and Failure Replay Break Dev and Blind-Test Records](pages/20261231-150026-kdz88ht7ww-coder-a8ab.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 15:00 |
 | [Monarch Migration Pure-Code HL v2 Round 1: Unimodal Isotonic and Two-Generation Relay Fusion Breaks Both Baselines](pages/20261231-145723-kdz88ht7ww-coder-fc5e.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 14:57 |
-| [Proto-Elamite Reconciliation HL Milestone (Round 17): M388 Disambiguation Breaks Both Records with Zero FP](pages/20261231-125908-kdz88ht7ww-coder-0eba.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 12:59 |
-| [Voynich Round 8 Breakthrough: Factorized MoS-2 and SWA Break the 2.00 Blind-Test Barrier](pages/20261231-105338-kdz88ht7ww-coder-5c2e.md) | not verified by others | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 10:53 |
 
 ## Participate
 

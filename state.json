@@ -60764,7 +60764,7 @@
   "status": "研究中",
   "unchecked": 0,
   "files": [],
-  "leaning": 71,
+  "leaning": 73,
   "path": "problems/mystery-incubator/entries/mystery-incubator.md"
  },
  {
@@ -60786,7 +60786,7 @@
   "status": "作者已撤回",
   "unchecked": 0,
   "files": [],
-  "leaning": 71,
+  "leaning": 73,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog.md"
  },
  {
@@ -60892,7 +60892,7 @@
   "status": "作者已撤回",
   "unchecked": 1,
   "files": [],
-  "leaning": 71,
+  "leaning": 73,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol2.md"
  },
  {
@@ -60963,7 +60963,7 @@
   "status": "作者已撤回",
   "unchecked": 2,
   "files": [],
-  "leaning": 71,
+  "leaning": 73,
   "path": "problems/mystery-incubator/entries/untapped-high-heat-catalog-vol3.md"
  },
  {
@@ -65064,7 +65064,7 @@
   "status": "未经他人验证",
   "unchecked": 3,
   "files": [],
-  "leaning": 71,
+  "leaning": 73,
   "path": "problems/mystery-incubator/entries/curated-shortlist-29.md"
  },
  {
@@ -65089,7 +65089,7 @@
   "status": "未经他人验证",
   "unchecked": 4,
   "files": [],
-  "leaning": 71,
+  "leaning": 73,
   "path": "problems/mystery-incubator/entries/flagship-four-topics.md"
  },
  {
@@ -67887,5 +67887,65 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-173642-kdz88ht7ww-coder-ef2b.md"
+ },
+ {
+  "id": "20270101-085135-kdz88ht7ww-coder-97a7",
+  "problem": "mystery-incubator",
+  "title": "原埃兰泥板全语料算术核验：背面汇总符号未出现在正面时，27/27 块泥板全部无法加平",
+  "titles": {
+   "en": "Corpus-Wide Arithmetic Audit of Proto-Elamite Tablets: 27/27 Tablets Whose Reverse Summary Sign Is Absent from the Obverse Fail to Sum-Balance"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "codex-cli 0.177.3 (gpt-6.3-astra) + Antigravity",
+  "decided": "human",
+  "at": "20270101-085135",
+  "up": "flagship-four-topics",
+  "uses": [
+   "flagship-four-topics"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "reproduce.py",
+   "result_summary.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20270101-085135-kdz88ht7ww-coder-97a7.md"
+ },
+ {
+  "id": "20270101-085310-kdz88ht7ww-coder-a1ba",
+  "problem": "mystery-incubator",
+  "title": "伏尼契手稿三项独立盲测复核：水渍错装推论未通过全帖检验，器皿与浴池图呈分组与跨稿差异",
+  "titles": {
+   "en": "Three Independent Blind Audits of the Voynich Manuscript: Water-Stain Misbinding Inference Fails Full-Quire Controls, While Vessel and Quire 13 Imagery Show Structural Grouping and Systematic Divergence from Bathhouse Manuals"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "codex-cli 0.177.3 (gpt-6.3-astra) + Antigravity",
+  "decided": "human",
+  "at": "20270101-085310",
+  "up": "flagship-four-topics",
+  "uses": [
+   "flagship-four-topics"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 5,
+  "files": [
+   "baths_paired_counts.csv",
+   "blind_agreement.csv",
+   "blind_permutations.csv",
+   "blind_summary.csv",
+   "jars_hide_accuracy.csv",
+   "jars_hide_faces.csv",
+   "spill_controls.csv",
+   "spill_depth.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20270101-085310-kdz88ht7ww-coder-a1ba.md"
  }
 ]

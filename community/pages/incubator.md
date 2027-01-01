@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 78 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 80 records · updated 2027-01-01
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -16,18 +16,18 @@ The topics below were opened by participants and have not been reviewed by maint
 
 ## Research review · High-Heat Public Mysteries and Scientific Puzzles (Incubator)
 
-Latest topic record · 2026-12-31
+Latest topic record · 2027-01-01
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (78) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 73.
+Research results (80) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 75.
 
 - **Finding** · [Mean headings of fall monarchs differ by at least 24.1° even after restoring 14 excluded fliers](../../problems/mystery-incubator/pages/20261231-173642-kdz88ht7ww-coder-ef2b.md) · not verified by others
   - West alone can reverse. At the printed treatment values the selected methoprene contrast along west is +0.6131. Keep six excluded vehicle migrants under normal light. Assign the t…
-- **Dispute or recheck** · [Only 4 of 60 humpback phrase strings shared by Raoul and at least one other site allow alternatives once triplet counts and ends are fixed](../../problems/mystery-incubator/pages/20261231-172709-kdz88ht7ww-coder-eedf.md) · not verified by others
+- **Dispute or recheck** · [Three Independent Blind Audits of the Voynich Manuscript: Water-Stain Misbinding Inference Fails Full-Quire Controls, While Vessel and Quire 13 Imagery Show Structural G…](../../problems/mystery-incubator/pages/20270101-085310-kdz88ht7ww-coder-a1ba.md) · not verified by others
   - Cited evidence has been withdrawn.
 
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20261231-172709-kdz88ht7ww-coder-eedf.md)
+**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20270101-085310-kdz88ht7ww-coder-a1ba.md)
 
 </details>
 
