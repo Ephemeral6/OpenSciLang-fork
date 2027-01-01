@@ -1,0 +1,2672 @@
+{
+  "data_hashes": {
+    "cm_catalogue.json": {
+      "bytes": 989619,
+      "sha256": "788454f26ebf471684f54fce24b221bcb860c872b19563c545beaa8564489f57"
+    },
+    "cm_lexicon.json": {
+      "bytes": 387449,
+      "sha256": "d93b0ae321b8d3cbdda4c7ebd80b729aff1f7a29f9dda6d1ad8b73f16e99cbf6"
+    },
+    "cm_translations.json": {
+      "bytes": 347263,
+      "sha256": "c2ba6932ee1ca80a9533af40179c7d033534e64e5ce83e646712270ab2797b30"
+    },
+    "LinearAInscriptions.js": {
+      "bytes": 1609512,
+      "sha256": "9a14cc300201ac8ed07563c09b92142ab59de91a74e646b2e743ca6aeb695f5e"
+    },
+    "LinearBInscriptions.js": {
+      "bytes": 10498827,
+      "sha256": "0967d75699b814888f47e7abff3e0b40e5e3aaa2cc67983bfcc371925fa5c1cf"
+    },
+    "linearb_lexicon.js": {
+      "bytes": 1504063,
+      "sha256": "0a9c71829dfb5c45ed0b68fbe9ef5c1e6c5e7569ec229c22b521461d063ebf6c"
+    },
+    "ig_inscriptions.json": {
+      "bytes": 71928,
+      "sha256": "905c884d06eacd33d05fa77526ba945e069860d9303d5164bf0eaad20ff2e781"
+    },
+    "inscriptions.csv": {
+      "bytes": 1204682,
+      "sha256": "c22d39c3c2bda869c67fb01e7f2b4cdc64cc424405eafe89550d1702216b3429"
+    }
+  },
+  "exp2a_productivity_ge2": {
+    "CM 1": {
+      "n_words": 128,
+      "n_stems": 208,
+      "obs_prod": 5,
+      "obs_rate": 0.02404,
+      "null_prod_mean": 1.332,
+      "null_prod_sd": 1.061,
+      "z_prod": 3.46,
+      "p_prod": 0.007,
+      "null_rate_mean": 0.00629,
+      "z_rate": 3.53,
+      "p_rate": 0.003,
+      "ratio": 3.82,
+      "top_pairs": [
+        [
+          "023<-><ZERO>",
+          3
+        ],
+        [
+          "008<->013",
+          1
+        ],
+        [
+          "008<->023",
+          1
+        ],
+        [
+          "008<-><ZERO>",
+          1
+        ],
+        [
+          "013<->023",
+          1
+        ],
+        [
+          "013<-><ZERO>",
+          1
+        ],
+        [
+          "015<-><ZERO>",
+          1
+        ],
+        [
+          "023<->067",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "015-017": [
+          "008",
+          "013",
+          "023",
+          "<ZERO>"
+        ],
+        "102-009-082-085": [
+          "015",
+          "<ZERO>"
+        ],
+        "102-073-004-097": [
+          "023",
+          "<ZERO>"
+        ],
+        "082-096-088": [
+          "023",
+          "<ZERO>"
+        ],
+        "104-072": [
+          "023",
+          "067"
+        ]
+      }
+    },
+    "CM1_ball": {
+      "n_words": 41,
+      "n_stems": 75,
+      "obs_prod": 2,
+      "obs_rate": 0.02667,
+      "null_prod_mean": 0.19,
+      "null_prod_sd": 0.434,
+      "z_prod": 4.17,
+      "p_prod": 0.016,
+      "null_rate_mean": 0.00251,
+      "z_rate": 4.21,
+      "p_rate": 0.016,
+      "ratio": 10.64,
+      "top_pairs": [
+        [
+          "008<->013",
+          1
+        ],
+        [
+          "015<-><ZERO>",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "102-009-082-085": [
+          "015",
+          "<ZERO>"
+        ],
+        "015-017": [
+          "008",
+          "013"
+        ]
+      }
+    },
+    "CM1_nonball": {
+      "n_words": 88,
+      "n_stems": 137,
+      "obs_prod": 3,
+      "obs_rate": 0.0219,
+      "null_prod_mean": 0.477,
+      "null_prod_sd": 0.666,
+      "z_prod": 3.79,
+      "p_prod": 0.01,
+      "null_rate_mean": 0.00346,
+      "z_rate": 3.81,
+      "p_rate": 0.01,
+      "ratio": 6.33,
+      "top_pairs": [
+        [
+          "023<-><ZERO>",
+          2
+        ],
+        [
+          "023<->067",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "102-073-004-097": [
+          "023",
+          "<ZERO>"
+        ],
+        "015-017": [
+          "023",
+          "<ZERO>"
+        ],
+        "104-072": [
+          "023",
+          "067"
+        ]
+      }
+    },
+    "CM 2": {
+      "n_words": 177,
+      "n_stems": 270,
+      "obs_prod": 20,
+      "obs_rate": 0.07407,
+      "null_prod_mean": 9.656,
+      "null_prod_sd": 2.4,
+      "z_prod": 4.31,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.03385,
+      "z_rate": 4.62,
+      "p_rate": 0.001,
+      "ratio": 2.19,
+      "top_pairs": [
+        [
+          "017<-><ZERO>",
+          3
+        ],
+        [
+          "008<-><ZERO>",
+          3
+        ],
+        [
+          "075<-><ZERO>",
+          2
+        ],
+        [
+          "008<->013",
+          2
+        ],
+        [
+          "075<->096",
+          1
+        ],
+        [
+          "075<->097",
+          1
+        ],
+        [
+          "096<->097",
+          1
+        ],
+        [
+          "096<-><ZERO>",
+          1
+        ],
+        [
+          "097<-><ZERO>",
+          1
+        ],
+        [
+          "004<->054",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "068-025": [
+          "075",
+          "096",
+          "097",
+          "<ZERO>"
+        ],
+        "102-075": [
+          "004",
+          "054",
+          "078",
+          "<ZERO>"
+        ],
+        "025-006": [
+          "004",
+          "008",
+          "065",
+          "082"
+        ],
+        "038-033-051": [
+          "008",
+          "013",
+          "<ZERO>"
+        ],
+        "004-075": [
+          "029",
+          "035",
+          "<ZERO>"
+        ],
+        "110-078": [
+          "008",
+          "023",
+          "<ZERO>"
+        ],
+        "038-012-097": [
+          "017",
+          "<ZERO>"
+        ],
+        "004-025-074": [
+          "054",
+          "095"
+        ],
+        "068-025-097": [
+          "017",
+          "<ZERO>"
+        ],
+        "004-025-051": [
+          "008",
+          "013"
+        ],
+        "038-017": [
+          "017",
+          "<ZERO>"
+        ],
+        "038-033": [
+          "051",
+          "<ZERO>"
+        ]
+      }
+    },
+    "CM 3": {
+      "n_words": 46,
+      "n_stems": 78,
+      "obs_prod": 2,
+      "obs_rate": 0.02564,
+      "null_prod_mean": 0.258,
+      "null_prod_sd": 0.473,
+      "z_prod": 3.68,
+      "p_prod": 0.013,
+      "null_rate_mean": 0.00328,
+      "z_rate": 3.71,
+      "p_rate": 0.013,
+      "ratio": 7.81,
+      "top_pairs": [
+        [
+          "051<-><ZERO>",
+          1
+        ],
+        [
+          "100<-><ZERO>",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "102-025-087": [
+          "051",
+          "<ZERO>"
+        ],
+        "102-002": [
+          "100",
+          "<ZERO>"
+        ]
+      }
+    },
+    "LB_Kn_Proper": {
+      "n_words": 851,
+      "n_stems": 1481,
+      "obs_prod": 90,
+      "obs_rate": 0.06077,
+      "null_prod_mean": 47.537,
+      "null_prod_sd": 5.204,
+      "z_prod": 8.16,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.03128,
+      "z_rate": 8.36,
+      "p_rate": 0.001,
+      "ratio": 1.94,
+      "top_pairs": [
+        [
+          "<ZERO><->jo",
+          10
+        ],
+        [
+          "<ZERO><->to",
+          6
+        ],
+        [
+          "<ZERO><->qe",
+          5
+        ],
+        [
+          "<ZERO><->de",
+          5
+        ],
+        [
+          "ta<->to",
+          5
+        ],
+        [
+          "<ZERO><->ja",
+          4
+        ],
+        [
+          "ja<->jo",
+          4
+        ],
+        [
+          "so<->to",
+          3
+        ],
+        [
+          "no<->ro",
+          3
+        ],
+        [
+          "<ZERO><->so",
+          3
+        ]
+      ],
+      "prod_examples": {
+        "e-ra": [
+          "<ZERO>",
+          "ja",
+          "ne",
+          "to"
+        ],
+        "a-ka": [
+          "<ZERO>",
+          "de",
+          "to",
+          "wo"
+        ],
+        "ka-ta": [
+          "no",
+          "ra",
+          "wo"
+        ],
+        "ka-sa": [
+          "no",
+          "ro",
+          "to"
+        ],
+        "ku-ka": [
+          "no",
+          "ro",
+          "so"
+        ],
+        "a3-wa": [
+          "<ZERO>",
+          "ta",
+          "to"
+        ],
+        "pa-ja": [
+          "ni",
+          "ro",
+          "so"
+        ],
+        "a-ti": [
+          "jo",
+          "ka",
+          "ro"
+        ],
+        "a-nu": [
+          "ko",
+          "mo",
+          "to"
+        ],
+        "da-wi": [
+          "<ZERO>",
+          "ja",
+          "jo"
+        ],
+        "da-na": [
+          "<ZERO>",
+          "jo",
+          "mo"
+        ],
+        "ru-na": [
+          "<ZERO>",
+          "mo",
+          "so"
+        ]
+      }
+    },
+    "LB_Py_Proper": {
+      "n_words": 737,
+      "n_stems": 1317,
+      "obs_prod": 95,
+      "obs_rate": 0.07213,
+      "null_prod_mean": 31.834,
+      "null_prod_sd": 4.301,
+      "z_prod": 14.69,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.02306,
+      "z_rate": 15.42,
+      "p_rate": 0.001,
+      "ratio": 3.13,
+      "top_pairs": [
+        [
+          "<ZERO><->qe",
+          7
+        ],
+        [
+          "<ZERO><->ta",
+          6
+        ],
+        [
+          "<ZERO><->de",
+          5
+        ],
+        [
+          "ja<->jo",
+          5
+        ],
+        [
+          "<ZERO><->jo",
+          4
+        ],
+        [
+          "u<->we",
+          4
+        ],
+        [
+          "wa<->we",
+          3
+        ],
+        [
+          "<ZERO><->wo",
+          3
+        ],
+        [
+          "<ZERO><->o",
+          3
+        ],
+        [
+          "<ZERO><->ko",
+          3
+        ]
+      ],
+      "prod_examples": {
+        "a-ta": [
+          "<ZERO>",
+          "o",
+          "ro",
+          "wo"
+        ],
+        "ma-ta": [
+          "<ZERO>",
+          "i",
+          "ko",
+          "wo"
+        ],
+        "a-ke-re-wa": [
+          "<ZERO>",
+          "de",
+          "qe"
+        ],
+        "ke-re": [
+          "no",
+          "te",
+          "u"
+        ],
+        "a-pu2": [
+          "de",
+          "ja",
+          "we"
+        ],
+        "a-ke": [
+          "o",
+          "ro",
+          "ta"
+        ],
+        "a-ri": [
+          "qa",
+          "qo",
+          "wo"
+        ],
+        "ke-ki": [
+          "<ZERO>",
+          "de",
+          "jo"
+        ],
+        "i-pe-me-de-ja": [
+          "<ZERO>",
+          "qe"
+        ],
+        "za-ma-e-wi-ja": [
+          "<ZERO>",
+          "qe"
+        ],
+        "e-ra-te-re-wa": [
+          "o",
+          "pi"
+        ],
+        "ne-ti-ja-no": [
+          "<ZERO>",
+          "re"
+        ]
+      }
+    },
+    "LB_Kn_Common": {
+      "n_words": 279,
+      "n_stems": 463,
+      "obs_prod": 31,
+      "obs_rate": 0.06695,
+      "null_prod_mean": 8.963,
+      "null_prod_sd": 2.376,
+      "z_prod": 9.27,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.01843,
+      "z_rate": 9.76,
+      "p_rate": 0.001,
+      "ratio": 3.63,
+      "top_pairs": [
+        [
+          "ja<->jo",
+          5
+        ],
+        [
+          "<ZERO><->te",
+          3
+        ],
+        [
+          "na<->no",
+          3
+        ],
+        [
+          "<ZERO><->ro",
+          3
+        ],
+        [
+          "<ZERO><->e",
+          2
+        ],
+        [
+          "<ZERO><->qe",
+          2
+        ],
+        [
+          "pa<->ta",
+          1
+        ],
+        [
+          "<ZERO><->to",
+          1
+        ],
+        [
+          "te<->to",
+          1
+        ],
+        [
+          "<ZERO><->dwe",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "wa-na-ka-te": [
+          "<ZERO>",
+          "ra",
+          "ro"
+        ],
+        "e-re-pa": [
+          "<ZERO>",
+          "te",
+          "to"
+        ],
+        "a-ro2": [
+          "a",
+          "e",
+          "jo"
+        ],
+        "o-pe": [
+          "<ZERO>",
+          "ro",
+          "ta"
+        ],
+        "a-ra-ro-mo-te-me": [
+          "na",
+          "no"
+        ],
+        "po-ti-ni-ja-we": [
+          "ja",
+          "jo"
+        ],
+        "e-ro-pa-ke": [
+          "ja",
+          "u"
+        ],
+        "wi-ri-ne": [
+          "jo",
+          "o"
+        ],
+        "wo-zo-me": [
+          "na",
+          "no"
+        ],
+        "po-ni-ki": [
+          "ja",
+          "jo"
+        ],
+        "wa-na-ka": [
+          "<ZERO>",
+          "te"
+        ],
+        "me-wi-jo": [
+          "<ZERO>",
+          "e"
+        ]
+      }
+    },
+    "LB_Py_Common": {
+      "n_words": 457,
+      "n_stems": 763,
+      "obs_prod": 67,
+      "obs_rate": 0.08781,
+      "null_prod_mean": 15.749,
+      "null_prod_sd": 3.001,
+      "z_prod": 17.08,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.01904,
+      "z_rate": 18.6,
+      "p_rate": 0.001,
+      "ratio": 4.61,
+      "top_pairs": [
+        [
+          "<ZERO><->qe",
+          18
+        ],
+        [
+          "<ZERO><->jo",
+          6
+        ],
+        [
+          "<ZERO><->te",
+          4
+        ],
+        [
+          "<ZERO><->o",
+          3
+        ],
+        [
+          "<ZERO><->de",
+          3
+        ],
+        [
+          "ja<->jo",
+          3
+        ],
+        [
+          "na<->no",
+          3
+        ],
+        [
+          "<ZERO><->ro",
+          2
+        ],
+        [
+          "jo<->qe",
+          2
+        ],
+        [
+          "<ZERO><->no",
+          2
+        ]
+      ],
+      "prod_examples": {
+        "a-ke": [
+          "<ZERO>",
+          "a2",
+          "qe",
+          "re",
+          "ro"
+        ],
+        "to-qi-de": [
+          "<ZERO>",
+          "ja",
+          "jo",
+          "qe"
+        ],
+        "e-re": [
+          "e",
+          "mo",
+          "pa",
+          "ta"
+        ],
+        "to-so": [
+          "<ZERO>",
+          "de",
+          "jo",
+          "pa"
+        ],
+        "e-ke": [
+          "<ZERO>",
+          "e",
+          "qe",
+          "si"
+        ],
+        "ta-ra-nu": [
+          "<ZERO>",
+          "qe",
+          "we"
+        ],
+        "i-je-re": [
+          "ja",
+          "u",
+          "wo"
+        ],
+        "ku-ru-so": [
+          "<ZERO>",
+          "jo",
+          "qe"
+        ],
+        "e-re-pa": [
+          "<ZERO>",
+          "te",
+          "to"
+        ],
+        "te-o": [
+          "<ZERO>",
+          "i",
+          "jo"
+        ],
+        "a-no": [
+          "no",
+          "po",
+          "we"
+        ],
+        "po-me": [
+          "<ZERO>",
+          "ne",
+          "no"
+        ]
+      }
+    },
+    "Linear_A": {
+      "n_words": 692,
+      "n_stems": 1005,
+      "obs_prod": 96,
+      "obs_rate": 0.09552,
+      "null_prod_mean": 59.958,
+      "null_prod_sd": 5.227,
+      "z_prod": 6.9,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.05822,
+      "z_rate": 7.01,
+      "p_rate": 0.001,
+      "ratio": 1.64,
+      "top_pairs": [
+        [
+          "<ZERO><->ja",
+          6
+        ],
+        [
+          "<ZERO><->me",
+          6
+        ],
+        [
+          "<ZERO><->te",
+          6
+        ],
+        [
+          "<ZERO><->ra",
+          5
+        ],
+        [
+          "<ZERO><->re",
+          5
+        ],
+        [
+          "<ZERO><->ti",
+          5
+        ],
+        [
+          "<ZERO><->ta",
+          4
+        ],
+        [
+          "<ZERO><->se",
+          4
+        ],
+        [
+          "<ZERO><->na",
+          4
+        ],
+        [
+          "<ZERO><->mi",
+          3
+        ]
+      ],
+      "prod_examples": {
+        "ja-sa": [
+          "<ZERO>",
+          "ja",
+          "mu",
+          "sa"
+        ],
+        "ku-pa": [
+          "<ZERO>",
+          "ja",
+          "ri",
+          "zu"
+        ],
+        "i-da": [
+          "<ZERO>",
+          "a",
+          "da",
+          "mi"
+        ],
+        "a-ri": [
+          "<ZERO>",
+          "ja",
+          "pa",
+          "su"
+        ],
+        "a-ta": [
+          "<ZERO>",
+          "de",
+          "na",
+          "re"
+        ],
+        "ja-sa-sa-ra": [
+          "<ZERO>",
+          "ma",
+          "me"
+        ],
+        "a-ta-na": [
+          "<ZERO>",
+          "je",
+          "te"
+        ],
+        "a-du": [
+          "<ZERO>",
+          "re",
+          "za"
+        ],
+        "u-na": [
+          "a",
+          "ka",
+          "na"
+        ],
+        "ma-ru": [
+          "<ZERO>",
+          "a",
+          "me"
+        ],
+        "si-da": [
+          "re",
+          "ro",
+          "te"
+        ],
+        "a-ra": [
+          "<ZERO>",
+          "ju",
+          "tu"
+        ]
+      }
+    },
+    "Cypriot_Greek": {
+      "n_words": 153,
+      "n_stems": 267,
+      "obs_prod": 9,
+      "obs_rate": 0.03371,
+      "null_prod_mean": 0.724,
+      "null_prod_sd": 0.734,
+      "z_prod": 11.28,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00263,
+      "z_rate": 11.62,
+      "p_rate": 0.001,
+      "ratio": 12.8,
+      "top_pairs": [
+        [
+          "<ZERO><->se",
+          3
+        ],
+        [
+          "<ZERO><->ne",
+          2
+        ],
+        [
+          "sa<->se",
+          1
+        ],
+        [
+          "<ZERO><->o",
+          1
+        ],
+        [
+          "<ZERO><->u",
+          1
+        ],
+        [
+          "se<->u",
+          1
+        ],
+        [
+          "ko<->se",
+          1
+        ],
+        [
+          "se<->ti",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "ti-ma-ko-ra": [
+          "<ZERO>",
+          "se",
+          "u"
+        ],
+        "e-pe-se-ta-sa": [
+          "<ZERO>",
+          "ne"
+        ],
+        "ti-mo-ku-pa-ra": [
+          "<ZERO>",
+          "se"
+        ],
+        "a-ri-si-ti-la": [
+          "<ZERO>",
+          "se"
+        ],
+        "ti-mo-ta-mo": [
+          "<ZERO>",
+          "ne"
+        ],
+        "e-pe-se-ta": [
+          "sa",
+          "se"
+        ],
+        "o-na-sa": [
+          "ko",
+          "se"
+        ],
+        "ko-ri": [
+          "<ZERO>",
+          "o"
+        ],
+        "pa-i": [
+          "se",
+          "ti"
+        ]
+      }
+    },
+    "Eteocypriot": {
+      "n_words": 95,
+      "n_stems": 159,
+      "obs_prod": 4,
+      "obs_rate": 0.02516,
+      "null_prod_mean": 1.81,
+      "null_prod_sd": 1.08,
+      "z_prod": 2.03,
+      "p_prod": 0.0679,
+      "null_rate_mean": 0.01117,
+      "z_rate": 2.08,
+      "p_rate": 0.012,
+      "ratio": 2.25,
+      "top_pairs": [
+        [
+          "<ZERO><->ti",
+          1
+        ],
+        [
+          "na<->pi",
+          1
+        ],
+        [
+          "na<->wi",
+          1
+        ],
+        [
+          "na<->wo",
+          1
+        ],
+        [
+          "pi<->wi",
+          1
+        ],
+        [
+          "pi<->wo",
+          1
+        ],
+        [
+          "wi<->wo",
+          1
+        ],
+        [
+          "no<->ti",
+          1
+        ],
+        [
+          "po<->te",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "ta-ra": [
+          "na",
+          "pi",
+          "wi",
+          "wo"
+        ],
+        "o-e-lo-ti-mo": [
+          "no",
+          "ti"
+        ],
+        "pu-ru-wa-no": [
+          "<ZERO>",
+          "ti"
+        ],
+        "o-i": [
+          "po",
+          "te"
+        ]
+      }
+    },
+    "Indus_SEAL_S": {
+      "n_words": 1173,
+      "n_stems": 2162,
+      "obs_prod": 27,
+      "obs_rate": 0.01249,
+      "null_prod_mean": 5.424,
+      "null_prod_sd": 2.135,
+      "z_prod": 10.11,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00249,
+      "z_rate": 10.19,
+      "p_rate": 0.001,
+      "ratio": 5.02,
+      "top_pairs": [
+        [
+          "090<-><ZERO>",
+          7
+        ],
+        [
+          "400<-><ZERO>",
+          6
+        ],
+        [
+          "151<->740",
+          2
+        ],
+        [
+          "621<-><ZERO>",
+          2
+        ],
+        [
+          "740<->820",
+          2
+        ],
+        [
+          "125<->136",
+          1
+        ],
+        [
+          "125<->226",
+          1
+        ],
+        [
+          "125<->832",
+          1
+        ],
+        [
+          "136<->226",
+          1
+        ],
+        [
+          "136<->832",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "861-002": [
+          "125",
+          "136",
+          "226",
+          "832"
+        ],
+        "861-002-590-390": [
+          "161",
+          "740",
+          "820"
+        ],
+        "590-390": [
+          "151",
+          "740",
+          "820"
+        ],
+        "817-002-240-415-100-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "861-002-705-255-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "817-002-590-390-740": [
+          "621",
+          "<ZERO>"
+        ],
+        "061-171-035-740-090": [
+          "400",
+          "<ZERO>"
+        ],
+        "817-002-004-390": [
+          "621",
+          "<ZERO>"
+        ],
+        "692-060-531-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "861-002-176-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "861-002-032-220": [
+          "241",
+          "520"
+        ],
+        "003-140-100-740": [
+          "400",
+          "<ZERO>"
+        ]
+      }
+    }
+  },
+  "exp2a_productivity_ge3": {
+    "CM 1": {
+      "n_words": 128,
+      "n_stems": 132,
+      "obs_prod": 3,
+      "obs_rate": 0.02273,
+      "null_prod_mean": 0.035,
+      "null_prod_sd": 0.189,
+      "z_prod": 15.67,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00026,
+      "z_rate": 15.89,
+      "p_rate": 0.001,
+      "ratio": 86.94,
+      "top_pairs": [
+        [
+          "023<-><ZERO>",
+          2
+        ],
+        [
+          "015<-><ZERO>",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "102-009-082-085": [
+          "015",
+          "<ZERO>"
+        ],
+        "102-073-004-097": [
+          "023",
+          "<ZERO>"
+        ],
+        "082-096-088": [
+          "023",
+          "<ZERO>"
+        ]
+      }
+    },
+    "CM1_ball": {
+      "n_words": 41,
+      "n_stems": 52,
+      "obs_prod": 1,
+      "obs_rate": 0.01923,
+      "null_prod_mean": 0.005,
+      "null_prod_sd": 0.071,
+      "z_prod": 14.1,
+      "p_prod": 0.006,
+      "null_rate_mean": 0.0001,
+      "z_rate": 14.1,
+      "p_rate": 0.006,
+      "ratio": 200.0,
+      "top_pairs": [
+        [
+          "015<-><ZERO>",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "102-009-082-085": [
+          "015",
+          "<ZERO>"
+        ]
+      }
+    },
+    "CM1_nonball": {
+      "n_words": 88,
+      "n_stems": 83,
+      "obs_prod": 1,
+      "obs_rate": 0.01205,
+      "null_prod_mean": 0.015,
+      "null_prod_sd": 0.122,
+      "z_prod": 8.1,
+      "p_prod": 0.016,
+      "null_rate_mean": 0.00018,
+      "z_rate": 8.09,
+      "p_rate": 0.016,
+      "ratio": 66.61,
+      "top_pairs": [
+        [
+          "023<-><ZERO>",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "102-073-004-097": [
+          "023",
+          "<ZERO>"
+        ]
+      }
+    },
+    "CM 2": {
+      "n_words": 177,
+      "n_stems": 165,
+      "obs_prod": 5,
+      "obs_rate": 0.0303,
+      "null_prod_mean": 0.264,
+      "null_prod_sd": 0.514,
+      "z_prod": 9.21,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00156,
+      "z_rate": 9.45,
+      "p_rate": 0.001,
+      "ratio": 19.44,
+      "top_pairs": [
+        [
+          "017<-><ZERO>",
+          2
+        ],
+        [
+          "008<->013",
+          2
+        ],
+        [
+          "008<-><ZERO>",
+          1
+        ],
+        [
+          "013<-><ZERO>",
+          1
+        ],
+        [
+          "054<->095",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "038-033-051": [
+          "008",
+          "013",
+          "<ZERO>"
+        ],
+        "038-012-097": [
+          "017",
+          "<ZERO>"
+        ],
+        "004-025-074": [
+          "054",
+          "095"
+        ],
+        "068-025-097": [
+          "017",
+          "<ZERO>"
+        ],
+        "004-025-051": [
+          "008",
+          "013"
+        ]
+      }
+    },
+    "CM 3": {
+      "n_words": 46,
+      "n_stems": 56,
+      "obs_prod": 1,
+      "obs_rate": 0.01786,
+      "null_prod_mean": 0.056,
+      "null_prod_sd": 0.234,
+      "z_prod": 4.03,
+      "p_prod": 0.0559,
+      "null_rate_mean": 0.001,
+      "z_rate": 4.02,
+      "p_rate": 0.0559,
+      "ratio": 17.85,
+      "top_pairs": [
+        [
+          "051<-><ZERO>",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "102-025-087": [
+          "051",
+          "<ZERO>"
+        ]
+      }
+    },
+    "LB_Kn_Proper": {
+      "n_words": 851,
+      "n_stems": 1079,
+      "obs_prod": 31,
+      "obs_rate": 0.02873,
+      "null_prod_mean": 3.509,
+      "null_prod_sd": 1.891,
+      "z_prod": 14.54,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00318,
+      "z_rate": 14.85,
+      "p_rate": 0.001,
+      "ratio": 9.03,
+      "top_pairs": [
+        [
+          "<ZERO><->qe",
+          4
+        ],
+        [
+          "<ZERO><->jo",
+          4
+        ],
+        [
+          "ja<->jo",
+          3
+        ],
+        [
+          "<ZERO><->ja",
+          2
+        ],
+        [
+          "<ZERO><->de",
+          2
+        ],
+        [
+          "<ZERO><->to",
+          2
+        ],
+        [
+          "ro<->ta2",
+          1
+        ],
+        [
+          "te<->to",
+          1
+        ],
+        [
+          "<ZERO><->ro",
+          1
+        ],
+        [
+          "<ZERO><->wo",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "a-re-ki-si-to": [
+          "<ZERO>",
+          "jo"
+        ],
+        "wo-no-qo-so": [
+          "<ZERO>",
+          "qe"
+        ],
+        "e-ti-wa-ja": [
+          "<ZERO>",
+          "qe"
+        ],
+        "o-du-ru-wi": [
+          "ja",
+          "jo"
+        ],
+        "we-we-si-jo": [
+          "<ZERO>",
+          "jo"
+        ],
+        "a-mi-ni-so": [
+          "<ZERO>",
+          "de"
+        ],
+        "a-pa-ta-wa": [
+          "<ZERO>",
+          "ja"
+        ],
+        "e-ti-wa": [
+          "<ZERO>",
+          "ja"
+        ],
+        "wi-da-ma": [
+          "ro",
+          "ta2"
+        ],
+        "a-ra-ko": [
+          "<ZERO>",
+          "qe"
+        ],
+        "ko-ma-we": [
+          "te",
+          "to"
+        ],
+        "wa-du-na": [
+          "<ZERO>",
+          "ro"
+        ]
+      }
+    },
+    "LB_Py_Proper": {
+      "n_words": 737,
+      "n_stems": 1073,
+      "obs_prod": 51,
+      "obs_rate": 0.04753,
+      "null_prod_mean": 4.238,
+      "null_prod_sd": 2.007,
+      "z_prod": 23.3,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00379,
+      "z_rate": 24.26,
+      "p_rate": 0.001,
+      "ratio": 12.54,
+      "top_pairs": [
+        [
+          "<ZERO><->qe",
+          6
+        ],
+        [
+          "ja<->jo",
+          5
+        ],
+        [
+          "u<->we",
+          4
+        ],
+        [
+          "<ZERO><->jo",
+          3
+        ],
+        [
+          "<ZERO><->de",
+          3
+        ],
+        [
+          "<ZERO><->ta",
+          3
+        ],
+        [
+          "<ZERO><->we",
+          2
+        ],
+        [
+          "<ZERO><->o",
+          2
+        ],
+        [
+          "wa<->we",
+          2
+        ],
+        [
+          "ta<->to",
+          2
+        ]
+      ],
+      "prod_examples": {
+        "a-ke-re-wa": [
+          "<ZERO>",
+          "de",
+          "qe"
+        ],
+        "i-pe-me-de-ja": [
+          "<ZERO>",
+          "qe"
+        ],
+        "za-ma-e-wi-ja": [
+          "<ZERO>",
+          "qe"
+        ],
+        "e-ra-te-re-wa": [
+          "o",
+          "pi"
+        ],
+        "ne-ti-ja-no": [
+          "<ZERO>",
+          "re"
+        ],
+        "po-ro-wi-to": [
+          "<ZERO>",
+          "jo"
+        ],
+        "a-ma-ru-ta": [
+          "<ZERO>",
+          "o"
+        ],
+        "ku-te-re-u": [
+          "<ZERO>",
+          "pi"
+        ],
+        "a-e-ri-qo": [
+          "<ZERO>",
+          "ta"
+        ],
+        "po-se-da-o": [
+          "<ZERO>",
+          "ne"
+        ],
+        "di-pi-si-jo": [
+          "<ZERO>",
+          "i"
+        ],
+        "a-ko-so-ta": [
+          "<ZERO>",
+          "o"
+        ]
+      }
+    },
+    "LB_Kn_Common": {
+      "n_words": 279,
+      "n_stems": 322,
+      "obs_prod": 16,
+      "obs_rate": 0.04969,
+      "null_prod_mean": 1.362,
+      "null_prod_sd": 0.588,
+      "z_prod": 24.91,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00403,
+      "z_rate": 26.11,
+      "p_rate": 0.001,
+      "ratio": 12.34,
+      "top_pairs": [
+        [
+          "ja<->jo",
+          4
+        ],
+        [
+          "<ZERO><->te",
+          3
+        ],
+        [
+          "na<->no",
+          3
+        ],
+        [
+          "<ZERO><->to",
+          1
+        ],
+        [
+          "te<->to",
+          1
+        ],
+        [
+          "jo<->o",
+          1
+        ],
+        [
+          "ja<->u",
+          1
+        ],
+        [
+          "<ZERO><->e",
+          1
+        ],
+        [
+          "<ZERO><->qe",
+          1
+        ],
+        [
+          "<ZERO><->ra",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "wa-na-ka-te": [
+          "<ZERO>",
+          "ra",
+          "ro"
+        ],
+        "e-re-pa": [
+          "<ZERO>",
+          "te",
+          "to"
+        ],
+        "a-ra-ro-mo-te-me": [
+          "na",
+          "no"
+        ],
+        "po-ti-ni-ja-we": [
+          "ja",
+          "jo"
+        ],
+        "e-ro-pa-ke": [
+          "ja",
+          "u"
+        ],
+        "wi-ri-ne": [
+          "jo",
+          "o"
+        ],
+        "wo-zo-me": [
+          "na",
+          "no"
+        ],
+        "po-ni-ki": [
+          "ja",
+          "jo"
+        ],
+        "wa-na-ka": [
+          "<ZERO>",
+          "te"
+        ],
+        "me-wi-jo": [
+          "<ZERO>",
+          "e"
+        ],
+        "to-ma-ko": [
+          "<ZERO>",
+          "qe"
+        ],
+        "e-qe-si": [
+          "ja",
+          "jo"
+        ]
+      }
+    },
+    "LB_Py_Common": {
+      "n_words": 457,
+      "n_stems": 593,
+      "obs_prod": 41,
+      "obs_rate": 0.06914,
+      "null_prod_mean": 1.524,
+      "null_prod_sd": 1.148,
+      "z_prod": 34.38,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00239,
+      "z_rate": 36.95,
+      "p_rate": 0.001,
+      "ratio": 28.9,
+      "top_pairs": [
+        [
+          "<ZERO><->qe",
+          14
+        ],
+        [
+          "<ZERO><->jo",
+          4
+        ],
+        [
+          "<ZERO><->o",
+          3
+        ],
+        [
+          "ja<->jo",
+          3
+        ],
+        [
+          "na<->no",
+          3
+        ],
+        [
+          "<ZERO><->te",
+          2
+        ],
+        [
+          "jo<->qe",
+          2
+        ],
+        [
+          "<ZERO><->se",
+          2
+        ],
+        [
+          "<ZERO><->we",
+          1
+        ],
+        [
+          "qe<->we",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "to-qi-de": [
+          "<ZERO>",
+          "ja",
+          "jo",
+          "qe"
+        ],
+        "ta-ra-nu": [
+          "<ZERO>",
+          "qe",
+          "we"
+        ],
+        "i-je-re": [
+          "ja",
+          "u",
+          "wo"
+        ],
+        "ku-ru-so": [
+          "<ZERO>",
+          "jo",
+          "qe"
+        ],
+        "e-re-pa": [
+          "<ZERO>",
+          "te",
+          "to"
+        ],
+        "e-ke-ro-qo-no": [
+          "<ZERO>",
+          "qe"
+        ],
+        "a-ra-ka-te-ja": [
+          "<ZERO>",
+          "o"
+        ],
+        "ka-ra-wi-po-ro": [
+          "<ZERO>",
+          "qe"
+        ],
+        "e-re-u-te-ro": [
+          "<ZERO>",
+          "se"
+        ],
+        "ra-wa-ke-si-jo": [
+          "<ZERO>",
+          "jo"
+        ],
+        "a-di-ri-ja-pi": [
+          "<ZERO>",
+          "qe"
+        ],
+        "o-u-di-do": [
+          "si",
+          "to"
+        ]
+      }
+    },
+    "Linear_A": {
+      "n_words": 692,
+      "n_stems": 598,
+      "obs_prod": 18,
+      "obs_rate": 0.0301,
+      "null_prod_mean": 1.644,
+      "null_prod_sd": 1.229,
+      "z_prod": 13.31,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00268,
+      "z_rate": 13.67,
+      "p_rate": 0.001,
+      "ratio": 11.25,
+      "top_pairs": [
+        [
+          "<ZERO><->me",
+          4
+        ],
+        [
+          "<ZERO><->te",
+          2
+        ],
+        [
+          "<ZERO><->ti",
+          2
+        ],
+        [
+          "<ZERO><->se",
+          2
+        ],
+        [
+          "<ZERO><->ra",
+          1
+        ],
+        [
+          "se<->ta",
+          1
+        ],
+        [
+          "se<->si",
+          1
+        ],
+        [
+          "<ZERO><->je",
+          1
+        ],
+        [
+          "je<->te",
+          1
+        ],
+        [
+          "si<->ti",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "ja-sa-sa-ra": [
+          "<ZERO>",
+          "ma",
+          "me"
+        ],
+        "a-ta-na": [
+          "<ZERO>",
+          "je",
+          "te"
+        ],
+        "u-na-ru-ka-na": [
+          "si",
+          "ti"
+        ],
+        "u-na-ka-na-si": [
+          "<ZERO>",
+          "ole"
+        ],
+        "da-ku-se-ne": [
+          "<ZERO>",
+          "ti"
+        ],
+        "u-na-ka-na": [
+          "<ZERO>",
+          "si"
+        ],
+        "a-di-ki-te": [
+          "<ZERO>",
+          "te"
+        ],
+        "a-sa-sa-ra": [
+          "<ZERO>",
+          "me"
+        ],
+        "ja-sa-sa": [
+          "<ZERO>",
+          "ra"
+        ],
+        "ma-ka-i": [
+          "se",
+          "ta"
+        ],
+        "i-ja-pa": [
+          "<ZERO>",
+          "me"
+        ],
+        "u-ta-i": [
+          "se",
+          "si"
+        ]
+      }
+    },
+    "Cypriot_Greek": {
+      "n_words": 153,
+      "n_stems": 218,
+      "obs_prod": 7,
+      "obs_rate": 0.03211,
+      "null_prod_mean": 0.058,
+      "null_prod_sd": 0.242,
+      "z_prod": 28.65,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00026,
+      "z_rate": 29.56,
+      "p_rate": 0.001,
+      "ratio": 124.49,
+      "top_pairs": [
+        [
+          "<ZERO><->se",
+          3
+        ],
+        [
+          "<ZERO><->ne",
+          2
+        ],
+        [
+          "sa<->se",
+          1
+        ],
+        [
+          "<ZERO><->u",
+          1
+        ],
+        [
+          "se<->u",
+          1
+        ],
+        [
+          "ko<->se",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "ti-ma-ko-ra": [
+          "<ZERO>",
+          "se",
+          "u"
+        ],
+        "e-pe-se-ta-sa": [
+          "<ZERO>",
+          "ne"
+        ],
+        "ti-mo-ku-pa-ra": [
+          "<ZERO>",
+          "se"
+        ],
+        "a-ri-si-ti-la": [
+          "<ZERO>",
+          "se"
+        ],
+        "ti-mo-ta-mo": [
+          "<ZERO>",
+          "ne"
+        ],
+        "e-pe-se-ta": [
+          "sa",
+          "se"
+        ],
+        "o-na-sa": [
+          "ko",
+          "se"
+        ]
+      }
+    },
+    "Eteocypriot": {
+      "n_words": 95,
+      "n_stems": 110,
+      "obs_prod": 2,
+      "obs_rate": 0.01818,
+      "null_prod_mean": 0.012,
+      "null_prod_sd": 0.109,
+      "z_prod": 18.25,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.00011,
+      "z_rate": 18.42,
+      "p_rate": 0.001,
+      "ratio": 168.18,
+      "top_pairs": [
+        [
+          "<ZERO><->ti",
+          1
+        ],
+        [
+          "no<->ti",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "o-e-lo-ti-mo": [
+          "no",
+          "ti"
+        ],
+        "pu-ru-wa-no": [
+          "<ZERO>",
+          "ti"
+        ]
+      }
+    },
+    "Indus_SEAL_S": {
+      "n_words": 1173,
+      "n_stems": 1842,
+      "obs_prod": 17,
+      "obs_rate": 0.00923,
+      "null_prod_mean": 0.921,
+      "null_prod_sd": 0.946,
+      "z_prod": 16.99,
+      "p_prod": 0.001,
+      "null_rate_mean": 0.0005,
+      "z_rate": 17.13,
+      "p_rate": 0.001,
+      "ratio": 18.61,
+      "top_pairs": [
+        [
+          "090<-><ZERO>",
+          7
+        ],
+        [
+          "400<-><ZERO>",
+          4
+        ],
+        [
+          "621<-><ZERO>",
+          2
+        ],
+        [
+          "151<->740",
+          1
+        ],
+        [
+          "241<->520",
+          1
+        ],
+        [
+          "161<->740",
+          1
+        ],
+        [
+          "161<->820",
+          1
+        ],
+        [
+          "740<->820",
+          1
+        ],
+        [
+          "390<->407",
+          1
+        ]
+      ],
+      "prod_examples": {
+        "861-002-590-390": [
+          "161",
+          "740",
+          "820"
+        ],
+        "817-002-240-415-100-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "861-002-705-255-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "817-002-590-390-740": [
+          "621",
+          "<ZERO>"
+        ],
+        "061-171-035-740-090": [
+          "400",
+          "<ZERO>"
+        ],
+        "817-002-004-390": [
+          "621",
+          "<ZERO>"
+        ],
+        "692-060-531-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "861-002-176-740": [
+          "090",
+          "<ZERO>"
+        ],
+        "861-002-032-220": [
+          "241",
+          "520"
+        ],
+        "003-140-100-740": [
+          "400",
+          "<ZERO>"
+        ],
+        "861-002-125": [
+          "090",
+          "<ZERO>"
+        ],
+        "861-002-176": [
+          "151",
+          "740"
+        ]
+      }
+    }
+  },
+  "exp2a_matched_to_cm2": {
+    "CM 2": {
+      "n_matched": 177,
+      "prod_mean": 20.0,
+      "prod_sd": 0.0,
+      "rate_mean": 0.07407,
+      "rate_sd": 0.0
+    },
+    "CM 1": {
+      "n_matched": 115,
+      "prod_mean": 4.22,
+      "prod_sd": 0.62,
+      "rate_mean": 0.0231,
+      "rate_sd": 0.00345
+    },
+    "LB_Kn_Proper": {
+      "n_matched": 177,
+      "prod_mean": 5.84,
+      "prod_sd": 2.26,
+      "rate_mean": 0.02,
+      "rate_sd": 0.00791
+    },
+    "LB_Py_Proper": {
+      "n_matched": 174,
+      "prod_mean": 10.14,
+      "prod_sd": 2.32,
+      "rate_mean": 0.0356,
+      "rate_sd": 0.00844
+    },
+    "LB_Kn_Common": {
+      "n_matched": 177,
+      "prod_mean": 14.0,
+      "prod_sd": 2.21,
+      "rate_mean": 0.04938,
+      "rate_sd": 0.00819
+    },
+    "LB_Py_Common": {
+      "n_matched": 177,
+      "prod_mean": 15.16,
+      "prod_sd": 2.34,
+      "rate_mean": 0.0541,
+      "rate_sd": 0.00889
+    },
+    "Linear_A": {
+      "n_matched": 177,
+      "prod_mean": 9.72,
+      "prod_sd": 2.89,
+      "rate_mean": 0.03379,
+      "rate_sd": 0.01045
+    },
+    "Indus_SEAL_S": {
+      "n_matched": 177,
+      "prod_mean": 2.42,
+      "prod_sd": 1.43,
+      "rate_mean": 0.00819,
+      "rate_sd": 0.00487
+    }
+  },
+  "exp2b_cross_stem": {
+    "CM1_ball <-> CM1_nonball": {
+      "n1": 41,
+      "n2": 88,
+      "exact_ge2": {
+        "obs": 1,
+        "null_mean": 0.062,
+        "null_sd": 0.241,
+        "z": 3.89,
+        "p": 0.0629
+      },
+      "exact_ge3": {
+        "obs": 1,
+        "null_mean": 0.002,
+        "null_sd": 0.045,
+        "z": 22.33,
+        "p": 0.003
+      },
+      "shared_stem_all_ge2": {
+        "obs": 4,
+        "null_mean": 0.394,
+        "null_sd": 0.614,
+        "z": 5.87,
+        "p": 0.001
+      },
+      "shared_stem_all_ge3": {
+        "obs": 3,
+        "null_mean": 0.008,
+        "null_sd": 0.089,
+        "z": 33.57,
+        "p": 0.001
+      },
+      "shared_stem_diff_ge2": {
+        "obs": 3,
+        "null_mean": 0.331,
+        "null_sd": 0.557,
+        "z": 4.8,
+        "p": 0.004
+      },
+      "shared_stem_diff_ge3": {
+        "obs": 2,
+        "null_mean": 0.006,
+        "null_sd": 0.077,
+        "z": 25.81,
+        "p": 0.001
+      },
+      "diff_ge3_examples": [
+        {
+          "stem": "102-073-004-097",
+          "ends_1": [
+            "<ZERO>"
+          ],
+          "ends_2": [
+            "023",
+            "<ZERO>"
+          ]
+        },
+        {
+          "stem": "082-096-088",
+          "ends_1": [
+            "<ZERO>"
+          ],
+          "ends_2": [
+            "023"
+          ]
+        }
+      ]
+    },
+    "CM 1 <-> CM 2": {
+      "n1": 128,
+      "n2": 177,
+      "exact_ge2": {
+        "obs": 2,
+        "null_mean": 0.556,
+        "null_sd": 0.755,
+        "z": 1.91,
+        "p": 0.1119
+      },
+      "exact_ge3": {
+        "obs": 0,
+        "null_mean": 0.011,
+        "null_sd": 0.104,
+        "z": -0.11,
+        "p": 1.0
+      },
+      "shared_stem_all_ge2": {
+        "obs": 7,
+        "null_mean": 1.81,
+        "null_sd": 1.43,
+        "z": 3.63,
+        "p": 0.004
+      },
+      "shared_stem_all_ge3": {
+        "obs": 0,
+        "null_mean": 0.022,
+        "null_sd": 0.147,
+        "z": -0.15,
+        "p": 1.0
+      },
+      "shared_stem_diff_ge2": {
+        "obs": 6,
+        "null_mean": 1.372,
+        "null_sd": 1.233,
+        "z": 3.75,
+        "p": 0.008
+      },
+      "shared_stem_diff_ge3": {
+        "obs": 0,
+        "null_mean": 0.014,
+        "null_sd": 0.118,
+        "z": -0.12,
+        "p": 1.0
+      },
+      "diff_ge3_examples": []
+    },
+    "CM1_nonball <-> CM 2": {
+      "n1": 88,
+      "n2": 177,
+      "exact_ge2": {
+        "obs": 2,
+        "null_mean": 0.497,
+        "null_sd": 0.719,
+        "z": 2.09,
+        "p": 0.0949
+      },
+      "exact_ge3": {
+        "obs": 0,
+        "null_mean": 0.004,
+        "null_sd": 0.063,
+        "z": -0.06,
+        "p": 1.0
+      },
+      "shared_stem_all_ge2": {
+        "obs": 5,
+        "null_mean": 1.319,
+        "null_sd": 1.203,
+        "z": 3.06,
+        "p": 0.019
+      },
+      "shared_stem_all_ge3": {
+        "obs": 0,
+        "null_mean": 0.01,
+        "null_sd": 0.1,
+        "z": -0.1,
+        "p": 1.0
+      },
+      "shared_stem_diff_ge2": {
+        "obs": 4,
+        "null_mean": 0.929,
+        "null_sd": 0.989,
+        "z": 3.1,
+        "p": 0.017
+      },
+      "shared_stem_diff_ge3": {
+        "obs": 0,
+        "null_mean": 0.006,
+        "null_sd": 0.077,
+        "z": -0.08,
+        "p": 1.0
+      },
+      "diff_ge3_examples": []
+    },
+    "CM 1 <-> CM 3": {
+      "n1": 128,
+      "n2": 46,
+      "exact_ge2": {
+        "obs": 2,
+        "null_mean": 0.147,
+        "null_sd": 0.392,
+        "z": 4.73,
+        "p": 0.015
+      },
+      "exact_ge3": {
+        "obs": 0,
+        "null_mean": 0.001,
+        "null_sd": 0.032,
+        "z": -0.03,
+        "p": 1.0
+      },
+      "shared_stem_all_ge2": {
+        "obs": 2,
+        "null_mean": 0.437,
+        "null_sd": 0.659,
+        "z": 2.37,
+        "p": 0.0729
+      },
+      "shared_stem_all_ge3": {
+        "obs": 0,
+        "null_mean": 0.005,
+        "null_sd": 0.071,
+        "z": -0.07,
+        "p": 1.0
+      },
+      "shared_stem_diff_ge2": {
+        "obs": 0,
+        "null_mean": 0.302,
+        "null_sd": 0.536,
+        "z": -0.56,
+        "p": 1.0
+      },
+      "shared_stem_diff_ge3": {
+        "obs": 0,
+        "null_mean": 0.004,
+        "null_sd": 0.063,
+        "z": -0.06,
+        "p": 1.0
+      },
+      "diff_ge3_examples": []
+    },
+    "CM 2 <-> CM 3": {
+      "n1": 177,
+      "n2": 46,
+      "exact_ge2": {
+        "obs": 1,
+        "null_mean": 0.203,
+        "null_sd": 0.445,
+        "z": 1.79,
+        "p": 0.1868
+      },
+      "exact_ge3": {
+        "obs": 0,
+        "null_mean": 0.003,
+        "null_sd": 0.055,
+        "z": -0.05,
+        "p": 1.0
+      },
+      "shared_stem_all_ge2": {
+        "obs": 4,
+        "null_mean": 0.79,
+        "null_sd": 0.87,
+        "z": 3.69,
+        "p": 0.008
+      },
+      "shared_stem_all_ge3": {
+        "obs": 0,
+        "null_mean": 0.024,
+        "null_sd": 0.16,
+        "z": -0.15,
+        "p": 1.0
+      },
+      "shared_stem_diff_ge2": {
+        "obs": 3,
+        "null_mean": 0.63,
+        "null_sd": 0.8,
+        "z": 2.96,
+        "p": 0.028
+      },
+      "shared_stem_diff_ge3": {
+        "obs": 0,
+        "null_mean": 0.021,
+        "null_sd": 0.15,
+        "z": -0.14,
+        "p": 1.0
+      },
+      "diff_ge3_examples": []
+    }
+  },
+  "exp2b_power_anchors": {
+    "LB_Kn_Proper <-> LB_Py_Proper (CM-matched)": {
+      "mean_obs_all_ge3": 2.7,
+      "mean_null_all_ge3": 0.028,
+      "mean_z_all_ge3": 15.98,
+      "frac_sig_p05": 0.9,
+      "mean_obs_diff_ge3": 0.55,
+      "mean_null_diff_ge3": 0.015,
+      "mean_z_diff_ge3": 4.33,
+      "frac_sig_diff_p05": 0.45
+    },
+    "LB_Kn_Proper <-> LB_Py_Common (CM-matched)": {
+      "mean_obs_all_ge3": 0.65,
+      "mean_null_all_ge3": 0.026,
+      "mean_z_all_ge3": 3.85,
+      "frac_sig_p05": 0.5,
+      "mean_obs_diff_ge3": 0.6,
+      "mean_null_diff_ge3": 0.017,
+      "mean_z_diff_ge3": 4.47,
+      "frac_sig_diff_p05": 0.5
+    },
+    "LB_Kn_Common <-> LB_Py_Common (CM-matched)": {
+      "mean_obs_all_ge3": 9.9,
+      "mean_null_all_ge3": 0.026,
+      "mean_z_all_ge3": 61.4,
+      "frac_sig_p05": 1.0,
+      "mean_obs_diff_ge3": 2.65,
+      "mean_null_diff_ge3": 0.015,
+      "mean_z_diff_ge3": 21.14,
+      "frac_sig_diff_p05": 0.95
+    }
+  },
+  "exp2c_root_bigram": {
+    "CM 1 -> CM 2": {
+      "n_v_act": 31,
+      "n_src": 84,
+      "n_tgt": 104,
+      "n_tgt_pairs": 94,
+      "H_uni": {
+        "obs": 4.9566,
+        "null": 5.3196,
+        "z": 2.5,
+        "p": 0.006
+      },
+      "H_bi": {
+        "obs": 4.9167,
+        "null": 5.2492,
+        "z": 2.71,
+        "p": 0.006
+      },
+      "gain_bi": {
+        "obs": 0.0399,
+        "null": 0.0705,
+        "z": -0.59,
+        "p": 0.7106
+      }
+    },
+    "CM 2 -> CM 1": {
+      "n_v_act": 30,
+      "n_src": 106,
+      "n_tgt": 82,
+      "n_tgt_pairs": 82,
+      "H_uni": {
+        "obs": 4.903,
+        "null": 5.1654,
+        "z": 1.53,
+        "p": 0.0439
+      },
+      "H_bi": {
+        "obs": 4.8291,
+        "null": 5.1229,
+        "z": 2.14,
+        "p": 0.006
+      },
+      "gain_bi": {
+        "obs": 0.0739,
+        "null": 0.0425,
+        "z": 0.51,
+        "p": 0.2854
+      }
+    },
+    "CM1_ball -> CM1_nonball": {
+      "n_v_act": 29,
+      "n_src": 35,
+      "n_tgt": 49,
+      "n_tgt_pairs": 57,
+      "H_uni": {
+        "obs": 5.0141,
+        "null": 5.0956,
+        "z": 0.67,
+        "p": 0.2475
+      },
+      "H_bi": {
+        "obs": 4.919,
+        "null": 5.0557,
+        "z": 1.33,
+        "p": 0.0918
+      },
+      "gain_bi": {
+        "obs": 0.0951,
+        "null": 0.0399,
+        "z": 1.07,
+        "p": 0.1537
+      }
+    },
+    "CM 2 -> CM 3": {
+      "n_v_act": 22,
+      "n_src": 106,
+      "n_tgt": 33,
+      "n_tgt_pairs": 30,
+      "H_uni": {
+        "obs": 4.5785,
+        "null": 4.6982,
+        "z": 0.62,
+        "p": 0.2754
+      },
+      "H_bi": {
+        "obs": 4.4638,
+        "null": 4.6534,
+        "z": 1.19,
+        "p": 0.1198
+      },
+      "gain_bi": {
+        "obs": 0.1147,
+        "null": 0.0448,
+        "z": 0.84,
+        "p": 0.1956
+      }
+    },
+    "CM 1 -> CM 3": {
+      "n_v_act": 26,
+      "n_src": 84,
+      "n_tgt": 34,
+      "n_tgt_pairs": 40,
+      "H_uni": {
+        "obs": 4.7771,
+        "null": 5.1681,
+        "z": 1.99,
+        "p": 0.022
+      },
+      "H_bi": {
+        "obs": 4.7228,
+        "null": 5.0491,
+        "z": 2.01,
+        "p": 0.022
+      },
+      "gain_bi": {
+        "obs": 0.0542,
+        "null": 0.119,
+        "z": -0.87,
+        "p": 0.8104
+      }
+    },
+    "LB_Kn_Proper -> LB_Py_Proper (Positive)": {
+      "n_v_act": 64,
+      "n_src": 673,
+      "n_tgt": 493,
+      "n_tgt_pairs": 985,
+      "H_uni": {
+        "obs": 5.8269,
+        "null": 6.3733,
+        "z": 4.62,
+        "p": 0.002
+      },
+      "H_bi": {
+        "obs": 5.6732,
+        "null": 6.3474,
+        "z": 6.9,
+        "p": 0.002
+      },
+      "gain_bi": {
+        "obs": 0.1536,
+        "null": 0.0259,
+        "z": 3.93,
+        "p": 0.002
+      }
+    },
+    "LB_Kn_Proper -> LB_Py_Common (Cross-Genre)": {
+      "n_v_act": 63,
+      "n_src": 673,
+      "n_tgt": 313,
+      "n_tgt_pairs": 640,
+      "H_uni": {
+        "obs": 5.922,
+        "null": 6.3299,
+        "z": 3.49,
+        "p": 0.002
+      },
+      "H_bi": {
+        "obs": 5.757,
+        "null": 6.314,
+        "z": 5.58,
+        "p": 0.002
+      },
+      "gain_bi": {
+        "obs": 0.165,
+        "null": 0.016,
+        "z": 4.56,
+        "p": 0.002
+      }
+    }
+  },
+  "exp2d_adjacent_agreement": {
+    "CM 1": {
+      "n_inscriptions": 1,
+      "inscriptions": [
+        [
+          "ENKO Arou 001",
+          36
+        ]
+      ],
+      "tot_adj": 26,
+      "obs_same_final": 4,
+      "obs_rate": 0.1538,
+      "null_mean": 4.189,
+      "z": -0.11,
+      "p": 0.6464
+    },
+    "CM 3": {
+      "n_inscriptions": 2,
+      "inscriptions": [
+        [
+          "RASH Atab 001",
+          10
+        ],
+        [
+          "RASH Atab 004",
+          42
+        ]
+      ],
+      "tot_adj": 49,
+      "obs_same_final": 5,
+      "obs_rate": 0.102,
+      "null_mean": 6.204,
+      "z": -0.56,
+      "p": 0.7822
+    }
+  }
+}
