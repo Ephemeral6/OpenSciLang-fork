@@ -1,0 +1,85 @@
+scope,target,model,n,hits,sum_absolute_error,mae,errors
+O2,left,tiers,6,5,1,0.16666666666666666,O
+O2,left,groups,6,5,1,0.16666666666666666,O
+O2,left,constant3,6,4,2,0.3333333333333333,D G
+O2,all_jars,tiers,6,5,1,0.16666666666666666,O
+O2,all_jars,groups,6,5,1,0.16666666666666666,O
+O2,all_jars,constant3,6,4,2,0.3333333333333333,D G
+O2,visible_groups,tiers,6,6,0,0.0,
+O2,visible_groups,groups,6,6,0,0.0,
+O2,visible_groups,constant3,6,3,3,0.5,D G O
+O2,visible_tiers,tiers,6,6,0,0.0,
+O2,visible_tiers,groups,6,6,0,0.0,
+O2,visible_tiers,constant3,6,3,3,0.5,D G O
+S1,left,tiers,6,4,2,0.3333333333333333,H I
+S1,left,groups,6,6,0,0.0,
+S1,left,constant3,6,2,4,0.6666666666666666,C H I L
+S1,all_jars,tiers,6,4,2,0.3333333333333333,H I
+S1,all_jars,groups,6,6,0,0.0,
+S1,all_jars,constant3,6,2,4,0.6666666666666666,C H I L
+S1,visible_groups,tiers,6,4,2,0.3333333333333333,H I
+S1,visible_groups,groups,6,6,0,0.0,
+S1,visible_groups,constant3,6,2,4,0.6666666666666666,C H I L
+S1,visible_tiers,tiers,6,6,0,0.0,
+S1,visible_tiers,groups,6,4,2,0.3333333333333333,H I
+S1,visible_tiers,constant3,6,3,4,0.6666666666666666,C I L
+S2,left,tiers,4,1,4,1.0,B J M
+S2,left,groups,4,3,2,0.5,E
+S2,left,constant3,4,1,4,1.0,B J M
+S2,all_jars,tiers,4,2,3,0.75,J M
+S2,all_jars,groups,4,2,3,0.75,B E
+S2,all_jars,constant3,4,2,3,0.75,J M
+S2,visible_groups,tiers,4,0,6,1.5,B E J M
+S2,visible_groups,groups,4,4,0,0.0,
+S2,visible_groups,constant3,4,0,6,1.5,B E J M
+S2,visible_tiers,tiers,4,4,0,0.0,
+S2,visible_tiers,groups,4,0,6,1.5,B E J M
+S2,visible_tiers,constant3,4,4,0,0.0,
+all,left,tiers,16,10,7,0.4375,O H I B J M
+all,left,groups,16,14,3,0.1875,O E
+all,left,constant3,16,7,10,0.625,D G C H I L B J M
+all,all_jars,tiers,16,11,6,0.375,O H I J M
+all,all_jars,groups,16,13,4,0.25,O B E
+all,all_jars,constant3,16,8,9,0.5625,D G C H I L J M
+all,visible_groups,tiers,16,10,8,0.5,H I B E J M
+all,visible_groups,groups,16,16,0,0.0,
+all,visible_groups,constant3,16,5,13,0.8125,D G O C H I L B E J M
+all,visible_tiers,tiers,16,16,0,0.0,
+all,visible_tiers,groups,16,10,8,0.5,H I B E J M
+all,visible_tiers,constant3,16,10,7,0.4375,D G O C I L
+omit_O2,left,tiers,10,5,6,0.6,H I B J M
+omit_O2,left,groups,10,9,2,0.2,E
+omit_O2,left,constant3,10,3,8,0.8,C H I L B J M
+omit_O2,all_jars,tiers,10,6,5,0.5,H I J M
+omit_O2,all_jars,groups,10,8,3,0.3,B E
+omit_O2,all_jars,constant3,10,4,7,0.7,C H I L J M
+omit_O2,visible_groups,tiers,10,4,8,0.8,H I B E J M
+omit_O2,visible_groups,groups,10,10,0,0.0,
+omit_O2,visible_groups,constant3,10,2,10,1.0,C H I L B E J M
+omit_O2,visible_tiers,tiers,10,10,0,0.0,
+omit_O2,visible_tiers,groups,10,4,8,0.8,H I B E J M
+omit_O2,visible_tiers,constant3,10,7,4,0.4,C I L
+omit_S1,left,tiers,10,6,5,0.5,O B J M
+omit_S1,left,groups,10,8,3,0.3,O E
+omit_S1,left,constant3,10,5,6,0.6,D G B J M
+omit_S1,all_jars,tiers,10,7,4,0.4,O J M
+omit_S1,all_jars,groups,10,7,4,0.4,O B E
+omit_S1,all_jars,constant3,10,6,5,0.5,D G J M
+omit_S1,visible_groups,tiers,10,6,6,0.6,B E J M
+omit_S1,visible_groups,groups,10,10,0,0.0,
+omit_S1,visible_groups,constant3,10,3,9,0.9,D G O B E J M
+omit_S1,visible_tiers,tiers,10,10,0,0.0,
+omit_S1,visible_tiers,groups,10,6,6,0.6,B E J M
+omit_S1,visible_tiers,constant3,10,7,3,0.3,D G O
+omit_S2,left,tiers,12,9,3,0.25,O H I
+omit_S2,left,groups,12,11,1,0.08333333333333333,O
+omit_S2,left,constant3,12,6,6,0.5,D G C H I L
+omit_S2,all_jars,tiers,12,9,3,0.25,O H I
+omit_S2,all_jars,groups,12,11,1,0.08333333333333333,O
+omit_S2,all_jars,constant3,12,6,6,0.5,D G C H I L
+omit_S2,visible_groups,tiers,12,10,2,0.16666666666666666,H I
+omit_S2,visible_groups,groups,12,12,0,0.0,
+omit_S2,visible_groups,constant3,12,5,7,0.5833333333333334,D G O C H I L
+omit_S2,visible_tiers,tiers,12,12,0,0.0,
+omit_S2,visible_tiers,groups,12,10,2,0.16666666666666666,H I
+omit_S2,visible_tiers,constant3,12,6,7,0.5833333333333334,D G O C I L

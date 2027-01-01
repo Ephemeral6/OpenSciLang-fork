@@ -1,0 +1,73 @@
+group,ms,feature,label,n,first,second,both,either,agree,kappa,both_ids,disagree_ids
+all,Morgan,P,shared_water_2plus,30,28,28,28,28,30,1.0,X01 X02 X03 X04 X06 X08 X11 X12 X14 X15 X19 X20 X22 X23 X25 X26 X27 X31 X32 X34 X35 X37 X42 X43 X44 X45 X49 X50,
+all,Morgan,A,architecture,30,22,23,22,23,29,0.9112,X01 X02 X04 X06 X08 X12 X14 X18 X19 X20 X21 X23 X25 X26 X31 X32 X35 X42 X43 X45 X49 X50,X11
+all,Morgan,T,person_in_vessel_outlet,30,0,0,0,0,30,,,
+all,Morgan,B,freestanding_branching_manifold,30,0,0,0,0,30,,,
+all,Morgan,F,free_jet_or_drops,30,1,1,1,1,30,1.0,X02,
+all,Morgan,O,operating_mechanism_or_pouring,30,1,1,1,1,30,1.0,X11,
+all,Q13,P,shared_water_2plus,20,12,12,11,13,18,0.7917,X07 X09 X10 X16 X24 X33 X36 X39 X40 X47 X48,X05 X41
+all,Q13,A,architecture,20,0,0,0,0,20,,,
+all,Q13,T,person_in_vessel_outlet,20,11,11,11,11,20,1.0,X05 X17 X28 X29 X30 X36 X38 X39 X41 X46 X48,
+all,Q13,B,freestanding_branching_manifold,20,8,7,7,8,19,0.8936,X28 X29 X30 X33 X40 X41 X46,X36
+all,Q13,F,free_jet_or_drops,20,12,14,11,15,16,0.5652,X10 X17 X28 X29 X30 X33 X36 X38 X41 X46 X48,X05 X16 X39 X40
+all,Q13,O,operating_mechanism_or_pouring,20,0,0,0,0,20,,,
+all,pooled,P,shared_water_2plus,50,40,40,39,41,48,0.875,X01 X02 X03 X04 X06 X07 X08 X09 X10 X11 X12 X14 X15 X16 X19 X20 X22 X23 X24 X25 X26 X27 X31 X32 X33 X34 X35 X36 X37 X39 X40 X42 X43 X44 X45 X47 X48 X49 X50,X05 X41
+all,pooled,A,architecture,50,22,23,22,23,49,0.9596,X01 X02 X04 X06 X08 X12 X14 X18 X19 X20 X21 X23 X25 X26 X31 X32 X35 X42 X43 X45 X49 X50,X11
+all,pooled,T,person_in_vessel_outlet,50,11,11,11,11,50,1.0,X05 X17 X28 X29 X30 X36 X38 X39 X41 X46 X48,
+all,pooled,B,freestanding_branching_manifold,50,8,7,7,8,49,0.9216,X28 X29 X30 X33 X40 X41 X46,X36
+all,pooled,F,free_jet_or_drops,50,13,15,12,16,46,0.802,X02 X10 X17 X28 X29 X30 X33 X36 X38 X41 X46 X48,X05 X16 X39 X40
+all,pooled,O,operating_mechanism_or_pouring,50,1,1,1,1,50,1.0,X11,
+no_arch_either_judge,Morgan,P,shared_water_2plus,7,7,7,7,7,7,,X03 X15 X22 X27 X34 X37 X44,
+no_arch_either_judge,Morgan,A,architecture,7,0,0,0,0,7,,,
+no_arch_either_judge,Morgan,T,person_in_vessel_outlet,7,0,0,0,0,7,,,
+no_arch_either_judge,Morgan,B,freestanding_branching_manifold,7,0,0,0,0,7,,,
+no_arch_either_judge,Morgan,F,free_jet_or_drops,7,0,0,0,0,7,,,
+no_arch_either_judge,Morgan,O,operating_mechanism_or_pouring,7,0,0,0,0,7,,,
+no_arch_either_judge,Q13,P,shared_water_2plus,20,12,12,11,13,18,0.7917,X07 X09 X10 X16 X24 X33 X36 X39 X40 X47 X48,X05 X41
+no_arch_either_judge,Q13,A,architecture,20,0,0,0,0,20,,,
+no_arch_either_judge,Q13,T,person_in_vessel_outlet,20,11,11,11,11,20,1.0,X05 X17 X28 X29 X30 X36 X38 X39 X41 X46 X48,
+no_arch_either_judge,Q13,B,freestanding_branching_manifold,20,8,7,7,8,19,0.8936,X28 X29 X30 X33 X40 X41 X46,X36
+no_arch_either_judge,Q13,F,free_jet_or_drops,20,12,14,11,15,16,0.5652,X10 X17 X28 X29 X30 X33 X36 X38 X41 X46 X48,X05 X16 X39 X40
+no_arch_either_judge,Q13,O,operating_mechanism_or_pouring,20,0,0,0,0,20,,,
+no_arch_either_judge,pooled,P,shared_water_2plus,27,19,19,18,20,25,0.8224,X03 X07 X09 X10 X15 X16 X22 X24 X27 X33 X34 X36 X37 X39 X40 X44 X47 X48,X05 X41
+no_arch_either_judge,pooled,A,architecture,27,0,0,0,0,27,,,
+no_arch_either_judge,pooled,T,person_in_vessel_outlet,27,11,11,11,11,27,1.0,X05 X17 X28 X29 X30 X36 X38 X39 X41 X46 X48,
+no_arch_either_judge,pooled,B,freestanding_branching_manifold,27,8,7,7,8,26,0.9078,X28 X29 X30 X33 X40 X41 X46,X36
+no_arch_either_judge,pooled,F,free_jet_or_drops,27,12,14,11,15,23,0.7049,X10 X17 X28 X29 X30 X33 X36 X38 X41 X46 X48,X05 X16 X39 X40
+no_arch_either_judge,pooled,O,operating_mechanism_or_pouring,27,0,0,0,0,27,,,
+both_pool,Morgan,P,shared_water_2plus,28,28,28,28,28,28,,X01 X02 X03 X04 X06 X08 X11 X12 X14 X15 X19 X20 X22 X23 X25 X26 X27 X31 X32 X34 X35 X37 X42 X43 X44 X45 X49 X50,
+both_pool,Morgan,A,architecture,28,20,21,20,21,27,0.9091,X01 X02 X04 X06 X08 X12 X14 X19 X20 X23 X25 X26 X31 X32 X35 X42 X43 X45 X49 X50,X11
+both_pool,Morgan,T,person_in_vessel_outlet,28,0,0,0,0,28,,,
+both_pool,Morgan,B,freestanding_branching_manifold,28,0,0,0,0,28,,,
+both_pool,Morgan,F,free_jet_or_drops,28,1,1,1,1,28,1.0,X02,
+both_pool,Morgan,O,operating_mechanism_or_pouring,28,1,1,1,1,28,1.0,X11,
+both_pool,Q13,P,shared_water_2plus,11,11,11,11,11,11,,X07 X09 X10 X16 X24 X33 X36 X39 X40 X47 X48,
+both_pool,Q13,A,architecture,11,0,0,0,0,11,,,
+both_pool,Q13,T,person_in_vessel_outlet,11,3,3,3,3,11,1.0,X36 X39 X48,
+both_pool,Q13,B,freestanding_branching_manifold,11,3,2,2,3,10,0.7442,X33 X40,X36
+both_pool,Q13,F,free_jet_or_drops,11,5,6,4,7,8,0.459,X10 X33 X36 X48,X16 X39 X40
+both_pool,Q13,O,operating_mechanism_or_pouring,11,0,0,0,0,11,,,
+both_pool,pooled,P,shared_water_2plus,39,39,39,39,39,39,,X01 X02 X03 X04 X06 X07 X08 X09 X10 X11 X12 X14 X15 X16 X19 X20 X22 X23 X24 X25 X26 X27 X31 X32 X33 X34 X35 X36 X37 X39 X40 X42 X43 X44 X45 X47 X48 X49 X50,
+both_pool,pooled,A,architecture,39,20,21,20,21,38,0.9486,X01 X02 X04 X06 X08 X12 X14 X19 X20 X23 X25 X26 X31 X32 X35 X42 X43 X45 X49 X50,X11
+both_pool,pooled,T,person_in_vessel_outlet,39,3,3,3,3,39,1.0,X36 X39 X48,
+both_pool,pooled,B,freestanding_branching_manifold,39,3,2,2,3,38,0.7869,X33 X40,X36
+both_pool,pooled,F,free_jet_or_drops,39,6,7,5,8,36,0.7234,X02 X10 X33 X36 X48,X16 X39 X40
+both_pool,pooled,O,operating_mechanism_or_pouring,39,1,1,1,1,39,1.0,X11,
+pool_and_no_arch,Morgan,P,shared_water_2plus,7,7,7,7,7,7,,X03 X15 X22 X27 X34 X37 X44,
+pool_and_no_arch,Morgan,A,architecture,7,0,0,0,0,7,,,
+pool_and_no_arch,Morgan,T,person_in_vessel_outlet,7,0,0,0,0,7,,,
+pool_and_no_arch,Morgan,B,freestanding_branching_manifold,7,0,0,0,0,7,,,
+pool_and_no_arch,Morgan,F,free_jet_or_drops,7,0,0,0,0,7,,,
+pool_and_no_arch,Morgan,O,operating_mechanism_or_pouring,7,0,0,0,0,7,,,
+pool_and_no_arch,Q13,P,shared_water_2plus,11,11,11,11,11,11,,X07 X09 X10 X16 X24 X33 X36 X39 X40 X47 X48,
+pool_and_no_arch,Q13,A,architecture,11,0,0,0,0,11,,,
+pool_and_no_arch,Q13,T,person_in_vessel_outlet,11,3,3,3,3,11,1.0,X36 X39 X48,
+pool_and_no_arch,Q13,B,freestanding_branching_manifold,11,3,2,2,3,10,0.7442,X33 X40,X36
+pool_and_no_arch,Q13,F,free_jet_or_drops,11,5,6,4,7,8,0.459,X10 X33 X36 X48,X16 X39 X40
+pool_and_no_arch,Q13,O,operating_mechanism_or_pouring,11,0,0,0,0,11,,,
+pool_and_no_arch,pooled,P,shared_water_2plus,18,18,18,18,18,18,,X03 X07 X09 X10 X15 X16 X22 X24 X27 X33 X34 X36 X37 X39 X40 X44 X47 X48,
+pool_and_no_arch,pooled,A,architecture,18,0,0,0,0,18,,,
+pool_and_no_arch,pooled,T,person_in_vessel_outlet,18,3,3,3,3,18,1.0,X36 X39 X48,
+pool_and_no_arch,pooled,B,freestanding_branching_manifold,18,3,2,2,3,17,0.7692,X33 X40,X36
+pool_and_no_arch,pooled,F,free_jet_or_drops,18,5,6,4,7,15,0.6087,X10 X33 X36 X48,X16 X39 X40
+pool_and_no_arch,pooled,O,operating_mechanism_or_pouring,18,0,0,0,0,18,,,
