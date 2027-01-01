@@ -1,0 +1,2228 @@
+{
+  "seed": 20261231,
+  "n_perm": 1000,
+  "sources": {
+    "adnan_move.csv": {
+      "url": "https://raw.githubusercontent.com/adnancanb/Individual-level-monitoring-reveals-multi-scale-environmental-control-of-monarch-butterfly-migration/main/movement_distance.csv",
+      "bytes": 23148,
+      "sha256": "09e80d59677539a2668f7e462eb65153b789ffeb732fbfc2dd4660cc01584cd4",
+      "license": "MIT",
+      "desc": "Individual micro-sensor daily movement distances & weather (109 transitions)"
+    },
+    "adnan_res_delta.csv": {
+      "url": "https://raw.githubusercontent.com/adnancanb/Individual-level-monitoring-reveals-multi-scale-environmental-control-of-monarch-butterfly-migration/main/reserve_delta.csv",
+      "bytes": 17697,
+      "sha256": "808ec879d20a4f9237d3e43e92a18855d91a3927a40e0e7dfce75f4553cdcc03",
+      "license": "MIT",
+      "desc": "Daily reserve-directed progress delta_reserve_km (109 transitions)"
+    },
+    "adnan_wind.csv": {
+      "url": "https://raw.githubusercontent.com/adnancanb/Individual-level-monitoring-reveals-multi-scale-environmental-control-of-monarch-butterfly-migration/main/wind_reserve_axis.csv",
+      "bytes": 12935,
+      "sha256": "d36b281d1dcc7a280dadba327bd0c716baaa451e57538813c2c2b126ded5e912",
+      "license": "MIT",
+      "desc": "Wind-reserve and movement-reserve cosine alignments (109 transitions)"
+    },
+    "adnan_pf.csv": {
+      "url": "https://raw.githubusercontent.com/adnancanb/Individual-level-monitoring-reveals-multi-scale-environmental-control-of-monarch-butterfly-migration/main/pf_est_ALL_SENSORS_lat_lon.csv",
+      "bytes": 4601,
+      "sha256": "826cbc929f93fc20c7de957580e50fc7b6a6fe10a0bef910ee5f2893c4b5c775",
+      "license": "MIT",
+      "desc": "Particle-filter daily lat/lon trajectories for 5 tagged monarchs"
+    },
+    "adnan_temp.csv": {
+      "url": "https://raw.githubusercontent.com/adnancanb/Individual-level-monitoring-reveals-multi-scale-environmental-control-of-monarch-butterfly-migration/main/raw%20data/processed_temperature_by_sensor.csv",
+      "bytes": 366440,
+      "sha256": "c62dbcd806595fedade625763901c2ba262e2fa47043ad76d3d3c174d4c0a5ed",
+      "license": "MIT",
+      "desc": "Half-hourly onboard micro-sensor temperature logs (9 sensors, 2120 epochs)"
+    },
+    "talla_flight.csv": {
+      "url": "https://zenodo.org/api/records/4142393/files/Talla_East_West_North_America_Monarch_Genomics_Flight_And_Wing_Morphology_Data.csv/content",
+      "bytes": 7613,
+      "sha256": "ee216b64e1ad7ecdcd5c5b91e2dadc9c77d970f56f18f5fef3c3345d0eeb8064",
+      "license": "CC0-1.0",
+      "desc": "Talla et al. (2020) East vs West tethered flight mill & wing morphology (n=56)"
+    },
+    "talla_expr.csv": {
+      "url": "https://zenodo.org/api/records/4142393/files/Talla_East_West_North_America_Monarch_Genomics_Gene_Expression_Data.csv/content",
+      "bytes": 3658,
+      "sha256": "f9d230fc1c91b165b0b977d3607864edd1569fabe83ee7bd4f34322e97bdab37",
+      "license": "CC0-1.0",
+      "desc": "Talla et al. (2020) East vs West candidate gene qPCR expression (n=19, 6 genes)"
+    },
+    "kyle_30min.csv": {
+      "url": "https://raw.githubusercontent.com/kylenessen/monarch-wind-light-manuscript/main/data/analysis_inputs/analysis_30_minute.csv",
+      "bytes": 311017,
+      "sha256": "31f550f837e84bb08341242a4b9a4c51082c2b061ff3239654c63f626cc26f30",
+      "license": "CC0-1.0",
+      "desc": "Western overwintering 30-min paired camera-anemometer-temp dataset (n=1894)"
+    },
+    "kyle_nextday.csv": {
+      "url": "https://raw.githubusercontent.com/kylenessen/monarch-wind-light-manuscript/main/data/analysis_inputs/analysis_next_day.csv",
+      "bytes": 4893,
+      "sha256": "39e0d5694db8ab6a255d47994bf265a90c8988f309fe5a1adb564868c0426137",
+      "license": "CC0-1.0",
+      "desc": "Western overwintering next-day cluster persistence dataset (n=96)"
+    },
+    "kyle_deploy.csv": {
+      "url": "https://raw.githubusercontent.com/kylenessen/monarch-wind-light-manuscript/main/data/release/deployments.csv",
+      "bytes": 3393,
+      "sha256": "6ed19c5d924c7f21e17cfe1b9d1b308f94eed25c0ad117526bd51125f1a842f3",
+      "license": "CC0-1.0",
+      "desc": "Camera and anemometer deployment metadata (n=28)"
+    },
+    "karageorgi2026.zip": {
+      "url": "https://zenodo.org/api/records/25135218/files/mkarageorgi/MonarchFlies_Milkweeds-v1.0.0.zip/content",
+      "bytes": 5475923,
+      "sha256": "f60de8ab28949192f353d7fe8383cb388c522c6f3938b10e33351d34e911eb24",
+      "license": "CC-BY-4.0",
+      "desc": "Karageorgi et al. (2026) Current Biology ATPalpha1 CRISPR bioassays, IC50 & Danaini states"
+    },
+    "lefevre_monarch.txt": {
+      "url": "https://zenodo.org/api/records/4963164/files/Monarch%20data_Host%20plant%203.txt/content",
+      "bytes": 66559,
+      "sha256": "3fee249527e24529b7927d03af896f351a6e37ce9ff1acb25caaa0f387f9b7ab",
+      "license": "CC0-1.0",
+      "desc": "Lefevre et al. (2012) 463 monarchs across 12 Asclepias spp x O.e. infection"
+    },
+    "lefevre_card.txt": {
+      "url": "https://zenodo.org/api/records/4963164/files/Cardenolide%20data_Host%20Plant%203.txt/content",
+      "bytes": 75313,
+      "sha256": "f0699c67c18977158ce9c45e6889b078e71cbdaa2763a274315206b59bbeb9b2",
+      "license": "CC0-1.0",
+      "desc": "Lefevre et al. (2012) 318 individual 75-peak HPLC cardenolide profiles"
+    }
+  },
+  "pillar1_telemetry_and_flight": {
+    "n_transitions": 109,
+    "n_geolocated_sensors": 5,
+    "temp_timing_check": {
+      "r_vs_prev_day_onboard": 0.9935225921525292,
+      "p_vs_prev_day": 6.740657921398753e-103,
+      "r_vs_curr_day_onboard": 0.5740230630039014
+    },
+    "elevation_confounding": {
+      "day_vs_pressure_r": -0.6343539030286199,
+      "day_vs_pressure_p": 1.3060125463964546e-13,
+      "day_vs_temp_r": -0.5607262070408077,
+      "day_vs_temp_p": 2.2829796090201258e-10
+    },
+    "headwind_vs_tailwind": {
+      "n_headwind": 77,
+      "frac_headwind": 0.7064220183486238,
+      "headwind_mean_delta_km": 21.98414591075946,
+      "headwind_median_delta_km": 19.7406866960733,
+      "headwind_frac_positive": 0.5974025974025974,
+      "headwind_wilcoxon_p": 0.01785370176929296,
+      "n_tailwind": 32,
+      "frac_tailwind": 0.29357798165137616,
+      "tailwind_mean_delta_km": 63.58597079029478,
+      "tailwind_median_delta_km": 51.10744662145735,
+      "tailwind_wilcoxon_p": 0.00047181500121951103,
+      "mw_p": 0.02430123566342772,
+      "perm_p": 0.00999000999000999,
+      "overall_wind_align_median": -0.51722299995485,
+      "overall_move_align_median": 0.697854570254623
+    },
+    "reverse_causation_lead_lag": {
+      "move_distance_km": {
+        "prev_day_temp": {
+          "r": -0.24506489271601262,
+          "p": 0.010218524648908602,
+          "rho": -0.19219720137151333,
+          "p_spearman": 0.045266290849656506,
+          "n": 109
+        },
+        "curr_day_temp_lead": {
+          "r": -0.4308597238816905,
+          "p": 2.9144387868109047e-06,
+          "rho": -0.4280326197757391,
+          "p_spearman": 3.4383486379264032e-06,
+          "n": 109
+        },
+        "next_transition_temp_lead": {
+          "r": -0.42959003433936593,
+          "p": 5.345782831753016e-06,
+          "rho": -0.3916782246879335,
+          "p_spearman": 3.929245898203633e-05,
+          "n": 104
+        },
+        "prev_day_pressure": {
+          "r": -0.22622045372078498,
+          "p": 0.018013913333200796,
+          "rho": -0.25971643035863223,
+          "p_spearman": 0.006386979372556971,
+          "n": 109
+        },
+        "next_transition_pressure_lead": {
+          "r": -0.22034692451985272,
+          "p": 0.02459857896268868,
+          "rho": -0.2600981542729116,
+          "p_spearman": 0.00766476136640199,
+          "n": 104
+        },
+        "prev_day_wind_align": {
+          "r": 0.1617552005516145,
+          "p": 0.09288155076013324,
+          "rho": 0.1471504031137059,
+          "p_spearman": 0.12678379936127515,
+          "n": 109
+        },
+        "next_transition_wind_lead": {
+          "r": 0.12328748619000585,
+          "p": 0.2124497080064864,
+          "rho": 0.01308012375973541,
+          "p_spearman": 0.895154322452826,
+          "n": 104
+        },
+        "prev_day_uncertainty": {
+          "r": -0.08891981855343348,
+          "p": 0.35784959141201667,
+          "rho": 0.052923732740246504,
+          "p_spearman": 0.5846857954552808,
+          "n": 109
+        },
+        "next_transition_unc_lead": {
+          "r": -0.13017592611536968,
+          "p": 0.18780297899544704,
+          "rho": -0.029424943988050786,
+          "p_spearman": 0.7668374653597587,
+          "n": 104
+        }
+      },
+      "delta_reserve_km": {
+        "prev_day_temp": {
+          "r": -0.2495595359684462,
+          "p": 0.008871041982148312,
+          "rho": -0.09981466036511909,
+          "p_spearman": 0.3017616377410073,
+          "n": 109
+        },
+        "curr_day_temp_lead": {
+          "r": -0.16397853253036832,
+          "p": 0.08841803865846713,
+          "rho": -0.041516078213325924,
+          "p_spearman": 0.6681936799333915,
+          "n": 109
+        },
+        "next_transition_temp_lead": {
+          "r": -0.10162316192606327,
+          "p": 0.304659911647639,
+          "rho": 0.029296916675557456,
+          "p_spearman": 0.767823178982798,
+          "n": 104
+        },
+        "prev_day_pressure": {
+          "r": -0.0782596276240727,
+          "p": 0.41858624363458935,
+          "rho": 0.003067370957279214,
+          "p_spearman": 0.974747053651145,
+          "n": 109
+        },
+        "next_transition_pressure_lead": {
+          "r": -0.15550926825325087,
+          "p": 0.1149502125913455,
+          "rho": -0.09371599274511898,
+          "p_spearman": 0.34401960509708485,
+          "n": 104
+        },
+        "prev_day_wind_align": {
+          "r": 0.20279599289689962,
+          "p": 0.03444097111045086,
+          "rho": 0.17320915577796314,
+          "p_spearman": 0.07167951747680495,
+          "n": 109
+        },
+        "next_transition_wind_lead": {
+          "r": 0.099074256635653,
+          "p": 0.31701246291272545,
+          "rho": 0.09438813613570896,
+          "p_spearman": 0.34055463869041414,
+          "n": 104
+        },
+        "prev_day_uncertainty": {
+          "r": -0.23303866455491623,
+          "p": 0.014743453176511986,
+          "rho": -0.20378092855157076,
+          "p_spearman": 0.03355636110921223,
+          "n": 109
+        },
+        "next_transition_unc_lead": {
+          "r": -0.07114983679091011,
+          "p": 0.47292407555492133,
+          "rho": -0.06234930118425265,
+          "p_spearman": 0.5295010281195717,
+          "n": 104
+        }
+      }
+    },
+    "ols_sensor_fe": {
+      "delta_reserve_km": {
+        "mean_temp_10am_4pm": {
+          "beta": -3.965360081996644,
+          "se": 1.7338588678748514,
+          "t": -2.2870143328660246,
+          "p_ols": 0.024346014956529733,
+          "p_perm": 0.02097902097902098,
+          "dof": 98,
+          "r_partial": -0.22509456483510196,
+          "n": 109
+        },
+        "mean_pressure": {
+          "beta": -0.08947725858786869,
+          "se": 0.17674050515276438,
+          "t": -0.5062634539294185,
+          "p_ols": 0.6138087498200455,
+          "p_perm": 0.6283716283716284,
+          "dof": 98,
+          "r_partial": -0.05107358799747958,
+          "n": 109
+        },
+        "wind_reserve_align": {
+          "beta": 15.321426756289044,
+          "se": 12.254225078904687,
+          "t": 1.2502974816958814,
+          "p_ols": 0.21416814079880117,
+          "p_perm": 0.21578421578421578,
+          "dof": 98,
+          "r_partial": 0.12530368341180562,
+          "n": 109
+        },
+        "wind_speed_mean_ms": {
+          "beta": -3.592803867334717,
+          "se": 9.09043488940732,
+          "t": -0.39522904140936665,
+          "p_ols": 0.693532840483365,
+          "p_perm": 0.7192807192807192,
+          "dof": 98,
+          "r_partial": -0.03989238183885162,
+          "n": 109
+        },
+        "mean_cloud_coverage": {
+          "beta": -0.5238755861799893,
+          "se": 0.5267777930794674,
+          "t": -0.9944906430422737,
+          "p_ols": 0.3224332557271829,
+          "p_perm": 0.34765234765234765,
+          "dof": 98,
+          "r_partial": -0.0999556176859761,
+          "n": 109
+        },
+        "uncertainty_km": {
+          "beta": -0.6452664772871394,
+          "se": 0.32692513209834,
+          "t": -1.9737438756866248,
+          "p_ols": 0.05122656323740124,
+          "p_perm": 0.03396603396603397,
+          "dof": 98,
+          "r_partial": -0.19552979353844904,
+          "n": 109
+        }
+      },
+      "move_distance_km": {
+        "mean_temp_10am_4pm": {
+          "beta": -1.714040512762718,
+          "se": 1.5299556803617484,
+          "t": -1.1203203692524244,
+          "p_ols": 0.2653153098829094,
+          "p_perm": 0.23476523476523475,
+          "dof": 98,
+          "r_partial": -0.11245163591465676,
+          "n": 109
+        },
+        "mean_pressure": {
+          "beta": -0.3109590537233279,
+          "se": 0.15595568060271578,
+          "t": -1.9938937300749588,
+          "p_ols": 0.04894255547629802,
+          "p_perm": 0.052947052947052944,
+          "dof": 98,
+          "r_partial": -0.19744850376499867,
+          "n": 109
+        },
+        "wind_reserve_align": {
+          "beta": 20.771423245534514,
+          "se": 10.813118423462633,
+          "t": 1.9209466161458149,
+          "p_ols": 0.05764474259860371,
+          "p_perm": 0.057942057942057944,
+          "dof": 98,
+          "r_partial": 0.19049171662480044,
+          "n": 109
+        },
+        "wind_speed_mean_ms": {
+          "beta": -4.691593874142169,
+          "se": 8.021392486837177,
+          "t": -0.5848852156082512,
+          "p_ols": 0.5599691263546265,
+          "p_perm": 0.5634365634365635,
+          "dof": 98,
+          "r_partial": -0.05897947809078762,
+          "n": 109
+        },
+        "mean_cloud_coverage": {
+          "beta": 0.19189151061521056,
+          "se": 0.46482830393121094,
+          "t": 0.4128223453527224,
+          "p_ols": 0.6806385760826138,
+          "p_perm": 0.6793206793206793,
+          "dof": 98,
+          "r_partial": 0.04166514209458547,
+          "n": 109
+        },
+        "uncertainty_km": {
+          "beta": -0.1678024414496643,
+          "se": 0.2884784754827997,
+          "t": -0.5816809769561798,
+          "p_ols": 0.5621172271667606,
+          "p_perm": 0.5504495504495505,
+          "dof": 98,
+          "r_partial": -0.058657479354519794,
+          "n": 109
+        }
+      }
+    },
+    "trajectories": [
+      {
+        "dataset": "adnancanb_2026",
+        "unit": "F85",
+        "n_transitions": 26,
+        "net_km": 778.7,
+        "path_km": 1902.7,
+        "straightness": 0.409,
+        "sum_delta_reserve_km": 773.3,
+        "median_uncertainty_km": 102.6,
+        "mean_daily_delta_km": 29.7
+      },
+      {
+        "dataset": "adnancanb_2026",
+        "unit": "F2B",
+        "n_transitions": 13,
+        "net_km": 811.8,
+        "path_km": 990.9,
+        "straightness": 0.819,
+        "sum_delta_reserve_km": 793.7,
+        "median_uncertainty_km": 58.5,
+        "mean_daily_delta_km": 61.1
+      },
+      {
+        "dataset": "adnancanb_2026",
+        "unit": "ECE",
+        "n_transitions": 24,
+        "net_km": 875.3,
+        "path_km": 2590.5,
+        "straightness": 0.338,
+        "sum_delta_reserve_km": 731.2,
+        "median_uncertainty_km": 58.5,
+        "mean_daily_delta_km": 30.5
+      },
+      {
+        "dataset": "adnancanb_2026",
+        "unit": "E2D",
+        "n_transitions": 25,
+        "net_km": 770.1,
+        "path_km": 2429.9,
+        "straightness": 0.317,
+        "sum_delta_reserve_km": 750.6,
+        "median_uncertainty_km": 79.8,
+        "mean_daily_delta_km": 30.0
+      },
+      {
+        "dataset": "adnancanb_2026",
+        "unit": "F99",
+        "n_transitions": 21,
+        "net_km": 685.5,
+        "path_km": 1771.7,
+        "straightness": 0.387,
+        "sum_delta_reserve_km": 678.7,
+        "median_uncertainty_km": 72.5,
+        "mean_daily_delta_km": 32.3
+      }
+    ],
+    "cross_individual_synchrony": {
+      "delta_reserve_km": {
+        "mean_r": 0.1387668719870066,
+        "min_r": -0.26763132042639276,
+        "max_r": 0.5755747598326044,
+        "n_pairs": 10
+      },
+      "move_distance_km": {
+        "mean_r": 0.22893817705212335,
+        "min_r": -0.11050298492044637,
+        "max_r": 0.6699542945545711,
+        "n_pairs": 10
+      },
+      "wind_reserve_align": {
+        "mean_r": 0.5182227194022284,
+        "min_r": 0.21958033830496598,
+        "max_r": 0.9272292207774901,
+        "n_pairs": 10
+      }
+    },
+    "thermal_envelope_9sensors": {
+      "n_sensors": 9,
+      "n_epochs": 2120,
+      "total_non_null_readings": 19024,
+      "day_median_c": 19.84352702366619,
+      "day_p95_c": 32.87915451713047,
+      "overall_max_c": 53.4783880295459,
+      "night_median_c": 11.493123165691658,
+      "night_p05_c": 4.67281348899713,
+      "overall_min_c": -0.844846385124303,
+      "frac_below_10c_min": 0.23773584905660378,
+      "frac_below_10c_max": 0.4330188679245283,
+      "cross_sensor_r_mean": 0.8158166604405094,
+      "cross_sensor_r_min": 0.693679389386015,
+      "cross_sensor_r_max": 0.8991749551370352
+    },
+    "talla_flight_mediation": {
+      "time.min": {
+        "east_mean": 16.19216059,
+        "west_mean": 9.234282000000002,
+        "ratio_e_w": 1.753483442459305,
+        "mw_p": 0.006819049407675169,
+        "ols_sex": {
+          "beta": 6.974506613682864,
+          "se": 2.1373858134005537,
+          "t": 3.2631013876650155,
+          "p_ols": 0.0019318570294169259,
+          "p_perm": 0.001998001998001998,
+          "dof": 53,
+          "r_partial": 0.40901455693203237,
+          "n": 56
+        },
+        "ols_sex_area_mass": {
+          "beta": 6.901965770327215,
+          "se": 2.260482749766182,
+          "t": 3.05331494834063,
+          "p_ols": 0.0035913131208544307,
+          "p_perm": 0.002997002997002997,
+          "dof": 51,
+          "r_partial": 0.3931253976758329,
+          "n": 56
+        },
+        "area_within_full": {
+          "beta": -0.028080556940531243,
+          "se": 0.017560867740649386,
+          "t": -1.599041536855903,
+          "p_ols": 0.11598902417148318,
+          "p_perm": 0.10789210789210789,
+          "dof": 51,
+          "r_partial": -0.21850022697152183,
+          "n": 56
+        }
+      },
+      "distance": {
+        "east_mean": 1141.864814814815,
+        "west_mean": 686.5420689655173,
+        "ratio_e_w": 1.6632117191818685,
+        "mw_p": 0.03654933246231682,
+        "ols_sex": {
+          "beta": 453.6417647058824,
+          "se": 197.01060052620787,
+          "t": 2.3026261708467586,
+          "p_ols": 0.025255672099370335,
+          "p_perm": 0.01898101898101898,
+          "dof": 53,
+          "r_partial": 0.30156531203549664,
+          "n": 56
+        },
+        "ols_sex_area_mass": {
+          "beta": 456.2602376364918,
+          "se": 207.57145105814308,
+          "t": 2.198087623854825,
+          "p_ols": 0.03250748387823886,
+          "p_perm": 0.03796203796203796,
+          "dof": 51,
+          "r_partial": 0.29417448787583084,
+          "n": 56
+        },
+        "area_within_full": {
+          "beta": -2.777770841109925,
+          "se": 1.612547054005951,
+          "t": -1.7225983168734709,
+          "p_ols": 0.09102086085557858,
+          "p_perm": 0.08791208791208792,
+          "dof": 51,
+          "r_partial": -0.2344868498502613,
+          "n": 56
+        }
+      },
+      "averagevelocity": {
+        "east_mean": 1.1737790226296296,
+        "west_mean": 1.1783525981724137,
+        "ratio_e_w": 0.9961186697853618,
+        "mw_p": 0.8956341893570543,
+        "ols_sex": {
+          "beta": -0.00467960603580564,
+          "se": 0.08174234573073476,
+          "t": -0.05724824745329187,
+          "p_ols": 0.9545627352959738,
+          "p_perm": 0.951048951048951,
+          "dof": 53,
+          "r_partial": -0.00786340843416096,
+          "n": 56
+        },
+        "ols_sex_area_mass": {
+          "beta": -0.03634277048704823,
+          "se": 0.08489173547551133,
+          "t": -0.4281072861036279,
+          "p_ols": 0.6703755618432807,
+          "p_perm": 0.6833166833166833,
+          "dof": 51,
+          "r_partial": -0.059839585993593826,
+          "n": 56
+        },
+        "area_within_full": {
+          "beta": -0.0007375972319297019,
+          "se": 0.0006594929950754323,
+          "t": -1.1184307300266867,
+          "p_ols": 0.2686236132321596,
+          "p_perm": 0.26173826173826176,
+          "dof": 51,
+          "r_partial": -0.15472562880583632,
+          "n": 56
+        }
+      },
+      "maxvelocity": {
+        "east_mean": 1.2469154875555557,
+        "west_mean": 1.2598705342413794,
+        "ratio_e_w": 0.9897171603480476,
+        "mw_p": 0.8184319940886176,
+        "ols_sex": {
+          "beta": -0.014007697099744223,
+          "se": 0.08152585863774403,
+          "t": -0.17181906862197804,
+          "p_ols": 0.8642341536769114,
+          "p_perm": 0.8471528471528471,
+          "dof": 53,
+          "r_partial": -0.023594593807129523,
+          "n": 56
+        },
+        "ols_sex_area_mass": {
+          "beta": -0.0539768343565686,
+          "se": 0.08451075005042176,
+          "t": -0.6386978499701438,
+          "p_ols": 0.5258775834001039,
+          "p_perm": 0.5434565434565435,
+          "dof": 51,
+          "r_partial": -0.08908003415980764,
+          "n": 56
+        },
+        "area_within_full": {
+          "beta": -0.0006049426662600854,
+          "se": 0.0006565332579742288,
+          "t": -0.9214196827235697,
+          "p_ols": 0.36116972394422503,
+          "p_perm": 0.35364635364635366,
+          "dof": 51,
+          "r_partial": -0.12796383088095115,
+          "n": 56
+        }
+      },
+      "power": {
+        "east_mean": 0.0004978965555555556,
+        "west_mean": 0.000706448275862069,
+        "ratio_e_w": 0.7047884078250164,
+        "mw_p": 0.02800344895060239,
+        "ols_sex": {
+          "beta": -0.00020835039386189259,
+          "se": 9.617185507301313e-05,
+          "t": -2.166438337949436,
+          "p_ols": 0.03479468094575481,
+          "p_perm": 0.028971028971028972,
+          "dof": 53,
+          "r_partial": -0.2852220246342104,
+          "n": 56
+        },
+        "ols_sex_area_mass": {
+          "beta": -0.0003083310718193373,
+          "se": 0.00010405927118875071,
+          "t": -2.963033166550462,
+          "p_ols": 0.004619272171050891,
+          "p_perm": 0.006993006993006993,
+          "dof": 51,
+          "r_partial": -0.3832305615502855,
+          "n": 56
+        },
+        "area_within_full": {
+          "beta": 8.118169443013174e-07,
+          "se": 8.083986036712896e-07,
+          "t": 1.0042285335656242,
+          "p_ols": 0.3200095198363062,
+          "p_perm": 0.3026973026973027,
+          "dof": 51,
+          "r_partial": 0.13925009414466533,
+          "n": 56
+        }
+      },
+      "Area": {
+        "east_mean": 882.0195925925924,
+        "west_mean": 815.4930344827583,
+        "ratio_e_w": 1.0815783278296545,
+        "mw_p": 0.0005085209555252459,
+        "ols_sex": {
+          "beta": 66.471989769821,
+          "se": 17.861596598838577,
+          "t": 3.72150324871536,
+          "p_ols": 0.0004802476575962522,
+          "p_perm": 0.000999000999000999,
+          "dof": 53,
+          "r_partial": 0.4551651892049518,
+          "n": 56
+        },
+        "ols_sex_area_mass": null,
+        "area_within_full": null
+      },
+      "premass": {
+        "east_mean": 0.514662962962963,
+        "west_mean": 0.471491724137931,
+        "ratio_e_w": 1.0915630892651735,
+        "mw_p": 0.03303572377281681,
+        "ols_sex": {
+          "beta": 0.04203099744245525,
+          "se": 0.020209301601751727,
+          "t": 2.079784758064674,
+          "p_ols": 0.04239753600014873,
+          "p_perm": 0.03196803196803197,
+          "dof": 53,
+          "r_partial": 0.2746910110341269,
+          "n": 56
+        },
+        "ols_sex_area_mass": null,
+        "area_within_full": null
+      },
+      "weightloss": {
+        "east_mean": -5.178208603925926,
+        "west_mean": -5.087441183862069,
+        "ratio_e_w": 1.0178414681926509,
+        "mw_p": 0.9869174346009986,
+        "ols_sex": {
+          "beta": -0.09414520403324826,
+          "se": 0.11567872041953267,
+          "t": -0.813850669265802,
+          "p_ols": 0.419372006361641,
+          "p_perm": 0.43156843156843155,
+          "dof": 53,
+          "r_partial": -0.11109892825194247,
+          "n": 56
+        },
+        "ols_sex_area_mass": {
+          "beta": -0.0716603930171973,
+          "se": 0.13237928978949454,
+          "t": -0.5413263141927219,
+          "p_ols": 0.5906396644917759,
+          "p_perm": 0.6003996003996004,
+          "dof": 51,
+          "r_partial": -0.07558401258632408,
+          "n": 56
+        },
+        "area_within_full": {
+          "beta": -0.00027108816413379364,
+          "se": 0.001028406520613737,
+          "t": -0.2636001996292404,
+          "p_ols": 0.7931501755461149,
+          "p_perm": 0.8051948051948052,
+          "dof": 51,
+          "r_partial": -0.03688629161604861,
+          "n": 56
+        }
+      }
+    },
+    "talla_gene_expr": {
+      "203": {
+        "east_mean": -5.339652195399999,
+        "west_mean": -5.465831361111111,
+        "n_east": 10,
+        "n_west": 9,
+        "mw_p": 0.7750513736700824
+      },
+      "379": {
+        "east_mean": -5.309617254099999,
+        "west_mean": -5.423092655333334,
+        "n_east": 10,
+        "n_west": 9,
+        "mw_p": 0.967435545139537
+      },
+      "C2": {
+        "east_mean": -3.8748757678999994,
+        "west_mean": -3.302458805,
+        "n_east": 10,
+        "n_west": 9,
+        "mw_p": 0.34774559891069756
+      },
+      "C4": {
+        "east_mean": -3.6151630991000006,
+        "west_mean": -3.0495129449999996,
+        "n_east": 10,
+        "n_west": 9,
+        "mw_p": 0.30743416592739536
+      },
+      "C5": {
+        "east_mean": -3.6870201768,
+        "west_mean": -2.9181875521111116,
+        "n_east": 10,
+        "n_west": 9,
+        "mw_p": 0.07917934957557052
+      },
+      "C7": {
+        "east_mean": -3.8398097937999993,
+        "west_mean": -3.3821607452222224,
+        "n_east": 10,
+        "n_west": 9,
+        "mw_p": 0.30743416592739536
+      }
+    }
+  },
+  "pillar2_overwintering_microclimate": {
+    "n_30min": 1894,
+    "n_deployments": 10,
+    "n_deployment_days": 115,
+    "n_nextday": 96,
+    "observers_per_deployment_max": 1,
+    "diurnal_hourly": [
+      {
+        "hour_bin": 7,
+        "n": 119,
+        "mean_prev_bi": 96.6723,
+        "mean_delta_bi": 3.2857,
+        "mean_cuberoot": 0.2679,
+        "mean_log_ratio": 0.0279,
+        "mean_sun_bi": 0.0252,
+        "mean_temp_c": 9.7227,
+        "mean_gust_ms": 1.5059
+      },
+      {
+        "hour_bin": 8,
+        "n": 186,
+        "mean_prev_bi": 98.5108,
+        "mean_delta_bi": -0.6613,
+        "mean_cuberoot": -0.3045,
+        "mean_log_ratio": -0.0191,
+        "mean_sun_bi": 1.0269,
+        "mean_temp_c": 10.2581,
+        "mean_gust_ms": 1.5677
+      },
+      {
+        "hour_bin": 9,
+        "n": 185,
+        "mean_prev_bi": 89.0,
+        "mean_delta_bi": -8.4054,
+        "mean_cuberoot": -0.5707,
+        "mean_log_ratio": -0.1823,
+        "mean_sun_bi": 7.3622,
+        "mean_temp_c": 12.527,
+        "mean_gust_ms": 1.6151
+      },
+      {
+        "hour_bin": 10,
+        "n": 178,
+        "mean_prev_bi": 77.2921,
+        "mean_delta_bi": -7.9719,
+        "mean_cuberoot": -0.5258,
+        "mean_log_ratio": -0.153,
+        "mean_sun_bi": 12.618,
+        "mean_temp_c": 14.5421,
+        "mean_gust_ms": 2.0506
+      },
+      {
+        "hour_bin": 11,
+        "n": 173,
+        "mean_prev_bi": 64.5087,
+        "mean_delta_bi": -2.4798,
+        "mean_cuberoot": -0.2398,
+        "mean_log_ratio": -0.0407,
+        "mean_sun_bi": 12.9017,
+        "mean_temp_c": 15.5434,
+        "mean_gust_ms": 2.3543
+      },
+      {
+        "hour_bin": 12,
+        "n": 182,
+        "mean_prev_bi": 58.2143,
+        "mean_delta_bi": -0.8846,
+        "mean_cuberoot": -0.1457,
+        "mean_log_ratio": 0.0264,
+        "mean_sun_bi": 8.1593,
+        "mean_temp_c": 16.4011,
+        "mean_gust_ms": 2.606
+      },
+      {
+        "hour_bin": 13,
+        "n": 195,
+        "mean_prev_bi": 54.8256,
+        "mean_delta_bi": 2.7692,
+        "mean_cuberoot": 0.2866,
+        "mean_log_ratio": 0.1092,
+        "mean_sun_bi": 6.2256,
+        "mean_temp_c": 17.0231,
+        "mean_gust_ms": 2.7246
+      },
+      {
+        "hour_bin": 14,
+        "n": 194,
+        "mean_prev_bi": 67.4536,
+        "mean_delta_bi": 10.2268,
+        "mean_cuberoot": 0.5656,
+        "mean_log_ratio": 0.0799,
+        "mean_sun_bi": 4.5464,
+        "mean_temp_c": 17.2835,
+        "mean_gust_ms": 2.7871
+      },
+      {
+        "hour_bin": 15,
+        "n": 192,
+        "mean_prev_bi": 92.3698,
+        "mean_delta_bi": 4.026,
+        "mean_cuberoot": 0.4887,
+        "mean_log_ratio": 0.0978,
+        "mean_sun_bi": 1.5365,
+        "mean_temp_c": 16.6589,
+        "mean_gust_ms": 2.4964
+      },
+      {
+        "hour_bin": 16,
+        "n": 196,
+        "mean_prev_bi": 102.2143,
+        "mean_delta_bi": 2.0918,
+        "mean_cuberoot": 0.0011,
+        "mean_log_ratio": 0.0334,
+        "mean_sun_bi": 1.1786,
+        "mean_temp_c": 14.5561,
+        "mean_gust_ms": 2.0781
+      },
+      {
+        "hour_bin": 17,
+        "n": 94,
+        "mean_prev_bi": 114.5957,
+        "mean_delta_bi": -1.3723,
+        "mean_cuberoot": -0.2039,
+        "mean_log_ratio": -0.0434,
+        "mean_sun_bi": 0.7021,
+        "mean_temp_c": 13.0053,
+        "mean_gust_ms": 2.0479
+      }
+    ],
+    "lag1_autocorrelation": {
+      "delta_bi_r": -0.2420688524352623,
+      "delta_bi_p": 3.879047602948671e-25,
+      "log_ratio_r": -0.1309571062186054,
+      "log_ratio_p": 2.9641599476441927e-08,
+      "n_pairs": 1779
+    },
+    "naive_gust_ge2_illusion": {
+      "ge2_mean_cuberoot": 0.07373887456921294,
+      "lt2_mean_cuberoot": -0.16428664018790604,
+      "n_ge2": 1091,
+      "n_lt2": 803,
+      "mw_p": 0.02916381551466751
+    },
+    "fe_ladder_30min": {
+      "delta_bi_signed_cuberoot": {
+        "1_Pooled_raw": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.015285006998218735,
+            "se": 0.0027876132536893404,
+            "t": -5.483187805191194,
+            "p_ols": 4.738704379027268e-08,
+            "p_perm": 0.000999000999000999,
+            "dof": 1890,
+            "r_partial": -0.12513393917290436,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.04785787784806352,
+            "se": 0.012754333577406254,
+            "t": 3.752283689117373,
+            "p_ols": 0.00018051706099869882,
+            "p_perm": 0.000999000999000999,
+            "dof": 1890,
+            "r_partial": 0.08599102223075898,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.047479431612077815,
+            "se": 0.03546029903672422,
+            "t": 1.3389461708404111,
+            "p_ols": 0.18074921085751672,
+            "p_perm": 0.17282717282717283,
+            "dof": 1890,
+            "r_partial": 0.0307840911382304,
+            "n": 1894
+          }
+        },
+        "2_Pooled_HourFE": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.012484322290278202,
+            "se": 0.0028508335827315875,
+            "t": -4.379183115387633,
+            "p_ols": 1.2567885174302109e-05,
+            "p_perm": 0.000999000999000999,
+            "dof": 1880,
+            "r_partial": -0.10048711009302827,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.02390538125141205,
+            "se": 0.01643539577657657,
+            "t": 1.4545059684830695,
+            "p_ols": 0.1459730092895702,
+            "p_perm": 0.13886113886113885,
+            "dof": 1880,
+            "r_partial": 0.03352681993297944,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.011772144084076485,
+            "se": 0.03694980512163637,
+            "t": 0.3185982725842084,
+            "p_ols": 0.7500665534114773,
+            "p_perm": 0.7602397602397603,
+            "dof": 1880,
+            "r_partial": 0.007347722875823063,
+            "n": 1894
+          }
+        },
+        "3_DeployFE_HourFE_noPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.014938360116715852,
+            "se": 0.0029441923190495368,
+            "t": -5.073839782836724,
+            "p_ols": 4.284991648669977e-07,
+            "p_perm": 0.000999000999000999,
+            "dof": 1871,
+            "r_partial": -0.11650173872875055,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.027979255012444845,
+            "se": 0.0179854405088944,
+            "t": 1.5556613694620474,
+            "p_ols": 0.11995776120146207,
+            "p_perm": 0.13586413586413587,
+            "dof": 1871,
+            "r_partial": 0.03594160621628199,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.030627512837988438,
+            "se": 0.03905883968510492,
+            "t": 0.7841378055495138,
+            "p_ols": 0.43305851351313457,
+            "p_perm": 0.4515484515484515,
+            "dof": 1871,
+            "r_partial": 0.01812525599877277,
+            "n": 1894
+          }
+        },
+        "4_DeployFE_HourFE_plusPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.0130570176387444,
+            "se": 0.0029229499480684087,
+            "t": -4.467068499538608,
+            "p_ols": 8.404001009734054e-06,
+            "p_perm": 0.000999000999000999,
+            "dof": 1870,
+            "r_partial": -0.10275356881772449,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": -0.003940711450788914,
+            "se": 0.018391369232438563,
+            "t": -0.21426960662821756,
+            "p_ols": 0.830360179176238,
+            "p_perm": 0.8261738261738262,
+            "dof": 1870,
+            "r_partial": -0.004954894795531969,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.008673637276822186,
+            "se": 0.03873721167384688,
+            "t": 0.22390969566552782,
+            "p_ols": 0.8228520302759001,
+            "p_perm": 0.8351648351648352,
+            "dof": 1870,
+            "r_partial": 0.005177811963922103,
+            "n": 1894
+          }
+        },
+        "5_DayFE_HourFE_noPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.019663938764824914,
+            "se": 0.003346032738257812,
+            "t": -5.876792100684403,
+            "p_ols": 4.989147634265231e-09,
+            "p_perm": 0.000999000999000999,
+            "dof": 1766,
+            "r_partial": -0.13849667275562805,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.09518904444328834,
+            "se": 0.02847807642658988,
+            "t": 3.3425377127793174,
+            "p_ols": 0.000847498310275385,
+            "p_perm": 0.001998001998001998,
+            "dof": 1766,
+            "r_partial": 0.07928874004695098,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.03761819182761806,
+            "se": 0.06409262838518896,
+            "t": -0.586934765750864,
+            "p_ols": 0.5573225419346276,
+            "p_perm": 0.5494505494505495,
+            "dof": 1766,
+            "r_partial": -0.01396535983974744,
+            "n": 1894
+          }
+        },
+        "6_DayFE_HourFE_plusPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.02009592449111853,
+            "se": 0.003178796206419099,
+            "t": -6.321866261994979,
+            "p_ols": 3.2654271512484925e-10,
+            "p_perm": 0.000999000999000999,
+            "dof": 1765,
+            "r_partial": -0.14880269340671815,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.03167831938925873,
+            "se": 0.027439163619678724,
+            "t": 1.1544928930173288,
+            "p_ols": 0.24845443755651703,
+            "p_perm": 0.2677322677322677,
+            "dof": 1765,
+            "r_partial": 0.02746976792317781,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.041685591028845385,
+            "se": 0.0608870219932473,
+            "t": -0.684638362399602,
+            "p_ols": 0.4936620425095464,
+            "p_perm": 0.4755244755244755,
+            "dof": 1765,
+            "r_partial": -0.016294131447382603,
+            "n": 1894
+          }
+        }
+      },
+      "log_ratio": {
+        "1_Pooled_raw": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.0035465811680011053,
+            "se": 0.000720366767740068,
+            "t": -4.923299250918288,
+            "p_ols": 9.249207155166008e-07,
+            "p_perm": 0.000999000999000999,
+            "dof": 1890,
+            "r_partial": -0.11252736988469011,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.010353672578432766,
+            "se": 0.003295937139656992,
+            "t": 3.141344066868421,
+            "p_ols": 0.001707790265322645,
+            "p_perm": 0.003996003996003996,
+            "dof": 1890,
+            "r_partial": 0.07206987816056296,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.008500365206299525,
+            "se": 0.009163545540750257,
+            "t": 0.9276284128777915,
+            "p_ols": 0.35371879778763016,
+            "p_perm": 0.35864135864135865,
+            "dof": 1890,
+            "r_partial": 0.02133262496083106,
+            "n": 1894
+          }
+        },
+        "2_Pooled_HourFE": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.002838343052948188,
+            "se": 0.0007368373161473941,
+            "t": -3.852062036961788,
+            "p_ols": 0.00012105356924883593,
+            "p_perm": 0.000999000999000999,
+            "dof": 1880,
+            "r_partial": -0.08849264703990929,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.0034166298491587065,
+            "se": 0.004247955049775032,
+            "t": 0.8042999064549067,
+            "p_ols": 0.42132548350995286,
+            "p_perm": 0.44255744255744256,
+            "dof": 1880,
+            "r_partial": 0.018546603486950985,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.002300429074023061,
+            "se": 0.009550187497057827,
+            "t": -0.24087789634829318,
+            "p_ols": 0.8096760193861308,
+            "p_perm": 0.8141858141858141,
+            "dof": 1880,
+            "r_partial": -0.005555348691351585,
+            "n": 1894
+          }
+        },
+        "3_DeployFE_HourFE_noPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.0033383279522130284,
+            "se": 0.0007643002820778856,
+            "t": -4.3678224782767225,
+            "p_ols": 1.323593898101755e-05,
+            "p_perm": 0.000999000999000999,
+            "dof": 1871,
+            "r_partial": -0.10046739230745384,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.00605193601662279,
+            "se": 0.004668946782213155,
+            "t": 1.29621010881475,
+            "p_ols": 0.19506296754151556,
+            "p_perm": 0.2017982017982018,
+            "dof": 1871,
+            "r_partial": 0.029953225724199145,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.0014701414902274954,
+            "se": 0.01013951500240237,
+            "t": 0.1449913028265329,
+            "p_ols": 0.8847333552612796,
+            "p_perm": 0.8641358641358642,
+            "dof": 1871,
+            "r_partial": 0.0033519892615853798,
+            "n": 1894
+          }
+        },
+        "4_DeployFE_HourFE_plusPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.0030215239016743206,
+            "se": 0.0007641340080683538,
+            "t": -3.9541806407915265,
+            "p_ols": 7.965847780990288e-05,
+            "p_perm": 0.001998001998001998,
+            "dof": 1870,
+            "r_partial": -0.09105999611906421,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.0006768515824925992,
+            "se": 0.004807975139887471,
+            "t": 0.1407768473837077,
+            "p_ols": 0.8880613961093119,
+            "p_perm": 0.8931068931068931,
+            "dof": 1870,
+            "r_partial": 0.003255428270580522,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.002226727519129857,
+            "se": 0.010126899653991637,
+            "t": -0.21988245121518177,
+            "p_ols": 0.825986703465734,
+            "p_perm": 0.8311688311688312,
+            "dof": 1870,
+            "r_partial": -0.005084686159872926,
+            "n": 1894
+          }
+        },
+        "5_DayFE_HourFE_noPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.0045273591647702815,
+            "se": 0.0008645173145246717,
+            "t": -5.2368634944686,
+            "p_ols": 1.828636378617472e-07,
+            "p_perm": 0.000999000999000999,
+            "dof": 1766,
+            "r_partial": -0.12366012337493373,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.01907038355628049,
+            "se": 0.007357904743024928,
+            "t": 2.5918225666564436,
+            "p_ols": 0.009625606989920906,
+            "p_perm": 0.00999000999000999,
+            "dof": 1766,
+            "r_partial": 0.06155814091643678,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.025748305801721456,
+            "se": 0.016559666717798273,
+            "t": -1.55488067728122,
+            "p_ols": 0.12015366898308774,
+            "p_perm": 0.12987012987012986,
+            "dof": 1766,
+            "r_partial": -0.036974698867892605,
+            "n": 1894
+          }
+        },
+        "6_DayFE_HourFE_plusPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.0046072437944236115,
+            "se": 0.0008428027254576431,
+            "t": -5.466574389542786,
+            "p_ols": 5.242729834939203e-08,
+            "p_perm": 0.000999000999000999,
+            "dof": 1765,
+            "r_partial": -0.12903191344827886,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.007325711357303286,
+            "se": 0.0072750187118772736,
+            "t": 1.0069680433045831,
+            "p_ols": 0.3140881575177317,
+            "p_perm": 0.34165834165834164,
+            "dof": 1765,
+            "r_partial": 0.023961754761358915,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.026500466484506265,
+            "se": 0.016143138706811052,
+            "t": -1.6415931849315826,
+            "p_ols": 0.10085249544181141,
+            "p_perm": 0.10989010989010989,
+            "dof": 1765,
+            "r_partial": -0.03904468242764223,
+            "n": 1894
+          }
+        }
+      },
+      "delta_bi": {
+        "1_Pooled_raw": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.22399573454614555,
+            "se": 0.05225859378955864,
+            "t": -4.286294718303352,
+            "p_ols": 1.9082222472646677e-05,
+            "p_perm": 0.001996007984031936,
+            "dof": 1890,
+            "r_partial": -0.09811840380144508,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.5989184770778128,
+            "se": 0.23910186845182835,
+            "t": 2.5048674063309395,
+            "p_ols": 0.012333310916124548,
+            "p_perm": 0.021956087824351298,
+            "dof": 1890,
+            "r_partial": 0.05752202349809771,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 1.017659810503203,
+            "se": 0.6647641528335781,
+            "t": 1.530858434777802,
+            "p_ols": 0.1259717339641948,
+            "p_perm": 0.11377245508982035,
+            "dof": 1890,
+            "r_partial": 0.035191278243465816,
+            "n": 1894
+          }
+        },
+        "2_Pooled_HourFE": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.18233254487646802,
+            "se": 0.05370746247460912,
+            "t": -3.3949201186458593,
+            "p_ols": 0.0007007548989800194,
+            "p_perm": 0.003992015968063872,
+            "dof": 1880,
+            "r_partial": -0.07805908598279,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.42325299311267156,
+            "se": 0.30962992974148074,
+            "t": 1.3669640834335948,
+            "p_ols": 0.1717999932448949,
+            "p_perm": 0.18762475049900199,
+            "dof": 1880,
+            "r_partial": 0.0315110196757825,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.6403016404370397,
+            "se": 0.6961052669068578,
+            "t": 0.9198345004372954,
+            "p_ols": 0.3577772574380453,
+            "p_perm": 0.35728542914171657,
+            "dof": 1880,
+            "r_partial": 0.02120962865355048,
+            "n": 1894
+          }
+        },
+        "3_DeployFE_HourFE_noPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.2362282253144078,
+            "se": 0.05513285562359482,
+            "t": -4.284708684911848,
+            "p_ols": 1.9227042348819253e-05,
+            "p_perm": 0.003992015968063872,
+            "dof": 1871,
+            "r_partial": -0.09857438759556257,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 0.4864040641316398,
+            "se": 0.3367948107492312,
+            "t": 1.4442148412251037,
+            "p_ols": 0.14884598064814736,
+            "p_perm": 0.16766467065868262,
+            "dof": 1871,
+            "r_partial": 0.03336975153175491,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.6884445628930944,
+            "se": 0.7314146413775063,
+            "t": 0.9412507269426759,
+            "p_ols": 0.3466978946440227,
+            "p_perm": 0.3373253493013972,
+            "dof": 1871,
+            "r_partial": 0.021755327827616088,
+            "n": 1894
+          }
+        },
+        "4_DeployFE_HourFE_plusPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.19172720315274103,
+            "se": 0.05433553971509309,
+            "t": -3.528578241019733,
+            "p_ols": 0.00042789208623550173,
+            "p_perm": 0.005988023952095809,
+            "dof": 1870,
+            "r_partial": -0.08132759453736996,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": -0.26862653322756314,
+            "se": 0.34188234184594357,
+            "t": -0.7857280132608007,
+            "p_ols": 0.43212639115298795,
+            "p_perm": 0.4111776447105788,
+            "dof": 1870,
+            "r_partial": -0.018166855255056853,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.169150540501516,
+            "se": 0.7200969365716331,
+            "t": 0.23489968073859374,
+            "p_ols": 0.814312315216972,
+            "p_perm": 0.8003992015968064,
+            "dof": 1870,
+            "r_partial": 0.005431943149663705,
+            "n": 1894
+          }
+        },
+        "5_DayFE_HourFE_noPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.32891466772095684,
+            "se": 0.06334124752558373,
+            "t": -5.192740600634794,
+            "p_ols": 2.3116816956601198e-07,
+            "p_perm": 0.001996007984031936,
+            "dof": 1766,
+            "r_partial": -0.1226339667362028,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": 1.4264463766992317,
+            "se": 0.539097202297049,
+            "t": 2.645991058052723,
+            "p_ols": 0.008217500435325594,
+            "p_perm": 0.011976047904191617,
+            "dof": 1766,
+            "r_partial": 0.06283966324426288,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.1902374813512102,
+            "se": 1.2132896945967382,
+            "t": -0.1567947722612443,
+            "p_ols": 0.875424515539833,
+            "p_perm": 0.8762475049900199,
+            "dof": 1766,
+            "r_partial": -0.003731068359578807,
+            "n": 1894
+          }
+        },
+        "6_DayFE_HourFE_plusPrev": {
+          "previous_sun_exposed_bi": {
+            "beta": -0.33867083350209876,
+            "se": 0.05877429472859119,
+            "t": -5.762227093766381,
+            "p_ols": 9.774913910851133e-09,
+            "p_perm": 0.001996007984031936,
+            "dof": 1765,
+            "r_partial": -0.13588483134750692,
+            "n": 1894
+          },
+          "mean_temperature_c": {
+            "beta": -0.007909262372187713,
+            "se": 0.5073359174244624,
+            "t": -0.015589793863481643,
+            "p_ols": 0.9875634099786745,
+            "p_perm": 0.9920159680638723,
+            "dof": 1765,
+            "r_partial": -0.0003710803760118655,
+            "n": 1894
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": -0.2820975093334463,
+            "se": 1.1257694873772988,
+            "t": -0.25058194638997355,
+            "p_ols": 0.8021665064308152,
+            "p_perm": 0.8043912175648703,
+            "dof": 1765,
+            "r_partial": -0.005964440333302808,
+            "n": 1894
+          }
+        }
+      }
+    },
+    "extreme_gust_controlled": {
+      "gust_ge4": {
+        "beta": -0.141073446069869,
+        "se": 0.181988022915003,
+        "t": -0.7751798377179852,
+        "p_ols": 0.43833135880975205,
+        "p_perm": 0.44255744255744256,
+        "dof": 1871,
+        "r_partial": -0.01791826045767566,
+        "n": 1894
+      },
+      "gust_ge5": {
+        "beta": -0.08871124886075848,
+        "se": 0.31837318784847307,
+        "t": -0.27863919527978537,
+        "p_ols": 0.7805525215831577,
+        "p_perm": 0.7592407592407593,
+        "dof": 1871,
+        "r_partial": -0.006441637816461177,
+        "n": 1894
+      }
+    },
+    "sun_x_temp_log_ratio": {
+      "beta": -0.0006067075828816084,
+      "se": 0.00028514977359090884,
+      "t": -2.127680394907217,
+      "p_ols": 0.03349422700626413,
+      "p_perm": 0.03396603396603397,
+      "dof": 1868,
+      "r_partial": -0.04916910972455723,
+      "n": 1894
+    },
+    "future_t1_negative_control": {
+      "next_sun": {
+        "beta": -0.0012237361241076,
+        "se": 0.002994414566697932,
+        "t": -0.4086729131354266,
+        "p_ols": 0.6828295176970959,
+        "p_perm": 0.6833166833166833,
+        "dof": 1757,
+        "r_partial": -0.009749207920908092,
+        "n": 1779
+      },
+      "next_temp": {
+        "beta": 0.0047871894131211665,
+        "se": 0.019185000894983928,
+        "t": 0.249527713828401,
+        "p_ols": 0.8029817741982493,
+        "p_perm": 0.8131868131868132,
+        "dof": 1757,
+        "r_partial": 0.0059528537346755775,
+        "n": 1779
+      },
+      "next_gust": {
+        "beta": -0.00978010279884746,
+        "se": 0.041350365037036194,
+        "t": -0.23651793134323568,
+        "p_ols": 0.8130583644572427,
+        "p_perm": 0.8051948051948052,
+        "dof": 1757,
+        "r_partial": -0.005642496229415239,
+        "n": 1779
+      }
+    },
+    "nextday_bivariate": {
+      "tmax_vs_rel_delta_rho": -0.34062693399103666,
+      "tmax_vs_rel_delta_p": 0.0008348866201602764,
+      "wind_vs_delta_bi_rho": 0.24276554134668113,
+      "wind_vs_delta_bi_p": 0.0171620833145609
+    },
+    "nextday_fe": {
+      "delta_bi": {
+        "DeployFE_noPrev": {
+          "minimum_temperature_c": {
+            "beta": -2.103776694898417,
+            "se": 4.758873752743589,
+            "t": -0.4420744916138081,
+            "p_ols": 0.659558052483361,
+            "p_perm": 0.6573426573426573,
+            "dof": 85,
+            "r_partial": -0.04789468341511858,
+            "n": 96
+          },
+          "maximum_temperature_c": {
+            "beta": -7.976532136330783,
+            "se": 3.657635323310122,
+            "t": -2.1807893437315404,
+            "p_ols": 0.03196186149702069,
+            "p_perm": 0.029970029970029972,
+            "dof": 85,
+            "r_partial": -0.23018782705862348,
+            "n": 96
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 11.476153551534697,
+            "se": 7.308555035312702,
+            "t": 1.5702356342786548,
+            "p_ols": 0.12007558754051229,
+            "p_perm": 0.12187812187812187,
+            "dof": 85,
+            "r_partial": 0.16789821918867165,
+            "n": 96
+          },
+          "cumulative_sun_exposed_bi": {
+            "beta": -0.1279537436131408,
+            "se": 0.06603747684822622,
+            "t": -1.9375928596911203,
+            "p_ols": 0.055993453377867236,
+            "p_perm": 0.06893106893106893,
+            "dof": 85,
+            "r_partial": -0.20566855973722997,
+            "n": 96
+          },
+          "window_duration_hours": {
+            "beta": -6.089727744709506,
+            "se": 3.4256194350676354,
+            "t": -1.7777011895628945,
+            "p_ols": 0.07902948913890738,
+            "p_perm": 0.07792207792207792,
+            "dof": 85,
+            "r_partial": -0.1893313042559422,
+            "n": 96
+          }
+        },
+        "DeployFE_plusPrev": {
+          "minimum_temperature_c": {
+            "beta": -3.0456491111338897,
+            "se": 4.161908581813058,
+            "t": -0.7317914488662578,
+            "p_ols": 0.4663326131080171,
+            "p_perm": 0.4785214785214785,
+            "dof": 84,
+            "r_partial": -0.07959168872980091,
+            "n": 96
+          },
+          "maximum_temperature_c": {
+            "beta": -7.409045239146672,
+            "se": 3.1976571887443774,
+            "t": -2.3170229958440225,
+            "p_ols": 0.02293673844376685,
+            "p_perm": 0.02197802197802198,
+            "dof": 84,
+            "r_partial": -0.2450969334451406,
+            "n": 96
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 3.5843101886352033,
+            "se": 6.561697185098248,
+            "t": 0.5462474246411808,
+            "p_ols": 0.5863438310337379,
+            "p_perm": 0.5684315684315684,
+            "dof": 84,
+            "r_partial": 0.059494904536832455,
+            "n": 96
+          },
+          "cumulative_sun_exposed_bi": {
+            "beta": 0.01874086552590003,
+            "se": 0.06415830104647953,
+            "t": 0.2921035192674943,
+            "p_ols": 0.7709277036425272,
+            "p_perm": 0.7792207792207793,
+            "dof": 84,
+            "r_partial": 0.03185493235713246,
+            "n": 96
+          },
+          "window_duration_hours": {
+            "beta": -6.4875407491172625,
+            "se": 2.994060574897577,
+            "t": -2.166803438617535,
+            "p_ols": 0.0330819976528436,
+            "p_perm": 0.03696303696303696,
+            "dof": 84,
+            "r_partial": -0.23007522539665284,
+            "n": 96
+          }
+        }
+      },
+      "log_ratio": {
+        "DeployFE_noPrev": {
+          "minimum_temperature_c": {
+            "beta": 0.017741457144095966,
+            "se": 0.06584471476891464,
+            "t": 0.2694439061109234,
+            "p_ols": 0.7882411107543384,
+            "p_perm": 0.7882117882117882,
+            "dof": 85,
+            "r_partial": 0.02921282202072514,
+            "n": 96
+          },
+          "maximum_temperature_c": {
+            "beta": -0.10675105972602064,
+            "se": 0.05060776290886367,
+            "t": -2.1093811223835734,
+            "p_ols": 0.03785303831206548,
+            "p_perm": 0.03596403596403597,
+            "dof": 85,
+            "r_partial": -0.2230314581533536,
+            "n": 96
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.14825375642326546,
+            "se": 0.1011226072966615,
+            "t": 1.466079251579582,
+            "p_ols": 0.14631646947432106,
+            "p_perm": 0.13986013986013987,
+            "dof": 85,
+            "r_partial": 0.15704542014710646,
+            "n": 96
+          },
+          "cumulative_sun_exposed_bi": {
+            "beta": 7.147443734082547e-05,
+            "se": 0.0009137075394411171,
+            "t": 0.07822463343636617,
+            "p_ols": 0.9378332218815704,
+            "p_perm": 0.936063936063936,
+            "dof": 85,
+            "r_partial": 0.008484347386266562,
+            "n": 96
+          },
+          "window_duration_hours": {
+            "beta": -0.05778110829196616,
+            "se": 0.04739754537065405,
+            "t": -1.2190738537219912,
+            "p_ols": 0.2261884749214868,
+            "p_perm": 0.24075924075924077,
+            "dof": 85,
+            "r_partial": -0.13108613445653072,
+            "n": 96
+          }
+        },
+        "DeployFE_plusPrev": {
+          "minimum_temperature_c": {
+            "beta": 0.011131531344574888,
+            "se": 0.06416930307996746,
+            "t": 0.17347128315703897,
+            "p_ols": 0.8626983479936484,
+            "p_perm": 0.8671328671328671,
+            "dof": 84,
+            "r_partial": 0.018923879357582083,
+            "n": 96
+          },
+          "maximum_temperature_c": {
+            "beta": -0.1027685179104532,
+            "se": 0.04930224421243459,
+            "t": -2.0844592280148944,
+            "p_ols": 0.04015572675266728,
+            "p_perm": 0.04295704295704296,
+            "dof": 84,
+            "r_partial": -0.22176984364294283,
+            "n": 96
+          },
+          "maximum_wind_gust_m_s": {
+            "beta": 0.0928699293241533,
+            "se": 0.10116981839281826,
+            "t": 0.9179608187449891,
+            "p_ols": 0.3612676428872527,
+            "p_perm": 0.3276723276723277,
+            "dof": 84,
+            "r_partial": 0.09965911515717528,
+            "n": 96
+          },
+          "cumulative_sun_exposed_bi": {
+            "beta": 0.001100956206723473,
+            "se": 0.0009892080481868361,
+            "t": 1.1129672961531853,
+            "p_ols": 0.26889734224239675,
+            "p_perm": 0.26173826173826176,
+            "dof": 84,
+            "r_partial": 0.12054910877161995,
+            "n": 96
+          },
+          "window_duration_hours": {
+            "beta": -0.06057290301479031,
+            "se": 0.04616314286910352,
+            "t": -1.3121485940969388,
+            "p_ols": 0.19304442093031265,
+            "p_perm": 0.18581418581418582,
+            "dof": 84,
+            "r_partial": -0.14172208920263016,
+            "n": 96
+          }
+        }
+      }
+    }
+  },
+  "pillar3_atpa1_and_cardenolides": {
+    "karageorgi_2026": {
+      "n_valid_vials": 180,
+      "n_larvae_total": 5400,
+      "n_milkweed_vials": 141,
+      "n_control_vials": 39,
+      "kw_controls": {
+        "H": 8.900376195330333,
+        "p": 0.11310440580146344
+      },
+      "kw_milkweeds": {
+        "H": 45.99047508042396,
+        "p": 9.122748360245229e-09
+      },
+      "vsh_mw_vs_ctrl_mw_p": 0.8245849333636245,
+      "enzyme_ic50_all": {
+        "Pig ATPase": {
+          "log10_ic50_M": -6.352758949166756,
+          "ic50_uM": 0.4438549328414654,
+          "hill_slope": 0.9312416078596117,
+          "act_at_100uM": -5.15465734,
+          "act_at_10uM": 0.6752791032857142,
+          "n_replicates": 7
+        },
+        "Monarch butterfly ATPase": {
+          "log10_ic50_M": -4.095008209234177,
+          "ic50_uM": 80.3510933708591,
+          "hill_slope": 0.6600923321092365,
+          "act_at_100uM": 48.246672918571434,
+          "act_at_10uM": 81.56519666857142,
+          "n_replicates": 7
+        },
+        "Drosophila QAN* ATPase": {
+          "log10_ic50_M": -6.287147204010299,
+          "ic50_uM": 0.5162413597291751,
+          "hill_slope": 0.5451332194269783,
+          "act_at_100uM": 9.053525829857142,
+          "act_at_10uM": 17.291824304285715,
+          "n_replicates": 7
+        },
+        "Drosophila QAN ATPase": {
+          "log10_ic50_M": -6.496268206076847,
+          "ic50_uM": 0.3189567474122856,
+          "hill_slope": 0.5875321760756828,
+          "act_at_100uM": 7.519333924333334,
+          "act_at_10uM": 13.463802908666667,
+          "n_replicates": 3
+        },
+        "Drosophila LAN ATPase": {
+          "log10_ic50_M": -5.94628215716031,
+          "ic50_uM": 1.131664891997352,
+          "hill_slope": 0.5750750970251233,
+          "act_at_100uM": 7.911025829142857,
+          "act_at_10uM": 21.038636888571432,
+          "n_replicates": 7
+        },
+        "Drosophila LSN ATPase": {
+          "log10_ic50_M": -5.706683383803808,
+          "ic50_uM": 1.9647921585187327,
+          "hill_slope": 0.5631517365341161,
+          "act_at_100uM": 10.86783384225,
+          "act_at_10uM": 26.7270520725,
+          "n_replicates": 4
+        },
+        "Drosophila VSN ATPase": {
+          "log10_ic50_M": -5.552883897959441,
+          "ic50_uM": 2.799729684851212,
+          "hill_slope": 0.6844441958128522,
+          "act_at_100uM": 8.156242733,
+          "act_at_10uM": 28.031056432499998,
+          "n_replicates": 4
+        },
+        "Drosophila VSH ATPase": {
+          "log10_ic50_M": -3.998489611487456,
+          "ic50_uM": 100.34838526301407,
+          "hill_slope": 0.6651269367457368,
+          "act_at_100uM": 52.20342693857144,
+          "act_at_10uM": 83.85916033857143,
+          "n_replicates": 7
+        },
+        "Drosophila QSN ATPase": {
+          "log10_ic50_M": -6.269353525840615,
+          "ic50_uM": 0.5378317966447134,
+          "hill_slope": 0.5997084403987056,
+          "act_at_100uM": 6.4725402285,
+          "act_at_10uM": 14.8149521225,
+          "n_replicates": 4
+        },
+        "Drosophila QAH ATPase": {
+          "log10_ic50_M": -4.865075822606176,
+          "ic50_uM": 13.64344917540298,
+          "hill_slope": 0.7271598981495246,
+          "act_at_100uM": 17.281399925000002,
+          "act_at_10uM": 57.7113153525,
+          "n_replicates": 4
+        }
+      },
+      "genotype_summary": [
+        {
+          "genotype": "QAN",
+          "ouabain_ic50_uM": 0.32,
+          "fold_ic50_vs_QAN": 1.0,
+          "n_vials_ctrl": 8,
+          "ctrl_mean_adults": 23.12,
+          "n_vials_mw": 28,
+          "mw_mean_pupae": 16.04,
+          "mw_mean_adults": 12.29,
+          "mw_viability_pct": 41.0,
+          "mw_to_ctrl_ratio": 0.531,
+          "mw_p_vs_QAN": 1.0,
+          "perm_p_vs_QAN": 1.0,
+          "fe_beta_vs_QAN": 0.0,
+          "fe_p_perm_vs_QAN": 1.0,
+          "mw_p_vs_VSH": 5.156384411038732e-07,
+          "perm_p_vs_VSH": 0.000999000999000999
+        },
+        {
+          "genotype": "LAN",
+          "ouabain_ic50_uM": 1.13,
+          "fold_ic50_vs_QAN": 3.55,
+          "n_vials_ctrl": 6,
+          "ctrl_mean_adults": 18.83,
+          "n_vials_mw": 23,
+          "mw_mean_pupae": 15.83,
+          "mw_mean_adults": 9.83,
+          "mw_viability_pct": 32.8,
+          "mw_to_ctrl_ratio": 0.522,
+          "mw_p_vs_QAN": 0.27541080856611166,
+          "perm_p_vs_QAN": 0.23676323676323677,
+          "fe_beta_vs_QAN": -2.84,
+          "fe_p_perm_vs_QAN": 0.15784215784215785,
+          "mw_p_vs_VSH": 1.19010750048672e-08,
+          "perm_p_vs_VSH": 0.000999000999000999
+        },
+        {
+          "genotype": "QSN",
+          "ouabain_ic50_uM": 0.54,
+          "fold_ic50_vs_QAN": 1.69,
+          "n_vials_ctrl": 7,
+          "ctrl_mean_adults": 22.0,
+          "n_vials_mw": 26,
+          "mw_mean_pupae": 18.38,
+          "mw_mean_adults": 14.35,
+          "mw_viability_pct": 47.8,
+          "mw_to_ctrl_ratio": 0.652,
+          "mw_p_vs_QAN": 0.28626688798471844,
+          "perm_p_vs_QAN": 0.3386613386613387,
+          "fe_beta_vs_QAN": 1.74,
+          "fe_p_perm_vs_QAN": 0.34165834165834164,
+          "mw_p_vs_VSH": 6.662207732533893e-06,
+          "perm_p_vs_VSH": 0.000999000999000999
+        },
+        {
+          "genotype": "LSN",
+          "ouabain_ic50_uM": 1.96,
+          "fold_ic50_vs_QAN": 6.16,
+          "n_vials_ctrl": 8,
+          "ctrl_mean_adults": 25.0,
+          "n_vials_mw": 28,
+          "mw_mean_pupae": 18.96,
+          "mw_mean_adults": 12.68,
+          "mw_viability_pct": 42.3,
+          "mw_to_ctrl_ratio": 0.507,
+          "mw_p_vs_QAN": 0.9280729490170482,
+          "perm_p_vs_QAN": 0.8761238761238761,
+          "fe_beta_vs_QAN": 0.39,
+          "fe_p_perm_vs_QAN": 0.8141858141858141,
+          "mw_p_vs_VSH": 1.1387879921541963e-06,
+          "perm_p_vs_VSH": 0.000999000999000999
+        },
+        {
+          "genotype": "VSN",
+          "ouabain_ic50_uM": 2.8,
+          "fold_ic50_vs_QAN": 8.78,
+          "n_vials_ctrl": 3,
+          "ctrl_mean_adults": 17.0,
+          "n_vials_mw": 10,
+          "mw_mean_pupae": 15.9,
+          "mw_mean_adults": 11.6,
+          "mw_viability_pct": 38.7,
+          "mw_to_ctrl_ratio": 0.682,
+          "mw_p_vs_QAN": 0.8811582589297061,
+          "perm_p_vs_QAN": 0.7972027972027972,
+          "fe_beta_vs_QAN": -0.09,
+          "fe_p_perm_vs_QAN": 0.968031968031968,
+          "mw_p_vs_VSH": 1.9169051377458646e-05,
+          "perm_p_vs_VSH": 0.000999000999000999
+        },
+        {
+          "genotype": "VSH",
+          "ouabain_ic50_uM": 100.35,
+          "fold_ic50_vs_QAN": 314.61,
+          "n_vials_ctrl": 7,
+          "ctrl_mean_adults": 22.29,
+          "n_vials_mw": 26,
+          "mw_mean_pupae": 24.15,
+          "mw_mean_adults": 24.38,
+          "mw_viability_pct": 81.3,
+          "mw_to_ctrl_ratio": 1.094,
+          "mw_p_vs_QAN": 5.156384411038732e-07,
+          "perm_p_vs_QAN": 0.000999000999000999,
+          "fe_beta_vs_QAN": 11.83,
+          "fe_p_perm_vs_QAN": 0.000999000999000999,
+          "mw_p_vs_VSH": 1.0,
+          "perm_p_vs_VSH": 1.0
+        }
+      ],
+      "conc_slopes_6asclepias": {
+        "QAN": {
+          "r": -0.31192310369138837,
+          "p": 0.13785117878654912,
+          "n_vials": 24
+        },
+        "LAN": {
+          "r": -0.1828373775837243,
+          "p": 0.42761336222227636,
+          "n_vials": 21
+        },
+        "QSN": {
+          "r": -0.5325898059950146,
+          "p": 0.008887823691905538,
+          "n_vials": 23
+        },
+        "LSN": {
+          "r": 0.0996364404334727,
+          "p": 0.6432102693337627,
+          "n_vials": 24
+        },
+        "VSN": {
+          "r": -0.6070166397802015,
+          "p": 0.08301572989841947,
+          "n_vials": 9
+        },
+        "VSH": {
+          "r": 0.10100781063337598,
+          "p": 0.6465371210041707,
+          "n_vials": 23
+        }
+      },
+      "lsn_tuberosa_metamorphic_arrest": {
+        "lsn_pupae": 73,
+        "lsn_adults": 0,
+        "qan_pupae": 58,
+        "qan_adults": 44,
+        "qsn_pupae": 96,
+        "qsn_adults": 68,
+        "vsh_pupae": 82,
+        "vsh_adults": 90,
+        "fisher_lsn_vs_qan_p": 6.708406719307826e-23,
+        "fisher_lsn_vs_qsn_p": 8.399862766668793e-25,
+        "mw_vial_lsn_vs_qan_p": 0.06891844428950203,
+        "mw_vial_lsn_vs_qsn_p": 0.020208004239389277,
+        "mw_vial_lsn_vs_vsh_p": 0.021070570134378658
+      },
+      "danaini_phylogeny_vsh_exclusivity": {
+        "n_species_total": 76,
+        "n_sequenced_atpa": 20,
+        "vsh_native_asclepias": 3,
+        "vsh_non_native": 0,
+        "other_native_asclepias": 2,
+        "other_non_native": 15,
+        "fisher_p": 0.008771929824561403
+      }
+    },
+    "lefevre_2012": {
+      "n_monarchs_total": 463,
+      "n_hplc_profiles": 318,
+      "n_infected_with_hplc": 315,
+      "cardenolide_range_mg_g": [
+        0.0042,
+        3.0052
+      ],
+      "positive_control_sporeload_longevity": {
+        "n": 325,
+        "pooled_r": -0.5120900274585518,
+        "pooled_p": 4.005211837579385e-23,
+        "within_sp_r_partial": -0.48008226074711763,
+        "within_sp_t": -9.666799509844344,
+        "within_sp_p_ols": 1.6561263282746107e-19,
+        "within_sp_p_perm": 0.000999000999000999
+      },
+      "cardenolide_pooled_vs_within_species": {
+        "Total Concentration": {
+          "Log10(Sporeload)": {
+            "n": 289,
+            "pooled_r": 0.03738240372229585,
+            "pooled_p": 0.5267545678317003,
+            "pooled_rho": -0.006588523407761203,
+            "pooled_p_spearman": 0.9112034589254853,
+            "within_sp_r_partial": 0.05321971522781015,
+            "within_sp_t": 0.8854070882050636,
+            "within_sp_p_ols": 0.37670784417021186,
+            "within_sp_p_perm": 0.3826173826173826
+          },
+          "Adult Longevity (days)": {
+            "n": 315,
+            "pooled_r": 0.012007448341261134,
+            "pooled_p": 0.8318952338326349,
+            "pooled_rho": 0.1404315913253914,
+            "pooled_p_spearman": 0.0125999712047706,
+            "within_sp_r_partial": -0.019633441535408955,
+            "within_sp_t": -0.34125861615047837,
+            "within_sp_p_ols": 0.7331462076168055,
+            "within_sp_p_perm": 0.7152847152847153
+          }
+        },
+        "SumPiRTi": {
+          "Log10(Sporeload)": {
+            "n": 289,
+            "pooled_r": 0.025197721119394733,
+            "pooled_p": 0.6696907104662773,
+            "pooled_rho": -0.005364581999870533,
+            "pooled_p_spearman": 0.9276488836494434,
+            "within_sp_r_partial": 0.08958525906245701,
+            "within_sp_t": 1.494310489122579,
+            "within_sp_p_ols": 0.13623686836934165,
+            "within_sp_p_perm": 0.14085914085914086
+          },
+          "Adult Longevity (days)": {
+            "n": 315,
+            "pooled_r": 0.023751342793630427,
+            "pooled_p": 0.6745381208855338,
+            "pooled_rho": 0.04999165056452998,
+            "pooled_p_spearman": 0.37653996000824635,
+            "within_sp_r_partial": -0.039330456415003094,
+            "within_sp_t": -0.6840197155086581,
+            "within_sp_p_ols": 0.4944872400565635,
+            "within_sp_p_perm": 0.48151848151848153
+          }
+        },
+        "H index": {
+          "Log10(Sporeload)": {
+            "n": 289,
+            "pooled_r": -0.012818061702797147,
+            "pooled_p": 0.8282304949975183,
+            "pooled_rho": -0.019056982593174517,
+            "pooled_p_spearman": 0.7470027700878958,
+            "within_sp_r_partial": 0.0013227324930660108,
+            "within_sp_t": 0.02197490180620446,
+            "within_sp_p_ols": 0.9824838544982669,
+            "within_sp_p_perm": 0.971028971028971
+          },
+          "Adult Longevity (days)": {
+            "n": 315,
+            "pooled_r": 0.12537381841020453,
+            "pooled_p": 0.02607419032621496,
+            "pooled_rho": 0.15641325460722277,
+            "pooled_p_spearman": 0.005399712889670537,
+            "within_sp_r_partial": 0.006470484661499368,
+            "within_sp_t": 0.11244738883506468,
+            "within_sp_p_ols": 0.910543388047936,
+            "within_sp_p_perm": 0.9000999000999002
+          }
+        },
+        "RT 0.13": {
+          "Log10(Sporeload)": {
+            "n": 289,
+            "pooled_r": -0.14446313240155084,
+            "pooled_p": 0.013965967654844586,
+            "pooled_rho": -0.15951832193501098,
+            "pooled_p_spearman": 0.006578088690907747,
+            "within_sp_r_partial": 0.005294819756146334,
+            "within_sp_t": 0.08796538534105479,
+            "within_sp_p_ols": 0.9299679777895059,
+            "within_sp_p_perm": 0.9270729270729271
+          },
+          "Adult Longevity (days)": {
+            "n": 315,
+            "pooled_r": 0.21804076413285,
+            "pooled_p": 9.559905478600497e-05,
+            "pooled_rho": 0.14083760864641903,
+            "pooled_p_spearman": 0.01234360551681231,
+            "within_sp_r_partial": 0.11604866662791201,
+            "within_sp_t": 2.0304293486320026,
+            "within_sp_p_ols": 0.04318893954299589,
+            "within_sp_p_perm": 0.054945054945054944
+          }
+        }
+      },
+      "rt013_species_pos_counts": {
+        "curassavica": 14,
+        "eriocarpa": 0,
+        "erosa": 4,
+        "fascicularis": 0,
+        "incarnata": 0,
+        "physocarpa": 0,
+        "purpurascens": 0,
+        "speciosa": 0,
+        "sullivantii": 0,
+        "syriaca": 5,
+        "tuberosa": 0,
+        "verticillata": 0
+      },
+      "rt013_within_curassavica": {
+        "n": 14,
+        "n_pos": 12,
+        "rho_long": 0.1480671118755031,
+        "p_long": 0.6134443281679358,
+        "rho_spore": -0.2885462555066079,
+        "p_spore": 0.31708020746876064
+      },
+      "kw_12species": {
+        "sporeload_infected": {
+          "H": 33.898770490460926,
+          "p": 0.0003757364407000131
+        },
+        "longevity_infected": {
+          "H": 62.92724066671806,
+          "p": 2.6385176965367153e-09
+        },
+        "longevity_uninfected": {
+          "H": 33.95671713641269,
+          "p": 0.0003676325052502006
+        },
+        "larval_dev_infected": {
+          "H": 44.87787139149816,
+          "p": 5.098085038586318e-06
+        },
+        "larval_dev_uninfected": {
+          "H": 13.508439099885338,
+          "p": 0.2613957491715479
+        }
+      },
+      "species_x_infection_longevity": {
+        "F": 6.577180860947671,
+        "df_num": 11,
+        "df_den": 437,
+        "p_F": 3.442450845893891e-10,
+        "p_perm": 0.000999000999000999
+      },
+      "baseline_vs_retention_tradeoff": {
+        "r": -0.7325877785793246,
+        "p": 0.006731757301530686,
+        "rho": -0.6013986013986015,
+        "p_spearman": 0.038588452922019456
+      }
+    }
+  }
+}
