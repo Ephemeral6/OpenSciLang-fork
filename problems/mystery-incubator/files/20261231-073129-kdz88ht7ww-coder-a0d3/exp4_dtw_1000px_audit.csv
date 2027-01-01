@@ -1,0 +1,4 @@
+mode,n_scanned,n_aligned_folios,sections,n_lines,n_PI,n_PF,n_obs_gaps,PF_med,PI_med,p_PF_vs_PI,n_mg,n_other,mg_med,other_med,mg_mean,other_mean,p_mg_vs_other,gap_pre_med_pitch,gap_post_med_pitch,gap_pre_med_px,gap_post_med_px,gap_pre_mean_pitch,gap_post_mean_pitch,p_wilcoxon_pre_vs_post,rho_prelen_vs_gappre,p_prelen_vs_gappre,n_post_yog1,n_post_other,post_yog1_med,post_other_med,p_post_yog1_vs_other
+exact_only,92,26,"{""H"": 24, ""B"": 2}",370,319,51,92,0.522,0.267,0.019054,42,277,0.213,0.304,0.511,0.748,0.4406,0.327,0.364,9.0,9.0,0.45,0.505,0.6567,-0.1098,0.2977,32,60,0.34,0.364,0.7709
+dp_strict,92,57,"{""H"": 55, ""B"": 2}",794,682,112,253,0.571,0.289,0.001971,93,589,0.174,0.321,0.471,0.781,0.0293,0.344,0.385,9.0,10.0,0.514,0.525,0.475,0.0805,0.2017,80,173,0.435,0.37,0.129
+dp_broad,92,73,"{""H"": 70, ""B"": 3}",1023,858,165,328,0.35,0.289,0.079957,113,745,0.177,0.309,0.543,0.819,0.0623,0.333,0.37,9.0,10.0,0.5,0.517,0.3575,0.0679,0.2203,98,230,0.384,0.36,0.4291
