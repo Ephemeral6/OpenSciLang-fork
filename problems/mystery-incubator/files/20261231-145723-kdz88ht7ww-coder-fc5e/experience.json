@@ -1,0 +1,27 @@
+{
+  "topic": "monarch",
+  "ultimate_goal": "Discover explicit spatiotemporal migration dynamics (corridor phase lags, funnel geometry, phenology, wind/geomagnetic physics) predicting unseen future years after 1-deg urban deduplication.",
+  "confirmed_facts": [
+    "1-degree spatial deduplication (round(lat), round(lon)) removes severe urban citizen-science bias (Texas cities/California coast).",
+    "Exact corridor boundary alignment (-92W and -82W vs legacy -90W/-80W) is critical: legacy -80W stripped Florida (25-31N) out of east_coast into midwest, causing 9.7 deg spring east_coast errors and 3 deg southward bias in midwest; fixing boundaries+rounding alone drops train L2YO CV from 2.8276 to 1.7369 and dev from 2.7584 to 2.3293.",
+    "Midwest and East Coast exhibit tight unimodal migration curves linked by clean phase lags (~+5 days in spring, ~+19 days in fall, MAE ~1.1 deg), driven by Great Lakes and Atlantic Ocean autumn thermal inertia (confirmed via NASA POWER MERRA-2 climatology: Nov 38N East Coast is 10.7C vs 45N Plains-Texas 0.1C).",
+    "Eastern Monarch annual dynamics are unimodal (peaking near mid-August wk=31 at ~42.5-45N), not monotone-decreasing from DOY 200; enforcing separate fall-monotone PAVA from Aug 1 crushed wk=31 (DOY 220) by >8 deg on both train CV and dev.",
+    "A biological Two-Generation Spring Relay (Gen-0 plateau near 30-31N + Gen-1 surge) + Super-Generation Fall Descent coupled to the shared continental northern breeding ceiling (~42.5N), fused with unimodal exact L1-PAVA via Empirical Bayes median precision (prec = n / eff_sd^2 from weekly IQR), improves both train L2YO CV (1.7369 -> 1.6556; forward 2018-19->2020-21: 1.7194 -> 1.6678) and unseen-year dev (2.3293 -> 2.1131, signal_gap=4.28 deg)."
+  ],
+  "falsified_dead_ends": [
+    "Single linear latitude-vs-DOY regression fails badly across corridors (3.35 deg dev score).",
+    "Naive unshifted global-curve shrinkage hurts east_coast and plains_texas on train CV (1.74 -> 2.07) because corridors differ in autumn phase lag and southern land floor (Mexico 18N vs Gulf Coast 29N vs Florida 25N).",
+    "Hard-dropping persistent resident cells (res_dw=0.0) in plains_texas hurts train L2YO CV severely (1.855 -> 2.355) because 2018-2021 validation years still contain resident cells.",
+    "Pure NASA MERRA-2 thermal-isotherm tracking without biological generation-relay pause fails as a standalone predictor (train L2YO CV 2.1313) because Gen-0 pauses ~30 days at 30-31N while eggs develop and fall departure is photoperiod-gated.",
+    "Per-year equal weighting (averaging per-year weekly medians) underperforms pooled cell-set deduplication on train CV (1.809 vs 1.758) due to higher variance in sparse single-year weeks.",
+    "Inverse-variance weighting directly inside PAVA cell groups hurts train L2YO CV (1.693 vs 1.656) compared to unweighted L1 PAVA fused via Empirical Bayes precision."
+  ],
+  "open_conflicts": [
+    "Plains-Texas summer/early-fall bimodal mixing (IQR=12-15.5 deg in train DOY 150-213 due to Mexico/Texas tropical-milkweed residents vs northern Great Plains migrants) still pulls fitted plains_texas Gen-1 timing late (t1=161.4 vs midwest 130.2) and fall midpoint early (t_fa=246.9 vs midwest 296.2), driving the top remaining dev errors (DOY 157, 213, 220, 241). Can an explicit two-component resident-vs-migratory mixture model or cross-corridor phase-coupled t1/t_fa prior (tested via a dedicated Micro-HL with negative/positive controls) reduce plains_texas error further without hurting train CV?",
+    "Spring mid-April surge (DOY 101-108) in east_coast/midwest and late-fall Nov lingering (DOY 304-311) still show 2-4.7 deg southward residual bias on dev; check whether finer daily-doy (rather than 7-day bin center w*7+3) adjustment at month-boundary truncated weeks reduces bias across years."
+  ],
+  "world_probes_run": [
+    "world_probes/nasa_power_corridor_climatology.json (NASA POWER MERRA-2 30-yr T2M & T2M_MAX across plains_texas/midwest/east_coast: confirmed lethal summer heat max 44.0C at plains_texas 30N, 18-21C migratory thermal niche in midwest/east_coast, and strong Atlantic/Great Lakes autumn cooling lag; Open-Meteo archive returned HTTP 429)."
+  ],
+  "micro_hls_run": []
+}
