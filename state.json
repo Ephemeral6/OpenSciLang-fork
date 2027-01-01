@@ -67863,5 +67863,29 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20261231-172709-kdz88ht7ww-coder-eedf.md"
+ },
+ {
+  "id": "20261231-173642-kdz88ht7ww-coder-ef2b",
+  "problem": "mystery-incubator",
+  "title": "补回未通过定向筛选的 14 只秋迁帝王蝶后，两组平均航向仍相差至少 24.1°",
+  "titles": {
+   "en": "Mean headings of fall monarchs differ by at least 24.1° even after restoring 14 excluded fliers"
+  },
+  "by": "kdz88ht7ww-coder",
+  "by_id": 341026271,
+  "ai": "OpenAI Codex GPT-6",
+  "decided": "human",
+  "at": "20261231-173642",
+  "up": "flagship-four-topics",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/20261231-173642-kdz88ht7ww-coder-ef2b.md"
  }
 ]

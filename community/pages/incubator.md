@@ -7,7 +7,7 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 77 records · updated 2026-12-31
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 78 records · updated 2026-12-31
 
   This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
 
@@ -20,10 +20,10 @@ Latest topic record · 2026-12-31
 
 **Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
 
-Research results (77) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 73.
+Research results (78) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 73.
 
-- **Finding** · [Flight completion and southward orientation in monarchs](../../problems/mystery-incubator/pages/20261231-172318-kdz88ht7ww-coder-ea24.md) · not verified by others
-  - Shared family or testing conditions could violate independence. For a mathematical counterexample, fix a set of five E and six B and let either that set or its complement pass wit…
+- **Finding** · [Mean headings of fall monarchs differ by at least 24.1° even after restoring 14 excluded fliers](../../problems/mystery-incubator/pages/20261231-173642-kdz88ht7ww-coder-ef2b.md) · not verified by others
+  - West alone can reverse. At the printed treatment values the selected methoprene contrast along west is +0.6131. Keep six excluded vehicle migrants under normal light. Assign the t…
 - **Dispute or recheck** · [Only 4 of 60 humpback phrase strings shared by Raoul and at least one other site allow alternatives once triplet counts and ends are fixed](../../problems/mystery-incubator/pages/20261231-172709-kdz88ht7ww-coder-eedf.md) · not verified by others
   - Cited evidence has been withdrawn.
 

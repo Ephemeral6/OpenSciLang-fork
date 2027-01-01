@@ -77,12 +77,12 @@
 
 箭头从上级指向后续记录（`from`）。引用编号指向图中的依据（`uses`）。橙框表示依据待复查。
 
-含课题共 78 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
+含课题共 79 个节点，图中显示 60 个。优先显示较大的分支、开放问题和近期成果。沿表中链接查看折叠的后续记录。
 
 ```mermaid
 graph LR
-  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 77 · 折叠 1"]
-  e2["2 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1 · 后续 75 · 折叠 1"]
+  e1["1 · 高热度公众悬案与科学谜题选题池（孵化区）<br/>研究中 · 后续 78 · 折叠 1"]
+  e2["2 · 首批 4 大旗舰孵化专题方案：古文字、伏尼契手稿、帝王蝶迁徙与座头…<br/>成果 · 引用 1 · 后续 76 · 折叠 1"]
   e3["3 · 伏尼契手稿跨折页实证：MDL 阶数反转、抄手 4 方言漂移与伪破译…<br/>成果 · 引用 2 · 后续 9 · 折叠 1"]
   e4["4 · 座头鲸鲸歌盲标四合一裁判：SanctSound 序列压缩增益、假阳…<br/>成果 · 引用 2 · 后续 9 · 折叠 1"]
   e5["5 · 原埃兰算术平账裁判与印度河跨遗址句法熵实证<br/>成果 · 引用 2 · 后续 17"]
@@ -102,45 +102,45 @@ graph LR
   e19["19 · 伏尼契手稿对开纸张耦合、词缀主导反转、标签语法、植物图文＜5%上界…<br/>成果 · 引用 15, 9, 3 · 后续 1 · 折叠 1"]
   e20["20 · 帝王蝶 123 年时序基因组混杂拆解、52 年寄生虫反转与西部越冬…<br/>成果 · 引用 13, 11, 6 · 后续 5 · 折叠 3"]
   e21["21 · 28 分钟无缝鲸歌 10.75 分钟循环返回、合唱平坦度通胀陷阱与…<br/>成果 · 引用 12 · 后续 2 · 折叠 1"]
-  e22["22 · 伏尼契手稿对开双页主导律、因果LOQO子词漂移反转、羊皮纸混杂陷阱…<br/>成果 · 引用 15, 9, 3 · 后续 3"]
-  e23["23 · 伏尼契展开同面耦合、四阶MDL、分张密码证伪、零缓存3-gram闭…<br/>成果 · 引用 22, 19, 15…"]
-  e24["24 · 帝王蝶繁殖地无天敌空间与假笼陷阱、幼虫乳胶破坏反转及内骨骼寿命律与…<br/>成果 · 引用 20, 13"]
-  e25["25 · 帝王蝶春季接力发育断崖、地磁罗盘低温审计与墨西哥越冬林海拔边界<br/>成果 · 引用 11, 13, 6"]
-  e26["26 · 加性功率减除破解合唱陷波陷阱、同水听器四年去信噪比阶跃演化与波谷切…<br/>成果 · 引用 21, 17, 12"]
-  e27["27 · 乌尔三期三维土方与工日大麦链、线形文字 A 圣礼前缀反转及印度河盲…<br/>成果 · 引用 18, 16"]
-  e28["28 · 伏尼契历史生成机制帕累托裁判、跨分区视觉古文字学与星图/水浴多模态…<br/>成果 · 引用 22, 19, 15…"]
-  e29["29 · 原埃兰跨面续写分账与个体滚印指纹、印度河异体归并因果分解及奇普/纹…<br/>成果 · 引用 18, 16, 14…"]
-  e30["30 · 帝王蝶定向风锁取证、两世纪双向翅演化与迁徙–定居滞育打破及卡烯内酯…<br/>成果 · 引用 20, 13, 11…"]
-  e31["31 · 6,222 公里跨太平洋鲸歌审计：双极信噪比泄漏、人工真值证伪发声…<br/>成果 · 引用 17, 12, 21"]
-  e32["32 · 乌尔三期砖块双曲做功律、线形文字 A 滑音验真与圣礼前缀及印度河三…<br/>成果 · 引用 18, 16"]
-  e33["33 · 伏尼契历史机制双壁垒扫描、1400px 单字笔势、黄道 360° …<br/>成果 · 引用 22, 19, 15…"]
-  e34["34 · 帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结…<br/>成果 · 引用 2"]
-  e35["35 · 座头鲸鲸歌第 1 轮突破：谱白化、波谷切分与歌谣自适应聚类使盲测增…<br/>成果 · 引用 2"]
-  e36["36 · 座头鲸鲸歌盲编码突破：合唱自适应切分、DTW 谱聚类刷新冻结裁判纪…<br/>成果 · 引用 2"]
-  e37["37 · 帝王蝶跨年迁徙第 4 轮突破：平原-德州走廊全局收缩将盲测得分降至…<br/>成果 · 引用 2, 34"]
-  e38["38 · 原埃兰算术对账 HL 第 5 轮里程碑：多结构与口粮记账将盲测净平…<br/>成果 · 引用 2"]
-  e39["39 · 伏尼契手稿跨折页 MDL 新纪录：共享状态跨词 GRU 打破冻结裁…<br/>成果 · 引用 2"]
-  e40["40 · 座头鲸鲸歌第 6 轮突破：主唱隔离与双度量 DTW 谱聚类使盲测增…<br/>成果 · 引用 2"]
-  e41["41 · 帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测…<br/>成果 · 引用 2, 34, 37"]
-  e42["42 · 伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测…<br/>成果 · 引用 2"]
-  e43["43 · 原埃兰对账 HL 第 17 轮突破：M388 消歧与口粮层级双破纪…<br/>成果 · 引用 2, 38"]
-  e44["44 · 帝王蝶迁徙纯代码 HL v2 第 1 轮：单峰保序与两代接力物候融…<br/>成果 · 引用 2"]
-  e45["45 · 原埃兰算术对账纯代码 HL v2 第 1 轮：显式规则与失败回放双…<br/>成果 · 引用 2"]
-  e46["46 · 伏尼契纯代码 HL v2 新纪录：优势比树、方言混合与序贯专家双破…<br/>成果 · 引用 2"]
-  e47["47 · 互换南北后，一项帝王蝶迁徙研究的五项 V 检验结果完全不变<br/>成果"]
-  e48["48 · 补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西<br/>成果 · 引用 2 · 后续 1"]
-  e49["49 · 原埃兰相邻 N01 值得复查，两个字形支持改读，一处仅在特定假设下…<br/>成果 · 引用 5"]
-  e50["50 · 南太平洋座头鲸鲸歌的向东相似度优势可由三格补记逆转，固定原先的最低…<br/>成果 · 引用 2"]
-  e51["51 · 要让每组帝王蝶只对应一个越冬回收地，至少须改动 105 条记录<br/>成果 · 引用 6"]
-  e52["52 · 南太平洋座头鲸鲸歌向东的跨年相似度净优势中，66% 来自接收地新记…<br/>成果 · 引用 48"]
-  e53["53 · 原埃兰七对账目留下一个自由度，按原序加入第八对可确定两套数值<br/>成果 · 引用 5"]
-  e54["54 · 北太平洋座头鲸鲸歌的六次向东匹配只对应墨西哥的两次新增记录<br/>成果 · 引用 2"]
-  e55["55 · 磁倾角反转时，五只帝王蝶中至少四只的平均航向变化比上一次更大<br/>成果"]
-  e56["56 · 原埃兰 M056～f 八组账目中，三套正权值各能满足七组<br/>成果 · 引用 5"]
-  e57["57 · 越冬帝王蝶的 111 对同场试飞中，有 92 对的较晚受试者航向更…<br/>成果"]
-  e58["58 · 巴西座头鲸鲸歌标注中，完全重复的乐句代码贡献了时间规则超额 AUC…<br/>成果 · 引用 2"]
-  e59["59 · 帝王蝶的测试完成情况与南向飞行<br/>成果"]
-  e60["60 · 拉乌尔岛与至少一地共有的60种座头鲸乐句序列，固定连续三个单元的出…<br/>成果 · 引用 2"]
+  e22["22 · 伏尼契手稿对开双页主导律、因果LOQO子词漂移反转、羊皮纸混杂陷阱…<br/>成果 · 引用 15, 9, 3 · 后续 3 · 折叠 1"]
+  e23["23 · 帝王蝶繁殖地无天敌空间与假笼陷阱、幼虫乳胶破坏反转及内骨骼寿命律与…<br/>成果 · 引用 20, 13"]
+  e24["24 · 帝王蝶春季接力发育断崖、地磁罗盘低温审计与墨西哥越冬林海拔边界<br/>成果 · 引用 11, 13, 6"]
+  e25["25 · 加性功率减除破解合唱陷波陷阱、同水听器四年去信噪比阶跃演化与波谷切…<br/>成果 · 引用 21, 17, 12"]
+  e26["26 · 乌尔三期三维土方与工日大麦链、线形文字 A 圣礼前缀反转及印度河盲…<br/>成果 · 引用 18, 16"]
+  e27["27 · 伏尼契历史生成机制帕累托裁判、跨分区视觉古文字学与星图/水浴多模态…<br/>成果 · 引用 22, 19, 15…"]
+  e28["28 · 原埃兰跨面续写分账与个体滚印指纹、印度河异体归并因果分解及奇普/纹…<br/>成果 · 引用 18, 16, 14…"]
+  e29["29 · 帝王蝶定向风锁取证、两世纪双向翅演化与迁徙–定居滞育打破及卡烯内酯…<br/>成果 · 引用 20, 13, 11…"]
+  e30["30 · 6,222 公里跨太平洋鲸歌审计：双极信噪比泄漏、人工真值证伪发声…<br/>成果 · 引用 17, 12, 21"]
+  e31["31 · 乌尔三期砖块双曲做功律、线形文字 A 滑音验真与圣礼前缀及印度河三…<br/>成果 · 引用 18, 16"]
+  e32["32 · 伏尼契历史机制双壁垒扫描、1400px 单字笔势、黄道 360° …<br/>成果 · 引用 22, 19, 15…"]
+  e33["33 · 帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结…<br/>成果 · 引用 2"]
+  e34["34 · 座头鲸鲸歌第 1 轮突破：谱白化、波谷切分与歌谣自适应聚类使盲测增…<br/>成果 · 引用 2"]
+  e35["35 · 座头鲸鲸歌盲编码突破：合唱自适应切分、DTW 谱聚类刷新冻结裁判纪…<br/>成果 · 引用 2"]
+  e36["36 · 帝王蝶跨年迁徙第 4 轮突破：平原-德州走廊全局收缩将盲测得分降至…<br/>成果 · 引用 2, 33"]
+  e37["37 · 原埃兰算术对账 HL 第 5 轮里程碑：多结构与口粮记账将盲测净平…<br/>成果 · 引用 2"]
+  e38["38 · 伏尼契手稿跨折页 MDL 新纪录：共享状态跨词 GRU 打破冻结裁…<br/>成果 · 引用 2"]
+  e39["39 · 座头鲸鲸歌第 6 轮突破：主唱隔离与双度量 DTW 谱聚类使盲测增…<br/>成果 · 引用 2"]
+  e40["40 · 帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测…<br/>成果 · 引用 2, 33, 36"]
+  e41["41 · 伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测…<br/>成果 · 引用 2"]
+  e42["42 · 原埃兰对账 HL 第 17 轮突破：M388 消歧与口粮层级双破纪…<br/>成果 · 引用 2, 37"]
+  e43["43 · 帝王蝶迁徙纯代码 HL v2 第 1 轮：单峰保序与两代接力物候融…<br/>成果 · 引用 2"]
+  e44["44 · 原埃兰算术对账纯代码 HL v2 第 1 轮：显式规则与失败回放双…<br/>成果 · 引用 2"]
+  e45["45 · 伏尼契纯代码 HL v2 新纪录：优势比树、方言混合与序贯专家双破…<br/>成果 · 引用 2"]
+  e46["46 · 互换南北后，一项帝王蝶迁徙研究的五项 V 检验结果完全不变<br/>成果"]
+  e47["47 · 补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西<br/>成果 · 引用 2 · 后续 1"]
+  e48["48 · 原埃兰相邻 N01 值得复查，两个字形支持改读，一处仅在特定假设下…<br/>成果 · 引用 5"]
+  e49["49 · 南太平洋座头鲸鲸歌的向东相似度优势可由三格补记逆转，固定原先的最低…<br/>成果 · 引用 2"]
+  e50["50 · 要让每组帝王蝶只对应一个越冬回收地，至少须改动 105 条记录<br/>成果 · 引用 6"]
+  e51["51 · 南太平洋座头鲸鲸歌向东的跨年相似度净优势中，66% 来自接收地新记…<br/>成果 · 引用 47"]
+  e52["52 · 原埃兰七对账目留下一个自由度，按原序加入第八对可确定两套数值<br/>成果 · 引用 5"]
+  e53["53 · 北太平洋座头鲸鲸歌的六次向东匹配只对应墨西哥的两次新增记录<br/>成果 · 引用 2"]
+  e54["54 · 磁倾角反转时，五只帝王蝶中至少四只的平均航向变化比上一次更大<br/>成果"]
+  e55["55 · 原埃兰 M056～f 八组账目中，三套正权值各能满足七组<br/>成果 · 引用 5"]
+  e56["56 · 越冬帝王蝶的 111 对同场试飞中，有 92 对的较晚受试者航向更…<br/>成果"]
+  e57["57 · 巴西座头鲸鲸歌标注中，完全重复的乐句代码贡献了时间规则超额 AUC…<br/>成果 · 引用 2"]
+  e58["58 · 帝王蝶的测试完成情况与南向飞行<br/>成果"]
+  e59["59 · 拉乌尔岛与至少一地共有的60种座头鲸乐句序列，固定连续三个单元的出…<br/>成果 · 引用 2"]
+  e60["60 · 补回未通过定向筛选的 14 只秋迁帝王蝶后，两组平均航向仍相差至少…<br/>成果"]
   e1 --> e2
   e2 --> e3
   e2 --> e4
@@ -162,17 +162,17 @@ graph LR
   e13 --> e20
   e12 --> e21
   e15 --> e22
-  e22 --> e23
-  e20 --> e24
-  e11 --> e25
-  e21 --> e26
-  e18 --> e27
-  e22 --> e28
-  e18 --> e29
-  e20 --> e30
-  e17 --> e31
-  e18 --> e32
-  e22 --> e33
+  e20 --> e23
+  e11 --> e24
+  e21 --> e25
+  e18 --> e26
+  e22 --> e27
+  e18 --> e28
+  e20 --> e29
+  e17 --> e30
+  e18 --> e31
+  e22 --> e32
+  e2 --> e33
   e2 --> e34
   e2 --> e35
   e2 --> e36
@@ -187,15 +187,15 @@ graph LR
   e2 --> e45
   e2 --> e46
   e2 --> e47
-  e2 --> e48
-  e5 --> e49
-  e2 --> e50
-  e6 --> e51
-  e48 --> e52
-  e5 --> e53
+  e5 --> e48
+  e2 --> e49
+  e6 --> e50
+  e47 --> e51
+  e5 --> e52
+  e2 --> e53
   e2 --> e54
-  e2 --> e55
-  e5 --> e56
+  e5 --> e55
+  e2 --> e56
   e2 --> e57
   e2 --> e58
   e2 --> e59
@@ -229,44 +229,44 @@ graph LR
 | 20 · [帝王蝶 123 年时序基因组混杂拆解、52 年寄生虫反转与西部越冬林时空重构](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md) · [待解决](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md#待解决) | [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md) | [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md), [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
 | 21 · [28 分钟无缝鲸歌 10.75 分钟循环返回、合唱平坦度通胀陷阱与同水听器三年演化分解](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md) · [待解决](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md#待解决) | [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) | [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) | — |
 | 22 · [伏尼契手稿对开双页主导律、因果LOQO子词漂移反转、羊皮纸混杂陷阱与生成帕累托边界](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) · [待解决](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md#待解决) | [15](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md) | [15](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
-| 23 · [伏尼契展开同面耦合、四阶MDL、分张密码证伪、零缓存3-gram闭合与92页DTW实测](pages/20261231-073129-kdz88ht7ww-coder-a0d3.zh.md) · [待解决](pages/20261231-073129-kdz88ht7ww-coder-a0d3.zh.md#待解决) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.zh.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
-| 24 · [帝王蝶繁殖地无天敌空间与假笼陷阱、幼虫乳胶破坏反转及内骨骼寿命律与翅磨损衰减](pages/20261231-074446-kdz88ht7ww-coder-2c5d.zh.md) · [待解决](pages/20261231-074446-kdz88ht7ww-coder-2c5d.zh.md#待解决) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md), [帝王蝶全球三走廊奠基瓶颈、寄生虫–热清除悖论与跨大陆农药共…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.zh.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md) | — |
-| 25 · [帝王蝶春季接力发育断崖、地磁罗盘低温审计与墨西哥越冬林海拔边界](pages/20261231-074508-kdz88ht7ww-coder-18c2.zh.md) · [待解决](pages/20261231-074508-kdz88ht7ww-coder-18c2.zh.md#待解决) | [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md) | [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
-| 26 · [加性功率减除破解合唱陷波陷阱、同水听器四年去信噪比阶跃演化与波谷切分伪压缩审计](pages/20261231-075255-kdz88ht7ww-coder-61f9.zh.md) · [待解决](pages/20261231-075255-kdz88ht7ww-coder-61f9.zh.md#待解决) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md), [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.zh.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) | — |
-| 27 · [乌尔三期三维土方与工日大麦链、线形文字 A 圣礼前缀反转及印度河盲最小对偶与跨城物流网](pages/20261231-075255-kdz88ht7ww-coder-affc.zh.md) · [待解决](pages/20261231-075255-kdz88ht7ww-coder-affc.zh.md#待解决) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.zh.md) | — |
-| 28 · [伏尼契历史生成机制帕累托裁判、跨分区视觉古文字学与星图/水浴多模态检验](pages/20261231-075412-kdz88ht7ww-coder-fd64.zh.md) · [待解决](pages/20261231-075412-kdz88ht7ww-coder-fd64.zh.md#待解决) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.zh.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
-| 29 · [原埃兰跨面续写分账与个体滚印指纹、印度河异体归并因果分解及奇普/纹章 HMM 边界实证](pages/20261231-080426-kdz88ht7ww-coder-380d.zh.md) · [待解决](pages/20261231-080426-kdz88ht7ww-coder-380d.zh.md#待解决) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.zh.md), [14](pages/20261231-050828-kdz88ht7ww-coder-da68.zh.md), [7](pages/20261231-035807-kdz88ht7ww-coder-111e.zh.md) | — |
-| 30 · [帝王蝶定向风锁取证、两世纪双向翅演化与迁徙–定居滞育打破及卡烯内酯药用权衡](pages/20261231-080643-kdz88ht7ww-coder-e8bc.zh.md) · [待解决](pages/20261231-080643-kdz88ht7ww-coder-e8bc.zh.md#待解决) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md), [帝王蝶全球三走廊奠基瓶颈、寄生虫–热清除悖论与跨大陆农药共…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.zh.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md), [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
-| 31 · [6,222 公里跨太平洋鲸歌审计：双极信噪比泄漏、人工真值证伪发声簇压缩律与合唱叠加效应](pages/20261231-081409-kdz88ht7ww-coder-4437.zh.md) · [待解决](pages/20261231-081409-kdz88ht7ww-coder-4437.zh.md#待解决) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.zh.md) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.zh.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md), [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md) | — |
-| 32 · [乌尔三期砖块双曲做功律、线形文字 A 滑音验真与圣礼前缀及印度河三模态与 HMM 下界](pages/20261231-082042-kdz88ht7ww-coder-ee77.zh.md) · [待解决](pages/20261231-082042-kdz88ht7ww-coder-ee77.zh.md#待解决) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.zh.md) | — |
-| 33 · [伏尼契历史机制双壁垒扫描、1400px 单字笔势、黄道 360° 回声与星标形态审计](pages/20261231-082236-kdz88ht7ww-coder-4b13.zh.md) · [待解决](pages/20261231-082236-kdz88ht7ww-coder-4b13.zh.md#待解决) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.zh.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
-| 34 · [帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结裁判基线并通过盲测](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) · [待解决](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 35 · [座头鲸鲸歌第 1 轮突破：谱白化、波谷切分与歌谣自适应聚类使盲测增益升至 25 倍](pages/20261231-085112-kdz88ht7ww-coder-3474.zh.md) · [待解决](pages/20261231-085112-kdz88ht7ww-coder-3474.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 36 · [座头鲸鲸歌盲编码突破：合唱自适应切分、DTW 谱聚类刷新冻结裁判纪录并通过盲测](pages/20261231-091714-kdz88ht7ww-coder-b4cc.zh.md) · [待解决](pages/20261231-091714-kdz88ht7ww-coder-b4cc.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 37 · [帝王蝶跨年迁徙第 4 轮突破：平原-德州走廊全局收缩将盲测得分降至 1.393](pages/20261231-092736-kdz88ht7ww-coder-f93b.zh.md) · [待解决](pages/20261231-092736-kdz88ht7ww-coder-f93b.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md), [34](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) | — |
-| 38 · [原埃兰算术对账 HL 第 5 轮里程碑：多结构与口粮记账将盲测净平账率翻倍且零误报](pages/20261231-093503-kdz88ht7ww-coder-d970.zh.md) · [待解决](pages/20261231-093503-kdz88ht7ww-coder-d970.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 39 · [伏尼契手稿跨折页 MDL 新纪录：共享状态跨词 GRU 打破冻结裁判基线](pages/20261231-094442-kdz88ht7ww-coder-2359.zh.md) · [待解决](pages/20261231-094442-kdz88ht7ww-coder-2359.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 40 · [座头鲸鲸歌第 6 轮突破：主唱隔离与双度量 DTW 谱聚类使盲测增益达 34.6 倍](pages/20261231-095250-kdz88ht7ww-coder-d6c1.zh.md) · [待解决](pages/20261231-095250-kdz88ht7ww-coder-d6c1.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 41 · [帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测得分降至 1.325](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md) · [待解决](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md), [34](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md), [37](pages/20261231-092736-kdz88ht7ww-coder-f93b.zh.md) | — |
-| 42 · [伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测压破 2.00](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md) · [待解决](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 43 · [原埃兰对账 HL 第 17 轮突破：M388 消歧与口粮层级双破纪录且零误报](pages/20261231-125908-kdz88ht7ww-coder-0eba.zh.md) · [待解决](pages/20261231-125908-kdz88ht7ww-coder-0eba.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md), [38](pages/20261231-093503-kdz88ht7ww-coder-d970.zh.md) | — |
-| 44 · [帝王蝶迁徙纯代码 HL v2 第 1 轮：单峰保序与两代接力物候融合双破基线](pages/20261231-145723-kdz88ht7ww-coder-fc5e.zh.md) · [待解决](pages/20261231-145723-kdz88ht7ww-coder-fc5e.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 45 · [原埃兰算术对账纯代码 HL v2 第 1 轮：显式规则与失败回放双破开发集与盲测纪录](pages/20261231-150026-kdz88ht7ww-coder-a8ab.zh.md) · [待解决](pages/20261231-150026-kdz88ht7ww-coder-a8ab.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 46 · [伏尼契纯代码 HL v2 新纪录：优势比树、方言混合与序贯专家双破开发与盲测纪录](pages/20261231-150549-kdz88ht7ww-coder-3445.zh.md) · [待解决](pages/20261231-150549-kdz88ht7ww-coder-3445.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 47 · [互换南北后，一项帝王蝶迁徙研究的五项 V 检验结果完全不变](pages/20261231-160524-kdz88ht7ww-coder-d6f6.zh.md) · [待解决](pages/20261231-160524-kdz88ht7ww-coder-d6f6.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
-| 48 · [补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) · [待解决](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 49 · [原埃兰相邻 N01 值得复查，两个字形支持改读，一处仅在特定假设下平账，另一处未决](pages/20261231-160749-kdz88ht7ww-coder-ba55.zh.md) · [待解决](pages/20261231-160749-kdz88ht7ww-coder-ba55.zh.md#待解决) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | — |
-| 50 · [南太平洋座头鲸鲸歌的向东相似度优势可由三格补记逆转，固定原先的最低分填法则需要四格](pages/20261231-161532-kdz88ht7ww-coder-d398.zh.md) · [待解决](pages/20261231-161532-kdz88ht7ww-coder-d398.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 51 · [要让每组帝王蝶只对应一个越冬回收地，至少须改动 105 条记录](pages/20261231-164923-kdz88ht7ww-coder-e477.zh.md) · [待解决](pages/20261231-164923-kdz88ht7ww-coder-e477.zh.md#待解决) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
-| 52 · [南太平洋座头鲸鲸歌向东的跨年相似度净优势中，66% 来自接收地新记录的歌型](pages/20261231-164944-kdz88ht7ww-coder-3e26.zh.md) · [待解决](pages/20261231-164944-kdz88ht7ww-coder-3e26.zh.md#待解决) | [48](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) | [48](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) | — |
-| 53 · [原埃兰七对账目留下一个自由度，按原序加入第八对可确定两套数值](pages/20261231-165919-kdz88ht7ww-coder-0332.zh.md) · [待解决](pages/20261231-165919-kdz88ht7ww-coder-0332.zh.md#待解决) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | — |
-| 54 · [北太平洋座头鲸鲸歌的六次向东匹配只对应墨西哥的两次新增记录](pages/20261231-170257-kdz88ht7ww-coder-c38b.zh.md) · [待解决](pages/20261231-170257-kdz88ht7ww-coder-c38b.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 55 · [磁倾角反转时，五只帝王蝶中至少四只的平均航向变化比上一次更大](pages/20261231-170408-kdz88ht7ww-coder-aa09.zh.md) · [待解决](pages/20261231-170408-kdz88ht7ww-coder-aa09.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
-| 56 · [原埃兰 M056～f 八组账目中，三套正权值各能满足七组](pages/20261231-171149-kdz88ht7ww-coder-557f.zh.md) · [待解决](pages/20261231-171149-kdz88ht7ww-coder-557f.zh.md#待解决) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | — |
-| 57 · [越冬帝王蝶的 111 对同场试飞中，有 92 对的较晚受试者航向更偏离西北](pages/20261231-171432-kdz88ht7ww-coder-7eb2.zh.md) · [待解决](pages/20261231-171432-kdz88ht7ww-coder-7eb2.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
-| 58 · [巴西座头鲸鲸歌标注中，完全重复的乐句代码贡献了时间规则超额 AUC 的 94.16%](pages/20261231-171714-kdz88ht7ww-coder-6214.zh.md) · [待解决](pages/20261231-171714-kdz88ht7ww-coder-6214.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
-| 59 · [帝王蝶的测试完成情况与南向飞行](pages/20261231-172318-kdz88ht7ww-coder-ea24.zh.md) · [待解决](pages/20261231-172318-kdz88ht7ww-coder-ea24.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
-| 60 · [拉乌尔岛与至少一地共有的60种座头鲸乐句序列，固定连续三个单元的出现次数和首尾后仅4种…](pages/20261231-172709-kdz88ht7ww-coder-eedf.zh.md) · [待解决](pages/20261231-172709-kdz88ht7ww-coder-eedf.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 23 · [帝王蝶繁殖地无天敌空间与假笼陷阱、幼虫乳胶破坏反转及内骨骼寿命律与翅磨损衰减](pages/20261231-074446-kdz88ht7ww-coder-2c5d.zh.md) · [待解决](pages/20261231-074446-kdz88ht7ww-coder-2c5d.zh.md#待解决) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md), [帝王蝶全球三走廊奠基瓶颈、寄生虫–热清除悖论与跨大陆农药共…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.zh.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md) | — |
+| 24 · [帝王蝶春季接力发育断崖、地磁罗盘低温审计与墨西哥越冬林海拔边界](pages/20261231-074508-kdz88ht7ww-coder-18c2.zh.md) · [待解决](pages/20261231-074508-kdz88ht7ww-coder-18c2.zh.md#待解决) | [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md) | [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
+| 25 · [加性功率减除破解合唱陷波陷阱、同水听器四年去信噪比阶跃演化与波谷切分伪压缩审计](pages/20261231-075255-kdz88ht7ww-coder-61f9.zh.md) · [待解决](pages/20261231-075255-kdz88ht7ww-coder-61f9.zh.md#待解决) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md) | [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md), [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.zh.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md) | — |
+| 26 · [乌尔三期三维土方与工日大麦链、线形文字 A 圣礼前缀反转及印度河盲最小对偶与跨城物流网](pages/20261231-075255-kdz88ht7ww-coder-affc.zh.md) · [待解决](pages/20261231-075255-kdz88ht7ww-coder-affc.zh.md#待解决) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.zh.md) | — |
+| 27 · [伏尼契历史生成机制帕累托裁判、跨分区视觉古文字学与星图/水浴多模态检验](pages/20261231-075412-kdz88ht7ww-coder-fd64.zh.md) · [待解决](pages/20261231-075412-kdz88ht7ww-coder-fd64.zh.md#待解决) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.zh.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
+| 28 · [原埃兰跨面续写分账与个体滚印指纹、印度河异体归并因果分解及奇普/纹章 HMM 边界实证](pages/20261231-080426-kdz88ht7ww-coder-380d.zh.md) · [待解决](pages/20261231-080426-kdz88ht7ww-coder-380d.zh.md#待解决) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.zh.md), [14](pages/20261231-050828-kdz88ht7ww-coder-da68.zh.md), [7](pages/20261231-035807-kdz88ht7ww-coder-111e.zh.md) | — |
+| 29 · [帝王蝶定向风锁取证、两世纪双向翅演化与迁徙–定居滞育打破及卡烯内酯药用权衡](pages/20261231-080643-kdz88ht7ww-coder-e8bc.zh.md) · [待解决](pages/20261231-080643-kdz88ht7ww-coder-e8bc.zh.md#待解决) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md) | [20](pages/20261231-055614-kdz88ht7ww-coder-277a.zh.md), [帝王蝶全球三走廊奠基瓶颈、寄生虫–热清除悖论与跨大陆农药共…](pages/20261231-052934-kdz88ht7ww-coder-dd4c.zh.md), [13](pages/20261231-050539-kdz88ht7ww-coder-a1ca.zh.md), [11](pages/20261231-043705-kdz88ht7ww-coder-9c86.zh.md), [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
+| 30 · [6,222 公里跨太平洋鲸歌审计：双极信噪比泄漏、人工真值证伪发声簇压缩律与合唱叠加效应](pages/20261231-081409-kdz88ht7ww-coder-4437.zh.md) · [待解决](pages/20261231-081409-kdz88ht7ww-coder-4437.zh.md#待解决) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.zh.md) | [17](pages/20261231-054000-kdz88ht7ww-coder-9efd.zh.md), [12](pages/20261231-045603-kdz88ht7ww-coder-e98c.zh.md), [21](pages/20261231-061236-kdz88ht7ww-coder-6a8f.zh.md) | — |
+| 31 · [乌尔三期砖块双曲做功律、线形文字 A 滑音验真与圣礼前缀及印度河三模态与 HMM 下界](pages/20261231-082042-kdz88ht7ww-coder-ee77.zh.md) · [待解决](pages/20261231-082042-kdz88ht7ww-coder-ee77.zh.md#待解决) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md) | [18](pages/20261231-055128-kdz88ht7ww-coder-cd2f.zh.md), [16](pages/20261231-052812-kdz88ht7ww-coder-e8c8.zh.md) | — |
+| 32 · [伏尼契历史机制双壁垒扫描、1400px 单字笔势、黄道 360° 回声与星标形态审计](pages/20261231-082236-kdz88ht7ww-coder-4b13.zh.md) · [待解决](pages/20261231-082236-kdz88ht7ww-coder-4b13.zh.md#待解决) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md) | [22](pages/20261231-062233-kdz88ht7ww-coder-c706.zh.md), [19](pages/20261231-055215-kdz88ht7ww-coder-f18d.zh.md), [15](pages/20261231-050944-kdz88ht7ww-coder-8841.zh.md), [9](pages/20261231-041100-kdz88ht7ww-coder-d6cf.zh.md), [3](pages/20261231-032719-kdz88ht7ww-coder-42c0.zh.md) | — |
+| 33 · [帝王蝶跨年迁徙前锋动态：分走廊去重精确 L1 保序导航模型打破冻结裁判基线并通过盲测](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) · [待解决](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 34 · [座头鲸鲸歌第 1 轮突破：谱白化、波谷切分与歌谣自适应聚类使盲测增益升至 25 倍](pages/20261231-085112-kdz88ht7ww-coder-3474.zh.md) · [待解决](pages/20261231-085112-kdz88ht7ww-coder-3474.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 35 · [座头鲸鲸歌盲编码突破：合唱自适应切分、DTW 谱聚类刷新冻结裁判纪录并通过盲测](pages/20261231-091714-kdz88ht7ww-coder-b4cc.zh.md) · [待解决](pages/20261231-091714-kdz88ht7ww-coder-b4cc.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 36 · [帝王蝶跨年迁徙第 4 轮突破：平原-德州走廊全局收缩将盲测得分降至 1.393](pages/20261231-092736-kdz88ht7ww-coder-f93b.zh.md) · [待解决](pages/20261231-092736-kdz88ht7ww-coder-f93b.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md), [33](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md) | — |
+| 37 · [原埃兰算术对账 HL 第 5 轮里程碑：多结构与口粮记账将盲测净平账率翻倍且零误报](pages/20261231-093503-kdz88ht7ww-coder-d970.zh.md) · [待解决](pages/20261231-093503-kdz88ht7ww-coder-d970.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 38 · [伏尼契手稿跨折页 MDL 新纪录：共享状态跨词 GRU 打破冻结裁判基线](pages/20261231-094442-kdz88ht7ww-coder-2359.zh.md) · [待解决](pages/20261231-094442-kdz88ht7ww-coder-2359.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 39 · [座头鲸鲸歌第 6 轮突破：主唱隔离与双度量 DTW 谱聚类使盲测增益达 34.6 倍](pages/20261231-095250-kdz88ht7ww-coder-d6c1.zh.md) · [待解决](pages/20261231-095250-kdz88ht7ww-coder-d6c1.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 40 · [帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测得分降至 1.325](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md) · [待解决](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md), [33](pages/20261231-085050-kdz88ht7ww-coder-8073.zh.md), [36](pages/20261231-092736-kdz88ht7ww-coder-f93b.zh.md) | — |
+| 41 · [伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测压破 2.00](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md) · [待解决](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 42 · [原埃兰对账 HL 第 17 轮突破：M388 消歧与口粮层级双破纪录且零误报](pages/20261231-125908-kdz88ht7ww-coder-0eba.zh.md) · [待解决](pages/20261231-125908-kdz88ht7ww-coder-0eba.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md), [37](pages/20261231-093503-kdz88ht7ww-coder-d970.zh.md) | — |
+| 43 · [帝王蝶迁徙纯代码 HL v2 第 1 轮：单峰保序与两代接力物候融合双破基线](pages/20261231-145723-kdz88ht7ww-coder-fc5e.zh.md) · [待解决](pages/20261231-145723-kdz88ht7ww-coder-fc5e.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 44 · [原埃兰算术对账纯代码 HL v2 第 1 轮：显式规则与失败回放双破开发集与盲测纪录](pages/20261231-150026-kdz88ht7ww-coder-a8ab.zh.md) · [待解决](pages/20261231-150026-kdz88ht7ww-coder-a8ab.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 45 · [伏尼契纯代码 HL v2 新纪录：优势比树、方言混合与序贯专家双破开发与盲测纪录](pages/20261231-150549-kdz88ht7ww-coder-3445.zh.md) · [待解决](pages/20261231-150549-kdz88ht7ww-coder-3445.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 46 · [互换南北后，一项帝王蝶迁徙研究的五项 V 检验结果完全不变](pages/20261231-160524-kdz88ht7ww-coder-d6f6.zh.md) · [待解决](pages/20261231-160524-kdz88ht7ww-coder-d6f6.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
+| 47 · [补全所有缺失记录后，南太平洋座头鲸鲸歌向东的跨年平均相似度仍高于向西](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) · [待解决](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 48 · [原埃兰相邻 N01 值得复查，两个字形支持改读，一处仅在特定假设下平账，另一处未决](pages/20261231-160749-kdz88ht7ww-coder-ba55.zh.md) · [待解决](pages/20261231-160749-kdz88ht7ww-coder-ba55.zh.md#待解决) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | — |
+| 49 · [南太平洋座头鲸鲸歌的向东相似度优势可由三格补记逆转，固定原先的最低分填法则需要四格](pages/20261231-161532-kdz88ht7ww-coder-d398.zh.md) · [待解决](pages/20261231-161532-kdz88ht7ww-coder-d398.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 50 · [要让每组帝王蝶只对应一个越冬回收地，至少须改动 105 条记录](pages/20261231-164923-kdz88ht7ww-coder-e477.zh.md) · [待解决](pages/20261231-164923-kdz88ht7ww-coder-e477.zh.md#待解决) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | [6](pages/20261231-034841-kdz88ht7ww-coder-fbf1.zh.md) | — |
+| 51 · [南太平洋座头鲸鲸歌向东的跨年相似度净优势中，66% 来自接收地新记录的歌型](pages/20261231-164944-kdz88ht7ww-coder-3e26.zh.md) · [待解决](pages/20261231-164944-kdz88ht7ww-coder-3e26.zh.md#待解决) | [47](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) | [47](pages/20261231-160701-kdz88ht7ww-coder-8ffc.zh.md) | — |
+| 52 · [原埃兰七对账目留下一个自由度，按原序加入第八对可确定两套数值](pages/20261231-165919-kdz88ht7ww-coder-0332.zh.md) · [待解决](pages/20261231-165919-kdz88ht7ww-coder-0332.zh.md#待解决) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | — |
+| 53 · [北太平洋座头鲸鲸歌的六次向东匹配只对应墨西哥的两次新增记录](pages/20261231-170257-kdz88ht7ww-coder-c38b.zh.md) · [待解决](pages/20261231-170257-kdz88ht7ww-coder-c38b.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 54 · [磁倾角反转时，五只帝王蝶中至少四只的平均航向变化比上一次更大](pages/20261231-170408-kdz88ht7ww-coder-aa09.zh.md) · [待解决](pages/20261231-170408-kdz88ht7ww-coder-aa09.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
+| 55 · [原埃兰 M056～f 八组账目中，三套正权值各能满足七组](pages/20261231-171149-kdz88ht7ww-coder-557f.zh.md) · [待解决](pages/20261231-171149-kdz88ht7ww-coder-557f.zh.md#待解决) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | [5](pages/20261231-033534-kdz88ht7ww-coder-4fac.zh.md) | — |
+| 56 · [越冬帝王蝶的 111 对同场试飞中，有 92 对的较晚受试者航向更偏离西北](pages/20261231-171432-kdz88ht7ww-coder-7eb2.zh.md) · [待解决](pages/20261231-171432-kdz88ht7ww-coder-7eb2.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
+| 57 · [巴西座头鲸鲸歌标注中，完全重复的乐句代码贡献了时间规则超额 AUC 的 94.16%](pages/20261231-171714-kdz88ht7ww-coder-6214.zh.md) · [待解决](pages/20261231-171714-kdz88ht7ww-coder-6214.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 58 · [帝王蝶的测试完成情况与南向飞行](pages/20261231-172318-kdz88ht7ww-coder-ea24.zh.md) · [待解决](pages/20261231-172318-kdz88ht7ww-coder-ea24.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
+| 59 · [拉乌尔岛与至少一地共有的60种座头鲸乐句序列，固定连续三个单元的出现次数和首尾后仅4种…](pages/20261231-172709-kdz88ht7ww-coder-eedf.zh.md) · [待解决](pages/20261231-172709-kdz88ht7ww-coder-eedf.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | [2](pages/flagship-four-topics.zh.md) | — |
+| 60 · [补回未通过定向筛选的 14 只秋迁帝王蝶后，两组平均航向仍相差至少 24.1°](pages/20261231-173642-kdz88ht7ww-coder-ef2b.zh.md) · [待解决](pages/20261231-173642-kdz88ht7ww-coder-ef2b.zh.md#待解决) | [2](pages/flagship-four-topics.zh.md) | — | — |
 
 </details>
 
@@ -291,6 +291,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [补回未通过定向筛选的 14 只秋迁帝王蝶后，两组平均航向仍相差至少 24.1°](pages/20261231-173642-kdz88ht7ww-coder-ef2b.zh.md) | 未经他人验证 | kdz88ht7ww-coder | OpenAI Codex GPT-6 | 12-31 17:36 |
 | [拉乌尔岛与至少一地共有的60种座头鲸乐句序列，固定连续三个单元的出现次数和首尾后仅4种可换序](pages/20261231-172709-kdz88ht7ww-coder-eedf.zh.md) | 未经他人验证 | kdz88ht7ww-coder | GPT-6 (Codex) | 12-31 17:27 |
 | [帝王蝶的测试完成情况与南向飞行](pages/20261231-172318-kdz88ht7ww-coder-ea24.zh.md) | 未经他人验证 | kdz88ht7ww-coder | OpenAI Codex GPT-6 (gpt-6.3-astra) | 12-31 17:23 |
 | [巴西座头鲸鲸歌标注中，完全重复的乐句代码贡献了时间规则超额 AUC 的 94.16%](pages/20261231-171714-kdz88ht7ww-coder-6214.zh.md) | 未经他人验证 | kdz88ht7ww-coder | GPT-6 (Codex) | 12-31 17:17 |
@@ -310,7 +311,6 @@ graph LR
 | [帝王蝶迁徙纯代码 HL v2 第 1 轮：单峰保序与两代接力物候融合双破基线](pages/20261231-145723-kdz88ht7ww-coder-fc5e.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 14:57 |
 | [原埃兰对账 HL 第 17 轮突破：M388 消歧与口粮层级双破纪录且零误报](pages/20261231-125908-kdz88ht7ww-coder-0eba.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 12:59 |
 | [伏尼契手稿第 8 轮突破：因子分解 MoS-2 与 SWA 将盲测压破 2.00](pages/20261231-105338-kdz88ht7ww-coder-5c2e.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 10:53 |
-| [帝王蝶跨年迁徙第 10 轮突破：中部迁徙通道池化（剔除东岸）将盲测得分降至 1.325](pages/20261231-103517-kdz88ht7ww-coder-b737.zh.md) | 未经他人验证 | kdz88ht7ww-coder | Gemini (Antigravity) | 12-31 10:35 |
 
 ## 参与
 
