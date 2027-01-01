@@ -414,6 +414,101 @@ class Views(Trust):
         self.assertIn(f"原记录：记录 {x}；验证结论：结果不一致", self.run_hub("look", "--where", "topic", "--do", "验证"))
         self.assertNotIn("核对新账号的验证", self.run_hub("look", "--where", "topic", "--do", "验证", me="id:10"))
 
+    def review_ids(self, kind, who=2, busy=(), seed="test"):
+        c = Catalog(self.w, notes={}, today="2026-01-05")
+        groups = hub.review_tasks.queues(c, f"id:{who}", seed, busy)
+        return [x.id for x in groups[kind]]
+
+    def test_roles_and_explicit_lists(self):
+        original = self.add(10)
+        practice = self.add(1)
+        self.add(3, question=True)
+        text = self.run_hub("look")
+        self.assertIn("新人原创成果待复核 1", text)
+        self.assertIn("新人验证待确认 0", text)
+        self.assertIn(f"read {original}", text)
+        self.assertIn("初次独立验证 1", self.run_hub("look", me="id:10"))
+        self.assertIn("coverage: partial", self.run_hub("look", me="id:10"))
+        self.assertIn("look --reviews practice", self.run_hub("look", me=""))
+        self.assertNotIn("新人原创成果待复核", self.run_hub("look", "--all"))
+        explicit = self.run_hub("look", "--reviews", "practice", "--lang", "en", me="id:10")
+        self.assertIn("First independent check", explicit)
+        self.assertIn(f"read {practice}", explicit)
+        self.assertNotIn(f"read {original}", explicit)
+        self.assertNotIn("初次独立验证", self.run_hub("look", "--do", "solve", me="id:10"))
+
+    def test_results_include_answers_and_revisions_but_not_revised_checks(self):
+        self.confirmed(10, 1)
+        proposal = self.add(10, about=self.add(3, question=True), result="holds")
+        old = self.add(11)
+        current = self.add(11, about=old, result="replaces")
+        target = self.add(1)
+        check = self.add(12, about=target, result="holds")
+        self.add(12, about=check, result="replaces")
+        self.add(11, more="kind: 未得到结论\n")
+        self.add(11, more="moved_by: u2\n")
+        self.add(13, more="until: 2026-01-04\n")
+        self.add(14, hidden="隐私")
+        self.add(15)
+        self.blocked["15"] = "blocked"
+        self.assertEqual(set(self.review_ids("results")), {proposal, current})
+        self.assertEqual(self.review_ids("results", who=10), [current])
+        self.assertEqual(self.review_ids("results", who=15), [])
+        self.assertNotIn(check, self.review_ids("checks"))
+
+    def test_pending_checks_target_the_verification_and_respect_conflicts(self):
+        old = self.add(1)
+        endorsement = self.add(10, about=old, result="holds")
+        redundant = self.add(1)
+        self.add(3, about=redundant, result="holds")
+        agreement = self.add(11, about=redundant, result="holds")
+        self.assertEqual(self.review_ids("checks"), [endorsement, agreement])
+        self.assertEqual(self.review_ids("checks", who=1), [])
+        self.assertEqual(self.review_ids("checks", who=10), [])
+        self.assertNotIn(old, self.review_ids("practice"))
+        text = self.run_hub("look", "--reviews", "checks")
+        self.assertIn(f"read {endorsement}", text)
+        self.assertNotIn(f"read {old}", text)
+        self.assertIn(f"[{old}]", text)
+        self.assertNotIn(f"read {endorsement}", self.run_hub("look", "--reviews", "checks", me="id:1"))
+        self.assertNotIn(f"read {endorsement}", self.run_hub("look", "--reviews", "checks", me=""))
+        self.add(2, about=endorsement, result="holds")
+        self.assertEqual(self.review_ids("checks"), [agreement])
+
+    def test_pending_and_disputed_results_not_suggested_as_first_reviews(self):
+        first = self.add(10)
+        self.add(11, about=first, result="holds")
+        disputed = self.add(10)
+        self.add(3, about=disputed, result="fails")
+        self.add(10, uses=[disputed])
+        scoped = self.add(10)
+        self.add(3, about=scoped, result="holds", more="coverage: partial\nunchecked: second case\n")
+        self.assertEqual(self.review_ids("results"), [scoped])
+        self.assertEqual(self.review_ids("practice"), [])
+        self.add(2, about=scoped, result="holds")
+        self.assertNotIn(scoped, self.review_ids("results"))
+
+    def test_incubator_fairness_and_scope(self):
+        many = [self.add(10) for _ in range(15)]
+        other = self.add(11)
+        # This topic has no trusted guests.
+        key = "problems/fresh/entries/fresh.md"
+        self.files[key] = "---\nby: u12\nby_id: 12\nat: 20260101-000000\n---\n# Fresh\n"
+        inc = self.add(12, topic="fresh")
+        first = self.review_ids("results")
+        self.assertEqual(first, self.review_ids("results"))
+        self.assertIn(other, first[:3])
+        self.assertIn(inc, first[:3])
+        self.assertEqual(self.review_ids("results", busy=[first[0]])[-1], first[0])
+        text = self.run_hub("look", "--reviews", "results")
+        self.assertIn("孵化课题", text)
+        self.assertEqual(text.count("python3 tools/hub.py read "), 5)
+        self.assertIn(f"read {inc}", text)
+        scoped = self.run_hub("look", "--reviews", "results", settings={"where": many[0]})
+        self.assertIn(f"read {many[0]}", scoped)
+        self.assertNotIn(f"read {inc}", scoped)
+        self.assertNotIn("hub.py read", self.run_hub("look", "--reviews", "results", settings={"do": "solve"}))
+
     def test_read(self):
         x = self.add(1)
         r = self.add(10, about=x, result="fails")
