@@ -1,0 +1,12 @@
+id,category,dur_min,h_chorus_db,theta_adapt,n_s1a,rate_s1a_pm,n_s1b,ret_s1b_pct,n_s1b_plus,ret_s1b_plus_pct,n_lbg15_s1a,n_lbg15_s1b,ret_lbg15_pct,n_tp15,ret_tp15_pct,med_flat,med_tp_db
+HI03_2020_Mar_Chorus,whale_extreme_chorus,3.98,10.9,0.559,226,56.8,55,24.3,89,39.4,214,43,20.1,104,46.0,0.512,15.44
+NRS12_StCroix_Song,whale_long_na,73.91,6.96,0.5196,2423,32.8,1097,45.3,1172,48.4,-1,-1,-1.0,1159,47.8,0.334,16.77
+NRS10_Samoa_Song,whale_long_sp,66.27,-2.04,0.45,2738,41.3,1544,56.4,1544,56.4,-1,-1,-1.0,1543,56.4,0.277,17.41
+NRS12_OffSeason,zero_whale_offseason_na,8.25,7.53,0.5253,25,3.0,0,0.0,1,4.0,-1,-1,-1.0,0,0.0,0.511,12.54
+NRS10_OffSeason,zero_whale_offseason_sp,8.19,-0.31,0.45,125,15.3,2,1.6,2,1.6,-1,-1,-1.0,0,0.0,0.6,10.83
+GR01_FishSoundscape_60s,zero_whale_fish_chorus,1.0,11.74,0.5674,67,67.0,0,0.0,7,10.4,65,1,1.5,0,0.0,0.465,11.85
+FK03_FishSoundscape_60s,zero_whale_fish_chorus,1.0,9.35,0.5435,39,39.0,1,2.6,1,2.6,36,1,2.8,1,2.6,0.642,11.95
+GR01_Toadfish_5s,zero_whale_tonal_fish,0.08,36.94,0.6,2,24.0,2,100.0,2,100.0,2,2,100.0,2,100.0,0.362,18.31
+FK02_FishChorus_5s,zero_whale_fish_chorus,0.08,20.49,0.6,2,24.0,0,0.0,0,0.0,-1,-1,-1.0,0,0.0,0.495,11.56
+CI01_Midshipman_5s,zero_whale_fish_chorus,0.09,54.42,0.6,0,0.0,0,0.0,0,0.0,-1,-1,-1.0,0,0.0,0.0,0.0
+SYN_passing_ship,zero_whale_passing_ship,3.0,1.83,0.4683,57,19.0,0,0.0,0,0.0,0,0,-1.0,0,0.0,0.783,9.5
