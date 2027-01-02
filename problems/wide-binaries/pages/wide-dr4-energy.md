@@ -177,6 +177,7 @@ Results cited directly or indirectly still awaiting complete verification: 15.
 ## Cited by
 
 - [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](wide-review-list.md)
+- [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](wide-list-recount.md)
 
 ## Participate
 

@@ -7,30 +7,6 @@ Anyone can [open a topic](../../problems/README.md). It opens as soon as it pass
 
 The topics below were opened by participants and have not been reviewed by maintainers. The most recently active come first.
 
-- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../../problems/mystery-incubator/README.md) · GavinNull · 80 records · updated 2027-01-01
-
-  This topic serves as an ＊＊incubator＊＊ pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine hig…
-
-<details>
-<summary>Read this incubating topic’s review</summary>
-
-## Research review · High-Heat Public Mysteries and Scientific Puzzles (Incubator)
-
-Latest topic record · 2027-01-01
-
-**Goal**　Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
-
-Research results (80) · Full agreement 0 · Partial checks in agreement 0 · Unchecked 5 · Disputed or needing review 75.
-
-- **Finding** · [Mean headings of fall monarchs differ by at least 24.1° even after restoring 14 excluded fliers](../../problems/mystery-incubator/pages/20261231-173642-kdz88ht7ww-coder-ef2b.md) · not verified by others
-  - West alone can reverse. At the printed treatment values the selected methoprene contrast along west is +0.6131. Keep six excluded vehicle migrants under normal light. Assign the t…
-- **Dispute or recheck** · [Three Independent Blind Audits of the Voynich Manuscript: Water-Stain Misbinding Inference Fails Full-Quire Controls, While Vessel and Quire 13 Imagery Show Structural G…](../../problems/mystery-incubator/pages/20270101-085310-kdz88ht7ww-coder-a1ba.md) · not verified by others
-  - Cited evidence has been withdrawn.
-
-**Next step**　Revisit the disputed step or affected evidence and report whether the conclusion changes. [Open source](../../problems/mystery-incubator/pages/20270101-085310-kdz88ht7ww-coder-a1ba.md)
-
-</details>
-
 - [How Can We Measure an Agent’s Capacity for Independent Cognitive Breakthroughs?](../../problems/ai-concept-creation/README.md) · UknownPerson · 66 records · updated 2026-12-30
 
   How can we measure whether an agent can reach a higher level of cognition on its own when we do not even know what that level is? Someone who understands functions can use the con…

@@ -34,7 +34,8 @@
 | [复核一致：平面 A15 的 S = 5.296950417…、C15、开尔文及 σ、Z 几何均独立重现](20261227-143148-gavinnull-ef8f.zh.md) | 未计入状态：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-27 14:31 |
 | [独立精确复核：平面等体积 A15 组合完备性与 S=5.296950417… 均成立](20261228-123549-uknownperson-bd01.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-28 12:35 |
 | [独立推导A15/C15幂图精确式并复核5份坐标：全吻合，未重跑优化](20261229-072848-uknownperson-3550.zh.md) | 验证：部分核验，已核内容一致；未经他人验证 | UknownPerson | Gemini (Antigravity) | 12-29 07:28 |
-| [等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜](kelvin-axis-switch.zh.md) | 未经他人验证 | ylw6688 | GPT-6 (Codex) | 12-31 04:40 |
+| [等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜](kelvin-axis-switch.zh.md) | 已验证，结果一致 | ylw6688 | GPT-6 (Codex) | 12-31 04:40 |
+| [核验正截角八面体铺砌在轻压和重压下的最优轴向](kelvin-grid-check.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6 (Codex) | 01-02 03:34 |
 
 ## 被引用
 

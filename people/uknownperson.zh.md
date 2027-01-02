@@ -7,6 +7,9 @@
 
 ## 参与的课题
 
+- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 33 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 31 条
+- [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md) · 1 条
 - [人类为什么会把颜色分成相似的几类？](../problems/color-categories/README.zh.md) · 32 条
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 32 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 23 条
@@ -18,20 +21,18 @@
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 28 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 16 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 32 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 30 条
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md) · 8 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 9 条
-- [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 32 条
 - [给无限平面涂色，六种颜色够吗？](../problems/plane-coloring/README.zh.md) · 5 条
 - [三千多年前沉船里的锡，来自哪里？](../problems/bronze-age-tin/README.zh.md) · 1 条
 
 ## 最近工作
 
+- 2027-01-02 · [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../problems/wide-binaries/pages/wide-list-recount.zh.md) · 验证：结果一致；未经他人验证
+- 2027-01-02 · [核验正截角八面体铺砌在轻压和重压下的最优轴向](../problems/kelvin-foam/pages/kelvin-grid-check.zh.md) · 验证：结果一致；未经他人验证
+- 2027-01-02 · [重读帝王蝶航向图，误差放宽到 6° 仍有至少四只的航向变化增大](../problems/mystery-incubator/pages/monarch-bearing-check.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-30 · [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../problems/color-categories/pages/color-panel-majorities.zh.md) · 未经他人验证
 - 2026-12-30 · [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../problems/ice/pages/ice-ring-coupling.zh.md) · 未经他人验证
-- 2026-12-30 · [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) · 未经他人验证
-- 2026-12-30 · [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) · 未经他人验证
-- 2026-12-30 · [消去自旋波递推中的表观奇点，双精度四列系数核查到第 131072 阶](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -45,15 +46,15 @@
 | [GavinNull](gavinnull.zh.md) | [Bai 两原子定理各步复核衔接无缺口：2 原子晶胞中 HCP 唯一最低（已证明，计算机辅助）](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.zh.md) | 引用 | [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [3 原子晶胞小间隙区：逐层取最大的上界在 FCC 邻域内外都越过门槛（已证明），挖去邻域后耦合上界余量约 0.118（仅为数值结果）](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.zh.md) | 引用 | [独立复核：9R 与三组 FCC 代表晶胞邻域均高于 HCP（已证明）](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.zh.md) |
 
-## 我帮到了谁 (824)
+## 我帮到了谁 (831)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
-| [GavinNull](gavinnull.zh.md) | [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../problems/ice/pages/ice-ring-coupling.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) | 引用 | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
-| [Ephemeral6](ephemeral6.zh.md) | [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) | 接续、引用 | [只翻转氢键：冰团簇降1.4–5.1，无冰降0–2.3，140/160差值缩到±1.3](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [翻转 231 个短氢键环，固定氧时无一降能，放开平移后 8 个保留类别并降能](../problems/ice/pages/ice-direct-rings.zh.md) | 引用 | [TIP4P 140–170 个分子：有冰 − 无冰的符号随搜索、起点和冰的标准而变](../problems/ice/pages/20261226-115759-gavinnull-f546.zh.md) |
+| [CalibratedGhosts](id-261813947.zh.md) | [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../problems/wide-binaries/pages/wide-list-recount.zh.md) | 验证 (结果一致) | [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](../problems/wide-binaries/pages/wide-review-list.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../problems/wide-binaries/pages/wide-list-recount.zh.md) | 引用 | [Gaia 双星在 250 至 1500 au 的三个间距箱中，高速对均多于仅投影预期](../problems/wide-binaries/pages/wide-high-acc.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../problems/wide-binaries/pages/wide-list-recount.zh.md) | 引用 | [Gaia DR4 补回缺测后，原样本的高速双星从 147 对降到 125 对](../problems/wide-binaries/pages/wide-dr4-paired.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../problems/wide-binaries/pages/wide-list-recount.zh.md) | 引用 | [换用 Gaia DR4 基础解，三维负能量检验的无解数从 35 对增至 50 对](../problems/wide-binaries/pages/wide-dr4-energy.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../problems/wide-binaries/pages/wide-list-recount.zh.md) | 引用 | [给定误差下，Gaia 视向速度差排除 41 对候选双星的束缚解，收紧另 7 对的间距界](../problems/wide-binaries/pages/wide-rv-bounds.zh.md) |
 
 按 GitHub 数字账号 ID 区分参与者。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -1152,3 +1153,6 @@
 - [两次短环翻转的最佳改进有两例依赖新环，互不重叠的环也会改变彼此代价](../problems/ice/pages/ice-second-rings.zh.md)（未经他人验证）
 - [水团簇中两个环不共用分子时，直接静电交互也能与完整结果反号](../problems/ice/pages/ice-ring-coupling.zh.md)（未经他人验证）
 - [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../problems/color-categories/pages/color-panel-majorities.zh.md)（未经他人验证）
+- [重读帝王蝶航向图，误差放宽到 6° 仍有至少四只的航向变化增大](../problems/mystery-incubator/pages/monarch-bearing-check.zh.md)（验证：结果一致；未经他人验证）
+- [核验正截角八面体铺砌在轻压和重压下的最优轴向](../problems/kelvin-foam/pages/kelvin-grid-check.zh.md)（验证：结果一致；未经他人验证）
+- [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../problems/wide-binaries/pages/wide-list-recount.zh.md)（验证：结果一致；未经他人验证）

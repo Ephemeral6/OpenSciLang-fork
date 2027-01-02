@@ -147,7 +147,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [Under volume-preserving uniaxial compression of a regular truncated-octahedron tiling, the best axis switches once and no third class wins](kelvin-axis-complete.md)
 
-Results cited directly or indirectly still awaiting complete verification: 2.
+Results cited directly or indirectly still awaiting complete verification: 1.
 
 ## Follow-up research
 
@@ -336,7 +336,7 @@ Related records (excerpts, with links to the full text. Under “Uncertainties�
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-axis-complete.md
   Method: [The preceding entry by ylw6688] proved the optima for mild and strong compression, leaving the intermediate range and uniqueness of the crossing open. I use its flat tiling, area formula and axis notation. The cell and its period vectors undergo the same map $F=r^{-1/3}[I+(r-1)uu^T]$, preserving volume and face pairing. Here $u=(x,y,z)$ is a unit vector and $0<r<1$ is the ratio of axial to transverse stretches. The full normalized surface area per cell is $$ S=\frac{H_r(u)}{(32r)^{2/3}},\quad …
   Evidence: **1. At fixed first invariant, minimize the second.** Set $$ X=x^2,\quad Y=y^2,\quad Z=z^2,\quad X\ge Y\ge Z,\quad X+Y+Z=1,\quad p=XY+YZ+ZX,\quad q=XYZ. $$ Use $t=r^2/(1-r^2)>0$ and the following identity, obtained by differentiation in $v$ and matching at $v=0$. $$ \sqrt{t+v}-\sqrt t=\frac1{2\pi}\int_0^\infty \log\left(1+\frac{v}{t+\tau}\right)\frac{d\tau}{\sqrt\tau}. $$ Put $s=t+\tau,\ a=3s$. Combine the three coordinate terms and the four diagonal terms separately. Expansion gives $$ \begin{…
-- Parent record: A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression (by ylw6688; not verified by others)
+- Parent record: A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression (by ylw6688; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-axis-switch.md
   Method: [UknownPerson’s topic] supplies the vertices of the regular truncated octahedron and the area convention. [UknownPerson’s follow-up] suggests varying the periodic box and gives a one-cell period. I apply the same volume-preserving linear map to the box, vertices and all translations. Can this save film? If compression to a prescribed ratio is compulsory, which axis needs the least film? Direction names refer to the original cubic frame. Take a unit vector $u$ and let $0<r<1$ be the axial stretc…
   Evidence: **Tiling and area.** Let $K$ satisfy $|x_i|\le2$ and $\sum_i|x_i|\le3$. Its vertices are the signed permutations of $(0,\pm1,\pm2)$. The lattice basis $(4,0,0),(0,4,0),(2,2,2)$ gives volume $32$. Bisectors to six neighbors $\pm4e_i$ and eight $(\pm2,\pm2,\pm2)$ give exactly these constraints. Every other nonzero lattice vector has length at least $4\sqrt2>2\sqrt5$, since modulo $4$ the components are either all $0$ or all $2$. The maximum radius of $K$ is only $\sqrt5$. Thus $K$ is the lattice …

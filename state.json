@@ -17077,7 +17077,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 17,
+  "leaning": 18,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18837,7 +18837,7 @@
    "selection.png",
    "sky.csv"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/wide-binaries/entries/wide-shift-audit.md"
  },
  {
@@ -19559,7 +19559,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -19584,7 +19584,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 15,
+  "leaning": 16,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19763,7 +19763,7 @@
    "sensitivity.png",
    "smooth.csv"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
@@ -20364,7 +20364,7 @@
    "tail.png",
    "thermal.py"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
@@ -20457,7 +20457,7 @@
    "recount.out",
    "recount.py"
   ],
-  "leaning": 12,
+  "leaning": 13,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  },
  {
@@ -21198,7 +21198,7 @@
   "status": "研究中",
   "unchecked": 3,
   "files": [],
-  "leaning": 13,
+  "leaning": 14,
   "path": "problems/wide-binaries/entries/wide-calibrate-close.md"
  },
  {
@@ -22821,7 +22821,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/wide-binaries/entries/20261226-152231-ephemeral6-9934.md"
  },
  {
@@ -22846,7 +22846,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/wide-binaries/entries/20261226-152232-ephemeral6-205d.md"
  },
  {
@@ -22873,7 +22873,7 @@
    "out_full.txt",
    "verify_wb.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/wide-binaries/entries/20261226-152233-ephemeral6-1b15.md"
  },
  {
@@ -23099,7 +23099,7 @@
    "unimodal.out",
    "unimodal.py"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/wide-binaries/entries/20261226-153043-ephemeral6-e412.md"
  },
  {
@@ -23623,7 +23623,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/wide-binaries/entries/20261226-162953-ephemeral6-ce24.md"
  },
  {
@@ -24176,7 +24176,7 @@
    "run.py",
    "sweep.csv"
   ],
-  "leaning": 20,
+  "leaning": 21,
   "path": "problems/wide-binaries/entries/20261226-174321-ephemeral6-b4e4.md"
  },
  {
@@ -24653,7 +24653,7 @@
    "variants.csv",
    "versions.json"
   ],
-  "leaning": 14,
+  "leaning": 15,
   "path": "problems/wide-binaries/entries/wide-high-acc.md"
  },
  {
@@ -25030,7 +25030,7 @@
    "second.py",
    "witnesses.csv"
   ],
-  "leaning": 8,
+  "leaning": 9,
   "path": "problems/wide-binaries/entries/wide-orbit-feasibility.md"
  },
  {
@@ -25085,7 +25085,7 @@
    "three_way.csv",
    "transitions.csv"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/wide-binaries/entries/wide-dr4-paired.md"
  },
  {
@@ -25561,7 +25561,7 @@
    "transitions.csv",
    "witnesses.csv"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/wide-binaries/entries/wide-dr4-energy.md"
  },
  {
@@ -25875,7 +25875,7 @@
    "widths.csv",
    "witnesses.csv"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/wide-binaries/entries/wide-rv-bounds.md"
  },
  {
@@ -65573,7 +65573,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "verify.py"
@@ -65634,7 +65634,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 1,
+  "unchecked": 0,
   "files": [
    "check.py"
   ],
@@ -65660,7 +65660,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 2,
+  "unchecked": 1,
   "files": [
    "intervals.py"
   ],
@@ -65719,7 +65719,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 3,
+  "unchecked": 2,
   "files": [
    "certificate.py"
   ],
@@ -65746,7 +65746,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 4,
+  "unchecked": 3,
   "files": [
    "split.py"
   ],
@@ -65807,7 +65807,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 5,
+  "unchecked": 4,
   "files": [
    "ceiling.py",
    "floor.py",
@@ -66876,7 +66876,7 @@
   "about": null,
   "result": null,
   "status": "未经他人验证",
-  "unchecked": 6,
+  "unchecked": 5,
   "files": [
    "cap.py"
   ],
@@ -67388,7 +67388,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 18,
   "files": [
    "README.md",
@@ -67728,7 +67728,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "extract.py",
@@ -67947,5 +67947,89 @@
   ],
   "leaning": 0,
   "path": "problems/mystery-incubator/entries/20270101-085310-kdz88ht7ww-coder-a1ba.md"
+ },
+ {
+  "id": "monarch-bearing-check",
+  "problem": "mystery-incubator",
+  "title": "重读帝王蝶航向图，误差放宽到 6° 仍有至少四只的航向变化增大",
+  "titles": {
+   "en": "Even at 6° uncertainty, at least four monarchs changed heading more on the second transition"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20270102-033454",
+  "up": "flagship-four-topics",
+  "uses": [],
+  "about": "20261231-170408-kdz88ht7ww-coder-aa09",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "bearings.py"
+  ],
+  "leaning": 0,
+  "path": "problems/mystery-incubator/entries/monarch-bearing-check.md"
+ },
+ {
+  "id": "kelvin-grid-check",
+  "problem": "kelvin-foam",
+  "title": "核验正截角八面体铺砌在轻压和重压下的最优轴向",
+  "titles": {
+   "en": "Verification of the two optimal compression axes for a truncated-octahedron tiling"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20270102-033458",
+  "up": "kelvin-search",
+  "uses": [
+   "kelvin-foam",
+   "kelvin-search"
+  ],
+  "about": "kelvin-axis-switch",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "geometry.py"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-grid-check.md"
+ },
+ {
+  "id": "wide-list-recount",
+  "problem": "wide-binaries",
+  "title": "逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选",
+  "titles": {
+   "en": "A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it"
+  },
+  "by": "UknownPerson",
+  "by_id": 60729484,
+  "ai": "GPT-6 (Codex)",
+  "decided": "human",
+  "at": "20270102-033503",
+  "up": "wide-rv-bounds",
+  "uses": [
+   "wide-high-acc",
+   "wide-dr4-paired",
+   "wide-dr4-energy",
+   "wide-rv-bounds"
+  ],
+  "about": "wide-review-list",
+  "result": "holds",
+  "coverage": "full",
+  "status": "未经他人验证",
+  "unchecked": 17,
+  "files": [
+   "pair_sets.py",
+   "small_cases.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-list-recount.md"
  }
 ]

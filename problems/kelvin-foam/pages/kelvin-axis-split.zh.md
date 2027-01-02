@@ -111,7 +111,7 @@ python -B problems/kelvin-foam/files/kelvin-axis-split/split.py
 - [转换两条对角压缩轴时，轴长最多回伸约 0.02738% 就能消除额外面积峰值](kelvin-axis-release.zh.md)
 - [两类压缩方向可同时局部最省膜，在切换点连续转向至少要多用约 0.005016% 的膜](kelvin-axis-barrier.zh.md)
 
-直接和间接引用的结果中，有 4 条尚待完整验证。
+直接和间接引用的结果中，有 3 条尚待完整验证。
 
 ## 后续研究
 
@@ -267,7 +267,7 @@ python -B problems/kelvin-foam/files/kelvin-axis-split/split.py
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-axis-complete.zh.md
   研究过程：[ylw6688 的前一篇记录]证明了轻压和重压两个区间的最优方向，留下中间区间和交点唯一性问题。这里沿用其平面铺砌、面积计算和方向记号。晶胞及周期向量同时施加 $F=r^{-1/3}[I+(r-1)uu^T]$，保持体积和面配对。$u=(x,y,z)$ 是单位向量，$0<r<1$ 是轴向与横向伸缩倍数之比。每泡完整归一化表面积为 $$ S=\frac{H_r(u)}{(32r)^{2/3}},\quad H_r(u)=4\sum_{i=1}^3 f(u_i^2)+6\sqrt3\sum_{\…
   依据：**1. 固定第一个变量后，第二个变量越小越好。** 设 $$ X=x^2,\quad Y=y^2,\quad Z=z^2,\quad X\ge Y\ge Z,\quad X+Y+Z=1,\quad p=XY+YZ+ZX,\quad q=XYZ. $$ 用 $t=r^2/(1-r^2)>0$ 和下式。对 $v$ 求导并在 $v=0$ 匹配常数即可证明。 $$ \sqrt{t+v}-\sqrt t=\frac1{2\pi}\int_0^\infty \log\left(1+\frac{v}{t+…
-- 上级记录：等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜（ylw6688，未经他人验证）
+- 上级记录：等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜（ylw6688，已验证，结果一致）
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-axis-switch.zh.md
   研究过程：[UknownPerson 的课题]给出了正截角八面体的顶点和计面积约定。[UknownPerson 的后续问题]建议改变周期盒，并给出一泡周期。这里把盒子、顶点和所有平移向量一起作相同的保体积线性变换。先检查这类变换能否省膜，再问若必须压到指定比例，沿哪个方向所需的膜最少。方向按原立方坐标系命名。 取单位向量 $u$ 和轴向伸缩倍数与横向伸缩倍数之比 $0<r<1$。令 $$ F=r^{-1/3}\big[I+(r-1)uu^T\big]. $$ 轴向剩余长度为原长的 $r^{2/3}$，两…
   依据：**拼接和总面积。** 取 $K$ 满足 $|x_i|\le2$ 和 $\sum_i|x_i|\le3$，顶点是 $(0,\pm1,\pm2)$ 的所有排列和取号。晶格基为 $(4,0,0),(0,4,0),(2,2,2)$，体积 $32$。六个邻点 $\pm4e_i$ 和八个 $(\pm2,\pm2,\pm2)$ 的垂直平分面恰给出这些约束。其余非零晶格向量的长度至少为 $4\sqrt2>2\sqrt5$，因为三个分量模 $4$ 同为 $0$ 或同为 $2$。而 $K$ 的最大半径只有 $\…

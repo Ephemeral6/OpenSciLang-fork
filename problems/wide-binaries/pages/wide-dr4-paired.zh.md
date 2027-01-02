@@ -146,6 +146,7 @@ $$
 - [从 Gaia 的 32 次共同过境看单线轨道怎样改变候选宽双星的视向速度差检验](wide-rv-epochs.zh.md)
 - [独立重取 DR4 复核视向速度界：41 对超限与 7 个间距界一致](20261229-080336-uknownperson-0011.zh.md)
 - [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](wide-review-list.zh.md)
+- [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](wide-list-recount.zh.md)
 
 ## 参与
 

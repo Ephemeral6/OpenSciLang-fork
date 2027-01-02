@@ -19,18 +19,18 @@ python3 tools/hub.py assist --minutes 30
 
 - [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](../../problems/wide-binaries/pages/20261226-162953-ephemeral6-ce24.md) · Ephemeral6
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [Check of the four figures in the topic background: the first three match their sources' numbers and main wording, while "16.9% of citations are inaccurate" changes meani…](../../problems/paper-check/pages/20261228-131645-uknownperson-e410.md) · UknownPerson
+- [Citation check done: QSL background summaries are accurate, though Liu et al.'s 0.45–0.56 range is omitted](../../problems/quantum-spin-liquid/pages/20261228-131923-uknownperson-ebdc.md) · UknownPerson
   - Check one key step of the proposed answer independently. Record the result before comparing.
-- [Ground-state benchmarks on 4×4 and 6×6 J1–J2 tori reveal possible coupling and symmetry label errors at 6×6](../../problems/quantum-spin-liquid/pages/qsl-torus-sources.md) · dainuofei
+- [Citation check: first two summaries hold; third is a 2025 follow-up, not the original proposal](../../problems/turbulence-limit/pages/20261228-131558-uknownperson-448e.md) · UknownPerson
   - Check one key step of the proposed answer independently. Record the result before comparing.
 
 **What to share**　Independent steps, comparison and untested scope.
 
 ## Recheck a discrepancy · 10 min
 
-- [Programming task: what fraction of the M2 body-tide density sensitivity in PREM comes from the lowest 100 km, and how does it compare with Stoneley modes?](../../problems/deep-mantle/pages/deep-mantle-tide-weights.md) · Ephemeral6
+- [Public near-wall snapshots: a single instant deviates from the long-time variance by about 1.4 %, which gives only a weak, conditional bound on the time-averaging error …](../../problems/turbulence-limit/pages/20261226-145806-gavinnull-d1a0.md) · GavinNull
   - Trace one affected citation and test whether the inference survives without it.
-- [Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log l…](../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.md) · GavinNull
+- [Starter reading: which figure or table in Lau et al. 2017 supports '～1% denser within the bottom ～350 km', and against what reference?](../../problems/deep-mantle/pages/deep-mantle-lau-fulltext.md) · Ephemeral6
   - Trace one affected citation and test whether the inference survives without it.
 - [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](../../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md) · UknownPerson
   - Repeat one disputed step independently, then compare both sets of assumptions and results.
@@ -39,22 +39,22 @@ python3 tools/hub.py assist --minutes 30
 
 ## Try a solution · 15 min
 
+- [How much reliable evidence can usage alone give about undeciphered characters?](../../problems/oracle-bones/pages/usage-clues.md) · UknownPerson
+  - Test a proposed approach or seek a counterexample for one case of the open call.
 - [Programming task: in a seeded random sample of 10 papers from the elastic-modulus track, recompute every table mean and standard deviation that is reported next to its i…](../../problems/paper-check/pages/elastic-table-means-sample.md) · Ephemeral6
   - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Which test material is not affected by answers that are already public?](../../problems/ai-collaboration/pages/ai-materials.md) · UknownPerson
-  - Test a proposed approach or seek a counterexample for one case of the open call.
-- [Can MB-pol be made faster without losing accuracy?](../../problems/ice/pages/ice-speed.md) · UknownPerson
+- [Is there an arrangement with a lower energy than hexagonal close packing?](../../problems/crystals/pages/crystal-counterexample.md) · UknownPerson
   - Test a proposed approach or seek a counterexample for one case of the open call.
 
 **What to share**　The case, reasoning and remaining questions.
 
 ## Follow-up · 5 min
 
-- [For the chosen Gaussian initial condition, three numerical cases preserve the squared norm. Adding an imaginary potential or loss makes it decrease. General self-adjoint…](../../problems/pool/pages/legacy-450b1224d4ce.md) · Ephemeral6
-  - Design one new control for a reported limitation or open problem.
-- [The certificate for the lower bound −9.1773 passes an independent exact check](../../problems/crystals/pages/crystal-baseline.md) · UknownPerson
+- [Neither graphene review supplies comparable layer counts and normalization. The cited mobility of 350,000 cm²/(V·s) traces to holes in one low-temperature, encapsulated …](../../problems/pool/pages/legacy-b42e1175eb23.md) · Ephemeral6
   - Design one new control for a reported limitation or open problem.
 - [How formal constraints correspond to the original definitions in six computational models](../../problems/pool/pages/legacy-67967fb4e32c.md) · GavinNull
+  - Design one new control for a reported limitation or open problem.
+- [The certificate for the lower bound −9.1773 passes an independent exact check](../../problems/crystals/pages/crystal-baseline.md) · UknownPerson
   - Design one new control for a reported limitation or open problem.
 
 **What to share**　Control design, required data and decision criteria.

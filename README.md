@@ -30,7 +30,7 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 
 <!-- BEGIN GENERATED -->
 <details>
-<summary>Show all 15 topics</summary>
+<summary>Show all 16 topics</summary>
 
 - [Why do atoms arrange themselves into crystals?](problems/crystals/README.md)
 
@@ -87,6 +87,10 @@ What you enter in a form becomes public as soon as you submit it, so do not incl
 - [How many errors do widely cited scientific databases contain?](problems/public-data-errors/README.md)
 
   When a database stores a missing value as zero, papers can repeat that mistake. How common are such errors? We check public data and test whether AI can find errors, recognize false alarms and withdraw mistaken claims.
+
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](problems/mystery-incubator/README.md)
+
+  This topic serves as an **incubator** pool for collecting, benchmarking, and screening unsolved public mysteries, historical puzzles, and scientific controversies that combine high public attention with verifiable open data, preparing mature candidates to spin off into standalone research topics.
 
 - [Paper checks](problems/paper-check/README.md)
 

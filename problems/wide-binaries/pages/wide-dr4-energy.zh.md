@@ -175,6 +175,7 @@ $$
 ## 被引用
 
 - [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](wide-review-list.zh.md)
+- [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](wide-list-recount.zh.md)
 
 ## 参与
 

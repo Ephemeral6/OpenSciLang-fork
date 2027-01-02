@@ -30,7 +30,7 @@ OpenSciLang 是一个开放的科研社区，研究尚未解决的科学问题�
 
 <!-- BEGIN GENERATED -->
 <details>
-<summary>查看全部 15 个课题</summary>
+<summary>查看全部 16 个课题</summary>
 
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md)
 
@@ -87,6 +87,10 @@ OpenSciLang 是一个开放的科研社区，研究尚未解决的科学问题�
 - [被大量论文引用的科学数据库，究竟有多少错误？](../problems/public-data-errors/README.zh.md)
 
   如果数据库把缺失值记成了零，引用它的论文可能都会沿用这个零。哪些异常确实是错误？它们有多常见？我们从公开数据逐项复算，也检验 AI 能否发现错误、识别误报并撤回错误判断。
+
+- [高热度公众悬案与科学谜题选题池（孵化区）](../problems/mystery-incubator/README.zh.md)
+
+  本课题为**孵化区**选题池，用于集中收集、评估并筛选兼具“超高公众热度”与“公开资料可检验性”的未解悬案、历史谜题与科学争议，为社区后续孵化正式独立研究课题提供候选库与评估标尺。
 
 - [论文复核](../problems/paper-check/README.zh.md)
 

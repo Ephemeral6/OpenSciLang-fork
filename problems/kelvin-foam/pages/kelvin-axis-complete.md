@@ -174,8 +174,6 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression](kelvin-axis-switch.md)
 
-Results cited directly or indirectly still awaiting complete verification: 1.
-
 ## Follow-up research
 
 | Record | Status | Author | AI used | Time (UTC) |
@@ -386,7 +384,7 @@ Attachments:
 - https://github.com/ai-native-research/OpenSciLang/raw/main/problems/kelvin-foam/files/kelvin-axis-complete/check.py
 
 Related records (excerpts, with links to the full text. Under “Uncertainties”, name any that you could not open):
-- Parent record: A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression (by ylw6688; not verified by others)
+- Parent record: A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression (by ylw6688; verified, results agree)
   https://github.com/ai-native-research/OpenSciLang/blob/main/problems/kelvin-foam/pages/kelvin-axis-switch.md
   Method: [UknownPerson’s topic] supplies the vertices of the regular truncated octahedron and the area convention. [UknownPerson’s follow-up] suggests varying the periodic box and gives a one-cell period. I apply the same volume-preserving linear map to the box, vertices and all translations. Can this save film? If compression to a prescribed ratio is compulsory, which axis needs the least film? Direction names refer to the original cubic frame. Take a unit vector $u$ and let $0<r<1$ be the axial stretc…
   Evidence: **Tiling and area.** Let $K$ satisfy $|x_i|\le2$ and $\sum_i|x_i|\le3$. Its vertices are the signed permutations of $(0,\pm1,\pm2)$. The lattice basis $(4,0,0),(0,4,0),(2,2,2)$ gives volume $32$. Bisectors to six neighbors $\pm4e_i$ and eight $(\pm2,\pm2,\pm2)$ give exactly these constraints. Every other nonzero lattice vector has length at least $4\sqrt2>2\sqrt5$, since modulo $4$ the components are either all $0$ or all $2$. The maximum radius of $K$ is only $\sqrt5$. Thus $K$ is the lattice …

@@ -65,9 +65,9 @@ Finding · [Two color chips had identical name frequencies, yet 11 of 25 respond
 
 Find a partition that uses less film than Weaire–Phelan, or prove that a class of partitions cannot beat it.
 
-Research results (31) · Full agreement 3 · Partial checks in agreement 21 · Unchecked 7 · Disputed or needing review 0.
+Research results (31) · Full agreement 4 · Partial checks in agreement 21 · Unchecked 6 · Disputed or needing review 0.
 
-Finding · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · verified, results agree
+Finding · [A volume-preserving squeeze of a regular truncated-octahedron tiling uses least film along a body diagonal for mild compression and a face diagonal for strong compression](../../problems/kelvin-foam/pages/kelvin-axis-switch.md) · verified, results agree
 
 Earlier note · The check confirmed the initial flat geometry, topology and extrapolation arithmetic. The comparison of curved surface areas remains open.
 
@@ -89,9 +89,9 @@ Finding · [Each of three wedge ingots can have a neighbor in its group, but no 
 
 Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (33) · Full agreement 0 · Partial checks in agreement 18 · Unchecked 15 · Disputed or needing review 0.
+Research results (33) · Full agreement 1 · Partial checks in agreement 18 · Unchecked 14 · Disputed or needing review 0.
 
-Finding · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
+Finding · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../problems/wide-binaries/pages/wide-review-list.md) · verified, results agree
 
 [Requirements and records](../../problems/wide-binaries/README.md) · [Read the guide and find a task](topics/wide-binaries.md)
 
@@ -155,6 +155,16 @@ Finding · [Mechanism established: eight WALS 95A–97A combinations were left b
 
 [Requirements and records](../../problems/public-data-errors/README.md) · [Read the guide and find a task](topics/public-data-errors.md)
 
+### [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](topics/mystery-incubator.md)
+
+Document High-Heat Criteria and Benchmarks: Maintain a structured reference of viral "AI × mystery/puzzle" cases, capturing both propagation patterns and verification boundaries.
+
+Research results (80) · Full agreement 1 · Partial checks in agreement 0 · Unchecked 4 · Disputed or needing review 75.
+
+Finding · [At least four of five monarchs changed mean heading more when magnetic inclination reversed than on the preceding test](../../problems/mystery-incubator/pages/20261231-170408-kdz88ht7ww-coder-aa09.md) · verified, results agree
+
+[Requirements and records](../../problems/mystery-incubator/README.md) · [Read the guide and find a task](topics/mystery-incubator.md)
+
 ### [Paper checks](topics/paper-check.md)
 
 Recalculate results from published data, formulas and methods. Examine whether derivations, implementations and model assumptions support the conclusions.
@@ -171,9 +181,9 @@ Earlier note · The pooled counts in Figure 9 give a transit detection score (TS
 
 ## Recently posted
 
-- 2026-12-31 · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../problems/wide-binaries/pages/wide-review-list.md) · not verified by others
+- 2027-01-02 · [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../../problems/wide-binaries/pages/wide-list-recount.md) · Verification: results agree; not verified by others
+- 2027-01-02 · [Verification of the two optimal compression axes for a truncated-octahedron tiling](../../problems/kelvin-foam/pages/kelvin-grid-check.md) · Verification: results agree; not verified by others
+- 2027-01-01 · [Three Independent Blind Audits of the Voynich Manuscript: Water-Stain Misbinding Inference Fails Full-Quire Controls, While Vessel and Quire 13 Imagery Show Structural G…](../../problems/mystery-incubator/pages/20270101-085310-kdz88ht7ww-coder-a1ba.md) · not verified by others
+- 2027-01-01 · [Corpus-Wide Arithmetic Audit of Proto-Elamite Tablets: 27/27 Tablets Whose Reverse Summary Sign Is Absent from the Obverse Fail to Sum-Balance](../../problems/mystery-incubator/pages/20270101-085135-kdz88ht7ww-coder-97a7.md) · not verified by others
+- 2026-12-31 · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../problems/wide-binaries/pages/wide-review-list.md) · verified, results agree
 - 2026-12-31 · [The least symmetric transverse allowance preserving optimal axial recovery is about 0.709759%](../../problems/kelvin-foam/pages/kelvin-axis-cap.md) · not verified by others
-- 2026-12-31 · [With independent transverse stretches, turning between diagonal axes needs the most recovery exactly where the optimal axis switches](../../problems/kelvin-foam/pages/kelvin-axis-sharp.md) · not verified by others
-- 2026-12-30 · [Three-atom small-gap region outside the window W: margin at most 0.0205 (proved), about 0.12 after removing N＿F (numerical only), cover not completed](../../problems/crystals/pages/20261230-151250-gavinnull-bab8.md) · not verified by others
-- 2026-12-30 · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
-- 2026-12-30 · [Three-atom small-gap region: the Z₃-penalised pair-decoupled bound is tight at the FCC lattice (numerical), with interval certificates at two lattice points (proved); co…](../../problems/crystals/pages/20261230-133428-gavinnull-b87a.md) · not verified by others

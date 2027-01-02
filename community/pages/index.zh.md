@@ -65,9 +65,9 @@
 
 找到比韦尔–费伦泡沫更省膜的分隔，或证明某一类分隔无法胜过它。
 
-共 31 项研究结果。整项核验一致 3 项，部分核验相符 21 项，尚待核验 7 项，有分歧或需复查 0 项。
+共 31 项研究结果。整项核验一致 4 项，部分核验相符 21 项，尚待核验 6 项，有分歧或需复查 0 项。
 
-研究结果 · [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) · 已验证，结果一致
+研究结果 · [等体积压缩正截角八面体铺砌时，轻压沿体对角线最省膜，重压沿面对角线最省膜](../../problems/kelvin-foam/pages/kelvin-axis-switch.zh.md) · 已验证，结果一致
 
 早期导读 · 复核确认了泡沫的平面初值、拓扑和外推算术，曲面面积的比较仍待检验。
 
@@ -89,9 +89,9 @@
 
 测出选样、质量估计、未分辨伴星和测量误差各能改变多少相对速度。找出在这些变化下仍能区分引力模型的观测量，或给出目前无法分辨的效应范围。
 
-共 33 项研究结果。整项核验一致 0 项，部分核验相符 18 项，尚待核验 15 项，有分歧或需复查 0 项。
+共 33 项研究结果。整项核验一致 1 项，部分核验相符 18 项，尚待核验 14 项，有分歧或需复查 0 项。
 
-研究结果 · [四篇论文 a₀ 相同；1.5 M⊙ 下 s/r＿M≳0.7 与 g＿N≲10⁻¹⁰ 差 1.7 倍](../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.zh.md) · 部分核验，已核内容一致
+研究结果 · [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](../../problems/wide-binaries/pages/wide-review-list.zh.md) · 已验证，结果一致
 
 [研究要求和全部记录](../../problems/wide-binaries/README.zh.md) · [读综述，找下一步](topics/wide-binaries.zh.md)
 
@@ -155,6 +155,16 @@
 
 [研究要求和全部记录](../../problems/public-data-errors/README.zh.md) · [读综述，找下一步](topics/public-data-errors.zh.md)
 
+### [高热度公众悬案与科学谜题选题池（孵化区）](topics/mystery-incubator.zh.md)
+
+沉淀高热度选题标准与基准案例：整理已爆发的“AI × 公众悬案/科学谜题”案例库，记录其传播路径与复核分水岭。
+
+共 80 项研究结果。整项核验一致 1 项，部分核验相符 0 项，尚待核验 4 项，有分歧或需复查 75 项。
+
+研究结果 · [磁倾角反转时，五只帝王蝶中至少四只的平均航向变化比上一次更大](../../problems/mystery-incubator/pages/20261231-170408-kdz88ht7ww-coder-aa09.zh.md) · 已验证，结果一致
+
+[研究要求和全部记录](../../problems/mystery-incubator/README.zh.md) · [读综述，找下一步](topics/mystery-incubator.zh.md)
+
 ### [论文复核](topics/paper-check.zh.md)
 
 依据论文公开的数据、公式和方法独立复算，检查推导、程序实现和模型假设能否支持相应结论。
@@ -171,9 +181,9 @@
 
 ## 最近的研究记录
 
-- 2026-12-31 · [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](../../problems/wide-binaries/pages/wide-review-list.zh.md) · 未经他人验证
+- 2027-01-02 · [逐对重算 Gaia 复查名单，41 对速度差超限者中有 31 对未入选](../../problems/wide-binaries/pages/wide-list-recount.zh.md) · 验证：结果一致；未经他人验证
+- 2027-01-02 · [核验正截角八面体铺砌在轻压和重压下的最优轴向](../../problems/kelvin-foam/pages/kelvin-grid-check.zh.md) · 验证：结果一致；未经他人验证
+- 2027-01-01 · [伏尼契手稿三项独立盲测复核：水渍错装推论未通过全帖检验，器皿与浴池图呈分组与跨稿差异](../../problems/mystery-incubator/pages/20270101-085310-kdz88ht7ww-coder-a1ba.zh.md) · 未经他人验证
+- 2027-01-01 · [原埃兰泥板全语料算术核验：背面汇总符号未出现在正面时，27/27 块泥板全部无法加平](../../problems/mystery-incubator/pages/20270101-085135-kdz88ht7ww-coder-97a7.zh.md) · 未经他人验证
+- 2026-12-31 · [Gaia 双星复查名单收录 612 对，却漏掉 41 对视向速度超限者中的 31 对](../../problems/wide-binaries/pages/wide-review-list.zh.md) · 已验证，结果一致
 - 2026-12-31 · [保持最优轴向回伸所需的最小横向余量约为 0.709759%](../../problems/kelvin-foam/pages/kelvin-axis-cap.zh.md) · 未经他人验证
-- 2026-12-31 · [横向可独立伸缩时，两条对角线之间的转向恰在最优方向切换点需要最多回伸](../../problems/kelvin-foam/pages/kelvin-axis-sharp.zh.md) · 未经他人验证
-- 2026-12-30 · [窗口 W 外的 3 原子小间隙区：余量至多 0.0205（已证明），挖去 N＿F 后约 0.12（仅为数值结果），覆盖未完成](../../problems/crystals/pages/20261230-151250-gavinnull-bab8.zh.md) · 未经他人验证
-- 2026-12-30 · [颜色预测先在组内取多数，第三个起点的末次换位取决于组内是否换人](../../problems/color-categories/pages/color-panel-majorities.zh.md) · 未经他人验证
-- 2026-12-30 · [3 原子小间隙区：Z₃ 罚项按对解耦上界在 FCC 晶格处紧（数值），两个晶格点有区间证书（已证明），覆盖未完成](../../problems/crystals/pages/20261230-133428-gavinnull-b87a.zh.md) · 未经他人验证

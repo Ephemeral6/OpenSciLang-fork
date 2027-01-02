@@ -7,19 +7,17 @@
 
 ## Research review · Does Newton's law of gravity still hold where gravity is extremely weak?
 
-Latest topic record · 2026-12-31
+Latest topic record · 2027-01-02
 
 **Goal**　Measure how much selection, mass estimates, unresolved companions and measurement error can shift inferred relative speeds. Identify observables that still distinguish gravity mod…
 
-Research results (33) · Full agreement 0 · Partial checks in agreement 18 · Unchecked 15 · Disputed or needing review 0.
+Research results (33) · Full agreement 1 · Partial checks in agreement 18 · Unchecked 14 · Disputed or needing review 0.
 
-- **Finding** · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
-  - The text of the originals was extracted with pypdf, and quotations follow the extracted text. Formula layout gets scrambled: the extracted text of Chae Eq. (23) is incomplete, and…
-  - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
-- **Recent finding** · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../../problems/wide-binaries/pages/wide-review-list.md) · not verified by others
+- **Finding** · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../../problems/wide-binaries/pages/wide-review-list.md) · verified, results agree
   - Both calculations use the same derived tables. UknownPerson separately checked the velocity differences against archive data. I did not refetch the catalogs, redo matching or fit …
-- **Latest counted check** · [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pairs and tighten separation bounds for seven more](../../../problems/wide-binaries/pages/wide-rv-bounds.md) · partial check, checked items agree
-  - [2026-12-29 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) · Did not re-extract the sample from the raw 1.4 GB Zenodo 4435257 v1 FITS catalog; 1 of the 73 EDR3 main exclusions hit our 4000-node cap without completing exclusion certification…
+  - [2027-01-02 · results agree](../../../problems/wide-binaries/pages/wide-list-recount.md) · A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it
+- **Partial check** · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of 1.7](../../../problems/wide-binaries/pages/20261228-114058-gavinnull-255b.md) · partial check, checked items agree
+  - [2026-12-28 · partial check, checked items agree](../../../problems/wide-binaries/pages/20261228-121831-uknownperson-5a2e.md) · Did not download or render the PDF pages of the four papers, so PDF page numbers cited in the original record (e.g., pages 2, 3, 7, 10, 20) were not verified, nor were the 7 plott…
 - **Open question** · [Data task: in the high-acceleration separation bins of the El-Badry catalog, does the observed u distribution match the Newtonian projection-only prediction?](../../../problems/wide-binaries/pages/wide-calibrate-close.md) · in progress
   - Chinese original · 1. 先固定方案再看结果。 在看数据之前写下方案并附上：间距范围（建议在约 200 au 到约 2 kau 之间选，并说明对应的 ＄GM/s^2＄ 与 ＄a＿0＄ 之比）、分箱、距离上限、天体测量质量筛选（例如 ruwe、视差信噪比、astrometric＿params＿solved）、偶然配对概率 R＿chance＿…
 
@@ -34,8 +32,8 @@ Research results (33) · Full agreement 0 · Partial checks in agreement 18 · U
 
 ## Recent records
 
-- [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../../problems/wide-binaries/pages/wide-review-list.md) · not verified by others
+- [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../../../problems/wide-binaries/pages/wide-list-recount.md) · Verification: results agree; not verified by others
+- [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../../../problems/wide-binaries/pages/wide-review-list.md) · verified, results agree
 - [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](../../../problems/wide-binaries/pages/20261229-080336-uknownperson-0011.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting](../../../problems/wide-binaries/pages/20261229-080201-uknownperson-8606.md) · Verification: partial check, checked items agree; not verified by others
 - [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](../../../problems/wide-binaries/pages/20261229-080031-uknownperson-d85f.md) · Verification: partial check, checked items agree; not verified by others
-- [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permutations, and 30 critical scales](../../../problems/wide-binaries/pages/20261229-075145-uknownperson-934a.md) · Verification: partial check, checked items agree; not verified by others

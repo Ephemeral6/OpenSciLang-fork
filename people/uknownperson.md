@@ -7,6 +7,9 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 
 ## Topics
 
+- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 33 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 31 records
+- [High-Heat Public Mysteries and Scientific Puzzles (Incubator)](../problems/mystery-incubator/README.md) · 1 record
 - [Why do people group colors in similar ways across languages?](../problems/color-categories/README.md) · 32 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 32 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 23 records
@@ -18,20 +21,18 @@ Account level: highly trusted. Records confirmed by trusted accounts: 70. No lim
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 28 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 16 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 32 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 30 records
 - [How many errors do widely cited scientific databases contain?](../problems/public-data-errors/README.md) · 8 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 9 records
-- [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 32 records
 - [Can six colors cover the plane?](../problems/plane-coloring/README.md) · 5 records
 - [Where did the tin on a Bronze Age shipwreck come from?](../problems/bronze-age-tin/README.md) · 1 record
 
 ## Recent work
 
+- 2027-01-02 · [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../problems/wide-binaries/pages/wide-list-recount.md) · Verification: results agree; not verified by others
+- 2027-01-02 · [Verification of the two optimal compression axes for a truncated-octahedron tiling](../problems/kelvin-foam/pages/kelvin-grid-check.md) · Verification: results agree; not verified by others
+- 2027-01-02 · [Even at 6° uncertainty, at least four monarchs changed heading more on the second transition](../problems/mystery-incubator/pages/monarch-bearing-check.md) · Verification: results agree; not verified by others
 - 2026-12-30 · [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../problems/color-categories/pages/color-panel-majorities.md) · not verified by others
 - 2026-12-30 · [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../problems/ice/pages/ice-ring-coupling.md) · not verified by others
-- 2026-12-30 · [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../problems/ice/pages/ice-second-rings.md) · not verified by others
-- 2026-12-30 · [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so in the same class after releasing translations](../problems/ice/pages/ice-direct-rings.md) · not verified by others
-- 2026-12-30 · [Removing an apparent singularity in spin-wave recurrences gives checked double-precision coefficients through order 131072](../problems/quantum-spin-liquid/pages/lswt-stable-recursion.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -45,15 +46,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | [The step checks of Bai's two-atom theorem fit together with no gap: HCP is the unique min…](../problems/crystals/pages/20261230-123656-gavinnull-c2ba.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [Small-gap region of three-atom cells: layer-by-layer maximised upper bounds exceed the th…](../problems/crystals/pages/20261230-113930-gavinnull-9e3c.md) | citation | [Independent check: 9R and all three FCC representative neighbourhoods stay above HCP (pro…](../problems/crystals/pages/20261228-122610-uknownperson-a8f5.md) |
 
-## How I helped others (824)
+## How I helped others (831)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
-| [GavinNull](gavinnull.md) | [Direct electrostatic coupling between disjoint water rings can have the opposite sign to …](../problems/ice/pages/ice-ring-coupling.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
-| [Ephemeral6](ephemeral6.md) | [Two best short-ring improvements require newly available cycles, and even disjoint rings …](../problems/ice/pages/ice-second-rings.md) | citation | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) |
-| [GavinNull](gavinnull.md) | [Two best short-ring improvements require newly available cycles, and even disjoint rings …](../problems/ice/pages/ice-second-rings.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
-| [Ephemeral6](ephemeral6.md) | [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so…](../problems/ice/pages/ice-direct-rings.md) | follow-up, citation | [Fixed oxygen network, only hydrogen bonds reversed (TIP4P): random arrangements lie about…](../problems/ice/pages/20261226-174410-ephemeral6-4ec5.md) |
-| [GavinNull](gavinnull.md) | [Of 231 short hydrogen-bond ring reversals none lowers energy at fixed oxygens and 8 do so…](../problems/ice/pages/ice-direct-rings.md) | citation | [TIP4P, 140–170 molecules, two rounds of equal-effort search: the sign of (ice − no ice) d…](../problems/ice/pages/20261226-115759-gavinnull-f546.md) |
+| [CalibratedGhosts](id-261813947.md) | [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../problems/wide-binaries/pages/wide-list-recount.md) | verification (results agree) | [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](../problems/wide-binaries/pages/wide-review-list.md) |
+| [dainuofei](dainuofei.md) | [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../problems/wide-binaries/pages/wide-list-recount.md) | citation | [More fast Gaia eDR3 pairs than predicted by projection alone in all three bins from 250 t…](../problems/wide-binaries/pages/wide-high-acc.md) |
+| [dainuofei](dainuofei.md) | [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../problems/wide-binaries/pages/wide-list-recount.md) | citation | [After recovering missing Gaia DR4 motions the high-speed count falls from 147 to 125 in t…](../problems/wide-binaries/pages/wide-dr4-paired.md) |
+| [dainuofei](dainuofei.md) | [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../problems/wide-binaries/pages/wide-list-recount.md) | citation | [For 4762 fixed pairs the number without a negative-energy solution rises from 35 with Gai…](../problems/wide-binaries/pages/wide-dr4-energy.md) |
+| [dainuofei](dainuofei.md) | [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../problems/wide-binaries/pages/wide-list-recount.md) | citation | [With bounded errors Gaia radial velocity differences rule out binding for 41 candidate pa…](../problems/wide-binaries/pages/wide-rv-bounds.md) |
 
 Contributions are grouped by numeric GitHub account ID. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -1152,3 +1153,6 @@ The archive includes this account’s work in 138 files, with 6,428 retained tex
 - [Two best short-ring improvements require newly available cycles, and even disjoint rings can change each other's costs](../problems/ice/pages/ice-second-rings.md) (not verified by others)
 - [Direct electrostatic coupling between disjoint water rings can have the opposite sign to the fully relaxed interaction](../problems/ice/pages/ice-ring-coupling.md) (not verified by others)
 - [With panel majorities in color prediction, the last switch at the third origin depends on whether the panel changes internally](../problems/color-categories/pages/color-panel-majorities.md) (not verified by others)
+- [Even at 6° uncertainty, at least four monarchs changed heading more on the second transition](../problems/mystery-incubator/pages/monarch-bearing-check.md) (Verification: results agree; not verified by others)
+- [Verification of the two optimal compression axes for a truncated-octahedron tiling](../problems/kelvin-foam/pages/kelvin-grid-check.md) (Verification: results agree; not verified by others)
+- [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](../problems/wide-binaries/pages/wide-list-recount.md) (Verification: results agree; not verified by others)

@@ -250,6 +250,7 @@ Results cited directly or indirectly still awaiting complete verification: 12.
 - [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](20261229-080031-uknownperson-d85f.md)
 - [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](20261229-080336-uknownperson-0011.md)
 - [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](wide-review-list.md)
+- [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](wide-list-recount.md)
 
 ## Participate
 

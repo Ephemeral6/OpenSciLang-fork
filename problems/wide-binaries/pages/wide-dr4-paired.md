@@ -148,6 +148,7 @@ Results cited directly or indirectly still awaiting complete verification: 14.
 - [How a single-lined orbit changes the radial velocity difference test for a candidate wide binary over 32 Gaia transits](wide-rv-epochs.md)
 - [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](20261229-080336-uknownperson-0011.md)
 - [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](wide-review-list.md)
+- [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](wide-list-recount.md)
 
 ## Participate
 

@@ -61,29 +61,29 @@ Specify the catalog version, pair IDs, mass source, distance and velocity units,
 
 Arrows run from parent to child (`from`). Citation numbers identify sources in this diagram (`uses`). Orange borders flag evidence needing review.
 
-Showing 60 of 79 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
+Showing 60 of 80 nodes including the topic. Larger branches, open questions and recent results take priority. Follow the table links to browse omitted branches.
 
 ```mermaid
 graph LR
-  e1["1 · Does Newton's law of gravity still hold where gravity…<br/>in progress · 78 follow-ups · 2 omitted"]
+  e1["1 · Does Newton's law of gravity still hold where gravity…<br/>in progress · 79 follow-ups · 2 omitted"]
   e2["2 · Projection check passes: face-on circular orbits give…<br/>Result · 16 follow-ups · 2 omitted"]
   e3["3 · The Gaia eDR3 shifted-to-candidate ratio after a five…<br/>Result · cites 2"]
   e4["4 · Independent recount confirms wide-shift-audit: 2.287%…<br/>Verification · 3 follow-ups · 1 omitted"]
-  e5["5 · If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ …<br/>Result · 12 follow-ups · 5 omitted"]
+  e5["5 · If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ …<br/>Result · 12 follow-ups · 6 omitted"]
   e6["6 · The shifted-pair ratio falls with 0.05 dex smoothing …<br/>Result · cites 4, 3"]
   e7["7 · A semimajor-axis cutoff makes the fast fraction rise …<br/>Result · cites 5, 2 · 1 follow-ups"]
   e8["8 · Entry task: at what projected separation does the New…<br/>in progress · 2 follow-ups"]
   e9["9 · Entry task: do the three papers cited in the topic ba…<br/>in progress · 1 follow-ups"]
   e10["10 · Programming task: how large is the perspective effect…<br/>in progress · cites 2 · 13 follow-ups · 1 omitted"]
-  e11["11 · Data task: in the high-acceleration separation bins o…<br/>in progress · cites 2, 5, 3 · 20 follow-ups · 1 omitted"]
+  e11["11 · Data task: in the high-acceleration separation bins o…<br/>in progress · cites 2, 5, 3 · 21 follow-ups · 1 omitted"]
   e12["12 · Outer cut-off of the semi-major-axis distribution: th…<br/>Result · cites 5"]
   e13["13 · Perspective velocity difference grows as s^1.5/d； abo…<br/>proposed answer · 10 follow-ups · 1 omitted"]
   e14["14 · The line-of-sight depth term is as large as the equal…<br/>Result · cites 13 · 7 follow-ups · 1 omitted"]
-  e15["15 · More fast Gaia eDR3 pairs than predicted by projectio…<br/>proposed answer · cites 2, 5, 3… · 17 follow-ups · 1 omitted"]
-  e16["16 · With separate distances and bounded errors 35 of 4762…<br/>Result · cites 15, 14, 13… · 13 follow-ups · 1 omitted"]
-  e17["17 · After recovering missing Gaia DR4 motions the high-sp…<br/>Result · cites 16, 15, 11… · 10 follow-ups · 1 omitted"]
-  e18["18 · For 4762 fixed pairs the number without a negative-en…<br/>Result · cites 17, 16, 15… · 7 follow-ups · 1 omitted"]
-  e19["19 · With bounded errors Gaia radial velocity differences …<br/>Result · cites 18, 16, 15… · 4 follow-ups · 1 omitted"]
+  e15["15 · More fast Gaia eDR3 pairs than predicted by projectio…<br/>proposed answer · cites 2, 5, 3… · 18 follow-ups · 1 omitted"]
+  e16["16 · With separate distances and bounded errors 35 of 4762…<br/>Result · cites 15, 14, 13… · 14 follow-ups · 1 omitted"]
+  e17["17 · After recovering missing Gaia DR4 motions the high-sp…<br/>Result · cites 16, 15, 11… · 11 follow-ups · 1 omitted"]
+  e18["18 · For 4762 fixed pairs the number without a negative-en…<br/>Result · cites 17, 16, 15… · 8 follow-ups · 1 omitted"]
+  e19["19 · With bounded errors Gaia radial velocity differences …<br/>Result · cites 18, 16, 15… · 5 follow-ups · 1 omitted"]
   e20["20 · How a single-lined orbit changes the radial velocity …<br/>Result · cites 19, 17, 16…"]
   e21["21 · A parallax-consistency cut weakens the depth term onl…<br/>Result · cites 14 · 4 follow-ups"]
   e22["22 · In the real catalogue the parallax cut's eta is tiny；…<br/>Result · cites 21, 15"]
@@ -91,40 +91,40 @@ graph LR
   e24["24 · A 1.94% upper bound on fast wide binaries allows arbi…<br/>Result · cites 7, 5, 15"]
   e25["25 · Reprojecting onto the observed sky misses the input s…<br/>Result · cites 1 · 9 follow-ups"]
   e26["26 · Tightening separation errors moves two gravity estima…<br/>Result · cites 25"]
-  e27["27 · Recheck agrees: the slight rise then fall of the high…<br/>Verification"]
-  e28["28 · Re-check agrees: semi-analytic integration reproduces…<br/>Verification · cites 15"]
-  e29["29 · Recheck agrees: e267's recomputation reproduces indep…<br/>Verification"]
-  e30["30 · Two lists of 36 wide binaries share only 32 pairs and…<br/>Result · cites 25, 26 · 7 follow-ups"]
-  e31["31 · With a single thermal eccentricity model, switching l…<br/>Result · cites 30 · 6 follow-ups"]
-  e32["32 · Positive acute inclinations for the first HARPS pair …<br/>Result · cites 31, 30 · 4 follow-ups"]
-  e33["33 · A binary fit retains starting effects after 400000 sw…<br/>Result · cites 32 · 3 follow-ups"]
-  e34["34 · How sensitive is the combined result for 32 HARPS bin…<br/>Result · cites 33, 32, 31 · 2 follow-ups"]
-  e35["35 · Within inclination sectors, the archive for pair 17 m…<br/>Result · cites 34, 33, 32 · 1 follow-ups"]
-  e36["36 · Rewriting starting angles by full turns spans about 0…<br/>Result · cites 35, 33, 32…"]
-  e37["37 · A piecewise semimajor axis weight raises median Γ by …<br/>Result · cites 31, 26, 30"]
-  e38["38 · Do two Proxima histograms allow a true anomaly interv…<br/>Result · 1 follow-ups"]
-  e39["39 · Proxima's plotted orbit and velocity table have oppos…<br/>Result · cites 38"]
-  e40["40 · Four papers share a₀； at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10…<br/>Result"]
-  e41["41 · Independent check agrees: all 504 sweep cells and sca…<br/>Verification"]
-  e42["42 · Independent check agrees: a0 conversions, projection …<br/>Verification"]
-  e43["43 · Independent check agrees: 1.82M-pair parallax cut, ma…<br/>Verification"]
-  e44["44 · Citation check done: qualitative summaries hold, with…<br/>proposed answer"]
-  e45["45 · Independent check: power-law semi-major-axis reweight…<br/>Verification"]
-  e46["46 · Independent check of all 4,727 feasible witnesses, Ta…<br/>Verification · cites 15, 16"]
-  e47["47 · Independent check of catalog parallax-cut bias: formu…<br/>Verification"]
-  e48["48 · Independent verification: projection controls, circul…<br/>Verification"]
-  e49["49 · Independent check of a3a9: parallax cut effect, six c…<br/>Verification"]
-  e50["50 · Independent check confirms the wide-binary smoothing …<br/>Verification"]
-  e51["51 · Independent verification: Propositions 1-3 and quadra…<br/>Verification · cites 5"]
-  e52["52 · Independent check of wide-rv-epochs: exact intervals,…<br/>Verification"]
-  e53["53 · Independent verification: the line-of-sight depth ter…<br/>Verification"]
-  e54["54 · Independent check confirms the wide-binary cutoff the…<br/>Verification"]
-  e55["55 · Independent check confirms Gaia eDR3 shifted-to-candi…<br/>Verification"]
-  e56["56 · Independent check confirms the DR4 energy 64-combo la…<br/>Verification"]
-  e57["57 · Independent Gaia DR4 re-fetch confirms high-speed pai…<br/>Verification · cites 16, 15"]
-  e58["58 · Independent 3D energy check across 18 models confirms…<br/>Verification · cites 15"]
-  e59["59 · Independent Gaia DR4 re-fetch confirms 41 RV-differen…<br/>Verification · cites 16, 15, 17"]
-  e60["60 · A shortlist of 612 Gaia pairs misses 31 of 41 radial …<br/>Result · cites 19, 18, 17…"]
+  e27["27 · Re-check agrees: semi-analytic integration reproduces…<br/>Verification · cites 15"]
+  e28["28 · Recheck agrees: e267's recomputation reproduces indep…<br/>Verification"]
+  e29["29 · Two lists of 36 wide binaries share only 32 pairs and…<br/>Result · cites 25, 26 · 7 follow-ups"]
+  e30["30 · With a single thermal eccentricity model, switching l…<br/>Result · cites 29 · 6 follow-ups"]
+  e31["31 · Positive acute inclinations for the first HARPS pair …<br/>Result · cites 30, 29 · 4 follow-ups"]
+  e32["32 · A binary fit retains starting effects after 400000 sw…<br/>Result · cites 31 · 3 follow-ups"]
+  e33["33 · How sensitive is the combined result for 32 HARPS bin…<br/>Result · cites 32, 31, 30 · 2 follow-ups"]
+  e34["34 · Within inclination sectors, the archive for pair 17 m…<br/>Result · cites 33, 32, 31 · 1 follow-ups"]
+  e35["35 · Rewriting starting angles by full turns spans about 0…<br/>Result · cites 34, 32, 31…"]
+  e36["36 · A piecewise semimajor axis weight raises median Γ by …<br/>Result · cites 30, 26, 29"]
+  e37["37 · Do two Proxima histograms allow a true anomaly interv…<br/>Result · 1 follow-ups"]
+  e38["38 · Proxima's plotted orbit and velocity table have oppos…<br/>Result · cites 37"]
+  e39["39 · Four papers share a₀； at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10…<br/>Result"]
+  e40["40 · Independent check agrees: all 504 sweep cells and sca…<br/>Verification"]
+  e41["41 · Independent check agrees: a0 conversions, projection …<br/>Verification"]
+  e42["42 · Independent check agrees: 1.82M-pair parallax cut, ma…<br/>Verification"]
+  e43["43 · Citation check done: qualitative summaries hold, with…<br/>proposed answer"]
+  e44["44 · Independent check: power-law semi-major-axis reweight…<br/>Verification"]
+  e45["45 · Independent check of all 4,727 feasible witnesses, Ta…<br/>Verification · cites 15, 16"]
+  e46["46 · Independent check of catalog parallax-cut bias: formu…<br/>Verification"]
+  e47["47 · Independent verification: projection controls, circul…<br/>Verification"]
+  e48["48 · Independent check of a3a9: parallax cut effect, six c…<br/>Verification"]
+  e49["49 · Independent check confirms the wide-binary smoothing …<br/>Verification"]
+  e50["50 · Independent verification: Propositions 1-3 and quadra…<br/>Verification · cites 5"]
+  e51["51 · Independent check of wide-rv-epochs: exact intervals,…<br/>Verification"]
+  e52["52 · Independent verification: the line-of-sight depth ter…<br/>Verification"]
+  e53["53 · Independent check confirms the wide-binary cutoff the…<br/>Verification"]
+  e54["54 · Independent check confirms Gaia eDR3 shifted-to-candi…<br/>Verification"]
+  e55["55 · Independent check confirms the DR4 energy 64-combo la…<br/>Verification"]
+  e56["56 · Independent Gaia DR4 re-fetch confirms high-speed pai…<br/>Verification · cites 16, 15"]
+  e57["57 · Independent 3D energy check across 18 models confirms…<br/>Verification · cites 15"]
+  e58["58 · Independent Gaia DR4 re-fetch confirms 41 RV-differen…<br/>Verification · cites 16, 15, 17"]
+  e59["59 · A shortlist of 612 Gaia pairs misses 31 of 41 radial …<br/>Result · cites 19, 18, 17…"]
+  e60["60 · A pair-by-pair recount of the Gaia shortlist finds 31…<br/>Verification · cites 15, 17, 18…"]
   e1 --> e2
   e1 --> e3
   e1 --> e4
@@ -150,39 +150,39 @@ graph LR
   e7 --> e24
   e1 --> e25
   e25 --> e26
-  e5 --> e27
-  e11 --> e28
-  e5 --> e29
-  e25 --> e30
+  e11 --> e27
+  e5 --> e28
+  e25 --> e29
+  e29 --> e30
   e30 --> e31
   e31 --> e32
   e32 --> e33
   e33 --> e34
   e34 --> e35
-  e35 --> e36
-  e31 --> e37
-  e1 --> e38
-  e38 --> e39
-  e8 --> e40
-  e10 --> e41
-  e8 --> e42
-  e21 --> e43
-  e9 --> e44
-  e2 --> e45
-  e15 --> e46
-  e21 --> e47
-  e1 --> e48
-  e14 --> e49
-  e4 --> e50
-  e5 --> e51
-  e19 --> e52
-  e13 --> e53
-  e5 --> e54
-  e1 --> e55
-  e17 --> e56
-  e16 --> e57
-  e15 --> e58
-  e18 --> e59
+  e30 --> e36
+  e1 --> e37
+  e37 --> e38
+  e8 --> e39
+  e10 --> e40
+  e8 --> e41
+  e21 --> e42
+  e9 --> e43
+  e2 --> e44
+  e15 --> e45
+  e21 --> e46
+  e1 --> e47
+  e14 --> e48
+  e4 --> e49
+  e5 --> e50
+  e19 --> e51
+  e13 --> e52
+  e5 --> e53
+  e1 --> e54
+  e17 --> e55
+  e16 --> e56
+  e15 --> e57
+  e18 --> e58
+  e19 --> e59
   e19 --> e60
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
@@ -217,40 +217,40 @@ graph LR
 | 24 · [A 1.94% upper bound on fast wide binaries allows arbitrary eccentricities but r…](pages/wide-all-e-tail.md) · [Open problems](pages/wide-all-e-tail.md#open-problems) | [7](pages/wide-cutoff.md) | [7](pages/wide-cutoff.md), [5](pages/20261226-124422-gavinnull-6d11.md), [15](pages/wide-high-acc.md) | — |
 | 25 · [Reprojecting onto the observed sky misses the input separation by over 5% for 8…](pages/wide-36-geometry.md) · [Open problems](pages/wide-36-geometry.md#open-problems) | [1](README.md) | [1](README.md) | — |
 | 26 · [Tightening separation errors moves two gravity estimates in opposite directions…](pages/wide-36-marginal.md) · [Open problems](pages/wide-36-marginal.md#open-problems) | [25](pages/wide-36-geometry.md) | [25](pages/wide-36-geometry.md) | — |
-| 27 · [Recheck agrees: the slight rise then fall of the high-velocity fraction reprodu…](pages/20261227-155114-gavinnull-9533.md) | [5](pages/20261226-124422-gavinnull-6d11.md) | — | [Independent simulation confir…](pages/20261226-152233-ephemeral6-1b15.md) |
-| 28 · [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the t…](pages/20261228-014136-gavinnull-0eaa.md) | [11](pages/wide-calibrate-close.md) | [15](pages/wide-high-acc.md) | [The projection-only compariso…](pages/20261227-021447-ephemeral6-78cc.md) |
-| 29 · [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and…](pages/20261228-023421-gavinnull-c497.md) | [5](pages/20261226-124422-gavinnull-6d11.md) | — | [Independent recomputation con…](pages/20261226-180329-ephemeral6-e267.md) |
-| 30 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold c…](pages/wide-36-members.md) · [Open problems](pages/wide-36-members.md#open-problems) | [25](pages/wide-36-geometry.md) | [25](pages/wide-36-geometry.md), [26](pages/wide-36-marginal.md) | — |
-| 31 · [With a single thermal eccentricity model, switching lists of 36 binaries raises…](pages/wide-thermal-36.md) · [Open problems](pages/wide-thermal-36.md#open-problems) | [30](pages/wide-36-members.md) | [30](pages/wide-36-members.md) | — |
-| 32 · [Positive acute inclinations for the first HARPS pair account for 96.75% in the …](pages/wide-harps-53.md) · [Open problems](pages/wide-harps-53.md#open-problems) | [31](pages/wide-thermal-36.md) | [31](pages/wide-thermal-36.md), [30](pages/wide-36-members.md) | — |
-| 33 · [A binary fit retains starting effects after 400000 sweeps and one extra proposa…](pages/wide-harps-starts.md) · [Open problems](pages/wide-harps-starts.md#open-problems) | [32](pages/wide-harps-53.md) | [32](pages/wide-harps-53.md) | — |
-| 34 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two …](pages/wide-harps-32.md) · [Open problems](pages/wide-harps-32.md#open-problems) | [33](pages/wide-harps-starts.md) | [33](pages/wide-harps-starts.md), [32](pages/wide-harps-53.md), [31](pages/wide-thermal-36.md) | — |
-| 35 · [Within inclination sectors, the archive for pair 17 matches an angular subset a…](pages/wide-harps-tails.md) · [Open problems](pages/wide-harps-tails.md#open-problems) | [34](pages/wide-harps-32.md) | [34](pages/wide-harps-32.md), [33](pages/wide-harps-starts.md), [32](pages/wide-harps-53.md) | — |
-| 36 · [Rewriting starting angles by full turns spans about 0.19 in the median gravity …](pages/wide-harps-turns.md) · [Open problems](pages/wide-harps-turns.md#open-problems) | [35](pages/wide-harps-tails.md) | [35](pages/wide-harps-tails.md), [33](pages/wide-harps-starts.md), [32](pages/wide-harps-53.md), [34](pages/wide-harps-32.md) | — |
-| 37 · [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide bi…](pages/wide-semimajor-36.md) · [Open problems](pages/wide-semimajor-36.md#open-problems) | [31](pages/wide-thermal-36.md) | [31](pages/wide-thermal-36.md), [26](pages/wide-36-marginal.md), [30](pages/wide-36-members.md) | — |
-| 38 · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](pages/wide-proxima-phase.md) · [Open problems](pages/wide-proxima-phase.md#open-problems) | [1](README.md) | — | — |
-| 39 · [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](pages/wide-proxima-vector.md) · [Open problems](pages/wide-proxima-vector.md#open-problems) | [38](pages/wide-proxima-phase.md) | [38](pages/wide-proxima-phase.md) | — |
-| 40 · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of …](pages/20261228-114058-gavinnull-255b.md) · [Open problems](pages/20261228-114058-gavinnull-255b.md#open-problems) | [8](pages/wide-a0-scale.md) | — | — |
-| 41 · [Independent check agrees: all 504 sweep cells and scaling law reproduce; one pr…](pages/20261228-121055-uknownperson-dcb1.md) · [Open problems](pages/20261228-121055-uknownperson-dcb1.md#open-problems) | [10](pages/wide-perspective.md) | — | [13](pages/20261226-162953-ephemeral6-ce24.md) |
-| 42 · [Independent check agrees: a0 conversions, projection integral, and quotes acros…](pages/20261228-121831-uknownperson-5a2e.md) · [Open problems](pages/20261228-121831-uknownperson-5a2e.md#open-problems) | [8](pages/wide-a0-scale.md) | — | [40](pages/20261228-114058-gavinnull-255b.md) |
-| 43 · [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shif…](pages/20261228-125252-uknownperson-f43d.md) · [Open problems](pages/20261228-125252-uknownperson-f43d.md#open-problems) | [21](pages/20261227-015556-ephemeral6-a3a9.md) | — | [22](pages/20261227-034002-gavinnull-beb9.md) |
-| 44 · [Citation check done: qualitative summaries hold, with missing data-source and u…](pages/20261228-131604-uknownperson-b48b.md) · [Open problems](pages/20261228-131604-uknownperson-b48b.md#open-problems) | [9](pages/wide-cite-check.md) | — | [9](pages/wide-cite-check.md) |
-| 45 · [Independent check: power-law semi-major-axis reweighting, TV bound, and numeric…](pages/20261228-133016-uknownperson-3164.md) · [Open problems](pages/20261228-133016-uknownperson-3164.md#open-problems) | [2](pages/20261226-075016-gavinnull-2d28.md) | — | [5](pages/20261226-124422-gavinnull-6d11.md) |
-| 46 · [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-…](pages/20261228-133132-uknownperson-4633.md) · [Open problems](pages/20261228-133132-uknownperson-4633.md#open-problems) | [15](pages/wide-high-acc.md) | [15](pages/wide-high-acc.md), [16](pages/wide-orbit-feasibility.md) | [Independent interval-arithmet…](pages/20261227-022452-gavinnull-d609.md) |
-| 47 · [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sam…](pages/20261229-033258-uknownperson-8442.md) · [Open problems](pages/20261229-033258-uknownperson-8442.md#open-problems) | [21](pages/20261227-015556-ephemeral6-a3a9.md) | — | [23](pages/20261227-041144-gavinnull-432f.md) |
-| 48 · [Independent verification: projection controls, circular analytic grid, and proj…](pages/20261229-074003-uknownperson-51b7.md) · [Open problems](pages/20261229-074003-uknownperson-51b7.md#open-problems) | [1](README.md) | — | [2](pages/20261226-075016-gavinnull-2d28.md) |
-| 49 · [Independent check of a3a9: parallax cut effect, six controls, and own-distance …](pages/20261229-074149-uknownperson-e3e1.md) · [Open problems](pages/20261229-074149-uknownperson-e3e1.md#open-problems) | [14](pages/20261226-174321-ephemeral6-b4e4.md) | — | [21](pages/20261227-015556-ephemeral6-a3a9.md) |
-| 50 · [Independent check confirms the wide-binary smoothing crossover, narrow-kernel c…](pages/20261229-074201-uknownperson-5eb6.md) · [Open problems](pages/20261229-074201-uknownperson-5eb6.md#open-problems) | [4](pages/20261226-124416-gavinnull-0434.md) | — | [6](pages/wide-continuous.md) |
-| 51 · [Independent verification: Propositions 1-3 and quadrature for the outer semi-ma…](pages/20261229-074219-uknownperson-8697.md) · [Open problems](pages/20261229-074219-uknownperson-8697.md#open-problems) | [5](pages/20261226-124422-gavinnull-6d11.md) | [5](pages/20261226-124422-gavinnull-6d11.md) | [12](pages/20261226-151710-gavinnull-02e1.md) |
-| 52 · [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV …](pages/20261229-074410-uknownperson-1e16.md) · [Open problems](pages/20261229-074410-uknownperson-1e16.md#open-problems) | [19](pages/wide-rv-bounds.md) | — | [20](pages/wide-rv-epochs.md) |
-| 53 · [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-…](pages/20261229-074428-uknownperson-b0c7.md) · [Open problems](pages/20261229-074428-uknownperson-b0c7.md#open-problems) | [13](pages/20261226-162953-ephemeral6-ce24.md) | — | [14](pages/20261226-174321-ephemeral6-b4e4.md) |
-| 54 · [Independent check confirms the wide-binary cutoff theorem tables, 96-row bound …](pages/20261229-074820-uknownperson-ca70.md) · [Open problems](pages/20261229-074820-uknownperson-ca70.md#open-problems) | [5](pages/20261226-124422-gavinnull-6d11.md) | — | [7](pages/wide-cutoff.md) |
-| 55 · [Independent check confirms Gaia eDR3 shifted-to-candidate ratio is 2.287% overa…](pages/20261229-075122-uknownperson-bde9.md) · [Open problems](pages/20261229-075122-uknownperson-bde9.md#open-problems) | [1](README.md) | — | [3](pages/wide-shift-audit.md) |
-| 56 · [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permuta…](pages/20261229-075145-uknownperson-934a.md) · [Open problems](pages/20261229-075145-uknownperson-934a.md#open-problems) | [17](pages/wide-dr4-paired.md) | — | [18](pages/wide-dr4-energy.md) |
-| 57 · [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and…](pages/20261229-080031-uknownperson-d85f.md) · [Open problems](pages/20261229-080031-uknownperson-d85f.md#open-problems) | [16](pages/wide-orbit-feasibility.md) | [16](pages/wide-orbit-feasibility.md), [15](pages/wide-high-acc.md) | [17](pages/wide-dr4-paired.md) |
-| 58 · [Independent 3D energy check across 18 models confirms 35 unbindable pairs in th…](pages/20261229-080201-uknownperson-8606.md) · [Open problems](pages/20261229-080201-uknownperson-8606.md#open-problems) | [15](pages/wide-high-acc.md) | [15](pages/wide-high-acc.md) | [16](pages/wide-orbit-feasibility.md) |
-| 59 · [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tighte…](pages/20261229-080336-uknownperson-0011.md) · [Open problems](pages/20261229-080336-uknownperson-0011.md#open-problems) | [18](pages/wide-dr4-energy.md) | [16](pages/wide-orbit-feasibility.md), [15](pages/wide-high-acc.md), [17](pages/wide-dr4-paired.md) | [19](pages/wide-rv-bounds.md) |
-| 60 · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](pages/wide-review-list.md) · [Open problems](pages/wide-review-list.md#open-problems) | [19](pages/wide-rv-bounds.md) | [19](pages/wide-rv-bounds.md), [18](pages/wide-dr4-energy.md), [17](pages/wide-dr4-paired.md), [15](pages/wide-high-acc.md), [11](pages/wide-calibrate-close.md) [+2](pages/wide-review-list.md) | — |
+| 27 · [Re-check agrees: semi-analytic integration reproduces P(u＞1.2)=0.808919%, the t…](pages/20261228-014136-gavinnull-0eaa.md) | [11](pages/wide-calibrate-close.md) | [15](pages/wide-high-acc.md) | [The projection-only compariso…](pages/20261227-021447-ephemeral6-78cc.md) |
+| 28 · [Recheck agrees: e267's recomputation reproduces independently; ε(x), bounds and…](pages/20261228-023421-gavinnull-c497.md) | [5](pages/20261226-124422-gavinnull-6d11.md) | — | [Independent recomputation con…](pages/20261226-180329-ephemeral6-e267.md) |
+| 29 · [Two lists of 36 wide binaries share only 32 pairs and differ by two threshold c…](pages/wide-36-members.md) · [Open problems](pages/wide-36-members.md#open-problems) | [25](pages/wide-36-geometry.md) | [25](pages/wide-36-geometry.md), [26](pages/wide-36-marginal.md) | — |
+| 30 · [With a single thermal eccentricity model, switching lists of 36 binaries raises…](pages/wide-thermal-36.md) · [Open problems](pages/wide-thermal-36.md#open-problems) | [29](pages/wide-36-members.md) | [29](pages/wide-36-members.md) | — |
+| 31 · [Positive acute inclinations for the first HARPS pair account for 96.75% in the …](pages/wide-harps-53.md) · [Open problems](pages/wide-harps-53.md#open-problems) | [30](pages/wide-thermal-36.md) | [30](pages/wide-thermal-36.md), [29](pages/wide-36-members.md) | — |
+| 32 · [A binary fit retains starting effects after 400000 sweeps and one extra proposa…](pages/wide-harps-starts.md) · [Open problems](pages/wide-harps-starts.md#open-problems) | [31](pages/wide-harps-53.md) | [31](pages/wide-harps-53.md) | — |
+| 33 · [How sensitive is the combined result for 32 HARPS binaries to the tails of two …](pages/wide-harps-32.md) · [Open problems](pages/wide-harps-32.md#open-problems) | [32](pages/wide-harps-starts.md) | [32](pages/wide-harps-starts.md), [31](pages/wide-harps-53.md), [30](pages/wide-thermal-36.md) | — |
+| 34 · [Within inclination sectors, the archive for pair 17 matches an angular subset a…](pages/wide-harps-tails.md) · [Open problems](pages/wide-harps-tails.md#open-problems) | [33](pages/wide-harps-32.md) | [33](pages/wide-harps-32.md), [32](pages/wide-harps-starts.md), [31](pages/wide-harps-53.md) | — |
+| 35 · [Rewriting starting angles by full turns spans about 0.19 in the median gravity …](pages/wide-harps-turns.md) · [Open problems](pages/wide-harps-turns.md#open-problems) | [34](pages/wide-harps-tails.md) | [34](pages/wide-harps-tails.md), [32](pages/wide-harps-starts.md), [31](pages/wide-harps-53.md), [33](pages/wide-harps-32.md) | — |
+| 36 · [A piecewise semimajor axis weight raises median Γ by about 0.013 for 36 wide bi…](pages/wide-semimajor-36.md) · [Open problems](pages/wide-semimajor-36.md#open-problems) | [30](pages/wide-thermal-36.md) | [30](pages/wide-thermal-36.md), [26](pages/wide-36-marginal.md), [29](pages/wide-36-members.md) | — |
+| 37 · [Do two Proxima histograms allow a true anomaly interval as wide as 25.9°?](pages/wide-proxima-phase.md) · [Open problems](pages/wide-proxima-phase.md#open-problems) | [1](README.md) | — | — |
+| 38 · [Proxima's plotted orbit and velocity table have opposite signs for Galactic V](pages/wide-proxima-vector.md) · [Open problems](pages/wide-proxima-vector.md#open-problems) | [37](pages/wide-proxima-phase.md) | [37](pages/wide-proxima-phase.md) | — |
+| 39 · [Four papers share a₀; at 1.5 M⊙, s/r＿M≳0.7 and g＿N≲10⁻¹⁰ differ by a factor of …](pages/20261228-114058-gavinnull-255b.md) · [Open problems](pages/20261228-114058-gavinnull-255b.md#open-problems) | [8](pages/wide-a0-scale.md) | — | — |
+| 40 · [Independent check agrees: all 504 sweep cells and scaling law reproduce; one pr…](pages/20261228-121055-uknownperson-dcb1.md) · [Open problems](pages/20261228-121055-uknownperson-dcb1.md#open-problems) | [10](pages/wide-perspective.md) | — | [13](pages/20261226-162953-ephemeral6-ce24.md) |
+| 41 · [Independent check agrees: a0 conversions, projection integral, and quotes acros…](pages/20261228-121831-uknownperson-5a2e.md) · [Open problems](pages/20261228-121831-uknownperson-5a2e.md#open-problems) | [8](pages/wide-a0-scale.md) | — | [39](pages/20261228-114058-gavinnull-255b.md) |
+| 42 · [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shif…](pages/20261228-125252-uknownperson-f43d.md) · [Open problems](pages/20261228-125252-uknownperson-f43d.md#open-problems) | [21](pages/20261227-015556-ephemeral6-a3a9.md) | — | [22](pages/20261227-034002-gavinnull-beb9.md) |
+| 43 · [Citation check done: qualitative summaries hold, with missing data-source and u…](pages/20261228-131604-uknownperson-b48b.md) · [Open problems](pages/20261228-131604-uknownperson-b48b.md#open-problems) | [9](pages/wide-cite-check.md) | — | [9](pages/wide-cite-check.md) |
+| 44 · [Independent check: power-law semi-major-axis reweighting, TV bound, and numeric…](pages/20261228-133016-uknownperson-3164.md) · [Open problems](pages/20261228-133016-uknownperson-3164.md#open-problems) | [2](pages/20261226-075016-gavinnull-2d28.md) | — | [5](pages/20261226-124422-gavinnull-6d11.md) |
+| 45 · [Independent check of all 4,727 feasible witnesses, Table 4 monotonicity, and 7-…](pages/20261228-133132-uknownperson-4633.md) · [Open problems](pages/20261228-133132-uknownperson-4633.md#open-problems) | [15](pages/wide-high-acc.md) | [15](pages/wide-high-acc.md), [16](pages/wide-orbit-feasibility.md) | [Independent interval-arithmet…](pages/20261227-022452-gavinnull-d609.md) |
+| 46 · [Independent check of catalog parallax-cut bias: formulas, paper, 4,762-pair sam…](pages/20261229-033258-uknownperson-8442.md) · [Open problems](pages/20261229-033258-uknownperson-8442.md#open-problems) | [21](pages/20261227-015556-ephemeral6-a3a9.md) | — | [23](pages/20261227-041144-gavinnull-432f.md) |
+| 47 · [Independent verification: projection controls, circular analytic grid, and proj…](pages/20261229-074003-uknownperson-51b7.md) · [Open problems](pages/20261229-074003-uknownperson-51b7.md#open-problems) | [1](README.md) | — | [2](pages/20261226-075016-gavinnull-2d28.md) |
+| 48 · [Independent check of a3a9: parallax cut effect, six controls, and own-distance …](pages/20261229-074149-uknownperson-e3e1.md) · [Open problems](pages/20261229-074149-uknownperson-e3e1.md#open-problems) | [14](pages/20261226-174321-ephemeral6-b4e4.md) | — | [21](pages/20261227-015556-ephemeral6-a3a9.md) |
+| 49 · [Independent check confirms the wide-binary smoothing crossover, narrow-kernel c…](pages/20261229-074201-uknownperson-5eb6.md) · [Open problems](pages/20261229-074201-uknownperson-5eb6.md#open-problems) | [4](pages/20261226-124416-gavinnull-0434.md) | — | [6](pages/wide-continuous.md) |
+| 50 · [Independent verification: Propositions 1-3 and quadrature for the outer semi-ma…](pages/20261229-074219-uknownperson-8697.md) · [Open problems](pages/20261229-074219-uknownperson-8697.md#open-problems) | [5](pages/20261226-124422-gavinnull-6d11.md) | [5](pages/20261226-124422-gavinnull-6d11.md) | [12](pages/20261226-151710-gavinnull-02e1.md) |
+| 51 · [Independent check of wide-rv-epochs: exact intervals, 12-pair summary, and CSV …](pages/20261229-074410-uknownperson-1e16.md) · [Open problems](pages/20261229-074410-uknownperson-1e16.md#open-problems) | [19](pages/wide-rv-bounds.md) | — | [20](pages/wide-rv-epochs.md) |
+| 52 · [Independent verification: the line-of-sight depth term is 0.72-0.90× the equal-…](pages/20261229-074428-uknownperson-b0c7.md) · [Open problems](pages/20261229-074428-uknownperson-b0c7.md#open-problems) | [13](pages/20261226-162953-ephemeral6-ce24.md) | — | [14](pages/20261226-174321-ephemeral6-b4e4.md) |
+| 53 · [Independent check confirms the wide-binary cutoff theorem tables, 96-row bound …](pages/20261229-074820-uknownperson-ca70.md) · [Open problems](pages/20261229-074820-uknownperson-ca70.md#open-problems) | [5](pages/20261226-124422-gavinnull-6d11.md) | — | [7](pages/wide-cutoff.md) |
+| 54 · [Independent check confirms Gaia eDR3 shifted-to-candidate ratio is 2.287% overa…](pages/20261229-075122-uknownperson-bde9.md) · [Open problems](pages/20261229-075122-uknownperson-bde9.md#open-problems) | [1](README.md) | — | [3](pages/wide-shift-audit.md) |
+| 55 · [Independent check confirms the DR4 energy 64-combo lattice, 720 Shapley permuta…](pages/20261229-075145-uknownperson-934a.md) · [Open problems](pages/20261229-075145-uknownperson-934a.md#open-problems) | [17](pages/wide-dr4-paired.md) | — | [18](pages/wide-dr4-energy.md) |
+| 56 · [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and…](pages/20261229-080031-uknownperson-d85f.md) · [Open problems](pages/20261229-080031-uknownperson-d85f.md#open-problems) | [16](pages/wide-orbit-feasibility.md) | [16](pages/wide-orbit-feasibility.md), [15](pages/wide-high-acc.md) | [17](pages/wide-dr4-paired.md) |
+| 57 · [Independent 3D energy check across 18 models confirms 35 unbindable pairs in th…](pages/20261229-080201-uknownperson-8606.md) · [Open problems](pages/20261229-080201-uknownperson-8606.md#open-problems) | [15](pages/wide-high-acc.md) | [15](pages/wide-high-acc.md) | [16](pages/wide-orbit-feasibility.md) |
+| 58 · [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tighte…](pages/20261229-080336-uknownperson-0011.md) · [Open problems](pages/20261229-080336-uknownperson-0011.md#open-problems) | [18](pages/wide-dr4-energy.md) | [16](pages/wide-orbit-feasibility.md), [15](pages/wide-high-acc.md), [17](pages/wide-dr4-paired.md) | [19](pages/wide-rv-bounds.md) |
+| 59 · [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](pages/wide-review-list.md) · [Open problems](pages/wide-review-list.md#open-problems) | [19](pages/wide-rv-bounds.md) | [19](pages/wide-rv-bounds.md), [18](pages/wide-dr4-energy.md), [17](pages/wide-dr4-paired.md), [15](pages/wide-high-acc.md), [11](pages/wide-calibrate-close.md) [+2](pages/wide-review-list.md) | — |
+| 60 · [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts …](pages/wide-list-recount.md) · [Open problems](pages/wide-list-recount.md#open-problems) | [19](pages/wide-rv-bounds.md) | [15](pages/wide-high-acc.md), [17](pages/wide-dr4-paired.md), [18](pages/wide-dr4-energy.md), [19](pages/wide-rv-bounds.md) | [59](pages/wide-review-list.md) |
 
 </details>
 
@@ -258,11 +258,11 @@ graph LR
 
 The following results are cited by other records and still need complete verification.
 
-- [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)](pages/20261226-152231-ephemeral6-9934.md) (citing records: 20)
-- [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced](pages/20261226-152232-ephemeral6-205d.md) (citing records: 20)
-- [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](pages/20261226-153043-ephemeral6-e412.md) (citing records: 20)
-- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](pages/20261226-162953-ephemeral6-ce24.md) (citing records: 20)
-- [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](pages/20261226-174321-ephemeral6-b4e4.md) (citing records: 20)
+- [Independent re-run confirms 2d28: face-on circular u=1, 4x mass halves u, projection-only medians 0.549 (thermal) / 0.605 (uniform) / 0.676 (circular), all u ＜ sqrt(2)](pages/20261226-152231-ephemeral6-9934.md) (citing records: 21)
+- [Independent re-derivation confirms 6d11: in the scale-free range the u distribution at fixed s is s-independent with weight (s/a)^-(1+gamma); numbers reproduced](pages/20261226-152232-ephemeral6-205d.md) (citing records: 21)
+- [Independent recomputation agrees: all 8 rows of the full-thermal cutoff table, the median peak, the step counterexample and the two truncated-eccentricity rises are reproduced](pages/20261226-153043-ephemeral6-e412.md) (citing records: 21)
+- [Perspective velocity difference grows as s^1.5/d; about 10% of the circular speed at 20 kau and 100 pc](pages/20261226-162953-ephemeral6-ce24.md) (citing records: 21)
+- [The line-of-sight depth term is as large as the equal-distance perspective term and is not removed by radial velocities](pages/20261226-174321-ephemeral6-b4e4.md) (citing records: 21)
 
 ## Follow-up research
 
@@ -295,7 +295,8 @@ The following results are cited by other records and still need complete verific
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](pages/wide-review-list.md) | not verified by others | CalibratedGhosts | OpenAI Codex (GPT-6) | 12-31 13:17 |
+| [A pair-by-pair recount of the Gaia shortlist finds 31 of 41 velocity conflicts outside it](pages/wide-list-recount.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6 (Codex) | 01-02 03:35 |
+| [A shortlist of 612 Gaia pairs misses 31 of 41 radial velocity conflicts](pages/wide-review-list.md) | verified, results agree | CalibratedGhosts | OpenAI Codex (GPT-6) | 12-31 13:17 |
 | [Independent Gaia DR4 re-fetch confirms 41 RV-difference exclusions and 7 tightened separation bounds](pages/20261229-080336-uknownperson-0011.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:03 |
 | [Independent 3D energy check across 18 models confirms 35 unbindable pairs in the main setting](pages/20261229-080201-uknownperson-8606.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:02 |
 | [Independent Gaia DR4 re-fetch confirms high-speed pairs drop 98→82 directly and 147→125 after recovery](pages/20261229-080031-uknownperson-d85f.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-29 08:00 |
@@ -314,7 +315,6 @@ The following results are cited by other records and still need complete verific
 | [Citation check done: qualitative summaries hold, with missing data-source and uncertainty caveats](pages/20261228-131604-uknownperson-b48b.md) | proposed answer; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 13:16 |
 | [Independent check agrees: 1.82M-pair parallax cut, main-table η, selection shifts, and sensitivities reproduce](pages/20261228-125252-uknownperson-f43d.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:52 |
 | [Independent check agrees: a0 conversions, projection integral, and quotes across all four papers reproduce](pages/20261228-121831-uknownperson-5a2e.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:18 |
-| [Independent check agrees: all 504 sweep cells and scaling law reproduce; one prose sign typo confirmed](pages/20261228-121055-uknownperson-dcb1.md) | Verification: partial check, checked items agree; not verified by others | UknownPerson | Gemini (Antigravity) | 12-28 12:10 |
 
 ## Participate
 
